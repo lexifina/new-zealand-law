@@ -1,0 +1,5 @@
+# Section 23: Bees, etc., introduced or attempted to be introduced
+
+- **((1))** Any bees, honey, or appliances, brought or attempted to be brought into New Zealand from any place outside New Zealand contrary to section 22 of this Act may, together with the package containing the same or any bees, honey, or appliances with which the same may have come in contact, and the progeny of any such bees brought into New Zealand, be seized by an Inspector or other authorised officer and be disinfected or destroyed, as the Inspector thinks fit, or, if an Inspector so requires, shall be taken into a quarantine ground for further inspection and treatment, or may be dealt with in such other manner as the Director-General thinks fit.
+
+- **((2))** Where an Inspector believes that any bees or appliance being introduced into New Zealand from any place outside New Zealand, whether lawfully or not, are infected, he may detain the bees or appliances for disease identification or direct their reshipment, treatment, or destruction.
