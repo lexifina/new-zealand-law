@@ -1,0 +1,7 @@
+# Section 4: Expenses of Native Land. Court charged against provincial districts.
+
+The expenses of the Native Land Court hereby authorized shall, until the thirty-first day of December next, be charged against the several provincial districts in proportion to the time which the said Court shall have sat in each such district during the six months ending on the thirty-first day of December next, and thereafter as provided by The Financial Arrangements Act, 1876.
+
+If the revenues accruing within any provincial district under the Native Lands Act shall be insufficient to meet the charges for the Native Land Court hereby authorized, the Colonial Treasurer may advance such sums as may be necessary up to the thirty-first day of December next to meet such deficiency, out of the moneys authorized by The Immigration and Public Works Appropriation Act, 1876, to be applied to the purchase of Native lands within such district.
+
+The balance of such advances found to be outstanding on the said thirty-first day of December shall be charged against the provincial district in aid of which such advances have been made; and the interest and sinking fund payable by the colony in respect of such advances shall, up to the said thirty-first day of December, be charged against such district in the manner provided by the forty-fourth section of The Public Revenues Act, 1867, and the fifth section of The Public Revenues Act Amendment Act, 1871.

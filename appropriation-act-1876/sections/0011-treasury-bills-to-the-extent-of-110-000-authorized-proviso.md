@@ -1,0 +1,5 @@
+# Section 11: Treasury bills to the extent of £110,000 authorized. Proviso.
+
+For the purpose of enabling the advances authorized by the last preceding section of this Act to be made out of the Consolidated Bund, it shall be lawful for the Colonial Treasurer, from time to time, in aid or in anticipation of revenue, to cause any number of Treasury bills to be made out at the Colonial Treasury, for any sum or sums of money not exceeding in the whole the sum of one hundred and ten thousand pounds sterling, and the proceeds of the sale of such bills shall be paid into the Consolidated Bund.
+All such Treasury bills shall be prepared made out and issued under the authority of and in the manner prescribed by The Treasury Bills Regulations Act, 1868, and may bear interest at any rate not exceeding six pounds for every one hundred pounds by the year in respect of the whole moneys contained therein:
+Provided always that the currency of the said bills shall in no case be made to extend beyond the first day of November, one thousand eight hundred and eighty-two.
