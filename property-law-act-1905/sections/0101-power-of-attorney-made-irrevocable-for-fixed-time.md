@@ -1,0 +1,11 @@
+# Section 101: Power of attorney made irrevocable for fixed time.
+
+- **((1.))** Where a power of attorney (whether executed in or out of New Zealand, and whether given for valuable consideration or not) is in the instrument creating the power expressed to be irrevocable for a fixed time therein specified, not exceeding one year from the date of the instrument, then, in favour of a purchaser,—
+
+  - **((a.))** The power shall not be revoked for and during that fixed time, either by anything done by the donor of the power without the concurrence of the donee, or by the death, marriage, lunacy, unsoundness of mind, or bankruptcy of the donor; and
+
+  - **((b.))** Any act done within that fixed time by the donee of the power in pursuance of the power shall be as valid as if anything done by the donor without the concurrence of the donee, or the death, marriage, lunacy, unsoundness of mind, or bankruptcy of the donor had not been done or had not happened; and
+
+  - **((c.))** Neither the donee of the power nor the purchaser shall at any time be prejudicially affected by notice, either during or after that fixed time, of anything done by the donor during that fixed time without the concurrence of the donee, or of the death, marriage, lunacy, unsoundness of mind, or bankruptcy of the donor within that fixed time.
+
+- **((2.))** This section applies only to powers of attorney created by instruments executed after the commencement of this Act.

@@ -1,0 +1,5 @@
+# Section 30: Appointments to be valid notwithstanding one or more objects excluded.
+
+- **((1.))** An appointment in exercise of any power to appoint any property amongst several objects shall be valid and effectual notwithstanding that any one or more of the objects do not by such appointment or in default of appointment take a share or shares of the property.
+
+- **((2.))** Provided that nothing in this section shall prejudice or affect any provision in any instrument creating any power which declares the amount of the share or shares from which no object of the power shall be excluded, or some one or more object or objects shall not be excluded.

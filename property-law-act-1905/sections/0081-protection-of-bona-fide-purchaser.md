@@ -1,0 +1,3 @@
+# Section 81: Protection of *bona fide* purchaser.
+
+Any conveyance executed by the Registrar upon a sale made after the commencement of this Act shall, in favour of any person (other than a mortgagee purchasing under section eighty hereof, or any person appointed by him) claiming by, through, or under such conveyance (including a person claiming under a conveyance to the mortgagee) in good faith and for valuable consideration, be conclusive proof that all the provisions of this Act relating to the sale have been complied with, and that all things have happened and all times have elapsed to authorise such conveyance to be made.

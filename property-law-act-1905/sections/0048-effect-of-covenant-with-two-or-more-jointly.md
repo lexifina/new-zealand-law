@@ -1,0 +1,7 @@
+# Section 48: Effect of covenant with two or more jointly.
+
+- **((1.))** A covenant and a contract by deed, and a bond or obligation by deed, made with two or more jointly, to pay money, or to make a conveyance, or to do any other act to them or for their benefit, shall be deemed to include, and shall by virtue of this Act imply, an obligation to do the act to or for the benefit of the survivor or survivors of them, and to or for the benefit of any other person on whom devolves the right to sue on the covenant, contract, bond, or obligation.
+
+- **((2.))** This section extends to a covenant implied by virtue of this Act.
+
+- **((3.))** This section applies only to a covenant, contract, bond, or obligation made or implied after the commencement of this Act, and then only in so far as a contrary intention is not expressed in the deed containing the covenant or contract, or in the bond or obligation, and shall have effect subject to the provisions thereof.
