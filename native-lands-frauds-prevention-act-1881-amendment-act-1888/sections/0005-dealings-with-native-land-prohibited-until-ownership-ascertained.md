@@ -1,0 +1,3 @@
+# Section 5: Dealings with Native land prohibited until ownership ascertained.
+
+It shall not be lawful for any person to negotiate, either on his own behalf or as agent or trustee for any other person, for the purchase, conveyance, transfer, lease, exchange, or occupation of any Native land, or of any land, or any estate, right, title, or interest therein, or for any agency or authority to deal therewith or in relation thereto, unless such land is now owned under Crown grant, memorial of ownership, or certificate of title issued under either a Native Land Court Act or a Land Transfer Act to not more than twenty Natives, or unless such land shall hereafter become and shall have been so owned for forty days.
