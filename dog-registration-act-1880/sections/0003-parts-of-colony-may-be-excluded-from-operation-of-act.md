@@ -1,0 +1,3 @@
+# Section 3: Parts of colony may be excluded from operation of Act.
+
+The Governor may, by Proclamation, exclude any portion of the colony from the operation of this Act, and may similarly extend such operation to any part thereof formerly excluded therefrom; and may declare the time at which such operation shall take effect within the area to be so notified, and thereupon the Act shall take effect accordingly.
