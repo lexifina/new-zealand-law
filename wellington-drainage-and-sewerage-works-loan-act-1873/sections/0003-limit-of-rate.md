@@ -1,0 +1,4 @@
+# Section 3: Limit of rate.
+
+Notwithstanding anything in The Municipal Corporations Act, 1867, to the contrary, the limit of rates to be made and levied within the City, as fixed by the two hundred and forty-eighth section of the said Act, may be exceeded by the Council for the purposes of any drainage or sewerage works which may be constructed or carried out by the Council under the provisions of Part XVIII. of the said Act:
+Provided, however, that the amount of special rate to be levied in any year for the purposes of drainage and sewerage shall not exceed the sum necessary for the payment in such year of the interest payable in respect of any mortgage or mortgages secured thereon under the provisions of this Act, together with the necessary cost during such year of maintaining and repairing such drainage and sewerage works as may then have been constructed within the City.
