@@ -1,0 +1,3 @@
+# Section 43: Provision for deduction and payment by Thames Harbour Board of certain legal expenses.
+
+The Thames Harbour Board is hereby authorized to deduct *pro rata* from the interest payable to the Thames Harbour Board debenture-holders, as at the thirtieth day of September, nineteen hundred and thirty-three, the amount of the fees due and payable by the said debenture-holders to Stewart Hardy, the solicitor who acted as representative of debenture-holders in the negotiations with the said Board arising out of the Thames Harbour Board Loans Adjustment Act, 1932–33, and to pay the amount so deducted to the said Stewart Hardy.
