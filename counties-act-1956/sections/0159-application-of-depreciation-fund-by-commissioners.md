@@ -1,0 +1,3 @@
+# Section 159: Application of Depreciation Fund by Commissioners
+
+All money received by the Commissioners as aforesaid in respect of any trading undertaking, together with all accumulations thereof, shall be held by the Commissioners upon trust to pay the same to the Council, either in one sum or from time to time by instalments in respect of that undertaking, for the purpose of renewing or replacing the plant of the undertaking, or any part or parts thereof, that may from time to time become worn out, obsolete, or incapable from any other cause of further profitable usefulness in connection with the undertaking.

@@ -1,0 +1,5 @@
+# Section 226: Powers of Council as to land drainage works
+
+- **((1))** The Council may from time to time, in manner provided by this Act and the Public Works Act 1928, make, maintain, enlarge, alter, extend, and repair works of any sort for the drainage of land in the county, including the making of drains for receiving water in its natural flow on or from any hills or other lands, and diverting the same to prevent its overflow on to any other lands at a lower level, as well as drains for carrying off water from any land.
+
+- **((2))** For the purposes of any drainage works constructed or maintained by the Council under the authority of this section, the Council may from time to time make and levy within the county, or within any drainage district constituted under section two hundred and twenty-seven or section two hundred and twenty-eight of this Act, or within any subdivision of any such district, a land drainage rate not exceeding twopence in the pound on the capital value of the rateable property within the county or district or subdivision, as the case may be, or its equivalent on the unimproved value or annual value.

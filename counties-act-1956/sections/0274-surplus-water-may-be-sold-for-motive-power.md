@@ -1,0 +1,3 @@
+# Section 274: Surplus water may be sold for motive power
+
+The Council may from time to time, where the supply of water in any water supply area is in excess of all demands for general, ordinary, and extraordinary supply within the meaning of any bylaw, enter into contracts to supply any person with an extraordinary supply of water for use as a motive power for any term not exceeding seven years, upon such terms and conditions and at such charges, to be paid in such manner, as the Council thinks fit; and may at any time, on giving three months’ notice in writing, or, if the aforesaid excess of water fails, may at any time without previous notice, discontinue that extraordinary supply, without being liable to pay any compensation for the discontinuance.

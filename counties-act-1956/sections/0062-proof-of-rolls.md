@@ -1,0 +1,3 @@
+# Section 62: Proof of rolls
+
+Any written or printed copy attested by the County Clerk, or by such person as the Governor-General appoints as aforesaid, to be a correct copy of the roll of electors of any riding, or of any roll of electors formed under this Act, shall, unless the contrary is proved, be proof that the roll has been duly made, and no defect in the title to office of any person making, correcting, or signing any such roll shall invalidate the roll.

@@ -1,0 +1,3 @@
+# Section 444: In certain cases Governor-General may validate proceedings or may extend time for doing anything
+
+Where anything is omitted to be done or cannot be done at the time required by or under this Act, or is done after that time, or is otherwise irregularly done in matter of form, or sufficient provision is not made by or under this Act, the Governor-General may, by Order in Council gazetted, at any time before or after the time within which that thing is required to be done, extend the time, or may validate anything so done after the time required or so irregularly done in matter of form, or make other provisions for the case as he thinks fit.

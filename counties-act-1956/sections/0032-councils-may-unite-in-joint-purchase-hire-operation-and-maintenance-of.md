@@ -1,0 +1,3 @@
+# Section 32: Councils may unite in joint purchase, hire, operation, and maintenance of plant and machinery
+
+The Council may unite with other Councils or with any other local authorities within the meaning of Part I of the Local Authorities Loans Act 1956 in the purchase, hire, operation, and maintenance of plant and machinery upon such terms and conditions as may be agreed upon, and for that purpose those local authorities may enter into contracts (being within their several powers) between themselves or some or one of them on behalf of all of them on the one hand and any other corporation or person on the other hand, and generally may join in any act.

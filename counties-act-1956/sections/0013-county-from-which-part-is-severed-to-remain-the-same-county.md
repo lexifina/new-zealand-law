@@ -1,0 +1,3 @@
+# Section 13: County from which part is severed to remain the same county
+
+Except where otherwise specially provided by this Act, where part of a county is severed therefrom to be included in another county or in a borough or independent town district, the remaining part of the original county and the remaining ridings and the remaining part of any riding shall be deemed to be the same county, ridings, or riding, and the Corporation of the original county to be the same Corporation, as before the severance, and the members of the Council of the remaining part of the county shall continue to be members thereof as though the severance had not been made.

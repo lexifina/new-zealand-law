@@ -1,0 +1,3 @@
+# Section 194: Council to take precautions against accidents on roads, etc.
+
+The Council shall take all sufficient precautions to prevent accidents during the construction or repair of any road or when any opening is made therein for the repair of drains or for any other purpose, by erecting bars or fences across any such road or around any dangerous place therein, or otherwise, and shall cause any such dangerous place to be sufficiently lighted by night; and any person removing any such protective work, or removing or extinguishing any such light, without the authority of the Council, commits an offence and is liable to a fine not exceeding ten pounds.

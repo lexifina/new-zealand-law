@@ -1,0 +1,3 @@
+# Section 315: Council may provide public baths, sanitary conveniences, and washing facilities
+
+The Council may provide and maintain public baths (including paddling pools), sanitary conveniences, and washing facilities, either within or outside the county, and may purchase or otherwise provide all such land, buildings, appliances, and conveniences as are necessary to enable the inhabitants of the county to use those baths, sanitary conveniences, and washing facilities, with or without any charge for the same, and under such regulations for the decent and orderly use thereof, as the Council by any bylaws in that behalf from time to time directs.

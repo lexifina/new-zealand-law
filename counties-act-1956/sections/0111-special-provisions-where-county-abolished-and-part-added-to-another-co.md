@@ -1,0 +1,3 @@
+# Section 111: Special provisions where county abolished and part added to another county
+
+Where on the abolition of any county part of the former county is added to any other county that makes and levies the general rate over the county as a whole, and the part so added is constituted one or more ridings of the last-mentioned county, the provisions of subsections one and three of section one hundred and ten of this Act, as far as they are applicable and with the necessary modifications, shall apply as if the area so added were a separate county and as if a new county had been formed by the union of that county with the county to which the area has been added.

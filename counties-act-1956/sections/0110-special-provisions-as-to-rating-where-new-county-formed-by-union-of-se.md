@@ -1,0 +1,8 @@
+# Section 110: Special provisions as to rating where new county formed by union of several counties
+
+- **((1))** Where a new county is formed by the union of two or more counties, the Council may, by special order made before any general rate has been made in the new county, and notwithstanding anything in section one hundred and six of this Act, resolve that the general rate shall be made and levied separately in each of the former counties for such period, not exceeding ten years, as is specified in the special order.
+  In any such case the provisions of this Act as to the making and levying of the general rate separately in each riding of the county, as far as they are applicable and with the necessary modifications, shall apply as if each such former county were a riding of the new county.
+
+- **((2))** Where a new county is formed by the union of two or more counties any of which immediately before the union made and levied the general rate separately in each of its ridings, the Council, instead of making and levying the general rate in accordance with subsection one of this section, may, by special order made before any general rate has been made in the new county, and notwithstanding anything in section one hundred and six of this Act, resolve that the general rate shall be made and levied separately in each riding of the new county.
+
+- **((3))** Subject to the provisions of section four hundred and twenty-three of this Act, the Council of any such new county, unless it makes a special order under subsection one or subsection two of this section, shall make and levy the general rate over the county as a whole, and the provisions of section one hundred and six of this Act shall apply accordingly.

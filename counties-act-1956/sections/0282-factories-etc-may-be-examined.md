@@ -1,0 +1,3 @@
+# Section 282: Factories, etc., may be examined
+
+The Council may at any time, by any authorised officer or servant, enter upon any works, factory, or business premises and cause the same to be thoroughly examined in order to ascertain whether any pollutant therefrom is flowing into any water or watershed being a part of or used for supplying water to any waterworks, and may take samples of liquids being discharged therefrom; and, if it appears upon that examination that such is the case, the Council may recover from the person carrying on or managing or having charge or control of the works, factory, or business premises all the expenses incurred in making the examination and in analysing any sample so taken.

@@ -1,0 +1,5 @@
+# Section 219: Powers of Governor-General as to county roads, bridges, or ferries if neglected
+
+- **((1))** The Governor-General may from time to time, by Order in Council, order any county road, bridge, or ferry to be made, maintained, or repaired by the Council within such period as he in any such order determines; and if the Council refuses or neglects so to make, maintain, or repair any such road, bridge, or ferry, the Governor-General may cause the same to be so made, maintained, or repaired, and the expenses thereof shall be charged against the Corporation, and may be deducted from any money payable out of the Public Account to the Corporation under this or any other Act; and in default of any such deduction those expenses may be recovered as a debt due to the Crown from the Corporation.
+
+- **((2))** In carrying out the provisions of this section the Governor-General, and every person authorised by him, shall have all the powers and authorities vested in or that could be exercised by the Council under any law.

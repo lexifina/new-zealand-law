@@ -1,0 +1,3 @@
+# Section 335: Council may provide market places
+
+The Council may provide market places in the county, and for that purpose may acquire land and erect thereon all such buildings and provide all such things as are necessary or convenient for holding markets thereon, and may make all convenient approaches thereto.
