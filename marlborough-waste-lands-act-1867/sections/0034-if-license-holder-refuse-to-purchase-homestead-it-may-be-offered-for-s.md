@@ -1,0 +1,3 @@
+# Section 34: If license holder refuse to purchase homestead it may be offered for sale.
+
+In case of the license holder declining or neglecting to exercise his right of purchase the land on which the improvements stand may be offered for sale (but in that case the value of the improvements thereon shall be assessed in some equitable manner and the land shall be offered for sale at a price made up of the upset price of the land and the value of the improvements) should any other person than the holder of the license become the purchaser the value of his improvements shall be paid to the license holder after the sale by the Government.

@@ -1,0 +1,3 @@
+# Section 85: Beneficial interest in lease may be transferred.
+
+The beneficial interest in any lease of pastoral lands granted hereunder may at any time after the grant of such lease be transferred by the lessee or transferree thereof Provided always that no such transfer shall be valid unless all the conditions upon which the lease was granted shall have been complied with as to payment of rent or otherwise and until notice shall have been given to the Commissioner of such transfer having been made and such transfer shall have been sanctioned by the Commissioner and recorded Provided also that it shall be lawful for the lessee with the sanction of the Commissioner to transfer any portion or portions of the land held by him under lease as aforesaid.

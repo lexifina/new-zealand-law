@@ -1,0 +1,3 @@
+# Section 13: Proprietors may complete properties at fixed prices.
+
+Provided always that where blocks of unsold land not exceeding ten acres of rural or eighty acres of pasture land occur between sold lands and rivers roads sea coasts or boundary fences the proprietors of the adjoining lands may be permitted to complete their properties by the purchase of such land in blocks of irregular shapes which at the option of the applicant will either be put up to auction or taken by him at a fixed price to be assessed by the Waste Lands Board and having relation to the average value of lands of the same character.

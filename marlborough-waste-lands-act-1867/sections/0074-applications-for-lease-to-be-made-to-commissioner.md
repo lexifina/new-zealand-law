@@ -1,0 +1,3 @@
+# Section 74: Applications for lease to be made to Commissioner.
+
+All persons desiring leases of unoccupied portions of Crown Lands not suitable for agricultural purposes shall lodge with the Land Commissioner application for such land in form or to the effect of Schedule B. accompanied by a sketch plan of the land so applied for which shall exhibit to the satisfaction of the Commissioner the boundaries of the land in question and its estimated acreage and shall at the same time lodge with the Commissioner a written declaration signed by the applicant stating what amount of great or small cattle the land applied for to the best of his belief is capable of carrying.

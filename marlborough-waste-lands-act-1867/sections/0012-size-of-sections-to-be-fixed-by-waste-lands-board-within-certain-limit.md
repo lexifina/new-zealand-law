@@ -1,0 +1,3 @@
+# Section 12: Size of sections to be fixed by Waste Lands Board within certain limits.
+
+Sections of town suburban rural pastoral and mineral lands may be of such size as the Waste Lands Board may from time to time determine Provided that no section of rural land shall be less than ten nor more than two hundred acres nor of pasture land less than eighty nor more than three hundred and twenty acres Within the above limits any section may at any time previous to sale be altered or subdivided by the Waste Lands Board but no alteration shall take place between the time of advertising the same for sale and the time of its being offered for sale by auction.

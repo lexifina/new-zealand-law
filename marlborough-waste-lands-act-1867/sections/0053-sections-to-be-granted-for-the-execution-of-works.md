@@ -1,0 +1,3 @@
+# Section 53: Sections to be granted for the execution of works.
+
+The remaining sections in such block having been assessed at the upset price of the class to which such land belongs together with a proportionate share of the cost of the public works as aforesaid may be received in payment or part payment for any public works to be completed therein and any person contracting for the execution of such public works and having completed the same to the satisfaction of the Superintendent shall receive a certificate entitling him to a grant of such portion of the section as aforesaid as may be equivalent to the price of the work.

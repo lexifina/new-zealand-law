@@ -1,0 +1,3 @@
+# Section 18: Ministers &c. may purchase sites for churches &c. at fixed prices.
+
+Ministers or trustees of religious bodies shall after any district is open for selection be at liberty to apply to the Commissioner for permission to purchase land not exceeding one acre in any town as sites for churches chapels schools or other buildings devoted to religious purposes and not exceeding twenty acres in any country district for burial grounds or as sites for churches chapels or schools And upon any such application being approved of by the Waste Lands Board the applicants or other persons on behalf of the religious body shall be permitted to purchase the land applied for at such rate as shall be fixed by the Waste Lands Board.
