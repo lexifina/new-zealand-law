@@ -1,0 +1,3 @@
+# Section 2: Joint Stock Companies Act 1860 and this Act to be construed together.
+
+The Joint Stock Companies Act 1860 is hereinafter referred to as the principal Act and the principal Act and The Joint Stock Companies Amendment Act 1862 and this Act are hereinafter distinguished as and may be cited for all purposes as The Companies Acts 1860 1862 and 1868 and this Act shall so far as is consistent with the tenor thereof be construed as one with the principal Act and the expression this Act in the principal Act and any expression referring to the principal Act which occurs in any Act or other document shall be construed to mean the principal Act as amended by this Act.
