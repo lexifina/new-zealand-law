@@ -1,6 +1,6 @@
-# Schedule : THE ANTARCTIC TREATY
+# Schedule 1: The Antarctic Treaty
 
-*Made under Section 2(1)*
+*Made under s 2(1)*
 
 The Governments of Argentina, Australia, Belgium, Chile, the French Republic, Japan, New Zealand, Norway, the Union of South Africa, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America,
 
@@ -29,26 +29,26 @@ Freedom of scientific investigation in Antarctica and cooperation toward that en
 
 - **(1.)** In order to promote international cooperation in scientific investigation in Antarctica, as provided for in Article II of the present Treaty, the Contracting Parties agree that, to the greatest extent feasible and practicable:
 
-  - **((a))** Information regarding plans for scientific programs in Antarctica shall be exchanged to permit maximum economy and efficiency of operations;
+  - **(a)** Information regarding plans for scientific programs in Antarctica shall be exchanged to permit maximum economy and efficiency of operations;
 
-  - **((b))** Scientific personnel shall be exchanged in Antarctica between expeditions and stations;
+  - **(b)** Scientific personnel shall be exchanged in Antarctica between expeditions and stations;
 
-  - **((c))** Scientific observations and results from Antarctica shall be exchanged and made freely available.
+  - **(c)** Scientific observations and results from Antarctica shall be exchanged and made freely available.
 
-  - **(2.)** In implementing this Article, every encouragement shall be given to the establishment of cooperative working relations with those Specialised Agencies of the United Nations and other international organisations having a scientific or technical interest in Antarctica.
+- **(2.)** In implementing this Article, every encouragement shall be given to the establishment of cooperative working relations with those Specialised Agencies of the United Nations and other international organisations having a scientific or technical interest in Antarctica.
 
 ### Article IV
 
 - **(1.)** Nothing contained in the present Treaty shall be interpreted as:
 
-  - **((a))** A renunciation by any Contracting Party of previously asserted rights of or claims to territorial sovereignty in Antarctica;
+  - **(a)** A renunciation by any Contracting Party of previously asserted rights of or claims to territorial sovereignty in Antarctica;
 
-  - **((b))** A renunciation or diminution by any Contracting Party of any basis of claim to territorial sovereignty in Antarctica which it may have whether as a result of its activities or those of its nationals in Antarctica, or otherwise;
+  - **(b)** A renunciation or diminution by any Contracting Party of any basis of claim to territorial sovereignty in Antarctica which it may have whether as a result of its activities or those of its nationals in Antarctica, or otherwise;
 
-  - **((c))** Prejudicing the position of any Contracting Party as regards its recognition or non-recognition of any other State’s right of or claim or basis of claim to territorial sovereignty in Antarctica.
+  - **(c)** Prejudicing the position of any Contracting Party as regards its recognition or non-recognition of any other State's right of or claim or basis of claim to territorial sovereignty in Antarctica.
 
-  - **(2.)** No acts or activities taking place while the present Treaty is in force shall constitute a basis for asserting, supporting or denying a claim to territorial sovereignty in Antarctica or create any rights of sovereignty in Antarctica.
-    No new claim, or enlargement of an existing claim, to territorial sovereignty in Antarctica shall be asserted while the present Treaty is in force.
+- **(2.)** No acts or activities taking place while the present Treaty is in force shall constitute a basis for asserting, supporting or denying a claim to territorial sovereignty in Antarctica or create any rights of sovereignty in Antarctica.
+  No new claim, or enlargement of an existing claim, to territorial sovereignty in Antarctica shall be asserted while the present Treaty is in force.
 
 ### Article V
 
@@ -74,11 +74,11 @@ The provisions of the present Treaty shall apply to the area south of 60° South
 
 - **(5.)** Each Contracting Party shall, at the time when the present Treaty enters into force for it, inform the other Contracting Parties, and thereafter shall give them notice in advance, of
 
-  - **((a))** All expeditions to and within Antarctica, on the part of its ships or nationals, and all expeditions to Antarctica organised in or proceeding from its territory;
+  - **(a)** All expeditions to and within Antarctica, on the part of its ships or nationals, and all expeditions to Antarctica organised in or proceeding from its territory;
 
-  - **((b))** All stations in Antarctica occupied by its nationals; and
+  - **(b)** All stations in Antarctica occupied by its nationals; and
 
-  - **((c))** Any military personnel or equipment intended to be introduced by it into Antarctica subject to the conditions prescribed in paragraph 2 of Article I of the present Treaty.
+  - **(c)** Any military personnel or equipment intended to be introduced by it into Antarctica subject to the conditions prescribed in paragraph 2 of Article I of the present Treaty.
 
 ### Article VIII
 
@@ -90,17 +90,17 @@ The provisions of the present Treaty shall apply to the area south of 60° South
 
 - **(1.)** Representatives of the Contracting Parties named in the preamble to the present Treaty shall meet at the City of Canberra within two months after the date of entry into force of the Treaty, and thereafter at suitable intervals and places, for the purpose of exchanging information, consulting together on matters of common interest pertaining to Antarctica, and formulating and considering, and recommending to their Governments, measures in furtherance of the principles and objectives of the Treaty, including measures regarding:
 
-  - **((a))** Use of Antarctica for peaceful purposes only;
+  - **(a)** Use of Antarctica for peaceful purposes only;
 
-  - **((b))** Facilitation of scientific research in Antarctica;
+  - **(b)** Facilitation of scientific research in Antarctica;
 
-  - **((c))** Facilitation of international scientific cooperation in Antarctica;
+  - **(c)** Facilitation of international scientific cooperation in Antarctica;
 
-  - **((d))** Facilitation of the exercise of the rights of inspection provided for in Article VII of the Treaty;
+  - **(d)** Facilitation of the exercise of the rights of inspection provided for in Article VII of the Treaty;
 
-  - **((e))** Questions relating to the exercise of jurisdiction in Antarctica;
+  - **(e)** Questions relating to the exercise of jurisdiction in Antarctica;
 
-  - **((f))** Preservation and conservation of living resources in Antarctica.
+  - **(f)** Preservation and conservation of living resources in Antarctica.
 
 - **(2.)** Each Contracting Party which has become a party to the present Treaty by accession under Article XIII shall be entitled to appoint representatives to participate in the meetings referred to in paragraph 1 of the present Article, during such time as that Contracting Party demonstrates its interest in Antarctica by conducting substantial scientific research activity there, such as the establishment of a scientific station or the dispatch of a scientific expedition.
 
@@ -122,21 +122,11 @@ Each of the Contracting Parties undertakes to exert appropriate efforts, consist
 
 ### Article XII
 
-- **(1.)**
+| 1. | aThe present Treaty may be modified or amended at any time by unanimous agreement of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX. Any such modification or amendment shall enter into force when the depositary Government has received notice from all such Contracting Parties that they have ratified it.bSuch modification or amendment shall thereafter enter into force as to any other Contracting Party when notice of ratification by it has been received by the depositary Government. Any such Contracting Party from which no notice of ratification is received within a period of two years from the date of entry into force of the modification or amendment in accordance with the provisions of subparagraph 1(a) of this Article shall be deemed to have withdrawn from the present Treaty on the date of the expiration of such period. |
+| --- | --- |
 
-- **((a))** The present Treaty may be modified or amended at any time by unanimous agreement of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX.
-  Any such modification or amendment shall enter into force when the depositary Government has received notice from all such Contracting Parties that they have ratified it.
-
-- **((b))** Such modification or amendment shall thereafter enter into force as to any other Contracting Party when notice of ratification by it has been received by the depositary Government.
-  Any such Contracting Party from which no notice of ratification is received within a period of two years from the date of entry into force of the modification or amendment in accordance with the provisions of subparagraph 1(a) of this Article shall be deemed to have withdrawn from the present Treaty on the date of the expiration of such period.
-
-- **(2.)**
-
-- **((a))** If after the expiration of thirty years from the date of entry into force of the present Treaty, any of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX so requests by a communication addressed to the depositary Government, a Conference of all the Contracting Parties shall be held as soon as practicable to review the operation of the Treaty.
-
-- **((b))** Any modification or amendment to the present Treaty which is approved at such a Conference by a majority of the Contracting Parties there represented, including a majority of those whose representatives are entitled to participate in the meetings provided for under Article IX, shall be communicated by the depositary Government to all the Contracting Parties immediately after the termination of the Conference and shall enter into force in accordance with the provisions of paragraph 1 of the present Article.
-
-- **((c))** If any such modification or amendment has not entered into force in accordance with the provisions of subparagraph 1(a) of this Article within a period of two years after the date of its communication to all the Contracting Parties, any Contracting Party may at any time after the expiration of that period give notice to the depositary Government of its withdrawal from the present Treaty; and such withdrawal shall take effect two years after the receipt of the notice by the depositary Government.
+| 2. | aIf after the expiration of thirty years from the date of entry into force of the present Treaty, any of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX so requests by a communication addressed to the depositary Government, a Conference of all the Contracting Parties shall be held as soon as practicable to review the operation of the Treaty.bAny modification or amendment to the present Treaty which is approved at such a Conference by a majority of the Contracting Parties there represented, including a majority of those whose representatives are entitled to participate in the meetings provided for under Article IX, shall be communicated by the depositary Government to all the Contracting Parties immediately after the termination of the Conference and shall enter into force in accordance with the provisions of paragraph 1 of the present Article.cIf any such modification or amendment has not entered into force in accordance with the provisions of subparagraph 1(a) of this Article within a period of two years after the date of its communication to all the Contracting Parties, any Contracting Party may at any time after the expiration of that period give notice to the depositary Government of its withdrawal from the present Treaty; and such withdrawal shall take effect two years after the receipt of the notice by the depositary Government. |
+| --- | --- |
 
 ### Article XIII
 
@@ -162,4 +152,8 @@ In witness whereof, the undersigned Plenipotentiaries, duly authorised, have sig
 
 Done at Washington this first day of December, one thousand nine hundred and fifty-nine.
 
-[*Here follow the signatures*.]
+[*Here follow the signatures.*]
+
+## History
+
+- Schedule 1 heading: amended, on 29 October 1970, by section 3(b) of the Antarctica Amendment Act 1970 (1970 No 34).
