@@ -1,0 +1,3 @@
+# Section 4: Inquests where to be holden and notice thereof shall be published.
+
+All inquests under this Act shall be holden at the principal town of the Province in which the land or other property is situate or if situate without any Province at such town as the Sheriff shall appoint and notice of the day and hour and also of the place of holding any such inquest shall be published in the Government *Gazette* or in such other manner as the Sheriff shall think fit and in the case of real estate shall be affixed to or left with some person at the premises respecting which inquiry is to be made seven days before the holding of the inquest.
