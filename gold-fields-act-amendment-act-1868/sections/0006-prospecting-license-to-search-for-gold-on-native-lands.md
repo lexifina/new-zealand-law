@@ -1,0 +1,3 @@
+# Section 6: Prospecting license to search for gold on Native lands.
+
+It shall be lawful for the Governor to cause to be issued to any person in such form and on such terms and conditions as the Governor shall think fit a license to be called a prospecting license which shall authorize the person to whom the same is issued to prospect and search for gold on any land within the district specified in such license provided such person shall have obtained the consent of the owner of such land but no such license shall be issued for prospecting for gold on any Gold Field or if issued shall have any force or effect therein.
