@@ -1,0 +1,7 @@
+# Section 63: Warranty implied in licences
+
+- **((1))** In every licence for the performance or broadcasting of a literary, dramatic, musical, or artistic work, sound recording, or cinematograph film in which copyright subsists, granted by any person, whether as principal or agent, there shall be implied a warranty that the person by whom or on whose behalf the licence is granted is the true owner of the copyright in the work, recording, or film which is the subject of the licence, or is duly authorised to grant such a licence.
+
+- **((2))** Where the Court is satisfied that a person falsely claiming to be, or to have the authority of, the owner of the copyright in a work, recording, or film in which copyright subsists has threatened or commenced proceedings designed to prohibit a performance or broadcast of that work, recording, or film or to claim damages in respect thereof, and that, as a result of the threat or commencement of proceedings, the work, recording, or film has not been so performed or broadcast, the person threatened or the defendant in such proceedings, as the case may be, and any other person interested in the proposed performance or broadcast, shall be entitled to recover such loss as he may have sustained thereby.
+
+- **((3))** The provisions of this section shall have effect notwithstanding any provision to the contrary in any licence, and shall extend to all licences whether granted before or after the commencement of this Act.
