@@ -1,0 +1,4 @@
+# Section 32: Partitioning of interests in proclaimed areas by Native Land Court.
+
+Notwithstanding anything to the contrary contained in this Act, it is hereby provided that in the event of all the Native owners of land held under title within a proclaimed area not consenting to their land being dealt with under the provisions hereof, those owners who dissent therefrom shall be entitled to have their shares or interests partitioned by the Native Land Court on giving notice in writing to the President of the Board to that effect; and it shall be the duty of the Court, on being notified by the Governor, to proceed with the desired partition, and make such orders as may be requisite for that purpose.
+Owners not giving such notice shall be deemed to have assented to their land being dealt with thereunder; but nothing contained in this section shall be deemed to authorise the owners of such land to deal with it otherwise than in manner provided by this Act.

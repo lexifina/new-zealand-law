@@ -1,0 +1,7 @@
+# Section 16: When Order in Council made that land be leased under Land Act, and any portion thereof remains unlet for six months thereafter, advances may be made to Natives thereon to be charged upon future rents.
+
+When an Order in Council is made whereby it is declared that any land shall be disposed of by way of lease under the provisions of The Land Act, 1892, and if such land shall not within six months from the date of such Order in Council be disposed of by way of lease thereunder, then as regards any part thereof not leased Her Majesty may from time to time advance to the persons who would be entitled to the rents of such land if leased such sums of money not exceeding in the whole four pounds per centum upon the value of the land unlet, such value to be determined according to the acreage value, or the acreage value as fixed by the Board at the time of the original valuation.
+
+All such sums shall be a first charge upon the land, and may be recovered out of the rents of the land, when leased, or from the purchase-moneys for the land when sold.
+
+If the value fixed by the Board shall be otherwise than upon the acreage value, then in determining any value under this section such value shall, in case of difference, be determined by one or more valuers appointed by the Chief Judge of the Native Land Court, upon the application of the Minister, or of any person who would be entitled to any portion of the rent if the land were leased.

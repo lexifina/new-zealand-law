@@ -1,0 +1,3 @@
+# Section 29: Limit of time fixed for fulfilment of sales or leases.
+
+Notwithstanding the issue of any Proclamation, when any valid contract or agreement for sale or lease of the interests of Native owners of any land within a proclaimed area has been legally entered into by any person with such Native owners prior to the gazetting of the Proclamation affecting such land, such contract or agreement may, in respect of the interests thereby contracted to be purchased or leased, and for the purpose of vesting such interests in the person entitled, be duly completed within six months after the gazetting of such Proclamation, but not afterwards, anything in the provisions of this Act to the contrary notwithstanding.

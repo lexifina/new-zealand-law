@@ -1,0 +1,3 @@
+# Section 17: Governor may direct payment of not exceeding one-half of capital moneys arising from land acquired hereunder to Public Trustee for the benefit of the persons entitled thereto.
+
+Notwithstanding any of the provisions of this Act the Governor may, with respect to any capital moneys arising from any land acquired under this Act, direct any portion thereof not exceeding one-half to be paid to the Public Trustee, to be held and applied, both as to capital and income, upon such terms and subject to such conditions for the benefit of the persons entitled as the Governor may think proper, and the Governor may from time to time revoke or alter such terms and conditions.
