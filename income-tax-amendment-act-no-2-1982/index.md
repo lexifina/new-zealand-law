@@ -1,0 +1,52 @@
+# Income Tax Amendment Act (No 2) 1982
+
+- Act 1982 No 142
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Application](sections/0002-application.md)
+- [Section 3: Superannuation](sections/0003-superannuation.md)
+- [Section 4: Meaning of term dividends](sections/0004-meaning-of-term-dividends.md)
+- [Section 5: Commissioner to be notified of bonus issue](sections/0005-commissioner-to-be-notified-of-bonus-issue.md)
+- [Section 6: Dates by which annual returns to be furnished](sections/0006-dates-by-which-annual-returns-to-be-furnished.md)
+- [Section 7: Objections to which this Part does not apply](sections/0007-objections-to-which-this-part-does-not-apply.md)
+- [Section 8: Special exemption in respect of life insurance premiums, and other specified contributions](sections/0008-special-exemption-in-respect-of-life-insurance-premiums-and-other-spec.md)
+- [Section 9: Incomes wholly exempt from tax](sections/0009-incomes-wholly-exempt-from-tax.md)
+- [Section 10: Exemption of dividends from tax](sections/0010-exemption-of-dividends-from-tax.md)
+- [Section 11: Power to exempt employees’ allowances](sections/0011-power-to-exempt-employees-allowances.md)
+- [Section 12: Income derived from use or occupation of land](sections/0012-income-derived-from-use-or-occupation-of-land.md)
+- [Section 13: Valuation of trading stock, including livestock](sections/0013-valuation-of-trading-stock-including-livestock.md)
+- [Section 14: Standard value and nil value of livestock](sections/0014-standard-value-and-nil-value-of-livestock.md)
+- [Section 15: Limitation of deduction for expenditure to amount at risk](sections/0015-limitation-of-deduction-for-expenditure-to-amount-at-risk.md)
+- [Section 16: Depreciation allowances, etc., on motorcars](sections/0016-depreciation-allowances-etc-on-motorcars.md)
+- [Section 17: Packing houses](sections/0017-packing-houses.md)
+- [Section 18: Depreciation allowance for alternative fuel systems in certain motorcars](sections/0018-depreciation-allowance-for-alternative-fuel-systems-in-certain-motorca.md)
+- [Section 19: Regional investment allowance on certain new plant and machinery](sections/0019-regional-investment-allowance-on-certain-new-plant-and-machinery.md)
+- [Section 20: Investment allowance on new manufacturing plant and machinery used for export](sections/0020-investment-allowance-on-new-manufacturing-plant-and-machinery-used-for.md)
+- [Section 21: Investment allowance on fishing boats and certain fishing plant and machinery](sections/0021-investment-allowance-on-fishing-boats-and-certain-fishing-plant-and-ma.md)
+- [Section 22: Deduction of certain expenditure by rock oyster, mussel, scallop, and freshwater fish farmers](sections/0022-deduction-of-certain-expenditure-by-rock-oyster-mussel-scallop-and-fre.md)
+- [Section 23: Revised assessments where land or fish farms or certain assets sold within 10 years after acquisition after deductions in respect of certain expenditure](sections/0023-revised-assessments-where-land-or-fish-farms-or-certain-assets-sold-wi.md)
+- [Section 24: Apportionment of substantial expenditure incurred in topdressing hill-country marginal land](sections/0024-apportionment-of-substantial-expenditure-incurred-in-topdressing-hill.md)
+- [Section 25: Gifts of money by companies to universities, approved institutes, and individuals for education or research](sections/0025-gifts-of-money-by-companies-to-universities-approved-institutes-and-in.md)
+- [Section 26: Contributions to employees’ superannuation schemes](sections/0026-contributions-to-employees-superannuation-schemes.md)
+- [Section 27: Export performance incentive for qualifying goods](sections/0027-export-performance-incentive-for-qualifying-goods.md)
+- [Section 28: Schedule of export goods and schedule of qualifying services](sections/0028-schedule-of-export-goods-and-schedule-of-qualifying-services.md)
+- [Section 29: Export-market development and tourist-promotion incentive](sections/0029-export-market-development-and-tourist-promotion-incentive.md)
+- [Section 30: Government grants to businesses](sections/0030-government-grants-to-businesses.md)
+- [Section 31: Performance related suspensory loans](sections/0031-performance-related-suspensory-loans.md)
+- [Section 32: New sections inserted](sections/0032-new-sections-inserted.md)
+- [Section 33: Allowable deductions of building societies](sections/0033-allowable-deductions-of-building-societies.md)
+- [Section 34: Life insurance and reinsurance companies](sections/0034-life-insurance-and-reinsurance-companies.md)
+- [Section 35: Resident mining operators](sections/0035-resident-mining-operators.md)
+- [Section 36: Non-resident mining operators](sections/0036-non-resident-mining-operators.md)
+- [Section 37: New sections relating to specified leases inserted](sections/0037-new-sections-relating-to-specified-leases-inserted.md)
+- [Section 39: Trustees of non-exempt superannuation schemes](sections/0039-trustees-of-non-exempt-superannuation-schemes.md)
+- [Section 40: Bonus issue tax](sections/0040-bonus-issue-tax.md)
+- [Section 41: Keeping of business records](sections/0041-keeping-of-business-records.md)
+- [Section 42: Basic rates of income tax](sections/0042-basic-rates-of-income-tax.md)
+- [Section 43: Terminating dates of taxation incentives](sections/0043-terminating-dates-of-taxation-incentives.md)
+
+### Schedules
+
+- [Schedule : New Third Schedule to Principal Act](schedules/9999-new-third-schedule-to-principal-act.md)
