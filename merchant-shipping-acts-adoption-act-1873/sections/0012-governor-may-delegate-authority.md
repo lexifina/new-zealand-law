@@ -1,0 +1,3 @@
+# Section 12: Governor may delegate authority.
+
+It shall be lawful for the Governor at any time, as he shall think fit, by any document in writing under his hand, to delegate to any person or persons all or any of the powers duties or authorities by this Act and by The Merchant Shipping Acts Adoption Act, 1869, conferred or imposed upon him, and such delegation may be either absolute or conditional or restricted, and for any period whatsoever, and shall be revocable at the pleasure of the Governor, and may be either generally for the whole Colony, or specially for any particular part or parts thereof to be specified in the document whereby the powers duties and authorities shall be delegated, and every such document shall be published in the *New Zealand Gazette*.

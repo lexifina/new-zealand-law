@@ -1,0 +1,3 @@
+# Section 6: Date when the 5th and 9th sections of The Merchant Shipping Act Amendment Act, 1862, to take effect.
+
+Where the words on and after the first day of June, one thousand eight hundred and sixty-three, occur in the fifth section of The Merchant Shipping Act Amendment Act, 1862, there shall be substituted, in the application of the said section to the purposes of this Act, the words on and after the passing of this Act; and where the words first day of April, one thousand eight hundred and sixty-two, occur in the ninth section of the said Act, there shall be substituted, in the application of the said section to the purposes of this Act, the words first day of January, one thousand eight hundred and seventy-one.
