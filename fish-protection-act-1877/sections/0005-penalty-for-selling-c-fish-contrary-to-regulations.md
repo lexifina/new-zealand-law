@@ -1,0 +1,3 @@
+# Section 5: Penalty for selling, &c., fish contrary to regulations.
+
+It shall not be lawful for any person to buy, sell, or have in possession any fish taken in contravention of this Act or of general regulations, and fish so taken shall be deemed to be forfeited; and any person found in possession of any fish so taken, or of any part or portion thereof, shall be deemed to have obtained the same in violation of this Act, except only upon legal proof to the contrary, which proof shall devolve wholly upon the person accused; and every person convicted under the provisions of this section shall be liable for each offence to a penalty not exceeding twenty pounds.
