@@ -1,0 +1,3 @@
+# Section 13: Exclusion of certain provisions of Land for Settlements Act.
+
+The provisions of the Land for Settlements Act as to the acquisition (whether by way of purchase or lease) by any person, or by the wife or husband of any person, of more than one allotment of settlement land, or of land which was at any time settlement land, shall have no application to land subject to the provisions of this Act; but it shall not be lawful for any person, or for the wife or husband of any person, to acquire more than one allotment of land subject to this Act under the special provisions set out in paragraph (*c*) of section seven hereof.
