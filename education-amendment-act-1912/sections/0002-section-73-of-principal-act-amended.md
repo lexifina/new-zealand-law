@@ -1,0 +1,3 @@
+# Section 2: Section 73 of principal Act amended
+
+Section seventy-three of the principal Act is hereby amended as to paragraph (*g*) thereof by omitting the words the college of the university district to which he belongs, and substituting the following words: some college affiliated to the University; and further by omitting all the words after the words Provided that, and substituting the words the holder of a senior scholarship may, on giving notice to the Chancellor of the University of New Zealand, pursue his studies at some affiliated college other than that in which he may have originally entered.
