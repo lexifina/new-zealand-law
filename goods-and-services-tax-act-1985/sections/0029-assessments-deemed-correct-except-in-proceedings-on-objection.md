@@ -1,0 +1,3 @@
+# Section 29: Assessments deemed correct except in proceedings on objection
+
+Except in proceedings on objection to an assessment under section 33 of this Act, no assessment made by the Commissioner shall be disputed in any Court or in any proceedings (including proceedings before a Taxation Review Authority) either on the ground that the person so assessed is not a registered person or on any other grounds; and, except as aforesaid, every such assessment and all the particulars thereof shall be conclusively deemed and taken to be correct, and the liability of the person so assessed shall be determined accordingly.
