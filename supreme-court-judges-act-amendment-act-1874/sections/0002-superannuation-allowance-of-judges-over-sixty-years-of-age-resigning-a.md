@@ -1,0 +1,3 @@
+# Section 2: Superannuation allowance of Judges over sixty years of age, resigning after fifteen and less than twenty-five years of service, to be one-half salary.
+
+Every Judge of the Supreme Court, holding office during good behaviour, who having served, whether continuously or not, fifteen years and less than twenty-five years, as Judge of the Supreme Court, shall resign his office after having attained the age of sixty years, or who, in the opinion of the Governor, becomes incapable of performing the duties of his office by reason of any permanent infirmity, shall, after the passing of this Act, be entitled to a superannuation allowance of one-half of the amount of his annual salary at the time of resignation.
