@@ -17,4 +17,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Repealed](schedules/9999-enactments-repealed.md)
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)

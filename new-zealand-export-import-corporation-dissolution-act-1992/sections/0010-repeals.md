@@ -1,3 +1,3 @@
 # Section 10: Repeals
 
-The enactments specified in the Schedule to this Act are hereby repealed.
+The enactments specified in the Schedule are hereby repealed.
