@@ -1,0 +1,5 @@
+# Section 3: Deficiency bills authorized for £300,000.
+
+The fourteenth section of The Public Revenues Act, 1867, the second section of The Public Revenues Act, 1871, and the fourteenth section of The Public Revenues Act, 1875, are hereby repealed, and instead thereof it is hereby enacted,—
+
+If the moneys to the credit of the Consolidated Fund are at any time insufficient to meet the expenditure chargeable thereon, the Colonial Treasurer may, under the authority of an Order in Council to be issued in that behalf during the recess of Parliament, or if Parliament is in Session, under the authority of a resolution of the Committee of Supply, from time to time borrow from any bank or other person any sums of money, so that the total amount of such sums at any time outstanding and unpaid shall not exceed the sum of three hundred thousand pounds; and all the provisions of The Public Revenues Act, 1867, in respect to moneys borrowed under the fourteenth section thereof, hereby repealed, shall apply to moneys borrowed under this Act.
