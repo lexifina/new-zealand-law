@@ -1,5 +1,5 @@
 # Section 2: Validating general increase of salaries of Government servants
 
-- **((1))** Notwithstanding anything to the contrary in the Public Service Act 1912 or in any other enactment, and without limiting any other powers in that behalf, it is hereby declared that there may be paid from money appropriated by Parliament for the payment of salaries and of allowances in the nature of salaries to persons employed by the Crown amounts by way of increase of salary from the thirty-first day of March, nineteen hundred and fifty-six, which shall not exceed in any case the sum of four hundred and ten pounds a year.
+- **(1)** Notwithstanding anything to the contrary in the Public Service Act 1912 or in any other enactment, and without limiting any other powers in that behalf, it is hereby declared that there may be paid from money appropriated by Parliament for the payment of salaries and of allowances in the nature of salaries to persons employed by the Crown amounts by way of increase of salary from 31 March 1956 which shall not exceed in any case the sum of 410 pounds a year.
 
-- **((2))** This section shall be deemed to have come into force on the first day of April, nineteen hundred and fifty-six.
+- **(2)** This section shall be deemed to have come into force on 1 April 1956.

@@ -1,3 +1,7 @@
 # Section 3: Interest rate on National Savings investments
 
-Notwithstanding anything in the notices by the Minister of Finance under section four of the National Savings Act 1940 fixing rates of interest to be paid on investments in investment accounts and published in the *Gazette* on the third day of June, nineteen hundred and fifty-four, at page 947, and on the ninth day of June, nineteen hundred and fifty-five, at page 931, the rate of interest to be paid on investments in investment accounts to which those notices apply shall, as from the thirtieth day of June, nineteen hundred and fifty-six, be three and a half per cent per annum.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 1 July 1984, by section 6(1)(c) of the Finance Act 1983 (1983 No 59).

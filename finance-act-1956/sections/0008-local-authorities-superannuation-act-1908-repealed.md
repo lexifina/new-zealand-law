@@ -1,21 +1,19 @@
-# Section 8: Local Authorities Superannuation Act 1908 repealed
+# Section 8: Local Authorities Superannuation Act 1908 repealed
 
-- **((1))** The following enactments are hereby repealed, namely:
+- **(1)** The following enactments are hereby repealed, namely:
 
-  - **((a))** The Local Authorities Superannuation Act 1908:
+  - **(a)** the Local Authorities Superannuation Act 1908:
 
-  - **((b))** The Local Authorities Superannuation Amendment Act 1912:
+  - **(b)** the Local Authorities Superannuation Amendment Act 1912:
 
-  - **((c))** Section thirty-six of the Finance Act 1923:
+  - **(c)** *Amendment(s) incorporated in the Act(s)*:
 
-  - **((d))** The Local Authorities Superannuation Amendment Act 1924:
+  - **(d)** the Local Authorities Superannuation Amendment Act 1924:
 
-  - **((e))** Section forty-seven of the Finance Act 1925:
+  - **((e)–(h))** *Amendment(s) incorporated in the Act(s)*.
 
-  - **((f))** Section forty-four of the Finance Act 1931 (No. 4):
+- **(2)**
 
-  - **((g))** Section forty-one of the Statutes Amendment Act 1941:
+## History
 
-  - **((h))** Section one hundred and seventeen of the Municipal Corporations Act 1954.
-
-- **((2))** Section twenty-five of the Finance Act (No. 2) 1942 is hereby amended by omitting from subsection one the words in the Local Authorities Superannuation Act 1908 or.
+- Section 8(2): repealed, on 1 April 1991, by section 79(c) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
