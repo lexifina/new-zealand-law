@@ -1,0 +1,6 @@
+# Section 106: Land may be taken for roads.
+
+From and out of any land which may have heretofore been or may be granted under the provisions of any of the Acts hereby repealed or of this Act, it shall be lawful for the Governor at any time thereafter to take and lay off for public purposes one or more line or lines of road or railway through the said lands, provided that the total quantity of land which may be taken for such line or lines of road shall not be more than after the rate of five acres in every one hundred acres:
+Provided that it shall be lawful for the Governor at any time, by indorsement on the Crown grant or on a subsequent instrument of disposition, or by separate deed, to release any such right, and to discharge the land comprised therein from the said liability:
+Provided also that nothing herein contained shall authorize the taking of any lands which shall be occupied by any pahs, Native villages or cultivations, or by any buildings gardens orchards plantations burial or ornamental grounds, except subject to the provisions of The Land Clauses Consolidation Act, 1863:
+Provided always that this power shall cease and determine at the expiration of ten years from the date of the Crown grant.

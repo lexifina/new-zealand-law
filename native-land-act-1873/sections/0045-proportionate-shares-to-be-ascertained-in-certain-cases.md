@@ -1,0 +1,3 @@
+# Section 45: Proportionate shares to be ascertained in certain cases.
+
+At the same sitting of the Court, and if the majority in number of the claimants shall so desire it, the inquiry shall be extended, in order to ascertain in such instance the amount of the proportionate undivided share that each such owner of such land is entitled to according to Native usage and custom; and in any such case no registration of the names of such owners shall be made until the proceedings are completed by the discovery of such amount, which, in every such case, shall be clearly set forth in the Memorial of ownership.

@@ -1,0 +1,4 @@
+# Section 61: Crown grant to purchaser.
+
+After the memorandum of transfer hereinbefore mentioned shall have been signed by all the Native owners of the land comprised therein, and the Judge shall have been satisfied that the duties payable to Her Majesty in respect of the transaction have been paid, the Judge shall inscribe on the Court Rolls, and indorse upon the Memorial of ownership, a certificate of the completeness of the sale, and a declaration as hereinafter mentioned to the effect that the purchaser shall thenceforth hold the land comprised in such Memorial as freehold.
+Such Memorial of ownership, so indorsed, shall be forthwith transmitted by the Judge to the Governor, with a recommendation that a Crown grant for the land comprised in such Memorial may be issued in favour of the purchaser.

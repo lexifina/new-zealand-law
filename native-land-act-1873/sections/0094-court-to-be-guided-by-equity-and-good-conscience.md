@@ -1,0 +1,5 @@
+# Section 94: Court to be guided by equity and good conscience.
+
+In all proceedings for ascertaining and determining any share or allotting any land under the two last foregoing sections, the Court shall be guided by equity and good conscience, and the decision of the Court shall be binding and conclusive on all parties:
+Provided, nevertheless, that if any grantee or any purchaser from any grantee shall feel himself aggrieved by the decision of the Court in the matter, it shall be lawful for him at any time within six months after such decision shall have been given, but not afterwards, to make application to the Court that such decision may be forwarded to the Supreme Court for its revision.
+And thereupon the Judge shall forthwith transmit the particulars of the case, with his decision therein, to the Supreme Court for revision accordingly, and the Supreme Court may thereupon, and having in view the equity of the case, confirm any such decision, or may alter amend or reverse the same.

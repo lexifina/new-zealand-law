@@ -1,0 +1,4 @@
+# Section 47: Memorial of ownership.Schedule, Form No. 1.
+
+After the inquiry shall have been completed, the Court shall cause to be inscribed on a separate folium on the Court Rolls a Memorial of ownership in the Form No. 1 of the Schedule hereto, giving the name and description of the land adjudicated upon, and declaring the names of all the persons who have been found to be the owners thereof, or who are thenceforward to be regarded as the owners thereof under any voluntary arrangement as above mentioned, and of their respective hapu, and in each case (when so required by the majority in number of the owners), the amount of the proportionate share of each owner.
+Every such Memorial shall have drawn thereon or annexed thereto a plan of the land comprised therein, founded on the map approved as hereinafter mentioned, and shall be signed by the Judge and sealed with the seal of the Court.

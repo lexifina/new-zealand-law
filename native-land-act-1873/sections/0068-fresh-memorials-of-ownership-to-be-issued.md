@@ -1,0 +1,5 @@
+# Section 68: Fresh Memorials of ownership to be issued.
+
+In every case; of partition under this Act, the Court shall cause the boundaries of the different allotments to be distinctly marked out upon the ground, and plans in duplicate of such allotments shall be deposited in the Court.
+Upon receipt of such plans the presiding Judge shall cause a tracing of the subdivision of the land to be marked on the original approved map deposited in the Court, and shall cancel the original Memorial of ownership by writing thereon the word Cancelled, and likewise in the Court Rolls, subscribing his name and affixing the seal of the Court to such cancellation; and shall in lieu of such original Memorial cause new Memorials of ownership to be issued for so many allotments as the land comprised in the original Memorial shall have been subdivided into to the persons respectively entitled to such allotments.
+Any partition so made by the Court shall have the same effect, so far as concerns the special rights of the persons affected thereby, as a deed of partition made and assented to by the several parties named in the original Memorial of ownership.

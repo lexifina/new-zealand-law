@@ -1,0 +1,4 @@
+# Section 55: To be notified to the Governor.
+
+An intimation of each such case, with all the particulars thereof, shall forthwith be transmitted to the Governor, and thereafter the interests of such persons under disability shall be dealt with in accordance with the provisions of The Maori Real Estate Management Act, 1867:
+For this purpose the word hereditaments in the said Act shall be deemed to include Native land held under Memorial of ownership, and any trustee so appointed may give the consents to sales leases and partitions hereinafter provided for, and receive the shares of the proceeds of any such sale or lease, and dispose of the same for the benefit of the person for whom be is such trustee, as nearly as possible in the manner provided by The Maori Real Estate Management Act, 1867, and when no sufficient provision is made in the said Act, then in such manner as the Governor in Council may from time to time direct.

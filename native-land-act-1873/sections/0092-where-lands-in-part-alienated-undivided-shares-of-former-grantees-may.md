@@ -1,0 +1,6 @@
+# Section 92: Where lands in part alienated, undivided shares of former grantees may be ascertained.
+
+In any case where any one or more of several grantees under any of the repealed Acts has alienated or shall hereafter alienate his or their individual share or shares in the land granted, by sale or other disposition, and where the purchaser of such share or shares shall be desirous of ascertaining the share or shares so purchased by him, or where in any such case as last aforesaid any of the owners of the unalienated residue of the block of land, shall be desirous of ascertaining the share or shares of the owners of such residue, it shall be lawful for any such purchaser as aforesaid, or for any owner of any share of such residue, to apply to the Court to have his or their respective shares ascertained and determined.
+Thereupon the Court shall proceed in any manner it shall deem best to ascertain and determine the share or shares acquired by any such purchaser or of the owners of any such residue.
+This provision shall not apply where the shares of the grantees are fixed in the Crown grant.
+If in any such case as aforesaid the applicant applies that the land may be subdivided, and that the portion to which the applicant is entitled in respect of his share may be allotted, the Court may proceed in such manner as it may think fit to make such subdivision.

@@ -1,0 +1,5 @@
+# Section 75: Power to declare freeholds.Issue of Crown grants.
+
+And whereas it is expedient to enable parties making *bona fide* purchases of land from the owners thereof according to Native custom, to hold the same as freehold:
+Be it enacted that upon the completion of the *bona fide* sale by the owners thereof under Memorial of ownership, of any land under the provisions hereinbefore contained, it shall and may be lawful for the Court, by order under the hand of a Judge thereof and the seal of the Court inscribed on the Court Rolls, and indorsed on the memorial of ownership, to declare that the land comprised in any memorial of ownership shall be held for the future in freehold tenure, and the same land shall be held as freehold accordingly, anything hereinbefore provided notwithstanding; and from the date of such order the Native title over the land comprised in such order shall be extinguished.
+And it shall be lawful for the Governor at any time thereafter to issue a Crown grant for any such land.

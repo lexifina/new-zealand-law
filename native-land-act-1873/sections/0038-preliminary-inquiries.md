@@ -1,0 +1,4 @@
+# Section 38: Preliminary inquiries.
+
+The Judge shall institute such preliminary inquiries as he may deem necessary in the manner he may think best, with a view of ascertaining whether the application to bring the land under the Act is in accordance with the wishes of the ostensible owners thereof; and if he shall upon that inquiry be satisfied that the application is *bonâ fide*, and no objections thereto have been offered by the persons hereinbefore required to report upon such application, and that the hearing of such claim is not likely to lead to any disturbance of the peace of the country, he shall require a survey of the land to be made under the direction of the Inspector of Surveys, and the boundaries thereof to be effectually marked out on the ground.
+The Judge shall in each case minute a note of the manner in which he shall have satisfied himself in respect of the aforesaid matters.

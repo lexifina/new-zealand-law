@@ -1,0 +1,3 @@
+# Section 73: Land in payment for surveys.
+
+If the Court shall see fit, it may, on the application of the Inspector of Surveys, order that a defined portion, to be ascertained and agreed upon between the Inspector and the Native owners of any land so surveyed as aforesaid, shall be transferred by the Native owners to Her Majesty in satisfaction of any such advances as aforesaid made for such owners either in respect of the same or any other land, and may include in the amount of money so to be satisfied all fees payable under this Act in respect of the same land or any other land owned by the same persons or tribe.
