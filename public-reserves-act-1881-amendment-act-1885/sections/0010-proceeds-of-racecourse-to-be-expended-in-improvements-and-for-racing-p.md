@@ -1,0 +1,3 @@
+# Section 10: Proceeds of racecourse to be expended in improvements and for racing purposes.
+
+All moneys received by the Trustees for the rents, issues, and profits of the racecourse shall, after deducting therefrom all necessary expenses incurred in the management thereof, in which may be included the cost of fencing, and the erection of an ornamental stand or pavilion thereon, be applied in and towards the cultivation and improvement of the reserve, and in rendering any part thereof that may be set apart as a racecourse suitable for that purpose, and in discharging any liabilities that may have been incurred for the said purpose.

@@ -1,0 +1,3 @@
+# Section 11: Trustees to keep accounts.
+
+The Trustees shall keep accurate accounts of all sums of money received for rents, issues, and profits on account of the reserve, and of all costs, charges, and disbursements in connection with the management and maintenance thereof, and on the thirty-first day of March in every year, or within one week thereafter, shall prepare accounts and a balance-sheet, showing their receipts and disbursements during the previous year, and their actual financial state on the thirty-first day of March in that year; and such accounts and balance-sheet shall be forwarded to the Controller and Auditor-General, who may direct the balance-sheet to be published in some newspaper circulating in the district wherein the reserve is situate.
