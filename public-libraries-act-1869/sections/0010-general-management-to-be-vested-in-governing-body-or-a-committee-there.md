@@ -1,0 +1,4 @@
+# Section 10: General management to be vested in governing body or a committee thereof.
+
+The general management regulation and control of Libraries established under this Act shall be vested in and exercised by the governing body of the city town or district in which such Libraries are situate or in such committees as such governing bodies may from time to time appoint the members whereof need not be members of the governing body.
+And such governing body or committee may from time to time purchase and provide the necessary fuel lighting and other similar matters books newspapers and maps for the use of the Library and cause the same to be bound and repaired when necessary and appoint officers and dismiss the same and make rules and regulations for the safety and use of the Libraries and for the admission of the public.
