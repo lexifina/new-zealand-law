@@ -1,0 +1,3 @@
+# Section III: Any person throwing at any engine or carriage anything with intent to injure guilty of felony.
+
+If any person shall unlawfully and maliciously throw or cause to fall or strike at against into or upon any engine tender carriage or truck used upon any Railway any wood stone or other matter or thing with intent to injure or endanger the safety of any person being in or upon such engine tender carriage or truck or in or upon any other engine tender carriage or truck of any train of which such first-mentioned engine tender carriage or truck shall form part he shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding four years.
