@@ -1,0 +1,3 @@
+# Section 23: Application by person registered under this Act as nurse, maternity nurse, or midwife for publication of name in *Gazette*.
+
+Within the two months preceding the thirty-first day of March in the year nineteen hundred and twenty-six, and within the like period in each year thereafter, every person registered under this Act as a nurse, or as a maternity nurse, or midwife, who desires that her name shall be published in the *Gazette* as such, as provided in the next succeeding section, shall, in a form to be furnished by the Registrar, forward to the Registrar a request for such publication, stating her name and address and such other particulars as may be required by the Board.

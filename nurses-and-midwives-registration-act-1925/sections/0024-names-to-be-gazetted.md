@@ -1,0 +1,6 @@
+# Section 24: Names to be gazetted.
+
+- **((1.))** The Registrar shall, in the month of April in every year, cause to be published in the *Gazette* lists of the names, with the prescribed particulars, of such registered nurses, registered maternity nurses, and registered midwives as have applied to have their names so published; and may, if he thinks fit, include in any such list particulars as to any other registered person.
+  The Registrar may also at any time, if he thinks it necessary or advisable so to do, publish a supplementary list of persons registered as aforesaid.
+
+- **((2.))** The *Gazette* containing any such list or supplementary list shall, unless the contrary is proved, be sufficient evidence in all judicial proceedings that on the thirty-first day of March immediately preceding the date of such *Gazette* every person whose name appears therein as a registered nurse, or registered maternity nurse, or registered midwife, as the case may be, was duly registered as such, with the qualifications and other particulars therein appearing; and also that every such person has continued to be so registered at all times after the said thirty-first day of March and before the date of the next publica-in the *Gazette* of a main list of registered persons.

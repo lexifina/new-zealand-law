@@ -1,0 +1,5 @@
+# Section 14: State maternity hospitals.
+
+- **((1.))** In order to make provision for the training of maternity nurses and midwives the Minister may from time to time establish such number of State maternity hospitals as he thinks fit, and may make provision therein for the training of women who intend to qualify for registration as maternity nurses or as midwives.
+
+- **((2.))** The control of any State maternity hospital, whether established under this Act or under any Act repealed by this Act, may, with the consent of any Hospital Board under the Hospitals and Charitable Institutions Act, 1909, be at any time transferred to such Board to be conducted by that Board as a maternity hospital and training-school for maternity nurses and midwives; and any land, buildings, equipment, and other property vested in or belonging to the Crown in connection with or used for the purposes of any such hospital may be transferred to or vested in the Hospital Board, to be held by it for the purposes of such maternity hospital and training-school.
