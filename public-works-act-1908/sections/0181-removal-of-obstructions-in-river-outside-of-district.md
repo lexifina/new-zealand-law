@@ -1,0 +1,5 @@
+# Section 181: Removal of obstructions in river outside of district.
+
+### 1905, No. 53. sec. 181
+
+Where any river, stream, or watercourse extends beyond the limits of the district of the local authority, and its obstruction is likely to cause damage to any road or street within such district, such local authority may order the occupier, or, where there is no occupier, the owner, of any land on the banks of such river, stream, or watercourse for the space of one mile beyond the up-stream boundary of such district to remove any earth or stone, and any driftwood, tree, shrub, or bush, or any part thereof, impeding the free flow of water in the said river, stream, or watercourse, or to lower or trim any part of a tree, shrub, or bush overhanging such river, stream, or watercourse and likely to fall therein, within the space of the aforesaid mile; and, if the owner or occupier fails to comply with such order within fourteen days from the receipt thereof, he shall be liable to the fines provided in section one hundred and forty-five hereof.
