@@ -1,0 +1,3 @@
+# Section 5: Commissioner to assess compensation if any.
+
+The said Commissioner of Crown Lands shall immediately after laying off the said road report to the Secretary for Crown Lands what compensation ought to be paid or given to the owner or owners of the said lands in respect of the road so laid off as aforesaid having in assessing such compensation regard to the fact that a line of road of the width aforesaid had actually been reserved when the said lands were granted to the said George Duppa and that the said George Duppa had received in such grants an allowance in land in respect of such reservation.

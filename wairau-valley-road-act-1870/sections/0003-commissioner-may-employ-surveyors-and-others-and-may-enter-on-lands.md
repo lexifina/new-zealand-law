@@ -1,0 +1,3 @@
+# Section 3: Commissioner may employ Surveyors and others and may enter on lands.
+
+For the purpose of laying off the said road the said Commissioner of Crown Lands or any other person acting, under his authority or instructions with surveyors and servants and with horses and all necessary instruments and other implements may from time to time enter upon the said lands and fix thereon any survey or other marks which may be necessary for defining and laying off the said road and may after the same has been so laid off remove and level any obstructions or impediments to the use thereof by the public.
