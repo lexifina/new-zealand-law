@@ -1,0 +1,3 @@
+# Section 11: Fees and travelling allowances
+
+There shall be paid to the members of every Board, and to any investigators appointed under subsection (1) of section 25 of this Act, and to any members of an Appeal Tribunal appointed under section 35 of this Act, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if all such investigators and all members of any Appeal Tribunal and all members of any Board were members of a statutory Board within the meaning of that Act.
