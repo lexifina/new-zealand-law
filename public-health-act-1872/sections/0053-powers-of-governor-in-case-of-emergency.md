@@ -1,0 +1,3 @@
+# Section 53: Powers of Governor in case of emergency.
+
+The Governor may from time to time make such orders or regulations as shall be deemed expedient upon any unforeseen emergency, or in particular cases, with respect to any vessel arriving and having any such infectious or contagious disease on board, or on board of which any such infectious or contagious disease may have appeared in the course of the voyage, or arriving under any other alarming or suspicious circumstances as to infection or contagion, although such vessel shall not have arrived from any place from which the Governor may have declared it probable that any such infectious disease may be brought, and also with respect to the persons and things as aforesaid on board the same.

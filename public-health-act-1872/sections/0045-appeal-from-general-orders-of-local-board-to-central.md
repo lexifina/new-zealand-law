@@ -1,0 +1,3 @@
+# Section 45: Appeal from general orders of Local Board to Central.
+
+If any person shall deem himself aggrieved by any general order or regulation of any Local Board of Health binding or purporting to bind not individuals or particular corporations or companies but classes of persons, such person may address a memorial thereon to the Central Board of the Province within which such Local Board is established, stating the grounds of his complaint and the manner in which he individually, or the corporation company or class to which he belongs, may be prejudiced thereby; and the said Central Board may confirm reverse or vary such order or regulation as to them shall seem fit.

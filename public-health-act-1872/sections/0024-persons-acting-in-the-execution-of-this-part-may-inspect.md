@@ -1,0 +1,3 @@
+# Section 24: Persons acting in the execution of this Part may inspect.
+
+Persons acting in the execution of this Part of this Act, under the special authority of any Central or any Local Board, may at reasonable times in the daytime enter and inspect any dwelling or place, if there be ground for believing that any person has recently died of any such epidemic endemic or contagious disease in such dwelling or place, or that there is any filth or other matter dangerous to health therein or thereupon, or that necessity for such entry and inspection may otherwise exist in relation to the execution of the provisions of this Part of this Act.

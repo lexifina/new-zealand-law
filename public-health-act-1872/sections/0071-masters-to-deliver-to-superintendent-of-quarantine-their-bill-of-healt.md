@@ -1,0 +1,3 @@
+# Section 71: Masters to deliver to Superintendent of quarantine their bill of health, manifest, &c.
+
+Every master or other person having charge of any vessel which shall be liable to perform quarantine as aforesaid, shall forthwith after his arrival at the station or place appointed for the performance of quarantine, deliver on demand to the Superintendent of such station or place (and who is hereby required to make such demand) his bill of health and manifest, together with his log book and journal, under pain of forfeiting a sum not exceeding one hundred pounds if he shall wilfully refuse or neglect to do so.

@@ -1,0 +1,3 @@
+# Section 56: Persons performing quarantine subject to orders of Superintendent of the quarantine station.
+
+All persons liable to perform quarantine, and all persons having had any intercourse with them (whether in vessels or in a lazaret or elsewhere), shall be subject, during the time they are liable to quarantine, to such orders as they shall receive from the Superintendent of such station lazaret or place or his assistant; and the said officers are required to enforce all necessary obedience to the said orders, and in case of necessity to call in others to their assistance; and such officers shall compel all persons liable to quarantine, and persons having had any intercourse with them, to repair to such station lazaret or place.

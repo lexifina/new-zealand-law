@@ -1,0 +1,3 @@
+# Section 63: Health Officer to take answer on oath.
+
+In all cases wherein by virtue of this Act any answer shall be taken or made upon oath, the Health Officer who shall take such answers shall be deemed to have full power to administer such oaths; and if any person who shall be interrogated or examined shall wilfully swear falsely to any matter concerning which such person shall depose or make oath in such answer, or if any person shall procure any other person so to do, such person shall be deemed to have been guilty of and shall be liable to be prosecuted for perjury or subornation of perjury, as the case may be, and shall suffer the pains penalties and punishment of the law in such case respectively made and provided.

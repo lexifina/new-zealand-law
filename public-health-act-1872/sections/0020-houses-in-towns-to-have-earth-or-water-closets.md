@@ -1,0 +1,3 @@
+# Section 20: Houses in towns to have earth or water closets.
+
+From and after the first of June, one thousand eight hundred and seventy-five, all houses within the limits of cities or towns having a population exceeding two thousand souls, whether built before or after such date, shall have attached to them sufficient earth-closets or water-closets, and, if the latter, with proper drains communicating with a main drain; and if in any of the said towns or cities a system of drainage and water supply shall not for the time being exist, the Local Board shall make adequate provision for supplying the occupiers of houses with earth for use in earth-closets, and removing the same from such earth-closets.
