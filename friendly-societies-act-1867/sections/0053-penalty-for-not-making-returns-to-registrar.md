@@ -1,0 +1,3 @@
+# Section 53: Penalty for not making returns to registrar.
+
+If default shall be made in transmitting to the registrar before the first day of June in each year the general statement or copy of the last annual report of any Society or the returns in compliance with the provisions of section fifty-two of this Act the officer making such default shall be liable to a penalty not exceeding forty shillings to be recovered with costs at the suit of the registrar before two or more Justices in manner directed by The Justices of the Peace Act 1866 or any Act passed for like purposes and the Justices imposing any penalty under this Act may direct the whole or any part thereof to be applied in or towards payment of the costs of the proceedings.

@@ -1,0 +1,3 @@
+# Section 7: Their exemptions powers and privileges under this Act.
+
+All such Societies subsisting at the commencement of this Act whose rules have theretofore been registered under the said Act shall so long as they shall not thereafter effect an assurance to any member thereof or other person of any sum exceeding two hundred pounds or of any annuity exceeding thirty pounds per annum nor any sum in sickness exceeding twenty-one shillings per week enjoy all the exemptions and privileges by this Act conferred on Societies to be established under the provisions of this Act as fully as if they had been registered and certified under this Act as hereinafter mentioned.

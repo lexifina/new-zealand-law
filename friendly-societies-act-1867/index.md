@@ -1,0 +1,68 @@
+# Friendly Societies Act 1867
+
+- Act 1867 No 27
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Act repealed.](sections/0003-act-repealed.md)
+- [Section 4: Societies under former Act to continue.](sections/0004-societies-under-former-act-to-continue.md)
+- [Section 5: Their rules to continue in force and transcripts to be sent to registrar.](sections/0005-their-rules-to-continue-in-force-and-transcripts-to-be-sent-to-registr.md)
+- [Section 6: All their contracts and all bonds &c. to them to continue in force.](sections/0006-all-their-contracts-and-all-bonds-c-to-them-to-continue-in-force.md)
+- [Section 7: Their exemptions powers and privileges under this Act.](sections/0007-their-exemptions-powers-and-privileges-under-this-act.md)
+
+*Registrar*
+
+- [Section 8: Registrar how and by whom appointed.](sections/0008-registrar-how-and-by-whom-appointed.md)
+- [Section 9: Societies how and for what purposes formed.](sections/0009-societies-how-and-for-what-purposes-formed.md)
+- [Section 10: No money to be paid on the death of a child without a certificate signed by a medical practitioner.](sections/0010-no-money-to-be-paid-on-the-death-of-a-child-without-a-certificate-sign.md)
+- [Section 11: Statutes as to unlawful oaths not to extend to Societies under this Act or the repealed Act.](sections/0011-statutes-as-to-unlawful-oaths-not-to-extend-to-societies-under-this-ac.md)
+- [Section 12: Rules to be made.](sections/0012-rules-to-be-made.md)
+- [Section 13: Revising barrister.](sections/0013-revising-barrister.md)
+- [Section 14: Revising barrister to certify rules.](sections/0014-revising-barrister-to-certify-rules.md)
+- [Section 15: Fees.](sections/0015-fees.md)
+- [Section 16: Tables of contributions payable for certain kinds of assurance to be certified by actuary.](sections/0016-tables-of-contributions-payable-for-certain-kinds-of-assurance-to-be-c.md)
+- [Section 17: Alteration of rules.](sections/0017-alteration-of-rules.md)
+- [Section 18: Notice to registrar of change of place of business.](sections/0018-notice-to-registrar-of-change-of-place-of-business.md)
+- [Section 19: Treasurer to give security.](sections/0019-treasurer-to-give-security.md)
+- [Section 20: Trustees how appointed.](sections/0020-trustees-how-appointed.md)
+- [Section 21: Funds how invested.](sections/0021-funds-how-invested.md)
+- [Section 22: Buildings for the purpose may be purchased or leased.](sections/0022-buildings-for-the-purpose-may-be-purchased-or-leased.md)
+- [Section 23: Property of the Society vested in the Trustees.](sections/0023-property-of-the-society-vested-in-the-trustees.md)
+- [Section 24: Action &c. by or against them.](sections/0024-action-c-by-or-against-them.md)
+- [Section 25: Treasurer to account.](sections/0025-treasurer-to-account.md)
+- [Section 26: Limitation of his responsibility.](sections/0026-limitation-of-his-responsibility.md)
+- [Section 27: When trustees shall be absent District Court may order stock to be transferred and dividends paid.](sections/0027-when-trustees-shall-be-absent-district-court-may-order-stock-to-be-tra.md)
+- [Section 28: Act to be an indemnity.](sections/0028-act-to-be-an-indemnity.md)
+- [Section 29: As to the determination of disputes according to the rules.](sections/0029-as-to-the-determination-of-disputes-according-to-the-rules.md)
+- [Section 30: Disputes to be settled by Justices if rules so direct.](sections/0030-disputes-to-be-settled-by-justices-if-rules-so-direct.md)
+- [Section 31: In what cases by a District Court or Resident Magistrate’s Court.](sections/0031-in-what-cases-by-a-district-court-or-resident-magistrates-court.md)
+- [Section 32: Order of Resident Magistrate’s Court or District Court how enforced.](sections/0032-order-of-resident-magistrates-court-or-district-court-how-enforced.md)
+- [Section 33: Punishment of fraud in with holding money &c.](sections/0033-punishment-of-fraud-in-with-holding-money-c.md)
+- [Section 34: Societies may unite or one society may transfer its engagements to another.](sections/0034-societies-may-unite-or-one-society-may-transfer-its-engagements-to-ano.md)
+- [Section 35: Minors may be admitted members.](sections/0035-minors-may-be-admitted-members.md)
+- [Section 36: Society may change its name.](sections/0036-society-may-change-its-name.md)
+- [Section 37: Societies how dissolved.](sections/0037-societies-how-dissolved.md)
+- [Section 38: In case of dissolution the agreement may refer the division of the funds to the award of the revising barrister.](sections/0038-in-case-of-dissolution-the-agreement-may-refer-the-division-of-the-fun.md)
+- [Section 39: Whose award shall be final.](sections/0039-whose-award-shall-be-final.md)
+- [Section 40: Notice of dissolution in Government *Gazette*.](sections/0040-notice-of-dissolution-in-government-gazette.md)
+- [Section 41: Rules how received in evidence.](sections/0041-rules-how-received-in-evidence.md)
+- [Section 42: Circulating false copies of rules &c. a misdemeanour.](sections/0042-circulating-false-copies-of-rules-c-a-misdemeanour.md)
+- [Section 43: Executors &e to pay money due to society.](sections/0043-executors-e-to-pay-money-due-to-society.md)
+- [Section 44: Rules &c. not liable to stamp duty.](sections/0044-rules-c-not-liable-to-stamp-duty.md)
+- [Section 45: No member to receive more than £200 or £50 a year from any number of societies.](sections/0045-no-member-to-receive-more-than-200-or-50-a-year-from-any-number-of-soc.md)
+- [Section 46: On death sum not exceeding £50 may be paid without administration.](sections/0046-on-death-sum-not-exceeding-50-may-be-paid-without-administration.md)
+- [Section 47: Donations may be received.](sections/0047-donations-may-be-received.md)
+- [Section 48: Trustees may subscribe to hospital or provident institution.](sections/0048-trustees-may-subscribe-to-hospital-or-provident-institution.md)
+- [Section 49: Judges of Supreme Court may make rules.](sections/0049-judges-of-supreme-court-may-make-rules.md)
+- [Section 50: In case of societies whose rules are not certified disputes between societies and its members may be settled as provided for societies under this Act.](sections/0050-in-case-of-societies-whose-rules-are-not-certified-disputes-between-so.md)
+- [Section 51: An officer to be proceeded against on behalf of a Society.](sections/0051-an-officer-to-be-proceeded-against-on-behalf-of-a-society.md)
+- [Section 52: Returns to the registrar when and how to be made.](sections/0052-returns-to-the-registrar-when-and-how-to-be-made.md)
+- [Section 53: Penalty for not making returns to registrar.](sections/0053-penalty-for-not-making-returns-to-registrar.md)
+
+### Schedules
+
+- [FIRST SCHEDULE](schedules/0001.md)
+- [SECOND SCHEDULE](schedules/0002.md)
+- [THIRD SCHEDULE](schedules/0003.md)

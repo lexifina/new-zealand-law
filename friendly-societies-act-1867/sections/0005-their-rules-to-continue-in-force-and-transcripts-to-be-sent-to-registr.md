@@ -1,0 +1,3 @@
+# Section 5: Their rules to continue in force and transcripts to be sent to registrar.
+
+The rules of every such subsisting Society formed and established which shall have been confirmed registered or certified under the said Act at the time of the commencement of this Act shall be deemed valid and in force until the same shall be altered or rescinded as hereinafter mentioned and all transcripts or copies of any such rules which are now filed with any Registrar or Deputy-Registrar of the Supreme Court shall be taken off the file and shall be transmitted on or before the first day of January one thousand eight hundred and sixty-eight to the registrar under this Act to be by him kept in such manner as shall be directed from time to time by the Governor in that behalf.

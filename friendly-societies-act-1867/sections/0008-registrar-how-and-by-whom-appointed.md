@@ -1,0 +1,3 @@
+# Section 8: Registrar how and by whom appointed.
+
+The Governor may appoint for the purposes of this Act a Registrar of Friendly Societies who shall hold his office during the pleasure of the Governor and upon the death resignation or removal of any such registrar the Governor shall appoint another to the said office and the Governor may appoint an office to be the place of registration for the purposes of this Act and until such appointments shall be made the Colonial Secretary shall be the Registrar of Friendly Societies and the Colonial Secretary’s Office the place of registration and until otherwise provided no fees shall be charged by the registrar for any act required to be done by him under this Act.

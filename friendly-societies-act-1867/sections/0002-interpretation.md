@@ -1,0 +1,3 @@
+# Section 2: Interpretation.
+
+The word Society in this Act shall mean a Society established under the repealed Act or under this Act and shall include any branch of any such Society by whatever name designated and the expression Colonial Secretary shall include the Minister for the time being acting as or for the Colonial Secretary and the expression Committee of Management shall mean the body of persons appointed to manage and direct the affairs of the Society by whatever name such body may be called and the word Secretary shall mean the officer appointed by the Society to act in that capacity or the clerk or person who keeps the books and accounts of the Society.
