@@ -1,0 +1,3 @@
+# Section 50: Proceedings of University Grants Committee, etc., not affected by vacancies, etc.
+
+No act or proceeding of the University Grants Committee, the Curriculum Committee, the Research Committee, or the Universities Entrance Board, or of any committee or subcommittee of any of them, or of any person acting as a member of any such committee, subcommittee, or Board shall be invalidated in consequence of there being a vacancy in the number of any such committee, subcommittee, or Board at the time of that act or proceeding, or of the subsequent discovery that there was some defect in the election or appointment of any person so acting or that he was incapable of being or had ceased to be such a member.

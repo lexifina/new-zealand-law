@@ -1,0 +1,3 @@
+# Section 56: Grant in place of national endowment
+
+The grant in place of national endowment previously paid by the Government of New Zealand to the Senate of the University of New Zealand under the provisions of sections 33 to 35 of the New Zealand University Act 1908 shall, until the thirty-first day of March, nineteen hundred and sixty-five, be paid out of money appropriated by Parliament to the University Grants Committee for distribution equally to the University of Otago, the University of Canterbury, the University of Auckland, and the Victoria University of Wellington on such conditions as the University Grants Committee may determine.

@@ -1,0 +1,9 @@
+# Section 52: Devolution of property vested in University of New Zealand
+
+- **((1))** All money and property whatsoever vested in the University of New Zealand upon trust or as an endowment for any scholarship or any other purpose, except the money in the account usually known as the Ordinary Scholarship Account, shall, unless the terms of any trust governing the same otherwise provide, vest without conveyance or assignment in the University Grants Committee for a like purpose; and all money and property that, under any will or trust instrument, would have vested in the University of New Zealand for any purpose after the commencement of this Act if the University of New Zealand had continued in existence, shall, unless the will or instrument expressly provides for the eventuality of the University of New Zealand not being in existence, vest in the University Grants Committee for a like purpose:
+
+  Provided that the University Grants Committee, after consultation with the Councils of the Universities, may transfer any such money or property or any part thereof to any University for a like purpose.
+
+- **((2))** All other real and personal property of every description vested in the University of New Zealand shall vest without conveyance or assignment in the University Grants Committee, subject to all charges, encumbrances, estates, and interests affecting the same; and all liabilities of the University of New Zealand shall be deemed to be liabilities of the University Grants Committee.
+
+- **((3))** In any case where any land vests in the University Grants Committee under this section the District Land Registrar for the land registration district in which the land is situated, on the deposit with him of such plans and documents as he may require, shall make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of this section.
