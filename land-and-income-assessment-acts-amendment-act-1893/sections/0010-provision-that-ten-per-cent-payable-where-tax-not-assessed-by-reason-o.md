@@ -1,0 +1,3 @@
+# Section 10: Provision that ten per cent. payable where tax not assessed by reason of neglect to make return.
+
+Where any tax has not been assessed, and remains unpaid in consequence of any person or company having neglected (whether wilfully or not) to make a full and complete return of land, mortgages, or income, or any of them, or any part of them, or by reason of such person or company having claimed deductions which such person or company was not lawfully entitled to claim, then the additional ten per centum provided for in the twenty-fourth section of the original Act shall be added to such tax; and this provision shall be deemed to have formed part of the original Act when the same came into operation.
