@@ -1,0 +1,3 @@
+# Section 4: Boards under this Act to be the same as previously existing.
+
+The Boards constituted under this Act for the Education Districts of Westland and Grey shall be deemed for all purposes to be the same Boards as those previously constituted for the said districts under The Westland and Grey Education Boards Act, 1885, and The Westland and Grey Education Boards Act, 1888; and the several members of the Education Boards of Westland and Grey, whether elected or nominated by the Governor thereto respectively, in office at the commencement of this Act, shall continue to hold their offices until the thirty-first day of March, one thousand eight hundred and ninety-three, and no longer.
