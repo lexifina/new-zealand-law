@@ -1,11 +1,11 @@
 # Section 8: Revocations
 
-- **((1))** The following regulations are hereby revoked:
+- **(1)** The following regulations are hereby revoked:
 
-  - **((a))** The Clerks of Works Regulations 1945:
+  - **(a)** the Clerks of Works Regulations 1945:
 
-  - **((b))** The Clerks of Works Amendment Act Commencement Order 1981:
+  - **(b)** the Clerks of Works Amendment Act Commencement Order 1981:
 
-  - **((c))** The Clerks of Works Regulations 1945, Amendment No. 2.
+  - **(c)** the Clerks of Works Regulations 1945, Amendment No 2.
 
-- **((2))** This section shall come into force on the 1st day of April 1993.
+- **(2)** This section shall come into force on 1 April 1993.
