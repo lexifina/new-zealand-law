@@ -1,0 +1,3 @@
+# Section 18: Members of Board, etc., not personally liable
+
+Except in the case of proceedings for an offence against the Official Secrets Act 1951 or against section 17(2) of this Act, no member of the Board or of any committee appointed by the Board, and no officer or employee of the Board, and no person appointed under section 13 of this Act, who does any act in pursuance or intended pursuance of any provision of this Act, or omits to do any act required by any such provision, shall be under any criminal or civil liability as a result of that act or omission, whether on the ground of want of jurisdiction or mistake of law or fact, or on any other ground, unless the act was done or omitted in bad faith or without reasonable care.
