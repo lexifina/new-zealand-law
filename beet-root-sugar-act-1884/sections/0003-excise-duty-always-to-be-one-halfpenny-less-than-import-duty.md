@@ -1,0 +1,3 @@
+# Section 3: Excise duty always to be one halfpenny less than import duty.
+
+No duty by way of excise or otherwise shall be levied for fifteen years from the first day of January, one thousand eight hundred and eighty-five, on any sugar produced in this colony from beet-root or sorghum grown in this colony whilst the present import duty of one halfpenny per pound continues; but, if the import duty is increased, then an excise duty may be levied so long as one halfpenny per pound at least remains as the difference of duty charged on sugar imported and sugar produced in the colony from beet-root or sorghum grown in this colony.
