@@ -1,0 +1,8 @@
+# Section 2: Owhaoko and Kaimanawa Blocks of land declared to be Native land, and subject to the jurisdiction of the Native Land Court.
+
+The land known as Owhaoko Block Number One (School Reserve), twenty-eight thousand six hundred and one acres;
+Owhaoko Block Number Two, one hundred and eighty-one acres one rood sixteen perches; the Owhaoko Block, one hundred and thirty-four thousand six hundred and fifty acres; and the Kaimanawa-Oruamatua Block, one hundred and fifteen thousand one hundred acres, shall, notwithstanding any past action of the Native Land Court or proceeding heretofore had thereon, be deemed to have remained Native land and now to be Native land within the meaning and subject to the jurisdiction of The Native Land Court Act, 1880.
+
+Provided that any demise of any of the aforesaid lands, or any part or parts thereof, to John Studholme and Michael Studholme and to Azim Salvator Birch and William John Birch, or any of them respectively made by any Natives who have heretofore been declared owners and have demised such lands or any such part or parts thereof, or are the successors in the estate or interest to any such Natives, shall be and shall be deemed to have been from the date of such demises respectively, good and effectual demises of the estate and interest of any Natives who, on any investigation of title to the said lands or any part or parts thereof, shall be found to be owners of such land or any such part or parts thereof:
+
+Provided also that, in the case of fresh owners being declared by the Native Land Court, there shall be no claim for back rents against the original owners or lessees.
