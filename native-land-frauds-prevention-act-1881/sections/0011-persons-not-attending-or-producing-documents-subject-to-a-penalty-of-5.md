@@ -1,0 +1,3 @@
+# Section 11: Persons not attending or producing documents subject to a penalty of £50.
+
+If any person on whom any summons shall have been served shall fail or neglect to appear, or to produce any books, papers, writings, deeds, and documents according to the exigency of the summons, or shall refuse to be sworn or to give evidence, or to answer such questions as shall be put to him by the Commissioner touching the subject-matter of the inquiry, every such person shall be liable to a penalty not exceeding fifty pounds, to be recoverable in a summary way; and every person wilfully and corruptly giving false evidence on oath shall be guilty of perjury, and punishable accordingly.
