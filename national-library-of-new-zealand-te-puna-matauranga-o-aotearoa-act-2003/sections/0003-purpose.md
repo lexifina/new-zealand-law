@@ -1,0 +1,25 @@
+# Section 3: Purpose
+
+The purpose of this Act is to provide for the preservation, protection, development, and accessibility, as appropriate, for all the people of New Zealand, of the collections of the National Library (which includes the Alexander Turnbull Library) in a manner consistent with their status as documentary heritage and taonga and, to this end, to—
+
+- **((a))** maintain and enhance the National Library; and
+
+- **((b))** maintain and enhance the Alexander Turnbull Library, as part of the National Library; and
+
+- **((c))** continue the mutually supportive roles of—
+
+  - **((i))** the National Librarian, as chief executive of the National Library; and
+
+  - **((ii))** the Chief Librarian of the Alexander Turnbull Library, as an employee of the National Library; and
+
+- **((d))** establish an unincorporated body called the Guardians Kaitiaki of the Alexander Turnbull Library for the purpose, among other things, of providing assurance to the people of New Zealand that the collections of the Alexander Turnbull Library are held in perpetuity; and
+
+- **((e))** establish an unincorporated body called the Library and Information Advisory Commission Ngā Kaiwhakamārama i ngā Kohikohinga Kōrero for the purpose of providing advice to the Minister on library and information issues, including mātauranga Māori; and
+
+- **((f))** dissolve the incorporated body called the Trustees of the National Library, which was established by the National Library Act 1965; and
+
+- **((g))** enable the Minister to notify requirements that copies of public documents be provided to the National Library, for the purposes of assisting in preserving New Zealand’s documentary heritage; and
+
+- **((h))** ensure that the power to require public documents referred to in paragraph (g) extends to internet documents and authorises the National Librarian to copy such documents; and
+
+- **((i))** provide for other related matters.
