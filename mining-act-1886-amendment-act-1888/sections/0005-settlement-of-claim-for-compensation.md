@@ -1,0 +1,6 @@
+# Section 5: Settlement of claim for compensation.
+
+Every claim for compensation made under the one hundred and fifty-fifth section of the said Act shall be settled either by agreement between the Minister and the claimant within the time prescribed by the said Act, or shall otherwise be determined under Part III. of The Public Works Act, 1882, subject, however, to the provisions of this Act.
+
+Every such claim shall include the claimant’s full demand in respect of injury or damage to any land through, in, or past which any watercourse may flow occurring after the date of the gazetting of such Proclamation, and which may be likely to occur prospectively after it takes effect, and the Compensation Court shall require the amendment of any claim not made in conformity herewith; but every such demand shall be included in one claim, and hoard and determined in the manner provided by this Act:
+Provided that nothing herein contained shall bar the right to compensation under the provisions of the said Act and this Act of any person being owner of, or having any lesser estate or interest in, any such land other than the person whose claim has been agreed upon or ascertained as aforesaid, and all persons claiming from, through, or under him.

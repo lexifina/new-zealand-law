@@ -1,0 +1,3 @@
+# Section 3: Amendment of 141st section of The Mining Act, 1886.
+
+The one hundred and forty-first section of the said Act is hereby amended by inserting after the word irrigation, in the said section, the following words: or for the purpose of supplying water to feed or drive any machinery for working any mill, or for the purpose of supplying water to any railway-engine or to any tank, reservoir, or station-house connected with any railway or tramway, or to any machinery used in connection with any railway or tramway, or with the making, construction, maintenance, or working of the same, or in anywise relating thereto.

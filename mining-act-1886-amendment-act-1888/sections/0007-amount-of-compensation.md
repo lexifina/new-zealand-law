@@ -1,0 +1,3 @@
+# Section 7: Amount of compensation.
+
+The compensation agreed to be paid, or that may be determined under the said Act and this Act, for or in respect of any such claim, shall not exceed the value of the land to which such injury or damage has occurred, according to the valuation thereof in force under The Property Assessment Act, 1885, or any Act amending the same, at the date when the Proclamation first declaring the watercourse has been gazetted; and if for any reason there has been no such valuation, then the Compensation Court may, in such manner as it thinks fit, determine what is the value of such land for the purposes of the said Act and this Act as nearly as may be as if the same had been made under The Property Assessment Act, 1885.
