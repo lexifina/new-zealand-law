@@ -1,0 +1,3 @@
+# Section 81: On misadventure, or accident, or on failure by local authority, Governor in Council may extend time or validate act.
+
+If the local authority fails through misadventure or accident, or from any reason whatever, to do anything which by this Act is required to be done within a fixed time, the Governor may from time to time as occasion shall require, by Order in Council published in the *Gazette* and publicly notified, extend the time for doing such thing; and may, by any such order, validate anything which may have been irregularly done in matter of form, so that the intent and purpose of this Act may have effect.
