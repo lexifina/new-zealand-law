@@ -1,0 +1,3 @@
+# Section 14: Selling bread made of unwholesome flour.
+
+Any baker or confectioner who shall wilfully or knowingly have upon his premises used by him as such baker or confectioner any impure unsound or unwholesome flour or who shall sell or offer to sell any bread or dough for bread or biscuit or confectionery containing any such flour shall on conviction before two or more Justices forfeit and pay any sum not exceeding twenty pounds and such bread dough biscuit confectionery or flour shall be liable to be seized and confiscated as unwholesome and adulterated and shall be disposed of by the said Justices as they in their discretion shall think proper.

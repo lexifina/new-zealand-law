@@ -1,0 +1,3 @@
+# Section 5: Bread to be well made. Ib. s. 8.
+
+The several sorts of bread which shall be made for sale or sold or exposed for sale shall always be well made and in their several and of respective degrees according to the quality of the meal or flour whereof the same ought to be made and no alum or mixture in which alum shall be an ingredient or any other mixture or ingredient whatsoever other than and except as herein mentioned shall be put into or in anywise used in making bread for sale under any colour or pretence whatsoever and every person who shall knowingly offend in the premises shall on conviction of every such offence forfeit and pay any sum not exceeding ten pounds nor less than forty shillings.
