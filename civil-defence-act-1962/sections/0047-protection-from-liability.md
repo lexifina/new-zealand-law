@@ -1,0 +1,13 @@
+# Section 47: Protection from liability
+
+- **((1))** Subject to subsection (3) of this section, no action or proceedings shall be brought against the Crown, or any local authority, or any officer or servant of either of them, or any member of a local authority, or against any other person whatsoever to recover damages for any damage to property occasioned by any person in the exercise or performance in good faith of his powers, duties, or obligations under this Act derived from or imposed by the declaration of a state of national emergency or of major disaster.
+
+- **((2))** Subject to section 45 of this Act and to subsection (3) of this section, no action or proceedings shall be brought against the Crown, or any local authority, or any officer or servant of either of them, or any member of a local authority, or against any other person whatsoever to recover damages for any loss or damage or bodily injury or death that is due directly or indirectly to a national emergency or a major disaster, where the loss or damage or bodily injury or death is caused by any person taking any action, or failing to take any action, while he is acting in good faith in the exercise or performance of his powers, duties, or obligations under this Act derived from or imposed by the declaration of a state of national emergency or of major disaster.
+
+- **((3))** Nothing in section 45 of this Act or in subsection (1) or subsection (2) of this section shall—
+
+  - **((a))** Relieve any person against liability, or in any way affect the liability of any person, to pay damages on account of bodily injury to or the death of any person caused by or in connection with the use of any motor vehicle in respect of which he is entitled to be indemnified by a contract of third-party risks insurance under Part V of the Transport Act 1949; or
+
+  - **((b))** Affect the liability of any employer to pay any sum in respect of the death of or personal injury to any worker in respect of which he is entitled to be indemnified under section 86 of the Workers’ Compensation Act 1956, or, in the case of any worker to whom Part III of that Act does not apply or of any employer who is exempt from the obligation to insure under that Part, in respect of which he would be entitled to be so indemnified if that Part applied to that worker or, as the case may be, if the employer were not so exempt.
+
+- **((4))** No member of a local authority shall be personally liable for any act done or omitted by the local authority or by any member thereof in good faith in pursuance or intended pursuance of the powers and authorities of the local authority conferred by this Act.

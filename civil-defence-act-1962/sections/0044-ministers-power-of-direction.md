@@ -1,0 +1,5 @@
+# Section 44: Minister’s power of direction
+
+- **((1))** Where a state ofnational emergency or of major disaster has been declared, or the Minister considers that an imminent threat of a national emergency or of major disaster exists, the Minister may, if he considers that, having regard to all the circumstances it is expedient to do so, direct any local authority or uniting local authorities or person to exercise any of the powers conferred by this Act on that local authority or those uniting local authorities or that person or to cease to exercise any of those powers being exercised by the local authority or uniting local authorities or person, and in either case to comply with all directions given by the Minister in that behalf.
+
+- **((2))** Where under subsection (1) of this section the Minister directs any local authority or uniting local authorities or person to exercise any power, he may in his discretion direct that the power shall be exercised under the control and to the satisfaction of the Regional Commissioner.

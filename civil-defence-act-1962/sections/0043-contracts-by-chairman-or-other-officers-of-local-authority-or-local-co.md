@@ -1,0 +1,5 @@
+# Section 43: Contracts by Chairman or other officers of local authority or Local Controller in urgent cases
+
+- **((1))** Notwithstanding anything in the Public Bodies Contracts Act 1959 or in paragraph (c) of subsection (1) of section 41 of this Act, the Chairman, Deputy Chairman, Clerk, Treasurer, or Engineer of any local authority or the Local Controller may from time to time during a state of national emergency or during a state of major disaster affecting the district of the local authority enter into any contract on behalf of the local authority for any of the purposes of this Act, as if power to enter into that contract had been delegated to him by the local authority.
+
+- **((2))** The Chairman, Deputy Chairman, Clerk, Treasurer, or Engineer of a local authority or the Local Controller entering into any contract pursuant to subsection (1) of this section shall report the same to the local authority at its next ordinary meeting or, where that is not practicable, at its next succeeding ordinary meeting.
