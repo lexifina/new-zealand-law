@@ -1,0 +1,3 @@
+# Section 13: Native Minister way refer matter in First Schedule to the Court or Board for inquiry and validation.
+
+The Native Minister may refer to the Native Land Court or to a Maori Land Board for inquiry the claims and allegations made by the petitioner in the petition mentioned in the First Schedule hereto, and the Court or Board is hereby empowered to ascertain whether the statements contained in the petition above referred to are correct, and whether in equity or good conscience the alienation alleged in the said petition should be validated, and, if so, to confirm or validate the same.

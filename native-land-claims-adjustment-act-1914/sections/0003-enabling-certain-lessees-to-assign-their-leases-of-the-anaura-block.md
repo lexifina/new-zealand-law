@@ -1,0 +1,5 @@
+# Section 3: Enabling certain lessees to assign their leases of the Anaura Block.
+
+Notwithstanding anything in any Act to the contrary, it is hereby enacted that the respective lessees of those lands known as Anaura Lot No. 1, Anaura Lot No. 2, Anaura Lot Bl, Anaura Lot C, Anaura Lots A and No. 3, Anaura Lot G, and Anaura Lot E (which said lessees are respectively Rawhiti Paerata, of Anaura, aboriginal Native;
+Charles William Ferris, of Gisborne, sheep-farmer;
+Hirini te Kani Ferris, Atarini Matariki Ferris, and Tamati Ferris, all children of the said Charles William Ferris) shall be at liberty to assign their and each of their respective leases to Frederick John Lysnar, of Gisborne, sheep-farmer, freed from all restrictions of Part XVI of the Native Land Act, 1909, and from the restriction in the said Act imposing a limitation upon the area of land which may be held by any one person; and the District Land Registrar is hereby authorized and required to register transfers or assignment of the said leases from the said respective Native lessees to the said Frederick John Lysnar.

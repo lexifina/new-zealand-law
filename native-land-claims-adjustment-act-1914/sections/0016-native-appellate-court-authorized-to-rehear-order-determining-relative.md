@@ -1,0 +1,4 @@
+# Section 16: Native Appellate Court authorized to rehear order determining relative interests in Kairakau No. 2 Block.
+
+To give effect to the recommendation of the Native Affairs Committee of the House of Representatives on the petition of Erehina te Kiritaako and others, No. 22/1914, the Native Appellate Court is hereby directed and authorized to rehear the order of the Native Land Court dated the seventeenth day of June, eighteen hundred and ninety-three, determining the relative interests of the owners in the Kairakau No. 2 Block, and, if it thinks necessary, to cancel the orders of the Native Land Court dated the seventh day of January, nineteen hundred and fourteen, partitioning the said block.
+Until the completion of such rehearing the said block is hereby declared to be inalienable.

@@ -1,0 +1,13 @@
+# Section 4: Validating orders of the Native Land Court on investigation of title to the Waikare-Mohaka lands, and declaring the relative interests of the owners in each block respectively to be equal.
+
+- **((1.))** The orders made by the Native Land Court in exercise of the jurisdiction conferred by section seven of the Native Land Acts Amendment Act, 1881, in respect of the blocks of land comprised in the Waikare-Mohaka district are hereby declared to be valid, and, subject as hereinafter mentioned, shall take effect as orders made on investigation of title in the Court’s ordinary jurisdiction; and, subject as aforesaid, the Native Land Court shall, as from the date of this Act, have jurisdiction in respect of the said lands accordingly.
+
+- **((2.))** In ascertaining the relative interests of the owners of the said lands the Court shall treat the persons named as such owners in the Schedule to the agreement dated the thirteenth day of June, eighteen hundred and seventy, referred to in section seven of the Native Land Acts Amendment Act, 1881, as having been entitled in equal shares to the respective lands in respect of which they were named as owners in the said Schedule.
+
+- **((3.))** In case it shall appear to the Native Minister that any of the said orders, or any of the certificates drawn up in pursuance thereof, do not accord with the minutes of the proceedings under the said section seven, the Minister may refer any question arising thereon to the Chief Judge for investigation and report; and, on such report being approved by the Minister, the Chief Judge shall amend the said orders accordingly.
+
+- **((4.))** No succession orders made in respect of the interests of owners whose names appear in the said Schedule to the said agreement, and no trustee orders made in respect of the interests of the successors appointed by such succession orders, shall be held to be invalid by reason of any want of jurisdiction of the Native Land Court making the same, and the Native Land Court shall be deemed to have had jurisdiction to make all such orders accordingly.
+
+- **((5.))** Any resolution in terms of paragraph (*e*) of subsection one of section three hundred and forty-six of the Native Land Act, 1909, which may have been passed in respect of any of the said blocks of land, and any procedure in that connection antecedent to or subsequent to the passing of such resolution, is hereby declared to be valid and effectual.
+
+- **((6.))** Nothing herein contained shall prejudicially affect any lease heretofore made of any of the said blocks of land, or any part thereof respectively, or any acquisition of any part of or interest in any of the said blocks, by the Crown or by the School Commissioners.
