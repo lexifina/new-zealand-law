@@ -1,0 +1,3 @@
+# Section 25: Guarantee of deficiency.
+
+If on the due date of the debentures to be issued by the Assets Board it shall be found that the net proceeds which have arisen from the administration, sale, and realisation of the assets under the control of the Assets Board, together with such other amounts as are to be transferred and paid to the Assets Board as hereinbefore provided, shall be insufficient for payment of the principal and interest secured by the said debentures and then outstanding, the deficiency shall be a charge upon and payable out of the Consolidated Fund of the colony without further appropriation than the authority of this Act.

@@ -1,0 +1,5 @@
+# Section 10: Provision for call of final third of reserve liability.
+
+It shall be incumbent upon the directors of the bank, and they are hereby empowered, upon the requisition of the Colonial Treasurer in writing, at any time after the thirty-first day of December, one thousand eight hundred and ninety-eight, to call up from the proprietors of the ordinary shares the residue of the said sum of six pounds thirteen shillings and fourpence per share, by instalments or otherwise, as the Colonial Treasurer upon the report of the Assets Board may require.
+And all the proceeds of such call shall be paid by the bank to the Assets Board, which shall hold the same in trust for redemption and payment of the debentures issued by the Assets Board.
+And, in the event of default by the bank in complying with this section, the Assets Board shall, in the name of the bank and on the request of the Colonial Treasurer, make such call and enforce payment thereof direct to the Assets Board, and for these purposes shall have and may exercise all the powers and authorities of the directors.

@@ -1,0 +1,3 @@
+# Section 22: Provision for Estates Company’s existing debentures.
+
+Out of the debentures to be created by the Assets Board a sufficient number shall be retained by it to provide for the debentures now outstanding of the Estates Company and the Auckland Agricultural Company (Limited) respectively, and shall continue to be so retained until the Colonial Treasurer is satisfied that such outstanding debentures have been duly redeemed or provided for; and the debentures so retained may, from time to time, upon the direction of the Colonial Treasurer, be issued and sold for the purpose of so redeeming and providing for such outstanding debentures.

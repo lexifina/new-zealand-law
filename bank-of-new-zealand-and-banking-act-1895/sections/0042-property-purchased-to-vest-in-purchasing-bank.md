@@ -1,0 +1,7 @@
+# Section 42: Property purchased to vest in purchasing bank.
+
+Immediately upon the happening of the time appointed for the transfer of the business, and after the ratification and approval prescribed by section thirty-seven have been obtained,—
+
+- **((1.))** All such lands, tenements, and hereditaments, whether freehold or leasehold, or under whatever other form of title held, and all such movable chattels, and all such debts and choses in action, due, owing, or belonging to the selling bank as shall be included in the contract for sale and purchase, shall, by force of this Act and without the necessity of any instrument of assurance, pass to and vest in the Bank of New Zealand for all the estate, right, title, and interest therein respectively of the selling bank:
+
+- **((2.))** All mortgages, chattel-securities, bankers’ and other liens, letters of hypothecation, guarantees, indemnities, agreements to mortgage or effect security, and generally all securities of whatsoever kind included in the contract for sale and purchase, and the full benefit and advantage thereof respectively, and all rights, remedies, powers, and authorities thereunder respectively, shall, by force of this Act and without the necessity of any instrument of assurance, belong to and be vested in the Bank of New Zealand as effectually as if the same had originally been granted to or acquired by the Bank of New Zealand in its own name as the creditor or contractee entitled to the benefit or advantage thereof.

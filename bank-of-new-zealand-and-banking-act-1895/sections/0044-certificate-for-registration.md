@@ -1,0 +1,3 @@
+# Section 44: Certificate for registration.
+
+A certificate in writing under the hands of three directors of the Bank of New Zealand, and of three directors, or of the liquidator or liquidators, of the selling bank, certifying that the particular asset or assets therein described was or were included in the contract for sale and purchase, shall be conclusive evidence that such asset or assets was or were included therein, and has or have passed to or become vested in the Bank of New Zealand in terms of section forty-two of this Act; and every such certificate shall be registerable as a deed within the meaning of The Deeds Registration Act, 1868, and as an instrument within the meaning of The Land Transfer Act, 1885.

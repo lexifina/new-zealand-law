@@ -1,0 +1,6 @@
+# Section 28: Assets to be administered by Assets Realisation Board. Members, and appointment thereof.
+
+The assets so purchased as aforesaid shall be administered, sold, and realised by a Board, to be called The Assets Realisation Board, and to be constituted by the appointment of three persons as members thereof in manner following—that is to say, two of such persons shall be appointed by the Governor, and the third by the directors of the bank.
+Such members shall be appointed for a term of three years, and are eligible for reappointment; but the bank or the Governor appointing any member of the Assets Board may at any time remove him.
+Such one of the two persons for the time being appointed by the Governor, as the Governor shall nominate in that behalf, shall be Chairman of the Assets Board, whose services shall be exclusively devoted to the Assets Board, and who shall be charged with the duty of seeing that its resolutions, orders, and directions are given effect to and carried out.
+Two members present at a meeting shall form a quorum, and may exercise and discharge the powers and functions of the Assets Board; and, in the event of any vacancy in the membership, the remaining members shall constitute the Assets Board until the vacancy is filled.
