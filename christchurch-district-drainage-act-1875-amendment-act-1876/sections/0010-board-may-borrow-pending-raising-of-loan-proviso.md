@@ -1,0 +1,4 @@
+# Section 10: Board may borrow pending raising of loan. Proviso.
+
+Pending the raising of any such loan, the Board may borrow any sum or sums of money not exceeding the whole amount authorized to be borrowed, at a rate not exceeding the rate in the said Act mentioned, by the hypothecation or mortgage of any debenture thereby authorized to be issued, and all moneys so borrowed shall be a first charge upon and shall be paid out of the loan when raised by sale of the debentures:
+Provided always that it shall not be lawful for the mortgagee or lienee of the debentures to sell the same or any of them at a price which, having regard to the rate of interest specified in such debentures, shall make the Board or the ratepayers of the district pay a higher rate for the money to be received by the sale of such debentures than the rate of seven pounds per centum per annum.
