@@ -1,0 +1,3 @@
+# Section 2: Wills made out of New Zealand to be admitted if made according to the law of the place where made, or of the place of domicile.
+
+Every will and other testamentary instrument made out of New Zealand by a British subject (whatever may be the domicile of such person at the time of making the same, or at the time of his or her death) shall, as regards personal estate, be held to be well executed for the purpose of being admitted in New Zealand to probate if the same be made according to the forms required either by the law of the place where the same was made, or by the law of the place where such person was domiciled when the same was made, or by the law then in force in that part of Her Majesty’s dominions where be had his domicile of origin.
