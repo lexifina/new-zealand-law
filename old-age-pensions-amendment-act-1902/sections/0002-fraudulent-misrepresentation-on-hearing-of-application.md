@@ -1,0 +1,3 @@
+# Section 2: Fraudulent misrepresentation on hearing of application.
+
+Where on the hearing of an application for a pension-certificate under the principal Act the Magistrate is of opinion that any fraudulent misrepresentation has been made by the applicant, with the intention of obtaining a pension to which he was not by law entitled, or a higher rate of pension than that to which he was by law entitled, then, in addition to any penalty incurred under the principal Act by the applicant, the Magistrate shall refuse the application, and may by order declare that the applicant shall not be entitled to make a fresh application for such period, not exceeding twelve months, as the Magistrate thinks fit.
