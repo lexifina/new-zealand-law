@@ -1,0 +1,3 @@
+# Section 2: Superintendent may surrender lands granted appropriated for General Government purposes.
+
+Whenever any land in any Province which under and by virtue of The Public Reserves Act 1854 has been or shall be granted to the Superintendent of such Province upon any trust whatever has been or shall be appropriated set apart or used as the site of any custom house post office Magistrates’ Court gaol telegraph office or other public building for the use of the General Government or any department thereof or for any purpose of public utility or convenience connected with the administration of the Government of New Zealand it shall be lawful for the Superintendent of such Province to surrender such land to the Crown.
