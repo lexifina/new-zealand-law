@@ -1,0 +1,3 @@
+# Section 2: Certain actions to be in name of Chairman or Member of Board.
+
+Whenever any Board has been or hereafter shall be created by any Act of the General Assembly or by any Act or Ordinance of any Provincial Council for the purpose of carrying on works or services of a public nature and such Board shall not be incorporated such Board whether designated by a collective name or title or not in the Act or Ordinance creating the same may sue and be sued in all actions for money founded upon contract and in all actions for money in respect of any tort founded upon contract and in all actions for specific relief in the name of the Chairman thereof if there be a Chairman and if not in the name of any of the Members thereof.
