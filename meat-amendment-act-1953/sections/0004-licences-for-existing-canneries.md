@@ -1,0 +1,5 @@
+# Section 4: Licences for existing canneries.
+
+- **((1))** Notwithstanding anything in this Act, every person who at the passing of this Act is carrying on in any premises, not being premises deemed to be a cannery under the proviso to section three of this Act, the business of canning meat for sale shall be entitled to a cannery licence in respect of those premises if he applies for such a licence, in accordance with section eight of this Act, on or before the thirty-first day of May, nineteen hundred and fifty-four, and if in the opinion of the Minister the construction of the premises and their equipment are satisfactory.
+
+- **((2))** The local authority shall, on compliance by any such person as aforesaid with this section and the said section eight, and on receipt of a notification from the Minister that in his opinion the construction of the premises and their equipment are satisfactory, issue a cannery licence to that person in respect of those premises, to take effect from the thirtieth day of June, nineteen hundred and fifty-four, as if the issue of the licence had been consented to by the Minister under this Act.
