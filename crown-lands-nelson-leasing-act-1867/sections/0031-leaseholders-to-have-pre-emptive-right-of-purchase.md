@@ -1,0 +1,3 @@
+# Section 31: Leaseholders to have pre-emptive right of purchase.
+
+It shall he lawful for the holder of a lease under this Act at any time during the term of occupancy to purchase the entire block of land comprised therein at a price per acre to be fixed by the Waste Lands Board and assessed in accordance with such regulations as may at the time be in force for the sale of Crown Lands in the Province Provided always that such price shall be fixed by the Board irrespective of all industrial improvements Provided also that such right of purchase shall not extend to any land included in any proclamation which shall have been issued under the twenty-fourth section of this Act.
