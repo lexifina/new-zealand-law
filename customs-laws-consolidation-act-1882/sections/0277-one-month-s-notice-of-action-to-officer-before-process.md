@@ -1,0 +1,7 @@
+# Section 277: One month's notice of action to officer before process.
+
+No action (other than such actions as it is hereinbefore provided may be brought against the Commissioner or Collector as nominal defendants) shall be commenced against the Commissioner or any officer of the Customs, or against any person duly employed for the prevention of smuggling, or acting for or under the direction of the Commissioner, for anything done in the execution of or by reason of his office, until one month next after notice in writing shall have been delivered to him, or left at his usual place of abode by the plaintiff, his solicitor or agent, in which notice shall be clearly stated the cause of action, and the Court in which the same is intended to be brought, the name and place of abode of the plaintiff, and the name and place of business of such solicitor or agent.
+
+If any action shall be commenced against any such officer or person, and no such notice shall have been given, such officer or person may call upon the plaintiff to establish to the satisfaction of the Court or a Judge thereof, on affidavit, that such action is brought for some act, matter, or thing not done in the execution of or by reason of his office, and, if the plaintiff shall fail so to satisfy the Court or Judge, such action shall be stayed.
+
+If the plaintiff shall so satisfy the Court or Judge, he shall not be allowed on the trial of such action to give evidence of any cause of action other than such as shall have been disclosed in such affidavit.

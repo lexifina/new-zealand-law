@@ -1,0 +1,3 @@
+# Section 76: Master to produce manifest on demand.
+
+The master of every such ship shall produce such manifest or other clearance as last aforesaid to any officer who may board such ship after her arrival within one league of the coast of the colony, or within the limits of any port thereof, and who may demand the same for inspection; and any such master, being thereunto required by any such officer, shall also deliver to him a true copy of such manifest or clearance signed by the master; and if such master shall not produce such manifest or clearance, or shall not deliver such copy, being thereunto duly required, he shall be liable for every such offence to a penalty not exceeding fifty pounds.

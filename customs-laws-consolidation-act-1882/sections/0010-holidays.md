@@ -1,0 +1,3 @@
+# Section 10: Holidays.
+
+No day shall be kept as a public holiday by the Customs Department, except every Christmas Day, New Year’s Day, and Good Friday, and such other days as shall be appointed to be kept as public fast days or holidays by order of the Governor; and such days as shall have been or may be appointed for the celebration of the birthdays of Her Majesty and her successors; and in each port and sub-port such holiday (if any) as the Governor shall permit to be kept by the department at any such port or sub-port as the anniversary of the foundation of the colony or of any particular settlement.

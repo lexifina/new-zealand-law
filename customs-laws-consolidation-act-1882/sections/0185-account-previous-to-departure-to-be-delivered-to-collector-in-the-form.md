@@ -1,0 +1,3 @@
+# Section 185: Account previous to departure to be delivered to Collector in the Form No. 14 in Schedule A.
+
+Before any coasting ship shall depart from her port or place of lading, an account of the goods on hoard, with a duplicate thereof if required, in the Form No. 14 in the Schedule A to this Act, and containing the several particulars indicated in or required thereby, and signed by the master, shall he delivered to the Collector or proper officer, who shall retain the duplicate, and return the original, dated and signed by him; and such account shall be the clearance of the ship for the voyage, and the transire or pass for the goods expressed therein; and if the master shall fail to deliver a correct account he shall forfeit the sum of twenty pounds.

@@ -1,0 +1,7 @@
+# Section 32: When new duties of Customs are imposed, former ones to continue until the new become chargeable, except in certain cases.
+
+In all cases where any new duties of Customs or other duties, rates, or charges, under the management, collection, or control of the Commissioner, are or may be imposed by any Act of the General Assembly, or by any resolution of the House of Representatives, in lieu of any former duties payable at the time of the commencement of such Act, or the passing of such resolution, such former duties shall be and continue payable until such new duties imposed in lieu thereof shall become chargeable, save and except in cases where the Act or resolution imposing such new duties shall otherwise provide.
+
+### Duties due before the passing of this Act to be levied as if payable by this Act.
+
+All moneys arising from any duties of Customs, or other duties, rates, or charges, or any arrears thereof, payable on account of any goods whatever imported into or exported from the colony under any former Act, although computed under such former Act, and whether secured by bond or otherwise, shall he levied, paid, and appropriated in the same manner as if the same had been made payable by this Act or any other Act in force for the time being; and all drawbacks or allowances payable under any former Act shall be paid or allowed under this or such other Acts as may be in force for the time being.

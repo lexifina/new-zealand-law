@@ -1,0 +1,3 @@
+# Section 92: Particulars of entry. Warrant for delivery. Account of free goods.
+
+The importer of any goods not subject to duties of Customs, or his agent, shall deliver to the Collector or proper officer a bill of entry of such goods in the same form and containing the same particulars as hereinbefore required on the entry of dutiable goods, so far as the same is applicable; and such bill of entry, when signed by the Collector or proper officer, shall be transmitted to the examining officer, and be his warrant for the delivery of the goods mentioned therein; and if such entry shall be incorrect in any particular, the importer or his agent shall, within fourteen days after the landing of the goods, deliver to the proper officer a full and accurate account thereof.

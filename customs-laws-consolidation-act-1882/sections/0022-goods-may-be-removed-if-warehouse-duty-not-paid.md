@@ -1,0 +1,3 @@
+# Section 22: Goods may be removed if warehouse duty not paid.
+
+In default of payment at any time of any duty payable in respect of any warehouse by the occupier or owner of such warehouse, the goods warehoused therein may be removed by order of the Commissioner to any other warehouse, and the expense of such removal shall be chargeable to such defaulting owner or occupier, and may be recovered from him in a summary manner before any two Justices of the Peace, at the suit of the Commissioner or Collector; and the warehouse in respect of which the payment is due shall not, after default made by such owner or occupier in the payment of such duties, continue to be used for bonding purposes.

@@ -1,0 +1,3 @@
+# Section 57: Procedure on Commission of Inquiry.
+
+The sittings of all such Commissioners of Inquiry shall be public, and their practice and proceedings in conformity, as nearly as the case may admit, with the practice and proceedings of Justices of the Peace on examinations had before them; and, subject as aforesaid, all such Commissioners shall conform, in the conduct of inquiries committed to them, to such special instructions as may be conveyed or referred to by their respective Commissions, and to such general regulations, if any, as may be made from time to time by the Governor for the conduct of such inquiries.

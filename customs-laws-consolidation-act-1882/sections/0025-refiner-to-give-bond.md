@@ -1,0 +1,3 @@
+# Section 25: Refiner to give bond.
+
+Upon the entry of any sugar to be refined in any premises approved under this Act, the proprietor or occupier shall give bond, to the satisfaction of the Collector, in a sum equal to double the amount of the duty payable upon a like quantity of sugar, with a condition that the whole of such sugar shall be subjected to the process of refinement upon the said premises, and that within four months from the date of such bond the whole of the refined sugar and treacle produced by such process shall be either entered for home consumption or exportation from the premises, or delivered into an approved warehouse.

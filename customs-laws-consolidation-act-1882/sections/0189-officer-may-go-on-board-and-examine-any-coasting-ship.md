@@ -1,0 +1,3 @@
+# Section 189: Officer may go on board and examine any coasting ship.
+
+Any officer of the Customs may go on board any coasting ship in any port or place in the colony, or at any period of her voyage, search such ship, and examine all goods on board, and all goods then lading or unlading, and demand all documents which ought to be on board such ship, and may require all or any such documents to be brought to him for inspection; and the master of any ship refusing or failing without sufficiently reasonable cause to produce such documents on demand, or to bring the same to the Collector or other proper officer when required, shall be liable to a penalty not exceeding twenty pounds.

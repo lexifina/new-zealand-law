@@ -1,0 +1,3 @@
+# Section 46: Officers of Customs may assess value.
+
+If upon view and examination of such goods or otherwise it appears to the proper officer that the said goods are not valued according to the true and real value thereof as hereinbefore mentioned, then and in such case the proper officer may detain the goods, and shall assess the value thereof; and in case the importer or his agent shall object to pay duty according to the value of such goods so assessed by the proper officer, or in case the value of such goods is unknown or uncertain, then the value of such goods shall be ascertained according to such rules and regulations as the Governor in Council may from time to time make in that behalf, and the duties shall be paid according to the value so ascertained.

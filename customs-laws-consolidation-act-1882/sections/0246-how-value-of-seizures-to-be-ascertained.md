@@ -1,0 +1,3 @@
+# Section 246: How value of seizures to be ascertained.
+
+In all cases where any penalty, the amount of which is to be determined by the value of any goods, is directed to be sued for under any Act relating to the Customs, such value shall, as regards proceedings in any Court or before Justices of the Peace, be estimated and taken according to the rate and price for which goods of a like kind but of the best quality, upon which the duties of importation shall have been paid, were or might have been sold at or about the time of the offence, or according to the rate and price for which the like sort of goods were sold in bond at or about the time of the offence, with the duties due thereon added to such rate or price in bond.

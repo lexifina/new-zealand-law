@@ -1,0 +1,7 @@
+# Section 282: In actions on seizure, Judge may certify probable cause in bar of action.
+
+Where, on any action brought for determining the liability to forfeiture of any ship, boat, or goods, a verdict shall be found for the claimant, and it shall nevertheless appear to the Judge before whom such trial was had that there was a probable cause of seizure, such Judge shall certify on the back of the record that there was such probable cause, and such certificate shall be a bar, and may be pleaded as such, to any action, indictment, information, or other proceeding against the party making such seizure.
+
+And where on any action, indictment, information, or other proceeding brought to trial against any person whomsoever on account of any seizure (whether any action shall have been or shall be brought to trial for determining the validity of such seizure or not) a verdict shall be given for the plaintiff, the Court or Judge before whom such action, indictment, information, or other proceeding shall be tried may certify on the back of the record or other proceedings that there was probable cause for such seizure, whereupon the plaintiff shall not be entitled to more than two pence damages, nor to any costs, nor shall the defendant in any such prosecution be fined more than one shilling.
+
+And the production of such certificate, or a copy thereof verified by the signature of the officer of the Court having charge thereof, shall be sufficient evidence of such certificate.

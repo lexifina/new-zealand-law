@@ -1,0 +1,5 @@
+# Section 106: Combustibles not to be deposited in Queen’s warehouse.
+
+No goods of a combustible or inflammable nature shall be brought into or deposited in the Queen’s warehouse unless with the sanction of the Commissioner; and if any such goods shall be landed by the officers of Customs under the provisions of the Customs Acts, the same may be deposited in any other available place that such officers may deem fit, and while so deposited the same shall be deemed to be in the Queen’s warehouse, and be liable to be dealt with, at the expiration of fourteen days, in the same manner as goods of a perishable nature actually deposited in the Queen’s warehouse, unless duly cleared or warehoused in some approved warehouse in the meantime; and such goods shall he chargeable with such expenses for securing, watching, and guarding the same until sold, cleared, or warehoused as aforesaid, as the Commissioner shall see fit.
+
+Neither the Commissioner nor the officers of Customs shall be liable to make good any damage which such goods may sustain by reason, or during the time, of their being so deposited and dealt with as aforesaid.

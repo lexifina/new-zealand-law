@@ -1,0 +1,3 @@
+# Section 190: Commissioner may require account of goods carried coastwise.
+
+For the purpose of taking an accurate account of the produce and manufactures of the colony, and other goods carried coastwise, the Commissioner, if he think fit, may order that the particulars of all produce and manufactures of the colony, and other goods, laden on board any coasting vessel be delivered by the master to the Collector at the port at which the same shall be laden or unladen, in such form as the Commissioner may prescribe; and such master shall, for non-compliance with any such regulation or order, be liable to a penalty not exceeding twenty pounds.

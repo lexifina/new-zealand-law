@@ -1,0 +1,3 @@
+# Section 218: Persons shooting at boats belonging to navy or revenue service guilty of felony.
+
+If any person shall maliciously shoot at any ship or boat belonging to Her Majesty’s Navy, or in the service of the revenue, or shall maliciously shoot at, maim, or wound any officer of Customs, or any person acting in his aid or assistance, or duly employed for the prevention of smuggling, in the execution of his office or duty, every person so offending, and every person aiding, abetting, or assisting therein, shall, upon conviction, be adjudged guilty of felony, and shall be liable, at the discretion of the Court, to penal servitude for life or for any term not less than six years.

@@ -1,0 +1,3 @@
+# Section 273: Defendant’s proof in smuggling cases.
+
+If, in any suit or prosecution in respect of any goods seized for nonpayment of duties, or any other cause of forfeiture, or for the recovering any penalty or penalties under the Customs Acts, any dispute shall arise whether the duties of Customs have been paid in respect of such goods, or whether the same have been lawfully imported or lawfully unshipped, or lawfully shipped or water-borne to be shipped, or concerning the place from whence such goods were brought, then and in every such case the proof thereof shall be on the defendant in such suit or prosecution; and the defendant shall be competent and compellable to give evidence.

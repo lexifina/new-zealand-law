@@ -1,0 +1,4 @@
+# Section 281: Defendant to have option of being tried in Supreme Court.
+
+In the event of any person so complaining as aforesaid resorting for redress to any inferior Court of civil jurisdiction, the proceedings and conduct of the suit shall be regulated, as nearly as the circumstances of the case shall allow, in conformity with the ordinary procedure of such Court:
+Provided that no such action shall be brought in any inferior Court if, before being served with a summons in any such action, the person on whom such notice shall have been served, or his solicitor or agent, shall give a written notice to the person so complaining as aforesaid that he objects to being sued in such Court for such cause of action; and, if any such action shall be so brought in such Court after such notice, all proceedings in such action shall be stayed.

@@ -1,0 +1,3 @@
+# Section 7: Officers’ taking fee or reward not authorized by law to be dismissed.
+
+If any officer, clerk, or other person acting in any office or employment in or belonging to the Customs shall accept any fee, perquisite, gratuity, or reward, whether pecuniary or otherwise, directly or indirectly, from any person (not being a person appointed to some office of the Customs), on account of anything done or omitted to be done by him, in, or in any way relating to, his said office or employment, except such as he shall receive under permission of the Governor or of the Commissioner, such officer, clerk, or other person so offending shall, on proof thereof to the satisfaction of the Commissioner, be dismissed from his office.

@@ -1,0 +1,3 @@
+# Section 270: No writ of *habeas corpus* or order without notice to Law Officer.
+
+No such writ shall issue without four days’ previous notice in writing to a Law Officer, and no return to any such writ shall be considered by the Supreme Court or any Judge thereof, unless there shall be produced to such Court or Judge an affidavit, stating that such notice as aforesaid was given four clear days before the issue of such writ, and with respect to all such writs there shall be an interval of seven clear days at least between the day of issue and the day of the return thereof, and any such writ issuing without notice, or not in conformity with the directions herein contained, shall be void to all intents and purposes.

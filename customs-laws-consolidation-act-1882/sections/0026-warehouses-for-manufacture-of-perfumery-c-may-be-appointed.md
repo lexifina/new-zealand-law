@@ -1,0 +1,3 @@
+# Section 26: Warehouses for manufacture of perfumery, &c., may be appointed
+
+The Commissioner may from time to time approve and appoint warehouses or places of security at any port for the manufacture therein, under such conditions as he may from time to time prescribe in that behalf, of perfumery and other articles in which spirit is a necessary ingredient; and he may make regulations for removing spirits to and securing them at such warehouses or places, and he may direct in what cases, and with what securities, and to what amount security by bond, or otherwise, as the Commissioner may, from time to time, appoint, shall he required in respect of any such warehouse or place, or in respect of any spirits deposited therein.

@@ -1,0 +1,7 @@
+# Section 103: Goods not entered within twenty-one days may be conveyed to Queen’s warehouse.
+
+If the importer of any goods shall not, within twenty-one days (exclusive of Sundays and holidays) after the arrival of the ship importing the same, if such ship be above two hundred tons burden, and within fourteen days, exclusive as aforesaid, if such ship be of or under two hundred tons burden, or in each of the said cases within such further period as the Commissioner shall direct, make perfect entry or entry by bill of sight of such goods, or if, having made such entry, he shall not land such goods within fourteen days, or within such further period as the Commissioner shall direct, the officers of the Customs may convey such goods to the Queen’s warehouse:
+
+Provided that, if the importing ship and goods be liable to the performance of quarantine, the time for entry and landing of such goods shall be computed from the time at which such ship and goods shall have been released from quarantine:
+
+Provided, also, that if any period after the arrival or report of any ship is specified in the bills of lading for the discharge of her cargo, or any part thereof, and the importer, owner, or consignee of such goods, or his agent, shall neglect to enter and land the same within such period at any port or place approved by the Commissioner, the master or owner of such ship may immediately on the expiration of such period enter and land such goods.

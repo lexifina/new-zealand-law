@@ -1,0 +1,3 @@
+# Section 245: Making or using counterfeit stamps or marks for stamping duty-paid cards to be punished as felony.
+
+Every person having in his possession, or who makes or uses, or knowingly aids, abets, assists, or is in any way concerned in making, procuring, or using, any counterfeit stamp or mark in imitation of or colourably resembling the stamps or marks used under the direction of the Commissioner for stamping or marking playing-cards, or who in any manner deals with any playing-cards, knowing the same to be marked with a counterfeit stamp or mark, with intent to defraud Her Majesty of the duty payable thereon, shall be guilty of felony, and, upon being convicted, shall be liable to be imprisoned with or without hard labour for any term not exceeding four years.

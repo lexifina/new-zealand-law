@@ -1,0 +1,3 @@
+# Section 150: General bond for exportation may be given. Notice in each case to be given.
+
+Any person desirous of exporting such goods may, at his option, but subject to such regulations as the Commissioner may direct, give a general bond, with such security, in such amount, and under such conditions as the said Commissioner may require, in lieu of separate bond for each exportation, provided that he shall deliver in each case to the proper officer an entry in the prescribed form, and containing an account of the particular goods to be exported by him under such general bond in any particular ship; and upon failure to comply with the requirements of this section he shall be liable to a penalty not exceeding twenty pounds.

@@ -1,0 +1,3 @@
+# Section 85: Particulars of entry. Warrant for warehousing.
+
+The importer of any goods intended to he warehoused without payment of duty on the first entry thereof, or his agent, shall deliver to the Collector or proper officer an entry in the same form, and containing the same particulars, as are hereinbefore required on the entry of goods to be delivered for home use on the landing thereof, so far as the same shall be applicable; and such entry, when signed by such Collector or proper officer, shall be transmitted to the examining officer, and he the warrant for the due warehousing of such goods.

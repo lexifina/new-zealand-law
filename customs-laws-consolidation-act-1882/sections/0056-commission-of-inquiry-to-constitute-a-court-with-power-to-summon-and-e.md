@@ -1,0 +1,3 @@
+# Section 56: Commission of Inquiry to constitute a Court, with, power to summon and examine witnesses on oath.
+
+In every case the Commissioner or Commissioners so appointed, or such minimum number of them as shall be specified in the Commission of Appointment, shall constitute a Court of Inquiry, which shall summon to appear before it all officers of Customs and other persons concerned in the matter to be investigated, and may summon witnesses to give evidence touching the same matter, and may examine witnesses upon oath, and may require the production of all books, papers, deeds, and documents of which any Court of Law might compel the production.

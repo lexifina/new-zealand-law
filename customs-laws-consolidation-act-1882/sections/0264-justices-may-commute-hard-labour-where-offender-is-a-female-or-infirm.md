@@ -1,0 +1,3 @@
+# Section 264: Justices may commute hard labour where offender is a female or infirm.
+
+Where any person shall have been convicted of any offence against the Customs Acts for which such person would be liable to be committed to hard labour, the Justice before whom such person is so convicted shall, if such person be a female, and, if a male, incapable from physical infirmity of hard labour, may order and adjudge that such person shall be imprisoned in any gaol within his jurisdiction without hard labour, stating the cause of mitigation in the warrant of commitment; and such person may be employed in any suitable labour.

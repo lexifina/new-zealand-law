@@ -1,0 +1,3 @@
+# Section 173: If officers put seals upon stores from the warehouse outwards, and such seals be broken, master to forfeit £100.
+
+If any officer of Customs shall place any lock, mark, or seal upon any goods or stores on board any ship departing from any port in the colony, and such lock, mark, or seal be wilfully opened, altered, or broken, or if such goods or stores be secretly conveyed away, either while such ship remains at her first port of departure, or at any other port or place in the colony, or on her passage from one such port or place to another, before the final departure of such ship on her foreign voyage, the master shall forfeit the sum of one hundred pounds.

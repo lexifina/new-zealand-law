@@ -1,0 +1,3 @@
+# Section 74: Hours for landing goods.
+
+In default of any general or special appointment by the Commissioner to the contrary, the times for unshipping and landing goods on days other than Sundays and holidays, shall be from eight o’clock in the morning until four o’clock in the afternoon on and from the first day of October until the first day of April, and from nine o’clock in the morning until four o’clock in the afternoon on and from the first day of April until the first day of October, and on Saturday no goods shall be landed after twelve o’clock at noon without the permission of the Collector.

@@ -1,0 +1,3 @@
+# Section 208: Persons before search may require to be taken before a Justice or Collector. Penalty on officers for misconduct.
+
+Before any person shall be searched he may require to be taken with all reasonable despatch before a Justice of the Peace, or before the Collector, who shall, if he see no reasonable cause for search, discharge such person; but, if otherwise, direct that he be searched, and, if a female, she shall not be searched by any other than a female; hut if any officer shall, without reasonable ground, cause any person to be searched, such officer shall be liable to a penalty not exceeding twenty pounds.

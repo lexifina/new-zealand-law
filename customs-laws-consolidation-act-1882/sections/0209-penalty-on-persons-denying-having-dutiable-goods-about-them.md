@@ -1,0 +1,3 @@
+# Section 209: Penalty on persons denying having dutiable goods about them.
+
+If any passenger or other person on hoard any such ship or boat, or who may have landed from any such ship or boat, shall, upon being questioned by any officer of Customs or other person duly employed for the prevention of smuggling, whether be has any goods liable to duty upon his person or in his possession, or in his baggage, deny the same, and any such goods shall after such denial be discovered to be or to have been upon his person, or in his possession, or in his baggage, such goods shall be forfeited, and such person shall forfeit one hundred pounds, or treble the value of such goods, at the election of the Commissioner.

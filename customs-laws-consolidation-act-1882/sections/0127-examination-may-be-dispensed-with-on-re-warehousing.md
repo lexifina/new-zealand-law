@@ -1,0 +1,3 @@
+# Section 127: Examination may be dispensed with on re warehousing.
+
+If the owner or proprietor of any goods shall, with the concurrence of the warehouse-keeper, desire to re-warehouse the same according to the account taken at the landing thereof, without re-examination, such re-examination may be dispensed with, the officers being satisfied that the same are still in the warehouse, and that there is no reason to suspect that there is any undue deficiency; but the warehouse-keeper shall be liable to make good the duty on any deficiency not allowed by law which may be discovered in the goods at the time of delivery thereof.

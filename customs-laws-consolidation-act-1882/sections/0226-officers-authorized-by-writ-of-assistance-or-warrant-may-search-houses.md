@@ -1,0 +1,5 @@
+# Section 226: Officers authorized by writ of assistance or warrant may search houses for uncustomed or prohibited goods.
+
+Any officer of Customs or person acting under the direction of the Commissioner, having a writ of assistance issued from the Supreme Court, or any warrant issued by a Justice of the Peace, may, in the day-time, enter into and search any house, shop, cellar, warehouse, room, or other place, and, in case of resistance, break open doors, chests, trunks, and other packages, and seize and bring away any uncustomed or prohibited goods, and put and secure the same in the Queen’s warehouse, and may take with him any constable, police, or other public officer, duly sworn as such, who may act as well without as within the limits of the district or place (if any) for which he shall be sworn or appointed.
+
+All writs of assistance issued from the Supreme Court or other proper Court shall continue in force during the reign for which they were granted, and for six months afterwards.

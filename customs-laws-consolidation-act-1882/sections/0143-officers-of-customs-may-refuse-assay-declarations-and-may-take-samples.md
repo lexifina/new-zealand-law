@@ -1,0 +1,5 @@
+# Section 143: Officers of Customs may refuse assay declarations, and may take samples of gold exported.
+
+The Collector or proper officer, if he has reason to doubt the correctness of any declaration of assay as aforesaid, may refuse to accept the same, and may thereupon demand and levy on the gold described in such declaration the highest rate of duty chargeable under the Customs Acts, and retain the same by way of deposit to await the decision of the Commissioner as to the amount of duty properly payable thereon; and he may take clips or samples of each bar or parcel of gold, and such clips or samples he shall forthwith forward to the Commissioner, who shall cause the same to be assayed by some competent assayer appointed under this Act; and the duty on the gold from which such samples were taken shall finally be chargeable according to the assay so directed to be made by the Commissioner.
+
+All clips or samples, after being assayed as herein last provided, and the balance, if any, of the sum retained by way of deposit, shall be returned to the exporter or his agent.

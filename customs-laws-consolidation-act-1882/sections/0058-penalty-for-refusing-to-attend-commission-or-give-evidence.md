@@ -1,0 +1,3 @@
+# Section 58: Penalty for refusing to attend Commission or give evidence.
+
+Every person summoned to attend as a witness upon any such Commission of Inquiry, who shall refuse or neglect without sufficient cause to appear, according to the exigency of the summons, or duly to produce any books, papers, writings, or documents in his possession, or power, required by such summons to be produced, and also every person present at any sitting of such Commissioner or Commissioners of Inquiry who, being required to give evidence, shall refuse to be sworn or to give evidence, shall for every such default be liable to a penalty not exceeding twenty pounds.

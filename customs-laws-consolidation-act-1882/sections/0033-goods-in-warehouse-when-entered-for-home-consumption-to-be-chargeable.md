@@ -1,0 +1,3 @@
+# Section 33: Goods in warehouse, when entered for home consumption, to be chargeable with existing duties on like sort of goods.
+
+All goods deposited in any warehouse or place of security under this Act or any other Act in force for the time being for the warehousing of goods without payment of duty upon the first importation thereof, or which may he imported and on board any ship, shall, upon being entered for home consumption, be subject to such and the like duties as may at the time of passing such entry be due and payable on the like sort of goods under any Customs Acts in force at the time of passing such entry, save and except in cases where special provision shall he made by such Act to the contrary:

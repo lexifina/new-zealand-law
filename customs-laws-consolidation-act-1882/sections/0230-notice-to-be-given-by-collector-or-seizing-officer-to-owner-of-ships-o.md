@@ -1,0 +1,3 @@
+# Section 230: Notice to be given by Collector or seizing officer to owner of ships or goods seized.
+
+Whenever any seizure shall be made of any things as forfeited under the Customs Acts, or under any Act by which Customs officers are empowered to make seizures, the Collector or seizing officer shall give notice in writing of such seizure and of the grounds thereof to the master or owner of the things seized, if known (unless such master or owner be present at the seizure), either by delivering the same to him personally or by letter addressed to him and transmitted by post to or delivered at his usual or last known place of abode or business, if known.

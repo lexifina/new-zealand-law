@@ -1,0 +1,3 @@
+# Section 184: Penalty for false entries in such book.
+
+If upon examination any package entered in the cargo-book as containing goods liable to duty shall be found not to contain such goods, such package with its contents shall be forfeited; or if any package should be found to contain goods liable to duty not entered in such hook, such goods shall be forfeited; and if the master of any coasting ship shall fail correctly to keep such cargo-hook, or to produce the same, or if at any time there be found on board such ship any goods not entered in such hook as laden or any goods noted as delivered, or if any goods entered as laden or any goods not noted as delivered be not on board, the master of such ship shall forfeit the sum of twenty pounds.

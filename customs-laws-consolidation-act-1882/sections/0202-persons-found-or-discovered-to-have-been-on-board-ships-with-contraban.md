@@ -1,0 +1,4 @@
+# Section 202: Persons found or discovered to have been on board ships with contraband goods may be detained.
+
+Every person who shall be found or discovered to have been on board any ship or boat liable to forfeiture as aforesaid within any port, bay, harbour, river, or creek of the colony, or within one league of the coast thereof, or on board any ship in Her Majesty’s service or employment, or on board any foreign Post Office packet employed in carrying mails between this colony and any other colony or any foreign country, having on board any spirits, opium, tobacco, snuff, or cigars in such casks, vessels, or packages as aforesaid, shall forfeit a sum not exceeding one hundred pounds; and every such person may be detained and taken before any Justice of the Peace, to be dealt with as hereinafter directed:
+Provided that no person shall be detained whilst actually on board any ship in the service of any foreign state or country.

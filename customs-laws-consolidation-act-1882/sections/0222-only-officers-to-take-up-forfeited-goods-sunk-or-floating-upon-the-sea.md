@@ -1,0 +1,3 @@
+# Section 222: Only officers to take up forfeited goods sunk or floating upon the sea, and persons giving information may be rewarded.
+
+If any person, not being an officer of the Navy or Customs or a person duly employed for the prevention of smuggling, shall intermeddle with or take up any uncustomed, prohibited, or restricted goods, or any goods liable to forfeiture, found floating upon or sunk in the sea within one league of any part of the coast of the colony, such goods shall be forfeited, together with any ship or boat in which they may be found; but, if any person shall give information to any such officer so that seizure of such goods may be made, he shall be entitled to such reward as the Commissioner may direct.

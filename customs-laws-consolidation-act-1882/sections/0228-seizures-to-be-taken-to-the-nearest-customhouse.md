@@ -1,0 +1,3 @@
+# Section 228: Seizures to be taken to the nearest Customhouse.
+
+All ships, boats, goods, carriages, or other conveyances, together with all horses and other animals and things, seized by any of the officers or persons aforesaid or by any police officer or other duly authorized person, shall, as soon as conveniently may be, be delivered into the care of the Collector or proper officer at the nearest Customhouse; and the forfeiture of any ship, boat, carriage, conveyance, animal, or other things shall be deemed to include the tackle, apparel, and furniture thereof; and the forfeiture of any goods shall be deemed to include the package in which the same are found, and all the contents thereof.
