@@ -1,0 +1,3 @@
+# Section 5: Allowance to Ministers in lieu of house.
+
+In addition to the annual salaries payable under this Act to Members of the Executive Council holding any one or more of the offices mentioned in the Third Schedule hereto, there shall be payable to each such Member of the Executive Council to whom a salary is payable under this Act, and who is not otherwise provided at the cost of the Colony with a residence at the seat of Government, an allowance in lieu of such residence at the rate of one hundred and fifty pounds a year, and the said allowance shall and may be issued and paid out of the Consolidated Fund.
