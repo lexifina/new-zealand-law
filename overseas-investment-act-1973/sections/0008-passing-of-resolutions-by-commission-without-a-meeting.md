@@ -1,0 +1,9 @@
+# Section 8: Passing of resolutions by Commission without a meeting
+
+- **((1))** Anything that may be done by resolution passed at a meeting of the Commission may be done by the Commission by means of a resolution signed in accordance with subsection (2) of this section without a meeting or any prior notice being required; but any member of the Commission, or his duly appointed deputy, may by notice in writing to the Chairman of the Commission require that the matter be determined at a meeting of the Commission, in which case a meeting of the Commission to determine the matter shall be held as soon as a meeting can be called.
+
+- **((2))** Every resolution to be made without a meeting of the Commission shall be signed by all the members of the Commission, or their duly appointed deputies.
+
+- **((3))** Every resolution of the Commission made without a meeting of the Commission shall be deemed to be passed as soon as it is delivered to the Chairman, or if it is constituted by several instruments as soon as all the instruments constituting it have been delivered to the Chairman, who shall note on the resolution or the last received instrument constituting the resolution the date of the passing of the resolution, and shall forthwith notify that date to each member, or his duly appointed deputy, required to sign a resolution made without a meeting of the Commission.
+
+- **((4))** Notwithstanding that for the purposes of making a resolution without a meeting of the Commission the signatures of all the members or their deputies entitled to act as members in the matter are required to the resolution, it shall be sufficient for the purposes of this section if those signatures are given on separate instruments having the same form and setting forth the same resolution, in which case those instruments shall together constitute the resolution.
