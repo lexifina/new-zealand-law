@@ -1,0 +1,3 @@
+# Section III: Moneys standing to the credit of Insolvent Estates Fund to be paid into Treasury.
+
+All moneys paid before the passing of this Act under the thirty-ninth section of The Debtors and Creditors Act 1862 to the fund therein called the Insolvent Estates Fund and unexpended before the passing of this Act shall be paid over by the officer or person having the custody or control of the same to the Colonial Treasurer and shall thenceforward form a part of the fund created by the twenty-eighth section of the said Amendment Act and be dealt with and be charged with the like expenses as the said fund.
