@@ -1,7 +1,7 @@
-# Section 18: Allowance for rates in determining final balance of estate.
+# Section 18: Allowance for rates in determining final balance of estate
 
-- **((1))** An allowance shall be made under section nine of the principal Act for any rates of any kind owing by the deceased at his death to any local authority (whether made or levied before or after the date of death) if they are owing for a period before the date of death, but not otherwise.
+*[repealed]*
 
-- **((2))** For the purposes of this section all rates shall be deemed to accrue and become owing from day to day throughout the period for which they are made or levied, and shall, where necessary, be apportioned accordingly.
+## History
 
-- **((3))** This section shall apply to the estates of all persons dying after the thirty-first day of March, nineteen hundred and forty-eight.
+- Section 18: repealed (with effect on 21 July 1955, but continuing to apply to the estates of all persons who have died before this date), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).

@@ -1,9 +1,7 @@
-# Section 19: Exempting gifts to United Nations appeal for children from gift duty.
+# Section 19: Exempting gifts to United Nations appeal for children from gift duty
 
-- **((1))** Notwithstanding anything to the contrary in the principal Act,—
+*[repealed]*
 
-  - **((a))** No gift duty shall be payable in respect of a gift of any property made in response to the appeal made by the United Nations in the year nineteen hundred and forty-eight, to a fund established and to be used to provide food for the relief of distressed children in overseas countries:
+## History
 
-  - **((b))** The property comprised in any gift that is exempted from gift duty by this section shall not be included in the dutiable estate of the donor, notwithstanding that he may die or have died within three years after having made the gift.
-
-- **((2))** This section shall apply to gifts made at any time before or after the passing of this Act and to the estates of persons dying at any time before or after the passing of this Act.
+- Section 19: repealed (with effect on 21 July 1955, but continuing to apply to the estates of all persons who have died before this date), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
