@@ -1,0 +1,3 @@
+# Section 10: Contribution to Hospital by Corporation voluntarily.
+
+If the Corporation shall consent to increase the said annual sum by a stated amount, and the said Superintendent shall notify to the Corporation that he deems the same sufficient, the Corporation shall during the year next after the receipt of such notification, and in every year afterwards until the end of the current year in which they shall have signified to the said Superintendent their intention to discontinue the payment thereof, pay out of the Borough Fund of the Borough of Wanganui, for the purposes of the said Hospital, such stated sum as aforesaid.
