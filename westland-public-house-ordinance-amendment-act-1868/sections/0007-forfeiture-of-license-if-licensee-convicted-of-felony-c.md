@@ -1,0 +1,5 @@
+# Section 7: Forfeiture of license if licensee convicted of felony &c.
+
+### Schedule.
+
+If any holder of a license shall be convicted of felony perjury or of any other infamous offence or if holding a retail license he shall permit any person to manage superintend or conduct the business of such house during his absence for a longer period than twenty-eight days in any one year without the previous consent in writing of two Justices or shall whether present in such house or not permit any unlicensed person to be in effect the keeper thereof or shall allow such house to become ruinous or dilapidated then upon complaint thereof and proof of any of the facts aforesaid to the satisfaction of any two Justices such Justices shall by an order under their hands in the form in the Schedule declare such license to be forfeited and the same shall thereupon cease But if such house shall have become ruinous or dilapidated by reason of fire earthquake tempest or other cause beyond the control of the licensee the license shall not be forfeited until a reasonable time has elapsed for the rebuilding or reinstating of such house.
