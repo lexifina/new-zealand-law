@@ -1,0 +1,3 @@
+# Section 11: Powers of Inspectors.
+
+Every Inspector shall have, exercise, and discharge the several powers, authorities, and duties prescribed, and may at any reasonable time, after giving twenty-four hours’ notice to the occupier thereof, enter upon any orchard in any unclean district for the purpose of inspecting the trees in such orchard or the fruit thereon; and if any person refuses to allow any Inspector to enter at any reasonable time upon his orchard after receipt of such notice, or to examine any tree or fruit being therein or thereon, or impedes or hinders, or attempts to impede or hinder, the Inspector from examining such trees or fruit, such person shall forfeit and pay a penalty not exceeding five pounds.
