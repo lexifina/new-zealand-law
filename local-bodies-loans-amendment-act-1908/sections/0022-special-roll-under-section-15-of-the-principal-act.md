@@ -1,0 +1,3 @@
+# Section 22: Special roll under section 15 of the principal Act.
+
+Where a loan is proposed to be raised under the authority of paragraph (*d*) of section fifteen of the principal Act, a special roll of the ratepayers of the district or part of a district in which the loan is proposed to be raised shall be prepared and completed, and objections thereto shall be heard and determined in the manner prescribed by subsection three of section three of the principal Act, save that the special roll shall be deposited for public inspection not less than seven days before the special order is made authorising the loan.
