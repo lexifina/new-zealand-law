@@ -1,0 +1,3 @@
+# Section 24: Authorizing and validating expenditure by local authorities in respect of visit of Their Majesties the King and Queen and Her Royal Highness Princess Margaret.
+
+It shall be lawful and be deemed to have been lawful for any local authority or public body to expend out of its general fund or account any sum or sums of money for the purpose of taking part in the reception, welcome, or entertainment of Their Majesties the King and Queen and Her Royal Highness Princess Margaret during their visit to New Zealand, or of welcoming, entertaining, and otherwise providing hospitality for the officers and men of His Majesty’s Ship Vanguard and the King’s Flight, or of contributing to any fund established for any of those purposes.
