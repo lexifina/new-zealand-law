@@ -1,0 +1,5 @@
+# Section 10: Application of proceeds of sale.
+
+### Surplus.
+
+The proceeds of every sale made under the provisions of this Act shall be applied first in payment to the Public Account of the Province of all expenses incurred hereunder on account of such sale next in payment of the amount of the debt and interest for the time being chargeable on the said land under the order aforesaid such interest being computed up to the day on which the proceeds shall be received by or on behalf of the Province and the residue shall be paid to the Public Account of the Province and placed to the credit of a special account intituled The Owner of ______ (*describing the land shortly and adding the name of the owner if known*) in account with the Province of ______ and simple interest on the amount of such residue remaining to the credit of the said special account at the rate for the time being allowed by the Bank to such Province for its credit balances shall be placed to the credit of the said special account on the expiration of each year until the expiration of five years from the day when the same was so paid to the Public Account and thereafter such interest shall cease.

@@ -1,0 +1,3 @@
+# Section 3: Rate paid by Superintendent to be repayable with interest by persons originally liable.
+
+Immediately upon such payment being made the amount so paid shall become a debt due from the owner of the said land to the Superintendent of the said Province and his successors bearing interest at the rate of fifteen pounds per centum per annum from the day of such payment And the said Superintendent shall if the owner of the said land be known send to such owner through the Post Office addressed to such owner at his then known place of abode or residence a notice of the amount paid by the said Superintendent on account of such rate or assessment and of the lands in respect of which the same was paid.

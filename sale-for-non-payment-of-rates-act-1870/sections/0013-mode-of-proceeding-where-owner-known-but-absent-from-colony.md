@@ -1,0 +1,3 @@
+# Section 13: Mode of proceeding where owner known but absent from Colony.
+
+In all cases where judgment for the amount of any such rate assessment or other liability as aforesaid imposed on any land or the owner thereof is sought to be recovered against the owner of such land and he be known but be not resident within the Colony any summons writ or other proceeding issued with a view of obtaining such judgment against such owner may be served by affixing such summons on some conspicuous place within the district in which such land is situate and by publishing the same in some newspaper circulated in the Province in which the land is situate.
