@@ -1,0 +1,3 @@
+# Section 16: Insurance companies to be assessed on amount of premiums.
+
+Every insurance company carrying on business within the colony shall be liable to taxation in respect of all fire, marine, or guarantee policies at any time issued by the company, and shall be chargeable by way of tax with a sum to be calculated upon a certain rate per centum upon the total amount of premiums received in each year in respect of the aforesaid policies, after deducting the total amount of premiums actually paid by the company in the same year in respect of the re-insurance of any risk covered by the said policies; and no such insurance company shall be liable to taxation under this Act in any further respect.
