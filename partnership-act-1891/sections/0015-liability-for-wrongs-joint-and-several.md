@@ -1,0 +1,3 @@
+# Section 15: Liability for wrongs joint and several.
+
+Every partner is liable jointly with his co-partners and also severally for everything for which the firm, while be is a partner therein, becomes liable under either of the two last-preceding sections.

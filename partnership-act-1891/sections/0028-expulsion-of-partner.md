@@ -1,0 +1,3 @@
+# Section 28: Expulsion of partner.
+
+No majority of the partners can expel any partner unless a power to do so has been conferred by express agreement between the partners.
