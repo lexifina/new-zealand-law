@@ -1,0 +1,5 @@
+# Section 53: Requirement that instrument be presented for stamping
+
+- **((1))** If the Commissioner has reason to believe or to suspect that any instrument on which stamp duty is payable has not been stamped in accordance with this Act, he may by notice in writing require that, within such time as he shall specify, the instrument be presented for stamping by any person whom he believes to be liable for the payment of the duty, or to have the possession or control of the instrument, or of any duplicate, counterpart, or copy of it.
+
+- **((2))** Any person required under subsection (1) of this section to present any instrument for stamping who is liable to pay stamp duty on the instrument or who has possession or control of it, or any duplicate, counterpart, or copy of it, commits an offence and is liable on summary conviction to a fine not exceeding $200 if, without reasonable cause shown by him, he fails to present the instrument for stamping within the time specified by the Commissioner.
