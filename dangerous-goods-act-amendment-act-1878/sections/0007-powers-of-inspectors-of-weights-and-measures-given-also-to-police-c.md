@@ -1,0 +1,3 @@
+# Section 7: Powers of Inspectors of Weights and Measures given also to police, &c.
+
+All the powers and duties conferred or imposed on Inspectors of Weights and Measures by the sixteenth section of the said Act may also be exercised and performed, as the case may be, by any officer of police, or, within any district mentioned in the seventh section of the said Act, by any person authorized to exercise and perform such powers and duties by the local authority thereof, to which the power of granting licenses is given by the said section; and the said sixteenth section shall be construed as if after the words any Inspector of Weights and Measures there were inserted the words or any police-constable, or any person authorized by the local authority.

@@ -1,0 +1,4 @@
+# Section 4: Governor may declare that petroleum, &c., shall come within the provisions of the Act in certain cases.
+
+The Governor may from time to time, by Order in Council, declare that petroleum or any distillate or other product thereof, or any of the articles or products included in that expression by the last preceding section, shall come within the provisions of the said Act and this Act, or any one or more of such provisions, notwithstanding that they do not give off an inflammable vapour at a temperature of less than one hundred and ten degrees of Fahrenheit’s thermometer; and may from time to time in like manner revoke, alter, or amend any such order.
+So long as such order shall remain in force, the articles and products therein mentioned shall be subject to the provisions of the said Act and this Act, or to such part thereof as in such order shall be prescribed.
