@@ -1,0 +1,3 @@
+# Section 4: Power to extend complete parts of The Municipal Corporations Act 1867 to towns incorporated before the passing of that Act may be exercised as often as may be required.
+
+It shall be lawful for the Superintendent of any Province from time to time and as often as may be necessary to exercise with regard to any city town or place within such Province incorporated at the time of the passing of the said Act the power conferred on the Superintendent by the three hundred and ninetieth section of the said Act to declare that any complete parts of the several parts of the said Act numbered from two to twenty-two respectively shall extend and be applied to such city town or place.
