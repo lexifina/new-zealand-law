@@ -1,0 +1,3 @@
+# Section 2: £500,000 advanced on Imprest towards service of year ending 30th June, 1877.
+
+Out of the Public Account there may be issued and applied, towards making good the Supply granted to Her Majesty by way of Imprest for the service of the year ending the thirtieth day of June, one thousand eight hundred and seventy-seven, in addition to the sums mentioned in the Civil List Act and other Acts, any sums of money not exceeding in the whole five hundred thousand pounds (£500,000), to be charged in the manner hereafter to be expressed in any Act or Acts passed in this present Session of Parliament for appropriating the Public Revenues of the colony for the year ending the thirtieth day of June, one thousannd eight hundred and seventy-seven.
