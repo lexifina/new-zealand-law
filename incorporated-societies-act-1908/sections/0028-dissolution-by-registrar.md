@@ -1,0 +1,9 @@
+# Section 28: Dissolution by Registrar.
+
+- **((1.))** If at any time the Registrar is satisfied that a society is no longer carrying on its operations and has no assets, he may make under his seal a declaration that the society is dissolved as from the date of the declaration, and shall thereupon publish the declaration in the *Gazette*, and make in the register an entry of the dissolution of the society.
+
+- **((2.))** On the making of that entry the society shall be dissolved as from the date of the declaration.
+
+### Society may be revived after such dissolution.
+
+- **((3.))** At any time thereafter the Registrar, on being satisfied that the declaration was made in error and ought to be revoked, may revoke the same by a declaration published in the *Gazette*, and shall thereupon make an entry of that revocation in the register, and the society shall thereupon be revived from the date of the dissolution thereof as if no such dissolution had taken place.
