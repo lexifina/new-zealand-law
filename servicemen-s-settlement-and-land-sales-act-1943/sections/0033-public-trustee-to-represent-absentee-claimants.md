@@ -1,0 +1,3 @@
+# Section 33: Public Trustee to represent absentee claimants.
+
+If the Court so directs in any case where any person who has any right or title to prefer a claim for compensation is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the Public Trustee shall represent the claimant and may act on his behalf in all matters incident to the claim or the hearing thereof, and the moneys payable as compensation shall be paid into the Public Trust Office and shall there remain subject to the provisions of section thirty-four of this Act.
