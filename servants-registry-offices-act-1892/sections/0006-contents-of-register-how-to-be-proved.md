@@ -1,0 +1,3 @@
+# Section 6: Contents of register, how to be proved.
+
+A copy of an entry made in any register kept under this Act, certified by the person having the charge thereof to be a true copy, shall be received in all Courts and on all occasions whatsoever as *primâ facie* evidence, and be sufficient proof of all things registered according to the provisions of this Act without the production of the register or of any document, act, or thing on which the entry is founded; and every person applying at a reasonable time shall be furnished without fee, by the person having such charge, with a certified copy of any such entry.
