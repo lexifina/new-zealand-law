@@ -1,0 +1,9 @@
+# Section 10: Volunteers
+
+- **((1))** Subject to subsection (2) of this section, where any person, not otherwise subject to this Act, volunteers or engages for service, training, or exercise with any part of the Armed Forces (not being a person or a member of a class of persons excepted from the provisions of this subsection by order of the Defence Council), he shall be subject to this Act during the period of service, training, or exercise.
+
+- **((2))** Subject to any order of the Defence Council to the contrary, where, by virtue of this section, this Act applies to a person who is not a member of the Armed Forces, the following provisions shall apply:
+
+  - **((a))** If the person holds a rank in an armed force, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a person holding the corresponding rank in the Armed Forces:
+
+  - **((b))** In any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aircraftman.
