@@ -1,0 +1,3 @@
+# Section 18: Section 48 of principal Act amended.
+
+Subsection four of section forty-eight of the principal Act is hereby amended by omitting all words after the words lowering men to but exclusive of the word Provided, and substituting the following: or material in a shaft of a mine or coal-mine shall be accompanied also by a testimonial from his employer that the applicant has been working under a certificated winding - engine driver at such winding engine or machinery for a period of six months, or that he has served for one month working winding-machinery under a certificated winding-engine driver.
