@@ -1,0 +1,3 @@
+# Section VII: Compensation to be granted according to the nature of the title of the party claiming.
+
+Compensation shall be granted according to the nature of the title interest or claim of the person requiring compensation and according to the value thereof Provided always that no claim shall be entertained unless the same shall have been preferred in writing to the Colonial Secretary by the claimant if residing in the Colony within six months and if not residing in the Colony then within eighteen months after the land in respect of which the claim is made has been proclaimed under Section 4 as required for the purposes of this Act.

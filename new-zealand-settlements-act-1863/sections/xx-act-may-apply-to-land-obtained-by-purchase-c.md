@@ -1,0 +1,3 @@
+# Section XX: Act may apply to land obtained by purchase &c.
+
+The several powers vested in the Governor and in the Governor in Council by this Act authorizing the formation of Settlements for colonization shall so far as the same are applicable thereto apply to any land which shall be obtained by cession or purchase or shall be set apart by the Superintendent of any Province with the advice and consent of the Provincial Council thereof for the purpose of such settlements although such land shall not be situate within the limits of a District to be declared under the second Section of this Act.

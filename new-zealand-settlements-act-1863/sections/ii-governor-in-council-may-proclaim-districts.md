@@ -1,0 +1,3 @@
+# Section II: Governor in Council may proclaim Districts.
+
+Whenever the Governor in Council shall be satisfied that any Native Tribe or Section of a Tribe or any considerable number thereof has since the first day of January 1863 been engaged in rebellion against Her Majesty’s authority it shall be lawful for the Governor in Council to declare that the District within which any land being the property or in the possession of such Tribe or Section or considerable number thereof shall be situate shall be a District within the provisions of this Act and the boundaries of such District in like manner to define and vary as he shall think fit.
