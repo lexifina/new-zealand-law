@@ -1,0 +1,4 @@
+# Section 44: Powers and duties of Board.
+
+In the course of any such inquiry and investigation the Board shall make all such suggestions and do all such things as shall appear to them as right and proper to be made or done for securing a fair and amicable settlement of the industrial dispute between the parties, and may adjourn the proceedings for any period the Board thinks reasonable, to allow the parties to agree upon some terms of settlement; and, if no such settlement shall be arrived at, shall decide the question according to the merits and substantial justice of the case, and make their report or recommendation in writing, under the hand of the Chairman of the Board, which shall be delivered to and filed by the Clerk in his own office with all papers and proceedings relating to the reference.
+Such report shall be delivered as aforesaid within two months of the day on which the application was lodged with the Clerk.

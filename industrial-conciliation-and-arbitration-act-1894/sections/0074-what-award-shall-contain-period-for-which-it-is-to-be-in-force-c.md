@@ -1,0 +1,4 @@
+# Section 74: What award shall contain. Period for which it is to be in force, &c.
+
+Every award of the Court shall specify each industrial union, trade union, association, person, or persons on which or on whom it is intended that it shall be binding, and the period, not exceeding two years from the making thereof, during which its provisions may be enforced; and during the period within which the provisions of such award may be enforced such award shall be binding upon every industrial union, trade union, association, or person upon which it shall be thereby declared such award shall be binding:
+Provided that, if the members of any industrial union or trade union are mentioned generally in any such award, all persons who are members at the date thereof of such award, or may thereafter become so during its subsistence, shall be included in the direction given or made by the award.

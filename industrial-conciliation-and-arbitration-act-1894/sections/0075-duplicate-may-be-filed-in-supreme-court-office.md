@@ -1,0 +1,7 @@
+# Section 75: Duplicate may be filed in Supreme Court office.
+
+- **((1.))** The Court may when making its award, or subsequently, on the application of any of the parties, order that a duplicate of any award shall be filed in the Supreme Court office, and on filing of such duplicate, but not otherwise, by leave of that Court or a Judge thereof, such award may be enforced in the same manner as a judgment or order of the Supreme Court to the same effect, and either against the property of any industrial union, trade union, or association, or against the property or person of any person named in or affected by any such award, and with the like consequences as such judgment or order could be enforced under the ordinary practice of the Supreme Court; and if there shall be any doubt as to the person, union, or association against whom or which, or as to the amount for which, such award may be enforced such Court or Judge shall have full power to make such orders and give such directions as may be necessary to give effect to this enactment, upon such evidence as to it or him shall seem sufficient.
+
+### If no such duplicate filed, no process to issue enforcing award.
+
+- **((2.))** If no duplicate of an award be filed, the award shall be taken to be a direction only to the parties to the arbitration, and no proceedings shall be had or taken and no process shall issue for the enforcement thereof.

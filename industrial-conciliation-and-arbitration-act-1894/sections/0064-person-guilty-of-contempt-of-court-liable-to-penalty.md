@@ -1,0 +1,3 @@
+# Section 64: Person guilty of contempt of Court liable to penalty.
+
+If any person shall wilfully insult any member of the Court or the Clerk during the sitting of the Court, or shall wilfully interrupt the proceedings of the Court, or be guilty in any other manner of any wilful contempt in the face of the Court, it shall be lawful for any officer of the Court, with or without the assistance of any other person, to take such offender into custody and remove him from the Court, to be detained in custody until the rising of the Court, and the person so offending shall be liable to a penalty not exceeding ten pounds for such offence, to be recovered in a summary way as hereinafter provided.

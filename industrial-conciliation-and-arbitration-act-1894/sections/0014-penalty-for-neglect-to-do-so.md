@@ -1,0 +1,3 @@
+# Section 14: Penalty for neglect to do so.
+
+Every association or industrial union making default in forwarding to the Registrar any list required to be forwarded by the last-preceding section shall be guilty of an offence against this Act, punishable by a penalty not exceeding two pounds for every week during which such default continues; and every member of the Council of any such association or committee of any such union who wilfully permits such default shall be guilty of a similar offence, punishable by a penalty not exceeding five shillings for every week during which he wilfully permits such default.
