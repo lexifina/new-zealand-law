@@ -1,0 +1,3 @@
+# Section 11: License fees port charges &c. to form part of funds of Harbour Board.
+
+All license fees pilotage rates port charges harbour dues and other moneys which are leviable or chargeable under any of the powers which under this Act may be delegated to a Harbour Board shall be leviable and chargeable by any Harbour Board to whom any such powers are delegated hereunder and shall anything in the said Act to the contrary notwithstanding be paid to the Harbour Board and form part of its funds Provided that all pilotage and harbour dues shall continue as heretofore to be received and collected by the Collector of Customs and shall by him be paid over at the end of each month to the Board.

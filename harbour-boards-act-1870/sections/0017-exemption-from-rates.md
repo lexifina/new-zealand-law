@@ -1,0 +1,3 @@
+# Section 17: Exemption from rates.
+
+All vessels belonging to or employed in the service of Her Majesty or the Colonial or Provincial Government of the Province within which any port or harbour is and all officers in the employment of the Imperial or Colonial Government or such Provincial Government and all goods stores or other articles or things belonging to or for the service of Her Majesty or the Colonial or such Provincial Government shall be exempt from all pilot port harbour and wharf dues rates and tolls payable under this Act or any rules regulations or by-laws made hereunder to any Board having jurisdiction over such port or harbour.

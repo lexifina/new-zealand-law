@@ -1,0 +1,23 @@
+# Section 3: Superintendent and Provincial Council empowered to make laws for constituting Harbour Boards providing for the appointment or election of such Boards and for vesting certain reserves in such Boards and for other purposes.
+
+The Superintendent and Provincial Council of any Province may from time to time make laws for any or all of the following purposes—
+
+- **((1.))** For providing for the constitution of a Harbour Board for any port or ports within such Province.
+
+- **((2.))** For giving a name to any such Board.
+
+- **((3.))** For providing for the number of members of which any such Board shall consist.
+
+- **((4.))** Providing for the election or appointment of members or for the election of a certain number and appointment of a certain number of such members the person or persons by whom such appointments (if any) shall be made the qualification of persons to elect such members the registration formation and revision of rolls of persons qualified to elect such members and providing for the period for which such members shall be elected or appointed the term and mode of first and subsequent elections or appointments the person by or before whom such elections shall be held and the regulation of such elections the events in which or acts by which vacancies shall occur in the seats of members elected or appointed whether by disqualification lapse of time or otherwise and for the filling up of such vacancies by re-election or appointment for imposing penalties on disqualified persons acting as members for the determining the validity of disputed elections and for fixing the time and place of the first meeting of the Board.
+
+- **((5.))** The manner in which and person or persons by whom contracts shall be executed or entered into by or on behalf of any such Board.
+
+- **((6.))** For empowering any such Board to make from time to time by-laws regulating the manner in which and times at which its meetings shall be called and held its place of meeting and the manner and person by whom its meetings shall be presided over for fixing the number of its members required to be present at the meetings for the exercise and performance of its powers and duties the appointment remuneration and duties of its officers and generally for regulating the conduct of its business and proceedings and the mode in which such by-laws shall be made.
+
+- **((7.))** Providing for the custody and control of the funds of any such Board and the mode in which the same shall be issued from such custody and for what security shall be given by any officer or other person having such custody or control and for regulating the manner in which the accounts of such Board shall be kept and for the audit thereof by the Provincial Auditor or some other person.
+
+- **((8.))** For authorizing the Superintendent of any Province to vest in any such Board having jurisdiction within such Province any reserves made or hereafter to be made under any law for the time being in force and granted to the Superintendent of such Province in trust for the endowment of or for purposes of public utility for any port or harbour subject to the jurisdiction of such Board or for vesting in any such Board any lands whatever lying below high water-mark within any such port or harbour and vested in such Superintendent or for authorizing any person or body in whom or which any such reserve or land shall for the time be vested upon any trusts under the powers contained in any Act or Ordinance of such Province made or passed under The Public Reserves Act 1854 and The Public Reserves Act Amendment Act 1862 or either of them Provided that all reserves and other lands so authorized to be vested in any such Board shall be vested in and be held by it subject to all contracts leases mortgages and other charges and debts for the time being affecting such lands and such Board shall be liable for the payment of such mortgages charges and other debts.
+
+- **((9.))** For authorizing any Board to reclaim from the sea any lands vested in it and regulating the manner in which such reclamation shall be conducted Provided that nothing herein contained shall authorize any Provincial Legislature to confer on any Board the power to take away or prejudice any rights of water frontage except upon payment of compensation to be ascertained in the manner provided by The Lands Clauses Consolidation Act 1863.
+
+- **((10.))** For authorizing any such Board to let on lease or otherwise any lands vested in it for any term not exceeding a period to be fixed by such Provincial law but on such terms and conditions as the Board shall determine or to raise by mortgage of any such lands any sum not exceeding a sum to be fixed by such law in each case.

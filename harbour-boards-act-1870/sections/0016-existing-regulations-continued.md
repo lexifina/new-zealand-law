@@ -1,0 +1,3 @@
+# Section 16: Existing regulations continued.
+
+All appointments of officers all instruments fixing charges and dues and all by-laws and regulations in force under the said Act in any port or harbour at the time when any Harbour Board for such port or harbour is first elected or appointed as the case may be under any regulations made under the powers herein contained shall continue in force until altered amended or repealed by the Board or the Board with the approval of the Governor in Council in the case of such by-laws and regulations charges and dues as can be made or fixed by the Board only subject to the approval of the Governor in Council.
