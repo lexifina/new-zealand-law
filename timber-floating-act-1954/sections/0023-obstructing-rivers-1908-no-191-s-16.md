@@ -1,0 +1,5 @@
+# Section 23: Obstructing rivers. 1908, No. 191, s. 16
+
+- **((1))** Every licensee commits an offence against this Act who in floating, rafting, or driving any timber under his licence causes or allows any timber to become sunken, stranded, or derelict in any river, stream, or creek, or allows any silt, shingle, tree heads, branches, or other debris to accumulate in any river, stream, or creek, so as to cause an obstruction therein, and who fails to remove the same within one month after being called upon by the Conservator in writing so to do.
+
+- **((2))** Every person commits an offence against this Act who wilfully fells any tree into any river, stream, or creek so as to cause an obstruction therein or otherwise wilfully causes any obstruction to any river, stream, or creek; and, in addition to any penalty to which he may be liable in respect of the offence, every such person shall be liable to any licensee who removes that tree or obstruction for all the costs of removing the same.
