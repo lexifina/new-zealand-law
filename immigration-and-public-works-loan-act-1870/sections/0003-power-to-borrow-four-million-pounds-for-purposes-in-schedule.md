@@ -1,0 +1,3 @@
+# Section 3: Power to borrow four million pounds for purposes in Schedule.
+
+Such Agents shall have full power and authority to borrow and raise in Great Britain or elsewhere by bonds debentures or otherwise such sum or sums not exceeding four million pounds sterling in the whole as the Governor in Council may from time to time or at any time direct and determine for all or any of the purposes expressed in the Schedule hereto or the payment or repurchase of short-dated debentures issued under this Act Provided that not more than one million sterling shall be actually raised in any one year except for the purpose of paying off any short-dated debentures issued under this Act.

@@ -1,0 +1,3 @@
+# Section 17: Separate annual accounts to be presented to General Assembly with Auditor’s Report.
+
+The Colonial Treasurer shall in every year during which any part of the said sum of four million pounds hereby authorized to be raised under this Act shall remain unexpended cause to be prepared a separate account of the moneys raised under this Act and of the expenditure thereof and laid before both Houses of the General Assembly and the accounts of such receipts and expenditure and their balances shall be separately dealt with by the Auditor of Public Accounts and his Report thereon shall be laid before both Houses of the General Assembly together with the accounts aforesaid.
