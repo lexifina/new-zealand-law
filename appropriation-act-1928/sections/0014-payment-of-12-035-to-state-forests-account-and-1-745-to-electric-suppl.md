@@ -1,0 +1,3 @@
+# Section 14: Payment of £12,035 to State Forests Account, and £1,745 to Electric Supply Account.
+
+The Minister of Finance may, without further appropriation than this section, issue out of the Ordinary Revenue Account of the Consolidated Fund twelve thousand and thirty-five pounds to the State Forests Account and one thousand seven hundred and forty-five pounds to the Electric Supply Account in the Public Works Fund, on account of expenditure incurred by the Crown in the purchase of lands which were subsequently vested in the Corporation of the City of Wellington by the Wellington City and Suburban Water-supply Act, 1927.
