@@ -1,0 +1,3 @@
+# Section 25: Limitation of rights of members where claims made in respect of disablement due to wilful misconduct.
+
+Notwithstanding anything to the contrary in the foregoing provisions of this Part of this Act, any claim made by a member in respect of his disablement may be declined or a pension may be granted at a rate lower than the rate that would be otherwise payable if, in considering the claim, the War Pensions Board or the War Pensions Appeal Board, as the case may be, is satisfied on reasonable evidence that the disablement of the member is attributable, wholly or in part, to his wilful misconduct during his period of service.

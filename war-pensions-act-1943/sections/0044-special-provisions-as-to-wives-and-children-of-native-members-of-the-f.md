@@ -1,0 +1,5 @@
+# Section 44: Special provisions as to wives and children of Native members of the Forces.
+
+- **((1))** Where application is made for a pension under this Part of this Act in respect of the death of a Native member of the Forces occurring during any period of his service as a member of the Forces, or in respect of the disablement of any such member, a Native woman who has been married to such member in accordance with Native custom and whose marriage is subsisting at the time of his death or disablement shall be deemed to be his wife within the meaning of this Act, and the children of such marriage shall be deemed to be his legitimate children.
+
+- **((2))** Every application made by a Native woman to whom this section applies for a pension under this Part of this Act in respect of the death or disablement of her husband shall be supported by a certificate signed by a Judge, Commissioner, or Registrar of the Native Land Court to the effect that the applicant was married according to Native custom and that the marriage was subsisting at the time of the death or disablement of the husband.

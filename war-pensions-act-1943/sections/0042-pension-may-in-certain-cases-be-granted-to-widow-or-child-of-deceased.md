@@ -1,0 +1,5 @@
+# Section 42: Pension may in certain cases be granted to widow or child of deceased member though death not attributable to his service.
+
+Where any member of the Forces, while in receipt of a permanent pension under this Part of this Act of an amount not less than seventy per centum of the maximum pension that would be payable in respect of his total disablement, has died, whether before or after the coming into force of this Act, from any cause not attributable to his service as a member of the Forces, the War Pensions Board, with the approval of the Minister, may grant a pension to or on behalf of the widow or of any dependent child or dependent children of the member, in all respects as if the death of the member were attributable to his service:
+
+Provided that a pension shall not be granted under this section if the marriage of the member took place after the date on which he was granted a permanent pension in respect of his disablement at a rate not less than the rate hereinbefore referred to.
