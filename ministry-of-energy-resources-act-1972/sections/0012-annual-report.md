@@ -1,0 +1,5 @@
+# Section 12: Annual report
+
+- **((1))** The Commissioner shall as soon as practicable after the end of each financial year furnish to the Minister a report on the operations of the Ministry for that year.
+
+- **((2))** A copy of the report shall be laid before Parliament within 28 days after it has been furnished to the Minister if Parliament is then in session, and, if not, shall be laid before Parliament within 28 days after the commencement of the next ensuing session.
