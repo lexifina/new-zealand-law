@@ -1,0 +1,3 @@
+# Section 3: Districts may be proclaimed.
+
+The Governor in Council may, on the receipt of a petition duly signed by not less than ten landowners residing within any district proposed to be proclaimed under this Act, praying that such district may be declared a rabbit district under this Act, cause the prayer and substance of such petition to be gazetted and publicly notified, and, unless a counter petition by an equal or greater number of landowners to the contrary is received by the Governor within thirty days from the date of such publication, the Governor may, by Proclamation, constitute and declare the area described by such petition to be a district for the purposes of this Act by some specific name.

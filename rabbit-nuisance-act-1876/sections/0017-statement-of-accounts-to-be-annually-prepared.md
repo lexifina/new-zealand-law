@@ -1,0 +1,3 @@
+# Section 17: Statement of accounts to be annually prepared.
+
+The Trustees of every district shall, before the end of the second week of January in each year, cause the accounts of the Trustees for the past year, up to and including the last day of December, to be balanced, and also a full and true statement and account to be drawn out of the amount of all rates made and levied and of all moneys received and expended during the past year, and also of all debts then owing by and to the Trustees; and such statement and account, signed by the Chairman and one Trustee at least, shall be submitted by such Chairman to the Auditor.
