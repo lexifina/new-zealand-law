@@ -1,0 +1,3 @@
+# Section 23: Procedure on subsequent inspection.
+
+On each subsequent occasion on which he shall inspect any boiler after such first inspection, the Inspector shall carefully make a comparison with such standards as aforesaid, and shall record any changes which may have occurred since the previous inspection; and if any change or alteration has been made in such boiler or any repairs effected therein, he shall duly record the same in such manner as may be prescribed by any such regulations as hereinafter mentioned; and if no change, or no material change, has occurred in the state and condition of such boiler, he shall also record the same in manner aforesaid.

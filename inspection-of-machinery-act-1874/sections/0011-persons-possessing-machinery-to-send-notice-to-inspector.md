@@ -1,0 +1,5 @@
+# Section 11: Persons possessing machinery to send notice to Inspector.
+
+Upon this Act being brought into operation in any province or part of a province, any person who may be the owner of any machinery declared to be subject to the provisions of this Act shall within one month thereafter send to the Inspector of the district where the same may be, or in which it is intended to use keep or work the same, a written notice stating the name of such owner, the place or town where such machinery is erected kept or is intended to be used, the nature and kind of machinery, the nature and amount of the moving power; and in default of his so doing, every such person shall be liable to a penalty not exceeding ten pounds.
+
+Whenever any machinery shall become subject to the provisions of this Act as is hereinbefore provided, the owner thereof shall, within one month from the date of the coming into operation of the Order in Council rendering such machinery subject to this Act, give notice to the Inspector in like manner as hereinbefore provided, and in default thereof shall be liable to the like penalty thereby imposed.

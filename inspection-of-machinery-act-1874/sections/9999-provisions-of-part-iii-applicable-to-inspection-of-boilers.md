@@ -1,0 +1,4 @@
+# Section : Provisions of Part III. applicable to inspection of boilers.
+
+And whereas in order to avoid the danger to life and property occasioned by the negligent or improper use of steam boilers, it is expedient that special provision should be made for their inspection:
+Be it therefore enacted, that whenever this Act shall be in force within any district, all the powers of entry and inspection and other powers and authorities conferred upon Inspectors, and all other powers rights duties and authorities conferred upon or given to any person or persons, and all penalties imposed on any owner of machinery or other person under the preceding Parts of this Act, and all other the provisions of the preceding Parts of this Act, shall, subject to the provisions hereinafter contained, be applicable and may be enforced in carrying this Part of this Act into effect.
