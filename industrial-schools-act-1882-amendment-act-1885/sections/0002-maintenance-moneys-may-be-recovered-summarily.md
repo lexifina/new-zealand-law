@@ -1,0 +1,5 @@
+# Section 2: Maintenance moneys may be recovered summarily.
+
+Section thirty-six of The Industrial Schools Act, 1882 (herein referred to as the said Act), is hereby repealed, and in lieu thereof it is enacted as follows:—
+
+Whenever, after the making of any one of such orders for the payment of moneys as are mentioned in sections thirty-three, thirty-four, and thirty-five of the said Act, it shall be made to appear to any Resident Magistrate, by the manager for the time being the guardian of the inmate in respect of whose maintenance and education any moneys are payable under any such order, or by any person authorized by the Minister in that behalf either generally or for any particular case, that the whole or any portion of any weekly or other sum to be paid in pursuance of such order has not been paid, such Resident Magistrate may issue his warrant of distress for the purpose of levying the same, or so much thereof as shall then remain unpaid, and all proceedings may be had under The Justices of the Peace Act, 1882 for the enforcement of any such order as if it were for a penalty adjudged on a conviction.
