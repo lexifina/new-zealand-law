@@ -1,0 +1,5 @@
+# Section 21: Limitation of power of alienation until payment of one-third of principal moneys.
+
+- **((1.))** Until one-third of the principal moneys secured by any mortgage given to an association under this Act has been paid to the association, the mortgagor or any person claiming through or under him shall not be capable, without the prior consent in writing of the Minister of Finance given on the recommendation of the Land Board of the district in which the land is situated, of alienating, mortgaging, charging, or leasing the land or any part thereof, or of creating (otherwise than by will) any right, title, estate, or interest (whether legal or equitable) in the land or any part thereof.
+
+- **((2.))** Nothing in this section shall take away or restrict any power of sale or transfer which would otherwise be vested in an executor, administrator, or trustee of the estate of any person deceased, or in the committee of any lunatic’s estate, or in the assignee in bankruptcy of the estate of any bankrupt.

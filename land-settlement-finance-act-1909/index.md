@@ -1,0 +1,38 @@
+# Land Settlement Finance Act 1909
+
+- Act 1909 No 8
+
+## Contents
+
+- [Section 1: Short Title and commencement.](sections/0001-short-title-and-commencement.md)
+- [Section 2: Land settlement associations.](sections/0002-land-settlement-associations.md)
+- [Section 3: Parties to agreement for incorporation and purchase of land.](sections/0003-parties-to-agreement-for-incorporation-and-purchase-of-land.md)
+- [Section 4: Land to be purchased by association to form single estate.](sections/0004-land-to-be-purchased-by-association-to-form-single-estate.md)
+- [Section 5: Provisions of agreement.](sections/0005-provisions-of-agreement.md)
+- [Section 6: Qualification of purchasers.](sections/0006-qualification-of-purchasers.md)
+- [Section 7: Application for confirmation of agreement.](sections/0007-application-for-confirmation-of-agreement.md)
+- [Section 8: Application to be submitted to Board of Land Purchase Commissioners.](sections/0008-application-to-be-submitted-to-board-of-land-purchase-commissioners.md)
+- [Section 9: Confirmation of agreement by Order in Council.](sections/0009-confirmation-of-agreement-by-order-in-council.md)
+- [Section 10: Order in Council to be conclusive proof of incorporation.](sections/0010-order-in-council-to-be-conclusive-proof-of-incorporation.md)
+- [Section 11: Powers and functions of associations to be exercised by Public Trustee.](sections/0011-powers-and-functions-of-associations-to-be-exercised-by-public-trustee.md)
+- [Section 12: Association may raise purchase-money by issue of debentures.](sections/0012-association-may-raise-purchase-money-by-issue-of-debentures.md)
+- [Section 13: Guarantee of debentures by Government.](sections/0013-guarantee-of-debentures-by-government.md)
+- [Section 14: Limit of guarantee.](sections/0014-limit-of-guarantee.md)
+- [Section 15: Completion of purchase by conveyance or transfer.](sections/0015-completion-of-purchase-by-conveyance-or-transfer.md)
+- [Section 16: Transfer or conveyance to contain or refer to certified plan of allotments.](sections/0016-transfer-or-conveyance-to-contain-or-refer-to-certified-plan-of-allotm.md)
+- [Section 17: Expenditure of roading-money by the association.](sections/0017-expenditure-of-roading-money-by-the-association.md)
+- [Section 18: Transfer or conveyance of allotment from association to each purchaser.](sections/0018-transfer-or-conveyance-of-allotment-from-association-to-each-purchaser.md)
+- [Section 19: Mortgages to be in prescribed form.](sections/0019-mortgages-to-be-in-prescribed-form.md)
+- [Section 20: Association not to purchase mortgaged land under power of sale.](sections/0020-association-not-to-purchase-mortgaged-land-under-power-of-sale.md)
+- [Section 21: Limitation of power of alienation until payment of one-third of principal moneys.](sections/0021-limitation-of-power-of-alienation-until-payment-of-one-third-of-princi.md)
+- [Section 22: Mortgagor to reside on land until payment of one-third of principal moneys.](sections/0022-mortgagor-to-reside-on-land-until-payment-of-one-third-of-principal-mo.md)
+- [Section 23: Removal of minerals and other waste prohibited.](sections/0023-removal-of-minerals-and-other-waste-prohibited.md)
+- [Section 24: Effect of breach of preceding sections.](sections/0024-effect-of-breach-of-preceding-sections.md)
+- [Section 25: Land purchased under this Act to become subject to Part XIII of the Land Act, 1908.](sections/0025-land-purchased-under-this-act-to-become-subject-to-part-xiii-of-the-la.md)
+- [Section 26: On failure to complete purchase by original purchaser, association may sell allotment to other person.](sections/0026-on-failure-to-complete-purchase-by-original-purchaser-association-may.md)
+- [Section 27: Damages for failure of purchaser to complete his contract.](sections/0027-damages-for-failure-of-purchaser-to-complete-his-contract.md)
+- [Section 28: Contracts of purchase not assignable.](sections/0028-contracts-of-purchase-not-assignable.md)
+- [Section 29: Trust-moneys may be invested on debentures guaranteed under this Act.](sections/0029-trust-moneys-may-be-invested-on-debentures-guaranteed-under-this-act.md)
+- [Section 30: Sections 116 and 117 of the Public Works Act not to apply.](sections/0030-sections-116-and-117-of-the-public-works-act-not-to-apply.md)
+- [Section 31: Annual return by Public Trustee.](sections/0031-annual-return-by-public-trustee.md)
+- [Section 32: Regulations.](sections/0032-regulations.md)
