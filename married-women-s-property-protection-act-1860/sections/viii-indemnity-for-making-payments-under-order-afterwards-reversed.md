@@ -1,0 +1,3 @@
+# Section VIII: Indemnity for making payments under Order afterwards reversed.
+
+All Persons and Corporations who shall, in reliance on any Order make any Payment to or permit any Transfer or Act to be made or done by the wife who has obtained the same, shall, notwithstanding the Order may then have been discharged, reversed, or varied, be protected and indemnified in the same way in all respects as if, at the time of such Payment, Transfer, or other act, the Order were valid and still subsisting without variation in full force and effect, unless at the time of such Payment, Transfer, or other Act such persons or Corporations had notice of the discharge, reversal, or variation of the Order.
