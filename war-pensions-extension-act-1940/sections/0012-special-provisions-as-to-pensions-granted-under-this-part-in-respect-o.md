@@ -1,0 +1,5 @@
+# Section 12: Special provisions as to pensions granted under this Part in respect of death or disablement of persons who suffered disablement in present war or last war.
+
+- **((1))** This section applies in every case where a claim for a pension under this Part of this Act is made in respect of the death or disablement of a member of the Forces who suffered any disablement as a member of the Forces in the last war or in the present war.
+
+- **((2))** Where in any case to which this section applies a claim for a pension under this Part of this Act is made by any person (whether the member or any of his dependants) who is in receipt of a pension under the War Pensions Act, 1915, in respect of the disablement of the member in the last war, or who is in receipt of a pension under Part II of this Act in respect of the disablement of the member in the present war, the aggregate of the rates of the existing pension or pensions and the pension under this Part of this Act shall not exceed the rate of the total pension to which the claimant would be entitled under this Part of this Act if his existing pension or existing pensions had been granted thereunder.
