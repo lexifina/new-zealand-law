@@ -1,0 +1,5 @@
+# Section I: Memorial of Judgment &c., under Seal of Supreme Court of any other Australasian Colony filed in Supreme Court of New Zealand shall be a Record thereof and execution may issue.
+
+It shall be lawful for any person in whose favour any Judgment;
+Decree, Rule, or Order, whereby any sum of money is made payable, has been obtained in the Supreme Court of any of Her Majesty’s Australasian Colonies, to cause a Memorial of the same containing the particulars hereinafter mentioned and authenticated by the Seal of the Court wherein such Judgment, Decree, Rule, or Order, was obtained to be filed in the Office of the Supreme Court of New Zealand, and such Memorial being so filed shall thenceforth be a record of such Judgment, Decree, Rule, or Order, and Execution may issue thereon as hereinafter provided:
+Provided further, that every Seal purporting to be the Seal of any such Court shall be deemed and taken to be the Seal of such Court until the contrary is proved, and the proof that any such Seal is not the Seal of such Court shall lie upon the party denying or objecting to the same.

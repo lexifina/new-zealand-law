@@ -1,0 +1,3 @@
+# Section II: Particulars of Memorial.
+
+Every such Memorial shall be on parchment and signed by the party in whose favor such Judgment, Decree, Rule, or Order, was obtained, or his attorney, and shall contain the following particulars, all of which shall be fairly written, without interlineations or erasures, and, with the exception of dates, in words at length, that is to say, the names and additions of the parties, the form or nature of the action or suit or other proceeding, and when commenced, the date of the signing or entering up, of the Judgment or of passing the Decree, or of making the Rule or Order, and the Amount recovered, or the Decree pronounced, or Rule or Order made, and if there was a Trial, the date of such Trial, and amount of Verdict given.
