@@ -1,0 +1,6 @@
+# Section 8: Penalties for default in payment of general unemployment levy.
+
+- **((1))** Every person who makes default for more than one month in the payment of any instalment of the general unemployment levy, or, in the case of a person absent from New Zealand on the due date of any such instalment, who makes default in the payment of such instalment for more than one month after his return to New Zealand, commits an offence, and shall be liable on summary conviction to a fine of five pounds, and shall also be liable without conviction to a penalty of sixpence for every month or part of a month that elapses after the expiration of one month from the due date of the instalment or the date of return to New Zealand, as the case may be, and before the date of the payment of such instalment, but not exceeding in the aggregate a penalty of two shillings and sixpence.
+
+- **((2))** All fines recovered under this section shall form part of the Unemployment Fund.
+  All other penalties received under this section shall be paid to the credit of the Post Office Account in respect of any additional administrative expenses that may have been incurred by reason of the default of the person concerned.

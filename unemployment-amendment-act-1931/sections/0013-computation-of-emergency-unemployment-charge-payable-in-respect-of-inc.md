@@ -1,0 +1,5 @@
+# Section 13: Computation of emergency unemployment charge payable in respect of income other than salary or wages.
+
+- **((1))** Every person who is not wholly exempt from liability for the general unemployment levy under the foregoing provisions of this Act, and who for the year ended the thirty-first day of March, nineteen hundred and thirty-one, derived income from any source other than salary or wages (whether such income was derived from New Zealand or elsewhere), shall be liable, in respect of an amount equal to two-thirds of such income, for the emergency unemployment charge at the rate prescribed by section four hereof.
+
+- **((2))** Every person who is not wholly exempt from liability for the general unemployment levy as aforesaid, and who for the year ending the thirty-first day of March, nineteen hundred and thirty-two, has derived income from any source other than salary or wages (whether such income is derived from New Zealand or elsewhere), shall be liable, in respect of an amount equal to one-third of that income, for the emergency unemployment charge at the rate prescribed by section four hereof.
