@@ -1,0 +1,3 @@
+# Section 15: Resolution of leasing authority to be approved by Governor in Council.
+
+No resolution passed for the purposes mentioned in the last- preceding section shall be effectual unless the same be submitted to and approved by the Governor in Council; and, if approved by him, shall be gazetted and take effect from the date of such gazetting; and thereupon all the provisions of The Land Act, 1885, so adopted and such other provisions as aforesaid so far as applicable, shall extend and be applied *mutatis mutandis* by the leasing authority in leasing the lands mentioned in any such resolution.
