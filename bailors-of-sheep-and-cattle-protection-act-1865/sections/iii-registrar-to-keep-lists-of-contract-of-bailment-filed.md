@@ -1,0 +1,3 @@
+# Section III: Registrar to keep lists of contract of bailment filed.
+
+The said Registrar or Deputy Registrar shall cause every such copy filed in his said office under the provisions of this Act to be numbered and shall keep a book or books in his said office in which he shall cause to be entered an alphabetical list of every such contract of bailment containing therein the names addresses and descriptions of the several persons making the same according to the form contained in the Schedule to this Act which said book or books and every copy of contract of bailment filed in the said office may be searched and viewed by all persons at all reasonable times paying to the officer for every search against one person the sum of two shillings and no more.
