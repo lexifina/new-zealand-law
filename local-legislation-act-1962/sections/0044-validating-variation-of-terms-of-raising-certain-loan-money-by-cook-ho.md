@@ -1,11 +1,7 @@
 # Section 44: Validating variation of terms of raising certain loan money by Cook Hospital Board
 
-Whereas by Order in Council made on the tenth day of May, nineteen hundred and sixty-one, consent was given to the raising by the Cook Hospital Board (in this section referred to as the Board) of a sum of one hundred thousand pounds (in this section referred to as the loan) as portion of a loan of three hundred thousand pounds to be known as the Hospital Works Loan 1961:
-And whereas three of the conditions determined by the Local Authorities Loans Board in respect of the loan were that the loan should extend over a term of twenty years, that no part thereof should bear interest at a rate exceeding four and seven-eighths per cent per annum, and that the loan together with interest thereon should be repaid by equal aggregate annual or half-yearly instalments:
-And whereas the Board raised twenty thousand pounds as part of the loan with interest payable at the rate of four and seven-eighths per cent per annum by borrowing a sum of five thousand pounds for a term of one year, a sum of five thousand pounds for a term of two years, a sum of five thousand pounds for a term of three years, and a sum of five thousand pounds for a term of four years:
-And whereas the Board raised a further twelve thousand six hundred pounds as part of the loan with interest payable at the rate of five per cent per annum by borrowing a sum of five thousand pounds for a term of five years, a sum of one thousand pounds for a term of six years, a sum of three thousand one hundred pounds for a term of seven years, and a sum of three thousand five hundred pounds for a term of eight years:
-And whereas the Board raised a further twenty-four thousand eight hundred and eighty pounds as part of the loan with interest payable at the rate of five and one-eighth per cent per annum by borrowing that sum for a term of ten years:
-And whereas it is desirable that the action of the Board be validated:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The action of the Board in raising the said sums totalling fifty-seven thousand four hundred and eighty pounds as parts of the loan, otherwise than in accordance with the conditions determined by the Local Authorities Loans Board, is hereby validated, and the said sums shall be deemed to have been lawfully borrowed, and all debentures and stock issued in respect thereof shall be deemed to have been lawfully executed and issued and shall have full force and effect according to their tenor.
+## History
+
+- Section 44: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).

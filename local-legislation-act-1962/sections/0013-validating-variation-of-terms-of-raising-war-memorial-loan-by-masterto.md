@@ -1,10 +1,7 @@
 # Section 13: Validating variation of terms of raising War Memorial Loan by Masterton Borough Council
 
-Whereas by Order in Council made on the sixth day of January, nineteen hundred and fifty-eight, consent was given to the raising by the Masterton Borough Council (in this section referred to as the Council) of a loan of ten thousand pounds to be known as the War Memorial Loan 1957 (in this section referred to as the loan):
-And whereas before raising the loan the Council made an agreement with the Masterton Licensing Trust whereby the Masterton Licensing Trust agreed to be responsible for the repayment of the loan at its maturity by means of an endowment policy effected with the Government Insurance Commissioner and the Council agreed to be responsible for the payment of the interest on the loan:
-And whereas one of the conditions determined by the Local Authorities Loans Board in respect of the raising of the loan was that the Council should, before raising the loan or any part thereof, make provision for the repayment of the loan by establishing a sinking fund and should make annual payments to such sinking fund at a rate of not less than three pounds eight shillings and elevenpence per cent per annum on the amount of the loan for the time being borrowed and not repaid:
-And whereas in consequence of the making of the said agreement the Council did not establish a sinking fund as aforesaid:
-And whereas it is desirable that the action of the Council in raising the loan otherwise than in accordance with the conditions determined by the Local Authorities Loans Board be validated:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The action of the Council in raising the loan, otherwise than in accordance with the conditions determined by the Local Authorities Loans Board, is hereby validated and the said sum of ten thousand pounds shall be deemed to have been lawfully borrowed and the debenture issued in respect thereof shall be deemed to have been lawfully executed and issued and shall have full force and effect according to its tenor.
+## History
+
+- Section 13: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).

@@ -1,9 +1,7 @@
 # Section 16: Validating variation of terms of raising cemetery loan by Masterton Borough Council
 
-Whereas by Order in Council made on the twenty-fifth day of November, nineteen hundred and fifty-nine, consent was given to the raising by the Masterton Borough Council (in this section referred to as the Council) of a loan of seven thousand five hundred pounds to be known as the Cemetery Loan 1959 (in this section referred to as the loan):
-And whereas two of the conditions determined by the Local Authorities Loans Board in respect of the raising of the loan were that the loan should extend over a term of twenty-five years and that the loan together with interest thereon should be repaid by equal aggregate annual or half-yearly instalments:
-And whereas the Council raised the loan on terms that it should be repaid together with interest thereon by a payment of two hundred and sixty-one pounds seventeen shillings and fivepence on the twenty-fourth day of August, nineteen hundred and sixty, by twenty-two equal payments of two hundred and sixty-four pounds eight shillings and ninepence each on the twenty-fourth day of February and the twenty-fourth day of August in each and every year thereafter until the twenty-fourth day of February, nineteen hundred and seventy-two, and by a final payment of five thousand two hundred and seventy-five pounds twelve shillings and eleven pence on the twenty-fourth day of February, nineteen hundred and seventy-two:
-And whereas it is desirable that the action of the Council in raising the loan otherwise than in accordance with the conditions determined by the Local Authorities Loans Board be validated:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The action of the Council in raising the loan, otherwise than in accordance with the conditions determined by the Local Authorities Loans Board, is hereby validated and the said sum of seven thousand five hundred pounds shall be deemed to have been lawfully borrowed and the debenture issued in respect thereof shall be deemed to have been lawfully executed and issued by the Council and shall have full force and effect according to its tenor.
+## History
+
+- Section 16: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).

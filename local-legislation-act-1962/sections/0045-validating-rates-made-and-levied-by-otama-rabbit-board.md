@@ -1,20 +1,7 @@
 # Section 45: Validating rates made and levied by Otama Rabbit Board
 
-Whereas the rates made and levied by the Otama Rabbit Board (in this section referred to as the Board) for the years ended on the thirty-first day of March, nineteen hundred and sixty, nineteen hundred and sixty-one, and nineteen hundred and sixty-two (in this section referred to as the said rates) cannot be legally recovered by reason of certain irregularities in connection therewith:
-And whereas demands in writing for payment of the said rates were made and delivered and a large percentage of the said rates was paid by divers ratepayers, and thereafter expended by the Board:
-And whereas certain ratepayers commenced proceedings in the Supreme Court at Invercargill to restrain the Board from enforcing recovery of the unpaid portion of the said rates made and levied for the year ended on the thirty-first day of March, nineteen hundred and sixty:
-And whereas these proceedings were not brought to hearing but were settled out of Court on terms that the Board should pay the costs of the proceedings and refrain from attempting to recover the unpaid portion of the said rates for the year ended on the thirty-first day of March, nineteen hundred and sixty, and that the ratepayers should not raise the same irregularities against the collection of the said rates for the years ended on the thirty-first day of March, nineteen hundred and sixty-one, and nineteen hundred and sixty-two:
-And whereas the Board did pay the costs and has refrained from attempting to collect the unpaid rates for the year ended on the thirty-first of March, nineteen hundred and sixty:
-And whereas a number of ratepayers have not paid the rates made and levied by the Board for the years ended on the thirty-first day of March, nineteen hundred and sixty-one, and nineteen hundred and sixty-two, and other ratepayers have paid less than the full amount of the rates so made and levied for the two years last mentioned whilst others have paid the full amount:
-And whereas the Board wishes to retain so much of the said rates made and levied for the year ended on the thirty-first day of March, nineteen hundred and sixty, as have been actually received by it, and to have the rates made and levied for the years ended on the thirty-first day of March, nineteen hundred and sixty-one, and nineteen hundred and sixty-two, validated and their recovery authorised:
-Be it therefore enacted as follows:
+*[repealed]*
 
-- **((1))** The rates which the Board purported to make and levy for the year ended on the thirty-first day of March, nineteen hundred and sixty, as appearing in the rate book of the Board, shall be deemed to have been lawfully made and levied to the extent that they have been received by the Board at the date of the commencement of this Act.
+## History
 
-- **((2))** The rates which the Board purported to make and levy for the years ended on the thirty-first day of March, nineteen hundred and sixty-one, and nineteen hundred and sixty-two, as appearing in the rate book of the Board, shall be deemed to have been lawfully made and levied and the demands made for payment of those rates shall be deemed to be valid and to have been lawfully made.
-
-- **((3))** The date by which the rates payable for the years ended on the thirty-first day of March, nineteen hundred and sixty-one, and nineteen hundred and sixty-two, may be paid without the additional charge authorised by section 76 of the Rating Act 1925 is hereby extended to the twenty-eighth day of February, nineteen hundred and sixty-three:
-
-  Provided that no additional charge added to those rates shall be recoverable until the Board has publicly notified that the same will be added to all of those rates unpaid after that date.
-
-- **((4))** It is expressly declared that the money received by the Board for the rates purported to have been made and levied for the year ended on the thirty-first day of March, nineteen hundred and sixty, may not be taken into account by the Board or by any Court as being in payment or in part payment of any rates made and levied or purported to be made and levied for any subsequent year.
+- Section 45: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).

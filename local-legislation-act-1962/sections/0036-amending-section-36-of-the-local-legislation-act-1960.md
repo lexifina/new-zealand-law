@@ -1,3 +1,7 @@
 # Section 36: Amending section 36 of the Local Legislation Act 1960
 
-Section 36 of the Local Legislation Act 1960 is hereby amended by omitting from subsection (4) the word sixty-three, and substituting the word sixty-four.
+*[repealed]*
+
+## History
+
+- Section 36: repealed, on 25 October 1963, by section 81(1) of the North Shore Drainage Act 1963 (1963 No 15 (L)).

@@ -1,5 +1,7 @@
 # Section 9: Provision with respect to expenditure by Lawrence Borough Council on centennial celebrations
 
-- **((1))** The actions of the Lawrence Borough Council (in this section referred to as the Council) in establishing a separate bank account known as the Centennial Fund Account (in this section referred to as the Fund) and in paying the sum of fifty pounds into the Fund before the passing of this Act are hereby validated and declared to have been lawful and the Council is hereby authorised to pay into the Fund in each financial year until the year ending on the thirty-first day of March, nineteen hundred and sixty-seven, a sum not exceeding fifty pounds.
+*[repealed]*
 
-- **((2))** The money in the Fund shall be expended by the Council for the purpose of celebrating, in the year nineteen hundred and and sixty-six, the centennial of the founding of the Borough of Lawrence, and any sum remaining in the Fund after all expenses lawfully incurred in connection with the said centennial have been met shall be transferred to the District Fund Account of the Council to the credit of the General Account.
+## History
+
+- Section 9: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).
