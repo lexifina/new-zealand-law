@@ -1,0 +1,4 @@
+# Section 4: Power to borrow.
+
+It shall be lawful for the Trustees for the time being of the said Athenaeum, (hereinafter called the Trustees,) from time to time to borrow money by mortgage or debenture, without power of sale, on the lands and hereditaments comprised in the Schedule hereto, and any other real or personal estate of such body corporate now or hereafter to be acquired by gift purchase or otherwise, and to execute all necessary mortgages deeds or instruments.
+The moneys so borrowed shall be applied in the erection of buildings and tenements on the land of the body corporate, or in the alteration addition or; improvement of any building now and from time to time hereafter standing and being upon such land, or in the payment of any moneys now owing for the erection or alteration of buildings now used by the said Athenaeum and Public Library.
