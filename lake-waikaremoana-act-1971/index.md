@@ -21,4 +21,4 @@
 
 ### Schedules
 
-- [Schedule : Lease of Lake Waikaremoana](schedules/9999-lease-of-lake-waikaremoana.md)
+- [Schedule: Lease of Lake Waikaremoana](schedules/schedule-lease-of-lake-waikaremoana.md)
