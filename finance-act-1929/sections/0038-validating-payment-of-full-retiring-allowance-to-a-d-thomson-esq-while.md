@@ -1,0 +1,3 @@
+# Section 38: Validating payment of full retiring-allowance to A. D. Thomson, Esq., while receiving payment in respect of special services.
+
+Notwithstanding anything to the contrary in section thirty-three of the Public Service Superannuation Act, 1927, it shall be deemed to have been lawful to pay out of the Public Service Superannuation Fund to Andrew Duncan Thomson, Esquire, the full amount of his retiring-allowance under that Act in respect of the period for which he received payment out of the Consolidated Fund for special services rendered as Deputy Public Service Commissioner during the absence of the Public Service Commissioner from New Zealand in the financial year ended the thirty-first day of March, nineteen hundred and twenty-nine.

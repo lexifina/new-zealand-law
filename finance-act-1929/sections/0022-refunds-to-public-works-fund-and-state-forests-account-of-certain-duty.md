@@ -1,0 +1,3 @@
+# Section 22: Refunds to Public Works Fund and State Forests Account of certain duty paid on motor-spirits.
+
+There shall, without further authority than this section, be refunded to the Public Works Fund the sum of four hundred and seventy-nine pounds seven shillings and tenpence, and to the State Forests Account the sum of twenty-three pounds fourteen shillings, being in each case an amount of duty which, having been paid in respect of motor-spirits in accordance with the provisions of the Motor-spirits Taxation Act, 1927, would have been refunded if application therefor had been made within the time limited by section three of the Motor-spirits Taxation Amendment Act, 1928.

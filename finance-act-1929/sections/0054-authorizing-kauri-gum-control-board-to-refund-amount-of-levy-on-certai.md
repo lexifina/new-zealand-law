@@ -1,0 +1,3 @@
+# Section 54: Authorizing Kauri-gum Control Board to refund amount of levy on certain kauri-gum exported from New Zealand.
+
+The Kauri-gum Control Board is hereby authorized to refund to L. Lichtenstein and J. Paykel, Limited, the sum of thirteen pounds sixteen shillings and elevenpence, being the amount of the levy fixed in accordance with the provisions of section seventeen of the Kauri-gum Control Act, 1925, paid in respect of seventy-nine cases of kauri-gum which were exported from New Zealand in the year nineteen hundred and twenty-seven, but which, being unsaleable in England, were returned to New Zealand in the year nineteen hundred and twenty-nine.

@@ -1,0 +1,3 @@
+# Section 48: Application of last preceding section to public bodies that are not local authorities within the meaning of the Local Bodies’ Loans Act, 1926.
+
+The provisions of the last preceding section shall extend and apply, with all necessary modifications, to empower the Local Government Loans Board to authorize any public body which is for the time being a local authority within the meaning of the Local Government Loans Board Act, 1926, but which is not a local authority within the meaning of the Local Bodies’ Loans Act, 1926, to expend for any approved purpose the amount of any loan unexpended on the completion of the work or purpose for which such loan was raised.

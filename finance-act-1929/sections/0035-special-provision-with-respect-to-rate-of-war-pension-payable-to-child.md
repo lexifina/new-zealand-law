@@ -1,0 +1,3 @@
+# Section 35: Special provision with respect to rate of war pension payable to children of soldiers in receipt of pensions for total blindness.
+
+Where application for a pension under the War Pensions Act, 1915, is made by or on behalf of any child of a member of the Forces who is in receipt of a pension under that Act for total blindness, the War Pensions Board, in determining whether or not a pension should be granted, or the amount of the pension, if any, to be paid, shall not take into consideration the property or income from any source of such member, or of his wife, or of any of his children.

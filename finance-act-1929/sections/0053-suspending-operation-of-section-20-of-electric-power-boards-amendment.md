@@ -1,0 +1,3 @@
+# Section 53: Suspending operation of section 20 of Electric-power Boards Amendment Act, 1927, with respect to Southland Electric-power Board.
+
+Subject to the consent of the Local Government Loans Board being obtained in each year, it shall not be necessary for the Southland Electric-power Board in any financial year prior to that beginning on the first day of April, nineteen hundred and thirty-seven, to make any charge in that year against the revenues of its undertaking to provide for depreciation of the assets of such undertaking as required by section twenty of the Electric-power Boards Amendment Act, 1927.

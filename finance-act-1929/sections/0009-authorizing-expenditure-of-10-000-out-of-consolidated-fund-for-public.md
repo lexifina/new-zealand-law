@@ -1,0 +1,3 @@
+# Section 9: Authorizing expenditure of £10,000 out of Consolidated Fund for public works and services in connection with recent earthquakes.
+
+There may, without further appropriation than this section, be paid out of the Ordinary Revenue Account of the Consolidated Fund such amounts as the Minister of Finance may from time to time determine, not exceeding in the aggregate the sum of ten thousand pounds, for the purpose of assisting in the repair of damage to or the restoration of public works caused by the earthquakes which occurred in New Zealand in the month of June, nineteen hundred and twenty-nine, and for the purpose of providing for any special public services which it has been necessary for the Government to undertake as a result of such earthquakes.

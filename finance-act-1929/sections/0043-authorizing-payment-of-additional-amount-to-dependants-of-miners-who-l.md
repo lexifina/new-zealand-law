@@ -1,0 +1,3 @@
+# Section 43: Authorizing payment of additional amount to dependants of miners who lost their lives in Dobson Colliery.
+
+The maximum amount payable from the Coal-miners’ Relief Fund under section one hundred and fifty-three of the Coal-mines Act, 1925, may, with the consent of the Minister of Mines, and subject to such conditions as he may impose, be increased by not more than ten pounds in the case of the widow and children of any miner or of the dependants of any unmarried miner who lost his life as the result of the explosion at Dobson Colliery on the third day of December, nineteen hundred and twenty-six.

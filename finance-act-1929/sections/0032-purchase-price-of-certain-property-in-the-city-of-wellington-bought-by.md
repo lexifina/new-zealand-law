@@ -1,0 +1,3 @@
+# Section 32: Purchase-price of certain property in the City of Wellington bought by the Crown may be recouped to Consolidated Fund from Public Works Fund
+
+An amount equal to the moneys paid out of the Consolidated Fund pursuant to section forty-seven of the Valuation of Land Act, 1925, for the purchase under section forty-five of that Act of part of Town Sections 502 and 503, City of Wellington, being the land comprised in certificate of title, Volume 235, folio 61, Wellington Registry, may, without further appropriation than this section, be transferred from the Public Works Fund to the Ordinary Revenue Account of the Consolidated Fund.

@@ -1,0 +1,5 @@
+# Section 8: Authorizing advance of £10,000 from Consolidated Fund to Native Land Settlement Account for advances to Natives.
+
+- **((1))** The Minister of Finance may, without further appropriation than this section, and on such terms and conditions as he thinks fit, advance out of the Ordinary Revenue Account of the Consolidated Fund to the Native Land Settlement Account such amounts as he from time to time determines, not exceeding in the aggregate the sum of ten thousand pounds, for the purpose of enabling the Native Minister to make advances to Natives under the provisions of subsection seven of section twenty-three of the Native Land Amendment and Native Land Claims Adjustment Act, 1929.
+
+- **((2))** All moneys paid into the Native Land Settlement Account pursuant to this section, with interest thereon as fixed by the Minister of Finance, shall, as and when required by the Minister of Finance, be payable or repayable, without further appropriation than this section, to the Ordinary Revenue Account of the Consolidated Fund.
