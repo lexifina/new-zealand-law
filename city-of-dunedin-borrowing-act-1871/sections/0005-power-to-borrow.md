@@ -1,0 +1,3 @@
+# Section 5: Power to borrow.
+
+It shall be lawful for the Corporation of the City of Dunedin from time to time to borrow and raise in New Zealand or Australia by debentures or otherwise any sum or sums not exceeding in the whole the sum of one hundred thousand pounds and to prescribe the mode and conditions of repayment of such loan and the time of such repayment and the rate of interest thereon and the place or places where such principal and interest shall be made payable and the form of security to be given Provided always that such interest shall not exceed the sum of six pounds for every one hundred pounds expressed to be borrowed.

@@ -1,0 +1,3 @@
+# Section 2: Power to City of Dunedin to purchase Gasworks.
+
+It shall be lawful for the Corporation of the City of Dunedin (hereinafter designated as the Corporation) to construct gasworks or to purchase and hold the works constructed or which may be constructed by the Dunedin Gas Light Company or any other company or association for the purpose of supplying the said city with gas with all lands hereditaments appurtenances plant material furnishings and other things necessary for the manufacture and supply of gas at such price and on such terms as to the said Corporation and the other contracting party may seem fit.
