@@ -1,0 +1,5 @@
+# Section 9: On completion of railway, lands affected by Proclamation defining the middleline thereof but not taken for purposes of such railway may be released.
+
+Section seven of the Public Works Amendment Act, 1924, is hereby amended by adding to subsection two thereof the following words:
+At any time after a railway or any part thereof has been opened for traffic the Minister may cause to be deposited, without fee, in the appropriate District Land Registry Office a certificate, signed by or on behalf of the Minister, to the effect that the railway or part thereof, as the case may be, has been opened for traffic, and setting forth a description or reference to all lands taken or otherwise acquired for the purposes of such railway or part.
+On the deposit of any such certificate the District Land Registrar shall take all necessary steps to discharge or cancel the memorials or entries made pursuant to the foregoing provisions of this section in respect of all lands referred to in a Proclamation as aforesaid and not so taken or acquired.
