@@ -1,3 +1,0 @@
-# Section 50: Validating expenditure incurred by Christchurch-Lyttelton Road Tunnel Authority in connection with the opening ceremony
-
-The expenditure by the Christchurch-Lyttelton Road Tunnel Authority during the financial years ending on the thirty-first day of March, nineteen hundred and sixty-four, and the thirty-first day of March, nineteen hundred and sixty-five, of the sum of one thousand seven hundred and thirty-two pounds eight shillings and fourpence in connection with the official opening of the Christchurch-Lyttelton Road Tunnel, is hereby validated and declared to have been lawfully incurred.
