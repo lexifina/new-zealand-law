@@ -1,0 +1,3 @@
+# Section 4: Teachers may be freed from duties to take part in religious instruction or observances
+
+Any teacher at a public school shall, if the School Committee for the school district in which the school is situated so approves, at his request be freed from school duties for up to thirty minutes a week to allow him to take part in his own school in religious instruction and religious observances or either, but no person shall directly or indirectly bring any pressure to bear on a teacher to induce the teacher to take any such part, and the position of any teacher and his opportunities for appointments and for promotion shall not be adversely affected because he does not take part in religious instruction and religious observances or either.
