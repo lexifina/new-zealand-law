@@ -1,0 +1,3 @@
+# Section 2: Trustees empowered to sell or exchange.
+
+It shall be lawful for the said John Tinline Alexander Mowatt and William Atkinson or the survivors or survivor of them at any time after the passing of this Act absolutely to make sale and dispose of the said parcel of land and premises either by public auction or private contract or to exchange such land for other lands of a like value and in such manner as the said trustees or the survivors or survivor of them shall think fit and convey the said land when sold or exchanged to the purchaser or purchasers thereof and every conveyance made under the authority of this Act shall be deemed to convey an estate in fee simple and released from the trusts under which the same was held.
