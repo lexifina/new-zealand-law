@@ -1,0 +1,4 @@
+# Section 2: The tolls in Schedule to be deemed to be and to have been the authorized tolls from 12th August, 1875, under the Provincial Acts of 1872 and 1873.
+
+The tolls in the Schedule to this Act shall be deemed to be the tolls authorized to be collected and taken under the provisions of the said Acts of the Superintendent and Provincial Council of the Province of Wellington.
+No person shall be entitled to recover from the said Superintendent or from the Provincial Government of the said province or from any collector of tolls any sum or sums of money which may have been paid by any such person for tolls taken or alleged to hare been taken under the authority of the said Acts or either of them, between the first day of November, one thousand eight hundred and seventy-three, and the date of the passing of this Act.
