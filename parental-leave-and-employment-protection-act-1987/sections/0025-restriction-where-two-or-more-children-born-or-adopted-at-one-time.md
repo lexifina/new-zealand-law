@@ -1,0 +1,7 @@
+# Section 25: Restriction where two or more children born or adopted at one time
+
+- **((1))** Where any employee gives birth to 2 or more children as a result of one pregnancy and assumes or intends to assume the care of those children, any extended leave to which that employee is entitled in accordance with section 23 of this Act shall be determined as if that employee had given birth to only one child as a result of the pregnancy and had assumed or intended to assume the care of only one of those children.
+
+- **((2))** Where any male employee assumes or intends to assume the care of 2 or more children to whom his spouse has given birth as a result of one pregnancy, any extended leave to which that employee is entitled in accordance with section 23 of this Act shall be determined as if that employee’s spouse had given birth to only one child as a result of the pregnancy and that employee had assumed or intended to assume the care of only one of those children.
+
+- **((3))** Where, in the case of adoption, any employee assumes (with a view to adoption by that employee or by that employee and that employee’s spouse jointly) the care of 2 or more children within one month, any extended leave to which that employee is entitled in accordance with section 24 of this Act shall be determined as if that employee had assumed (with a view to adoption by that employee or by that employee and that employee’s spouse jointly) the care of only the youngest of those children within that month.
