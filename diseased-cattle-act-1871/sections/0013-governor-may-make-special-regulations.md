@@ -1,0 +1,3 @@
+# Section 13: Governor may make special regulations.
+
+The Governor by Order in Council may in like manner for all or any of the purposes aforesaid from time to time as occasion shall require make any special regulations modifying altering or repealing any of the said general regulations either wholly or in respect of any matters which shall seem to be necessary to be made in respect of any Province or other part of the Colony or of any particular district or any part thereof and all such special regulations shall take effect from and after such day being a day not less than thirty days subsequent to the first publication thereof and shall in like manner be published in the *New Zealand Gazette* and on being so published shall have the force of law.

@@ -1,0 +1,13 @@
+# Section 31: Duties of Inspectors.
+
+With respect to cattle imported from any foreign district or exported from any district within the Colony to any other part of the Colony and subject to such Orders in Council as may be made under the two last preceding sections the duties of an Inspector of Diseased Cattle shall be as follows:—
+
+- **((a.))** When any ship or vessel having cattle on board shall arrive within any port or place in the Colony the Inspector shall forthwith or as soon as conveniently can be go on board such ship or vessel and by inspecting such cattle or otherwise satisfy himself whether such cattle or any of them are or may be reasonably suspected to be infected with disease or whether the same are free from disease.
+
+- **((b.))** If such Inspector shall be satisfied that such cattle are free from disease and were not imported from any district where disease shall be known to prevail he shall give to the master of such ship or vessel a certificate to that effect after which certificate so obtained but not before such cattle may be landed.
+
+- **((c.))** If such Inspector shall be satisfied that such cattle or any of them are actually infected with such disease he shall forthwith give notice to that effect to the master of such ship or vessel and it shall be the duty of such master within twenty-four hours after such notice to destroy the same without suffering the same to be landed.
+
+- **((d.))** If such cattle shall have been imported from any district where disease shall be known to prevail or if such Inspector shall have reasonable ground to suspect that the same cattle or any of them are infected with disease he may give such master a certificate to that effect (to he termed a Quarantine Certificate) and shall therein specify some place at which the same cattle may be landed and the quarantine ground to which the same may be driven after which certificate so obtained the said master may land such cattle or cause the same to be landed at such place so named in such quarantine certificate but at no other place and may drive such cattle or cause the same to be driven to the said place so appointed as a quarantine ground but to no other place and no master of such ship or vessel shall permit or suffer such cattle to be so landed or driven otherwise than in accordance with such quarantine certificate.
+
+- **((e.))** The Inspector shall make a report from time to time of all things done by him under this part of this Act which report shall be made in the first instance to the Local Board of the District where such cattle may arrive and the Chairman of the Board shall forthwith transmit the same to the Governor.

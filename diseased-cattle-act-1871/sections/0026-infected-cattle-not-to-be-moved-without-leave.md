@@ -1,0 +1,3 @@
+# Section 26: Infected cattle not to be moved without leave.
+
+From and after the service of a notice or declaration by an Inspector as aforesaid upon any owner or occupier of any land or premises within a place declared to be an infected place within the meaning of this Act and thereafter during the period that any infected place shall be provisionally declared to be infected as aforesaid and until such district shall be declared to be free from disease as hereinbefore provided no person shall move or suffer to be moved any cattle affected with disease from the land or premises where they may be at the time of such declaration or from any premises contiguous thereto in the same occupation without the written authority of an Inspector.

@@ -1,0 +1,3 @@
+# Section 23: Board to cause declaration thereof to be published.
+
+Upon making a declaration as aforesaid that disease exists in the district or any part of the district the Board shall forthwith cause notice thereof to be published in such newspapers circulating in the district or place where the disease has been ascertained to exist as they think fit and such notice shall be signed by the Chairman of the Board and shall particularly describe the district or place intended to be affected by the declaration of the Board and for a period of twenty-eight days thereafter such place or district shall be deemed to be an infected place.
