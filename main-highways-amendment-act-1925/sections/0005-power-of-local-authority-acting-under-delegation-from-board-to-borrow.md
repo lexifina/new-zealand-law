@@ -1,0 +1,3 @@
+# Section 5: Power of local authority acting under delegation from Board to borrow money in respect of cost of construction of main highway.
+
+Where in any case the Board has, whether before or after the passing of this Act, delegated to a local authority the power to construct or reconstruct any main highway or portion of a main highway, that local authority shall have and be deemed at all times heretofore to have had the same power to borrow money to provide its proportion of the cost of construction or reconstruction as it has to borrow money in respect of the cost of any other public work within the meaning of the Local Bodies’ Loans Act, 1913, which it is authorized to carry out.
