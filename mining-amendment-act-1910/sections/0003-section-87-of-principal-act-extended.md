@@ -1,0 +1,3 @@
+# Section 3: Section 87 of principal Act extended.
+
+Notwithstanding anything to the contrary in section eighty-seven of the principal Act, in the case of an application for a dredging claim comprising portion of a stream which has been previously held as a dredging claim and abandoned, or in the case of an application for a dredging claim where the ground to be dredged is of shallow depth, the Warden may, in his discretion, but subject to the approval of the Minister, grant to the applicant a special dredging claim of any shape but not exceeding eight miles in length or four hundred acres in area.
