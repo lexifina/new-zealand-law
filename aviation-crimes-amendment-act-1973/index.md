@@ -1,0 +1,8 @@
+# Aviation Crimes Amendment Act 1973
+
+- Act 1973 No 50
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Search of persons declining to allow search](sections/0002-search-of-persons-declining-to-allow-search.md)
