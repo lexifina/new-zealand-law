@@ -1,0 +1,3 @@
+# Section 17: Power of leasing authority.
+
+A leasing authority shall have power, by special resolution, upon such conditions as shall appear to it proper, to cancel, modify, or vary any contract or agreement for sale of any land, and in case of any variation to compromise with or make allowances to any person or persons with whom such contract or agreement may have been made or who may be the assignee thereof in respect of any unpaid purchase-money; and any leasing authority may, by special resolution, make any allowance to any mortgagor who may purchase or may have purchased any land from such authority, and may have executed or may execute a mortgage to such authority for any part of the purchase-money, such allowance to be in respect of either principal or interest.
