@@ -1,0 +1,3 @@
+# Section 92: Clerk or Treasurer may represent Council in proceedings in bankruptcy cases.
+
+If any person against whom the Council has any claim or demand shall take the benefit of any Act for the liquidation of the estates of debtors, or relating to bankruptcy or insolvency, or be brought under the operation of any such Act, the Clerk or Treasurer of the Council, in all proceedings against such person or against his estate, or against such person in respect of any act matter or thing arising under any such Act or in relation thereto, may represent the Council and act in their behalf in all respects as if such claim or demand had been the claim or demand of such Clerk or Treasurer, and not of the Council.

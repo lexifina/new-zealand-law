@@ -1,0 +1,3 @@
+# Section 79: Special meetings.
+
+The Council may at any time hold a special meeting, to be called either upon a resolution of the Council or upon a requisition in writing, delivered to the Clerk, and signed by the Chairman or by any three Councillors, and specifying the day for which such special meeting is to be called.

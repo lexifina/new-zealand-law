@@ -1,0 +1,3 @@
+# Section 203: Council may enter into contracts with Councils of neighbouring boroughs or counties.
+
+It shall be lawful for the Council of any county from time to time to contract upon such terms and conditions as they may see fit with the Council of any other county, or with the governing body of any other body corporate or public body empowered in that behalf, for or with respect to the doing and the control or management by either or both of the contracting parties of any of the things hereinbefore provided for, or of any matter or thing which the Council of the county and such other governing body is by law empowered to do control and manage.

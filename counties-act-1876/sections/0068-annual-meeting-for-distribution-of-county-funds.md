@@ -1,0 +1,3 @@
+# Section 68: Annual meeting for distribution of county funds.
+
+In any county in which the whole of this Act is not in force, the Council shall hold a meeting on or before the thirty-first day of March in each year, and shall determine by resolution, as provided by The Financial Arrangements Act, 1876, the proportion in which the moneys payable to the county under the said Act shall be divided among the road districts and outlying districts comprised therein; and in the case of outlying districts, shall direct on what works the money shall be expended, and under whose superintendence the works shall be carried on.

@@ -1,0 +1,4 @@
+# Section 124: Penalty on failure to render account.
+
+If any person fails to render any accounts hereby required, or to deliver up the vouchers relating thereto in his possession, or to pay forthwith on demand the balance thereof as hereby required, or fails for five days after demand thereof to deliver up to the Council, or to any person authorized by the Council to receive the same, all matters and things in his possession or control belonging to the Council or relating to the execution of this Act, any two Justices may hear and determine the matter in a summary way, and may order such person to render such accounts, or to deliver up such matters or things, or to pay such balance, as hereby required:
+And if such person neglects or refuses to obey such order, he may be committed to gaol by any Justice for any period not exceeding six months.
