@@ -1,0 +1,3 @@
+# Section 7: Contracts, &c., to be made in currency.
+
+Every contract, sale, payment, bill, note, instrument, and security for money, and every transaction, dealing, matter, and thing whatever relating to money, or involving the payment of or the liability to pay any money, which is made, executed, or entered into, done, or had, in New Zealand, shall be made, executed, entered into, done, and had according to the coins or notes which for the time being are current and are a legal tender in pursuance of this or of some other Act and not otherwise, unless the same be made, executed, entered into, done, or had according to the currency of some other part of His Majesty’s dominions, or of some foreign State.
