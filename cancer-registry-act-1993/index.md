@@ -11,5 +11,5 @@
 - [Section 5: Reporting of cancer](sections/0005-reporting-of-cancer.md)
 - [Section 6: Director-General may require supply of further information](sections/0006-director-general-may-require-supply-of-further-information.md)
 - [Section 7: Protection against actions](sections/0007-protection-against-actions.md)
-- [Section 8.: Offences](sections/0008-offences.md)
+- [Section 8: Offences](sections/0008-offences.md)
 - [Section 9: Regulations](sections/0009-regulations.md)
