@@ -1,0 +1,3 @@
+# Section 2: In case of vacancy in the office of Superintendent, Speaker of Provincial Council to perform duties.
+
+Whenever any vacancy other than in the cases hereinbefore provided for shall arise, from death resignation or otherwise, in the office of Superintendent of any Province, all the acts and powers which may be performed and exercised by the Superintendent of any such Province (except such powers as are conferred by the said Constitution Act) shall during such vacancy (unless a Deputy as hereinbefore mentioned shall at the time exist in the Province where such vacancy shall occur) be performed and exercised by the Speaker of the Provincial Council thereof.
