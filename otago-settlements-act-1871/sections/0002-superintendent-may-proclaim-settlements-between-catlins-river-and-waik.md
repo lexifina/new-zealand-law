@@ -1,0 +1,3 @@
+# Section 2: Superintendent may proclaim settlements between Catlin’s River and Waikawa and also at Stewart’s Island.
+
+The Superintendent of the Province of Otago with the advice and consent of the Executive Council thereof may at any time here after by Proclamation in the *Gazette* of the said Province set apart in addition to the lands specified in The Otago Settlements Act 1869 one hundred thousand acres of land within the boundaries of Catlin’s River and Waikawa and one hundred thousand acres in Stewart’s Island in the said Province as eligible sites for settlements for colonization subject to the reservation of all existing rights and interests legal or equitable.
