@@ -1,0 +1,4 @@
+# Section 2: Fifth section of said Act repealed. Selection may be made from lands mentioned in the Schedule.
+
+The fifth section of the said.
+Act is hereby repealed and in lieu thereof it is enacted as follows—It shall be lawful for the said person or persons appointed as in the third section of the said Act is provided to select within six months from the passing of this Act free of cost in one allotment or in any number of contiguous allotments one hundred acres of land from any lands within the boundaries mentioned in the Schedule hereto and not for the time being granted or sold or agreed to be granted or sold or reserved for public purposes or from sale and upon 'any such selection being made the Governor may execute a Crown Grant thereof without payment of any purchase money to such person as the Governor shall think fit in trust for the said James Wilson under the said Act.
