@@ -1,0 +1,3 @@
+# Section IV: Auckland and Drury Railway Act 1863 to apply to the Crown.
+
+The Auckland and Drury Railway Act 1863 and the Acts incorporated therewith are hereby declared to apply to the Crown and the Governor or such person or persons as may be authorized by him in that behalf may on behalf of Her Majesty make sign and execute all applications notices agreements and deeds requisite for completing the ascertainment under the said Lands Clauses Consolidation Act 1863 of compensation as aforesaid and for obtaining payment thereof and for vesting the lands taken for such railway in the Superintendent and for extinguishing the title and estate of the Crown thereto and therein.
