@@ -16,4 +16,4 @@
 
 ### Schedules
 
-- [Schedule : Rates and Charges Validated](schedules/9999-rates-and-charges-validated.md)
+- [Schedule: Rates and charges validated](schedules/schedule-rates-and-charges-validated.md)
