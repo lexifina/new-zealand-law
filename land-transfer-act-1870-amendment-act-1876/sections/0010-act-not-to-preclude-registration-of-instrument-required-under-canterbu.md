@@ -1,0 +1,3 @@
+# Section 10: Act not to preclude registration of instrument required under Canterbury Educational Reserves Sale and Leasing Act, 1876.
+
+Nothing in this Act shall be taken to preclude the registration in due form of any instrument requisite for giving effect to the provisions of the said Canterbury Educational Reserves Sale and Leasing Act, 1876, and for vesting the land contracted to be sold as aforesaid in the purchaser named in such receipt; but until the issue of a certificate of title for the same, no other dealings whatever with the said land shall be registered, save and except such as are hereinbefore authorized to be entered on the provisional register.
