@@ -1,0 +1,3 @@
+# Section 138: Endowments to be dealt with by Land Settlement Board in certain cases.
+
+Where land has been set aside under any Act heretofore in force as an endowment for any Harbour Board, with power to the Land Settlement Board to sell, deal with, or otherwise dispose thereof, the Land Settlement Board may from time to time sell or otherwise deal with and dispose of the land in like manner as Crown land may be sold, dealt with, or disposed of; and the Commissioner of Crown Lands shall, after deducting the costs of survey of the land, pay the proceeds and profits thereof to the Harbour Board, which shall pay the same into the Harbour Fund.

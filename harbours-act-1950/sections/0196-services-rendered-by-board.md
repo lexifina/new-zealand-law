@@ -1,0 +1,3 @@
+# Section 196: Services rendered by Board.
+
+A Board may, by its employees, vessels, machinery, or equipment, render, either inside or outside the limits of the harbour, any services to any person, or to any vessel or other property; and, subject to any by-laws for the time being in force, may make and enter into contracts for rendering any such services, or for the use, either inside or outside those limits, of any of the Board’s vessels, machinery, or equipment; and where the matter is not regulated by by-laws the Board and its employees shall respectively have the same rights with respect to remuneration for any such services, whether rendered under contract or not, as if the Board were a private person.

@@ -1,0 +1,7 @@
+# Section 130: How contracts to be made.
+
+- **((1))** Any contract which if made between private persons must be by deed shall, if made by the Board, be in writing under the seal of the Board.
+
+- **((2))** Any contract which if made between private persons must be in writing signed by the parties to be charged therewith shall, if made by the Board, be either under the seal of the Board or signed by two members of the Board on behalf of and by direction of the Board.
+
+- **((3))** Any contract which if made between private persons may be made orally without writing may be similarly made by or on behalf of the Board by any two members acting by direction of the Board, but no oral contract shall be made for any sum exceeding twenty pounds.

@@ -1,0 +1,9 @@
+# Section 207: Prevention of lights liable to be confused with harbour lights, &c.
+
+- **((1))** Where any fire, light, or sign is burnt or exhibited at such a place (whether within or outside the limits of a harbour) or in such a manner as to be liable to be mistaken for a harbour light, signal, buoy, beacon, or other sea mark under the management of any Board, the Board may serve a notice on the owner of the place where the fire, light, or sign is burnt or exhibited, or on the person having charge of the fire, light, or sign, directing that owner or person within a reasonable time, to be specified in the notice, to take effectual means for extinguishing, removing, or screening the fire, light, or sign, and for preventing for the future any similar fire, light, or sign.
+
+- **((2))** The notice may be served either personally or by delivery at the place of abode of the person to be served, or by affixing it in some conspicuous spot near the fire, light, or sign to which the notice relates.
+
+- **((3))** Every owner or person on whom a notice is served under this section commits an offence against this Act who fails without reasonable cause to comply with the directions contained in the notice and is also guilty of a common nuisance, and in addition to any other penalties or liabilities he may incur, shall be liable for each offence to a fine not exceeding one hundred pounds.
+
+- **((4))** If any owner or person on whom a notice under this section is served neglects for a period of seven days to extinguish, remove, or effectually screen the fire, light, or sign mentioned in the notice, the Board may, by its servants or workmen, enter upon the place where the fire, light, or sign is and forthwith extinguish, remove, or screen it, doing no unnecessary damage; and may recover the expenses incurred in so doing from the owner or per son on whom the notice has been served as a debt due to the Board.

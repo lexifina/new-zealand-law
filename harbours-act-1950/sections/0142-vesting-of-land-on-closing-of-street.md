@@ -1,0 +1,3 @@
+# Section 142: Vesting of land on closing of street.
+
+If a Harbour Board has taken under the Public Works Act, 1928, or any former Public Works Act, or hereafter takes under the first mentioned Act, any land intersected by a street or part of a street, and that street or part of a street is hereafter and subsequently to the taking aforesaid closed by the local authority, the fee simple of the street or part of the street intersecting the land taken by the Board and closed as aforesaid shall, without payment of compensation to the local authority, become the property of the Board, and shall be held by it for the purposes of this Act or of any special Act affecting the Board.

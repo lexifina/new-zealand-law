@@ -1,0 +1,5 @@
+# Section 147: Land may be taken for railways.
+
+- **((1))** The Governor-General, on behalf of the Crown, may at any time and from time to time continue any existing line of railway vested in the Crown, or any line of roadway, into or upon any land or harbour works vested in any Board or under its control or management; or may lay down, construct, and maintain thereon any railway or tramway or roadway to connect with any such railway; and may take, hold, and use any land or work for that purpose.
+
+- **((2))** No compensation shall be paid or payable to any Board for the land or work so taken or used so long as no material damage is done to any building thereon; but if any such damage is done, or it becomes necessary to remove any building as aforesaid, compensation shall be paid to the Board, to be ascertained in the manner hereinafter provided.

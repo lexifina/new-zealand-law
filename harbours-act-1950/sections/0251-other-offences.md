@@ -1,0 +1,3 @@
+# Section 251: Other offences.
+
+Every person commits an offence against this Act who fails, refuses, or neglects to do, or in any manner obstructs, impedes, or interferes with the doing of, anything enjoined or authorized to be done, or wilfully does anything prohibited by this Act, or molests or makes use of any threatening language to any Harbourmaster, Pilot, Engineer, Surveyor, or other officer or person while in the execution of his duty under this Act, and whether acting under the authority of the Governor-General, or the Minister, or any Harbour Board, or in any other respect offends against any of the provisions of this Act or any regulation or by-law duly made under this Act.

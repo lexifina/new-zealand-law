@@ -1,0 +1,4 @@
+# Section 133: Board may enter into special agreement to provide storage for fruit.
+
+Notwithstanding anything contained in this Act or in any by-law thereunder, a Board may enter into an agreement in writing with any corporate body composed of or representing producers of fruit, to provide cool or refrigerated storage or accommodation for fruit, whether intended for export or not, which is delivered to the Board for storage or accommodation-in terms of the agreement by that corporate body or any persons described in the agreement.
+The agreement may fix the charges to be paid for storage or accommodation, and may contain generally the terms, conditions, stipulations, and restrictions on which storage or accommodation will be provided by the Board and on which it may be used by the corporate body or persons entitled to use the same.

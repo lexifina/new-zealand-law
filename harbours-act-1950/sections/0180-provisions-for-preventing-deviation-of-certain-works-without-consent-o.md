@@ -1,0 +1,3 @@
+# Section 180: Provisions for preventing deviation of certain works without consent of Governor-General in Council.
+
+Where a work made or constructed by the constructing authority skirts a public navigable tidal water, the work shall not deviate from the continuous lines thereof marked on the plan deposited at the office of the Marine Department, even within the limits of deviation (if any) shown on that plan, in such manner as to diminish the navigable space, except with the previous consent of the Governor-General in Council, and in such manner as may be expressly authorized by the Governor-General in Council.

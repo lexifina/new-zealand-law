@@ -1,0 +1,3 @@
+# Section 121: Making and levying of rates on rateable property authorized for harbour purposes.
+
+Where under any Act or Ordinance power is given to a Board to make and levy a rate for any purpose connected with a harbour, or to provide for the payment of interest and sinking fund on money borrowed in respect of a harbour, by levying a rate on lands or other rateable property as described in that Act or Ordinance (hereinafter referred to as the Board’s rating area) every such rate shall be made and levied in the manner prescribed by the Rating Act, 1925; and for that purpose the Board shall be deemed to be a local authority within the meaning of that Act.

@@ -1,0 +1,3 @@
+# Section 122: How rate to be levied by Board.
+
+If the Board’s rating area comprises the district or part of the district of more than one local authority, the rate may be made and levied upon the valuation rolls of each such district; but no such rate shall exceed the limit fixed as the maximum amount of the rate by any special Act authorizing the Board to make and levy the rate, or if no such limit is fixed by any such special Act, then the sum of three farthings in the pound on the capital value of the rateable property of the district, or its equivalent on the unimproved value or annual value, according to the system of rating in force in the district.

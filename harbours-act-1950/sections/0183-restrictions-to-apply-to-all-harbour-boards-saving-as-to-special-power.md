@@ -1,0 +1,3 @@
+# Section 183: Restrictions to apply to all Harbour Boards, saving as to special powers.
+
+Section one hundred and seventy-three and sections one hundred and seventy-six to one hundred and eighty-two hereof shall apply to all Harbour Boards and to all lands granted to any such Boards, and to all harbour works hereafter constructed or proposed to be constructed or erected thereby; but shall not control or limit any special power or privilege given to the Crown by any Act or Ordinance, or apply to public works made, constructed, or authorized by or under the authority of the Crown, or the Governor-General, or the Government of New Zealand under the provisions of any Act heretofore or hereafter in force.
