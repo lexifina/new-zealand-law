@@ -1,0 +1,3 @@
+# Section 56: War bonus to superannuitants re-employed during war period
+
+Any person who by reason of his re-employment in the Public Service or the Education Service for any period during the war has suffered a reduction in his retiring allowance pursuant to subsection (2) of section 33 or subsection (2) of section 78 of the Public Service Superannuation Act 1927, shall be entitled to receive from the Public Service Superannuation Fund or the Teachers' Superannuation Fund, as the case may be, such amount by way of war bonus (not exceeding the amount of the reduction so suffered by him) as the Minister of Finance may in his discretion determine.
