@@ -1,0 +1,3 @@
+# Section 51: Weasels, &c., may be killed in certain cases.
+
+Notwithstanding anything in sections twenty-eight and twenty-nine of the Rabbit Nuisance Act, 1882, the Governor may from time to time, on the petition of any local authority or acclimatisation society, by Order in Council gazetted, declare that weasels, stoats, or any other animal declared under the first-mentioned section to be a natural enemy of the rabbit may be killed within any district defined by such Order; and thereupon, and so long as such Order is in force, the provisions of those sections shall not apply within the district so specified.
