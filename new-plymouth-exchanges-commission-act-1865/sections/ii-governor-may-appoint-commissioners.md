@@ -1,0 +1,3 @@
+# Section II: Governor may appoint Commissioners.
+
+It shall be lawful for the Governor in Council at any time and from time to time to issue for and within the Province of Taranaki one or more Commission or Commissions under the Public Seal of the Colony appointing one or more fit and proper person or persons to be a Commissioner or Commissioners for the purposes hereinafter mentioned And any and every such Commissioner at any time and from time to time to remove and upon the removal resignation or death of any such Commissioner to appoint any other person to be a Commissioner in his stead And any and every such Commission at any time and from time to time to revoke and to issue a new Commission instead thereof.
