@@ -1,0 +1,3 @@
+# Section 4: Penalty for adulteration.
+
+Every person who shall wilfully admix, and every person who shall order any other person or persons to admix, with any article of food or drink any injurious or poisonous ingredient or material to adulterate the same for sale, and every person who shall wilfully admix, and every person who shall order any other person or persons to admix, any ingredient or material with any drug to adulterate the same for sale, shall for the first offence forfeit and pay a penalty not exceeding fifty pounds, together with the costs attending such conviction, and for the second offence shall be guilty of a misdemeanour, and be imprisoned for a period not exceeding six calendar months with hard labour.
