@@ -1,0 +1,3 @@
+# Section 5: Section 10 of principal Act amended.
+
+Section ten of the principal Act is hereby amended by adding thereto the following words: and where any fence within the meaning of the Fencing Act, 1908, is erected by authority of the Minister on the common boundary of any reserve and the adjoining land, the occupier of the adjoining land shall be liable, notwithstanding anything to the contrary in that Act, for one-half of the cost of the erection and maintenance of the fence, and such half-cost may be recovered from him in any Court of competent jurisdiction by the Commissioner of Crown Lands for the district in which the land is situated.
