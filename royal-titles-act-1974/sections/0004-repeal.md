@@ -1,0 +1,3 @@
+# Section 4: Repeal
+
+The Royal Titles Act 1953 is hereby consequentially repealed.
