@@ -1,0 +1,57 @@
+# Section 17: Functions of Civil Defence Emergency Management Groups
+
+- **((1))** The functions of a Civil Defence Emergency Management Group, and of each member, are to—
+
+  - **((a))** in relation to relevant hazards and risks,—
+
+    - **((i))** identify, assess, and manage those hazards and risks:
+
+    - **((ii))** consult and communicate about risks:
+
+    - **((iii))** identify and implement cost-effective risk reduction:
+
+  - **((b))** take all steps necessary on an ongoing basis to maintain and provide, or to arrange the provision of, or to otherwise make available suitably trained and competent personnel, including volunteers, and an appropriate organisational structure for those personnel, for effective civil defence emergency management in its area:
+
+  - **((c))** take all steps necessary on an ongoing basis to maintain and provide, or to arrange the provision of, or otherwise to make available material, services, information, and any other resources for effective civil defence emergency management in its area:
+
+  - **((d))** respond to and manage the adverse effects of emergencies in its area:
+
+  - **((e))** carry out recovery activities:
+
+  - **((f))** when requested, assist other Groups in the implementation of civil defence emergency management in their areas (having regard to the competing civil defence emergency management demands within the Group’s own area and any other requests for assistance from other Groups):
+
+  - **((g))** within its area, promote and raise public awareness of, and compliance with, this Act and legislative provisions relevant to the purpose of this Act:
+
+  - **((h))** monitor and report on compliance within its area with this Act and legislative provisions relevant to the purpose of this Act:
+
+  - **((i))** develop, approve, implement, and monitor a civil defence emergency management group plan and regularly review the plan:
+
+  - **((j))** participate in the development of the national civil defence emergency management strategy and the national civil defence emergency management plan:
+
+  - **((k))** promote civil defence emergency management in its area that is consistent with the purpose of this Act.
+
+- **((2))** A Group also has any other functions that are conferred or imposed by or under this Act or any other enactment.
+
+- **((3))** For the purposes of subsection (1)﻿(g) and (h), legislative provisions relevant to the purpose of this Act include, but are not limited to, the provisions in the following Acts that may be relevant to civil defence emergency management:
+
+  - **((a))** Biosecurity Act 1993:
+
+  - **((b))** Building Act 1991:
+
+  - **((c))** Fire Service Act 1975:
+
+  - **((d))** Forest and Rural Fires Act 1977:
+
+  - **((e))** Hazardous Substances and New Organisms Act 1996:
+
+  - **((f))** Health Act 1956:
+
+  - **((g))** Health and Safety in Employment Act 1992:
+
+  - **((h))** Local Government Act 1974:
+
+  - **((i))** Maritime Transport Act 1994:
+
+  - **((j))** Resource Management Act 1991:
+
+  - **((k))** any enactment passed in substitution for any of the Acts in paragraphs (a) to (j).

@@ -1,0 +1,23 @@
+# Section 8: Appointment and functions of Director of Civil Defence Emergency Management
+
+- **((1))** The chief executive of the responsible department may appoint under the State Sector Act 1988 a suitably qualified and experienced person as the Director of Civil Defence Emergency Management.
+
+- **((2))** The functions of the Director are to—
+
+  - **((a))** provide advice to the Minister on matters relating to civil defence emergency management:
+
+  - **((b))** identify hazards and risks that the Director considers are of national significance:
+
+  - **((c))** monitor and evaluate the national civil defence emergency management strategy:
+
+  - **((d))** develop, monitor, and evaluate the national civil defence emergency management plan:
+
+  - **((e))** develop, in consultation with the relevant persons and organisations that have responsibilities under this Act, any guidelines, codes, or technical standards that may be required for the purposes of this Act:
+
+  - **((f))** monitor the performance of Civil Defence Emergency Management Groups and persons who have responsibilities under this Act:
+
+  - **((g))** promote civil defence emergency management that is consistent with the purpose of this Act:
+
+  - **((h))** during a state of national emergency, direct and control for the purposes of this Act the resources available for civil defence emergency management.
+
+- **((3))** The Director also has any other functions that are conferred or imposed on the Director by or under this Act or any other enactment.

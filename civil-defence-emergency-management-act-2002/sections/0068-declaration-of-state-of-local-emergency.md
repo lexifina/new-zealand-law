@@ -1,0 +1,11 @@
+# Section 68: Declaration of state of local emergency
+
+- **((1))** A person appointed for the purpose under section 25 may declare that a state of local emergency exists in the area for which the person is appointed if at any time it appears to the person that an emergency has occurred or may occur within the area.
+
+- **((2))** A person who is authorised to declare a state of local emergency may declare that the state of local emergency exists in respect of the whole area of the Civil Defence Emergency Management Group concerned or 1 or more districts or wards within the area.
+
+- **((3))** A state of local emergency may be declared in respect of an area that is not affected by an emergency if, in the opinion of any person authorised to declare a state of local emergency in respect of that area, the resources of that area are needed to assist any other area where a state of local emergency is in force.
+
+- **((4))** The fact that a person purporting to be authorised by section 25 declares a state of local emergency is, in the absence of proof to the contrary, conclusive evidence that the person is a person authorised under that section to do so.
+
+- **((5))** Nothing in this section authorises a person to declare a state of local emergency for any part of New Zealand while a state of national emergency is in force in respect of that part.
