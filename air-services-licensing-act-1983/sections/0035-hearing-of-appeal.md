@@ -1,0 +1,7 @@
+# Section 35: Hearing of appeal
+
+- **((1))** Subject to the provisions of this Part of this Act, the procedure in respect of any such appeal shall be in accordance with the rules of Court.
+
+- **((2))** The Court may in any case, if it considers it is in the interests of the parties or of any of them and is not contrary to the interests of other persons concerned or the public interest, order that the hearing or any part of it shall be held in private.
+
+- **((3))** The Court may make an order prohibiting the publication of any report or description of the proceedings or of any part of the proceedings in any appeal before it (whether heard in public or in private); but no such order shall be made prohibiting the publication of the names and descriptions of the parties to the appeal or of any decision of the Court.
