@@ -1,0 +1,3 @@
+# Section 2: Part VII. of The Companies Act, 1882, extended to companies not registered under that Act.
+
+The provisions of Part VII. of The Companies Act, 1882, shall extend and apply to any company or corporation duly incorporated for trading or other purposes according to the laws in force in the colony or country in which it is incorporated, and carrying on business in New Zealand, but which is not registered under the said Act, as fully and effectually as the provisions of such Part of the said Act extend to companies incorporated by Act of the Imperial Parliament or of the General Assembly, and which are not registered under the said Act.

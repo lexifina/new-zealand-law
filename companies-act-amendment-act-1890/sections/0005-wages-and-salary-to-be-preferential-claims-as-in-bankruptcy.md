@@ -1,0 +1,3 @@
+# Section 5: Wages and salary to be preferential claims as in bankruptcy.
+
+After the passing of this Act, in the distribution of the assets of any company hereafter ordered to be wound up under The Companies Act, 1882, the wages or salary of any clerk, servant, artisan, labourer, or workman, whether skilled or unskilled, in respect of services rendered to the company, shall be paid by the liquidator or official liquidator as preferential claims, with the same priorities in the same manner and under and subject to the same conditions as such claims would be paid or dealt with under the law for the time being in force relating to bankruptcy.
