@@ -1,0 +1,3 @@
+# Section 52: Legal custody of prisoners.
+
+Every prisoner shall also be deemed to be in legal custody whenever he is being taken to or from or whenever he is confined in any prison in which he may be lawfully confined, or whenever he is working outside or is otherwise beyond the walls of any such prison, in custody or under the control of a prison officer belonging to such prison; and any constable or other officer acting under the order of any Justice having power to commit a prisoner to prison may convey a prisoner to or from any prison to or from which he may be legally committed or removed.
