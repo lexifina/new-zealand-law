@@ -1,0 +1,3 @@
+# Section 25: Penalty for interfering with drains, &c.
+
+Every person, not being authorised for that purpose by the Board, who shall, without the consent of the Board, make any drain into any watercourse or drain vested in the Board by this Act, or who shall, without any such consent, stop or obstruct any such last-mentioned watercourse or drain, shall be liable for every such offence to a penalty not exceeding fifty pounds, and the Board may cause such branch drain to be re-made as they think fit, and all expenses incurred thereby shall be repaid to the Board by the person making such branch drain, and may be recovered before any Justice in a summary way.

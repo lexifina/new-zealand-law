@@ -1,0 +1,4 @@
+# Section 64: Mode of making application.
+
+Any such application as aforesaid shall be by not less than seven days’ notice in writing under the hand of the applicant, and shall be served on the owner or owners, and also on the occupier if the owner be not the occupier, or, if there be no occupier and the owner is absent from the colony, by serving the notice on his agent within the colony, or, if there be no such agent or the owner is unknown, by posting the notice on some conspicuous place on the land to be affected by such notice.
+The notice shall state the nature of such drains or improvements in drains, be accompanied by reference to a map deposited at some public office in the district, on which the length, width, and depth of the proposed drains or improvements in drains shall be delineated, and shall further state the compensation (if any) which the applicant proposes to pay.

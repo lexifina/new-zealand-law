@@ -1,0 +1,3 @@
+# Section 63: Application to adjoining owner.
+
+Any person having any interest in land who is desirous to prevent the overflow of water thereon, or to drain the same, and in order thereto deems it necessary that new drains should be opened through lands belonging to another owner or owners, or that existing drains in lands belonging to another owner or owners should be cleansed, widened, deepened, straightened, or otherwise improved, may apply to such owner or owners (who is hereinafter referred to as the adjoining owner or owners) for leave to make such drains or improvements in drains through or on the lands of such owner or owners.

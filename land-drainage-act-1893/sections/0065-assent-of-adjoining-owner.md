@@ -1,0 +1,11 @@
+# Section 65: Assent of adjoining owner.
+
+The adjoining owner or owners may, by deed under his or their hand and seal, assent to such application upon such terms and on payment of such compensation as he may require; and any assent so given shall be binding on all parties having any estate or interest in the land, subject to the following provisions:—
+
+Firstly—That any arrangement entered into by or on behalf of any adjoining owner or owners under any disability or incapacity, or not having power to assent to such application except under the provisions of this Act, shall not be valid unless the same is approved by two surveyors, one of whom is to be nominated by the applicant and the other by or on behalf of the adjoining owner or owners; and each of such surveyors, if they approve of the arrangement, shall annex to the document containing the same a declaration to that effect subscribed by them.
+
+Secondly—That any compensation to be paid by the applicant to the adjoining owner or owners, in cases where such owner or owners is under any disability or incapacity, or has not power to assent to such application except under the provisions of this Act, shall be applied in manner in which the compensation coming to parties having limited interests, or prevented from treating and not making title, is applicable under Part III. of The Public Works Act, 1882.
+
+Thirdly—That any owner or person other than the owner interested in the lands shall be entitled to compensation for any injury he may sustain by the making of the proposed drains or improvements in drains, so that the claim therefor be made within twelve months after completion of such drains or improvements in drains, the amount of such compensation to be determined, in case of dispute, in the manner in which disputed compensation for land is required to be determined by The Public Works Act, 1882.
+
+The applicant shall deposit in the office of the Registrar of Deeds or Land Registrar for the district wherein the land to be affected by such deed is situate, the deed containing the assent of the adjoining owner to the proposed drains or improvements in drains, who shall keep the same in his office as a record of the proceedings between the parties, the applicant paying the deposit fees (if any).

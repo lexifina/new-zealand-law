@@ -1,0 +1,3 @@
+# Section 54: Proceedings in estates of bankrupts.
+
+If any person against whom the Board has any claim or demand become bankrupt, or take the benefit of any Act for the relief of insolvent debtors, the Chairman or clerk of the Board, in all proceedings against the estate of such bankrupt or insolvent, or under any petition, sequestration, or act of insolvency, or any other proceeding respecting or against such bankrupt or insolvent, may represent the Board, and act in their behalf in all respects as if such claim or demand had been the claim or demand of such Chairman or clerk, and not of the Board.

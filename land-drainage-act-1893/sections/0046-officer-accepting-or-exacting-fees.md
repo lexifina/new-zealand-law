@@ -1,0 +1,3 @@
+# Section 46: Officer accepting or exacting fees.
+
+Every officer employed by the Board who shall exact or accept on account of anything done by virtue of his office, or in relation to the matters to be done under this Act, any fee or reward whatsoever other than the salary or allowance allowed by the Board, or who shall be in anywise concerned or interested in any bargain or contract made by the Board, shall be incapable of being afterwards employed by the Board, and shall forfeit the sum of one hundred pounds, and any person may sue for such penalty by action of debt in any Court of competent jurisdiction, and shall on recovery thereof be entitled to full costs of suit.

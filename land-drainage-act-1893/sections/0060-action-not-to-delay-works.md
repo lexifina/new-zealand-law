@@ -1,0 +1,3 @@
+# Section 60: Action not to delay works.
+
+If any action or actions, suit or suits, shall be commenced or prosecuted touching or concerning the right, title, or interest of any owner or proprieter of or in any lands taken or injuriously affected by anything done in pursuance of this Act, or in execution of the powers or authorities herein contained, such action or actions, suits or suits, shall not impede, delay, or hinder the Board from proceeding in the execution of the powers vested in them by this Act, but that the works or the exercise of the powers and authorities shall be proceeded with, notwithstanding such action or actions suit or suits.

@@ -1,0 +1,5 @@
+# Section 22: May make drains from private lands.
+
+If any land within the district shall not, as to the drainage of surface and storm water, be drained by some efficient drain communicating with some public watercourse or drain used or made under the authority of this Act, the Board may construct, through any land lying between the first-mentioned lands and the nearest such watercourse or drain, an efficient drain suited for draining therefrom and from the intermediate lands such surface and storm water as aforesaid, but so that such drain shall not pass through or under any house, building, or other like structure.
+
+All expenses incurred by the Board in respect of any such drain or any part thereof made through the land of any separate owners shall be apportioned by the Board among such separate owners in proportion to the amount of benefit, if any, derived from the construction of the drain by the lands of each such separate owner, and shall be repaid to the Board by such separate owners respectively in the aforesaid proportions, and the same may be sued for and recovered as a debt due to the Board in any Court of competent jurisdiction.
