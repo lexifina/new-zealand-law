@@ -1,0 +1,3 @@
+# Section 4: Section 117, (3), of principal Act repealed.
+
+Section one hundred and seventeen of the principal Act is hereby further amended by repealing subsection three, and in lieu of such subsection it is hereby enacted that the owner of the land so dedicated shall be entitled to compensation by the local authority having control of the road or street; and in assessing such compensation the Compensation Court constituted for that purpose shall take into consideration the necessity for or advantage of affording greater road or street space, the betterment accruing to the whole property so affected, and any such betterment shall be a set-off against the compensation claimed.
