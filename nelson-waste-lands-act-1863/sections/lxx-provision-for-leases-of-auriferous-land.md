@@ -1,0 +1,3 @@
+# Section LXX: Provision for leases of auriferous land.
+
+It shall be lawful for the Board if they think fit to grant leases of auriferous land not included in any gold-fields in blocks not exceeding ten acres at a rent in every case of ten per cent on the value thereof as assessed by the Board and for terms not exceeding seven years Provided that no land shall be valued at less than Ten Pounds per acre for the purposes of this section Provided further that before any lease is granted under this section the land thereby demised shall have been offered for sale by auction at the upset price on which the rent is charged.

@@ -1,0 +1,3 @@
+# Section X: Educational reserves.
+
+One-twentieth part of the Land of average value in every District shall when practicable also be set apart and reserved by the Board by resolution published in the *Gazette* as an Endowment for the purposes of Education whereof it shall be lawful for the Board to sell three-fourths and the proceeds of such sales shall be paid to the Central Board of Education for Educational purposes in accordance with the provisions of any law at the time being in force in the Province in that behalf and the remaining fourth part of Lands so reserved as aforesaid shall be granted to the said Central Board and their successors as a permanent endowment for the purposes aforesaid.
