@@ -1,0 +1,3 @@
+# Section 9: Penalties.
+
+If any person shall without lawful excuse (the proof whereof shall be upon such person) file, issue, procure, or deliver any document, or serve or execute any writ, rule, order, matter, or proceeding in respect of which a stamp has not been affixed to the document provided for by this Act or any regulations made hereunder, or do or perform, or permit to be done and performed, any act, matter, or thing in respect whereof a stamp should be used, without using such stamp, or shall fail or omit to cancel or obliterate any adhesive Stamp at the time and in the manner prescribed by this Act or any regulations to be made hereunder, be small incur a penalty not exceeding twenty pounds.
