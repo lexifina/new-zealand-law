@@ -1,0 +1,3 @@
+# Section 13: Native Appellate Court empowered to rehear orders of succession to Ngapera Kawharu.
+
+To give effect to the recommendation of the Native Affairs Committee of the House of Representatives, bearing date the twenty-first day of August, nineteen hundred and seven, on petition No. 304 of nineteen hundred and seven, of Rangiaukaha Kawharu, the Native Appellate Court is hereby authorized and directed to rehear its previous orders appointing successors to Ngapera Kawharu in respect of the lands known as Rangitoto Nos. 2 and 3 (D’Urville Island), and the Appellate Court shall have and may exercise in respect thereof all its powers under Part II of the Native Land Act, 1909.
