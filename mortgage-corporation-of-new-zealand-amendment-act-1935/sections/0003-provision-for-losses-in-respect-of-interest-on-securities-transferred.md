@@ -1,0 +1,8 @@
+# Section 3: Provision for losses in respect of interest on securities transferred to Corporation.
+
+- **((1))** If in any financial year the Board is of opinion that provision should be made in its accounts for any unascertained losses that may be incurred on account of interest payable to the Corporation in respect of securities transferred to it pursuant to Part V of the principal Act and accruing after the date of transfer, such provision may be made by way of addition to the Corporation’s contingent liability to the Crown and not otherwise.
+
+- **((2))** If at the end of any financial year the amount of the Corporation’s contingent liability in respect of interest on securities transferred to the Corporation as aforesaid (whether such interest accrued on or before the date of the transfer or accrues thereafter) exceeds the amount of interest then actually in arrear and unpaid, an amount equal to the excess shall be paid by the Board into the Public Account, and the contingent liability shall be deemed to be reduced accordingly.
+
+- **((3))** For the purposes of the last preceding subsection the Auditors of the Corporation shall from time to time as occasion requires certify the amount of the Corporation’s contingent liability to the Crown in respect of interest on securities transferred to the Corporation.
+  In determining what portion of the Corporation’s contingent liability is in respect of interest and what portion of its contingent liability is in respect of principal, account shall be taken by the Auditors of the capitalization of any arrears of interest owing to the Corporation in respect of any transferred securities.
