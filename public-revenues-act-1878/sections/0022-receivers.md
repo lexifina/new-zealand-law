@@ -1,0 +1,5 @@
+# Section 22: Receivers.
+
+Every person receiving or having possession of or control over any money payable into the Public Account, or into any Deposit Account, is a Receiver within the meaning of this Act, and every Receiver shall day by day pay all such money into such branch of the bank as the Treasury directs.
+
+Where, by reason of distance from the bank or other cause, such payments cannot be conveniently made, then the Receiver shall pay such moneys into the Public Account, or to such other Receiver and in such manner as the Treasury, subject to the regulations, from time to lime directs.

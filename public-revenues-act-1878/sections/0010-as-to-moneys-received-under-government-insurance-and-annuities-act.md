@@ -1,0 +1,3 @@
+# Section 10: As to moneys received under Government Insurance and Annuities Act.
+
+Moneys received under any Act for the time being in force relating to the Government Insurance and Annuities, together with all interest accruing from such moneys, shall be deemed to be public moneys within the meaning of this Act, and shall, anything in any such first-mentioned Act notwithstanding, be kept in a separate account at the bank, called The Government Insurance Account, which shall be operated on only by cheque of the Government Insurance Commissioner, countersigned by the Controller and Auditor-General.

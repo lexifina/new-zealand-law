@@ -1,0 +1,3 @@
+# Section 34: Audit Office precept.Second Schedule.
+
+The Controller and Auditor-General is hereby empowered by precept under his hand, in the form set forth in the Second Schedule, to require any such person as he thinks fit to appear personally before him at a time and place to be named in such precept, and to produce any accounts, vouchers, books, or papers in the possession or control of such person; and the Controller and Auditor-General shall have full power to examine such person upon oath touching the receipt, expenditure of, or otherwise dealing with any public moneys, and touching all other matters necessary for the due execution of the powers vested in him by this Act.
