@@ -1,0 +1,7 @@
+# Section 9: Minister may declare institutions established by private organizations to be rest-homes for purposes of this Act.
+
+- **((1))** On the application of any person or society (whether incorporated or not) that has established or may be desirous of establishing an institution or place for the care of destitute persons who by reason of age and infirmity are unable to take proper care of themselves, the Minister, by notice published in the *Gazette*, if satisfied as to the fitness of the institution or place and of the person or society by whom such application is made, may declare such institution or place to be a rest-home for the purposes of this Act, and every such notice shall have effect according to its tenor.
+
+- **((2))** Any notice under this section in respect of any institution or place may be at any time in like manner revoked by the Minister, and thereupon such institution or place shall cease to be a rest-home within the meaning and for the purposes of this Act as from the date mentioned in that behalf in the notice of revocation, and thereafter it shall not be lawful compulsorily to detain any person therein.
+
+- **((3))** The provisions of sections seven and eight of this Act, as to the appointment, powers, and duties of Official Visitors, shall apply with respect to private rest-homes in the same manner in all respects as they apply with respect to rest-homes established by the Minister in accordance with the foregoing provisions of this Act.
