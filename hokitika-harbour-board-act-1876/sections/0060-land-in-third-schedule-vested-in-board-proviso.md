@@ -1,0 +1,4 @@
+# Section 60: Land in Third Schedule vested in Board. Proviso.
+
+Upon the constitution of the Board, the land described in the Third Schedule hereto shall, without any conveyance or assurance, vest in the Board for an estate in fee-simple, and shall be held by it for the purposes of this Act, and a certain lease heretofore made of the said land to the Mayor, Councillors, and Burgesses of the borough shall upon the constitution of the Board cease and determine:
+Provided that nothing herein contained shall prejudice any underlease or agreement relating to the said land, or any part thereof, made or granted by the Mayor, Councillors, and Burgesses of the borough before the passing of this Act, but the lessees or other persons having any estate or interest thereunder shall hold the same of the Board in the same manner in all respects as if the leases or agreements had been made or granted by the Board.
