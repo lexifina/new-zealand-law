@@ -1,0 +1,3 @@
+# Section 2: Renewal of license terms on which to be granted.
+
+Every holder of a depasturing license under the regulations aforesaid shall at any time before the expiration of such license be entitled to the renewal of his license to occupy for depasturing purposes the land comprised in his former license or such part thereof as shall then be at the disposal of Government for a period of seven years from the date of its expiration and at a yearly rental of one penny for every acre of land to be comprised in such license but subject in all other respects to the like covenants conditions and obligations relating to licenses for depasturing purposes as are in the regulations aforesaid contained.
