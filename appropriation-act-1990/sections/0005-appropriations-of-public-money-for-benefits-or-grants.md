@@ -1,0 +1,5 @@
+# Section 5: Appropriations of public money for benefits or grants
+
+- **((1))** The Minister of Finance may issue and apply amounts of public money, for the purposes of the appropriations pursuant to Mode A and Mode B enumerated in Columns 6 and 7 respectively of the First Schedule to this Act and for the purposes of the appropriations pursuant to Mode A and Mode B enumerated in Columns 6 and 7 respectively of the Second Schedule to this Act, towards making good the supply granted to Her Majesty for the service of this year, which amounts include the sums of public money that have been issued and applied under the Imprest Supply Acts passed during this year.
+
+- **((2))** The amounts of public money to which subsection (1) of this section relates are hereby separately appropriated for expenditure on the category of benefit or the grant against which each amount is shown in the several Votes contained in the Estimates and as set out in Columns 2, 6, and 7 of the First Schedule or in Columns 2, 6, and 7 of the Second Schedule to this Act.
