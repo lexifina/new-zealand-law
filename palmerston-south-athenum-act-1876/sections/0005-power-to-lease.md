@@ -1,0 +1,3 @@
+# Section 5: Power to lease.
+
+The Trustees are hereby empowered to lease any real or personal property which such body corporate may from time to time hereafter acquire either by gift purchase or otherwise, and for any term not exceeding twenty-one years, or any less period than a year, to take effect in possession and not in reversion, at such rents and under and subject to such powers provisoes covenants and conditions as such body corporate may determine.
