@@ -1,3 +1,7 @@
 # Section 4: Responsibility of Ministers
 
-The shareholding Ministers shall be responsible to the House of Representatives for the performance of the functions given to them by this Act.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 25 January 2005, by section 5 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
