@@ -1,0 +1,3 @@
+# Section 28: Empowering local authorities to expend moneys in connection with centennial celebrations of the Provincial District of Otago.
+
+It shall be lawful, and be deemed to have always been lawful, for any local authority or public body whose district lies wholly or partly withinthe boundaries of the Provincial District of Otago to expend moneys out of its general revenues towards celebrating and commemorating in the year nineteen hundred and forty-eight the hundredth anniversary of the settlement of that province and the foundation of the City of Dunedin, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Otago Centennial Association, Incorporated, for any such purpose.
