@@ -1,0 +1,19 @@
+# Section 4: Conveyancing
+
+The principal Act is hereby amended by inserting, after section 43, the following section:
+
+## “43a
+
+- **(“(1))** Where, pursuant to paragraph (c) of section 19(4) of this Act, the Corporation draws or prepares any conveyance, deed, agreement, or lease of a kind mentioned in that paragraph for or on behalf of any other person (hereafter in this section called the client), the solicitor referred to in that paragraph shall, in the drawing or preparing of that document and in the provision of any legal advice or legal service attendant upon that work, be deemed for all purposes to be employed by the client, and shall not be subject to direction by the Corporation or by the Director-General or any other officer of the Corporation.
+
+- **(“(2))** Nothing in subsection (1) of this section shall affect the right of the solicitor to act for the Corporation or any other person as well as the client.
+
+- **(“(3))** All money for the time being held by the Corporation on behalf of the client is hereby declared to be guaranteed in accordance with the provisions of subsections (2) and (3) of section 31 of this Act; and the provisions of those subsections shall apply, with any necessary modifications, as if such money were securities of the Corporation.
+
+- **(“(4))** If, as a result of anything done or omitted to be done by the Corporation in the exercise of any of its powers under section 19(4)﻿(c) of this Act, the client suffers any loss, the client shall have the same right (if any) to recover in damages as the client would have had if the Corporation were a solicitor acting on behalf of the client.
+
+- **(“(5))** Nothing in section 64 of the Law Practitioners Act 1982 shall apply to anything done by the Corporation in the exercise of any of its powers under section 19(4)﻿(c) of this Act.
+
+- **(“(6))** Notwithstanding anything in section 67 of the Law Practitioners Act 1982, no solicitor shall be guilty of misconduct in the solicitor’s professional capacity merely because that solicitor is acting in pursuance of the exercise by the Corporation of any of its powers under section 19(4)﻿(c) of this Act.
+
+- **(“(7))** No solicitor employed, engaged, or instructed by the Corporation shall be personally liable for any act done or default made in good faith by the solicitor while acting for the Corporation in the exercise or purported exercise by the Corporation of any of its powers under section 19(4)﻿(c) of this Act.”
