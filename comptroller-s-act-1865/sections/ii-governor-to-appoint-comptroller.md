@@ -1,0 +1,3 @@
+# Section II: Governor to appoint Comptroller.
+
+So soon as conveniently may be after the passing of this Act the Governor in the name and on behalf of Her Majesty shall by commission under the seal of the Colony appoint a fit and proper person to be the Comptroller of the Public Accounts of the General Government of the Colony and from time to time afterwards in case of the death resignation or removal of any such Comptroller shall appoint some other fit and proper person in his stead Provided always that if at any time hereafter the office of Comptroller shall be abolished the person holding the office at that time shall have no claim for compensation on account of such abolition.

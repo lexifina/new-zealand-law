@@ -1,0 +1,3 @@
+# Section XII: Proviso if requisition in excess.
+
+Provided that if any such requisition for transfer of moneys from the Public Account in excess of or without the appropriation of the General Assembly be submitted by the Colonial Treasurer to the Comptroller for his signature then if the same shall be accompanied by an order or authority signed by the Colonial Treasurer and by at least two other members of the Executive Council being Ministers expressly directing the Comptroller to countersign such requisition for transfer then and in that case it shall be the duty of the Comptroller to countersign such requisition and forward to the Colonial Treasurer the order for the transfer of the amount from the Public Account to the account of the Colonial Treasurer.

@@ -1,0 +1,5 @@
+# Section X: Manner of transfer from Public Account to Treasury Account.
+
+### Requisition of Treasurer. Countersignature of Comptroller.
+
+All moneys paid into any bank to the Public Account as hereinbefore directed shall be deemed and taken to be money lent by Her Majesty to the person to whom such bank may belong and such money shall be drawn from such said account in the following manner only that is to say—the Treasurer shall as often as occasion may require calculate the amount of moneys likely to become due and payable out of the said account during a period not exceeding one month next after such calculation and shall thereupon prepare a requisition and shall set forth therein the said amount classifying and arranging it under the heads of service that shall have been employed in the appropriation thereof and after having signed such requisition shall transmit the same to the said Comptroller and such instrument when countersigned by him shall be the authority for the making of the order next hereinafter mentioned.

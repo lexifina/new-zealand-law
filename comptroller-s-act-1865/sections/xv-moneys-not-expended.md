@@ -1,0 +1,3 @@
+# Section XV: Moneys not expended
+
+All sums of money which are or shall be appropriated to the public service in any financial year and which shall not be expended during such year shall be carried to the credit of the following year and shall not be applied in any future year to the particular service for which the appropriation shall have been made unless a contract or engagement shall have been made or entered into before the expiration of such financial year by which a liability so to issue or apply the same shall have been incurred but such sums shall be subject to the appropriation of the General Assembly as ordinary revenue of the year ensuing.
