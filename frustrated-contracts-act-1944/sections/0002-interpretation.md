@@ -1,3 +1,7 @@
-# Section 2: Interpretation.
+# Section 2: Interpretation
 
-In this Act the expression Court means, in relation to any matter, the Court or arbitrator by or before whom the matter falls to be determined.
+In this Act, **court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined.
+
+## History
+
+- Section 2: replaced, on 19 December 2002, by section 3 of the Frustrated Contracts Amendment Act 2002 (2002 No 81).
