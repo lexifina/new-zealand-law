@@ -1,0 +1,3 @@
+# Section 19: Definition of liabilities.
+
+Expenditure authorized by the Governor under The Abolition of Provinces Act, 1875, or The Provincial Appropriation Extension Act, 1875, or The Provincial Appropriations Extension Act, 1876, up to the thirty-first day of December, one thousand eight hundred and seventy-six, but not then made, shall be deemed to be a liability of the district within the meaning of the sixteenth section; and the Governor may cause such expenditure to be made for the purpose for which the same was authorized, and the Colonial Treasurer shall issue and pay such moneys accordingly.

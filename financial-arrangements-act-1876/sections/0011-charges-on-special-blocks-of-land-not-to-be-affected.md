@@ -1,0 +1,3 @@
+# Section 11: Charges on special blocks of land not to be affected.
+
+Nothing in this Act shall be deemed to repeal or alter the provisions of any Act of the General Assembly, or of any provincial Ordinance, or of any agreement made thereunder between the Governor and the Superintendent of any province, by virtue of which the proceeds of the sale or disposal of the waste lands within any block of land have been appropriated for the repayment of any moneys raised or advanced, or for any other special purpose; but all such proceeds shall be applied as by such Act or Ordinance or agreement provided, as if this Act had not been passed.
