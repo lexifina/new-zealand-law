@@ -1,0 +1,17 @@
+# Section 8: New section 29A inserted
+
+The principal Act is amended by inserting, after section 29, the following section:
+
+## “29A: Changes of description of designated entities
+
+- **(“(1))** If satisfied that an entity designated under section 22 should have a description other than that under which the entity was designated (or than the description stated in the most recent notice under this subsection relating to the entity), the Prime Minister may, by signing a written notice to that effect, state a new description for the entity.
+
+- **(“(2))** The notice must identify the entity by reference to—
+
+  - **(“(a))** its most recent description; and
+
+  - **(“(b))** the notice in the Gazette in which that description was stated.
+
+- **(“(3))** Sections 23(e) and 23(f) apply to the notice as if it were a designation under section 22; and section 28(2) applies accordingly.
+
+- **(“(4))** The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of section 35(1) to it.”
