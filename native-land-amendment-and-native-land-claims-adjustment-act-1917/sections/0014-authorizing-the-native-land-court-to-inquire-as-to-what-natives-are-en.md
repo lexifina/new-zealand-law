@@ -1,0 +1,3 @@
+# Section 14: Authorizing the Native Land Court to inquire as to what Natives are entitled to a certain sum of money in respect of Te Haka No. 7 and Tapuae Blocks, and to determine the proportionate amounts for same.
+
+The Native Land Court is hereby authorized and directed to inquire as to what Natives are entitled to receive the sum of five hundred and sixty pounds to be paid by the Government in accordance with the recommendation of the Chief Judge as compensation for rents received by the Government for Te Haka No. 7 and Tapuae Blocks, and also to determine the proportionate amounts each Native should receive.

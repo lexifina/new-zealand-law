@@ -1,0 +1,5 @@
+# Section 4: Native land may be disposed of to the Crown by way of gift for settlement of discharged Maori soldiers.
+
+- **((1.))** The assembled owners of any Native land may pass, and shall be deemed as from the coming into operation of the Native Land Amendment and Native Land Claims Adjustment Act, 1916, to have had power to pass, in the manner prescribed by Part XVIII of the Native Land Act, 1909, a resolution that such land, or any part thereof, be disposed of to the Crown by way of gift for the purpose of settling thereon discharged Maori soldiers, and thereafter the provisions of section three hundred and sixty-eight of the Native Land Act, 1909, shall apply in the same manner as if the land were being purchased and proclaimed under Part XIX of the Native Land Act, 1909.
+
+- **((2.))** Upon the land the subject of any such resolution being duly proclaimed Crown land as aforesaid, the Governor-General shall, by Proclamation under section three or section four of the Discharged Soldiers Settlement Act, 1915, set apart that land for the purpose of settling thereon discharged Maori soldiers.

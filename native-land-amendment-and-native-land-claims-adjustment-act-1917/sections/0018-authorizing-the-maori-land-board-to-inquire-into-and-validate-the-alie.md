@@ -1,0 +1,3 @@
+# Section 18: Authorizing the Maori Land Board to inquire into and validate the alienation of Otangaroa 1c No. 2 Block.
+
+The Maori Land Board of the Tokerau Maori Land District is hereby authorized and directed to inquire into the prayer of the petition of one Katherine Honeycombe with respect to a block of land situate in the County of Whangaroa, and called or known as Otangaroa lc No. 2 Block, and if satisfied as to the correctness of the statements contained in such petition, and that in equity and good conscience the alienation referred to in such petition should be validated, to confirm and validate the same.
