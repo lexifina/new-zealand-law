@@ -1,0 +1,4 @@
+# Section 200: Steamships with Board of Trade, colonial, or foreign certificates may be exempted from survey.
+
+In every case where a certificate has been granted to any steamship by the Board of Trade of the United Kingdom, and remains still in force, it shall not be requisite that she shall be again surveyed under this Act; and in the case of a steamship having a certificate issued by the properly-constituted authority of any British Possession or foreign country, if the Minister is satisfied that the certificate remains still in force, and is to the like effect, and is granted after a like survey, and in such manner as to be equally efficient with, a certificate granted under this Act, he may dispense with the survey required under this Act:
+Provided that such certificate shall be subject to the provisions of this Act.

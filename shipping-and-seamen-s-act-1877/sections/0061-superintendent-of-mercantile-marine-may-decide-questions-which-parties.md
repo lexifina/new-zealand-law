@@ -1,0 +1,3 @@
+# Section 61: Superintendent of Mercantile Marine may decide questions which parties refer to him.
+
+Every Superintendent of Mercantile Marine shall hear and decide any question whatever between a master or owner and any of his crew which both parties agree in writing to submit to him; and every award so made by him shall be binding on both parties, and shall, in any legal proceeding which may be taken in the matter before any Court of justice, be deemed to be conclusive as to the rights of the parties, and no such submission or award shall require a stamp; and any document purporting to be such submission or award shall be *prima facie* evidence thereof.

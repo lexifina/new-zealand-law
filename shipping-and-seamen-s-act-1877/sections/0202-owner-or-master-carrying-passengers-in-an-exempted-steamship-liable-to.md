@@ -1,0 +1,3 @@
+# Section 202: Owner or master carrying passengers in an exempted steamship liable to penalty.
+
+If the owner or master of any steamship in respect of which a certificate of exemption has been granted shall receive on hoard or carry any passengers, the owner or master shall incur a penalty not exceeding fifty pounds; and, in addition, the certificate of exemption granted in respect of such steamship shall be absolutely forfeited, and no certificate of exemption under this Act shall at any time thereafter be granted to the master or owner of such vessel so long as she remains the property of the owner so offending, or in the charge of the master so offending against this Act.

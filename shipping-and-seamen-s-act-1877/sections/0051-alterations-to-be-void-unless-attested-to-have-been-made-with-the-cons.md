@@ -1,0 +1,3 @@
+# Section 51: Alterations to be void unless attested to have been made with the consent of all parties.
+
+Every erasure, interlineation, or alteration in any such agreement with seamen as is required by the Second Part of this Act (except additions so made as hereinbefore directed, for shipping substitutes or persons engaged subsequently to the first departure of the ship) shall be wholly inoperative, unless proved to have been made with the consent of all the persons interested in such erasure, interlineation, or alteration, by the written attestation of some Superintendent of Mercantile Marine, Justice, officer of Customs, or other public functionary.

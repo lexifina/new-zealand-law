@@ -1,0 +1,3 @@
+# Section 45: Special agreements for home-trade ships belonging to same owners.
+
+In cases where several home-trade ships belong to the same owner, the agreement with the seamen may, notwithstanding anything herein contained, be made by the owner instead of by the master, and the seamen may be engaged to serve in any two or more of such ships, provided that the names of the ships and the nature of the service are specified in the agreement; hut, with the foregoing exception, all provisions herein contained which relate to ordinary agreements for home-trade ships shall be applicable to agreements made in pursuance of this section.

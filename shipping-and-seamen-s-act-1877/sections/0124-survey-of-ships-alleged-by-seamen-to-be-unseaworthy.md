@@ -1,0 +1,16 @@
+# Section 124: Survey of ships alleged by seamen to be unseaworthy.
+
+Whenever in any proceeding against any seaman or apprentice belonging to any ship for desertion, or for neglecting or refusing to join or to proceed to sea in his ship, or for being absent from or quitting the same without leave, it is alleged by one-fourth of the seamen belonging to such ship, or, if the number of such seamen exceed twenty, by not less than five such seamen, that such ship is, by reason of unseaworthiness, overloading, improper loading, defective equipment, or for any other reason, not in a fit condition to proceed to sea, or that the accommodation in such ship is insufficient, the Court having cognizance of the case shall take such means as may be in their power to satisfy themselves concerning the truth or untruth of such allegation, and shall for that purpose receive the evidence of the person or persons making the same, and shall have power to summon any other witnesses whose evidence they may think it desirable to hear.
+The Court shall thereupon, if satisfied that the allegation is groundless, proceed to adjudicate, but, if not so satisfied, shall cause such ship to be surveyed:
+
+Provided that no seaman or apprentice charged with desertion, or with quitting bis ship without leave, shall have any right to apply for a survey under this section unless, previously to his quitting his ship, be has complained to the master of the circumstances so alleged in justification.
+
+For the purposes of this section, the Court shall require any of the Surveyors appointed by the Minister under this Act, or any person appointed for the purpose by the Minister, or if such Surveyor or person cannot be obtained without unreasonable expense or delay, or is not, in the opinion of the Court, competent to deal with the special circumstances of the case, then any other impartial surveyor appointed by the Court, and having no interest in the ship, her freight, or cargo, to survey the ship, and to answer any question concerning her which the Court may think fit to put.
+Such Surveyor or other person shall survey the ship, and make his report in writing to the Court, including an answer to every question put to him by the Court.
+The Court shall cause such report to be communicated to the parties, and, unless it is proved to the satisfaction of the Court that the opinions expressed in such report are erroneous, the Court shall determine the questions before them in accordance with those opinions.
+
+For the purposes of such survey, a Surveyor shall have all the powers of an Inspector appointed by the Minister under this Act.
+
+The costs (if any) of the survey shall be determined by the Court, according to a scale of fees to be fixed by the Governor in Council, and shall be paid by the master or owner of the ship.
+
+If it is proved to the satisfaction of the Court that the ship is in a fit condition to proceed to sea, or, as the case may be, that the accommodation is sufficient, the costs of the survey shall be paid by the person or persons upon whose demand or in consequence of whose allegation the survey was made, and may be deducted by the master or owner out of the wages due or to become due to such person or persons.

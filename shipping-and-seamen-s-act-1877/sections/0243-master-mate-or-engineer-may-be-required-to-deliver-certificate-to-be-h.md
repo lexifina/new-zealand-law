@@ -1,0 +1,3 @@
+# Section 243: Master, mate, or engineer may be required to deliver certificate, to be held until close of investigation.
+
+Such Justices or Magistrate as aforesaid may, if they or be think fit, require any master, mate, or engineer possessing a certificate of competency or service, whose conduct is called in question, or appears to them or him likely to be called in question, in the course of such investigation, to deliver such certificate to them or him, and they or he shall hold the certificate so delivered until the conclusion of the investigation; and if any master, mate, or engineer fails so to deliver his certificate when so required, he shall incur a penalty not exceeding fifty pounds.

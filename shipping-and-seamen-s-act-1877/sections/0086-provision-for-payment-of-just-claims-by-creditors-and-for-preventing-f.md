@@ -1,0 +1,16 @@
+# Section 86: Provision for payment of just claims by creditors, and for preventing fraudulent claims.
+
+The following rules shall be observed with respect to creditors of deceased seamen and apprentices, that is to say,—
+
+- **((1.))** No such creditor shall be entitled to claim from the Minister the wages or effects of any such seaman or apprentice or any part thereof by virtue of letters of administration taken out by him.
+
+- **((2.))** No such creditor shall be entitled, by any means whatever, to payment of his debt out of such wages and effects if the debt accrued more than three years before the death of the deceased, or if the demand is not made within two years after such death.
+
+- **((3.))** Subject as aforesaid, the steps to be taken for procuring payment of such debt shall be as follows, that is to say:
+  Every person making a demand as creditor shall deliver to the Minister an account in writing, in such form as he requires, subscribed with such creditor’s name, stating the particulars of his demand and the place of his abode, and verified by his declaration made before a Justice:
+
+- **((4.))** If before such demand is made any claim to the wages and effects of the deceased made by any person interested therein as his widow or child, or under a will, or under the Statutes for the distribution of the effects of intestates, or under any other Statute, or at common law, has been allowed, the Minister shall give notice to the creditor of the allowance of such person’s claim, and the creditor shall thereupon have the same rights and remedies against such person as if he or she had received the said wages and effects as the legal personal representative of the deceased:
+
+- **((5.))** If no claim by any such person has been allowed, the Minister shall proceed to investigate the creditor’s account, and may for that purpose require him to prove the same, and to produce all books, accounts, vouchers, and papers relating thereto; and if by such means the creditor duly satisfies the Minister of the justice of the demand, either in the whole or in part, the same shall be allowed and paid accordingly, so far as the assets in the hands of the Minister will extend for that purpose, and such payment shall discharge the Minister from all further liability in respect of the money so paid; but if the Minister is not so satisfied, or if such hooks, accounts, vouchers, or papers as aforesaid are not produced, and no sufficient reason is assigned for not producing them, the demand shall be disallowed:
+
+- **((6.))** In any case whatever the Minister may delay the investigation of any demand made by a creditor for the payment of his debt for one year from the time of the first delivery of the demand; and if in the course of that time a claim to the wages and effects of the deceased is made and substantiated as hereinbefore required by any person interested therein as a widow or child, or under a will, or under the Statutes for the distribution of the effects of intestates, or under any other Statute, or at common law, the Minister may pay and deliver the same to such person; and thereupon the creditor shall have the same rights and remedies against such person as if he or she had received the same as the legal personal representative of the deceased.

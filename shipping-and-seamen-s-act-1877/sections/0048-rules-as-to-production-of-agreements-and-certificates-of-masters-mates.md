@@ -1,0 +1,13 @@
+# Section 48: Rules as to production of agreements and certificates of masters, mates, and engineers of foreign-going ships.
+
+The following rules shall be observed with respect to the production of agreements and certificates of competency or service for foreign-going ships, that is to say,—
+
+- **((1.))** The master of every foreign-going ship shall, on signing the agreement with his crew, produce to the Superintendent of Mercantile Marine before whom the same is signed the certificates of competency or service which the said master and his first and second mate, or only mate (as the case may be), and, in the case of steamships, the first class and second class engineers, are hereby required to possess; and upon such production being duly made, and the agreement being duly executed as hereby required, the Superintendent of Mercantile Marine shall sign and give to the master a certificate to that effect.
+
+- **((2.))** In the case of running agreements for foreign-going ships, the Superintendent of Mercantile Marine shall, before the second and every subsequent voyage made after the first commencement of the agreement, sign and give to the master, on his complying with the provisions herein contained with respect to such agreements, and producing to the Superintendent of Mercantile Marine the certificate of competency or service of any first, second, or only mate, and, in the case of steamships, of the first class and second class engineers then first engaged by him, a certificate to that effect.
+
+- **((3.))** The master of every foreign-going ship shall, before proceeding to sea, produce the certificate so to be given to him by the Superintendent of Mercantile Marine as aforesaid to the Collector of Customs, and no Officer of Customs shall clear any such ship outwards without such production; and if any such ship attempts to go to sea without a clearance, any such officer may detain her until such certificate as aforesaid is produced.
+
+- **((4.))** The master of every foreign-going ship shall, within forty-eight hours after the ship’s arrival at her final port of destination in the colony, or upon the discharge of the crew, whichever first happens, deliver such agreement to a Superintendent of Mercantile Marine at the place; and such Superintendent of Mercantile Marine shall thereupon give to the master a certificate of such delivery; and no Officer of Customs shall clear any foreign-going ship inwards without the production of such certificate.
+
+And if the master of any foreign-going ship fails to deliver the agreement to a Superintendent of Mercantile Marine at the time and in the manner hereby directed, he shall for every default incur a penalty not exceeding five pounds.

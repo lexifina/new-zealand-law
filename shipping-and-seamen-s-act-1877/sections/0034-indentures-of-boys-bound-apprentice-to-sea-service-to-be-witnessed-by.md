@@ -1,0 +1,3 @@
+# Section 34: Indentures of boys bound apprentice to sea service to be witnessed by a Superintendent of Mercantile Marine, a Resident Magistrate, or two Justices.
+
+In the case of every boy bound apprentice to the sea service by his parent, the indenture shall be executed by the boy and the person to whom be is bound in the presence of, and shall be attested by, a Superintendent of Mercantile Marine; but, if the boy be bound by any other person, then the indenture shall be attested by a Resident Magistrate or two Justices of the Peace, who shall ascertain that the boy has consented to be bound, and has attained the age of twelve years, and is of sufficient health and strength, and that the master to whom the boy is to be bound is a proper person for the purpose.

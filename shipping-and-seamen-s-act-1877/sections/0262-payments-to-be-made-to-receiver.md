@@ -1,0 +1,3 @@
+# Section 262: Payments to be made to Receiver.
+
+There shall be paid to all Receivers appointed under this Act the expenses properly incurred by them in the performance of their duties, and also, in respect of the several matters specified in the Sixth Schedule hereto, such fees, not exceeding the amounts therein mentioned, as may from time to time be directed by the Governor in Council; and the Receiver shall have the same lien, and be entitled to the same remedies for the recovery of such expenses and fees, as a salvor has or is entitled to in respect of salvage due to him; hut, save as aforesaid, no Receiver appointed under this Act shall, as such, be entitled to any remuneration whatsoever.

@@ -1,0 +1,3 @@
+# Section 147: Entries, how to be signed.
+
+The entries hereby required to be made in official log-books shall be signed as follows, that is to say, every such entry shall be signed by the master and by the mate or some other of the crew, and every entry of illness, injury, or death shall be also signed by the surgeon or medical practitioner on board (if any); and every entry of wages due to, or of the sale of the effects of, any seaman or apprentice who dies shall be signed by the master and by the mate and some other member of the crew; and every entry of wages due to any seaman who enters Her Majesty’s service shall be signed by the master and by the seaman or by the officer authorized to receive the seaman into such service.

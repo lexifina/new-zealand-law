@@ -1,0 +1,3 @@
+# Section 114: Penalty for detaining seamen’s effects.
+
+If any person receives or takes into his possession or under his control any moneys, documents, or effects of any seaman or apprentice to the sea service, and does not return the same or pay the value thereof when required by such seaman or apprentice, subject to such deduction as may be justly due to him from such seaman or apprentice in respect of board or lodging, or otherwise, or absconds therewith, he shall incur a penalty not exceeding ten pounds; and any Resident Magistrate or two Justices may, besides inflicting such penalty, by summary order direct the amount or value of such moneys, documents, or effects, subject to such deduction as aforesaid, to be forthwith paid to such seaman or apprentice.

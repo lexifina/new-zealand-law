@@ -1,0 +1,4 @@
+# Section 108: Certain ships to carry medical practitioners.
+
+Every foreign-going ship having one hundred persons or upwards on hoard shall carry on board, as part of her complement, some person duly authorized by law to practise as physician, surgeon, or apothecary; and, in default, the owner shall, for every voyage of any such ship made without such medical practitioner, incur a penalty not exceeding one hundred pounds:
+Provided that nothing herein contained shall in anywise affect any provision contained in the English Act called The Passengers Act, 1855, or any Act amending the same, concerning the carriage of medical practitioners by the class of ships therein named passenger ships, nor shall any such passenger ship, if not thereby required to carry a medical practitioner, be hereby required to do so.

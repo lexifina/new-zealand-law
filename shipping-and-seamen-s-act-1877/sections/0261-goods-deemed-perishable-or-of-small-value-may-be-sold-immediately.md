@@ -1,0 +1,3 @@
+# Section 261: Goods deemed perishable or of small value may be sold immediately.
+
+In cases where any wreck in the custody of any Receiver is under the value of five pounds, or is of so perishable a nature or so much damaged that the same cannot, in his opinion, be advantageously kept, or if the value thereof is not sufficient to defray the charge of warehousing, the Receiver may sell the same before the expiration of the period hereinafter mentioned, and the money raised by such sale, after defraying the expenses thereof, shall be held by the Receiver for the same purposes, and subject to the same claims for and to which the article sold would have been held and liable *if it* had remained unsold.

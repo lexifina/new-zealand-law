@@ -1,0 +1,3 @@
+# Section 22: Business of Mercantile Marine offices may be transacted at Custom-houses.
+
+The Minister may direct that, at any place in which no separate Mercantile Marine Office is established, the whole or any part of the business of the Mercantile Marine Office shall be conducted at the Custom-house in such place, and thereupon the same shall be there conducted accordingly; and in respect of such business such Custom-house shall, for all purposes, be deemed to be a Mercantile Marine Office, and the officer of Customs there to whom such business is committed shall, for all purposes, be deemed to be a Superintendent of Mercantile Marine within the meaning of this Act.

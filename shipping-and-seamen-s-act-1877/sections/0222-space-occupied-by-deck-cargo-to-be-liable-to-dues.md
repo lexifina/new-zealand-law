@@ -1,0 +1,7 @@
+# Section 222: Space occupied by deck cargo to be liable to dues.
+
+If any ship, British or foreign, other than home-trade ships, carries as deck cargo, that is to say, in any uncovered space upon deck, or in any covered space not included in the cubical contents forming the ship’s registered tonnage, timber, stores, or other goods, excepting fresh fruit, all dues payable on the ship’s tonnage shall be payable as if there were added to the ship’s registered tonnage the tonnage of the space occupied by such goods at the time at which such dues become payable.
+
+The space so occupied shall be deemed to be the space limited by the area occupied by the goods and by straight lines enclosing a rectangular space sufficient to include the goods.
+
+The tonnage of such space shall be ascertained by a Surveyor or an Officer of Customs, in manner directed by subsection four of section twenty-one of the Act of the Imperial Parliament intituled The Merchant Shipping Act, 1854, and when so ascertained shall be entered by him in the ship’s official log-book, and also in a memorandum, which he shall deliver to the master, and the master shall, when the said dues are demanded, produce such memorandum in like manner as if it were the certificate of registry, or, in the case of a foreign ship, the document equivalent to a certificate of registry, and in default shall be liable to the same penalty as if he had failed to produce the said certificate or document.

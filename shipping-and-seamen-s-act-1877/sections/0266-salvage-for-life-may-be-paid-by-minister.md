@@ -1,0 +1,3 @@
+# Section 266: Salvage for life may be paid by Minister.
+
+Salvage in respect of the preservation of the life or lives of any person or persons belonging to any such ship or boat as aforesaid shall be payable by the owners of the ship or boat in priority to all their claims for salvage; and in cases where such ship or boat is destroyed, or where the value thereof is insufficient, after payment of the actual expenses incurred, to pay the amount of salvage due in respect of any life or lives, the Minister may, in his discretion, award to the salvors of such life or lives, out of any moneys voted by the General Assembly for the purpose, such sum or sums as he deems fit, in whole or part satisfaction of any amount of salvage so left unpaid in respect of such life or lives.

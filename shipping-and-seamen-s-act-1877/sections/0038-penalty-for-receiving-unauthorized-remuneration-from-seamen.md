@@ -1,0 +1,3 @@
+# Section 38: Penalty for receiving unauthorized remuneration from seamen.
+
+If any person demands or receives, directly or indirectly, from any seaman or apprentice to the sea service, or from any person seeking employment as a seaman or apprentice to the sea service, or from any person on his behalf, any remuneration whatever other than the prescribed fees for providing him with employment, be shall, for every such offence, be liable to a penalty not exceeding ten pounds; hut nothing in this Act shall preclude any owner or master of a ship from receiving a premium with an apprentice, provided the amount of such premium is inserted in the indenture of apprenticeship.

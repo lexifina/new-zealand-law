@@ -1,0 +1,3 @@
+# Section 67: Wages not to be dependent on the earning of freight.
+
+The right to wages shall not be dependent on the earning of freight; and every seaman and apprentice who would be entitled to demand and recover any wages if the ship in which he has served had earned freight, shall, subject to all other rules of law and conditions applicable to the case, be entitled to claim and recover the same notwithstanding that freight has not been earned; but in all cases of wreck or loss of the ship, proof that he has not exerted himself to the utmost to save the ship, cargo, and stores shall bar his claim.

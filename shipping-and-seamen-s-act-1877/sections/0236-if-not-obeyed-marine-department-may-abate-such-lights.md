@@ -1,0 +1,3 @@
+# Section 236: If not obeyed, Marine Department may abate such lights.
+
+If any owner or person served with such notice as aforesaid neglects for a period of seven days to extinguish or effectually screen the fire or light therein mentioned, it shall be lawful for the Minister or any person authorized by him to enter upon the place whereon the same may be and forthwith to extinguish such fire or light, doing no unnecessary damage; and all expenses incurred in such extinction may be recovered from such person or owner as aforesaid in the same way as penalties are hereby directed to be recoverable.

@@ -1,0 +1,4 @@
+# Section 20: Masters to pay fees and to deduct part from wages.Proviso as to excess.
+
+Every owner, master, or agent of a ship engaging or discharging any seamen or seaman in a Mercantile Marine Office, or before a Superintendent of Mercantile Marine, shall pay to the Superintendent of Mercantile Marine the whole of the fees hereby made payable in respect of such engagement or discharge, and may, for the purpose of in part reimbursing himself, deduct, in respect of each such engagement or discharge, from the wages of all persons (except apprentices) so engaged or discharged, and retain any sums not exceeding the sums specified in that behalf in the Third Schedule hereto:
+Provided that, if in any case the sums which the owner is so entitled to deduct exceed the amount of the fee payable by him, such excess shall be paid by him to the Superintendent of Mercantile Marine in addition to such fee.

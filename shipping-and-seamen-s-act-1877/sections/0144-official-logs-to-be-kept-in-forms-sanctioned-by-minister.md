@@ -1,0 +1,3 @@
+# Section 144: Official logs to be kept in forms sanctioned by Minister.
+
+The Minister shall sanction forms of official log-books, which may be different for different classes of ships, so that each such form contains blanks for the entries hereinafter required; and an official log of every ship (except ships employed exclusively in trading between ports on the coasts of the colony) shall be kept in the appropriate sanctioned form; and such official log may, at the discretion of the master or owner, either be kept distinct from the ordinary ship’s log or united therewith, so that in all cases all the blanks in the official log be duly filled up.

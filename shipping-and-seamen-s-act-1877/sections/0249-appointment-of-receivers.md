@@ -1,0 +1,3 @@
+# Section 249: Appointment of Receivers.
+
+The Minister shall have the general superintendence of of all matters relating to wreck and salvage, and he may from time to time appoint any officer of Customs, or, where it appears to him to be more convenient, any other person, to be a Receiver of Wreck (in this Act referred to as Receiver) and may remove any Receiver; and may from time to time establish, alter, or abolish districts for the purpose of this Act, and assign a district to any Receiver, and may vary such district from time to time, and may make, and when made revoke, alter, and add to, regulations for the conduct of Receivers.

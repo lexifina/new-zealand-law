@@ -1,0 +1,3 @@
+# Section 211: Notice to be given of apprehended loss of ship.
+
+If the managing owner, or, in the event of there being no managing owner, the agent of any ship, have reason, owing to the non-appearance of such ship, or to any other circumstance, to apprehend that such ship has been wholly lost, be shall, as soon as conveniently may be, send to the Minister notice, in writing, of such loss and of the probable occasion thereof, stating the name of the ship and her official number, if any, and the port to which she belongs; and if he neglect to do so within a reasonable time he shall incur a penalty not exceeding fifty pounds.

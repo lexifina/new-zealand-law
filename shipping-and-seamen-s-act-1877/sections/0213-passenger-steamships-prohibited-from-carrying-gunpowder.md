@@ -1,0 +1,5 @@
+# Section 213: Passenger steamships prohibited from carrying gunpowder.
+
+No steamship carrying passengers shall carry any gunpowder or other explosive substance, except such reasonable quantity as may be required for the purpose of making signals, or as may be allowed by an Inspector, and such gunpowder or other explosive substance shall be kept in properly-constructed copper magazines, or otherwise protected to the satisfaction of the Inspector; and the master or owner of any steamship, on board which any gunpowder or other explosive substance may be found contrary to the provisions of this Act, shall forfeit and pay for every such offence any sum not exceeding one hundred pounds.
+
+The term explosive in this section of this Act means nitroglycerine, dynamite, lithofracteur, gun-cotton, blasting powder, fulminate of mercury or of other metals, coloured fires, and every other substance, whether similar to those above mentioned or not, used or manufactured with a view to produce pyrotechnic effect.

@@ -1,0 +1,5 @@
+# Section 167: Ship’s draught of water and clear side to be recorded.
+
+The Minister may, in any case or class of cases in which he thinks it expedient so to do, direct any person appointed by him for the purpose to record, in such manner and with such particulars as he directs, the draught of water of any sea-going ship, as shown on the scale of feet on her stem and on her stern post, upon her leaving any dock, wharf, port, or harbour for the purpose of proceeding to sea; also to measure and record the extent of her clear side in feet and inches; and such person shall thereupon keep such record, and shall from time to time forward the same, or a copy thereof, to the Minister; and such record, or any copy thereof, if produced by or out of the custody of the Minister, shall be admissible in evidence of the draught of water and extent of clear side of the ship at the time specified in the record.
+
+The term clear side means the height from the water to the upper side of the plank of the deck from which the depth of hold as stated in the Register is measured, and the measurement of the clear side is to be taken at the lowest part of the side.

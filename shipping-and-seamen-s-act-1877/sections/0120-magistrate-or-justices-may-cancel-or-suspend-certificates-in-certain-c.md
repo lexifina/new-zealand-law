@@ -1,0 +1,6 @@
+# Section 120: Magistrate or Justices may cancel or suspend certificates in certain cases.
+
+Such Magistrate or Justices may, subject to confirmation by the Governor, suspend or cancel the certificate (whether of competency or service) of any master, mate, or engineer, if, upon any investigation made in pursuance of the last preceding section, be is found to be incompetent, or to have been guilty of any gross act of misconduct, drunkenness, or tyranny.
+Such Magistrate or Justices shall, at the conclusion of the case, or as soon afterwards as possible, state in open Court the decision to which they may have come with respect to cancelling or suspending certificates, and shall in all cases send a full report upon the case, with the evidence, to the Minister; and shall also, if they determine to cancel or suspend any certificate, forward such certificate to the Minister with their report.
+
+No certificate shall be cancelled or suspended under this section unless a copy of the report, or a statement of the case upon which the investigation is ordered, has been furnished to the owner of the certificate before the commencement of the investigation, nor unless one Assessor at least expresses his concurrence in the report.

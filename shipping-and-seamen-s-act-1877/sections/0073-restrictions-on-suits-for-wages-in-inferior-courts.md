@@ -1,0 +1,3 @@
+# Section 73: Restrictions on suits for wages in inferior Courts.
+
+No suit or proceeding for the recovery of wages under the sum of fifty pounds shall be instituted by or on behalf of any seaman or apprentice in the Supreme Court, or in any Court having Admiralty jurisdiction, unless the owner of the ship is adjudged bankrupt or declared insolvent, or unless the ship is under arrest, or is sold by the authority of any such Court as aforesaid, or unless any Resident Magistrate or Justices, acting under the authority of this Act, refer the case to be adjudged by such Court, or unless neither the owner nor master is or resides within twenty miles of the place where the seaman or apprentice is discharged or put ashore.

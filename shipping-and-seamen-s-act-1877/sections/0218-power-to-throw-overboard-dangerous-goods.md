@@ -1,0 +1,3 @@
+# Section 218: Power to throw overboard dangerous goods.
+
+Where any dangerous goods, as defined in this Act, or any goods which, in the judgment of the master or owner of the ship, are of a dangerous nature, have been sent or brought aboard any ship, British or foreign, without being marked as aforesaid, or without such notice having been given as aforesaid, the master or owner of the ship may cause such goods to be thrown overboard, together with any package or receptacle in which they are contained; and neither the master nor the owner of the ship shall, in respect of such throwing overboard, be subject to any liability, civil or criminal, in any Court.

@@ -1,0 +1,3 @@
+# Section 272: Appeal to superior Courts.
+
+If any person is aggrieved by the award made by such Justices, Magistrate, or Umpire as aforesaid, he may appeal to the Supreme Court or to any Court having Admiralty jurisdiction; but no such appeal shall be allowed unless the sum in dispute exceeds one hundred pounds, nor unless within ten days after the date of the award the appellant gives notice to the Justices or Magistrate to whom the matter was referred of his intention to appeal, nor unless the appellant proceeds to take out a monition, or to take such other proceeding as according to the practice of the Court to which the appeal is made is necessary for the institution of an appeal, within twenty days from the date of the award.

@@ -1,0 +1,3 @@
+# Section 111: Sale of and charge upon wages to be invalid.
+
+No wages due or accruing to any seaman or apprentice shall be subject to attachment or arrestment from any Court; and every payment of wages to a seaman or apprentice shall be valid in law, notwithstanding any previous sale or assignment of such wages, or of any attachment, incumbrance, or arrestment thereon; and no assignment or sale of such wages, or of salvage made prior to the accruing thereof, shall bind the party making the same; and no power of attorney or authority for the receipt of any such wages or salvage shall be irrevocable. ·

@@ -1,0 +1,3 @@
+# Section 87: Mode of dealing with unclaimed wages of deceased seamen.
+
+In cases of wages or effects of deceased seamen or apprentices received by the Minister to which no claim is substantiated within six years after the receipt thereof by such Minister, it shall be in the absolute discretion of such Minister, if any subsequent claim is made, either to allow or refuse the same; and, subject to the provisions hereinafter contained, the Minister shall from time to time pay any moneys arising from the unclaimed wages and effects of deceased seamen, which, in the opinion of such Minister, it is not necessary to retain for the purpose of satisfying claims, into the Public Account, and such moneys shall be carried to and form part of the consolidated revenue of the colony.

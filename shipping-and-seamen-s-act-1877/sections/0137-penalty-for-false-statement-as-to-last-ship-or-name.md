@@ -1,0 +1,3 @@
+# Section 137: Penalty for false statement as to last ship or name.
+
+If any seaman, on or before being engaged, wilfully and fraudulently makes a false statement of the name of his last ship or last alleged ship, or wilfully and fraudulently makes a false statement of his own name, he shall incur a penalty not exceeding five pounds; and such penalty may be deducted from any wages he may earn by virtue of such engagement as aforesaid, and shall, subject to reimbursement of the loss and expenses (if any) occasioned by any previous desertion, be paid and applied in the same manner as other penalties payable under this Act.

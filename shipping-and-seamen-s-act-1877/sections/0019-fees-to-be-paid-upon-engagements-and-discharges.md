@@ -1,0 +1,3 @@
+# Section 19: Fees to be paid upon engagements and discharges.
+
+Such fees, not exceeding the sums specified in the Second Schedule hereto, as are from time to time fixed by the Minister, shall be payable upon all engagements and discharges effected before Superintendents of Mercantile Marine as hereinafter mentioned, and the Minister shall cause scales of the fees payable for the time being to be prepared, and to be conspicuously placed in the Mercantile Marine Offices; and all Superintendents of Mercantile Marine, their deputies, clerks, and servants, may refuse to proceed with any engagement or discharge unless the fees payable thereon are first paid.

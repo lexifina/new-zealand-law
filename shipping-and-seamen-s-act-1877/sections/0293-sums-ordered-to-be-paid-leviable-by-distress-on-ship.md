@@ -1,0 +1,3 @@
+# Section 293: Sums ordered to be paid leviable by distress on ship.
+
+In all cases where any Court, Justices of the Peace, or Magistrate has or have power to make an order directing payment to be made of any seaman’s wages, penalties, or other sums of money, then, if the party so directed to pay the same is the master or owner of a ship, and the same is not paid at the time and in manner prescribed in the order, the Court, Justices, or Magistrate who made the order may, in addition to any other powers they or he may have for the purpose of compelling payment, direct the amount remaining unpaid to be levied by distress or poinding and sale of the said ship and her tackle.

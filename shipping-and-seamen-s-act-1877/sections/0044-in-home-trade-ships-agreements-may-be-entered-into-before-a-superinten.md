@@ -1,0 +1,3 @@
+# Section 44: In home-trade ships agreements may be entered into before a Superintendent of Mercantile Marine or other witness.
+
+In the case of home-trade ships, crews or single seamen may, if the master thinks fit, be engaged before a Superintendent of Mercantile Marine in the manner hereinbefore directed with respect to foreign-going ships; and, in every case in which the engagement is not so made, the master shall, before the ship puts to sea, if practicable, and, if not, as soon afterwards as possible, cause the agreement to be read over and explained to each seaman, and the seaman shall thereupon sign the same in the presence of a witness, who shall attest his signature.

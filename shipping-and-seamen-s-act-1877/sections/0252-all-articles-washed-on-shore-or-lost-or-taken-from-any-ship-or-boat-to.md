@@ -1,0 +1,3 @@
+# Section 252: All articles washed on shore, or lost, or taken from any ship or boat, to be delivered to the Receiver.
+
+All cargo and other articles belonging to any ship or boat that may be washed on shore or otherwise be lost or taken from such ship or boat shall be delivered to the Receiver; and any person, whether be is the owner or not, who secretes or keeps possession of any such cargo or article, or refuses to deliver the same to the Receiver or any person authorized by him to demand the same, shall incur a penalty not exceeding one hundred pounds; and it shall be lawful for such Receiver or other person as aforesaid to take such cargo or article by force from the person so refusing to deliver the same.

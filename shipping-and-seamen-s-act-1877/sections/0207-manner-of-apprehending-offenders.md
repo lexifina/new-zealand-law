@@ -1,0 +1,3 @@
+# Section 207: Manner of apprehending offenders.
+
+It shall be lawful for the master or other officer of any duly-surveyed steamship, and for all persons called by him to his assistance, to detain any person who has committed any offence against any of the provisions of the two last preceding sections of this Act, and whose name and address are unknown to such officer, and to convey such offender, with all convenient despatch, before some Justice without any warrant or other authority than this Act; and such Justice shall have jurisdiction to try the case, and shall proceed, with all convenient despatch, to the hearing and determining of the complaint against such offender.

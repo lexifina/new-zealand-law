@@ -1,0 +1,3 @@
+# Section 55: Seamen discharged before voyage to have compensation.
+
+Any seaman who has signed an agreement, and is afterwards discharged before the commencement of the voyage, or before one month’s wages are earned, without fault on his part justifying such discharge, and without his consent, shall be entitled to receive from the master or owner, in addition to any wages he may have earned, due compensation for the damage thereby caused to him, not exceeding one month’s wages, and may, on adducing such evidence as the Court hearing the case deems satisfactory of his having been so improperly discharged as aforesaid, recover such compensation as if it were wages duly earned.

@@ -1,0 +1,4 @@
+# Section 227: Penalty for offences in relation to marks on ships overloading and overcrowding.
+
+Any owner or master of a ship who neglects to cause his ship to be marked as by this Act required, or to keep her so marked, or who allows the ship to be so loaded as to submerge in salt water the centre of the disc, and any person who conceals, removes, alters, defaces, or obliterates, or suffers any person under his control to conceal, remove, alter, deface, or obliterate any of the said marks, except in the event of the particulars thereby denoted being lawfully altered, or except for the purpose of escaping capture by an enemy, shall for each offence incur a penalty not exceeding one hundred pounds.
+If any of the marks required by this Act is in any respect inaccurate, so as to be likely to mislead, the owner of the ship shall incur a penalty not exceeding one hundred pounds.

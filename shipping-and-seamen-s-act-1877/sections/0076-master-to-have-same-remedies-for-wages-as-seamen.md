@@ -1,0 +1,3 @@
+# Section 76: Master to have same remedies for wages as seamen.
+
+Every master of a ship shall, so far as the case permits, have the same rights, liens, and remedies for the recovery of his wages which by this Act or by any law or custom any seaman, not being a master, has for the recovery of his wages; and if in any proceeding in any Court having Admiralty jurisdiction touching the claim of a master to wages any right of set-off or counter-claim is set up, it shall be lawful for such Court to enter into and adjudicate upon all questions and to settle all accounts then arising or outstanding and unsettled between the parties to the proceeding, and to direct payment of any balance which is found to be due.

@@ -1,0 +1,3 @@
+# Section 110: Seamen to be allowed to go ashore to make complaint to a Justice.
+
+If any seaman or apprentice whilst on board any ship states to the master that he desires to make complaint to a Justice of the Peace against the master or any of the crew, the said master shall, if the ship is then at a place where there is a Justice, so soon as the service of the ship will permit, and, if the ship is not then at such a place, so soon after her first arrival at such a place as the service of the ship will permit, allow such seaman or apprentice to go ashore or send him ashore in proper custody, so that he may be enabled to make such complaint, and shall, in default, incur a penalty not exceeding ten pounds.

@@ -1,0 +1,3 @@
+# Section 94: Such payment, if made in British possession, to be made to seaman himself; if made out of Her Majesty’s dominions, to be made to Consular Officer, who shall give a receipt.
+
+Every such payment as last aforesaid, whether by bill or in money, shall, if made in any British Possession, be made to the seaman or apprentice himself, and, if made out of her Majesty’s dominions, to the Consular Officer, from whom the master shall obtain an indorsement on one of the duplicates thereof of a receipt for the amount paid or bill delivered; and the master shall, within forty-eight hours after his return to his port of destination in the colony, deliver the same to the Superintendent of Mercantile Marine there.

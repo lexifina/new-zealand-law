@@ -1,0 +1,3 @@
+# Section 65: Right to wages and provisions, when to begin.
+
+A seaman’s right to wages and provisions shall be taken to commence either at the time at which he commences work or at the time specified in the agreement for his commencement of work or presence on board, whichever first happens.

@@ -1,0 +1,3 @@
+# Section 285: In case of wreck of foreign ships, Consul to be deemed agent of owner.
+
+Whenever any articles belonging to or forming part of any foreign ship which has been wrecked on or near the coasts of the colony, or belonging to or forming part of the cargo thereof, are found on or near such coasts, or are brought into any port in the colony, the Consul of the country to which such ship, or in the case of cargo to which the owners of such cargo, may have belonged, or any Consular Officer of such country authorized in that behalf, shall, in the absence of the owner of such ship or articles, and of the master or other agent of the owner, be deemed to be the agent of the owner, so far as relates to the custody and disposal of such articles.

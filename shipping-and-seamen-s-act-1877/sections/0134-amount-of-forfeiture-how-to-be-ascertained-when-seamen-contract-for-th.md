@@ -1,0 +1,3 @@
+# Section 134: Amount of forfeiture, how to be ascertained when seamen contract for the voyage.
+
+Whenever any seaman contracts for wages by the voyage, or by the run, or by the share, and not by the month or other stated period of time, the amount of forfeiture to be incurred under this Act shall be taken to be an amount hearing the same proportion to the whole, wages or share as a calendar month or other the period hereinbefore mentioned in fixing the amount of such forfeiture (as the case may he) hears to the whole time spent in the voyage; and if the whole time spent in the voyage does not exceed the period for which the pay is to be forfeited, the forfeiture shall extend to the whole wages or share.

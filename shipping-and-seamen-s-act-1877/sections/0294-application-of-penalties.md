@@ -1,0 +1,3 @@
+# Section 294: Application of penalties.
+
+Any Court, Justices, or Magistrate, imposing any penalty under this Act for which no specific application is herein provided, may, if it, they, or be thinks fit, direct the whole or any part thereof to be applied in compensating any person for any wrong or damage which he may have sustained by the Act or default in respect of which such penalty is imposed, or to be applied in or towards payment of the expenses of the proceedings; and, subject to such directions or specific application as aforesaid, all penalties recovered in the colony shall be paid into the Public Account, and form part of the consolidated revenue of the colony.

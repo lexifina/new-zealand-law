@@ -1,0 +1,3 @@
+# Section 268: Receiver may appoint a valuer in salvage cases.
+
+Whenever any salvage question arises, the Receiver for the district may, on application from either of the parties, appoint a valuer to value the property in respect to which the salvage claim is made, and shall, when the valuation has been returned to him, give a copy of the valuation to both parties; and any copy of such valuation, purporting to be signed by the valuer and to be attested by the Receiver, shall be received in evidence in any subsequent proceeding; and there shall be paid in respect of such valuation, by the party applying for the same, such fee as the Minister may direct.

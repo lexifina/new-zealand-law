@@ -1,0 +1,3 @@
+# Section 115: Persons not to go on board before the final arrival of ship, without permission.
+
+Every person who, not being in Her Majesty’s service, and not being duly authorized by law for the purpose, goes on board any ship about to arrive at the place of her destination before her actual arrival in dock or at the place of her discharge, without the permission of the master, shall for every such offence incur a penalty not exceeding twenty pounds; and the master or person in charge of such ship may take any such person so going on hoard as aforesaid into custody, and deliver him up forthwith to any constable or peace officer, to be by him taken before a Justice or Justices, and to be dealt with according to the provisions of this Act.

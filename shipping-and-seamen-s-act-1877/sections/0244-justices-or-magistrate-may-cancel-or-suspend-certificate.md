@@ -1,0 +1,4 @@
+# Section 244: Justices or Magistrate may cancel or suspend certificate.
+
+The said Justices or Magistrate may, subject to confirmation by the Governor, cancel or suspend the certificate (whether of competency or service) of any master, mate, or engineer if, upon any investigation made in pursuance of the provisions of this Act, it is found that a shipping casualty has been caused by his wrongful act or default.
+No certificate shall be cancelled or suspended unless the requirements of section two hundred and forty-two have been complied with; and no certificate of any master or mate shall be cancelled or suspended unless at least one Nautical Assessor shall concur in the report of the said Justices or Magistrate, and no certificate of any engineer shall be cancelled or suspended unless at least one Engineering Assessor shall concur in such report.

@@ -1,0 +1,3 @@
+# Section 72: Seamen may sue for wages in a summary manner.
+
+Any seaman or apprentice, or any person duly authorized on his behalf, may sue in a summary manner before a Resident Magistrate or two Justices of the Peace acting in or near to the place at which the service has terminated, or at which the seaman or apprentice has been discharged, or at which any person upon whom the claim is made is or resides, for any amount of wages due to such seaman or apprentice not exceeding fifty pounds over and above the costs of any proceeding for the recovery thereof, so soon as the same becomes payable; and every order made by such Magistrate or Justices in the matter shall be final.
