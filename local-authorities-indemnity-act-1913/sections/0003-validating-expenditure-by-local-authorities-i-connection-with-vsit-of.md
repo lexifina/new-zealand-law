@@ -1,0 +1,3 @@
+# Section 3: Validating expenditure by local authorities i connection with vsit of H.M.S. New Zealand.
+
+All moneys expended or liabilities incurred by any local authority during the financial year ending on the thirty-first day of March, nineteen hundred and fourteen, for the purpose of taking part in the reception, welcome, or entertainment of, or in respect of any presentation to, the officers and crew of His Majesty’s battleship New Zealand, or in paying or refunding any travelling or other personal expenses incurred by any member of a local authority in connection with such reception, welcome, or entertainment, shall be deemed to have been lawfully expended and incurred.
