@@ -1,0 +1,5 @@
+# Section 180: Appointment of new trustees under power to have effect of appointments by Court and like orders may be made as under any law relating to trusts.
+
+### Ib. s. 138.
+
+Where under this Act the committee of the estate under order of the Court shall exercise in the name and on behalf of the lunatic a power of appointing new trustees vested in the lunatic the person or persons who shall after and in consequence of the exercise of the power be the trustee or trustees shall have all the same rights and powers as he or they would have had if the order had also been made by the Court under any law now or hereafter in force relating to trusts or if he or they had been appointed by a decree of the Court in a suit duly instituted and the Court may in any such case where it shall seem to it to be for the lunatic’s benefit and also expedient make any and every such order respecting the land or stock or choses in action subject to the trust as might have been made in the same case under the provisions of any such law as aforesaid on the appointment thereunder of a new trustee or new trustees.

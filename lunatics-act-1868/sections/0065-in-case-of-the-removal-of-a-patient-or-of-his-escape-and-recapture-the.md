@@ -1,0 +1,6 @@
+# Section 65: In case of the removal of a patient or of his escape and recapture the original order for his reception to remain in force.
+
+### 8 and 9 Vict. c. 100 s. 87.
+
+In every case in which any patient shall under any of the powers or provisions of this Act he removed temporarily from the asylum or licensed house for his reception into which an order shall have been given or be transferred from such asylum or licensed house into any other asylum or house and also in every case in which any patient shall escape from any asylum hospital or licensed house and shall be retaken after such escape the certificate or certificates relating to and the original order for the reception of such patient shall respectively remain in force in the same manner as the same would have done if such patient had not been so removed or transferred or had not so escaped and been retaken.
+Provided that notwithstanding anything hereinbefore contained it shall be lawful for any constable to apprehend any patient who shall have escaped as aforesaid and to take such patient before a Resident Magistrate or two Justices of the Peace and to proceed with respect to such patient in the manner provided by section ten of this Act.

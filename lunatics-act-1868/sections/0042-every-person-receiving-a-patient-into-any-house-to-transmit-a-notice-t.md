@@ -1,0 +1,5 @@
+# Section 42: Every person receiving a patient into any house to transmit a notice thereof to the Colonial Secretary.
+
+### 8 and 9 Vict. c. 100 s. 52. 25 and 26 Vict. c. 111 s. 28. Thirteenth Schedule (No. 1). Thirteenth Schedule (No. 2).
+
+The keeper of every licensed house shall within twenty-four hours from the day on which any patient shall have been received into such house transmit to the Colonial Secretary a notice of such admission in the form in the thirteenth Schedule to this Act (No. 1) with a copy of the order and medical certificates or certificate on which such person shall have been received and after two clear days and before the expiration of seven clear days from such admission shall transmit to the Colonial Secretary a statement to be made and signed by such keeper not sooner than two clear days after such admission according to the form in the thirteenth Schedule to this Act (No. 2) and every keeper of any such house who shall neglect to transmit such copy notice certificate or certificates or statement to the Colonial Secretary shall be guilty of a misdemeanor.

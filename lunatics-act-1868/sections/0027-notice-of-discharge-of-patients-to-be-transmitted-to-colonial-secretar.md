@@ -1,0 +1,5 @@
+# Section 27: Notice of discharge of patients to be transmitted to Colonial Secretary.
+
+### 16 and 17 Vict. c. 97 s. 93. Sixteenth Schedule. Seventeenth Schedule.
+
+The clerk of every asylum shall within twenty-four hours after the discharge removal escape or recapture of any patient transmit a written notice of such discharge removal escape or recapture according to the form in the sixteenth Schedule to this Act to the Colonial Secretary and every such clerk shall within twenty-four hours after the death discharge or removal of any patient make and sign an entry thereof in the said Register of Patients and also in a book to be kept for that purpose according to the form and containing the particulars in the seventeenth Schedule to this Act and every such clerk who shall neglect or omit to make such entry as aforesaid or to transmit such notice as aforesaid within the time aforesaid shall forfeit and pay any sum not exceeding ten pounds and every such clerk who shall knowingly and wilfully in such entry untruly set forth any of the particulars required shall be guilty of a misdemeanor.

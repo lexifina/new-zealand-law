@@ -1,0 +1,5 @@
+# Section 82: Jury to be had if Registrar certify that it is expedient.
+
+### 16 and 17 Vict. c. 70 s. 43.
+
+Where the Court under such circumstances as hereinbefore mentioned shall not in its order for inquiry direct the return of a jury but the said Registrar acting in the inquiry or under the commission upon consideration of the evidence before him shall certify to such Court that in his opinion an inquiry before a jury is expedient he shall without further order issue his precept to the Sheriff of the sheriff’s district in which such inquiry shall be held for the return of such jury common or special at such time and place as he shall direct and shall proceed in like manner in all respects and the proceedings thereupon shall be as valid and effectual to all intents and purposes as if the Court had directed the return of a jury in the first instance and upon the issuing of such precept such and the like proceedings shall be had for the return of such jury as are hereinbefore provided for the return of juries by the direction of the Court.

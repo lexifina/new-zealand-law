@@ -1,0 +1,5 @@
+# Section 93: Petitions to traverse may be presented within a limited time.
+
+### 16 and 17 Vict. c. 70 s. 148.
+
+Any person desiring to traverse an inquisition may within three months next after the day of the return of the inquisition present a petition for liberty to traverse the same to the Supreme Court which is hereby required to hear and determine the matter of the petition and shall in its order upon it for a traverse limit a time not exceeding six months from the date of the order within which the person desiring to traverse and all other proper parties are to proceed to trial of the traverse and such Court may by the same or any other order direct the mode of such trial and before whom the same shall be held and may order that the person desiring to traverse not being the person the object of the inquisition shall within the three weeks next after the date of the order give sufficient security to and to the satisfaction of the Registrar for all proper parties proceeding to trial within the time to be limited as aforesaid.

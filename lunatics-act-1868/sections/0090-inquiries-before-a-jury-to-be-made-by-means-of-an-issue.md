@@ -1,0 +1,5 @@
+# Section 90: Inquiries before a jury to be made by means of an issue.
+
+### 25 and 26 Vict. c. 86 s. 4.
+
+Whenever the Supreme Court shall order an inquiry before a jury it may direct an issue to be tried before a Judge of the Supreme Court and the question in such issue shall be whether the alleged insane person is of unsound mind and incapable of managing himself or his affairs and the provisions aforesaid with respect to commissions of lunacy and orders for inquiry by a jury and the trial thereof and the constitution of the jury shall as far as applicable apply to any issue to be directed as aforesaid and the trial thereof and subject thereto such issue and the trial thereof shall be regulated by any law now or hereafter in force relating to the trial of issues directed by the Supreme Court to be tried and the verdict upon any such issue finding the alleged insane person to be of unsound mind and incapable of managing himself or his affairs or on the contrary of sound mind and capable of managing himself or his affairs shall have the same force to all intents and purposes as an inquisition under a commission of lunacy returned into the Supreme Court.

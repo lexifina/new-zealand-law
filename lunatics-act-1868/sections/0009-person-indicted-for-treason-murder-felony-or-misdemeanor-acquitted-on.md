@@ -1,0 +1,5 @@
+# Section 9: Person indicted for treason murder felony or misdemeanor acquitted on the ground of insanity.
+
+### 39 and 40 Geo. III. c. 94 s. 1.
+
+In all cases where it shall be given in evidence upon the trial of any person charged with any treason murder felony or misdemeanor that such person was insane at the time of the commission of such offence and such person shall be acquitted the jury shall be required to find specially whether such person was insane at the time of the commission of such offence and to declare whether such person was acquitted by them on account of such insanity and if they shall find that such person was insane at the time of committing such offence the Court before whom such trial shall be had shall order such person to be kept in strict custody in such asylum gaol or place of confinement and in such manner as to the Court shall seem fit until the Colonial Secretary’s pleasure shall be known and it shall thereupon be lawful for the Colonial Secretary to give such order for the safe custody of such person during his pleasure in such place and in such manner as to the Colonial Secretary shall seem fit.

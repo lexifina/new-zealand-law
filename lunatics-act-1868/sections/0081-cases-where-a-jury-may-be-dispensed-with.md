@@ -1,0 +1,5 @@
+# Section 81: Cases where a jury may be dispensed with.
+
+### 16 and 17 Vict. c. 70 s. 42.
+
+Where the alleged lunatic shall not demand an inquiry before a jury or the Court shall be satisfied by personal examination of him that he is not mentally competent to form and express a wish in that behalf or it shall appear to the Court upon consideration of the evidence adduced before it on the petition for inquiry and of the circumstances of the case so far as they shall be before it to be unnecessary or inexpedient that the inquiry should be before a jury and it accordingly shall not in its order for inquiry direct the return of a jury then the Registrar shall by virtue of his general commission and under such order for inquiry but without a jury personally examine the alleged lunatic and take such evidence upon oath or otherwise and call for such information as he may think fit or the Court may direct in order to ascertain whether or not the alleged lunatic is a lunatic and from what time he has been a lunatic and shall certify his finding thereon.

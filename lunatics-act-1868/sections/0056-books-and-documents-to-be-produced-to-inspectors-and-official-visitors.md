@@ -1,0 +1,5 @@
+# Section 56: Books and documents to be produced to inspectors and official visitors.
+
+### 8 and 9 Vict. c. 100 s. 65.
+
+Upon every visit of any inspector or official visitor to any asylum or licensed house there shall be laid before him by the keeper of such asylum or licensed house a list of all the patients then in such asylum or house distinguishing males from females and specifying such as shall be deemed curable and also the several books by this Act required to be kept and also all orders and certificates relating to patients admitted since the last visitation of any inspector or official visitor and also in the case of a licensed house the license then in force for such house and also such other orders certificates documents and papers relating to any of the patients at any time received into such asylum or licensed house as the inspector or official visitor shall from time to time require to be produced to him or them and the said inspector or official visitor shall sign the said books as having been produced to him.

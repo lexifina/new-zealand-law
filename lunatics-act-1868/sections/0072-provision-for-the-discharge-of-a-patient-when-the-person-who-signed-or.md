@@ -1,0 +1,5 @@
+# Section 72: Provision for the discharge of a patient when the person who signed order for his reception is incapable.
+
+### Ib. s. 73 and 25 and 26 Vict. c. 111 s. 43.
+
+If the person who shall have signed the order on which any patient shall have been received into any asylum hospital or licensed house be incapable by reason of insanity or absence from New Zealand or otherwise of giving an order for the discharge of such patient or if such person be dead then and in any of such cases the husband or wife of such patient or if there be no husband or wife the father of such patient or if there be no father the mother of such patient or if there be no mother then any one of the nearest of kin for the time being of such patient or the person who made the last payment on account of such patient or in default of any of the persons aforesaid the Colonial Secretary may by any writing under his or her hand countersigned by the Colonial Secretary give such direction as aforesaid for the discharge of such patient and thereupon such patient shall be forthwith discharged.

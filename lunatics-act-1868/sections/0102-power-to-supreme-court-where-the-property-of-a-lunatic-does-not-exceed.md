@@ -1,0 +1,5 @@
+# Section 102: Power to Supreme Court where the property of a lunatic does not exceed £1000 in value or £100 per annum to apply it for his benefit in a summary manner without inquisition.
+
+### 25 and 26 Vict. c. 86 s. 12.
+
+Where by the report of the Registrar of the Supreme Court or by affidavit or otherwise in the course of any proceedings in the Supreme Court it shall be established to the satisfaction of such Court that any person other than a lunatic patient is a lunatic and that his property does not exceed one thousand pounds in value or that the income thereof does not exceed one hundred pounds per annum the Court may without directing any inquiry under a commission of lunacy make such order as it may consider expedient for the purpose of rendering the property of such person or the income thereof available for the payment of his debts for his maintenance or benefit or for carrying on his trade or business Provided nevertheless that the alleged lunatic shall have such personal notice of the application for such order as aforesaid as the Judges of the Supreme Court shall by general order to be made as hereinafter mentioned direct.

@@ -1,0 +1,5 @@
+# Section 2: Repeal of existing Acts.
+
+### 16 and 17 Vict. c. 70 s. 1. First Schedule.
+
+The several enactments mentioned in the first Schedule to this Act to the extent to which the same are in and by the said Schedule expressed to be repealed shall be and the same are hereby repealed but so that no proceedings or acts or things done under the said enactments or any of them before or at the commencement of this Act shall be invalidated or affected by the repeal aforesaid and all proceedings respecting the person or estate of any person before the commencement of this Act found by inquisition idiot lunatic or of unsound mind and incapable of managing himself or his affairs and all proceedings for the purpose of procuring such a finding shall be carried on as far as may be practicable according to the provisions of this Act and subject thereto according to the provisions of the said enactments or any of them which shall for that purpose be deemed to continue in force notwithstanding the repeal aforesaid or in case of doubt as to the mode of procedure in such of the modes aforesaid as a Judge of the Supreme Court shall direct.

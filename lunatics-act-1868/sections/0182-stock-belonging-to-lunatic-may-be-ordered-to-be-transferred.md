@@ -1,0 +1,5 @@
+# Section 182: Stock belonging to lunatic may be ordered to be transferred.
+
+### Ib. s. 140.
+
+Where any stock shall be standing in the name of or shall be vested in a lunatic beneficially entitled thereto or shall be standing in the name of or vested in a committee of the estate of a lunatic in trust for the lunatic or as part of his property and the committee shall die intestate or himself become lunatic or be out of the jurisdiction of or not amenable to the process of the Court or it shall be uncertain whether the committee be living or dead or he shall neglect or refuse to transfer the stock and to receive and pay over the dividends thereof to a new committee or as he shall direct for the space of fourteen days next after a request in writing for that purpose made by a new committee then the Court may order some fit person to transfer the stock to or into the name of a new committee or otherwise and also to receive and pay over the dividends thereof or such sum or sums of money and in such manner as the Court may order.

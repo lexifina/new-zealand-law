@@ -1,0 +1,5 @@
+# Section 45: Notices to be given in case of the escape of any patient and of his being brought back.
+
+### 8 and 9 Vict. c. 100 s. 53.
+
+Whenever any patient shall escape from any licensed house the keeper of such house shall within twenty-four hours next after such escape transmit a written notice thereof to the Colonial Secretary and such notice shall state the christian and surname of the patient who shall have so escaped and his then state of mind and also the circumstances connected with such escape and if such patient shall be brought back to such house such keeper shall within twenty-four hours next after such person shall be so brought back transmit a written notice thereof to the Colonial Secretary and such notice shall state when such person was so brought back and the circumstances connected with his bringing back and whether with or without a fresh order and certificates or certificate and every keeper omitting to transmit such notice whether of escape or return shall for every such omission forfeit a sum not exceeding ten pounds.

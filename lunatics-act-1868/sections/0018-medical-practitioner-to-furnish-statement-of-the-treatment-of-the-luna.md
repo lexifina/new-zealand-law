@@ -1,0 +1,3 @@
+# Section 18: Medical practitioner to furnish statement of the treatment of the lunatic previous to his reception into the asylum &c.
+
+Every medical practitioner signing any certificate under or for the purposes of the fourteenth section of this Act for the reception of a patient into an asylum hospital or licensed house shall make and sign a statement in writing of the previous treatment of the patient to whom such certificate shall relate so far as the same shall be known to such practitioner and such statement shall be delivered to the person receiving the patient into an asylum hospital or licensed house.

@@ -1,0 +1,5 @@
+# Section 52: Inspectors and deputy-inspectors of asylums and licensed houses to be appointed.
+
+### Inspector to be paid salary.
+
+It shall be lawful for the Governor from time to time to appoint inspectors and deputy-inspectors of asylums hospitals and licensed houses in New Zealand and to assign to each inspector a district and also one or more official visitors of particular asylums hospitals and licensed houses in New Zealand all of whom shall be Justices of the Peace and such inspectors or official visitors from time to time to remove and such inspectors shall be paid a salary out of such moneys as shall be appropriated for the purpose by the General Assembly Provided that no such inspector shall during the continuance of his office himself carry on in New Zealand or be the partner assistant father son or brother of any person carrying on in New Zealand the profession or business of a physician surgeon or apothecary and any inspector who shall violate this enactment shall be guilty of a misdemeanor.
