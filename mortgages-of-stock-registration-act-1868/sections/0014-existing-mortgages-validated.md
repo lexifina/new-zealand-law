@@ -1,0 +1,3 @@
+# Section 14: Existing mortgages validated.
+
+All mortgages of stock made before the coming into operation of this Act and which if this Act had been in force could have been registered pursuant to the provisions thereof may be registered as aforesaid within sixty days after this Act shall come into operation and shall so far as regards any stock comprised therein thereafter be deemed to all intents and purposes to have been made and registered according to the provisions of this Act but such registration as last aforesaid shall be without prejudice to any rights of priority existing at the time of such registration.

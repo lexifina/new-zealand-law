@@ -1,0 +1,3 @@
+# Section 7: Security for further advances.
+
+In any mortgage to be granted under the provisions of this Act it shall be lawful for the parties thereto to provide therein that the same shall extend to and be a security for further advances beyond the advance or loan forming the *bonâ fide* consideration of such mortgage (to an extent not exceeding one-half of such original advance or loan) and the protection given by the provisions of this Act shall extend to such further advances notwithstanding that the same shall have been made within sixty days before any such act of bankruptcy as aforesaid.
