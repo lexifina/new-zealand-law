@@ -20,7 +20,7 @@
 - [Section 14: Provision for the payment of a lump sum in satisfaction of the annual payment of fourths to the Taranaki Harbour Board](sections/0014-provision-for-the-payment-of-a-lump-sum-in-satisfaction-of-the-annual.md)
 - [Section 15: Validating the vesting of certain reserves in the Tauranga Borough Council](sections/0015-validating-the-vesting-of-certain-reserves-in-the-tauranga-borough-cou.md)
 - [Section 16: Authorising the Parakai Domain Board to purchase and operate a tea kiosk and camp store and to borrow money for that purpose](sections/0016-authorising-the-parakai-domain-board-to-purchase-and-operate-a-tea-kio.md)
-- [Section 17: Amending the Canterbury Provincial Buildings Vesting Act 1928](sections/0017-amending-the-canterbury-provincial-buildings-vesting-act-1928.md)
+- [Section 17: Amending the Canterbury Provincial Buildings Vesting Act 1928](sections/0017-amending-the-canterbury-provincial-buildings-vesting-act-1928.md) *(repealed)*
 - [Section 18: Cancelling the vesting in the Taranaki Harbour Board of certain endowment land and declaring the land to be vested in Her Majesty as an addition to the Corbett Park Domain](sections/0018-cancelling-the-vesting-in-the-taranaki-harbour-board-of-certain-endowm.md)
 - [Section 19: Authorising the Governor-General to proclaim certain land in the Towns of Collingwood and Milnthorpe, and in the Pakawau and Waitapu Survey Districts in Golden Bay County to be Crown Land](sections/0019-authorising-the-governor-general-to-proclaim-certain-land-in-the-towns.md)
 - [Section 20: Authorising the Minister of Lands to declare certain land held by the Corporation of the Borough of Oamaru to be endowment land](sections/0020-authorising-the-minister-of-lands-to-declare-certain-land-held-by-the.md)
