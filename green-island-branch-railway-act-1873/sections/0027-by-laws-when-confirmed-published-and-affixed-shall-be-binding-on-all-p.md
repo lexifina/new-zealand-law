@@ -1,0 +1,3 @@
+# Section 27: By-laws, when confirmed published and affixed, shall be binding on all parties.
+
+Such by-laws, when so confirmed published and affixed, shall be binding upon and be observed by all parties, and shall be sufficient to justify all persons acting under the same; and for proof of the publication of any such by-laws, it shall be sufficient to prove that a printed paper or painted board containing a copy of such by-laws was affixed and continued in manner by this Act directed, and in case of its being afterwards displaced or damaged, then that such paper or board was replaced as soon as conveniently might be.

@@ -1,0 +1,3 @@
+# Section 33: Contracts not to affect persons not parties thereto.
+
+Provided always that no such contract as aforesaid shall in any manner affect alter increase or diminish any of the tolls which the said Governor, Superintendent, or other persons parties to such contracts shall for the time being be respectively authorized and entitled to demand or receive from any person, but that all such persons shall, notwithstanding any such contract, be entitled to the use and benefit of any of the said railways upon the same terms and conditions and on payment of the same tolls as they would have been in case no such contract had been entered into.
