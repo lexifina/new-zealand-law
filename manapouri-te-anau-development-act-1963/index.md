@@ -7,7 +7,8 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Validating agreement](sections/0003-validating-agreement.md)
-- [Section 4: Authorising Minister to construct and use works](sections/0004-authorising-minister-to-construct-and-use-works.md)
+- [Section 4: Authorising corporation to construct and use works](sections/0004-authorising-corporation-to-construct-and-use-works.md)
+- [Section 4A: Operating guidelines for levels of Lakes Manapouri and Te Anau](sections/0004a-operating-guidelines-for-levels-of-lakes-manapouri-and-te-anau.md)
 - [Section 5: Preservation of natural scenery and fishery](sections/0005-preservation-of-natural-scenery-and-fishery.md)
 - [Section 6: Special Act](sections/0006-special-act.md)
 - [Section 7: Restrictions on mining rights](sections/0007-restrictions-on-mining-rights.md)
@@ -16,5 +17,4 @@
 
 ### Schedules
 
-- [SCHEDULE TO THE ACT: Agreement Dated 15 August 1963](schedules/schedule-to-the-act-agreement-dated-15-august-1963.md)
-- [SCHEDULE TO THE AGREEMENT](schedules/schedule-to-the-agreement.md)
+- [Schedule : Agreement dated 15 August 1963](schedules/9999-agreement-dated-15-august-1963.md)
