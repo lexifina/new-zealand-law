@@ -1,0 +1,52 @@
+# Friendly Societies Act 1877
+
+- Act 1877 No 10
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Commencement of Act.](sections/0002-commencement-of-act.md)
+- [Section 3: Definitions.](sections/0003-definitions.md)
+- [Section 4: Repeal of Acts in First Schedule.](sections/0004-repeal-of-acts-in-first-schedule.md)
+- [Section 5: As to existing societies.](sections/0005-as-to-existing-societies.md)
+- [Section 6: Societies with deposited rules.](sections/0006-societies-with-deposited-rules.md)
+- [Section 7: Classes of societies.](sections/0007-classes-of-societies.md)
+- [Section 8: Limited application of Act.](sections/0008-limited-application-of-act.md)
+- [Section 9: Registry Office.](sections/0009-registry-office.md)
+- [Section 10: Registry of societies.](sections/0010-registry-of-societies.md)
+- [Section 11: Cancelling and suspension of registry.](sections/0011-cancelling-and-suspension-of-registry.md)
+- [Section 12: Rules and amendments.](sections/0012-rules-and-amendments.md)
+- [Section 13: Duties and obligations of societies.](sections/0013-duties-and-obligations-of-societies.md)
+- [Section 14: Privileges of societies.](sections/0014-privileges-of-societies.md)
+- [Section 15: Property and funds of societies.](sections/0015-property-and-funds-of-societies.md)
+- [Section 16: Loans to members.](sections/0016-loans-to-members.md)
+- [Section 17: Accumulating surplus of contributione for member’s use.](sections/0017-accumulating-surplus-of-contributione-for-members-use.md)
+- [Section 18: Officers in receipt or charge of money.](sections/0018-officers-in-receipt-or-charge-of-money.md)
+- [Section 19: Legal proceedings.](sections/0019-legal-proceedings.md)
+- [Section 20: Disputes.](sections/0020-disputes.md)
+- [Section 21: Special powers of Registrar to be exercised on application from members.](sections/0021-special-powers-of-registrar-to-be-exercised-on-application-from-member.md)
+- [Section 22: Special resolutions, and proceedings which may be taken thereon.](sections/0022-special-resolutions-and-proceedings-which-may-be-taken-thereon.md)
+- [Section 23: Conversion of registered societies into branches.](sections/0023-conversion-of-registered-societies-into-branches.md)
+- [Section 24: Registered societies or branches may contribute to funds of other societies.](sections/0024-registered-societies-or-branches-may-contribute-to-funds-of-other-soci.md)
+- [Section 25: Form of acknowledgment of registry of branches.](sections/0025-form-of-acknowledgment-of-registry-of-branches.md)
+- [Section 26: Dissolution of societies.](sections/0026-dissolution-of-societies.md)
+- [Section 27: Militiamen and Volunteers not to lose benefits.](sections/0027-militiamen-and-volunteers-not-to-lose-benefits.md)
+- [Section 28: Limitations of benefits.](sections/0028-limitations-of-benefits.md)
+- [Section 29: Payments on death of children.](sections/0029-payments-on-death-of-children.md)
+- [Section 30: Societies with branches.](sections/0030-societies-with-branches.md)
+- [Section 31: Societies receiving contributions by collectors.](sections/0031-societies-receiving-contributions-by-collectors.md)
+- [Section 32: As to cattle insurance and certain other societies.](sections/0032-as-to-cattle-insurance-and-certain-other-societies.md)
+- [Section 33: Penalties.](sections/0033-penalties.md)
+- [Section 34: Summary procedure.](sections/0034-summary-procedure.md)
+- [Section 35: Procedure on application to Resident Magistrate’s Court.](sections/0035-procedure-on-application-to-resident-magistrates-court.md)
+- [Section 36: Public Auditors.](sections/0036-public-auditors.md)
+- [Section 37: Fees.](sections/0037-fees.md)
+- [Section 38: Payment of salaries and expenses.](sections/0038-payment-of-salaries-and-expenses.md)
+- [Section 39: Regulations to be made for carrying out the Act.](sections/0039-regulations-to-be-made-for-carrying-out-the-act.md)
+- [Section 40: Evidence of documents.](sections/0040-evidence-of-documents.md)
+
+### Schedules
+
+- [Schedule I: Acts and Enactments Repealed](schedules/i-acts-and-enactments-repealed.md)
+- [Schedule II: Matters to be Provided for by the Rules of Societies Registered Under this Act](schedules/ii-matters-to-be-provided-for-by-the-rules-of-societies-registered-under.md)
+- [Schedule III](schedules/iii.md)
