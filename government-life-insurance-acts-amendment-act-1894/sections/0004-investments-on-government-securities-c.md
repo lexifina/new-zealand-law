@@ -1,0 +1,4 @@
+# Section 4: Investments on Government securities, &c.
+
+Not more than one-fourth of the moneys standing at the credit of the Government Insurance Account from time to time shall be invested in accordance with the said Acts in securities of the Government of New Zealand, or upon loans to the local authority of any county, borough, road district, town district, river district, water-supply district, or drainage district in New Zealand in respect of securities made and issued by any such local authority under authority of any Act of the General Assembly, and which arc secured on or by special rate on property, or partly on or by special rate and partly in some other manner:
+Provided that every loan so made to a local authority shall be assented to by the Board and approved by the Governor in Council.
