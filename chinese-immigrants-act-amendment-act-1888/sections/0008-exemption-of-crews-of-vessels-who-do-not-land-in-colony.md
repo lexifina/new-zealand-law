@@ -1,0 +1,3 @@
+# Section 8: Exemption of crews of vessels who do not land in colony.
+
+The penalties and restrictions imposed by the said Act as amended by this Act shall not nor shall any of them be held to be applicable in the case of any Chinese being one of the crew of any vessel arriving in any port in New Zealand, and no such Chinese being one of such crew shall be discharged and landed from such vessel within the colony, or shall at any time go on shore, except in the performance of his duties in connection with such vessel, and every such Chinese so discharged and landed shall be liable to a penalty of twenty pounds.
