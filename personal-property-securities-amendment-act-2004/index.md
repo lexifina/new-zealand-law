@@ -1,0 +1,35 @@
+# Personal Property Securities Amendment Act 2004
+
+- Act 2004 No 30
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: How Act arranged](sections/0003-how-act-arranged.md)
+- [Section 4: Part 5 (when buyers or lessees of goods take goods free of unperfected security interests)](sections/0004-part-5-when-buyers-or-lessees-of-goods-take-goods-free-of-unperfected.md)
+- [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 6: New section 17A inserted](sections/0006-new-section-17a-inserted.md)
+- [Section 7: Meaning of knowledge](sections/0007-meaning-of-knowledge.md)
+- [Section 8: When Act does not apply](sections/0008-when-act-does-not-apply.md)
+- [Section 9: Rights or duties that apply to be exercised in good faith and in commercially reasonable manner](sections/0009-rights-or-duties-that-apply-to-be-exercised-in-good-faith-and-in-comme.md)
+- [Section 10: Temporary perfection of security interest in collateral moved to New Zealand in other cases](sections/0010-temporary-perfection-of-security-interest-in-collateral-moved-to-new-z.md)
+- [Section 11: Temporary perfection of security interest in negotiable instrument or investment security returned to debtor](sections/0011-temporary-perfection-of-security-interest-in-negotiable-instrument-or.md)
+- [Section 12: Perfection where goods in hands of bailee](sections/0012-perfection-where-goods-in-hands-of-bailee.md)
+- [Section 13: Heading to Part 5 amended](sections/0013-heading-to-part-5-amended.md)
+- [Section 14: Secured party subrogated to rights of dealer against buyer or lessee](sections/0014-secured-party-subrogated-to-rights-of-dealer-against-buyer-or-lessee.md)
+- [Section 15: New section 75A inserted](sections/0015-new-section-75a-inserted.md)
+- [Section 16: Lien has priority over perfected security interest relating to same goods](sections/0016-lien-has-priority-over-perfected-security-interest-relating-to-same-go.md)
+- [Section 17: Priority of interests on assignment of account receivable or chattel paper](sections/0017-priority-of-interests-on-assignment-of-account-receivable-or-chattel-p.md)
+- [Section 18: Execution creditor has priority over unperfected security interest](sections/0018-execution-creditor-has-priority-over-unperfected-security-interest.md)
+- [Section 19: Contents of register](sections/0019-contents-of-register.md)
+- [Section 20: Data required to register financing statement](sections/0020-data-required-to-register-financing-statement.md)
+- [Section 21: When secured party to notify debtor about registration of financing statement](sections/0021-when-secured-party-to-notify-debtor-about-registration-of-financing-st.md)
+- [Section 22: New section 169A inserted](sections/0022-new-section-169a-inserted.md)
+- [Section 23: New heading and sections 170 and 170A substituted](sections/0023-new-heading-and-sections-170-and-170a-substituted.md)
+- [Section 24: Search criteria](sections/0024-search-criteria.md)
+- [Section 25: Search purposes, etc](sections/0025-search-purposes-etc.md)
+- [Section 26: Secured party to provide certain information relating to security interest](sections/0026-secured-party-to-provide-certain-information-relating-to-security-inte.md)
+- [Section 27: Certain other prior security interests deemed to be perfected during transitional period](sections/0027-certain-other-prior-security-interests-deemed-to-be-perfected-during-t.md)
+- [Section 28: Consequences of not perfecting certain security interests](sections/0028-consequences-of-not-perfecting-certain-security-interests.md)
+- [Section 29: Time of registration of certain prior security interests](sections/0029-time-of-registration-of-certain-prior-security-interests.md)
