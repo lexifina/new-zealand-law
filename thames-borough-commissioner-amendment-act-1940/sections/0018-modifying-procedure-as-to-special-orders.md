@@ -1,0 +1,3 @@
+# Section 18: Modifying procedure as to special orders.
+
+Section six of the principal Act is hereby amended by omitting from subsection three the words Public notice of such special entry and of the place and date fixed for its confirmation shall be given once in each full week intervening between the making of the two entries, and substituting the words Public notice of the purport of every such special entry and of the place and date fixed for its confirmation shall be given twice during the period of twenty-eight days immediately preceding that date, with an interval of not less than fourteen days between the two notifications.

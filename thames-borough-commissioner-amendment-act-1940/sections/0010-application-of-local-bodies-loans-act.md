@@ -1,0 +1,3 @@
+# Section 10: Application of Local Bodies’ Loans Act.
+
+Subject to the provisions of this Act and of any Order in Council issued under the last preceding section, the provisions of the Local Bodies’ Loans Act, 1926 (except sections ninety-four, ninety-five, ninety-eight, one hundred and one, one hundred and two, one hundred and three, one hundred and four, one hundred and five, one hundred and seven, one hundred and fourteen, and one hundred and fifteen thereof), shall, so far as applicable and with all necessary modifications, apply with respect to such conversion and to all new debentures issued for the purposes of such conversion in the same manner as if the new debentures were issued under Part V of the said Act.
