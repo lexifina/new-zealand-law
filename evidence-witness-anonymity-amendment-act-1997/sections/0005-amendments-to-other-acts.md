@@ -1,0 +1,3 @@
+# Section 5: Amendments to other Acts
+
+The Acts specified in the Schedule are amended in the manner indicated in that schedule.
