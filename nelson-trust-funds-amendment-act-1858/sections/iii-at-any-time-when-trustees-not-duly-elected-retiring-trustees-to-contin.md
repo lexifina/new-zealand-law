@@ -1,0 +1,3 @@
+# Section III: At any time when Trustees not duly elected, retiring Trustees to continue in office.
+
+In the event of no valid election of Trustees being made on any of the days hereby appointed, the Trustees, who would otherwise retire shall continue to administer the affairs of the Trust, and to exercise all the powers and discretions vested in the Trustees of the Nelson Trust Funds until their successors are duly elected on the next or some subsequent triennial day of election, and, in the meantime, all acts done by them in such administration or in exercise of such powers and discretions, shall be valid and effectual.

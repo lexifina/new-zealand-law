@@ -1,0 +1,3 @@
+# Section I: Trustees to be elected on 1st January, 1859, and at succeeding intervals of 3 years.
+
+On the first day of January, 1859, and thenceforward on the same day in every third year, (unless such day shall fall upon a Sunday, in which case the election shall take place on the Monday next following,) seven of the Electors, duly qualified and registered under the provisions of the recited Act, shall be elected Trustees of the Nelson Trust Funds, for the purposes of the recited Act, to continue in office for the period of three years next ensuing such election, and the present or any other retiring Trustees (or any one of them) who shall be duly qualified and registered shall, respectively, be eligible for re-election.

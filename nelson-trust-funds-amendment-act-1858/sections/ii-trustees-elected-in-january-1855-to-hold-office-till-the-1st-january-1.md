@@ -1,0 +1,3 @@
+# Section II: Trustees elected in January, 1855, to hold office till the 1st January, 1859.
+
+The Trustees elected in January, 1855, shall be deemed and taken for all purposes whatsoever to have been duly elected Trustees of the said Trust Funds for the term of four years instead of three years (as provided by the said recited Act) and shall continue to hold office accordingly, until their successors are elected under the provisions of this Act; and all acts done or to be done by them as such Trustees shall be as valid and effectual as if done within the term of three years for which they were elected.
