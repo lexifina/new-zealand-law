@@ -1,0 +1,3 @@
+# Section 5: Application of Act to Tokelau
+
+This Act shall be in force in Tokelau.
