@@ -1,0 +1,3 @@
+# Section 51: Native Trustee may accept chattel security or assignment of rent by way of collateral security.
+
+The Native Trustee is hereby authorized to take any sub mortgage, assignment of rent or purchase-money, chattel security, promissory note, or bill of exchange, whether by way of collateral security for moneys invested or to be invested by him in any of the classes of security enumerated in section forty-seven hereof and interest on such moneys, or by way of security for further advances and interest thereon, and may exercise all the powers, authorities, and remedies conferred thereby on the grantee, mortgagee, sub-mortgagee, payee, or other person entitled to repayment, as the case may be.

@@ -1,0 +1,3 @@
+# Section 38: Transfer from Public Trustee to Native Trustee of rights and liabilities under contracts.
+
+All contracts and engagements entered into and liabilities incurred with respect to any Native reserve by the Public Trustee which, by virtue of section twenty-two of the Native Trustees Act, 1920, were deemed to be transferred to and to have devolved upon the Native Trustee at the commencement of that Act, shall, in so far as the same are subsisting at the passing of this Act, continue to be contracts, engagements, and liabilities of the Native Trustee, and the Public Trustee shall not be liable in respect thereof.
