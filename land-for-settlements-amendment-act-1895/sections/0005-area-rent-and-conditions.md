@@ -1,0 +1,3 @@
+# Section 5: Area, rent, and conditions.
+
+Upon all the foregoing conditions being complied with, such person shall be entitled to a lease in perpetuity of the area so selected, or of such less area as may be agreed on between him and the Land Board, at a yearly rental at the rate of five pounds per centum on the capital value of the land (including therein all buildings and improvements), subject to the conditions of the Land Act relating to leases in perpetuity, except in so far as such conditions are modified by this Act, and subject also to such conditions as to cultivation of land, and insurance, maintenance, and repair of buildings and otherwise, as the Governor prescribes.

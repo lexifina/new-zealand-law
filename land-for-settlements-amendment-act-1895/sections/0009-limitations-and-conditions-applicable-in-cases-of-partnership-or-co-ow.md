@@ -1,0 +1,3 @@
+# Section 9: Limitations and conditions applicable in cases of partnership or co-ownership.
+
+In any case where land is taken compulsorily from two persons who, for a period of two years next prior to any direction by the Minister for negotiation under section four of the principal Act, have been carrying on business on such land as farmers in copartnership, each partner, whose undivided share of such land exceeds the prescribed maximum, shall have the right to retain any area not exceeding the prescribed maximum in the same manner and subject to the same conditions as if such share had been owned by him in severalty.
