@@ -1,0 +1,17 @@
+# Section 3: Application of Act to exclusive economic zone
+
+- **((1))** Nothing in this Act shall be construed—
+
+  - **((a))** To require the licensing or registration or obtaining of a permit or of any consent by a foreign fishing craft for the purpose of fishing within the exclusive economic zone of New Zealand; or
+
+  - **((b))** To authorise the making of any regulations in derogation of the provisions of the Territorial Sea and Exclusive Economic Zone Act 1977, or of any regulations made under that Act, relating to fishing within the exclusive economic zone; or
+
+  - **((c))** To authorise the boarding, search, seizure, taking of possession, detention, or forfeiture under this Act of any such foreign fishing craft, or of any equipment or fish on board the craft, or the arrest of any crew member of such craft, in respect of any offence relating to fishing within the exclusive economic zone; or
+
+  - **((d))** To authorise the imposition of a term of imprisonment on any crew member of any such foreign fishing craft in respect of any such offence.
+
+- **((2))** Nothing in Part III or section 62 of this Act shall apply to fishing by foreign fishing craft within the exclusive economic zone.
+
+- **((3))** Where, but for the provisions of subsection (1) of this section, a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on summary conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
+
+- **((4))** Any offence against this Act that is committed within the exclusive economic zone of New Zealand shall be deemed to have been committed in New Zealand.
