@@ -1,0 +1,3 @@
+# Section IX: Conveyance may be made by Registrar to Mortgagee.
+
+In the event of the Mortgagee being declared the purchaser, the Registrar or Deputy Registrar who shall have conducted the sale shall, on behalf of the Mortgagor and in his name, execute such deed or instrument for conveying or causing the same to be conveyed as would in the case of an ordinary sale be required to be executed by the Mortgagor, and which deed or instrument shall be as valid and effectual as a conveyance or transfer of the same land and hereditaments would have been if made by the Mortgagee to a competent *bonâ fide* purchaser.

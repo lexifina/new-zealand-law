@@ -1,0 +1,5 @@
+# Section XI: Effect of Deeds executed before issue of Crown Grants.
+
+And whereas delay frequently takes place after the sale of Crown Lands before the Grants of the same are issued to the purchasers thereof, and between the times of such sales and the dates of such Grants, conveyances and other dispositions of the said land are made:
+And whereas to prevent loss and inconvenience to grantees and persons claiming through them it is expedient to vest the legal estate in manner hereinafter mentioned:
+Be it therefore enacted that all Deeds heretofore or hereafter to be executed by Grantees of Crown Lands their heirs and assigns after the purchases of such Lands have been or shall be made, but before the date of the Crown Grants by which the same have been or shall be subsequently granted, shall (for the purpose of completing the Titles of parties to such Deeds, but for no other purpose) be deemed to have the same force and effect as though the Crown Grants respectively in which such Lands are comprised had been or shall be executed immediately upon the payment of the purchase money for the same.

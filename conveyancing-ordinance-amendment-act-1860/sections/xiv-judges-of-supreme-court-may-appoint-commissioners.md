@@ -1,0 +1,3 @@
+# Section XIV: Judges of Supreme Court may appoint Commissioners.
+
+All the Acts, powers, and duties with respect to the appointment of persons to be Commissioners for taking the acknowledgments by married women of deeds executed by them under the said Act to be done by or given to or imposed upon the Chief Justice of Her Majesty’s Court of Common Pleas at Westminster, or by to or upon any Judge of the said Court, may be done, exercised, and performed by any Judge of the Supreme Court of New Zealand within his judicial district, as fully and effectually, to all intents and purposes, as such Acts, powers, and duties may be done, exercised, and performed in England by the Chief Justice and other Judges of the said Common Pleas, or any of them.

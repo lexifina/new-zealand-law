@@ -1,0 +1,5 @@
+# Section XIII: Acknowledgments of married women taken under Fines and Recoveries’ Act to be valid.
+
+And whereas doubts have arisen as to the authority for the appointment of certain persons who have heretofore acted as Commissioners for taking acknowledgments of married women, under the Act of the Imperial Parliament passed in the session held in the third and fourth years of the reign of His late Majesty King William the Fourth, intituled "An Act for the Abolition of Fines and Recoveries, and for the substitution of more simple modes of Assurance," and as to the validity of Acts done by them under the said Act, and it is expedient to remove such doubts and to make provision for the future taking of acknowledgments by married women of deeds executed by them.
+
+Be it further enacted, that all acts and things done by any person so acting as Commissioner as aforesaid, purporting to be done by the authority of or in pursuance of the said Act of the Imperial Parliament, shall be deemed as good and valid and effectual as though the person having done the same had been duly appointed.
