@@ -1,0 +1,3 @@
+# Section IV: Apprehension of offenders.
+
+After the passing of this Act if any person shall be within the Colony of New Zealand who shall be charged with having committed any offence such as is hereinbefore mentioned within any other of the Australasian Colonies it shall be lawful for any Justice of the Peace to issue his Warrant for the apprehension of such supposed offender in the same manner and upon the like grounds as if the offence was charged to have been committed within the ordinary jurisdiction of such Justice and thereupon it shall be lawful for all Peace Officers and they are hereby required to execute such Warrant by apprehending the person against whom it is directed and to convey him before the same or any other Justice.
