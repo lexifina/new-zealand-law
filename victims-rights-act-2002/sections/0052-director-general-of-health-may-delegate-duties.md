@@ -1,0 +1,27 @@
+# Section 52: Director-General of Health may delegate duties
+
+- **((1))** The Director-General of Health may delegate any of his or her duties under sections 33(3), and 37 to 39 to any person who—
+
+  - **((a))** holds the office of Director or Deputy Director of Mental Health, pursuant to section 91 of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+
+  - **((b))** is a Director of Area Mental Health Services appointed under section 92 of that Act.
+
+- **((2))** The delegation—
+
+  - **((a))** must be in writing and signed by the Director-General:
+
+  - **((b))** must specify the duties delegated, and the person or persons to whom they are delegated (the *delegates*):
+
+  - **((c))** does not prevent the Director-General from performing the duties delegated, or affect his or her responsibility for actions of the delegates:
+
+  - **((d))** is revocable at will by written notice to the delegates:
+
+  - **((e))** may be made subject to any terms and conditions stated in it the Director-General thinks fit:
+
+  - **((f))** may permit some or all of the delegates to delegate further the duties delegated, subject to any terms and conditions stated in it the Director-General thinks fit.
+
+- **((3))** A delegate—
+
+  - **((a))** may perform the duties delegated in the same manner and with the same effect as if they had been conferred or imposed on the delegate directly by this Act; but
+
+  - **((b))** must perform them (and may further delegate them to the extent that the delegation permits) only in accordance with any terms and conditions stated in the delegation.

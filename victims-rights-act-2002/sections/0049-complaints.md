@@ -1,0 +1,17 @@
+# Section 49: Complaints
+
+- **((1))** This section applies if a victim or person considers—
+
+  - **((a))** that he or she is entitled to be accorded a right under any of sections 11 to 21, 28 to 48, and 51 (in this section and section 50 called the *specified provisions);* and
+
+  - **((b))** that he or she has not been accorded the right.
+
+- **((2))** The victim or person may complain to—
+
+  - **((a))** the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right:
+
+  - **((b))** an Ombudsman, in accordance with the Ombudsmen Act 1975, if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, may be the subject of a complaint under that Act:
+
+  - **((c))** the Police Complaints Authority, in accordance with the Police Complaints Authority Act 1988, if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a member of the police:
+
+  - **((d))** the Privacy Commissioner, in accordance with the Privacy Act 1993, if the matter involves, or may involve, an action that is, or appears to be, an interference with the privacy of the victim or person.
