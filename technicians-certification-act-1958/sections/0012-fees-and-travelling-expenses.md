@@ -1,0 +1,3 @@
+# Section 12: Fees and travelling expenses
+
+There shall be paid to the members of the Authority or of any Executive Committee, and to any person co-opted to advise or assist the Authority or any Executive Committee, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the members of the Authority or of any Executive Committee and any persons so co-opted to advise or assist the Authority or any Executive Committee were members of a statutory Board within the meaning of that Act.
