@@ -1,0 +1,15 @@
+# Section 19: Licenses.
+
+- **((1.))** It shall be lawful for the Board to issue licenses—
+
+  - **((a.))** To win and remove stone, gravel, or similar substances; and
+
+  - **((b.))** To construct and use tramways or roads for the removal of any such stone, gravel, or similar substances.
+
+- **((2.))** The Board may from time to time make by-laws prescribing—
+
+  - **((a.))** The form of such licenses;
+
+  - **((b.))** The conditions under which such licenses shall be issued; and
+
+  - **((c.))** The fees payable on any such license.
