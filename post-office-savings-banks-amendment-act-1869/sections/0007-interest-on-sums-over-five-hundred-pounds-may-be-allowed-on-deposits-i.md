@@ -1,0 +1,3 @@
+# Section 7: Interest on sums over five hundred pounds may be allowed on deposits in Savings Banks by Friendly Societies &c.
+
+Notwithstanding anything in The Post Office Savings Bank Act 1867 interest may be allowed to legally constituted Friendly Societies Charitable and Provident Societies and Savings Banks in the manner prescribed by the said Act on sums exceeding five hundred pounds deposited in Post Office Savings Banks and all rules and regulations heretofore made purporting to authorize the allowance of such interest shall be deemed to be and to have been from the making thereof as valid as if made after the passing of this Act.

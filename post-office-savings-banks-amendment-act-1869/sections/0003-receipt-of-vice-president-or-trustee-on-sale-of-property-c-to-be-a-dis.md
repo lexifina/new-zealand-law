@@ -1,0 +1,3 @@
+# Section 3: Receipt of Vice-President or Trustee on sale of property &c. to be a discharge to purchasers.
+
+The receipt in writing of the Vice-President of any Savings Bank or of any one Trustee of any Savings Bank together with that of the Manager or Accountant of any Savings Bank already closed or hereafter to be closed for any money paid to them by any mortgagor or purchaser or other person shall be an effectual discharge for the same and the mortgagor purchaser or other person shall not be obliged to see to the application or be accountable or answerable for the loss misapplication or nonapplication thereof or be bound to inquire whether the consent in writing of the Colonial Treasurer has been obtained to any sale reconveyance assignment or release whatsoever.
