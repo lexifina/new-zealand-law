@@ -1,13 +1,13 @@
 # Section 8: Revocations
 
-- **((1))** The following regulations are hereby revoked:
+- **(1)** The following regulations are hereby revoked:
 
-  - **((a))** The Quantity Surveyors Regulations 1969:
+  - **(a)** the Quantity Surveyors Regulations 1969:
 
-  - **((b))** The Quantity Surveyors Regulations 1969, Amendment No. 1:
+  - **(b)** the Quantity Surveyors Regulations 1969, Amendment No 1:
 
-  - **((c))** The Quantity Surveyors Regulations 1969, Amendment No. 2:
+  - **(c)** the Quantity Surveyors Regulations 1969, Amendment No 2:
 
-  - **((d))** The Quantity Surveyors Regulations 1969, Amendment No. 4.
+  - **(d)** the Quantity Surveyors Regulations 1969, Amendment No 4.
 
-- **((2))** This section shall come into force on the 1st day of April 1993.
+- **(2)** This section shall come into force on 1 April 1993.
