@@ -1,0 +1,3 @@
+# Section 7: Application of royalties.
+
+All moneys arising from royalties on timber, flax, or kauri-gum which have been heretofore paid to the Board or to the President in respect of any land not vested in the Board may be wholly or partially paid out by the President in satisfaction of any liability due upon the land in respect of survey costs or any other lawful and valid charge, and the receipt of the person entitled to any such costs or charge shall be a sufficient acquittance and release to the Board or the President from all manner of claims in respect thereof, and the balance of such moneys, if any, shall be paid to the Maori owners according to their relative claims or interests in the land.
