@@ -1,0 +1,3 @@
+# Section 18: Royalties to cease as soon as all moneys expended are recouped.
+
+As soon as the total of the moneys received under this Act and paid into the Consolidated Fund is equal in amount to the total of the moneys paid under this Act out of the Consolidated Fund, the Colonial Treasurer shall certify the fact to the Governor, who shall notify the same in the *Gazette;* and, on and after the date of the gazetting of such notification, sections eight to fourteen hereof shall cease to be in operation, nevertheless without affecting any liability for royalties owing or penalties incurred under this Act prior to such date.

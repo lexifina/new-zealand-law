@@ -1,0 +1,3 @@
+# Section 7: Payment of purchase-money authorised.
+
+The Colonial Treasurer, without further appropriation than this Act, may, out of the Consolidated Fund, pay to the said Company or its attorney in New Zealand whatsoever sum, not exceeding ten thousand pounds, is found to be due to the said Company under the said agreement, subject to the modifications hereinbefore referred to, upon a due adjustment being made to the satisfaction of the Minister of Mines in respect of all moneys received by the said Company as royalties or otherwise from any person (excepting the said four companies) for the use or employment of the said patent rights since the said twentieth day of August, one thousand eight hundred and ninety-seven.
