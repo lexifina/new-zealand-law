@@ -1,0 +1,3 @@
+# Section 2: Police-stations may be declared police-gaols.
+
+The Governor may, by Proclamation published in the Gazette, declare that such police-stations as he shall name therein shall be police-gaols, and all the provisions of The Prisons Act, 1873, (herein referred to as the said Act,) as to prisons shall apply to such police-gaols so far as applicable, save that prisoners whose sentences shall exceed thirty days’ imprisonment may not be detained therein, except for such period as may elapse before they can be conveyed to a prison; and any constable may be appointed to be the gaoler of any police-gaol.
