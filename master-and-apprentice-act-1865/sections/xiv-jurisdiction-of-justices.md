@@ -1,0 +1,3 @@
+# Section XIV: Jurisdiction of Justices.
+
+In case of any difference arising between any master and any apprentice the party feeling aggrieved shall make his complaint before two Justices of the Peace who shall have power and authority in their discretion to make such order and direction as the equity of the case shall require and the said Justices may in the case aforesaid or upon proof of ill-usage or neglect of duty by the master cancel the indenture of apprenticeship and discharge such apprentice from all obligation to serve thereunder by certificate under their hands and seals which certificate shall be a full and sufficient bar to any action which may be brought on such indentures.

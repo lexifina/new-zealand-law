@@ -1,0 +1,3 @@
+# Section IV: Laws of England relating to Master and Apprentice to extend to New Zealand.
+
+All masters of apprentices in New Zealand shall have such and the like powers over every such apprentice as the master of every apprentice has by the laws of England and shall be amenable and responsible for the due performance of the contract entered into between or on the part of such apprentice and themselves respectively in such and the like manner as the master of any apprentice would be by the laws of England so far as the same are applicable to New Zealand and are not inconsistent with any of the provisions of this Act.
