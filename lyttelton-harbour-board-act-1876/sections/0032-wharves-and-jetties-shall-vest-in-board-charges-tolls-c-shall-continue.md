@@ -1,0 +1,3 @@
+# Section 32: Wharves and jetties shall vest in Board. Charges tolls &c. shall continue to be levied.
+
+All wharves and jetties in the Harbour of Lyttelton now vested in the Superintendent of the Province of Canterbury as the Superintendent of such province, together with all rights and appurtenances thereto, shall vest in the Board upon its constitution as herein provided; but all charges tolls rates and dues leviable upon or in respect of such wharves or jetties at the time of the* coming into operation of this Act, shall continue to be so levied until other provisions shall be made in that behalf by lawful authority.
