@@ -1,0 +1,3 @@
+# Section XXIX: Sums not exceeding £20 when members die intestate may be paid without administration.
+
+In case any member of any such society shall die who shall be entitled to any sum not exceeding twenty pounds it shall be lawful for the trustees or treasurer of such society if they shall be satisfied that no will was made and left by such deceased member and that no letters of administration will be taken out of the goods of such member to pay the same at any time after the decease of such member according to the rules of the society and in the event of there being no rules made in that behalf then the said trustees or treasurer are hereby authorized to pay the same to the person or persons entitled to the effects of the deceased member without administration.

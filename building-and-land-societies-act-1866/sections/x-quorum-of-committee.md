@@ -1,0 +1,3 @@
+# Section X: Quorum of committee.
+
+Every such society shall prescribe by its rules the notice to be given of meetings of committees and all acts which any committee so appointed may be empowered to do may be done by a majority of the members of such committee present at any meeting of which such notice shall have been given Provided always that no business of any kind shall be transacted by any such committee unless a quorum of the committee be present such quorum to consist of not less than one half of the number of such committee and the chairman of the meeting shall be entitled to a deliberative as well as a easting vote.

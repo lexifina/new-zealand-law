@@ -1,0 +1,3 @@
+# Section XXVIII: Payment to persons appearing to be next of kin valid.
+
+Whenever the trustees of any such society at any time after the decease of any member shall have paid any sum of money to any person who shall at the time of such payment appear to such trustees to be entitled to the effects of any deceased intestate member the payment of such sum of money shall be valid and effectual with respect to any demand of any other person as next of kin or lawful representative of such member against the funds of such society or against the trustees thereof but nevertheless such next of kin or representative shall have remedy for such money so paid as aforesaid against the person who shall have received the same.

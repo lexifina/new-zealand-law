@@ -1,0 +1,51 @@
+# Building and Land Societies Act 1866
+
+- Act 1866 No 70
+
+## Contents
+
+- [Section I: Short Title.](sections/i-short-title.md)
+- [Section II: Repeal clause.](sections/ii-repeal-clause.md)
+- [Section III: Formation of societies Members may receive shares in advance execute mortgages to societies frame rules impose fines but not receive annual profits.](sections/iii-formation-of-societies-members-may-receive-shares-in-advance-execute-m.md)
+- [Section IV: May receive bonus on shares advanced.](sections/iv-may-receive-bonus-on-shares-advanced.md)
+- [Section V: May describe form of conveyance &c.](sections/v-may-describe-form-of-conveyance-c.md)
+- [Section VI: May provide for making advances upon security of shares of members.](sections/vi-may-provide-for-making-advances-upon-security-of-shares-of-members.md)
+- [Section VII: Two years after commencement of series.](sections/vii-two-years-after-commencement-of-series.md)
+- [Section VIII: Must in rules declare all the purposes of the society.](sections/viii-must-in-rules-declare-all-the-purposes-of-the-society.md)
+- [Section IX: Trustees may purchase and hold land.](sections/ix-trustees-may-purchase-and-hold-land.md)
+- [Section X: Quorum of committee.](sections/x-quorum-of-committee.md)
+- [Section XI: Rules to be submitted to revising officer and deposited with the Clerk to the Magistrates.](sections/xi-rules-to-be-submitted-to-revising-officer-and-deposited-with-the-clerk.md)
+- [Section XII: No fee on amendment within three years.](sections/xii-no-fee-on-amendment-within-three-years.md)
+- [Section XIII: Revising officer refusing to certify a Judge of the Supreme Court may allow rules.](sections/xiii-revising-officer-refusing-to-certify-a-judge-of-the-supreme-court-may.md)
+- [Section XIV: Rules to be entered in a book for inspection of members.](sections/xiv-rules-to-be-entered-in-a-book-for-inspection-of-members.md)
+- [Section XV: Rules to be binding a proved copy to be evidence.](sections/xv-rules-to-be-binding-a-proved-copy-to-be-evidence.md)
+- [Section XVI: Alteration of rules.](sections/xvi-alteration-of-rules.md)
+- [Section XVII: Must specify place of meeting.](sections/xvii-must-specify-place-of-meeting.md)
+- [Section XVIII: Society may appoint officers who shall give bond.](sections/xviii-society-may-appoint-officers-who-shall-give-bond.md)
+- [Section XIX: May appoint committee.](sections/xix-may-appoint-committee.md)
+- [Section XX: Treasurer or trustees to invest surplus moneys.](sections/xx-treasurer-or-trustees-to-invest-surplus-moneys.md)
+- [Section XXI: To render accounts and pay over balances.](sections/xxi-to-render-accounts-and-pay-over-balances.md)
+- [Section XXII: In absence of trustees Supreme Court may appoint person to convey.](sections/xxii-in-absence-of-trustees-supreme-court-may-appoint-person-to-convey.md)
+- [Section XXIII: No fee for any proceeding in Court.](sections/xxiii-no-fee-for-any-proceeding-in-court.md)
+- [Section XXIV: Money of society in hand of officer dying or insolvent to be first paid.](sections/xxiv-money-of-society-in-hand-of-officer-dying-or-insolvent-to-be-first-pai.md)
+- [Section XXV: Treasurer or trustee may bring and defend action.](sections/xxv-treasurer-or-trustee-may-bring-and-defend-action.md)
+- [Section XXVI: Members may be witnesses.](sections/xxvi-members-may-be-witnesses.md)
+- [Section XXVII: Responsibility of treasurer or trustees.](sections/xxvii-responsibility-of-treasurer-or-trustees.md)
+- [Section XXVIII: Payment to persons appearing to be next of kin valid.](sections/xxviii-payment-to-persons-appearing-to-be-next-of-kin-valid.md)
+- [Section XXIX: Sums not exceeding £20 when members die intestate may be paid without administration.](sections/xxix-sums-not-exceeding-20-when-members-die-intestate-may-be-paid-without-a.md)
+- [Section XXX: Proceedings before Justices in cases of fraud.](sections/xxx-proceedings-before-justices-in-cases-of-fraud.md)
+- [Section XXXI: Dissolution of society not lawful in certain circumstances.](sections/xxxi-dissolution-of-society-not-lawful-in-certain-circumstances.md)
+- [Section XXXII: Disputes to be settled by arbitration or referred to Justices.](sections/xxxii-disputes-to-be-settled-by-arbitration-or-referred-to-justices.md)
+- [Section XXXIII: Proceedings where disputes referred to arbitrators.](sections/xxxiii-proceedings-where-disputes-referred-to-arbitrators.md)
+- [Section XXXIV: Proceedings where disputes referred to Justices.](sections/xxxiv-proceedings-where-disputes-referred-to-justices.md)
+- [Section XXXV: Orders of Justices to be final.](sections/xxxv-orders-of-justices-to-be-final.md)
+- [Section XXXVI: Annual statement of society’s funds to be made.](sections/xxxvi-annual-statement-of-societys-funds-to-be-made.md)
+- [Section XXXVII: Receipt indorsed of mortgage money to operate as re-conveyance.](sections/xxxvii-receipt-indorsed-of-mortgage-money-to-operate-as-re-conveyance.md)
+- [Section XXXVIII: Mortgages not to be made invalid by members owning more than one share.](sections/xxxviii-mortgages-not-to-be-made-invalid-by-members-owning-more-than-one-share.md)
+- [Section XXXIX: Trustees may take up money on debentures.](sections/xxxix-trustees-may-take-up-money-on-debentures.md)
+
+### Schedules
+
+- [Schedule A](schedules/a.md)
+- [Schedule B](schedules/b.md)
+- [Schedule C](schedules/c.md)

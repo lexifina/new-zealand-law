@@ -1,0 +1,3 @@
+# Section XX: Treasurer or trustees to invest surplus moneys.
+
+The treasurer or trustee for the time being of any such society is hereby authorized and required from time to time with the consent of the society to be testified in such manner as shall be directed by its rules to lay out or invest any moneys of the society not required for immediate use either on real or Government securities in the proper name of such treasurer or trustee and from time to time with such consent as aforesaid to alter transfer and sell such securities and all dividends and proceeds to arise from the moneys so laid out or invested shall be regularly brought to account by such treasurer or trustee and shall be applied according to the rules of the society.

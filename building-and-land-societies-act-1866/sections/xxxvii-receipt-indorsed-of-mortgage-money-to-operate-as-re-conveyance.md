@@ -1,0 +1,3 @@
+# Section XXXVII: Receipt indorsed of mortgage money to operate as re-conveyance.
+
+It shall be lawful for the trustees named in any mortgage taken by or on behalf of any such society or the trustees for the time being of any such society to indorse upon any mortgage or further charge given by any member of such society to the trustees thereof for moneys advanced by the society to any member a receipt for all moneys intended to be secured by such mortgage or further charge which shall be sufficient to vacate the same and vest the estate of and in the property comprised in such security in the person or persons for the time being entitled to the equity of redemption without its being necessary that any re-conveyance of the property so mortgaged should be given or made.

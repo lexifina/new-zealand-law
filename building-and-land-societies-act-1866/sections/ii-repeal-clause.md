@@ -1,0 +1,3 @@
+# Section II: Repeal clause.
+
+The Ordinance and Acts mentioned in the Schedule C. hereto are hereby repealed Provided always that all societies formed pursuant to the said Ordinance and Acts or either of them and existing at the time of the passing of this Act shall be deemed to have been formed in pursuance of this Act Provided also that nothing herein contained shall prejudice or affect any act deed matter or thing heretofore done or effected in pursuance of the said Ordinance or Acts and that for all future purposes every society formed in pursuance thereof and which shall have complied with the requirements of this Act shall be deemed and taken to have been formed and established pursuant to this Act.
