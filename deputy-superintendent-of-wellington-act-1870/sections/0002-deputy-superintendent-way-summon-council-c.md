@@ -1,0 +1,3 @@
+# Section 2: Deputy Superintendent way summon Council &c.
+
+It shall be lawful for the Deputy Superintendent of the Province of Wellington by Proclamation in the Provincial Government *Gazette* to fix such place within the limits of the said Province and such time for holding the next Session of the Provincial Council of the Province as he may think fit and from time to time to prorogue the same whenever he shall deem it expedient so to do Provided always that the time to be so fixed for the holding of such Council shall be on a day not later than the twenty-eighth day of November next after the passing of this Act.
