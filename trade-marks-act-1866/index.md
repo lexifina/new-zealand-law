@@ -1,0 +1,37 @@
+# Trade Marks Act 1866
+
+- Act 1866 No 9
+
+## Contents
+
+- [Section I: Short Title.](sections/i-short-title.md)
+- [Section II: Interpretation clause.](sections/ii-interpretation-clause.md)
+- [Section III: No mark to be recognized as a trade mark until registered.](sections/iii-no-mark-to-be-recognized-as-a-trade-mark-until-registered.md)
+- [Section IV: Registrar to be appointed until when Colonial Secretary shall act.](sections/iv-registrar-to-be-appointed-until-when-colonial-secretary-shall-act.md)
+- [Section V: Mode of registration.](sections/v-mode-of-registration.md)
+- [Section VI: Register to be kept and open to public inspection.](sections/vi-register-to-be-kept-and-open-to-public-inspection.md)
+- [Section VII: Certificate may be transferred wholly or in part.](sections/vii-certificate-may-be-transferred-wholly-or-in-part.md)
+- [Section VIII: Registration to extend to trade mark only and not to give any patent right.](sections/viii-registration-to-extend-to-trade-mark-only-and-not-to-give-any-patent-r.md)
+- [Section IX: Forging a trade mark or falsely applying any trade mark with intent to defraud a misdemeanour.](sections/ix-forging-a-trade-mark-or-falsely-applying-any-trade-mark-with-intent-to.md)
+- [Section X: Applying a forged trade mark to any vessel case wrapper &c. in or with which any article is sold or intended to be sold a misdemeanour.](sections/x-applying-a-forged-trade-mark-to-any-vessel-case-wrapper-c-in-or-with-w.md)
+- [Section XI: Selling articles with forged or false trade marks after 1st January 1867 penalty equal to value of article sold and a sum not exceeding five pounds nor less than ten shillings.](sections/xi-selling-articles-with-forged-or-false-trade-marks-after-1st-january-18.md)
+- [Section XII: Additions to and alterations of trade marks made with intent to defraud to be deemed forgeries.](sections/xii-additions-to-and-alterations-of-trade-marks-made-with-intent-to-defrau.md)
+- [Section XIII: Any person who after 1st January 1867 shall have sold an article having a false trade mark to be bound to give information where he procured it.](sections/xiii-any-person-who-after-1st-january-1867-shall-have-sold-an-article-havin.md)
+- [Section XIV: Marking any false indication of quantity &c. upon an article with intent to defraud penalty a sum equal to the value of the article and a further sum not exceeding five pounds and not less than ten shillings.](sections/xiv-marking-any-false-indication-of-quantity-c-upon-an-article-with-intent.md)
+- [Section XV: Selling or exposing for sale after the 1st January 1867 articles with false statement of quantities &c. penalty not more than five pounds nor less than ten shillings.](sections/xv-selling-or-exposing-for-sale-after-the-1st-january-1867-articles-with.md)
+- [Section XVI: Proviso that it shall not be an offence to apply names or words known to be used for indicating particular classes of manufactures.](sections/xvi-proviso-that-it-shall-not-be-an-offence-to-apply-names-or-words-known.md)
+- [Section XVII: Description of trade marks or forged trade marks in indictments &c.](sections/xvii-description-of-trade-marks-or-forged-trade-marks-in-indictments-c.md)
+- [Section XVIII: Conviction not to affect any right or civil remedy.](sections/xviii-conviction-not-to-affect-any-right-or-civil-remedy.md)
+- [Section XIX: Intent to defraud &c. any particular person need not be alleged in an indictment &c. or proved.](sections/xix-intent-to-defraud-c-any-particular-person-need-not-be-alleged-in-an-in.md)
+- [Section XX: Persons who aid in the commission of a misdemeanour to be also guilty.](sections/xx-persons-who-aid-in-the-commission-of-a-misdemeanour-to-be-also-guilty.md)
+- [Section XXI: Punishment for misdemeanour under this Act.](sections/xxi-punishment-for-misdemeanour-under-this-act.md)
+- [Section XXII: Recovery of penalties.](sections/xxii-recovery-of-penalties.md)
+- [Section XXIII: Summary proceedings before Justices to be within The Justices of the Peace Act 1858 and The Summary Conviction Act 1848 &c.](sections/xxiii-summary-proceedings-before-justices-to-be-within-the-justices-of-the-p.md)
+- [Section XXIV: In actions penalties to be accounted for in like manner as other moneys payable to the Crown and plaintiffs to recover full costs of suit.](sections/xxiv-in-actions-penalties-to-be-accounted-for-in-like-manner-as-other-money.md)
+- [Section XXV: Limitations of actions &c.](sections/xxv-limitations-of-actions-c.md)
+- [Section XXVI: After 1st January 1867 vendor of any article with a trade mark to be deemed to contract that the mark is genuine.](sections/xxvi-after-1st-january-1867-vendor-of-any-article-with-a-trade-mark-to-be-d.md)
+- [Section XXVII: After 1st January 1867 vendor of an article with description upon it of its quantity to be deemed to contract that the description was true.](sections/xxvii-after-1st-january-1867-vendor-of-an-article-with-description-upon-it-o.md)
+- [Section XXVIII: In suits at law or in equity against persons for using forged trade marks Court may order article to be destroyed and may award injunction &c.](sections/xxviii-in-suits-at-law-or-in-equity-against-persons-for-using-forged-trade-ma.md)
+- [Section XXIX: Persons aggrieved by forgeries may recover damages against the guilty parties.](sections/xxix-persons-aggrieved-by-forgeries-may-recover-damages-against-the-guilty.md)
+- [Section XXX: Defendant obtaining a verdict to have full indemnity for costs.](sections/xxx-defendant-obtaining-a-verdict-to-have-full-indemnity-for-costs.md)
+- [Section XXXI: A plaintiff suing for a penalty may be compelled to give security for costs.](sections/xxxi-a-plaintiff-suing-for-a-penalty-may-be-compelled-to-give-security-for.md)
