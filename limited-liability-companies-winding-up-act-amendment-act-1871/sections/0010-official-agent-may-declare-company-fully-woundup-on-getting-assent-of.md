@@ -1,0 +1,3 @@
+# Section 10: Official Agent may declare Company fully woundup on getting assent of three-fourths of creditors.
+
+Whenever any Company registered or incorporated under The Mining Companies Limited Liability Act 1865 shall be in process of being wound up a majority in number representing three-fourths in value of the creditors of any such Company may by deed or writing under their hands and seals or under their hands only declare their desire and assent that the Company shall be declared to be fully wound-up and extinct and thereupon it shall be lawful for the Official Agent acting in the winding-up of any such Company by writing under his hand to declare the said Company to be fully wound-up and extinct.

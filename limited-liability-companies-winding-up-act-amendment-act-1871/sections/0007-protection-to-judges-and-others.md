@@ -1,0 +1,3 @@
+# Section 7: Protection to Judges and others.
+
+If any action suit proceeding or prosecution has been or shall hereafter be commenced or prosecuted against any such Judge or Resident Magistrate as aforesaid or against any other person or persons whomsoever who may have acted under or by virtue of any such order as aforesaid he or they may plead the general issue and give this Act and the special matter in evidence or may apply in a summary way to the Supreme Court or to the Court in which proceedings are pending to stay such action suit prosecution or proceeding as aforesaid and the same shall be stayed by the said Court accordingly.
