@@ -1,0 +1,5 @@
+# Section 38: Order in which Minister grants certificates.
+
+If at any time there shall not be sufficient funds at the credit of either the Main Roads Account or the District Roads and River Works Account respectively to enable the Minister to grant certificates for grants as applied for to all the bodies who have applied for the same, the Minister shall grant certificates for grants, *pro rata*, out of each such account to the bodies who have so applied, and who shall be willing to comply with the conditions referred to in the next paragraph of this section, according to the amount at the credit of each of the said accounts respectively.
+
+Before grants such as are referred to in the preceding portion of this section are made, the Minister may prescribe such conditions providing for the completion of some portion of the work for which the moneys were applied for as may be arranged between the Minister and the local body, and as may insure that the expenditure of the portion only of the amount applied for which may then be able to be granted shall be beneficial.

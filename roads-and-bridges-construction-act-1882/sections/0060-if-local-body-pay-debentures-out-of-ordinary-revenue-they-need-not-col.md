@@ -1,0 +1,3 @@
+# Section 60: If local body pay debentures out of ordinary revenue, they need not collect special rate in certain cases.
+
+Notwithstanding the provisions of this Act, in any case where a special rate is made hereunder, which is leviable over the whole of the district of the local body making the same, if the local body prefers to do so, it may pay out of its ordinary revenue any one or more of the debentures given by it hereunder, and which are secured on such special rate; and as to any year in which such local body shall so pay such debentures, it may abstain from levying the said special rate, but without prejudice to all rights of levying the same in future years if the debentures be not so paid as in this section referred to.

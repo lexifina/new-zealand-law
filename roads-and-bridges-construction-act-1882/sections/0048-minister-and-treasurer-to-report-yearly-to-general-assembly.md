@@ -1,0 +1,3 @@
+# Section 48: Minister and Treasurer to report yearly to General Assembly.
+
+The Minister and the Treasurer shall every year lay before the General Assembly, within fourteen days after the first day of meeting thereof, a report of all matters done under this Act, showing what applications have been made to the Minister under this Act, and for which of them he has granted and to which he has refused his certificate as aforesaid, and also showing what sums have been borrowed by the Treasurer, and what sums have been granted or advanced, or refused, or failed to be granted or advanced by the Treasurer, and to what local bodies, and for what purposes.

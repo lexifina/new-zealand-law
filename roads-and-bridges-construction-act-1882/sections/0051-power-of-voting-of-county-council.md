@@ -1,0 +1,3 @@
+# Section 51: Power of voting of County Council.
+
+In any county, road district, or river district in which there are any Crown lands which, under the provisions of The Crown and Native Lands Rating Act, 1882, are liable for the payment of rates by the Colonial Treasurer out of the Consolidated Fund, the Council of such county may, by some person appointed by it for the purpose, vote at the taking of the poll hereinbefore mentioned, and in so voting may exercise one vote for every five thousand pounds of rateable value of the Crown lands as appearing on the valuation roll of the county, road district, or river district.

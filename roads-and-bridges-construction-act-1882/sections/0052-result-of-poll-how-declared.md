@@ -1,0 +1,3 @@
+# Section 52: Result of poll, how declared.
+
+As soon as conveniently may be after the result of the poll has been ascertained, the Returning Officer shall give public notice of the number of votes recorded for and against the proposal as above provided, and shall declare the proposal to be carried if, of those ratepayers who voted, a majority in number voted for it, if the rateable values of the properties in respect of which they are rated as appearing on the valuation rolls of such local body are collectively greater than such rateable values of those voting against the proposal; otherwise he shall declare it to be rejected.

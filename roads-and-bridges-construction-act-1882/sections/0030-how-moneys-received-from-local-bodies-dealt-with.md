@@ -1,0 +1,3 @@
+# Section 30: How moneys received from local bodies dealt with.
+
+Any moneys which are received, either by the Treasurer or by a receiver as mentioned in the last preceding section, from any local body, in repayment of any moneys advanced to such local body by way of loan, shall be paid into the Public Account; to the credit of the Main Roads Account, if originally paid out of such account, or otherwise of the District Roads and River Works Account; and either applied in the repayment to the Consolidated Fund or to the debenture holders of the moneys advanced in pursuance of sections twenty-five or twenty-two respectively hereof, or advanced again to local bodies in accordance with the provisions of this Act.
