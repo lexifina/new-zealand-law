@@ -1,0 +1,3 @@
+# Section 2: Verdict of majority to prevail. Proviso.
+
+The verdict of not less than five-sixths of any jury impannelled to try any issues or to inquire of or assess damages in any civil cause shall be taken and accepted as and shall have all the consequences of a verdict of any such jury under the existing laws relating to juries Provided that no verdict not arrived at unanimously shall be taken till the jury have retired for a period of at least six hours and have intimated to the Judge presiding at the trial that they have considered their verdict and that there is no probability of their being unanimous.
