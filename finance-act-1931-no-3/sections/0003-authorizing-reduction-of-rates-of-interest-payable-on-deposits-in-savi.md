@@ -1,0 +1,3 @@
+# Section 3: Authorizing reduction of rates of interest payable on deposits in savings-banks.
+
+The trustees of any savings-bank under the Savings-banks Act, 1908, may at any time before the thirty-first day of October, nineteen hundred and thirty-one, with the concurrence of the Minister of Finance but without complying with the requirements of section twenty-three of the said Act, reduce the rate of interest payable on moneys deposited in such savings-bank, and every reduction of the rates of interest heretofore so made since the first day of July, nineteen hundred and thirty-one, is hereby validated.
