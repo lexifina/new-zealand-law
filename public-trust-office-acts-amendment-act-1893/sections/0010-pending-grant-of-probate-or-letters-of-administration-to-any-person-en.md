@@ -1,0 +1,8 @@
+# Section 10: Pending grant of probate or letters of administration to any person entitled thereto the Public Trustee may, for the protection of the estate, exercise certain of powers of executor or administrator.
+
+When any person dies or has heretofore died, whether testate or intestate, and notwithstanding that some person other than the Public Trustee is appointed executor or is entitled to letters of administration, the Public Trustee may, if he thinks fit, for the protection of the property of the deceased person, until probate or letters of administration are granted, exercise thereover and otherwise all such powers and authorities and do all acts and things as he would have or could exercise or do if he had obtained probate of the will or letters of administration of the estate of the deceased person, save as follows:
+
+The Public Trustee shall not sell, lease, exchange, mortgage, or partition any portion of the real or personal estate, except by sale of such portion of the personal estate as may be of a perishable nature, or which may be ordered to be sold by a Judge of the Supreme Court upon the application of the Public Trustee, and which order a Judge of the Supreme Court is hereby authorised to make.
+All costs, charges, and expenses incurred by the Public Trustee under this section shall be a first charge upon the property of the deceased person.
+
+Any executor or administrator who takes out letters of administration of the estate of any such person, or who obtains probate of his will, shall, out of any assets which come to his hands, first pay thereout any costs, charges, and expenses which may have been incurred by the Public Trustee in giving effect to this section.

@@ -1,0 +1,9 @@
+# Section 11: Notice of intention to exercise powers conferred by section 10 to be given by Public Trustee to person entitled to grant of probate or administration.
+
+Before the Public Trustee first acts under section ten he shall give notice, in writing or by telegram, to any person in the colony if known to the Public Trustee as a person who (not being an infant, lunatic, or idiot) would be entitled to obtain probate or letters of administration, informing such person that he intends to so act unless such person forthwith proceeds to apply for probate or letters of administration; and if such person does not, within a period of twenty-one days after the posting of such notice or the despatching of such telegram, give notice, in writing or by telegram, to the Public Trustee that he intends to apply for probate or letters of administration, or if such person gives such notice but fails for fourteen days after giving such notice to apply for probate or letters of administration, or makes such application and it fails, then, unless the Court or a Judge shall otherwise order, the Public Trustee may proceed to exercise any of the powers and authorities given by section ten of this Act.
+
+If more persons than one are entitled to take out probate or letters of administration, it shall be sufficient to give notice to one of such persons only.
+
+### Proviso in cases of emergency, or where person entitled unknown.
+
+Nothing herein contained shall, where it is not known to the Public Trustee that there is in the colony any person entitled to obtain probate or letters of administration, or in case of emergency (of which emergency the Public Trustee shall be the sole judge), prevent the Public Trustee from exercising the powers and authorities given by section ten without giving such notice as aforesaid.
