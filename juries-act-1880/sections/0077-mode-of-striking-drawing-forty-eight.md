@@ -1,0 +1,3 @@
+# Section 77: Mode of striking.Drawing forty-eight.
+
+The Sheriff shall appoint a time and place for striking such jury, and shall, in the presence of the parties and their solicitors, if they choose to attend, on reasonable notice, put the numbers from the special-jury book (written on distinct pieces of parchment as aforesaid) into a box to be provided by him for that purpose, and, after having shaken them together, shall draw out of the said box forty-eight of the said numbers, one after another, and shall, as each number is drawn, refer to the corresponding number in the special-jury book, and read aloud the name designated by such number.

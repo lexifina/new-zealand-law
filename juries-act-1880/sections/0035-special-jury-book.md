@@ -1,0 +1,3 @@
+# Section 35: Special-jury book.
+
+The Sheriff shall keep the lists so sent and delivered to him by the Jury Officers in his office, and shall take from such lists consecutively and enter in a book consecutively the names, in the order in which they stand therein, of all men who shall be described in such lists as esquires, gentlemen, merchants, managers of banks, civil engineers, and architects, and also such other persons whose names appear on such lists as shall be known to him to be of the best condition, so as to make up such a number of special jurymen as he shall consider to be necessary.

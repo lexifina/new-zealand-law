@@ -1,0 +1,5 @@
+# Section 8: Volunteer fire brigade members to be excused on production of certificate.
+
+With respect to members of any Volunteer Fire Brigade:
+
+If any such person summoned to appear and serve as a juror shall claim to be excused or discharged from attending and serving as a juror, by reason of his being an active member of such brigade, and shall produce to the Judge of the Court at which he shall have been summoned to appear a certificate under the hand of a fire inspector, or of the captain or other principal officer of a volunteer fire brigade, to the effect that such person is an active member of a volunteer fire brigade, and has regularly attended the meetings of such brigade for practice or drill for a period of not less than twelve months before the sitting of the Court at which he has been summoned to appear as aforesaid, and has otherwise observed the rules or regulations of the said brigade in respect to attendance at practice or drill and at fires, the Judge shall thereupon excuse and discharge such person from further attendance at that sitting of the Court.

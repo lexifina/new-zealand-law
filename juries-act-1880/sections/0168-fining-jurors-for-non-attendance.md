@@ -1,0 +1,3 @@
+# Section 168: Fining jurors for non-attendance.
+
+If any man, having been duly summoned to attend on any kind of jury at any sittings of the Supreme Court for trial of civil or criminal cases, or in any District Court, shall not attend in pursuance of such summons, or, being thrice called, shall not answer to his name, or if any such man or any talesman, after being called, shall be present, but not appear, or, after his appearance, shall wilfully withdraw himself from the presence of the Court, the Court shall set such fine upon every such man or talesman so making default, as the Court shall think meet.

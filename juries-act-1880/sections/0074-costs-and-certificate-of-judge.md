@@ -1,0 +1,3 @@
+# Section 74: Costs, and certificate of Judge.
+
+The party who shall procure any trial or inquiry to be had by a special jury shall pay all the fees and expenses occasioned by the trial or inquiry by the same, and shall not have any further or other allowance for the same upon taxation of costs than such party would be entitled to in case the trial or inquiry had been had by a common jury of twelve men as hereinbefore described, unless the Judge before whom the trial or inquiry comes on to be had shall, immediately after the verdict or nonsuit, certify under his hand upon the back of the record that the same cause was proper for a special jury.

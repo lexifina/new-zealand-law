@@ -1,0 +1,3 @@
+# Section 163: Payment of amount to officer of Court for common jurors.
+
+In the case of common juries, the plaintiff or defendant, as the case may be, bringing on any issue in any civil action in the Supreme Court for trial, and the plaintiff in every inquiry or assessment of damages in such Court, shall, before any such case shall be called on for trial or assessment of damages, pay for compensation of jurymen to the Registrar or other proper officer of the Court the following sums—that is to say, where the trial or assessment is by a common jury of twelve men, six pounds, and, where by a jury of six men, three pounds.
