@@ -1,0 +1,3 @@
+# Section II: Governor may prescribe Regulations for issue &c., of articles.
+
+It shall be lawful for the Governor by Order in Council to be published in the *Government Gazette* to declare what articles may be issued free of duty for the supply of Her Majesty’s Sea and Land Forces and to prescribe regulations for the issue of such articles out of Bond or for the payment of Drawback of any duty which may have been levied and paid on such articles and also to prescribe the manner in which the due and proper consumption, of such article may be certified to the Commissioner of Customs and such regulations from time to time to revoke or alter.
