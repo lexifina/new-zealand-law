@@ -1,6 +1,7 @@
-# Section 14: Requiring consent of Local Government Loans Board to extensions of loans for more than one year.
+# Section 14: Requiring consent of Local Government Loans Board to extensions of loans for more than 1 year
 
-Section fifty-eight of the Local Bodies’ Loans Act, 1926, is hereby amended by adding the following proviso:—
+*[repealed]*
 
-“Provided that no agreement to extend the time for payment of any principal to any date more than one year after the original date for payment thereof shall be made by any local authority without the precedent consent of the Local Government Loans Board.
-The Board, in its discretion, may refuse any application for its consent under this proviso, or may grant it wholly or partly and either unconditionally or upon or subject to such conditions as the Board thinks fit.”
+## History
+
+- Section 14: repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).

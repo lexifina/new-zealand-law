@@ -1,3 +1,7 @@
-# Section 11: Exemption from duty of guarantees for less than £20.
+# Section 11: Exemption from duty of guarantees for less than £20
 
-Section twenty of the Stamp Duties Amendment Act, 1924, is hereby amended by omitting from subsection four the words under this section.
+*[repealed]*
+
+## History
+
+- Section 11: repealed, on 1 January 1955, by section 175(1) of the Stamp Duties Act 1954 (1954 No 52).

@@ -1,0 +1,3 @@
+# Section 2: Authorising payments from accounts under Marketing Act 1936 for purposes of stabilisation
+
+There may from time to time, without further appropriation than this section, be paid out of any account established under the Marketing Act 1936 such sums as the Minister of Marketing may, in accordance with agreements entered into with representatives of the industry concerned, approve as payment of or contributions towards any expenditure incurred or required to be incurred for the purpose of subsidising the costs of the production or marketing of any goods of the class or classes in relation to which the account has been established, or for the purpose of equalising as far as possible the net returns received or payable in respect of any such goods.

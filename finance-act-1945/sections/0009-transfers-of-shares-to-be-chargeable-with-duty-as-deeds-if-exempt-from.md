@@ -1,3 +1,7 @@
-# Section 9: Transfers of shares to be chargeable with duty as deeds if exempt from conveyance duty.
+# Section 9: Transfers of shares to be chargeable with duty as deeds if exempt from conveyance duty
 
-Every transfer of shares or of any equitable interest in shares shall, if it is exempt from conveyance duty, be deemed to be a deed for the purposes of section one hundred and sixty-eight of the principal Act.
+*[repealed]*
+
+## History
+
+- Section 9: repealed, on 1 January 1955, by section 175(1) of the Stamp Duties Act 1954 (1954 No 52).
