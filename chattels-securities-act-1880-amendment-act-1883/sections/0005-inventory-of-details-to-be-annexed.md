@@ -1,0 +1,3 @@
+# Section 5: Inventory of details to be annexed.
+
+Every bill of sale shall have annexed thereto, or written thereon, a schedule containing an inventory of the personal chattels comprised in the bill of sale; and such bill of sale shall be valid only in respect of the personal chattels comprised in the said schedule, and shall, so far as regards the property in or right to the possession of any personal chattels not comprised in such schedule, be void and of no effect, except so far as relates to trade fixtures, machinery, plant, and appliances fixed or substituted in place of the like contained in said schedule.
