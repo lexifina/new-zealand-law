@@ -1,0 +1,3 @@
+# Section XIV: Assignment of a patent and record thereof.
+
+Every patent granted under this Act shall be assignable in law either as to the whole interest or any undivided part thereof by any instrument in writing a memorial of which assignment and also every grant and conveyance and license of the exclusive right under any patent to make and use and to grant to others to make and use the thing patented within the Colony shall be recorded in the office of the Colonial Secretary within six months from the execution thereof upon payment by the assignee or grantee to the Colonial Treasurer of the sum of ten shillings.

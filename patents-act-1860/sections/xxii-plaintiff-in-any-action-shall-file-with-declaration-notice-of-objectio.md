@@ -1,0 +1,5 @@
+# Section XXII: Plaintiff in any action shall file with declaration notice of objections on which he means to rely at trial.
+
+### Judge at chambers on summons may allow other objections at his discretion.
+
+In any action against any person for infringing any Letters Patent the Defendant on pleading thereto shall give to the plaintiff and in any *scire facias* to repeal such Letters Patent the Plaintiff shall file with his declaration a notice of any objections on which he means to rely at the trial of such action and no objection shall be allowed to be made on behalf of such defendant or plaintiff respectively at such trial unless he proves the objections stated in such notice Provided always that it shall be lawful for any Judge at Chambers on summons served by such defendant or plaintiff on such plaintiff or defendant respectively to shew cause why he should not be allowed to offer other objections whereof notice shall not have been given as aforesaid to give leave to offer such objections on such terms as to such Judge shall seem fit.

@@ -1,0 +1,3 @@
+# Section II: Mode of application for letters patent.
+
+Any person being the originator or discoverer of any new invention or improvement for which no patent or instrument in the nature of letters patent has been issued or granted in New Zealand or any other country and being desirous of obtaining letters patent under this Act shall deposit with the Colonial Treasurer the sum of Ten pounds and shall leave at the office or in the custody of such person as the Governor may from time to time or for any particular case appoint a petition addressed to the Governor stating clearly and succinctly the object to be attained by his invention or discovery and praying that letters patent may be granted to him for the exclusive use thereof in the Colony.
