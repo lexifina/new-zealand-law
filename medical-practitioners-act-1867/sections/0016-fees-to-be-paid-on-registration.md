@@ -1,0 +1,3 @@
+# Section 16: Fees to be paid on registration.
+
+Every person except as hereafter provided possessing the qualifications hereinbefore mentioned and desirous of being registered under this Act shall pay to the Board a fee of five pounds and no person except as aforesaid shall be registered until such fee has been paid Provided always that every person holding a certificate or duly registered as a legally qualified medical practitioner under any of the Ordinances or Acts by this Act repealed or under the Acts of the Imperial Parliament specified in the Schedule shall be entitled to be registered under this Act upon the terms and conditions hereinbefore mentioned without payment of any fee whatsoever.

@@ -1,0 +1,3 @@
+# Section 27: Any persons fraudulently procuring themselves to be registered or forging certificates how punished.
+
+If any person fraudulently or by false representations shall procure himself to be registered as a legally qualified medical practitioner under this Act or shall forge alter or counterfeit any such certificate or shall utter or use any such forged altered or counterfeited certificate knowing the same to have been forged altered or counterfeited or shall falsely advertise or publish himself as having been duly registered as a legally qualified medical practitioner he shall be deemed guilty of a misdemeanour and being convicted thereof shall be liable to imprisonment with or without hard labour for any term not exceeding three years.

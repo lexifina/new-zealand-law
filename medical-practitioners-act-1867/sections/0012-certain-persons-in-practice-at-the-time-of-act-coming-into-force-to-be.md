@@ -1,0 +1,3 @@
+# Section 12: Certain persons in practice at the time of Act coming into force to be registered.
+
+Any person who shall prove on personal attendance before the Board to the satisfaction of the said Board that he has passed through a regular course of medical study of not less than three years’ duration in a school of medicine or surgery and that he has received after due examination from some university college or other body duly recognized for that purpose in the country to which such university college or other body may belong a diploma degree or license other than those specified in Schedule B. entitling him to practise medicine or surgery in that country whether such country be within Her Majesty’s dominions or not shall be entitled to be registered under this Act.

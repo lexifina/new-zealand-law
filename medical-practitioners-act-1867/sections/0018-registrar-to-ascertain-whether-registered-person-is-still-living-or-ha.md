@@ -1,0 +1,3 @@
+# Section 18: Registrar to ascertain whether registered person is still living or has changed residence and to alter the Register accordingly.
+
+In order to enable the said Board and the Registrar thereof duly to fulfil the duties imposed upon them respectively it shall be lawful for such Registrar to write or cause to be written a letter to any registered person addressed to him according to his last known address to inquire whether he has changed his residence and if no answer shall be returned to such letter within the period of six months from the sending of the letter it shall be lawful for the Board to erase the name of such person from the register Provided always that the same may be restored by the Board should they think fit to do so.

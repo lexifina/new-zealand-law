@@ -1,0 +1,3 @@
+# Section 15: Board to have power if they think fit to dispense with provisions of Act in certain eases and in favour of certain persons.
+
+It shall he lawful for the Board by special order to dispense with such provisions of this Act or with such part of any regulations made by the authority thereof as to them shall seem fit in favour of persons being legally qualified to practise medicine and surgery in any of the Australian Colonies at the time of this Act coming into force Provided that in any such case the Board may require the personal attendance before it of the person seeking such dispensation When any person shall have received such dispensation he shall be entitled to be registered under the Act.
