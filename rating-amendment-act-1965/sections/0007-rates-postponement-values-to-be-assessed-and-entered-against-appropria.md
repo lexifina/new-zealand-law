@@ -1,0 +1,9 @@
+# Section 7: Rates-postponement values to be assessed and entered against appropriate valuation roll or list
+
+- **((1))** Upon receipt of a list received by him pursuant to subsection (1) of section 6 of this Act, the Valuer-General shall assess the rates-postponement value of each property described in the list in accordance with the provisions of section 25a of the Valuation of Land Act 1951 (as enacted by section 2 of the Valuation of Land Amendment Act 1965), and enter that value in the district valuation roll for the district of the territorial authority prepared under the Valuation of Land Act 1951.
+
+- **((2))** Upon receipt of a list received by him pursuant to subsection (1) of section 6 of this Act, the Valuer appointed by the territorial authority shall assess the rates-postponement value of each property described in the list, and shall enter that value against the appropriate valuation list or valuation roll, as the case may be, prepared under the principal Act and in the notice of valuation given pursuant to section 16 of that Act.
+
+- **((3))** Any rates-postponement value assessed under this section, or by the Land Valuation Court or the Assessment Court, as the case may be, on objection from an assessment under this section, shall be deemed to be entered in and to appear on the valuation roll for the district of the territorial authority on the thirty-first day of March next following the expiration of the period in respect of which the list was prepared by the territorial authority pursuant to section 6 of this Act, whether the rates-postponement value has actually been assessed and entered in the roll on or before that date or is not assessed and entered until after that date.
+
+- **((4))** Any rates-postponement value assessed under this section shall also be entered in the rate book.
