@@ -1,0 +1,9 @@
+# Section 21: Memorial on certificates of title of retirement villages
+
+- **((1))** The Registrar must notify the Registrar-General of Land of the registration of a retirement village, and of any change to the property, building, or premises comprising the retirement village notified to the Registrar in accordance with section 13 or section 17.
+
+- **((2))** The notification must contain a description of the land that comprises the retirement village and identifies the particular certificates of title or computer registers required to be noted under subsection (3), a copy of any written consent to registration of the village lodged with the Registrar under section 12(1)﻿(c), and the address of the holder of any security interest that is registered against the title.
+
+- **((3))** The Registrar-General of Land must note on every certificate of title or computer register relating to a registered retirement village the words Subject to section 22 of the Retirement Villages Act 2003 (which provides priority for the rights of residents ahead of the rights of holders of security interests).
+
+- **((4))** The Registrar-General of Land must, when the memorial referred to in subsection (3) is noted, give notice of the memorial to the holder of any security interest registered against the certificate of title.
