@@ -1,0 +1,5 @@
+# New Zealand Institute Amendment Act 1920: long title
+
+An Act to amend the New Zealand Institute Act, 1908.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
