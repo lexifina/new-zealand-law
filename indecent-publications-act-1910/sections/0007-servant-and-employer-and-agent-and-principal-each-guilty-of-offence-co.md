@@ -1,0 +1,3 @@
+# Section 7: Servant and employer, and agent and principal, each guilty of offence committed by one of them.
+
+When an indecent document is sold, or delivered by way of hire, or offered for sale or hire, by a servant or agent in the course of his employment or agency, whether with or without the authority of his employer or principal, the document shall, for the purposes of this Act, be conclusively deemed to have been so sold, delivered, or offered, as the case may be, both by the servant or agent and by his employer or principal, and each of those persons shall be severally guilty of an offence against this Act accordingly.

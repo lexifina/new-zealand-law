@@ -1,0 +1,3 @@
+# Section 6: Documents relating to certain subjects deemed indecent.
+
+Subject to the provisions of the last preceding section, any document or matter which relates or refers, or may be reasonably supposed to relate or refer, to any disease affecting the generative organs of either sex, or to any complaint or infirmity arising from or relating to sexual intercourse, or to the prevention or removal of irregularities in menstruation, or to drugs, medicines, appliances, treatment, or methods for procuring abortion or miscarriage or preventing conception, shall be deemed to be indecent within the meaning of this Act.

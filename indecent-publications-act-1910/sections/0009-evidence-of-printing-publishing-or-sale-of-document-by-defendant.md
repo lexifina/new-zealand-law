@@ -1,0 +1,3 @@
+# Section 9: Evidence of printing, publishing, or sale of document by defendant.
+
+When, in the case of any prosecution for an offence against this Act, the indecent document which is the subject of the prosecution contains a statement that the document was printed, published, or sold by the defendant, the statement may be received as sufficient evidence of the fact so stated unless the contrary is proved.

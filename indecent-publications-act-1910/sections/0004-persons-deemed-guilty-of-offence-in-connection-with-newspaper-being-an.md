@@ -1,0 +1,3 @@
+# Section 4: Persons deemed guilty of offence in connection with newspaper being an indecent document.
+
+If any newspaper printed, or published, or sold, or offered for sale, or kept for the purpose of sale in New Zealand contains any matter or thing whereby it becomes an indecent document, every person who at the date of the publication of that newspaper is or acts as a printer, publisher, proprietor, manager, editor, or sub-editor thereof, and every person who consented to the insertion therein of that matter or thing, shall, without excluding the liability of any other person, be conclusively deemed to have caused that matter or thing to be inserted in the newspaper, and shall be severally guilty of an offence against this Act accordingly.

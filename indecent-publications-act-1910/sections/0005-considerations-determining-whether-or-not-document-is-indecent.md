@@ -1,0 +1,3 @@
+# Section 5: Considerations determining whether or not document is indecent.
+
+In determining whether any document or other matter is indecent within the meaning of this Act the Magistrate shall take into consideration not merely the nature of that document or matter itself, but also the nature and circumstances of the act done by the defendant with respect thereto, and the purpose with which the act was done, and the literary, scientific, or artistic merit or importance of the document or matter; and no document or matter shall be held to be indecent unless, having regard to these and all other relevant considerations, the Magistrate is of opinion that the act of the defendant was of an immoral or mischievous tendency.
