@@ -1,3 +1,7 @@
-# Section 3: Removing limitation on postal charges for packets containing dutiable goods.
+# Section 3: Removing limitation on postal charges for packets containing dutiable goods
 
-Section thirty of the Post and Telegraph Act 1928 is hereby amended by omitting from subsection one the words not exceeding sixpence in respect of any such postal packet.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
