@@ -1,0 +1,5 @@
+# Section 3: Meaning of term dividends
+
+- **((1))** Section 4(1) of the principal Act (as amended by section 2 of the Income Tax Amendment Act (No. 3) 1985) is hereby further amended by inserting, after the words a return of share capital or constitutes a bonus issue, the words ; and shall not, in any case, include any benefit (being a benefit that is, or that would, but for the provisions of any of paragraphs (f) to (n) of the definition of the expression ‘fringe benefit’ in section 336n(1) of this Act, be, a fringe benefit within the meaning of that definition) provided or granted by any private company (as defined in section 2 of the Companies Act 1955) to any person who (within the meaning of section 336n(3a) of this Act) is a shareholder in that company, not being a shareholder who (within the meaning of section 336n(1) of this Act) is, in relation to that company, a major shareholder.
+
+- **((2))** This section shall apply with respect to the tax on income derived in the income year commencing on the 1st day of April 1986 and in every subsequent year.

@@ -1,0 +1,7 @@
+# Section 16: Certain deductions not permitted
+
+- **((1))** Section 106(1) of the principal Act (as amended by section 15(2) of the Income Tax Amendment Act (No. 2) 1985) is hereby amended by repealing paragraph (j), and substituting the following paragraph:
+
+  - **(“(j))** Any expenditure or loss to the extent to which it is of a private or domestic nature; and for the purposes of this paragraph any expenditure or loss to the extent to which it is incurred by any private company (as defined in section 2 of the Companies Act 1955) in or for the providing or granting of any benefit (being a benefit that is, or that would, but for the provisions of any of paragraphs (f) to (n) of the definition of the expression ‘fringe benefit’ in section 336n(1) of this Act, be, a fringe benefit within the meaning of that definition, and not being a benefit that constitutes monetary remuneration, and not being a benefit to the extent to which a deduction in respect of the expenditure incurred in providing that benefit is allowable under section 150 of this Act) to any person who, in relation to that company, is a major shareholder (within the meaning of the definition of the expression ‘major shareholder’ in section 336n(1) of this Act) shall be deemed to be expenditure or loss that is of a private or domestic nature.”
+
+- **((2))** This section shall apply with respect to the tax on income derived in the income year commencing on the 1st day of April 1986 and in every subsequent year.
