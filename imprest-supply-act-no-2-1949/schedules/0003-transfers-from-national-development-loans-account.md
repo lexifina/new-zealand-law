@@ -1,0 +1,13 @@
+# THIRD SCHEDULE: Transfers From National Development Loans Account
+
+*Made under Section 3*
+
+|  | £ |
+| --- | --- |
+| The Electric Supply Account | 750,000 |
+| The Land Settlement Account | 700,000 |
+| The Post Office Account | 500,000 |
+| The Public Works Account | 1,500,000 |
+| The State Coal-mines Account | 400,000 |
+| The Working Railways Account | 400,000 |
+|  | £4,250,000 |
