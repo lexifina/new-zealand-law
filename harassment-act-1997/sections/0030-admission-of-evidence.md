@@ -1,0 +1,3 @@
+# Section 30: Admission of evidence
+
+In any proceedings under this Act (other than criminal proceedings), and whether by way of hearing in the first instance or by way of appeal, or otherwise, the Court may receive any evidence that would not otherwise be admissible in a court of law, if the Court is satisfied that the admission of the evidence is required in the interests of justice.
