@@ -1,0 +1,7 @@
+# Section 62: Retiring-allowance of permanent members compulsorily retired.
+
+- **((1))** Every contributor who, being a permanent member, compulsorily retires from the regular Forces for any reason other than misconduct (whether by reason of the expiration of the period of his engagement, or by reason of his attaining the appropriate age for retirement, or otherwise) shall be entitled to receive from the Fund an annual retiring-allowance for the rest of his life computed as provided in section thirty-one of this Act if at the date of his retirement the length of his contributory service computed in accordance with this Part of this Act is not less than twenty years.
+
+- **((2))** For the purposes of this Part of this Act no retirement of a contributor from any Service before the expiration of the period of his engagement or before he attains the appropriate age for retirement, as the case may be, shall be deemed to be compulsory merely because the contributor is deprived of the position held by him in that Service if at any time within three months before the deprivation he has been offered and has failed or refused to accept some other position in the same Service which the Service Board considers suitable for him at a salary not less than that of the position so held by him.
+
+- **((3))** For the purposes of the last preceding subsection the term Service means the Royal New Zealand Navy or the New Zealand Military Forces or the Royal New Zealand Air Force.

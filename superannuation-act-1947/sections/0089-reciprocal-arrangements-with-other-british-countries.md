@@ -1,0 +1,3 @@
+# Section 89: Reciprocal arrangements with other British countries.
+
+Without limiting the general power to make regulations conferred by the last preceding section, it is hereby declared that regulations may be made under that section for the purpose of giving effect to any agreement entered into by the Government of New Zealand with the Government of any other part of His Majesty’s dominions or with any institution or body in any other part of His Majesty’s dominions, providing for reciprocity in matters relating to superannuation, and for the purpose of modifying or adopting this Act in its application to cases affected by any such, agreement.

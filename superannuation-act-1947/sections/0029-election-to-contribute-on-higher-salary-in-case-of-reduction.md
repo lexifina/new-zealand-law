@@ -1,0 +1,3 @@
+# Section 29: Election to contribute on higher salary in case of reduction.
+
+Where for any reason other than misconduct a contributor’s salary has been reduced (whether by reason of his transfer or appointment to another position or otherwise) he may, with the consent of the controlling authority, by notice in writing delivered to the Secretary of the Board not later than three months after the date of the reduction or three months after the commencement of this Act (whichever is the later), elect to continue to contribute to the Fund as if his salary had not been so reduced; and every person so electing and contributing shall be entitled on retirement to a retiring-allowance (if any) computed as if his salary had not been so reduced.
