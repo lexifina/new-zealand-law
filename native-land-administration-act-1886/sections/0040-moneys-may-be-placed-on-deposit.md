@@ -1,0 +1,3 @@
+# Section 40: Moneys may be placed on deposit.
+
+The whole or any portion of the proceeds of any disposable land dealt with under this Act payable to the owners may, upon a request made to the Commissioner in writing by a majority of the owners of such disposable land, be invested by him to the best advantage for the benefit of the owners, in such proportions as may be determined as aforesaid, or the share of proceeds accruing to an owner may at his request be expended in the purchase of an annuity for such owner, or the Commissioner may, at the request in writing of any one or more of the owners, deal with his or their share or shares of the proceeds of any disposable land as may be otherwise desired by such owner.
