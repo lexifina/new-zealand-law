@@ -1,0 +1,3 @@
+# Section 1: Short Tide
+
+This Act may be cited as the Taxation (Remedial Provisions) Act 1996.
