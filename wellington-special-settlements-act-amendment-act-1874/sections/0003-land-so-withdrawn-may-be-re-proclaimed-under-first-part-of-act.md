@@ -1,0 +1,4 @@
+# Section 3: Land so withdrawn may be re-proclaimed under First Part of Act.
+
+If the Superintendent shall at any time exercise the power ofwithdrawal conferred upon him by this Act in the manner hereinprovided, it shall be lawful for him, in the manner provided by thesaid Act, to re-proclaim any such block or blocks of lands, or anyparts thereof, so withdrawn as aforesaid, either alone or with anyother lands to be dealt with under and subject to the said First Part of thesaid Act:
+Provided always that any land included in any such proclamation of withdrawal, and not re-proclaimed as aforesaid, shall besold by the Commissioner of Crown Lands in blocks not exceeding twohundred acres, by public auction, for cash, at such time and place ashe shall appoint, but not at a price less than twenty shillings per acre.

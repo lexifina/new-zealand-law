@@ -1,0 +1,3 @@
+# Section 2: Superintendent may withdraw land from operation of First Part of Act.
+
+Whenever under the powers contained in the First Part of thesaid Act, the Superintendent for the time being of the Province of Wellington, with the advice of his Executive Council, shall have setapart one or more blocks of land for the purposes of the First Part ofthe said Act, he may, with the advice of his Executive Council, fromtime to time, by Proclamation in the Government *Gazette* of theprovince, withdraw any such block or blocks of land from the operationof the said First Part of the said Act, and any such Proclamation mayinclude the whole of any such block or blocks, or only a part or partsthereof, as the case may be.
