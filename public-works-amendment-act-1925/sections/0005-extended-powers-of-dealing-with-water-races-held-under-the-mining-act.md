@@ -1,0 +1,3 @@
+# Section 5: Extended powers of dealing with water-races held under the Mining Act and used for irrigation purposes.
+
+With respect to water-races held by His Majesty under a license acquired pursuant to section two of the Public Works Amendment Act, 1914, or to section three of the Mining Amendment Act, 1915, and utilized for irrigation purposes, there may be exercised the same powers as are set out in paragraph (*c*) of subsection one of section forty-six of the Water-supply Act, 1908, and are conferred on the Minister by section three of the Public Works Amendment Act, 1910, with respect to water-races and water-supply works established under such last-mentioned Act.
