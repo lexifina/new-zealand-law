@@ -1,0 +1,3 @@
+# Section 2: Power to Judges of Supreme Court to appoint Commissioners to take affidavits &c. out of the colony.
+
+It shall be lawful for any Judge of the Supreme Court, by a Commission to be issued under the seal of the said Court, to appoint any person or persons to be and act as a Commissioner or Commissioners of the Supreme Court of New Zealand in any country or place beyond the jurisdiction of the said Court, for the purpose of administering and taking any oath affidavit or affirmation whether in any action suit cause proceeding matter or thing commenced or pending in the said Court or in any Court of concurrent or inferior jurisdiction in the said colony, or in any proceeding matter or thing whatsoever within the cognizance or jurisdiction of any such Court.
