@@ -1,0 +1,11 @@
+# Section 51: Employees of Board
+
+Notwithstanding any other provision of this Act,—
+
+- **((a))** On the appointed day in relation to a Board, each employee of the Board shall become an employee of its successor company but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee, the contract of employment of that employee shall be deemed to have been unbroken and the period of service of that employee with the Board, and every other period of service of that employee that is recognised as continuous service by the Board, shall be deemed to have been a period of service with the company:
+
+- **((b))** The terms and conditions of employment of each such employee shall, until varied, be identical with the terms and conditions of that employee’s employment with the Board immediately before the appointed day and be capable of variation in the same manner:
+
+- **((c))** No such employee shall be entitled to receive any payment or other benefit by reason only of that employee ceasing by virtue of this Act to be an employee of the Board:
+
+- **((d))** Property held on trust or vested in any person under any provident, benefit, superannuation, or retirement fund or scheme for the employees of a Board or their dependants or other persons immediately before the appointed day shall, on and after the appointed day, be deemed to be held on trust or vested in that person for those employees in their capacity as employees of the Board’s successor company or their dependants or other persons on the same terms and conditions; and every reference in any instrument constituting that fund or scheme to the Board or an employee of the Board or a dependant of that employee or any other person shall be read and construed as a reference to the Board’s successor company or an employee of that company, or a dependant of that employee or any other person, as the case may be; and any superannuation scheme that was, immediately before the appointed day, a registered superannuation scheme within the meaning of the Superannuation Schemes Act 1989 shall continue to be a registered superannuation scheme on and after the appointed day.
