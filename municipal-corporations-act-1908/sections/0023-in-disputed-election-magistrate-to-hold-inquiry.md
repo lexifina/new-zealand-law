@@ -1,0 +1,5 @@
+# Section 23: In disputed election Magistrate to hold inquiry.
+
+### Ibid, sec. 31
+
+If, within fourteen days after the Returning Officer has declared any candidate or candidates to be duly elected under this Act, any candidate and two electors, or any six electors, make and sign before a Justice a petition in the form numbered (1) in the Third Schedule to The Local Elections and Polls Act, 1908, alleging the specific grounds on which the petitioners rely, and file the same in any Magistrate’s Court office in the ward or undivided borough with respect to which such election took place, or if there is no such office therein, then in the Magistrate’s Court office nearest thereto (and, as regards any ward, whether in its borough or not), the Magistrate exercising jurisdiction in such Court shall hold an inquiry as to the matter alleged in such petition, and upon due hearing of the case may declare such election, or the election of any candidate thereat, to be void, and may declare any other candidate to be duly elected, subject to the conditions set forth in such Act.
