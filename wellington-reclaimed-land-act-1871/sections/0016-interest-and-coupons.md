@@ -1,0 +1,3 @@
+# Section 16: Interest and coupons.
+
+Every such debenture shall be payable both as to principal and interest at such place as shall he therein mentioned for that purpose and shall hear interest at a rate not exceeding eight pounds per centum per annum from the date thereof payable half-yearly at the same place as the principal money secured by such debenture and separate coupons for each half-year’s interest in the form in the said Second Schedule shall he attached to every such debenture and each coupon shall he signed by the Mayor for the time being of the said City of Wellington and countersigned by the Clerk of the City Council.
