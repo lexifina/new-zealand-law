@@ -1,0 +1,3 @@
+# Section II: Endeavour or proposal to accept money as a consideration for abstaining to bid a misdemeanour.
+
+Every person who shall directly or indirectly offer or propose to accept or receive money or other valuable consideration as an inducement to abstain from bidding or competing as a purchaser or intending purchaser of land belonging to the Crown advertised for sale by public auction and whether or not the same land shall actually be put up for sale or otherwise shall be deemed to be guilty of a misdemeanour and be liable on conviction thereof to be imprisoned for any period not exceeding twelve calendar months and with or without hard labour or to be fined any sum not exceeding two hundred pounds sterling.
