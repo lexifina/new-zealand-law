@@ -1,0 +1,3 @@
+# Section 11: Fifth section of Oyster Fisheries Act 1866 to apply to new natural beds.
+
+The fifth section of The Oyster Fisheries Act 1866 shall be deemed to include and apply to every natural oyster-bed for which such exclusive license as aforesaid shall have been granted during the currency of such license as well as any artificial oyster-bed formed under the provisions of the said Act Provided always that such natural oyster-beds may be distinguished by buoys or other floating marks approved by the said Commissioner of Crown Lands when the same cannot be conveniently marked by posts or other marks put up on the shore.
