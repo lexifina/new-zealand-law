@@ -1,0 +1,3 @@
+# Section XXII: Council may enter premises and abate nuisances.
+
+If after twelve hours’ notice to remove such impurities any of them shall be continued the Council shall have power to enter into any building or property in or from which any such impurities shall be suffered to remain or overflow and proceed to do whatever may be needful for the abating of any such nuisance and preventing the continuance or a recurrence thereof and the expense incurred in so doing shall upon the order of the Council in writing under the hand of the Mayor or Town Clerk be paid by the owner or occupier of such building or property to the Corporation.

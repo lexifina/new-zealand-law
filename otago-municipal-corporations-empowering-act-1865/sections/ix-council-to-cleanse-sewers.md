@@ -1,0 +1,3 @@
+# Section IX: Council to cleanse sewers.
+
+The Council shall maintain all main common sewers within the said city in sufficient repair and cause the same to be properly emptied and cleansed and may cause the refuse therefrom to be emptied on any public street within the said city for the purpose of removal but if any offensive sewage shall be left above ground without being removed to such place as may be provided under the provisions hereof for the space of twenty-four hours the same shall become and may be dealt with as a public nuisance and all offending parties be liable to indictment therefor.

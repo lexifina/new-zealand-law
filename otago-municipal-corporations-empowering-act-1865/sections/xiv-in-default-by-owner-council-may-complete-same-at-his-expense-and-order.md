@@ -1,0 +1,3 @@
+# Section XIV: In default by owner Council may complete same at his expense and order payment.
+
+If any such owner shall neglect or refuse to fence or otherwise enclose any such land in the manner and within the time specified in such order the Council may fence in and enclose such lands or such parts thereof as shall not have been fenced in and enclosed pursuant to the said order and cause an account of the expenses thereby incurred to be ascertained and payment thereof demanded from such owner and in default of payment of the same within twenty-one days from such demand the Council by writing under the hand of the Mayor or Town Clerk as aforesaid may order payment thereof by such owner.

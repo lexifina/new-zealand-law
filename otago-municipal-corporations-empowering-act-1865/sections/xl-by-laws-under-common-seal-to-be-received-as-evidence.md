@@ -1,0 +1,3 @@
+# Section XL: By-laws under common seal to be received as evidence.
+
+A copy certified under the hand of the Town Clerk and seal of the Corporation of any by-laws which shall be passed by virtue of this Act with a declaration thereon signed by the Mayor and Town Clerk that a transcript of such by-laws sealed with the said seal had been sent to the Superintendent and the requirements of this Act in respect of such by-laws had been otherwise complied with shall be received as *prima facie* evidence of the existence of such by-laws and of the sending and publishing thereof in all Courts of Law and before all Justices or otherwise.
