@@ -1,0 +1,3 @@
+# Section 8: Minister may grant exemptions from application of Act
+
+The Minister may from time to time, on the recommendation of the Board, by notice in the *Gazette,* exempt any pesticide from such of the provisions of this Act as are specified in the notice, and may, in like manner, revoke any such exemption.

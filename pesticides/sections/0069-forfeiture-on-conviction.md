@@ -1,0 +1,5 @@
+# Section 69: Forfeiture on conviction
+
+- **((1))** Where any person is convicted of an offence against this Act or any regulations made under this Act, the Court may order that all articles (if any) in respect of which the offence was committed and in the possession of that person shall be forfeited to the Crown.
+
+- **((2))** Every article so forfeited to the Crown shall be disposed of as the Minister directs.
