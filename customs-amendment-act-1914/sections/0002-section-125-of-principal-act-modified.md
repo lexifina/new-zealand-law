@@ -1,0 +1,3 @@
+# Section 2: Section 125 of principal Act modified.
+
+Notwithstanding anything in section one hundred and twenty-five of the principal Act, where any medicinal or toilet preparation is imported for the purpose of sale under any proprietary or trade name, but such preparation is not sold under such proprietary or trade name in the country of export, the fair market value of such preparation for the purpose of *ad valorem* duty shall be determined by the Collector in such manner and at such sum as he thinks just, but as nearly as may be in accordance with the provisions of the said section one hundred and twenty-five.
