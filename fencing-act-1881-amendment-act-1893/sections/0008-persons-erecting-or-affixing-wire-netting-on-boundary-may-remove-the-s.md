@@ -1,0 +1,5 @@
+# Section 8: Persons erecting or affixing wire-netting on boundary may remove the same if adjoining owner has not contributed thereto.
+
+If the owner or occupier of land shall affix or erect wire-netting, as defined in Schedule B hereto, for the purpose of preventing the passage of rabbits, and hereinafter referred to as a rabbit-fence, on any part of the boundary of his land, whether as part of the ordinary boundary-fence or not, and the owner or occupier of the adjoining land shall neglect or refuse to pay half the cost of erecting such rabbit-fence, the person erecting the same, or any subsequent owner or occupier of the land then in his occupation, may remove so much and such part of the rabbit-fence so erected as shall not have been paid for, and deal therewith as his own property.
+
+The Land Board under The Land Act, 1892, may declare that any rabbit-fence erected or to be erected as aforesaid shall be a substantial improvement of a permanent character within the meaning of such Act.
