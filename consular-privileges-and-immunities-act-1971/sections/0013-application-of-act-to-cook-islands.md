@@ -1,0 +1,14 @@
+# Section 13: Application of Act to Cook Islands
+
+Whereas in accordance with Article 46 of the Constitution of the Cook Islands (as set out in the Second Schedule to the Cook Islands Constitution Amendment Act 1965) the Government of the Cook Islands has requested and consented to the enactment of a provision extending the provisions of this Act to the Cook Islands as part of the law of the Cook Islands:
+Be it therefore enacted as follows:
+
+- **((1))** This Act shall extend to the Cook Islands as part of the law of the Cook Islands.
+
+- **((2))** In the application of this Act to the Cook Islands, unless the context otherwise requires—
+
+  - **((a))** Every reference to New Zealand (when used as a territorial description) shall be construed as including a reference to the Cook Islands:
+
+  - **((b))** Every reference to the Minister of Finance shall be construed as a reference to the Minister of Finance of the Cook Islands:
+
+  - **((c))** Every reference in section 8 to the Consolidated Revenue Account shall be construed as a reference to the Cook Islands Government Account.
