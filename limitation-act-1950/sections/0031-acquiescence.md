@@ -1,0 +1,3 @@
+# Section 31: Acquiescence.
+
+Nothing in this Act shall affect any equitable jurisdiction to refuse relief on the ground of acquiescence or otherwise.
