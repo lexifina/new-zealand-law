@@ -1,0 +1,5 @@
+# Human Rights Commission Amendment: long title
+
+An Act to amend the Human Rights Commission Act 1977
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
