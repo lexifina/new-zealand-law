@@ -1,0 +1,3 @@
+# Section 10: Appointment of officers.
+
+The Board may from time to time appoint and employ a treasurer, a secretary, and such and so many engineers surveyors clerks collectors and other officers to assist in the execution of this Act as it shall think proper and necessary, and from time to time remove any of such officers, and appoint others in the room of such as shall be so removed, or as may die or resign; and may out of the funds of the Board pay such salaries and allowances to the said officers respectively as the Board shall think reasonable, and any two or more of the said offices may be held by the same person.

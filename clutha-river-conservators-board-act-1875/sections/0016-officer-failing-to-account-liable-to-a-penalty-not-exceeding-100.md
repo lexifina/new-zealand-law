@@ -1,0 +1,4 @@
+# Section 16: Officer failing to account liable to a penalty not exceeding £100.
+
+If any such officer fail to render such accounts as aforesaid, or to produce and deliver up the vouchers and receipts relating to the same in his possession or power, or to pay the balance thereof when thereunto required, or if for five days after being thereunto required any officer of the Board fail to deliver up to the Board, or to any person appointed by it to receive the same, all papers and writings property matters and things in his possession or power relating to the execution of this Act, or belonging to the Board, he shall be liable to a penalty of not exceeding one hundred pounds:
+Provided always, that no proceeding against any such officer for such penalty as aforesaid shall deprive the Board of any remedy which the Board might otherwise have against such officer, or against any surety of such officer.
