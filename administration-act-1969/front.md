@@ -1,0 +1,5 @@
+# Administration Act 1969: long title
+
+An Act to consolidate and amend certain enactments relatingto the administration of the estates of deceased persons
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
