@@ -1,0 +1,5 @@
+# Section 42: Assessment of premium notes.
+
+### Ibid, sec. 42 Notice to be given of the assessment.
+
+All premium notes and undertakings belonging to the association shall be assessed under the direction of the Board at such intervals and for such sums as the Board determines, and for such further sums as it thinks necessary to meet the losses and other expenditure of the association during the currency of the policies for which the said notes or undertakings were given, and in respect to which they are liable for assessment; and every member of the association or person who has given a premium note or undertaking shall pay the sums from time to time payable by him to the association during the continuance of his policy, in accordance with such assessment; and any such assessment shall become payable in thirty days after notice of such assessment has been posted to such member or person who has given the premium note or undertaking, directed to his post-office address, as given in his original application or in writing to the secretary of the association.

@@ -1,0 +1,7 @@
+# Section 38: Effect of cancellation on account of alienation, assignment, &c.
+
+### 1903, No. 86, sec. 38
+
+If the association becomes entitled to avoid a policy for alienation or partial alienation of the insured property, or of any interest therein, upon the return of the policy to the association to be cancelled, unless the Board elects to continue the same, the assured shall be entitled to receive his premium note or notes upon payment of his proportion of all losses and expenses accrued prior to such surrender, but the assignee may have the policy transferred to him; and upon application to the Board such assignee on giving proper security to the Board’s satisfaction for such portion of the premium note or undertaking as remains unpaid, and with the Board’s consent within thirty days next after such alienation, may have the policy ratified and confirmed to him; and by such ratification and confirmation such assignee shall be entitled to all the rights and privileges and be subject to all the liabilities and conditions to which the original party insured was entitled and subject:
+
+Provided that where the assignee is a mortgagee the Board may permit the policy to remain in force, and to be transferred to him by way of additional security, without requiring any premium note or undertaking from such assignee, or without his becoming in any manner personally liable for premiums or otherwise, but in such cases the premium note or undertaking and liability of the mortgagor in respect thereof shall continue and be in no wise affected.
