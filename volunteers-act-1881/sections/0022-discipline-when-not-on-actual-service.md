@@ -1,0 +1,9 @@
+# Section 22: Discipline when not on actual service.
+
+With respect to the discipline of officers and Volunteers, the following provisions shall take effect and be in force while they are not on actual military service:—
+
+- **((1.))** The commanding officer of a Volunteer corps may suspend, and with the approval of the Commander-in-Chief first obtained may dismiss, any Volunteer and strike his name out of the muster roll, either for disobedience of orders by him while doing any military duty with his corps, or for neglect of duty or misconduct by him as a member of the corps, or for other sufficient cause, the existence and sufficiency of such causes respectively to be judged of by the Commander-in-Chief.
+
+- **((2.))** The Volunteer so dismissed shall, nevertheless, be liable to give up in good order, fair wear and tear only excepted, all arms, clothing, and appointments, being public property or property of his corps issued to him, and to pay all money due or becoming due by him under the rules of his corps, either before or at the time or by reason of his dismissal, but shall not be eligible to serve in any Volunteer corps thereafter.
+
+- **((3.))** If any officer of a Volunteer corps, or any Volunteer, while under arms or on march or duty, or while engaged in any military exercise or drill with such, and going to or returning from any place of exercise or assembly of such corps, disobeys any lawful order of any officer under whose command be then is, or is guilty of misconduct, the officer then in command may order the offender, if an officer, into arrest, and if not an officer, into the custody of any Volunteer belonging to the corps, but so that the offender be not kept in such arrest or custody longer than during the time of the corps, or such portion thereof as aforesaid, then remaining under arms or on march or duty, or assembled or continuing engaged in any such military exercise or drill as aforesaid.
