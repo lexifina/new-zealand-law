@@ -1,0 +1,5 @@
+# Section 18: Provincial Government property to be rated.
+
+All property belonging to or in the occupation of the Superintendent, on behalf of the province, which if it did not so belong or were not so occupied would be liable to be rated, shall be liable to be rated for the purposes of this Act.
+Whenever the Board pass a resolution as above mentioned, that a rate either general or special shall be levied, they shall forward copies of the same to the Superintendent and to the Provincial Auditor, or to some other person appointed by the Governor for the purpose, and the Provincial Auditor, or such other person, shall award what amount would be paid for any such property in respect of any such rate, if such property were liable to be rated otherwise than under this present proviso, and had been rated accordingly, and the Superintendent shall forthwith pay the amount awarded to the Board out of the Provincial Treasury.
+The Superintendent and the Board shall furnish such information as the Provincial Auditor, or such other person as aforesaid, may require for enabling him to decide on the amount.

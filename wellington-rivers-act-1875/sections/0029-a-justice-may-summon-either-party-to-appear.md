@@ -1,0 +1,3 @@
+# Section 29: A Justice may summon either party to appear.
+
+It shall be lawful for any Justice, upon the application of either party with respect to any question of disputed compensation by this Act authorized to be settled by two Justices, to summon the other party to appear before two Justices at a time and place to be named in the summons, and upon the appearance of such parties, or in the absence of any of them, upon proof of due service of the summons, it shall be lawful for such Justices to hear and determine such question, and for that purpose to examine such parties or any of them and their witnesses upon oath, and the cost of every such inquiry shall be in the discretion of such Justices, and they shall settle the amount thereof.
