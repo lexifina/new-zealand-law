@@ -1,0 +1,3 @@
+# Section 2: Amendment in section 11 of The Protection of Animals Act 1867.
+
+So much of the eleventh section of the said Act as enacts that no native game shall be hunted shot taken or killed in any part of the Colony except during the months of April May June and July in each year is hereby repealed and in lieu thereof it is enacted that—No native game shall be hunted shot taken or killed in any part of the Colony except during such months as the Governor shall from time to time by Proclamation appoint in reference to the respective descriptions of native game within the districts mentioned in any such Proclamation and that the Governor may from time to time as he may think fit by Proclamation in like manner alter vary or annul any such Proclamation.

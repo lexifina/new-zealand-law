@@ -1,0 +1,3 @@
+# Section 8: Act to be read with The Protection of Animals Act 1867.
+
+This Act shall be read with The Protection of Animals Act 1867 referred to as the said Act and the provisions of the said Act for the definition of terms and expressions for the application of fees and fines for the recovery of penalties and for the delegation by the Governor in Council of any powers vested in the Governor or the Governor in Council and all other the provisions of the said Act not hereby repealed shall be construed and taken to apply to this Act in the same manner as if the provisions of this Act were incorporated in and formed part of the said Act.
