@@ -1,0 +1,3 @@
+# Section 21: Recovery of arrears of wages
+
+Without affecting any other remedies for the recovery of money payable to any agricultural worker, proceedings for the recovery of wages or other money payable by an employer to any agricultural worker pursuant to an order made under this Part of this Act may be taken by an Inspector in the same manner as proceedings under the Industrial Conciliation and Arbitration Act 1954 for the recovery of money due to a worker by his employer under an award or agreement, and all the provisions of that Act relating to the recovery of money due to workers under awards or agreements shall, with the necessary modifications, apply accordingly.
