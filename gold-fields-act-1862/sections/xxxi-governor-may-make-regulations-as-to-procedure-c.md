@@ -1,0 +1,3 @@
+# Section XXXI: Governor may make regulations as to Procedure &c.
+
+It shall be lawful for the Governor in Council from time to time to make alter and revoke Rules regulating the procedure and practice in the Courts to be established under this Act and in cases of Appeal therefrom and also to fix the fees to be taken in respect of proceedings therein and it shall be lawful for the Wardens or Judges of the said Courts to prescribe such regulations as may from time to time be necessary for the orderly transaction of the business of the said Courts respectively and for enforcing the Orders and Decrees of the said Courts.

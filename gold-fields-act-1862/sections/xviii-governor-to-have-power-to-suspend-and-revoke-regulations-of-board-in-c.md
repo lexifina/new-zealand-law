@@ -1,0 +1,3 @@
+# Section XVIII: Governor to have power to Suspend and Revoke Regulations of Board in certain cases.
+
+If it shall appear to the Governor at any time that any Mining Board has habitually failed or neglected to make rules and regulations for the purposes enumerated in the preceding sections or any of them or to carry out and enforce the same or to act in such a manner as to provide for the orderly and effective conduct of its business within the Mining District it shall be lawful for the Governor by Proclamation to suspend such Mining Board for such time as he shall think fit and to revoke such rules and regulations or any of them and to make others in lieu thereof.

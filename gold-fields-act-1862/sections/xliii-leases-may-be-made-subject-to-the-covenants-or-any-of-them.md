@@ -1,0 +1,3 @@
+# Section XLIII: Leases may be made subject to the Covenants or any of them.
+
+In every such lease and license as aforesaid it may be expressly declared that the same is made subject to the exceptions covenants clauses provisos and agreements so proclaimed and declared as aforesaid or such of them as shall be expressly specified or referred to in such lease or license and every such lease or license shall be deemed and taken to contain as applicable to the respective parties thereto the exceptions covenants clauses provisos conditions and agreements so specified and referred to as effectually as if the same were expressly contained in such lease or license.

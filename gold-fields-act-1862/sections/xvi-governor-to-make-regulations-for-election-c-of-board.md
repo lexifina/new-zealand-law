@@ -1,0 +1,3 @@
+# Section XVI: Governor to make regulations for Election, &c of Board.
+
+The Governor by Order in Council shall from time to time prescribe what shall be the number of members of each such Mining Board what qualification shall be required to render them eligible who shall act as Returning Officers when where and in what manner the elections of such members shall be conducted in what manner erroneous returns shall be corrected for what period such members shall be elected when and in what manner vacancies in any Mining Board shall be created and how the same shall be filled up and generally shall make provision for ensuring the orderly effective and impartial conduct of the Elections of Members of such Mining Board.

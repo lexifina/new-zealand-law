@@ -1,0 +1,3 @@
+# Section LX: When powers delegated to Superintendents, costs to be regulated by Provincial Legislature.
+
+Provided always that whenever the Governor shall have delegated to the Superintendent of any Province as hereinafter provided all or any of the powers vested in the Governor or in the Governor in Council by this Act it shall be lawful for the Governor by order in Council to appoint and declare that all the cost charges and expenses incident to the management and administration of the Gold Fields within such Province shall be regulated by Acts or Ordinances to be passed by the Superintendent and Provincial Council of such Province.

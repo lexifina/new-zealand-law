@@ -1,0 +1,3 @@
+# Section XIV: Power to Governor to make Regulations.
+
+It shall also be lawful for the Governor in Council subject to the provisions of this Act to make rules and regulations relating to the terms and conditions upon which Miner’s Rights shall be granted and the forms of such Miner’s Rights and of Licenses and Leases to be issued under this Act and the modes times and places of the issue thereof and also touching the extent and condition of any claim and the conditions under which it shall be worked held assigned or forfeited the application and use of machinery and all such other rules and regulations relating to mining under Miner’s Rights or otherwise in any Gold Field as he may deem most beneficial.
