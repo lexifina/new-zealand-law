@@ -1,0 +1,5 @@
+# Section 14: Excess income on sale of livestock where farmer forced to quit farm, or farming business adversely affected by fire, flood, etc.
+
+Section 94(2)﻿(d) of the principal Act is hereby amended by adding the following proviso:
+
+“Provided also that where, before the end of the period for acquiring other livestock or retaining progeny of livestock as provided in this paragraph or, as the case may be, in the foregoing proviso to this paragraph (that period being referred to hereafter in this proviso as the replacement period), the farming business is affected by a further occurrence or by a continuation of an occurrence, being in either case an occurrence of any of the kinds referred to in paragraph (a) of this subsection, the Minister may, if he thinks fit, declare that the replacement period shall be extended to the end of such later income year as is specified by him for that purpose; and the Minister may from time to time, by declaration made by him in that behalf, extend further, in like manner and to the end of such income year as he considers appropriate in the circumstances, the said period as extended by him under this proviso.”
