@@ -1,0 +1,3 @@
+# Section 10: In default of payments due, ship or aircraft may be sold
+
+Where default is made by the master or the owner of any ship or the pilot in command or the owner of any aircraft in paying or securing by bond as aforesaid the full payment of any fine or other money payable under this Part of this Act by the master or pilot in command or owner, the ship or aircraft may be seized and sold under the provisions for seizure and sale of forfeited goods in any Act relating to the Customs, and for that purpose the provisions of subsection (3) of section 9 of this Act, as far as they are applicable and with any necessary modifications, shall apply.

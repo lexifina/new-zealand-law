@@ -1,0 +1,5 @@
+# Section 6: Liability of master or pilot and owner of ship or aircraft
+
+Where a prohibited immigrant unlawfully lands in New Zealand from any ship or aircraft, the master and the owner of the ship or, as the case may be, the pilot in command and the owner of the aircraft by which the prohibited immigrant was brought to New Zealand each commits an offence and is liable to a fine not exceeding one hundred pounds in respect of each such immigrant; and are jointly and severally liable to defray the expenses incurred by the Crown at removing any such immigrant from New Zealand and in detaining him and maintaining him in New Zealand pending that removal:
+
+Provided that in the case of a person who is a prohibited immigrant pursuant to section 4 of this Act, no proceedings shall be taken against any master or pilot in command or owner in respect of any such offence or for the recovery of any such expenses after the expiration of three months from the date of arrival of the ship or aircraft in any port or place in New Zealand.

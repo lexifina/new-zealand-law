@@ -1,0 +1,3 @@
+# Section 7: Liability where prohibited immigrant transhipped
+
+Where any prohibited immigrant is transhipped from one ship or aircraft to another or from a ship to an aircraft or from an aircraft to a ship for the purpose of being brought to New Zealand, the provisions of this Part of this Act shall apply to both those ships or aircraft or, as the case may be, that ship and that aircraft, their masters or pilots in command, and their owners, in like manner as if the immigrant had been brought to New Zealand by both those ships or aircraft or, as the case may be, by that ship and that aircraft.

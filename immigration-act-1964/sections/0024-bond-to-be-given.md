@@ -1,0 +1,3 @@
+# Section 24: Bond to be given
+
+Where a registered medical practitioner certifies in writing to an Immigration Officer that any passenger arriving in New Zealand on board any ship or aircraft is a mentally defective person or is dumb, blind, or infirm, and is likely to become a charge upon the public or upon any public or charitable institution, an Immigration Officer shall require the owner, charterer, or master or, as the case may be, pilot in command of that ship or aircraft, within fourteen days after her arrival, to execute a bond to Her Majesty in the sum of five hundred pounds for every such passenger.

@@ -1,0 +1,3 @@
+# Section 37: Proceedings not to be taken against both owner and master or pilot
+
+Where by any provision of this Act any act or omission is declared to be an offence committed by the owner of any ship or aircraft and also by the master or pilot in command, then, if proceedings in respect of that offence are taken against the owner, proceedings in respect of that offence shall not be taken against the master or pilot in command, and, if proceedings in respect of that offence are taken against the master or pilot in command, proceedings in respect of that offence shall not be taken against the owner.
