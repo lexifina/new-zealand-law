@@ -1,0 +1,11 @@
+# Wool Disposal Act 1945: long title
+
+An Act to approve an Agreement between the United Kingdom, the Commonwealth of Australia, the Dominion of New Zealand, and the Union of South Africa in relation to the Disposal of Wool, and to provide for the carrying-out of the Agreement on the Part of the Dominion of New Zealand, and for other Purposes.
+
+Preamble.WHEREAS, during the war which commenced on the third day of September, nineteen hundred and thirty-nine, and in which the United Kingdom, the Commonwealth of Australia, the Dominion of New Zealand, and the Union of South Africa have been jointly engaged, it became necessary and expedient, for the more effectual prosecution of that war, for the Governments of those parts of the British dominions to enter into certain arrangements for the purchase of wool produced in New Zealand and elsewhere during that war and for a period thereafter:
+And whereas, as a result of those arrangements and of the course which that war has followed, substantial stocks of wool grown in Australia, New Zealand, and South Africa and purchased by His Majesty’s Government in the United Kingdom are now in existence:
+And whereas those arrangements have terminated, and it is necessary to provide for the completion of matters which have arisen in the course of carrying out those arrangements and to ensure that those stocks of wool are disposed of in an orderly fashion and in such a way as not only to ensure the best possible realization of those stocks but also to prevent the sale of future clips of wool produced in Australia, New Zealand, or South Africa from being prejudicially affected by the realization of those stocks in competition with those future clips:
+And whereas the Governments of the United Kingdom, the Commonwealth of Australia, the Dominion of New Zealand, and the Union of South Africa have by the exchange of communications entered into an Agreement for the adoption of a plan for and in relation to the disposal of those stocks of wool and future clips:
+And whereas it is desirable that the Agreement should be approved and carried into effect:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
