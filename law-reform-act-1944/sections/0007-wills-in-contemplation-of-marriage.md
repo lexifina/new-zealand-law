@@ -1,7 +1,7 @@
-# Section 7: Wills in contemplation of marriage.
+# Section 7: Wills in contemplation of marriage
 
-- **((1))** A will expressed to be made in contemplation of a marriage shall, notwithstanding anything in section eighteen of the Wills Act, 1837, or any other statutory provision or rule of law to the contrary, not be revoked by the solemnization of the marriage contemplated.
+*[repealed]*
 
-### 7 will. IV & 1 Vict., c. 26 (Imp.)
+## History
 
-- **((2))** This section only applies to wills made after the passing of this Act.
+- Section 7: repealed, on 1 January 1953, by section 155(2) of the Property Law Act 1952 (1952 No 51).
