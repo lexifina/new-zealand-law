@@ -1,0 +1,3 @@
+# Section 4: Power to make rules.
+
+The Governor may from time to time make such rules as he may deem necessary, prescribing what shall be done by any person concerned or interested in any matter arising under this Act, and the duties of the Commissioner and all other officers acting hereunder, and prescribing such forms of statements and other forms and proceedings as may be necessary for the giving effect to this Act, and also how and by whom any such statements or other forms shall be verified, and whether by oaths or statutory declarations or otherwise, and all such rules shall be published in the *Gazette*.

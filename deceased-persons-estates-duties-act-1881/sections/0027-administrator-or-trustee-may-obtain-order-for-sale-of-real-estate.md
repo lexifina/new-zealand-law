@@ -1,0 +1,3 @@
+# Section 27: Administrator or trustee may obtain order for sale of real estate.
+
+If such personal estate be insufficient to pay such duty, the administrator or trustee may apply by petition to the Supreme Court, which may order that a sufficient part of the real estate vested in him as such administrator or trustee may be sold to pay the said duty, and the costs of such order or sale and consequent thereon, and may direct the time, mode, manner, and conditions of such sale, and which portion of the said real property shall be sold; and any moneys remaining out of the proceeds of such sale, after payment of the said duty and costs, shall be held and disposed of as the real property by the sale of which it was produced would have been held and disposed of.

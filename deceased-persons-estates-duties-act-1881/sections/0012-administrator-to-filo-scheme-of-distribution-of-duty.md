@@ -1,0 +1,3 @@
+# Section 12: Administrator to filo scheme of distribution of duty.
+
+Subject to any specific direction as to the payment of the said duty which may be contained in any will, every administrator shall apportion the charge thereof rateably according to the value of their several interests amongst the persons beneficially entitled under the administration; and for this purpose the administrator may settle and adopt a scheme of distribution to be filed in the Court in the district where administration shall have been granted, and may carry the same into effect by the execution of such sales and mortgages of all or any part of the estate as may seem expedient.

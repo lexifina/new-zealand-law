@@ -1,0 +1,3 @@
+# Section 39: How value of interests contingent on lives ascertained.
+
+When in any estate, whether under an administration or a settlement, it shall be necessary for the purpose of ascertaining how much of the property devolves upon the widow or children or grandchildren of a deceased person, to calculate the value of an interest in property which is contingent upon a life or lives, then the Commissioner and the administrator may agree as to the value of such interest, and failing such agreement, such value shall be decided by such actuary as the Commissioner and the administrator may agree upon; and if they cannot agree as to the actuary to decide the same, then by the actuary appointed under The Government Insurance and Annuities Act, 1874.

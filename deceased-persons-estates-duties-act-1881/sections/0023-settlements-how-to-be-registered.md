@@ -1,0 +1,3 @@
+# Section 23: Settlements, how to be registered.
+
+Such settlement shall be registered by the trustees or some person interested under the settlement producing such settlement and, if the Commissioner shall require it, delivering an attested copy thereof to the Commissioner, and filing a statement setting forth the nature of the property comprised in such settlement, in such form, and with such particulars, and verified on oath or statutory declaration by such persons, as may be prescribed, which statement after final approval shall be certified to in like manner as a statement under the fifth section.

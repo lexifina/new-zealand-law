@@ -1,0 +1,3 @@
+# Section 19: Administrator may charge duty on one part of the estate in favour of another.
+
+For the purpose of apportioning the charge of the said duty rateably, according to the value of their several interests, among the persons beneficially entitled under the administration, the administrator may, by instrument in writing under his hand, impose any charge upon one part of the estate in favour of persons entitled to any other part of the estate, which charge shall carry interest at eight pounds per centum per annum, and shall where practicable be made in form of a mortgage, conferring such power of sale as the administrator shall think reasonable, and if imposed on real property shall be duly registered against the same.

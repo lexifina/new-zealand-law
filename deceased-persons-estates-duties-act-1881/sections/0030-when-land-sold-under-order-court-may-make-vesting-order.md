@@ -1,0 +1,3 @@
+# Section 30: When land sold under order Court may make vesting order.
+
+When any order shall have been made for the sale of any lands under the provisions of this Act, and the same land or any part thereof shall be sold, the Supreme Court may make an order vesting such land or any part thereof for such estate as the Court shall think fit, either in any purchaser, or in such other person as the Court shall direct; and every such order shall have the same effect as if all persons seised, or possessed, or entitled, had been free from all disability, and had duly executed all proper conveyances, transfers, and assignments of such lands for such estate.
