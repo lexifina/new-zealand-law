@@ -1,0 +1,3 @@
+# Section 11: Provision in case of society failing to forward annual statement.
+
+If any acclimatisation society make default for the space of three calendar months in forwarding such statement and balance-sheet in manner aforesaid, or shall fail to publish the same as in this Act directed, such society shall not be entitled to receive, nor shall the Colonial Treasurer pay to such society during the continuation of such default, any moneys received in respect of fees, fines, or penalties under the said Act; and the Colonial Treasurer shall be at liberty to pay to any other acclimatisation society or societies in the provincial district all moneys which, but for this provision, would be payable to the society so making default.
