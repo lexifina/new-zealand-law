@@ -1,0 +1,3 @@
+# Section 9: Postal voting
+
+Notwithstanding the provisions of section twelve C of the principal Act, as inserted by section eight of this Act, the first election of the members of the Council to hold office under any of the provisions of paragraphs (b), (c), (d), and (e) of subsection two of section three of the principal Act, as substituted by subsection one of section two of this Act, shall be conducted under a system of postal voting to be prescribed by regulations made under the principal Act, and in respect of any subsequent election the Council may, by resolution, determine that that system shall be used.
