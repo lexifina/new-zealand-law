@@ -1,0 +1,5 @@
+# Section 28: Provision with respect to expenditure by Lawrence Borough Council on centennial celebrations
+
+- **((1))** The action of the Lawrence Borough Council (in this section referred to as the Council) in establishing a separate bank account known as the Centennial Fund Account (in this section referred to as the Fund) is hereby validated and any payments heretofore made by the Council to the Fund shall be deemed to have been lawfully made, and the Council is hereby authorised to pay into the Fund in each year until the thirty-first day of March, nineteen hundred and sixty-two, a sum not exceeding fifty pounds.
+
+- **((2))** The money in the Fund shall be expended by the Council for the purpose of celebrating in the year nineteen hundred and sixty-one the centennial of the founding of Lawrence and the discovery of gold in Gabriels Gully, and any sum remaining in the Fund after all expenses lawfully incurred in connection with the said centennial have been met shall be transferred to the District Fund Account of the Council to the credit of the General Account.
