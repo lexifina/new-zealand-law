@@ -1,0 +1,5 @@
+# Section 8: Disposition by Commissioner of liquid assets.
+
+- **((1))** The Commissioner may from time to time, in the course of the exercise of his functions under this Part of this Act, make from moneys retained by him under subsection two of this section interim distributions to bodies corporate to which land and other property has been transferred in accordance with section four of this Act, to provide for reasonable working expenses in respect of the farming operations of the bodies corporate, if he is satisfied that any such payments will not prejudice his financial arrangements for liquidation.
+
+- **((2))** Subject to the provisions of subsection one of this section, all moneys or securities for money held by the Commissioner, and all property other than that expressly referred to in section four of this Act (whether the same are held as part of a trust estate or not), shall be retained by the Commissioner until such time as the whole of any moneys required to be paid to the Commissioner under that section have been paid and until the completion of the winding up and liquidation of the business of the Commissioner.
