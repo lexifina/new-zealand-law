@@ -1,0 +1,3 @@
+# Section 3: Alteration of boundaries of riding or road district.
+
+Notwithstanding anything in section two of the Counties Act Amendment Act, 1903, a special order altering the boundaries of any riding or road district or subdivision of a road district shall, for the purpose of adjusting the representation of ridings under section forty-six of the principal Act, be gazetted and take effect as provided in section one hundred and twenty-five of the principal Act; but such special order shall not, for the purpose of preparing and adjusting valuation rolls, take effect before the time mentioned in the said section two.
