@@ -1,0 +1,3 @@
+# Section 13: Surplus money may be divided among Arawas.
+
+If after the completion of the survey and subdivision by this Act provided for and after paying out of the moneys received and to be received on account of any sales of the land in the said township or district all the costs charges and expenses by this Act made payable thereout there shall remain any surplus it shall be lawful for the Governor to distribute such surplus in such manner as he shall think fit among the persons who in his opinion would have been entitled to the land sold in case the same had remained unsold and in such shares and in such manner as shall seem to him expedient.
