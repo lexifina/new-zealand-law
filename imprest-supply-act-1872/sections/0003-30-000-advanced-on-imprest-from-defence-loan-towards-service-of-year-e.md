@@ -1,0 +1,3 @@
+# Section 3: £30,000 advanced on Imprest from Defence Loan, towards service of year ending 30th June, 1873.
+
+Out of any of the moneys authorized to be raised under The Defence and Other Purposes Loan Act, 1870, there shall and may be issued and applied, towards making good the supply granted to Her Majesty by way of Imprest for the service of the year ending the thirtieth day of June, one thousand eight hundred and seventy-three, any sum of money not exceeding thirty thousand pounds, to be charged in the manner hereafter to be expressed in any Act or Acts passed in the present Session of Parliament for appropriating moneys authorized to be raised under the said Loan Act for the year ending the thirtieth day of June, one thousand eight hundred and seventy-three.
