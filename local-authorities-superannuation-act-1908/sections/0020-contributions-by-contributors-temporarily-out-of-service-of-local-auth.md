@@ -1,0 +1,5 @@
+# Section 20: Contributions by contributors temporarily out of service of local authority.
+
+- **((1.))** If and as often as a contributor is for any period temporarily out of the service of the local authority he may, at any time before he has withdrawn his contributions from the fund, agree with the local authority to remain a contributor to the fund, and to contribute thereto the same amount which he contributed immediately before he so left the service of the local authority, and he shall thereupon be deemed to remain and to have remained a contributor to the fund accordingly for all the purposes of this Act.
+
+- **((2.))** Notwithstanding any such agreement, no person shall for a longer period than three months at any one time remain a contributor to the fund while he is not in the service of the local authority, and so soon as any contributor has for three months continuously been out of the service of the local authority he shall, notwithstanding any such agreement, cease to be a contributor.

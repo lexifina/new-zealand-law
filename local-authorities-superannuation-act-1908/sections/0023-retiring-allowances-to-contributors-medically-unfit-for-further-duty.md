@@ -1,0 +1,9 @@
+# Section 23: Retiring-allowances to contributors medically unfit for further duty.
+
+- **((1.))** Every contributor who, with the consent or by the direction of the local authority, retires from the service of the local authority on the ground of being medically unfit for further duty shall on his retirement be entitled to receive from the fund a retiring-allowance for the rest of his life computed in manner provided by the last preceding section.
+
+- **((2.))** For the purposes of this Act a contributor shall be deemed to be medically unfit for further duty if on the certificate of at least two registered medical practitioners it is established to the satisfaction of the local authority that by reason of mental or bodily infirmity not caused by irregular or intemperate habits the contributor has become permanently unable to perform his duties.
+
+- **((3.))** When a retiring-allowance has been granted under this section, the allowance or any one or more instalments thereof may be forfeited by a resolution of the local authority if the annuitant fails at any time without sufficient justification to submit himself for medical examination when and as often as required by the local authority, or if, being reported by two registered medical practitioners on any such examination to be medically fit to accept any specified employment in the service of the local authority which the local authority considers suitable for him, the annuitant fails to do so when required by the local authority; but this subsection shall not apply to any male annuitant after he has attained the age of sixty-five years, or to any female annuitant after she has attained the age of fifty-five years.
+
+- **((4.))** An annuitant may appeal to a Magistrate in manner prescribed by regulations from any decision of the local authority under this section as to the suitability of any employment.
