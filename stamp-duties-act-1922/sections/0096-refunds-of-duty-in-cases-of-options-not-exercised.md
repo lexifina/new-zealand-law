@@ -1,0 +1,3 @@
+# Section 96: Refunds of duty in cases of options not exercised.
+
+The determination of any right or option of purchase or acquisition on the ground that such right or option was unenforceable by reason of fraud, misrepresentation, or defect of title, or the failure to exercise the same within the time limited for such exercise, shall be deemed to be the rescission of the agreement by which the right or option was created, and a refund of duty may be made in pursuance of the foregoing provisions accordingly, save that in the cases provided for by this section application for the refund of duty may be made at any time within six months after the date of such rescission.

@@ -1,0 +1,5 @@
+# Section 159: Stamping of receipts by Stamp Duties Office.
+
+- **((1.))** A receipt after being given may be stamped by the Stamp Duties Office on payment of the duty and a penalty of ten pounds.
+
+- **((2.))** The presentation of a receipt for stamping and the payment of the duty and penalty thereon shall not relieve any person from his liability for any offence theretofore committed by him against this Act in respect of the receipt.

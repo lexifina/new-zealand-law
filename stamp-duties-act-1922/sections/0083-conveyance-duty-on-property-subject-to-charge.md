@@ -1,0 +1,3 @@
+# Section 83: Conveyance duty on property subject to charge.
+
+A conveyance whereby property is transferred to any person subject, whether certainly or contingently, to any mortgage, charge, or other security for money owing or to become owing shall, to the extent of the sum secured by such mortgage, charge, or security (together with the further consideration, if any, given for the property), be deemed to be a conveyance on sale; and the said sum shall be deemed to be the whole or part, as the case may be, of the consideration for such sale, and conveyance duty on the instrument of conveyance shall be computed and charged accordingly.

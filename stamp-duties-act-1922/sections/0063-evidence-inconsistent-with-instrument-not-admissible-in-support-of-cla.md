@@ -1,0 +1,3 @@
+# Section 63: Evidence inconsistent with instrument not admissible in support of claim for exemption.
+
+Save as otherwise expressly provided by this Act, no evidence shall be admissible for the purpose of exempting any instrument from any duty which appears to be payable in accordance with the terms of that instrument, or of reducing the amount of any such duty, if such evidence would be inconsistent with the terms of the instrument; and every instrument shall be charged with duty in accordance with the terms thereof, notwithstanding any facts or circumstances of which evidence is thus excluded.
