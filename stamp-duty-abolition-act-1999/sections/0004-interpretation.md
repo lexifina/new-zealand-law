@@ -2,42 +2,40 @@
 
 In section 2, the following definitions are repealed:
 
-Assessment
+“Assessment”
 
-Consideration
+“Consideration”
 
-Conveyance
+“Conveyance”
 
-Impressed stamp
+“Impressed stamp”
 
-Instrument of agreement to convey
+“Instrument of agreement to convey”
 
-Instrument of assignment for the benefit of creditors
+Instrument of assignment for the benefit of creditors Instrument of declaration of trust
 
-Instrument of declaration of trust
+“Instrument of nomination of shares”
 
-Instrument of nomination of shares
+“Land”
 
-Land
+“Local authority”
 
-Local authority
+“Mining right”
 
-Mining right
+“Mortgage”
 
-Mortgage
+“Partnership”
 
-Partnership
+“Penalty”
 
-Penalty
+“Property”
 
-Property
+“Public authority”
 
-Public authority
+“Rent”
 
-Rent
+“Shares”
 
-Shares
+“Shares in a flat or office owning company”
 
-Shares in a flat or office owning company
-
-Stamp duty.
+“Stamp duty”.
