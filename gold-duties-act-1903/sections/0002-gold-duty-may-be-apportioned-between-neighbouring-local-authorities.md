@@ -1,0 +1,3 @@
+# Section 2: Gold duty may be apportioned between neighbouring local authorities.
+
+Notwithstanding anything in The Gold Duties Act Amendment Act, 1882, The Financial Arrangements Act, 1876, The Financial Arrangements Act 1876 Amendment Act, 1877, or any other Acts, the Governor may from time to time, by Order published in the *Gazette*, distribute any part of the gold duty not exceeding one-half among such local authorities and in such proportions as he deems just, having regard to the locality in which the gold was produced, and the extent to which streets, roads, and other public conveniences were used in connection with such production.
