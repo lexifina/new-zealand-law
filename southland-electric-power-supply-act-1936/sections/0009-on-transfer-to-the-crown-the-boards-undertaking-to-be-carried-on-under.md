@@ -1,0 +1,3 @@
+# Section 9: On transfer to the Crown, the Board’s undertaking to be carried on under State Supply of Electrical Energy Act, 1917.
+
+On the transfer to His Majesty of the property of the Board in accordance with the last preceding section, the undertaking theretofore carried on by the Board shall be carried on by the Minister of Public Works in accordance with the provisions of the State Supply of Electrical Energy Act, 1917, and the undertaking and any extensions thereof that may thereafter be made by the said Minister shall, as that Minister may determine, be deemed to be a scheme approved by him in accordance with that Act or be deemed to form part of an existing scheme thereunder.
