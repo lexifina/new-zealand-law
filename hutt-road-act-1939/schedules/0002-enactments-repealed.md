@@ -1,43 +1,49 @@
-# SECOND SCHEDULE: Enactments repealed
+# Schedule 2: Enactments repealed
 
-1903, No. 85.—The Hutt Railway and Road Improvement Act, 1903.
+### Appropriation Act 1916 (1916 No 18)
 
-1905, No. 34.—The Hutt Railway and Road Improvement Act, 1905.
+*Amendment(s) incorporated in the Act(s).*
 
-1907, No. 26.—The Hutt Railway and Road Improvement Act, 1907.
+### Finance Act 1927 (No 2) (1927 No 74)
 
-1910, No. 10.—The Hutt Railway and Road Improvement Act, 1910.
+*Amendment(s) incorporated in the Act(s).*
 
-1915, No. 30.—The Hutt Road Act, 1915.
+### Finance Act 1929 (1929 No 29)
 
-1916, No. 18.—The Appropriation Act, 1916:
-Section 30.
+*Amendment(s) incorporated in the Act(s).*
 
-1917, No. 23.—The Hutt Road Amendment Act, 1917.
+### Hutt Railway and Road Improvement Act 1903 (1903 No 85)
 
-1919, No. 25.—The Hutt Railway and Road Improvement Amendment Act, 1919.
+### Hutt Railway and Road Improvement Act 1905 (1905 No 34)
 
-1922 (Local), No. 1.—The Hutt Road Amendment Act, 1922.
+### Hutt Railway and Road Improvement Act 1907 (1907 No 26)
 
-1924 (Local), No. 23.—The Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924.
+### Hutt Railway and Road Improvement Act 1910 (1910 No 10)
 
-1926, No. 43.—The Main Highways Amendment Act, 1926:
-Section 6.
+### Hutt Railway and Road Improvement Amendment Act 1919 (1919 No 25)
 
-1927, No. 74.—The Finance Act, 1927 (No. 2):
-Section 33.
+### Hutt Road Act 1915 (1915 No 30)
 
-1927 (Local), No. 16.—The Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1927.
+### Hutt Road Amendment Act 1917 (1917 No 23)
 
-1929, No. 29.—The Finance Act, 1929:
-Paragraphs (*a*), (*b*), and (*c*) of section 5.
+### Hutt Road Amendment Act 1922 (1922 No 1 (L))
 
-1929 (Local), No. 4.—The Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1929.
+### Local Legislation Act 1931 (1931 No 43)
 
-1930 (Local), No. 18.—The Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1930.
+*Amendment(s) incorporated in the Act(s).*
 
-1931, No. 43.—The Local Legislation Act, 1931:
-Section 8.
+### Main Highways Amendment Act 1926 (1926 No 43)
 
-1932 (Local), No. 4.—The Wellington City Empowering and Amendment Act, 1932:
-Section 3.
+*Amendment(s) incorporated in the Act(s).*
+
+### Wellington City and Suburban Highways Construction and Hutt Road Amendment Act 1924 (1924 No 23 (L))
+
+### Wellington City and Suburban Highways Construction and Hutt Road Amendment Act 1927 (1927 No 16 (L))
+
+### Wellington City and Suburban Highways Construction and Hutt Road Amendment Act 1929 (1929 No 4 (L))
+
+### Wellington City and Suburban Highways Construction and Hutt Road Amendment Act 1930 (1930 No 18 (L))
+
+### Wellington City Empowering and Amendment Act 1932 (1932 No 4 (L))
+
+*Amendment(s) incorporated in the Act(s).*

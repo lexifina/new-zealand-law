@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-This Act may be cited as the Hutt Road Act, 1939.
+This Act may be cited as the Hutt Road Act 1939.
