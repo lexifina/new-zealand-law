@@ -1,0 +1,3 @@
+# Section 8: Tenancies of dwellinghouses binding on mortgagees.
+
+Notwithstanding anything to the contrary in any Act or rule of law, every tenancy of a dwellinghouse to which the principal Act applies shall, subject to the provisions of the principal Act, be binding on every mortgagee of the dwellinghouse (whether alone or together with any other premises), and on every person claiming under or through any such mortgagee, whether the tenancy has commenced or is deemed to have commenced before or after the passing of this Act or before or after the creation of the mortgage, and whether or not the mortgagee has consented to the tenancy.
