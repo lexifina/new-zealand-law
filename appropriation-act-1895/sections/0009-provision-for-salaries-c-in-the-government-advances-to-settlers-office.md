@@ -1,0 +1,4 @@
+# Section 9: Provision for salaries, &c., in the Government Advances to Settlers Office, £38,950.
+
+And whereas by the ninth, eleventh, and forty-ninth sections of The Government Advances to Settlers Act, 1894, and the second section of The Government Advances to Settlers Act Amendment Act, 1895, it is provided that the salaries of the Superintendent and staff, and the remuneration, salary, or fees of the valuers, and of the member of the General Board, and the other moneys required in order to meet the charges on the Management Account, shall be fixed and appropriated by the General Assembly:
+Be it therefore enacted that the said salaries, remuneration, fees, and charges for the year ending the thirty-first day of March, one thousand eight hundred and ninety-six, shall be for the amounts set forth in Schedule H hereto, not exceeding in the whole the sum of thirty-eight thousand nine hundred and fifty pounds.
