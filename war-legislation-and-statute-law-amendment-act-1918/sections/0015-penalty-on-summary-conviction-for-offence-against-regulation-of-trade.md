@@ -1,0 +1,3 @@
+# Section 15: Penalty on summary conviction for offence against Regulation of Trade and Commerce Act, 1914.
+
+Notwithstanding anything to the contrary in section fourteen of the Regulation of Trade and Commerce Act, 1914 (providing a penalty of five hundred pounds for the offences referred to in that section), any person who commits any such offence may be proceeded against either by way of action for a penalty in accordance with that Act or by way of summary prosecution, and on being convicted on such prosecution shall be liable to a fine not exceeding one hundred pounds and not less than ten pounds.

@@ -1,0 +1,3 @@
+# Section 9: Land acquired by persons of enemy origin in contravention of this Part of Act may be forfeited to His Majesty.
+
+If the Supreme Court shall ascertain and determine that a contract prohibited by this Part of this Act has been made and entered into after the commencement of this Act, the Supreme Court shall have jurisdiction by order to declare the land or the estate or interest in land the subject-matter of such contract to be forfeited to His Majesty, and to vest such land or such estate or interest therein in the Public Trustee in trust for His Majesty; and every such order shall have effect according to its tenor, and may, when it relates to a legal estate or interest in land under the Land Transfer Act, 1915, be registered under that Act.

@@ -1,0 +1,5 @@
+# Section 7: Land lawfully acquired by persons of enemy origin since the commencement of the war may be taken for public purposes, as herein provided.
+
+- **((1.))** Where pursuant to the terms of any deed or contract made and entered into since the fourth day of August, nineteen hundred and fourteen, and before the commencement of this Act, a person of enemy origin has become entitled to, laud or to any estate or interest, whether legal or equitable, in land, such land or such estate or interest may be taken for public purposes in the manner hereinafter provided.
+
+- **((2.))** Where under the terms of the will of any testator or by succession to a deceased intestate a person of enemy origin has since the fourth day of August, nineteen hundred and fourteen, and whether before or after the commencement of this Act, become entitled to land or to any estate or interest in land, whether legal or equitable, such land or such estate or interest may be taken for public purposes in the manner hereinafter provided.

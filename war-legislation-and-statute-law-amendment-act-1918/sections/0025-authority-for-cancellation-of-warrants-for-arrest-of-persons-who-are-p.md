@@ -1,0 +1,7 @@
+# Section 25: Authority for cancellation of warrants for arrest of persons who are proved to have served beyond the seas in the present war in cases where the Attorney-General and the Minister of Justice are of opinion that a prosecution is not necessary in the public interest.
+
+- **((1.))** Any warrant issued otherwise than by a military authority, whether before or after the passing of this Act, for the arrest of any person charged with an offence may at any time before the execution thereof be cancelled by the Attorney-General and the Minister of Justice, acting jointly, if such person has since the date of the offence or alleged offence in respect of which the warrant was issued served beyond the seas in the present war as a member of the New Zealand Expeditionary Force or of any other portion of His-Majesty’s Military Forces, and if the Attorney-General and the Minister of Justice are satisfied that the prosecution of that person is not necessary in the public interest.
+
+- **((2.))** The cancellation of a warrant shall not render unlawful anything done pursuant to the warrant before its cancellation or anything that may be thereafter done pursuant to the warrant by any person without notice of its cancellation.
+
+- **((3.))** On the cancellation of a warrant so issued against any person no criminal proceedings shall be continued or instituted against that person in respect of the offence to which the warrant relates.

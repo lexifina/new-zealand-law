@@ -1,0 +1,3 @@
+# Section 11: Alien enemy to be treated as person of enemy origin.
+
+From and after the date when by reason of the termination of the present war the prohibition of certain contracts effected by section ten of the War Legislation Act, 1917, ceases to have future operation every provision of this Act shall apply in respect of an alien enemy as defined in section two of the said War Legislation Act, 1917; and every such alien enemy shall from and after the said date be subject to the penalties, disabilities, and liabilities imposed and defined by this Act on and in respect of persons of enemy origin, but shall not thereby be relieved from any penalty or liability he may have incurred under the said War Legislation Act, 1917.
