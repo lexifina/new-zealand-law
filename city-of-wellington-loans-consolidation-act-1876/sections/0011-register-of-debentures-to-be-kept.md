@@ -1,0 +1,3 @@
+# Section 11: Register of debentures to be kept.
+
+There shall be kept at the office of the Corporation a register of all debentures from time to time issued under the authority of this Act, and within fourteen days after the issue of any debenture an entry shall be made in the register of the number and date thereof as stated in the debenture, and every such register shall be open to public inspection during office hours at the said office without fee or reward; and any clerk or other person having the custody of the same, refusing to allow such inspection, shall be liable to a penalty not exceeding twenty pounds.

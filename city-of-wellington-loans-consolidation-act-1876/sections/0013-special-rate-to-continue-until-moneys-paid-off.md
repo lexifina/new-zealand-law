@@ -1,0 +1,3 @@
+# Section 13: Special rate to continue until moneys paid off.
+
+Every such special rate shall he payable at such intervals, not exceeding one year, as the Corporation shall in and by the special order for making such rate appoint; and every such special rate shall, without any further proceeding by the Corporation or otherwise, be and continue to be an annual recurring rate upon every rateable tenement at any time situated within the area composing the borough at the time of the making of such special rate, according to the annual value of each such tenement as appearing by the valuation last made affecting such tenements, until all moneys owing in respect of the moneys raised under the authority of this Act shall have been paid off and discharged.

@@ -1,0 +1,3 @@
+# Section 21: Mode of payment and purchase of debentures.
+
+As often as any money shall become due and payable as principal money secured by any debentures issued under this Act, the Council shall apply the moneys for the time being in their hands available for that purpose to the payment of the debentures upon which such principal moneys shall have so become due and payable; and whenever the Council are enabled to pay off one or more of the debentures issued under this Act, and are not able to pay off the whole of the debentures, they may, in default of arrangement with the holders of debentures, decide by lot the order in which the same shall be paid.
