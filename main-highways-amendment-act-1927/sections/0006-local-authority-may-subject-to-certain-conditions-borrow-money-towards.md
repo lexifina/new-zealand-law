@@ -1,0 +1,3 @@
+# Section 6: Local authority may, subject to certain conditions, borrow money towards cost of reconstruction of bridge forming part of main highway without taking a poll of ratepayers.
+
+Any local authority empowered by the principal Act to borrow money for the purposes of a main highway may, by special order and without taking the steps prescribed by sections nine to thirteen of the Local Bodies’ Loans Act, 1926, borrow any such money towards its proportion of the cost of the reconstruction of any bridge being not less than thirty feet in length and forming part of a main highway, if a resolution by the District Highways Council to the effect that the reconstruction of the bridge is then necessary is confirmed by the Board.
