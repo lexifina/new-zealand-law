@@ -1,9 +1,7 @@
-# Section 28: Effect of writs of execution.
+# Section 28: Effect of writs of execution
 
-### 1895, No. 23, sec. 28
+- **(1)** A writ of execution against goods binds the property in the goods of the execution debtor as from the time when the writ is delivered to the sheriff to be executed; and, for the better manifestation of such time, the sheriff shall, without fee, upon the receipt of any such writ, indorse on the back thereof the hour, day, month, and year when he received the same:
 
-- **((1.))** A writ of execution against goods binds the property in the goods of the execution debtor as from the time when the writ is delivered to the Sheriff to be executed; and, for the better manifestation of such time, the Sheriff shall, without fee, upon the receipt of any such writ, indorse on the back thereof the hour, day, month, and year when he received the same:
+  provided that no such writ shall prejudice the title to such goods acquired by any person in good faith and for valuable consideration, unless such person had at the time when he acquired his title notice that such writ or any other writ under which the goods of the execution debtor might be seized or attached had been delivered to and remained unexecuted in the hands of the sheriff.
 
-  Provided that no such writ shall prejudice the title to such goods acquired by any person in good faith and for valuable consideration, unless such person had at the time when he acquired his title notice that such writ or any other writ under which the goods of the execution debtor might be seized or attached had been delivered to and remained unexecuted in the hands of the Sheriff.
-
-- **((2.))** In this section Sheriff includes any officer charged with the enforcement of a writ of execution.
+- **(2)** In this section **sheriff** includes any officer charged with the enforcement of a writ of execution.

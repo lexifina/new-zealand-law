@@ -1,7 +1,5 @@
-# Section 53: Specific performance.
+# Section 53: Specific performance
 
-### 1895, No. 23, sec. 53
+- **(1)** In an action for breach of contract to deliver specific or ascertained goods the court may, if it thinks fit, on the application of the plaintiff, by its judgment direct that the contract shall be performed specifically, without giving the defendant the option of retaining the goods on payment of damages.
 
-- **((1.))** In an action for breach of contract to deliver specific or ascertained goods the Court may, if it thinks fit, on the application of the plaintiff, by its judgment direct that The contract shall be performed specifically, without giving the defendant the option of retaining the goods on payment of damages.
-
-- **((2.))** The judgment may be unconditional, or upon such terms and conditions as to damages, payment of the price, and otherwise, as the Court deems just; and the application by the plaintiff may be made at any time before judgment.
+- **(2)** The judgment may be unconditional, or upon such terms and conditions as to damages, payment of the price, and otherwise, as the court deems just; and the application by the plaintiff may be made at any time before judgment.

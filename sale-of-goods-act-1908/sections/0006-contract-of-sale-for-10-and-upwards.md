@@ -1,9 +1,7 @@
 # Section 6: Contract of sale for £10 and upwards
 
-### Ibid. sec. 6
+*[repealed]*
 
-- **((1.))** A contract for the sale of goods of the value of ten pounds or upwards shall not be enforceable by action unless the buyer accepts part of the goods so sold and actually receives the same, or gives something in earnest to bind the contract or in part payment, or unless some note or memorandum in writing of the contract is made and signed by the party to be charged or his agent in that behalf.
+## History
 
-- **((2.))** This section applies to every such contract, notwithstanding that the goods may be intended to be delivered at some future time, or may not at the time of such contract be actually made, procured, or provided, or fit or ready for delivery, or some act may be requisite for the making or completing thereof, or rendering the same fit for delivery.
-
-- **((3.))** There is an acceptance of goods within the meaning of this section when the buyer does any act in relation to the goods which recognises a pre-existing contract of sale, whether there is an acceptance in performance of the contract or not.
+- Section 6: repealed, on 19 October 1956, by section 4(1) of the Contracts Enforcement Act 1956 (1956 No 23).

@@ -1,11 +1,9 @@
-# Section 60: Savings.
+# Section 60: Savings
 
-### 1895, No. 23, sec. 61
+- **(1)** The rules in bankruptcy relating to contracts of sale shall continue to apply thereto, notwithstanding anything in this Act.
 
-- **((1.))** The rules in bankruptcy relating to contracts of sale shall continue to apply thereto, notwithstanding anything in this Act.
+- **(2)** The rules of the common law, including the law merchant, save in so far as they are inconsistent with the express provisions of this Act, and in particular the rules relating to the law of principal and agent, and the effect of fraud, misrepresentation, duress or coercion, mistake, or other invalidating cause, shall continue to apply to contracts for the sale of goods.
 
-- **((2.))** The rules of the common law, including the law merchant, save in so far as they are inconsistent with the express provisions of this Act, and in particular the rules relating to the law of principal and agent, and the effect of fraud, misrepresentation, duress or coercion, mistake, or other invalidating cause, shall continue to apply to contracts for the sale of goods.
+- **(3)** The provisions of this Act relating to contracts of sale do not apply to any transaction in the form of a contract of sale which is intended to operate by way of mortgage, pledge, charge, or other security.
 
-- **((3.))** The provisions of this Act relating to contracts of sale do not apply to any transaction in the form of a contract of sale which is intended to operate by way of mortgage, pledge, charge, or other security.
-
-- **((4.))** Nothing in this Act shall affect the enactments in force relating to chattels transfer, or any enactment in force relating to the sale of goods.
+- **(4)** Nothing in this Act shall affect the enactments in force relating to chattels transfer, or any enactment in force relating to the sale of goods.

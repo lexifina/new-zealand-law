@@ -1,5 +1,5 @@
 # Sale of Goods Act 1908: long title
 
-An Act to consolidate certain Enactments of the General Assembly relating to the Sale of Goods.
+An Act to consolidate certain enactments of the Parliament of New Zealand relating to the sale of goods
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+> Title: amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).

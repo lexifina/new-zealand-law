@@ -1,5 +1,3 @@
 # Section 43: Part delivery
 
-### Ibid, sec. 43
-
 Where an unpaid seller has made part delivery of the goods, he may exercise his right of lien or retention on the remainder, unless such part delivery has been made under such circumstances as to show an agreement to waive the lien or right of retention.

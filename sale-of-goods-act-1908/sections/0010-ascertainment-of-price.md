@@ -1,9 +1,7 @@
-# Section 10: Ascertainment of price.
+# Section 10: Ascertainment of price
 
-### Ibid, sec. 10
+- **(1)** The price in a contract of sale may be fixed by the contract, or may be left to be fixed in manner thereby agreed, or may be determined by the course of dealing between the parties.
 
-- **((1.))** The price in a contract of sale may be fixed by the contract, or may be left to be fixed in manner thereby agreed, or may be determined by the course of dealing between the parties.
+- **(2)** Where the price is not determined in accordance with the foregoing provisions the buyer must pay a reasonable price.
 
-- **((2.))** Where the price is not determined in accordance with the foregoing provisions the buyer must pay a reasonable price.
-
-- **((3.))** What is a reasonable price is a question of fact, dependent on the circumstances of each particular case.
+- **(3)** What is a reasonable price is a question of fact, dependent on the circumstances of each particular case.
