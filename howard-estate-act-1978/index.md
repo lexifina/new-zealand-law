@@ -9,15 +9,15 @@
 
 *Howard Estate*
 
-- [Section 3: Public Trustee to hold property as endowment](sections/0003-public-trustee-to-hold-property-as-endowment.md)
+- [Section 3: Public Trust to hold property as endowment](sections/0003-public-trust-to-hold-property-as-endowment.md)
 - [Section 4: Objects for which Estate to be held](sections/0004-objects-for-which-estate-to-be-held.md)
-- [Section 5: General powers of Public Trustee](sections/0005-general-powers-of-public-trustee.md)
-- [Section 6: Powers of Public Trustee with regard to land](sections/0006-powers-of-public-trustee-with-regard-to-land.md)
+- [Section 5: General powers of Public Trust](sections/0005-general-powers-of-public-trust.md)
+- [Section 6: Powers of Public Trust with regard to land](sections/0006-powers-of-public-trust-with-regard-to-land.md)
 - [Section 7: Power of investment](sections/0007-power-of-investment.md)
 - [Section 8: Acceptance of property on trust](sections/0008-acceptance-of-property-on-trust.md)
 - [Section 9: Unauthorised expenditure](sections/0009-unauthorised-expenditure.md)
-- [Section 10: Application of Public Trust Office Act 1957](sections/0010-application-of-public-trust-office-act-1957.md)
-- [Section 11: Public Trustee may maintain imprest accounts](sections/0011-public-trustee-may-maintain-imprest-accounts.md)
+- [Section 10: Application of Public Trust Act 2001](sections/0010-application-of-public-trust-act-2001.md)
+- [Section 11: Public Trust may maintain imprest accounts](sections/0011-public-trust-may-maintain-imprest-accounts.md)
 
 *Smedley Cadet Training Farm*
 
@@ -37,13 +37,13 @@
 - [Section 22: Extraordinary vacancies](sections/0022-extraordinary-vacancies.md)
 - [Section 23: Chairman of Board](sections/0023-chairman-of-board.md)
 - [Section 24: Meetings of Board](sections/0024-meetings-of-board.md)
-- [Section 25: Members’ Interests](sections/0025-members-interests.md)
+- [Section 25: Members' interests](sections/0025-members-interests.md)
 - [Section 26: Travelling allowances and expenses](sections/0026-travelling-allowances-and-expenses.md)
 - [Section 27: Secretary](sections/0027-secretary.md)
 
 *Miscellaneous*
 
-- [Section 28: Public Trustee may borrow money](sections/0028-public-trustee-may-borrow-money.md)
+- [Section 28: Public Trust may borrow money](sections/0028-public-trust-may-borrow-money.md)
 - [Section 29: Accounts](sections/0029-accounts.md)
 - [Section 30: Annual report](sections/0030-annual-report.md)
 - [Section 31: Liability for rates](sections/0031-liability-for-rates.md)
@@ -53,5 +53,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Repealed](schedules/0001-enactments-repealed.md)
-- [SECOND SCHEDULE: Regulations and Orders in Council Revoked](schedules/0002-regulations-and-orders-in-council-revoked.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Regulations and Orders in Council revoked](schedules/0002-regulations-and-orders-in-council-revoked.md)

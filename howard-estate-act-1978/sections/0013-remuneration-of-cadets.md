@@ -2,12 +2,16 @@
 
 While attending the Training Farm, every cadet—
 
-- **((a))** Shall be provided with free board and lodging; and
+- **(a)** shall be provided with free board and lodging; and
 
-- **((b))** Shall be paid an allowance comprising—
+- **(b)** shall be paid an allowance comprising—
 
-  - **((i))** Such remuneration for the farming work he does during his training and instruction; and
+  - **(i)** such remuneration for the farming work he does during his training and instruction; and
 
-  - **((ii))** A clothing allowance and such other allowances—
+  - **(ii)** a clothing allowance and such other allowances—
 
-  as the Public Trustee, after consultation with the Board, from time to time approves.
+  as Public Trust, after consultation with the Board, from time to time approves.
+
+## History
+
+- Section 13(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
