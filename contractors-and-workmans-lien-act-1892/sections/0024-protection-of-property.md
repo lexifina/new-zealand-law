@@ -1,0 +1,5 @@
+# Section 24: Protection of property.
+
+A Court, or a Resident Magistrate in the case of proceedings taken in a Resident Magistrate’s Court, may, upon the application of a plaintiff *ex parte*, make such interim orders for the custody or preservation of any property concerned as may be necessary for the protection of the interests of any party or parties interested, pending the decision of the Court upon the claim or dispute.
+
+In addition to any punishment or penalty which a Court may be authorised to impose for the breach or contempt of its decrees or orders, any person who, after notice of any such order, disobeys it or acts contrary to it, shall be liable, in the discretion of the Court or Judge or Resident Magistrate, to a penalty not exceeding fifty pounds, and such penalty may be enforced by the Court or Magistrate, on application by the plaintiff or any other person interested in or affected by the claim in dispute, in the like manner and by the like process as a judgment of such Court or of such Magistrate could be enforced under the ordinary procedure applicable.
