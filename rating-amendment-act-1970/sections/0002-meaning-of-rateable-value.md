@@ -1,0 +1,5 @@
+# Section 2: Meaning of rateable value
+
+Section 2 of the principal Act is hereby amended by adding to the definition of the term rateable value the following proviso:
+
+“Provided that where a special rateable value of any property situated in a district where the annual value system of rating is in force has been determined by the Valuer for the district under section 31 of this Act or a special rateable value of any property situated in a district where the capital value or unimproved value system of rating is in force has been determined by the Valuer-General under section 25b of the Valuation of Land Act 1951 (as substituted by section 3(1) of the Valuation of Land Amendment Act 1967) or under section 25c or section 25d or section 25e of the Valuation of Land Act 1951 (as inserted by sections 4, 5, and 6, respectively, of the Valuation of Land Amendment Act 1970), that special rateable value, so long as it continues in force, shall be the rateable value of the land for the purposes of this Act:”.
