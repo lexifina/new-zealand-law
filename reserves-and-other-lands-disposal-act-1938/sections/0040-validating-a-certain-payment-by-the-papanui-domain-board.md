@@ -1,3 +1,3 @@
-# Section 40: Validating a certain payment by the Papanui Domain Board.
+# Section 40: Validating a certain payment by the Papanui Domain Board
 
-Notwithstanding anything to the contrary in the Local Authorities (Members’ Contracts) Act, 1934, or in any other Act, the payment of twenty pounds made during the financial year ended the thirty-first day of March, nineteen hundred and thirty-eight, by the Papanui Domain Board to Raymond Victor Clarke in respect of a contract carried out by him while a member of the said Board is hereby validated and declared to have been lawfully made by the said Board and to have been lawfully received by the said Raymond Victor Clarke.
+Notwithstanding anything to the contrary in the Local Authorities (Members' Contracts) Act 1934, or in any other Act, the payment of 20 pounds made during the financial year ended 31 March 1938 by the Papanui Domain Board to Raymond Victor Clarke in respect of a contract carried out by him while a member of the said Board is hereby validated and declared to have been lawfully made by the said Board and to have been lawfully received by the said Raymond Victor Clarke.

@@ -1,7 +1,3 @@
-# Section 6: Section 9 of the Reserves and other Lands Disposal Act, 1937, amended.
+# Section 6: Section 9 of the Reserves and other Lands Disposal Act 1937 amended
 
-### 1937, No. 39
-
-Section nine of the Reserves and other Lands Disposal Act, 1937, is hereby amended as from the date of the passing of that Act by omitting the description set forth in subsection three thereof, and substituting the following description:—
-
-All that area in the Auckland Land District, Piako County, containing by admeasurement nineteen hundred and six acres two roods twenty-six perches, more or less, being Lots 1, 2, 3, 4, and 7 on a plan numbered 2170, deposited in the office of the District Land Registrar at Auckland, and being portion of Section 2, Block VIII, Waitoa Survey District, and part of the eastern portion of Te Tautiti Number 1 Block, and portion of Wharekahu, Kahamiroi, Ruahine Numbers 1 and 2, Ahikope Number 1, and Totarapapa Blocks, and being the whole of the land comprised in certificate of title, Volume 477, folio 122, Auckland Registry, together with a strip of land lying between the south-western boundaries of Lots 1 and 2 aforesaid and the north-eastern boundary of Lot 7 aforesaid, such strip of land being shown as a road on Plan 2170 aforesaid, and being portion of Section 2, Block VIII, Waitoa Survey District, contained in certificate of title, Volume 92, folio 171, Auckland Registry, and part of the eastern portion of Te Tautiti Number 1 Block contained in certificate of title, Volume 20, folio 38, Auckland Registry: as the same is more particularly delineated on a plan marked L. and S. 58282A, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon bordered red.
+*Amendment(s) incorporated in the Act(s)*.
