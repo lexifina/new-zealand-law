@@ -1,0 +1,4 @@
+# Section 4: Questions as to misconduct of officers may be referred to any two or more persons instead of the Civil Service Board.
+
+Whenever an officer is accused of inefficiency or of any offence or breach of his duty or of any conduct rendering it unfit that he should remain in the Civil Service if he deny the truth of such accusation and if the Governor nevertheless think that sufficient cause has been shown for further proceedings the Governor may instead of proceeding under the twenty-sixth section of the said.
+Act refer the matter to any two or more persons he may think fit to inquire as to the truth of such charge and such persons shall have authority to sit and act at any place or places the Governor may appoint as they think fit and to hear receive and examine evidence and shall after fully hearing the case report to the Governor their opinion thereon.
