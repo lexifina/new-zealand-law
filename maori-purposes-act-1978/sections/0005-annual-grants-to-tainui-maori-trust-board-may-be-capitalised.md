@@ -1,6 +1,7 @@
 # Section 5: Annual grants to Tainui Maori Trust Board may be capitalised
 
-Section 7 of the Maori Trust Boards Act 1955 is hereby amended by inserting, after subsection (2), the following subsection:
+*[repealed]*
 
-- **(“(2A))** Notwithstanding anything in subsection (2) of this section, at the request of the Board made to him at any time before the 1st day of April 1979, the Minister of Maori Affairs with the concurrence of the Minister of Finance may, subject to such terms and conditions as he thinks fit, authorise the payment to the Board, at any time during the financial year commencing with the 1st day of April 1979, of the sum of $127,700, being the capitalised value of the annual payments to which the Board would be entitled under subsection (2) of this section during the period of 20 years commencing with the said 1st day of April 1979, which sum, if its payment is so authorised, shall be paid out of the Consolidated Account without further appropriation than this subsection.
-  If such payment is made to and accepted by the Board, no payment shall be made to the Board under subsection (2) of this section during the said period of 20 years, but nothing in this subsection shall affect the Board’s right to any sum payable to it under subsection (3) of this section.”
+## History
+
+- Section 5: repealed, on 15 November 1995, by section 27(2)﻿(b) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).

@@ -1,5 +1,7 @@
 # Section 4: Temporary advances to Maori Trustee
 
-Section 24A of the Maori Trustee Act 1953 (as inserted by section 2 of the Maori Trustee Amendment Act 1962) is hereby amended by adding the following subsection:
+*[repealed]*
 
-- **(“(4))** Where accommodation by way of overdraft is approved under this section in any financial year of the Maori Trust Office the Maori Trustee’s Account may be in overdraft at the end of that financial year.”
+## History
+
+- Section 4: repealed, on 4 December 1982, by section 19(2)﻿(b) of the Maori Purposes Act 1982 (1982 No 124).
