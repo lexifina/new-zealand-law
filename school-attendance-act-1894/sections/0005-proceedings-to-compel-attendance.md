@@ -1,0 +1,3 @@
+# Section 5: Proceedings to compel attendance.
+
+If any child required by this Act to attend a public school does not attend such school, the School Committee of the district in which such child resides shall give the parent of such child notice in writing, in the form or to the effect of the Schedule hereto, calling upon such parent to send such child to school; and if such parent, after receiving such notice, refuses or neglects to send such child to school, such parent shall be summoned before any Stipendiary Magistrate, or any two Justices of the Peace, who shall order such parent to send such child to a public school.
