@@ -1,0 +1,3 @@
+# Section 28: Compensation for loss through construction of harbour works.
+
+All persons being the owners of or having any lesser estate or interest in lands which it may be necessary for the Board to take use or occupy for the purposes of this Act, or which may be deprived of water frontage or be injuriously affected by the construction of such works, shall be entitled to receive from the Board compensation for any injury thereby sustained, the amount whereof shall be ascertained in the manner set forth in The Lands Clauses Consolidation Act, 1863, and The Lands Clauses Consolidation Act Amendment Act, 1866, which Acts are hereby incorporated with this Act.
