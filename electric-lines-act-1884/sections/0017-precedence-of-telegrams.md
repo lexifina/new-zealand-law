@@ -1,0 +1,3 @@
+# Section 17: Precedence of telegrams.
+
+All telegrams relating to matters affecting the government on the public service of the colony presented for transmission by or on behalf of the Governor, or any member of the Executive Council of the colony, or the Speaker or Chairman of Committees of either House of the General Assembly, or any Judge of the Supreme Court, or by any officer in the public service duly authorized to transmit such telegrams, and all telegrams relative to the arrest of criminals or accused persons, the discovery or prevention of crime, or matters connected with the administration of justice, may be transmitted in priority to any other telegram.

@@ -1,0 +1,3 @@
+# Section 31: Penalty for sending false telegram.
+
+If any person wilfully sends or delivers, or causes to be sent or delivered, to any public officer, operator, clerk, or servant, for the purpose of being transmitted as a telegraphic message, any telegram or writing which purports to be signed or sent by any other person, the same being so signed or sent without such person’s authority, or wrongfully signs any telegram with the name of any other person without such person’s authority, or with the name of some fictitious person, or wilfully and without the authority of the sender alters any such telegram or writing, he shall, on conviction thereof, be liable to a penalty not exceeding one hundred pounds, or to imprisonment for any term not exceeding one year, or both.

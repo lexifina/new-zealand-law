@@ -1,0 +1,3 @@
+# Section 58: Certificate of electric line being constructed contrary to Act to be evidence.
+
+In any proceeding under either of the three last-preceding sections the production by any officer or person on behalf of the Commissioner of a certificate in writing, purporting to be signed by the Commissioner or the Superintendent, to the effect that any electric line is so laid, placed, or constructed as to contravene this Act or any provision thereof, or as to be dangerous, or, in cases where a license is necessary, that no license under Part IV. of this Act has been issued or is in force, shall be *primâ facie* evidence of the matter therein stated, and without any proof of the signature of such certificate as aforesaid.

@@ -1,0 +1,3 @@
+# Section 11: Service of notice on owners of land.
+
+If the owner or occupier of any land cannot, after reasonable inquiry, be found, then it shall be sufficient if the Minister cause one week’s notice in writing of his intention to enter upon such land, or any part thereof, for the purposes of this Act, to be published in some newspaper circulating in the district where such land shall be situated, and to be posted in some conspicuous place on the ground so proposed to be taken as aforesaid; and after the expiration of the time mentioned in such notice the Minister or his agents may exercise all the powers hereby vested in him as effectually as if notice had been served on the owner or occupier of such land, or his or their authorized agent.
