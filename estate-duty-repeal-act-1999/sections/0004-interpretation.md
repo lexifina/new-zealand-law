@@ -2,42 +2,42 @@
 
 In section 2, the following definitions are repealed:
 
-“Commonwealth”
+*Commonwealth*
 
-“Deceased person”
+*Deceased person*
 
-“Deceased serviceman”
+*Deceased serviceman*
 
-“Emergency force”
+*Emergency force*
 
-“Foreign assets”
+*Foreign assets*
 
-“General power of appointment”
+*General power of appointment*
 
-“Infant child of the deceased”
+*Infant child of the deceased*
 
-“Minister”
+*Minister*
 
-“Allowable debt”
+*Allowable debt*
 
-“Charitable allowance”
+*Charitable allowance*
 
-“Charitable succession”
+*Charitable succession*
 
-“Charitable successor”
+*Charitable successor*
 
-“Deceased successor”
+*Deceased successor*
 
-“Dutiable estate”
+*Dutiable estate*
 
-“Final balance”
+*Final balance*
 
-“Matrimonial home allowance”
+*Matrimonial home allowance*
 
-“Personal chattels”
+*Personal chattels*
 
-“Predecessor”
+*Predecessor*
 
-“Succession”
+*Succession*
 
-“Successor”.
+*Successor*

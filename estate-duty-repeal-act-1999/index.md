@@ -4,10 +4,10 @@
 
 ## Contents
 
-- [Section 1: Short Tide](sections/0001-short-tide.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Application](sections/0002-application.md)
 
-### Part 1: Amendments To Estate and Gift Duties Act 1968
+### Part 1: Amendments to Estate and Gift Duties Act 1968
 
 - [Section 3: Estate and Gift Duties Act 1968](sections/0003-estate-and-gift-duties-act-1968.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
@@ -23,11 +23,11 @@
 - [Section 14: Repealed provisions to apply to pre-December 1992 estates](sections/0014-repealed-provisions-to-apply-to-pre-december-1992-estates.md)
 - [Section 15: Consequential amendments](sections/0015-consequential-amendments.md)
 
-### Part 2: Amendment To Tax Administration Act 1994
+### Part 2: Amendment to Tax Administration Act 1994
 
 - [Section 16: Tax Administration Act 1994](sections/0016-tax-administration-act-1994.md)
 - [Section 17: Addition to Schedule](sections/0017-addition-to-schedule.md)
 
 ### Schedules
 
-- [Schedule 1: Consequential Amendments](schedules/0001-consequential-amendments.md)
+- [Schedule: Consequential Amendments](schedules/schedule-consequential-amendments.md)
