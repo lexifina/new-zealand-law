@@ -1,0 +1,6 @@
+# Section 6: Duties of Commissioners.Schedule.
+
+It shall be the duty of the said Commissioners, as soon as conveniently may be, to proceed to the Province of Hawke’s Bay, and there diligently and impartially to investigate into all complaints which may be brought before them by any person relating to the alienation by persons of the Native race, by sale lease mortgage or otherwise howsoever, of any lands or portions of lands in or over which he shall allege that he has or has had any claim right title or interest, and which have at any time heretofore been adjudicated upon by the Native Lands Court or any Judge or Judges thereof, or relating to the purchase by the Crown of the lands known by the names mentioned in the Schedule hereto.
+(2.) To report to Parliament at its next Session the evidence taken, and their opinion on each complaint so brought before them, and generally on all matters connected therewith.
+(3.) To recommend to Parliament such measures as may in their opinion tend to prevent for the future the occurrence of similar grounds of complaint:
+Provided that nothing herein contained shall be construed as acknowledging any liability on the part of the Government of the Colony for any wrongs or injuries not arising from its own action.

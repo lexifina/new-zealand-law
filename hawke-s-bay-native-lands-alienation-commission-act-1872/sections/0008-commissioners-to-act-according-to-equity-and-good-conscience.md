@@ -1,0 +1,3 @@
+# Section 8: Commissioners to act according to equity and good conscience.
+
+The Commissioners shall act in such inquiry as a Court of equity and good conscience, and shall not be bound by any legal rules of evidence or precedents, and may or may not, at their discretion, permit any person or persons interested in the subject of such inquiry to appear by Counsel, and may or may not, at their discretion, appoint Counsel (to be paid as hereinbefore provided in regard to witnesses) to appear and act for any Native or Natives who, in their opinion, shall have such a *primâ facie* case as to enable him or them to sue *in formâ pauperis*.

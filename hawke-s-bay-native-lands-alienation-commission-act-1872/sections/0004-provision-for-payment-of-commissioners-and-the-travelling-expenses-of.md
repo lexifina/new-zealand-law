@@ -1,0 +1,3 @@
+# Section 4: Provision for payment of Commissioners, and the travelling expenses of Commissioners and witnesses.
+
+Out of any sums voted by Parliament for Native purposes there shall be paid to each of the said Commissioners from time to time his reasonable and necessary travelling expenses and usual allowances, and such travelling expenses and allowances to witnesses as shall be awarded by the Commissioners; and upon the Commissioners reporting finally on the matters referred to them, there shall be paid to each of the said Commissioners, whether nominated or substituted, who shall have undertaken and carried to a conclusion the duties hereby imposed upon them, the sum of two hundred pounds (£200).
