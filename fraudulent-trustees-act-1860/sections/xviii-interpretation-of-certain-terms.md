@@ -1,0 +1,5 @@
+# Section XVIII: Interpretation of certain terms.
+
+The word Trustee shall in this Act mean a Trustee on some express Trust created by some Deed, Will, or Instrument in Writing, and shall also include the heir and personal representative of any such Trustee, and also all Executors and Administrators, Liquidators under The Joint Stock Companies Act, 1860, and all Assignees in Bankruptcy and Insolvency:
+
+The word Property shall include every description of Real and Personal Property, Goods, raw or other Materials, Money, Debts, and Legacies, and all Deeds and Instruments relating to or evidencing the Title or Right to any Property, or giving a Right to recover or receive any Money or Goods; and such word Property shall also denote and include not only such Real and Personal Property as may have been the original subject of a Trust, but also any Real or Personal Property into which the same may have been converted or exchanged, and the proceeds thereof respectively, and anything Acquired by such proceeds.

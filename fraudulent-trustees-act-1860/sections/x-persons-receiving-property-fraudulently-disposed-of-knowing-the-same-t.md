@@ -1,0 +1,3 @@
+# Section X: Persons receiving Property fraudulently disposed of, knowing the same to have been so, guilty of Misdemeanor
+
+If any person shall receive any Chattel, Money, or valuable Security which shall have been so fraudulently disposed of as to render the party disposing thereof guilty of a Misdemeanor Under any of the provisions of this Act, knowing the same to have been so fraudulently disposed of, he shall be guilty of a Misdemeanor, and may be indicted and convicted thereof, whether the party guilty of the principal Misdemeanor shall or shall not have been previously convicted, or shall or shall not be amenable to Justice.

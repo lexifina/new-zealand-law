@@ -1,0 +1,3 @@
+# Section IX: Or publishing fraudulent statements, guilty of Misdemeanor.
+
+If any Director, Manager, or Public Officer of any Body Corporate or Public Company shall make, circulate, or publish, or concur in making, circulating, or publishing, any written Statement or Account which he shall know to be false in any material particular, with intent to deceive or defraud any Member, Shareholder, or Creditor of any such Body Corporate or Public Company, or with intent to induce any person to become a Shareholder or Partner therein, or to intrust or advance any Money or Property to such Body Corporate or Public Company, or to enter into any security for the benefit thereof, he shall be guilty of a Misdemeanor.
