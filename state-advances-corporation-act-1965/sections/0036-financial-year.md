@@ -1,3 +1,7 @@
 # Section 36: Financial year
 
-The financial year of the Corporation shall end on the thirty-first day of March.
+*[repealed]*
+
+## History
+
+- Section 36: repealed, on 14 October 1974, by section 50(2) of the Housing Corporation Act 1974 (1974 No 19).

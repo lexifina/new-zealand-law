@@ -1,3 +1,7 @@
 # Section 30: Authorising investments in securities issued by Corporation
 
-Any money which by virtue of any Act or other authority may lawfully be invested in New Zealand Government securities may be lawfully invested in any bonds, stock, or other securities issued by the Corporation and guaranteed in terms of section 29 of this Act.
+*[repealed]*
+
+## History
+
+- Section 30: repealed, on 14 October 1974, by section 50(2) of the Housing Corporation Act 1974 (1974 No 19).

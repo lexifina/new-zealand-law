@@ -1,11 +1,7 @@
 # Section 45: Repeals, amendments, and revocations
 
-- **((1))** The enactments specified in the First Schedule to this Act are hereby repealed.
+*[repealed]*
 
-- **((2))** The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+## History
 
-- **((3))** Every reference in any enactment or document to the Board of Management of the State Advances Corporation shall, unless the context otherwise requires, be read as references to the Corporation.
-
-- **((4))** The regulations made under the State Advances Corporation Act 1936 on the first day of July, nineteen hundred and thirty-six, and published in the *Gazette* of the ninth day of that month at page 1300, are hereby revoked.
-
-- **((5))** The State Advances Corporation of New Zealand Account Order 1964 is hereby revoked.
+- Section 45: repealed, on 14 October 1974, by section 50(2) of the Housing Corporation Act 1974 (1974 No 19).

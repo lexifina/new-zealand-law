@@ -1,9 +1,7 @@
 # Section 5: Disqualification of directors and removal from office
 
-- **((1))** No person shall be capable of being appointed or of continuing to hold office as a director of the Corporation who—
+*[repealed]*
 
-  - **((a))** Is or becomes a member of Parliament; or
+## History
 
-  - **((b))** Being a bankrupt within the meaning of the Bankruptcy Act 1908, has not obtained an order of discharge under that Act.
-
-- **((2))** Any appointed director of the Corporation may at any time be removed from office by the Governor-General in Council for disability, neglect of duty, or misconduct proved to the satisfaction of the Governor-General in Council.
+- Section 5: repealed, on 14 October 1974, by section 50(2) of the Housing Corporation Act 1974 (1974 No 19).
