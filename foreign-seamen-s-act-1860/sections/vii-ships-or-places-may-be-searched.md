@@ -1,0 +1,3 @@
+# Section VII: Ships or places may be searched.
+
+It shall be lawful for any Justice of the Peace, upon the complaint on Oath of the Master of any such Ship, that he has good cause for suspecting that any runaway Seaman of such Ship is harboured, secreted, or concealed on board any Ship or boat, or in any house or place whatsoever, to issue a warrant to search such Ship or boat, or such house or place, and to apprehend such Seaman, and lodge him in some place for safe custody, and such warrant shall be executed accordingly, and every such Seaman shall be brought with all convenient speed before some Justice of the Peace to be dealt with according to law.
