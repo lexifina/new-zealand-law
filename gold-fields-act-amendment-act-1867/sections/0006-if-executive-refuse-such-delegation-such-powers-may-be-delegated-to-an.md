@@ -1,0 +1,3 @@
+# Section 6: If Executive refuse such delegation such powers may be delegated to any persons Governor may think fit.
+
+If the Executive Government of any Province shall refuse to accept or shall resign any delegation made hereunder it shall be lawful for the Governor in Council under his hand and the public seal of the Colony to delegate for and within such Province from time to time as occasion may require to such persons as he may think fit subject or not to any restrictions or limitations as he may think fit all or any of such powers aforesaid as under the said recited section of The Gold Fields Act 1866 may be delegated by the Governor in Council and it it shall also be lawful for the Governor in Council at any time to revoke any such delegation.

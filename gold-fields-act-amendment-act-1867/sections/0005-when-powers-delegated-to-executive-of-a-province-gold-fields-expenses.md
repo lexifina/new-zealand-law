@@ -1,0 +1,3 @@
+# Section 5: When powers delegated to Executive of a Province gold fields expenses to be regulated by Provincial Legislature.
+
+Whenever the Governor shall have delegated to the Executive Government of any Province or to the Superintendent of any Province or to any other person or persons all or any of the powers vested in the Governor or in the Governor in Council by The Gold Fields Act 1866 it shall be lawful for the Governor by Order in Council to appoint and declare that all the costs charges and expenses incident to the management and administration of the gold fields within such Province shall be regulated by Acts or Ordinances to be passed by the Superintendent and Provincial Council of such Province.
