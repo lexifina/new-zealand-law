@@ -1,0 +1,3 @@
+# Section 50: Assessment of property where no balance-sheet issued.
+
+Any company which shall not have issued any balance-sheet prior to the date to which the statement of such company should relate shall return its statement of property and the value thereof in the manner and form prescribed by section forty-four for the case of persons, and shall be assessed accordingly; but, so soon as such company shall have issued any balance-sheet to its shareholders, the Commissioner may amend the assessments or register so that such company may be assessed in accordance with such balance-sheet; and may recover any additional tax appearing from such balance-sheet to be payable in respect of the property of the company.

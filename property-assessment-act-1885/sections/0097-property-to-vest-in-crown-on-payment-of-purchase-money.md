@@ -1,0 +1,3 @@
+# Section 97: Property to vest in Crown on payment of purchase-money.
+
+Any property or interest therein purchased under section ninety-four shall belong to the Crown from the date of the payment of the purchase-money thereof, and the title thereto shall absolutely vest in the Crown, without any conveyance or assignment, from the date of the gazetting of a notice by the Governor that he has so purchased it as aforesaid; and the same shall be sold or otherwise dealt with in such manner as the Governor in Council may direct, and the Governor is hereby empowered, in the name of Her Majesty, to convey, assure, assign, or otherwise transfer the same to the purchaser thereof.
