@@ -1,0 +1,22 @@
+# Section 9: Special provisions with respect to assessment for income-tax of insurance companies.
+
+- **((1))** Notwithstanding anything to the contrary in the principal Act, every company engaged in carrying on in New Zealand the business of life insurance shall for the purposes of that Act be deemed to have derived and to derive profits from such business in accordance with the following provisions of this section, and such profits shall be deemed accordingly to be assessable income of such company.
+
+- **((2))** In the case of any such company which makes to its policy-holders, or to any class or classes of its policyholders, an annual allotment of surplus funds by way of reversionary bonuses or otherwise, the residue of the surplus funds so allotted for any year in respect of policies comprised in the New Zealand business of the company, after deducting therefrom any income derived by the company in that year and exempt from taxation by virtue of section seventy-eight of the principal Act or otherwise howsoever, shall be deemed to be profits derived by the company in that year.
+
+- **((3))** In the case of any such company which makes to its policy-holders, or to any class or classes of its policyholders, an allotment of surplus funds by way of reversionary bonuses or otherwise at periodical intervals greater than a year, the residue of the surplus funds allotted for any period in respect of policies comprised in the New Zealand business of the company, after deducting therefrom any income derived by the company in that period and exempt from taxation by virtue of section seventy-eight of the principal Act or otherwise howsoever, shall be deemed to be profits derived by the company during that period, and the average annual amount thereof shall be deemed to have been derived in each of the years wholly or partly included in that period.
+
+- **((4))** If any company to which this section applies has for any year or other period paid any dividends to shareholders out of profits derived from its business of life insurance, there shall be added to its profits computed in the manner provided by subsection two or subsection three hereof, as the case may be, an amount equal to the additional amount that would have been allotted in respect of policies comprised in the New Zealand business of the company if the amount so paid to share holders had been included in the surplus funds allotted for any year or other period as aforesaid by way of reversionary bonuses or otherwise among all the policyholders of the company entitled by virtue of their policies to share in its profits.
+
+- **((5))** From the assessable income of any company for any year computed as hereinbefore in this section provided there shall be deducted all special exemptions to which the company may be entitled under the principal Act, and the residue shall be the taxable income of the company for that year.
+  No company to which this section applies shall, in respect of its business of life insurance, be assessable for income-tax otherwise than as provided in this section.
+
+- **((6))** If for any year of assessment any company carrying on the business of life insurance as aforesaid is unable to furnish returns as to the profits derived or deemed to have been derived by it in accordance with the foregoing provisions of this section during the preceding year, its profits for that year shall be deemed to be not less than the profits derived by it in accordance with this section during the last preceding year for which returns are available, and income-tax shall be assessed and payable thereon accordingly, and any adjustments, whether by way of the payment of additional tax or the refund of tax, shall be made as soon as practicable thereafter.
+
+- **((7))** No company which carries on in New Zealand the business of life insurance shall hereafter be entitled to any exemption from income-tax under paragraph (*h*) of section seventy-eight of the principal Act in respect of interest payable out of New Zealand.
+
+- **((8))** For purposes of income-tax, the Government Life Insurance Department shall be deemed to be a company carrying on in New Zealand the business of life insurance, and shall be assessable and chargeable with income-tax accordingly.
+
+### Repeal.
+
+- **((9))** This section is in substitution for section ninety-five of the principal Act, and that section is hereby accordingly repealed.
