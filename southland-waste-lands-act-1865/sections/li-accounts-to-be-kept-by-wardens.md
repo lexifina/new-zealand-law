@@ -1,0 +1,3 @@
+# Section LI: Accounts to be kept by Wardens.
+
+The Wardens shall in a book to be kept by them for that purpose enter true accounts of all sums of money by them received and paid under the authority of these regulations and at the close of the year for which they shall have been elected the said Wardens shall furnish a copy of such book to the Board for publication in the Provincial *Gazette* and shall pay over to the Wardens for the ensuing year the balance of such moneys (if any) remaining in their hands and shall conform to and observe all such rules and regulations as may from time to time be made by the Board for securing the due application of the moneys to be raised under the authority hereof.

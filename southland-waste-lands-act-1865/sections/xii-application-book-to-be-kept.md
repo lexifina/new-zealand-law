@@ -1,0 +1,3 @@
+# Section XII: Application book to be kept.
+
+A book to be called the Application Book shall be kept open during office hours at the Land Office in which the name of every person desiring to make any application to the Board shall be written in order by himself or any person duly authorized on his behalf And the Commissioners shall during the sittings of the Board consider and determine all applications in the order in which they shall appear in the application book Provided that if any person shall not appear himself or by some person duly authorized on his behalf before the Board when called in his turn his application shall be dismissed until his name shall appear again in the book in order.

@@ -1,0 +1,3 @@
+# Section LXXI: Forfeiture of preemptive right in certain cases.
+
+If the licensee decide upon purchasing any portion of the land applied for he shall forthwith pay to the Receiver of Land Revenue a deposit of four shillings per acre of the purchase money of such portion and if he shall not within six weeks thereafter have paid the remainder of the purchase money he shall forfeit such deposit together with all right or title to the land If the licensee shall neglect or refuse to purchase any portion of the land applied for such portion shall from and immediately after such neglect or refusal be released from all right of pre-emption and be open to purchase.

@@ -1,0 +1,3 @@
+# Section LXXV: Proclamation of new Hundreds.
+
+It shall be lawful for the Governor in Council if he shall think fit at any time after the expiration of the period of three months provided by the last preceding section and upon the recommendation of the Superintendent and Provincial Council by proclamation in the *New Zealand Gazette* to declare any land comprised within a depasturing license issued before the coming into operation of this Act the holder whereof shall not have elected to come in under the provisions of this Act to be either a new Hundred or to be added to a Hundred already proclaimed and from and after the date of such proclamation such land so proclaimed shall be subject to the provisions of this Act affecting Hundreds already proclaimed.

@@ -1,0 +1,3 @@
+# Section LXIX: Limitation of time for pre-emptive right of licensees.
+
+The right of pre-emption hereby given shall be exercised within one week for all lands within twenty miles of the Land Office at Invercargill and within one month for all lands at a greater distance therefrom such time being reckoned from the date of service of a written notice from the Board setting forth a copy of the application for any of the lands included in the pre-emptive right Such notice may be served either personally on the licensee or by leaving the same at his last known place of abode within the Province or at the principal homestead or station on the run.

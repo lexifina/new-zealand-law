@@ -1,0 +1,3 @@
+# Section XLIII: Wardens to regulate cattle to be depastured.
+
+It shall be lawful for the Wardens at any time within two calendar months after their election to compute the quantity of cattle capable of being depastured on the Waste Lands of the Crown within the Hundred and to apportion the number of great cattle and small cattle which may be depastured for the then current year by each person holding such license as aforesaid and the regulations so to be made shall be agreed to by a majority of the Wardens and a copy of the same under their hands shall as soon as conveniently may be furnished to the Board for publication in the Provincial *Gazette*.

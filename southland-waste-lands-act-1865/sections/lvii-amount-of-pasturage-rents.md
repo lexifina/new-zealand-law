@@ -1,0 +1,3 @@
+# Section LVII: Amount of pasturage rents.
+
+The annual rent to be paid by the licensee shall be at the following rates—For every run containing less than one thousand acres two pounds sterling for every hundred acres For every run containing one thousand acres and not more than five thousand acres one pound thirteen shillings and fourpence sterling per hundred acres for the first thousand acres and sixteen shillings and eightpence sterling for every hundred acres in addition For every run containing five thousand acres or upwards twopence per acre for every year of the term of the license under which such run shall be held.

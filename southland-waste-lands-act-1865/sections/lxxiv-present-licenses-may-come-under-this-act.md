@@ -1,0 +1,3 @@
+# Section LXXIV: Present licenses may come under this Act.
+
+If any holder of a depasturing license heretofore issued shall at any time within three months after the coming into operation of this Act give notice to the Board that he is desirous of holding his run subject to the provisions of this Act such run shall on and from the expiration of such three months be subject to the provisions of this Act and the licensee shall thereupon receive from the Board a new license under the provisions of this Act but for a term of years equal to the unexpired term of the former license and ten years added.

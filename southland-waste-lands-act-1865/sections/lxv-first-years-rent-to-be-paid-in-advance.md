@@ -1,0 +1,3 @@
+# Section LXV: First year’s rent to be paid in advance.
+
+The person who at such auction sale shall bid the highest annual rent for the run shall immediately pay one year’s rent in advance to the Receiver of Land Revenue and shall thereupon be entitled to receive a license from the Board for the term of ten years from the date of the auction subject to the annual payment in advance of the rent he shall have so hid and subject to the same conditions in other respects as he would have been subject to if he had been the original licensee And if the payment of the first year’s rent in advance be not made within twenty-four hours after the auction all claim of such bidder shall be forfeited and the run shall again be put up to auction by the Board.
