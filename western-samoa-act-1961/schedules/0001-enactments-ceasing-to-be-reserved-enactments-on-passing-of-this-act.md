@@ -1,43 +1,31 @@
-# FIRST SCHEDULE: ENACTMENTS CEASING TO BE RESERVED ENACTMENTS ON PASSING OF THIS ACT
+# Schedule 1: Enactments ceasing to be reserved enactments on passing of this Act
 
-*Made under Section 8(1)*
+*Made under s 8(1)*
 
-1921, No. 16—The Samoa Act 1921.
-(Reprinted, 1958, Vol. 2, p. 1109.)
+### Atomic Energy Act 1945 (1945 No 41) (1957 Reprint, Vol 1, p 377)
 
-1938, No. 22—The Samoa Amendment Act 1938.
-(Reprinted, 1958, Vol. 2, p. 1212.)
+### Crown Proceedings Act 1950 (1950 No 54) (1957 Reprint, Vol 3, p 517)
 
-1943, No. 4—The Island Territories Act 1943.
-(1957 Reprint, Vol. 6, p. 669.)
+### Enemy Property Act 1951 (1951 No 48) (1957 Reprint, Vol 4, p 605)
 
-1945, No. 41—The Atomic Energy Act 1945.
-(1957 Reprint, Vol. 1, p. 377.)
+### Island Territories Act 1943 (1943 No 4) (1957 Reprint, Vol 6, p 669)
 
-1949, No. 47—The Samoa Amendment Act 1949.
-(Reprinted, 1958, Vol. 2, p. 1216.)
+### Rules of the High Court of Western Samoa 1959 (SR 1959/18)
 
-1950, No. 54—The Crown Proceedings Act 1950.
-(1957 Reprint, Vol. 3, p. 517.)
+### Rules of the High Court of Western Samoa 1959, Amendment No 1 (SR 1959/128)
 
-1951, No. 48—The Enemy Property Act 1951.
-(1957 Reprint, Vol. 4, p. 605.)
+### Samoa Act 1921 (1921 No 16) (Reprinted 1958, Vol 2, p 1109)
 
-1951, No. 74—The Samoa Amendment Act 1951.
-(Reprinted, 1958, Vol. 2, p. 1243.)
+### Samoa Amendment Act 1938 (1938 No 22) (Reprinted 1958, Vol 2, p 1212)
 
-1952, No. 31—The Samoa Amendment Act 1952.
-(Reprinted, 1958, Vol. 2, p. 1246.)
+### Samoa Amendment Act 1949 (1949 No 47) (Reprinted 1958, Vol 2, p 1216)
 
-1956, No. 11—The Samoa Amendment Act 1956.
-(Reprinted, 1958, Vol. 2, p. 1247.)
+### Samoa Amendment Act 1951 (1951 No 74) (Reprinted 1958, Vol 2, p 1243)
 
-1956, No. 46—The Samoa Amendment Act (No. 2) 1956.
-(Reprinted, 1958, Vol. 2, p. 1249.)
+### Samoa Amendment Act 1952 (1952 No 31) (Reprinted 1958, Vol 2, p 1246)
 
-1957, No. 22—The Samoa Amendment Act 1957.
-(Reprinted, 1958, Vol. 2, p. 1260.)
+### Samoa Amendment Act 1956 (1956 No 11) (Reprinted 1958, Vol 2, p 1247)
 
-The Rules of the High Court of Western Samoa 1959 (Serial No. 1959/18).
+### Samoa Amendment Act (No 2) 1956 (1956 No 46) (Reprinted 1958, Vol 2, p 1249)
 
-The Rules of the High Court of Western Samoa 1959, Amendment No. 1 (Serial No. 1959/128).
+### Samoa Amendment Act 1957 (1957 No 22) (Reprinted 1958, Vol 2, p 1260)

@@ -1,3 +1,0 @@
-# Section 5: New Zealand law to apply as if Western Samoa a member of the Commonwealth
-
-On and after Independence Day all law for the time being in force in New Zealand—that is to say, all law whether it is a rule of law or a provision of an Act of any Parliament or a provision of any other enactment or instrument whatsoever—shall, subject to any express provision to the contrary in that law, and unless express provision to the contrary is subsequently made by the authority having power to alter that law, have the same operation in relation to the Independent State of Western Samoa as it would have if the Independent State of Western Samoa were part of Her Majesty’s dominions and a member of the Commonwealth.
