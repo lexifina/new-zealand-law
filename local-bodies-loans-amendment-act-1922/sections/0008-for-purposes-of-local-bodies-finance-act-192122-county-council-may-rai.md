@@ -1,0 +1,8 @@
+# Section 8: For purposes of Local Bodies’ Finance Act, 1921–22, County Council may raise loan charged on defined area.
+
+- **((1.))** The power to borrow money for the extinction in whole or in part of any antecedent liability, conferred on local authorities by subsection one of section six of the Local Bodies’ Finance Act, 1921–22, shall, in the case of County Councils, but of no other class of local authority, include, and be deemed at all times to have included, subject to the provisions of this section, the power to constitute a defined part of its district (herein referred to as a special district) as the special-rating area over which shall be made the special rate to secure the repayment of the loan and of the interest thereon.
+
+- **((2.))** The power conferred by section six aforesaid of the Local Bodies’ Finance Act, 1921–1922, and by this section to borrow money and to constitute a special district may be exercised to borrow portions of the antecedent liability separately, and to constitute separate special districts in respect of the several loans, or any loan raised by a County Council for the purposes of section six aforesaid may be apportioned among several special districts.
+
+- **((3.))** The power to constitute a special district shall be exercised only if the antecedent liability, or portion thereof, as the case may be, is in respect of expenditure incurred for the special benefit of the special district.
+  If any dispute arises as to whether any expenditure has been so incurred, it shall be submitted to the Audit Office, and the decision of the Audit Office shall be final and conclusive.
