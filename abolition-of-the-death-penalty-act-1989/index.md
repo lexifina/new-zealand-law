@@ -18,10 +18,10 @@
 
 *Extradition*
 
-- [Section 6: Sections to be read with Extradition Act 1965](sections/0006-sections-to-be-read-with-extradition-act-1965.md)
-- [Section 7: Power to decline extradition to face death penalty](sections/0007-power-to-decline-extradition-to-face-death-penalty.md)
+- [Section 6: Sections to be read with Extradition Act 1965](sections/0006-sections-to-be-read-with-extradition-act-1965.md) *(repealed)*
+- [Section 7: Power to decline extradition to face death penalty](sections/0007-power-to-decline-extradition-to-face-death-penalty.md) *(repealed)*
 
 *Fugitive Offenders*
 
-- [Section 8: Sections to be read with Fugitive Offenders Act 1881 (U. K.)](sections/0008-sections-to-be-read-with-fugitive-offenders-act-1881-u-k.md)
-- [Section 9: Power to decline extradition to face death penalty in Commonwealth country](sections/0009-power-to-decline-extradition-to-face-death-penalty-in-commonwealth-cou.md)
+- [Section 8: Sections to be read with Fugitive Offenders Act 1881 (UK)](sections/0008-sections-to-be-read-with-fugitive-offenders-act-1881-uk.md) *(repealed)*
+- [Section 9: Power to decline extradition to face death penalty in Commonwealth country](sections/0009-power-to-decline-extradition-to-face-death-penalty-in-commonwealth-cou.md) *(repealed)*
