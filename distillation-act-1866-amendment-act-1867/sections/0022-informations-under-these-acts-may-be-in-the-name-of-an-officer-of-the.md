@@ -1,0 +1,3 @@
+# Section 22: Informations under these Acts may be in the name of an officer of the customs.
+
+Whenever any information shall be laid before any justice of the peace under the tenth clause of the said Act it shall be sufficient if the person laying such information shall be therein described as an officer of the customs and the person so described shall on the trial or hearing of such information be deemed and taken to be an officer of the customs until the contrary be proved and may be so described in the conviction if any upon such information and any such information and conviction shall have the same force and effect as an information and conviction under the forms in the first and second Schedules to the said Acts.

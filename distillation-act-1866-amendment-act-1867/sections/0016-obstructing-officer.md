@@ -1,0 +1,5 @@
+# Section 16: Obstructing officer.
+
+### Penalty.
+
+Any person who shall in any manner obstruct any inspector of distilleries officer of customs or other officer as aforesaid or any person acting on his behalf in the execution of their duties or in the due seizing of any goods liable to forfeiture under this Act or under any Ordinance prohibiting the distillation of spirits or shall rescue or cause to be rescued or aid and abet in rescuing any goods or person who or which shall have been seized or arrested or shall attempt or endeavour so to do or shall before or at or after any seizure steal break or otherwise destroy any goods to prevent the seizure or securing thereof such person shall upon conviction of any of the Said offences before any two justices of the peace be adjudged by such justices to be imprisoned in any gaol with or without hard labour for any term not exceeding two years or at the discretion of such justices for every such offence shall be liable to a penalty not exceeding one hundred pounds nor less than twenty.
