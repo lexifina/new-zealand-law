@@ -1,0 +1,3 @@
+# Section 11: Part II. of The Immigration and Public Works Act, 1870, to apply to Provincial railways.
+
+The provisions of Part II. of The Immigration and Public Works Act, 1872, shall apply to any proposed line of railway which, on the application of any Superintendent of a Province, the Governor may by Proclamation declare to be an authorized survey; but in the application of the said Part II. to such cases the terms Minister for Public Works and Minister shall mean the Superintendent of the Province, and the expression Public Works Account shall mean the Provincial Account of such Province; and the term Colonial Treasurer shall mean the Provincial Treasurer of such Province, or any person acting as such.
