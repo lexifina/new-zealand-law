@@ -1,0 +1,3 @@
+# Section 7: Claims in respect whereof land-order not produced or survey made disallowed.
+
+Every claim which has been heard and determined by a Commissioner but in respect whereof a land-order is required to be delivered up, or a survey is required to be made by or on behalf of any claimant previous to the issue of a grant, shall be disallowed by the Commissioner if such land-order is not delivered up or such survey is not made and a correct plan of land delivered to the Commissioner before the hereinbefore last-mentioned date, whether or not such claimant be usually resident or non-resident in the colony.

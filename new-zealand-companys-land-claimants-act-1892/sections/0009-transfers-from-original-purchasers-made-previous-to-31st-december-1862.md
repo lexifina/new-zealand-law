@@ -1,0 +1,3 @@
+# Section 9: Transfers from original purchasers made previous to 31st December, 1862, recognised.
+
+Notwithstanding anything contained in section two of The New Zealand Company’s Land Claimants Ordinance Amendment Act, 1861, any person shall be entitled to have a Crown grant issued to him or in his favour under the provisions of The New Zealand Company’s Land Claimants Ordinance, 1851, whose title shall be derived under or through a conveyance or transfer executed at any time subsequently to the thirty-first day of December, one thousand eight hundred and sixty-one, but not subsequently to the thirty-first day of December, one thousand eight hundred and sixty-two.

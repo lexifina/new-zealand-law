@@ -1,0 +1,3 @@
+# Section 13: On gazetting of lapsed claims, land to become demesne of the Crown.
+
+On the publication of the aforesaid lists in the *Gazette*, the land comprised in the several claims shall be deemed to be demesne lands of the Crown discharged and free from all contracts or engagements whatever, and thereafter may be dealt with, or reserves made of any portions thereof, in every respect as Crown lands; and every Crown grant made, or certificate of title under The Land Transfer Act, 1885, of any such lands at any time before the passing of this Act and not claimed and delivered to the person entitled thereto shall forthwith be cancelled.
