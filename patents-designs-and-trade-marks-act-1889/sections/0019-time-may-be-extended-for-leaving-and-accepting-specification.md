@@ -1,0 +1,3 @@
+# Section 19: Time may be extended for leaving and accepting specification.
+
+Notwithstanding anything contained in sections eleven, thirteen, and eighteen, a complete specification may be left and accepted within such extended times, not exceeding one month and three months respectively after the nine and twelve months respectively mentioned in the aforesaid sections eleven and thirteen, as the Registrar may, on payment of the prescribed fee, allow; and, where such extension of time has been allowed, a further period of four months after the fifteen months mentioned in section eighteen shall be allowed for the sealing of the patent.

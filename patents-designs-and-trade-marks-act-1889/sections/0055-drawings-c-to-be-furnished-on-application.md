@@ -1,0 +1,5 @@
+# Section 55: Drawings, &c., to be furnished on application.
+
+- **((1.))** On application for registration of a design the applicant shall furnish to the Registrar the prescribed number of copies of drawings, photographs, or tracings of the design sufficient, in the opinion of the Registrar, for enabling him to identify the design; or the applicant may, instead of such copies, furnish exact representations or specimens of the design.
+
+- **((2.))** The Registrar may, if he thinks fit, refuse any drawing, photograph, tracing, representation, or specimen which is not in his opinion suitable for the official records.

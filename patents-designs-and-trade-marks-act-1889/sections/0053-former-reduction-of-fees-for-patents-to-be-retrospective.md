@@ -1,0 +1,6 @@
+# Section 53: Former reduction of fees for patents to be retrospective.
+
+And whereas under section fourteen of The Patents Act, 1870, certain payments in respect of patents were required to be made within three years after the granting thereof, and by section three of The Patents Act Amendment Act, 1881, the term of five years was substituted in lieu of the aforesaid term of three years, and doubts have been entertained whether such amendment would have operation in relation to any patents granted at any time previous to the passing of the amending Act aforesaid:
+To set such doubts at rest,—
+
+It is hereby declared that the aforesaid term of five years and the fees required to be paid respectively by The Patents Act Amendment Act, 1879, and The Patents Act Amendment Act, 1881, shall be deemed to have applied to all patents granted under The Patents Act, 1870, in respect whereof the periodical fees hereinabove mentioned had not been paid at the time of the passing of the said Amendment Acts; and all patents granted under The Patents Act, 1870, in respect whereof the fees have been paid before the expiration of five years from the granting thereof, shall be deemed to have been and to be in full force and effect.
