@@ -1,0 +1,7 @@
+# Section 62: Title to issue for Arahura Native Reserve (including river-bed within Reserve).
+
+- **((1))** The District Land Registrar for the Land Registration District of Westland is hereby authorized and directed to issue, in respect of the land situate in the said district and known as Arahura Native Reserve No. 30 (hereinafter called the said reserve), including so much of the bed of the Arahura River as is situate within the boundaries of the said reserve, one or more certificates of title vesting the said land (with the exceptions hereinafter mentioned) in the Native Trustee to be held by him as a Native reserve under and subject to the provisions of the Native Reserves Act, 1882, and the Westland and Nelson Native Reserves Act, 1887, and their amendments.
+
+- **((2))** A certificate of title issued hereunder shall not include any land to which a certificate of title has been heretofore issued, nor any land affected by an order of the Court made under section twenty-six of the Native Land Amendment and Native Land Claims Adjustment Act, 1919, nor such portion of the said reserve or river-bed as may have been taken under the provisions of any Act for a road or public work.
+
+- **((3))** Nothing in the provisions of section two hundred and six of the Coal-mines Act, 1925, or of section twenty-six of the Native Land Amendment and Native Land Claims Adjustment Act, 1919, shall apply to so much of the bed of the Arahura River as is hereby directed to be included in a certificate of title issued hereunder.
