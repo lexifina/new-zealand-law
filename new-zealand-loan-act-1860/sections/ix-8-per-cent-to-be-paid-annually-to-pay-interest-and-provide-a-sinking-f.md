@@ -1,0 +1,3 @@
+# Section IX: 8 per cent. to be paid annually, to pay interest and provide a Sinking Fund.
+
+For the purpose of paying the said interest and providing a Sinking Fund for the liquidation of the principal, there shall be paid yearly out of the General Revenue of the Colony to such persons as the Governor shall appoint, such sum as shall be equal to eight per centum per annum on the total of the principal from time to time borrowed, and after paying the interest thereout as the same shall from time to time become due, the balance thereof shall be set apart as a Sinking Fund, and shall be invested by such person or persons in such manner as the Governor shall from time to time direct, and shall be increased by accumulation in the way of compound interest or otherwise.
