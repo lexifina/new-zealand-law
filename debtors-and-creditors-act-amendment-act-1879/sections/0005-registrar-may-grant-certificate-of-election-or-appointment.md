@@ -1,0 +1,5 @@
+# Section 5: Registrar may grant certificate of election or appointment.
+
+After the election or appointment of a creditors’ trustee or trustees has been gazetted, the Registrar of the Court in which the proceedings in bankruptcy shall have been commenced or are pending, on the application of such trustee or trustees, if satisfied that such proceedings are regular, and that such election or appointment has been duly gazetted, shall from time to time, upon the election or appointment of a creditors’ trustees or trustee, give a certificate under the hand of such Registrar and the seal of the said Court, certifying who have or has been elected or appointed or are or is the creditors’ trustees or trustee of the property of the debtor, and that such election or appointment has been duly gazetted, which certificate shall in all judicial proceedings and in all matters be conclusive evidence of such election or appointment, and that all the prior proceedings are regular.
+
+Provided always that any such certificate may be rescinded or altered by the Court in which any such certificate shall have been granted, or by the Judge thereof.
