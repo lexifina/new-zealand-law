@@ -1,0 +1,5 @@
+# Section 3: Taking lands for purposes of principal Act by Proclamation with consent of owner and other persons interested.
+
+- **((1))** Where the Board has arranged for the acquisition by the Crown, by way of purchase, of any land, and the owner and all other persons having any registered interest in the land have consented in writing to such acquisition, the Governor-General may by Proclamation declare the land to be vested in the Crown for the purposes of the principal Act from a date to be specified in the Proclamation in that behalf and thereupon the land shall be deemed to be vested accordingly, and to be freed from all reservations, restrictions, encumbrances, Hens, and interests previously affecting it.
+
+- **((2))** The provisions of sections twenty-eight and twenty-nine of the Public Works Act, 1928, shall apply with respect to Proclamations under this section, with the substitution of references to the Minister of Lands for the references in those sections to the Minister of Public Works.
