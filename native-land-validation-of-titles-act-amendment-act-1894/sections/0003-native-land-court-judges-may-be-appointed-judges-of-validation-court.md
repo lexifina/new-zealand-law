@@ -1,0 +1,4 @@
+# Section 3: Native Land Court Judges may be appointed Judges of Validation Court.
+
+Notwithstanding anything in the said Act contained, it shall be lawful for the Governor from time to time to appoint any person or persons, being a barrister or barristers of the Supreme Court of New Zealand, holding, or who hereafter may hold, the office of Judge of a District Court or of Judge of the Native Land Court, to be also a Judge or Judges of the Validation Court as established by the said Act (hereinafter called the said Court), and to hold and exercise such offices concurrently during the pleasure of the Governor, either without additional salary or with such salary and allowances as the Governor shall direct, or as shall from time to time be appropriated for that purpose.
+Any appointment made under the authority of this Act may at any time be cancelled by the Governor.
