@@ -1,0 +1,3 @@
+# Section 8: Validation of prior sales or contracts.
+
+Every sale to Her Majesty or to any person on her behalf of any such real estate which has been made, and every agreement or contract for any sale or partition in connection with any contract with Her Majesty of such real estate which has been *bond fide* entered into, by any Trustee appointed as aforesaid before the passing of this Act, shall be deemed as valid as if made or entered into after the passing of this Act, and so far as the same may be incomplete shall be completed in accordance with this Act, but no consent under the sixth section of this Act shall be required to any such sale or partition made and completed before the passing of this Act.

@@ -1,0 +1,4 @@
+# Section 9: Payments of purchase-money and appropriation thereof on such sales and contracts validated.
+
+All payments made by or on behalf of Her Majesty on account of any such purchase of real estate or any interest therein to the persons who according to Maori custom would be regarded as the guardians of the infant Maoris, before the passing of this Act, shall be deemed to have been lawfully made.
+All payments on account of any sale or partition of such real estate or any contract or agreement in respect thereof, made to any person or persons who according to Maori custom would be regarded as the guardians of the infant Maoris whose estates or interests have been so sold, partitioned, or agreed to be sold or disposed of, shall be deemed valid for all purposes, and any Trustee so paying any such moneys shall be discharged from all liability or responsibility to his *cestuis que* trust in respect thereof or in relation thereto.
