@@ -1,0 +1,3 @@
+# Section 14: Exercise of civil rights by military defaulters an offence.
+
+Every man deprived of civil rights who accepts or attempts to obtain any office or employment for which he is so disqualified, or exercises or attempts to exercise any vote of which he is so deprived, or does any act with intent to procure his enrolment as an elector at any such election as aforesaid, shall be liable on summary conviction to imprisonment for any term not exceeding twelve months, and sections forty-nine and one hundred and twenty-two of the Justices of the Peace Act, 1908, shall have no application to a prosecution for any such offence.
