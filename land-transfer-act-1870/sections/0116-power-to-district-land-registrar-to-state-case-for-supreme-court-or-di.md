@@ -1,0 +1,3 @@
+# Section 116: Power to District Land Registrar to state case for Supreme Court or direct issue to be tried.
+
+It shall be lawful for any District Land Registrar on the direction of himself and the Examiner of Titles of the district whenever any question shall arise with regard to the performance of any of the duties or the exercise of any of the functions by this Act conferred or imposed upon him or them to state a case for the opinion of the Supreme Court and thereupon it shall be lawful for the said Court to give its judgment thereon and such judgment shall be binding upon the District Land Registrar and the District Land Registrar acting in conjunction with the Examiner.

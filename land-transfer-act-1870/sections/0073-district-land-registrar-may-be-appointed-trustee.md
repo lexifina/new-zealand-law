@@ -1,0 +1,3 @@
+# Section 73: District Land Registrar may be appointed Trustee.
+
+Whenever the registered proprietor of any land or of any estate or interest in the said land which is either wholly or in part registered under the provisions of this Act is desirous of transferring the same to two or more persons in trust it shall he lawful for such proprietor in the instrument or deed declaring such trust to nominate and appoint the District Land Registrar of the district within which the land is by the style of his office to be one of such Trustees and it shall thereupon be the duty of such Registrar for the time being to act as such Trustee so far as relates to the transfer of such land estate or interest.

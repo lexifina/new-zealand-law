@@ -1,0 +1,5 @@
+# Section 100: Attestation of instruments.
+
+### Execution of instruments before whom to be proved.
+
+Instruments executed pursuant to the provisions of this Act if attested by one witness shall be held to be duly attested and the execution thereof may be proved—If the parties executing the same be resident within the Colony then before a District Land Registrar Assistant Land Registrar or any Deputy of either of such officers or before a Notary Public Justice of the Peace or a Solicitor of the Supreme Court If the said parties be resident in the United Kingdom of Great Britain and Ireland then before the Mayor or other Chief Officer of any Corporation or before a Notary Public If the said parties be resident in any British Possession then before the Chief Justice Judge of any Superior Court having jurisdiction in such Possession or before the Governor Government Resident or Chief Secretary thereof or a Notary Public If the said parties be resident at any foreign place then before the British Consular Officer resident at or near to such place or a Notary Public.

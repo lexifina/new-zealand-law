@@ -1,0 +1,5 @@
+# Section 112: Authority to register.
+
+### Penalty for registering incorrect instruments.
+
+No District Land Registrar shall receive any application for bringing land under the provisions of this Act or any instrument purporting to deal with or affect any land under the provisions of this Act unless there shall be indorsed thereon a certificate that the same is correct for the purposes of this Act signed by the applicant or party claiming under or in respect of such instrument or by a licensed Land Broker or Solicitor of the Supreme Court employed by him and any person who shall falsely or negligently certify to the correctness of any such application or other instrument shall incur therefor a penalty not exceeding fifty pounds Provided always that such penalty shall not prevent the person who may have sustained any damage or loss in consequence of error or mistake in any such certified instrument or any duplicate thereof from recovering damages against the person who shall have certified the same.

@@ -1,0 +1,3 @@
+# Section 120: Registered proprietor bringing suit for specific performance to be entitled to decree.
+
+In any suit for specific performance brought by a registered proprietor of any land under the provisions of this Act against a person who may have contracted to purchase such land not having notice of any fraud or other circumstances which according to the provisions of this Act would affect the right of the vendor the certificate of title of such registered proprietor shall be held in every Court to be conclusive evidence that such registered proprietor has a good and valid title to the land and for the estate or interest therein mentioned or described and shall entitle such registered proprietor to a decree for the specific performance of such contract.

@@ -1,0 +1,5 @@
+# Section 59: Mortgage or encumbrance not to operate as transfer.
+
+### Procedure in case of default.
+
+Mortgage and encumbrance under this Act shall have effect as security but shall not operate as a transfer of the land thereby charged and in case default be made in the payment of the principal sum interest annuity or rent-charge or any part thereof thereby secured or in the observance of any covenant expressed in any memorandum of mortgage or of encumbrance registered under this Act or that is hereinafter declared to be implied in such instrument and such default be continued for the space of one calendar month or for such other period of time as may therein for that purpose be expressly limited the mortgagee or encumbrancee may give to the mortgagor or encumbrancer notice in writing to pay the money then due or owing on such memorandum of mortgage or of encumbrance or to observe the covenants therein expressed or implied as the case may be and that the sale will be effected if such default be continued or at the usual or last known place of abode in New Zealand of the mortgagor or encumbrancer or other person claiming to be then entitled to the said land.

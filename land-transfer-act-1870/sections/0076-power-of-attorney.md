@@ -1,0 +1,3 @@
+# Section 76: Power of attorney.
+
+The registered proprietor of any land estate or interest under the provisions of this Act may authorize and appoint any person to act for him or on his behalf in respect to the transfer or other dealing with such land estate or interest in accordance with the provisions of this Act by executing a power in any form heretofore in use for the like purpose or in form I of the Schedule hereto and a duplicate or an attested copy thereof shall be deposited with the District Land Registrar of the district in which the land is who after comparing the same shall enter in the register book a memorandum of the particulars therein contained and of the date and hour of its deposit with him.

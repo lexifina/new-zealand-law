@@ -1,0 +1,3 @@
+# Section 109: Certified copies signed and sealed to be furnished by District Land Registrar and to be received in evidence.
+
+Every District Land Registrar upon payment of the fee specified in the Schedule P hereto shall furnish to any person applying for the same a certified copy of any registered instrument affecting land within his district and under the provisions of this Act and every such certified copy signed by him and sealed with his seal shall be received in evidence in any Court of Justice or before any person having by law or by consent of parties authority to receive evidence as *prima facie* proof of all the matters contained or recited in or indorsed on the original instrument.

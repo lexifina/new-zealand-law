@@ -1,0 +1,3 @@
+# Section 17: Questions as to performance of duties to be referred to Registrar-General
+
+Whenever any question shall arise with regard to the performance of any of the duties or the exercise of any of the functions by this Act conferred or imposed upon the District Land Registrar of a district which he is authorized or empowered to exercise or perform in conjunction or together with or with the consent of the Examiner of Titles of such district then in case of difference of opinion between such Land Registrar and Examiner the Land Registrar shall state a case for the opinion of the Registrar-General and thereupon the Registrar-General shall decide upon the matter and such decision shall be binding upon such Land Registrar and Examiner.

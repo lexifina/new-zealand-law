@@ -1,0 +1,5 @@
+# Section 62: In case of default mortgagee or encumbrancee may enter and take possession or may distrain.
+
+### May bring action for ejectment or may foreclose right of redemption.
+
+The mortgagee or encumbrancee upon default in payment of the principal sum or any part thereof or of any interest annuity or rent-charge secured by any mortgage or encumbrance may enter into possession of the mortgaged or encumbered land by receiving the rents and profits thereof or may distrain upon the occupier or tenant of the said land under the power to distrain hereinafter contained or bring an action to recover the said land either before or after entering into the receipt of the rents and profits thereof or making any distress as aforesaid and either before or after any sale of such land shall be effected, under the power of sale given or implied in his memorandum of mortgage or of encumbrance and any such registered mortgagee shall be entitled to foreclose the right of the mortgagor to redeem the said mortgaged or encumbered lands in manner hereinafter provided.

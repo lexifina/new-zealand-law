@@ -1,0 +1,3 @@
+# Section 31: Caveats lapse unless proceedings taken within three months.
+
+After the expiration of three calendar months from the receipt thereof every such caveat shall be deemed to have lapsed unless the person by whom or on whose behalf the same was lodged shall within that time have taken proceedings in any Court of competent jurisdiction to establish his title to the estate interest lien or charge therein specified and thereof shall have given written notice to the District Land Registrar or shall have obtained from the Supreme Court an order or injunction restraining the District Land Registrar from bringing the land therein referred to under the provisions of this Act.

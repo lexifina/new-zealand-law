@@ -1,0 +1,3 @@
+# Section 106: Duplicates of future public maps to be deposited.
+
+All public maps delineating the Waste Lands of the Crown and other Crown Lands in the Colony for the purpose of sale and all maps of lands over which the Native title shall be extinguished shall be made in duplicate and the Secretary for Crown Lands shall sign each duplicate and shall certify the accuracy of the same and such duplicates of such maps shall be deposited in the Registry Office of the district within which such lands are and whenever in any instrument relating to land under the provisions of this Act reference is made to public maps such reference shall be interpreted and taken to apply equally and with the same force and effect and for the same purposes to either of such duplicates.

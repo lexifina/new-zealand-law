@@ -1,0 +1,3 @@
+# Section 36: Reversion expectant on lease not to be extinguished.
+
+The reversion expectant upon any lease shall not be deemed to have been extinguished in consequence of the land whereof such lease has been granted having been brought under the provisions of this Act and the person named in any certificate of title as seized of the land therein described shall be held in every Court of Law and Equity to be seized of the reversion expectant upon any such lease that may be noted by memorial thereon and to have all powers rights and remedies to which a reversioner is by law entitled and shall be subject to all covenants and conditions therein expressed to be performed on the part of the lessor.

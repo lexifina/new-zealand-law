@@ -1,0 +1,5 @@
+# Section 96: Implied covenants may be modified or negatived.
+
+### Implied covenants to be several and not joint.
+
+Every covenant and power to be implied in any instrument by virtue of this Act may be negatived or modified by express declaration in the instrument or indorsed thereon and in any declaration in an action for a supposed breach of any such covenant the covenant alleged to be broken may be set forth and it shall be lawful to allege that the party against whom such action is brought did so covenant precisely in the same manner as if such covenant had been expressed in words in such memorandum of transfer or other instrument any law or practice to the contrary notwithstanding; and every such implied covenant shall have the same force and effect and be enforced in the same manner as if it had been set out at length in such instrument and where any memorandum of transfer or other instrument in accordance with the provisions of this Act is executed by more parties than one such covenants as are by this Act declared to be implied in instruments of the like nature shall be construed to be several and not to bind the parties jointly.

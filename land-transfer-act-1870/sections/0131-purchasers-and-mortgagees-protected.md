@@ -1,0 +1,3 @@
+# Section 131: Purchasers and mortgagees protected.
+
+Nothing in this Act contained shall be so interpreted as to leave subject to action for recovery of damages as aforesaid or to action for possession or to deprivation of the estate or interest in respect to which he is registered as proprietor any purchaser or mortgagee *bona fide* for valuable consideration of land under the provisions of this Act on the ground that his vendor or mortgagor may have been registered as proprietor through fraud or error or may have derived from or through a person registered as proprietor through fraud or error and this whether such fraud or error shall consist in wrong description of the boundaries or of the parcels of any land or otherwise howsoever.

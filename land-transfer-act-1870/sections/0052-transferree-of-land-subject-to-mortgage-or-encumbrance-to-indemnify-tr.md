@@ -1,0 +1,3 @@
+# Section 52: Transferree of land subject to mortgage or encumbrance to indemnify transferror.
+
+In every instrument transferring an estate or interest in land under the provisions of this Act subject to mortgage or encumbrance there shall be implied the following covenant by the transferree that is to say—That such transferree will pay the interest or annuity secured by such mortgage or encumbrance after the rate and at the times specified in the instrument creating the same and will indemnify and keep harmless the transferror from and against the principal sum secured by such instrument and from and against all liability in respect of any of the covenants therein contained or by this Act implied on the part of the transferror.

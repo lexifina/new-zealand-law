@@ -1,0 +1,3 @@
+# Section 48: Transfer.
+
+When land under the provisions of this Act is intended to be transferred or any right of way or other easement is intended to be created or transferred the registered proprietor shall execute a memorandum of transfer in form D of the Schedule hereto which memorandum shall for description of the land intended to be dealt with refer to the grant or certificate of title of such land or shall give such description as may be sufficient to identify the same and shall contain an accurate statement of the estate interest or easement intended to be transferred or created and a memorandum of all leases mortgages and other encumbrances to which the same may be subject.

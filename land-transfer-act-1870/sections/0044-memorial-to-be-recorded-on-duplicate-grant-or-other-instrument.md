@@ -1,0 +1,5 @@
+# Section 44: Memorial to be recorded on duplicate grant or other instrument.
+
+### Certificate of registration to be evidence.
+
+Whenever a memorial of any instrument has been entered in the register book the District Land Registrar shall except in the case of transfer or other dealing indorsed upon a memorandum of lease or of mortgage or of encumbrance as hereinafter provided record the like memorial on the duplicate grant certificate of title lease or other instrument evidencing title to the estate or interest intended to be dealt with or in any way affected unless the District Land Registrar shall as hereinafter provided dispense with the production of the same and the District Land Registrar shall indorse on every instrument so registered a certificate of the date and hour on which the said memorial was entered in the register book and shall authenticate each such certificate by signing his name and affixing his seal thereto and such certificate shall be received in all Courts as conclusive evidence that such instrument has been duly registered.

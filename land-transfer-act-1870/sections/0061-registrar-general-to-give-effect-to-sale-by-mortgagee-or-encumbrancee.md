@@ -1,0 +1,3 @@
+# Section 61: Registrar-General to give effect to sale by mortgagee or encumbrancee
+
+Upon the registration of any memorandum or instrument of transfer executed by a mortgagee or encumbrancee for the purpose of such sale as aforesaid the estate or interest of the mortgagor or encumbrancer therein described as to be conveyed shall pass to and vest in the purchaser freed and discharged from all liability on account of such mortgage or encumbrance or of any mortgage or encumbrance registered subsequent thereto and if such memorandum of transfer purports to pass an estate of freehold in possession the purchaser shall be entitled to receive a certificate of title for the same.

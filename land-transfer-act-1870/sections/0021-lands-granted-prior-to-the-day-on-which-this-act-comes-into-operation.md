@@ -1,0 +1,13 @@
+# Section 21: Lands granted prior to the day on which this Act comes into operation may be brought under the operation of this Act.
+
+Land in New Zealand granted or contracted to be granted by the Crown in fee prior to the day on which such land is included in a land district under this Act (whether such land shall constitute the entire or only part of the land included in any grant) may be brought under the provisions of this Act in the following manner that is to say—The District Land Registrar of the district in which such land is shall receive applications in form A of the Schedule hereto or in words to the like effect for bringing land under the provisions of this Act if made by any of the following persons that is to say—
+
+By any person (claiming to be the person) in whom the fee-simple is vested in possession either at law or in equity Provided that wherever trustees seized in fee-simple have no express power to sell the land which they may seek to bring under the operation of this Act the person claiming to be beneficially entitled to the said land shall consent in such application
+
+By any person claiming a life estate in possession not being a lease for a life or lives Provided that all persons claiming to be beneficially entitled in reversion or remainder shall join in such application
+
+By any person or persons having power legally or equitably to dispose of the fee-simple in possession but if subject to the consent of any other person or persons then with such consent
+
+### Undivided shares and mortgaged lands may not be brought under Act except upon conditions.
+
+Provided always that no such application shall be received from any person claiming to be entitled to an undivided share of any land unless the persons who shall appear to be entitled to the other undivided shares of the said land shall join in such application with a view to bringing the entirety under the provisions of this Act nor from the mortgagor of any land unless the mortgagee shall consent in such application nor from the mortgagee of any land except in the exercise of a power of sale contained in the mortgage deed nor from a married woman unless her husband shall consent in such application Provided also that the father or if the father be dead the mother or other guardian of any infant or the committee or guardian of any lunatic or person of unsound mind may make such application in the name of such infant lunatic or person of unsound mind and any agent holding power of attorney authorizing the sale of a freehold estate in any land of an absent proprietor may make such application in respect to such land in the name of such proprietor unless such power shall expressly prohibit his so doing.

@@ -1,0 +1,5 @@
+# Section 51: Fresh certificate to be issued to purchaser.
+
+### A certificate for the balance if any untransferred to be issued to proprietor when demanded or to a registered transferree thereof.
+
+Every District Land Registrar upon cancelling any grant or certificate of title either wholly or partially pursuant to any such transfer shall make out to the transferree a certificate of title to the land mentioned in such memorandum of transfer and every such certificate of title shall refer to the original grant of such land and to the memorandum or other instrument of transfer and the District Land Registrar shall retain every such cancelled or partially cancelled grant or certificate of title and whenever required thereto by the proprietor of an unsold portion or balance of land included in any such partially cancelled grant or certificate of title or by a registered transferree of such portion or of any part thereof shall make out to such proprietor or transferree a certificate of title for such portion or for any part thereof of which he is the proprietor· or transferree.

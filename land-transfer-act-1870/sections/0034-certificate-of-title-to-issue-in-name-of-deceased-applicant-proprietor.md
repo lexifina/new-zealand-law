@@ -1,0 +1,3 @@
+# Section 34: Certificate of title to issue in name of deceased applicant proprietor.
+
+In case an applicant proprietor or the person to whom an applicant proprietor may have directed a certificate of title to be issued shall die in the interval between the date of his application and the date appointed for the certificate of title to issue in accordance with the provisions hereinbefore contained the certificate of title shall be issued in the name of such applicant proprietor or in the name of the person to whom he may have directed it to be issued as the case may require and such land shall devolve in like manner as if the certificate of title had been issued prior to the death of such applicant proprietor or person so named by him.
