@@ -1,0 +1,3 @@
+# Section 32: Land orders issued by H. W. Farnall validated.
+
+Notwithstanding anything in the provisions of this Act contained, it shall be lawful for the *bona fide* holders of any land orders or land scrip issued by Harry Warner Farnall in the United Kingdom during the time he held the appointment of Emigration Agent in the said Kingdom for the Province of Auckland, to tender any such land orders or land scrip in payment for waste lands in the said province purchased under the provisions of this Act, and such land orders or land scrip shall be accepted at the rate of ten shillings for each acre which they purport to entitle the holders thereof to select.

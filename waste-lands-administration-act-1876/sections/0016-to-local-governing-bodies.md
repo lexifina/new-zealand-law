@@ -1,0 +1,3 @@
+# Section 16: To local governing bodies.
+
+The term local governing body in the foregoing section means and includes the Council of any city or borough constituted under The Municipal Corporations Act, 1867, or under any other Act or Ordinance constituting such body, and also the Board of Commissioners, Board of Wardens, trustees, or the persons or body having the control or management of the local affairs of any town city district or place, and also the trustees of any body, whether incorporated or not, having the care custody or control of any schools, hospitals, museums, athenaeums, or institutions of a similar character, cemeteries, or charitable institutions.

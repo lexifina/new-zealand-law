@@ -1,0 +1,3 @@
+# Section 70: Grant of land in full satisfaction of all claims of Company.
+
+It shall be lawful for the Hokitika and Greymouth Tramway Company (Limited), at any time within twelve months from the passing of this Act, to select sections of land from the rural lands which may for the time being be open for purchase within the Land District of Westland, in blocks of not less than three hundred and twenty acres each, but not exceeding three thousand six hundred acres in the whole; and such land shall be taken and accepted by the said Company as full compensation for all claims the said Company has or ever had for any act deed matter or thing done or committed by the County Council or Provincial Council of Westland, or by the General Government of New Zealand.

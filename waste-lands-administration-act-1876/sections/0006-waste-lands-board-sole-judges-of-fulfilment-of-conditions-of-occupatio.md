@@ -1,0 +1,3 @@
+# Section 6: Waste Lands Board sole judges of fulfilment of conditions of occupation licenses.
+
+In any case where at any time heretofore a lease or license has been granted to hold land on any system subject to the fulfilment of certain terms or conditions, the Waste Lands Board shall be the sole judges whether the conditions of any such license have been complied with, and shall have all the powers and authorities conferred upon any body or person by the Act under which any such license was granted, and shall proceed in the manner indicated in that behalf by such Act, notwithstanding its repeal, to enforce the fulfilment of the conditions of any such license, or to obtain possession of any land, improvements or money forfeited for breach of such conditions.
