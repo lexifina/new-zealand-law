@@ -1,0 +1,3 @@
+# Section 28: Reserve for Road Boards South-West Gold Fields Nelson.
+
+Notwithstanding anything herein contained it shall be lawful for the Minister of Public Works if he think fit on the application of the Superintendent of any Province to expend any sum not exceeding one-half of the money to be allotted to such Province for the year ending the thirtieth of June one thousand eight hundred and seventy-two under section eleven of this Act in payment of or in repayment to such Province of the cost of permanent public works in such Province Provided however that except in the County of Westland such works shall have been authorized by any Act of the Superintendent and Provincial Council of the Province now in force.

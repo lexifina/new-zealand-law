@@ -1,0 +1,3 @@
+# Section 14: No money to be paid till rates levied and paid.
+
+Self-rating or voluntary contribution shall be an essential condition to any contribution from this fund and no money shall be paid thereout until highway or road rates have been levied and paid or voluntary contributions raised Provided that the conditions prescribed in the foregoing sections may during the year ending the thirtieth June one thousand eight hundred and seventy-two be waived by the Governor on its being proved to his satisfaction that special circumstances render such a course advisable in any particular case or cases.
