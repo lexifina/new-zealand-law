@@ -1,0 +1,3 @@
+# Section 6: Filing of petition.
+
+No person shall be entitled to prosecute or enforce any claim under this Act unless the petition setting forth the relief sought shall be filed within twelve months after the claim or demand has arisen; nor shall any such petition be so filed unless and until one month’s previous notice in writing has been given to or left at the office of, or forwarded by post to, Her Majesty’s Attorney-General or Solicitor- General in New Zealand, signed by the party intending to file such petition, his solicitor or agent, in which notice the claim or demand, and the nature of the relief sought, shall be explicitly stated, together with the name of the Court in which it is intended to file such petition.
