@@ -1,0 +1,5 @@
+# Section 29: Provisions with respect to contributors who become employed in universities or other educational institutions.
+
+- **((1.))** If any person while he is a contributor to the fund ceases to be employed in the Education service, and becomes employed as a professor, lecturer, or teacher in a university college within the meaning of the Education Act, 1908, or in an endowed college or school, he may within two months after beginning to be so employed elect, by notice under his hand delivered to the Secretary of the Board or the Minister of Education, to remain a contributor to the fund; and all the provisions of this Act shall continue to apply to him accordingly, with the necessary modifications, as if employment in any such college or school were employment in the Education service within the meaning of this Act.
+
+- **((2.))** An endowed college or school means any educational institution which is maintained wholly or in part by grants from the public revenue or by the proceeds of public endowments granted by the Crown.
