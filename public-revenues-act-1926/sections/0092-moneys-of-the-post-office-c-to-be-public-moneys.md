@@ -1,0 +1,5 @@
+# Section 92: Moneys of the Post Office, &c., to be public moneys.
+
+### 1910, No. 43, sec. 86 1913, No. 25, sec. 25 1920, No. 21, sec. 16(3) 1925, No. 51, sec. 11
+
+All moneys payable to or received by the Post Office, the Government Insurance Department, the Government Accident Insurance Office, the Public Trust Office, the Native Trust Office, the Commissioners of the Public Debt Sinking Funds, the State Fire Insurance Office, the State Advances Office, and such other Departments or offices of the Public Service as are from time to time declared by the Governor-General in Council to come within the provisions of this section, are public moneys within the meaning of this Act, and shall be paid into the several accounts at the bank for such moneys; and all persons concerned in the receipt, custody, or expenditure of such moneys shall be subject to all the provisions of this Act, and all the powers and duties of the Audit Office in respect of the public moneys shall apply to all such persons.
