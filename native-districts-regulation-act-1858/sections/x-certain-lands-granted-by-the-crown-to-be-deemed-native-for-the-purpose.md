@@ -1,0 +1,3 @@
+# Section X: Certain lands granted by the Crown to be deemed Native for the purposes of this Act.
+
+Lands granted by the Crown to any person of the Native Race, or to any person or Body Politic in trust for Religious, Educational, or Charitable purposes, or in respect of any purchase made prior to the Proclamation of the Queen’s Sovereignty, or specially granted as Homesteads to persons of European Race domiciled in Native Districts, shall, where the game respectively abut upon lands over which the Native Title has not been extinguished, be deemed for the purposes of this Act to be lands over which the Native Title has not been extinguished, and may accordingly be included within any such District as aforesaid.
