@@ -1,0 +1,3 @@
+# Section 105: Settling of list of contributories.
+
+Upon the day fixed for settling the list of contributories, or upon such other day to which such settling or the continuation thereof may be adjourned, and at which settling the liquidator shall be present, the Court shall, after hearing any objections and answers to the list which may be urged by the company or any contributory or creditor, or by the liquidator, and on being satisfied that the contributions mentioned in such list will be necessary for the purposes aforesaid, settle such list, amending or altering the same if proper to do so, and with power on such settling to rectify the register of shareholders in all cases where such rectification is required for the purposes of justice.

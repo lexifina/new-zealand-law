@@ -1,0 +1,5 @@
+# Section 82: Company may be wound up when neglecting its affairs.
+
+Notwithstanding anything hereinbefore contained, a company may also be wound up when the directors refuse or fail to carry on operations and for three consecutive times to convene a general meeting of the company at the periods appointed in that behalf; and, when three successive general meetings of the company when duly convened severally lapse for want of a quorum, it shall be the duty of the manager of the company forthwith to give written notice of the fact to the Official Assignee in Bankruptcy of the district wherein the company carries on its mining operations, who thereupon shall take all necessary steps for winding up the company under the authority of the Court as a company having ceased to carry on its business.
+
+If any manager as aforesaid fails or neglects to give the said notice to the Official Assignee, he shall be liable to a penalty not exceeding fifty pounds, and to a further penalty not exceeding five pounds for every day after the first conviction during which such failure or neglect continues.

@@ -1,0 +1,5 @@
+# Section 110: Further contributions.
+
+In case the full amount of the said contributions cannot be obtained, and the contributions ordered shall not have been to the full extent of the amount unpaid on the shares of the contributories, the liquidator shall prepare and lodge as aforesaid a further statement, setting forth the amount of the debts of the company still remaining unpaid, the amount necessary for their payment and for the payment of the other sums aforesaid, the names of the persons who are to contribute to that amount, and the sum to be contributed by each.
+
+The same course as to advertising and settling the list of contributories in the last-mentioned statement shall be pursued as herein is directed in regard to the list in the first-mentioned statement, and a corresponding order shall be made thereon, with the like force and effect, and enforceable and recoverable in like manner, and a corresponding notice thereof given, and the person required to contribute may apply for a like order for removal of his name from such second list.

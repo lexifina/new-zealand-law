@@ -1,0 +1,5 @@
+# Section 159: Proceedings already commenced may be continued.
+
+In all cases where at any time prior to the commencement of this Act proceedings have been taken in relation to any company as last aforesaid under any Act hereby repealed, and in any Court having jurisdiction under such Act, and when such proceedings have been stopped by reason of such Court ceasing to possess the necessary jurisdiction, the said proceedings may be continued and perfected in the Court now possessing and exercising the necessary jurisdiction at the respective places where such first-mentioned proceedings were initiated originally.
+
+The said Court and Judge thereof may do all such things towards perfecting and concluding any such proceedings as such Court or Judge could do if such proceedings had been regularly initiated in the said Court, and may conduct such proceedings as the Judge shall think fit, either under this Act or any Act hereby repealed, which shall in such case and for such purpose be deemed to be still in force.

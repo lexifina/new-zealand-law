@@ -1,0 +1,3 @@
+# Section 126: Voluntary winding-up.
+
+When at an extraordinary meeting of a company which shall not then be in debt two-thirds in number and value of the shareholders therein shall have passed a resolution requiring the company to be voluntarily wound up, the said company may be wound up without resort to the Court; and such majority shall thereupon, by resolution, determine the course to be pursued by the directors for the purpose, and the mode of disposal of any surplus of the company’s property which may remain after the completion of the winding-up; and on such a winding-up being completed such company shall become dissolved, and the books and documents thereof be disposed of as such majority shall direct.

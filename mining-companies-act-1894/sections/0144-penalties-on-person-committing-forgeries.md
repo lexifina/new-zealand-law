@@ -1,0 +1,3 @@
+# Section 144: Penalties on person committing forgeries.
+
+Any person who shall forge or alter, or offer, utter, dispose of, or put off knowing the same to be forged or altered, any scrip certificate, or any document purporting to be a scrip certificate, issued in pursuance of this Act, or who shall demand or endeavour to obtain or receive any share or interest of or in any company under this Act, or to receive any dividend or money payable in respect thereof, by virtue of any such forged or altered scrip certificate or document purporting as aforesaid, knowing the same to be forged or altered, with intent in any of the cases aforesaid to defraud, shall be liable to be imprisoned for any term not exceeding two years, with or without hard labour.

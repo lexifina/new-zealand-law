@@ -1,0 +1,3 @@
+# Section 5: Register-book to bo kept.
+
+Every Registrar shall keep a register-book, to be entitled The Mining Companies’ Register-book; and on receipt by him of the said newspapers, *Gazette*, copies, and copy of rules (if any), he shall enter the date of such receipt, and shall write and sign at the foot of the copy of the memorandum so lodged the words The above company was registered by me on the day of eighteen hundred and by the name of ‘The Company, Limited’; and upon such writing being signed by the Registrar the said company shall be deemed to be registered under this Part of this Act.
