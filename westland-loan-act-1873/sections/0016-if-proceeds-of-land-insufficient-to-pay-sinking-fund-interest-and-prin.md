@@ -1,0 +1,7 @@
+# Section 16: If proceeds of land insufficient to pay sinking fund interest and principal, &c., Province to be debited.
+
+When any sinking fund or interest (except as aforesaid) has become due on the securities issued under this Act, and no money sufficient to pay such sinking fund or interest shall be to the credit of the Special Fund under this Act, the whole or the unsatisfied balance of such sinking fund or interest, as the case may be, shall be debited to the said County in the monthly account mentioned in The Public Revenues Act, 1871, in the same manner as the other sums with which the said County is required to be debited under the last-mentioned Act:
+
+Provided also that if at any time the proceeds of the said land at the credit of the Special Fund shall not be sufficient to repay to the Colony the moneys paid out of the Consolidated Fund on account of any moneys raised under this Act, the deficiency shall be charged against the County in such manner as the Governor may direct:
+
+Provided further that any balance at the credit of the Special Fund at the close of each financial year, after payment of all interest and sinking fund (if any) except as aforesaid, and principal and other charges then due, shall be paid to the Consolidated Fund and be subject to be appropriated by the General Assembly, and the debt of the said County to the Colony on account of the moneys raised hereunder and applied as aforesaid shall, to the extent of the money so paid to the Consolidated Fund, be deemed to be extinguished.
