@@ -1,0 +1,3 @@
+# Section 134: Where breach of Act results in dangerous condition Inspector may withdraw men in addition to taking proceedings for breach.
+
+Where in the opinion of an Inspector a mine, or any part thereof, is immediately dangerous to life by reason of any breach of this Act or of any general or special regulations thereunder, he may, in addition to taking proceedings as for an offence against this Act, require by notice in writing the withdrawal of the workmen from the mine, or part thereof, until the cause of danger is removed, and with respect to such withdrawal the provisions of the last preceding section shall apply, except the provisions regarding the lodging of an objection and the reference of the matter to arbitration.

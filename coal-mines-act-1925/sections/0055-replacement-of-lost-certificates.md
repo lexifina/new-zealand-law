@@ -1,0 +1,3 @@
+# Section 55: Replacement of lost certificates.
+
+Whenever any person proves to the satisfaction of the Board of Examiners that he has, without fault on his part, lost or been deprived of any certificate granted to him under this Act, the Board shall, on payment of such fee (if any) as may be prescribed, cause a copy of the certificate to which the applicant appears by the register to be entitled to be made out and certified by the person who keeps the register, and delivered to the applicant; and any copy which purports to be so made and certified as aforesaid shall have all the effect of the original certificate.

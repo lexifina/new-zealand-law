@@ -1,0 +1,3 @@
+# Section 204: Recovery of fees, rents, &c., due to Crown.
+
+All fees, rents, royalties, and other moneys payable to the Crown under this Act or any former Act relating to coal-mines shall be deemed to be moneys of the Crown, and, without in any way restricting any other mode or remedy for the recovery thereof, any Receiver of Gold Revenue for a mining district or Receiver of Land Revenue for a land district, or any other person appointed by the Minister in that behalf, may, in his own name, sue therefor in the Warden’s Court or any other Court of competent jurisdiction if the same remains in arrear for thirty days.
