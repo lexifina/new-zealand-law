@@ -1,0 +1,38 @@
+# Town and Country Planning Amendment Act 1957
+
+- Act 1957 No 104
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Liability of the Crown](sections/0003-liability-of-the-crown.md)
+- [Section 4: Approval of regional planning scheme by sections](sections/0004-approval-of-regional-planning-scheme-by-sections.md)
+- [Section 5: Additions to existing regions](sections/0005-additions-to-existing-regions.md)
+- [Section 6: Associate members of Regional Planning Authority](sections/0006-associate-members-of-regional-planning-authority.md)
+- [Section 7: Functions of Regional Planning Authority in preparation of regional planning scheme](sections/0007-functions-of-regional-planning-authority-in-preparation-of-regional-pl.md)
+- [Section 8: Committees of Regional Planning Authorities](sections/0008-committees-of-regional-planning-authorities.md)
+- [Section 9: Functions of Regional Planning Authority](sections/0009-functions-of-regional-planning-authority.md)
+- [Section 10: Administrative costs may be agreed upon](sections/0010-administrative-costs-may-be-agreed-upon.md)
+- [Section 11: Agreement for execution of works in common](sections/0011-agreement-for-execution-of-works-in-common.md)
+- [Section 12: Section 17 of principal Act not to apply to roads and bridges](sections/0012-section-17-of-principal-act-not-to-apply-to-roads-and-bridges.md)
+- [Section 13: Settling of contents of district schemes](sections/0013-settling-of-contents-of-district-schemes.md)
+- [Section 14: Objections by owners](sections/0014-objections-by-owners.md)
+- [Section 15: Appeals](sections/0015-appeals.md)
+- [Section 16: Distribution of copies of approved scheme](sections/0016-distribution-of-copies-of-approved-scheme.md)
+- [Section 17: Validity of district scheme](sections/0017-validity-of-district-scheme.md)
+- [Section 18: Procedure in respect of changes and reviews of district schemes](sections/0018-procedure-in-respect-of-changes-and-reviews-of-district-schemes.md)
+- [Section 19: Operation of district schemes](sections/0019-operation-of-district-schemes.md)
+- [Section 20: Road and street widths](sections/0020-road-and-street-widths.md)
+- [Section 21: Duty to keep objectionable elements in connection with certain uses of land to a minimum](sections/0021-duty-to-keep-objectionable-elements-in-connection-with-certain-uses-of.md)
+- [Section 22: Departure from district scheme](sections/0022-departure-from-district-scheme.md)
+- [Section 23: Provision for parking](sections/0023-provision-for-parking.md)
+- [Section 24: Failure to comply with district scheme](sections/0024-failure-to-comply-with-district-scheme.md)
+- [Section 25: Protection of future works and public interest](sections/0025-protection-of-future-works-and-public-interest.md)
+- [Section 26: Control of use of land for certain purposes](sections/0026-control-of-use-of-land-for-certain-purposes.md)
+- [Section 27: Compensation](sections/0027-compensation.md)
+- [Section 28: Power to withdraw or modify any provision of a scheme after award of compensation](sections/0028-power-to-withdraw-or-modify-any-provision-of-a-scheme-after-award-of-c.md)
+- [Section 29: Delegation of powers of County Council to Town Councils, etc.](sections/0029-delegation-of-powers-of-county-council-to-town-councils-etc.md)
+- [Section 30: Other delegations by Councils](sections/0030-other-delegations-by-councils.md)
+- [Section 31: Notices, etc.](sections/0031-notices-etc.md)
+- [Section 32: Matters to be dealt with in district schemes](sections/0032-matters-to-be-dealt-with-in-district-schemes.md)

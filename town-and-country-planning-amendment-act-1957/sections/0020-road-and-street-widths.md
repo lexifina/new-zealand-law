@@ -1,0 +1,5 @@
+# Section 20: Road and street widths
+
+Section thirty-four of the principal Act is hereby amended by adding the following subsection as subsection two:
+
+- **(“(2))** Any district scheme may provide for the cancellation as from the time when the district scheme becomes operative and with or without substitution of any provision under this Act, of any condition with respect to building line imposed under section one hundred and twenty-five or section one hundred and twenty-eight of the Public Works Act 1928, or any building line restriction under section five of the Land Subdivision in Counties Act 1946 or under section one hundred and eighty-six of the Municipal Corporations Act 1954 or any similar condition or restriction imposed under any other Act; and the title to any land affected shall be noted accordingly by the District Land Registrar when the district scheme is lodged in his office or on application by the Council or by any person having an estate or interest in the land affected.”
