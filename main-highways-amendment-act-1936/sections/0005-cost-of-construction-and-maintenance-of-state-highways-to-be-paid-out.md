@@ -1,0 +1,11 @@
+# Section 5: Cost of construction and maintenance of State highways to be paid out of Main Highways Account.
+
+- **((1))** Subject to the provisions of this section, where a main highway or portion of a main highway has been classified under the last preceding section as a State highway the whole of the cost of the construction and maintenance of the State highway in accordance with the standard prescribed by the Board shall, as from the date of the classification, be provided by the Board out of the Main Highways Account.
+
+- **((2))** In respect of any State highway the Board may undertake, at the request of a local authority, or may authorize any local authority to undertake any work of construction or maintenance that is of a higher standard than the standard prescribed by the Board or is in addition to the works required to be undertaken in order to comply with that standard.
+  In any such case the Board may, in its discretion, and subject to such terms and conditions as it thinks fit, provide out of the Main Highways Account the whole or such part (if any) as the Board thinks fit of the cost of the work in so far as, in the opinion of the Board, it exceeds or is in addition to the cost that would have been incurred in carrying out works of the standard prescribed by the Board.
+  Except as provided in this subsection, the additional cost, or so much thereof as is not provided by the Board as aforesaid, shall be payable by the local authority concerned.
+
+- **((3))** Nothing in the foregoing provisions of this section shall be construed to relieve any local authority from any liability or obligation to which it may be subject in respect of any main highway at the time of the classification of the highway as a State highway.
+  In any case where, pursuant to an arrangement made between the Board and a local authority before the classification of a highway as a State highway, the local authority is liable for a contribution towards the cost of the construction or maintenance of the highway, the Board may, if it thinks fit, remit the contribution in whole or in part in so far as it relates to a period after the classification of the highway as a State highway.
+  If any amount so remitted has been paid it shall, without further appropriation than this section, be refunded out of the Main Highways Account.
