@@ -1,0 +1,3 @@
+# Section 5: Rates recovered summarily from persons about to quit premises.
+
+If any person quit or be about to quit any rateable property rated under the said Act before be have paid the rates then payable in respect thereof, and do not pay the same to the Council of the city and borough or their Collector on demand, any Justice may, upon the complaint of any officer of the Council, and upon such proof as shall appear satisfactory to such Justice, *ex parte* or otherwise, make an order directing the same to be paid by such person, either forthwith or at such time or times as to such Justice shall seem fit, and in default of immediate payment to levy for the same by distress and sale of the goods and chattels of such person.

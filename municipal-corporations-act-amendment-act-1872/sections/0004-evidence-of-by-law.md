@@ -1,0 +1,3 @@
+# Section 4: Evidence of by-law.
+
+Every by-law made under the authority contained in the said Act, when approved and published in the Government *Gazette* of the Province in which the city or borough is, as provided by the one hundred and ninety-fourth section of the said Act, shall have the force of law within the city or borough, and shall have the same effect as if the provisions thereof were inserted in the said Act, and shall be unimpeachable in any Court of justice; and a copy of such *Gazette*, containing a print of matter purporting to be a by-law so approved as aforesaid, shall be *primâ facie* evidence of the due making and approval and publication of the by-law.

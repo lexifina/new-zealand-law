@@ -1,0 +1,3 @@
+# Section 3: Debentures of boroughs may be made payable in Australia.
+
+Notwithstanding anything contained in the two hundred and thirty-ninth section of the said Act, it shall be lawful for the Council of any borough constituted under that Act to provide that the principal money and interest secured by debentures issued under the powers contained in the Sixteenth Part of the said Act shall be payable in any of the Australian Colonies; and in all respects the provisions of the said section, and of the said Sixteenth Part of the said Act, shall be applicable and extend to all debentures so made payable as aforesaid, as effectually as if the power hereby given had been expressly inserted in the said Act.
