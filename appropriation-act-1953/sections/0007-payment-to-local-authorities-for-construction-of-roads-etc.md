@@ -1,0 +1,3 @@
+# Section 7: Payment to local authorities for construction of roads, etc.
+
+Out of the moneys appropriated by this Act for the construction of public roads, and such other public works as are usually constructed by or are under the control of local authorities, sums may be paid over to such local authorities as the Minister in charge of the Department in connection with which those roads or works are constructed determines, to such amounts and upon such terms and conditions as that Minister prescribes, to be expended by those authorities upon any of the works or services for which the same are appropriated by this Act; and the Minister of Finance may make all such payments accordingly.
