@@ -1,0 +1,3 @@
+# Section 20: Council may recommend dissolution of milk treatment corporation.
+
+Without limiting the generality of the power to make recommendations conferred by subsection six of section nineteen of this Act, if after any inquiry under that section the Council is of opinion that the activities of any milk treatment corporation cannot, for reasons beyond the control of that corporation, be continued in an economic manner, it may recommend to the Government that that corporation be dissolved, and may make such further recommendations as it thinks fit as to the exercise of the functions of that corporation by any other body of persons.

@@ -1,0 +1,3 @@
+# Section 46: Appeals.
+
+Section seventy-one of the principal Act (which relates to the right of persons aggrieved by certain decisions of the Milk Authority to appeal to a Magistrate’s Court) is hereby amended by omitting from subsection one the words or in attaching any condition to the licence of a roundsman restricting his operations, and substituting the words or in attaching any condition to the licence of any person restricting his operations, or in determining or varying the specified gallonage of milk in respect of any licence, or in attaching any condition to the licence of a rounds man under section sixty-five A of this Act.
