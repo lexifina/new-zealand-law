@@ -1,0 +1,9 @@
+# Section 77: Prohibition of erection of buildings or works on sites of proposed streets, &c.
+
+- **((1))** In any case where an approved town-planning scheme or an approved extra-urban planning scheme shows, whether in the text thereof or in any maps or plans relating thereto, any proposed new street or any proposed public reserve or open space, the local authority in whose district the land is situated may absolutely refuse its consent to, or prohibit, the erection of any building or the carrying-out of any work of a permanent character on any land forming part of the site of the proposed street, public reserve, or open space, or the local authority may, subject to the provisions of this section and notwithstanding anything contained in the principal Act, give its consent to the erection of any such building or the carrying-out of any such work as aforesaid either absolutely or subject to such conditions as the local authority may think fit to impose.
+
+- **((2))** Before granting any such consent as aforesaid the local authority shall twice give public notice of its intention so to do by advertisement in a newspaper circulating in the district, with an interval of not less than seven days nor more than fourteen days between the two notifications.
+
+- **((3))** Every owner or occupier of rateable property within the area covered by the scheme shall have a right of objection to the erection of the building or the carrying-out of the work, and may at any time within one month after the first notification give notice in writing to the local authority of his objection and of the grounds thereof.
+
+- **((4))** Before arriving at a decision the local authority shall take into account every objection submitted to it as aforesaid and shall afford objectors an opportunity to be heard at a meeting of the local authority.

@@ -1,0 +1,5 @@
+# Section 21: Cost of load surveys in areas beyond jurisdiction of Boards.
+
+- **((1))** With a view to ascertaining whether the time has arrived for making arrangements for the supply of electrical energy to any locality not being an area within the boundaries of an electric-power district, the local authority exercising jurisdiction in that locality may pay out of its general account or, in the case of a county, out of its general account or the appropriate riding account or riding accounts the whole or any part of the cost of a load survey, and any other necessary survey, and expenses in connection therewith, not exceeding in any case the sum of two hundred and fifty pounds.
+
+- **((2))** If the locality or any part thereof is within three years after the completion of any such survey included in any electric-power district, the amount so paid by the local authority or a reasonable portion thereof, as the case may be, shall be repayable by the Board of that district on demand, and shall be recoverable by the local authority as a debt due to it by the Board.

@@ -1,0 +1,3 @@
+# Section 46: Assistance of property-owners by local authorities.
+
+Where any local authority to which this section applies is satisfied that the owner of any property in the district of the local authority cannot by reason of his financial position be adequately assisted under the last preceding section, the local authority may expend any moneys borrowed under the authority of section seven of the principal Act or any other available moneys for the purpose of enabling or assisting the owner to remedy conditions that have arisen in relation to the property by reason of any of the causes specified in subsection one of the said section seven.

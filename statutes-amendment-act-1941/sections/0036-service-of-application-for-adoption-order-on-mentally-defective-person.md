@@ -1,0 +1,3 @@
+# Section 36: Service of application for adoption order on mentally defective person
+
+In any case where a mentally defective person is a parent or guardian of a child in respect of whom an application for an order of adoption has been made under Part III of the Infants Act, 1908, service of notice of the application on the committee of the parent or guardian, if one has been appointed, or on the person with whom the parent or guardian resides or under whose care he is shall, unless a Magistrate otherwise orders, be deemed sufficient service thereof for the purposes of section twenty-three of that Act.
