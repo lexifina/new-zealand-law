@@ -1,0 +1,5 @@
+# Section 15: Persons who have been continuously employed for five years deemed to be permanently appointed.
+
+- **((1.))** All persons who are employed in any Department of the Public Service at the time of the passing of this Act, and have been continuously employed in one or more branches of the Government service for a period of five years next before the passing of this Act, shall be deemed for all purposes to be officers of the Public Service permanently appointed, as from the date of the passing of this Act, to that Department of the said Service in which they are employed at the said date.
+
+- **((2.))** All persons who are employed in any Department of the Public Service at the time of the passing of this Act, and continue thereafter in the employment of the Public Service until they have completed five years’ continuous service in one or more branches of the Government service, shall be deemed for all purposes to be officers of the Public Service permanently appointed, as from the completion of the said period of five years, to that Department of the said Service in which they are employed at the end of the said period.
