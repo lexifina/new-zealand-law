@@ -1,0 +1,3 @@
+# Section 4: Trustees authorised to insert in lease provisions for valuation and renewal.
+
+It shall be lawful for the trustees or trustee of any settled estate already or hereafter authorised by the Supreme Court, or a Judge thereof, to grant building-leases if they or be think fit, to enter into covenants to give renewed leases from time to time of all or any parts of such settled estate, and to insert in any or every such lease provisions for valuation and renewal from time to time similar in effect to those which are set out in the Schedule hereto, *mutatis mutandis*, notwithstanding that the covenant to grant renewed leases may be or might be construed to be a lease in perpetuity.
