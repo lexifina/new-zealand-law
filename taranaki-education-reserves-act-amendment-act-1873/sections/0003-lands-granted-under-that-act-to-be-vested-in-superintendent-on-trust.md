@@ -1,0 +1,3 @@
+# Section 3: Lands granted under that Act to be vested in Superintendent on trust.
+
+All lands which under the said Act have been granted to the said Board of Education, and all the estate and interest of such Board therein, and all rents and profits due or to accrue due under any lease or agreement for a lease as aforesaid, and all benefit and advantage of any contract or agreement lawfully made or entered into by the said Board respecting the said lands or any of them, shall, upon the passing of this Act, be absolutely vested in the Superintendent of the said Province and his successors, and shall be by him and them held upon trust and dealt with under the provisions hereof.
