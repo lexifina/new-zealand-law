@@ -1,0 +1,5 @@
+# Meat Amendment Act 1963: long title
+
+An Act to amend the Meat Act 1939
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
