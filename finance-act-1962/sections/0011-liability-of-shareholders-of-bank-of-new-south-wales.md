@@ -1,5 +1,7 @@
 # Section 11: Liability of shareholders of Bank of New South Wales
 
-The Bank of New South Wales Act 1861 is hereby amended by repealing section XXI, and substituting the following section:
+*[repealed]*
 
-- **(“XXI)** In the event of the assets of the said Corporation being insufficient to meet its engagements, the shareholders shall be responsible to the extent of the amounts (if any) unpaid on their shares.”
+## History
+
+- Section 11: repealed, on 1 October 1982, by section 19 of the Westpac Banking Corporation Act 1982 (1982 No 1 (P)).

@@ -1,22 +1,7 @@
-# Section 10: Validating agreement between the King George the Fifth Memorial Children’s Health Camps Board, the Wanganui Health Camp Trust Board, and the Wanganui City Council
+# Section 10: Validating agreement between the King George the Fifth Memorial Children's Health Camps Board, the Wanganui Health Camp Trust Board, and the Wanganui City Council
 
-Whereas by a deed of settlement dated the eleventh day of March, nineteen hundred and thirty-five, certain lands at Gonville, Wanganui, were settled by Hopeful Gibbons, Esquire, upon the Wanganui Health Camp Trust Board (in this section referred to as the Trust Board) upon trust for certain charitable trusts to be determined by the Trust Board:
-And whereas the Trust Board in the exercise of its powers under the deed held the said lands together with other adjoining lands subsequently acquired by it (the first-mentioned lands and the lands subsequently acquired being hereinafter in this section together referred to as the said lands) for the purposes of a children’s health camp:
-And whereas in the year nineteen hundred and forty the Trust Board transferred the said lands without monetary consideration to the King George the Fifth Memorial Fund Board established under the King George the Fifth Memorial Fund Act 1938 (in this section referred to as the Memorial Fund Board):
-And whereas in the year nineteen hundred and fifty-two the said lands were taken by the Crown by Proclamation for housing purposes and compensation on the basis of the unimproved value of the said lands amounting to two thousand four hundred pounds has been paid by the Crown to the Public Trustee under the provisions of section 92 of the Public Works Act 1928 and is at present held by the Public Trustee pending its disposal under that section:
-And whereas part of the said lands was subsequently vested in and at present remains vested in the Corporation of the City of Wanganui as a reserve for recreation purposes:
-And whereas revenue derived from the said lands amounting to the sum of approximately five thousand six hundred pounds is at present held by the King George the Fifth Memorial Children’s Health Camps Board (in this section referred to as the Health Camps Board), being the administering body of the King George the Fifth Memorial Children’s Health Camps Federation in which the assets of the Memorial Fund Board were vested by section 12 of the King George the Fifth Memorial Children’s Health Camps Act 1953:
-And whereas doubts have arisen as to the validity of the transfer of the said lands to the Memorial Fund Board and as to the manner in which the compensation money held by the Public Trustee as aforesaid, the accrued revenue from the said lands at present held by the Health Camps Board as aforesaid, and the income derived from the balance of the said lands now vested in the Corporation of the City of Wanganui are to be disposed of:
-And whereas for the purpose of resolving those doubts it has been agreed between the Health Camps Board, the Trust Board, and the Wanganui City Council that of the accrued revenue from the said lands the sum of two thousand seven hundred pounds shall be retained by the Health Camps Board, and the balance thereof and the compensation money held by the Public Trustee shall be paid to the Wanganui City Council and, together with the income derived from time to time from the balance of the said lands now vested in the Corporation of the City of Wanganui, shall be applied by the Wanganui City Council for the purpose of establishing and maintaining one or more children’s playgrounds in the City of Wanganui:
-And whereas it is expedient that effect should be given to that agreement:
-Be it therefore enacted as follows:
+*[repealed]*
 
-- **((1))** Of the accrued revenue from the said lands held by the Health Camps Board as aforesaid,—
+## History
 
-  - **((a))** The sum of two thousand seven hundred pounds shall be retained by that Board and form part of the assets of the King George the Fifth Memorial Children’s Health Camps Federation and be applied for the general purposes of the Federation:
-
-  - **((b))** The balance thereof shall be paid to the Wanganui City Council and held by it upon the trusts specified in subsection (3) of this section.
-
-- **((2))** Notwithstanding anything in the Public Works Act 1928, the Public Trustee shall pay the compensation money held by him as aforesaid and the accrued income thereof, after deducting the charges to which he is entitled in respect thereof, to the Wanganui City Council, which shall hold the same upon the trusts specified in subsection (3) of this section.
-
-- **((3))** All money paid to the Wanganui City Council under subsection (1) or subsection (2) of this section and all income from time to time derived from the balance of the said lands now vested in the said Corporation shall be paid into a separate account of the Council and applied for the purpose of establishing and maintaining one or more children’s playgrounds in the City of Wanganui, or of maintaining, improving, or developing any children’s playgrounds in that city established at the passing of this Act, in such manner as the Council determines from time to time.
+- Section 10: repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
