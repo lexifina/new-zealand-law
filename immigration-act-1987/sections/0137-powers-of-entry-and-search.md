@@ -1,0 +1,11 @@
+# Section 137: Powers of entry and search
+
+- **((1))** For the purpose of serving or executing any removal warrant or deportation order or any notice under section 20(2) of this Act, any member of the Police may, on producing the warrant or order or notice but without further authority than this section, and by force if necessary, enter at any reasonable time by day or night any building or premises in which the member of the Police believes on reasonable grounds that the person named in the warrant or order or notice is present.
+
+- **((2))** Where a member of the Police, or a customs officer undertaking immigration duties, believes on reasonable grounds that it is necessary for the purpose of detecting any offence against this Act or of apprehending any person who is in New Zealand unlawfully or in respect of whom a deportation order has been made or to whom section 128 of this Act applies, the member or officer may at any time, without a warrant or any other authority than this section, do all or any of the following things:
+
+  - **((a))** Enter and search any craft that arrives in New Zealand for the purpose of determining whether or not there is on board the craft any stowaway or any other person from or in respect of whom documentation is or may be required under section 125 or section 126 of this Act:
+
+  - **((b))** Enter and search any land or premises in any airport, including any examination station or transit building.
+
+- **((3))** Where a member of the Police, or a customs officer undertaking immigration duties, has good cause to suspect that an offence against this Act is likely to be or is being committed in or on, or that a person, being a person who is in New Zealand unlawfully or a person in respect of whom a deportation order has been made or a person to whom section 128 of this Act applies, is in or on any part of the foreshore, or the shores or banks of any port, bay, harbour, lake, river, or other waters, or any land or premises in any port, including any containerbase, boarding station, wharf, or transit building, or any pier or other structure attached to and extending from any such shore or bank, the member or officer may enter and search those places at any time if the member or officer considers the entry to be necessary for the purpose of discovering the offence or apprehending the person so suspected.

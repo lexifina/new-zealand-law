@@ -1,0 +1,7 @@
+# Section 67: Execution of removal warrant where person detained in custody pursuant to warrant of commitment
+
+- **((1))** This section applies to any person in respect of whom a removal warrant is in force and who is held in custody pursuant to a warrant of commitment issued under section 55 of this Act pending that person’s removal from New Zealand.
+
+- **((2))** Subject to section 66 of this Act, when a craft becomes able to take any person to whom this section applies from New Zealand, and it is practicable in all the circumstances for the person to leave on that craft, the person to whom the warrant of commitment was addressed shall, on being required in writing to do so by a member of the Police, deliver the person to whom the warrant applies into the custody of the member of the Police, who shall escort the person, or arrange for the person to be escorted, to the seaport or airport and ensure that the person is placed upon the craft and detained there until the craft leaves New Zealand.
+
+- **((3))** If, for any reason, the craft ceases to be available to take the person from New Zealand or is, or is likely to be, delayed in New Zealand for more than 24 hours, or if for any other reason the person is unable to leave New Zealand at the expected time, the person shall be returned to the custody of the person to whom the warrant of commitment was addressed, and for that purpose that warrant shall be deemed still to be of full force and effect.
