@@ -1,0 +1,3 @@
+# Section 30: Validating remission of rates by Wellington City Council.
+
+The remission by the Wellington City Council of the sum of four thousand eight hundred and forty-seven pounds seven shillings and elevenpence, being rates and penalties for the period that commenced on the first day of April, nineteen hundred and thirty-five, and ended on the thirty-first day of March, nineteen hundred and forty-three, due and payable to the Council by the Wellington Harbour Board in respect of land owned by the Board and situated at Evans Bay in the City of Wellington, is hereby validated and declared to have been lawfully made.
