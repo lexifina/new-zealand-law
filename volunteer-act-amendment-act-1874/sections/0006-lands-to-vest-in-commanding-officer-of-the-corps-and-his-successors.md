@@ -1,0 +1,3 @@
+# Section 6: Lands to vest in Commanding Officer of the corps and his successors.
+
+All lands purchased or leased, or any estate or interest therein acquired under this Act, shall vest in the Commanding Officer of the corps for the time being and his successors in office, with power for him and his successors to sue and to make any contracts conveyances or other assurances thereof, and do all other lawful things relating thereto, and any civil or criminal proceedings taken under or by virtue of this Act by the Commanding Officer of a corps in respect of any such lands, or any estate or interest therein, shall not be discontinued or abated by reason of his death resignation or removal from office, but may be carried on in the name of his successor in office.
