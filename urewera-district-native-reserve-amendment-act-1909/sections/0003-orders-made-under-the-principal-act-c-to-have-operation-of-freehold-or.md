@@ -1,0 +1,3 @@
+# Section 3: Orders made under the principal Act, &c., to have operation of freehold orders under Native Land Act.
+
+All orders made by the Commissioners under the last-mentioned Acts or any amendment thereof, and confirmed (with or without modification) by the Governor or by the Native Minister in accordance with those Acts, whether before or after the commencement of this Act, shall have, and shall be deemed to have had as from the date of the making thereof, the same operation as a freehold order made by the Native Land Court under the Native Land Act, 1909; and the land included therein shall be, and shall be deemed to have been as from the date of the making of the order, Native freehold land accordingly, and subject to the Land Transfer Act, 1908.

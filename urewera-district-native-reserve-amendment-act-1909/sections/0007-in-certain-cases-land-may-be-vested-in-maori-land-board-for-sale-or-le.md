@@ -1,0 +1,3 @@
+# Section 7: In certain cases land may be vested in Maori Land Board for sale or lease.
+
+With the consent of the General Committee under the principal Act and its amendments, the Governor may by Order in Council vest any part of the land subject to that Act in the Maori Land Board of the district in which that land is situated, for sale or for leasing under Part XIV of the Native Land Act, 1909; and thereupon all the provisions of that Part of that Act shall apply thereto accordingly in the same manner as if the land had been so vested in the Board in pursuance of a resolution of the assembled owners under Part XVIII of that Act.
