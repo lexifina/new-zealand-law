@@ -1,0 +1,3 @@
+# Section III: A Judge may fix a fee in special cases.
+
+It shall be lawful for any Judge of the Supreme Court on the application of the Sheriff in any case to fix the amount of any fee and to order that the same may be taken and received by any Sheriff or his Officer Bailiff or other person employed as aforesaid for or in respect of the execution of any writ of *habere facias possessionem* or any other proceeding And on the making of such order such fee shall be payable to and receivable by the Sheriff as if the same had been fixed by the Chief Justice and approved by the Governor in Council under the said recited power.

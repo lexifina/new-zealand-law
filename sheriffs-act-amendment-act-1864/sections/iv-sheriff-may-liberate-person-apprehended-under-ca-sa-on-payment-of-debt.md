@@ -1,0 +1,3 @@
+# Section IV: Sheriff may liberate person apprehended under *ca sa* on payment of debt and costs.
+
+In case any person taken in execution under a Writ of *capias ad satisfaciendum* shall pay to the Sheriff or to his Bailiff the amount of debt and costs for which he shall be so taken in execution together with Sheriffs charges and expenses such person shall be at once discharged from custody and no such Sheriff or Bailiff shall incur any liability in respect of such discharge And it shall be the duty of the Sheriff forthwith to pay the amount of debt and costs to the execution creditor or his executor.
