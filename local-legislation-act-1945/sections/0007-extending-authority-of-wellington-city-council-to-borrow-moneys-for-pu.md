@@ -1,5 +1,7 @@
-# Section 7: Extending authority of Wellington City Council to borrow moneys for purposes of Wellington City Housing Act, 1938.
+# Section 7: Extending authority of Wellington City Council to borrow moneys for purposes of Wellington City Housing Act 1938
 
-### 1939, No. 25
+*[repealed]*
 
-Section twenty-two of the Local Legislation Act, 1939, is hereby amended by omitting from subsection eleven and from subsection thirteen the words fifty thousand pounds, and substituting in each case the words two hundred and fifty thousand pounds.
+## History
+
+- Section 7: repealed, on 26 November 1948, by section 22(1) of the Municipal Corporations Amendment Act 1948 (1948 No 60).
