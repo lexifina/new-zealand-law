@@ -1,15 +1,7 @@
 # Section 7: Authorising the Minister of Lands to declare certain land held by the Corporation of the City of Dunedin to be endowment land
 
-Whereas some fifty-five parcels of land were granted to the Superintendent of the Province of Otago pursuant to the Local Municipal Estate Ordinance 1857 (Province of Otago) to be held in trust for the purposes of public utility to the Town of Dunedin and its inhabitants:
-And whereas following the abolition of the provinces the land was vested in the Mayor, Councillors, and Citizens of the City of Dunedin (in this section referred to as the Corporation) subject to the aforesaid trust and subject to the Public Reserves Act 1877:
-And whereas the trust and reservation affecting portions of the land has been revoked and the land disposed of:
-And whereas the balance of the land is still vested in the Corporation in trust for purposes of public utility and subject to the Reserves and Domains Act 1953:
-And whereas it is expedient that provision be made for any of that balance to be held by the Corporation as an endowment for the general purposes of the City of Dunedin:
-Be it therefore enacted as follows:
+*[repealed]*
 
-- **((1))** Notwithstanding anything in the Reserves and Domains Act 1953 or in any other Act or in any conveyance or transfer, the Minister of Lands may from time to time by notice in the *Gazette* revoke the aforementioned trust on which any parcel of the land specified in the Schedule to the Local Municipal Estate Ordinance 1857 (Province of Otago) is held by the Corporation, and may declare that any such parcel shall be held by the Corporation as an endowment for the general purposes of the City of Dunedin.
+## History
 
-- **((2))** As from the date of any notice issued under subsection (1) of this section the land described in that notice shall be held by the Corporation as an endowment for the general purposes of the City of Dunedin, freed and discharged from all trusts and reservations, but subject to all leases, encumbrances, liens, easements, and profits affecting the land at that date.
-
-- **((3))** A copy of every notice made by the Minister under subsection (1) of this section shall be forwarded by the Commissioner of Crown Lands for the Otago Land District to the District Land Registrar for the Otago Land Registration District, or, where the land is not subject to the Land Transfer Act 1952, to the Registrar of Deeds at the Otago Deeds Register Office, who shall thereupon, without fee, record the notice against any certificates of title and instruments affected thereby, or, as the case may be, in any deeds index or register so affected, and, on the completion of such surveys and the deposit of such plans as he may require, he may, in his capacity as District Land Registrar and notwithstanding that the land is not already subject to the Land Transfer Act 1952, issue in the name of the Corporation such new certificates of title under that Act as may be necessary to give effect to the provisions of this section.
-  The land comprised in any certificate of title issued under this subsection shall thereupon be subject to the Land Transfer Act 1952.
+- Section 7: repealed, on 19 September 1988, by section 6(1) of the Dunedin City Council Endowment Lands Act 1988 (1988 No 4 (L)).
