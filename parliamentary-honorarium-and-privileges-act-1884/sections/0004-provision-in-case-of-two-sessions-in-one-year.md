@@ -1,0 +1,3 @@
+# Section 4: Provision in case of two sessions in one year.
+
+If at any time between the first day of January in any year after the coming into operation of this Act and the thirty-first day of December in the same year two sessions of Parliament shall be held, whether of the same Parliament or not, and whether or not both sessions be concluded within the aforesaid days, then the amount of payment to be made to each member who was in attendance at the first of such sessions, shall in respect of his attendance at the second of such sessions, be calculated at one-half of the rates mentioned in the last preceding section.
