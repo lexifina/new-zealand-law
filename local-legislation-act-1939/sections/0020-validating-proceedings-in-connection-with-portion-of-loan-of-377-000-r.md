@@ -1,0 +1,11 @@
+# Section 20: Validating proceedings in connection with portion of loan of £377,000 raised by Auckland City Council.
+
+### 1932, No. 30
+
+Whereas the Auckland City Council (hereinafter called the Council) was authorized by Order in Council dated the fourteenth day of July, nineteen hundred and thirty-six, made pursuant to section eleven of the Local Government Loans Board Act, 1926, as set out in section twenty-nine of the Finance Act, 1932 (No. 2), to raise a Works Loan of three hundred and seventy-seven thousand pounds for a term of twenty-four years and upon certain terms and conditions, one of such conditions being that no moneys should be borrowed under such authority after the expiration of two years from the date thereof:
+And whereas the Council duly raised a sum of two hundred thousand pounds of the said loan in the year nineteen hundred and thirty-six, but no steps to raise the balance of one hundred and seventy-seven thousand pounds of such loan were taken until the year nineteen hundred and thirty-eight:
+And whereas by Order in Council dated the eleventh day of January, nineteen hundred and thirty-eight, authority was given to the Council to raise the said balance for a term of ten years in lieu of the term of twenty-four years aforesaid, but such Order in Council did not contain any provision extending the period during which such balance might be raised as specified in the Order in Council first above mentioned:
+And whereas a sum of one hundred and sixteen thousand five hundred pounds of the said balance was raised by the Council, of which the sum of thirty-seven thousand pounds was raised after the expiry of the period of two years specified in the said Order in Council first above mentioned, and it is desirable that the raising of such amount of thirty-seven thousand pounds by the Council as aforesaid should be validated:
+Be it therefore enacted as follows:—
+
+The action of the Council in raising a sum of thirty-seven thousand pounds of the said Works Loan after the expiry of the period prescribed in the said Order in Council dated the fourteenth day of July, nineteen hundred and thirty-six, is hereby validated, and the said moneys shall be deemed to have been lawfully borrowed and the securities given in respect thereof to have been lawfully issued.
