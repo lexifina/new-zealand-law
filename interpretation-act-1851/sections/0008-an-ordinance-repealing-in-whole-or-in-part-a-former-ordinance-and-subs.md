@@ -1,0 +1,3 @@
+# Section 8: An Ordinance repealing in whole or in part a former Ordinance, and substituting some provision instead of the provision repealed, such provision so repealed to remain in force until the substituted provision shall come into operation.
+
+That whenever any Ordinance shall be made repealing in whole or in part any former Ordinance, and substituting some provision or provisions instead of the provision or provisions repealed, such provision or provisions so repealed shall remain in force until the substituted provision or provisions shall come into operation by force of the last made Ordinance.
