@@ -1,0 +1,3 @@
+# Section XI: Governor may prosecute actions on covenants.
+
+The Governor for the time being may bring, prosecute, and maintain any action of ejectment or other proceedings for recovering possession of any lands so demised, and may sue and distrain for any arrears of rent which shall have become due for or in respect of any parol or other demise from him, or any predecessor in office, made in pursuance of the said Gold Fields Act, 1858, 1860; and also may bring, prosecute, and maintain, any other action in respect of any covenants, agreements, stipulations, reservations, and conditions whatsoever, contained or implied in any such demise; and in every such action or other proceeding shall be styled the Governor, without being named.

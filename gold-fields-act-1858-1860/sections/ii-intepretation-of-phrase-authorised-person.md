@@ -1,0 +1,3 @@
+# Section II: Intepretation of phrase authorised person.
+
+The phrase authorised person shall include all holders of any license or mining lease, Ministers of Religion and Schoolmasters, and any Warden or Commissioner for the Gold Fields, or Constable or other person employed exclusively in the Government service, and the servants of any such person respectively there residing with and in the actual employment of any of them and not mining for Gold either permanently or occasionally, and all holders of agricultural and business leases not mining for Gold either permanently or occasionally and their servants as aforesaid, and all females and all children under the age of fourteen years, who shall only reside and not mine for Gold upon any Gold Field.
