@@ -1,0 +1,3 @@
+# Section 20: Special claims below high-water mark deemed to be within adjacent mining district.
+
+Any special claim, licensed holding, or claim, either granted by the Governor or the Warden, below high-water mark, for the purpose of carrying on mining operations, shall be deemed to be within the boundaries of the adjacent mining district within the meaning of this Act; and any holder of such special claim, licensed holding, or claim shall pay all rents, royalties, rates, and taxes in the same manner as though the land so held were above high-water mark and within a district as defined by The Gold Duty Abolition and Mining Property Rating Act, 1890.
