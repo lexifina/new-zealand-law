@@ -1,0 +1,3 @@
+# Section 8: Upper Hutt City Council: Validating special order adopting differential rating system
+
+Notwithstanding that the special order made pursuant to section 92a of the Municipal Corporations Act 1954 at a special meeting held on the 8th day of June 1976 by the Upper Hutt City Council adopting a system of differential rating was invalid by virtue of the fact that the second public notice of the place and date fixed for the meeting at which it was to be confirmed was not given within the time prescribed by section 77(c) of that Act, that order is hereby validated and declared to have been lawfully made and confirmed.
