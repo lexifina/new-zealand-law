@@ -1,0 +1,9 @@
+# Section 6: Qualifications of applicants for registration.
+
+- **((1.))** Every person shall, on payment of the prescribed fee, be entitled to be registered as a veterinary surgeon under this Act who satisfies the Board that he is of good character and repute, and that—
+
+  - **((a.))** He is a member of the Royal College of Veterinary Surgeons, at London; or
+
+  - **((b.))** He is a graduate in veterinary medicine and surgery, or the holder of a veterinary diploma, of any veterinary school or other institution (not being the Royal College of Veterinary Surgeons aforesaid) by the statutes or rules of which a course of not less than four years’ study of the appropriate subjects is required before a veterinary degree or diploma, as the case may be, can be conferred, and which is recognized by the Government of the country in which it is established and by the Board as a proper and efficient teaching institution; or (*c*.) Not being qualified to be registered under either of the two last preceding paragraphs he was employed or was practising as a veterinary surgeon in New Zealand at the date of the commencement of this Act, and that he is a graduate in veterinary medicine and surgery, or the holder of a veterinary diploma, of a veterinary school or other institution by the statutes or rules of which a course of three years’ study of the appropriate subjects is required before a veterinary degree or diploma, as the case may be, can be conferred, and which is recognized by the Government of the country in which it is established and by the Board as an efficient teaching institution.
+
+- **((2.))** No person shall be registered as a veterinary surgeon under paragraph (*c*) of the last preceding subsection unless application for registration is made within one year after the commencement of this Act.

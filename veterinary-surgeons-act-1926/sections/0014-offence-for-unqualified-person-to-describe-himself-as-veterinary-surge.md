@@ -1,0 +1,7 @@
+# Section 14: Offence for unqualified person to describe himself as veterinary surgeon, &c.
+
+- **((1.))** Save as provided in the next succeeding subsection, every person commits an offence, and is liable to a fine of twenty pounds, who, not being a registered veterinary surgeon, takes, uses, or adopts the name, title, or description of veterinary surgeon, veterinarian, or veterinary practitioner, or uses or causes to be used in connection with his business, trade, calling, or profession any written words, titles, initials, or abbreviation of words, titles, or initials intended to cause, or which may reasonably cause, any person to believe that he is a registered veterinary surgeon.
+
+- **((2.))** Any person who has practised as a veterinary surgeon in New Zealand for not less than ten years immediately prior to the commencement of this Act may, notwithstanding that he may not be qualified to be registered under this Act, continue in practice, and may use in connection with his business the designation of veterinary practitioner, if he lodges his name with the Minister of Agriculture not later than twelve months after the commencement of this Act, and satisfies him that he has been practising as aforesaid and that he is of good character and repute.
+
+- **((3.))** In every prosecution for an offence against this section the burden of proving that the defendant, at the time when the offence was committed, was registered under this Act shall lie upon the defendant.
