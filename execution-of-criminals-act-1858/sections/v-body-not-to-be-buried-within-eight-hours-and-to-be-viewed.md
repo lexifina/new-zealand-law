@@ -1,0 +1,3 @@
+# Section V: Body not to be buried within eight hours, and to be viewed.
+
+The body of any person on whom the sentence of death shall have been carried into execution as aforesaid, shall not be buried or removed from the gaol or place where such execution is had, within eight hours next after such execution; and every person who shall within that time produce to the gaoler, or other person in charge of the body, an order from a Justice of the Peace requiring such gaoler or other person to admit the bearer of such order to view the body of such person, shall and may be admitted by such Gaoler accordingly.

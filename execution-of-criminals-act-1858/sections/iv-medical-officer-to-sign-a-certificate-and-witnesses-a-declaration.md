@@ -1,0 +1,3 @@
+# Section IV: Medical Officer to sign a certificate, and witnesses a declaration.
+
+Every one of the persons aforesaid who may attend or be present at any such execution, shall continue and remain within the walls or enclosed yard of the gaol, or other enclosed place, until the sentence shall have been carried into execution and completed according to Law, and until the Medical Practitioner shall have signed a certificate in the form numbered I. in the Schedule to this Act; and the Sheriff, Gaoler, and other Officers of the gaol, and also such other of the persons present as may think fit, shall, before their departure from the gaol or place of execution, subscribe a declaration according to the form numbered II. in the said Schedule.
