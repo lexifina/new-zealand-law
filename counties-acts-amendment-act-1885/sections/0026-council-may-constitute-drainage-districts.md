@@ -1,0 +1,3 @@
+# Section 26: Council may constitute drainage districts.
+
+The Council of any county may by special order from time to time in manner provided and subject to all the conditions mentioned in section thirty-four of The Counties Acts Amendment Act, 1883, declare the whole county or any part of the county to be a district for the purpose of constructing drainage works therein under the provisions of Part VIII. of The Public Works Act, 1882, and may assign names to such districts; and such Council may by any subsequent special order from time to time, as they think fit, divide any such district into subdivisions, and prescribe the boundaries of such subdivisions respectively, and assign names thereto.

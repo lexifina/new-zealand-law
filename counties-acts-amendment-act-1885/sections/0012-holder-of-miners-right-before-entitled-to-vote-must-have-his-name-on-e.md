@@ -1,0 +1,3 @@
+# Section 12: Holder of miner’s right before entitled to vote must have his name on electoral roll of riding.
+
+No person shall be entitled to vote in virtue of being the holder of a miner’s right at any election of Councillors for any riding of a county unless his name is on the roll of the county electors for such riding in virtue of such right, and be is resident and has been continuously resident in such riding during the two months immediately preceding the day of such election; and no holder of a miner’s right shall have more than one vote in respect of such right, anything contained in any other Act notwithstanding.

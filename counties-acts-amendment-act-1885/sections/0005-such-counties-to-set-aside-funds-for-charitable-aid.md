@@ -1,0 +1,3 @@
+# Section 5: Such counties to set aside funds for charitable aid.
+
+The Council of each of the counties mentioned in section four of this Act, when apportioning at their annual meeting the funds of the county amongst the road districts, town districts, and outlying districts, shall, in the first instance, deduct from such moneys all sums which the Council may become liable for in respect of the maintenance of charitable institutions in such county and for charitable aid therein, and such sums shall not be divided as aforesaid, but shall be applied by the Council in such manner as may be enacted in that behalf in any Act relating to hospitals and charitable aid.

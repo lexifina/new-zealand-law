@@ -1,0 +1,3 @@
+# Section 24: When resolution for raising a special loan deemed to be carried.
+
+In relation to the polling of votes on a question to raise a special loan within a county, if the number of votes given for the proposal within the several ridings taken together is not less than three-fifths of the votes given at the poll to be taken as aforesaid, then and not otherwise, the resolution in favour of the proposal shall be deemed to be carried, and the Council may proceed with the proposal accordingly; but, if not, then the resolution shall be deemed to be rejected, and the Council shall not so proceed.
