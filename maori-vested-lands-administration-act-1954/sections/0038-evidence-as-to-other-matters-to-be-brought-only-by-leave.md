@@ -1,0 +1,3 @@
+# Section 38: Evidence as to other matters to be brought only by leave.
+
+No party to any proceedings aforesaid shall, except with the leave of the Valuation Court, bring evidence as to any matter not alleged in the statement filed in the Court by him or on his behalf.
