@@ -1,0 +1,3 @@
+# Section 17: Prisoners &c. may be removed from one gaol to another in certain cases.
+
+Whenever it shall appear to the Governor to be necessary that the debtors or other prisoners or any of them confined in any gaol within the Colony should be removed from such gaol in order that the same may be repaired enlarged or rebuilt, or on account of any disease therein, or on account of the over-crowded state of such gaol, or for any of the purposes of this Ordinance, and due notice thereof in writing shall by order of the Governor be given to the Sheriff of the district, it shall be lawful for such Sheriff to remove such debtors and other prisoners or any of them to such other gaol or place of confinement within his jurisdiction as the Governor shall appoint.

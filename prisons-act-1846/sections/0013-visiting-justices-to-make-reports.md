@@ -1,0 +1,4 @@
+# Section 13: Visiting Justices to make reports.
+
+Such Visiting Justices shall once at least in every quarter of a year make a report in writing to His Excellency the Governor, or to such officer as he may appoint for such purpose, as the case may be, of the state and condition of the prison and of what repairs additions or alterations shall have been made or may be required, and of any abuse which they may have observed or of which they may have received information in the management of the prison, as well as of the general state of the prisoners as to morals discipline employment hard labour and observance of the rules in force for the time being for the government of the prison:
+Provided always that nothing herein contained shall affect the power of any Judge of the Supreme Court to visit and examine any such gaol at such times as he may think fit.

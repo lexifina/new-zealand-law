@@ -1,0 +1,3 @@
+# Section 12: Punishment for repeated offences, or offences not mentioned in previous clause.
+
+In case any prisoner under sentence for any crime shall be guilty of repeated offences against the rules of the prison, or shall be guilty of any greater offence than hereinbefore mentioned, upon complaint thereof to two or more Justices of the Peace, of whom the Visiting Justice may or may not be one, such Justices shall have power upon oath to inquire into and to determine the matter of such complaint, and to order the offender on conviction to be punished by close confinement for any term not exceeding one calendar month, or by personal correction in case of prisoners convicted of felony or sentenced to hard labour.
