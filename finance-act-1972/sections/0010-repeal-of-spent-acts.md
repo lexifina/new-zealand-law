@@ -2,6 +2,6 @@
 
 The following enactments are hereby repealed:
 
-- **((a))** The Kawerau and Murupara Townships Act 1953:
+- **(a)** the Kawerau and Murupara Townships Act 1953:
 
-- **((b))** The Kawerau Borough Act 1958.
+- **(b)** the Kawerau Borough Act 1958.

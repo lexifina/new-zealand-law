@@ -17,7 +17,7 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Grants for General Purposes Paid to Education Boards](schedules/0001-grants-for-general-purposes-paid-to-education-boards.md)
-- [SECOND SCHEDULE: Grants for General Expenses to Governing Bodies of Secondary Schools](schedules/0002-grants-for-general-expenses-to-governing-bodies-of-secondary-schools.md)
-- [THIRD SCHEDULE: Payments Made Before 6 June 1972 by Way of Bursaries to Students of Pharmacy](schedules/0003-payments-made-before-6-june-1972-by-way-of-bursaries-to-students-of-ph.md)
-- [FOURTH SCHEDULE: Unauthorised Expenditure in Excess of Limits by Education Boards for the Year that Ended 31 January 1972](schedules/0004-unauthorised-expenditure-in-excess-of-limits-by-education-boards-for-t.md)
+- [Schedule 1: Grants for general purposes paid to education boards](schedules/0001-grants-for-general-purposes-paid-to-education-boards.md)
+- [Schedule 2: Grants for general expenses to governing bodies of secondary schools](schedules/0002-grants-for-general-expenses-to-governing-bodies-of-secondary-schools.md)
+- [Schedule 3: Payments made before 6 June 1972 by way of bursaries to students of pharmacy](schedules/0003-payments-made-before-6-june-1972-by-way-of-bursaries-to-students-of-ph.md)
+- [Schedule 4: Unauthorised expenditure in excess of limits by education boards for the year that ended 31 January 1972](schedules/0004-unauthorised-expenditure-in-excess-of-limits-by-education-boards-for-t.md)
