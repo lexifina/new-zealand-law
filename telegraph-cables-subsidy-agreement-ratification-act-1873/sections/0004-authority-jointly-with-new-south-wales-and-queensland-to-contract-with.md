@@ -1,0 +1,3 @@
+# Section 4: Authority jointly with New South Wales and Queensland to contract with Company, &c.
+
+The Governor in Council, or any person authorized by the Governor in Council in this behalf, may, subject to the provisions of this Act, jointly with the Governments of New South Wales and Queensland respectively, or any person or persons duly authorized to act for such Governments respectively, agree with any company or person for the construction and maintenance of the said Telegraph Cables on the terms and conditions contained in the said Articles of Agreement, subject to and with the modification of the same (if any) agreed upon under the powers contained in the preceding section of this Act.
