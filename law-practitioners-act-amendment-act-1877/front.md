@@ -1,0 +1,5 @@
+# Law Practitioners Act Amendment Act 1877: long title
+
+An Act to amend The Law Practitioners Act, 1861.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
