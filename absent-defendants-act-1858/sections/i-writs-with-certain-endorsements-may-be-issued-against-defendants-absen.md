@@ -1,0 +1,4 @@
+# Section I: Writs with certain endorsements may be issued against Defendants absent from the Colony.
+
+In case any Defendant in any action in the Supreme Court is not within the Colony, it shall be lawful for the Plaintiff to issue a Writ of Summons in the usual form according to the nature of the action, but which in addition to any other endorsements required by Law, shall before the same is issued be endorsed as follows, namely This writ is issued out of the Supreme Court of the Colony of New Zealand for service out of the said Colony and This writ remains in force six calendar months including the day of the date thereof.
+It cannot be served after such time unless the Defendant consent to be served therewith; and the time for appearing and pleading by the Defendant shall be regulated by the distance from New Zealand of the place where the Defendant is residing.
