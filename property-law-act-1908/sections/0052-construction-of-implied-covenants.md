@@ -1,0 +1,5 @@
+# Section 52: Construction of implied covenants.
+
+### Ibid, sec. 52
+
+In the construction of a covenant or proviso, or other provision, implied in a deed by virtue of this Act, words importing the singular or plural number, or the masculine gender, shall be read as also importing the plural or singular number, or as extending to females, as the case may require.
