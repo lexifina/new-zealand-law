@@ -9,7 +9,7 @@
 - [Section 3: Potato Industry Act 1977 repealed](sections/0003-potato-industry-act-1977-repealed.md)
 - [Section 4: Board to continue in existence](sections/0004-board-to-continue-in-existence.md)
 - [Section 5: Board to call for claims](sections/0005-board-to-call-for-claims.md)
-- [Section 6: Board to dispose of property, dismiss staff, etc.](sections/0006-board-to-dispose-of-property-dismiss-staff-etc.md)
+- [Section 6: Board to dispose of property, dismiss staff, etc](sections/0006-board-to-dispose-of-property-dismiss-staff-etc.md)
 - [Section 7: Board to satisfy claims](sections/0007-board-to-satisfy-claims.md)
 - [Section 8: Board to pay surplus to Vegetable Growers Federation](sections/0008-board-to-pay-surplus-to-vegetable-growers-federation.md)
 - [Section 9: Dissolution of Board](sections/0009-dissolution-of-board.md)
