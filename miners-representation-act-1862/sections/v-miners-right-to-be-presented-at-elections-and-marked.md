@@ -1,0 +1,3 @@
+# Section V: Miners’ Right to be presented at elections and marked.
+
+At every such election every person claiming to vote as an elector upon a Miner’s Right shall present his Miner’s Right and the Returning Officer or some person appointed by him for that purpose at each polling place shall at each election impress such a distinguishing stamp or mark as the Governor in Council shall appoint upon every Miner’s Right in respect of which any person shall vote at such election And no person presenting a Miner’s Right so stamped or marked as having been used at any particular election shall be allowed to vote in respect of such Right at such election.

@@ -1,0 +1,3 @@
+# Section IV: If no Goldfields Members Miners may vote at ordinary elections.
+
+When no Goldfields Member of the House of Representatives or of the Provincial Council of any Province in which Miner’s Rights shall have been issued shall have been by law appointed to be elected for the General Assembly or for the Provincial Council of such Province respectively every person so qualified as aforesaid shall be entitled to vote during the year aforesaid at the election of Members to the General Assembly or Provincial Council respectively for the Electoral District in which the Miner’s Right held by him as aforesaid shall have been issued.
