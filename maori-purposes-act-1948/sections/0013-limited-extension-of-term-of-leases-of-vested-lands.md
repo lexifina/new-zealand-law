@@ -1,13 +1,7 @@
-# Section 13: Limited extension of term of leases of vested lands.
+# Section 13: Limited extension of term of leases of vested lands
 
-Whereas there have arisen in relation to arbitrations required to be made for the purpose of determining the amount of compensation for improvements payable to lessees holding under leases of lands which are subject to Part XIV or Part XV of the principal Act certain questions of law and fact:
-And whereas it is desirable that the rights, powers, duties, and obligations of the lessors and the lessees under such of those leases as have recently expired, or which are about to expire, should be maintained pending the determination of the questions aforesaid and of other matters and questions arising out of the right to compensation for improvements:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1))** Where any subsisting lease of land subject to Part XIV or Part XV of the principal Act contains a provision to the effect that the lessee shall, on the termination by effluxion of time of the term thereby created, be entitled to compensation as therein provided, and the term of any such lease will, in accordance with the terms thereof, expire before the thirtieth day of June, nineteen hundred and fifty, the term of any such lease is hereby extended to the thirtieth day of June, nineteen hundred and fifty.
+## History
 
-- **((2))** Every such lease shall be read and construed as if the thirtieth day of June, nineteen hundred and fifty, were the date named therein for the termination thereof, and all the conditions, covenants, provisions, and agreements contained or implied in every such lease shall, so far as the same are applicable, apply to the term as so extended.
-
-- **((3))** Where any lease of land subject to Part XIV or Part XV of the principal Act contains a provision for compensation as aforesaid, and the term thereof has expired since the thirty-first day of December, nineteen hundred and forty-six, the term of any such lease shall be deemed to have been and the same is hereby extended until the thirtieth day of June, nineteen hundred and fifty; and the provisions of subsections one and two hereof shall, so far as the same are applicable, apply to the lease as so extended.
-
-- **((4))** Notwithstanding anything contained in any lease the term of which is hereby extended, any valuation required to be made for the purpose of determining the value of the improvements for which the lessee is entitled to compensation shall be lawfully and validly made if it is made at any time between the thirty-first day of December, nineteen hundred and forty-nine, and the thirtieth day of June, nineteen hundred and fifty; and the period in which application to the Court for the appointment of a receiver is required to be made, in accordance with section two hundred and eighty-seven of the principal Act, for the purpose of enforcing any charge for improvements, shall not commence to run until the thirtieth day of June, nineteen hundred and fifty.
+- Section 13: repealed, on 29 September 1954, by section 77 of the Maori Vested Lands Administration Act 1954 (1954 No 60).

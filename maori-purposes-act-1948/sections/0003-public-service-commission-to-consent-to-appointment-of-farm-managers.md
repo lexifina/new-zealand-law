@@ -1,5 +1,7 @@
-# Section 3: Public Service Commission to consent to appointment of farm-managers.
+# Section 3: Public Service Commission to consent to appointment of farm managers
 
-### 1933, No. 50 1934, No. 44
+*[repealed]*
 
-Section twenty-five of the Maori Trustee Act, 1930, as amended by section eight of the Maori Purposes Act, 1933, and by section eleven of the Board of Maori Affairs Act, 1934–35, is hereby further amended by omitting from paragraph (b) of subsection three the words Board of Maori Affairs wherever they occur, and substituting in each case the words Public Service Commission.
+## History
+
+- Section 3: repealed, on 1 April 1954, by section 53(1) of the Māori Trustee Act 1953 (1953 No 95).

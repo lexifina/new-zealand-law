@@ -1,5 +1,7 @@
-# Section 5: Amending definition of Ngaitahu beneficiary.
+# Section 5: Amending definition of Ngaitahu beneficiary
 
-### 1946, No. 33
+*[repealed]*
 
-Section two of the Ngaitahu Trust Board Act, 1946, is hereby amended by adding to the definition of the term Ngaitahu beneficiary the words or the successors to any such person as determined by the Court.
+## History
+
+- Section 5: repealed, on 1 January 1956, by section 57(1) of the Maori Trust Boards Act 1955 (1955 No 37).

@@ -1,3 +1,7 @@
-# Section 10: Court may hear and determine application for grant of probate of will of Maea Rakapurua.
+# Section 10: Court may hear and determine application for grant of probate of will of Maea Rakapurua
 
-Notwithstanding anything contained in section one hundred and seventy-five of the principal Act the Court is hereby empowered, upon application in that behalf being made to it not later than six months after the passing of this Act, to hear and determine an application for a grant of probate of the will of Maea Rakapurua, late of Tauranga, a Maori woman.
+*[repealed]*
+
+## History
+
+- Section 10: repealed, on 25 October 1956, by section 6(1) of the Maori Purposes Act 1956 (1956 No 43).
