@@ -1,0 +1,3 @@
+# Section 5: Governor-General in Council may make necessary provisions in New Zealand for the effective exercise of jurisdiction over Samoa.
+
+The Governor-General is hereby empowered to make, by Order in Council, such provisions as he deems necessary in New Zealand for the due and effective exercise of any jurisdiction or authority so conferred upon the Executive Government of New Zealand for the government of the said Islands of Western Samoa, and all such provisions shall have the force of law in New Zealand as if enacted in this Act, notwithstanding the provisions of any other Act to the contrary.
