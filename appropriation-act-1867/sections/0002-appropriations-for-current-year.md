@@ -1,0 +1,3 @@
+# Section 2: Appropriations for current year.
+
+In addition to the sum of One hundred thousand pounds (£100,000) already applied to the service of the year ending on the thirtieth day of June one thousand eight hundred and sixty-eight by The Imprest Supply Act 1867 there shall and may be issued and applied out of the Consolidated Fund of New Zealand and out of the moneys authorized to be raised by The Treasury Bills Act 1866 towards making good the supply granted to Her Majesty for the service of the said year a further sum of Three hundred and six thousand and nine pounds five shillings and seven pence (£306,009 5s. 7d.).
