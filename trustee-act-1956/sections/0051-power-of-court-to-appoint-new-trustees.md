@@ -1,0 +1,21 @@
+# Section 51: Power of Court to appoint new trustees
+
+- **((1))** The Court may, whenever it is expedient to appoint a new trustee or new trustees, and it is found inexpedient, difficult, or impracticable so to do without the assistance of the Court, make an order appointing a new trustee or new trustees, either in substitution for or in addition to any existing trustee or trustees, or although there is no existing trustee.
+
+- **((2))** In particular and without prejudice to the generality of the foregoing provision, the Court may make an order appointing a new trustee in substitution for a trustee who—
+
+  - **((a))** Has been held by the Court to have misconducted himself in the administration of the trust; or
+
+  - **((b))** Is convicted, whether summarily or on indictment, of a crime involving dishonesty as defined by section two hundred and thirty-seven of the Crimes Act 1908; or
+
+  - **((c))** Is a mentally defective person within the meaning of the Mental Health Act 1911, or whose estate or any part thereof is subject to a protection order made under the Aged and Infirm Persons Protection Act 1912; or
+
+  - **((d))** Is a bankrupt; or
+
+  - **((e))** Is a corporation which has ceased to carry on business, or is in liquidation, or has been dissolved.
+
+- **((3))** An order under this section, and any consequential vesting order or conveyance, shall not operate further or otherwise as a discharge to any former or continuing trustee than an appointment of new trustees under any power for that purpose contained in any instrument would have operated.
+
+- **((4))** Nothing in this section shall give power to appoint an executor or administrator.
+
+- **((5))** Every trustee appointed by the Court shall, as well before as after the trust property becomes by law, or by assurance, or otherwise, vested in him, have the same powers, authorities, and discretions, and may in all respects act as if he had been originally appointed a trustee by the instrument, if any, creating the trust.

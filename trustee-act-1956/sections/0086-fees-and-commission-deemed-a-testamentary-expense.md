@@ -1,0 +1,3 @@
+# Section 86: Fees and commission deemed a testamentary expense
+
+The fees, commission, remuneration, and other charges payable to a trustee in respect of the administration of the estate of a deceased person shall be deemed to be testamentary expenses.
