@@ -1,0 +1,3 @@
+# Section 12: Holders of Miners’ Rights &c. qualified to be elected.
+
+Every person entitled to vote by virtue of The Miners’ Representation Act 1862 and The Miners’ Representation Act 1863 and The Miners’ Representation Act Amendment Act 1865 shall be qualified to be elected a member of the House of Representatives for either of the said districts of Westland North Westland South and Westland Boroughs provided that nothing herein contained shall be deemed to disqualify any person for election for either of the said districts if otherwise qualified according to law to be elected a member of the House of Representatives.

@@ -1,0 +1,3 @@
+# Section 5: Maps or plans of districts.
+
+The said several electoral districts constituted by this Act are delineated on maps or plans authenticated for the purposes of this Act by the signatures of the Speakers of the Legislative Council and House of Representatives of New Zealand respectively and are deposited in the office of the Colonial Secretary of New Zealand And any city or town which shall at any time be declared by any such proclamation as aforesaid to form part of the district of the Westland Boroughs shall be delineated on a map authenticated by the signature of the Governor and shall be deposited within seven days after the day of the first publication of the proclamation relating to such city or town in the office of the Colonial Secretary.
