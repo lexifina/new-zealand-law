@@ -1,0 +1,5 @@
+# Section 3: Repayments of principal on account of advances for purposes mentioned in last preceding section to be paid by Superintendent to appropriate accounts.
+
+- **((1.))** All moneys heretofore received by the Superintendent as repayments of principal in respect of advances for any of the purposes mentioned in subsection one of the last preceding section, less any moneys paid by the Superintendent to the sinking funds in respect of the moneys raised or appropriated for the said purposes respectively, shall be paid by the Superintendent to the credit of the appropriate accounts mentioned in subsection two of the said section.
+
+- **((2.))** All moneys hereafter payable either as principal or interest in respect of advances made prior to the commencement of the principal Act for any of the purposes mentioned in subsection one of the last preceding section shall be paid to the credit of the appropriate account mentioned in subsection two of that section, and not to the credit of the Advances Account.
