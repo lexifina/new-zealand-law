@@ -1,0 +1,5 @@
+# Section 11: Employment of transferred employee deemed to be continuous
+
+- **((1))** Every employee of the Ministry of Agriculture and Fisheries who is deemed by section 9 of this Act to have transferred to another agency shall, on the date of the transfer, become an employee of that other agency, but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee, the contract of employment of that employee shall be deemed to have been unbroken and that employee’s period of service with that Ministry, and every other period of service of that employee that is recognised by that Ministry as continuous service, shall be deemed to have been a period of service with that other agency.
+
+- **((2))** Except as otherwise provided in any employment contract, no employee of the Ministry of Agriculture and Fisheries who is deemed by section 9 of this Act to have transferred to another agency shall be entitled to receive any payment or other benefit merely because he or she has ceased by virtue of the transfer to be an employee of that Ministry.

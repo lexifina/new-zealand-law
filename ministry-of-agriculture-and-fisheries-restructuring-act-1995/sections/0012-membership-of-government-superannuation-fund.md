@@ -1,0 +1,3 @@
+# Section 12: Membership of Government Superannuation Fund
+
+Every person who, immediately before becoming an employee of an agency by virtue of section 9 of this Act, was an officer or employee of the Ministry of Agriculture and Fisheries and was a contributor to the Government Superannuation Fund under the Government Superannuation Fund Act 1956 shall, for the purposes of that Act, be deemed to be employed in the Government service for so long as that person continues to be employed by a Government department or Crown Research Institute and that Act shall be deemed to apply to that person in all respects as if that person’s service with the Government service is continuous.
