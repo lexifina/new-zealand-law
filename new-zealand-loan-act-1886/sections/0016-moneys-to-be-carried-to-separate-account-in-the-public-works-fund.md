@@ -1,0 +1,4 @@
+# Section 16: Moneys to be carried to separate account in the Public Works Fund.
+
+The said moneys shall be carried to a separate account in the Public Works Fund, and shall, from time to time, be issued therefrom and applied to the construction of the several lines and to the other purposes mentioned in the said Schedule in such amounts and within such periods only as shall be provided by any Act or Acts to be passed by the General Assembly for the appropriation of such moneys.
+And it is hereby expressly declared that it shall not be within the power of the Governor to recommend to Parliament the appropriation of any part of the moneys hereby authorized to be borrowed to any purposes other than those set forth in the said Schedule, or, in respect of each of such purposes, to a greater amount in the whole than the sum respectively set opposite to each.
