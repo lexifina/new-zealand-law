@@ -1,0 +1,9 @@
+# Section 9: Increase of excise duty on tobacco manufactured in New Zealand
+
+In addition to the duties fixed by subsection one of section twenty-two of the Customs Acts Amendment Act 1934 and section seven of the Customs Acts Amendment Act 1942, there shall be levied, collected, and paid on tobacco manufactured in New Zealand that is entered for home consumption after the passing of this Act the further excise duties hereinafter specified in respect of the following classes of such tobacco, namely:
+
+| (a)On tobacco, cut | Eleven shillings and one penny the pound. |
+| --- | --- |
+| (b)On other tobacco | Eleven shillings and three-pence the pound. |
+| (c)On cigars and snuff | Six shillings the pound. |
+| (d)On cigarettes-(i)Not exceeding in weight two and a half pounds the thousand(ii)Exceeding in weight two and a half pounds the thousand | Thirty-six shillings and sixpence the thousand. Fourteen shillings and sixpence the pound. |
