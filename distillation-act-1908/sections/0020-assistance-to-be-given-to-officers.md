@@ -1,0 +1,5 @@
+# Section 20: Assistance to be given to officers.
+
+### Ibid, sec. 19
+
+If on demand by any Inspector or other officer made in the distillery, registered spirit-store, cellar, or other premises of a distiller, rectifier, or compounder, strong, safe, and convenient ladders of sufficient length to enable the officer to ascend to and examine and gauge and descend from any vessel or utensil in such distillery or premises are not provided and conveniently and firmly placed, or if any such ladder is not fixed where such officer requires it to be fixed, or if on any visit made by any such officer by day or by night sufficient lights and aid are not on demand supplied for the purpose of enabling him to gauge or ascertain the content or capacity of any vessel or utensil, or to search for and gauge and take an account of any wort, wash, low wines, feints, and spirits, or of any materials used for distillation, rectifying, or compounding in such distillery or premises, or in the possession of the distiller, rectifier, or compounder, such distiller, rectifier, or compounder is liable to a fine of one hundred pounds.

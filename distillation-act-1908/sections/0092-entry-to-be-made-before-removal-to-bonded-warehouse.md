@@ -1,0 +1,7 @@
+# Section 92: Entry to be made before removal to bonded warehouse.
+
+### 1868, No. 72, sec. 85
+
+- **((1.))** Before any spirits are removed from the registered spirit-store of any distiller, or from the bonded warehouse erected as aforesaid on the premises of such distiller, or from any bonded warehouse appointed under this Act, to any bonded warehouse under the supervision of the Customs, an entry of the same in the usual and proper form for warehousing goods under bond shall be passed at the Customhouse, and the person entering the same shall give security by bond to His Majesty, with one sufficient surety to be approved by the Collector, in double the amount of duty that would be payable on such spirits if taken out of the said spirit-store or any bonded warehouse for home consumption, that the said spirits shall be warehoused to the satisfaction of the Collector.
+
+- **((2.))** In lieu of such bond as aforesaid a general bond with such sureties, in such amount, and under such conditions as the Minister approves may be entered into for the removal from time to time of any spirits as aforesaid, and thereupon the Collector shall grant a warrant for the removal of such spirits from the said spirit-store or bonded warehouse to the bonded warehouse named in the warrant, and upon the delivery of the warrant aforesaid to the officer on duty at the distillery such officer shall deliver the spirits therein described to be conveyed to such bonded warehouse, under such regulations and conditions as are approved by the Minister.

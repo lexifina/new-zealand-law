@@ -1,0 +1,7 @@
+# Section 60: Inspector may order a charge of wash to be distilled.
+
+### Ibid, sec. 54
+
+- **((1.))** The Chief Inspector or any Inspector may at any time require that any low-wines receiver in any distillery shall be emptied and cleaned out, and that any quantity of wash shall be conveyed from such wash-back as he directs into any wash-still in the distillery, in order that such wash may be forthwith distilled into low wines; and all persons in the distiller’s employ shall, on reasonable notice, provide fuel for and give aid and assistance to such Inspector at his request in distilling such wash into low wines, and in conveying the whole of such low wines directly into such low-wines receiver so cleaned out, and such low wines shall be kept in such receiver unmixed with any matter or thing until the Inspector has taken an account of the quantity and strength thereof.
+
+- **((2.))** If such low-wines receiver is not emptied and cleaned out, or if such wash is not conveyed from such wash-back or into such wash-still as the Inspector requires, or if due aid and assistance and fuel are not given to him in distilling such wash into low wines, or in conveying the whole of such low wines into such receiver, or if such low wines are not kept in such receiver unmixed as aforesaid until he has taken such account as aforesaid, then the distiller shall be liable for each offence to a fine of two hundred pounds.

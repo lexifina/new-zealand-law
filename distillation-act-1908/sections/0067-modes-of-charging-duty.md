@@ -1,0 +1,12 @@
+# Section 67: Modes of charging duty.
+
+### 1868, No. 72, sec. 61
+
+At the expiration of every month, and not later than the tenth day of the month following, a computation shall be made and a copy thereof served on the distiller by the Chief Inspector or by an Inspector,—
+
+First, of the quantity of spirits, computed at proof, made by the distiller during the period of such expired month from worts or wash mashed, fermented, or made in his distillery, together with the quantity of proof spirits in and equivalent to the low wines and feints remaining on hand at the end of such period, after making an allowance on such low wines and feints of not more than two and a half per centum; and from the quantity so ascertained shall be deducted a quantity of proof spirits equivalent to that of the feints or low wines remaining on hand, after making the allowance aforesaid, at the end of the previous month and included in the account of spirits, feints, and low wines then taken:
+
+Second, of the quantity and strength of the low wines produced from the distillation of the said worts or wash during such period, and of the amount of proof spirit contained therein, according to the strength and quantity thereof, after making an allowance of not more than five per centum on such quantity:
+
+Third, of the quantity of proof spirit (less an allowance of not more than three per centum) that ought to have been produced from the worts or wash mashed, fermented, or made in the distillery, according to the rate following, that is to say:
+For and in respect of every one hundred gallons of worts or wash mashed, fermented, or made in the distillery, it shall be lawful to compute a quantity of proof spirit at the rate of one gallon of proof spirit for every five degrees of difference between the highest specific gravity of such worts or wash as declared by the distiller pursuant to this Act, or as appearing on any account thereof taken by the proper officer in the fermenting-back, or as ascertained and determined in the manner hereinbefore prescribed from any sample taken from a fermenting-back or the wash-charger, and the lowest specific gravity of such worts or wash as appearing in any account taken by the officer previously to the distillation thereof; and such computation of proof spirit shall be made at the same rate and proportion for any lesser quantity of such worts or wash, and for any less decrease of specific gravity, as the case may require.

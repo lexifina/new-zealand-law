@@ -1,0 +1,5 @@
+# Section 120: Officer may break up ground on distiller’s premises.
+
+### 1868, No. 72, sec. 113
+
+Any duly appointed officer, or any person acting in aid of such officer, may, by night or by day, break up any ground in any part of the distillery or premises of a distiller or brewer, or near or adjacent thereto, or break through any wall or partition thereof or belonging thereto, and search for any pipe or cock, or any private conveyance or utensil, and, upon finding any such pipe or conveyance leading therefrom or thereto may break up the ground, house, wall, or other place through or into which such pipe or other conveyance leads, and break up or cut away any such pipe, cock, or other conveyance, and turn any cock, and examine whether such pipe or other conveyance may or can convey or conceal any wort, wash, or other liquor fit for distillation, or low wines, feints, or spirits, from the sight or view of the officer so as to hinder or prevent him from taking or keeping a true account thereof.
