@@ -1,0 +1,5 @@
+# Section 12: Authorizing Opunake Borough Council to grant lease of certain land to Plunket Society at a peppercorn rental.
+
+- **((1))** Notwithstanding anything to the contrary in any Act the Opunake Borough Council is hereby authorized to lease to the Opunake Branch of the Royal New Zealand Society for the Health of Women and Children, Incorporated (commonly known as the Plunket Society) such portion as it deems fit of the land vested in the Council described in certificate of title, Volume 143, folio 49, Taranaki Registry, being part of Section 11, Block 38, Town of Opunake, or to grant to the said Society such rights, easements, or privileges affecting the said land as it may deem fit.
+
+- **((2))** Every such lease or grant shall be for a term not exceeding twenty-one years, and may contain such provision for rights of renewal for further terms, not exceeding twenty-one years each, as may be agreed upon between the parties, and shall be at such rental (whether nominal or otherwise) and upon such terms and conditions as may be agreed upon between the parties.

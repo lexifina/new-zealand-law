@@ -1,0 +1,8 @@
+# Section 25: Validating raising of portion of Reticulation Loan, 1945, by Springs-Ellesmere Electric-power Board.
+
+Whereas by an Order in Council made on the twenty-fourth day of October, nineteen hundred and forty-five, consent was given to the raising by the Springs-Ellesmere Electric-power Board (in this section referred to as the Board) of a loan of twenty-five thousand pounds to be known as the No. 6 Reticulation Loan, 1945 (in this section referred to as the loan), subject to the determinations as to borrowing and repayment set forth in the Order in Council, one of those determinations being that no moneys should be borrowed under such consent as aforesaid after the expiration of two years from the date of the Order in Council:
+And whereas the Board borrowed, as parts of the loan, on the thirtieth day of October, nineteen hundred and forty-seven, the sum of two hundred pounds, on the sixth day of November, nineteen hundred and forty-seven, the sum of one hundred pounds, and on the first day of December, nineteen hundred and forty-seven, the sum of seventeen hundred pounds, comprising in all the sum of two thousand pounds:
+And whereas it is desirable that the raising of those parts of the loan and the borrowing of the said sums totalling two thousand pounds should be validated:
+Be it therefore enacted as follows:—
+
+The action of the Board in borrowing as aforesaid the said sums of two hundred pounds, one hundred pounds, and seventeen hundred pounds respectively as parts of the loan after the expiration of the period specified in the said Order in Council is hereby validated, and the said sums shall be deemed to have been lawfully borrowed.
