@@ -1,0 +1,3 @@
+# Section 4: Sums expended to be first charge on proceeds of disposal of land. Regulations.
+
+Any sum or sums so expended in respect of any block of land shall be a first charge on, and shall be refunded from the proceeds of the sale or other disposal of, the lands therein; and the Governor in Council may from time to time make, alter, and revoke regulations under this Act providing for the times at which and the proportions in which all such expenditure, together with the interest thereon at the rate of five per centum per annum, shall be refunded in respect of lands disposed of for cash, or on deferred payment, perpetual lease, or in any other manner.
