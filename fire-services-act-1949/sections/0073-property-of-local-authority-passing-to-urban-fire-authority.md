@@ -1,0 +1,31 @@
+# Section 73: Property of local authority passing to Urban Fire Authority.
+
+### Ibid., s. 46
+
+- **((1))** Except as hereinafter provided, all plant and equipment used for public fire-protection purposes in any district at the date of the constitution of that district, and belonging to any local authority within that district shall become vested by virtue of this Act in the Fire Board in the case of a united urban fire district, or, in the case of any other district, shall remain vested in the local authority and shall be held by it in its capacity as Urban Fire Authority for the district.
+
+- **((2))** Except as hereinafter provided, all land and buildings in any district which at the date of the constitution of that district are allocated for the requirements of any fire brigade or its members and are vested in fee-simple in any local authority within that district shall,—
+
+  - **((a))** In the case of a united urban fire district, be transferred to the Fire Board for the district which shall accept the transfer; or
+
+  - **((b))** In the case of any other district, remain vested in the local authority and be held by it in its capacity as Urban Fire Authority for the district.
+
+- **((3))** All plant, land, buildings, and other property to which the foregoing provisions of this section apply, shall pass to the Fire Board, or be held by the local authority in its capacity as Urban Fire Authority, for the estate and interest of the local authority therein, and subject to all charges, encumbrances, or other estates or interests then affecting the same.
+
+- **((4))** Where at the date of the constitution of any district any plant or equipment belonging to any local authority within the district is used for public fire-protection purposes and also for any other purpose, or where at that date any land or buildings are allocated for the requirements of any fire brigade or its members and are also used for any other purpose, in either such case the local authority may, at any time within one year after the constitution of the district, apply to the Fire Service Council to have an adjustment made under this subsection providing what estate and interest in the plant, equipment, land, or buildings are to pass to the Fire Board or be held by the local authority in its capacity as Urban Fire Authority or be subject to the provisions of subsection six of this section, and specifying the charges, uses, encumbrances, estates, and interests to which it is to be subject.
+  Any such adjustment shall be made by agreement between the Fire Service Council and the local authority or in default of agreement by arbitration.
+  Upon the making of any such adjustment as aforesaid the provisions of this section shall apply to the plant, equipment, land, or buildings affected by the adjustment only to the extent provided in the adjustment; and the estate or interest which passes to the Fire Board or is held by the local authority in its capacity as Urban Fire Authority shall be subject to only such charges, uses, encumbrances, estates and interests as may be specified in the adjustment.
+
+- **((5))** The Urban Fire Authority shall pay to the local authority, within such period (being not less than five years and not more than ten years) as the Council may approve, an amount equal to the amount of any increase in capital value (as at the date of the purchase or replacement) due to the purchase or replacement from payments from ordinary revenue subsequent to the first day of January, nineteen hundred and thirty-nine, of the land, buildings, plant, and equipment used within the district for fire-protection or fire-brigade purposes, or due to the repayment from ordinary revenue of any loan raised for the purchase or replacement subsequent to the first day of January, nineteen hundred and thirty-nine, of the land, buildings, plant, and equipment used within the district for fire-protection or fire-brigade purposes, but it shall not be required to make any other payment in respect of any such land, buildings, plant, and equipment.
+
+- **((6))** If any local authority objects to transfer any land or buildings to any Fire Board or to hold any land or buildings in its capacity as Urban Fire Authority under the provisions of this section on the ground that it is inexpedient in the public interest that the land or buildings should be permanently allocated for fire-brigade requirements, the dispute shall be determined by the Local Government Commission; and if the objection of the local authority is maintained by the Local Government Commission the said land or buildings shall be exempt from the operation of this section:
+
+  Provided that the local authority shall pay to the Fire Board or to itself in its capacity as Urban Fire Authority within such period (being not more than twenty years) as the Council may approve, an amount equal to the value at the date of the exemption of the land and buildings so exempted from the operation of this section, which value shall be determined by agreement or in default of agreement by arbitration.
+
+- **((7))** Any dispute as to the application of this section to any property, liability, or other matter shall be determined by arbitration.
+
+- **((8))** No stamp or other duty shall be chargeable upon any conveyance, transfer, or other assurance executed in pursuance of the provisions of this section.
+
+- **((9))** No property shall be deemed to be used or held in trust for public fire-protection purposes within the meaning of this section if it is used for the protection of one or more specified buildings exclusively.
+
+- **((10))** The date at which property to which this section applies shall vest in any Fire Board or be held by any local authority in its capacity as Urban Fire Authority for any district by virtue of the provisions of this section, and the date at which any Urban Fire Authority shall be entitled by virtue of these provisions to take possession of any property and to obtain a transfer thereof, shall be the first day of April next after the Board or Committee for the district comes into existence, but prior to that date the Urban Fire Authority shall be entitled to the use and occupation of any land and buildings, and the use of any other property to which this section applies.
