@@ -1,0 +1,37 @@
+# Section 44: Standard conditions of issue and transfer of issued items
+
+- **((1))** The condition referred to in section 43(1)﻿(a) is that, before the item is issued to the prisoner, the prisoner must acknowledge in writing that—
+
+  - **((a))** the prisoner accepts full responsibility for the property; and
+
+  - **((b))** the corrections authorities are not liable for any loss of, or damage to, the property; and
+
+  - **((c))** the property may not be transferred to another prisoner without the prior approval of the prison manager; and
+
+  - **((d))** the prisoner will comply with any special conditions imposed under section 43(1)﻿(b).
+
+- **((2))** This section does not—
+
+  - **((a))** apply to any item of property declared by regulations made under this Act as prison property to which this section does not apply; or
+
+  - **((b))** apply to any property while it is under the immediate control and supervision of any of the corrections authorities; or
+
+  - **((c))** limit any conditions set out in regulations made under this Act relating to the issue, keeping, or transfer of authorised property.
+
+- **((3))** In this section, *the corrections authorities* include the following:
+
+  - **((a))** the Crown:
+
+  - **((b))** a staff member:
+
+  - **((c))** a contractor:
+
+  - **((d))** an employee of a contractor:
+
+  - **((e))** a security contractor:
+
+  - **((f))** an employee of a security contractor:
+
+  - **((g))** a member of the police:
+
+  - **((h))** a security officer.

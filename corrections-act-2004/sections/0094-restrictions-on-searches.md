@@ -1,0 +1,19 @@
+# Section 94: Restrictions on searches
+
+- **((1))** A rub-down search or strip search may be carried out only by a person of the same sex as the person to be searched, and no strip search may be carried out in view of any person who is not of the same sex as the person to be searched.
+
+- **((2))** A person who carries out a scanner search, rub-down search, strip search, or x-ray search must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
+
+- **((3))** No officer may conduct a strip search unless one of the following persons is also present:
+
+  - **((a))** another officer:
+
+  - **((b))** a member of the police.
+
+- **((4))** A strip search of a prisoner must not be carried out in view of another prisoner.
+
+- **((5))** No officer may conduct a rub-down search of any person (other than a prisoner) unless one of the following persons is also present:
+
+  - **((a))** another officer:
+
+  - **((b))** a member of the police.

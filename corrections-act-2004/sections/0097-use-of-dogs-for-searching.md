@@ -1,0 +1,13 @@
+# Section 97: Use of dogs for searching
+
+- **((1))** In exercising any power of search conferred by this Act, any officer may have with him or her, and use for the purposes of searching, any dog.
+
+- **((2))** Any dog used for searching may be under the control of—
+
+  - **((a))** the officer conducting the search; or
+
+  - **((b))** any other person (being a member of the police, an officer of Customs, or any member of the armed forces) who may accompany the officer for the purposes of the search.
+
+- **((3))** While any officer is using a dog for the purposes of searching any person, the person who has control of the dog must not allow that dog to come into physical contact with the person being searched.
+
+- **((4))** Any officer who uses a dog for the purposes of searching any person must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of dignity consistent with the purpose of the search.

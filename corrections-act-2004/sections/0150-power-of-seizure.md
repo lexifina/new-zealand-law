@@ -1,0 +1,9 @@
+# Section 150: Power of seizure
+
+- **((1))** Any member of the police or officer who has reasonable grounds to believe that there is any breach by any person of any of sections 141 to 145, or section 147 or section 148 may—
+
+  - **((a))** seize any thing in respect of which he or she has reasonable grounds to believe that the breach has occurred; and
+
+  - **((b))** for the purpose of seizing any photographic film, videotape, other visual recording, or a sound recording, temporarily take possession of any article in which it is contained.
+
+- **((2))** Anything seized under subsection (1) in respect of which any person is convicted of an offence under any of sections 141 to 145, or section 147 or section 148 is forfeited to the Crown unless the court orders that it be returned to a person who the court considers is entitled to it.
