@@ -1,0 +1,9 @@
+# SECOND SCHEDULE: Description of Lands in Domain not Required for Recreation Purposes
+
+All those areas in the South Auckland Land District, Raglan County, being:
+
+Firstly, that area situated in Blocks V and IX, Newcastle Survey District, containing by admeasurement 302 acres 2 roods 20 perches, more or less, being portion of the land on a plan deposited in the Land Registry Office at Auckland under Number 23182, being Allotment 253 and parts of Allotments 86, 86a, and 252, Parish of Waipa, and being part of the land comprised and described in certificate of title, Volume 615, folio 102, Auckland Registry, as the same is more particularly shown bordered red on Survey Office Plan 34612, lodged in the office of the Chief Surveyor at Auckland.
+
+Secondly, that area situated in Block V, Newcastle Survey District, containing by admeasurement 2 roods, more or less, being portion of the land on a plan deposited in the Land Registry Office at Auckland under Number 23182, being part of Allotment 86, Parish of Waipa, and being part of the land comprised and described in certificate of title, Volume 615, folio 102, Auckland Registry, as the same is more particularly shown bordered blue on Survey Office Plan 34612, lodged in the office of the Chief Surveyor at Auckland.
+
+Thirdly, that area situated in Block V, Newcastle Survey District, containing by admeasurement 2 roods, more or less, being portion of the land on a plan deposited in the Land Registry Office at Auckland under Number 23182, being part of Allotment 86, Parish of Waipa, and being part of the land comprised and described in certificate of title, Volume 615, folio 102, Auckland Registry, as the same is more particularly shown bordered yellow on Survey Office Plan 34612, lodged in the office of the Chief Surveyor at Auckland.
