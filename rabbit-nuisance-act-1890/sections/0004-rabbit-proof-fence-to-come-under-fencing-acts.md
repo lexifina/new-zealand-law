@@ -1,0 +1,5 @@
+# Section 4: Rabbit-proof fence to come under Fencing Acts.
+
+Every rabbit-proof fence heretofore erected by the Minister, or any Board of Trustees, or any person, either on Crown lands or lands belonging to any local authority or public body, or private lands, and every rabbit-proof fence hereafter to be erected as aforesaid by the Minister, or any Board of Trustees, shall respectively, for the purposes of this Act, be deemed to be a sufficient fence within the meaning of any Fencing Act for the time being in force within the district wherein such fence is situate, and all the provisions of such Act shall apply in all respects in relation to the erection of such fence and to the maintenance thereof, and to the present or future liability of all persons to contribute towards the cost of such erection or maintenance.
+
+Maintenance of a rabbit-proof fence shall be deemed to include all repairs thereof, including repairs of any damage done to such fence by animals of any kind whether wild or not.
