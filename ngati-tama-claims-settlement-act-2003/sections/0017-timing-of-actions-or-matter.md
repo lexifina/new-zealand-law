@@ -1,0 +1,5 @@
+# Section 17: Timing of actions or matter
+
+- **((1))** Subject to subsection (2), actions or matters occurring under this Act occur or take effect on the settlement date.
+
+- **((2))** If a provision of this Act requires an action or matter to occur or take effect on a date other than the settlement date, that action or matter occurs or takes effect on that other date.
