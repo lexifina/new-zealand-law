@@ -1,0 +1,3 @@
+# Section 3: Governor in Council may create capital stock, to be called New Zealand Consolidated Stock..
+
+For the purpose of raising such sum or sums of money under the authority of any such Act as aforesaid, it shall be lawful for the Governor in Council to create capital stock, to be called the New Zealand Consolidated Stock (hereinafter referred to as stock), subject to the provisions of this Act, to be issued in such amounts and manner, at such price and times, on such terms and subject to such conditions, with such dividends, and redeemable at par at such times and on such conditions, as the Governor in Council may, before the creation thereof from time to time determine.
