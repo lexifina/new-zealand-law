@@ -1,0 +1,7 @@
+# Section 342: Protection to persons signing and carrying out orders, reports, and certificates.
+
+### 1891, No. 22, sec. 4
+
+- **((1.))** A person who before the Coming into operation of this Act has signed or carried out or done any act with a view to sign or carry out an order purporting to be a reception-order, or a medical certificate that a person is of unsound mind, and a person who after the coming into operation of this Act presents a petition for any such order, or signs or carries out or does any act with a view to sign or carry out an order purporting to be a reception-order, or any report or certificate purporting to be a report or certificate under this Act, or does anything in pursuance of this Act, shall not be liable to any civil or criminal proceedings, whether on the ground of want of jurisdiction or on any other ground, if such person has acted in good faith and with reasonable care.
+
+- **((2.))** If any proceedings are taken against any person for signing or carrying out or doing any act with a view to sign or carry out any such order, report, or certificate, or presenting any such petition as aforesaid, or doing anything in pursuance of this Act, such proceedings may, on summary application to a Judge of the Supreme Court, be stayed upon such terms as to costs and otherwise as the Judge thinks fit if the Judge is satisfied that there is no reasonable ground for alleging want of good faith or reasonable care.

@@ -1,0 +1,5 @@
+# Section 107: Death, discharge, or escape.
+
+### Ibid. sec. 109 Notices required to be sent.
+
+Where a lunatic is removed or discharged or has escaped from any licensed house, or dies therein, the keeper of such house shall, within twenty-four hours next after such occurrence, make and sign an entry thereof in a book to be kept for that purpose, according to the form and stating the particulars in Form No. 16; and in the case of a death shall, within twenty-four hours after such death, transmit to the Minister, in addition to any notice respecting such death required by the law for the time being in force relating to the registration of deaths, a written notice of the death of such lunatic, and of the cause thereof, and the name or names of every person who was present at the death, according to the form and containing the particulars in the Form No. 13, and, in the case of the removal or discharge or escape of such lunatic, of such removal, discharge, or escape, according to Form No. 14.
