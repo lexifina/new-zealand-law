@@ -1,0 +1,15 @@
+# Section 6: First Board.
+
+The first Board shall be elected as follows:—
+
+- **((a))** Within one month from the coming into operation of this Act the Auckland City Council shall hold a special meeting for the purpose of electing six members of the Board, and shall at such meeting elect such six members by resolution and shall forthwith forward to the Minister a certified copy or such resolution, together with the written consents of the members so elected, and the Minister shall publish the same in the *Gazette*.
+
+- **((b))** Within the same period the Borough Councils of Mount Eden, Mount Albert, and Newmarket shall respectively hold special meetings for the purpose of nominating some person or persons for election to the Board, and shall at such respective meetings by resolution nominate such person or persons (not being more than two in respect of any one Borough Council) and forthwith forward to the Minister certified copies of such resolutions, together with the written consents of the persons so nominated, and the Minister shall publish the same in the *Gazette*.
+  Should two persons only be so nominated they shall be deemed to be elected, but should more than two persons be so nominated the Minister shall thereupon direct an election to be held by the members of the local bodies concerned at such time and in such manner as he shall by Order in Council published in the *Gazette* direct.
+
+- **((c))** Within the same period the Borough Council of Onehunga and the Road Boards of One Tree Hill, Mount Roskill, and Mount Wellington, and the Town Board of Ellerslie shall respectively hold special meetings for the purpose of nominating some person or persons for election to the Board, and shall at such respective meetings by resolution respectively nominate such person or persons (not being more than two in respect of any one local authority) and forthwith forward to the Minister certified copies of such resolutions, together with the written consents of the persons so nominated, and the Minister shall publish the same in the *Gazette*.
+  Should two persons only be so nominated they shall be deemed to be elected, but should more than two persons be so nominated the Minister shall thereupon direct an election to be held by the members of the local bodies concerned, at such time and in such manner as he shall by Order in Council published in the *Gazette* direct.
+
+- **((d))** The members of the Board so elected shall hold office until the first Wednesday in May, nineteen hundred and thirty-one:
+
+  Provided that the local authority or authorities appointing or electing them may at any time after the first Wednesday in May, nineteen hundred and twenty-nine, and before the thirty-first day of May, nineteen hundred and twenty-nine, remove any member or members appointed by such local authority or authorities and appoint another or others in his or their place or places to hold office until the first Wednesday in May, nineteen hundred and thirty-one, and the provisions of this section shall, *mutatis mutandis*, apply to any such substitutionary appointment.

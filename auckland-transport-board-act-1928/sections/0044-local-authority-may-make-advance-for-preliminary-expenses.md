@@ -1,0 +1,6 @@
+# Section 44: Local authority may make advance for preliminary expenses.
+
+- **((1))** The local authority of any constituent district may out of its general fund contribute by way of advance such sum as it thinks fit towards the expenses of the investigation of matters incidental to the provision of transport facilities in the district or any part or parts thereof, and in connection with and incidental to the constitution of the district and the election of the Board, including the cost of promoting and passing this Act, and towards any expenses that may be incurred by the Board before the end of the financial year in which it is constituted.
+  All moneys advanced by a local authority under this section shall be repayable by the Board on demand and shall be recoverable by the local authority as a debt due to it by the Board.
+
+- **((2))** The Board shall refund on demand to the local authorities represented before the Transport Commission which sat in Auckland in April, May, and June, nineteen hundred and twenty-eight, all costs and expenses reasonably and properly incurred by such local authorities in connection with such representation, and the Board shall be the sole judge as to the amounts payable under this subsection.

@@ -1,0 +1,9 @@
+# Section 66: Provisions of Motor-omnibus Traffic Act modified.
+
+- **((1))** The Motor-omnibus Traffic Act, 1926, shall not operate or be in force within the district, but sections five to fourteen inclusive and paragraph (/) of section eighteen of that Act shall, *mutatis mutandis*, apply within the district as if set out herein and as if the Board were the licensing authority for the district, subject always to the express provisions of this Act.
+
+- **((2))** Where any person operates any motor-omnibus service which runs partly within and partly without the district under terms and conditions imposed by the Transport Board, the Motor-omnibus Traffic Act, 1926, shall have no application to such service or to the motoromnibuses or drivers who are employed on that service (as and when they are so employed) in so far as the said services lie outside the district.
+
+- **((3))** The City Council shall as from the date of the coming into operation of this Act cease to be a licensing authority under the said Act, and the Governor-General in Council may by Order in Council appoint some local authority or body to be the licensing authority for the No. 1 District described in the said Act (subject always to the exclusion of the transport district and to the special provisions of this Act) and may similarly make such provision in relation to the said No. 1 District as may be rendered necessary or advisable by the provisions of this Act.
+
+- **((4))** All licenses granted by the No. 1 Licensing Authority under the Motor-omnibus Traffic Act, 1926, for services running within or partly within the district shall continue in force as if this Act had not passed, and all powers and discretions in relation thereto which might have been exercised by the No. 1 Licensing Authority shall be vested in and may be exercised by the Transport Board.
