@@ -1,0 +1,3 @@
+# Section 28: Provision as to maximum rates.
+
+Where by any Act or otherwise a limit is prescribed as the maximum of any rate that can be levied, that limit shall not be deemed to be exceeded by a rate assessed in accordance with section sixteen or section twenty-four hereof in respect of properties to which those sections respectively apply and assessed in the ordinary way in respect of other properties if the total proceeds derivable from such last-mentioned rate do not exceed the proceeds that would be derived from the prescribed maximum rate assessed in the ordinary way in respect of all such properties, notwithstanding that the rate actually levied on any property, or in the borough, or in any part of the borough, may exceed the maximum rate prescribed as aforesaid.
