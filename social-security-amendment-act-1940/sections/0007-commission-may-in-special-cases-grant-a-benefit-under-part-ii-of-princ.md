@@ -1,0 +1,3 @@
+# Section 7: Commission may in special cases grant a benefit under Part II of principal Act notwithstanding the death of the applicant before the completion of the investigation of his claim.
+
+Where, before the completion of the investigation of any claim for a benefit under Part II of the principal Act, the applicant has died (whether before or after the passing of this Act), leaving a widow or leaving any dependent child or dependent children, the Commission may in its discretion grant a benefit as if the applicant had not died, and in any such case the provisions of section seventy-five of the principal Act shall apply as if the applicant had been in receipt of the benefit at the time of his death.
