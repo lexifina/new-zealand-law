@@ -1,0 +1,5 @@
+# Section 3: General purpose of regional planning schemes.
+
+- **((1))** Every regional planning scheme shall have for its general purpose the conservation and economic development of the region to which it relates by means of the classification of the lands comprised therein for the purposes for which they are best suited by nature or for which they can best be adapted, and the co-ordination of all such public improvements, utilities, services, and amenities as are not limited by the boundaries of the district of any one local authority, or do not relate exclusively to the development of any one such district.
+
+- **((2))** Every regional planning scheme shall be designed as a guide to Councils engaged in the preparation of district schemes, and also as a guide to public authorities and local authorities and all persons in relation to the conservation or development within the region of the public utilities, services, industries, amenities, and other matters dealt with or adverted to in the regional planning scheme.

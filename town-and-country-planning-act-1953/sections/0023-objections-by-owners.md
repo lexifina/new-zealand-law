@@ -1,0 +1,7 @@
+# Section 23: Objections by owners.
+
+- **((1))** Notwithstanding anything to the contrary in this Act or in any regional planning scheme, every owner and every occupier of property affected by any proposed district scheme which has been prepared shall have the right to object to the scheme, or to any variation thereof that is made before the scheme becomes operative, and may, by notice in writing addressed to the Council, give notice of his objection and of the grounds thereof at any time within the period specified in the public notice calling for objections.
+
+- **((2))** Not later than one month before the hearing of the objections, the Council shall publish in a newspaper circulating in its district notice of the date of the hearing with a summary of the subject matters of the objections received and an invitation to any persons who wish to be heard in support of or opposition to any objection to notify the Council of their wish to be heard at least three days before the date fixed for the hearing and shall post to each objector a notice of the date when the hearing will commence.
+
+- **((3))** Every owner and every occupier of property affected by any district scheme shall have the right to inspect and make copies of any objection to the scheme that has been made in accordance with subsection one of this section; and may, by notice in writing to the Council, give notice of his opposition to any objection; and for the purposes of this Act every person who gives notice of opposition to an objection as aforesaid shall be deemed to be an objector.
