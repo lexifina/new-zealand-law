@@ -1,0 +1,3 @@
+# Section XIII: The effect of Inhibition.
+
+The lodging of an Inhibition shall be deemed to be Notice to all the World of the Claim Right or Interest intended to be protected thereby and shall have the same effect as against the Land or in the case of a Charge against such Charge and against the Proprietor of such Land or Charge and all other persons whomsoever as express Notice to the holder of the legal Estate has by the Rules of Equity and the Registered Proprietor shall in all such cases stand in the same relation to parties having such Claims Rights or Interests as the holder of the legal Estate having express Notice.
