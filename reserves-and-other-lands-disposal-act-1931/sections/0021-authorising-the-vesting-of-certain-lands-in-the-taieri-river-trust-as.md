@@ -1,0 +1,37 @@
+# Section 21: Authorising the vesting of certain lands in the Taieri River Trust as endowments
+
+Whereas the beds of Lakes Waipori and Tatawai are by section 19 of the Taieri River Improvement Act 1920 vested in the Taieri River Trust (hereinafter referred to as the *said Trust*) as an endowment (hereinafter referred to as the *lake-beds endowment*):
+
+And whereas surrounding the beds of the said lakes are certain lakeside reserves and unused road lines (hereinafter referred to as the *said reserves*), as the said reserves are more particularly described in subsection (6):
+
+And whereas there are situated in Lake Tatawai, in Lake Waipori, and in the connecting channel between the 2 said lakes certain islands which are more particularly described in subsection (7) (hereinafter referred to as the *said islands*):
+
+And whereas it is considered desirable to vest the said reserves and the said islands in the said Trust as endowments:
+
+Be it therefore enacted as follows:
+
+- **(1)** The Governor-General may at any time, by Order in Council, cancel the existing reservation over each of the said reserves or from time to time over any part of any of the said reserves, and by the same or a subsequent Order in Council vest in the said Trust as an endowment the land affected by such cancellation, and may in like manner vest the said islands in the said Trust as an endowment (all such endowments being hereinafter collectively referred to as the *said endowments*).
+
+- **(2)** The said Trust shall in respect of each of the said endowments vested in it under the last preceding subsection be a leasing authority within the meaning of the Public Bodies' Leases Act 1908.
+
+- **(3)** All revenue derived from the said endowments, and the proceeds of any sale pursuant to the power conferred by the next succeeding subsection of any land forming part of any of the said endowments, and any moneys received by way of equality of exchange in respect of any such land, shall be applied by the said Trust towards payment of interest and other charges on any loan or loans raised by the said Trust for the purpose of improving the waterway of the Waipori River and extension of the contour-channel and channels running through the said lakes, or by way of expenditure on any work or works pertaining to the said endowments or the beds of the said lakes.
+
+- **(4)** Notwithstanding anything contained in this section or in any other Act, the said Trust for the purpose of correcting, adjusting, and more fully determining the boundaries between the said endowments and the lake beds endowment and adjoining privately owned lands may from time to time sell to the owner of any such adjoining land any land forming part of any such endowment, or may exchange any such endowment land for any adjoining privately owned land (and in connection with any such exchange give or receive any money by way of equality of exchange).
+
+- **(5)** Any land so sold or given in exchange by the said Trust shall thereupon be freed and discharged from the reservation theretofore affecting it, and any land acquired by the said Trust by way of exchange shall become part of the particular endowment from which the land given by the said Trust was taken.
+
+- **(6)** The said reserves are more particularly described as follows:
+
+  All that area in the Otago Land District, containing by admeasurement 13 acres 3 roods, more or less, being the road reserve along the shore of Lake Waipori adjoining Sections 32 and 33, Block VII, Clarendon Survey District, and the road and lakeside reserves between Sections 1 of 1, 2 of 1, and 2, Block VI, Maungatua Survey District, and Lake Waipori; and bounded as follows: commencing at the south-west corner of Section 33, Block VII, Clarendon Survey District; thence by said section and 2 public roads intersecting the same, by Section 32, Block VII, Clarendon Survey District, 1 of 1, 2 of 1, and 2, Block VI, Maungatua Survey District, to a point on the road forming the south boundary of said Section 2 opposite peg 7, as shown on Plan 10, Maungatua, deposited in the office of the Chief Surveyor, Dunedin, 8 170 links; thence by a right line bearing 181°2′30″, 250 links, to the Waipori Lake; thence by the said lake to the point where the production of the west boundary of Section 33, Block VII, Clarendon Survey District, touches the lake, 8 600 links; thence by the production of said section line, 110 links, to the point of commencement; be all the aforesaid linkages more or less.
+
+  Also all that area in the Otago Land District, containing by admeasurement 58 acres 2 roods, being the lakeside reserve along the shore of Lake Tatawai and part of the lakeside reserve and road reserve along the shore of Lake Waipori, together with the reserves on the east and west banks of the channel connecting the 2 lakes, and bounded as follows: commencing at the south-west corner of Section 9, Block VI, Maungatua Survey District, thence by said Section 9, the crossing of a public road, a public road, Sections 8, 54, 47, 39, and 84, 16 572 links; again by Section 84, 557.5 links; by a public road 100 links; by Sections 46, 45, 44, 43, a public road, Sections 42, 41, 40, a public road, Section 21, the reserve along each bank of Bull Creek and the crossing of the said creek by Sections 12 and 10, Block VI, Maungatua Survey District, to a point opposite peg 47, as shown on Plan 10, Maungatua, deposited in the office of the Chief Surveyor, Dunedin, 24 600 links; thence by a line bearing 76°24′, 156.7 links, to said peg 47 and by the production of this line to the shore of Lake Waipori, 60 links; thence by the shore of said lake, by the east bank of the channel connecting Lake Waipori with Lake Tatawai, by the shore of the last-mentioned lake, and by the west bank of the before-mentioned channel, and by the shore of Lake Waipori and a branch of the Waipori River to peg 6 at the most southern point of the road forming the west boundary of Section 9, Block VI, Maungatua Survey District, as shown on Plan 10, Maungatua, deposited in the office of the Chief Surveyor, Dunedin, 44 800 links; thence by said road, 58°7′, 188 links, to the point of commencement; and excepting such parts of the Berwick-Henley Road as intersect the above-described parcel of land, a deduction for which has been made from the area; be all the aforesaid linkages more or less.
+
+  As the same are more particularly delineated on the plan marked L and S 15/102, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured red.
+
+- **(7)** The said islands are more particularly described as follows:
+
+  All those areas in the Otago Land District, containing by admeasurement 7 acres, more or less, being an island near the south end of Lake Tatawai and 2 islands situated in the channel connecting Lake Tatawai with Lake Waipori, and excepting such parts of the Berwick-Henley Road as intersect the above-described parcels of land, a deduction for which has been made from the area.
+
+  Also all those areas in the Otago Land District, containing by admeasurement 11 acres, more or less, being the islands in the Waipori Lake lying to the east of Section 5, Block XXIII, Waihola Survey District, and to the north of Section 10, Block VI, Maungatua Survey District.
+
+  As the same are more particularly shown on the plan marked L and S 15/102, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured green.

@@ -1,29 +1,7 @@
-# Section 19: Bringing under the Tourist and Health Resorts Control Act, 1908, certain portions of the Tongariro National Park.
+# Section 19: Bringing under the Tourist and Health Resorts Control Act 1908 certain portions of the Tongariro National Park
 
-- **((1))** As from the passing of this Act the several parcels of land described in subsection three hereof (being portions of the Tongariro National Park, and hereinafter called the said parcels) shall, notwithstanding anything to the contrary in the Tongariro National Park Act, 1922, be subject to the Tourist and Health Resorts Control Act, 1908 (hereinafter in this section referred to as the said Act), and shall thereafter be administered under the said Act.
+*[repealed]*
 
-- **((2))** The Minister of the Crown (hereinafter referred to as the Minister) for the time being having the administration of the said Act shall in respect of the said parcels have and may exercise all the powers conferred by the said Act and its amendments, and, in particular, the powers conferred by section seventeen of the Finance Act, 1926, and shall, in addition, have power to do all things that the lessee had power to do under the provisions of two deeds of lease relating to the said parcels, each made between the Tongariro National Park Board (hereinafter called the Board) of the one part and the Tongariro Park Tourist Company, Limited, of the other part, and bearing date respectively the ninth day of November, nineteen hundred and twenty-eight, and the twenty-fourth day of March, nineteen hundred and thirty.
+## History
 
-- **((3))** The said parcels are more particularly described as follows:—
-
-  All that area in the Wellington Land District, containing by admeasurement fifty-seven acres three roods thirty perches, more or less, known as the hostel-site, Tongariro National Park, being part Okahukura Number 8 Block, situated in Block III, Ruapehu Survey District, and being the whole of the area numbered 1 on Plan 89/5/R, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement one acre three roods seventeen perches, more or less, known as the Whakapapa Huts site, Tongariro National Park, being part Okahukura Number 8 Block, situated in Block III, Ruapehu Survey District, and being the whole of the area numbered 2 on Plan 89/5/R, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement two roods, more or less, known as the Mangatepopo Huts site, Tongariro National Park, being part Okahukura Number 7 Block, situated in Block XVI, Tongariro Survey District, and being the whole of the area numbered 3 on Plan 89/5/R, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement two acres and thirty-six perches, more or less, known as the Ohakune Hut site, Tongariro National Park, being part Rangataua North Number 1 Block, situated in Block XIV, Ruapehu Survey District, and being the whole of the area numbered 4 on Plan 153/2, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement two roods, more or less, known as the Waihohonu Hut site, Tongariro National Park, being part Rangipo North Number 6a Block, situated in Block I, Kaimanawa Survey District, and being the whole of the area numbered 5 on Plan 153/3, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement eighty-four acres one rood thirty-eight perches, more or less, being portion of the Tongariro National Park, and being part Okahukura Number 8 Block, situated in Block III, Ruapehu Survey District, being the whole of the area numbered 6 on Plan 153/4, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement three roods thirty-eight perches, more or less, being portion of the Tongariro National Park, and being part Okahukura Number 8 Block, situated in Block III, Ruapehu Survey District, being the whole of the area numbered 7 on Plan 89/6/R, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-  Also all that area in the Wellington Land District, containing by admeasurement three perches, more or less, being portion of the Tongariro National Park, and being part Okahukura Number 8 Block, situated in Block III, Ruapehu Survey District, being the whole of the area numbered 8 on Plan 89/6/R, deposited in the Wellington District Office, Department of Lands and Survey, and thereon bordered red.
-
-- **((4))** Any movable property belonging to the Board being in or upon or used in connection with any of the said parcels may be assigned to and vested in the Minister to be used by him for the purposes of this section upon such terms as may from time to time be agreed upon between the Minister and the Board.
-
-- **((5))** Nothing herein contained shall affect the rights of the Public Trustee as holder of certain securities issued under the authority of section thirty-six of the Finance Act, 1928, and section forty-five of the Finance Act, 1929, but the Public Trustee may exercise all the rights enjoyed by him under the said securities as if this Act had not been passed.
-
-- **((6))** The Governor-General may from time to time, by Order in Council, bring under the provisions of the said Act any other area or areas comprised within the Tongariro National Park which the Board by resolution declares to be required for the purpose of providing camping or recreation grounds or sites, for the erection of lodges and huts, or for other purposes connected with the management and administration of the buildings erected upon the said parcels.
+- Section 19: repealed, on 1 April 1953, by section 65(1) of the National Parks Act 1952 (1952 No 54).

@@ -1,5 +1,0 @@
-# Section 20: Authorizing Tongariro National Park Board to appoint committees.
-
-The Tongariro National Park Board constituted under the Tongariro National Park Act, 1922, may from time to time appoint standing or special committees of two or more persons (being members of the Board), and may by resolution delegate to any such committee any of the powers and duties of the Board, and every committee to which any powers or duties are delegated as aforesaid may, without the necessity of confirmation by the Board, exercise or perform the same with the same effect as if the Board itself exercised or performed the same:
-
-Provided that every such committee shall be subject in all things to the control of the Board, and shall carry out all directions, general or special, of the Board given in relation to such committee or its affairs; but no person, being a party to any contract entered into by the Board through such committee, shall be concerned to inquire into any direction so given by the Board or be affected by notice of any such direction or the terms thereof.
