@@ -1,0 +1,3 @@
+# Section 2: Compensation and costs of survey payable in half-yearly instalments.
+
+Section twenty of The Native Townships Act, 1895 (herein called the said Act), is hereby modified by providing that in lieu of charging against and deducting from the moneys in the therein-mentioned account the entire amount of compensation or costs of survey, such compensation or costs may be charged and deducted in such number of half-yearly instalments, not exceeding twenty, as, on the report of the Commissioner, the Minister of Lands thinks fit; and the surplus moneys divisible each half-year amongst the Native owners shall be computed accordingly.
