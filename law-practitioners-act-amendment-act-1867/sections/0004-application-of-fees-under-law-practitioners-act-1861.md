@@ -1,0 +1,3 @@
+# Section 4: Application of fees under Law Practitioners Act 1861.
+
+The fifty-seventh section of the said Act is hereby repealed and it is enacted that all fees payable and received under The Law Practitioners Act 1861 and any Acts amending the same or any of them shall form one common fund and be applied in such proportions and in such manner as the judges of the Supreme Court or any three or more of them shall from time to time direct in the purchase and maintenance of law libraries at such towns in New Zealand as such judges or any three or more of them shall appoint and all such libraries shall be for the use of the Supreme Court and the barristers and solicitors of such court.
