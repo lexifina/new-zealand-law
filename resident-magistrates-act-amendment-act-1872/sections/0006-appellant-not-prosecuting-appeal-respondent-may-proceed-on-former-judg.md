@@ -1,0 +1,3 @@
+# Section 6: Appellant not prosecuting appeal, respondent may proceed on former judgment.
+
+If after the case has been transmitted the appellant does not prosecute his appeal at the next practicable sitting of the Supreme Court in banco, according to the rules and practice thereof in such cases, the respondent may apply to the Court which shall have pronounced the judgment or given the decision appealed against for leave to proceed on the judgment, and leave for that purpose may be granted accordingly if the last-mentioned Court thinks fit; and the respondent shall also be entitled to such costs (not exceeding ten pounds) as he shall have incurred in consequence of the appellant’s proceedings, which costs shall be added to the judgment.

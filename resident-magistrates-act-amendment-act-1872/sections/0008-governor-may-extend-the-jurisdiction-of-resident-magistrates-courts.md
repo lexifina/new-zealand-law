@@ -1,0 +1,3 @@
+# Section 8: Governor may extend the jurisdiction of Resident Magistrates’ Courts.
+
+Notwithstanding anything contained in the twenty-first section of the said Act, all the jurisdiction given to Resident Magistrates’ Courts by the nineteenth section of the said Act may be extended by the Governor as by the said Act provided; and whenever at any time heretofore such jurisdiction has been extended by the Governor in respect of any Resident Magistrate’s Court, such extended jurisdiction shall, to the extent and in the manner mentioned in the Proclamation declaring such jurisdiction, be deemed to be and at all times to have been lawfully held and exercised under the said Act.
