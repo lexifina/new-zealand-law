@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-The Short Title of this Act is The Provincial Ordinances Act, 1892.
+The Short Title of this Act is the Provincial Ordinances Act 1892.

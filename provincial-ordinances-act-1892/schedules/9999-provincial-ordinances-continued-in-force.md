@@ -1,115 +1,108 @@
-# Schedule : Provincial Ordinances continued in Force
+# Schedule : Provincial Ordinances continued in force
 
-| Year and Session. | *Auckland Acts*. |
-| --- | --- |
-| 1858, Sess. 9, No. 4. | The Auckland Building Act, 1858. |
-| 1863, Sess. 15, No. 8. | The Auckland Loan Act, 1863. |
-| „ No. 25. | The Gas Company Lease Act, 1863. |
-| 1866, Sess. 19, No. 17. | The Howick Park Act, 1866. |
-| 1866, Sess. 20, No. 2. | The Auckland Building Act 1858 Extension Act, 1866. |
-| 1869, Sess. 24, No. 4. | The Auckland Building Act 1858 Amendment Act, 1869. |
-| 1871, Sess. 26, No. 16. | The Bay of Islands Coal Company (Limited) Lease Act, 1871. |
-| 1874, Sess. 29, No. 20. | The City of Auckland Loan Empowering Act, 1874. |
-| „ No. 24. | The Fencing Acts Suspension Act, 1874. |
-| 1874, Sess. 29, No. 27. | The Newmarket Hall Site Act, 1874. |
-| 1875, Sess. 30, No. 6. | The Supreme Court Site Leasing Act, 1875. |
-| „ No. 8. | The Public Buildings Act, 1875;” *except* sections three to eight and section sixteen. |
-| *Taranaki Ordinances*. |  |
-| 1872, Sess. 21, No. 5. | The New Plymouth Hospital Endowment Ordinance, 1872; *except* section two. |
-| 1875, Sess. 24, No. 1. | The New Plymouth Harbour Board Ordinance, 1875; *in part only—namely*, section seventeen. |
-| „ No. 4. | The Taranaki Agricultural Society’s Trust Ordinance, 1875. |
-| *Wellington Acts*. |  |
-| 1862, Sess. 9, No. 9. | An Act to provide for the Management of the Racecourses in the Wanganui and Rangitikei Districts. |
-| 1866, Sess. 14, No. 1. | The Hutt Public Park and Racecourse Act, 1866. |
-| „ No. 4. | The Wairarapa Racecourse Act, 1866. |
-| 1869, Sess. 17, No. 3. | The Manawatu Racecourse Act, 1869. |
-| 1872, Sess. 22, No. 9. | The Fencing Act, 1872. |
-| 1874, Sess. 27, No. 7. | The Thorndon Baths Act, 1874. |
-| 1875, Sess. 28, No. 6. | The Sandon Public Park Management Act, 1875. |
-| *Nelson Acts*. |  |
-| 1859, Sess. 6, No. 4. | The Nelson Institution Act, 1859. |
-| 1860, Sess. 7, No. 3. | An Act to promote the Use of the Rifle in the Province of Nelson. |
-| 1863, Sess. 10, No. 1. | The Nelson Waterworks Act, 1863; *except* sections seventeen, twenty-three, and twenty-four. |
-| 1874, Sess. 25, No. 11. | The Loan Act, 1874. |
-| 1875, Sess. 26, No. 3. | The Nelson Waterworks Act Amendment Act, 1875. |
-| *Marlborough Act*. |  |
-| 1864, Sess. 10, No. 1. | The Picton Institute Act, 1864. |
-| *Canterbury Ordinances*. |  |
-| 1854, Sess. 2, No. 3. | The Church Property Trust Ordinance, Sess. 2, No. 3; *except* sections three to ten, section twelve, and all words at commencement of section two between The Bishop together with and Alfred Charles Barker. |
-| 1855, Sess. 4, No. 4. | The Christ’s College Ordinance, Sess. 4. No. 4. |
-| 1855, Sess. 5, No. 2. | The Canterbury Association Reserves Ordinance, Sess. 5, No. 2. |
-| 1858, Sess. 10, No. 8. | The Christ’s College Amendment Ordinance, Sess. 10, No. 8. |
-| 1859, Sess. 11, No. 6. | The Church Property Trust Amendment Ordinance, Sess. 11, No. 6. |
-| „ No. 7. | The Racecourse Reserve Ordinance, Sess. 11, No. 7; *except* section two. |
-| 1860, Sess. 13, No. 1. | The Lyttelton and Christchurch Railway Loan Ordinance, Sess. 13, No. 1. |
-| 1862, Sess. 19, No. 14. | The Municipal Councils Reserves Ordinance, 1862. |
-| „ No. 20. | The Canterbury Loan Ordinance, 1862. |
-| 1864, Sess. 22, No. 6. | The Beswick Wharf Ordinance, 1864. |
-| 1867, Sess. 26, No. 8. | The Cass Pension Ordinance, 1867. |
-| 1867, Sess. 27, No. 12. | The Church Property Trust Amendment Ordinance, 1867. |
-| „ No. 14. | The Christchurch Fire Prevention Ordinance, 1867. |
-| 1868, Sess. 30, No. 6. | The Municipal Corporations Reserves Ordinance, 1868. |
-| 1870, Sess. 34, No. 8. | The Christchurch Municipal Reserves Ordinance, 1870. |
-| „ No. 9. | The Canterbury Museum and Library Ordinance, 1870. |
-| 1873, Sess. 39, No. 4. | The Canterbury College Ordinance, 1873. |
-| „ No. 5. | The Canterbury Museum and Library Ordinance Amendment Ordinance, 1873. |
-| 1873, Sess. 39, No. 8. | The Reserve No. 74 Ordinance, 1873. |
-| „ No. 15. | The Reserve No. 424 Ordinance, 1873. |
-| 1878, Sess. 40, No. 7. | The Township of Geraldine Ordinance, 1874. |
-| 1874, Sess. 41, No. 4. | The Racecourse Reserve Ordinance Amendment Ordinance, 1874. |
-| „ No. 5. | The Lyttelton Harbour Reserve Ordinance, 1874. |
-| 1875, Sess. 42, No. 5. | The Reserve No. 88 Ordinance, 1875. |
-| „ No. 8. | The Classical School Reserves Ordinance, 1875. |
-| „ No. 10. | The Reserve No. 168 Ordinance, 1875. |
-| „ No. 11. | The Reserve No. 62 Ordinance, 1875; *except* section two. |
-| „ No. 20. | The Public Libraries Ordinance, 1875. |
-| „ No. 21. | The Educational Reserves Leasing Ordinance (No. 2), 1875. |
-| *Otago Ordinances*. |  |
-| 1861, Sess. 12, No. 53. | The Dunedin Church Lands Ordinance, 1861. |
-| 1862, Sess. 15, No. 69. | The Otago Harbour Trust Leasing Ordinance, 1862. |
-| 1862, Sess. 16, No. 83. | The Otago Loan Ordinance, 1862; *except* section four. |
-| „ No. 108. | The Licensed Theatres Ordinance, 1862; *except* sections one and three. |
-| „ No. 114. | The Dunedin Building Ordinance, 1862; *except* section two, Schedule A, and the definition of the term city in section three. |
-| 1864, Sess. 18, No. 144. | The Dunedin Building Ordinance 1862 Amendment Ordinance, 1864. |
-| 1864, Sess. 19, No. 184. | The Education Reserves Ordinance, 1864; *except* so much of the Schedule thereto as is repealed by The Otago Education Reserves Abandonment Act, 1868, and The Otago Education Reserves Abandonment Act, 1871. |
-| 1865, Sess. 21, No. 218 | . The Education Reserves Ordinance, 1865; *except* so much of the Schedule thereof as is repealed by The Otago Education Reserves Abandonment Act, 1868. |
-| 1868, Sess. 24, No. 268. | The Dunedin Reserves Licensing and Sale Ordinance, 1868. |
-| „ No. 278. | The Harbour Reclaimed Lands Sale and Leasing Ordinance, 1868. |
-| 1869, Sess. 25, No. 280. | An Ordinance to incorporate the University of Otago; *except* section four and all the words of section two after such vacancy and the word nine in section five. |
-| 1869, Sess. 26, No. 296. | The University of Otago Ordinance Amendment Ordinance, 1869. |
-| 1870, Sess. 27, No. 300. | The University of Otago Endowment Ordinance, 1870. |
-| „ No. 310. | The Licensed Theatres Ordinance, 1870. |
-| „ No. 319. | The Oamaru Racecourse Reserve Management Ordinance, 1870. |
-| 1870, Sess. 28, No. 329. | The Dunedin Athenaeum and Mechanics’ Institute Ordinance, 1870. |
-| „ No. 333. | The Licensed Theatres Ordinance (Southland) Repeal Ordinance, 1870. |
-| 1871, Sess. 29, No. 351. | The Northern Agricultural and Pastoral Reserve Management Ordinance, 1871. |
-| „ No. 353. | The Blueskin Market Reserve Ordinance, 1871. |
-| „ No. 356. | The Hampden Mechanics’ Institute Reserve Management Ordinance, 1871. |
-| „ No. 357. | The Oamaru Drill-shed Reserve Management Ordinance, 1871. |
-| „ No. 358. | The Invercargill Athenaeum Reserve Management Ordinance, 1871; *except* section five. |
-| „ No. 359. | The Invercargill Athenæum Ordinance, 1871. |
-| 1872, Sess. 30, No. 367. | The Lawrence Athenæum and Mining Institute Ordinance, 1872. |
-| „ No. 368. | The Lawrence Athenæum and Mining Institute Reserves Management Ordinance, 1872. |
-| „ No. 371. | The Dunstan Racecourse Reserve Management Ordinance, 1872. |
-| 1872, Sess. 30, No. 382. | The Oamaru Town Reserves Management Ordinance, 1872. |
-| „ No. 384. | The Invercargill Athenæum Reserve Management Ordinance Amendment Ordinance, 1872. |
-| 1873, Sess. 32, No. 391. | The Lawrence Reserves Management Ordinance Amendment Ordinance, 1873. |
-| „ No. 401. | The Dempsey Trust Ordinance, 1873. |
-| „ No. 404. | The Cromwell Athenaeum Ordinance, 1873. |
-| „ No. 405. | The Riverton Athenæum Ordinance, 1873. |
-| „ No. 409. | The Invercargill Racecourse Reserve Management Ordinance, 1873. |
-| „ No. 410. | The Frankton Racecourse Reserve Management Ordinance, 1873. |
-| „ No. 411. | The Winton Racecourse Reserve Management Ordinance, 1873. |
-| „ No. 420. | The Invercargill Athenæum Reserves Management Ordinance, 1873. |
-| 1874, Sess. 33, No. 434. | The Dunedin City Council Borrowing Powers Extension Ordinance, 1874. |
-| „ No. 438. | The Sawyer’s Bay Lauds Leasing Ordinance, 1874. |
-| „ No. 439. | The Roslyn Institute Ordinance, 1874. |
-| „ No. 440. | The Caledonian Society of Otago Incorporation Ordinance, 1874. |
-| „ No. 456. | The Dunedin Presbyterian Church Lands Ordinance Amendment Ordinance, 1874. |
-| 1875, Sess. 34, No. 473. | The Port Chalmers Seamen’s Institute Ordinance, 1875. |
-| „ No. 477. | The Invercargill Corporation Borrowing Powers Extension Ordinance, 1875. |
-| „ No. 487. | The University of Otago Lands Trust Ordinance, 1875. |
-| „ No. 491. | The Arrowtown Athenaeum Ordinance, 1875. |
-| „ No. 501. | The Invercargill Athenaeum Reserve Management Ordinance, 1875. |
-| „ No. 506. | The Riverton Athenaeum Reserves Management Ordinance, 1875. |
-| „ No. 514. | The Port Molyneux Reserves Management Ordinance, 1875; *except* the words with the sanction and consent of the Superintendent in section two. |
+| *Year and session* |  |  |
+| --- | --- | --- |
+|  |  | *Auckland Acts* |
+| 1875 Sess 30 No 8 |  | Public Buildings Act 1875; except the preamble and sections 2 to 8, 11, 13, 15, 16, and 31 |
+| ______ |  | ______ |
+|  |  | *Wellington Acts* |
+| 1862 Sess 9 No 9 |  | An Act to provide for the management of the racecourses in the Wanganui and Rangitikei districts |
+| 1869 Sess 17 No 3 |  | Manawatu Racecourse Act 1869 |
+| ______ |  | ______ |
+|  |  | *Nelson Acts* |
+| 1863 Sess 10 No 1 |  | Nelson Waterworks Act 1863; except sections 17, 23, and 24 |
+| 1875 Sess 26 No 3 |  | Nelson Waterworks Act Amendment Act 1875; except sections 1, 8, and 10 |
+| ______ |  | ______ |
+|  |  | *Marlborough Act* |
+| 1864 Sess 10 No 1 |  | Picton Institute Act 1864 |
+| ______ |  | ______ |
+|  |  | *Canterbury Ordinances* |
+| 1854 Sess 2 No 3 |  | Church Property Trust Ordinance Sess 2 No 3; except sections 3 to 10, section 12, and all words at commencement of section 2 between The Bishop together with and Alfred Charles Barker |
+| 1855 Sess 4 No 4 |  | Christ's College Ordinance Sess 4 No 4 |
+| 1858 Sess 10 No 8 |  | Christ's College Amendment Ordinance Sess 10 No 8 |
+| 1859 Sess 11 No 6 |  | Church Property Trust Amendment Ordinance Sess 11 No 6 |
+| 1862 Sess 19 No 14 |  | Municipal Councils Reserves Ordinance 1862 |
+| 1867 Sess 27 No 12 |  | Church Property Trust Amendment Ordinance 1867 |
+| 1868 Sess 30 No 6 |  | Municipal Corporations Reserves Ordinance 1868 |
+| 1873 Sess 39 No 15 |  | Reserve No 424 Ordinance 1873 |
+| 1875 Sess 42 No 10 |  | Reserve No 168 Ordinance 1875 |
+| 1875 Sess 42 No 11 |  | Reserve No 62 Ordinance 1875; except section 2 |
+| 1875 Sess 42 No 21 |  | Educational Reserves Leasing Ordinance (No 2) 1875 |
+| ______ |  | ______ |
+|  |  | *Otago Ordinances* |
+| 1862 Sess 15 No 69 |  | Otago Harbour Trust Leasing Ordinance 1862 |
+| 1864 Sess 19 No 184 |  | Education Reserves Ordinance 1864; except so much of the Schedule as is repealed by the Otago Education Reserves Abandonment Act 1868 and the Otago Education Reserves Abandonment Act 1871 |
+| 1865 Sess 21 No 218 |  | Education Reserves Ordinance 1865; except so much of the Schedule as is repealed by the Otago Education Reserves Abandonment Act 1868 |
+| 1868 Sess 24 No 278 |  | Harbour Reclaimed Lands Sale and Leasing Ordinance 1868 |
+| 1869 Sess 25 No 280 |  | An Ordinance to incorporate the University of Otago; except section 4 and all the words of section 2 after such vacancy and the word 9 in section 5 |
+| 1870 Sess 27 No 300 |  | University of Otago Endowment Ordinance 1870 |
+| 1870 Sess 27 No 319 |  | Oamaru Racecourse Reserve Management Ordinance 1870 |
+| 1870 Sess 28 No 329 |  | Dunedin Athenaeum and Mechanics’ Institute Ordinance 1870 |
+| 1871 Sess 29 No 351 |  | Northern Agricultural and Pastoral Reserve Management Ordinance 1871 |
+| 1871 Sess 29 No 353 |  | Blueskin Market Reserve Ordinance 1871 |
+| 1871 Sess 29 No 358 |  | Invercargill Athenaeum Reserve Management Ordinance 1871; except section 5 |
+| 1872 Sess 30 No 367 |  | Lawrence Athenaeum and Mining Institute Ordinance 1872 |
+| 1872 Sess 30 No 368 |  | Lawrence Athenaeum and Mining Institute Reserves Management Ordinance 1872 |
+| 1872 Sess 30 No 382 |  | Oamaru Town Reserves Management Ordinance 1872 |
+| 1872 Sess 30 No 384 |  | Invercargill Athenaeum Reserve Management Ordinance Amendment Ordinance 1872 |
+| 1873 Sess 32 No 401 |  | Dempsey Trust Ordinance 1873 |
+| 1873 Sess 32 No 404 |  | Cromwell Athenaeum Ordinance 1873 |
+| 1873 Sess 32 No 405 |  | Riverton Athenaeum Ordinance 1873 |
+| 1873 Sess 32 No 411 |  | Winton Racecourse Reserve Management Ordinance 1873 |
+| 1873 Sess 32 No 420 |  | Invercargill Athenaeum Reserves Management Ordinance 1873 |
+| 1874 Sess 33 No 439 |  | Roslyn Institute Ordinance 1874 |
+| 1874 Sess 33 No 440 |  | Caledonian Society of Otago Incorporation Ordinance 1874 |
+| 1875 Sess 34 No 487 |  | University of Otago Lands Trust Ordinance 1875 |
+| 1875 Sess 34 No 491 |  | Arrowtown Athenaeum Ordinance 1875 |
+| 1875 Sess 34 No 501 |  | Invercargill Athenaeum Reserve Management Ordinance 1875 |
+| 1875 Sess 34 No 506 |  | Riverton Athenaeum Reserves Management Ordinance 1875 |
+
+> Schedule: amended, on 15 September 1993, by section 24(1)﻿(a) of the Building Amendment Act 1993 (1993 No 99).
+
+> Schedule: amended, on 15 September 1993, by section 24(1)﻿(b) of the Building Amendment Act 1993 (1993 No 99).
+
+> Schedule: amended, on 1 April 1993, by section 58(1) of the Gas Act 1992 (1992 No 124).
+
+> Schedule: amended, on 18 December 1987, by section 20(1)﻿(a) of the Finance Act 1987 (1987 No 200).
+
+> Schedule: amended, on 18 December 1987, by section 20(1)﻿(b) of the Finance Act 1987 (1987 No 200).
+
+> Schedule: amended, on 18 December 1987, by section 20(1)﻿(c) of the Finance Act 1987 (1987 No 200).
+
+> Schedule: amended, on 18 December 1987, by section 20(1)﻿(d) of the Finance Act 1987 (1987 No 200).
+
+> Schedule: amended, on 18 December 1987, by section 20(2) of the Finance Act 1987 (1987 No 200).
+
+> Schedule: amended, on 10 December 1976, by section 2(1) of the Reserves and Other Lands Disposal Act 1976 (1976 No 161).
+
+> Schedule: amended, on 27 September 1971, by section 13(1)﻿(a) of the Christchurch City (Reserves) Empowering Act 1971 (1971 No 8).
+
+> Schedule: amended, on 1 January 1962, by section 39(1) of the University of Otago Amendment Act 1961 (1961 No 48).
+
+> Schedule: amended, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
+
+> Schedule: amended, on 27 November 1953, by section 18(5) of the Reserves and Other Lands Disposal Act 1953 (1953 No 107).
+
+> Schedule: amended, on 23 October 1952, by section 25(7) of the Reserves and Other Lands Disposal Act 1952 (1952 No 69).
+
+> Schedule: amended, on 29 September 1939, by section 22(5) of the Reserves and other Lands Disposal Act 1939 (1939 No 23).
+
+> Schedule: amended, on 9 October 1928, by section 14(3) of the Finance Act 1928 (1928 No 53).
+
+> Schedule: amended, on 24 November 1927, by section 8 of the Newmarket Borough Council Vesting and Empowering Act 1927 (1927 No 20).
+
+> Schedule: amended, on 1 January 1917, by section 8 of the Invercargill Athenaeum Act 1916 (1916 No 8).
+
+> Schedule: amended, on 1 January 1908, by section 8 of the Hutt Park Act 1907 (1907 No 25).
+
+> Schedule: amended, on 19 November 1907, by section 2 of the Statutes Repeal Act 1907 (1907 No 40).
+
+> Schedule: amended, on 24 September 1907, by section 13 of the Nelson Institute Act 1907 (1907 No 5).
+
+> Schedule: amended, on 29 October 1906, by section 2 of the Otago Presbyterian Church Board of Property Act 1906 (1906 No 3).
+
+> Schedule: amended, on 17 October 1896, by section 44 of the Canterbury College and Canterbury Agricultural College Act 1896 (1896 No 46).
+
+> Schedule: amended, on 1 January 1896, by section 46 of the Fencing Act 1895 (1895 No 32).
+
+> Schedule: amended, on 1 January 1882, by section 43 of the Fencing Act 1881 (1881 No 28).
