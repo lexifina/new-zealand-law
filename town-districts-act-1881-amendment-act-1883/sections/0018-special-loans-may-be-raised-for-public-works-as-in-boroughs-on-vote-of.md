@@ -1,0 +1,5 @@
+# Section 18: Special loans may be raised for public works as in boroughs on vote of ratepayers.
+
+If at any time it is desired to raise money for the purpose of constructing or establishing public works deemed necessary for the convenience, safety, or health of the inhabitants of any town district, the Town Board may borrow sums by way of special loan in the same manner as such loans are raised within boroughs; and the provisions of The Municipal Corporations Act, 1876, numbered from one hundred and forty to one hundred and seventy-two, all inclusive (except section one hundred and forty-three), so far as the same may be applicable, *mutatis mutandis*, shall apply in respect of every special loan raised under this Act, subject however to the condition following, that is to say,—
+
+A proposal to raise a special loan shall be deemed to be carried only in case the votes given for the proposal exceed two-thirds of the total number of votes exercisable by all the ratepayers in the town district, in which case the Board may proceed with the proposal, otherwise the Board shall not so proceed.

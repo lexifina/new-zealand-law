@@ -1,0 +1,3 @@
+# Section 20: License fees, &c., to be paid to Board.
+
+All revenues accruing, within the limits of a town district, from fees or other similar payments in respect of licenses or otherwise under any enactments relating to auctioneers, cemeteries, dog nuisance, pounds, slaughterhouses, or the sale of liquors, or from fines and penalties imposed thereunder respectively for any offence committed within the limits aforesaid, and all other revenues of any kind whatever accruing as aforesaid, which, if accruing within a borough, would, under any Act for the time being in force, be paid to the Council of such borough, except sums to be paid for licenses for vehicles or drivers, shall be paid over to the Town Board of the town district wherein the same respectively accrue.
