@@ -1,0 +1,3 @@
+# Section 70: Any compensation found payable under this Part of this Act to constitute debt due by Authority.
+
+Any compensation found by the Commission in accordance with this Part of this Act to be payable by the Authority shall, as from the date of any such finding (being not earlier than the date of the first opening of the bridge for public traffic), constitute a debt due by the Authority to the person to whom the compensation is found to be payable, and shall, together with interest thereon from the date of the said opening until the date of payment at the rate of four and a half per cent per annum, be recoverable accordingly in any Court of competent jurisdiction.
