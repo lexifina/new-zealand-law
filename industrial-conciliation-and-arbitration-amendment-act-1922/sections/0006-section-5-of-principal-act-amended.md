@@ -1,0 +1,3 @@
+# Section 6: Section 5 of principal Act amended.
+
+Section five of the principal Act is hereby amended by omitting from subparagraph (viii) of paragraph (c) thereof all words after the words and so that, and substituting the words no member shall be required to give more than three months’ notice of his intention to discontinue his membership; but the resignation of a member shall not be effective, save by leave of the committee of management, unless and until he has paid all fees, fines, levies, or other dues payable by him under the rules, and shall not exempt him from liability in respect of any act or omission while he was a member.
