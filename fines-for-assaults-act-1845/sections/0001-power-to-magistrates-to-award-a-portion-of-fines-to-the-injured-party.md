@@ -1,0 +1,4 @@
+# Section 1: Power to Magistrates to award a portion of fines to the injured party.
+
+When any person shall be convicted before any Police Magistrate or any two Justices of the Peace of an assault, and it shall appear upon the evidence of a credible witness (other than the party assaulted) that such assault was wanton and unprovoked and attended with bodily injury to the person assaulted, and where in any such case a fine shall have been imposed upon the offender, it shall be lawful for such Police Magistrate or Justices as aforesaid, when it shall appear to him or them proper that compensation be made for the injury inflicted, to award to the party injured such portion of the fine so levied as to them shall seem meet:
+Provided always that the sum so to be awarded shall not in any case exceed one-half of the fine levied.
