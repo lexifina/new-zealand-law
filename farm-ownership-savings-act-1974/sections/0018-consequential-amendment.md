@@ -1,5 +1,7 @@
 # Section 18: Consequential amendment
 
-Section 22 of the Trustee Savings Banks Act 1948 is hereby amended by inserting in subsection (2) (as substituted by section 9(1) of the Trustee Savings Banks Amendment Act 1972), after paragraph (a), the following paragraph:
+*[repealed]*
 
-- **(“(aa))** $60,000 in respect of any one Farm Ownership Account (as defined in subsection (1) of section 2 of the Farm Ownership Savings Act 1974:”
+## History
+
+- Section 18: repealed (with effect on 29 July 1977), on 28 August 1977, by section 2(2)(c) of the Trustee Savings Banks Amendment Act 1977 (1977 No 23).
