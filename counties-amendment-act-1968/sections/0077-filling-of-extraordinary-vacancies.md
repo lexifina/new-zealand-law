@@ -1,0 +1,3 @@
+# Section 77: Filling of extraordinary vacancies
+
+The provisions of sections 50 and 52 of the Local Elections and Polls Act 1966 (which relate to the filling of extraordinary vacancies in elective offices), as far as they are applicable and with any necessary modifications, shall apply with respect to every extraordinary vacancy in the office of a member of a County Borough Council as if the office were an office to which those sections applied, and as if the references in section 52 to a Town Council were references to a County Borough Council and as if the references in that section to the Town Clerk were references to the County Clerk.
