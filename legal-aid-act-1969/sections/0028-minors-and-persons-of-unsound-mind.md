@@ -1,0 +1,11 @@
+# Section 28: Minors and persons of unsound mind
+
+- **((1))** Save as provided in this section, an application for legal aid for a person who is under sixteen years of age, or of unsound mind, shall be made on his behalf by a person of full age and capacity and, where the application relates to proceedings which are required by rules of Court to be brought or defended by a next friend or guardian *ad litem*, that person shall be the next friend or guardian *ad litem*, or, where the application is on behalf of the defendant in any proceedings or relates to proceedings that have not actually begun, a person who (subject to any contrary order of the Court) intends to act in either capacity in the proceedings.
+
+- **((2))** A District Committee shall not grant legal aid that is applied for by any person on behalf of another person who is under sixteen years of age or of unsound mind unless the applicant has signed an undertaking to pay to the Crown (if called upon to do so) any sum by way of contribution which, by virtue of any provision of this Act, an aided person of full age and capacity may be required to pay.
+
+- **((3))** The District Committee may, where the circumstances appear to make it desirable, waive all or any of the requirements of the foregoing provisions of this section.
+
+- **((4))** Where a person who is not of full age is an assisted person, his means for the purpose of determining his liability for costs under paragraph (e) of subsection (2) of section 17 of this Act shall be taken as including the means of any person whose disposable income and disposable capital has, by virtue of subsection (7) of section 19 of this Act or of any regulations made under this Act, been included in compiling the minor’s rate of income and amount of capital.
+
+- **((5))** Where an order for costs is made against a next friend or guardian *ad litem* of an aided person who is not of full age or is of unsound mind, he shall have the benefit of paragraph (e) of subsection (2) of section 17 of this Act in like manner as it applies to an aided person, and the means of the next friend or guardian *ad litem* shall be taken as being the means of the person who is not of full age as determined under subsection (4) of this section or of the person of unsound mind, as the case may be.
