@@ -1,0 +1,3 @@
+# Section 4: Erection of fences.
+
+Whenever in any case the Governor shall have heretofore contracted or agreed with any person to fence any portion of land adjoining any railway constructed under the said Act or any other Act amending the same, or to maintain any such fence, and where no specific kind of fence has been agreed to be erected or maintained, it shall be a sufficient performance of any such agreement if the fence so agreed to be put up shall come within any one description of fence authorized to be erected under any law or Ordinance in force in that part of the colony where the railway is, and in such last-mentioned case the option of deciding on the kind of fence to be erected shall be exercised solely by the Governor.

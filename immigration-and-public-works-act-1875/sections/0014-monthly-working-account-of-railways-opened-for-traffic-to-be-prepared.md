@@ -1,0 +1,3 @@
+# Section 14: Monthly working account of railways opened for traffic to be prepared.
+
+In respect of railways open for traffic, the working and management of which is carried on by the General Government, the Colonial Treasurer shall in every month cause to be prepared a Monthly Working Account, showing the total gross receipts accruing from all such railways within each province, and the total issues for the working management and maintenance of the same during the previous month, and showing the total profit or loss appearing in such account on all the railways within each province during the previous month.

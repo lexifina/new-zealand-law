@@ -1,0 +1,3 @@
+# Section 8: Further powers to Governor of acquiring land for railway purposes.
+
+In addition to the powers now vested in the Governer on behalf of Her Majesty the Queen under the said Act or any Act amending the same or incorporated therewith, it shall be lawful for the Governor, in the manner prescribed by the said Act, at any time and from time to time to take and acquire permanently or temporarily any lands adjoining any railway that may be required for the purposes of the construction or maintenance of such railway or of any works connected therewith, within the limits of deviation defined in any Proclamation of such railway.

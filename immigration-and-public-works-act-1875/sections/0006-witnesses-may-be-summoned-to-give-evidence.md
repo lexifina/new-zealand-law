@@ -1,0 +1,3 @@
+# Section 6: Witnesses may be summoned to give evidence.
+
+Whenever under the provisions of Part VI. of The Immigration and Public Works Act Amendment Act, 1871, or any Act amending that Part of the last-mentioned Act, it shall be necessary to take the evidence of witnesses, every Court, Judge, or Resident Magistrate having authority to hear and determine any question arising under the Acts and Parts of Acts hereinbefore mentioned shall have the like powers of summoning and examining witnesses, whether on oath or otherwise, as may be allowed by law, and all other powers and authorities in respect of such witnesses as such Court, Judge, or Resident Magistrate would have in its or their ordinary jurisdiction.
