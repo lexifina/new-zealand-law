@@ -1,0 +1,3 @@
+# Section 9: Persons over twenty-one years of age may be detained in Borstal institutions in certain cases.
+
+Notwithstanding anything to the contrary in the foregoing provisions of this Act, any Court or Stipendiary Magistrate may, in respect of any offender who is more than twenty-one years but not more than twenty-three years of age, make an order of detention in a Borstal institution if, in the opinion of the Court or the Magistrate, as the case may be, such detention would, under all the circumstances of the case, be more conducive to the offender’s reformation and the repression of crime than a sentence of imprisonment.

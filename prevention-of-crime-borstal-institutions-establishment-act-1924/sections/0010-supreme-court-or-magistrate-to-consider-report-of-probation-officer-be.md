@@ -1,0 +1,3 @@
+# Section 10: Supreme Court or Magistrate to consider report of Probation Officer before making order of detention in Borstal institution.
+
+Before making any order of detention in a Borstal institution under this Act the Court or Magistrate, as the case may be, shall consider any report or representations which may be made to it or him by a Probation Officer as to the suitability of the case for treatment in a Borstal institution, and shall be satisfied that the character, state of health, and mental condition of the offender and the other circumstances of the case are such that the offender is likely to profit by detention in a Borstal institution.
