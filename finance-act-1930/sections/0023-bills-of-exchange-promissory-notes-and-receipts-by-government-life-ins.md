@@ -1,0 +1,5 @@
+# Section 23: Bills of exchange, promissory notes, and receipts by Government Life Insurance Commissioner or State Fire Insurance General Manager made dutiable under principal Act.
+
+- **((1))** Notwithstanding anything to the contrary in the principal Act, bills of exchange and promissory notes drawn or made by or on behalf of the Government Insurance Commissioner or the State Fire Insurance General Manager shall be liable to stamp duty under section one hundred and thirty-four of that Act, and all receipts given by them or on their behalf shall be liable to stamp duty under section one hundred and seventy-seven thereof.
+
+- **((2))** The provisions of section one hundred and forty-four of the principal Act in respect of composition for the payment of stamp duty payable on cheques and receipts issued or given by the Public Trustee, otherwise than on behalf of His Majesty, are hereby extended to authorize the Minister of Stamp Duties to agree with the Government Life Insurance Commissioner and the State Fire Insurance General Manager respectively for composition of the stamp duty payable by them in respect of receipts and cheques.

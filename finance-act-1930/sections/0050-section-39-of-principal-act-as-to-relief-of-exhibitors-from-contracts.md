@@ -1,0 +1,8 @@
+# Section 50: Section 39 of principal Act (as to relief of exhibitors from contracts that do not make provision for quota requirements) amended
+
+- **((1))** The right of rejection conferred on exhibitors by subsection two of section thirty-nine of the principal Act shall not at any time be affected by the fact that section thirty-three of the principal Act is not then in force.
+
+- **((2))** At all times while the said section thirty-three is not in force the quota-requirements of exhibitors shall, for the purposes of subsection two of section thirty-nine of the principal Act, be deemed to have been fixed in accordance with the Second Schedule to that Act, and the extent of every exhibitor’s right of rejection of foreign quota films shall be determined accordingly.
+  For the purposes of this subsection and of section thirty-nine of the principal Act in its relation to this subsection, every exhibition of a quota film shall be deemed to be the exhibition of a separate film.
+
+- **((3))** For the purpose of determining whether or not an exhibitor has in any case a right under subsection two of section thirty-nine of the principal Act to reject any foreign quota films, being the subject-matter of a contract to which the exhibitor is a party, and where such a right exists, then, for the purpose of determining the extent of that right, no account shall be taken of any other contract or arrangement by which the exhibitor has contracted or arranged for a supply of quota films during the same period or during any part of that period, nor shall any account be taken of any other quota films which may in fact be exhibited by the exhibitor during that period, or which may before the commencement of that period, have been exhibited in the same year.
