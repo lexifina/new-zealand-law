@@ -1,0 +1,15 @@
+# Section 69: Annual statement to be laid before Parliament.
+
+### Ibid, sec. 62
+
+The Minister shall, within thirty days after the close of each financial year ending the thirty-first day of March, prepare and lay before Parliament if sitting, or if not sitting, then within fourteen days after the commencement of the next session, a statement showing for such year—
+
+- **((a.))** The total amount paid under this Act in respect of pensions;
+
+- **((b.))** The total amount so paid in respect of other than pensions;
+
+- **((c.))** The total number of pensioners;
+
+- **((d.))** The total amount of absolutely forfeited instalments; and
+
+- **((e.))** Such other particulars as are prescribed.
