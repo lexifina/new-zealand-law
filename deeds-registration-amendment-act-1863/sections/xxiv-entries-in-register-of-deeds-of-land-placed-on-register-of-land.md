@@ -1,0 +1,3 @@
+# Section XXIV: Entries in Register of Deeds of Land placed on Register of Land.
+
+Every Registrar of Deeds shall from time to time cause such entries to be made in his Register Books of Certificates of Proprietorship issued under the Land Registry Act 1860 and such other notes or entries of Acts Registration and other proceedings as the Registrar-General of Land shall from time to time by any order to be made in that behalf prescribe and shall make such changes consequent thereupon in the form and mode of Indexing Registered Instruments as such Registrar-General shall from time to time by any such Regulation as aforesaid prescribe.

@@ -1,0 +1,3 @@
+# Section XIX: What may be registered.
+
+In addition to Instruments authorised to be registered by the Acts or Ordinances now in force every Grant Conveyance or Lease exceeding the term of seven years of Lands subject to the Native Reserves Act 1856 and every Certificate of Native Title issued by any Court or Officer in virtue of the provisions of the Native Lands Act 1862 may be registered in the Register of Deeds Provided that in the case of every such Instrument presented for Registration a Plan shall be delineated endorsed or annexed or verified by Affidavit in like manner as is required in the case of other Deeds or Instruments.

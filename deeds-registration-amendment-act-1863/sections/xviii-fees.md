@@ -1,0 +1,3 @@
+# Section XVIII: Fees.
+
+So much of Section XLIV. of the Deeds Registration Ordinance as authorises the Judges of the Supreme Court to regulate the Fees payable under the same is hereby repealed And in lieu thereof it is enacted that the Registrar-General with the approval of the Governor in Council may from time to time regulate and alter the scale of Fees for the time being in force relating to the Registration of Deeds and may from time to time prescribe new and other Fees to be paid in respect of proceedings under any Law for the time being in force relating to the Registration of Deeds All which shall be notified in the *Government Gazette*.

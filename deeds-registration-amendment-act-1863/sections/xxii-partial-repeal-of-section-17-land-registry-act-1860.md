@@ -1,0 +1,5 @@
+# Section XXII: Partial Repeal of Section 17 Land Registry Act 1860.
+
+And whereas in the Land Registry Act 1860 Section xvii after enacting that “any person and any corporation sole or aggregrate entitled absolutely for his or their own benefit to an estate in Land in fee simple at Law and in Equity free from trusts and incumbrances may apply to be registered as Proprietor-under that Act was contained a proviso that no transfer or charge of any Land granted by the Crown in any District after the commencement in such District of Registration under this Act shall be valid or effectual either at Law or in Equity unless the Grantee or his Heirs shall have been first registered under that Act as the Proprietor of such Land
+
+Be it enacted that the same proviso is hereby repealed and in lieu thereof it is enacted as follows Provided that after the commencement in any District of Registration under the said last mentioned Act so soon as a Crown Grant shall have been issued of Land within such District no transfer or charge of such land shall be valid or effectual either at Law or in Equity until the title to such Land shall have been registered under the said Act.

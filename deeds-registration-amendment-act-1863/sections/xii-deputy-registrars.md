@@ -1,0 +1,3 @@
+# Section XII: Deputy Registrars.
+
+The Governor may from time to time appoint for each Register of Deeds a fit person to be Deputy Registrar of Deeds who shall have all the powers of the Principal Registrar of Deeds Provided that such Deputy Registrar shall exercise such powers only in case of the absence of the Principal Registrar Provided also that every act done by such Deputy Registrar shall be as valid as if done by such Principal Registrar And it shall not be necessary in any case to prove that any such act was done in the absence of such Principal Registrar and every act done by such Deputy Registrar shall be presumed to have been duly done And the Governor may from time to time at pleasure remove such Deputy Registrar.

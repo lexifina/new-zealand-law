@@ -1,0 +1,3 @@
+# Section XV: Conditional Orders on Registration.
+
+Until other provision be made in that behalf by the Regulations hereinafter authorised to be made every Instrument presented for Registration shall for the purpose of more easily identifying the land to which it shall relate contain or shall have endorsed or delineated thereon or annexed thereto a Plan of the Land to which the same shall relate showing the extent boundaries and relative position thereof Provided that where there shall be no such plan delineated endorsed on or annexed as aforesaid such plan may be presented separately verified by the affidavit of some competent person and such affidavit and plan shall be registered as part of the Deed or Instrument to which it shall relate.
