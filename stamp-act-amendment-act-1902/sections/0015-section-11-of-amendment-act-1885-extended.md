@@ -1,0 +1,3 @@
+# Section 15: Section 11 of Amendment Act, 1885, extended.
+
+Every broker, agent, or other person who negotiates or transacts any contract of marine insurance with any person or association, or any chartered or incorporated or joint-stock company, not carrying on business within the colony, or who makes any declaration under any open or valued policy issued by any such last-mentioned person, association, or company, is, for the purposes of section eleven of The Stamp Act 1882 Amendment Act, 1885, himself deemed to be a company registered or incorporated beyond the colony and carrying on the business of marine insurance.
