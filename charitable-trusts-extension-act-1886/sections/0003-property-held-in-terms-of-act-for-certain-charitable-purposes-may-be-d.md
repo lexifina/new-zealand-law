@@ -1,0 +1,3 @@
+# Section 3: Property held in terms of Act for certain charitable purposes may be disposed of for other charitable purposes.
+
+In any case within the preamble to this Act where it has become or shall become impossible or impracticable to carry out the trusts upon which any property is held, or the amount available has proved or shall prove inadequate to carry out the original charitable purpose, or such purpose has or shall have been already effected, or such purpose is illegal or uncertain, then the property so held or any part or residue thereof may be disposed of for some other charitable purpose, or a combination of such purposes, in the manner and subject to the provisions hereinafter contained.
