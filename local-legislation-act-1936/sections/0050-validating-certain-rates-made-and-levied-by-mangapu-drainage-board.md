@@ -1,0 +1,11 @@
+# Section 50: Validating certain rates made and levied by Mangapu Drainage Board.
+
+Whereas the Mangapu Drainage Board (hereinafter called the Board) made and levied certain general rates for the years ended on the thirty-first day of March, nineteen hundred and twenty-eight, the thirty-first day of March, nineteen hundred and twenty-nine, the thirty-first day of March, nineteen hundred and thirty-one, the thirty-first day of March, nineteen hundred and thirty-three, the thirty-first day of March, nineteen hundred and thirty-four, the thirty-first day of March, nineteen hundred and thirty-five, and the thirty-first day of March, nineteen hundred and thirty-six:
+And whereas a large percentage of such rates has been paid:
+And whereas such rates were made and levied for a greater amount than the Board was authorized by law to make and levy:
+And whereas it is advisable to validate the making and levying of such rates, and to authorize the Board to make and levy rates on the same basis for the year ending on the thirty-first day of March, nineteen hundred and thirty-seven:
+Be it therefore enacted as follows:—
+
+- **((1))** Notwithstanding anything to the contrary in the Rating Act, 1925, the Land Drainage Act, 1908, or any other Act, all general rates made and levied by the Board for the years ended on the thirty-first day of March, nineteen hundred and twenty-eight, the thirty-first day of March, nineteen hundred and twenty-nine, the thirty-first day of March, nineteen hundred and thirty-one, the thirty-first day of March, nineteen hundred and thirty-three, the thirty-first day of March, nineteen hundred and thirty-four, the thirty-first day of March, nineteen hundred and thirty-five, and the thirty-first day of March, nineteen hundred and thirty-six are hereby validated and declared to have been lawfully made and levied.
+
+- **((2))** The Board is hereby authorized to make and levy for the year ending on the thirty-first day of March, nineteen hundred and thirty-seven, a general rate, not exceeding threepence in the pound, on the land classified in accordance with section thirty-three of the Land Drainage Act, 1908, as A lands; a general rate, not exceeding twopence in the pound, on lands so classified as B lands; and a general rate, not exceeding one penny in the pound, on lands so classified as C lands.
