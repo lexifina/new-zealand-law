@@ -1,0 +1,3 @@
+# Section 2: Mere ignorance of nature of publication not excusable.
+
+In any proceedings against any person under The Offensive Publications Act, 1892, or The Criminal Code Act, 1893, or any other statute relating to the publication or sale of indecent, immoral, or obscene matter, it shall not be a defence that he did not know that the picture or printed or written matter complained of was of an indecent, immoral, or obscene nature, unless he satisfies the Court not only that he did not in fact know it, but also that he had no reasonable opportunity of knowing it, and, further, that in the circumstances of the case his ignorance was excusable.
