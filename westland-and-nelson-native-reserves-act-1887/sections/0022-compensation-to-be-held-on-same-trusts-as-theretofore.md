@@ -1,0 +1,3 @@
+# Section 22: Compensation to be held on same trusts as theretofore.
+
+All moneys to be received by the Public Trustee or other person or body for compensation in respect of the freehold shall be held by and vested in him or them respectively for the use and benefit of the Natives for whom the land in respect of which the same was received was held, and the same shall be invested from time to time in Government securities or in first mortgages of real estate to an amount not exceeding fifty per centum of the value of the land mortgaged as valued by a competent valuator, and the income and proceeds thereof shall be paid to the Natives entitled thereto respectively according to their respective interests.
