@@ -1,0 +1,3 @@
+# Section 2: Wages may be attached for maintenance of destitute person.
+
+The Magistrate, on the information or complaint of the Minister, or of any local authority, or trustees, may make an order on the employer of any person liable to maintain his deserted or destitute wife or child, attaching, for such period as the Magistrate thinks fit, such portion of the wages due to or earned by such person during that period as may be adjudged a reasonable contribution towards the maintenance of such deserted or destitute wife or child, and any moneys paid by the employer under such order shall be deemed to be wages paid to such person.
