@@ -1,0 +1,9 @@
+# Section 72: Solicitor may pay money in trust account into Public Account when person entitled cannot be found.
+
+- **((1))** Where the person on whose behalf any money is held in a trust account of any solicitor cannot be found and has no known agent with authority to receive that money, the solicitor may if he thinks fit pay the money into the Public Account to the credit of the Consolidated Fund and furnish to the Minister of Finance particulars of the payment and of the person on whose behalf the money was held, and the solicitor shall thereafter be relieved from all further liability in respect of the money so paid.
+
+- **((2))** If any claimant makes any demand against the Minister of Finance for any money paid into the Public Account under this section, the Minister, on being satisfied that the claimant is the owner of the money demanded by him, shall direct payment thereof to be made to him.
+
+- **((3))** Where any money so paid to any claimant is afterwards claimed by any other person, the Minister and the Crown shall not be responsible for the payment thereof, but that person may have recourse against the claimant to whom the money has been paid.
+
+- **((4))** Where a solicitor has paid any money into the Public Account under this section the Minister of Finance may at any time require that solicitor or any other person to give to the Minister all such information as the Minister may require in relation to the ownership of that money, including information as to the steps taken to trace the person on whose behalf the money was held; and if any person refuses or wilfully neglects to give any such information that is in his possession or control when so required, or wilfully gives any false information in answer to any such requisition, he commits an offence and shall be liable on summary conviction to a fine not exceeding one hundred pounds.

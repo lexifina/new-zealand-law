@@ -1,0 +1,5 @@
+# Section 5: Striking off, removal, and restoration of names.
+
+- **((1))** Upon the publication in the *Gazette* of a notice of an order made by the Court of Appeal or the Disciplinary Committee, or on appeal from the Disciplinary Committee, that the name of any practitioner be struck off or removed from the roll, the Registrar shall forthwith, as the case may require, strike the name of the practitioner off the roll or remove it from the roll, and make an entry of the date and effect of the order and of the fact that it was made by the Court of Appeal or the Disciplinary Committee or on appeal, as the case may be.
+
+- **((2))** Upon the publication in the *Gazette* of a notice of an order made by the Disciplinary Committee that the name of any practitioner be restored to the roll, and upon payment of the prescribed restoration fee, the Registrar shall restore the name of the practitioner to the roll, and make an entry of the date and effect of the order and of the fact that it was made by the Disciplinary Committee.
