@@ -1,0 +1,5 @@
+# Section 8: Delegation of powers
+
+Section thirteen of the principal Act is hereby amended by repealing the first proviso to subsection one, as amended by section five of the National Roads Amendment Act 1956, and substituting the following proviso:
+
+“Provided that the powers of construction, maintenance, and control hereby conferred on the Board, or any of those powers or any part thereof, may with respect to any State highway or portion of a State highway be delegated by the Board to the local authority in whose district the State highway or portion thereof is situated, or, where the boundary between the districts of any local authorities runs along any State highway, be delegated by the Board to such of those local authorities as the Board decides as if the State highway or portion of State highway were wholly in the district of the local authority; and on any such delegation the local authority may exercise the powers so delegated; and the cost of carrying out any construction or maintenance of the carriageway of the State highway so delegated shall be paid out of the Fund:”.
