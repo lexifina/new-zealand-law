@@ -1,0 +1,3 @@
+# Section 6: Registration of New Zealand union in relation to industries in respect of which no union is in existence.
+
+Where application is made for the registration of any society as a New Zealand union of employers or as a New Zealand union of workers, as the case may be, in connection with any industry or industries in connection with which there is not, at the time of application, any existing registered union of employers or workers, as the case may be, the society shall, subject to the provisions of the last preceding section, be registered on compliance with the requirements of section five of the principal Act.

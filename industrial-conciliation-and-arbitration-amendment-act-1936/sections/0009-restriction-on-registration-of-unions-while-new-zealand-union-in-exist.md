@@ -1,0 +1,3 @@
+# Section 9: Restriction on registration of unions while New Zealand union in existence.
+
+While a New Zealand union of employers or workers, as the case may be, is in existence, in respect of any industry or related industries, the Registrar shall not register for any industrial district or other locality any society as a union of employers or workers, as the case may be, in respect of the same industry or industries, unless he is satisfied that not less than two-thirds of all employers or workers, as the case may be, who are engaged or employed in the district or other locality to which the application relates are members of the society in respect of which the application for registration is made.

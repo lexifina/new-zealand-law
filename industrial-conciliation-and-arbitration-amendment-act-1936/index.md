@@ -1,0 +1,36 @@
+# Industrial Conciliation and Arbitration Amendment Act 1936
+
+- Act 1936 No 6
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Extension of definition of term industrial matters as set out in section two of principal Act and as judicially construed.](sections/0002-extension-of-definition-of-term-industrial-matters-as-set-out-in-secti.md)
+- [Section 3: Court to fix basic rates of wages.](sections/0003-court-to-fix-basic-rates-of-wages.md)
+- [Section 4: Further provisions restricting the registration of new unions.](sections/0004-further-provisions-restricting-the-registration-of-new-unions.md)
+- [Section 5: Provision for registration of New Zealand unions of employers and workers.](sections/0005-provision-for-registration-of-new-zealand-unions-of-employers-and-work.md)
+- [Section 6: Registration of New Zealand union in relation to industries in respect of which no union is in existence.](sections/0006-registration-of-new-zealand-union-in-relation-to-industries-in-respect.md)
+- [Section 7: Registration of New Zealand union in relation to industry or industries in respect of which one or more unions are in existence.](sections/0007-registration-of-new-zealand-union-in-relation-to-industry-or-industrie.md)
+- [Section 8: Effect of registration of New Zealand union.](sections/0008-effect-of-registration-of-new-zealand-union.md)
+- [Section 9: Restriction on registration of unions while New Zealand union in existence.](sections/0009-restriction-on-registration-of-unions-while-new-zealand-union-in-exist.md)
+- [Section 10: Provision for registration of industrial unions covering two or more industrial districts.](sections/0010-provision-for-registration-of-industrial-unions-covering-two-or-more-i.md)
+- [Section 11: Consequential amendment of section 58 of principal Act.](sections/0011-consequential-amendment-of-section-58-of-principal-act.md)
+- [Section 12: Rate of remuneration of additional Conciliation Commissioners to be fixed by Parliament.](sections/0012-rate-of-remuneration-of-additional-conciliation-commissioners-to-be-fi.md)
+- [Section 13: Where settlement of industrial dispute is effected by Council of Conciliation, terms of settlement to be embodied in industrial agreement.](sections/0013-where-settlement-of-industrial-dispute-is-effected-by-council-of-conci.md)
+- [Section 14: Mode of execution of industrial agreements effected by Council of Conciliation.](sections/0014-mode-of-execution-of-industrial-agreements-effected-by-council-of-conc.md)
+- [Section 15: Restoring to Court of Arbitration its former jurisdiction in relation to industrial disputes.](sections/0015-restoring-to-court-of-arbitration-its-former-jurisdiction-in-relation.md)
+- [Section 16: Procedure where settlement not arrived at but Council makes recommendation for settlement.](sections/0016-procedure-where-settlement-not-arrived-at-but-council-makes-recommenda.md)
+- [Section 17: Repealing spent and superseded provisions of Act of 1932.](sections/0017-repealing-spent-and-superseded-provisions-of-act-of-1932.md)
+- [Section 18: Requiring all workers who are subject to any award or industrial agreement to be members of a union.](sections/0018-requiring-all-workers-who-are-subject-to-any-award-or-industrial-agree.md)
+- [Section 19: With intent to secure effective operation of award, Court may confer on union officials rights of entry on employers’ premises and certain other rights.](sections/0019-with-intent-to-secure-effective-operation-of-award-court-may-confer-on.md)
+- [Section 20: Where deemed practicable new awards to fix working-hours at not more than forty hours a week](sections/0020-where-deemed-practicable-new-awards-to-fix-working-hours-at-not-more-t.md)
+- [Section 21: Court may amend existing awards in respect of working-hours.](sections/0021-court-may-amend-existing-awards-in-respect-of-working-hours.md)
+- [Section 22: Saturday work to be eliminated where practicable.](sections/0022-saturday-work-to-be-eliminated-where-practicable.md)
+- [Section 23: Further extension of powers of Court to amend awards](sections/0023-further-extension-of-powers-of-court-to-amend-awards.md)
+- [Section 24: Exemption from general order of Court extending award to unspecified unions or unspecified employers.](sections/0024-exemption-from-general-order-of-court-extending-award-to-unspecified-u.md)
+- [Section 25: Consequential amendment of section 93 of principal Act](sections/0025-consequential-amendment-of-section-93-of-principal-act.md)
+- [Section 26: Suit instituted by any Inspector of Awards may be continued by any other such Inspector.](sections/0026-suit-instituted-by-any-inspector-of-awards-may-be-continued-by-any-oth.md)
+- [Section 27: Extension of time for commencing actions under principal Act.](sections/0027-extension-of-time-for-commencing-actions-under-principal-act.md)
+- [Section 28: Section 143 of principal Act (imposing restrictions on amounts chargeable as admission fees or as subscriptions to unions) amended.](sections/0028-section-143-of-principal-act-imposing-restrictions-on-amounts-chargeab.md)
+- [Section 29: Application of awards and industrial agreements to relief and certain other workers.](sections/0029-application-of-awards-and-industrial-agreements-to-relief-and-certain.md)
+- [Section 30: Inspector of Awards may recover arrears of wages on behalf of worker subject to an award or industrial agreement.](sections/0030-inspector-of-awards-may-recover-arrears-of-wages-on-behalf-of-worker-s.md)
