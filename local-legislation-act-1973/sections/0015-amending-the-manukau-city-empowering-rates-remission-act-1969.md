@@ -1,9 +1,7 @@
 # Section 15: Amending the Manukau City Empowering (Rates Remission) Act 1969
 
-The Schedule to the Manukau City Empowering (Rates Remission) Act 1969 is hereby amended by adding, as Part III, the following heading and land description:
+*[repealed]*
 
-### III: Oruarangi Road Area
+## History
 
-##
-
-“All that area in the North Auckland Land District, City of Manukau, in Block XII, Titirangi Survey District, and Block IX, Otahuhu Survey District, bounded by a line commencing at the northernmost corner of Lot 2, D.P. 43557, and proceeding south-westerly along the north-western boundary of the said Lot 2 and the south-eastern boundary of Allotment 260, Parish of Manurewa, to and southerly along the western side of the public road which forms the western boundary of the aforesaid Lot 2 and that western roadside produced to the south-eastern side of Oruarangi Road; thence south-westerly along the south-eastern side of Oruarangi Road, to the westerly along the northern boundary of part Allotment 78A, Parish of Manurewa, comprised in C.T. 15D/1101, to and south-westerly along the north-western boundaries of that Allotment 78A, to the line of mean high-water spring tide of Oruarangi Creek; thence easterly, southerly, and westerly generally along the line of mean high-water spring tide of Oruarangi Creek, Waitamokia Creek, and again Oruarangi Creek to the intersection with the western side of Oruarangi Road; thence southerly along the western side of Oruarangi Road, to and south-westerly along the south-eastern boundary of Allotment 174, Parish of Manurewa, to the northernmost corner of Allotment 175, of the aforesaid Parish; thence south-easterly along the north-eastern boundary of the said Allotment 175 and that boundary produced to the south-eastern side of Oruarangi Road; thence south-eastern side of Ihumatao Road to the southernmost corner of Lot 1, D.P. 46527; thence easterly along a right line to the northernmost corner of part Allotment 179, Parish of Manurewa, comprised in C.T. 768/11; thence north-westerly along the north-eastern side of Montgomerie Road to the north-westerly corner of part Allotment 81, Parish of Manurewa; thence westerly in a right line along the southern boundary of Ascot Road to the point of commencement, namely the northernmost point of Lot 2, D.P. 43557.”
+- Section 15: repealed, on 1 April 1974, by section 4(1) of the Manukau City Empowering (Drainage and Sewerage Rates Remission) Act 1974 (1974 No 9 (L)).
