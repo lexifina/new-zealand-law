@@ -1,0 +1,3 @@
+# Section 10: Offence to falsely allege that any person is suffering from venereal disease.
+
+Without limiting the operation of the foregoing provisions of this Act, or of section two hundred and thirty-one of the Crimes Act, 1908, every person who, without legal justification or excuse, falsely alleges, whether by words or otherwise, that any other person is suffering or has suffered from venereal disease (whether the form of such disease is specified or not) shall be guilty of the offence of publishing a defamatory libel, and the provisions of the Crimes Act, 1908, as to the offence of publishing a defamatory libel shall apply accordingly.
