@@ -1,0 +1,3 @@
+# Section 10: Disposal of surplus moneys.
+
+After providing for the cost of constructing the said bridge the Commissioners shall pay the residue of any moneys at their disposal to the Timaru and Gladstone Board of Works to be by them applied towards the construction of a bridge over the Waitangi River and if the construction of the said bridge over the Rangitata River shall have remained in the hands of the Timaru and Gladstone Board of Works the residue if any of the moneys authorized by them to be applied to the construction of the said bridge under The Timaru and Gladstone Board of Works Act 1867 shall be applied by the said Board to the construction of the said bridge over the Waitangi River and to no other purpose.
