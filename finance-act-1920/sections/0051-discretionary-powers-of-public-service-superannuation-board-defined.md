@@ -1,0 +1,3 @@
+# Section 51: Discretionary powers of Public Service Superannuation Board defined.
+
+The powers conferred on the Public Service Superannuation Board by section thirty-three of the Public Service Classification and Superannuation Act, 1908, to determine whether any person is a member of the Public Service, or whether any person is, or is entitled or bound to become, a contributor to the Public Service Superannuation Fund, or as to the length of service of any contributor, is hereby declared to include, and at all times since the passing of that Act to have included, the power to allow, as portion of the length of service of any contributor, any period by which his service may have been interrupted.

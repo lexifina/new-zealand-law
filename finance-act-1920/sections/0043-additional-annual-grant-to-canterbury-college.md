@@ -1,0 +1,3 @@
+# Section 43: Additional annual grant to Canterbury College.
+
+In addition to the annual payment to be made to Canterbury College pursuant to section thirty-one of the New Zealand University Amendment Act, 1914, as amended by section three of the New Zealand University Amendment Act, 1919, there may be paid annually to that College, out of the Consolidated Fund, without further appropriation than this section, the sum of two thousand pounds, of which one thousand seven hundred and fifty pounds shall be regarded as an additional specialization grant for the Engineering School and two hundred and fifty pounds as a contribution towards the salary of the Professor of Education.

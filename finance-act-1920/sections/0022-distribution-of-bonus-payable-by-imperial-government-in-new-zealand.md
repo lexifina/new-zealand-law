@@ -1,0 +1,4 @@
+# Section 22: Distribution of bonus payable by Imperial Government in New Zealand.
+
+All payments made or to be made by His Majesty’s Government of the United Kingdom to the New Zealand Government as a bonus on wool purchased under any scheme of requisition and purchase shall, notwithstanding the provisions of any such scheme, be distributed or be distributable among all wool-growers and persons licensed to purchase oddments of wool who have sold wool of the 1916–17, 1917–18, 1918–19, and 1919–20 clips to the Government under any such scheme, and shall, as nearly as may be, be divided among them in proportion to the aggregate amounts paid to each of them by way of purchase-money for such wool under such schemes.
+The bonus to licensees as aforesaid shall be paid only in respect of wool that has been purchased under the conditions of the license.

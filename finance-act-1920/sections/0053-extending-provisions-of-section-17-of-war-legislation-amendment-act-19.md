@@ -1,0 +1,5 @@
+# Section 53: Extending provisions of section 17 of War Legislation Amendment Act, 1916 (restoring superannuation rights of certain contributors to Superannuation Funds who resigned from service for purpose of enlisting).
+
+- **((1.))** Section seventeen of the War Legislation Amendment Act, 1916, is hereby extended so as to apply to contributors to any of the Superannuation Funds therein mentioned who, on or after the seventh day of August, nineteen hundred and sixteen (being the date of the passing of that Act), voluntarily retired from any of the services therein mentioned for the purpose of joining the New Zealand Expeditionary Force or other portion of His Majesty’s Forces for service in the war with Germany.
+
+- **((2.))** For the purposes of this section it shall be sufficient compliance with the said section seventeen if the amount required to be paid into a Superannuation Fund on account of any contributor is so paid within twelve months from the date of his reappointment or the passing of this Act (whichever is the later).

@@ -1,0 +1,3 @@
+# Section 16: Increased power to borrow money for certain specified public purposes.
+
+The authority conferred on the Minister of Finance by the several enactments mentioned in Part III of the Schedule hereto, as from time to time extended, to borrow moneys for the several purposes specified in the said enactments is hereby extended so as to authorize the borrowing of such further amounts as may be required for those purposes, not exceeding in the aggregate in any case the amount specified in the third column of the said Part III of the Schedule hereto and set opposite the reference to the authorizing Act.

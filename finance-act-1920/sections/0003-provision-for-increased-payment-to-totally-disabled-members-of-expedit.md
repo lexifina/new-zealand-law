@@ -1,0 +1,3 @@
+# Section 3: Provision for increased payment to totally disabled members of Expeditionary Force.
+
+Notwithstanding anything in section five of the War Pensions Act, 1915, and in the Second Schedule to the War Pensions Amendment Act, 1917, if the War Pensions Board is satisfied, by reason of special circumstances affecting any member of the Forces who is in receipt of a pension in respect of his total disablement, that such pension is insufficient, it may grant to that member an additional pension of such amount as it thinks fit, but so that the total amount granted under this section shall not exceed fifty thousand pounds in any financial year.
