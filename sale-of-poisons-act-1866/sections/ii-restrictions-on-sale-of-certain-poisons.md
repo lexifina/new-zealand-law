@@ -1,0 +1,3 @@
+# Section II: Restrictions on sale of certain poisons.
+
+No person under the age of seventeen years shall buy or sell the several poisons called arsenic corrosive sublimate prussic acid essential oil of bitter almonds almond flavour or strychnine and no person shall sell any of the aforesaid poisons to any person under the age aforesaid or buy any of the aforesaid poisons from any person under the age aforesaid and no person shall sell any of the said poisons unless the sale be made in the presence of a witness and no person shall sell any of the said poisons to any person who is unknown to the seller unless the purchaser be known to the witness and the witness be known to the seller.
