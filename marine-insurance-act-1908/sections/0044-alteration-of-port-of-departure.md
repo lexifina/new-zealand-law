@@ -1,0 +1,5 @@
+# Section 44: Alteration of port of departure.
+
+### Ibid, sec. 44
+
+Where the place of departure is specified by the policy, and the ship instead of sailing from that place sails from any other place, the risk does not attach.

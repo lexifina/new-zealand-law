@@ -1,0 +1,5 @@
+# Section 49: Delay in voyage.
+
+### 1907, No. 24, sec. 49
+
+In the case of a voyage policy the adventure insured must be prosecuted throughout its course with reasonable despatch, and if without lawful excuse it is not so prosecuted, the insurer is discharged from liability as from the time when the delay became unreasonable.
