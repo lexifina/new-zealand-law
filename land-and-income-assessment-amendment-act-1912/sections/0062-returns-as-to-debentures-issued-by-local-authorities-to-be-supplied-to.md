@@ -1,0 +1,3 @@
+# Section 62: Returns as to debentures issued by local authorities to be supplied to Commissioner on demand.
+
+For the purpose of assessing the interest on debentures issued by any local or other statutory public body, the secretary, clerk, or other proper officer of that body shall furnish the Commissioner from time to time, as required by him, with a list of the debenture-holders and the amounts of interest payable, and the place where such interest is payable, and with any other information in the possession of such secretary, clerk, or officer relating to such debentures or debenture-holders and required by the Commissioner.
