@@ -1,0 +1,3 @@
+# Section 14: Trustees incorporated.
+
+The Trustees first appointed under this Act and their successors in office from time to time shall be and they are hereby constituted a body corporate in fact and in law, by such name and style as shall be determined by the Governor on their first appointment, and by that name they and their successors shall have perpetual succession and a common seal, with full power and authority by the same name and style to take and hold real or personal property granted, conveyed, transferred to, or vested in them, and to do and suffer all matters and things incidental to or pertaining to a corporate body, subject nevertheless to any provisions in this Act contained affecting such powers.

@@ -1,0 +1,10 @@
+# Volunteer Drill-sheds and Lands Act 1888: long title
+
+An Act to consolidate and amend the Law relating to Lands held as Sites for Volunteer Drill-sheds, and for certain other Volunteer Purposes.
+
+Preamble.WHEREAS under various Acts of the General Assembly and otherwise certain lands have been granted to or otherwise set apart for or vested in corporate bodies or persons for the purpose of erecting and maintaining drill-sheds for the use of persons enrolled in the Volunteer Forces of the colony; and by such Acts or in some other manner trusts have been declared concerning such lands, and powers and duties conferred and imposed on such corporate bodies or persons in relation thereto:
+And whereas lands are also held by or vested in corporate bodies or persons as Trustees under other Acts of the General Assembly for the purposes of erecting and maintaining drill-sheds as aforesaid, or for similar purposes, or generally for Volunteer purposes, either with or without a drill-shed., or as parade-grounds, and respecting which no trusts or no sufficient trusts have been declared or powers conferred on such Trustees:
+And whereas certain other lands are held or used for the purposes aforesaid, or some of them, without any definite title thereto, or such title is only of a temporary nature, or is otherwise insufficient to enable the persons interested to carry out the objects for which such lands are held or used as aforesaid:
+And whereas it is expedient that all the enactments affecting such lands should be repealed, and that a general Act should be passed for the purpose of vesting, controlling, and managing such drill-sheds and the lands hereinbefore mentioned in a uniform manner, and declaring and defining the rights, powers, and duties of the authorities in whom such lands may be vested, and generally for bringing all lands used or that may hereafter be used for the purpose of erecting and maintaining drill-sheds for Volunteers or for Volunteer purposes under the provisions of this Act:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—

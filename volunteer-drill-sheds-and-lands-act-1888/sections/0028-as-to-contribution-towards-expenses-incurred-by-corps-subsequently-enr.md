@@ -1,0 +1,3 @@
+# Section 28: As to contribution towards expenses incurred by corps subsequently enrolled.
+
+Where a Volunteer corps is enrolled after Trustees have been constituted under this Act, and such Trustees have incurred liabilities in respect of the erection, repair, or maintenance of a drill-shed, or otherwise for Volunteer purposes, and which are or may be discharged by the Trustees out of funds to be contributed by the several Volunteer corps in the district, or part of a district for which such Trustees have been constituted, then and in any such case such first-mentioned Volunteer corps shall only be entitled to the use of the drill-shed upon becoming liable for such proportionate share of such liabilities as may be agreed upon between the several corps interested.

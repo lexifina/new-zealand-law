@@ -1,0 +1,3 @@
+# Section 9: In cases where trusts of land not sufficiently defined, Governor to determine.
+
+When any land has been or may hereafter be set apart, granted, or conveyed in trust for Volunteer purposes within the meaning of this Act, and there shall be any doubt as to the purposes for which such land has been so set apart, granted, or conveyed, the Governor in Council may from time to time define and determine what are the purposes for which such land is held, and may also declare that the same shall be held subject to the provisions of this Act or such of them as shall be applicable to the lands dealt with.

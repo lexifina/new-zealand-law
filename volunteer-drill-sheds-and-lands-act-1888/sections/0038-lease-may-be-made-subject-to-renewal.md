@@ -1,0 +1,3 @@
+# Section 38: Lease may be made subject to renewal.
+
+The Trustees may insert, in any lease or leases to be granted at any time or times hereafter in pursuance of this Act, a clause or clauses for the renewal of the same respectively, and may grant any such renewal or renewals in pursuance of such clause or clauses, and whether such leases shall be granted in pursuance of any agreements made by any original Trustees before the commencement of this Act or not, and the insertion of such clause or clauses, and the granting of such renewal or renewals, shall be deemed to be within the powers of the Trustees under this Act.

@@ -1,0 +1,7 @@
+# Section 43: On disbanding of corps, public land to revert to the Queen.
+
+In the event of the several corps of Volunteers to whom any land is granted failing to keep up the standard of efficiency of service, as the same may from time to time be prescribed by any Act or Regulations for the lime being in force affecting the Volunteer Forces of the colony, or of their services being discontinued, or of their being disbanded, then and in either of such cases the whole of the lands originally granted by the Crown to any Trustees or other body or persons for all or any of the purposes aforesaid, or which are or may be vested in Trustees under this Act, and the appurtenances, shall be vested in Her Majesty the Queen, and shall be and become part of the demesne lands of the Crown:
+
+Provided that in such event the rents and profits of all such lands shall still remain subject to the conditions of this Act as a security to the lender or lenders of any money that may have been borrowed prior to the commencement of this Act or under the authority of this Act.
+
+This section of this Act shall only extend and apply to land which may have been granted by the Crown to any Trustees or other body or persons without payment of purchase-money, and not to any case where lands have been purchased or otherwise acquired for valuable consideration by such Trustees, body, or persons, and whether before or after the commencement of this Act.

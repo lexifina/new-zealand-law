@@ -1,0 +1,5 @@
+# Section 8: Application of Act when land purchased by private contributions.
+
+When any estate or interest in land upon which a drill-shed is erected has been purchased or acquired by a Volunteer corps out of private funds, and no trusts have been declared concerning such land, or where trusts have been declared concerning the same by any deed or other instrument, the Governor in Council may, on the application of the corps to whom such land belongs, extend and apply the provisions of this Act thereto, and upon such Order in Council being made the trusts declared in any deed or instrument shall cease to be operative so far as the same are inconsistent with this Act, and the Trustee or Trustees shall be discharged from all future liability in respect of such trusts.
+
+A certificate, signed by the officer for the time being commanding such Volunteer corps, to the effect that the corps desires that this Act shall be applied to the land purchased or acquired as aforesaid, shall be conclusive evidence that such corps has made application accordingly.

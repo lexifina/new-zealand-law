@@ -1,0 +1,3 @@
+# Section 18: Registration of title by Trustees.
+
+Upon production to any District Land Registrar appointed for and acting in any district constituted under The Land Transfer Act, 1885, of any certificate or other instrument of title under that Act or any similar Act heretofore in force, together with a statutory declaration by any three of the Trustees appointed under this Act to the effect that the land mentioned or referred to in such certificate or instrument is held by or on behalf of such Trustees, such Registrar shall cause such land to be transferred to or vested in the Trustees in their corporate name.
