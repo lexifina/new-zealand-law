@@ -1,0 +1,5 @@
+# Section 9: Further power to make regulations as to matters affecting the public health.
+
+- **((1.))** In addition to the powers conferred on him by section thirteen of the principal Act, as amended by this Act, the Governor- General is hereby empowered to make regulations under that section for any matter affecting the public health in respect of which any local authority is, whether by the principal Act or any other Act, empowered to make by-laws.
+
+- **((2.))** Where any local authority has failed to make by-laws for any matter as aforesaid, or, having made such by-laws, has failed effectively to enforce them, and the Governor-General has made regulations under the authority conferred by this section in respect to such matter, such portion of the cost of the administration of those regulations as the Minister shall deem just and equitable shall be chargeable to the local authority, and may be recovered as a debt due to the Crown, or the amount thereof may be deducted from any subsidy or other moneys that may from time to time become payable to the local authority out of the Public Account.

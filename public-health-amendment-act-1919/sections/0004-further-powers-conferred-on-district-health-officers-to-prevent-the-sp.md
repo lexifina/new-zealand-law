@@ -1,0 +1,9 @@
+# Section 4: Further powers conferred on District Health Officers to prevent the spread of infectious diseases.
+
+- **((1.))** In addition to the powers conferred on him by section eighteen of the principal Act, the District Health Officer may from time to time, with the authority in writing of the Minister, exercise the following special powers for the purpose of preventing the outbreak or spread of any infectious disease in the district, that is to say:—
+
+  - **((a.))** He may, by order published in a newspaper circulating in the health district, require all theatres and other places of public amusement, all bars and private bars in premises licensed for the sale of liquor under the Licensing Act, 1908, all billiard-rooms, all churches, reading-rooms, and public halls, and all other premises where people are accustomed to assemble for any purpose within the district, or within any defined area thereof, or any of such premises as aforesaid, to be closed for admission to the public either until further order or for any fixed period, and either absolutely or subject to such Qualifications as he thinks fit; or
+
+  - **((b.))** He may, by order published in like manner, prohibit until further order or for any fixed period, and either absolutely or subject to such qualifications as he thinks fit, the congregation of people at any racecourse, recreation ground, or other place within the health district.
+
+- **((2.))** Every person who acts in contravention of any order of the District Health Officer under this section, or who counsels, procures, aids, or incites any person so to act in contravention of any such order, and every person who is on any premises contrary to the terms of any such order, shall be liable on summary conviction before a Stipendiary Magistrate to a fine of fifty pounds, or to imprisonment for a term of three months.
