@@ -1,0 +1,4 @@
+# Section 16: Governor may appoint Examiner of Titles to be Deputy to the District Land Registrar and *vice versa*.
+
+The Governor may appoint the Examiner of Titles in any district to be deputy to the District Land Registrar or the District Land Registrar to be deputy to the Examiner of Titles in case of the death illness or absence of either of such officers respectively and notwithstanding anything contained in the Act such deputy may alone exercise and perform as well the powers and duties which by the Act are to be exercised and performed by such officers separately as those which are to be exercised or performed by either of them in conjunction or concurrence with the other.
+The Governor in any such case may in his discretion make such further provision for the due exercise and performance of such duties and powers as to him shall seem fit.

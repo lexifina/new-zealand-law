@@ -1,0 +1,3 @@
+# Section 24: Boundaries of Southland District.
+
+The boundaries of the Land Registrar’s District of Southland shall be deemed to be and to have been on and from the twenty-eighth day of February one thousand eight hundred and seventy-one conterminous with the boundaries of the Deeds Registration District of Southland as such Deeds Registration District of Southland is defined in the First Schedule to a certain Proclamation bearing date the twenty-seventh day of February one thousand eight hundred and seventy-one published in the *New Zealand Gazette* of the second day of March one thousand eight hundred and seventy-one number fifteen.
