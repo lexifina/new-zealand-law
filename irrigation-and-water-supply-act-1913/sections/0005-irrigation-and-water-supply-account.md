@@ -1,0 +1,3 @@
+# Section 5: Irrigation and Water-supply Account.
+
+All moneys raised under the authority of this Act shall, as and when raised, be paid into the Public Works Fund to the credit of a separate account to be called The Irrigation and Water-supply Account, and shall from time to time, without further appropriation than this Act, be applied by the Minister of Public Works, as he thinks fit, towards the opening-up and development of land for settlement in arid country, and in particular in constructing, purchasing, or otherwise acquiring water-races, water-rights, and other works for irrigation and water-supply in connection with or in aid of the mining and agricultural industries, and in maintaining, carrying on, and utilizing such works.
