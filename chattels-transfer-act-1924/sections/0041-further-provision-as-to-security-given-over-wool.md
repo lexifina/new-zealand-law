@@ -1,0 +1,7 @@
+# Section 41: Further provision as to security given over wool.
+
+### 1922, No. 52, sec. 4 1923, No. 17, sec. 2
+
+- **((1.))** If under any instrument by way of security comprising sheep, whether such instrument has been executed before or after the commencement of this Act, the grantee thereof shall from time to time be entitled to require the grantor to execute and give to such grantee an instrument by way of security over the wool growing, or to grow, upon the sheep for the time being subject to such instrument, or be entitled to require the grantor to deliver to the grantee the wool shorn from such sheep in each year during the continuance of such instrument, then and in such case the grantee shall, during the subsistence of the registration of such first-mentioned instrument, be deemed, notwithstanding the provisions of section thirty-eight hereof, to possess a lien or security over each clip in the same degree and manner as if an instrument of security in respect of the wool had been actually executed by the grantor and registered under this Act, and such lien or security shall have the consequences mentioned in section thirty-nine hereof.
+
+- **((2.))** In every instrument by way of security comprising sheep, executed after the commencement of this Act, there shall be implied (unless such implication is expressly negatived) a covenant by the grantor to deliver to the grantee the wool shorn from such sheep in each year during the continuance of such instrument.
