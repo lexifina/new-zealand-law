@@ -1,0 +1,5 @@
+# Section 2: Special licenses may be issued in respect of fishing in part of Rotorua Acclimatization District.
+
+- **((1.))** The power to make regulations with respect to fishing for trout and perch conferred on the Governor-General in Council by sections eighty-three and ninety-four of the Fisheries Act, 1908, is hereby extended to enable him to make regulations providing for the issue of special licenses to fish for trout and perch in the rivers, streams, and lakes of the Rotorua Acclimatization District (other than those included in the Taupo waters as defined by section twenty-nine of the Native Land Amendment and Native Land Claims Adjustment Act, 1924), or in any one or more of such rivers, streams, and lakes, but in no other part of New Zealand, and prescribing fees to be paid in respect of such licenses.
+
+- **((2.))** While any such regulations are in force no license purporting to be available throughout New Zealand shall entitle the holder thereof to fish for trout or perch in any waters to which such regulations apply.
