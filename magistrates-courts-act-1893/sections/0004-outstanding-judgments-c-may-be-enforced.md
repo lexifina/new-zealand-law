@@ -1,0 +1,5 @@
+# Section 4: Outstanding judgments, &c., may be enforced.
+
+Any Magistrate appointed under this Act, exercising jurisdiction within any area comprised within the limits of a Resident Magistrate’s district heretofore existing, on receiving a copy of any judgment of such Resident Magistrate’s Court, whether in its ordinary, extended, special, or Native jurisdictions, certified under the hand of the Clerk of such Court, or the officer having custody of the records of such Court, in which such judgment shall have been given, and a certificate from the said Clerk or officer that the same or some part thereof has not been satisfied, may grant a warrant of distress, and order such proceedings therein to enforce satisfaction of such judgment, as if such judgment had been originally obtained in his own Court.
+
+Where, by any Act or enactment for the time being in force, any act, matter, or thing is required to be or may be performed, made, or done, or any power is required or may be exercised by a Resident Magistrate, such act, matter, or thing may be performed, and such power may be exercised, by a Magistrate appointed under this Act.

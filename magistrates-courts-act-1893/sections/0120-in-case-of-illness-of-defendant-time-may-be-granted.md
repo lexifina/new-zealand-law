@@ -1,0 +1,3 @@
+# Section 120: In case of illness of defendant time may be granted.
+
+If it shall at any time appear to the satisfaction of the Court, by the oath or declaration of any person or otherwise, that any defendant is unable from sickness or other cause to pay or discharge the debt or damages recovered against him, or any instalment thereof ordered to be paid, the Magistrate of the Court may in his discretion suspend any judgment, order, or execution for such time and on such terms as he shall think fit, and so from time to time until it shall appear by the like proof as aforesaid that such cause of inability has ceased.

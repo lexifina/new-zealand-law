@@ -1,0 +1,6 @@
+# Section 127: Court may order delivery of chattels to be made.
+
+Upon application of the plaintiff who has obtained a judgment for the recovery of specific goods, and damages for their detention, the Magistrate may grant a warrant to the bailiff requiring him to demand and seize the specific goods claimed, if they can be found by him, and to deliver them to the plaintiff.
+If the bailiff shall not find and seize the said goods, the Magistrate, if he shall see fit, on the application of the plaintiff, may order the immediate return thereof; and, if such order be not obeyed, by warrant may commit the defendant to some convenient prison, there to be imprisoned for any time not exceeding one month, unlesshe shall in the meantime cause the goods so detained to be returned to the plaintiff.
+
+And if such demand be refused, or such order be not obeyed, the Magistrate may at any time thereafter, on application of the plaintiff, grant a warrant of execution for the value of the goods, such value to be assessed in such manner as the Magistrate may direct, without prejudice to the plaintiff’s right to obtain execution, either before or after or concurrently therewith, for his costs of suit and the damages awarded for the detention of the goods.

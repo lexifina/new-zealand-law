@@ -1,0 +1,5 @@
+# Section 101: If defendant does not appear, Magistrate may determine case *ex parte*.
+
+If at the time and place of hearing, or at any continuation or adjournment of the Court or action, the defendant shall not appear, or sufficiently excuse his absence, or shall neglect to answer when called, the Court, upon due proof of the service of the summons, may proceed to the hearing of the case on the part of the plaintiff only, and the judgment thereupon shall be as valid as if both parties had attended, or may give judgment for the plaintiff without requiring him to give any evidence of his claim where such claim shall be for a liquidated demand.
+
+But the Court may in any such case, on the same or any subsequent day, on sufficient cause shown to it for that purpose, set aside any judgment so given in the absence of the defendant, and the execution thereupon, and may grant a new hearing of the action, upon such terms (if any) as to the payment of costs, giving security for or paying into Court debt and costs, or any part thereof, or upon such other terms as to giving notice or otherwise as it may think fit.

@@ -1,0 +1,3 @@
+# Section 179: Sub-tenant to give notice of action to his immediate landlord.
+
+Every sub-tenant on whom any summons for the recovery of a tenement shall be served, or to whose knowledge it shall come, shall forthwith give notice thereof to his immediate landlord, under penalty of forfeiting not exceeding three years’ rack-rent of the premises held by such sub-tenant to such landlord, to be recovered by action of debt in the Court from which such summons shall be issued; and such landlord, on the receipt of such notice, if not originally a defendant, may be added or substituted as a defendant to defend possession of the premises in question.

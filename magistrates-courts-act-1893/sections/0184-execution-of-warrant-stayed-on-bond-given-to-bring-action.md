@@ -1,0 +1,4 @@
+# Section 184: Execution of warrant stayed on bond given to bring action.
+
+In case any such tenant or occupier will become bound with two sureties as hereinafter provided, to be approved of by the Court, in such sum as to the Court shall seem reasonable (regard being had to the value of the premises and to the probable costs of an action), to sue the person to whom such warrant was granted with effect and without delay, and to pay all the costs of the proceedings in such action in case a verdict shall pass for the defendant, or the plaintiff shall discontinue or not prosecute his action, or become nonsuit therein, execution of the said warrant shall be stayed until judgment shall have been given in such action of trespass.
+And if upon the trial of such action a verdict shall pass for the plaintiff, such verdict and the judgment thereupon shall supersede the warrant so granted, and the plaintiff shall be entitled to his costs in his said action.
