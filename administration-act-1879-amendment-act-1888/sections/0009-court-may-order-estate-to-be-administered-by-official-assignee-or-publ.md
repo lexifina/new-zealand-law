@@ -1,0 +1,3 @@
+# Section 9: Court may order estate to be administered by Official Assignee or Public Trustee.
+
+The Court shall have power, if it be of opinion that any estate in respect of which any petition for an order for administration under this Act shall have been filed is likely to be better administered by the Official Assignee in Bankruptcy or by the Public Trustee or by some other person than by the executor or administrator, to order, by the original or any subsequent order, that the executor or administrator shall cease to administer the same, and that the same shall be administered by such Assignee or by the Public Trustee, or by such other person.

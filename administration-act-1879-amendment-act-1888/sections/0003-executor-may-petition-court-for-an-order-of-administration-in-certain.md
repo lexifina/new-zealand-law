@@ -1,0 +1,3 @@
+# Section 3: Executor may petition Court for an order of administration in certain cases.
+
+Where an executor or administrator shall have ascertained that the assets of the deceased available, or reasonably likely to be available, for payment of the debts of the deceased are not sufficient, or cannot be conveniently converted into money for the purpose of meeting the several claims thereon, he may in the prescribed manner petition the Court out of which administration has issued (hereinafter referred to as the Court) to have the estate of the deceased administered under the provisions of this Act.

@@ -1,0 +1,15 @@
+# Section 13: Special provisions as to administration of estates.
+
+With respect to every estate as to which an order for administration under this Act shall have been made the following special provisions shall apply:—
+
+- **((1.))** The appointee shall have the same authorities, powers, and functions as the Official Assignee has under the statutes and rules for the time being in force relating to bankruptcy with respect to the property of a person adjudged a bankrupt under those statutes.
+
+- **((2.))** In the administration of the property of the deceased debtor under an order of administration any claim by the executor or administrator of the deceased debtor in respect of the proper funeral and testamentary expenses incurred by him in and about the debtor’s estate, and in respect of any amount allowed by the Court to the appointee for his own expenses or allowances, shall be deemed a preferential debt under the order, and be payable in full, out of the debtor’s estate, in priority to all other debts.
+
+- **((3.))** If on the administration of the estate of a deceased debtor any surplus remains in the hands of the appointee, after payment in full of all the debts due from the debtor, together with the costs of the administration and any other moneys that would be payable in case of bankruptcy, such surplus shall be paid over or applied as may be approved by the Court, having regard to the interests of the persons entitled thereto.
+
+- **((4.))** Notice to the executor or administrator of a deceased debtor of the presentation by a creditor of a petition under this Act shall, in the event of an order for administration being made thereon, be deemed to be equivalent to notice of an act of bankruptcy, and after such notice no payment or transfer of property made by the executor or administrator, except in pursuance of such order, shall operate as a discharge to him.
+
+- **((5.))** Every conveyance, transfer, charge, settlement, bill of sale, payment, obligation, proceeding, act, and thing made, incurred, taken, done, or suffered by the deceased in his lifetime, and which would, if he had become bankrupt at the date of his death, have been fraudulent or void as against the Official Assignee or the creditors of the deceased, shall be liable to be treated as void or to be set aside by the appointee administering the estate under this Act, as if such deceased had been alive.
+
+- **((6.))** Notwithstanding anything in this Act contained, proceedings shall only be taken to avoid or set aside any voluntary settlement after leave of the Court shall be granted, and only to the extent and upon such terms and conditions as the Court shall direct, and the Court before granting such leave shall require the appointee to disclose the condition of the estate, and whether it is likely that sufficient shall be realized thereout to pay the creditors without recourse to the property included in any such voluntary settlement, and shall only grant such leave if it shall appear to the Court that the property therein or part thereof shall be required in order to enable full payment of the debts of the estate.

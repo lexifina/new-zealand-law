@@ -1,0 +1,3 @@
+# Section 8: When order may not be made.
+
+An order for administration under this Act shall not upon a creditor’s petition be made without the consent of the executor or administrator until the expiration of two months from the date of the grant of probate or letters of administration, unless the executor or administrator shall have filed a petition under this Act, and shall not have proceeded therewith, or unless the petitioner proves to the satisfaction of the Court that the debtor made some fraudulent preference, or committed an act of bankruptcy within three months prior to his decease, or that the executor or administrator has preferred or is about to prefer any creditor, or is not, in the opinion of the Court, properly administering the estate.

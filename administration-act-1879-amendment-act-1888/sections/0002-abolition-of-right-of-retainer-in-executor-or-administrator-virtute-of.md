@@ -1,0 +1,3 @@
+# Section 2: Abolition of right of retainer in executor or administrator, *virtute officii*.
+
+No person, being a creditor in his own right or as a trustee of any estate of which he may be executor or administrator, shall hereafter, by virtue of his office as such executor or administrator, have any right of retainer in priority to the other creditors of such estate in respect of any debt due to him; but every such executor or administrator shall rank with other creditors, but without prejudice to any preferential claim or security which as a creditor be might have been able to enforce if he had not been such executor or administrator.
