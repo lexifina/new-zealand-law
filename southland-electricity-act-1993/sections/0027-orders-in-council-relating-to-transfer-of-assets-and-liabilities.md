@@ -1,19 +1,19 @@
 # Section 27: Orders in Council relating to transfer of assets and liabilities
 
-- **((1))** For the purpose of facilitating the transfer of assets and liabilities to the company pursuant to this Act, the Governor-General may from time to time, by Order in Council, do any one or more of the following:
+- **(1)** For the purpose of facilitating the transfer of assets and liabilities to the company pursuant to this Act, the Governor-General may from time to time, by Order in Council, do any 1 or more of the following:
 
-  - **((a))** Vest in or impose on the company any asset or liability (other than land to which section 19(1) of this Act applies), or any class of any such asset or liability, that is to be transferred to the company:
+  - **(a)** vest in or impose on the company any asset or liability (other than land to which section 19(1) applies), or any class of any such asset or liability, that is to be transferred to the company:
 
-  - **((b))** Vest land in the company for the purposes of section 19(1) of this Act:
+  - **(b)** vest land in the company for the purposes of section 19(1):
 
-  - **((c))** Declare that a reference to the Crown or a Minister, officer, employee, department, or instrument of the Crown in any or all regulations, orders, notices, or documents shall be deemed to be or to include a reference to the company:
+  - **(c)** declare that a reference to the Crown or a Minister, officer, employee, department, or instrument of the Crown in any or all regulations, orders, notices, or documents shall be deemed to be or to include a reference to the company:
 
-  - **((d))** Declare that the company shall assume or continue to have the rights and obligations of the Crown or a Minister, officer, employee, department, or instrument of the Crown in respect of applications for rights, objections, or proceedings before any court, authority, or other person, being rights and obligations that the company has agreed to assume:
+  - **(d)** declare that the company shall assume or continue to have the rights and obligations of the Crown or a Minister, officer, employee, department, or instrument of the Crown in respect of applications for rights, objections, or proceedings before any court, authority, or other person, being rights and obligations that the company has agreed to assume:
 
-  - **((e))** Declare, in respect of any assets or liabilities transferred to the company pursuant to this Act, that the company shall be deemed to have specified rights or obligations in respect of those assets or liabilities, being rights or obligations that are required in respect of those assets or liabilities as a result of the change of ownership or responsibility from the Crown to the company:
+  - **(e)** declare, in respect of any assets or liabilities transferred to the company pursuant to this Act, that the company shall be deemed to have specified rights or obligations in respect of those assets or liabilities, being rights or obligations that are required in respect of those assets or liabilities as a result of the change of ownership or responsibility from the Crown to the company:
 
-  - **((f))** Declare that any Order in Council made under this section shall be deemed to be notice to all persons, and that specific notice need not be given to any authority or other person:
+  - **(f)** declare that any Order in Council made under this section shall be deemed to be notice to all persons, and that specific notice need not be given to any authority or other person:
 
-  - **((g))** Direct any authority or other person to register or record any such vesting or declaration.
+  - **(g)** direct any authority or other person to register or record any such vesting or declaration.
 
-- **((2))** Every Order in Council made under this section may be made on such terms and conditions as the Governor-General thinks fit, and shall have effect according to its tenor.
+- **(2)** Every Order in Council made under this section may be made on such terms and conditions as the Governor-General thinks fit, and shall have effect according to its tenor.

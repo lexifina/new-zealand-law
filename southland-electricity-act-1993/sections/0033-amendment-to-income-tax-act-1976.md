@@ -1,3 +1,7 @@
 # Section 33: Amendment to Income Tax Act 1976
 
-The Income Tax Act 1976 is hereby amended by omitting from the Fourteenth Schedule (as substituted by section 23(1) of the State Services Conditions of Employment Amendment Act 1987 and amended by section 36(1) of this Act) the item The Power Company Limited.
+*[repealed]*
+
+## History
+
+- Section 33: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
