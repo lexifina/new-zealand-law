@@ -1,0 +1,3 @@
+# Section 7: Disposal of proceedings for declaration or injunction
+
+Where proceedings are commenced for a declaration or injunction, or both, whether with or without a claim for other relief, and the exercise, refusal to exercise, or proposed or purported exercise of a statutory power is an issue in the proceedings, the Court on the application of any party to the proceedings may, if it considers it appropriate, direct that the proceedings be treated and disposed of, so far as they relate to that issue, as if they were an application for review.
