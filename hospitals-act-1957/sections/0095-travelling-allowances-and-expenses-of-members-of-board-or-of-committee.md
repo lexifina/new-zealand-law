@@ -1,0 +1,8 @@
+# Section 95: Travelling allowances and expenses of members of Board or of committees
+
+- **((1))** A Board may pay to the Chairman of the Board and to its members, and to the members of any committee of the Board, and in the case of the institutions referred to in the Fifth and Sixth Schedules to this Act, to the members of the local committees of management referred to in those Schedules (whether in the case of any committee they are members of the Board or not), travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+  Where, pursuant to a resolution of the Board in that behalf, any member of the Board or of any committee attends any conference or meeting as the representative of the Board, he shall be deemed for the purposes of section four of the said Act to be travelling in the service of the Board and to be transacting the business of the Board, and shall be entitled to receive payment of travelling allowances and expenses accordingly.
+
+- **((2))** The provisions of subsection one of this section shall extend, with the necessary modifications, to authorise the payment by any joint committee established under section fifty-six of this Act of travelling allowances and expenses to the members of that committee.
+
+- **((3))** The provisions of subsection one of this section shall extend, with the necessary modifications, to authorise the payment by a Board of travelling allowances and expenses to any member of a hospital committee established under section fifty-eight of this Act for a hospital committee area within the Board’s district.

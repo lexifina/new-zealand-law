@@ -1,0 +1,9 @@
+# Section 79: Cost of relief to injured persons to be a charge on damages
+
+- **((1))** Where any person is liable to any Board for the cost of any relief provided in respect of bodily injury suffered by himself or by any other person, and the first-mentioned person has a right to recover damages against any other person in respect of the injury, the amount of the first-mentioned person’s liability to the Board shall be a charge on all money that is or may become payable in respect of the right to recover damages.
+
+- **((2))** Every such charge as aforesaid shall be enforceable by way of an action by the Board in the same way as if the action were an action by or on behalf of the person liable to the Board claiming the amount of the liability as special damages; and in respect of any such action, and of the judgment given therein, the parties shall, to the extent of the charge, have the same rights and liabilities, and the Court shall have the same powers, as if the action were by or on behalf of the person liable to the Board.
+
+- **((3))** Such an action may be brought notwithstanding any judgment recovered by or on behalf of the person liable to the Board, and notwithstanding any payment made to that person or any other person except the Board in respect of the defendant’s liability, and notwithstanding any complete or partial discharge given by that person.
+
+- **((4))** Notwithstanding anything to the contrary in this section, any payment made or any complete or partial discharge given as aforesaid in respect of a claim for damages after the person injured has ceased to receive relief in respect of the injury, and after the cost of all such relief theretofore provided by any Board has been fully paid or satisfied, shall, to the extent of the payment or discharge, be a valid discharge to the person making the payment or receiving the discharge.

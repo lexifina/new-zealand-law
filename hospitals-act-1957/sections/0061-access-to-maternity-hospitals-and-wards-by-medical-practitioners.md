@@ -1,0 +1,3 @@
+# Section 61: Access to maternity hospitals and wards by medical practitioners
+
+Where any woman in any maternity hospital, maternity ward, or maternity annex under the control of a Board is entitled to select, with the concurrence of the Board under section ninety-five of the Social Security Act 1938, the medical practitioner by whom services are to be rendered in relation to any maternity benefits under that Act, the Board may, as a condition of its concurrence, require any such medical practitioner to enter into an agreement in terms approved by the Minister as to the conditions on which the medical practitioner is to be entitled to treat his patients in that hospital, ward, or annex.

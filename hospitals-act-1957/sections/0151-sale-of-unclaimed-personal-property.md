@@ -1,0 +1,11 @@
+# Section 151: Sale of unclaimed personal property
+
+- **((1))** If the owner of any personal property that has been left for not less than two years in the possession of any Board or of the Trustees of any separate institution is not known or cannot be found, or fails or refuses to claim that property within three months after being requested in writing by the Secretary to the Board or Trustees to do so, the Board or the Trustees may publicly notify by advertisement in a newspaper or newspapers circulating in the district that, unless in the meantime the personal property is claimed and any charges thereon are paid, it will be sold by public auction at a place and on a day to be named in the advertisement, being a day not earlier than one month after the date of the first publication of the advertisement.
+
+- **((2))** If the property is not claimed before the day named in the advertisement it may be sold in terms of the advertisement.
+
+- **((3))** The net proceeds of the sale shall be paid into and form part of the general funds of the Board or of the separate institution, as the case may require.
+
+- **((4))** Notwithstanding anything in subsection three of this section, any person who thereafter establishes the fact that at the time of the sale he had a lawful claim to any property so sold shall be entitled to recover from the Board or the Trustees, as the case may require, as a debt due to him, the amount so paid into the funds of the Board or of the separate institution in respect of the proceeds of the sale of that property:
+
+  Provided that where the property so sold belonged to any deceased person whose funeral expenses were paid by the Board or the Trustees, or for whose relief any amount is lawfully recoverable by the Board or the Trustees, the amount so paid in respect of those funeral expenses (except any part thereof that has been recovered by the Board or the Trustees otherwise than from the net proceeds of the sale), together with the amount (if any) lawfully recoverable for relief, shall be a first charge on those proceeds, and the person claiming under this subsection shall be entitled to recover only the balance, if any, after the satisfaction of that charge.

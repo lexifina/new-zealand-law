@@ -1,0 +1,7 @@
+# Section 27: Combined districts for purposes of representation
+
+- **((1))** Where by reason of the number of constituent districts in any hospital district, or by reason of the smallness of the population of any such constituent district, it is, in the opinion of the Governor-General in Council, impracticable or inexpedient to give full effect to the intent of section twenty-six of this Act, the Governor-General may from time to time, by Order in Council, combine into one or more combined districts any number of the constituent districts (whether of the same or of different kinds) in the hospital district for the purpose of the election of representatives on the Board of the hospital district.
+
+- **((2))** The Governor-General may from time to time by Order in Council prescribe the number of members to be elected in common as the representative or representatives of any combined district, having regard, in such manner as he thinks fit, to the relative populations of that district and of every other combined district or separate constituent district within the hospital district, and to such other considerations as he thinks necessary for ensuring the proper representation of all areas in the hospital district.
+
+- **((3))** The Governor-General may from time to time by Order in Council select and appoint one of the local authorities of the combined district to be the principal local authority of that combined district for the purposes of the conduct of elections within that district.
