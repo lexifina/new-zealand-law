@@ -1,0 +1,3 @@
+# Section II: Persons entitled to be admitted as Barristers and Solicitors.
+
+In addition to other persons entitled by any Act or Ordinance of (he Legislature of New Zealand, there may be enrolled in the Supreme Court to practice therein as Barristers, such persons as shall have been admitted as Barristers or Advocates in Great Britain or Ireland; and to practice therein as Solicitors, such persons as shall have been admitted as Solicitors, Attorneys, or Writers in one of the Courts of Westminster, Dublin, or Edinburgh, or Proctors in any Ecclesiastical Court in England, or shall have served such term of Clerkship with a Solicitor of the Court, not being less than 5 years, as shall be required by the general Rules thereof.
