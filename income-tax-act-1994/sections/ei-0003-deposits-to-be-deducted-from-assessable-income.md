@@ -1,0 +1,3 @@
+# Section EI 3: Deposits to be deducted from assessable income
+
+Where any taxpayer makes any payments by way of deposits under section EI 1 in respect of any accounting year in respect of the taxpayer’s farming, agriculture, or fishing business or in respect of the taxpayer’s assessable income from forestry, the Commissioner shall allow as a deduction in calculating the assessable income derived by the taxpayer from that business, or from forestry, in that year the aggregate amount of those payments or the amount of the taxpayer’s maximum deposit in respect of that accounting year, whichever amount is the smaller.

@@ -1,0 +1,7 @@
+# Section HK 3: Liability of principal not affected
+
+- **((1))** Nothing in this Act relating to an agent shall be so construed as to release the principal from liability to make returns and to be assessed and chargeable with tax.
+
+- **((2))** No assessment of the agent shall preclude an assessment of the principal for the same tax, nor shall an assessment of the principal preclude an assessment of the agent for the same tax, and the principal and agent shall be jointly and severally liable for all tax for which the agent is liable.
+
+- **((3))** When 2 or more persons are liable to be assessed as agents in respect of the same tax, they shall be jointly and severally liable for it.

@@ -1,0 +1,3 @@
+# Section FB 6: Films
+
+Where, in relation to any income year and to any taxpayer who is a film owner to whom section EO 3(2)﻿(b) applies, any film or the right in any film was purchased or otherwise acquired by the film owner together with other property and no separate price was allocated to that film or that right, the amount of the expenditure incurred by the film owner in the purchase or acquisition of that film or that right shall, for the purposes of section EO 3, be deemed to be so much of the cost of the purchase or other acquisition of that film or that right and that other property as the Commissioner determines.

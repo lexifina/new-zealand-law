@@ -1,0 +1,3 @@
+# Section HK 14: Rents, royalties, or interest derived by Maori Trustee and not distributed
+
+If and so far as the income derived by the Maori Trustee (being income that consists of rents, royalties, or interest and derived by the Maori Trustee in the Maori Trustee’s capacity as collecting and distribution agent for such income) is not also beneficiary income, the Maori Trustee shall be assessable and liable for income tax on that income as if the Maori Trustee were beneficially entitled to it, except that the Maori Trustee shall not be entitled to any rebate of income tax under any of sections KC 1 to KC 4 or to any deduction by way of special exemption.

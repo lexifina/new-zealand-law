@@ -1,0 +1,11 @@
+# Section CG 13: Controlled foreign companies in certain countries
+
+- **((1))** Notwithstanding any provision of the international tax rules, no person shall have any attributed foreign income or attributed foreign loss in respect of an income interest in a controlled foreign company and any accounting period where that controlled foreign company at all times in that accounting period is resident in a country or territory specified in Part A of Schedule 3, and that controlled foreign company has for the purposes of income tax in that country or territory calculated its income liable to income tax without applying any features of the taxation law of that country or territory specified in Part B of Schedule 3:
+
+  Provided that—
+
+  - **((a))** Notwithstanding section OE 2, a controlled foreign company shall not be treated as being resident in a country or territory specified in Part A of Schedule 3 unless that controlled foreign company is liable to income tax in that country or territory by reason of domicile, residence, place of incorporation or place of management in that country or territory; and
+
+  - **((b))** Nothing in this subsection shall prevent foreign investment fund income or foreign investment fund loss being attributed to a person under section CG 7(5).
+
+- **((2))** Where any person in any income year has an income interest in a controlled foreign company to which subsection (1) would apply were it not for that controlled foreign company applying, when calculating its income for the purposes of income tax in that country or territory specified in Part A of Schedule 3, any one or more of those features of the taxation law of that country or territory specified in Part B of Schedule 3, section CG 7(2) shall apply as if item b were the net income or loss of the controlled foreign company for that accounting period calculated in accordance with the taxation law of the country in which the controlled foreign company is resident (and excluding any allowance in that taxation law for carry forward of prior year tax losses) but adjusted to the figure that would have been arrived at had no benefit been derived from any such feature of the taxation law and converted into New Zealand currency at the average of the close of trading spot exchange rates for the 15th of each complete month falling within that period.

@@ -1,0 +1,5 @@
+# Section DJ 6: Patent expenses
+
+- **((1))** In calculating the assessable income derived by any taxpayer during any income year, the Commissioner may allow such deduction as the Commissioner thinks fit in respect of any expenditure incurred by the taxpayer during that year in connection with the grant, maintenance, or extension of a patent used by the taxpayer in the production of the taxpayer’s assessable income for that year.
+
+- **((2))** Where a patent has been granted in respect of any invention, the Commissioner, in calculating the assessable income derived during any income year by any taxpayer who has used the patent in the production of the taxpayer’s assessable income for that year and who, whether alone or in conjunction with any other person, actually devised the invention, may allow such deduction as the Commissioner thinks fit in respect of any expenditure incurred before 1 April 1993 by the taxpayer in connection with the devising of the invention (not being expenditure in respect of which, or of assets representing which, a deduction is otherwise allowable).

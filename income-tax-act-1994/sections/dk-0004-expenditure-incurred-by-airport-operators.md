@@ -1,0 +1,3 @@
+# Section DK 4: Expenditure incurred by airport operators
+
+Notwithstanding anything in this Act, in calculating the assessable income derived by an airport operator from any source no deduction shall be allowed in respect of any expenditure or loss, or of any provision that (under section OC 1(2)﻿(h)) is deemed to be expenditure or, as the case may be, a loss in the nature of interest, to the extent that that expenditure, loss, or provision is, in terms of the joint venture agreement that relates to the airport operator, a charge against any part of the joint income (of the parties to the joint venture agreement) that has been allocated to or, as the case may be, distributed to any of the parties.

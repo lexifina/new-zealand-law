@@ -1,0 +1,5 @@
+# Section EB 2: Apportionment of income received in anticipation
+
+- **((1))** When income is derived by any person in any year by way of fines, premiums, or payment for goodwill on the grant of a lease, or in any other like manner by way of anticipation, the Commissioner may, at the request of that person during the next succeeding year, apportion that income between the income year and any number of subsequent years not exceeding 5, and the part so apportioned to each of those years shall be deemed to have been derived in that year, and shall be assessable for income tax accordingly.
+
+- **((2))** Any such apportionment may be at any time cancelled by the Commissioner, and where it is cancelled the income so apportioned or the part of the income on which income tax has not yet been paid shall become assessable for income tax as if derived during the year preceding that in which the apportionment was so cancelled.

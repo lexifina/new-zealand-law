@@ -1,0 +1,3 @@
+# Section EJ 1: Spreading of income derived from sale or other disposition of timber
+
+Where a taxpayer derives assessable income in any income year under section CE 2 or section CJ 1 from the sale or other disposition of any timber or right to take timber, the Commissioner may, upon application made in writing by or on behalf of the taxpayer not later than 12 months after the end of that income year, apportion that assessable income between that income year and any number of preceding income years, not exceeding 3, and in every such case the amount of assessable income so apportioned to any income year shall be deemed to have been derived in that income year and not in any other income year, and shall be assessable for income tax accordingly.

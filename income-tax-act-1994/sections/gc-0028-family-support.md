@@ -1,0 +1,3 @@
+# Section GC 28: Family support
+
+Where the Commissioner is satisfied that arrangements have been made between a person and another person with a view to the affairs of those persons being so arranged or conducted that Part KD would, but for this section, have effect more favourably in relation to that person than would otherwise have been the case, the amount of any credit of tax to which that person is entitled under Part KD shall not exceed the amount of the credit of tax to which the person would, in the opinion of the Commissioner, have been entitled if those arrangements had not been made.

@@ -1,0 +1,3 @@
+# Section EZ 8: No first year depreciation allowance for previously exempt taxpayers
+
+No person or body specified in any of the sections of Part OC is eligible to be allowed a deduction on account of depreciation of any property under section 112 of the Income Tax Act 1976 (as applying before its repeal by section 27(b) of the Income Tax Amendment Act 1993), in respect of any income year, where the person or body was exempt from income tax at the time the property was acquired or, where appropriate in terms of that section 112, at the time the person or body entered into the relevant binding contract in respect of the property.

@@ -1,0 +1,3 @@
+# Section BB 10: Rebates to be deducted from income tax
+
+The amount of any rebate of income tax or of the aggregate of the rebates of income tax to which any taxpayer is entitled for any income year under any of the provisions of the sections of this Act referred to in section KB 1 shall be deducted from the total amount of income tax and New Zealand superannuitant surcharge that would have been payable by that taxpayer in respect of that income year if the section or sections authorising that rebate or those rebates had not been passed, and shall not exceed the amount of that tax and that surcharge.

@@ -1,0 +1,3 @@
+# Section FF 17: Pensions
+
+For the purposes of section DF 4, where any part of the pension otherwise payable by an employer to a former employee is paid by the employer to any person other than the employee in accordance with an agreement made between the former employee and that other person under section 21 of the Matrimonial Property Act 1976 or in compliance with an order of the Court made under section 25 of that Act, section DF 4(1) shall apply in the same manner and to the same extent to the amount of the part so paid as it would have applied if that amount had been, or formed part of, an amount paid by way of a pension to that former employee.
