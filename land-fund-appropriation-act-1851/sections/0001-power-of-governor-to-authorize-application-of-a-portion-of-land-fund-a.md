@@ -1,0 +1,4 @@
+# Section 1: Power of Governor to authorize application of a portion of land fund at the instance of Corporation.
+
+In case any such hundred or any part of such hundred shall fall within the limits of any such municipal district as aforesaid, it shall be lawful for His Excellency the Governor at his discretion to authorize the application of the whole or a part of such one-third as aforesaid of the gross proceeds of the sale of Crown lands which may be effected during the then current year within the limits of such hundred or part of such hundred, as the case may be, towards such purposes as shall be signified to him by or on behalf of the Corporation of such municipal district:
+Provided always that not less than one-half of the sum so authorized to be applied as aforesaid be expended by such Corporation within the limits of the hundred within which such sum shall have arisen.
