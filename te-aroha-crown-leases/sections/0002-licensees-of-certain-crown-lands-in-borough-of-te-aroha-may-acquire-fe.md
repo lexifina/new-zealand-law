@@ -1,0 +1,3 @@
+# Section 2: Licensees of certain Crown lands in Borough of Te Aroha may acquire fee-simple.
+
+The owner of the license of any residence-site or of any business-site in the Borough of Te Aroha heretofore granted under the Mining Act, 1908, or any former Mining Act, may at any time during the currency of the license, with the approval of the Warden of the district and of the Auckland Land Board, acquire the fee-simple of the land comprised in his license in the manner prescribed by Part II of the Land Laws Amendment Act, 1912, save that the price shall be ascertained in the manner provided in the next succeeding section.
