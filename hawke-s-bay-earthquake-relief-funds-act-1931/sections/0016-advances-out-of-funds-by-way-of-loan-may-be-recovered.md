@@ -1,0 +1,4 @@
+# Section 16: Advances out of funds by way of loan may be recovered
+
+Where any moneys have, whether before or after the passing of this Act, been advanced out of an Earthquake Relief Fund by the Committee, or by the trustees of any such fund, on terms requiring the repayment of such moneys with or without interest, such moneys and the interest thereon (if any) shall be recoverable in accordance with the terms of the agreement, at the suit of the Committee in the case of a fund vested in or controlled by the Committee at the date when the action is brought, and in any other case at the suit of the trustees.
+All moneys recovered under this section at the suit of the Committee shall be paid to the Public Trustee, on behalf of the Committee, and the receipt of the Public Trustee shall be a sufficient discharge therefor.
