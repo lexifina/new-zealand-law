@@ -1,0 +1,39 @@
+# Section 17: Right of lessee to elect to have compensation determined by Land Valuation Tribunal
+
+- **((1))** The chief executive of Te Puni Kokiri must, after the commencement of this Act, give to each lessee to whom this Act applies a notice specifying both—
+
+  - **((a))** The amount of compensation payable to the lessee under section 16; and
+
+  - **((b))** The amount of the solatium payment payable to the lessee under section 26.
+
+- **((2))** The notice must state that the lessee may elect either—
+
+  - **((a))** To accept both of the amounts specified in the notice; or
+
+  - **((b))** To have the lessee’s compensation determined by the Land Valuation Tribunal in accordance with section 18.
+
+- **((3))** The notice under subsection (1) must,—
+
+  - **((a))** In the case of a lease to which this Act applies on the commencement of this Act, be given to the lessee not later than 2 March 1998; and
+
+  - **((b))** In any case where a lease becomes, after the commencement of this Act, a lease to which this Act applies, be given to the lessee not later than 2 months after the date on which that lease becomes a lease to which this Act applies.
+
+- **((4))** The lessee may, within 3 months after being given a notice under subsection (1), elect either—
+
+  - **((a))** To inform the chief executive, by notice in writing signed by the lessee, that the lessee will accept both of the amounts specified in the notice; or
+
+  - **((b))** To file in the appropriate office of the District Court, in accordance with section 21 of the Land Valuation Proceedings Act 1948, an application to have the lessee’s compensation determined by the Land Valuation Tribunal in accordance with section 18.
+
+- **((5))** Where the lessee files an application under subsection (4)﻿(b), the lessee must, within 3 working days after the day on which that notice is filed, give a copy of that application to the chief executive of Te Puni Kokiri, who is to be a party to the proceedings before the Land Valuation Tribunal.
+
+- **((6))** Where the lessee files an application under subsection (4)﻿(b), the lessee is not entitled, in respect of the lease to which the application relates, to compensation under section 16 or a solatium payment under section 26.
+
+- **((7))** Where the chief executive of Te Puni Kokiri receives from the lessee a notice under subsection (4)﻿(a), that chief executive must, within 3 months after the day on which he or she receives that notice, pay to the lessee the amounts specified in the notice given to the lessee under subsection (1).
+
+- **((8))** Where the lessee does not, within the period allowed by subsection (4), take either of the steps permitted by that subsection, the lessee is deemed to have given to the chief executive on the last day of that period a notice under subsection (4)﻿(a).
+
+- **((9))** In this section,—
+
+  “Land Valuation Tribunal” has the meaning given to it by section 2 of the Land Valuation Proceedings Act 1948:
+
+  “Lessee” has the meaning given to it by section 16(4).
