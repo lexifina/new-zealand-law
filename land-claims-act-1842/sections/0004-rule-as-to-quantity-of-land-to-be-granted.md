@@ -1,0 +1,4 @@
+# Section 4: Rule as to quantity of land to be granted.
+
+Whenever it shall be reported by any Commissioner or Commissioners of Land Claims that any person, whether he shall be a natural born subject or a citizen or subject of any foreign state, is entitled under the provisions of the said Ordinance to a grant of land in respect of his alleged purchase, such person shall, on the report being confirmed by His Excellency the Governor, be entitled to a grant from the Crown, out of the land validly sold to such person, of four times as many acres as he shall be found to have expended pounds sterling in manner and for the purposes hereinbefore mentioned:
+Provided always that when goods shall have been given to the Natives in barter for land, the value of the goods so given shall be estimated at three times their selling price in Sydney at the time.
