@@ -1,0 +1,3 @@
+# Section 1: Short Tide
+
+This Act may be cited as the Agricultural Compounds and Veterinary Medicines Amendment Act 1999, and is part of the Agricultural Compounds and Veterinary Medicines Act 1997 (the principal Act).
