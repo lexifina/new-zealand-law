@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part I: Waterfront Industry Restructuring Authority
+### Part 1: Waterfront Industry Restructuring Authority
 
 - [Section 4: Establishment of Authority](sections/0004-establishment-of-authority.md)
 - [Section 5: Functions of Authority](sections/0005-functions-of-authority.md)
@@ -23,7 +23,7 @@
 - [Section 14: Further provisions applying in respect of Authority](sections/0014-further-provisions-applying-in-respect-of-authority.md)
 - [Section 15: Annual report](sections/0015-annual-report.md)
 
-### Part II: Provision of Assistance by Authority
+### Part 2: Provision of assistance by Authority
 
 - [Section 16: Extent of assistance to be provided by Authority](sections/0016-extent-of-assistance-to-be-provided-by-authority.md)
 - [Section 17: Applications for assistance](sections/0017-applications-for-assistance.md)
@@ -31,10 +31,10 @@
 - [Section 19: Payment of assistance](sections/0019-payment-of-assistance.md)
 - [Section 20: Assessable income](sections/0020-assessable-income.md)
 
-### Part III: Levies
+### Part 3: Levies
 
 
-*Levy on Port Company Shares and Levy on Port Related Commercial Undertakings*
+*Levy on port company shares and levy on port related commercial undertakings*
 
 - [Section 21: Levy on port company shares held by local authorities](sections/0021-levy-on-port-company-shares-held-by-local-authorities.md)
 - [Section 22: Statement of value of port company shares](sections/0022-statement-of-value-of-port-company-shares.md)
@@ -49,7 +49,7 @@
 - [Section 31: Liability for levy payments where shares or undertaking transferred](sections/0031-liability-for-levy-payments-where-shares-or-undertaking-transferred.md)
 - [Section 32: Levies not to be deductible for purposes of Income Tax Act 1976](sections/0032-levies-not-to-be-deductible-for-purposes-of-income-tax-act-1976.md)
 
-*Levy on Harbour Board Land*
+*Levy on harbour board land*
 
 - [Section 33: Levy on harbour board land](sections/0033-levy-on-harbour-board-land.md)
 - [Section 34: Initial statement of anticipated net income from harbour board land](sections/0034-initial-statement-of-anticipated-net-income-from-harbour-board-land.md)
@@ -59,7 +59,7 @@
 - [Section 38: Notice of determination in relation to levy](sections/0038-notice-of-determination-in-relation-to-levy.md)
 - [Section 39: Assessable income for purposes of Income Tax Act 1976](sections/0039-assessable-income-for-purposes-of-income-tax-act-1976.md)
 
-### Part IV: Miscellaneous Provisions
+### Part 4: Miscellaneous provisions
 
 - [Section 40: No challenge on ground that levy and expenditure not related](sections/0040-no-challenge-on-ground-that-levy-and-expenditure-not-related.md)
 - [Section 41: Application of levies and other income](sections/0041-application-of-levies-and-other-income.md)
@@ -76,5 +76,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Local Government Reorganisation Orders in Council](schedules/0001-local-government-reorganisation-orders-in-council.md)
-- [SECOND SCHEDULE: Provisions Relating to Waterfront Industry Restructuring Authority](schedules/0002-provisions-relating-to-waterfront-industry-restructuring-authority/index.md)
+- [Schedule 1: Local government reorganisation Orders in Council](schedules/0001-local-government-reorganisation-orders-in-council.md)
+- [Schedule 2: Provisions relating to Waterfront Industry Restructuring Authority](schedules/0002-provisions-relating-to-waterfront-industry-restructuring-authority.md)
