@@ -1,0 +1,14 @@
+# Section 39: Compensation for lands taken by Johnsonville Town Board.
+
+Whereas Lots 7, 8, 9, 10, 11, 12, 22, and 25, Section 8, Porirua District, were, by Order in Council dated the third day of April, nineteen hundred and six, taken under the provisions of the Public Works Act, 1905, and vested in the Johnsonville Town Board for the purpose of pleasure-grounds, and, on the sitting of the Compensation Court set up for the purpose of ascertaining the compensation payable in respect thereof, the sum of four thousand pounds was duly awarded by the said Court to the Native owners of the said lands:
+And whereas it is desirable to make provision for the payment by the said Board of the said compensation:
+Be it therefore enacted as follows:—
+
+- **((a.))** The said Board, in satisfaction of the said award, may forthwith pay to the Public Trustee the sum of one thousand pounds, and issue debentures to the Public Trustee for the sum of three thousand pounds, with interest thereon from the thirtieth day of November, nineteen hundred and seven, at the rate of five per centum per annum.
+  Such debentures when issued shall be deemed to have been duly and lawfully issued under the provisions of the Local Bodies’ Loans Act, 1901, and all the provisions of that Act shall be deemed to have been duly complied with.
+  The debentures shall be in the form, as near as may be, provided by the said Act, and shall be payable within ten years from the issue thereof, and shall bear interest at the rate of five per centum per annum (payable half-yearly), and shall be charged within the meaning of section fifteen of such last-mentioned Act on the said land, or on so much thereof as for the time being is unsold.
+  The Board may levy a special rate for the purpose of providing for the payment of the said debentures and interest, but shall not be required to do so unless and until it makes default in the payment of the principal or interest moneys thereby made payable.
+
+- **((b.))** The said Town Board may subdivide and sell for an estate in fee-simple such portions of the said land as the said Board may deem necessary, and dedicate, form, and construct roads thereout, and deduct from the moneys received from such sale the costs of so subdividing and the construction of the said streets and roads and the expenses of sale, and pay any balance in the hands of the said Board to the Public Trustee in or towards the redemption of any debentures issued under the authority hereof.
+
+- **((c.))** The said Town Board may lease any part of the said land under and subject to the provisions of sections one hundred and ninety-one to one hundred and ninety-four of the Municipal Corporations Act, 1900, and the said Board shall have all the powers of a Borough Council acting under the said sections.

@@ -1,0 +1,4 @@
+# Section 33: Kopuatarakihi Nos. 2b and 2c.
+
+To give effect to the recommendation of the Native Affairs Committee of the House of Representatives on the Petition No. 828/1907 of Hone Paerata and others, praying for rectification of error in the partition orders of Kopuatarakihi Nos. 2b and 2c Blocks, it is hereby enacted that the Chief Judge may empower and direct a Judge to inquire into the allegations of the said petition, and report to the Chief Judge thereupon.
+Upon such report the Chief Judge may, if he deem fit, amend the said partition orders and all subsequent proceedings, and may amend or cancel the order of incorporation made in respect of Kopuatarakihi No. 2c Block, and direct that the same be made in respect of Kopuatarakihi No. 2b Block, and whenever required so to do by the Chief Judge the District Land Registrar shall amend the title of the said blocks accordingly.

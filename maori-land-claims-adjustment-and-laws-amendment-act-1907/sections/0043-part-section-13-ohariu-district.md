@@ -1,0 +1,5 @@
+# Section 43: Part Section 13, Ohariu District.
+
+- **((1.))** Notwithstanding anything in any Act now in force to the contrary, the Public Trustee shall, subject to any existing liens charges, or incumbrances, transfer to the Native beneficiaries as ascertained by the Native Land Court the Native reserve being the ungranted portions of Section No. 13 on the plan of the Ohariu District, containing forty-seven acres two roods thirty-three perches, more or less, now vested in the Public Trustee by virtue of section two of the Native Reserves Act Amendment Act, 1896; and the said Native beneficiaries shall thereafter hold the land as an estate of inheritance in fee-simple as Maori land as defined by the Maori Lands Administration Act, 1900, owned by more than two owners at the time of the coming into operation of that Act, but free from the restriction imposed by section one hundred and seventeen of the Native Land Court Act, 1894.
+
+- **((2.))** Any alienation of such land by way of sale shall, prior to confirmation, be approved by the Public Trustee.

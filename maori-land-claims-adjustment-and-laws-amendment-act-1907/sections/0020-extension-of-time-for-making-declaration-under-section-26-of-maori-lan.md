@@ -1,0 +1,5 @@
+# Section 20: Extension of time for making declaration under section 26 of Maori Lands Administration Act, 1900.
+
+- **((1.))** Where on or before the passing of this Act any applicant for approval of a lease has made and deposited with the Board a declaration in accordance with the provisions of section twenty-six of the Maori Lands Administration Act, 1900, but of subsequent date to the execution of the lease, he may, upon making a declaration as required by the law in force at the date of the execution of the lease, apply to the Board for approval of his lease within two months of the passing of this Act, and the Board may deal with such application.
+
+- **((2.))** Such lease, if approved of by the Board, shall be postponed and subject to all estates, rights, or interests in or to the lands comprised in such lease (whether the same are complete or may thereafter be completed under the provisions of this or any Act passed during this or any prior session of Parliament) which, or the right to apply to complete which, may prior to the approval of such lease by the Board have been acquired by the Crown or any person.
