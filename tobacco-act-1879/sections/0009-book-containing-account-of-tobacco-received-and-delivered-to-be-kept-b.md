@@ -1,0 +1,3 @@
+# Section 9: Book containing account of tobacco received and delivered to be kept by manufacturer.
+
+Every person licensed under this Act shall keep a book or books, in such form as may be prescribed or approved of by the Commissioner, in which such licensee shall enter or cause to be entered day by day a true account of the weight or quantity of all tobacco received into his bonded tobacco manufactory, and of all materials for sweetening or flavouring such tobacco, and the particulars and weight of all manufactured tobacco delivered out of such manufactory, and such book shall be accessible at all times to any Officer of Customs.

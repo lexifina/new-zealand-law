@@ -1,0 +1,5 @@
+# Section 23: Persons having unstamped tobacco in their possession liable to penalty.
+
+### Evading tobacco duty. Penalty treble value, or £100.
+
+Every person who, after the first day of January, one thousand eight hundred and eighty, shall sell or offer for sale, or have in his possession, any package of manufactured tobacco which has not been stamped or marked as required by this Act, or who shall knowingly acquire possession of, or harbour, keep, or conceal, or be in any way knowingly concerned in carrying, removing, depositing, concealing, or in any way dealing with any manufactured tobacco with intent to defraud Her Majesty of any duties due thereon, shall, for each such offence, forfeit either treble the value of such tobacco, including the duty payable thereon, or one hundred pounds, at the election of the Commissioner; and the offender may be detained and dealt with in the manner provided by the said Act in respect of persons detained for offences against Acts relating to the Customs.

@@ -1,0 +1,3 @@
+# Section 21: All packages of imported tobacco to be stamped at port of importation, and all packages of tobacco manufactured in colony to be stamped before or on being warehoused.
+
+Every package of tobacco imported into New Zealand, and every package, box, case, jar, canister, or parcel of tobacco manufactured in the colony, shall, before being delivered from any place appointed for the examination of goods or from any bonded warehouse, and after the duty has been paid thereon, be stamped or marked by an officer of Customs or other person appointed for the purpose, in such manner and under such regulations, as the Commissioner may make from time to time.

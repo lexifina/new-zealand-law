@@ -1,0 +1,3 @@
+# Section 17: Tobacco grown in New Zealand when removed from place where grown to be carried directly to tobacco manufactory or to Customs bonded warehouse.
+
+All tobacco grown in the colony and prepared for sale shall, when it passes out of the possession of the occupant of the place or premises upon which it is grown, be carried by the shortest or usual route directly to and deposited, either in a licensed bonded tobacco manufactory, and entered in the stock-book of the manufacturer, or in a Customs bonded warehouse, where it shall be duly warehoused in the same manner and under the same conditions as are provided by the said Act with respect to imported tobacco.

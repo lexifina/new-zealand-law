@@ -1,0 +1,3 @@
+# Section 18: If raw or leaf tobacco found in possession of person other than licensed tobacco manufacturer may be seized.
+
+All raw tobacco grown in the colony, not warehoused or deposited as herein required, and removed from the place or premises whereon it was grown, and in the possession of any person other than a licensed tobacco manufacturer, except only for the purpose of carrying or conveying it directly to some licensed bonded tobacco manufactory or to a Customs bonded warehouse, the proof whereof shall lie on the person having possession thereof, shall be seized, and shall be and remain forfeited to the Crown.
