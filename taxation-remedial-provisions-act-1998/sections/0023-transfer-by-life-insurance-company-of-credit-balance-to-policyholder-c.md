@@ -1,5 +1,7 @@
 # Section 23: Transfer by life insurance company of credit balance to policyholder credit account
 
-- **((1))** In section MG 7(1), after policyholder credit account company, but not a conduit tax relief company is inserted.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1998–99 and subsequent imputation years.
+## History
+
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

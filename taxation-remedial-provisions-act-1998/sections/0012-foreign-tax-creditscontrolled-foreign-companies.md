@@ -1,7 +1,7 @@
 # Section 12: Foreign tax credits—controlled foreign companies
 
-- **((1))** In section LC 4(4)﻿(a), after paid or was payable, is inserted , determined as if the amount of any rebate under section KH 1 were nil.
+*[repealed]*
 
-- **((2))** In section LC 4(4)﻿(b), after paid or was payable, is inserted , determined as if the amount of any rebate under section KH 1 were nil.
+## History
 
-- **((3))** Subsections (1) and (2) apply to tax on taxable income derived in the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,19 +1,7 @@
 # Section 30: Non-resident withholding tax imposed
 
-- **((1))** Section NG 2(1)﻿(a) is replaced by:
+*[repealed]*
 
-  - **(“(a))** At the rate of 30% on non-resident withholding income that is dividends, but not to the extent that those dividends are—
+## History
 
-    - **(“(i))** Investment society dividends; or
-
-    - **(“(ii))** Supplementary dividends payable as a result of Part LE; or
-
-    - **(“(iii))** Conduit tax relief additional dividends payable as a result of Part LG; or
-
-    - **(“(iv))** Fully imputed; or
-
-    - **(“(v))** Fully dividend withholding payment credited; or
-
-    - **(“(vi))** Fully conduit tax relief credited:”.
-
-- **((2))** Subsections (1) and (2) apply to dividends paid on or after 1 April 1998.
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,9 +1,7 @@
 # Section 36: Schedule replaced
 
-- **((1))** Schedule 13 of the Income Tax Act 1994, as replaced by section 35 of this Act, is replaced by the new Schedule 13 set out in Schedule 2 of this Act.
+*[repealed]*
 
-- **((2))** Section 62 of the Taxation (Remedial Provisions) Act 1997 is repealed.
+## History
 
-- **((3))** Subsection (1) applies to the 1998–99 and subsequent income years.
-
-- **((4))** Subsection (2) is deemed to apply on 23 September 1997.
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,11 +1,7 @@
-# Section 3: Non-profit bodies’ and charities’ exempt income
+# Section 3: Non-profit bodies' and charities' exempt income
 
-- **((1))** After section CB 4(2), the following is inserted:
+*[repealed]*
 
-  - **(“(3))** The income exemptions under sections CB 4(1)﻿(c), (e), and (j) do not apply to—
+## History
 
-    - **(“(a))** A local authority trading enterprise; or
-
-    - **(“(b))** A local authority in respect of income derived from a local authority trading enterprise.”.
-
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

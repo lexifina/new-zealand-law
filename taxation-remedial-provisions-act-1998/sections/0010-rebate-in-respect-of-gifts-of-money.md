@@ -1,7 +1,7 @@
 # Section 10: Rebate in respect of gifts of money
 
-- **((1))** After section KC 5(1)﻿(br), the following is added:
+*[repealed]*
 
-  - **(“(bs))** New Zealand Viet Nam Health Trust.”.
+## History
 
-- **((2))** Subsection (1) applies with respect to the tax on taxable income for the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

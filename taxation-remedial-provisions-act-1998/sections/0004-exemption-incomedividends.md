@@ -1,9 +1,7 @@
 # Section 4: Exemption income—dividends
 
-- **((1))** After section CB 10(3), the following is added:
+*[repealed]*
 
-  - **(“(4))** If a conduit tax relief holding company derives a dividend with a conduit tax relief credit attached, the dividend is exempt income to the extent it is fully conduit tax relief credited.
+## History
 
-  - **(“(5))** If a conduit tax relief holding company derives a conduit tax relief additional dividend, the conduit tax relief additional dividend is exempt income.”.
-
-- **((2))** Subsection (1) applies to dividends paid on or after 1 April 1998.
+- Part 1 (sections 2 to 37): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
