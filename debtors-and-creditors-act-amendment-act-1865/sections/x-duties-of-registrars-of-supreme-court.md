@@ -1,0 +1,3 @@
+# Section X: Duties of Registrars of Supreme Court.
+
+It shall be the duty of every Registrar of the Supreme Court immediately upon every sequestration or order upon petition under the said Act forthwith to furnish or cause to be furnished to the Inspector in Bankruptcy for the Colony or the district as the case may be full particulars relating to such sequestration or order and the estate to which the same relates and from time to time as occasion shall require to furnish like particulars to such inspector so as to supply such inspector with full information of all matters and things whatever relating to such estate.

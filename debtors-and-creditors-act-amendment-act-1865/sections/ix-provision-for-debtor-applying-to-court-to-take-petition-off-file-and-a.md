@@ -1,0 +1,5 @@
+# Section IX: Provision for debtor applying to Court to take petition off file and annul proceedings.
+
+### Effect of order to annul.
+
+In the case of a creditor’s petition the debtor may within forty days after notice of the petition filed give seven clear days’ notice to the petitioning creditor of his intention specifying the grounds of his intended application in such notice to apply on a certain day and may on such day apply accordingly to the said Court or a Judge thereof to take the petition off the file and to annul all proceedings under the same and the Court or Judge may upon hearing the debtor and petitioning creditor if the Court or Judge shall think fit order the petition to be taken off the file and the proceedings to be annulled accordingly And the effect of such order shall be to annul such proceedings accordingly And such order shall have the effect of re-vesting all real and personal estate including such choses in action as aforesaid in the debtor as effectually as if no petition had been filed but without prejudice to any acts transactions matters or things done meantime in pursuance of such petition or any order or proceedings thereupon.

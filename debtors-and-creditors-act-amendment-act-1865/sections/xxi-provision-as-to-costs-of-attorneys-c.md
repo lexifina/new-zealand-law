@@ -1,0 +1,3 @@
+# Section XXI: Provision as to costs of attorneys &c.
+
+Provided nevertheless that it shall be the duty of the sequestrator or trustee out of any moneys recovered or received by any such attorney solicitor agent or other person as aforesaid in the first instance to pay and satisfy all costs charges and expenses reasonably incurred by such attorney solicitor agent or other person in and about the recovery and receipt of such moneys or what would be properly payable to such attorney solicitor or agent thereout such costs charges and expenses to be first either approved by the inspector or taxed by the proper taxing officer of the Supreme Court.

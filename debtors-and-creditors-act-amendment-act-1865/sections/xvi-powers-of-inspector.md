@@ -1,0 +1,3 @@
+# Section XVI: Powers of inspector.
+
+The inspector shall have power either on the application of one or more of the creditors or of his own motion to require the production by the debtor or by the sequestrator or trustee of all books accounts vouchers and documents whatever which he may think necessary or proper and to direct that a meeting of creditors shall be called or of his own authority to call such meeting to take any measures into consideration that he may think necessary or proper for the preservation or management of the estate or for the more speedy realizing and dividing of the funds or the winding up of the estate.

@@ -1,0 +1,3 @@
+# Section XIV: Sequestrators and trustees. Trustees within meaning of Act cited.
+
+Every sequestrator and trustee shall be deemed to be a trustee within the meaning of The Fraudulent Trustees Act 1860 and if any sequestrator or trustee shall for the space of one week after requisition in writing by the inspector fail to pay any moneys which may have come to his hands in manner required by this Act he shall be deemed to have appropriated the same to his own use with intent to defraud and shall be guilty of a misdemeanor and shall be liable to such punishment as may by The Fraudulent Trustees Act 1860 be inflicted on a person found guilty of a misdemeanor under the said mentioned Act.

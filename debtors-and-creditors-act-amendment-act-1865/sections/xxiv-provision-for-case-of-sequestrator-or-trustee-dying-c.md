@@ -1,0 +1,3 @@
+# Section XXIV: Provision for case of sequestrator or trustee dying &c.
+
+In the case of any sequestrator or trustee dying or desiring to be discharged from his trust or refusing or neglecting or becoming incapable to act or if he shall be dismissed from his office the Court shall have power at any time and from time to time to appoint some other person in his place and the effect of every such appointment shall be to vest the real and personal estate of the debtor including such choses in action as aforesaid in such newly appointed person with all powers and as effectually as the same were before vested in the sequestrator or trustee so dying desiring to be discharged refusing or neglecting as aforesaid or being dismissed as aforesaid and so on *toties quoties*.

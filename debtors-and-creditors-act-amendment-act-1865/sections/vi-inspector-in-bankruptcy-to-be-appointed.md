@@ -1,0 +1,3 @@
+# Section VI: Inspector in bankruptcy to be appointed
+
+It shall be lawful for the Governor from time to time to appoint a person or several persons to be an inspector or inspectors in bankruptcy either for the whole Colony or for any district or districts or part or parts thereof and the Governor may from time to time remove any such inspector and every inspector shall be subject to such rules and regulations for the conduct of the business of his office as the Governor in Council shall from time to time direct The Governor may fix such salaries as may be necessary to be paid to any inspector under this Act and such salaries so fixed shall be payable out of the funds to be provided under the twenty-eighth section of this Act.
