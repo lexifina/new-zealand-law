@@ -1,0 +1,33 @@
+# Section 82: Grounds on which Tribunal may make order
+
+- **((1))** The Tribunal may make an order under section 83 in respect of a registered social worker if, after conducting a hearing on a charge laid against the social worker, it is satisfied that the social worker—
+
+  - **((a))** has been guilty of professional misconduct; or
+
+  - **((b))** has been guilty of conduct that—
+
+    - **((i))** is unbecoming of a social worker; and
+
+    - **((ii))** reflects adversely on the social worker’s fitness to practise as a social worker; or
+
+  - **((c))** has been convicted by a court (in New Zealand or elsewhere) of an offence that—
+
+    - **((i))** is punishable by imprisonment for a term of 3 months or longer; and
+
+    - **((ii))** was committed in circumstances that reflect adversely on the social worker’s fitness to practise as a social worker; or
+
+  - **((d))** has failed to comply with restrictions on his or her registration, or restrictions stated under section 77(1)﻿(b).
+
+- **((2))** A registered social worker is guilty of professional misconduct if he or she—
+
+  - **((a))** breaches the code of conduct; or
+
+  - **((b))** while employed or engaged as a social worker, claims or holds himself or herself out to be registered while not holding a current practising certificate.
+
+- **((3))** The Tribunal must not make an order under section 83 in respect of an offence for which a registered social worker was convicted if, when the Board decided he or she should be registered, it was—
+
+  - **((a))** aware of the conviction; and
+
+  - **((b))** adequately informed of the circumstances of the offence.
+
+- **((4))** A registered social worker is not guilty of a disciplinary offence just because he or she has practised honestly and in good faith a theory of social work that is not in conflict with the code of conduct.
