@@ -1,0 +1,3 @@
+# Section 4: Definition of land revenue for purposes of The Financial Arrangements Act 1876 Amendment Act, 1877.
+
+The term land revenue, occurring in section six of The Financial Arrangements Act 1876 Amendment Act, 1877, shall not include nor be deemed to have included revenue received or in any way proceeding from lands disposed of upon deferred payments, nor shall it extend to or mean that part of the land revenue of the Provincial District of Taranaki which under The New Plymouth Harbour Board Endowment Act, 1874, is required to be paid over to the New Plymouth Harbour Board, nor to any scrip received in payment for land.

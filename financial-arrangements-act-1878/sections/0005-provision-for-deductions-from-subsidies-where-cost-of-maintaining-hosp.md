@@ -1,0 +1,3 @@
+# Section 5: Provision for deductions from subsidies where cost of maintaining hospitals, &c., borne by Government.
+
+In any case in which the cost of maintaining hospitals or charitable institutions of any borough or county is defrayed by the Government, the Treasury shall deduct from all subsidies payable to such county or borough under The Financial Arrangements Act 1876 Amendment Act, 1877, a *sum* proportionate to the respective amounts of such subsidies, and as may be equal to the cost of such maintenance, and such deduction shall be in lieu of any deduction authorized under the thirteenth section of The Financial Arrangements Act, 1876.

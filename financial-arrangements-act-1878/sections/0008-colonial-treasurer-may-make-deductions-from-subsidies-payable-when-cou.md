@@ -1,0 +1,3 @@
+# Section 8: Colonial Treasurer may make deductions from subsidies payable when county or borough fails to grant aid to hospitals, &c.
+
+If, in the case of any hospital or institution so maintained as last aforesaid, the county or borough or Road Board district where the Counties Act is not in force making use of such hospital or institution shall fail to provide a grant sufficient to make up any deficiency in the funds of such hospital or institution, the Colonial Treasurer may deduct from the subsidies payable to such county or borough under any Act or other authority, in proportion to the amount of such subsidies, a sum equal to the amount of such deficiency, and shall pay the same over to the funds of such hospital or institution.
