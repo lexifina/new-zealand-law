@@ -1,0 +1,3 @@
+# Section II: Governor may enter provisional Jury Lists.
+
+The Governor in Council may from time to time order that a Jury List shall be formed for any district to be in such Order defined at any time after the date of such Order and prior to the first of February next following such date but in other respects in manner provided in the said Ordinance and every such list when transmitted to the Sheriff shall be the Jury List for the district for which it shall have been formed until the twenty-eighth day of February next following the date of such Order and no longer anything in the said Ordinance to the contrary notwithstanding.
