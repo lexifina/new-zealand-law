@@ -1,5 +1,9 @@
 # Section 11: Amendments to Post Office Bank Act 1987
 
-- **((1))** The Post Office Bank Act 1987 is hereby amended by repealing the definitions of the terms bonus bonds and Post Office bonus bonds in section 2 and sections 4 and 5.
+- **(1)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((2))** This section shall come into force on the appointed day.
+- **(2)** This section shall come into force on the appointed day.
+
+## History
+
+- Section 11(2): this section brought into force, on 1 October 1990, being the date appointed by the Finance Act (No 2) (Approved Unit Trust) Order 1990 (SR 1990/255).
