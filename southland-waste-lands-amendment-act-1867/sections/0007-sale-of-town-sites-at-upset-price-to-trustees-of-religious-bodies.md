@@ -1,0 +1,3 @@
+# Section 7: Sale of town sites at upset price to trustees of religious bodies.
+
+The Waste Lands Board may with the consent of the Superintendent and Executive Council of the Province sell to the trustees of any religious denomination congregation or society or body of persons associated for religious purposes any piece of town land not exceeding one acre to be appropriated to the special objects or purposes of such religious denomination congregation or society or body of persons without exposing the same to auction provided that the price shall be such as would have formed the upset price if sold at auction and not more than one piece in the same town shall be sold under this provision to any trustees of the same denomination congregation society or body.

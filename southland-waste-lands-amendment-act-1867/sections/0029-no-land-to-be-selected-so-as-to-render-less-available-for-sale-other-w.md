@@ -1,0 +1,3 @@
+# Section 29: No land to be selected so as to render less available for sale other Waste Lands.
+
+Notwithstanding anything in the said Act to the contrary no section or block of land shall be selected or taken so as in the opinion of the Board to render less available for sale or other disposal or injuriously to affect in value any other portion of the Waste Lands in the Province Provided always that in all cases wherein the Board may deem it advisable to withdraw from sale any block or section of land or refuse to grant any application for such land the reason or reasons for such withdrawal or refusal shall be recorded in the minutes of their proceedings.

@@ -1,0 +1,3 @@
+# Section 16: The Board may make bye-laws for management of timber land.
+
+Subject to the provisions in this Act and the said Act contained it shall be lawful for the Board from time to time to make alter and repeal bye-laws for the more efficient management of timber land with such penalties for the breach thereof not exceeding five pounds for any single breach thereof as shall be fixed by the Board and every such bye-law shall be so framed as to allow the Justices before whom any penalty may be sought to be recovered to order a part only of such penalty to be paid if such Justice think fit No such bye-laws shall take effect until after the publication thereof in the General Government *Gazette* and the Government *Gazette* of the Province of Southland.
