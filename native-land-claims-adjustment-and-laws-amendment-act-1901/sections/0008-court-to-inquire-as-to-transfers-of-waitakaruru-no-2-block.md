@@ -1,0 +1,3 @@
+# Section 8: Court to inquire as to transfers of Waitakaruru No. 2 Block.
+
+The Court is empowered and directed to inquire into the circumstances under which the Native owners executed transfers of portion of Waitakaruru No. 2 Block; and, if satisfied that such transfers have been executed in conformity with the requirements of subsection two of section fifty-three of The Native Land Court Act, 1894, and that the provisions of the said subsection have been complied with, may confirm accordingly, anything contained in section one hundred and seventeen of the said Act to the contrary notwithstanding.

@@ -1,0 +1,6 @@
+# Section 10: Extended time for notice of appeal by Natives in succession to Wahanui Huatare.
+
+Whereas the Native Affairs Committee of the House of Representatives have recommended that effect be given to their report, bearing date the eleventh day of September, one thousand nine hundred, on the petition of Kahu Huatare, in reference to the granting of probate of the will of Wahanui Huatare by the Appellate Court:
+Be it therefore enacted as follows:
+Any person claiming an interest in the estate of the said Wahanui Huatare may, within two months after the coming into operation of this Act, appeal from the order of the Court granting probate of the said will; and, if such appeal be lodged, it shall be lawful for the Governor by Order in Council to appoint a Royal Commission which shall have jurisdiction to hear and determine the same as if no appeal from the said decision had been already heard and determined:
+Provided that before the said Royal Commission shall proceed to hear and determine the case the appellants shall lodge with the Registrar of the Court a sum of money which, in the opinion of the Chief Judge, shall be sufficient to cover the costs of the respondents in case the finding of the Royal Commission shall be in their favour.

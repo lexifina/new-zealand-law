@@ -1,0 +1,4 @@
+# Section 25: Native owners may lease portion of Ruatangata No. 1e Block for a creamery.
+
+Whereas it is desirable that a creamery should be erected on a portion of the Ruatangata No. 1e Block, in the Wellington Land District, which is Native land, and there is a doubt whether the owners are permitted to lease a portion of the block, containing one acre one rood fifteen perches, for the purpose:
+Be it therefore enacted that, notwithstanding any laws dealing with Native lands, the owners of the Ruatangata No. 1 Block may lease to the Waverley Co-operative Dairy Factory Company (Limited) a portion of the said block, containing one acre one rood fifteen perches, upon such terms and conditions as may be agreed between such owners and the company; provided that no lease can be given for a longer period than twenty-one years.

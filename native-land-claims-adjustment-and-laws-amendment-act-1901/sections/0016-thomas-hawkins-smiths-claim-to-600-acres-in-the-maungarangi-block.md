@@ -1,0 +1,3 @@
+# Section 16: Thomas Hawkins Smith’s claim to 600 acres in the Maungarangi Block
+
+To give effect to the recommendation of the Native Affairs Committee of the House of Representatives, bearing date the eleventh day of September, one thousand nine hundred, on the petition of Thomas Hawkins Smith in reference to certain Native-land transactions in the Bay of Plenty District, the Governor may, by warrant under his hand, direct the District Land Registrar to issue a certificate of title to the said Thomas Hawkins Smith for six hundred acres of the Maungarangi Block, in full satisfaction of all claims which he may have, either against the Natives or the Government, in respect of all such transactions, or otherwise howsoever.

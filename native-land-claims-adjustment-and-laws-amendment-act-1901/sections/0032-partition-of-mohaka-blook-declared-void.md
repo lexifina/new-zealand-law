@@ -1,0 +1,4 @@
+# Section 32: Partition of Mohaka Blook declared void.
+
+To give effect to the recommendation of the Native Affairs Committee of the House of Representatives, bearing date the thirty-first day of July, one thousand nine hundred, on the petition of Wi te Kahu and others, all orders of the Court heretofore made effecting or purporting to effect partition of the Mohaka Block, situated in the Hawke’s Bay Land District, are hereby declared void, and the Court may, on the application in due form of any person claiming to be interested, proceed to partition the said Mohaka Block as if such orders had not been made:
+Provided that any orders made by the Court on partition proceedings under the provisions of this section shall be final and conclusive, and not subject to review by the Appellate Court.

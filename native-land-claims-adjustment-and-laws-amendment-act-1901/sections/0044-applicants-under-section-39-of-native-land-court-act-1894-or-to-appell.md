@@ -1,0 +1,3 @@
+# Section 44: Applicants under section 39 of Native Land Court Act, 1894, or to Appellate Court may be required to give security for costs.
+
+The Chief Judge is hereby empowered in respect of any application to the Appellate Court or of any application under section thirty-nine of The Native Land Court Act, 1894, to require the person making such application to deposit with the Registrar of the Court such sum as to the Chief Judge shall seem fit as security for costs, and to stay all proceedings in the matter of such application until the amount required has been deposited, or on non-payment thereof to dismiss such application.

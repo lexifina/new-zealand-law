@@ -1,0 +1,9 @@
+# Section 21: Powers of Validation Court to make further orders, decrees, and declarations.
+
+Whereas the Validation Court, in making certain of its decrees, hereinafter called original decrees, reserved therein power to itself, on the application of the parties concerned, to make further orders, decrees, and declarations concerning the lands affected thereby, and the interest, claims, and responsibilities of the said parties, and the said Court has from time to time made numerous orders, decrees, and declarations by virtue of such reserved powers:
+And whereas the said original decrees have been duly confirmed by Parliament in terms of section sixteen of The Native Land (Validation of Titles) Act, 1893:
+And whereas doubts have arisen as to the jurisdiction of the said Court to reserve such powers, and also as to the jurisdiction of the said Court to make such further orders, decrees, and declarations:
+It is hereby declared that the said Court had and still has the respective jurisdictions aforesaid, and that all the orders, decrees, and declarations of the Validation Court, subject in each case to any right of appeal now existing, shall be and be deemed to have been, from the date of such orders, decrees, and declarations respectively, of full force and effect according to the terms thereof for all purposes whatsoever.
+Subject to the provisions of the Land Transfer Act, the District Land Registrar, upon presentation of any deed or document executed under the authority or by the direction of the Validation Court the registration of which under The Land Transfer Act, 1885, is necessary to its validity, shall forthwith register the same:
+Provided that no such deed or instrument shall be registered pending an appeal from the order of the Court directing the execution thereof:
+Provided also that nothing herein contained shall affect any existing caveat.

@@ -1,0 +1,3 @@
+# Section 7: Rehearing as to Maungatapu and Te Au o Waikato Blocks.
+
+To give effect to the report of the Native Affairs Committee upon the petitions of Teni Tuhakaraina and others the said Royal Commission is further authorised and empowered to rehear and determine who are the Natives (if any), in addition to those named in the original titles, beneficially entitled to certain blocks of land situate in the Piako Survey District, known as Maungatapu and Te Au o Waikato Blocks, and for the purpose aforesaid to order the cancellation or amendment of any existing order, and the issue of such fresh orders and other instruments of title as may be necessary.

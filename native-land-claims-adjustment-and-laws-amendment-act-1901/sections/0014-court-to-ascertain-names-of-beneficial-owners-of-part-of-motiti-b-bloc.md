@@ -1,0 +1,5 @@
+# Section 14: Court to ascertain names of beneficial owners of part of Motiti B Block.
+
+- **((1.))** The Court is hereby authorised and directed to ascertain who were the one hundred and eighty-seven Natives, referred to in paragraph twelve of the First Schedule to The Special Powers and Contracts Act, 1886, whose names were decided upon at a meeting of the Patuwai Tribe held at Tauranga in February, in the year one thousand eight hundred and eighty-six, as the beneficial owners of the northern portion of Motiti B Block, containing one hundred and sixty-six acres, and being the whole of the land comprised in Volume Forty-six, folio one hundred and eighty-four, of the Land Transfer Register of the Auckland District, and what was the individual share or interest of each person.
+
+- **((2.))** A duplicate or certified copy of the order of the Court, or of the Appellate Court, under the provisions of this section, shall be deposited with the District Land Registrar for safe custody and reference, as provided by section one hundred and twenty-two of The Land Transfer Act. 1885.

@@ -1,0 +1,4 @@
+# Section 18: Power to determine disputes as to ownership and boundaries of certain blocks.
+
+It shall be lawful for the Governor by Order in Council to appoint a Royal Commission to hear and determine disputes respecting ownership and boundaries of the Awanui-Haparapara Block, containing one thousand eight hundred and eighty-seven acres; the Maraehako Block, containing one thousand eight hundred and ninety-four acres; the Tunapahore Block, containing five thousand four hundred and forty-nine acres; and the subdivisions of the Kapuarangi Block, known as Kapuarangi West, containing nine thousand acres, Kapuarangi No. 1a, containing five hundred acres, Kapuarangi No. 1B, containing two thousand nine hundred acres, and Kapuarangi No. 3, containing ten thousand five hundred and forty-nine acres: be all the aforesaid acreages more or less.
+All former orders of the Court or of the Appellate Court affecting these lands aforesaid are hereby declared void.

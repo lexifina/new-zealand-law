@@ -1,0 +1,7 @@
+# Section 20: Leases of Whangara Block validated.
+
+Whereas the Validation Court, in the exercise of its jurisdiction, or supposed jurisdiction, under The Native Land (Validation of Titles) Act, 1893, appointed Henry Cheetham Jackson to be receiver of the rents and profits of certain portions of the Whangara Block, and also authorised the said Henry Cheetham Jackson to grant leases of the said land subject to the approval of the said Court:
+And whereas the said Henry Cheetham Jackson, under the authority aforesaid, has from time to time granted leases of the said land, which leases have been duly approved:
+And whereas doubts have arisen as to the validity of the said leases:
+Now, therefore, for the purpose of removing such doubts and of giving effect to the recommendations of the Native Affairs Committee of the House *of* Representatives upon the several petitions in relation thereto:
+Be it enacted that every lease heretofore granted as aforesaid in respect of any portion of the Whangara Block shall be, and shall as from the date thereof be deemed to have been, as good, valid, and effectual as if such lease had been duly executed under the provisions of The Land Transfer Act, 1885, by all the registered proprietors in fee-simple under the said Act, and had been duly confirmed by the Court under the provisions of The Native Land Court Act, 1894, anything in the last-mentioned Act to the contrary notwithstanding.
