@@ -1,0 +1,3 @@
+# Section 6: What existing institutions may do.
+
+In case of a mechanics’ institute or public library (or both united) established or in existence when this Act comes into operation, the directors, trustees, or the office-bearers and committee thereof, for the time being, may make and sign a declaration of their wish or determination to become incorporated according to the provisions of this Act, stating in such declaration the corporate name to be assumed by such institution; and also with such declaration file, in the manner hereinbefore provided, a copy of the constitution and by-laws of such institution, together with a general statement of the nature and amount of all the property, real or personal, held by or in trust for such institution.

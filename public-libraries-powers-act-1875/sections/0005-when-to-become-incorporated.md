@@ -1,0 +1,3 @@
+# Section 5: When to become incorporated.
+
+When the formalities aforesaid have been complied with, the persons who signed such declaration or the directors or the office-bearers, and the committee for the time being of any such institution, and their successors, shall be a body corporate and politic, and shall have the powers rights and immunities vested in such bodies by law, with power to such corporation, in their corporate name, from time to time to acquire and hold to them and their successors, for the uses of such corporation, any messuages lands tenements or hereditaments situate within the province.
