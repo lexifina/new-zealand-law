@@ -1,0 +1,3 @@
+# Section 2: Section 14 of principal Act (relating to coal mining leases) amended.
+
+On the expiry of any lease granted under section fourteen of the principal Act or the corresponding provisions of any former Act for a term of less than sixty-six years (whether such lease has been granted before or after the passing of this Act) the Warden or Commissioner may, with the approval of the Minister, and on such terms and conditions, subject to the provisions of the principal Act, as he thinks fit, grant to the lessee a new lease over the lands comprised in the original lease, but so that the term of the original lease and of all subsequent leases under this section shall not exceed sixty-six years in the aggregate.
