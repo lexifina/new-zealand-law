@@ -1,0 +1,3 @@
+# Section 94: No person or thing to be put on shore until after due performance of quarantine.
+
+Until such vessels and boats persons and things as aforesaid shall have respectively performed and shall be duly discharged from quarantine, no such persons or things shall, either before or after the arrival of such vessels or boats at any place in New Zealand, come or be brought on shore, or go or be put on board any other vessel or boat in order to come or be brought on shore, in any such place (unless in such manner and in such cases and by such license as shall be directed or permitted by any such regulations made by the Governor as aforesaid).

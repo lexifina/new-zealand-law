@@ -1,0 +1,5 @@
+# Section 159: Notice not required to be proved.
+
+In any prosecution for neglect to procure the vaccination-of a child, it shall not be necessary in support thereof to prove that the defendant had received from the Registrar or any other officer any notice by this Act directed to be given, or any other notice of the requirements of the law in this respect.
+
+But if the defendant produce any of the said certificates hereinbefore described, or shall produce the register kept by the Registrar in which the certificate of successful vaccination of such child shall be duly entered as hereinbefore provided, or if the arm or arms of the child shall show such marks as shall be certified by any duly qualified medical practitioner to be satisfactory proof of successful vaccination, the same shall respectively be a sufficient defence for him, except in regard to the certificate required by the one hundred and forty-fourth section of this Act, when the time therein specified for the postponement of the vaccination shall have expired before the time when the information shall have been laid.

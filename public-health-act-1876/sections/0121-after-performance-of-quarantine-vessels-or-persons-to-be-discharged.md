@@ -1,0 +1,3 @@
+# Section 121: After performance of quarantine, vessels or persons to be discharged.
+
+After quarantine shall have been duly performed by any vessel or person obliged to perform quarantine as aforesaid, according to these regulations and to any regulations or order made as aforesaid, the Superintendent of the station or place at which such quarantine shall have been performed shall give a certificate thereof under his hand, and, upon the same being approved and allowed by the Governor or by the Colonial Secretary, every such vessel and all and every such person so having performed quarantine shall be liable to no further restraint or detention upon the same account for which such vessel or person shall have performed quarantine as aforesaid.

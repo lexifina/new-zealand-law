@@ -1,0 +1,3 @@
+# Section 140: Notice of vaccination to be given on registration of birth.
+
+The Registrar in every district shall, on or within seven days after the registration with him of the birth of any child not already vaccinated, give a notice, in the form in the Third Schedule to this Act or to the like effect, to the parent, or, in the event of the death illness absence or inability of the parent, to the person having the custody of such child, if known to him, requiring such child to be duly vaccinated according to the provisions of this Part of this Act, and specifying the days hours and places where the Public Vaccinator of the district wherein such child resides will attend for the purpose of performing the operation.

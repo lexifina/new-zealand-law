@@ -1,0 +1,3 @@
+# Section 60: On non-compliance with notice, complaint to be made to Justice.
+
+If the person on whom a notice to abate a nuisance has been served makes default in complying with any of the requisitions thereof within the time specified, or if the nuisance, although abated since the service of the notice, is, in the opinion of the Local Board, likely to recur on the same premises, the Local Board shall cause a complaint relating to such nuisance to be made before a Justice, and such Justice shall thereupon issue a summons requiring the person on whom the notice was served to appear before a Resident Magistrate’s Court.

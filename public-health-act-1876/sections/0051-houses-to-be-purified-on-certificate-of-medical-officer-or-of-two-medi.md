@@ -1,0 +1,5 @@
+# Section 51: Houses to be purified on certificate of medical officer or of two medical practitioners.
+
+Where, on the certificate of the Medical Officer or of any two medical practitioners, it appears to any Local Board that any house or part thereof is in such a filthy or unwholesome condition that the health of any person is affected or endangered thereby, or that the whitewashing cleansing or purifying of any house or part thereof would tend to prevent or check infectious disease, the Local Board shall give notice in writing to the owner or occupier of such house or part thereof to whitewash cleanse or purify the same, as the case may require.
+
+If the person to whom notice is so given fails to comply therewith within the time therein specified, he shall be liable to a penalty not exceeding ten shillings for every day during which he continues to make default; and the Local Board may, if it thinks fit, cause such house or part thereof to be whitewashed cleansed or purified, and may recover in a summary manner the expenses incurred by it in so doing from the person in default.

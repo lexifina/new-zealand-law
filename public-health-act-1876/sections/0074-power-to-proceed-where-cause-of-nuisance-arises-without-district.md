@@ -1,0 +1,3 @@
+# Section 74: Power to proceed where cause of nuisance arises without district.
+
+Where a nuisance under this Act within the district of a Local Board appears to be wholly or partially caused by some act or default committed or taking place without its district, the Local Board may take or cause to be taken against any person in respect of such act or default any proceedings in relation to nuisances by this Act authorized, with the same incidents and consequences, as if such act or default were committed or took place wholly within its district; so, however, that proceedings shall in no case be taken otherwise than before a Court having jurisdiction in the district where the act or default is alleged to be committed or take place.

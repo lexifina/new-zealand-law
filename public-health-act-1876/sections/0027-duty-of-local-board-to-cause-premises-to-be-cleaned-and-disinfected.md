@@ -1,0 +1,7 @@
+# Section 27: Duty of Local Board to cause premises to be cleaned and disinfected.
+
+Where any Local Board is of opinion, on the certificate of its Medical Officer, or of any other legally qualified medical practitioner, that the cleansing and disinfecting of any house or part thereof, and of any articles therein likely to retain infection, would tend to prevent or check infectious disease, it shall be the duty of such Board to give notice in writing to the owner or occupier of such house or part thereof, requiring him to cleanse and disinfect such house or part thereof and articles within a time specified in such notice.
+
+If the person to whom notice is so given fails to comply therewith, he shall be liable to a penalty of not less than five shillings and not exceeding twenty shillings for every day during which he continues to make default; and the Local Board shall cause such house or part thereof and articles to be cleansed and disinfected, and may recover the expenses incurred from the owner or occupier in default in a summary manner.
+
+Where the owner or occupier of any such house or part thereof is from poverty or otherwise unable, in the opinion of the Local Board, effectually to carry out the requirements of this section, the Board may, without enforcing such requirements on such owner or occupier, cleanse and disinfect such house or part thereof and articles, and defray the expenses thereof.

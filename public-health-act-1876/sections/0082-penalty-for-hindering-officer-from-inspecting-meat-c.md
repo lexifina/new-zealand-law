@@ -1,0 +1,3 @@
+# Section 82: Penalty for hindering officer from inspecting meat, &c.
+
+Any person who in any manner prevents any Medical Officer or Inspector of Nuisances from entering any premises and inspecting any animal carcase meat poultry game flesh fish fruit vegetables corn bread flour or milk exposed or deposited for the purpose of sale, or of preparation for sale, and intended for the food of man, or who obstructs or impedes any such Medical Officer or Inspector or his assistant when carrying into execution the provisions of this Part of this Act, shall be liable to a penalty not exceeding five pounds.

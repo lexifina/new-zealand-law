@@ -1,0 +1,3 @@
+# Section 152: Penalty for non-vaccination.
+
+Every parent or person having the custody of any child, who shall neglect to take such child or cause it to be taken to be vaccinated, or after vaccination to be inspected, according to the provisions in this Act respectively contained, or who shall refuse to permit the Public Vaccinator to remove or retain a reasonable quantity of vaccine lymph from the arm of such child according to the provisions of this Part of this Act, and shall not in any of the said cases render a reasonable excuse for such neglect, shall be guilty of an offence, and be liable on conviction to pay a penalty not exceeding forty shillings.

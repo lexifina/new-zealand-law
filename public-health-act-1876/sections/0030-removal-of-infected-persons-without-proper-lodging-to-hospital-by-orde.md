@@ -1,0 +1,5 @@
+# Section 30: Removal of infected persons without proper lodging to hospital by order of Resident Magistrate.
+
+Where any suitable hospital or place for the reception of the sick is provided within the district of a Local Board, or within a convenient distance of such district, any person who is suffering from any dangerous infectious disorder, and is without proper lodging or accommodation, or lodged in a room occupied by more than one family, or is on board any ship or vessel, may, on a certificate signed by a legally qualified medical practitioner, and with the consent of the superintending body of such hospital or place, be removed, by order of any Resident Magistrate, to such hospital or place at the cost of the Local Board.
+
+An order under this section may be addressed to such constable or officer of the Local Board as the Resident Magistrate making the same may think expedient; and any person who wilfully disobeys or obstructs the execution of such order shall be liable to a penalty not exceeding ten pounds.

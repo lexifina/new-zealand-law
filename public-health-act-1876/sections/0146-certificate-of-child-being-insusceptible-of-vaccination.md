@@ -1,0 +1,3 @@
+# Section 146: Certificate of child being insusceptible of vaccination.
+
+If any Public Vaccinator or medical practitioner shall be of opinion that any child whom he has three times unsuccessfully vaccinated is insusceptible of successful vaccination, or that a child brought to him for vaccination has already had the small-pox, he shall deliver to the parent of such child or other person as aforesaid a certificate under his hand, according to the form in the Fifth Schedule to this Act, and the parent or such person as aforesaid shall thenceforth not be required to cause the child to be vaccinated.

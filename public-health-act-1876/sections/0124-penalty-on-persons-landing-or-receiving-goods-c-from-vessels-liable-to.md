@@ -1,0 +1,3 @@
+# Section 124: Penalty on persons landing or receiving goods &c. from vessels liable to quarantine.
+
+If any person shall land or unship, or shall move in order to the landing or unshipping thereof, anything from on board any vessel liable to perform quarantine as aforesaid, or shall knowingly receive the same after it has been so landed or unshipped, every such person shall forfeit and pay a sum not exceeding five hundred pounds; and if any person shall clandestinely convey, or secrete or conceal for the purpose of conveying, anything from any vessel actually performing quarantine, or from the lazaret or other place where such thing shall be performing quarantine, every person so offending as last aforesaid shall forfeit a sum not exceeding one hundred pounds.

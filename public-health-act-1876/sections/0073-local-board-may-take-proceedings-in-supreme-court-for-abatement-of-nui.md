@@ -1,0 +1,3 @@
+# Section 73: Local Board may take proceedings in Supreme Court for abatement of nuisances.
+
+Any Local Board may, if in its opinion summary proceedings would afford an inadequate remedy, cause any proceedings to be taken against any person in the Supreme Court to enforce the abatement or prohibition of any nuisance under this Act, or for the recovery of any penalties from or for the punishment of any persons offending against the provisions of this Act relating to nuisances, and may order the expenses of and incident to all such proceedings to be paid out of the fund or rate applicable by them to the general purposes of this Act.

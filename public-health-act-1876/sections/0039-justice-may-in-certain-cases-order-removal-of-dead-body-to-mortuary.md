@@ -1,0 +1,5 @@
+# Section 39: Justice may in certain cases order removal of dead body to mortuary.
+
+Where the body of one who has died of any infectious disease is retained in a room in which persons live or sleep, or any dead body which is in such a state as to endanger the health of the inmates of the same house or room is retained in such house or room, any Justice may, on a certificate signed by a legally-qualified medical practitioner, order the body to be removed, at the cost of the Local Board, to any mortuary provided by such Board, and direct the same to be buried within a time to be limited in such order; and unless the friends or relations of the deceased undertake to bury the body within the time so limited, and do bury the same, it shall be the duty of the Board to cause such body to be buried; but any expense so incurred may be recovered by the Board in a summary manner from any person legally liable to pay the expense of such burial.
+
+Any person obstructing the execution of an order made by a Justice under this section shall be liable to a penalty not exceeding five pounds.

@@ -1,0 +1,3 @@
+# Section 34: Penalty on persons letting houses making false statements as to infectious diseases.
+
+Any person letting for hire or showing for the purpose of letting for hire any house or part of a house, who on being questioned by any person negotiating for the hire of such house or part of a house as to the fact of there being or within six weeks previously having been therein any person suffering from any dangerous infectious disorder, knowingly makes a false answer to such question, shall be liable, at the discretion of the Court, to a penalty not exceeding twenty pounds, or to imprisonment, with or without hard labour, for a period not exceeding one month.

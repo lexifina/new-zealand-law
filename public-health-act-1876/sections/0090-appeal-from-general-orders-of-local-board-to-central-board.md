@@ -1,0 +1,3 @@
+# Section 90: Appeal from general orders of Local Board to Central Board.
+
+If any person shall deem himself aggrieved by any general order or regulation of any Local Board of Health binding or purporting to bind not individuals or particular corporations or companies but classes of persons, such person may address a memorial thereon to the Central Board, stating the grounds of his complaint and the manner in which he individually, or the corporation company or class to which he belongs, may be prejudiced thereby; and the said Central Board may confirm reversé or vary such order or regulation as to them shall seem fit.

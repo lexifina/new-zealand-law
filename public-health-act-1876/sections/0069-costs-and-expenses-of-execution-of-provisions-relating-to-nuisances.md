@@ -1,0 +1,8 @@
+# Section 69: Costs and expenses of execution of provisions relating to nuisances.
+
+All reasonable costs and expenses incurred in making a complaint, or giving notice, or in obtaining any order of the Court or any Resident Magistrate in relation to a nuisance under this Part of this Act, or in carrying the same into effect, shall be deemed to be money paid for the use and at the request of the person on whom the order is made; or if the order is made on the Local Board, or if no order is made, but the nuisance is proved to have existed when the complaint was made or the notice given, then of the person by whose act or default the nuisance was caused; and in the case of nuisances caused by the act or default of the owner of the premises, such costs and expenses may be recovered from any person who is for the time being owner of such, premises:
+Such costs and expenses shall not exceed in the whole one year’s rack-rent of the premises.
+
+Such costs and expenses, and any penalties incurred in relation to any such nuisance, may be recovered in any Court of competent jurisdiction; and the Court shall have power to divide costs expenses and penalties between persons by whose acts or defaults a nuisance is caused, as to it may seem just.
+
+Any costs and expenses recoverable under this section by a Local Board from an owner of premises may be recovered from the occupier for the time being of such premises; and the owner shall allow such occupier to deduct any moneys which he pays under this enactment out of the rent from time to time becoming due in respect of the said premises, as if the same had been actually paid to such owner as part of such rent:

@@ -1,0 +1,5 @@
+# Section 144: Certificate of child not fit to be vaccinated.
+
+If any Public Vaccinator or medical practitioner shall be of opinion that the child is not in a fit or proper state to be successfully vaccinated, he shall give to the parent or other person having the custody of such child a certificate under his hand, in the form in the Fourth Schedule to this Act or to the like effect, which certificate shall remain in force for the period of two months from the date thereof, and the production thereof shall for such period be a sufficient defence against, any complaint which shall be brought for non-compliance in respect of such child with the provisions of this Act.
+
+Such certificate shall be renewable for successive periods of two months, until a Public Vaccinator or medical practitioner shall deem the child to be in a fit state for successful vaccination, when the child shall with all reasonable despatch be vaccinated, and the certificate of successful vaccination, in the form in the Sixth Schedule to this Act, if warranted by the result, shall be given.

@@ -1,0 +1,5 @@
+# Section 70: Occupier not to pay more than rent due.
+
+But no such occupier shall be required to pay any further sum than the amount of rent for the time being due from him, or which, after demand of such costs or expenses from such occupier, and after notice not to pay his landlord any rent without first deducting the amount of such costs or expenses, becomes payable by such occupier, unless he refuses, on application to him by the Local Board, truly to disclose the amount of his rent and the name and address of the person to whom such rent is payable; but the burden of proof that the sum demanded from any such occupier is greater than the rent due by him at the time of such notice, or which has since accrued, shall lie on such occupier:
+
+Nothing herein contained shall affect any contract between any owner or occupier of any house building or other property whereby it is or may be agreed that the occupier shall pay or discharge all rates dues and sums of' money payable in respect of such house building or other property, or to affect any contract whatsoever between landlord and tenant.

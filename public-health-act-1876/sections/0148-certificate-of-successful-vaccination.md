@@ -1,0 +1,3 @@
+# Section 148: Certificate of successful vaccination.
+
+Every Public Vaccinator who shall have performed the operation of vaccination upon any child, and have ascertained that the same is successful, shall, within twenty-one days after the performance of the operation, transmit by post or otherwise a certificate under his hand, according to the form in the Sixth Schedule to this Act annexed or the like effect, certifying that the said child has been successfully vaccinated, to the Vaccination Inspector of the district within which the operation shall have been performed, and shall deliver a duplicate thereof to the parent or other person aforesaid.

@@ -1,0 +1,3 @@
+# Section 104: Pilots and masters to bring-to when required.
+
+If any pilot, being on board, or any master or other person having the charge of any vessel coming from places beyond or within New Zealand, whether such vessel be liable to quarantine or not, shall be required by any Health Officer or Officer of Customs to bring-to such vessel, to the end that such master or other person may be interrogated according to the provisions of this Part of this Act, and shall neglect or refuse to bring-to such vessel as soon as it can be done with safety, in obedience to such requisition, every such pilot master or other person as aforesaid shall for every such offence forfeit a sum not exceeding one hundred pounds.

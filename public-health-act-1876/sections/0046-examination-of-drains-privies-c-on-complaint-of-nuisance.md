@@ -1,0 +1,8 @@
+# Section 46: Examination of drains privies &c. on complaint of nuisance.
+
+On the written application of any person to a Local Board, stating that any drain water-closet earth-closet privy ashpit or cesspool on or belonging to any premises within its district is a nuisance or injurious to health (but not otherwise), the Local Board may, by writing, empower its Surveyor or Inspector of Nuisances, after twenty-four hours’ written notice to the occupier of such premises, or, in case of emergency, without notice, to enter such premises, with or without assistants, and cause the ground to be opened, and examine such drain water-closet earth-closet privy ashpit or cesspool.
+
+If the drain water-closet earth-closet privy ashpit or cesspool on examination is found to he in proper condition, he shall cause the ground to he closed, and any damage done to he made good as soon as can he, and the expenses of the works shall he defrayed by the Local Board.
+If the drain water-closet earth-closet privy ashpit or cesspool on examination appear to be in bad condition, or to require alteration or amendment, the Local Board shall forthwith cause notice in writing to be given to the owner or occupier of the premises, requiring him forthwith, or within a reasonable time therein specified, to do the necessary works.
+
+If such notice is not complied with, the person to whom it is given shall be liable to a penalty not exceeding ten shillings for every day during which he continues to make default, and the Local Board may, if it thinks fit, execute such works, and may recover in a summary manner from the owner the expenses incurred by it in so doing.

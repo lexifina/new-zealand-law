@@ -1,0 +1,3 @@
+# Section 93: Quarantine to be performed as directed by Governor.
+
+All such vessels and boats as aforesaid, and all persons (as well pilots as others), and all things, whether coming or brought in such vessels or boats from such infected place as aforesaid, or going or being put on board the same either before or after the arrival of such vessels or boats at any place in New Zealand, and all persons and things as aforesaid on hoard such receiving vessel or boat as aforesaid, shall, upon their arrival at any place in New Zealand, be obliged to perform quarantine in such places for such time and in such manner as shall be from time to time directed by the Governor and notified by Proclamation as aforesaid.

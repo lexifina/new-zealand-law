@@ -1,0 +1,4 @@
+# Section 26: On failure of Local Board to carry out regulations, powers to become transferred to Central Board.
+
+If at any time it shall be made to appear to the Central Board of Health that any Local Board has failed or neglected or refused to carry out any such regulations as aforesaid, the Central Board may issue an order declaring all the powers and authorities vested in such Local Board to be thenceforth, and for such period as shall be mentioned in any such order, absolutely transferred to the Central Board of Health.
+Every such order shall have effect within the limits of the jurisdiction of the Local Board to which it refers, and upon the publication thereof in the *Gazette* all the powers of such Local Board shall cease accordingly, for such period as shall be mentioned in the order.
