@@ -1,0 +1,5 @@
+# Section 27: Governor-General may authorize temporary closing of streets.
+
+- **((1))** For the purposes of the Exhibition the Governor-General may from time to time, by Order in Council, authorize the Council by resolution to close temporarily any street or any part thereof, and to permit the company to enter into occupation of the same and construct any building or erect any fence thereon, and dig up and remove the soil thereof, and otherwise make use of the street or part thereof closed as aforesaid, as if the same were land set apart under the last preceding section.
+
+- **((2))** The company shall, as soon as practicable after the close of the Exhibition, and on the request of the Council or of any of the owners of the property adjoining any street or part of a street closed as aforesaid, remove all buildings, fences, and other obstructions on the said street, and restore the soil, surface, and level thereof to the same condition as when the company entered into occupation thereof.

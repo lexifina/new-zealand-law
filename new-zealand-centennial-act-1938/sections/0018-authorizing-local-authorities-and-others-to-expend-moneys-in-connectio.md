@@ -1,0 +1,5 @@
+# Section 18: Authorizing local authorities and others to expend moneys in connection with centennial.
+
+- **((1))** It shall be deemed to be lawful and to have always been lawful for any local authority to expend moneys out of its general fund or account for the purpose of contributing to the funds of any provincial organization or controlling committee or for the purpose of meeting any expenditure incurred by the local authority in connection with its participation in approved centennial celebrations or in connection with the establishment of approved centennial memorials.
+
+- **((2))** Any person, including a company or other incorporated body, a corporation sole, an unincorporated body of persons, and a trustee or board of trustees (whether statutory or not), may from time to time, unless expressly prohibited by any Act or by any instrument of trust, make gifts of money or chattels to any provincial organization or controlling committee for the purpose of augmenting its funds, or to any local authority for any purpose in connection with the centennial.
