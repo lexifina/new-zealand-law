@@ -1,0 +1,3 @@
+# Section XXI: Manner in which claimants on estates are to be paid.
+
+Where any person shall be entitled to receive any money out of the fund standing to the credit of any estate administered by any Curator the Curator appointed to administer shall certify to an account in favor of such person upon the person so claiming subscribing a declaration that such account is true and just in every particular and that the estate upon which such claim is made is legally liable to satisfy such claim and thereupon the Colonial Treasurer shall forthwith satisfy such claim to the extent of the fund standing to the credit of the estate upon which such claim is made.

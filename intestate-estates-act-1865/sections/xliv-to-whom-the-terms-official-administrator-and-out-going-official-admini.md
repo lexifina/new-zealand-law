@@ -1,0 +1,3 @@
+# Section XLIV: To whom the terms official administrator and out-going official administrator shall apply.
+
+In this Act the term official administrator shall mean and apply to any person to whom by virtue of his office of Registrar or Deputy-Registrar of the Supreme Court the official administration of the estates of deceased persons shall have been granted by virtue of any rules or orders of the Supreme Court and the term outgoing official administrator shall mean and apply to any Registrar or Deputy-Registrar or official administrator who shall by virtue of this Act cease to be official administrator.

@@ -1,0 +1,7 @@
+# Section II: Repeal of former Acts and Ordinances.
+
+The Real Estates Administration Act 1860 The Official Administrators Act 1861 sections XV.
+XIX.
+XX. and XXI. of The Supreme Court Amendment Act 1862 and so much of the sixteenth section of the said last-mentioned Act and of the rules touching the administration of estates and effects of persons deceased appended to an Ordinance of the late Legislative Council of New Zealand of session IV.
+No. 1 intituled An Ordinance to confirm certain rules forms and tables of fees touching the practice of the Supreme Court and so much of the rules of the Supreme Court of December the seventeenth one thousand eight hundred and forty-five annexed to an Ordinance of the said Council of session VII.
+No. 12 intituled An Ordinance to confirm certain rules forms and tables of fees touching the practice of the Supreme Court shall so far as such sixteenth section and rules respectively relate to the administration by the Registrar or Deputy-Registrar of the Supreme Court of the estates and effects of persons deceased intestate shall be and the same are hereby respectively repealed Provided always that all proceedings which shall have been commenced in the said Court under the authority of any Ordinance or Act heretofore in force which are still pending and incomplete shall continue in as full force and effect and may be continued executed and enforced as if this Act had not been passed.

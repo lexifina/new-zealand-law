@@ -1,0 +1,3 @@
+# Section XVII: Curators to receive salary and commission.
+
+The Curators shall be paid such salaries as shall from time to time be fixed by the General Assembly to be paid out of such moneys as shall be apportioned for that purpose and the Curators in addition to such salary shall be entitled to a commission of such amount as shall from time to time be fixed by the Governor in Council but not exceeding two pounds and ten shillings per centum on all moneys which shall be received or collected by them as such administrators as aforesaid Provided however that nothing herein contained shall be deemed to authorize any Curator to deduct such commissions from the moneys received before paying the same to the Colonial Treasury.

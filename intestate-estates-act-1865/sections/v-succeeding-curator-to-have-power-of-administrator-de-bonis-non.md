@@ -1,0 +1,3 @@
+# Section V: Succeeding Curator to have power of administrator *de bonis non*.
+
+On the death resignation or removal of such Curator or of the successor in office of any such Curator the successor of the Curator so dying resigning or removed shall immediately on his appointment and by virtue thereof become administrator of all and singular the goods chattels and credits of every such deceased person as hereinafter mentioned left unadministered by his predecessor and all the estates goods chattels moneys and effects whatsoever vested in the Curator so dying resigning or removed shall vest in and belong to such successor immediately upon his appointment to such office.

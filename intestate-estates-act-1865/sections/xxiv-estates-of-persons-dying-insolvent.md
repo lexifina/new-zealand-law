@@ -1,0 +1,3 @@
+# Section XXIV: Estates of persons dying insolvent.
+
+In the case of any estate comprised in any such rule or order appearing to the Curator to be insufficient for the payment of the debts appearing to be due from the same it shall be lawful for the Curator to apply to any Judge of the Supreme Court upon affidavit of the circumstances And it shall be lawful for any such Judge if he shall think fit upon any such application to direct the proceeds of the estate comprised in such application to be applied in part payment of all such debts rateably and in proportion to their respective amounts And such Judge by order shall from time to time fix the rate or proportion payable and on such order being made the Curator shall make the certificate hereinbefore required to be made.

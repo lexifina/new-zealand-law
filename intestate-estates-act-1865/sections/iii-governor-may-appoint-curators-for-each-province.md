@@ -1,0 +1,3 @@
+# Section III: Governor may appoint Curators for each Province.
+
+It shall be lawful for the Governor in Council from time to time and as occasion may require to appoint for each Province in the Colony a fit and proper person to act as Curator of estates of deceased persons and in like manner to remove such Curators or any successor in office of such Curators and on the death resignation or removal of any such Curator to appoint some other fit and proper person in his stead and it shall be lawful for the Governor in Council from time to time to fix the place or town at which each Curator so appointed shall keep his office.

@@ -1,0 +1,3 @@
+# Section XXV: Probates and administrations may be granted notwithstanding appointment of Curator.
+
+Notwithstanding any rule or order which shall have been made authorizing the Curator to administer under this Act the Supreme Court may grant probate of the will or letters of administration of the estate of such deceased person to any person or persons entitled thereto in such manner and subject to such limitations or conditions as such Court shall think proper but no application for any such grant shall be made after any such rule or order as aforesaid has been made until seven days after notice in writing of the intention to apply for the same shall have been left at the office of the Curator appointed by such rule or order.
