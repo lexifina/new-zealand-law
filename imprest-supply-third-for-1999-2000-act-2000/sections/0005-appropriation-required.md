@@ -1,0 +1,3 @@
+# Section 5: Appropriation required
+
+All expenses incurred under section 3(1), and all liabilities incurred under section 4(1) must be charged in the manner to be specified in an Appropriation Act for the 1999/2000 year and, until the coming into force of the Appropriation Act in which that manner is specified, may be incurred during the 1999/2000 year as if they had been incurred in accordance with 1 of the separate appropriations specified in section 4(3) of the Public Finance Act 1989.
