@@ -1,0 +1,5 @@
+# Section 10: Repeal of repealing Act not to revive Act first repealed.
+
+### 1868. No. 1. s. 7.
+
+Whenever any Ordinance repealing in whole or in part any former Ordinance or any Act of the General Assembly passed or to be passed repealing in whole or in any part any former Act whether of the Imperial Parliament in operation in New Zealand or of the General Assembly or any Ordinance of the Governor Governor-in-Chief or Lieutenant-Governor and Legislative Council of New Zealand or of any Provincial Legislature shall be repealed such last repeal shall not revive the Act Ordinance or provision before repealed unless words be added reviving such Act Ordinance or provision and whenever any Act of the General Assembly shall be made repealing in whole or in part any such Act or Ordinance as in this section aforesaid and substituting some provision or provisions instead of the provision or provisions repealed such provision or provisions so repealed shall remain in force until the substituted provision or provisions shall come into operation by force of the Act last made.

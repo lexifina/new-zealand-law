@@ -1,0 +1,3 @@
+# Section 16: Penalties &c. how to be recovered.
+
+All fines penalties forfeitures or sums of money which under or by virtue of any Act now or hereafter to be in force are or shall be authorized or directed to be imposed on any person shall and may where no other form or mode of procedure is or shall be prescribed by such Act for the recovery of the same be recovered in a summary way before any two Justices of the Peace in the manner provided by The Justices of the Peace Act 1866 so far as the same relates to summary convictions or by any Act repealing or amending the same or for like purposes.
