@@ -1,0 +1,3 @@
+# Section 13: Offence of concealing intoxicating liquor manufactured in breach of principal Act.
+
+Every person who carries, conveys, or conceals any intoxicating liquor manufactured in breach of the principal Act, or who has in his possession or under his control any such liquor, or who is the owner, lessee, or occupier of any premises in or about which any such liquor is found, shall be liable to a fine of two hundred pounds or to imprisonment for one year, unless in the case of an accused person charged with being the owner, lessee, or occupier of premises in which any such liquor is found as aforesaid he satisfies the Court that such liquor was not there with his knowledge or consent.
