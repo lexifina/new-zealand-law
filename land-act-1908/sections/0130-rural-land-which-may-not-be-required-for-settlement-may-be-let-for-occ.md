@@ -1,0 +1,5 @@
+# Section 130: Rural land which may not be required for settlement may be let for occupation from year to year.
+
+### 1892, No. 37, sec. 116 1907, No. 51, sec. 41
+
+The Board may from time to time grant, or offer for sale by public auction or by tender, a license for occupation for grazing or other purposes, from year to year, on such conditions and at such rental as it thinks fit, any area of Crown lands, whether or not situate within any hundred, or within any commonage, mining, or other reserve; subject, however, that, without any notice to that effect being necessary to be given to the licensee, and without entitling the licensee to any compensation, any such license shall cease and be determined at any time in respect of the whole or any portion of the land over which it was granted, in the event of a breach of any of the conditions of such license, or in the event of the whole or such portion of the said land being required for settlement, reservation, sale, or other purposes under this Act, or for any other public or mining purposes, or for coal-mining.

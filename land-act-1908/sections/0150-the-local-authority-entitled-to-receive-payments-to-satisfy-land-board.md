@@ -1,0 +1,7 @@
+# Section 150: The local authority entitled to receive payments to satisfy Land Board as to the completion of roads.
+
+### 1892, No. 37, sec. 131
+
+- **((1.))** Where a local authority entitled to receive the third or fourth of the annual payments under section one hundred and forty-seven hereof arising from lands held on deferred payments or lease satisfies the Land Board that such local authority has completed the making of the roads of access to open up the said lands, also all works of water-supply and drainage, to which purpose the aforesaid payments are by law applicable, or that it proposes to complete the same out of moneys then proposed to be borrowed for such purpose, then and in either of such cases the Board may grant a certificate to the local authority to such effect as the case may be, and the said local authority shall thereafter be entitled to apply the recurring annual payments aforesaid as ordinary revenue of the district in the first above-mentioned case, and in the second case may pledge such annual payments, or so much thereof as is necessary in lieu of or in reduction of special rates as security for any such loan as aforesaid.
+
+- **((2.))** In case any selector of land on deferred payments pays the capitalised value of the land in his occupation, the third of such value shall in every case be applicable in the same manner as provided in this section in respect of the recurring annual payments, and shall be so applied.
