@@ -1,0 +1,3 @@
+# Section 5: Deduction of value of pensioner’s home.
+
+Notwithstanding anything in section ten of the principal Act, it is hereby declared that where any part of the accumulated property of any claimant consists of property of any tenure on which he permanently resides and which produces no actual income, there shall be deducted from the capital value of his accumulated property, in addition to the charges or incumbrances (if any) on such accumulated property, the sum of one hundred and fifty pounds, and the residue then remaining shall be deemed to be the net capital value of all his accumulated property.
