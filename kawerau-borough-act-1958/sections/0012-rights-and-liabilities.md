@@ -1,0 +1,5 @@
+# Section 12: Rights and liabilities
+
+- **((1))** On the day on which the first elected Commissioners come into office, the Town Commissioner of Kawerau appointed under section five of the Kawerau and Murupara Townships Act 1953 shall vacate his office, and all property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Town Commissioner shall be the property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Board or of the Corporation of the borough, as the case may require, and shall be enforceable by or against the Board or the Corporation, as the case may be.
+
+- **((2))** On the day on which the first elected members of the Council of the borough come into office, all property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Board shall be the property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Council, and shall be enforceable by or against the Council.
