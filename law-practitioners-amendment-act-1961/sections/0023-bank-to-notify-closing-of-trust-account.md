@@ -1,0 +1,3 @@
+# Section 23: Bank to notify closing of trust account
+
+Where the Secretary of any District Law Society has given notice under paragraph (b) of subsection (2) of section 21 of this Act to any bank in which a solicitor’s trust account is kept that the Council of that Society has resolved to permit the donee of a power of attorney given in respect of the practice of that solicitor to act under that power of attorney, that bank shall notify that secretary in writing forthwith upon the bank receiving advice that the trust accounts or any trust account of that solicitor is closed or is about to be closed.

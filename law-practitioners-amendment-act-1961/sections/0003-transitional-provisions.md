@@ -1,0 +1,3 @@
+# Section 3: Transitional provisions
+
+Notwithstanding the reconstitution of the Council of Legal Education by section 2 of this Act, every appointed members of the said Council who was in office immediately before the commencement of this Act shall, unless he sooner vacates his office under subsection (2) of section 5 of this Act, continue in office as a member of the said Council until the expiration of the term for which he was appointed; and the provisions of this Act shall apply to those members as if they had been appointed under paragraphs (a) and (b) of subsection (2) of section 2 of this Act.
