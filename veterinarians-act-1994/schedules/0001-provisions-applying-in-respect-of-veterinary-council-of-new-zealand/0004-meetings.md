@@ -1,0 +1,17 @@
+# Clause 4: Meetings
+
+- **((1))** The first meeting of the Council after the 1st day of January 1995 shall be held at such time and place as the Minister shall appoint.
+
+- **((2))** Subsequent meetings of the Council shall be held at such times and places as the Council or its chairperson from time to time appoints.
+
+- **((3))** At all meetings of the Council the quorum necessary for the transaction of business shall be 4 members, of whom at least one shall be a person who is not a veterinarian.
+
+- **((4))** Every question before the Council shall be determined by a majority of the votes of the members present at the meeting of the Council.
+
+- **((5))** The chairperson shall have a deliberative vote, and, in the case of an equality of votes, shall also have a casting vote.
+
+- **((6))** No member of the Council shall be entitled to be present or vote or otherwise participate in the capacity of a member of the Council at any part of a meeting of the Council where—
+
+  - **((a))** Any matter relating to the member’s registration, suspension, or discipline under this Act is being considered; or
+
+  - **((b))** The member has a direct or indirect pecuniary interest in the matter being considered.
