@@ -1,0 +1,3 @@
+# Section 4: Arbitrators to apportion debts.
+
+It is by this Act referred to the said Arbitrators by their award to apportion between the said Provinces of Wellington and Hawke’s Bay the principal of the amount at the time of the establishment of the Province of Hawke’s Bay of the permanent Public Debt of the Province of Wellington or if such debt or any part thereof shall have been paid off with moneys raised by Loan or shall have been converted into Colonial Debentures under The Consolidated Loan Act 1867 then to apportion between such Provinces the amount of the Loan whereout such debt or such part of such debt shall have been paid off and the amount of the Loan which represents such debt or such part of such debt so converted.

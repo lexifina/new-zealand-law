@@ -1,0 +1,3 @@
+# Section 17: And to be charged to separate account of Province.
+
+The payments so made by the Colonial Treasurer on account of the Province of Hawke’s Bay shall be charged by him to the separate account of the said Province and it shall be lawful for the Colonial Treasurer out of any money in his hands payable into the Treasury of the said Province from time to time to retain and provide a sufficient and reasonable amount to enable him to meet such payments as and when the same become due or having made such payments to recover and repay the same out of any such moneys as aforesaid thereafter coming to his hands.

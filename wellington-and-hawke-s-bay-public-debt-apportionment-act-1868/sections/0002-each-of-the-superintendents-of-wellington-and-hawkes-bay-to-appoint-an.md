@@ -1,0 +1,3 @@
+# Section 2: Each of the Superintendents of Wellington and Hawke’s Bay to appoint an Arbitrator.
+
+Within one hundred and twenty days after the passing of this Act the Superintendent of each of the Provinces of Wellington and Hawke’s Bay shall by writing under his hand delivered or forwarded by the post to the Colonial Secretary appoint an Arbitrator willing to act and in default of such appointment being made by either of the said Superintendents the Governor of the Colony in lieu of the Superintendent so making default shall appoint an Arbitrator or if both such Superintendents shall make default then the Governor shall appoint two Arbitrators.
