@@ -1,0 +1,3 @@
+# Section 58: Wife may insure her own or her husband’s life for her own benefit
+
+Section 75A(2) of the Life Insurance Act 1908 (1908 No 105) is amended by omitting the words man on his own life, and expressed to be for the benefit of his wife or of his children, or of his wife and children, or any of them, or by any woman on her own life, and expressed to be for the benefit of her husband or of her children, or of her husband and children, or any of them, and substituting the words person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them.
