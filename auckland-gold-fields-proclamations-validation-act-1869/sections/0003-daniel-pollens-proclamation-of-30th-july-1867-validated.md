@@ -1,0 +1,3 @@
+# Section 3: Daniel Pollen’s Proclamation of 30th July 1867 validated.
+
+The Proclamation or instrument purporting to be a Proclamation made and issued by Daniel Pollen on the thirtieth day of July in the year one thousand eight hundred and sixty-seven and published in the Auckland Provincial *Gazette* on the said thirtieth day of July is hereby declared to have been from the making thereof as valid and effectual as if at the time of the making and publication thereof there had been delegated in due form of law to the said Daniel Pollen all the powers and authorities which by The Gold Fields Act 1866 the Governor is empowered to delegate and as if such instrument had been a Proclamation duly and formally made and published under such delegated authority.
