@@ -1,0 +1,3 @@
+# Section 6: No new rate necessary; rate-books already made to be sufficient.
+
+If any rate has already been made on the annual value of the rateable property in the said district, or upon the capital value of such property, as the same respectively appear and are set forth in any rate-books heretofore made by the company under and for the purposes of the said Acts, then it shall not be necessary to make or levy a new rate, but any rate-book already made by the company, and the properties and values therein set forth, shall be deemed to be the rateable properties and rateable values thereof for the purposes of the several rates authorized to be made and levied under this Act.

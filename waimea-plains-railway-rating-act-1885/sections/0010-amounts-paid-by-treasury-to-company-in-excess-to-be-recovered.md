@@ -1,0 +1,3 @@
+# Section 10: Amounts paid by Treasury to company in excess to be recovered.
+
+If it shall be made to appear that the amount at any time heretofore paid to the company out of the Consolidated Fund of the colony exceeds the amount the company would have been entitled to receive had it been based upon the cost as ascertained or fixed under this Act, such excess shall be refunded by the company to the Colonial Treasurer, and shall be deemed to be a debt due to the Crown, and may be recovered accordingly, and when recovered shall be paid into the Public Account and form part of the Consolidated Fund.
