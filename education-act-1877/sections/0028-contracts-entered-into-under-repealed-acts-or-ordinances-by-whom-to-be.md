@@ -1,0 +1,3 @@
+# Section 28: Contracts entered into under repealed Acts or Ordinances by whom to be performed.
+
+All contracts, agreements, and securities before the coming into operation of this Act entered into or made under any Act or Ordinance hereby repealed with or in favour of or by the Education Board of any district constituted by any such Act, or with or in favour of or by the Superintendent of the province formerly comprising such district, and which immediately before the coming into operation of this Act were in force, shall at the coming into operation of this Act take effect and may be proceeded on and enforced as near as circumstances will admit in favour of by and against, and with reference to, the Board of such district constituted under this Act.

@@ -1,0 +1,5 @@
+# Section 38: Trustees of school may agree to place same under control of Board.
+
+Any persons having the management and control of any school not established under any of the Acts or Ordinances repealed hereby may, with the consent of the persons in whom the school buildings, lands, and endowments pertaining thereto are vested, and with the assent of the Governor, agree with the Board of the district in which such school is that the said school shall be subject to the management and control of the Board, and that the said buildings, lands, and endowments shall be vested in such Board instead of such persons as aforesaid.
+
+If the Governor assent to such agreement, and a notification of such assent be gazetted, such school buildings, lands, and endowments shall be vested in the said Board for or towards the maintenance of such school as a school under this Act, of such character or class as the Governor shall direct, but under and subject to the provisions of tiffs Act, and the said persons shall thenceforth be freed and discharged from the trust imposed on them as trustees or governors of such school, and the buildings, lands, and endowments pertaining thereto.

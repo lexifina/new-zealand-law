@@ -1,0 +1,3 @@
+# Section 72: Minutes of meetings, &c.
+
+At every meeting of a School Committee the same proceedings shall be taken with regard to the minutes of such meeting as are prescribed by section thirty-four of this Act with regard to the minutes of meetings of Boards; and no recommendation to the Board concerning the appointment, suspension, or dismissal of a teacher shall be considered unless notice in writing to the effect that such business is proposed to be transacted has been addressed to every member of the Committee three days at least before the meeting at his usual or last-known place of abode.

@@ -1,0 +1,3 @@
+# Section 75: Committee may provide schoolhouses, &c.
+
+Every Committee may, with the sanction of the Board of the district within which the school district is, previously obtained, provide by building or otherwise schoolhouses, and may improve, enlarge, and fit up any such schoolhouses, and supply school apparatus and everything necessary for the efficiency of the schools provided by them; and such proportion of the cost of providing, fitting up, improving, and keeping in repair such schoolhouses as may be prescribed by such Board shall be defrayed by the Committee out of the School Fund, and the remainder (if any) of such cost shall be defrayed by the Board of the district within which the school is situated by and out of any moneys at their disposal.
