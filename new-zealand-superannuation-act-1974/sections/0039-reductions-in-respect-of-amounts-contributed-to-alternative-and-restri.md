@@ -1,0 +1,11 @@
+# Section 39: Reductions in respect of amounts contributed to alternative and restricted schemes
+
+- **((1))** The contributions to the Fund which are required by and in respect of any person in his capacity as an employee in accordance with section 37 of this Act for any period specified in subsection (2) of that section may be reduced by the amount of any contributions which are made by and in respect of that person in that period to an approved restricted scheme or to an alternative scheme approved in terms of section 70 or section 72(2) of this Act, and by 80 percent of the amount of any contributions which are made by and in respect of that person in that period to an alternative scheme approved in terms of section 72(5) or section 72(6) or section 73 of this Act:
+
+  Provided that the total of the contributions made by that person to the Fund and to any alternative or restricted scheme in any such period shall not be less than the employee’s contribution in accordance with section 37(1)﻿(a) of this Act for that person in that period:
+
+  Provided also that the total of the contributions made by his employer in respect of that person to the Fund and to any alternative or restricted scheme in any such period shall not be less than the sum of the employer’s contribution in accordance with section 37(1)﻿(b) of this Act for that person in that period and 10 percent of the total contributions made by and in respect of that person in that period to an alternative scheme approved in terms of section 72(5) or section 72(6) or section 73 of this Act:
+
+  Provided further that, subject to regulations made under this Act, no contributions shall be required to be made to the Fund, by and in respect of persons who are members of an alternative or restricted scheme, where the Government Actuary declares that he is satisfied that, in general, the contributions to be made to the alternative or restricted scheme are at an adequate level.
+
+- **((2))** The provisions of subsection (1) of this section shall apply only to the contributions required in accordance with section 37 of this Act in respect of the contributory earnings of the person which are received from the employer by or for whom the alternative or restricted scheme is operated.

@@ -1,0 +1,7 @@
+# Section 92: Secrecy and privilege
+
+- **((1))** The Government Actuary and every member and deputy of a member and every agent of the Board and every other person appointed under section 10 of this Act to be an investment manager or a member of a committee or subcommittee and every officer and employee of the Corporation or of the Government Actuary shall maintain and aid in maintaining the secrecy of all matters relating to this Act which come to his knowledge, and shall not, either while he is or after he ceases to be the holder of the office or an officer or employee of the Corporation or of the Government Actuary, communicate any such matters to any person except for the purpose of carrying this Act into effect.
+
+- **((2))** Without limiting the generality of subsection (1) of this section, it is hereby declared that no such person shall be required to produce in any Court or tribunal any book or document or to divulge or communicate to any Court or tribunal any matter or thing coming under his notice in the performance of his duties, except when it is necessary to do so for the purpose of carrying into effect any provision of this Act.
+
+- **((3))** Every person to whom this section applies who wilfully acts in contravention of the provisions of this section commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000.

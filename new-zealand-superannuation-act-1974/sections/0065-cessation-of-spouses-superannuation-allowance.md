@@ -1,0 +1,4 @@
+# Section 65: Cessation of spouse’s superannuation allowance
+
+The superannuation allowance payable to the spouse of a person under section 63 or section 64 of this Act shall be payable until the death or sooner remarriage of the spouse.
+If on the death or sooner remarriage of the spouse the amount of the total benefits payable in respect of the person, is less than half the total amount transferred to the Annuity Account in relation to the superannuation annuity in any case where the person died after electing or being deemed to have elected to receive the superannuation annuity, or half the total credit to the contributor’s account in any case where the contributor died before electing or being deemed to have elected to receive a superannuation annuity, the amount of the difference between the amount so payable and the half shall be paid to the spouse’s administrator or to the spouse.

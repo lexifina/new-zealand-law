@@ -1,0 +1,3 @@
+# Section 68: Payment of lump sum where capital value less than prescribed amount
+
+Notwithstanding the foregoing provisions of this Act, where the capital value of a superannuation annuity or superannuation allowance, calculated according to the rate then in force for the purposes of section 60 of this Act in respect of the attained age of the beneficiary, would be less than $2,000 or such greater amount as may for the time being be prescribed by regulations made under this Act, the Board may, if it thinks fit and the beneficiary so elects, pay that capital value to the beneficiary in one sum instead of the superannuation annuity or superannuation allowance.

@@ -1,0 +1,3 @@
+# Section 61: Retirement on grounds of ill health or disablement
+
+Notwithstanding anything in the foregoing provisions of this Act, but subject to any regulations made under this Act, where the Board is satisfied, after considering such evidence as it may require, that any person suffers ill health, or has suffered disablement, which will, in the opinion of the Board, prevent his future gainful employment, the Board shall allow that person to elect to receive a superannuation annuity in respect of the total credit in his contributor’s account at the date of the election, subject to the provisions of section 62 of this Act.
