@@ -1,0 +1,5 @@
+# Section 11: Plans of buildings to be sent to Board.
+
+Every person who is in occupation of any building or place which after the commencement of this Act is about to become for the first time, or after a period of disuse is about to again become, a factory or work-room shall, before the same is used as such, forward to the office of the Board a complete plan of such building or place, together with particulars of the same, to the satisfaction of such Board, and such building or place shall not be registered as a factory or work-room until such Board has in writing approved of such building or place as uitable for a factory or work-room, or has within ten days after the receipt of such plan and particulars omitted to notify to such person any objection thereto.
+
+The powers and authorities conferred by this section upon a Board shall be exercised under and subject to regulations to be made by the Board, and which regulations such Board is hereby authorised to make from time to time, and at any time to alter or repeal.

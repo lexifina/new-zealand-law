@@ -1,0 +1,3 @@
+# Section 47: Means to be provided to prevent inhalation of dust, &c.
+
+If in a factory or workshop where grinding, glazing, or polishing on a wheel, or any process, is carried on by which dust is generated, and by the workers inhaled to an injurious extent, and it appears to an Inspector that such inhalation could be to a great extent prevented by the use of a fan or other mechanical means, the Inspector may direct a fan or other mechanical means of a construction proper for preventing such inhalation to be provided within a reasonable time; and if the same is not provided, maintained, and used the factory or workshop shall be deemed not to be kept in conformity with this Act.

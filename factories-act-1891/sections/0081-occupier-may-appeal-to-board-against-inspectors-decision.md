@@ -1,0 +1,3 @@
+# Section 81: Occupier may appeal to Board against Inspector’s decision.
+
+If any occupier shall be dissatisfied with the decision or direction of an Inspector under this Act, such occupier may, within fourteen days, appeal to the Resident Magistrate of the district by a notice in writing, setting forth the grounds of such dissatisfaction; and such Resident Magistrate, after giving notice in writing to the Inspector, shall hear the parties appearing and determine such appeal; and such Resident Magistrate may confirm, reverse, or modify the decision or direction appealed against, and may make such other order as may be just and reasonable.

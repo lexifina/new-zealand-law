@@ -1,0 +1,3 @@
+# Section 61: Penalty for non-conformity with Act where no other penalty provided.
+
+If a factory or work-room is not kept in conformity with this Act, or if in any factory or work-room there is a contravention of any of the provisions of this Act, the occupier thereof shall, if no other penalty is by this Act provided, be liable to a penalty not exceeding ten pounds, and to a further penalty of not exceeding one pound for every day during which such contravention continues after the delivery by the Inspector at such factory or work-room of a notice informing the occupier that a breach of the provisions of this Act is taking place by such factory or work-room not being kept in conformity with this Act, or by a contravention thereof otherwise occurring.
