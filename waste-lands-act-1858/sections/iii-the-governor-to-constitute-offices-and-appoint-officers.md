@@ -1,0 +1,3 @@
+# Section III: The Governor to constitute Offices and appoint Officers.
+
+Subject to the said several Acts, Ordinances, Regulations, and Bills, and in cases where no provision shall have been made in such behalf, it shall be lawful for the Governor in Council in the name and on behalf of Her Majesty to constitute such Offices and Boards, and appoint such Officers as may be necessary for the management and administration of the Waste Lands of the Crown, and for the survey thereof, within the several Provinces of the Colony; and from time to time to make such changes and alterations, and remove such Officers, as he may think fit.

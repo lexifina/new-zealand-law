@@ -1,0 +1,3 @@
+# Section IV: Powers vested in Superintendent to be exercised by Governor.
+
+All the acts authorised or required to be performed by, and all the powers conferred upon or given to the Superintendents of the several Provinces, acting either with or without the advice or the advice and consent of the respective Executive Councils thereof, under or by virtue of the several Acts Ordinances Bills and Regulations specified in the Schedule to this Act, shall henceforth cease to be vested in the Superintendent, and shall and may henceforth be vested in and may be performed and exercised by the Governor alone fully and effectually for all purposes.

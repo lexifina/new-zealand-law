@@ -1,0 +1,4 @@
+# Section XIII: Governormay change purpose of, or exchange, or sell Reserves.
+
+It shall also be lawful for the Governor in Council, by proclamation in the *New Zealand Gazette* to change the specific purpose for which any land has heretofore been or may hereafter be set apart as a reserve for the General Government, and also to exchange any land for the time being set apart as such reserve for other land of equal value, or to sell any land so set apart, as he may think fit; and in case of the exchange or sale of any such land to make a Crown Grant thereof accordingly:
+Provided always, that in the event of a sale of any such land, the proceeds thereof shall be invested in the purchase of other land, and any land so acquired by exchange or purchase, shall be forthwith proclaimed as a Public Reserve under The Public Reserves Act, 1854.

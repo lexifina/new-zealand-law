@@ -1,0 +1,3 @@
+# Section VII: Governor may make regulations.
+
+Subject to the said several Acts, Ordinances, Regulations and Bills, it shall be lawful for the Governor in Council from time to time to make and revoke Regulations for the guidance of the several Officers employed in the management and administration of the Waste Lands of the Crown, and for the management and conduct of the business of any Land Board or Office, and for the settling of all disputes and differences relating or incident to the sale, letting, disposal, or occupation of the Waste Lands of the Crown, and all such regulations shall be binding and conclusive on all persons whomsoever.
