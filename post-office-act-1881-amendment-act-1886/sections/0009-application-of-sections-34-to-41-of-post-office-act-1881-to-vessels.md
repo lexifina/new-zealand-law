@@ -1,0 +1,3 @@
+# Section 9: Application of sections 34 to 41 of Post Office Act, 1881, to vessels.
+
+Subject to the terms of any such contract, and except so far as such contract shall expressly provide, or in case there shall be no contract under this Act, then all and singular the provisions of sections thirty-four to forty-one, both inclusive, of The Post Office Act, 1881, shall extend and apply to every vessel, and the master or other persons affected thereby, in respect of the conveyance of parcels under this Act, as effectually as if such parcels were mails carried or conveyed, or liable to be carried or conveyed, under the provisions of the said Act.
