@@ -1,0 +1,3 @@
+# Section 2: Power to the Governor to direct issue of certificate of title to person or authority on behalf of the Admiralty.
+
+Upon the Governor being satisfied who is the proper person or authority in whom lands ought to be vested for the Naval Service of Her Majesty, be may, by warrant under his hand, direct the Registrar of the Auckland Land District to issue a certificate of title in fee-simple in favour of such person or authority, his or their successors in office, in the form prescribed in the First Schedule to The Land Transfer Act, 1885, or as near thereto as circumstances will admit, and comprising the several parcels of land described in the Schedule to this Act, which said lands are those set apart as reserves for the purposes hereinbefore mentioned.
