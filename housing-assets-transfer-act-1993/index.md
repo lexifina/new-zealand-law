@@ -21,4 +21,4 @@
 
 ### Schedules
 
-- [Schedule : Application of Other Acts](schedules/9999-application-of-other-acts.md)
+- [Schedule : Application of other Acts](schedules/9999-application-of-other-acts.md)

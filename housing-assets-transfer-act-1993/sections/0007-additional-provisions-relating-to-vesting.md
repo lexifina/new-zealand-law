@@ -1,25 +1,29 @@
 # Section 7: Additional provisions relating to vesting
 
-- **((1))** Nothing in this Act—
+- **(1)** Nothing in this Act—
 
-  - **((a))** Shall be regarded as placing the Crown, the Corporation, or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
+  - **(a)** shall be regarded as placing the Crown, the Corporation, or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
 
-  - **((b))** Shall be regarded as giving rise to a right for any person to terminate or cancel any contract or arrangement or to accelerate the performance of any obligation; or
+  - **(b)** shall be regarded as giving rise to a right for any person to terminate or cancel any contract or arrangement or to accelerate the performance of any obligation; or
 
-  - **((c))** Shall be regarded as placing the Crown, the Corporation, or any other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property or the disclosure of any information; or
+  - **(c)** shall be regarded as placing the Crown, the Corporation, or any other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property or the disclosure of any information; or
 
-  - **((d))** Shall release any surety from any obligation; or
+  - **(d)** shall release any surety from any obligation; or
 
-  - **((e))** Shall invalidate or discharge any contract or security.
+  - **(e)** shall invalidate or discharge any contract or security.
 
-- **((2))** District Land Registrars and other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
+- **(2)** District Land Registrars and other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
 
-- **((3))** A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the Corporation pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
+- **(3)** A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the Corporation pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
-- **((4))** The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the Land Act 1948, the Local Government Act 1974, the Reserves Act 1977, the Public Works Act 1981, the Resource Management Act 1991, or any other enactment relating to land.
+- **(4)** The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the Land Act 1948, the Local Government Act 2002, the Reserves Act 1977, the Public Works Act 1981, the Resource Management Act 1991, or any other enactment relating to land.
 
-- **((5))** Where, by virtue of this Act, any land vests in the Corporation, the land shall vest in the Corporation for an estate in fee simple subject to and together with all agreements for sale, licences, leases, agreements to lease, and mortgages thereof, and to all trusts, reservations, encumbrances, and interests existing in respect of any part of that land immediately before the land vests in the Corporation.
+- **(5)** Where, by virtue of this Act, any land vests in the Corporation, the land shall vest in the Corporation for an estate in fee simple subject to and together with all agreements for sale, licences, leases, agreements to lease, and mortgages thereof, and to all trusts, reservations, encumbrances, and interests existing in respect of any part of that land immediately before the land vests in the Corporation.
 
-- **((6))** Without limiting subsection (5) of this section, where by virtue of this Act any land vests in the Corporation and the land is at the time of vesting subject to any agreement for sale or licence, all the rights and obligations of the Crown under any such agreement or licence shall vest in the Corporation.
+- **(6)** Without limiting subsection (5), where by virtue of this Act any land vests in the Corporation and the land is at the time of vesting subject to any agreement for sale or licence, all the rights and obligations of the Crown under any such agreement or licence shall vest in the Corporation.
 
-- **((7))** All housing assets that are subject to the Maori Housing Act 1935 or the Maori Housing Amendment Act 1938 or the Housing Act 1955 and that are vested in the Corporation pursuant to this Act shall cease to be subject to those Acts unless otherwise expressly provided by this Act or any other Act.
+- **(7)** All housing assets that are subject to the Maori Housing Act 1935 or the Maori Housing Amendment Act 1938 or the Housing Act 1955 and that are vested in the Corporation pursuant to this Act shall cease to be subject to those Acts unless otherwise expressly provided by this Act or any other Act.
+
+## History
+
+- Section 7(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
