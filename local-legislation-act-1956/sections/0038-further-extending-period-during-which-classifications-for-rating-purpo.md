@@ -1,5 +1,7 @@
 # Section 38: Further extending period during which classifications for rating purposes of certain lands in North Canterbury Catchment District shall continue in force
 
-- **((1))** Subsection one of section thirty-one of the Local Legislation Act 1953, as amended by section thirty-three of the Local Legislation Act 1954, is hereby further amended by omitting the words four years, and substituting the words five years.
+*[repealed]*
 
-- **((2))** Section thirty-three of the Local Legislation Act 1954 is hereby repealed.
+## History
+
+- Section 38: repealed, on 25 October 1957, by section 39(2) of the Local Legislation Act 1957 (1957 No 107).

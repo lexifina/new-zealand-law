@@ -10,13 +10,13 @@
 
 - [Section 2: Provision with respect to refund to County Fund Account from housing loan by Clutha County Council](sections/0002-provision-with-respect-to-refund-to-county-fund-account-from-housing-l.md)
 - [Section 3: Certain area of County of Manukau deemed to be a legal subdivision for purposes of the Local Bodies’ Loans Act 1926](sections/0003-certain-area-of-county-of-manukau-deemed-to-be-a-legal-subdivision-for.md)
-- [Section 4: Authorising Tauranga County Council to make ex *gratia* payment in respect of a contract](sections/0004-authorising-tauranga-county-council-to-make-ex-gratia-payment-in-respe.md)
+- [Section 4: Authorising Tauranga County Council to make *ex gratia* payment in respect of a contract](sections/0004-authorising-tauranga-county-council-to-make-ex-gratia-payment-in-respe.md)
 - [Section 5: Provision with respect to levying general rates by Otorohanga and Waitomo County Councils](sections/0005-provision-with-respect-to-levying-general-rates-by-otorohanga-and-wait.md)
 - [Section 6: Extending period during which Manukau County Council may fix water rates and charges by special order](sections/0006-extending-period-during-which-manukau-county-council-may-fix-water-rat.md)
 - [Section 7: Provision with respect to union of counties of Ashley, Eyre, Kowai, and Rangiora](sections/0007-provision-with-respect-to-union-of-counties-of-ashley-eyre-kowai-and-r.md)
 - [Section 8: Provision with respect to refund to County Fund Account from works loan by Clutha County Council](sections/0008-provision-with-respect-to-refund-to-county-fund-account-from-works-loa.md)
 - [Section 9: Vesting certain land in Corporation of County of Rodney](sections/0009-vesting-certain-land-in-corporation-of-county-of-rodney.md)
-- [Section 10: Provision with regard to further extension of period of appointment of Commissioner for County of Matakaoa](sections/0010-provision-with-regard-to-further-extension-of-period-of-appointment-of.md)
+- [Section 10: Provision with regard to further extension of period of appointment of Commissioner for County of Matakaoa](sections/0010-provision-with-regard-to-further-extension-of-period-of-appointment-of.md) *(repealed)*
 - [Section 11: Vesting certain land in Corporation of County of Franklin](sections/0011-vesting-certain-land-in-corporation-of-county-of-franklin.md)
 
 *City and Borough Councils*
@@ -38,10 +38,10 @@
 - [Section 26: Authorising raising of special loan by Stratford Borough Council](sections/0026-authorising-raising-of-special-loan-by-stratford-borough-council.md)
 - [Section 27: Authorising Dannevirke Borough Council to construct stock route](sections/0027-authorising-dannevirke-borough-council-to-construct-stock-route.md)
 - [Section 28: Provision with respect to expenditure by Lawrence Borough Council on centennial celebrations](sections/0028-provision-with-respect-to-expenditure-by-lawrence-borough-council-on-c.md)
-- [Section 29: Authorising Morrinsville Borough Council to transfer certain land to the St. John Ambulance Association Trust Board](sections/0029-authorising-morrinsville-borough-council-to-transfer-certain-land-to-t.md)
+- [Section 29: Authorising Morrinsville Borough Council to transfer certain land to the St John Ambulance Association Trust Board](sections/0029-authorising-morrinsville-borough-council-to-transfer-certain-land-to-t.md)
 - [Section 30: Provision with respect to certain expenditure by Onehunga Borough Council in connection with official opening of War Memorial Swimming Pool](sections/0030-provision-with-respect-to-certain-expenditure-by-onehunga-borough-coun.md)
 - [Section 31: Changing purpose of certain land vested in Corporation of Borough of Otahuhu](sections/0031-changing-purpose-of-certain-land-vested-in-corporation-of-borough-of-o.md)
-- [Section 32: Provision with respect to apportionment by Takapuna Borough Council of the remainder of the annual income of the borough](sections/0032-provision-with-respect-to-apportionment-by-takapuna-borough-council-of.md)
+- [Section 32: Provision with respect to apportionment by Takapuna Borough Council of the remainder of the annual income of the borough](sections/0032-provision-with-respect-to-apportionment-by-takapuna-borough-council-of.md) *(repealed)*
 - [Section 33: Authorising Kaikohe Borough Council to sell certain land](sections/0033-authorising-kaikohe-borough-council-to-sell-certain-land.md)
 - [Section 34: Validating rates made and levied by Levin Borough Council for year ended 31 March 1956](sections/0034-validating-rates-made-and-levied-by-levin-borough-council-for-year-end.md)
 - [Section 35: Validating certain expenditure by Thames Borough Council](sections/0035-validating-certain-expenditure-by-thames-borough-council.md)
@@ -50,14 +50,14 @@
 
 *Catchment Boards*
 
-- [Section 38: Further extending period during which classifications for rating purposes of certain lands in North Canterbury Catchment District shall continue in force](sections/0038-further-extending-period-during-which-classifications-for-rating-purpo.md)
+- [Section 38: Further extending period during which classifications for rating purposes of certain lands in North Canterbury Catchment District shall continue in force](sections/0038-further-extending-period-during-which-classifications-for-rating-purpo.md) *(repealed)*
 - [Section 39: Validating borrowing of certain loan money by South Canterbury Catchment Board](sections/0039-validating-borrowing-of-certain-loan-money-by-south-canterbury-catchme.md)
 
 *Electric Power Board*
 
-- [Section 40: Validating variation of terms of raising certain loan money by Hawke’s Bay Electric Power Board](sections/0040-validating-variation-of-terms-of-raising-certain-loan-money-by-hawkes.md)
+- [Section 40: Validating variation of terms of raising certain loan money by Hawke's Bay Electric Power Board](sections/0040-validating-variation-of-terms-of-raising-certain-loan-money-by-hawke-s.md)
 
-*Affecting Two or More Classes of Public Bodies*
+*Affecting 2 or more classes of public bodies*
 
 - [Section 41: Authorising Pleasant Point Public Library to transfer certain land to Levels County Council](sections/0041-authorising-pleasant-point-public-library-to-transfer-certain-land-to.md)
 - [Section 42: Provision with respect to certain leases granted to Auckland City Corporation by Auckland Harbour Board](sections/0042-provision-with-respect-to-certain-leases-granted-to-auckland-city-corp.md)

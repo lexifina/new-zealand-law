@@ -1,3 +1,3 @@
 # Section 18: Authorising Palmerston North City Council to make certain grants to the Public Relations Organisation (P.N.)
 
-The Palmerston North City Council is hereby authorised to make grants not exceeding one thousand pounds to the Public Relations Organisation (P.N.), a society incorporated under the Incorporated Societies Act 1908, during each of the years ending on the thirty-first day of March, nineteen hundred and fifty-seven, and the thirty-first day of March, nineteen hundred and fifty-eight.
+The Palmerston North City Council is hereby authorised to make grants not exceeding 1,000 pounds to the Public Relations Organisation (P.N.), a society incorporated under the Incorporated Societies Act 1908, during each of the years ending on 31 March 1957 and 31 March 1958.
