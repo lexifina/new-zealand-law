@@ -1,0 +1,3 @@
+# Section II: Each of the Superintendents of Nelson and Marlborough to appoint an Arbitrator.
+
+Within 90 days after the passing of this Act, the Superintendent of each of the Provinces of Nelson and Marlborough, shall by writing under his hand delivered or forwarded by the Post to the Colonial Secretary appoint an Arbitrator willing to act, and in default of such appointment being made by either of the said Superintendents the Governor of the Colony in lieu of the Superintendent so making default shall appoint an Arbitrator, or if both such Superintendents shall make default then the Governor shall appoint two Arbitrators.
