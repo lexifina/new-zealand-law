@@ -1,0 +1,4 @@
+# Section 1: Power to Governor to proclaim landing-places.
+
+It shall be lawful for His Excellency the Governor from time to time, by Proclamation, to appoint and define proper places within the several ports of the Colony to be legal quays or landing-places for the lading and unlading of goods, and to define the portions of such quays and landing-places upon which particular goods shall be laden or unladen, and from time to time in like manner to alter and vary the places to be used for such quays and landing-places as occasion may require; and also in like manner to appoint the hours within which such goods shall be so laden or unladen, and to alter and vary the same as occasion may require:
+Provided always that nothing herein contained shall prevent the lading or unlading of any such goods at any other time with the permission of the principal officer of Customs.
