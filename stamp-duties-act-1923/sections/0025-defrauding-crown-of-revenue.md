@@ -1,0 +1,3 @@
+# Section 25: Defrauding Crown of revenue.
+
+Every person who by means of any false date, recital, or statement in any instrument, or by any false representation whatsoever, defrauds or attempts to defraud His Majesty of any duty or other money payable under this Act whether by himself or by any other person, and every person who is knowingly concerned in any such offence, shall be severally liable on summary conviction to imprisonment for three months or to a fine of one hundred pounds, or, in the alternative, to a penalty of five hundred pounds, to be recovered as a debt due to the Crown by action in the Supreme Court.

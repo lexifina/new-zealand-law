@@ -1,0 +1,9 @@
+# Section 54: Production of unstamped instruments as evidence in judicial proceedings.
+
+- **((1.))** Upon the production of an instrument chargeable with duty as evidence in any Court of civil judicature, notice shall be taken by the Court of any omission or insufficiency of the stamp thereon, and if the instrument is one which may be stamped by the Stamp Duties Office after the execution thereof it may, on payment into Court of such sum as may appear to the Court to be the amount of the unpaid duty and the penalty (if any) payable on the stamping thereof, be received in evidence, saving all just exceptions on other grounds.
+
+- **((2.))** The Court shall detain the instrument and transmit it to the Stamp Duties Office, together with the duty and penalty so received, and the instrument shall thereupon be assessed and stamped by the Stamp Duties Office as if it had been presented for stamping in the ordinary course, and all the provisions of this Act as to the stamping of instruments by the Stamp Duties Office shall apply accordingly.
+
+- **((3.))** Save as aforesaid, no instrument chargeable with duty shall, except in criminal proceedings, be pleaded or given in evidence or admitted to be good, useful, or available in law or equity, unless it is duly stamped in accordance with the law in force at the time when it was executed.
+
+- **((4.))** For the purposes of this section an instrument which has been stamped by the Stamp Duties Office as chargeable with duty or as exempt from duty shall be deemed and taken by every Court to be duly stamped, and shall be admitted in evidence accordingly; but if it appears to the Court that the instrument has been erroneously stamped it shall be the duty of the Court to detain the instrument and transmit it to the Stamp Duties Office for the information of the Commissioner.
