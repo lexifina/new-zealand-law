@@ -1,0 +1,3 @@
+# Section 10: Section 30 of the Post and Telegraph Amendment Act, 1919, amended.
+
+It is hereby declared and enacted that the provisions of section thirty of the Post and Telegraph Amendment Act, 1919, shall be read and construed as if there had been inserted in paragraph (*a*), after the words appointment made, the words on or after the first day of April, nineteen hundred and nineteen; and the Post and Telegraph Appeal Board is accordingly authorized and directed to hear and determine, as if those words had been so inserted, any appeals which by reason of the omission of such words from section thirty of the Post and Telegraph Amendment Act, 1919, the said Board has either dismissed or not determined.
