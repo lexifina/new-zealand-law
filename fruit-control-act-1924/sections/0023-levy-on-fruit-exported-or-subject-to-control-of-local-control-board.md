@@ -1,0 +1,8 @@
+# Section 23: Levy on fruit exported or subject to control of Local Control Board.
+
+- **((1.))** After a date to be fixed in that behalf by the Governor-General in Council, there shall be payable by the producers by way of levy on all fruit produced in a district in which Part I of this Act is in operation and intended for export, and on all fruit produced in a district in which Part II of this Act is in operation and intended for sale for consumption in New Zealand, such charges as may from time to time be prescribed in that behalf by regulations under this Act, not exceeding in respect of any fruit, whether intended for export or for local consumption, a levy of threepence a case.
+
+- **((2.))** All moneys payable under this section in respect of fruit intended for export shall be paid to the Export Control Board, and all moneys payable under this section in respect of fruit intended for sale for consumption in New Zealand shall be paid to the Local Control Board of the provincial district in which such fruit was produced.
+  The Export Control Board or the Local Control Board, as the case may be, shall be entitled to deduct the amount of any levies payable to it by any producer from any moneys received by the Board on behalf of that producer.
+
+- **((3.))** The amount paid in any year by any producer by way of levy under this section shall be deducted from the amount payable by him in the next succeeding year by way of orchard-tax under the Orchard-tax Act, 1916, and, notwithstanding anything to the contrary in that Act, only the excess (if any) of the orchard-tax over the amount paid as aforesaid by way of levy shall be payable by the producer as orchard-tax.

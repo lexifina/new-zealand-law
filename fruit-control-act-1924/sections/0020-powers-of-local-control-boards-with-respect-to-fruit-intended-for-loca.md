@@ -1,0 +1,3 @@
+# Section 20: Powers of Local Control Boards with respect to fruit intended for local consumption.
+
+The Local Control Board of a provincial district shall, with respect to fruit produced in that provincial district and intended for sale for consumption in that district or elsewhere in New Zealand, have the same powers, so far as applicable, as the Export Control Board has with respect to fruit intended for export; and the provisions of sections eight, nine, ten, and eleven hereof (defining the powers of the Export Control Board) shall apply with the necessary modifications with respect to every Local Control Board in relation to the fruit subject to the control of that Board.
