@@ -1,5 +1,7 @@
 # Section 3: Consequential amendments
 
-The Inland Revenue Department Act 1974 is hereby amended by omitting from the First Schedule the items relating to the Film Hire Tax Act 1930 and the Finance Act 1954, and substituting the following item:
+*[repealed]*
 
-“Taxation Acts Repeal Act 1986 in so far as it relates to the Film Hire Tax Act 1930.”
+## History
+
+- Section 3: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).

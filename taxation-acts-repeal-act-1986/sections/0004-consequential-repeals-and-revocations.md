@@ -1,5 +1,5 @@
 # Section 4: Consequential repeals and revocations
 
-- **((1))** The enactments set out in the First Schedule to this Act are hereby repealed.
+- **(1)** The enactments set out in Schedule 1 are hereby repealed.
 
-- **((2))** The Orders in Council set out in the Second Schedule to this Act are hereby revoked.
+- **(2)** The Orders in Council set out in Schedule 2 are hereby revoked.
