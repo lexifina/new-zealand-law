@@ -1,0 +1,3 @@
+# Section 8: Holder of pastoral lease who has obtained agricultural lease not entitled to purchase under section 6 except to make up deficiency.
+
+No holder of a pastoral lease who shall have obtained an agricultural lease under the provisions of the last preceding section shall be entitled to purchase any greater area under the sixth section of this Act than shall be sufficient together with the area purchased under the provisions of the last preceding section to increase the entire area purchased by him within the boundaries of the pastoral lease as held at the time of the passing of this Act to six hundred and forty acres.

@@ -1,0 +1,3 @@
+# Section 11: Provisions of section 8 Gold Fields Act 1866 Amendment Act 1869 to apply to Hundreds proclaimed within Gold Fields.
+
+The provisions of section eight of The Gold Fields Act 1866 Amendment Act 1869 shall extend and apply to all lands situate within the limits of the Otago Gold Field which shall hereafter be proclaimed a Hundred under the provisions of the said recited Act and the provisions of The Otago Waste Lands Act 1866 Amendment Act 1869 shall be applicable to all lands already proclaimed or which may hereafter be proclaimed into Hundreds notwithstanding same may be included within the Otago Gold Fields anything in the forty-eighth section of The Gold Fields Act 1866 to the contrary notwithstanding.

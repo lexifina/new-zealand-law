@@ -1,0 +1,3 @@
+# Section 9: Waste Lands Board may by notice require pastoral lessee to exercise his right to apply for agricultural lease.
+
+The Waste Lands Board of the Province of Otago shall by notice given within twelve months after the coming into operation of this Act require any holder of a pastoral lease to exercise his right to apply for an agricultural lease under the provisions of section seven of this Act and if the holder of any such pastoral lease shall fail or neglect to make application for an agricultural lease within three months from and after the date of the service of a notice requiring him so to do the holder of such pastoral lease shall be deemed to have declined to exercise his right to obtain an agricultural lease under the provisions of this Act.

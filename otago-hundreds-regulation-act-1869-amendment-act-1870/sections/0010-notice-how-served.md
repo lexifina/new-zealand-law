@@ -1,0 +1,3 @@
+# Section 10: Notice how served.
+
+Every notice under this Act may be served personally or by leaving the same with some adult inmate at the usual or last known residence in the Province of Otago of the person to whom the same shall be addressed or if such person shall be absent from the Colony of New Zealand then by delivering the same to or leaving the same at the residence of his known agent in the same manner and if there shall be no such agent resident in the Province of Otago then it shall be sufficient to insert such notice at least three consecutive times in the Government *Gazette* of the said Province.
