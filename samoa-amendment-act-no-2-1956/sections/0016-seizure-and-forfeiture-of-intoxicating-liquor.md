@@ -1,0 +1,5 @@
+# Section 16: Seizure and forfeiture of intoxicating liquor
+
+- **((1))** Any officer of police or officer of Customs may seize and remove any intoxicating liquor that on reasonable grounds he suspects has been manufactured, imported, carried, concealed, or sold, in breach of the provisions of this Part of this Act or of any Ordinance made under the powers conferred by section eight of this Act, and any vessel containing the liquor or used in its manufacture.
+
+- **((2))** Upon the conviction for an offence against this Part of this Act or against any Ordinance made under the powers conferred by section eight of this Act of any person appearing to the High Court to be an owner or to have been in possession of any intoxicating liquor or vessel seized under this section, or to be an owner or occupier of the place where the liquor or vessel was seized, the High Court, unless on special grounds it thinks it inadvisable to do so, shall make an order declaring the liquor or vessel to be forfeited, and thereupon the liquor or vessel shall be deemed to be forfeited to the Crown and may be sold or destroyed or otherwise disposed of as the High Commissioner directs.
