@@ -1,0 +1,5 @@
+# Section XI: Postmaster-General with concurrence of Treasurer to make regulations.
+
+### Copies to be laid before General Assembly.
+
+The Postmaster-General with the concurrence of the Colonial Treasurer may make and from time to time as he shall see occasion alter regulations for superintending inspecting and regulating the mode of keeping the accounts of depositors and with respect to the making of deposits and to the withdrawal of deposits and interest and for the payment of deposits to the Board of Trustees and all other matters incidental to the carrying this Act into execution in his department and all regulations so made shall be binding on the parties interested in the subject matter thereof to the same extent as if such regulations formed part of this Act and copies of all regulations issued under the authority of this Act shall be laid before both Houses of the General Assembly within fourteen days from the date thereof if the General Assembly shall be then sitting and if not then within fourteen days from the commencement of the next session.

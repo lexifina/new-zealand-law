@@ -1,0 +1,3 @@
+# Section X: Investment of funds received under this Act.
+
+The moneys remitted to the Board of Trustees under the authority of this Act shall be invested on securities of the General Government of New Zealand and a separate and distinct account shall be kept by the said Trustees of all receipts investments sales and repayments and a balance sheet of such account from the first of January to the thirty-first of December in every year shall be laid before both Houses of the General Assembly within fourteen days thereafter if the General Assembly shall be in session and if not then within fourteen days after the commencement of the next session.

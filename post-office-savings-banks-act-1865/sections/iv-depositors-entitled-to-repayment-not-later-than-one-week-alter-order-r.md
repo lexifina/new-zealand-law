@@ -1,0 +1,3 @@
+# Section IV: Depositors entitled to repayment not later than one week alter order receivable by Post Office named by depositor.
+
+On demand of the depositor or party legally authorized to claim on account of a depositor for repayment of any deposit or any part thereof the authority of the principal Postmaster of the Province where the depositor’s account is kept for such repayment shall be transmitted to the depositor forthwith and the depositor shall be absolutely entitled to repayment of any sum or sums that may be due to him within one week at furthest after the lapse of the time when such authority for repayment could by ordinary post be received by the depositor at the Post Office named by the depositor in his demand.
