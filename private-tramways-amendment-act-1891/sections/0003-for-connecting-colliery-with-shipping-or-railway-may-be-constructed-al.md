@@ -1,0 +1,3 @@
+# Section 3: For connecting colliery with shipping or railway, may be constructed along streets.
+
+For the purpose of connecting any colliery with any shipping place or railway-station, and subject as aforesaid, any private tramway may be authorised to be constructed upon or along any street or road; and the local authority may from time to time grant a license for any such tramway for any term not exceeding ten years, upon such special or particular conditions as the said local authority shall think fit, anything contained in sections seven and ten of the said Act to the contrary notwithstanding.
