@@ -1,0 +1,3 @@
+# Section 4: Court may make decree for dissolution of marriage where parties separated for not less than three years.
+
+It shall be lawful for the Court, in its discretion, on the petition of either of the parties to a decree of judicial separation, or to a separation order made by a Stipendiary Magistrate or by a Resident Magistrate, or to a deed or agreement of separation, or separation by mutual consent, when such decree, order, deed, or agreement is in full force and has so continued for not less than three years, to pronounce a decree of dissolution of marriage between the parties, and in making such decree, and in all proceedings incidental thereto, the Court shall have the same powers as it has in making a decree of dissolution in the first instance.

@@ -1,0 +1,3 @@
+# Section 3: Failure to comply with decree for restitution of conjugal rights to be a ground for divorce.
+
+If the respondent shall fail to comply with a decree of the Court for restitution of conjugal rights, such respondent shall thereupon be deemed to have been guilty of desertion without reasonable cause, and a suit for dissolution of marriage may forthwith or at any time thereafter be instituted, and a decree *nisi* for the dissolution of the marriage may, in the discretion of the Court, be pronounced on the ground of desertion, although the period fixed by the principal Act in the case of desertion may not have elapsed since the failure to comply with the decree for restitution of conjugal rights.
