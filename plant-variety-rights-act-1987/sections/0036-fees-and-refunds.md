@@ -1,0 +1,5 @@
+# Section 36: Fees and refunds
+
+- **((1))** Subject to this Act, there shall be paid in respect of grants and applications, and in respect of other matters relating to grants arising under this Act, the fees (if any) from time to time prescribed; and all such fees shall be paid into the Public Account to the credit of the Consolidated Account.
+
+- **((2))** Any sum paid to the Commissioner in error or in excess of the sum properly payable may be refunded by the Commissioner, and all money so refunded shall be paid out of the Consolidated Account without further appropriation than this Act.
