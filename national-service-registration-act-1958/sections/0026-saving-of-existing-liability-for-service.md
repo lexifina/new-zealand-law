@@ -1,0 +1,5 @@
+# Section 26: Saving of existing liability for service
+
+- **((1))** Notwithstanding the repeal of the enactments specified in subsection one of section twenty-seven of this Act, every person who has been transferred or is deemed to have been transferred to any Reserve under section three of the Military Training Act 1949 shall remain a member of that Reserve for the period of six years specified in that section; and if at any time during that period any change occurs in his name or address he shall forthwith notify the change to such person and in such manner as may be notified to him by orders issued by or under the authority of the Minister of Defence.
+
+- **((2))** All persons who, under section seventeen of the Military Training Act 1949, are members of any Armed Force on the day immediately preceding the date of the commencement of this Act by reason of having been served with an enlistment notice and who are not members of the Reserve of that Force on that day shall be deemed to have been transferred under section three of the Military Training Act 1949 to that Reserve on that day.
