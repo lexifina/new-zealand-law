@@ -1,0 +1,3 @@
+# Section V: In case of inquiry into privileges &c. printed copy of Journals of House of Commons evidence of Journals.
+
+Upon any inquiry touching the privileges immunities and powers of the said Council or House of Representatives or of any Committee or member thereof respectively any copy of the journals of the said Commons House of Parliament printed or purporting to be printed by order of the said Commons House of Parliament by the printer to the said Commons House shall be admitted as evidence of such journals by all courts judges justices and others without any proof being given that such copies were so printed.
