@@ -1,0 +1,7 @@
+# Section 82: Services of fireman may be terminated in certain circumstances
+
+- **((1))** Without limiting the powers conferred on Chief Fire Officers under section 80 of this Act, any Chief Fire Officer may direct that the services of any fireman who is a member of the fire brigade under his control shall be terminated at the expiration of such period of notice as may be prescribed in respect of the termination of services of fireman by the award governing the fireman’s conditions of employment.
+
+- **((2))** Where any Chief Fire Officer has given a direction under subsection (1) of this section, he shall forthwith give notice in writing of his direction to the fireman concerned, together with a statement of the grounds on which it was based; and subject to the rights of appeal conferred on the fireman by this Part of this Act, on the expiration of the period of notice specified in the direction the services of the fireman shall be terminated.
+
+- **((3))** Notwithstanding subsection (1) and subsection (2) of this section, any Chief Fire Officer may, subject to the rights of appeal conferred on firemen by this Part of this Act, terminate forthwith the services of any fireman who is a member of any fire brigade under his control by serving on him a notice in writing in that behalf, together with a statement of the grounds on which the decision was based; but in that event the fireman shall be paid the remuneration and other emoluments to which he would have been entitled had his services been terminated in accordance with the said subsections.

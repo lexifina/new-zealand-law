@@ -1,0 +1,9 @@
+# Section 6: Deputy Chairman
+
+- **((1))** The Council shall, at its first meeting after the commencement of this Act and from time to time thereafter, appoint one of its members to be the Deputy Chairman of the Council.
+
+- **((2))** The person so appointed shall hold that office for such period as may be determined by the Council unless he sooner vacates his office as a member of the Council, in which case he shall also vacate the office of Deputy Chairman.
+
+- **((3))** Notwithstanding subsection (2) of this section, the Deputy Chairman shall, unless he dies or resigns that office, or vacates his office as a member of the Council, continue to hold the office of Deputy Chairman until his successor is appointed, and shall be eligible for reappointment.
+
+- **((4))** When the office of Deputy Chairman becomes vacant the vacancy shall be filled as soon as practicable.

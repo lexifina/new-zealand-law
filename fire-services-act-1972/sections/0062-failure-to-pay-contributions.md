@@ -1,0 +1,3 @@
+# Section 62: Failure to pay contributions
+
+If any insurance company or the owner of insured property or any local authority liable to contribute under this Act fails to pay any contribution payable under section 58 of this Act within 30 days after that contribution becomes due, the amount of that contribution, together with interest thereon at the rate of 7 percent per annum calculated from the expiration of the said 30 days, may be recovered as a debt due from that insurance company or owner or local authority to the Council on behalf of the Urban Fire Authorities or, as the case may be, the appropriate Urban Fire Authority.
