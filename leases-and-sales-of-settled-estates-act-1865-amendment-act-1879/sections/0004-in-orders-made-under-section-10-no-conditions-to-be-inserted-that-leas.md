@@ -1,0 +1,3 @@
+# Section 4: In orders made under section 10 no conditions to be inserted that lease shall be settled by Court, save in certain cases.
+
+In orders to be hereafter made under the tenth section of the said Act for vesting any powers of leasing in any trustees or other persons, no conditions shall be inserted requiring that the leases thereby authorized should be submitted to or be settled by the said Court or a Judge thereof, or be made conformable with a model lease deposited in the Judge’s chambers, save only in any case in which the parties applying for the order may desire to have such condition inserted, or in which it shall appear to the Court that there is some special reason rendering the insertion of such a condition necessary or expedient.

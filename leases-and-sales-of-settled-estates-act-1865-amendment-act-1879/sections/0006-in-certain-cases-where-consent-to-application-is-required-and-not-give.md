@@ -1,0 +1,5 @@
+# Section 6: In certain cases where consent to application is required and not given, notice to be given.
+
+When under the said Act the concurrence or consent of any person in or to any application hereafter to be made under that Act is required, and such concurrence or consent shall not have been obtained, notice shall be given to such person in such manner as the Court to which such application shall be made shall direct, requiring him to notify, within a time to be specified in such notice, whether be assents or dissents from such application, or submits his rights or interests, so far as they may be affected by such application, to be dealt with by the Court; and every such notice shall specify to whom and in what manner such notice is to be delivered or left.
+
+In case no notification shall be delivered or left in accordance with the notice, and within the time thereby limited, the person to or for whom such notice shall have been given or left shall be deemed to have submitted his rights and interests to be dealt with by the Court.
