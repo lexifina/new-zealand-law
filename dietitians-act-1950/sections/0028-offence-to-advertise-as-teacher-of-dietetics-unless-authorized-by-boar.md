@@ -1,0 +1,3 @@
+# Section 28: Offence to advertise as teacher of dietetics unless authorized by Board.
+
+Every person commits an offence and is liable to a fine not exceeding fifty pounds who, not being a person employed in the teaching of dietetics by the Department of Health or by a Hospital Board or by the University of New Zealand or any constituent college of that University, describes himself or otherwise holds himself out as a teacher of dietetics, or in any manner intended or likely to cause any other person to believe that he is qualified to give instruction to or to train persons in dietetics, unless he is previously authorized in writing by the Board to give instruction or train persons as aforesaid.
