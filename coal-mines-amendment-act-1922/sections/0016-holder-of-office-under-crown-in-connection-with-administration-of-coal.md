@@ -1,0 +1,3 @@
+# Section 16: Holder of office under Crown in connection with administration of Coal-mines Acts not to hold interest in coal-mine, & c.
+
+No person shall, after the expiration of three months from the passing of this Act, be capable of being appointed to, or of continuing to hold, any office or employment under the Crown in connection with the administration of the Coal-mines Acts, or in or in connection with any mine under Part II of the principal Act, while he, or his wife, or any member of his family has any pecuniary interest in or in connection with any coal-mine, or in any coal-mining lease or license.
