@@ -1,0 +1,3 @@
+# Section 8: Fees, salary, or allowances to be paid to members of the Board
+
+There shall be paid to the members of the Board and to the members of any committee appointed by the Board and to any person co-opted to advise the Board, and to any investigators or assessors appointed under section 20 or section 29 of this Act, remuneration by way of fees, salary, or allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any person so co-opted to advise the Board or as if any such investigators and assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.
