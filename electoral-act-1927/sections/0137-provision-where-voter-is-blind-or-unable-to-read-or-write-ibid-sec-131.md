@@ -1,0 +1,3 @@
+# Section 137: Provision where voter is blind or unable to read or write. Ibid., sec. 131
+
+At the request of any voter who is blind, or is unable to read or write, the Deputy Returning Officer shall, together with any scrutineers (not exceeding two) who may be present, retire with him into the inner compartment and there mark the ballot-paper according to the instruction of the voter; and such Deputy Returning Officer shall sign his own name at the foot thereof, and, if so required by the voter, shall allow a scrutineer or scrutineers to inspect such ballot-paper before depositing it in the ballot-box.

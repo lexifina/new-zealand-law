@@ -1,0 +1,3 @@
+# Section 97: Penalty on master of ship refusing permission to crew to vote. Ibid., sec. 94
+
+Every master of a ship that happens to be in any port in New Zealand at the time of any general or by-election for any district, at the request of any of the crew being electors for that district, and on production of their respective electors’ rights, shall allow such persons to go ashore at a proper time to admit of their voting at such election; and every master who without reasonable cause commits any breach of this section is liable to a fine not exceeding fifty pounds or to one month’s imprisonment with hard labour.

@@ -1,0 +1,5 @@
+# Section 46: Registration of members of the theatrical profession and commercial travellers. 1914, No. 33, sec. 4 1924, No. 61, sec. 15
+
+- **((1.))** Every member of the theatrical profession who has resided in New Zealand for not less than one year immediately prior to his application shall, if otherwise qualified to be registered as an elector, be entitled, notwithstanding that he has not resided in any electoral district for three months immediately preceding his registration, to be registered for the district in which he is residing at the time of his making an application for registration.
+
+- **((2.))** Every person who is engaged as a commercial traveller and has resided in New Zealand for not less than one year immediately prior to his application shall, if otherwise qualified to be registered as an elector, be entitled, notwithstanding that he has not resided in any electoral district for three months immediately preceding his registration, to be registered for the district in which the headquarters of his business are situated.

@@ -1,0 +1,3 @@
+# Section 241: Prosecutor not to be entitled to costs unless he enters into recognizance. Ibid., sec. 231
+
+The Supreme Court shall not order payment of the costs of a prosecution for any such offence unless the prosecutor, before or upon the finding of the indictment or the granting of the information, enters into a recognizance with two sufficient sureties to be approved of by the Registrar of the Court in the sum of one hundred pounds, to be acknowledged before a Judge of the Supreme Court, with the condition that the prosecutor will conduct the prosecution with effect, and will pay to the defendant his costs in case he is acquitted.

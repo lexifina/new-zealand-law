@@ -1,0 +1,3 @@
+# Section 215: Recognizance, when to be estreated. 1908, No. 101, sec. 205
+
+If a petitioner fails for the space of six months after demand to pay to any person summoned as a witness on his behalf, or to the respondent, any sum certified to be due for costs, charges, and expenses, and if such failure is within one year after such demand proved to the satisfaction of a Judge of the Supreme Court, in such case every person who has entered into a recognizance relating to such petition shall be held to have made default in his recognizance, and the same shall be dealt with in the manner provided by the Crown Suits Act, 1908.
