@@ -1,0 +1,3 @@
+# Section III: Persons administering poison &c. with intent to injure any other person to be guilty of a misdemeanour.
+
+Whoever shall unlawfully and maliciously administer to or cause or procure to be administered to or taken by any other person any poison or other destructive or noxious thing with intent to injure aggrieve or annoy such person shall be guilty of a misdemeanour and being convicted thereof shall be liable to be sentenced to imprisonment for any period not exceeding three years with or without hard labour at the discretion of the Court and the costs and expenses of the prosecution of any such misdemeanour may be allowed by the Court as in cases of felony.
