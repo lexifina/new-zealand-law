@@ -1,0 +1,3 @@
+# Section 4: Colonial Secretary to procure sufficient supply of vaccine lymph.
+
+The Colonial Secretary shall at all times cause to be kept at such places as the Governor shall from time to time appoint an adequate supply of pure vaccine lymph for the purpose of furnishing on application and without payment to Public Vaccinators under this Act and to legally qualified Medical Practitioners such reasonable quantities of such matter as by any such Vaccinators or Practitioners may be required The expense of providing keeping and supplying such vaccine matter shall be defrayed out of moneys to be appropriated for the purposes of this Act by the General Assembly.

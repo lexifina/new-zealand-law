@@ -1,0 +1,3 @@
+# Section 8: Public Vaccinator to attend at places fixed and vaccinate without fee or reward.
+
+The Governor may from time to time fix the places at which each Public Vaccinator is to attend to perform vaccination and the days and hours at and during which he is to attend there and each Public Vaccinator shall attend at the place and time and during the hours so appointed and there vaccinate without fee or reward other than as provided by this Act all persons who shall attend there and who shall be willing to be vaccinated or whom being apparently under fourteen years of age he shall be required to vaccinate and every Public Vaccinator shall endeavour to ascertain whether the vaccinations performed by him have been successful.
