@@ -1,0 +1,9 @@
+# Section 5: Provision for bringing down incumbrances on registration of new leases.
+
+- **((1))** Where upon the registration of a lease the Registrar is satisfied that it is in renewal of or in substitution for a lease previously registered, and that the lessee is the person registered as the proprietor of the prior lease at the time of the registration of the new lease or at the time of the expiry or surrender of the prior lease, whichever is the earlier, he shall, if the lessee so requests and if the new lease is registered not later than one year after the expiry or surrender of the prior lease, state in the memorial of the new lease that it is in renewal of the prior lease or in substitution for the prior lease, as the case may be.
+  In every such ease the new lease shall be deemed to be subject to all incumbrances, liens, and interests to which the prior lease is subject at the time of the registration of the new lease or at the time of the expiry or surrender of the prior lease, whichever is the earlier.
+  For the purposes of this subsection all references in any Act or in any agreement, deed, instrument, notice, or other document whatsoever to the prior lease or to the estate of the lessee thereunder shall, unless inconsistent with the context or with the provisions of this section, be deemed to be references to the new lease or to the estate of the lessee thereunder, as the case may be.
+
+- **((2))** Upon the registration of a new lease in any case to which the last preceding subsection applies, the Registrar shall record on the new lease all incumbrances, liens, and interests to which it is deemed to be subject as aforesaid in the order of their registered priority.
+
+- **((3))** The provisions of this section are in addition to and not in derogation of the provisions of section ninety-six of the Land Act, 1924, section thirty-six of the State Advances Corporation Act, 1936, and any other enactment.
