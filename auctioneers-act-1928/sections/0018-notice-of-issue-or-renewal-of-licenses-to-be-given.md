@@ -1,0 +1,3 @@
+# Section 18: Notice of issue or renewal of licenses to be given.
+
+Within ten days after the issue of a license under this Act, or the renewal of any such license, or the refusal to issue or renew a license, or the transfer of a license, or the further endorsement of a license pursuant to subsection two of section fourteen hereof, or the change of the name or style under which an auctioneer carries on business, the Clerk of the Magistrate’s Court shall in the prescribed form notify the Minister of the fact of such issue or renewal or endorsement or change of name or style, and of such other matters in relation thereto as may be prescribed.
