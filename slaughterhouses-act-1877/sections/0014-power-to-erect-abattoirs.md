@@ -1,0 +1,3 @@
+# Section 14: Power to erect abattoirs.
+
+Where by this Act the Council of a corporate district shall be empowered to provide abattoirs, they may from time to time erect on any land provided by them under the provisions of any Act in force for the time being relating to boroughs or counties, as the case may be, any buildings, or set apart and improve any buildings belonging to them, for the slaughtering of cattle; and so soon as the same shall be ready for public use, the Council shall give notice to that effect by the publication thereof in some newspaper circulating within the limits of the borough or county, and by printed handbills posted on some conspicuous place within the said limits.

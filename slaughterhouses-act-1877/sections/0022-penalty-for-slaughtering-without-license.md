@@ -1,0 +1,3 @@
+# Section 22: Penalty for slaughtering without license.
+
+If any person, without being duly licensed, shall keep a slaughterhouse or place for slaughtering cattle intended for sale or barter or for shipping, and not being an abattoir lawfully erected or provided, or a slaughterhouse licensed by the Council of any corporate district, or if any person shall slaughter or cause to be slaughtered, contrary to the provisons of this Act, any cattle in any house or place, not being an abattoir and not being a slaughterhouse duly licensed under this Act, such person shall forfeit and pay a sum not exceeding ten pounds for each and every head of cattle so slaughtered.

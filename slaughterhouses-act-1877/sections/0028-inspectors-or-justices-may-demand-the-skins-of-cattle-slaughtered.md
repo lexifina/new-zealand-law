@@ -1,0 +1,3 @@
+# Section 28: Inspectors or Justices may demand the skins of cattle slaughtered.
+
+An Inspector or any Justice may demand the skins of any cattle whatsoever that may have been, or that may appear from the report mentioned in either of the two last preceding sections to have been, slaughtered within fourteen days previously to the date of such demand, or a full and satisfactory account showing to whom any such skin has been sold or in what manner disposed of; and any person who upon such demand shall refuse or neglect to produce such skin, or, in case the same cannot be produced, to give a full and satisfactory account of how and in what manner the same has been disposed of, shall, on conviction of every such offence, forfeit and pay a sum not exceeding ten pounds.
