@@ -1,0 +1,8 @@
+# Section 28: Property-tax Commissioner may levy contributions in districts where no rates levied.
+
+If any contribution authorized or required to be paid under the said Act within any part of a district cannot be recovered by reason of the absence of any local authority therein, or by reason of no rates being levied by any local authority therein, and no subsidies being payable under the said Act or any other Act to any such local authority, the Colonial Treasurer, on the application of the Board and on receiving from it an account of the amount of contribution required from such part of the district, shall send such account to the Property-tax Commissioner.
+It shall be the duty of the Property-tax Commissioner forthwith upon the receipt of such account to raise, by means of rates upon all rateable property within any such part of a district as aforesaid, the amount stated in such account, together with the amount of the estimated cost of making and collecting such rates.
+
+For the purpose of making and collecting any such rate, the assessment-roll made by the Property-tax Commissioner shall be deemed to be the valuation-roll of the rateable property in the aforesaid part of a district; and the Property-tax Commissioner shall be deemed to be a local body within the meaning of The Rating Act, 1882, and any Act amending the same or passed in substitution thereof, all the provisions whereof respectively, as the case may be, shall apply to the making and collecting any such rate.
+
+All rates so raised shall be paid to the Board of the district for which they were collected, less the amount of expenses for collecting the same, which shall be paid into the Public Account, and form part of the Consolidated Fund.
