@@ -1,0 +1,5 @@
+# Section 19: Special provisions for assessment of other banking companies that may establish a Long-term Mortgage Department on substantially the same terms as Bank of New Zealand.
+
+- **((1.))** If the Commissioner of Taxes is satisfied that any banking company carrying on business in New Zealand has established a Long-term Mortgage Department on substantially the same terms as the Bank of New Zealand, both as to the method of providing capital and as to the nature and terms of the business of the Department, he shall apply to the computation of the taxable income of such other banking company the special provisions of the last preceding section as to the computation of the taxable income of the Bank of New Zealand, save that the Governor-General may in any such case, on the recommendation of the Minister of Finance, increase to such amount as he thinks fit the proportion of one-fourth of one per centum of the average weekly amount of outstanding principal moneys allowed as a deduction from the gross income of the company derived from its Long-term Mortgage Department.
+
+- **((2.))** This section shall continue in force until it is specifically repealed.
