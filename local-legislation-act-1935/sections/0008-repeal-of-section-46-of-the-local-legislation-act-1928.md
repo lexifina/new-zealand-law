@@ -1,3 +1,3 @@
-# Section 8: Repeal of section 46 of the Local Legislation Act, 1928.
+# Section 8: Repeal of Section 46 of the Local Legislation Act 1928
 
-Section forty-six of the Local Legislation Act, 1928, is hereby repealed.
+*Amendment(s) incorporated in the Act(s).*

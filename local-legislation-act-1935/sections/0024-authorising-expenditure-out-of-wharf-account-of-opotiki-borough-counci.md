@@ -1,0 +1,3 @@
+# Section 24: Authorising expenditure out of Wharf Account of Opotiki Borough Council for certain street works
+
+The Opotiki Borough Council is hereby authorised to expend out of its Wharf Account the sum of 750 pounds for the purpose of permanently sealing that portion of street in the Borough of Opotiki extending from Elliott Street along Saint John and Kelly Streets to the Wharf Reserve.
