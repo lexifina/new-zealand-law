@@ -1,0 +1,3 @@
+# Section 6: Pending raising loan, short-dated debentures may be issued.
+
+Pending the raising of moneys hereinbefore authorized to be raised under this Act, it shall be lawful for the Governor in Council to appoint any two or more persons he may think fit to be agents, and in their appointments to define the relative powers of such agents, who shall have full power and authority to borrow and raise, or to obtain as an advance, such sum or sums of money as the Governor in Council may from time to time direct and determine, and to take up the same sum or sums of money from time to time by the sale, hypothecation, or mortgage of debentures (hereinafter referred to as short-dated debentures), as such agents may deem expedient.
