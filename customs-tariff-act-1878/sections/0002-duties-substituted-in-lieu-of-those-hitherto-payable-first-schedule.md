@@ -1,0 +1,3 @@
+# Section 2: Duties substituted in lieu of those hitherto payable.First Schedule.
+
+On and after the seventh day of August one thousand eight hundred and seventy-eight, in lieu of the duties of Customs chargeable under The Customs Tariff Act, 1866, and The Customs Tariff Act, 1873, on the articles mentioned in the First Schedule hereto, there shall be levied, collected, and paid to Her Majesty, her heirs and successors, upon the articles mentioned in the said Schedule, on importation into New Zealand, or on being cleared from any warehouse for home consumption, the several duties of Customs specified and set forth in the said Schedule.

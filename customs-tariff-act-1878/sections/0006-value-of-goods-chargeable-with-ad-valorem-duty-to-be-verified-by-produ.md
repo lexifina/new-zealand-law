@@ -1,0 +1,3 @@
+# Section 6: Value of goods chargeable with *ad valorem* duty to be verified by production of original invoice.
+
+On and after the first day of January, one thousand eight hundred and seventy-nine, in any case where goods are chargeable with a duty *ad valorem* under this or any other Act in force imposing such duties, such value shall be verified at the time of entry of such goods by the production to the Collector of Customs of the genuine original invoice of the manufacturer, merchant, or person from whom the same were purchased in the country whence the same were shipped, showing the actual prices paid, or to be paid, by the importer for such goods.
