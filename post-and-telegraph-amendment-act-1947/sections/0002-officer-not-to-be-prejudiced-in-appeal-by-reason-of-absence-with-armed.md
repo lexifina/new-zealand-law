@@ -1,0 +1,3 @@
+# Section 2: Officer not to be prejudiced in appeal by reason of absence with Armed Forces.
+
+For the purposes of any appeal under section two hundred and thirty-seven of the principal Act the fact that any officer has at any time since the third day of September, nineteen hundred and thirty-nine, been absent from duty in the Department by reason of service in any of His Majesty’s Forces or by reason of service in any other Government Department on account of causes arising out of the war shall not be taken into account in determining his experience or his efficiency or his suitability for appointment to any position for which he would have been eligible if he had not been absent from duty.
