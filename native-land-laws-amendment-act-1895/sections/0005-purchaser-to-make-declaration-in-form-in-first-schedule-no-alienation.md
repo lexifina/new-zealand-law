@@ -1,0 +1,8 @@
+# Section 5: Purchaser to make declaration in form in First Schedule. No alienation to be confirmed by Court in favour of person holding more than a certain acreage.
+
+Before confirming any alienation under the provisions of Sections three and four of this Act, other than a mortgage, the Court shall require every person in whose favour such alienation is expressed to take effect to make and subscribe a declaration in the form in the First Schedule hereto, and no such alienation shall be confirmed if made in favour of any person holding in fee-simple in the Colony of New Zealand, either in severalty or jointly with any other person or persons, a greater area, whether of first-, second-, or third-class land as defined by The Land Act, 1892 (including the land the subject of such alienation), than would amount to six hundred and forty acres of first-class land, if computed on the basis of two thousand acres of second or five thousand acres of third-class land being treated as equivalent to six hundred and forty acres of first-class land:
+Provided that such area may be composed of first-class, second-class, and third-class land, or any two of such classes, and shall be so determined that the acreage of each class, or all the classes combined, shall not exceed the prescribed maximum.
+
+### Penalty for false declaration.
+
+Any person making a false declaration under the provisions of this section shall be guilty of a misdemeanour, and on conviction shall be liable to a penalty not exceeding two hundred pounds, or to be imprisoned for any term not exceeding one year, with or without hard labour.

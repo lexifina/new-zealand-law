@@ -1,0 +1,6 @@
+# Section 11: Rights and remedies against land owned by Natives in respect of debts incurred prior to passing of the Act to remain effectual.
+
+Nothing in the Act contained shall operate to defeat or prejudice any right or remedy which, but for the passing of the Act, any person might or would have against land owned by a Native in respect of any debt or liability incurred by such Native prior to the passing of the Act, but such right or remedy may be exercised as fully and effectually as if the Act had not been passed; nor shall anything in the Act contained preclude the acquisition by any person of land sold under process of law in exercise of any right or remedy as aforesaid:
+Provided that the Court shall, as regards the exercise of any such right or remedy, make all inquiries which before the passing of the Act would have been required to be made by a Trust Commissioner in respect thereof, and may, if satisfied with the result of such inquiries, and that the sale is in accordance with the provisions of this Act, confirm such alienation.
+
+No person shall be debarred from the benefit of the foregoing provision by reason only that such person has, since the passing of the Act, taken or accepted any promissory note or other obligation or security, or has recovered judgment in any Court of law, in respect of any debt or liability as aforesaid.

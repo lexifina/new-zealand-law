@@ -1,0 +1,3 @@
+# Section 59: Appellate Court to have supreme jurisdiction in questions between Natives relating to real or personal estate.
+
+The Appellate Court shall have supreme jurisdiction in all questions as between Natives and Natives affecting the title to any Native land, or to land or personal estate owned by Natives, and shall exercise or decline to exercise such jurisdiction free from the interference or control of any other Court whatsoever, nor shall any proceeding relating to any such matter as aforesaid be removed from the Appellate Court into any other Court by writ of *certiorari* or otherwise.

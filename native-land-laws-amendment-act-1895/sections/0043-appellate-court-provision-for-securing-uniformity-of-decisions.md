@@ -1,0 +1,3 @@
+# Section 43: Appellate Court: Provision for securing uniformity of decisions.
+
+The Chief Judge shall have power from time to time to refer to the Judges of the Appellate Court, severally or collectively, any question of Native custom, or of practice and procedure, which he may think necessary to have decided for the purpose of securing uniformity in the decisions of the Court; and the opinion of the majority of such Judges upon any question referred shall be binding upon the Court, and upon all the Judges thereof, and shall be followed in all subsequent decisions of the Court and of the Native Land Court.

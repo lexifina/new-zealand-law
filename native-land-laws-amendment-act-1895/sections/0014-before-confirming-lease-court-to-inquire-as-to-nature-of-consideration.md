@@ -1,0 +1,3 @@
+# Section 14: Before confirming lease, Court to inquire as to nature of consideration.
+
+Before confirming any lease the Court shall inquire whether such lease has been signed by the Native owners, or any of them, in consideration, wholly or in part, of any sum of money paid to them or any of them by way of premium or foregift; and if it shall appear to the Court that there has been any such payment the Court shall not confirm such lease, unless it shall be proved to the satisfaction of the Court that the rent reserved is a fair and adequate rent, having regard to the value of the land, irrespective of any payment as aforesaid.

@@ -1,0 +1,3 @@
+# Section 81: Time within which application to be made for probate or administration.
+
+No will or testamentary disposition by a Native deceased shall avail as against the title of any person who shall have acquired for valuable consideration any estate or interest from any person found by the Court to be entitled as successor to such Native, unless application for probate or administration with will annexed shall have been made within three months from the date of the death of the testator; nor shall any application for probate or administration with will annexed be received after the expiration of two years from the death of the testator.

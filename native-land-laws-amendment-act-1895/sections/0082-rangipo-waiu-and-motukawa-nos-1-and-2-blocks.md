@@ -1,0 +1,9 @@
+# Section 82: Rangipo-Waiu and Motukawa Nos. 1 and 2 Blocks.
+
+Section two of The Native Lands Claims and Boundaries Adjustment and Titles Empowering Act, 1894, is hereby repealed, and the following section substituted in lieu thereof:—
+
+### Certificate of title corrected and boundaries adjusted. Chief Judge empowered to amend in accordance with this Act.
+
+“The Native Land Court certificate of title issued for the Rangipo-Waiu Block, on the thirteenth day of April, one thousand eight hundred and eighty-two, is hereby declared void as to those portions of Motukawa Number One and Motukawa Number Two Blocks, containing respectively six hundred and twenty-four acres and seven hundred and ninety acres, more or less, erroneously included therein, as appears on the record maps of the District Lands and Survey Office, Wellington, and on the said certificate of title respectively:
+Provided always that the said areas of six hundred and twenty-four acres and seven hundred and ninety acres shall not vest in the owners of the Motukawa Number One and Motukawa Number Two Blocks respectively for any purpose whatsoever other than sale to Her Majesty or partition by the Native Land Court, before the expiration of the lease to John Studholme and Thomas Morrin of the said Rangipo-Waiu Block, on the thirty-first day of May, one thousand nine hundred and two, and shall in the meantime for all other purposes be deemed to be a portion of and included in the said Rangipo-Waiu Block, and to be subject to the lease aforesaid.
+The boundaries between the said Motukawa Number One and Motukawa Number Two Blocks are hereby adjusted in accordance with the descriptions set out in the Second Schedule to this Act, and the Chief Judge is hereby empowered to amend the titles of the said several blocks in accordance with the provisions of this section.
