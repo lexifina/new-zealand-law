@@ -1,0 +1,3 @@
+# Section 16: Special provision authorizing Huntly Town Board to borrow moneys for payment of bank overdraft.
+
+Notwithstanding anything to the contrary in the Local Bodies’ Loans Act, 1913, or in any other Act, the Huntly Town Board is hereby authorized to raise a special loan by special order, without taking the steps described in sections eight to twelve of the Local Bodies’ Loans Act, 1913, for the purpose of repaying any overdraft existing at the date of the passing of this Act, or of discharging any other liabilities lawfully incurred before that date for any purpose for which a special loan may be raised.

@@ -1,0 +1,3 @@
+# Section 18: Extending power conferred upon the Wairoa Harbour Board by section 30 of the Reserves and other Lands Disposal and Public Bodies Empowering Act, 1920.
+
+Section thirty of the Reserves and other Lands Disposal and Public Bodies Empowering Act, 1920 (conferring certain powers upon the Wairoa Harbour Board in reference to the borrowing of a sum of fifteen thousand pounds urgently required for the purpose of making immediate provision for certain shipping-facilities to be provided at Waikokopu), is hereby amended by substituting the words twenty thousand pounds for the words fifteen thousand pounds wherever the last-mentioned words occur in the said section.

@@ -1,0 +1,9 @@
+# Section 15: Minister of Finance may guarantee overdraft of Waitaki High Schools Board incurred for rebuilding and extension purposes.
+
+- **((1.))** Where any bank carrying on business in New Zealand, or any other person (hereinafter referred to as the lender), has, with the approval of and subject to conditions imposed by the Minister of Finance, advanced any moneys to the Waitaki High Schools Board (hereinafter referred to as the Board), the Minister of Finance may from time to time enter into agreements with the lender to guarantee to the lender the repayment of such advances and of the interest and other charges in respect thereof.
+
+- **((2.))** In the event of default being made by the Board in the repayment of any such advances, or of the interest or other charges thereon, or of any portion thereof, the Minister of Finance may, without further appropriation than this section, but subject to the provisions of the next succeeding subsection, pay to the lender out of the Consolidated Fund such amount as he may be liable to pay pursuant to the terms of the contract of guarantee.
+
+- **((3.))** The amount the payment of which is guaranteed by the Minister of Finance pursuant to this section shall not exceed at any one time the sum of two thousand five hundred pounds, and the amount or amounts paid by the Minister of Finance out of the Consolidated Fund pursuant to this section shall not exceed in the aggregate the sum of two thousand five hundred pounds.
+
+- **((4.))** All moneys paid out of the Consolidated Fund pursuant to this section shall be deemed to be a debt due to the Crown by the Board, and may be recovered accordingly, or may be deducted by the Minister of Finance from any moneys then or that may thereafter become payable to the Board out of the public revenues.
