@@ -1,0 +1,3 @@
+# Section 4: How election to take place.
+
+Every election of a Mayor of the said borough to be made under the authority of this Act shall be held in the same manner, and the proceedings shall be the like as now are or as shall from time to time by law hereafter be required and provided for with respect to the elections of Councillors for the said borough, save that the candidate who shall have the greatest number of votes in all the wards of the said borough taken together shall be deemed and declared to be elected Mayor; and all the provisions of the laws now in force relating to the election of Councillors of the said borough shall, so far as the same are not inconsistent with the provisions of this Act, apply to elections under this Act.
