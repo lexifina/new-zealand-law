@@ -1,0 +1,3 @@
+# Section 8: Ordinary shares forfeited or vested in Bank may be reissued.
+
+Every ordinary share in the capital of the Bank now or hereafter forfeited, and every share vested in the Bank by virtue of section twenty-five of The Bank of New Zealand and Banking Act Amendment Act, 1898, may be reissued as ordinary shares by the Directors as and when they think fit, but shall be disposed of by public auction or public tender at the best price obtainable, being in no case less than par, and subject to such conditions as to the Directors’ approval of the purchaser and otherwise as they think fit to impose.

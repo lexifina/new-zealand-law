@@ -1,0 +1,3 @@
+# Section 22: Valuation of assets and liabilities to be made.
+
+Not later than the first day of January, one thousand nine hundred and four, and again between the months of October and December, one thousand nine hundred and eight, and also at such other times as the Board of Directors of the Bank or the Colonial Treasurer thinks fit, the Chief Auditor shall cause the properties then vested in the Assets Board to be valued, and the actual deficiency between such value and the amount of the outstanding debentures of the Assets Board, with the interest due or accruing due thereon, to be ascertained.
