@@ -1,0 +1,3 @@
+# Section 13: Consolidated special rates
+
+Section 108a of the principal Act (as inserted by section 10(1) of the Municipal Corporations Amendment Act 1959) is hereby amended by omitting from subsection (1) the words the whole district (in this section referred to as a consolidated special rate) on all rateable property within the district, and substituting the words the whole district or any defined portion or portions thereof (in this section referred to as a consolidated special rate) on all rateable property within the district or, as the case may be, within the defined portion or portions thereof.
