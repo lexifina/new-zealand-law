@@ -1,0 +1,22 @@
+# Section 3: Tongariro National Park; Ohakune-Horopito railway deviation
+
+Whereas the New Zealand Railways Corporation is empowered by the New Zealand Railways Corporation Act 1981 and an Order in Council made pursuant to section 164 of the Public Works Act 1981 and published in the *Gazette* of 1984 at page 3240 to change the route of the North Island Main Trunk railway between Ohakune and Horopito:
+And whereas some of the existing railway runs through or alongside the Tongariro National Park between Ohakune and the western boundary of the Park near Horopito on land that is vested in Her Majesty the Queen for railway purposes (in this section referred to as the existing railway land):
+And whereas in order to change the route of the railway it will be necessary to carry out works in the Park and to construct the railway in part on the existing railway land and in part within parts of the Park that are not within the existing railway land:
+And whereas it is expedient that the land referred to in subsection (6) of this section (in this section referred to as the new railway land) should be excluded from the Tongariro National Park and vested in Her Majesty the Queen for railway purposes:
+And whereas section 11(1) of the National Parks Act 1980 prohibits the exclusion of land from a National Park except by Act of Parliament:
+And whereas it is considered desirable that in changing the route of the railway the principles that apply to national parks should be followed as far as practicable on the existing railway land and the new railway land:
+And whereas upon completion of the construction of the change of route of the railway parts of the existing railway land and the new railway land will no longer be required for railway purposes and should be made available for inclusion in the Tongariro National Park:
+Be it therefore enacted as follows:
+
+- **((1))** The land referred to in subsection (6) of this section is hereby excluded from the Tongariro National Park and vested in Her Majesty the Queen for railway purposes.
+
+- **((2))** The Minister of Railways shall consult with the Minister of Lands concerning any works to be carried out on the existing railway land or the new railway land, with a view to ensuring that the principles that apply to national parks are followed so far as practicable on that land during the construction of the change of route of the railway and the completion of restoration work.
+
+- **((3))** The New Zealand Railways Corporation shall not carry out or allow any works to be carried out under its authority on the existing railway land or the new railway land unless the consultation referred to in subsection (2) of this section has been completed.
+
+- **((4))** Notwithstanding section 40 of the Public Works Act 1981 and section 24 of the New Zealand Railways Corporation Act 1981, on the completion of the change of route of the North Island Main Trunk railway between Ohakune and Horopito, all parts of the existing railway land and the new railway land that are or were adjacent to the North Island Main Trunk railway between Ohakune and the western boundary of the Tongariro National Park near Horopito and are not required for the continued operation of that railway shall be offered to the Minister of Lands for consideration in accordance with section 7 of the National Parks Act 1980 of its suitability for inclusion in the Tongariro National Park; and, for the purposes of that section but for no other purpose, the land so offered shall be deemed to be Crown land subject to the Land Act 1948.
+
+- **((5))** Those parts of the existing railway land and the new railway land that are to be included in the Tongariro National Park in accordance with section 7 of the National Parks Act 1980 and those parts of the existing railway land and the new railway land that are not to be so included shall be defined by survey as soon as practicable after the construction of the change of route of the railway is completed, and the intended status of the land is known.
+
+- **((6))** Subsection (1) of this section applies to all those areas of land comprising approximately 1.8 hectares, 8.6 hectares, 5.0 hectares, 2.3 hectares, 13.9 hectares, 9.6 hectares, and 5.0 hectares, being part of the land comprised and described in the *Gazette* of 1972 at page 1643, and shown marked A1, A2, and A3 on S.O. Plan 33961 and A4, A5, A6, and A7 on S.O. Plan 33962 respectively, which plans are lodged in the office of the Chief Surveyor at Wellington.
