@@ -1,0 +1,3 @@
+# Section 7: Drawback of duty, not exceeding current rates, may be allowed on exportation of certain articles.
+
+Subject to the provisions of The Drawbacks Act, 1872, and The Drawbacks Act Amendment Act, 1873, a drawback of the duties paid on any of the goods specified in the First Schedule of The Drawbacks Act Amendment Act, 1873, may be paid and allowed on the exportation of such goods to any port or place out of New Zealand, in the same proportion to the rates of duties for the time being payable under this or any Act hereafter to be passed for altering the duties of Customs as the rates specified in that Schedule bore to the duties chargeable at the time of the passing of The Drawbacks Act Amendment Act, 1873.
