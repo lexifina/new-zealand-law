@@ -1,0 +1,5 @@
+# Section 25: Qualification in certain cases of person in charge of boiler or machinery used in connection with hauling of material up inclined plane.
+
+Every person in charge of any boiler or machinery which is used in connection with the hauling of material up an inclined plane exceeding one hundred feet in length, while such plane is being extended, widened, or repaired, shall be the holder of the appropriate certificate under the Inspection of Machinery Act, 1928, or of a higher certificate, or where no certificate is required by that Act be the holder of a permit granted by the Inspector of Mines, entitling him to have charge of such boiler or machinery.
+Such permit shall be granted subject to such conditions (if any) as are prescribed.
+In granting any such permit the Inspector shall take into consideration any certificate under the Inspection of Machinery Act, 1928, held by any available person, and in no case shall such a permit be granted to any person unless and until he has undergone a practical test and generally has satisfied the Inspector of his competency to be in charge of such boiler or machinery.
