@@ -1,0 +1,11 @@
+# Section 28: Agreements as to disposal of trade wastes.
+
+- **((1))** Subject to the provisions of this Act and of any trade wastes by-laws for the time being in force, a local authority may enter into and carry into effect an agreement with the owner or occupier of any trade premises within its district for the reception and disposal of any trade wastes produced on those premises, and in particular, but without prejudice to the generality of the preceding provisions of this section, the agreement may provide for the construction, maintenance, and operation by the local authority of such works as may be required for the said reception, treatment, or disposal, and for the repayment by the owner or occupier, as the case may be, of the whole or part of the expenses incurred by the local authority in carrying out its obligations under the agreement:
+
+  Provided that any agreement entered into under this subsection by a local authority shall not take effect unless and until the agreement has been approved by the Minister.
+
+- **((2))** A local authority may enter into and carry into effect an agreement with the owner or occupier of any trade premises within its district whereby the local authority, upon such terms as may be specified in the agreement, undertakes to remove and dispose of substances produced in the course of treating any trade wastes on or in connection with those premises.
+
+- **((3))** Where, for the purpose of compliance with any trade wastes by-laws, it is necessary for any works to be constructed by any person, the local authority may construct those works at the request of that person, and the amount of the expenses reasonably incurred by the local authority in so doing shall be a debt due to the local authority from the person at whose request the works were constructed.
+
+- **((4))** Where any sum is payable by any person under subsection three hereof to a local authority, the local authority may make an agreement with him for the payment of that sum and the interest thereon to the local authority in such instalments over such period and on such terms (including a term as to the giving of security by the debtor), as may be specified in the agreement.
