@@ -1,0 +1,3 @@
+# Section 5: Combined district may be under control of Department
+
+Where two or more districts are combined under the provisions of the principal Act into one district, the Governor, in lieu of appointing the local authority of any district to act as the local authority of the combined district, may, if so requested by such local authority, by Order in Council direct that the combined district shall, on such terms and conditions as the Governor thinks fit to specify, be under the control of the Department of Public Health for any of the purposes of the principal Act specified in the Order in Council.
