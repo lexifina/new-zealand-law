@@ -1,0 +1,5 @@
+# Section 172: No title by user or adverse possession.
+
+- **((1))** No dedication or grant of a right of way shall, by reason only of user, be presumed or allowed to be asserted or established as against the Crown, or as against any person or body holding lands for any public work or in trust for any public purpose, whether such user commenced before or after the coming into force of this Act.
+
+- **((2))** Notwithstanding any statute of limitation, no title to any land that is a road or street, or is held for any public work, or that has in any manner been reserved for any purpose, or that is deemed to be reserved from sale or other disposition in accordance with section fifty-eight of this Act, or the corresponding provisions of any former Land Act, and no right, privilege, or easement in, upon, or over any such land shall be acquired, or be deemed at any time heretofore to have been acquired, by possession or user adversely to or in derogation of the title of His Majesty, or of any local authority, public body, or person in whom the land has been at any time vested in trust for the purposes for which it has been reserved as aforesaid.

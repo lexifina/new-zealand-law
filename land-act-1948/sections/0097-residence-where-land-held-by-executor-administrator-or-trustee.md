@@ -1,0 +1,3 @@
+# Section 97: Residence where land held by executor, administrator, or trustee.
+
+The executors, administrators, or trustees of the deceased owner of any lease or licence may continue to hold the same in trust for the persons beneficially entitled thereto under the will or intestacy of the deceased, and the conditions as to residence may be fulfilled by the persons so beneficially entitled, or by any of them, or by any suitable person or persons appointed by the executors, administrators, or trustees pending the vesting of the lease or licence in the persons entitled or during the minority of any beneficiary, as if they were the owners of the lease or licence.
