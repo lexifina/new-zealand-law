@@ -1,0 +1,4 @@
+# Section 10: Board may enter into special agreement to provide storage for fruit.
+
+Notwithstanding anything contained in the principal Act or in any by-law thereunder, a Harbour Board may enter into an agreement in writing with any corporate body composed of or representing producers of fruit to provide cool or refrigerated storage or accommodation for fruit, whether intended for export or not, which is delivered to the Board for storage or accommodation in terms of such agreement by such corporate body or any persons described in the agreement.
+Such agreement may fix the charges to be paid for such storage or accommodation, and may contain generally the terms, conditions, stipulations, and restrictions on which such storage or accommodation will be provided by the Board and on which it may be used by the corporate body or persons entitled to use the same.
