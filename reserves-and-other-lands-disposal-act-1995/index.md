@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 
-*Hauai Land Claim*
+*Hauai land claim*
 
 - [Section 2: Oke Bay Scenic Reserve](sections/0002-oke-bay-scenic-reserve.md)
 - [Section 3: Wahi tapu site](sections/0003-wahi-tapu-site.md)
@@ -23,7 +23,7 @@
 - [Section 11: Annual report](sections/0011-annual-report.md)
 - [Section 12: Repeals](sections/0012-repeals.md)
 
-*Entries in Registers*
+*Entries in registers*
 
 - [Section 13: Entries in registers](sections/0013-entries-in-registers.md)
 
