@@ -1,0 +1,7 @@
+# Section 22: Section 27 of Land Laws Amendment Act, 1914 (relating to subdivision of lands comprised in pastoral runs), modified.
+
+- **((1.))** The right conferred by section twenty-seven of the Land Laws Amendment Act, 1914, on the holder of a pastoral lease or license to select one subdivision of the land comprised therein in the event of that land being subdivided on the expiry of the lease or license is hereby extended so as to entitle him to select a subdivision of any larger area being the lands comprised in two or more such leases or licenses if such subdivision comprises part of the land formerly held by him under the expired lease or license aforesaid.
+
+- **((2.))** In the event of more than one person selecting the same subdivision under this section the Board, having regard to the equity of the case, shall determine which of those persons is entitled to that subdivision, and the decision of the Board shall be final.
+
+- **((3.))** On the selection by a lessee or licensee of any subdivision of the land comprised in a lease or license under section twenty-seven of the Land Laws Amendment Act, 1914, or this section, the right (if any) of the lessee or licensee, or the husband or wife of the lessee or licensee, as the case may be, to select a subdivision of the land comprised in any other such lease or license, whether then expired or thereafter to expire, shall thereupon cease and determine.

@@ -1,0 +1,5 @@
+# Section 21: Section 22 of Land Laws Amendment Act, 1915 (relating to capitalization of moneys expended by Crown for protection or benefit of Crown lands held under lease), extended.
+
+- **((1.))** Section twenty-nine of the Land Laws Amendment Act, 1914, and section twenty-two of the Land Laws Amendment Act, 1915, shall, with the necessary modifications, extend and apply to cases in which moneys are expended by the Crown for the benefit or protection of a single holding or allotment; and in any such case the moneys so expended shall, without apportionment or deduction, be added to and deemed to form part of the capital value of that holding of allotment.
+
+- **((2.))** If in any case the rent payable under any lease to which section twenty-nine of the Land Laws Amendment Act, 1914, or section’twenty-two of the Land Laws Amendment Act, 1915, applies is computed at a rate less than five per centum of the capital value of the land comprised therein, the additional rent to be paid pursuant to that section shall be an amount equal to five per centum of the additional capital value, and the said section shall be read and construed accordingly.

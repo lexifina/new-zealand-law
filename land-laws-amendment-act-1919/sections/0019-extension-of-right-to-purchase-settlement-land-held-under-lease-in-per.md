@@ -1,0 +1,3 @@
+# Section 19: Extension of right to purchase settlement land held under lease in perpetuity in cases where lessee has served beyond New Zealand in the war with Germany.
+
+The right to purchase the fee-simple of the land comprised in any lease in perpetuity of settlement land which is conferred on the owners of such leases by section sixty of the Land Laws Amendment Act, 1913, is hereby revived in all cases where the owner of any such lease has served beyond the seas in any of His Majesty’s Forces in the war with Germany, and may be exercised at any time within five years after the passing of this Act.

@@ -1,0 +1,3 @@
+# Section 13: Fixing date of commencement of licenses of pastoral runs disposed of otherwise than at auction.
+
+Section two hundred and thirty-two of the Land Act, 1908 (relating to the commencement of licenses of pastoral runs disposed of by way of auction under Part VI of the Land Act, 1908), shall apply with respect to licenses of such runs disposed of on application under section ninety-one of the Reserves and other Lands Disposal and Public Bodies Empowering Act, 1910, as if the references therein to the sale by auction of any such license were references to its disposal on application as aforesaid.
