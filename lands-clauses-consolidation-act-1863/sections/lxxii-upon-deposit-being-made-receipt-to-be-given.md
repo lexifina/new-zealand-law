@@ -1,0 +1,3 @@
+# Section LXXII: Upon deposit being made receipt to be given.
+
+The money so to be deposited as last aforesaid shall be paid into the Colonial Treasury in the name and with the privity of the Registrar of the Supreme Court to be placed to his account there to the credit of the parties interested in or entitled to sell and convey the lands so to be entered upon and who shall not have consented to such entry subject to the control and disposition of the said Court and upon such deposit being made the Colonial Treasurer or Assistant Treasurer or Sub-Treasurer shall give to the promoters of the undertaking or to the party paying in such money by their direction a receipt for such money specifying therein for what purpose and to whose credit the same shall have been paid in.

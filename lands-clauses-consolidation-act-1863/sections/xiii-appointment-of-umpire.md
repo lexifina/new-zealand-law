@@ -1,0 +1,3 @@
+# Section XIII: Appointment of umpire.
+
+Where more than one arbitrator shall have been appointed such arbitrators shall before they enter upon the matters referred to them nominate and appoint by writing under their hands an umpire to decide on any such matters on which they shall differ or which shall be referred to him under the provisions of this or the special Act and if such umpire shall die or become incapable to act they shall forthwith after such death or incapacity appoint another umpire in his place and the decision of every such umpire on the matters so referred to him shall be final.

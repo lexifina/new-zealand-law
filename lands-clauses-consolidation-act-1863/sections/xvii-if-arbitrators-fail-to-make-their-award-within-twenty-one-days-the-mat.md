@@ -1,0 +1,3 @@
+# Section XVII: If arbitrators fail to make their award within twenty-one days the matter to go to the umpire.
+
+If where more than one arbitrator shall have been appointed and where neither of them shall refuse or neglect to act as aforesaid such arbitrators shall fail to make their award within twenty-one days after the day on which the last of such arbitrators shall have been appointed or within such extended time not exceeding twenty-one days (if any) as shall have been appointed for that purpose by both such arbitrators under their hands the matters referred to them shall be determined by the Umpire to be appointed as aforesaid.

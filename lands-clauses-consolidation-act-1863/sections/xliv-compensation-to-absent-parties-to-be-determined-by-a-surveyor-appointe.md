@@ -1,0 +1,3 @@
+# Section XLIV: Compensation to absent parties to be determined by a surveyor appointed by two Justices.
+
+The purchase money or compensation to be paid for any lands to be purchased or taken by the promoters of the undertaking from any party who by reason of absence from New Zealand is prevented from treating or who cannot after diligent inquiry be found or who shall not appear at the time appointed for the inquiry before the jury as herein-before provided for after due notice thereof and the compensation to be paid for any permanent injury to such lands shall be such as shall be determined by the valuation of such able practical surveyor as two Justices shall nominate for that purpose as hereinafter mentioned.

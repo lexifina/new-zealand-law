@@ -1,0 +1,3 @@
+# Section XXVI: Provisions applicable to Sheriff to apply to Coroner.
+
+Throughout the provisions contained in this Act relating to the reference to a jury where the term Sheriff is used the provisions applicable thereto shall be held to apply to every Coroner lawfully acting in his place and in every case in which any such warrant shall have been directed to a Coroner the Sheriff shall immediately on receiving notice of the delivery of the warrant deliver over on application for that purpose to such Coroner or to any person appointed by him to receive the same the Jurors Book and Special Jurors List belonging to the District where the lands in question shall be situate.

@@ -1,0 +1,3 @@
+# Section CVI: Tender of amends.
+
+If any party shall have committed any irregularity trespass or other wrongful proceedings in the execution of this or the special Act or any Act incorporated therewith or by virtue of any power or authority thereby given and if before action brought in respect thereof such party make tender of sufficient amends to the party injured such last-mentioned party shall not recover in any such action and if no such tender shall have been made it shall be lawful for the defendant by leave of the Court where such action shall be pending at any time before issue joined to pay into court such sum of money as he shall think fit and thereupon such proceedings shall be had as in other cases where defendants are allowed to pay money into Court.

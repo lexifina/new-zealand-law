@@ -1,0 +1,3 @@
+# Section XXIX: Sheriff to preside witnesses to be summoned.
+
+The Sheriff shall preside on the said inquiry and the party claiming compensation shall be deemed the plaintiff and shall have all such rights and privileges as the plaintiff is entitled to in the trial of actions at law and if either party so request in writing the Sheriff shall summon before him any person considered necessary to be examined as a witness touching the matters in question and on the like request the Sheriff shall order the jury or any six or more of them to view the place or matter in controversy in like manner as views may be had in the trial of actions in the Supreme Court.

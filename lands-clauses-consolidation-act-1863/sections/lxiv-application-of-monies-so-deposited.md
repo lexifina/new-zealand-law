@@ -1,0 +1,3 @@
+# Section LXIV: Application of monies so deposited.
+
+Upon the application by petition of any party making claim to the money so deposited as last aforesaid or any part thereof or to the lands in respect whereof the same shall have been so deposited or any part of such lands or any interest in the same the said Supreme Court may in a summary way as to such Court shall seem fit order such money to be laid out or invested in General Government and real securities or may order distribution thereof or payment of the interest and proceeds thereof according to the respective estates titles or interests of the parties making claim to such money or lands or any part thereof and may make such other order in the premises as to such Court shall seem fit.

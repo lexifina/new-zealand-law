@@ -1,0 +1,3 @@
+# Section XXVIII: Jury to be empannelled.
+
+Out of the jurors appearing upon such summons a jury of twelve persons shall be drawn by the Sheriff in such manner as juries for trials of issues joined in the Supreme Court are by law required to be drawn and if a sufficient number of jurymen do not appear in obedience to such summons the Sheriff shall return other indifferent men duly qualified as aforesaid of the Bystanders or others that can speedily be procured to make up the jury to the number aforesaid and all parties concerned may have their lawful challenges against any of the jurymen but no such party shall challenge the array.

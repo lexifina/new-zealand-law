@@ -1,0 +1,3 @@
+# Section VIII: Disputes as to compensation where the amount claimed does not exceed £50 to be settled by two Justices.
+
+If no Agreement be come to between the Promoters of the Undertaking and the Owners of or Parties by this Act enabled to sell and convey or release any Lands taken or required for or injuriously affected by the Execution of the Undertaking or any Interest in such Lands as to the Value of such Lands or of any Interest therein or as to the Compensation to be made in respect thereof and if in any such Case the Compensation claimed by such owner or parties or offered by the Promoters if no claim be made shall not exceed Fifty Pounds the same shall be settled by Two Justices.

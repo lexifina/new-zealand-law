@@ -1,0 +1,3 @@
+# Section XLV: Two Justices to nominate a surveyor.
+
+Upon application by the promoters of the undertaking to two Justices and upon such proof as shall be satisfactory to them that any such party is by reason of absence from New Zealand prevented from treating or cannot after diligent inquiry be found or that any such party failed to appear on such inquiry before a jury as aforesaid after due notice to him for that purpose such Justices shall by writing under their hands nominate an able practical surveyor for determining such compensation as aforesaid and such surveyor shall determine the same accordingly and shall annex to his valuation a declaration in writing subscribed by him of the correctness thereof.
