@@ -1,6 +1,7 @@
-# Section 9: Salaries of Judges of Supreme Court.
+# Section 9: Salaries of Judges of Supreme Court
 
-- **((1))** There shall be paid to the Judges of the Supreme Court out of the Consolidated Fund, without further appropriation than this section, salaries at the following rates, that is to say:
-  To the Chief Justice of New Zealand, at the rate of three thousand pounds a year, and to each of the other Judges, at the rate of two thousand six hundred pounds a year.
+*[repealed]*
 
-- **((2))** Section nineteen of the Finance Act 1946 is hereby repealed.
+## History
+
+- Section 9: repealed, on 1 October 1954, by section 7(2) of the Finance Act 1954 (1954 No 90).

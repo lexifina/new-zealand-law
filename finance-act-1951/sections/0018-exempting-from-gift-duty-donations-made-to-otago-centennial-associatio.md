@@ -1,3 +1,7 @@
-# Section 18: Exempting from gift duty donations made to Otago Centennial Association, Inc.
+# Section 18: Exempting from gift duty donations made to Otago Centennial Association, Inc
 
-No gift duty shall be payable or be deemed ever to have been payable on a gift of any property made to the Otago Centennial Association, Incorporated, for the purpose of celebrating and commemorating the hundredth anniversary of the settlement of Otago.
+*[repealed]*
+
+## History
+
+- Section 18: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).

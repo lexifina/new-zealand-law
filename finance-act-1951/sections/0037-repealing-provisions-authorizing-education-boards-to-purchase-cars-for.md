@@ -1,3 +1,7 @@
-# Section 37: Repealing provisions authorizing Education Boards to purchase cars for resale to officers. 1949, No. 17
+# Section 37: Repealing provisions authorizing Education Boards to purchase cars for resale to officers
 
-Section three of the Education Amendment Act 1949 is hereby repealed.
+*[repealed]*
+
+## History
+
+- Section 37: repealed, on 15 October 1965, by section 204(1) of the Education Act 1964 (1964 No 135).

@@ -1,7 +1,7 @@
-# Section 11: Salaries of nominated members of Court of Arbitration.
+# Section 11: Salaries of nominated members of Court of Arbitration
 
-- **((1))** Section seventy-three of the Industrial Conciliation and Arbitration Act 1925 (as amended by section twenty-two of the Finance Act 1949) is hereby further amended by omitting from subsection one the words nine hundred and fifty pounds, and substituting the words twelve hundred pounds.
+*[repealed]*
 
-### Repeal.
+## History
 
-- **((2))** Section twenty-two of the Finance Act 1949 is hereby repealed.
+- Section 11: repealed, on 1 April 1952, by section 10(1) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
