@@ -1,0 +1,3 @@
+# Section 28: Supplying liquor to inmate of Inebriates Home an offence.
+
+Every person, other than a registered medical practitioner, who, save in pursuance of the written authority of a registered medical practitioner, procures or attempts to procure any intoxicating liquor, or any stimulating, narcotic, or sedative drug for, or sends, takes, or delivers, or attempts to send, take, or deliver, any such liquor or drug to any person whom he knows to be an inmate of a certified Inebriates Home (whether that inmate is detained in the institution or is absent therefrom on probation or otherwise howsoever) commits an offence, and is liable on summary conviction to a fine not exceeding twenty pounds.

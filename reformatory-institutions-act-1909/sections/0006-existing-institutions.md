@@ -1,0 +1,3 @@
+# Section 6: Existing institutions.
+
+Every place in which at the commencement of this Act habitual drunkards may be lawfully received and detained by virtue of any warrant issued by the Governor under section thirty-seven of the Police Offences Act, 1908, or section four of the Habitual Drunkards Act, 1906, shall be deemed to be a certified Inebriates Home under this Act; and all the provisions of this Act shall apply thereto and to all persons received and detained therein, whether before or after the commencement of this Act, accordingly, and every such warrant shall be deemed to have been issued under this Act.

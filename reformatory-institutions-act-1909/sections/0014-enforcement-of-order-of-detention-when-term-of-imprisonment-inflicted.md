@@ -1,0 +1,3 @@
+# Section 14: Enforcement of order of detention when term of imprisonment inflicted.
+
+When an order is made under this Act for the detention of any person in an institution, and at the same time, or at any time thereafter while he remains an inmate of the institution, he is sentenced to imprisonment for any offence, he shall on the expiry of the period of his sentence, or on his earlier discharge from custody under that sentence, be taken by any constable, or by any officer of the prison in which he has been so imprisoned, to the institution in which he is ordered to be detained, and he shall be there detained in accordance with the order.

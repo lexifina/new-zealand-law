@@ -1,0 +1,3 @@
+# Section 37: Public Trustee may be appointed administrator or interim curator of estate of inmate.
+
+When an order has been made against any person (whether before or after the commencement of this Act) for his detention in an institution, the Public Trustee may be appointed as the administrator or interim curator of his estate, in accordance with Part III of the Prisons Act, 1908, and all the provisions of sections fifty-five to seventy-five of that Act shall, so long as the order of detention remains in force, apply to that person accordingly in the same manner in which those provisions apply to persons imprisoned.

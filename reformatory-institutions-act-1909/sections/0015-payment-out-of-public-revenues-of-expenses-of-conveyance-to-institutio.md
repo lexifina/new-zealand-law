@@ -1,0 +1,7 @@
+# Section 15: Payment out of public revenues of expenses of conveyance to institution, &c.
+
+- **((1.))** The expenses incurred by any constable, or by any officer or servant of any institution, or by any officer of a prison, in conveying or returning any person to an institution in which he is ordered to be confined or to which he has been transferred in pursuance of this Act, shall be deemed to be moneys expended in the conveyance to prison of a person sentenced to imprisonment, and shall be payable out of the public revenues accordingly.
+
+- **((2.))** All sums so paid out of the public revenues on account of the conveyance or return of any person to an institution shall constitute a debt due by that person to the Crown, and shall be recoverable by action accordingly in any Court of competent jurisdiction.
+
+- **((3.))** On the hearing of an application or complaint under section seven or section nine of this Act the Magistrate may, if he thinks fit, make it the condition of the granting of an order of detention that the applicant or complainant shall deposit, with such person as the Magistrate directs, such sum as the Magistrate thinks sufficient for the conveyance to the institution of the person ordered to be detained therein, and the sum so deposited, or such part thereof as may be necessary, shall be expended accordingly, and the residue, if any, shall be repaid to the person by whom the deposit was made.

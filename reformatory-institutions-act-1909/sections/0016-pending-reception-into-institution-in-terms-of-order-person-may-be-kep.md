@@ -1,0 +1,3 @@
+# Section 16: Pending reception into institution in terms of order, person may be kept in prison or other place.
+
+After the making of an order for the detention of any person under this Act, and pending the reception of that person into an institution in pursuance of the order, the Magistrate or Judge by whom the order is made, or the Minister of Justice, may give such directions as he thinks fit touching the custody of that person, and may, except in the case of an applicant under section seven of this Act, direct him to be kept in any prison or other place of confinement, but no person shall be detained in custody under the authority of this section for a longer continuous period than fourteen days.
