@@ -1,17 +1,17 @@
 # Section 9: Government directions
 
-- **((1))** The Minister may from time to time, by written notice to the Board, direct the Board to include in the statement of intent such provision as the Minister considers necessary—
+- **(1)** The Minister may from time to time, by written notice to the Board, direct the Board to include in its statement of intent under section 139 of the Crown Entities Act 2004 such provision as the Minister considers necessary—
 
-  - **((a))** To enable the fulfilment (in whole or in part) of any obligation or undertaking arising from any international convention or international agreement or international arrangement to which the Government of New Zealand, or any department, agency, or other instrument of the Government of New Zealand, is a party; or
+  - **(a)** to enable the fulfilment (in whole or in part) of any obligation or undertaking arising from any international convention or international agreement or international arrangement to which the Government of New Zealand, or any department, agency, or other instrument of the Government of New Zealand, is a party; or
 
-  - **((b))** To implement (in whole or in part) any policy of the Government of New Zealand in respect of Antarctica and the Southern Ocean,—
+  - **(b)** to implement (in whole or in part) any policy of the Government of New Zealand in respect of Antarctica and the Southern Ocean.
 
-  and the Board shall comply with the notice.
+- **(2)**
 
-- **((2))** Before giving any notice under this section, the Minister shall consult the Board as to the matters to be referred to in the notice.
+- **(3)**
 
-- **((3))** Where a notice is given to the Board under this section, the Minister shall, as soon as practicable after the giving of the notice,—
+## History
 
-  - **((a))** Publish a copy of it in the *Gazette*; and
-
-  - **((b))** Lay a copy of it before the House of Representatives.
+- Section 9(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
