@@ -1,0 +1,3 @@
+# Section 39: Lease of foreshores in certain cases.
+
+Notwithstanding anything in section one hundred and twenty-nine of the principal Act, in the case of lands between high-and low-water marks which belong to the Crown, and on which at high water, spring tides, the depth of water is not sufficient for purposes of navigation, the Governor in Council may, after notice in writing to the Board in whose district the land is situated, grant occupation licenses for periods not exceeding twenty-one years, at such rent and on such conditions as he thinks fit; and any such lease may contain a provision authorizing the lessee to reclaim the land the subject of the lease without complying with the requirements of section forty-one hereof.

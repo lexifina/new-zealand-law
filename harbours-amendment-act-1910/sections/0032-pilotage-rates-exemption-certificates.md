@@ -1,0 +1,9 @@
+# Section 32: Pilotage-rates exemption certificates.
+
+- **((1.))** In the case of any ship to which pilotage-exemption certificates apply, and the master or mate of which holds such a certificate entitling him to pilot that ship, the owner or master of the ship shall, unless a pilot is employed, be entitled, after the ship has entered the port in respect of which the certificate was issued, and on payment of one full rate of pilotage in and out of that port in addition to the inward rate payable on such entry, to receive from the officer receiving the payment a certificate (hereinafter called a pilotage-rates exemption certificate) exempting that ship from payment of pilotage rates for the period of twelve months computed from the date of such entry, except when a pilot is employed.
+
+- **((2.))** The date of entry shall be specified in the pilotage-rates exemption certificate, and the exemption from pilotage rates may be renewed for twelve months by the payment of one full rate of pilotage in and out on or before the date of expiration of the period for which the certificate was issued, and so on from year to year thereafter.
+
+- **((3.))** If a ship in respect of which a pilotage-rates exemption certificate has been issued enters a port after the expiry of the exemption period, that ship shall not be deemed exempt from pilotage, but on payment of one full rate of pilotage in and out, in addition to the inward rate payable in respect of such ship, the ship shall be entitled to a new certificate exempting her from pilotage for the period of twelve months from the date of such re-entry.
+
+- **((4.))** Every pilotage-rates exemption certificate which is in force under section four of the Harbours Amendment Act, 1908, at the passing of this Act shall continue during the period for which that certificate was issued to have the same effect as if this Act had not been passed.
