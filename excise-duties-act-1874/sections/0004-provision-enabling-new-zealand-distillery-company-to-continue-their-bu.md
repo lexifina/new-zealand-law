@@ -1,0 +1,9 @@
+# Section 4: Provision enabling New Zealand Distillery Company to continue their business until 30th June, 1875.
+
+It shall be lawful for The New Zealand Distillery Company before mentioned, to make and distil, at their distillery in Dunedin aforesaid, before the thirtieth day of June, one thousand eight hundred and seventy-five, such a quantity of spirits as together with the quantity of spirits made and distilled by them at their said distillery since the first day of July, one thousand eight hundred and seventy-four, shall not exceed in the whole seventy thousand gallons of spirits.
+
+### Provision enabling W. J. Cawkwell and Co. to continue their business until 30th June, 1875.
+
+It shall be lawful for the said firm of W. J. Cawkwell and Co., before mentioned, to make and distil at their distillery in Auckland aforesaid, before the thirtieth day of June, one thousand eight hundred and seventy-five, such a quantity of spirits as together with the quantity of spirits made and distilled by them at their said distillery since the first day of July, one thousand eight hundred and seventy-four, shall not exceed in the whole twenty-five thousand gallons of spirits.
+
+Notwithstanding anything to the contrary in the last preceding section contained, the duty to be levied collected and paid upon every gallon of spirits so to be made and distilled before the said thirtieth day of June, one thousand eight hundred and seventy-five, by the said two firms respectively as aforesaid, and upon every gallon of spirit which has heretofore been made and distilled at the said distilleries respectively, shall be a duty of one-half of that charged for the time being upon a gallon of spirits imported into the colony; and such duty shall be paid upon the gallon standard measure of spirits of the strength of proof by Sykes’s hydrometer, and so in proportion for any greater or less strength than proof.
