@@ -1,0 +1,3 @@
+# Section 5: Lands which, on intestacy of owner, would vest in alien enemy but for his nationality may be declared to have vested in Public Trustee.
+
+When on the complete or partial intestacy of any person dying after the commencement of this Act any estate or interest in land would have been vested in an alien enemy had he not been incapacitated from taking the same by reason of his enemy nationality, such estate or interest shall vest in the Public Trustee in trust for His Majesty, and the Supreme Court may, on an information by the Attorney-General or in any other appropriate proceeding, make an order declaring the same to be so vested accordingly.

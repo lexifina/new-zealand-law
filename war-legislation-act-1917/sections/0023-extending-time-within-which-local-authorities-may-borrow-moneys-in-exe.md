@@ -1,0 +1,3 @@
+# Section 23: Extending time within which local authorities may borrow moneys in exercise of authority conferred by ratepayers at a poll.
+
+Notwithstanding anything to the contrary in section fifteen of the Local Bodies’ Loans Act, 1913, the authority to borrow any money conferred on a local authority by the ratepayers at a poll taken within twelve months before or at any time during the present war, whether before or after the passing of this Act, shall not be deemed to have lapsed before the passing of this Act, and shall not lapse until the expiration of two years after the termination of the present war, notwithstanding that no part of such money may have been borrowed during that period.

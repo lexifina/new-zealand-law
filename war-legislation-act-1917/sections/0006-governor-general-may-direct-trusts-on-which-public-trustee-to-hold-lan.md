@@ -1,0 +1,3 @@
+# Section 6: Governor-General may direct trusts on which Public Trustee to hold lands vested in him pursuant to this Part of Act.
+
+When any estate or interest in land has become vested in the Public Trustee under or in pursuance of this Part of this Act, or has in any judicial proceedings, whether before or after the passing of this Act, been declared by the Supreme Court to be held in trust for His Majesty as having been acquired by an alien enemy, such estate or interest and the proceeds of any sale or other disposition thereof shall be held on such trusts or disposed of in such manner, whether in the interests of private persons or otherwise, as the Governor-General in Council may direct.
