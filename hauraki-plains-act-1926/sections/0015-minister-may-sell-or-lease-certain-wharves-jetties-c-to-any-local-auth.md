@@ -1,0 +1,7 @@
+# Section 15: Minister may sell or lease certain wharves, jetties, &c., to any local authority, &c.
+
+- **((1.))** The Minister, acting for and on behalf of the Crown, is hereby authorized to sell or lease to any local authority or public body, or to any person, for such price and subject to such conditions as may be mutually agreed on, and such local authority or public body is hereby authorized to acquire, by way of purchase or lease, and to maintain and use, all or any of the wharves, jetties, and goods-sheds or other buildings, the property of the Crown, situated on any land subject to the operations of this Act, or on any land adjacent thereto, together with the lands on which such wharves, jetties, or buildings as aforesaid are situated, and the approaches thereto.
+
+- **((2.))** Any agreement for the sale of any property under this section may provide for the payment of the purchase-money by instalments extending over such period, not exceeding twenty-one years, as the Minister thinks fit, and for the payment of interest at the rate of five per centum per annum on the amount of purchase-money for the time being unpaid.
+
+- **((3.))** No dues, tolls, fees, or other charges shall be payable by the Crown in respect of the use of any wharves, jetties, or goods-sheds sold pursuant to this section; nor shall any such dues, tolls, fees, or charges be payable by any person engaged in the service of the Crown in respect of any matter arising out of or incidental to such service.
