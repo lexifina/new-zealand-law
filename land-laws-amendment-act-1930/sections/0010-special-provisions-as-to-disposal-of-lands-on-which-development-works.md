@@ -1,0 +1,11 @@
+# Section 10: Special provisions as to disposal of lands on which development works have been carried out under section 6 or section 13 of Land Laws Amendment Act, 1929.
+
+- **((1))** Where any Crown lands or settlement lands have been prepared for settlement by the carrying-out of works authorized by section six or by section thirteen of the Land Laws Amendment Act, 1929 (whether or not such works have been carried out in accordance with the last preceding section), the Minister may, on the recommendation of the Lands Development Board, determine that those lands or any defined portion thereof shall be set apart for allotment to persons who have been employed on any of the works undertaken as hereinbefore mentioned in connection with the said lands.
+
+- **((2))** Notwithstanding anything to the contrary in the Land Act, 1924, or in the Land for Settlements Act, 1925, lands set apart under this section may be allotted by the Land Board in such manner as it thinks proper to applicants who have been employed as aforesaid on works in connection with the preparation of the land for settlement.
+
+- **((3))** Nothing in this section shall preclude the allotment of any land to which this section applies to any person other than a person who has been employed as aforesaid, but every applicant who has been so employed shall have preference over every other applicant, unless in the opinion of the Board he is unsuited for the allotment for which he has made application.
+
+- **((4))** In disposing of applications for land set apart under this section by persons who have been employed on the land as hereinbefore mentioned the Land Board may, in such manner as it thinks fit, inquire into all matters affecting the applicant’s experience and suitability, and may give preference to applicants having regard to the nature of the work and the length of time on which they have been engaged on the developmental works in connection with the land, and their suitability as selectors.
+
+- **((5))** Where application for any allotment is made by two or more persons who in the opinion of the Land Board are equally qualified in accordance with the foregoing provisions, the successful applicant shall be determined by ballot in accordance with the provisions of the principal Act.

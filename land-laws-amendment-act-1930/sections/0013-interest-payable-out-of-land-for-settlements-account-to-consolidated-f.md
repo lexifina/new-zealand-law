@@ -1,0 +1,5 @@
+# Section 13: Interest payable out of Land for Settlements Account to Consolidated Fund.
+
+There shall from time to time, without further appropriation than this section, as from the passing of this Act, be paid out of the Land for Settlements Account into the Consolidated Fund interest at the rate of four per centum per annum on all moneys transferred to or paid into the Land for Settlements Account pursuant to the last preceding section, to be applied in accordance with the provisions of section two hundred and ninety-seven of the principal Act:
+
+Provided that, where any settlement land is hereafter declared pursuant to section forty-nine of the Land for Settlements Act, 1925, to be national - endowment land, there shall be deducted from the moneys hereinbefore referred to an amount sufficient to satisfy the charges incurred by the Land for Settlements Account in respect of the said land, and interest in accordance with this section shall be payable only on the balance remaining after such deduction has been made.

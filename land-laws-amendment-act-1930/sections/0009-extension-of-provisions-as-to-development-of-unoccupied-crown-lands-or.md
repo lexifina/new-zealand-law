@@ -1,0 +1,3 @@
+# Section 9: Extension of provisions as to development of unoccupied Crown lands or settlement lands prior to disposal.
+
+In exercise of the powers conferred on him by sections six and thirteen of the Land Laws Amendment Act, 1929, for the development and improvement of unoccupied Crown lands and settlement lands prior to their disposal, the Minister may enter into such arrangements as he thinks fit with the trustees of any institution or with any other authority actively concerned in the training of youths for the business of farming in any of its branches whereby the whole or any defined portion of the work required to be done in order to render any such lands fit for settlement will be undertaken by such institution or authority as aforesaid.
