@@ -1,0 +1,38 @@
+# Municipal Corporations Amendment Act 1953
+
+- Act 1953 No 92
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Annual allowance to Mayor.](sections/0002-annual-allowance-to-mayor.md)
+- [Section 3: Councils may unite in joint purchase, operation, and maintenance of plant and machinery.](sections/0003-councils-may-unite-in-joint-purchase-operation-and-maintenance-of-plan.md)
+- [Section 4: Council may delegate to committees powers conferred by other Acts.](sections/0004-council-may-delegate-to-committees-powers-conferred-by-other-acts.md)
+- [Section 5: Signing of cheques.](sections/0005-signing-of-cheques.md)
+- [Section 6: Estimate of expenditure to be publicly notified fourteen days before general rate made.](sections/0006-estimate-of-expenditure-to-be-publicly-notified-fourteen-days-before-g.md)
+- [Section 7: Minimum charge for water supply.](sections/0007-minimum-charge-for-water-supply.md)
+- [Section 8: Repealing provision that unoccupied dwellings pay half water rates.](sections/0008-repealing-provision-that-unoccupied-dwellings-pay-half-water-rates.md)
+- [Section 9: Minimum drainage rate.](sections/0009-minimum-drainage-rate.md)
+- [Section 10: Travelling expenses of members attending conferences.](sections/0010-travelling-expenses-of-members-attending-conferences.md)
+- [Section 11: Moneys in fire insurance fund may be applied for acquisition of other assets in place of assets destroyed or damaged by fire.](sections/0011-moneys-in-fire-insurance-fund-may-be-applied-for-acquisition-of-other.md)
+- [Section 12: Special order not necessary where land sold for residential purposes.](sections/0012-special-order-not-necessary-where-land-sold-for-residential-purposes.md)
+- [Section 13: Amending provisions as to rent under renewal leases.](sections/0013-amending-provisions-as-to-rent-under-renewal-leases.md)
+- [Section 14: Width of private ways.](sections/0014-width-of-private-ways.md)
+- [Section 15: Width of streets.](sections/0015-width-of-streets.md)
+- [Section 16: Amending provisions as to new streets and alteration of names of streets.](sections/0016-amending-provisions-as-to-new-streets-and-alteration-of-names-of-stree.md)
+- [Section 17: Amending provisions as to supply of water outside the borough.](sections/0017-amending-provisions-as-to-supply-of-water-outside-the-borough.md)
+- [Section 18: Poll of electors not necessary for contract for water supply for more than three years.](sections/0018-poll-of-electors-not-necessary-for-contract-for-water-supply-for-more.md)
+- [Section 19: Fire hydrants.](sections/0019-fire-hydrants.md)
+- [Section 20: Council may require removal of scrub, etc., likely to constitute a fire hazard.](sections/0020-council-may-require-removal-of-scrub-etc-likely-to-constitute-a-fire-h.md)
+- [Section 21: Amending provisions as to overcrowding of buildings.](sections/0021-amending-provisions-as-to-overcrowding-of-buildings.md)
+- [Section 22: Registration of agreements for sale, and settlement as joint family homes.](sections/0022-registration-of-agreements-for-sale-and-settlement-as-joint-family-hom.md)
+- [Section 23: Devise of part of land deemed to be a subdivision.](sections/0023-devise-of-part-of-land-deemed-to-be-a-subdivision.md)
+- [Section 24: Amending provisions as to subdivisions of land.](sections/0024-amending-provisions-as-to-subdivisions-of-land.md)
+- [Section 25: Scheme plans approved under Land Subdivision in Counties Act 1946 to continue in force where land subsequently included in a borough.](sections/0025-scheme-plans-approved-under-land-subdivision-in-counties-act-1946-to-c.md)
+- [Section 26: Increasing penalty for breach of by-laws.](sections/0026-increasing-penalty-for-breach-of-by-laws.md)
+- [Section 27: Amending provisions as to stopping of streets.](sections/0027-amending-provisions-as-to-stopping-of-streets.md)
+- [Section 28: Notice to be given to mortgagees and others of proceedings concerning dangerous or ruinous or dilapidated buildings.](sections/0028-notice-to-be-given-to-mortgagees-and-others-of-proceedings-concerning.md)
+- [Section 29: Council may recover expenses incurred in taking measures to secure safety of the public from dangerous buildings.](sections/0029-council-may-recover-expenses-incurred-in-taking-measures-to-secure-saf.md)
+- [Section 30: Apportionment between owners and lessees of cost of providing safeguards against fire and fire escapes.](sections/0030-apportionment-between-owners-and-lessees-of-cost-of-providing-safeguar.md)
+- [Section 31: Parking places for vehicles plying for hire may be limited to particular persons.](sections/0031-parking-places-for-vehicles-plying-for-hire-may-be-limited-to-particul.md)
+- [Section 32: Power to acquire land for subdivision to include power to acquire land on which there are existing buildings.](sections/0032-power-to-acquire-land-for-subdivision-to-include-power-to-acquire-land.md)
