@@ -1,0 +1,5 @@
+# Section 19: Commission may insure manufacturers of munitions against third-party risks.
+
+- **((1))** On application made by any person engaged in the manufacture, storage, or transportation of explosives or munitions or other dangerous things required for war purposes or by any person entitled to any estate or interest in any premises or vehicle used for any such purpose, the Commission may agree to indemnify that person to such extent as it thinks fit against liability to pay damages (inclusive of costs) on account of the destruction or damage of any property of any other person or persons where that destruction or damage is the result of an accident happening during the period of the contract of indemnity and is sustained or caused by or through or in connection with such manufacture, storage, or transportation.
+
+- **((2))** Upon the making of a contract under this section a premium at the prescribed rate or, where no rate is prescribed, at such rate as the Commission thinks fit shall be payable to the Commission by the applicant.
