@@ -1,0 +1,3 @@
+# Section 67: Governor in Council may rectify misfeasances.
+
+No election shall be void in consequence only of there having been no Returning Officer at the time of the issue of the writ or of any delay in the return of the writ and where any accidental or unavoidable impediment misfeasance or omission shall have happened the Governor in Council may take all such measures as may be necessary for removing such impediment or rectifying such misfeasance or omission or may declare any or all of the proceedings at or for any election valid as to and notwithstanding such impediment misfeasance or omission and every such Order in Council shall state specifically the nature of the impediment misfeasance or omission and shall be forthwith published in the *New Zealand Gazette*.

@@ -1,0 +1,5 @@
+# Section 18: Returning Officer to fix day of nomination and of poll.
+
+### Third Schedule.
+
+Whenever a writ for the election of a Member of the House of Representatives shall be received by any Returning Officer he shall indorse thereon the day on which he shall have received it and shall forthwith fix and give not less than seven nor more than thirty days’ notice of the day and hour on which the nomination shall take place and shall also give notice of the day on which a poll if necessary will be taken in the form in the Third Schedule hereto by publishing the same together with the notice at the foot thereof in the said Schedule twice in one or two newspapers published within the Electoral District for which such writ shall have been issued and if there be no such newspaper then in one or two newspapers published at the place nearest to the principal polling place of the district or in some other convenient manner within the Electoral District calculated to give in the opinion of the Returning Officer full publicity to the same.

@@ -1,0 +1,3 @@
+# Section 19: Returning Officer to appoint substitute.
+
+The Returning Officer shall forthwith on the receipt by him of any such writ of election as aforesaid appoint by writing under his hand some fit person to be substitute for such Returning Officer and if the Returning Officer shall die or if by reason of his sickness or any other unavoidable cause he shall be unable to do or suffer any acts or things relating to such election and shall notify the same to such substitute then such substitute at any time may and shall as and for the Returning Officer do and suffer all such acts and things and subject in every such case to the like provisions as though he were the Returning Officer.

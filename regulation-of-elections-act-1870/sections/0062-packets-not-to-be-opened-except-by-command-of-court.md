@@ -1,0 +1,3 @@
+# Section 62: Packets not to be opened except by command of Court.
+
+If any person shall knowingly and wilfully break the seal of or open any such sealed parcel or sealed packet as aforesaid unless he be by the lawful command of some competent Court or other tribunal required so to do or called upon to produce some portion of the contents of such parcel or packet he shall be guilty of a misdemeanour Provided always that as to any parcel or packet containing ballot papers set aside or selected and set aside under the provisions of this Act it shall be lawful for the Court to direct any person to open any such packet or parcel and extract any ballot paper therefrom.

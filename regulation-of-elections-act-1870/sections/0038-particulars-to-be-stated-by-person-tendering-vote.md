@@ -1,0 +1,3 @@
+# Section 38: Particulars to be stated by person tendering vote.
+
+Every person tendering his vote shall do so in manner following (that is to say)—he shall state to the Returning Officer or Deputy his Christian or other names and surname and such other particulars of those required by law to be expressed in the electoral roll as the said Returning Officer or Deputy may for the purpose only of ascertaining upon the roll the name intended by such person require and shall also if he claim to vote as the holder of a miner’s right or business license exhibit to the Returning Officer or Deputy the miner’s right or business license which shall entitle him to exercise such right of voting and shall demand a ballot paper.

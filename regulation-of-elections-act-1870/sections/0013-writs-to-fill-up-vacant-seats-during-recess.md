@@ -1,0 +1,3 @@
+# Section 13: Writs to fill up vacant seats during recess.
+
+During any recess of the House of Representatives whether by prorogation or adjournment the Speaker of the said House shall issue his warrant to the Clerk of the Writs to make out a new writ for electing a Member of the said House in the room of any Member whose seat shall become vacant either during the recess or previous thereto as soon as it shall be established to his satisfaction that such vacancy has occurred and a new writ shall issue accordingly Provided that the Speaker shall not issue his warrant until six days after the insertion by him in the *New Zealand Gazette* of a notice of the alleged cause of vacancy.

@@ -1,0 +1,3 @@
+# Section 31: Rolls and signed ballot papers to be issued to Deputies.
+
+Before the day of polling the Returning Officer shall deliver to each of the Deputies for use at each polling booth copies of all rolls in force for the district in and for which the poll is to be taken thereat certified under his hand to be true copies and shall also deliver to each Deputy and himself retain such numbers respectively of the ballot papers as shall be sufficient for the use of the electors who shall be entitled to vote at each booth at which such Returning Officer and Deputies respectively are to take the poll and every Returning Officer and Deputy shall keep an exact account of the number of ballot papers so delivered.

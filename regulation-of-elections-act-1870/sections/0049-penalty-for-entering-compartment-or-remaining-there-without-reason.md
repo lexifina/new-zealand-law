@@ -1,0 +1,3 @@
+# Section 49: Penalty for entering compartment or remaining there without reason.
+
+If any person shall knowingly and wilfully enter any of the compartments aforesaid while any other person shall be therein or if any person being in any such compartment shall wilfully remain there for a longer time than such as shall be reasonably required for the purpose of striking out the names from his ballot paper or if any person shall otherwise wilfully obstruct or unnecessarily delay the proceedings at any such polling he shall on conviction forfeit and pay for every such offence a penalty not exceeding fifty pounds.

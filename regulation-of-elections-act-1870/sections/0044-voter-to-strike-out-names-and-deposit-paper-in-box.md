@@ -1,0 +1,3 @@
+# Section 44: Voter to strike out names and deposit paper in box.
+
+Every person to whom a ballot paper shall have been delivered as aforesaid shall forthwith retire alone to some unoccupied compartment of the polling booth and shall there alone and without delay strike out from such ballot paper the names of the candidates for whom he does not intend to vote and shall forthwith fold up such ballot paper in such manner as will conceal the names of the candidates and will display the stamp on the hack thereof and deposit it in the ballot box in the presence of the Returning Officer or Deputy Provided that the Returning Officer shall not allow any ballot paper to be deposited in the box unless the stamp on the back thereof be displayed.

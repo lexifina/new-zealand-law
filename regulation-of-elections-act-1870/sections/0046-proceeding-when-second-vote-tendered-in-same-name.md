@@ -1,0 +1,3 @@
+# Section 46: Proceeding when second vote tendered in same name.
+
+If at any polling booth any ballot paper shall have been delivered to any person having tendered his vote and if any other person shall afterwards tender his vote at such booth as of the same person in whose name such first-mentioned person shall have received such ballot paper the Returning Officer or Deputy shall put to the person so secondly tendering the prescribed questions and such person shall and may be dealt with in all respects in like manner as any other person having tendered his vote but the ballot paper of such person shall not be deposited in the ballot box or allowed by the Returning Officer or Deputy and shall be set aside by him for separate custody.
