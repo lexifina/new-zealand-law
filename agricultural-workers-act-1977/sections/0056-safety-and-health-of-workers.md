@@ -1,0 +1,13 @@
+# Section 56: Safety and health of workers
+
+- **((1))** Every employer shall take all reasonable precautions for the safety and health of workers employed by him.
+
+- **((2))** Every employer shall take all reasonable precautions to ensure that no worker employed by him undertakes any work without being adequately instructed as to the dangers likely to arise in connection with it and the precautions to be taken against them, or unless either he is a person with a sufficient knowledge and experience of the work or he is being adequately supervised by such a person.
+
+- **((3))** Without limiting the generality of subsection (1) of this section, if, in the opinion of the Medical Officer of Health, the noise arising from any process or activity carried out by an agricultural worker, or by his employer or a person acting at the request or under the direction of his employer, is likely to impair the hearing of that worker, the employer shall take all practicable steps so to reduce the noise that it is no longer likely to do so, either by controlling it at source or by isolating or insulating the process or activity; and until the noise is so reduced, or if in the opinion of an Inspector it is impracticable so to reduce it, he shall, as soon as may be practicable, provide every worker employed by him who is exposed to the noise with a personal ear protection device of a type approved by the Director-General of Health.
+
+- **((4))** Without limiting the generality of subsection (1) of this section, every employer shall provide for workers engaged in any process or activity that involves a risk of bodily injury to them, or a danger to their health, from flying particles or fragments, or from falling objects, or from corrosive, irritant, toxic, or explosive substances, or from harmful radiation, or from any similar cause, such protective clothing and equipment as may be necessary to afford them reasonable protection against that risk or danger.
+
+- **((5))** Every employer shall take all reasonable steps to ensure that workers employed by him use the ear protection devices, protective clothing, and protective equipment provided by him in the circumstances in which they are required to be provided; and every worker shall in those circumstances use the ear protection device, protective clothing, or protective equipment, as the case may be, provided for him.
+
+- **((6))** Every person who acts in contravention of or fails to comply with the requirements of this section commits an offence, and shall be liable on summary conviction to a fine not exceeding $1,000 and, where the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
