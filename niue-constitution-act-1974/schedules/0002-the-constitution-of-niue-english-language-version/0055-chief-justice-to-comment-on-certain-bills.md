@@ -1,3 +1,0 @@
-# Clause 55: Chief Justice to comment on certain Bills
-
-Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invited to comment on the legal, constitutional, and policy issues raised by any Bill or amendment, he shall as soon as possible, and in any case within one month after receiving the papers relating to the Bill or amendment, respond to that invitation, either by furnishing his comments to the Speaker, or by informing the Speaker that there are no comments which he considers should be made, or, if he requires further time or information before forming a final opinion, by making that known to the Speaker.

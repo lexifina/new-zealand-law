@@ -1,5 +1,0 @@
-# Clause 9: Palemia Hukui Leveki
-
-- **((1))** Ko e ha magaaho ni, ha ko e gagao po ke fano kehe mai i Niue e Palemia, ti nakai maeke ai a ia ke eke ai haana a tau gahua kotofa i Niue, ko e Fakatonu Fono, ha kua ole atu e Fono He Tau Ikipule, to maeke ia ia ke he taha tohi kua tohi ai i lalo he Fakamailoga a Niue, ke kotofa e taha Ikipule ke taute e tau gahua kotofa he Palemia a to hoko mai e magaaho kua maeke ai he Palemia ke liu taute haana a tau gahua kotofa, po ke kua fano kehe tuai a ia mai he haana a kotofaaga.
-
-- **((2))** Ha kua mate tuai e Palemia, po ke kua tuku atu tuai e ia ke he Fakatonu Fono e haana manatu ke fakaoti e kotofaaga haana he mole atu e tuku he Fono Ekepule Niue ka e fakahoko e viliaga lahi, mo e fakamua to kotofa ai e tau Ikipule he mole e viliaga lahi ne mui mai he tukuaga na, ko ia e Fakatonu Fono, ha kua ole atu he Fono He Tau Ikipule, kua poaki ai nai ke taute e ia ke he taha tohi kua eke ai i lalo he Fakamailoga a Niue, ke kotofa e taha Ikipule ke taute e tau gahua kotofa he Palemia a to hoko e magaaho ke kotofa ai e tau Ikipule he mole atu e viliaga lahi na.

@@ -1,7 +1,0 @@
-# Clause 42: Tau Malōlō Fakafili ha ha he tau Komisina Fakafili he Fakafiliaga Fonua
-
-- **((1))** To ha ha he ha Komisina Fakafili he Fakafiliaga Fonua e malōlō ke fakafili po ke fakagahua e tau gahua he Fakafili he Fakafiliaga Fonua (po ke fifiliaga fakafili po ke fakagahuahuaaga he gahua fakafili, ka e nakai hokotia atu ke he tau gahua kua kotofa pauaki ma e Iki Fakafili Lahi) tuga ne tohia ai he ha fakatufono-tohi ke lata mo e Komisina Fakafili po ke tau Komisina Fakafili he Fakafiliaga ia, ti ko e ha talahauaga ha i ai he ha fakatufono-tohi po ke la fono-tohi kua tuhi atu ke he ha Fakafili he Fakafiliaga Fonua to totou ia ko e tuhi atu fakalataha ia ke lata mo e Komisina he Fakafiliaga Fonua ke lata mo e malōlō fakafili fafati mo e fakakaupa ha ha ia ia.
-
-- **((2))** Ko e kotofaaga he Komisina Fakafili he Fakafiliaga Fonua, to maeke, ka eke ke talia he Kau Pule Gahua Fakatufono Niue, he ha tagata gahua he Kau Gahua Fakatufono Niue, he ha tagata gahua he Kau Gahua Fakatufono Niue ke eke mo Komisina Fakafili, ka e nakai maeke e Letisitala he Faahi Gahua Fakafili Fonua, ka ko e Komisina he Fakafiliaga Fonua he fakagahuahuaaga he haana a kotofaaga ia to nakai ha ha i ai e malōlō leveki atu he Kau Pule Gahua Fakatufono Niue.
-
-- **((3))** Maeke ke fai fakatokaaga i lalo he taha fakatufono-tohi ke ole atu ke he Fakafili he Fakafiliaga Fonua ke liu fakafili e ha mena kua fifili he Komisina he Fakafiliaga na.

@@ -1,3 +1,0 @@
-# Clause 13: Tau Poakiaga, falu a la fono, mo e tau fifiliaga he Fono He Tau Ikipule
-
-Ko e ha poakiaga po ke ha tauteaga faka fakatufono-tohi kua eke ai he Fono He Tau Ikipule mo e fakamauaga he ha fifiliaga he Fono He Tau Ikipule to maeke ni ke fakamau mo e taofi tonu ki ai ka eke kua fakamooli ai he Palemia e ha poakiaga, falu a tauteaga faka fakatufono po ke fakamauaga he fifiliaga na, pete ni po kua ha ha i ai a ia po ke nakai ha ha i ai i loto he fonoaga he Fono He Tau Ikipule ne eke po ke taute ai e poakiaga po ke taha fakatufono po ke fifiliaga, mo e fakamooli ai foki he Fakamau Kupu he Fono He Tau Ikipule.

@@ -1,3 +1,0 @@
-# Clause 30: Tau fakakaupaaga pauaki ke lata mo e tau vahega fekau faka Tupe
-
-A to kehe ai ni kaeke ko e moua mai ha ko e pulega po ke taliaaga he Palemia, po ke taha Ikipule ne eke pihia ha ko e taute ma e higoa he kotofaaga he Palemia, to nakai maeke e Fono Ekepule Niue ke fai fifiliaga ke he ha Fakatufono Fakalatalata (lafi ki ai e ha fakahuiaga ke he ha Fakatufono Fakalatalata) kaeke, kua kitia he Fakatonu Fono kua lauia ai ha fakaaoga unuhake ki luga he ha tupe he tau tupe fafati ke totogi i Niue poke utakehe, po ke hiki, po ke ka pehē ai ko e tau fafati tukuhau, fakahala tupe, po ke ha tupe tukuhau fafati ke totogi he tau vahega kehekehe a to kehe ni kaeke ko e tukuhifo ki lalo he ha mena totogi he tau mena kehekehe.

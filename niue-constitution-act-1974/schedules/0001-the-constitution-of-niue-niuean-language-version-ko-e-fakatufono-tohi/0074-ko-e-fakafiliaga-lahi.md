@@ -1,9 +1,0 @@
-# Clause 74: Ko e Fakafiliaga Lahi
-
-- **((1))** Ko e Fakafiliaga Lahi ha Niue ne fakatu i lalo he Matakupu 37 he Fakatufono-tohi Fakavē nei, kua fakapuloa nei ko e Fakafiliaga Lahi a Niue taha ia ni ne fakatu he Matakupu 53 he Matapatu Fakatufono-tohi Niue 1966.
-
-- **((2))** Ko e Fakafiliaga Lahi kua fakapuloa nei ko e fakafiliaga ni kua tatai mo e ha Fakafiliaga kehe foki ne toka ai i lalo he fakatufono-tohi ne fakagahua mogonei, ko e Fakafiliaga taha ia ni tatai mo e Fakafiliaga Lahi a Niue ne fakatu i lalo he Matakupu 53 he Matapatu Fakatufono-tohi Niue 1966.
-
-- **((3))** Ko e tau fifiliaga, fakailoaaga, fakamauaga tohi mo e tau gahua he tau Fakafiliaga Lahi a Niue ne fakatu ai he Matakupu 53 mo e tau fakafiliaga ne lauia ai e vala kupu (2) he Matakupu nei, to fakatumau ke fakagahua ka mole e Aho Fakatoatoaaga he Pule Fakamotu ke eke mo tau fifiliaga, fakailoaaga, fakamauaga tohi mo e tau gahua he Fakafiliaga Lahi ne fakatu ai i lalo he Fakatufono-tohi Fakavē nei; ti ko e tau fakaholoaga oti he tau fekau fakatagata mo e tau holifono kehekehe ne nakai la fakafili ke he Fakafiliaga Lahi to hoko e Aho Fakakatoatoaaga he Pule Fakamotu to maeke ni ke tutaki atu e tau fakafiliaga he tau mena ia ka mole e Aho Fakakatoatoaaga he Pule Fakamotu i loto he Fakafiliaga Lahi ne fakatu i lalo he Fakatufono-tohi Fakavē nei.
-
-- **((4))** Ko e tau Fakafili mo e tau Komisina Fakafili he Fakafiliaga Lahi a Niue ne ha ha i ai to hoko e Aho Fakakatoatoaaga he Pule Fakamotu (ka e nakai ko e Komisina Nofomau ha Niue) to fakatumau ai ke he tau kotofaaga ia ke eke mo tau Fakafili mo e tau Komisina Fakafili he Fakafiliaga Lahi i lalo he Fakatufono-tohi Fakavē nei, ti ko e tau Fakafili mo e tau Komisina Fakafili ia to moua ni e tau palepale mo e tau tupe lafi ki luga tuga ni ne mahani ki ai to hoko e Aho Fakakatoatoaaga he Pule Fakamotu tuga ni e pehē ko e mena tohia e fakamauaga ia he taha fakatufono-tohi ke lata mo e Matakupu 50 he Fakatufono-tohi Fakavē nei.

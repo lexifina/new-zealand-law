@@ -1,3 +1,0 @@
-# Clause 52: Fakailoaaga he Poakiaga he Fakafiliaga Ole ke Liu Fakafili he ole ke liu fakafili
-
-Ko e fakamauaga he Fakafiliaga Ole ke Liu Fakafili ha Niu Silani he ha ole ke liu fakafili mai he Fakafiliaga Lahi i lalo he Matakupu 51 he Fakatufono-tohi Fakavē nei to fakailoa he Letisitala he Fakafiliaga Ole ke Liu Fakafili ke he Letisitala he Fakafiliaga Lahi i lalo he Fakamailoga he Fakafiliaga Ole ke Liu Fakafili, ti ko e fifiliaga to taute ai he Fakafiliaga Lahi mai he muituaatuaga ke he fakamauaga na po ke ha fakatokaaga ke he ha fakafiliaga foou po ke muitua atu ni ke he fakamauaga fakatoka i loto he Fakafiliaga Lahi.

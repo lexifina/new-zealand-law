@@ -1,3 +1,0 @@
-# Clause 14: Fakamau Kupu he Fono He Tau Ikipule
-
-Kua poaki ai nei ke ha ha i ai e taha tagata gahua he Kau Gahua Fakatufono Niue ke fakahigoa ai ko e Fakamau Kupu he Fono He Tau Ikipule, ko ia ke lago ki ai e gahua ke fakatokatoka e tau mena taute, mo e fakamau e tau kupu tutala he tau fonoaga he Fono He Tau Ikipule mo e fakafano e tau fifiliaga fakamau he Fono He Tau Ikipule ke he tau tagata kua lata ke fakafano ki ai po ke tau kotofaaga faka fakatufono, mo e maeke foki ke taute mo e mahani lilifu atu ke he Fono He Tau Ikipule e tau gahua faka-fakamau kupu mo e falu foki he tau gahua kua lata ke taute ai.

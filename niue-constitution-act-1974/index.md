@@ -12,9 +12,9 @@
 - [Section 6: External affairs and defence](sections/0006-external-affairs-and-defence.md)
 - [Section 7: Economic and administrative assistance](sections/0007-economic-and-administrative-assistance.md)
 - [Section 8: Co-operation between New Zealand and Niue](sections/0008-co-operation-between-new-zealand-and-niue.md)
-- [Section 9: New Zealand Representative](sections/0009-new-zealand-representative.md)
+- [Section 9: New Zealand representative](sections/0009-new-zealand-representative.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: The Constitution of Niue(Niuean Language Version)Ko e Fakatufono-Tohi Fakavē a Niue(Kua Tohia Ke He Vagahau Faka-Niue)veheveheaga](schedules/0001-the-constitution-of-niue-niuean-language-version-ko-e-fakatufono-tohi/index.md)
-- [SECOND SCHEDULE: The Constitution of Niue(English Language Version)](schedules/0002-the-constitution-of-niue-english-language-version/index.md)
+- [Schedule 1: The Constitution of Niue (Niuean language version)Ko e Fakatufono-Tohi Fakavē a Niue (Kua Tohia Ke He Vagahau Faka-Niue)](schedules/0001-the-constitution-of-niue-niuean-language-version-ko-e-fakatufono-tohi.md)
+- [Schedule 2: The Constitution of Niue (English language version)](schedules/0002-the-constitution-of-niue-english-language-version.md)
