@@ -1,0 +1,5 @@
+# Section 208: Penalty if in default, or plan incorrect.
+
+- **((1.))** If default is made in duly keeping or producing or marking or forwarding such plan as aforesaid, the Inspector may, by notice in writing delivered at the office of the mine or otherwise (whether a penalty for such default has or has not been inflicted), require the owner to cause such plan to be made, produced, marked, or forwarded, as the case may be, to him within a reasonable time, and it shall be the duty of such owner to comply with such request at his own expense.
+
+- **((2.))** If default is made in duly complying with such request, or if the Inspector has reason to think that any plan produced or forwarded to him is incorrect, he shall report the fact to the Minister, who, if he thinks fit, may cause a check-survey to be made; and unless the plan produced or forwarded as aforesaid proves to be correct in every material respect, the owner shall be liable to pay all costs and charges for making such check-survey, or in connection therewith, and such costs and charges may be recovered as a debt due to the Crown.

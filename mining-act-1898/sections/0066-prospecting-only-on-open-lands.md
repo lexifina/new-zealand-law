@@ -1,0 +1,3 @@
+# Section 66: Prospecting only on open lands
+
+The provisions hereinafter contained relating to prospecting shall apply only to Crown lands and to such other lands as are open for prospecting under this Act.

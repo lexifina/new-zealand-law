@@ -1,0 +1,3 @@
+# Section 19: Leased lands in mining districts deemed Crown lands.
+
+The land comprised in any lease in perpetuity, or other lease or license, granted on or at any time after the sixth day of October, one thousand eight hundred and ninety-three, under The Land Act, 1892, whether as an original lease or license, or in exchange for a pastoral or other lease or license of any kind, or for a small grazing-run, shall, if such land is situate in a mining district at the time of such grant, be deemed to be Crown lands within the meaning of this Act, anything in The Land Act, 1892, or any other Act to the contrary notwithstanding.

@@ -1,0 +1,11 @@
+# Section 209: Further plans to be kept in mines liable to be flooded.
+
+If in the opinion of the Minister any mine contains or is likely at any time to contain dangerous accumulations of water, the following provisions shall apply:—
+
+- **((1.))** The Minister may, by notice in writing addressed in general terms to the person in charge of such mine, and delivered at the mine, order that an accurate plan and sections of the shafts, drives, levels, and all other underground workings of such mine be made by the owner to such scale as aforesaid, and a copy or tracing thereof deposited by him in the office of the Warden nearest to such mine within one month from the date of such order, or such extended time as in special circumstances the Warden may authorise.
+
+- **((2.))** It shall be the duty of the owner and mine-manager of such mine to duly comply with such order, and also with the succeeding provisions of this section.
+
+- **((3.))** All additions of any kind to the underground workings of such mine made after the date of such order shall, at intervals of not more than two months, be correctly marked upon the original plan and sections, and also upon the copy or tracing deposited at the Warden’s office.
+
+- **((4.))** Any person, with the sanction in writing of the Minister or the Warden, shall be allowed at any time to inspect the deposited copy or tracing of such plan and sections; and any Inspector under this Act shall be permitted at any time to examine the plan and sections of the underground workings of the mine.
