@@ -1,0 +1,5 @@
+# Section 24: Grants may be surrendered, and others substituted.
+
+Where all the grantees named in any Crown grant whereby any land has been granted to them in trust for themselves and others, but no trust has been expressed in the grant, shall agree to surrender the same, or where the majority of the persons beneficially interested in such land shall apply to him for the purpose of having the grant cancelled, the Public Trustee may apply to the Court to have such grant annulled and to have another instrument of title substituted therefor, wherein the names of all the persons entitled to the land shall be inserted, and the trusts upon which such land is to be held indorsed thereon; and the Court, on proof in all cases being made of the consent of the persons concerned to the application, may hear the same, and may make such order in compliance therewith or otherwise, or reject such application, as it shall think fit.
+
+Such order shall be good and valid in law, and the effect shall be the same as if the Crown grant had been absolutely repealed by *scire facias*.
