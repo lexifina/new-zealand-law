@@ -1,0 +1,5 @@
+# Section 94: Transitional provisions in relation to appeals under Broadcasting Act 1976
+
+- **((1))** Notwithstanding the repeals and revocations effected by this Act, all appeals which, before the 1st day of July 1989, have been made under section 84 of the Broadcasting Act 1976 and which have not been completed or determined before that date shall be completed or determined as if this Act had not been passed.
+
+- **((2))** Notwithstanding the repeals and revocations effected by this Act, the members of the Broadcasting Tribunal who were in office immediately before the commencement of this Act shall continue in office until the close of the 31st day of December 1989 for the purpose of any appeal to which subsection (1) of this section applies, and, for that purpose, the Broadcasting Tribunal, as so continued, may exercise, as if the Broadcasting Act 1976 and the regulations revoked by this Act were still in force, such of its powers and functions, including the power to issue warrants under section 71 of the Broadcasting Act 1976, as are necessary.

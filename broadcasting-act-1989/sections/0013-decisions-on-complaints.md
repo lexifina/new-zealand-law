@@ -1,0 +1,31 @@
+# Section 13: Decisions on complaints
+
+- **((1))** If, in the case of a complaint referred to the Authority under section 8 of this Act, the Authority decides that the complaint is justified, in whole or in part, the Authority may make any one or more of the following orders:
+
+  - **((a))** An order directing the broadcaster to publish, in such manner as shall be specified in the order, and within such period as shall be so specified, a statement which relates to the complaint and which is approved by the Authority for the purpose:
+
+  - **((b))** An order to direct the broadcaster to refrain—
+
+    - **((i))** From broadcasting; or
+
+    - **((ii))** From broadcasting advertising programmes (including any credit in respect of a sponsorship or underwriting arrangement entered into in relation to a programme),—
+
+    for such period, not exceeding 24 hours, in respect of each programme in respect of which the Authority has decided the complaint is justified, and at such time as shall be specified in the order:
+
+  - **((c))** An order referring the complaint back to the broadcaster for consideration and determination by the broadcaster in accordance with such directions or guidelines as the Authority thinks fit:
+
+  - **((d))** If the Authority finds that the broadcaster has failed to maintain, in relation to any individual, standards that are consistent with the privacy of that individual, an order directing the broadcaster to pay to that individual, as compensation, a sum not exceeding $5,000.
+
+- **((2))** If, in the case of a complaint referred to the Authority under section 8 of this Act, the Authority decides that the complaint is justified, in whole or in part, or is not justified, in whole or in part, the Authority shall give notice in writing of the decision—
+
+  - **((a))** To the broadcaster by which the programme was broadcast; and
+
+  - **((b))** To the complainant.
+
+- **((3))** If a complaint is found to be justified, in whole or in part, the broadcaster by which the programme was broadcast shall—
+
+  - **((a))** Comply with any order made under subsection (1) of this section; and
+
+  - **((b))** Give notice in writing to the Authority and the complainant of the manner in which the order has been complied with.
+
+- **((4))** Every statement published pursuant to an order made under subsection (1) of this section shall be deemed for the purposes of clause 8 of Part II of the First Schedule to the Defamation Act 1954 to be a notice published on the authority of a Court of Justice.

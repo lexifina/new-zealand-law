@@ -1,0 +1,5 @@
+# Section 91: Savings and transitional provisions in relation to public broadcasting fee
+
+- **((1))** Notwithstanding the repeals and revocations effected by this Act, any public broadcasting fees that are, immediately before the 1st day of July 1989, payable to the Secretary of Commerce, shall, from the commencement of that day, become payable to the Commission as if they were payable under this Act.
+
+- **((2))** The Secretary of Commerce shall pay to the Commission, as soon as practicable after the 30th day of June 1989, any money paid to the Secretary of Commerce by way of public broadcasting fees during the period beginning on the 1st day of December 1988 and ending with the close of the 30th day of June 1989 to the extent that any money so paid to the Secretary of Commerce has not been expended by the Secretary of Commerce before the expiration of the 30th day of June 1989 or does not need to be retained after the 30th day of June 1989 for the purpose of meeting any known or contingent liabilities.
