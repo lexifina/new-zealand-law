@@ -1,0 +1,3 @@
+# Section 1: Qualification of electors.
+
+Every person who shall have to his own use a freehold estate in lands and tenements within any district to be formed as hereinafter mentioned, which lands and tenements shall not be let for a term of seven years or upwards, and every person duly appointed in writing as the proxy of any such person for the purposes of this Ordinance, and every lessee of lands and tenements within any such district for a term of seven years or upwards, shall, being duly enrolled in manner hereinafter mentioned, be qualified to vote at the election of such Board of Commissioners as aforesaid.

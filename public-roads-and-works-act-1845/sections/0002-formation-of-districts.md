@@ -1,0 +1,3 @@
+# Section 2: Formation of districts.
+
+If the major part of the persons so qualified to become electors as aforesaid within any district shall apply in writing to His Excellency the Governor distinctly setting forth the boundaries of such district and requesting that the same may be declared to be a district within the provisions of this Ordinance, His Excellency may by Proclamation declare the same to be such district, and by such Proclamation shall prescribe a period within which all claims to the right of voting at the election of the first and every succeeding Board of Commissioners for such district shall be made.
