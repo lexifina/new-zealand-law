@@ -1,0 +1,7 @@
+# Section 9: Subsidies in respect of new districts and areas added to districts
+
+Section seventy-six of the principal Act is hereby amended by inserting, after subsection four, the following subsections:
+
+- **(“(4a))** Where, during any financial year, any area is added to a rabbit district by Order in Council made under section fifteen or section eighteen of this Act, the Board may apply to the Minister for payment of a subsidy in anticipation of the general rates receivable in that year from ratepayers in the added area, and on receipt by the Minister of the application, a sum not exceeding seventy-five per cent of the amount estimated to be so received in that year from the ratepayers may forthwith be advanced to the Board out of the Consolidated Fund.
+
+- **(“(4b))** Where any area is constituted a rabbit district by Order in Council made under section fourteen or section eighteen of this Act, the Board may apply to the Minister for payment of a subsidy in anticipation of the general rates receivable from ratepayers in the district during the balance of the financial year ending with the thirty-first day of March next following the date of the constitution of the district, and on receipt by the Minister of the application, a sum not exceeding fifty per cent of the amount estimated to be so received in that year from the ratepayers may forthwith be advanced to the Board out of the Consolidated Fund.”
