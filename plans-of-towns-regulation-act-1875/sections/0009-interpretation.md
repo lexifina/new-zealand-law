@@ -1,0 +1,3 @@
+# Section 9: Interpretation.
+
+In the interpretation of this Act the expression waste lands shall mean lands of the Crown which may be sold or otherwise disposed of under any Waste Lands Act in force in that part of the colony where a town may be laid out, or which may be sold or disposed of under any regulations made under such Acts, or under any law or Statute authorising the laying out sale or disposal of such town, and every such Act or regulation as aforesaid, or other Law or Statute under which any town shall or may be laid out sold or disposed of, shall be read and construed with this Act.
