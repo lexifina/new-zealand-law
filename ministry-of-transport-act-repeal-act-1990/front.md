@@ -2,10 +2,10 @@
 
 An Act—
 
-- **((a))** To repeal the Ministry of Transport Act 1968; and
+- **(a)** to repeal the Ministry of Transport Act 1968; and
 
-- **((b))** To continue the Road Traffic Safety Research Council; and
+- **(b)** to continue the Road Traffic Safety Research Council; and
 
-- **((c))** To amend certain enactments
+- **(c)** to amend certain enactments
 
 BE IT ENACTED by the Parliament of New Zealand as follows:

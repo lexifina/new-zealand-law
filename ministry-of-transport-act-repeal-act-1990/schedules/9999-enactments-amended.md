@@ -1,9 +1,10 @@
-# Schedule : Enactments Amended
+# Schedule : Enactments amended
 
-*Made under Section 5(4)*
+*Made under s 5(4)*
 
 | Enactment | Amendment |
 | --- | --- |
-| 1950, No. 53—The Boilers, Lifts, and Cranes Act 1950 (R.S. Vol. 1, p. 377) | By repealing the definition of the term Secretary in section 2(1), and substituting the following definition:“‘Secretary’ means the Secretary for Transport:”. |
-| 1952, No. 49—The Shipping and Seamen Act 1952 (R.S. Vol. 4, p. 275) | By repealing the definition of the term Secretary in section 2(1) (as substituted by section 2 of the Shipping and Seamen Amendment Act 1987), and substituting the following definition:“‘Secretary’ means the Secretary for Transport:”. |
-| 1971, No. 17—The Hovercraft Act 1971 | By repealing the definition of the term Secretary in section 2 (as substituted by section 6(1) of the Ministry of Transport Act 1968), and substituting the following definition:“‘Secretary’ means the Secretary for Transport:”. |
+| 1950, No 53-The Boilers, Lifts, and Cranes Act 1950 (RS Vol 1, p 377) | By repealing the definition of the term *Secretary* in section 2(1), and substituting the following definition: **Secretary** means the Secretary for Transport . |
+|  |  |
+
+> This Schedule was amended, as from 1 February 1995, by section 202 of the Maritime Transport Act 1994 (1994 No 104) by omitting items relating to the Shipping and Seamen Act 1952 (1952 No 49) and the Hovercraft Act 1971 (1971 No 17). *See* regulation 2 of the Maritime Transport Act Commencement Order 1994 (SR 1994/272).
