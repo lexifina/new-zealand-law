@@ -1,0 +1,4 @@
+# Section 3: Board may refuse application.
+
+Whenever the Board shall hereafter receive an application for the purchase of any unsurveyed land it shall he lawful for the Board at any time within thirty days after receiving a report from the Chief Surveyor that a survey of the lands has been made to grant the application either as to the whole or to any part of the land applied for, or to refuse to grant the application either as to the whole or as to part of such land, and to return the moneys deposited on account of purchase money, or such part thereof as has been deposited on account of the portion of the land applied for and the application for which shall not be granted:
+Provided always that no such land shall after such refusal be open for sale or application until thirty days’ notice shall have been given in the Provincial *Gazette*.

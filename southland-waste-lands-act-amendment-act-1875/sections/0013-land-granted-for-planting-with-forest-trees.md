@@ -1,0 +1,3 @@
+# Section 13: Land granted for planting with forest trees.
+
+It shall be lawful for the Waste Lands Board to grant a license to occupy an allotment not exceeding three hundred and twenty acres to any person who may be willing to plant the same with forest trees and to fence the land planted, under such conditions and regulations as may be prescribed by the Superintendent from time to time in that behalf by Proclamation in the Provincial *Gazette*, and the licensee shall, on proof that the land taken up by him has been properly planted and all the conditions and regulations prescribed duly fulfilled, be entitled to receive a Crown grant for such land without payment of any annual fees or rents for the same.
