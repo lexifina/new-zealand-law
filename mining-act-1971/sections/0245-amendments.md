@@ -1,0 +1,3 @@
+# Section 245: Amendments
+
+The enactments specified in the First Schedule to this Act are hereby amended in the manner indicated in that Schedule.

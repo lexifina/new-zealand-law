@@ -1,0 +1,3 @@
+# Section 156: Secrecy of information
+
+All information obtained by an Inspector or authorised person under section 153, section 154, or section 155 of this Act shall, while the mining privilege in respect of which the information was obtained, and every succeeding mining privilege in the same ownership in respect of the same or partly the same land, remains in force, be treated as confidential except for purposes connected with the administration of this Act; and every person who, otherwise than for such purposes, directly or indirectly divulges any such information, without the written consent of the holder of the mining privilege, commits an offence and is liable on summary conviction to a fine not exceeding one thousand dollars.
