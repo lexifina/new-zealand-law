@@ -1,0 +1,4 @@
+# Section 18: Applications for unsurveyed lands.
+
+Unsurveyed land shall only be open for application after public notification, and the Commissioner, on the estimated cost of the survey being deposited with him, may allow any applicant for the purchase of unsurveyed land to have such land surveyed, at his own expense, by a surveyor employed by the Surveyor-General in that behalf, and an allowance in the amount of purchase-money for the same shall be made to the purchaser for the cost of the survey at any rate not exceeding the ordinary rate for the survey of rural lands which may be prescribed by the survey regulations for the time being in force.
+Should the land be reserved or withdrawn from sale, the applicant shall be paid the cost of the survey at the aforesaid rate; but, should the applicant in any case refuse or delay to complete the purchase of the land after survey, if open for sale, he shall forfeit the cost of such survey.

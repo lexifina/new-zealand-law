@@ -1,0 +1,12 @@
+# Section 22: Adjustment between local authorities of thirds of price of land.
+
+The third of the price or value of land, or of the rental thereof, disposed of on deferred payments or perpetual lease, required to be paid to local bodies under sections one hundred and twenty-seven, one hundred and twenty-eight, one hundred and thirty, and one hundred and sixty of the said Act, and under clause nine of Appendix C to the said Act, and the fourth of the rent required to be so paid by section two hundred and eight of the said Act, including all such moneys as aforesaid as have not yet been paid as required, shall be paid as follows, that is to say,—
+
+If the land in respect whereof the money to be allocated arises—
+
+- **((1.))** Is situate within a borough or town district, it shall be paid to the Borough Council or Town Board thereof; but, if the land be outside of a borough or town district, then the money shall be paid to the Council of the county or to the Road Board of the road district wherein the land is situate, as the Minister shall determine it would most advantageously be expended in each case;
+
+- **((2.))** Is situate within either of the Counties of Kawhia, West Taupo, East Taupo, Sounds, Fiord, or Stewart Island, which are excepted from the operation of The Counties Act, 1886, and wherein there are no road districts, it shall be expended, under the direction of the Minister or any person whom he appoint, for the objects directed by the aforesaid section.
+
+It is hereby declared that the provisions of section one hundred and twenty-seven of the said Act, relating to the payment of the third of the price of deferred-payment lands to local bodies, shall apply, and shall be deemed to have applied from the date of the enactment of the said section, in respect of all lands held on deferred payments within any special settlement and village settlement, in the same manner as it applies to such lands outside of the said settlements:
+Provided always that, where any arrangement has been made between the Minister and any association formed for the purpose of taking up land under the special-settlement regulations, whereby such third was to be paid to such association, it shall be lawful for the Minister to carry out such arrangement on his being satisfied that the money has been spent upon the purposes for which the same are to be set aside under the said Act or this Act,

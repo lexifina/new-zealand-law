@@ -1,0 +1,3 @@
+# Section 23: Money authorised for roads may be spent for supply of water.
+
+Any moneys, as mentioned in the last-preceding section, which by the said Act are directed to he expended in the construction of roads within any lands, or for the opening-up of any particular lands, may from time to time be expended in or towards the construction or contributing towards the construction of water-races for the supply of water to, or for the drainage of, such lands, if the Minister shall think the said lands would be more benefited by such last-mentioned expenditure, and he gives his written consent thereto.

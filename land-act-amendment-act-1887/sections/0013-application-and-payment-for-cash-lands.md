@@ -1,0 +1,3 @@
+# Section 13: Application and payment for cash lands.
+
+Every purchaser of rural lands under this Act or the said Act, or any of the Appendices thereto, for cash, shall lodge a written application for the same with the Commissioner, in such form as may be prescribed, together with a deposit of one-fifth of the estimated price of the land described in such application, and shall pay the whole remainder of the purchase-money thereof immediately upon the granting of his application, and if not paid within thirty days his deposit shall be forfeited, and the lands shall be again open for sale or occupation forthwith.

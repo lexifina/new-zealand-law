@@ -1,0 +1,3 @@
+# Section 21: Holders of bush lands exempt from condition of residence on certain conditions.
+
+Any holder of bush lands on deferred payment (including those of special settlements) under section one hundred and fourteen of the said Act or any regulations under Part V. thereof, shall be exempt from the conditions of residence therein contained, if he shall from time to time, as required by the conditions of his license, bring into cultivation and put permanent improvements of a substantial nature on the lands in his holding to twice the amount actually required by the said section or regulations respectively, anything contained therein to the contrary notwithstanding.

@@ -1,0 +1,6 @@
+# Section 4: Price of land to be stated in notifications.
+
+The notifications mentioned in section three shall fix the price at which, and the time when, the land mentioned therein shall be open for selection, but such price shall not he less than twenty shillings per acre for first-class land, or ten shillings per acre for second-class land, except in the case of lands within the land districts, where the same may, by virtue of the said Act or its Appendices, be sold at a less price; in which case the minimum price may be less than the foregoing prices, but shall not be less than the minimum price at which the same may be sold in terms of the said Act or Appendices, and, except in the Provincial Districts of Nelson, Marlborough, and Wellington, where the price of second-class land may be any price not less than five shillings per acre.
+
+The Governor may, in such notification, assign a price to each section within a block, and he may, subject to a new notification being given, and to the provisions of this Act fixing the minimum prices of land, raise or reduce such price.
+He may also, where the land within a block is declared open at the same price per acre, by a subsequent notification or notifications raise or reduce such price.
