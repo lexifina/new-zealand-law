@@ -1,0 +1,3 @@
+# Section III: Commissioner of Crown Lands may issue certified copy.
+
+Every such application shall be in writing and shall be accompanied by an affidavit by the person making the same setting forth to the best of his belief the circumstances under which such license or lease was lost or destroyed and that after reasonable search the same cannot be found Upon the Commissioner of Crown Lands being satisfied of the truth of the statements set forth in such affidavit and that the person making the same is the person properly entitled to the immediate possession of such license or lease such Commissioner shall issue a certified copy of such license or lease to such person for which copy the fee of five pounds shall be paid to such Commissioner.
