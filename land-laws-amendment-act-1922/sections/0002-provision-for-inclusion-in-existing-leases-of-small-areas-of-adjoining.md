@@ -1,0 +1,11 @@
+# Section 2: Provision for inclusion in existing leases of small areas of adjoining land of a like kind.
+
+- **((1.))** Where any unoccupied land belonging to the Crown not exceeding fifty acres in area adjoins any other land of the Crown of a like kind held under lease or license, and the Board is of opinion that the unoccupied land, by reason of its natural features, its boundaries, or its unsuitability for occupation as a separate holding, or for] other sufficient reasons, should be included in such lease or license as aforesaid, the Board, with the approval of the Minister, may grant to the owner of such lease or license the right to occupy the unoccupied land, to be held by him as part of the land comprised in his lease or license at such increased rent as may be fixed, but otherwise subject to the same terms and conditions:
+
+  Provided that nothing herein shall authorize the acquisition of any land in excess of the area specified in section ninety-seven of the Land Act, 1908, or in section sixty of the Land Laws Amendment Act, 1912, as the case may be.
+
+- **((2.))** In any such case the District Land Registrar shall, upon receipt of a certificate signed by the Commissioner of Crown Lands, having endorsed thereon or attached thereto a plan of the lands affected, and setting forth such particulars as may be required with respect to the increased area, capital value, and rent of the lands comprised in the lease, and the terms and conditions of the grant of the added area, endorse a memorial of such certificate on the original lease or license.
+
+- **((3.))** On such endorsement being made the land granted pursuant to this section, as described in the certificate, shall be deemed to be incorporated in the original lease or license, and shall be held by the lessee or licensee subject to the increased rent fixed, on the same tenure, for the same term, and subject to the same terms and conditions as those on which the land originally included in such lease or license is held.
+
+- **((4.))** Any land incorporated in a lease or license under the authority of this section shall be subject to the same restrictions, trusts, rights, titles, interests, and encumbrances as those to which the land originally included in such lease or license is subject.

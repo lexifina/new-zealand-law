@@ -1,0 +1,7 @@
+# Section 13: Section 17 of Land Laws Amendment Act, 1919 (providing for payment of certain land revenues to local authorities towards cost of loans for roads and bridges), amended.
+
+- **((1.))** Section seventeen of the Land Laws Amendment Act, 1919, is hereby amended by omitting from subsection one the words all revenues, and substituting the words the whole or any defined portion of the revenues.
+
+- **((2.))** The amount paid to any local authority under the said section seventeen as hereby amended, in respect of any period, shall be accepted by the local authority in satisfaction of all special rates levied or leviable for the same period by that local authority on occupied Crown lands within the special district in respect of the loan or loans for which the grant of revenues has been made to the local authority, and in no case shall the amount granted to the local authority for any period exceed the amount of the special rates for that period on occupied Crown lands as aforesaid.
+
+- **((3.))** Where portion only of the revenues derived in respect of any period from any Crown lands within a special district as aforesaid are so paid to a local authority the balance shall, in the discretion of the Minister, be paid into the deposit account referred to in section fifty of the Land Laws Amendment Act, 1913, or be disposed of as if the special district had not been constituted, or may be paid partly into such deposit account and partly as if such district as aforesaid had not been constituted.

@@ -1,0 +1,3 @@
+# Section 14: Modification of conditions as to acquisition of fee-simple of pastoral lands under section 10 or section 11 of Land Laws Amendment Act, 1921–22.
+
+Where the lessee or licensee of any land to which section ten or section eleven of the Land Laws Amendment Act, 1921–22, is applicable holds such land by virtue of a renewed lease or license, the right to acquire the fee-simple of the lands comprised in such lease or license pursuant to the said sections respectively may be exercised at any time after the expiration of seven years from the commencement of the original lease or license, whether granted to the lessee or licensee or to a predecessor in title, anything to the contrary in the said sections notwithstanding.
