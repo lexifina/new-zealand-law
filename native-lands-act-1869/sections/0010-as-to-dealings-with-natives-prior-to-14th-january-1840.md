@@ -1,0 +1,3 @@
+# Section 10: As to dealings with Natives prior to 14th January 1840.
+
+Whenever in any case before the Court any question shall incidentally arise affecting land the subject of any dealing with the Natives prior to the fourteenth January one thousand eight hundred and forty it shall be lawful for the Judge of the Court to hear and determine the question which it is the immediate object of the proceedings to determine notwithstanding such land may be affected thereby and the determination thereof shall be final and conclusive between the parties to such proceedings and shall be binding on the Crown.

@@ -1,0 +1,3 @@
+# Section 14: Undefined shares of tenants in common not to be deemed equal.
+
+The estate or interest of each of several grantees whether heretofore granted or hereafter to be granted shall not be deemed to be equal or of an equal value unless it shall be so stated in their grant and every grant shall contain the definition of the estate or interest or proportion of interest in the land granted which shall be set forth in the certificate of title on which the same is founded if any such is set forth therein Provided always that this provision shall not apply to shares estates or interests already purchased from any such grantees which for the purposes of such transaction shall be deemed to have been equal.
