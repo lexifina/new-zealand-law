@@ -1,0 +1,3 @@
+# Section 20: Payment of fringe benefit tax every quarter
+
+For the purposes of section 336t(1) of the principal Act (as substituted by section 37(1) of the Income Tax Amendment Act 1986), any fringe benefit that consists of a benefit of the kinds referred to in paragraphs (da) and (db) of the definition of the term fringe benefit in section 336n(1) of this Act received or enjoyed by any employee of an employer on or after the 17th day of December 1987 and on or before the 30th day of June 1988 shall be deemed to have been received or enjoyed by that employee during the quarter ending with the last day of June 1988.
