@@ -1,0 +1,5 @@
+# Section 29: Validating salary and bonus payments by certain local authorities. Serial number 1942/335; reprinted, Serial number 1949/11
+
+- **((1))** Where any payment has heretofore been made by a local authority to any employee or former employee by way of salary, wages, or bonus in respect of any period when the Economic Stabilization Emergency Regulations 1942 were in force, whether the payment was made during that period or was made subsequently by way of bonus or retrospective increase in salary or wages, that payment shall if otherwise valid be deemed to have been lawfully made, notwithstanding that the approval of a Wages Commissioner under those regulations was not obtained to the payment and not withstanding that the payment was in the nature of a bonus or a retrospective increase in salary or wages.
+
+- **((2))** In this section the expression local authority means a local authority within the meaning of the Local Government Loans Board Act 1926, whether by virtue of section two of that Act or of any Order in Council thereunder or by virtue of any other Act.
