@@ -1,0 +1,3 @@
+# Section 16: Authorizing payment of honoraria to members of the General Assembly during absence from New Zealand in attending Victorian Centenary Celebrations.
+
+Notwithstanding anything to the contrary in section eighteen of the Civil List Act, 1920, no deduction shall be made from moneys payable to any member of the General Assembly, under section seventeen of that Act, in respect of any sitting day of the Legislative Council or the House of Representatives, as the case may be, in the present session, on which he absents himself for the purpose of attending the Centenary Celebrations of the State of Victoria.

@@ -1,0 +1,3 @@
+# Section 15: Validating payment of cost of Ministerial railway car for use of Hon. W. Downie Stewart.
+
+Notwithstanding anything to the contrary in the Civil List Act, 1920, or any other Act, the payment out of the Consolidated Fund of the sum of forty-six pounds one shilling and eightpence during the financial year ended the thirty-first day of March, nineteen hundred and thirty-four, in respect of the use by the Honourable William Downie Stewart, a member of Parliament, of the Ministerial railway car, in the year nineteen hundred and thirty-three, is hereby validated and declared to have been lawfully made.
