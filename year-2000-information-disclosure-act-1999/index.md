@@ -6,23 +6,23 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: What this Act is about](sections/0002-what-this-act-is-about.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 
-### Part 2: Year 2000 Information Disclosure Statements
+### Part 2: Year 2000 information disclosure statements
 
 - [Section 5: Year 2000 information disclosure statements](sections/0005-year-2000-information-disclosure-statements.md)
 - [Section 6: Original Year 2000 information disclosure statements](sections/0006-original-year-2000-information-disclosure-statements.md)
 - [Section 7: Republished Year 2000 information disclosure statements](sections/0007-republished-year-2000-information-disclosure-statements.md)
 
-### Part 3: Protection from Civil Liability
+### Part 3: Protection from civil liability
 
 - [Section 8: Protection from civil liability](sections/0008-protection-from-civil-liability.md)
 - [Section 9: Year 2000 information disclosure statements not admissible in civil proceedings](sections/0009-year-2000-information-disclosure-statements-not-admissible-in-civil-pr.md)
-- [Section 10: Exception for false sstatements](sections/0010-exception-for-false-sstatements.md)
+- [Section 10: Exception for false statements](sections/0010-exception-for-false-statements.md)
 - [Section 11: Exception for liability under law relating to contracts or deeds](sections/0011-exception-for-liability-under-law-relating-to-contracts-or-deeds.md)
 - [Section 12: Exception for liability to consumers under Fair Trading Act 1986 or Consumer Guarantees Act 1993](sections/0012-exception-for-liability-to-consumers-under-fair-trading-act-1986-or-co.md)
 - [Section 13: Exception for satisfaction of statutory obligations](sections/0013-exception-for-satisfaction-of-statutory-obligations.md)
