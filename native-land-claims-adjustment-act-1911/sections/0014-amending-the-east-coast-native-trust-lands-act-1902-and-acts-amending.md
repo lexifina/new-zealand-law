@@ -1,0 +1,26 @@
+# Section 14: Amending the East Coast Native Trust Lands Act, 1902, and Acts amending same.
+
+The East Coast Native Trust Lands Act, 1902 (hereinafter in this section referred to as the Act of 1902), and section twenty-two of the Maori Land Claims Adjustment and Laws Amendment Act, 1906, and section eleven of the Maori Land Claims Adjustment and Laws Amendment Act, 1907 (hereinafter in this section referred to as the Act of 1907), are hereby amended as follows:—
+
+- **((1.))** The Commissioner shall have and be deemed to have always had, in addition to the powers conferred by the Act of 1907, full power and discretion to sell, lease, or mortgage any lands vested in him as such Commissioner, including lands so vested pursuant to section eleven of the Act of 1902, or otherwise; and the provisions of this paragraph shall be deemed to be incorporated in any deed or agreement executed pursuant to section twelve of the Act of 1902.
+
+- **((2.))** The Commissioner shall have and be deemed to have always had full power and discretion to raise moneys for any purposes of the whole or of any part of the trust estates vested in him, and to mortgage or charge all such trust estates together, or any one or more of such trust estates, for the purpose of securing moneys advanced or to be advanced to the Commissioner for the purposes of the general trust, or for the purposes of any special trust, whether such special trust relates or not to the blocks mortgaged or charged.
+  The provisions of paragraph (*j*) of the Act of 1907 shall apply in respect of every mortgage or charge heretofore or hereafter executed or granted by the Commissioner.
+  In the Commissioner’s accounts each separate trust estate shall be charged only with such part of such moneys so raised as have been or are intended to be applied for the benefit of such estate, in addition to a due proportion of the general charges of administration.
+
+- **((3.))** The Commissioner shall once at least in each year submit to the Native Land Court accounts setting forth all moneys received and expended by him, and the manner in which he has credited or debited, or proposes to credit or debit, each trust estate in respect thereof.
+  The Commissioner shall at the same time lodge with the Native Land Court as many copies of such accounts as there are trust estates, and the Court shall cause one copy to be supplied to a beneficiary to be nominated by the Court for each such estate.
+  The Native Land Court shall, after giving an opportunity to the beneficiaries to be heard in connection therewith, consider such accounts, and may direct any alteration therein.
+  Subject only to such alterations as it requires, the Native Land Court shall confirm such accounts, and upon such confirmation the same shall become binding upon and finally and conclusively determine and ascertain the rights of all parties interested in the matter of such accounts.
+  The Native Land Court or the Minister may, if either thinks fit, require a special audit of any such accounts before the final confirmation thereof.
+  The general expenses of the administration of the trust shall be distributed over the several trust estates as the Commissioner determines, subject to confirmation by the Native Land Court.
+
+- **((4.))** The Commissioner shall submit the previous accounts of the Board and the Commissioner’s accounts previous to the passing of this Act to the Native Land Court, which shall, after giving an opportunity to the beneficiaries to be heard in connection therewith, consider such previous accounts, and may direct any alterations therein.
+  Subject only to such alterations as it requires, the Native Land Court shall confirm such previous accounts, and upon such confirmation the same shall become binding upon and finally and conclusively determine and ascertain the rights of all parties interested in the matter of such accounts.
+
+- **((5.))** All moneys received by the Commissioner from all or any of the estates vested in him shall be paid into one banking account in the name of the Commissioner, unless in any particular case it shall appear to the Commissioner or to the Native Land Court expedient to keep a separate banking account for the funds of any special trust.
+
+- **((6.))** The provisions of section four hundred and twenty-four of the Native Land Act, 1909, shall hereafter apply to every trust estate vested in the Commissioner; and no Native beneficiary under any trust shall hereafter be capable of making any charge or other disposition, except an assignment by will of the interest of such beneficiary in such trust estate, or in the rents, profits, or income thereof, or in any moneys raised upon the security thereof.
+
+- **((7.))** The Native Land Court may at any time, if it think fit, in respect of any particular trust estate not comprised in any mortgage or charge executed by the Commissioner and not further required by any scheme of adjustment to provide moneys for the relief of any other estate, order that such estate shall be transferred to the beneficiaries ascertained by such Court to be entitled thereto, and upon such order taking effect the Commissioner shall be discharged of his trust in respect of such estate.
+  No such order shall take effect until the Minister has signified in writing his approval thereof.

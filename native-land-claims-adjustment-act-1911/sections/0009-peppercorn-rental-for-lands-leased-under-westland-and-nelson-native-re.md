@@ -1,0 +1,3 @@
+# Section 9: Peppercorn rental for lands leased under Westland and Nelson Native Reserves Act, 1887, for religious or educational purposes.
+
+After the coming into operation of this Act, in all leases of land now existing or hereafter granted under the provisions of the Westland and Nelson Native Reserves Act, 1887, where the land is held, used, and occupied for religious or educational purposes, other than for schools carried on for pecuniary gain or profit, it shall be lawful for the Public Trustee to reduce to a nominal rental or to such an amount as he thinks reasonable the rent of any such land so long as the same is used for any of these purposes.
