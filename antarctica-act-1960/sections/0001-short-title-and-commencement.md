@@ -1,0 +1,7 @@
+# Section 1: Short Title and commencement
+
+- **((1))** This Act may be cited as the Antarctica Act 1960.
+
+- **((2))** Sections 4 to 6 of this Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Proclamation.
+
+- **((3))** Except as provided in subsection (2) of this section, this Act shall come into force on its passing.
