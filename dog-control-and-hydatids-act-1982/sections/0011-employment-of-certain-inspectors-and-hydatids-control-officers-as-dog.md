@@ -1,0 +1,3 @@
+# Section 11: Employment of certain Inspectors and Hydatids Control Officers as dog control officers
+
+Every Inspector appointed by a local authority under section 20 of the Hydatids Act 1959 and every Hydatids Control Officer appointed by a Hydatids Control Authority under section 27 of the Hydatids Act 1968 and holding office immediately before the commencement of this Act shall be deemed to have been appointed as a dog control officer by the appropriate territorial authority for the district in which he is employed immediately before the commencement of this Act, and to hold the qualifications and certificate referred to in section 9(2) of this Act.
