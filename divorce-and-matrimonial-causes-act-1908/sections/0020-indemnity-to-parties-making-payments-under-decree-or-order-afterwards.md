@@ -1,0 +1,5 @@
+# Section 20: Indemnity to parties making payments under decree or order afterwards reversed.
+
+### Ibid, sec. 21
+
+If any person, in reliance on any such decree or order as aforesaid, makes any payment to or permits any transfer or act to be made or done by the wife who has obtained the same, notwithstanding such decree or order may then have been discharged, reversed, or varied, or the separation of the wife from the husband may have ceased, or at some time since the making of the decree or order have been discontinued, such person shall be protected and indemnified in the same way in all respects as if at the time of such payment, transfer, or other act such decree or order were valid and still subsisting without variation in full force and effect, and the separation of the wife from the husband had not ceased or been discontinued, unless at the time of such payment, transfer, or other act such person had notice of the discharge, reversal, or variation of such decree or order, or of the cessation or discontinuance of such separation.

@@ -1,0 +1,5 @@
+# Section 69: Affidavits, before whom to be sworn in certain other cases.
+
+### Ibid, sec. 71
+
+Affidavits, declarations, and affirmations for the purposes of Parts I to V of this Act may be taken and sworn in any part of the British dominions before any Court, Judge, notary public, or person lawfully authorised to administer oaths therein; or, as far as relates to the Isle of Man and the Channel Islands, before any Commissary, Ecclesiastical Judge, or Surrogate who at the time of the passing of the Imperial Act of Parliament in the twentieth and twenty-first years of the reign of Her late Majesty Queen Victoria, Chapter Seventy-seven, was authorised to administer oaths in the Isle of Man or in the Channel Islands respectively; and all Judges, Registrars, and other officers of the Supreme Court of New Zealand shall take judicial notice of the seal or signature of any such Judge, notary public, or person which is attached, suspended, or subscribed to any such affidavit, declaration, or affirmation, or to any other document.

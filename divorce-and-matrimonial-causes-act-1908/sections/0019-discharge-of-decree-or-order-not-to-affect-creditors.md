@@ -1,0 +1,5 @@
+# Section 19: Discharge of decree or order not to affect creditors.
+
+### Ibid, sec. 20
+
+Where a wife obtains a decree for judicial separation, or an order to protect her earnings or property, such decree or order, until reversed or discharged, shall, so far as may be necessary for the protection of any person dealing with the wife, be deemed valid and effectual; and no discharge, variation, or reversal of such decree or order shall prejudice or affect any rights or remedies which any person would have had in case the same had not been so reversed, varied, or discharged in respect of any debts, contracts, or acts of the wife incurred, entered into, or done between the times of making such decree or order and of the discharge, variation, or reversal thereof; and property of or to which the wife is possessed or entitled for an estate in remainder or reversion at the date of the decree or desertion, as the case may be, shall be deemed to be included in the protection given by the decree or order.

@@ -1,0 +1,9 @@
+# Section 17: Also as to contracts, &c.
+
+### Ibid, sec. 18
+
+In every case of a judicial separation the wife shall, whilst so separated, be considered as a *feme sole* for the purposes of contract, and wrongs and injuries, and suing and being sued in any civil proceedings, and her husband shall not be liable in respect of any engagement or contract she may have entered into, or for any wrongful act or omission by her, or for any costs she may incur as plaintiff or defendant:
+
+Provided that where upon any such judicial separation alimony has been decreed or ordered to be paid to the wife, and the same is not duly paid by the husband, he shall be liable for necessaries supplied for her use:
+
+Provided also that nothing herein shall prevent the wife from joining at any time during such judicial separation in the exercise of any joint power given to herself and her husband.
