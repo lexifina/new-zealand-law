@@ -1,0 +1,3 @@
+# Section 5: Construction of amendment.
+
+The said third section of The Property-tax Act, 1885, shall be read and construed as if the words addedby the fourth section of this Act had originally been added to and formed part of the said section at the date of the passing thereof, and upon all properties liable to and chargeable with property-tax under The Property-tax Act, 1885, as amended by this Act, in respect of which the property-tax or any part thereof has not been paid, there shall he charged, collected, and levied, in addition to the tax so unpaid, a sum equal to ten per centum on the amount of such unpaid tax.
