@@ -1,5 +1,7 @@
 # Section 20: Decimal Currency Board
 
-- **((1))** For the purposes of this Part of this Act there shall be a Board, to be known as the Decimal Currency Board.
+*[repealed]*
 
-- **((2))** The Board shall be a body corporate with perpetual succession and a common seal, and shall be capable of acquiring, holding, and disposing of real and personal property, of suing and being sued, and of doing and suffering all such acts and things as bodies corporate may lawfully do and suffer.
+## History
+
+- Section 20: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).

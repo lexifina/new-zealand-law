@@ -1,7 +1,7 @@
 # Section 12: Coins may be called in
 
-- **((1))** The Governor-General may from time to time, by Proclamation, call in any coins of any date or denomination issued under this Act or the Coinage Act 1933, or any coins so issued and bearing dates earlier than a date specified in the Proclamation.
+*[repealed]*
 
-- **((2))** Every Proclamation under this section shall have effect from such date as is specified in the Proclamation in that behalf, and may at any time be revoked or altered by any subsequent Proclamation.
+## History
 
-- **((3))** The provisions of section 8 of the Regulations Act 1936 (which relates to the laying of regulations before Parliament) shall extend and apply to any Proclamation made under this Act.
+- Section 12: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).

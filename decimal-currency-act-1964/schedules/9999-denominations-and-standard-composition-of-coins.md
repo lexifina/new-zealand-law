@@ -1,14 +1,9 @@
-# Schedule : DENOMINATIONS AND STANDARD COMPOSITION OF COINS
+# Schedule : Denominations and standard composition of coins
 
-*Made under Sections 9(1), 10(1), (2)﻿(a)*
+*[repealed]*
 
-| Denomination of Coin | Standard Composition |
-| --- | --- |
-| One dollar | Copper and nickel. |
-| Fifty cents | Copper and nickel. |
-| Twenty cents | Copper and nickel. |
-| Ten cents (one shilling) | Copper and nickel. |
-| Five cents | Copper and nickel. |
-| Two cents | Copper, tin, and zinc. |
-| One cent | Copper, tin, and zinc. |
-| Half-cent | Copper, tin, and zinc. |
+*Made under ss 9(1), 10(1), (2)(a)*
+
+## History
+
+- Schedule: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).

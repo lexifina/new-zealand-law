@@ -1,9 +1,7 @@
 # Section 15: Repeals
 
-The following enactments are hereby repealed:
+*[repealed]*
 
-- **((a))** The Coinage Act 1933:
+## History
 
-- **((b))** Section 6 of the Finance Act (No. 2) 1936:
-
-- **((c))** Section 31 of the Finance Act 1947.
+- Section 15: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).

@@ -1,5 +1,7 @@
 # Section 31: Remuneration and travelling expenses
 
-- **((1))** The Board is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+*[repealed]*
 
-- **((2))** There shall be paid to the members of the Board, and there may be paid to the members of any committee appointed by the Board, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+## History
+
+- Section 31: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).

@@ -1,3 +1,7 @@
 # Section 22: Resignation of members
 
-Any member of the Board may at any time resign his office by writing addressed to the Minister.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).

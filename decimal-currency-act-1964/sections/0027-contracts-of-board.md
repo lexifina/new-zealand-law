@@ -1,8 +1,7 @@
 # Section 27: Contracts of Board
 
-- **((1))** The Board is hereby declared to be a public body for the purposes of the Public Bodies Contracts Act 1959.
+*[repealed]*
 
-- **((2))** The First Schedule to the Public Bodies Contracts Act 1959 is hereby amended by inserting in the appropriate columns of Part II, after the provisions relating to the Christchurch Transport Board, the following words:
+## History
 
-| “The Decimal Currency Board | 1964, No. 27—The Decimal Currency Act 1964.” |
-| --- | --- |
+- Section 27: repealed, on 1 February 1990, by section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
