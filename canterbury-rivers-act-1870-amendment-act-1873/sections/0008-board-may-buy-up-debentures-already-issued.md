@@ -1,0 +1,3 @@
+# Section 8: Board may buy up debentures already issued.
+
+As often as any moneys shall become due and payable as principal money secured by any debentures aforesaid, the Board shall cause the said Government debentures, or other securities in which the said accumulated fund is invested, as may be required for the purpose, to be sold or otherwise converted into money, and shall apply the moneys arising from such sale or conversion, and any other moneys proceeding from such rates and in the hands of the Board, over and above any other sums which such rates may be chargeable with, to the payment of the debentures upon which such principal money shall have become so due and payable.
