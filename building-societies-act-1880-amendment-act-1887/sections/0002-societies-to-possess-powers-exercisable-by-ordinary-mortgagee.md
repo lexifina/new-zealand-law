@@ -1,0 +1,5 @@
+# Section 2: Societies to possess powers exercisable by ordinary mortgagee.
+
+Where any mortgage may be to a permanent society such society shall, in case the mortgagor makes default in payment of principal and interest or any part thereof respectively, or otherwise make any default which would entitle the society to exercise the powers of sale or other powers given to it, be deemed entitled to sell the mortgaged premises through the Registrar of the Supreme Court in the manner prescribed by The Property Law Consolidation Act, 1883, or The Land Transfer Act, 1880.
+Every such society shall be deemed to have, and may exercise, all such powers and remedies in, upon, or in respect of any such mortgaged property as may or could be exercised by any ordinary mortgagee according to the law for the time being in force:
+Provided always that in every balance sheet from time to time to be presented to shareholders a list of properties theretofore dealt with under this section shall be specially, presented, so that shareholders may instruct the directors as to how to deal with the same.
