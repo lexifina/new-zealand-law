@@ -1,0 +1,3 @@
+# Section 35: Special provision with respect to travelling-allowance to members of Commission of Inquiry *re* metropolitan water-supply for Auckland.
+
+Notwithstanding anything to the contrary in section one hundred and forty-one of the Public Revenues Act, 1926, an amount of thirty shillings a day, in addition to money paid for passenger fares, may be paid to Archibald William Blair, Esquire, of Wellington, Solicitor, and Arthur Dudley Dobson, Esquire, of Christchurch, Engineer, in commutation of an allowance for travelling-expenses actually incurred by them as members of a Commission appointed under the Commissions of Inquiry Act, 1908, to inquire and report with respect to water-supplies for the City of Auckland and adjoining districts.

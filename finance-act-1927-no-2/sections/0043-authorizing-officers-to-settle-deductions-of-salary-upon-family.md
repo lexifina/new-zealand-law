@@ -1,0 +1,3 @@
+# Section 43: Authorizing officers to settle deductions of salary upon family.
+
+Notwithstanding the provisions of section nineteen of the Civil Service Insurance Act, 1893, or any other statutory authority, nothing contained in the said Act shall be deemed to prevent an assignment or disposition by an officer, as defined by the said Act, in favour of the wife and family of such officer, or any of them, to take effect after the death or retirement of the said officer, of the whole or any part of the moneys standing under the provisions of the said Act in the Public Trust Account to the credit of the said officer.

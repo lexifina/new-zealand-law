@@ -1,0 +1,3 @@
+# Section 20: Provision to recoup Consolidated Fund in respect of payment of subsidy to Public Service Superannuation Fund.
+
+Where the salaries of any contributors to the Public Service Superannuation Fund are paid or payable out of any fund or account other than the Consolidated Fund there may from time to time, as the Minister of Finance directs, be paid without further appropriation than this section out of any such fund or account into the Consolidated Fund such amount as the Minister deems to be properly chargeable to that fund or account to recoup to the Consolidated Fund a proportion of the subsidy paid or payable out of the Consolidated Fund in aid of the Public Service Superannuation Fund.

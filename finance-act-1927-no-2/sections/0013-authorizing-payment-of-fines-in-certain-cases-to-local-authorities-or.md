@@ -1,0 +1,6 @@
+# Section 13: Authorizing payment of fines in certain cases to local authorities or public bodies that conduct prosecutions.
+
+- **((1))** Where any judicial proceedings in respect of offences are conducted by or on behalf of any local authority or public body, and any fine recoverable thereunder would, if this section had not been passed, have been payable into the Consolidated Fund, the Minister of Finance may, by a general or special direction, which may at any time be revoked, authorize the payment of any such fine into the general fund or account of the local authority or public body conducting such prosecution as aforesaid.
+  Any direction under this subsection shall be subject to the provisions of the next succeeding subsection.
+
+- **((2))** Where by virtue of any direction given by the Minister of Finance under the last preceding subsection or by virtue of any other authority whatsoever, any fines recoverable in any Court are made payable otherwise than into the Consolidated Fund, there shall be deducted from the amount of such fines and credited to the Ordinary Revenue Account of the Consolidated Fund an amount equal to five per centum thereof, and only the residue thereof after such deduction has been made shall be paid in accordance with any such authority as aforesaid.

@@ -1,0 +1,3 @@
+# Section 19: Applying section 22 of Finance Act, 1926, in respect of redemption of securities out of Ordinary Revenue Account of Consolidated Fund.
+
+Section twenty-two of the Finance Act, 1926, as amended by the last preceding section, shall apply in respect of any securities issued for the purposes of any account or fund within the Public Account or subject to Part X of the Public Revenues Act, 1926, that may hereafter be redeemed out of the Ordinary Revenue Account of the Consolidated Fund otherwise than under the provisions of the Repayment of the Public Debt Act, 1925, and, to such extent as the Minister of Finance may direct, shall also so apply in respect of any such securities which were so redeemed at any time before the passing of this Act.
