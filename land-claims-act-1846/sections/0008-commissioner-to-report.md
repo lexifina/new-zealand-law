@@ -1,0 +1,3 @@
+# Section 8: Commissioner to report.
+
+As soon as conveniently may be after hearing any such claim the said Commissioner shall make a report thereof in writing to the Governor, setting forth the name and address of the claimant, the situation and extent of the land alleged to have been purchased, the evidence adduced in proof of the outlay found to have been incurred under the several heads of expenditure hereinbefore mentioned, together with the total amount in respect of such outlay to which the said Commissioner shall find such claimant to be entitled, pursuant to the provisions of this Ordinance.

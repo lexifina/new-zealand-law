@@ -1,0 +1,4 @@
+# Section 9: Debentures to be issued for amount of compensation allowed
+
+Upon the confirmation of any such report by the Governor, a notification of such confirmation shall be forthwith published in the New Zealand Government *Gazette*, and the claimant named therein shall be entitled to receive from the Colonial Treasurer a debenture for the amount named in such report.
+Every such debenture shall bear interest at the rate of five pounds per centum per annum, and be payable half yearly; the principal of such debentures shall be charged upon and payable out of any revenue arising within the District of Auckland which Her Majesty’s Government shall in that behalf direct and appoint, and the interest to accrue due thereon shall be charged upon and payable out of the revenue of Customs to be from time to time raised levied collected and paid at the Port of Auckland.
