@@ -1,0 +1,3 @@
+# Section 10: When person who has parted with property liable for rates.
+
+When any person whose name appears on any valuation-roll in force as the owner of any rateable property shall part with or dispose of the property in respect of which he is, or appears to be, liable for rates, whether by sale, conveyance, or transfer of any kind, or by operation of law, he shall continue liable to the payment of such rates, unless be gives, before the date of the public notification by the local body of their intention to make a rate, express notice in writing to the local body of the fact of such sale, conveyance, or transfer as aforesaid, and of the purchaser or transferee thereof, or of such facts as relieve him from liability at law.
