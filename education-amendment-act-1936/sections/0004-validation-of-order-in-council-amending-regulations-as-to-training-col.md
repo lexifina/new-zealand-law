@@ -1,0 +1,3 @@
+# Section 4: Validation of Order in Council amending regulations as to training colleges.
+
+The Order in Council dated the first day of April, nineteen hundred and thirty-six, and published in the *Gazette* of the second day of the same month, at page six hundred and seventy-five (purporting to be made under the authority of the principal Act and relating to training colleges), is hereby declared to be, and at all times since the making thereof to have been, valid, and to have come into force, in accordance with the provisions thereof, on the first day of February, nineteen hundred and thirty-six.
