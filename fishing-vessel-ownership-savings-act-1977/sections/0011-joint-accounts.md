@@ -1,0 +1,3 @@
+# Section 11: Joint Accounts
+
+Where 2 depositors have a joint Ordinary Fishing Vessel Ownership Account and the Corporation is satisfied that by reason of circumstances that have arisen since the Account was opened it is impracticable for the depositors to acquire a fishing vessel for their joint or common ownership or use, it may in its discretion allow all or part of the money deposited in the Account to be transferred into a separate Ordinary Fishing Vessel Ownership Account in the name of either depositor and to treat the money so transferred as deposited in the separate Account as at the date or dates it considers equitable for the purpose of calculating the eligible savings of either depositor.
