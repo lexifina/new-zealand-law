@@ -1,0 +1,3 @@
+# Section LII: Rules for Mooring &c., such Vessel.
+
+No such vessel as last aforesaid shall be anchored or moored or moved from place to place within any Port within the limits for the time being defined for the performance of the duties of the Harbour Master of such Port unless with the permission of such Harbour Master for that purpose first obtained Provided always that nothing herein contained shall render any person liable to any penalty for anchoring or mooring any such vessel within any such limits upon her first arriving if no Harbour Master then repairs on board such vessel and appoints the place where she is to be anchored or moored.

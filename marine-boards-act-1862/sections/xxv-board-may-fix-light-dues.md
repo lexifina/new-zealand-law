@@ -1,0 +1,3 @@
+# Section XXV: Board may fix Light Dues.
+
+It shall be lawful for the Chief Marine Board to fix Light-house Dues not exceeding those specified in the Schedule to this Act which shall be payable at any Port or Ports within the Colony in respect of all vessels arriving at such Ports by the Master of every such vessel.

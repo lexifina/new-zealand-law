@@ -1,0 +1,3 @@
+# Section LXV: Sums unaccounted for to be deemed Crown Debts.
+
+All sums of money received by any Board by virtue and for the purposes of this Act of which the application or disposition for the purposes of this Act is not duly shown or accounted for by the Board or for the payment and disbursement of which for such purposes no legal or proper voucher or receipt is produced by the Board to the satisfaction of the Auditor of Public Accounts or Provincial Auditor as the case may be or which is wrongly or improperly retained by the Board or any member thereof shall be and be recoverable as a debt upon record from the Board to Her Majesty.

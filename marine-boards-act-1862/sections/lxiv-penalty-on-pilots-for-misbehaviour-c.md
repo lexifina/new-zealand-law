@@ -1,0 +1,3 @@
+# Section LXIV: Penalty on Pilots for Misbehaviour, &c.
+
+Any Pilot who refuses neglects or delays to take charge of a vessel without good and sufficient cause in that behalf or quits any vessel departing before the vessel has passed the point or distance which may be fixed for that purpose by the Board or who by drunkenness renders himself incapable of conducting the vessel or by ignorance or from want of due care does or occasions any injury to the vessel or to the tackle or furniture thereof or makes use of any threatening or abusive language to the master shall on proof of the offence to the satisfaction of the Board forfeit a penalty not exceeding Fifty Pounds and shall besides be liable to suspension and dismissal as hereinbefore provided.

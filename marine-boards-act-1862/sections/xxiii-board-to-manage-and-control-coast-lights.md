@@ -1,0 +1,3 @@
+# Section XXIII: Board to Manage and control Coast-Lights.
+
+The Chief Marine Board shall have the management and control of and is hereby charged with the maintenance and reparation of the several Light-houses light-ships sea marks and beacons erected or to be erected on the Coast of this Colony and subject to the provisions of this Act shall have all the powers and jurisdiction in respect of such Light-houses and Light-ships which the guild or fraternity commonly called the Corporation of the Trinity House of Deptford Strond has and exercises or may hereafter have and exercise within the United Kingdom.

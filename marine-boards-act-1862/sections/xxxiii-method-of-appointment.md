@@ -1,0 +1,3 @@
+# Section XXXIII: Method of appointment.
+
+It shall be lawful for the Superintendent and Provincial Council of any Province by Act or Ordinance to be passed in that behalf before the thirty-first day of December in the year 1863 to constitute for any Port within such Province a Marine Board and to distinguish each Board by such name as may seem fit and to confer upon such Board any powers duties and functions subject to the provisions of this Act and to give power to the Superintendent of the Province to define the limits of jurisdiction of any such Board within the Province Provided that every such Act or Ordinance shall be reserved for the Governor’s assent.

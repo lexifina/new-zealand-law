@@ -1,0 +1,3 @@
+# Section XXII: Extra Charge for Detention of Pilot.
+
+If any Pilot in charge of a vessel entering into or proceeding out of any Port remains on board such vessel whilst under Quarantine or is delayed in the performance of his duty by any act of the master the master or owner shall for every day the Pilot remains on board or is delayed as aforesaid pay in addition to the amount of Pilotage so fixed as aforesaid such sum as may from time to time be directed by the Board by any Bye-law to be made and published by it under the authority of this Act and such additional amount shall be a Port charge on the vessel.

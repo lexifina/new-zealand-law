@@ -1,0 +1,3 @@
+# Section XXXIX: Governor may constitute Board in certain cases.
+
+If in any Port no Marine Board shall have been established by Act or Ordinance of the Superintendent and Provincial Council of the Province within which the same is situated as hereinbefore provided before the 1st day of January 1864 it shall be lawful for the Governor in Council at any time thereafter as he shall think fit to establish a Marine Board for such Port and every Board so established shall have and exercise the same powers duties and functions as are by this Act conferred upon the Marine Board of any Port and shall be composed in the same way and the Governor in Council shall have the same powers in relation thereto as are hereinbefore conferred upon the Superintendent of such Province.
