@@ -1,0 +1,23 @@
+# Section 24: Powers not generally applicable to presiding judicial officers and other exempted persons
+
+- **((1))** This section applies to the following categories of persons:
+
+  - **((a))** Judges:
+
+  - **((b))** Justices of the peace whose names are on the list kept under section 6(1) of the Justices of the Peace Act 1957:
+
+  - **((c))** Community magistrates:
+
+  - **((d))** Registrars or deputy registrars of courts:
+
+  - **((e))** Coroners:
+
+  - **((f))** Persons holding office as referees under the Disputes Tribunals Act 1988:
+
+  - **((g))** Persons holding office as tenancy adjudicators under the Residential Tenancies Act 1986:
+
+  - **((h))** Individual persons, or classes of persons, exempted from the application of sections 12 to 23 by regulations made under section 36.
+
+- **((2))** A court security officer may not exercise any of the powers or duties in sections 12 to 23 in relation to a person who the court security officer is satisfied is in at least 1 of the categories in subsection (1).
+
+- **((3))** If a court security officer exercises the power in section 12(1)﻿(a), and the person satisfies the officer that the person is in at least 1 of the categories in subsection (1), the officer may not exercise either of the powers in section 12(1)﻿(b) or (c).
