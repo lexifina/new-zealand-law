@@ -1,0 +1,3 @@
+# Section 21: Publication of lands open for sale.
+
+The Commissioner of Crown Lands shall cause a statement specifying the area and locality of all the surveyed lands of the province (excepting town and village lands) for the time being open for sale by auction, or by selection for cash, or by selection on deferred payments, to be published in the Provincial *Gazette*, and circulated once in every twelve months; and every such statement shall exhibit as near as may be the distance and direction of such lands respectively from the nearest town village navigable river public road or railway, and shall specify as near as may be the quality of the land, whether bush or open land, and, if open, the distance from bush.

@@ -1,0 +1,3 @@
+# Section 56: Payment of further instalments.
+
+Immediately after the making of a report in favour of any purchaser of land under this Act, or in case of an appeal immediately after the decision in favour of any purchaser, such purchaser shall payt to the Receiver of Land Revenue the second instalment of purchase money, being a sum equal to the whole deposit originally paid by him on purchasing the said land, and he shall pay a like sum in like manner at the end of the third, fourth, fifth, sixth, seventh, eighth, ninth, and tenth year from the day on which he purchased such land, or at such earlier time, not before the time when the said second instalment falls due as the purchaser shall think fit.

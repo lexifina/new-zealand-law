@@ -1,0 +1,3 @@
+# Section 68: Superintendent may allow commission on sale of land.
+
+The Governor in Council may, upon the application of the Superintendent, allow to any person who shall negotiate the sale to any person not resident in the province of any land set aside under this Act for selection at a fixed price per acre, or for selection on deferred payments, or for special settlements, a commission at such rate not exceeding five pounds per centum on the amount of the total purchase money paid, or agreed to be paid, upon such sale as he shall think fit, and such commission shall be paid forthwith after the sale out of the deposit or purchase money, as the case may be, upon the warrant of the Superintendent.

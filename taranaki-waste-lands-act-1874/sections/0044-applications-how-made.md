@@ -1,0 +1,3 @@
+# Section 44: Applications, how made.
+
+Any person desirous of purchasing rural land by selection for cash shall make an application in writing for the purchase thereof at the Land Office of the district in which the land applied for is, situate, and in a form to be by the Board prescribed; and every such application shall be forthwith forwarded to the Land Office in New Plymouth, and the decision of the Board on such application shall be given within two days after such application has been received at the Land Office in New Plymouth, if there be no more than one applicant for the same land on the same day.

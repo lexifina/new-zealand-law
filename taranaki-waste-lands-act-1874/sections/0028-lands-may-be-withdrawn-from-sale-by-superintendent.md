@@ -1,0 +1,3 @@
+# Section 28: Lands may be withdrawn from sale by Superintendent.
+
+The Superintendent may at any time, by Proclamation published in the Provincial *Gazette* and also in some newspaper having general circulation in the said province, withdraw from sale any waste lands which it may appear expedient for public interests should be so withdrawn; and any Proclamation hereafter to be made by such Superintendent, withdrawing lands from sale, may at any time be by the Superintendent revoked, by a Proclamation published in the said *Gazette* and newspaper; and such lands shall not until after the expiration of thirty days from the publication of the proclamation of such revocation be open for sale or selection.

@@ -1,0 +1,3 @@
+# Section 47: When price paid.
+
+When no more than one such application shall have been made for the same land on the same day, and the Board shall have declared such applicant to be the purchaser thereof, then such applicant shall pay to the Receiver of Land Revenue the purchase money of the land applied for within ten days after a notification shall have been published in the Provincial *Gazette*, and sent by post addressed to the applicant at his last known place of abode, that the applicant has been declared the purchaser; and if the purchase money is not paid at the time fixed, such application shall be deemed withdrawn and cancelled, and shall thereupon become null and be void.

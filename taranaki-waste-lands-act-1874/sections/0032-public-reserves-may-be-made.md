@@ -1,0 +1,4 @@
+# Section 32: Public reserves may be made.
+
+Reserves for the uses of the Provincial Government and for other public purposes of a specific character may, upon recommendation of the Provincial Council, be made by the Superintendent, and shall not be alienated from the specific purposes to which they shall have been severally dedicated, except under the provisions of The Public Reserves Act, 1854, or of The Public Reserves Act, 1862, and a full and complete description of every such reserve, and of the purposes to which it shall have been dedicated, shall, so soon as possible after it shall have been made, be published in the Provincial *Gazette* and set forth on the maps in the Land Office:
+Provided that the Superintendent may, if the Provincial Council be not then sitting, temporarily reserve land for such purposes until the end of the next Session of the Provincial Council.
