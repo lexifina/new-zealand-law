@@ -1,0 +1,3 @@
+# Section 25: Books to be kept and accounts audited.
+
+The board shall in books to be kept by them for that purpose enter true accounts of all sums of money by them received and paid and of the several matters in respect whereof such sums shall have been received and paid All such accounts with all vouchers and papers relating thereto together with a full abstract or balance sheet thereof signed by three at least of the members of such board shall yearly fourteen days before the expiration of the current year of office of the board be submitted by the board to and examined and audited by the Provincial Auditor of the said Province.

@@ -1,0 +1,3 @@
+# Section 20: Board to be endowed with one-fourth gross territorial revenue accruing within district.
+
+For the purpose of providing the board with the means of carrying on such works as aforesaid the Colonial Treasurer shall from time to time pay over to the board out of such part of the Land Fund as shall under the provisions of The Public Revenues Act 1867 become payable to the Provincial Account of the Province of Canterbury one gross fourth part of so much of the said Land Fund as shall arise within the district from the sale of Crown Lands instead of paying the same to the said Provincial Account as by the said Act provided.
