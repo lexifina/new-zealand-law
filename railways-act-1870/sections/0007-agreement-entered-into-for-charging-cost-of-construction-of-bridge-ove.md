@@ -1,0 +1,5 @@
+# Section 7: Agreement entered into for charging cost of construction of bridge over Waitaki.
+
+### Governor may construct it.
+
+The Governor shall equally charge the revenues of the Provinces of Otago and Canterbury with the cost of the construction of a railway bridge across the Waitaki River at some point which shall be made to appear to the Governor to be on the line best suited for a line of railway from Christchurch to Dunedin and the Governor may under the powers contained in the said Act construct or cause to be constructed a railway bridge at the said point and the Governor may cause the said bridge to be so constructed that it may be available for ordinary traffic as well as for a railway bridge but the said bridge shall for the purposes of the said Act be deemed to be a part of a railway In and about the construction of the said bridge there may be issued and applied out of the moneys authorized to be raised under the said Loan Act for railways any sum or sums not exceeding thirty-five thousand pounds.

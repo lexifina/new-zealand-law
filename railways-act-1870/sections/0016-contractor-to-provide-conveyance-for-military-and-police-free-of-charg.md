@@ -1,0 +1,3 @@
+# Section 16: Contractor to provide conveyance for military and police free of charge.
+
+The several persons who under this Act contract for the construction and maintenance of any railway shall be bound to provide conveyances for and convey all military police and other forces when proceeding on duty and all public mails in the ordinary trains free of charge subject in other respects to The Immigration and Public Works Act 1870 and in the event of war or civil commotion the said several persons or companies shall on the requisition of the Governor place the whole of the resources of the railway at his disposal at the charges actually incurred.

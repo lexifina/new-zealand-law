@@ -1,0 +1,3 @@
+# Section 9: Governor may contract for construction of Nelson and Cobden Railway.
+
+The Governor may under the provisions of the said Act contract or enter into an arrangement with any person for the construction under the provisions of the said Act of a railway from a point at or near the Town or City of Nelson to be determined by the Governor to such points in at or near the Towns of Cobden and Westport in the Province of Nelson as shall be determined by him and such contract or arrangement when made shall constitute such person the promoter of the undertaking within the meaning of the said Act.
