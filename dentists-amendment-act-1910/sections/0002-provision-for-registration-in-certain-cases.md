@@ -1,0 +1,5 @@
+# Section 2: Provision for registration in certain cases.
+
+- **((1.))** Any person may apply to be registered as a dentist, and shall on payment of the prescribed fee be entitled to be so registered, who has passed an examination in dentistry by a Dental Board constituted under the Dentists Act, 1880, or who passes an examination in dentistry as prescribed by that Act by a competent Board set up by the Minister of Internal Affairs, if such person was at the time of, or within fifteen months subsequent to, the passing of the Dentists Act, 1904, *bona fide* an apprentice of a dentist, or was at the time of the passing of the Dentists Act, 1904, *bona fide* in practice as a dentist in New Zealand.
+
+- **((2.))** No application for registration under this section shall be entertained unless made to the Registrar-General within three months after the coming into operation of this Act, and no person shall be registered under this Act after the thirtieth day of September, nineteen hundred and eleven.
