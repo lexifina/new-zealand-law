@@ -1,0 +1,3 @@
+# Section 3: Functions of Association.
+
+The general functions of the Association shall be to watch over and protect the interests, rights, and privileges of its members; to take action in relation to any subject or legislation affecting any of its members; to procure legal opinions or to prosecute or defend test cases or engage in any other legal proceedings in respect of matters of general interest to its members; to engage in trading and commercial activities on behalf of its members; and generally to promote the efficient carrying out of local government so far as it affects directly or indirectly corporations referred to in the next succeeding section.

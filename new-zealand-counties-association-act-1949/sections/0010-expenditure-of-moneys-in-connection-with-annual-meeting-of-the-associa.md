@@ -1,0 +1,3 @@
+# Section 10: Expenditure of moneys in connection with annual meeting of the Association.
+
+Each member of the Association assuming responsibility for the reception and entertainment of delegates and other persons attending the annual meeting of the Association in any year may in that year or in any earlier or later year expend in connection with the holding of the meeting and the reception and entertainment of delegates and other persons attending the meeting such amount or amounts as that member thinks fit, not exceeding in the aggregate a sum equal to one per centum of the total general rate struck by that member in the year in which the meeting is held.
