@@ -1,0 +1,3 @@
+# Section 15: Provision for appointment of associate members of Board.
+
+For the purpose of assisting the Board in the proper exercise and performance of its functions and duties under this Act, the Board may from time to time associate with itself one or more persons who in its opinion are possessed of expert knowledge or other special qualifications of. advantage to the Board, and every person so associated with the Board shall while such association continues be deemed to be a member of the Board, save that no person associated with the Board pursuant to this section shall be entitled to vote at any meeting of the Board.
