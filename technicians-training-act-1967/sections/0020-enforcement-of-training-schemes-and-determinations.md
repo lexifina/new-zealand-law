@@ -1,0 +1,3 @@
+# Section 20: Enforcement of training schemes and determinations
+
+Where any determination fixing the conditions of employment of any trainees or class of trainees has been filed with the Clerk of Awards for the Wellington Industrial District in accordance with section 4 or section 17 of this Act, it shall be enforceable in like manner as an award made under the Industrial Conciliation and Arbitration Act 1954; and all the provisions of Part XI of that Act shall, so far as they are applicable and with the necessary modifications, apply to the determination as if it were an award and as if trainees were workers within the meaning of that Act.
