@@ -1,0 +1,9 @@
+# Section 49: Credit for sales tax paid on goods or materials purchased
+
+- **((1))** A licensed wholesaler or a licensed manufacturing retailer, as the case may be, shall, in the return furnished by him in accordance with section 29 of this Act, be entitled to deduct from the sales tax payable by him for the month to which the return relates the amount of any sales tax paid by him on goods purchased for resale or for use by him as materials in the manufacture of goods for sale.
+
+- **((2))** Where the Collector is satisfied that the owner of any taxable goods manufactured by a contractor has paid any sales tax on any materials supplied by him to the contractor for use in such manufacture, the Collector may refund to the owner the amount of such sales tax.
+
+- **((3))** The amount that may be deducted under subsection (1) of this section or, as the case may be, refunded under subsection (2) of this section shall be the actual amount of sales tax originally paid or to be paid by a wholesaler, manufacturing retailer, importer, or owner in respect of such goods or materials, together with the amount of any discount lawfully deductible from such sales tax on payment thereof, but excluding any additional sales tax added thereto by reason of late payment under section 37 of this Act.
+
+- **((4))** If in the case of any return referred to in this section the amount of the deduction made in accordance with this section exceeds the amount of the sales tax that would have been payable in accordance with the return if the deduction had not been made, the amount of the excess may, at the option of the Collector, either be paid to the taxpayer or be retained by the Collector and applied towards payment of any sales tax that is for the time being payable or may at any time become payable by the taxpayer.

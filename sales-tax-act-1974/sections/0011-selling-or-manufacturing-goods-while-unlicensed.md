@@ -1,0 +1,3 @@
+# Section 11: Selling or manufacturing goods while unlicensed
+
+Except as provided in section 9 of this Act, every wholesaler who, not being licensed as a wholesaler, sells any taxable goods to any other person, and every wholesaler who, holding only a limited licence, sells any taxable goods to which that licence does not apply, and every retailer who, not being licensed as a manufacturing retailer, sells any taxable goods manufactured by him, commits an offence, and shall be liable for each such offence to a fine not exceeding $200 or the amount of the sale value of the goods, whichever sum is the greater.
