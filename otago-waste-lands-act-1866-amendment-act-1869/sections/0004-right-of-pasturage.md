@@ -1,0 +1,3 @@
+# Section 4: Right of pasturage.
+
+As soon as conveniently may be after the first day of January in each year the Board shall publish in the Provincial *Gazette* a list of the persons who shall have deposited with the Board a return in the form specified in the sixth Schedule to the said Act and to whom licenses have been issued or who are entitled to have licenses issued to them in any Hundred And the persons whose names shall be comprised in such lists to whom licenses shall be issued and who shall have paid the assessment hereinafter referred to shall have the exclusive right of pasturage on the Waste Lands within the Hundred in respect of which they shall hold such license each in proportion to the area of land he holds or occupies.
