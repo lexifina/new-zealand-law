@@ -1,0 +1,3 @@
+# Section 36: Losing and spoiling arms &c.
+
+Every person who shall lose or waste or spoil through neglect or lend to any other person or take or send out of the district in which he resides or neglect or refuse to return in good order to the Officer Commanding his company or to any person authorized by the Officer Commanding the district to receive the same any arms clothes accoutrements or ammunition intrusted or issued to him as a Militiaman shall incur a penalty not exceeding five pounds in addition to the value of the arms clothes accoutrements or ammunition lost wasted spoiled or detained or the amount of the damage done thereto as the case may he.

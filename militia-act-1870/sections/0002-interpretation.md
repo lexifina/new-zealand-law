@@ -1,0 +1,3 @@
+# Section 2: Interpretation.
+
+In the interpretation of this Act and of any regulation made under its authority unless there be something in the subject or context repugnant to such construction or inconsistent therewith the words and phrases following shall have the meanings hereby respectively assigned to them that is to say the word District shall mean a district constituted by or under this Act the word Militiaman shall signify a non-commissioned officer or private in the New Zealand Militia constituted under this Act and the phrase Officer Commanding shall mean such officer as may be appointed by the Governor to command the district or in his absence the senior Militia Officer serving in such District.

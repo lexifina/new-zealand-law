@@ -1,0 +1,3 @@
+# Section 18: Company divisions.
+
+Each Officer Commanding a battalion shall from time to time divide his battalion division into company divisions and the whole of the Militia resident within each company division not being an independent company division shall form a company or companies of the battalion and to each company there may be appointed a Captain a Lieutenant and an Ensign Provided always that any Militiaman in any such company division may with the sanction of the Officer Commanding his battalion on the recommendation of the Officer Commanding his company join a company in any other company division in the same battalion division.

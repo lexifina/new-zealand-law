@@ -1,0 +1,5 @@
+# Section 13: Districts to be constituted.
+
+### Schedule.
+
+The North Island of New Zealand shall be divided into the several districts as set forth in the Schedule hereto which shall be designated by the names in the said Schedule respectively given to them therein and the Governor in Council may from time to time constitute districts throughout the Middle Island and Stewart’s Island or in any part of them comprising not more than one thousand six hundred square miles within each and may vary and abolish any districts so constituted by the Governor in Council and constitute new districts in lieu thereof and may give to the Militia of any such district such name as he may think fit and from time to time alter such name and give a new name thereto and the Militia of each district constituted by or under this Act shall be called by the name if any given to the district by this Act or by the Governor as the case may be Provided that all districts constituted under Acts repealed by this Act in the Middle Island or Stewart’s Island shall be deemed to have been constituted under this Act by the Governor in Council.

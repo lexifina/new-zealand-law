@@ -1,0 +1,3 @@
+# Section 23: Rolls how made and kept.
+
+The enrolment of the Militia shall be made in each company division by the Adjutant of the battalion or other officer appointed by him or Officer Commanding an independent company as the case may be who by actual inquiry at each house in the company division if necessary or by any other means in his power shall obtain and keep at all times a correct roll of the company in such form as may be directed by the Officer Commanding the district and copies of the said rolls shall in the month of January in each year be posted in conspicuous places within the said company divisions.

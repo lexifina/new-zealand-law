@@ -1,0 +1,3 @@
+# Section 47: Governor may make Regulations.
+
+The Governor in Council may from time to time make alter and revoke Regulations respecting the enrolment discipline training exercise arms accoutrements clothing equipment conveyance pay rations and lodging of the Militia or any part thereof and generally for the more effectual carrying out of this Act and may appoint any penalty not exceeding five pounds for any offence therein specified or for any breach of such Regulations recoverable in the same manner as if such offence or breach were one of the offences mentioned in the thirty-fourth section of this Act Provided always that the Regulations so to be made shall not be in any way repugnant to the provisions of this Act.

@@ -1,0 +1,3 @@
+# Section 37: Selling and pawning arms &c.
+
+Every person who shall sell pawn give in exchange or give away any arms accoutrements clothes or ammunition intrusted to him as a Militiaman and every person who shall knowingly buy receive or take in pawn or exchange or by way of gift or who having bought received or taken in pawn or exchange or by way of gift shall knowingly conceal or make away with any such arms accoutrements clothes or ammunition shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years.
