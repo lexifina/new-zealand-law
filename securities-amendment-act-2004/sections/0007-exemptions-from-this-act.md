@@ -1,0 +1,111 @@
+# Section 7: Exemptions from this Act
+
+- **((1))** Section 5(1)﻿(h) of the principal Act is amended by omitting the words a labour share or.
+
+- **((2))** Section 5 of the principal Act is amended by inserting, after subsection (2C), the following subsections:
+
+  - **(“(2CA))** Nothing in Part II (except sections 38B and 58) or the regulations applies to an advertisement made by or on behalf of an issuer that—
+
+    - **(“(a))** states that—
+
+      - **(“(i))** the issuer is considering making an offer of securities to the public; and
+
+      - **(“(ii))** no money is currently being sought and that no applications for securities will be accepted or money received unless the subscriber has received an investment statement; and
+
+    - **(“(b))** if the issuer wishes, states that the issuer is seeking preliminary indications of interest and, in this case, also states—
+
+      - **(“(i))** how indications of interest may be made; and
+
+      - **(“(ii))** that no indication of interest will involve an obligation or commitment of any kind; and
+
+    - **(“(c))** contains no other information, except any or all of the following:
+
+      - **(“(i))** the name of the issuer:
+
+      - **(“(ii))** a description of the securities intended to be offered, including a brief description of any rights or privileges to be attached:
+
+      - **(“(iii))** the rate or rates of interest (if any) that may be earned by holding the securities intended to be offered:
+
+      - **(“(iv))** the total number of securities intended to be offered:
+
+      - **(“(v))** a statement of the intended use of the subscriptions:
+
+      - **(“(vi))** the terms of the intended offer:
+
+      - **(“(vii))** a description of the class of persons to whom it is intended the offer will be made:
+
+      - **(“(viii))** the date at which the issuer expects that the offer will be made; and
+
+    - **(“(d))** is dated and is not distributed to any person later than 6 months after its date.
+
+  - **(“(2CB))** Nothing in Part II (except sections 38B and 58) or the regulations applies in respect of a security if—
+
+    - **(“(a))** the only persons who are able, under the terms of the offer of the security, to subscribe for the security are eligible persons; and
+
+    - **(“(b))** the subscriber is an eligible person.
+
+  - **(“(2CC))** For the purposes of subsection (2CB), a person is an *eligible person* if the person is 1 or more of the following:
+
+    - **(“(a))** wealthy (as defined in subsection (2CD)):
+
+    - **(“(b))** experienced in investing money (as defined in subsection (2CE)):
+
+    - **(“(c))** experienced in the industry or business to which the security relates (as defined in subsection (2CE)).
+
+  - **(“(2CD))** For the purposes of subsection (2CC)﻿(a), a person is *wealthy* if an independent chartered accountant certifies, no more than 6 months before the offer is made, that the chartered accountant is satisfied on reasonable grounds that the person—
+
+    - **(“(a))** has net assets of at least $2,000,000; or
+
+    - **(“(b))** had an annual gross income of at least $200,000 for each of the last 2 financial years.
+
+  - **(“(2CE))** For the purposes of subsection (2CC)﻿(b) and (c), a person is *experienced* in investing money or in the industry or business to which the security relates (as the case may be) if—
+
+    - **(“(a))** an independent financial service provider is satisfied on reasonable grounds that the person to whom the offer is made, as a result of having experience of that kind, is able to assess—
+
+      - **(“(i))** the merits of the offer; and
+
+      - **(“(ii))** the value of the security; and
+
+      - **(“(iii))** the risks involved in accepting the offer; and
+
+      - **(“(iv))** that person’s own information needs; and
+
+      - **(“(v))** the adequacy of the information given by the person making the offer; and
+
+    - **(“(b))** the financial service provider gives the person to whom the offer is made, before the security is allotted to the person, a written statement of the financial service provider’s reasons for being satisfied as to those matters; and
+
+    - **(“(c))** the person to whom the offer is made signs a written acknowledgment, before the security is allotted to the person, that the financial service provider has given the person neither an investment statement nor a registered prospectus relating to the security.
+
+  - **(“(2CF))** For the purposes of subsection (2CE),—
+
+    “**financial service provider** means a person whose principal business consists of 1 or more of the following:
+
+    - **(“(a))** the giving of investment advice:
+
+    - **(“(b))** the receiving of investment money:
+
+    - **(“(c))** the receiving of investment property
+
+    “**investment advice** has the same meaning as in section 2(1) of the Investment Advisers (Disclosure) Act 1996
+
+    “**investment money** means any money received from, or on account of, a member of the public in relation to buying or selling securities
+
+    “**investment property** means security certificates or other valuable property received from, or on account of, a member of the public in relation to buying or selling securities.
+
+  - **(“(2CG))** The Governor-General, by Order in Council, may make regulations for all or any of the following purposes:
+
+    - **(“(a))** amending the amounts of minimum net assets and minimum annual gross income that apply under subsection (2CD):
+
+    - **(“(b))** prescribing how net assets referred to in subsection (2CD) are to be determined and valued, either generally or in specified circumstances:
+
+    - **(“(c))** prescribing how gross income referred to in subsection (2CD) is to be calculated, either generally or in specified circumstances.”
+
+- **((3))** Section 5 of the principal Act is amended by repealing subsections (2E) and (2F).
+
+- **((4))** Section 5(5) of the principal Act is amended by inserting, after the words person or class of persons, the words or any transaction or class of transactions.
+
+- **((5))** Section 5 of the principal Act is amended by inserting, after subsection (5), the following subsections:
+
+  - **(“(5A))** The Commission’s reasons for granting an exemption under subsection (5) (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
+
+  - **(“(5B))** However, the Commission may defer notifying or not notify the reasons for granting an exemption if the Commission is satisfied that it is proper to do so on the ground of commercial confidentiality.”
