@@ -1,0 +1,3 @@
+# Section 6: Preserving, in respect of roads and streets subject to Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924, the benefit of contributions payable from Main Highways Account.
+
+Nothing in the Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924, shall be construed to limit or to have limited the obligation or authority to provide from the Main Highways Account a proportion of the cost of the construction, reconstruction, repair, or maintenance of any road or street subject to the provisions of that Act, but nothing herein shall limit the operation of section twenty of the principal Act.
