@@ -1,0 +1,7 @@
+# Section 162: Teachers to take oath of allegiance
+
+- **((1))** No person shall be employed or shall continue to be employed, or shall act as a teacher, in any State primary school, secondary school, technical institute, endowed school, or private school or in any teaching position under the control of the Department of Education or under an Education Board unless, in the case of a New Zealand citizen, he has made and subscribed an oath or affirmation of allegiance, and, in any other case, he has made and subscribed such an oath or affirmation or has made and subscribed in the prescribed form an oath or affirmation that he will not, directly or indirectly, use words or be concerned in any act which would be disloyal to Her Majesty if those words were spoken or written, or that act was committed, by a New Zealand citizen.
+
+- **((2))** Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the Supreme Court, or the Chairman of an Education Board or of the governing body or controlling authority of a secondary school or technical institute or of a School Committee, and every such Justice, solicitor, and Chairman shall have authority to administer and receive any such oath or affirmation.
+
+- **((3))** If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding fifty pounds.

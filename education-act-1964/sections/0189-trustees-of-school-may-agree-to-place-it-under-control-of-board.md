@@ -1,0 +1,3 @@
+# Section 189: Trustees of school may agree to place it under control of Board
+
+Any persons having the management and control of any school not established under this Act or any former Education Act may, with the consent of the persons in whom the school buildings, lands, and endowments pertaining thereto are vested, and with the assent of the Governor-General, agree with the Education Board of the district in which the school is situated that the said school shall be subject to the management and control of that Board, and that the said buildings, lands, and endowments shall be vested in that Board instead of such persons as aforesaid.
