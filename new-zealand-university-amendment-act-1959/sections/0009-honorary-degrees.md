@@ -1,0 +1,3 @@
+# Section 9: Honorary degrees
+
+Section twelve of the New Zealand University Amendment Act 1928 is hereby amended as from the sixth day of August, nineteen hundred and fifty-eight, by omitting from subsection two the words the Academic Board, and substituting the words a joint committee consisting of the Chancellor (or, in his absence, the Pro-Chancellor), the Vice-Chancellor, the Chairman of the Academic Board, three members of the Senate nominated by the Senate (being members who are not qualified to be members of the Academic Board), and three members of the Academic Board nominated by the Academic Board.
