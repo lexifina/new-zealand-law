@@ -1,0 +1,3 @@
+# Section 3: Time when apportionment payable.
+
+The apportioned part of any such rent, annuity, dividend, or other payment shall be payable or recoverable in the case of a continuing rent, annuity, or other such payment, when the entire portion of which such apportioned part shall form part shall become due and payable, and not before; and in the case of a rent, annuity, or other such payment determined by re-entry, death, or otherwise, when the next entire portion of the same would have become payable if the same had not so determined, and not before.
