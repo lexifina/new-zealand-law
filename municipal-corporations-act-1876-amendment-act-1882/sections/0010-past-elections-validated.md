@@ -1,0 +1,5 @@
+# Section 10: Past elections validated.
+
+Every election held in any borough or ward before the passing of this Act, and to which any of the provisions hereinbefore contained would have applied, shall be and be deemed to have been duly held and made, and every Councillor now in office by virtue of any such election shall be deemed to have been duly elected, and all acts and things done or suffered in or by any Council of which such Councillor formed a member shall be and be deemed to have been valid and effectual so far as the same may depend upon the election or status of any such Councillor.
+
+And every election in progress at the date of the passing of this Act, and to which any of the said provisions would apply, and all rolls formed or used at any such election, and all notices, proceedings, acts, and things given, taken, made, or done in respect of such election or in relation thereto shall respectively be as valid and effectual as if the same had been given, taken, made, or done after the passing of this Act.
