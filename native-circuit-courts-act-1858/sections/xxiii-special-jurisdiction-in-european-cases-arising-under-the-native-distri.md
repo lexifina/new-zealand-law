@@ -1,0 +1,3 @@
+# Section XXIII: Special Jurisdiction in European cases arising under The Native Districts Regulation Act, 1858.
+
+The said Court shall have cognizance, according to the course of procedure prescribed by this Act, of all claims and demands of a Civil nature, arising under any regulation made by virtue of the Native Districts Regulation Act, 1858, between parties who are not, or one of whom is not, of the Native race, as well as between parties both of whom are of the Native race; but subject to such limit of jurisdiction as may be fixed by the Governor in Council by virtue of the power in that behalf conferred by this Act.

@@ -1,0 +1,3 @@
+# Section XXXI: Appointment of Assessors.
+
+It shall be lawful for the Governor from time to time to appoint Aboriginal Natives, of the greatest authority and best repute in their respective Tribes, to be Assessors of the Resident Magistrate for the purposes of this Act, and of an Ordinance of the Lieutenant-Governor and Legislative Council of New Zealand, intituled An Ordinance to provide for the Establishment of Resident Magistrates’ Courts, and to make special provision for the Administration of Justice in certain cases; and such Assessors from time to time to remove; and every such appointment may either confer a general or a local jurisdiction.

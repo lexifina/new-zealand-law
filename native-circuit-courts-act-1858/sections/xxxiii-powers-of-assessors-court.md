@@ -1,0 +1,5 @@
+# Section XXXIII: Powers of Assessors’ Court.
+
+Within every District appointed for the purposes of this Act, any two or more of the Assessors so selected for the District, shall, under the style of The Assessors’ Court, have and exercise all the powers and functions hereby vested in the Native Circuit Court, or in the presiding Resident Magistrate thereof; and such Assessors’ Court shall be subject to the like rules of practice, and shall use the like forms, and take the like fees as the Native Circuit Court, subject to any modifications which the Governor in Council may from time to time direct:
+Provided that such Assessors’ Court shall have no power to award or inflict any other or greater punishment than a fine of not exceeding twenty shillings (20s.) and shall have no Jurisdiction in Civil cases where the debt or damage claimed or other matter in dispute exceeds in amount or value the sum of five pounds (£5), and shall have no Jurisdiction either Civil or Criminal, except over persons of the Native Race:
+Provided also that an appeal shall lie from every Conviction, Order, or Judgment of the Assessors’ Court to the Native Circuit Court of the District.

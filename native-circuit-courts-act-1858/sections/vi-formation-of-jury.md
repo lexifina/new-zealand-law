@@ -1,0 +1,4 @@
+# Section VI: Formation of Jury.
+
+Juries for the purposes of the Criminal jurisdiction of the Court shall be formed as follows; the Assessor or Assessors, shall from persons resident within twenty-five miles of the place at which the Court shall be sitting, form a List of Thirty-six men, from whom the Resident Magistrate shall select Twelve, who, or such of them as may attend and be willing to serve, shall be impanneled as a Jury to act during the then sitting of the Court, and at all adjournments thereof:
+Provided that if less than eight out of the persons so selected shall attend and be willing to serve, or if any Juror shall absent himself and the number of the Jury be thereby, or by challenge, or otherwise, reduced to less than eight, the Resident Magistrate may from time to time as occasion may be, postpone the trial or complete the number of eight Jurymen from the bystanders.

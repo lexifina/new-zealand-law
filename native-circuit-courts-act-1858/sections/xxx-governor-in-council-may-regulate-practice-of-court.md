@@ -1,0 +1,3 @@
+# Section XXX: Governor in Council may regulate practice of Court.
+
+Subject to the provisions of this Act, the Governor in Council from time to time, may make general rules for regulating the practice of the said Courts, whether Civil or Criminal, and may prescribe forms for all proceedings therein, which forms may be either in the English or in the Maori tongue, or in both, and may fix the Fees to be demanded and taken upon any such proceeding; and subject to any such general rules, the practice of the said Court in its Criminal Jurisdiction shall be the same (as nearly as may be) as that of Justices of the Peace in similar cases.

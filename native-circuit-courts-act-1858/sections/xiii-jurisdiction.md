@@ -1,0 +1,4 @@
+# Section XIII: Jurisdiction.
+
+The Court shall have jurisdiction to hear and determine all complaints of a Civil nature, where both parties are of the Native Race, and the party sought to be charged resides or carries on business or is served with the process of the Court within the District in which the Action is brought, or where both parties are of the Native Race, and the cause of Action has arisen either wholly or in some material point, within such District:
+Provided that the Governor in Council may from time to time, limit the Civil jurisdiction under this Act of any such Court to cases in which the debt or damage claimed, or other matter in dispute, does not exceed in amount or value such sum as may be in that behalf fixed by the Governor in Council, and may vary or revoke any such limitation.

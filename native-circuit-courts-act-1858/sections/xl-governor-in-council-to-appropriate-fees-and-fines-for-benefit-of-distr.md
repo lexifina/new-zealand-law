@@ -1,0 +1,3 @@
+# Section XL: Governor in Council to appropriate Fees and Fines for benefit of District.
+
+All Fees and Fines received or levied upon any proceeding in any Native Circuit Court or Assessors Court held within a District appointed under this Act shall be accounted for quarterly to the Colonial Treasurer, by the persons duly charged with the receipt and custody thereof under the authority of the Governor, and shall be appropriated and disposed of from time to time by the Governor in Council, for or towards any of the purposes of Government, within such District, or otherwise for the common benefit of the Inhabitants thereof.

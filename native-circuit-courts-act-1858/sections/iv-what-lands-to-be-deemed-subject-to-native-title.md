@@ -1,0 +1,3 @@
+# Section IV: What Lands to be deemed subject to Native Title.
+
+Provided that Lands granted by the Crown to any person of the Native Race, or to any person or Body Politic in trust for religious, educational, or charitable purposes, or in respect of any purchase made prior to the proclamation of the Queen’s Sovereignty, or specially granted as Homesteads to persons of European Race domiciled in Native districts, shall, where the same respectively abut upon lands over which the Native title has not been extinguished, be deemed for the purposes of this Act to be lands over which the Native title has not been extinguished, and may accordingly be included within any such District as aforesaid.
