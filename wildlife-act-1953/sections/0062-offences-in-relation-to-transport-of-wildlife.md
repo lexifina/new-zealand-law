@@ -1,0 +1,3 @@
+# Section 62: Offences in relation to transport of wildlife.
+
+No person shall consign or send by any carrier or forwarding agent or by any other means any parcel, package, case, bag, luggage, or other container containing any absolutely protected wildlife (whether alive or dead) or any part of any absolutely protected wildlife or any eggs of any absolutely protected wildlife, unless the parcel, package, case, bag, luggage, or other container is plainly marked on the outside in such a manner as to give a list and description of the contents and the name and address of the consignor and consignee.
