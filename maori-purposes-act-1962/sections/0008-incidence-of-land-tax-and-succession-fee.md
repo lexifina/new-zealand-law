@@ -1,6 +1,7 @@
 # Section 8: Incidence of land tax and succession fee
 
-- **((1))** Notwithstanding anything in the Land and Income Tax Act 1954 the Maori Trustee shall not be obliged to furnish any return for the purposes of the assessment of land tax on the reserve, but the Maori Trustee shall pay to the Commissioner of Inland Revenue in each year after the thirty-first day of March, nineteen hundred and sixty-three, in satisfaction of the liability for land tax in respect of the reserve, a sum equal to the total land tax levied and paid in respect of all the settlement reserves for the year ended on the thirty-first day of March, nineteen hundred and sixty-three, subject to an increase or decrease proportionate to the increase or decrease in the rates of land tax fixed from time to time in the annual taxing Act within the meaning of the Land and Income Tax Act 1954.
+*[repealed]*
 
-- **((2))** On the death of an owner whose name appears in the amalgamation order, no special succession fee which is required to be paid in accordance with section 25 of the principal Act shall be payable in respect of the interest of that owner if the sum ascertained by dividing the value of his interest by the number of separate interests which he held in the separate settlement reserves immediately before the making of the amalgamation order does not exceed one thousand pounds.
-  Where the sum ascertained as aforesaid exceeds one thousand pounds, the special succession fee shall be assessed in respect of each of the separate sums as though each sum were the value of a separate interest in land, and the amount payable as the special succession fee on the interest of the deceased owner shall be the aggregate of the fees assessed on the several sums.
+## History
+
+- Section 8: repealed, on 1 April 1968, by section 130(4) of the Maori Affairs Amendment Act 1967 (1967 No 124).
