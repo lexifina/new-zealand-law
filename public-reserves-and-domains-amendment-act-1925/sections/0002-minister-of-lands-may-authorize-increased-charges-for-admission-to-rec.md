@@ -1,0 +1,5 @@
+# Section 2: Minister of Lands may authorize increased charges for admission to recreation-ground or public domain.
+
+- **((1.))** On the recommendation of the Trustees of any recreation-ground or on the recommendation of the Domain Board charged with the administration of any public domain, the Minister of Lands may authorize, either generally or for any specified day or days, an increase of the maximum charges prescribed by paragraph (*e*) of section twenty-nine of the principal Act in respect of the admission to such recreation-ground or domain of any person, horse, or vehicle, but not so as to exceed two shillings in respect of any such person, horse, or vehicle.
+
+- **((2.))** Any authority granted under the last preceding subsection may be subject to the condition that such proportion of the increase as may be fixed by the Minister shall be paid to the Trustees or to the Domain Board, as the case may be, and shall be applied for the improvement of the recreation-ground or public domain.

@@ -1,0 +1,3 @@
+# Section 8: Provision for issue of certificate of title in respect of public domain.
+
+On the request in writing of the Under-Secretary for Lands, the District Land Registrar for the land registration district wherein is situated any land which is subject to Part II of the principal Act shall, on the completion of such surveys (if any) as may be necessary, issue a certificate of title under the Land Transfer Act, 1915, in the name of His Majesty the King in respect of such land, subject to all encumbrances, estates, and interests affecting such land at the date of the issue of the certificate.
