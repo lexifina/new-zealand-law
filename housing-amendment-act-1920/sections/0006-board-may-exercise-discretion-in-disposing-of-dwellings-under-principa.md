@@ -1,0 +1,3 @@
+# Section 6: Board may exercise discretion in disposing of dwellings under principal Act.
+
+Subject to the provisions of section thirteen of the principal Act (as to the qualifications of persons competent to acquire dwellings under Part I of that Act), the Board may dispose of any such dwelling to any person competent to acquire the same, and may, in its discretion, refuse any application for a dwelling, or, where there are two or more applicants for any dwelling, may determine to which (if any) of those applicants the dwelling shall be sold or leased, as the case may be, having regard to the circumstances of the several applicants, their reputation and character, and all other relevant circumstances.

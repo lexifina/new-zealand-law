@@ -1,0 +1,3 @@
+# Section 18: Rent paid in excess of standard rent may be recovered by tenant.
+
+Subject to the provisions of this Act as to the increase of the standard rent on application in that behalf to a Magistrate, where any sum which by virtue of section two of the War Legislation Amendment Act, 1916, is irrecoverable is, after the passing of this Act, paid on account of the rent of any dwellinghouse, the sum so paid shall at any time within six months after the date of payment be recoverable from the landlord who received the payment or from his legal personal representative by the tenant by whom it was paid, and may, without prejudice to any other method of recovery, be deducted by the tenant from any rent payable by him to the landlord within the said period of six months.
