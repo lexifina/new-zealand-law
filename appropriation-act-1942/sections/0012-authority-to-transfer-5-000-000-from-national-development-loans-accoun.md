@@ -1,0 +1,3 @@
+# Section 12: Authority to transfer £5,000,000 from National Development Loans Account to other accounts.
+
+There may be transferred from the National Development Loans Account to the respective accounts mentioned in the Sixth Schedule hereto any sums which, together with the sums that have been so transferred during the current financial year under the provisions of section four of the National Development Loans Act, 1941, and the Imprest Supply Act passed during this present session, do not exceed in respect of any such account the appropriate amount specified in that Schedule, and do not exceed in the aggregate the sum of five million pounds.
