@@ -1,0 +1,3 @@
+# Section 6: Compensation for private loss.
+
+Every owner or occupier of any land house or building and every other person who shall incur or suffer any loss or damage by any act or thing done by any Government Surveyor or person acting under his orders in the prosecution of any survey authorized by the Government of the Colony or of any Province or Division thereof or any survey for the purposes of The Native Lands Act 1865 or The Native Lands Act 1867 or of any Act for the time being in force for the like purposes shall be entitled to compensation for the same and the amount of such compensation shall in case of dispute be settled and determined by two Justices in the manner hereinafter provided.
