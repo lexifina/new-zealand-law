@@ -1,0 +1,7 @@
+# Section 7: Duty of occupier and inmates of dwelling.
+
+- **((1.))** It shall be the duty of every occupier or person in charge of a dwelling to ensure that the particulars demanded in the schedule or schedules left with him are furnished with respect to every person who abode in the dwelling of which he is the occupier or person in charge on the night of the census and who was alive at midnight, or who, not being already included in any other census schedule, arrived in such dwelling after midnight on the night of the census and before midday on the day following.
+
+- **((2.))** If any person in respect of whom particulars are required to be furnished pursuant to the last preceding subsection is not a member of the family of the occupier or person in charge of the dwelling, it shall be the duty of such person to furnish to the occupier or person in charge the particulars necessary for filling up any schedule or schedules, or to fill up any schedule personal to himself and to hand it to the occupier or person in charge.
+
+- **((3.))** Where a dwelling is occupied by two or more persons jointly the duty imposed on the occupier or person in charge as to the furnishing of the census particulars shall be upon the occupiers severally, save that the performance of the duty of the occupier or person in charge by one of the joint occupiers shall discharge the obligation of the other or others.
