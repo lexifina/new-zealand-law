@@ -1,0 +1,3 @@
+# Section 13: Provision for dissolution.
+
+Two-thirds of the members of any society incorporated under this Act, present at a meeting convened for the purpose, may (provided that all the liabilities of the corporation have been duly discharged) resolve that the corporation be dissolved as from a date to be named in such resolution, and may also direct the method of disposition of the funds and property of the corporation after the dissolution thereof; and, upon notice of such resolution to the Registrar, the corporation shall be deemed to be dissolved on and from the day named in such resolution.
