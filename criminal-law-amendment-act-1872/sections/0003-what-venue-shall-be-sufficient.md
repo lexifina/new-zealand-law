@@ -1,0 +1,3 @@
+# Section 3: What venue shall be sufficient.
+
+In every indictment it shall be and be deemed to have been sufficient to name as a venue in the margin thereof either the Colony, or the District of the Supreme Court or of the District Court, or the name of the Province County town or place in which the same shall be or have been found preferred exhibited or taken; and it shall not be nor be deemed to have been necessary, whether the offence charged be local in its nature or transitory, to state any place in the body of the indictment, either as a venue or as matter of local description, or for the purpose of showing jurisdiction, or for any other purpose whatsoever.
