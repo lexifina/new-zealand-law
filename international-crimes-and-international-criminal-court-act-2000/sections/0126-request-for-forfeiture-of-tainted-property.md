@@ -1,0 +1,15 @@
+# Section 126: Request for forfeiture of tainted property
+
+- **((1))** This section applies if—
+
+  - **((a))** the ICC—
+
+    - **((i))** makes an order under article 77(2)﻿(b) of the Statute for the forfeiture of tainted property; and
+
+    - **((ii))** requests assistance under article 109(1) of the Statute to enforce the forfeiture order; and
+
+  - **((b))** neither the conviction in respect of which the order was imposed nor the forfeiture order is subject to further appeal.
+
+- **((2))** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that the order is of a kind that can be enforced in the manner provided in sections 127 to 131.
+
+- **((3))** If the Attorney-General gives authority for the request to proceed, the Attorney-General must refer the request to the Solicitor-General for registration of the forfeiture order in the manner provided in sections 127 to 129.

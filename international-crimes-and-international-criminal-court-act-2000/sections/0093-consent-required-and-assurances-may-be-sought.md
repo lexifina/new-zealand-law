@@ -1,0 +1,13 @@
+# Section 93: Consent required and assurances may be sought
+
+- **((1))** If the Attorney-General gives authority for the request to facilitate the voluntary appearance of a witness to proceed, the Attorney-General must forward the request to the appropriate New Zealand agency.
+
+- **((2))** The New Zealand agency to which a request is forwarded under subsection (1) must make such inquiries as may be necessary to ascertain if the prospective witness consents to giving evidence or assisting the ICC.
+
+- **((3))** The Attorney-General may, at any time, ask the ICC to give 1 or more of the following assurances:
+
+  - **((a))** that the witness will not be prosecuted, detained, or subjected to any restriction of personal freedom by the ICC in respect of all or any specified acts or omissions that occurred before the person’s departure from New Zealand:
+
+  - **((b))** that the witness will be returned to New Zealand as soon as practicable in accordance with arrangements agreed to by the Attorney-General:
+
+  - **((c))** an assurance relating to such other matters as the Attorney-General thinks appropriate.

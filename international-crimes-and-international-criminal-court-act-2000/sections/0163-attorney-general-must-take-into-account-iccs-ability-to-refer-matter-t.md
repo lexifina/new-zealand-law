@@ -1,0 +1,3 @@
+# Section 163: Attorney-General must take into account ICC’s ability to refer matter to Security Council
+
+In determining what action to take in relation to a matter to which this Part applies, the Attorney-General must take into account the power of the ICC to refer a matter to the Assembly of States Parties or to the Security Council in accordance with article 87(7) of the Statute if the ICC considers that a requested State is not acting in accordance with its obligations under the Statute.

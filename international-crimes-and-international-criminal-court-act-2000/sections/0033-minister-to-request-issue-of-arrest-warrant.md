@@ -1,0 +1,7 @@
+# Section 33: Minister to request issue of arrest warrant
+
+- **((1))** If a request for surrender is received, other than a request for provisional arrest referred to in section 32(2), the Minister may notify a District Court Judge in writing that it has been made and request that the Judge issue a warrant for the arrest of the person whose surrender is sought.
+
+- **((2))** If a notice is sent to a Judge under subsection (1), the Minister must also send to the Judge a copy of the request and supporting documents.
+
+- **((3))** The Minister may, if the Minister thinks fit, refuse to notify a District Court Judge under this section.
