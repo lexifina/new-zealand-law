@@ -1,0 +1,3 @@
+# Section 15: No deduction from value by reason of drawback or special arrangement.
+
+No deduction of any kind shall be allowed from the fair market value of any goods imported because of any drawback paid or to be paid thereon, or because of any special arrangement between the seller and purchaser having reference to the exportation of such goods or the exclusive right to the sale thereof within certain territorial limits or because of any royalty payable upon patent rights but not payable when goods are purchased for exportation, or on account of any other consideration by which a special reduction in price might or could be obtained.
