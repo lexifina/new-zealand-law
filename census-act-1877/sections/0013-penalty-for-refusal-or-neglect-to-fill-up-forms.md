@@ -1,0 +1,5 @@
+# Section 13: Penalty for refusal or neglect to fill up forms.
+
+If any occupier or person in charge of any dwelling, distinct storey, or apartment refuse or wilfully neglect to fill up, to the best of his knowledge or belief, the form or forms so left at his dwelling, storey, or apartment, or to sign and deliver the same, or refuse or wilfully neglect to answer or untruly answer any inquiry made by a Sub-Enumerator, or wilfully make, sign, or deliver, or cause to be made, signed, or delivered, any false return or statement of any particular in such form or forms, or obstruct any person in the performance of any duty under this Act, the person so offending shall be liable to a penalty not exceeding twenty pounds:
+
+But such penalty shall not be enforced against any person who from conscientious scruples shall omit to state the religious denomination or sect to which he may belong, and the proof of such conscientious scruple shall be the filling up of the column set apart for that purpose with the word Object.

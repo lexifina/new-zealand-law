@@ -1,0 +1,3 @@
+# Section 22: Powers, &c., to apply to person appointed under nineteenth section of this Act.
+
+All the powers, duties, and functions given to and imposed upon the several Enumerators and Sub-Enumerators appointed under the provisions of this Act, and the persons of whom they are authorized to require information, and all penalties imposed upon any such Enumerator, Sub-Enumerator, or person as aforesaid, shall, so far as they shall be applicable, apply to the person or persons employed to take the account directed by the nineteenth section of this Act, and to the person or persons required to fill up any form or forms or to give any information necessary for the purposes of the said account.

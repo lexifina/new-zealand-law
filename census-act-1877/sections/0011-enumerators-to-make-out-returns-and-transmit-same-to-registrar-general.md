@@ -1,0 +1,3 @@
+# Section 11: Enumerators to make out returns and transmit same to Registrar-General.
+
+Every Enumerator shall, within twenty-one days after receipt from his Sub-Enumerators of all such forms, make out therefrom returns containing such particulars as may be required of him by the Registrar-General, and shall sign and transmit the same to the Registrar-General, together with all the forms and the declarations aforesaid as received from the several Sub-Enumerators, and together also with a declaration in the form or to the effect set forth in the Sixth Schedule to this Act made and subscribed by himself before some Justice of the Peace, who is hereby authorized and required to receive the same.
