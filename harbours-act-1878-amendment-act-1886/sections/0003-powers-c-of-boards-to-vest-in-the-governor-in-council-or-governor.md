@@ -1,0 +1,3 @@
+# Section 3: Powers, &c., of Boards to vest in the Governor in Council or Governor.
+
+All powers, duties, authorities, and functions which, immediately before the date of the dissolution of a Board by virtue of this Act were vested in or could be exercised or performed by such dissolved Board, shall, from and after the date of such dissolution, vest in and be exercised and performed by the Governor in Council, or the Governor, as the case may require, in accordance with the provisions of The Harbours Act, 1878, and to the same extent and in the same manner as if a Harbour Board had never existed at such port or place.

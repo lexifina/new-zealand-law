@@ -1,0 +1,3 @@
+# Section 15: Boards empowered to expend money in providing and maintaining tugs and other vessels.
+
+Every Harbour Board shall be deemed to have had and shall hereafter have power to expend from time to time any portion of the Harbour Fund applicable to the general purposes of the Board in purchasing or acquiring, maintaining, and working a steam or other vessel requisite for towing ships or vessels in or out of the harbour under its control, and also such boats, barges, and other appliances as may be necessary for the use and service of the harbour, and the safety and convenience of shipping resorting thereto.
