@@ -1,0 +1,3 @@
+# Section II: Contract of 17th December 1863 ratified.
+
+The Governor with the advice of the Executive Council of the Colony may and he is hereby empowered by Order in Council to confirm subject to any modifications hereby authorized to be made the Articles of Agreement made or expressed to be made on the 17th day of December 1863 between Crosbie Ward of the one part and the said Company of the other part and the same subject to such modifications being so confirmed shall be valid and effectual to all intents and purposes and shall have the same force and effect and shall bind the Government of the Colony as fully as if it had been made under an Act of the General Assembly.
