@@ -1,7 +1,7 @@
-# Section 63: Certain terms used in Rating Act to have the same meanings as in the Valuation of Land Act.
+# Section 63: Certain terms used in Rating Act to have the same meanings as in the Valuation of Land Act
 
-- **((1))** The expressions capital value, improvements, unimproved value, and value of improvements as used in the Rating Act, 1925, shall have the meanings for the time being assigned to those expressions in the Valuation of Land Act, 1925.
+*[repealed]*
 
-### Consequential repeals.
+## History
 
-- **((2))** Section two of the Rating Act, 1925, is hereby consequentially amended by repealing the definitions of the expressions capital value, improvements, unimproved value, and value of improvements.
+- Section 63: repealed, on 1 April 1968, by section 177(1) of the Rating Act 1967 (1967 No 123).

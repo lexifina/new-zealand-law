@@ -1,17 +1,7 @@
-# Section 40: Special provisions as to mining privileges.
+# Section 40: Special provisions as to mining privileges
 
-- **((1))** Every irrigation agreement made by or on behalf of His Majesty the King and the holder of a mining privilege for the supply of water to that mining privilege shall, when duly registered in respect of that mining privilege in accordance with this Part of this Act, except so far as otherwise expressly provided by this section or by the agreement, run with the said mining privilege at law so as to confer and impose upon every holder of that mining privilege or of any share or interest therein for the time being, and whether at the date of the registration of the agreement or at any time thereafter until the expiry of the agreement by effluxion of time, a right to enforce the agreement, and an obligation to observe and perform the same during the period of his tenure so far as the agreement relates to the mining privilege or the share or interest therein so held by him, and a liability to pay to the Crown all moneys becoming due under the agreement during the period of his tenure in respect of the mining privilege or the share or interest therein so held by him, and all moneys accrued due under the agreement and unpaid in respect of such mining privilege or share or interest therein, as the case may be, at the commencement of his tenure, in the same manner as if such holder had been a party to the agreement.
+*[repealed]*
 
-- **((2))** No agreement that so runs with a mining privilege in accordance with this section shall confer or impose any right or obligation on any party thereto, save in respect of the period of his tenure of the mining privilege or of a share or interest therein.
+## History
 
-- **((3))** Notwithstanding anything hereinbefore contained, no such agreement shall confer or impose any right or obligation on any person who holds a mining privilege or any share or interest therein at the date of the registration of the agreement in respect of that mining privilege, or on any person deriving title through any such holder, unless that holder is a party to the agreement or otherwise consents thereto.
-
-- **((4))** Notwithstanding anything hereinbefore contained, no such agreement shall confer or impose any right or obligation on any mortgagee under any mortgage of a mining privilege registered at the time of the registration of the agreement in respect of that mining privilege, or on any person claiming title through any such mortgage, unless that mortgagee is a party to the agreement or otherwise consents thereto.
-
-- **((5))** Any such agreement may be registered, without fee, in respect of any mining privilege by depositing a duplicate thereof, certified under the hand of the Minister, with the Mining Registrar, who shall there upon register it in the manner prescribed under the Mining Act, 1926.
-
-- **((6))** Where a mining privilege is subject to a mortgage by way of transfer or assignment the owner of the equity of redemption shall for the purposes of this section be deemed to be the holder of the mining privilege.
-
-- **((7))** Sections two hundred and seventy-nine and two hundred and eighty of the principal Act are hereby extended so as to apply to irrigation agreements for the supply of water to mining privileges, with the substitution of references to the Mining Registrar for the references in those sections to the District Land Registrar or the Registrar of Deeds, as the case may be, and with all other necessary modifications.
-
-- **((8))** Notwithstanding anything to the contrary in the Mining Act, 1926, any proceeding in any matter relating to an irrigation agreement that is within the jurisdiction of the Warden’s Court under that Act may be brought either in that Court or in any other Court in which it could have been brought if Part IX of that Act had not been passed.
+- Section 40: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).

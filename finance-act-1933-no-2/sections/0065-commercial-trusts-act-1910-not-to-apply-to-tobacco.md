@@ -1,3 +1,7 @@
-# Section 65: Commercial Trusts Act, 1910, not to apply to tobacco.
+# Section 65: Commercial Trusts Act 1910 not to apply to tobacco
 
-The Schedule to the Commercial Trusts Act, 1910, is hereby amended by omitting therefrom the words Tobacco (including cigars and cigarettes).
+*[repealed]*
+
+## History
+
+- Section 65: repealed, on 1 November 1975, by section 133(2) of the Commerce Act 1975 (1975 No 113).

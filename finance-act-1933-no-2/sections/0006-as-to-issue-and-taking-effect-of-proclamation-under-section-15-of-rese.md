@@ -1,4 +1,7 @@
-# Section 6: As to issue and taking effect of Proclamation under section 15 of Reserve Bank of New Zealand Act, 1933.
+# Section 6: As to issue and taking effect of Proclamation under section 15 of Reserve Bank of New Zealand Act 1933
 
-Notwithstanding anything contained in the Reserve Bank of New Zealand Act, 1933, a Proclamation may be issued under section fifteen of that Act at any time after the passing of this Act, but if, by the date fixed in such Proclamation as the date on and after which the Reserve Bank shall have the right to issue bank notes, seventy-five per centum of the capital of the Bank has not been paid up such Proclamation shall not have effect until the date on which notification of seventy-five per centum of such capital having been paid up is given by the Reserve Bank to the Minister of Finance and the other banks.
-In such case such last-mentioned date shall for all purposes be deemed to be the date proclaimed by the Governor-General in accordance with the said section fifteen, and a notice to that effect under the hand of the Minister of Finance shall be published in the *Gazette*.
+*[repealed]*
+
+## History
+
+- Section 6: repealed (with effect on 1 April 1936) , on 8 April 1936, by section 25 of the Reserve Bank of New Zealand Amendment Act 1936 (1936 No 1).

@@ -1,6 +1,7 @@
-# Section 52: Restriction on registration of building societies.
+# Section 52: Restriction on registration of building societies
 
-- **((1))** No building society, whether permanent or terminating, the rules of which provide for shareholders receiving appropriations by ballot, shall hereafter be registered unless there is produced to the revising barrister a certificate from an actuary, approved for the purpose by the Minister of Finance, certifying that every member of the society, if his share or shares are properly paid up in accordance with the rules, has a reasonable prospect of receiving appropriations within not more than thirty years from the date of his admission to membership.
+*[repealed]*
 
-- **((2))** The Minister of Finance may call upon any society already registered, whose rules provide for shareholders receiving appropriations by ballot, to furnish to him a like certificate to that prescribed by the last preceding subsection.
-  If the society fails to furnish such certificate within one month of demand the Minister shall call upon the society so to amend its rules within three months as to enable such certificate to be given, and failing compliance with such demand the society shall forthwith be terminated or dissolved in the manner provided by its rules.
+## History
+
+- Section 52: repealed, on 1 January 1966, by section 139(1) of the Building Societies Act 1965 (1965 No 22).

@@ -1,18 +1,7 @@
-# Section 56: Limitation of the liability of insured employers and of insurance companies to pay compensation for injuries to workers due to earthquake.
+# Section 56: Limitation of the liability of insured employers and of insurance companies to pay compensation for injuries to workers due to earthquake
 
-- **((1))** In this section the term insurance company means a company within the meaning of the Accident Insurance Companies Act, 1908, and includes the State Fire Insurance General Manager, and also includes a British underwriter or foreign underwriter, and the agent of any such underwriter, as those terms are respectively defined in the Insurance Companies’ Deposits Amendment Act, 1927.
-  For the purposes of this section personal injuries from accidents due to fire resulting directly or indirectly from earthquake shall be deemed to be personal injuries from accidents due to earthquake.
+*[repealed]*
 
-- **((2))** Notwithstanding anything to the contrary in the Workers’ Compensation Act, 1922 (hereinafter referred to as the said Act), or in any contract of insurance indemnifying an employer for his liability to pay compensation under that Act to any workers or to the representatives or dependants of any workers, the following provisions of this section shall apply in cases where compensation is payable under that Act by any indemnified employer or employers for personal injury to any worker or workers arising out of and in the course of his or their employment, if such injury has been caused after the passing of this Act by accident due directly or indirectly to earthquake.
+## History
 
-- **((3))** The maximum liability of all insurance companies, as hereinbefore defined, under any contract or contracts of insurance as aforesaid, shall not exceed fifty thousand pounds in respect of personal injuries to workers resulting from a single earthquake, or resulting from any of a series of earthquakes occurring within any period of seven full days.
-
-- **((4))** In any case where the total liability of all insurance companies as aforesaid, under their contracts of insurance, would, apart from this section, exceed fifty thousand pounds, the aggregate liability of the several companies as fixed by this section shall be apportioned among them by the Governor-General in Council in proportion, as nearly as may be, to the premium incomes of the several companies received by them during the year ending on the last preceding thirty-first day of December in respect of their employers’ liability insurance business:
-
-  Provided that if any such company was not carrying on such business in the preceding year its proportion of the aggregate liability shall be determined by the Governor-General in Council in such manner as he thinks proper.
-
-- **((5))** Where the aggregate liability of insurance companies as fixed by this section is less than the total liability insured against by the employers, the workers or other persons entitled to claim compensation from such employers under the said Act in respect of accidents due to the earthquake or series of earthquakes, as hereinbefore mentioned, shall be entitled to receive from the insurance companies an amount of compensation, bearing the same proportion to the full amount of compensation, as the sum of fifty thousand pounds bears to the aggregate amount of all valid claims made in respect of compensation for accidents due to such earthquake or series of earthquakes.
-
-- **((6))** Where an employer has been indemnified by an insurance company in respect of his liability to pay compensation to any worker or workers employed by him in respect of accidents arising in the course of their employment, his liability to pay such compensation in respect of any accident to which this section applies shall be satisfied on payment by the insurance company of a proportionate part of such compensation in accordance with the foregoing provisions of this section.
-
-- **((7))** The Governor-General may by Order in Council make regulations for the purpose of distributing among claimants the amounts of compensation to which they are entitled in accordance with this section and otherwise for the purpose of giving effect to this section.
+- Section 56: repealed, on 1 April 1949, by section 35(1) of the Workers' Compensation Amendment Act 1947 (1947 No 58).

@@ -1,3 +1,7 @@
-# Section 12: Section 26 of Government Life Insurance Act, 1908, extended.
+# Section 12: Section 26 of Government Life Insurance Act 1908 extended
 
-Notwithstanding anything contained in section twenty-six of the Government Life Insurance Act, 1908, the Government Insurance Commissioner may from time to time transfer from the Government Insurance Account to any account kept at a bank in London, under sub section three of that section, such sums as he deems necessary.
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 1 January 1954, by section 41(1) of the Government Life Insurance Act 1953 (1953 No 58).

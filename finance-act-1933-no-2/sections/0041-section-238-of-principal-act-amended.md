@@ -1,3 +1,7 @@
-# Section 41: Section 238 of principal Act amended.
+# Section 41: Section 238 of principal Act amended
 
-Section two hundred and thirty-eight of the principal Act is hereby amended by omitting all words after the words by order in writing under his hand.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).

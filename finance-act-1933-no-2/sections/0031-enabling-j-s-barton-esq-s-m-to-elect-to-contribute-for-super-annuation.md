@@ -1,3 +1,0 @@
-# Section 31: Enabling J. S. Barton, Esq., S.M., to elect to contribute for super annuation purposes on basis of salary before reductions.
-
-John Saxon Barton, Esquire, Stipendiary Magistrate, may, by notice in writing to the Minister of Finance, given not later than one month after the passing of this Act, elect to have deductions for superannuation purposes made from his salary as if such salary had not been reduced by Part I of the Finance Act, 1931, and Part I of the National Expenditure Adjustment Act, 1932, and on giving such notice shall be entitled on retirement to a retiring allowance (if any) of the same amount as that to which he would have been entitled if his salary had not been reduced by the said Acts.

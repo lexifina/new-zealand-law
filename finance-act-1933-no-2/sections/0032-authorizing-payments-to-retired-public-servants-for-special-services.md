@@ -1,5 +1,0 @@
-# Section 32: Authorizing payments to retired public servants for special services.
-
-Notwithstanding anything to the contrary in section thirty-three of the Public Service Superannuation Act, 1927, it shall be and be deemed to have been lawful to pay out of the Public Service Superannuation Fund to each of the persons hereinafter mentioned the full amount of his retiring-allowance under that Act in respect of the period for which he received payments from Government funds for special services rendered to the Government.
-The persons to whom this section relates are the following, that is to say:
-Andrew Duncan Thomson, Esquire, in respect of special services rendered as Deputy Public Service Commissioner during the absence of the Public Service Commissioner from New Zealand during the present financial year, and Melvin Brown Esson, Esquire, in respect of special services rendered as representative of the New Zealand Government at the International Telegraph and Radio Telegraph Conference held at Madrid from September to December, nineteen hundred and thirty-two.

@@ -1,3 +1,0 @@
-# Section 16: Special provision as to leave of absence for Hon. W. D. Stewart, M. P., and Walter Nash, Esq., M. P., during current session.
-
-For the purposes of section eighteen of the Civil List Act, 1920, the exemption from deduction for absence during the present session of Parliament for fourteen sitting-days shall in the case of the Honourable William Downie Stewart, and of Walter Nash, Esquire, members of Parliament, be reckoned from the first day of November, nineteen hundred and thirty-three, and allowed accordingly, and the said members shall be deemed to have been unavoidably absent during the months of September and October while they were participating in international and inter-Empire conferences overseas.

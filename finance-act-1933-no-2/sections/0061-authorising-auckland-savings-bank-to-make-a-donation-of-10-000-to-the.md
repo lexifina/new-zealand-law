@@ -1,0 +1,3 @@
+# Section 61: Authorising Auckland Savings-bank to make a donation of £10,000 to the Waikato Land Settlement Society, Incorporated
+
+Notwithstanding anything contained in the Savings-banks Act 1908, the Auckland Savings-bank may, with the consent of the Minister of Finance, pay to the Waikato Land Settlement Society, Incorporated, out of the profits of the bank, a sum or sums not exceeding in all the sum of 10,000 pounds, to be applied by such society for the objects thereof as set out in its rules as at the date of incorporation, and any such sums heretofore so paid with such consent shall be deemed to have been lawfully so paid.

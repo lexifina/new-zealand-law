@@ -1,3 +1,7 @@
-# Section 18: Certain stamp duty and interest-tax payments to be deducted from income in assessing emergency unemployment charge.
+# Section 18: Certain stamp duty and interest tax payments to be deducted from income in assessing emergency unemployment charge
 
-Notwithstanding anything contained in the Unemployment Amendment Act, 1931, in assessing the emergency unemployment charge payable under that Act by any person in respect of income in any year other than salary or wages there shall be deducted from his income, as defined by section eighteen of that Act, all amounts paid by him in that year as stamp duty under section forty-six of the National Expenditure Adjustment Act, 1932, or interest-tax under the Finance Act, 1932–33.
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).

@@ -1,3 +1,7 @@
-# Section 55: Persons employed in Samoan and Cook Islands Public Services to be eligible for appointment or transfer to New Zealand Public Service.
+# Section 55: Persons employed in Samoan and Cook Islands Public Services to be eligible for appointment or transfer to New Zealand Public Service
 
-For the purposes of the Public Service Act, 1912, any person employed in the Samoan Public Service or in the Cook Islands Public Service shall be eligible for appointment or transfer to any position in the New Zealand Public Service in all respects as if he were an officer employed in the New Zealand Public Service, but unless he is already in the New Zealand Public Service no such person shall have any right of appeal against any determination of the Public Service Commissioner in relation to any appointment, promotion, or transfer in or to the New Zealand Public Service.
+*[repealed]*
+
+## History
+
+- Section 55: repealed, on 1 September 1958, by section 96(1) of the Cook Islands Amendment Act 1957 (1957 No 103).

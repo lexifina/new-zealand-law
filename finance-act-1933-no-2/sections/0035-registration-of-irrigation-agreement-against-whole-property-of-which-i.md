@@ -1,11 +1,7 @@
-# Section 35: Registration of irrigation agreement against whole property of which irrigated land forms part.
+# Section 35: Registration of irrigation agreement against whole property of which irrigated land forms part
 
-- **((1))** At the time of the registration of any irrigation agreement in respect of the land to which water is to be supplied thereunder, or at any time and from time to time thereafter (whether the agreement has been made or so registered before or after the passing of this Act), such agreement may also be registered in respect of any contiguous land that at the time of the registration in respect thereof is owned or occupied by the owner or occupier of such first-mentioned land.
-  For the purposes of this section any land that is separated from such first-mentioned land only by a road, railway, or river, or by any other land in respect of which the irrigation agreement is registered, shall be deemed to be contiguous to such first-mentioned land.
+*[repealed]*
 
-- **((2))** For the purpose of registering an irrigation agreement in respect of any land pursuant to this section the District Engineer of the Public Works Department for the district in which the land is situated may, without fee, deposit with the District Land Registrar or Registrar of Deeds, as the case may be, in the land registration district in which the land is situated, a certificate under his hand to the effect that the land, as described in the certificate, is contiguous to, and is owned or occupied by the same person as, the land to which water is to be supplied under the irrigation agreement (which shall be identified by reference to its date, parties, and registered number, if any), and thereupon the Registrar shall enter a memorial of such certificate upon the register against the land described therein, and it shall not be necessary to record the like memorial on the duplicate instrument of title.
-  Upon the entry of such memorial the irrigation agreement shall be deemed to be registered in respect of the land described in the certificate.
+## History
 
-- **((3))** All land in respect of which any irrigation agreement is registered pursuant to this section shall for the purposes of the principal Act and of this Part of this Act be deemed to be subject to such agreement in the same manner in all respects as if it were part of the land to which water is to be supplied under the agreement:
-
-  Provided that nothing in this subsection shall be construed to increase the quantity of water to be supplied or the amount of money to be paid under any such agreement.
+- Section 35: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).

@@ -1,7 +1,7 @@
-# Section 50: Investment of cash balances of Official Assignees’ bank accounts.
+# Section 50: Investment of cash balances of Official Assignees' bank accounts
 
-- **((1))** Notwithstanding anything to the contrary in section one hundred and nineteen of the Bankruptcy Act, 1908, whenever the cash balance standing to the credit of an Official Assignee at the bank is in excess of the amount which in the opinion of the Official Assignee is required for the time being to answer demands in respect of bankrupt estates, the Official Assignee shall notify such excess to the Treasury, and shall pay over the amount of the same or such part thereof as the Treasury may require to the Public Account for credit of a Deposit Account, and the Treasury may invest any such amount in any securities in which the balances of the Public Account may for the time being be invested.
+*[repealed]*
 
-- **((2))** Whenever any part of the money so invested is in the opinion of the Official Assignee required to meet any demands in respect of bankrupt estates, the Official Assignee shall notify to the Treasury the amount so required, and the Treasury shall, without further appropriation than this section, repay out of the Public Account to the credit of the Official Assignee such amount as may be required, and for that purpose may direct the sale of such part of the said securities as may be necessary.
+## History
 
-- **((3))** The dividends in respect of all investments under this section shall be paid to such account as the Treasury may direct, and regard shall be had to the amount thus derived in fixing the fees payable in respect of bankruptcy proceedings.
+- Section 50: repealed, on 1 January 1971, by section 171(1) of the Insolvency Act 1967 (1967 No 54).

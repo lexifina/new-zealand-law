@@ -1,3 +1,7 @@
-# Section 38: Moneys to be payable under agreements whether water taken or not.
+# Section 38: Moneys to be payable under agreements whether water taken or not
 
-Where the moneys payable under an irrigation agreement are not to be computed by reference to the quantity of water actually supplied, or where such moneys are to be so computed but the amount of such moneys, or the quantity of water supplied, is to be not less than a specified amount or quantity, such moneys shall, except as otherwise expressly provided by the agreement, be payable for the term of the agreement (or in the case of existing agreements for the residue of the term unexpired at the passing of this Act), so long as water is available in accordance with the agreement, whether or not such water is actually taken by the owner or occupier, and whether or not the supply of water is at any time cut off in accordance with the agreement on account of any breach thereof by the owner or occupier.
+*[repealed]*
+
+## History
+
+- Section 38: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).

@@ -1,3 +1,7 @@
-# Section 3: Section 48 of New Zealand Loans Act, 1932, amended.
+# Section 3: Section 48 of New Zealand Loans Act 1932 amended
 
-Subsection one of section forty-eight of the New Zealand Loans Act, 1932, is hereby amended as from the first day of April, nineteen hundred and thirty-three, by omitting the words ten pounds wherever they appear and in each case substituting the words five pounds and by adding the words or such other amount as the Registrar may in any particular case agree to.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 1 January 1954, by section 73(1) of the New Zealand Loans Act 1953 (1953 No 74).
