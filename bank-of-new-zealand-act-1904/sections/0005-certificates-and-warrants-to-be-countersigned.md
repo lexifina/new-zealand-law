@@ -1,0 +1,4 @@
+# Section 5: Certificates and warrants to be countersigned.
+
+All certificates or warrants, whether issued to bearer or for registered stock, including the certificates or warrants referred to in sections three and four hereof, shall be countersigned as prescribed by paragraph (*c*) of section eleven aforesaid; and the Controller and Auditor-General, or other person appointed pursuant to that paragraph, is hereby empowered to countersign accordingly:
+Provided that before countersigning any certificates or warrants to be issued in exchange or substitution for surrendered, lost, or destroyed certificates or warrants, the officer countersigning shall satisfy himself as to such surrender, loss, or destruction, and he may, if he thinks fit, in the case of a lost or destroyed certificate, require such indemnity to be taken by the Bank as to him seems proper.
