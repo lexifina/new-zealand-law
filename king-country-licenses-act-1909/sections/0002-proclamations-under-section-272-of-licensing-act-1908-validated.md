@@ -1,0 +1,3 @@
+# Section 2: Proclamations under section 272 of Licensing Act, 1908, validated.
+
+All Proclamations made under the authority of section twenty-five of the Licensing Act, 1881, or of section two hundred and seventy-two of the Licensing Act, 1908, and in force on the passing of this Act, are hereby declared to be and shall at all times remain valid and of full effect as to the whole of every area comprised in those Proclamations, notwithstanding that any part of any such area was not Native land at the time of the making of the Proclamation, or has ceased (whether before or after the passing of this Act) to be Native land.
