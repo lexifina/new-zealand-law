@@ -1,0 +1,7 @@
+# Section 38: Passenger-service vehicles, with certain exceptions, to be used only in connection with licensed service.
+
+- **((1))** After the appointed day no person shall (save as provided in section twenty-one hereof) use any passenger-service vehicle for the carriage of passengers except in connection with a passenger-service carried on under the authority of a passenger-service license, and no person shall use any such vehicle in connection with any such service unless it is the actual vehicle or one of the vehicles specified in such license, and in no case (except a case of emergency) shall any person use any passenger-service vehicle (whether in connection with a licensed passenger-service or not) unless a certificate of fitness as hereinafter provided has been issued and is in force with respect to such vehicle:
+
+  Provided that in the case of any passenger-service vehicle lawfully in use on the appointed day, or in any other case where he deems it expedient so to do, the Commissioner may grant a permit for such vehicle to be used in connection with any passenger-service without a certificate of fitness for such period as is specified in the permit.
+
+- **((2))** Every person who uses any passenger-service vehicle contrary to the provisions of this section commits an offence and is liable to a fine of one hundred pounds, and to a further fine of ten pounds for every day on which such offence is committed.

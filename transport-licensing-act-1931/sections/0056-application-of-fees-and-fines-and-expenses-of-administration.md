@@ -1,0 +1,5 @@
+# Section 56: Application of fees and fines, and expenses of administration.
+
+- **((1))** Save as provided in section nine hereof and in the next succeeding subsection, all fees, fines, and other moneys received or recovered under this Act shall be paid into the Public Account to the credit of the Consolidated Fund, and all expenses incurred in carrying out the provisions of this Act shall be paid out of moneys to be from time to time appropriated by Parliament for the purpose.
+
+- **((2))** All fees payable under this Act in respect of any decision of the Auckland Transport Board, the Wellington City Council, the Christchurch City Council, or the Dunedin City Council, in its capacity as a Licensing Authority under this Act, and (subject to subsection two of section thirteen of the Finance Act, 1927 (No. 2)) all fines recovered on 28 the information of any person appointed by it shall be paid into and form part of the General Fund or Account of that Board or Council, and all expenses incurred by it in carrying out the provisions of this Act shall be paid out of such General Fund or Account.
