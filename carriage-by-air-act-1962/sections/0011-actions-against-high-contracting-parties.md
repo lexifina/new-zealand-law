@@ -1,0 +1,3 @@
+# Section 11: Actions against High Contracting Parties
+
+Every High Contracting Party to the Convention who has not availed himself of the provisions of the Additional Protocol at the end of the Convention as set out in the First Schedule to this Act shall, for the purposes of any action brought in a Court in New Zealand in accordance with the provisions of Article 28 of the Convention to enforce a claim in respect of carriage undertaken by him, be deemed to have submitted to the jurisdiction of that Court, and accordingly rules of Court may provide for the manner in which any such action is to be commenced and carried on; but nothing in this section shall authorise the issue of execution against the property of any High Contracting Party.
