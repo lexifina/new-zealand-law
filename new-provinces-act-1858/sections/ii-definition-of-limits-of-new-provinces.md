@@ -1,0 +1,4 @@
+# Section II: Definition of limits of new Provinces.
+
+Provided always that the Governor in Council shall define the limits of every such new Province, by the order in Council establishing the same, and in so doing, may at his discretion, include Territory not within the District described in the Petition, or exclude Territory comprised in such District, or may both include and exclude Territory as aforesaid:
+Provided also that the limits of every new Province shall be so fixed as that if a description of the Territory therein comprised had been substituted in the Petition upon which such order shall be made in lieu of the description of the District actually described in such Petition, all the aforesaid conditions would, upon the presentation of such Petition, have been fulfilled in respect of such Territory.

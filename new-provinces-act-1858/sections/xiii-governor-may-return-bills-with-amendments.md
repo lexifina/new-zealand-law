@@ -1,0 +1,3 @@
+# Section XIII: Governor may return Bills with amendments.
+
+It shall be lawful for the Governor before declaring his pleasure in regard to any such Bill to make such amendments therein as he may think needful or expedient, and to return such Bill with the amendments to the Superintendent, whose duty it shall be to transmit the Bill and amendments to the Provincial Council, and the consideration of such amendments by such Council shall take place in such convenient manner, as the Council shall think fit; and on the Bill being again presented to the Governor, either amended or not, it shall be lawful for the Governor at any time within three months after he shall have received the same, to signify his pleasure thereon.

@@ -1,0 +1,3 @@
+# Section XVI: Public Reserves granted to Superintendent of original Province to vest in Superintendent of new Province.
+
+Upon the establishment of any Province under this Act, all estate and interest of the Superintendent of any Province, of which such new Province shall have formed a part in any lands theretofore granted to the Superintendent of such original Province, under the Act of Assembly intituled The Public Reserves Act, 1854, shall forthwith vest in the Superintendent of such new Province, and shall be deemed and taken to have been granted to him and his successors under the provisions of the said Public Reserves Act, 1854.

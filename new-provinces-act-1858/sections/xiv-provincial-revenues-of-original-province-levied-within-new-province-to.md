@@ -1,0 +1,3 @@
+# Section XIV: Provincial Revenues of original Province levied within new Province to be subject to appropriation of Provincial Council of new Province.
+
+All the Revenues arising from taxes, duties, rates, and imposts, levied, received, or otherwise howsoever arising, within any Province established under this Act, which at the time of the establishment of such Province, shall be subject to the appropriation of the Provincial Council of any Province of which such new Province shall have formed a part, shall, from and after the establishment of such new Province, be payable and paid to the Treasurer thereof, for the public uses thereof, and shall be subject to the appropriation of the Provincial Council of such new Province.
