@@ -1,0 +1,3 @@
+# Section 33: Compensation payable in respect of stocks &c., destroyed under authority. Proviso.
+
+Compensation, according to market value of such stock, to be ascertained by arbitration, shall be paid to the owner of any stock destroyed under the provisions of this Act; but subject always that no compensation shall be paid to any owner of imported stock which may be destroyed as aforesaid unless such destroyed stock shall have been depastured within the colony for the term of six months before the date of such destruction, or of cattle which on examination after slaughter are found to be actually diseased with actinomycosis, cancer, or tuberculosis.

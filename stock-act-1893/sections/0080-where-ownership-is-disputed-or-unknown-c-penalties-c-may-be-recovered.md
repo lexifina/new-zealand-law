@@ -1,0 +1,5 @@
+# Section 80: Where ownership is disputed or unknown, &c., penalties, &c., may be recovered by sale of stock, &c.
+
+When, on the hearing of any proceedings under this Act, the person charged as owner of any stock, fodder, or fittings shall dispute that he is the owner, or if it appear that he is a servant of the true owner, or if it shall be uncertain who is the owner, the Magistrate or Justices may give judgment against the owner of the stock, fodder, or fittings in respect of which such proceedings shall have been instituted by such description as owner merely, and may direct the penalty, or other moneys ordered to be paid, and the costs of and attending the recovery thereof, to be levied by seizure and sale of such stock, fodder, or fittings, or of such portion thereof as shall be sufficient to satisfy the same.
+
+If the amount realised from the sale of such stock, fodder, or fittings is not sufficient to satisfy the judgment, then the difference may be recovered by a levy upon any other property which the owner of such stock may be found to possess.
