@@ -1,3 +1,7 @@
-# Section 7: Music Teachers Registration Board: Validating unlawful collection of fees
+# Section 7: Music Teachers Registration Board: validating unlawful collection of fees
 
-Regulation 2 of the Music Teachers Registration Regulations 1966, Amendment No. 3 is hereby deemed to have come into force on the 1st day of January 1980.
+*[repealed]*
+
+## History
+
+- Section 7: repealed, on 22 October 1981, by section 10(1) of the Finance Act (No 2) 1981 (1981 No 110).
