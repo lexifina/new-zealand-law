@@ -1,0 +1,5 @@
+# Section 8: Interest and certain other moneys to be paid into Land for Settlements Account.
+
+- **((1))** Notwithstanding anything to the contrary in any other Act, all moneys received by way of interest or the repayment of principal in respect of advances made under the authority of the last preceding section to tenants of Crown lands, and all rents or other moneys received in respect of lands in connection with which moneys have been expended pursuant to section six hereof, shall be paid into and shall form part of the Land for Settlements Account.
+
+- **((2))** There may from time to time, without further authority than this section, be paid out of the Land for Settlements Account into the Native Land Settlement Account, the National Endowment Account, or other appropriate account, such portion (if any) of the moneys paid into the Land for Settlements Account pursuant to subsection one hereof (not being interest or principal in respect of advances made under section seven hereof) as in the opinion of the Development Board may be equitable, having regard to the facts of any case.

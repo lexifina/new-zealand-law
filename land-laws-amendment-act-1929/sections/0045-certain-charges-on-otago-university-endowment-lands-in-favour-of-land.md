@@ -1,0 +1,4 @@
+# Section 45: Certain charges on Otago University Endowment lands in favour of Land for Settlements Account restored.
+
+The repeal of section forty-seven of the principal Act by section seventeen of the Land Laws Amendment Act, 1927, shall not affect or be deemed at any time heretofore to have affected any charge imposed by virtue of the said section forty-seven, or the corresponding provisions of any former Act, on any lands included in the Otago University Endowment Reserves and administered pursuant to the Otago University Reserves Act, 1904.
+For the purposes of this section and of the said reserves, so much of section forty-seven of the principal Act as relates to charges shall be deemed to be in force, and shall continue in force until the charge or charges in respect of the said reserves have been satisfied.
