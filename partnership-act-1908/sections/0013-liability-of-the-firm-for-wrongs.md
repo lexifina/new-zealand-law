@@ -1,0 +1,5 @@
+# Section 13: Liability of the firm for wrongs.
+
+### Ibid, sec. 13
+
+Where by the wrongful act or omission of any partner acting in the ordinary course of the business of the firm, or with the authority of his copartners, loss or injury is caused to any person not being a partner in the firm, or any penalty is incurred, the firm is liable therefor to the same extent as the partner so acting or omitting to act.
