@@ -1,0 +1,3 @@
+# Section 262: Partnership suits.
+
+In any suit for the dissolution of a partnership, instead of ordering the sale of the partnership property, the Court may order the accounts of such partnership to be taken, and may engage expert evidence to ascertain the value of the share or interest of each member of the partnership, and may order the ascertained value of the share or interest of any one or more partners to be paid by the other partners, and dissolve the partnership upon the terms that the aforesaid value being tendered by any one or more partners to the other or others, be or they shall be compelled to receive it.

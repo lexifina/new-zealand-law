@@ -1,0 +1,3 @@
+# Section 77: Effect of license.
+
+Subject to the provisions in respect of forfeiture hereinafter contained, and to the provisions of section two hundred and nine, every license to work a gold-mine issued under this Act shall give to the licensee, for a term not exceeding twenty-one years, an indefeasible right to all gold within the boundaries of the land therein comprised, and an indefeasible and exclusive right to dig and mine for gold therein and thereon and dispose of the same, to erect machinery on such land and to construct works connected therewith, and to do all lawful acts incident or conducive to the carrying-out of those objects.

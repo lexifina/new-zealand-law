@@ -1,0 +1,3 @@
+# Section 52: Tributers and men working on contract deemed wages-men.
+
+Every workman employed on contract in any claim, licensed t holding, or special claim, in sinking shafts, or constructing adits, uprises, levels, winzes, or stoping out-lodes shall be deemed to be a wages-man within the meaning of this Act, and be entitled to all the rights and privileges conferred by the preceding section, and shall have a lien on such claim, licensed holding, or special claim for any moneys due to him not exceeding the sum of one hundred pounds; and, if he becomes the holder of a miner’s right, he shall be entitled to register such lien in the Warden’s Court in the district in which the claim is situate.

@@ -1,0 +1,3 @@
+# Section 310: Concurrent powers of Inspectors of Machinery and Inspectors of Mines.
+
+Nothing in this Act contained shall be deemed to abridge or annul any of the provisions of The Inspection of Machinery Act, 1882, or any Act amending the same, nor to affect the duties of any Inspectors appointed under the said Acts in relation to the inspection in mines of machinery and boilers coming within the operation of the Acts last aforesaid; but every Inspector of Mines shall have the same powers as the aforesaid Inspectors, and it shall be his duty regularly to inspect all machinery in mines excepting steam engines and boilers, and to see that such machinery is safe in all its parts, and in good working-order.

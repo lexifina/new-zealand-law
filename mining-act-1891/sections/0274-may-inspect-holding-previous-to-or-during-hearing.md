@@ -1,0 +1,7 @@
+# Section 274: May inspect holding previous to or during hearing.
+
+Either of the parties shall be at liberty previous to or during the hearing of any complaint to apply to a Warden for inspection to be made by such Warden, or Warden and Assessors, of any land, claim, water-race, drain, dam, or easement in dispute.
+
+- **((1.))** If the party so applying shall satisfy such Warden as to the propriety and reasonableness of his application, such Warden, if the case be heard before him alone, shall make such inspection, but, if heard before him and Assessors, shall make an order for such inspection by the Assessors, upon payment to the Clerk of the Warden’s Court by the party so applying of such sum, if any, and upon such terms as to the said Warden shall seem reasonable; and thereupon the Warden and Assessors shall make such inspection, and any sum so paid shall be appropriated towards defraying the expenses of the Assessors by reason of such inspection, as such Warden may direct; or
+
+- **((2.))** If such Warden shall himself think that any such inspection would be proper, be shall, if the case be heard before him alone, make such inspection, or if heard before him and Assessors may, and if required by the majority of the Assessors shall, make an order therefor, and, in case of inspection by Assessors, for payment of the expenses thereof by such of the parties as he shall think right, and the money paid for such expenses shall eventually be paid as part of the costs of the proceeding by such of the parties as the Warden shall in that behalf direct.

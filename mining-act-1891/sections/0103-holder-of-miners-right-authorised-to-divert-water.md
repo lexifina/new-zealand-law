@@ -1,0 +1,3 @@
+# Section 103: Holder of miner’s right authorised to divert water.
+
+Every holder of a miner’s right, and every person on whose behalf any consolidated miners’ right is granted, shall, during the continuance thereof, subject to the provisions of this Act, and with the consent of the Warden, be entitled to take or divert water from any spring, lake, pool, or stream situate on or flowing through or adjoining Crown lands, and to use such water for mining for gold upon such parcel or parcels of Crown land as aforesaid, and for his own domestic purposes, and to use by way of an easement any Crown lands, and to deposit upon such lands any spoil or *debris* arising from such mining.

@@ -1,0 +1,3 @@
+# Section 70: Warden to appoint day of hearing, and may grant or refuse license. Third Schedule.
+
+The Warden shall give public notice of the application by advertisement in one or more newspapers published in the district, and shall therein name a day on which the application will be heard; and on such day, or on some subsequent day to which the hearing may be postponed, the Warden shall hear the application, and may, and whether or not any objection has been made to the application, grant or refuse to grant to the applicant or to a person appointed by him a license in the form set forth in the Third Schedule, specifying particularly the metals or minerals authorised to be mined for, the terms of such license, and the rent to be paid in each case.

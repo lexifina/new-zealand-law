@@ -1,0 +1,3 @@
+# Section 197: State forests to be subject to Act. Saving of timber therein.
+
+Notwithstanding anything contained in The New Zealand State Forests Act, 1885, all Crown lands heretofore set apart for forest lands, or which may hereafter be so set apart under the provisions of the Act last named, shall nevertheless continue to be subject to all laws relating to mining on Crown lands, and to any regulations made under such laws or any of them; but nothing contained in this section shall be construed to authorise the felling or removing of any timber upon forest lands within a mining district except under the provisions of The New Zealand State Forests Act, 1885.

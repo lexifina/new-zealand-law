@@ -1,0 +1,7 @@
+# Section 130: Hearing may be had in absence of applicant.
+
+When any application has been posted for the time herein limited, and the applicant does not desire to attend at the Warden’s Court on the day fixed for the hearing of such application, the applicant shall forward to the Clerk of the Warden’s Court wherefrom such notice was issued one of the application notices with a statement indorsed thereon, signed by not less than two persons, being the holders of miners’ rights residing in the locality where the right or privilege is applied for, setting forth that such notices had been posted in some conspicuous place, as herein required, for the time limited, and that the same does not cross any road; or, if there be no persons residing in the locality, then the applicant shall set forth in writing that such notices were posted as by law required and that the right does not cross any road, and such statement shall be witnessed by a Justice of the Peace or Postmaster.
+
+The Warden, on receiving such indorsed application notice, shall, if he be satisfied that there is no objection to the same being granted, deal with it in the absence of the applicant; and if the right be granted the indorsed notice shall be filed with the original application;
+
+But if the Warden be not so satisfied he shall postpone the hearing of such application, and fix a subsequent day for the hearing of such application, and notify the applicant to be present.

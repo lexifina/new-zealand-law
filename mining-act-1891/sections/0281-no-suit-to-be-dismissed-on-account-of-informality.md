@@ -1,0 +1,5 @@
+# Section 281: No suit to be dismissed on account of informality.
+
+No suit or complaint shall be dismissed because of any informality either in the summons or any other proceeding, nor shall any objection be taken or allowed to any summons, complaint, or proceeding for any alleged defect or misnomer or inaccurate description, or on the ground that the plaintiff or complainant shall appear at the hearing to be entitled to different relief than that sought by the summons, or for any variance between such summons and the evidence adduced; but the summons shall be amended by the Court so that the subject-matter in dispute between the parties shall plainly appear, and the Court shall proceed to adjudicate according to the rights of the parties.
+
+If it shall appear upon the hearing of the case that the defendant has been deceived or misled by the summons, or that injustice would be done by proceeding at once with the case, the Court may, on such terms as to costs or otherwise as it shall think fit, adjourn the further hearing of the case to some future day.

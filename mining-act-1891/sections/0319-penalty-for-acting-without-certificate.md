@@ -1,0 +1,6 @@
+# Section 319: Penalty for acting without certificate.
+
+Any person acting in the capacity of mine-manager, or acting as engine-driver in charge of any winding-machine or winding machinery for the descent or ascent of any persons to or from a mine, at any time without a certificate of competency or of service obtained under, or while he is disqualified under, the foregoing provisions of this Act shall be deemed guilty of an offence against this Act, and shall be liable to a penalty not exceeding five pounds for every day during which he shall act in such capacity; and any person who shall knowingly employ any mine-manager or engine-driver during the period of disqualification or without a certificate shall be deemed guilty of au offence against this Act, and shall be liable to a penalty not exceeding five pounds for every day that such mine-manager or engine-driver is so employed.
+
+Every person acting as mine-manager or as engine-driver in charge of any winding gear or machinery shall, on demand of any Inspector of Mines, Inspector of Machinery, or other person authorised by the Minister, produce his certificate of competency or of service:
+Provided that this section shall not apply to persons acting as managers to sluicing or dredging claims.

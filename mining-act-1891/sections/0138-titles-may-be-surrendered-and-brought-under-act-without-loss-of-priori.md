@@ -1,0 +1,11 @@
+# Section 138: Titles may be surrendered and brought under Act without loss of priority.
+
+The owner of any claim, race, machine-business- or residence-site, or other mining tenement or easement under any Act repealed by The Mining Act, 1886, or under any regulations made under such Act so repealed, may surrender the same and obtain a similar title to such claim, water-race, machine-business- or residence-site, or other mining tenement or easement under this Act, and such similar title so obtained shall not prejudice the rights enjoyed by the owner immediately prior to such surrender, but shall be of the same force and effect as if no such surrender had been made.
+
+- **((1.))** Every such owner shall make application for that purpose to the Warden of the district in which his claim, race, machine-business- or residence-site, or other tenement or easement is situated.
+
+- **((2.))** If it shall appear to the Warden that any person other than the applicant is or may be interested in any such claim, machine-business- or residence-site, or other tenement or easement, the Warden shall require such applicant to obtain the consent of such interested person, and the Warden may, whether there shall appear to be any person interested or not, direct the applicant to advertise his application in such manner in some newspaper circulating in the district, or otherwise notify the same, as the Warden shall think fit, or as shall be prescribed by any regulations in that behalf.
+
+- **((3.))** The Warden may grant any such application as aforesaid although it may appear that the applicant is entitled to such claim, race, machine-business- or residence-site, or other tenement or casement at law only or in equity only, if the person having the legal estate or the equitable interest shall in writing consent to such application, or he may grant such application if the applicant having an equitable interest only shall be in actual possession, and it shall be made to appear to the satisfaction of the Warden that the consent of the person having the legal estate, or that of any other person interested and capable of consenting, cannot, owing to absence from the district or otherwise, be obtained.
+
+  Nothing in this section contained shall be construed to supersede any of the provisions of section one hundred and thirty-four.

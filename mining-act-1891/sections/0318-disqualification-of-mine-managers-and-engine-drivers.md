@@ -1,0 +1,5 @@
+# Section 318: Disqualification of mine managers and engine-drivers.
+
+Any person holding a certificate of competency or of service as a mine-manager or as an engine-driver, and who is charged with any offence or misconduct likely to be detrimental to the proper or efficient discharge of his duties, may be called upon by the Board of Examiners to show cause why be should not be disqualified as a certificated mine-manager or engine-driver, and if he fails to satisfy the said Board he may, by an Order of the Governor in Council, published in the *Gazette*, be disqualified for any period from acting as a mine-manager or as an engine-driver.
+
+No person shall, after such order, deliver into the charge of the said mine-manager or engine-driver, during the period of his disqualification, and no such mine manager or engine-driver shall, during the period of such disqualification, take charge of any mine or machinery in which steam, water, or air, or any two or more of them, are used as motive-power.

@@ -1,0 +1,3 @@
+# Section 207: Fees for machine-business- and residence-sites within Native lands.
+
+Whenever Native lands have been or may be opened for mining purposes, there shall be payable for machine-business- and residence-sites on such lands respectively until the freehold thereof is acquired by Her Majesty such sums as may from time to time be prescribed, which sums shall be payable annually in advance; and the amount of the first payment shall be deposited with the Receiver of Land Revenue at the time of application for the site, to be estimated as the first annual payment if the application is granted.

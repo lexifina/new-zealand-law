@@ -1,0 +1,3 @@
+# Section 188: Non-representation ground for dissolution of partnership.
+
+It shall be a ground for dissolution of a mining partnership if any member of a partnership shall neglect or refuse, within thirty days after personally receiving notice in writing thereof from the other partner or partners, to pay or satisfy any assessment of the partnership liabilities, or who shall neglect, when notified in writing by the other partner or partners so to do, to perform any labour or discharge any liability incurred, or to represent or have represented the share held in such claim, and by which such non-representation the co-partnership property as a whole is or may become liable to forfeiture.

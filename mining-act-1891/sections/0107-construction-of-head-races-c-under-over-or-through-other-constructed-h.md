@@ -1,0 +1,3 @@
+# Section 107: Construction of head-races, &c., under, over, or through other constructed head-races or mining rights.
+
+Any person or persons shall, with the consent of the Warden, be entitled to construct a head-race, tail-race, or flood-race, or drive any tunnel, under or over or through any constructed head-race, tail-race, flood-race, or tunnel, or through any machine-business- or residence-site, licensed holding, special claim, dredging claim, or through any ground held under mining or mineral license, provided it does not interfere with the proper working of the same, and that compensation shall be allowed for estimated damage (if any); and the amount of such compensation shall, if necessary, be decided in manner as hereinbefore provided.

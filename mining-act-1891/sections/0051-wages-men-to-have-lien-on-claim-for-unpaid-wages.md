@@ -1,0 +1,5 @@
+# Section 51: Wages-men to have lien on claim for unpaid wages.
+
+In the event of non-payment of his wages, any person working on wages shall have a lien upon the claim, licensed holding, or special claim wherein he has been employed to the extent of the wages due to him, but not exceeding three months’ wages, and shall be deemed to be in possession of the said claim, licensed holding, or special claim until the wages are paid and the said lien fully satisfied; and the person so working as aforesaid shall, within seven days after ceasing to work in the claim, if he becomes the holder of a miner’s right, be entitled to register such lien in the Warden’s Court in the district in which the claim is situated.
+
+And in any case where there are several liens registered against the same claim, the Warden shall determine the order of priority in which such liens shall be satisfied, in accordance with the provisions of The Workmen’s Wages Act, 1884; and for the purposes of that Act all liens registered within seven days of the registration of the first lien shall be deemed to be registered simultaneously.

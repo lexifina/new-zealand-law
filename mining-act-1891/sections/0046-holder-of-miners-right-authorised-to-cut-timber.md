@@ -1,0 +1,3 @@
+# Section 46: Holder of miner’s right authorised to cut timber.
+
+Every holder of a miner’s right, and every person on whose behalf any consolidated miners’ right is granted, shall, during the continuance thereof, subject as aforesaid, be entitled to put up and at any time to remove any building or other erection, to cut any live or dead timber, and to remove the same, for building for himself any place of residence or of business, or for mining purposes, or for fuel, or otherwise for his personal use, from any Crown lands not exempted from occupation for mining under this Act; and also, with the consent of the Warden, on such terms and conditions as he shall decide, to make tramways or other roads for the carrying-out and in aid of such purposes.

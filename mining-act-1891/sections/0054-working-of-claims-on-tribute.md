@@ -1,0 +1,11 @@
+# Section 54: Working of claims on tribute.
+
+Any person working as a tributer in any mine shall, in respect of each day’s labour, have a lien or first claim, equal in value to half the current rate of wages in the district in which such mine is situate, not exceeding twenty shillings per week, upon all earnings of the said mine, or portion of a mine, the result of the labour of the said tributer; and no such tributer shall be deemed a workman representing the area stipulated within the meaning of this Act or any regulation made thereunder unless be receives from the owner or lessee the amounts herein stipulated.
+Such earnings shall, unless otherwise agreed upon between the parties, be ascertained and computed every three months, except in cases where the contract or agreement relates to working out a specified block of ground, in which case such computation shall, unless otherwise stipulated, be made when the said block of ground has been worked out.
+
+Every such lien as aforesaid may be registered and enforced in like manner as a lien for non-payment of wages may be enforced under section fifty-one of this Act.
+
+It shall be competent for any party of tributers after each washing-up or retorting of the gold or other mineral from time to time to deduct from the earnings of the said mine in their possession an amount equal to one-half the current rate of wages, as above limited, in respect of the time actually worked by such party of tributers.
+
+If the earnings of the mine be in the possession of the owner, lessee, agent, or manager, and if, after demand in writing has been made, the mine-owner, lessee, agent, or manager fails, refuses, or neglects, within two days after receipt of such demand, to pay over to the tributer or tributers any moneys and earnings which it is herein enacted shall be the property of the tributer or tributers, the same may be recovered as a debt due by such owner or lessee to the tributer or tributers:
+Provided that, in case the earnings for the time worked do not amount to a sum equal in value to half the rate of wages current in the locality in which such mine is situate, as above limited, the tributer or tributers shall not, unless otherwise expressly agreed upon in writing, have any further claim upon the mine-owner or lessee other than the earnings or value thereof so produced.

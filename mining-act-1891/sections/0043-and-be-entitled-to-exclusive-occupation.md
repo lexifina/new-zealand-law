@@ -1,0 +1,3 @@
+# Section 43: And be entitled to exclusive occupation.
+
+Any such person or persons who shall have so taken possession of any such parcel or parcels of Crown lands shall, either by himself or themselves, or in conjunction with the holder or holders of any share or shares to be created in such parcel or parcels of Crown land as are hereby permitted, be, during the continuance of such miner’s right or miners’ rights, or of a consolidated miners’ right granted on behalf of such persons, and while be or they shall with reasonable diligence *bonâ fide* continue to carry on mining operations therein or in connection therewith, entitled to the exclusive occupation for mining purposes of such parcel or parcels, for so long as they shall require it for such purpose.

@@ -1,0 +1,3 @@
+# Section 20: Mining Registrars.
+
+The Governor may appoint for any mining district, or for any two or more mining districts or portions of mining districts, a fit person, to be called a Mining Registrar, for carrying out the provisions of this Act and of any regulation to be made hereunder respecting the registration of any claim, licensed holding, special claim, water-race, water right, dam, reservoir, residence-site, land, tenement, or easement held under the provisions of this Act or any Act repealed hereby, or any sale, assignment, lease, partition, mortgage, reassignment, surrender, or release thereof respectively, or of any share or interest therein.

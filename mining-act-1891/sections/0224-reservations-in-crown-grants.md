@@ -1,0 +1,7 @@
+# Section 224: Reservations in Crown grants.
+
+No Crown grant or conveyance shall have the effect of revoking or injuriously affecting any right to any claim, water-race, dam, or reservoir, mining tenement, or easement lawfully acquired and held under or by virtue of the provisions of this Act or of any Act heretofore in force, whether any reservation or exception thereof be contained in such Crown grant or conveyance or not.
+
+Every such Crown grant or conveyance shall be construed with reference to every such claim, water-race, dam, reservoir, tenement, or easement as if such grant contained an express reservation of the right to hold, occupy, and use the same respectively, with all necessary and reasonable means of access to work, cleanse, repair, and efficiently use the same.
+
+The provisions of this section shall be deemed to be and to have been in force within every goldfield proclaimed under The Goldfields Act, 1866, and gold-mining district constituted under The Gold Mining Districts Act, 1873, from the date of the original Proclamation of such goldfield or constitution of such district; and every Crown grant issued or to be issued for any Grown lands alienated within any such districts under the provisions of any Act at any time in force in such district relating to the sale or other disposition of the lands of the Crown shall be issued and be deemed to be issued subject to the provisions hereof.
