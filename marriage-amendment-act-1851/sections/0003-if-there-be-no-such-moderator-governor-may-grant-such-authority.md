@@ -1,0 +1,3 @@
+# Section 3: If there be no such Moderator, Governor may grant such authority.
+
+Provided always that in case there shall be no Moderator of the Presbytery of the Church of Scotland or of the Free Church of Scotland in the Islands of New Zealand, it shall be lawful for the Governor or other Officer Administering the Government of the Colony for the time being, by an instrument in writing under his hand and seal, to authorize one or more fit persons to grant licenses for marriages to be celebrated agreeably to the forms and usages of the Church of Scotland, or of the Free Church of Scotland, without publication of banns.

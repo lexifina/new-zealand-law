@@ -1,0 +1,3 @@
+# Section 1: Superintendent of Wesleyan Mission, and Moderator of the Presbyteries of the Church of Scotland and of the Free Church of Scotland, and Officiating Ministers authorized to grant licenses.
+
+It shall be lawful for the Superintendent of Wesleyan Missions, for the Moderator of the Presbyteries of the Church of Scotland and of the Free Church of Scotland for the time being respectively, and for any Officiating Minister, to grant licenses for marriages without publication of banns, to be celebrated agreeably to the forms and usages of the Wesleyan Methodist Society, of the Church of Scotland, or of the Free Church of Scotland, or of the respective Religious Societies of which they may be Ministers.

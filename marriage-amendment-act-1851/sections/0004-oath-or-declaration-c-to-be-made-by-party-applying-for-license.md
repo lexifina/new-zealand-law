@@ -1,0 +1,3 @@
+# Section 4: Oath or declaration &c. to be made by party applying for license.
+
+Before any such license as aforesaid shall be granted, one of the parties intending marriage shall appear personally before the person authorized to grant the same, and shall make oath that he or she believeth that there is not any impediment of kindred or alliance or other lawful impediment to the said marriage; and Where either of the parties not being a widow or widower shall be under the age of twenty-one years, that the consent of the person or persons whose consent to such marriage is required by the said recited Ordinance hath been ordained thereto, or that there is no person having authority to give such consent, as the case may be.
