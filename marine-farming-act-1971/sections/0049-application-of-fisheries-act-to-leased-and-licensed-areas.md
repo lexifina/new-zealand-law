@@ -1,0 +1,5 @@
+# Section 49: Application of Fisheries Act to leased and licensed areas
+
+- **((1))** Nothing in the Fisheries Act 1908, or in any regulations made under that Act, shall apply in respect of fish of the species specified in a lease or licence and either bred by the lessee or licensee or purchased by him from the Crown or acquired by him with the authority of the Minister; but nothing in this Act shall be construed so as to authorise the lessee or licensee, or any employee or agent of the lessee or licensee, to take, be in possession of, or sell other fish for the time being occurring or existing in the lessee’s leased area or the licensee’s licensed area, as the case may be, except in accordance with the said Fisheries Act and regulations or in accordance with regulations made under this Act.
+
+- **((2))** For the purposes of subsection (1) of this section, fish (other than fish lawfully farmed by the lessee or licensee) shall not be deemed to be in the possession of the lessee or licensee by reason only of the fact that they occur or exist in the lessee’s leased area or licensee’s licensed area, as the case may be, in their natural living state.

@@ -1,0 +1,7 @@
+# Section 47: Application of Acts relating to mining
+
+- **((1))** Nothing in this Act shall in any way restrict the operation of any of the provisions of the Coal Mines Act 1925, the Mining Act 1926, the Mining Act 1971, the Petroleum Act 1937, or the Iron and Steel Industry Act 1959 in relation to any land included in any leased or licensed area under this Act or the rights conferred by any of those Acts on the holder of any mining interest in any such land:
+
+  Provided that the Minister of Mines acting with the concurrence of the Minister of Marine, may, by notice in writing to the holder of any mining interest in the land included in any leased or licensed area under this Act (whether the interest is in force at the passing of this Act or comes into force after the passing of this Act), direct that the holder shall not carry on any operations in the leased or licensed area or in any specified part thereof except subject to such conditions as are specified in the notice (being such conditions as the Minister of Mines, with the like concurrence, considers to be necessary for the protection of the structures, fish, and marine vegetation in the leased or licensed area).
+
+- **((2))** Where the holder of any mining interest carries on any operations in any leased or licensed area in breach of any direction given pursuant to the proviso to subsection (1) of this section and that breach is also a breach of any other provision of this Act which is an offence against that provision, he commits an offence against that provision.

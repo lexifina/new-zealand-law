@@ -1,0 +1,10 @@
+# Section 17: Correction of registers
+
+- **((1))** Where a mistake exists in any of the registers kept under section 15 of this Act, or in any instrument issued under this Act, by reason of an error or omission on the part of any officer of the Marine Department or of any harbour board or local authority, the Secretary shall, in accordance with the provisions of this section, correct the mistake, and for that purpose may require the production of any such instrument.
+
+- **((2))** Where the Secretary proposes to make any such correction as aforesaid, he shall give notice of the proposal to the persons (if any) who appear to him to be concerned, and shall give them an opportunity to be heard before making the correction.
+
+- **((3))** Where a mistake exists in any of the registers kept under section 15 of this Act, or in any lease or licence or application for a lease or licence, or in any other instrument or document, by reason of an error or omission on the part of the lessee or licensee or of the applicant for the lease or licence or of any other person concerned, a correction may be made in accordance with the provisions of this section on a request in writing by any person interested and payment of the prescribed fee (if any).
+  If it appears to the Secretary that the correction would materially alter the meaning or scope of the instrument or document to which the request relates and ought not to be made without notice to persons likely to be affected thereby, he shall require notice of the nature of the proposed correction to be advertised at least twice at intervals not exceeding 7 days in a newspaper or newspapers circulating in the locality where the area leased or licensed is situated.
+
+- **((4))** Within 3 months after the last publication of any such advertisement, any person interested may give notice to the Secretary of opposition to the request, and where any notice of opposition is given the Secretary shall give notice of it to the person by whom the request was made, and shall give him and the opponent an opportunity to be heard before he decides the case.
