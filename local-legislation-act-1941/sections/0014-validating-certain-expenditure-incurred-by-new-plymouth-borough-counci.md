@@ -1,0 +1,3 @@
+# Section 14: Validating certain expenditure incurred by New Plymouth Borough Council in connection with celebrations of the centennial of Taranaki.
+
+The expenditure by the New Plymouth Borough Council of the sum of one hundred and twenty-six pounds eleven shillings and ninepence during the financial year ended on the thirty-first day of March, nineteen hundred and forty-one, and of the sum of three hundred and twenty-one pounds fourteen shillings and fivepence during the financial year ending on the thirty-first day of March, nineteen hundred and forty-two, both sums being expenses incurred in connection with the celebrations of the centennial of the Provincial District of Taranaki, is hereby validated and declared to have been lawfully made.

@@ -1,0 +1,9 @@
+# Section 8: Validating proceedings in connection with portion of a loan of £11,500 raised by Blenheim Borough Council.
+
+Whereas the Blenheim Borough Council (hereinafter called the Council) was authorized by Orders in Council dated the twenty-third day of December, nineteen hundred and thirty-six, and the seventh day of May, nineteen hundred and thirty-seven, respectively, to raise loans of eight thousand five hundred pounds and three thousand pounds for the purpose of building a new abattoir on condition that no moneys should be borrowed after the expiration of two years from the date of the Order in Council authorizing the loan:
+And whereas the Council arranged to raise the full amount of the loans by the hypothecation of debentures, but the building contract could not be completed within the stipulated period, and moneys totalling eight hundred and thirty-eight pounds five shillings and one penny were borrowed during the period between the eighth day of May, nineteen hundred and thirty-nine, and the thirtieth day of June, nineteen hundred and forty, for the purpose of paying for the completed contract:
+Be it therefore enacted as follows:—
+
+- **((1))** The action of the Council in borrowing a sum of eight hundred and thirty-eight pounds five shillings and one penny of the moneys authorized to be raised by the said Orders in Council after the expiry of the period prescribed by the Orders in Council is hereby validated, and the said moneys shall be deemed to have been lawfully borrowed and applied and the securities issued in respect thereof lawfully issued.
+
+- **((2))** The borrowing by the Council of a sum of two thousand six hundred pounds after the seventh day of May, nineteen hundred and thirty-nine, to repay to the bank the amounts borrowed by way of hypothecation is hereby validated.
