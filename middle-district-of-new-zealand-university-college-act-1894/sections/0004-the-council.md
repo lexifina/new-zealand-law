@@ -1,0 +1,3 @@
+# Section 4: The Council.
+
+The governing body shall be called the Council, and it shall consist of thirteen members, one of whom shall be the Chairman of the Board of Education for the time being of the Educational District of Wellington; four shall be appointed by the Governor in Council; four shall be elected by the members of the House of Representatives representing in Parliament the electoral districts in the Provincial Districts of Hawke’s Bay, Taranaki, Wellington, Nelson, and Marlborough, and the members of the Legislative Council resident in any of the said provincial districts; and four shall be elected by the graduates of the University of New Zealand on the books of the College and the members of the Professorial Board hereinafter constituted.
