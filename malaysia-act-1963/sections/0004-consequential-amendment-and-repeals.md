@@ -1,0 +1,9 @@
+# Section 4: Consequential amendment and repeals
+
+- **((1))** Section 3 of the British Nationality and New Zealand Citizenship Act 1948 is hereby amended by omitting from subsection (3) (as substituted by section 2 of the British Nationality and New Zealand Citizenship Amendment Act 1959) the words the Federation of Malaya, the State of Singapore, and substituting the word Malaysia.
+
+- **((2))** The following enactments are hereby repealed, namely:
+
+  - **((a))** The Federation of Malaya Act 1957:
+
+  - **((b))** So much of the First Schedule to the Cook Islands Amendment Act 1957 as relates to the Federation of Malaya Act 1957.
