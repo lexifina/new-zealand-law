@@ -1,0 +1,7 @@
+# Section 60: Penalty for bribing officer.
+
+Every person who,—
+
+In respect of any loan or application for any loan, bribes, or attempts to bribe, or corruptly influences any person whomsoever appointed or acting under this Act,—
+
+is liable to imprisonment for any term not exceeding two years, with or without hard labour.

@@ -1,0 +1,3 @@
+# Section 31: Debentures may be converted into stock.
+
+In addition to the general powers by this Act conferred upon the aforesaid Agents, they may from time to time agree that debentures issued by them shall be converted into stock created or issued under The New Zealand Consolidated Stock Act, 1877, and may either specify the terms of such conversion or arrange that such terms shall be subsequently agreed upon.
