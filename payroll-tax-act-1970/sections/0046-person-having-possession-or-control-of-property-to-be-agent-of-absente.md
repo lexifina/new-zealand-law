@@ -1,0 +1,3 @@
+# Section 46: Person having possession or control of property to be agent of absentee
+
+Every person who has the possession, control, or management of any real or personal property of any other person who is an absentee and who is liable to pay payroll tax under this Act shall, for the purposes of this Act, be the agent of that other person in respect of all chargeable wages paid or payable by that other person in respect of that property or of any business in which that property is used, and shall make returns and shall be chargeable with, and assessable and liable for, payroll tax or further payroll tax accordingly.

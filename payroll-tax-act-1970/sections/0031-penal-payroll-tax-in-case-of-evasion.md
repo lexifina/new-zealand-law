@@ -1,0 +1,5 @@
+# Section 31: Penal payroll tax in case of evasion
+
+- **((1))** If any employer evades or attempts to evade, or does any act with intent to evade, or makes default in the performance of any duty imposed upon him by this Act or the regulations thereunder with intent to evade, the payment or assessment of any sum which is or may become chargeable against him by way of payroll tax or further payroll tax (which sum is hereinafter referred to as the deficient payroll tax), he shall be chargeable, by way of penalty for that offence, with additional tax (hereinafter called penal payroll tax) not exceeding an amount equal to treble the amount of the deficient payroll tax.
+
+- **((2))** Penal payroll tax imposed under this section shall be in addition to any other penalty to which the employer may be liable, and shall for all purposes be deemed to be of the same nature as the deficient payroll tax and shall be deemed to have become payable on the day on which the deficient payroll tax became payable, and shall be recoverable accordingly.
