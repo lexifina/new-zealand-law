@@ -1,0 +1,7 @@
+# Section 11: Further restrictions on surrender of offenders
+
+- **((1))** Notwithstanding sections 6 to 9 of this Act or the Extradition Act 1965 or the Fugitive Offenders Act 1881, no person shall be surrendered from New Zealand to another country in respect of any act or omission that amounts to a crime described in subsection (1) or subsection (2) of section 3 of this Act if proceedings have been brought in New Zealand against that person in respect of the act or omission.
+
+- **((2))** Notwithstanding sections 6 to 9 of this Act or the Extradition Act 1965 or the Fugitive Offenders Act 1881, but subject to subsection (3) of this section, no Court in New Zealand shall order the surrender, or the committal for the purposes of surrender, of a person to another country in respect of an act or omission that amounts to a crime described in subsection (1) or subsection (2) of section 3 of this Act if the Attorney-General certifies that the case is being or is about to be considered to determine whether or not proceedings should be brought in New Zealand against that person in respect of the act or omission.
+
+- **((3))** If, in any case to which subsection (2) of this section applies, it is subsequently determined that proceedings should not be brought in New Zealand against the person in respect of the act or omission, the Attorney-General shall advise the Court accordingly, and the Court shall proceed with the matter as if the Attorney-General’s certificate had never been given.
