@@ -1,0 +1,3 @@
+# Section 9: Pilotage exemption certificate paid for by owners to be given up by master on leaving vessel.
+
+If any master or mate refuses to give up to any owner of a vessel any such pilotage exemption certificate as shall have been paid for by such owner he shall be liable to a penalty not exceeding ten pounds to be recovered in a summary way and such certificate shall be withdrawn in the manner prescribed by the tenth section of this Act and a new certificate granted to such owners in lieu thereof with the name of the new master or mate inserted therein but shall be limited to such vessel and such port as the Harbour Master’s certificate shall extend to.

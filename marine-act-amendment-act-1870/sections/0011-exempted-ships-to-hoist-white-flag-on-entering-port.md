@@ -1,0 +1,3 @@
+# Section 11: Exempted ships to hoist white flag on entering port.
+
+No master or mate holding a pilotage exemption certificate shall be exempt from liability for non-employment of a pilot unless such master or mate shall when required by the Collector of Customs of the port in respect of which such exemption is claimed or by any licensed pilot who may board the vessel produce and permit to be read by him the said exemption certificate and unless from the time of approaching within three leagues of the Pilot Station to the time of such vessel anchoring in the port there shall be kept at the mast or main-mast head of such vessel a white flag not less than six feet long and four feet broad.
