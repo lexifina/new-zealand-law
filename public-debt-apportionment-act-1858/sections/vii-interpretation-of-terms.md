@@ -1,0 +1,3 @@
+# Section VII: Interpretation of terms.
+
+In the construction of this Act, the expression Provincial Revenue shall import the monies payable under the Acts of Assembly respectively intituled, The Surplus Revenues Act, 1858, and The Land Revenue Appropriation Act, 1858, into the Treasury of the Province with reference to which such expression is used; and the expression annual charge, used in reference to any principal sum raised under the Act of Assembly intituled The New Zealand Loan Act, 1856, shall include both the interests thereon, and the annual payment of two per cent for providing a sinking fund for the liquidation thereof.

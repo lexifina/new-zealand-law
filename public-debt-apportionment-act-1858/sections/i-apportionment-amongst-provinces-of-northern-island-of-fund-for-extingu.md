@@ -1,0 +1,3 @@
+# Section I: Apportionment amongst Provinces of Northern Island of fund for extinguishment of Native Title.
+
+The sum of £180,000, part of the said loan of £500,000 to be raised under the New Zealand Load Act, 1856, shall be applied for the extinguishment of the rights of the Aboriginal Inhabitants to lands within the present limits of the Provinces next hereinafter mentioned, in the following proportions, (that is to say): within the Province of Auckland there shall be applied for the purpose aforesaid, five tenths of the said sum of £180,000: within the Province of Wellington, three tenths of the said sum: and within the Province of New Plymouth, two tenths of the said sum.
