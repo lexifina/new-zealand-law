@@ -1,0 +1,6 @@
+# Section 14: Power to reappoint certain persons.
+
+- **((1))** Subject to the approval of the Minister, any person in respect of whom an Order in Council is issued under section one hundred and eighteen of the principal Act may, upon the termination of the period of his engagement as general secretary of the Amalgamated Society of Railway Servants, or of the Engine-drivers, Firemen, and Cleaners’ Association, or of the New Zealand Railway Officers’ Institute, or of the New Zealand Railway Tradesmen’s Association, as the case may be, be permanently reappointed to the Department at the rate of pay then appropriate to the position or office held by him immediately prior to the commencement of the aforesaid period of engagement.
+
+- **((2))** On the reappointment of any person under this section the period of his continuous service for superannuation purposes shall be deemed to include the period of his engagement as aforesaid.
+  If such person’s rate of pay during the period of his engagement as aforesaid was in excess of the rate of pay to which he is entitled on his reappointment to the Department, the amount of contributions paid by him to the Fund in respect of the difference between the said rates of pay shall be refunded to him.
