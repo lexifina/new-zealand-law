@@ -1,0 +1,3 @@
+# Section 3: Attendance at Massey Agricultural College to be equivalent to attendance either at Victoria University College or at Auckland University College.
+
+For the purpose of complying with the requirements of any Act, or of the University of New Zealand, with respect to the entry of the name of any person on the books of a University College or the attendance of any student at a University College, or the doing of any work, or the keeping of terms, or with respect to any other matter relative to the grant of a degree by the Council of the University of New Zealand, the Massey Agricultural College shall be deemed part of the Victoria University College or of the Auckland University College, as the circumstances of any case may require.
