@@ -1,0 +1,7 @@
+# Section 13: Extending power to make regulations.
+
+Without limiting the general power conferred by section thirty-six of the principal Act to make regulations making provision for all matters deemed necessary for the due administration of and for giving full effect to that Act, it is hereby declared that regulations may be made under that section for all or any of the following purposes:—
+
+- **((a))** Providing for the special examination and testing of holders of motor-drivers’ licenses in any case where it is considered by the Commissioner of Transport to be necessary in the interests of public safety, and for the revocation of their licenses if the holders refuse or neglect to submit to the examination or testing, or if they are found, whether as a result of examination or testing or otherwise, to be for any reason unfit to continue to hold their licenses, subject to a right of appeal against every such revocation to a Stipendiary Magistrate, whose decision shall be final; and prescribing the time and the manner in which appeals may be made:
+
+- **((b))** Providing for the exemption, either wholly or partially, and either unconditionally or upon or subject to such conditions as may be prescribed by or in accordance with the regulations, of persons visiting New Zealand from overseas, or of their motor-vehicles, or of any classes of such persons or motor-vehicles, from any of the requirements of the principal Act or of regulations made under that Act.
