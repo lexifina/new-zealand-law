@@ -1,0 +1,3 @@
+# Section 2: Contents of counts
+
+Section 329 of the principal Act is hereby amended by omitting from subsection (1) the words some crime therein specified, and substituting the words either some crime therein specified or, except where the indictment contains a count specifying a crime for which an offender may be proceeded against only by indictment, some offence therein specified that is punishable by imprisonment for a term exceeding three months; and for the purposes of this section and of sections 330 to 344 of this Act the term ‘crime’ shall be deemed to include any such offence as aforesaid.
