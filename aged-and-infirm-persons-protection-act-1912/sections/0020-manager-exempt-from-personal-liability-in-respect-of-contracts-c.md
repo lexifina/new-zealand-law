@@ -1,0 +1,3 @@
+# Section 20: Manager exempt from personal liability in respect of contracts, &c.
+
+A manager acting in pursuance and exercise of any powers or duties conferred or imposed upon him by this Act or by the Court shall not be personally liable in respect of any contract or engagement entered into with or any liability incurred to any person unless the manager shall have concealed from such person the fact that he was acting therein on behalf of the protected estate, but the protected estate shall be liable in respect of all such contracts, engagements, or liabilities, and the same may be enforced by proceedings against such manager in his official capacity.

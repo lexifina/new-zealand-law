@@ -1,0 +1,8 @@
+# Section 26: Court may restrict testamentary powers of protected person.
+
+- **((1.))** The Court may direct in any case that any testamentary disposition by a protected person after the making of a protection-order shall be made only after such precautions as the Court thinks fit to direct, and any testamentary disposition made otherwise than as the Court shall so direct shall be ineffectual for all purposes.
+
+- **((2.))** The Court may, by such means as it thinks fit, cause inquiries to be made as to the existence of any will or codicil made and executed by the protected person prior to the making of the protection-order (whether such will or codicil was made before or after the passing of this Act), and may direct that any such will or codicil shall be deposited in the Court.
+  If it shall appear to the Court that such will or codicil was made when the person making the same was subject to any of the incapacities defined in section four or five of this Act, the Court may inspect such will or codicil, and may cause inquiries to be made, in such manner as to the Court seems fit, whether such will or codicil expresses the present desire and intention of the protected person, and, if satisfied to the contrary, may, in any case where such course is possible, cause the present desire and intention of the protected person to be ascertained to its satisfaction, and may authorize the execution by the protected person of a new will disposing of his estate in accordance with such present desire and intention.
+
+- **((3.))** Except as provided in this section, nothing in this Act shall affect the law relating to testamentary dispositions.

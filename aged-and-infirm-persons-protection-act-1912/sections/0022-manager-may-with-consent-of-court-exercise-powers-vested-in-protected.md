@@ -1,0 +1,3 @@
+# Section 22: Manager may with consent of Court exercise powers vested in protected person.
+
+When a power is vested in any protected person in the character of trustee or guardian, or the consent of any protected person to the exercise of a power is necessary in the like character or as a check upon the undue exercise of the power, and it appears to the Court to be expedient that the power should be exercised or the consent given, the manager may, in the name and on behalf of the protected person, and under an order of the Court made on the application of any person interested, exercise the power or give the consent in such manner as the order directs.

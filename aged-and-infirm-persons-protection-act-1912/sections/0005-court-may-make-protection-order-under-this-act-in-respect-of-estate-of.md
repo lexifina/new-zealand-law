@@ -1,0 +1,3 @@
+# Section 5: Court may make protection-order under this Act in respect of estate of person addicted to excessive use of alcoholic liquors, &c.
+
+Where it is made to appear to the satisfaction of the Court that any person is, by reason of his taking or using in excess alcoholic liquors, or any intoxicating, stimulating, narcotic, or sedative drug, unable, wholly or partially, to manage his affairs, whether such inability is continuous or occasional, the Court may make a protection-order in or to the effect of the form in the Second Schedule hereto, anything in the Reformatory Institutions Act, 1909, or in any other Act to the contrary notwithstanding.
