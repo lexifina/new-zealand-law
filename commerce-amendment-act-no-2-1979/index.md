@@ -1,0 +1,51 @@
+# Commerce Amendment Act (No 2) 1979
+
+- Act 1979 No 140
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Commerce Commission](sections/0003-commerce-commission.md)
+- [Section 4: Acting Chairman](sections/0004-acting-chairman.md)
+- [Section 5: Associate members](sections/0005-associate-members.md)
+- [Section 6: Term of office](sections/0006-term-of-office.md)
+- [Section 7: Parties to proceedings](sections/0007-parties-to-proceedings.md)
+- [Section 8: Representation of parties](sections/0008-representation-of-parties.md)
+- [Section 9: Superannuation or retiring allowances](sections/0009-superannuation-or-retiring-allowances.md)
+- [Section 10: Members and officers to maintain secrecy](sections/0010-members-and-officers-to-maintain-secrecy.md)
+- [Section 11: Application of this Part to Crown corporations](sections/0011-application-of-this-part-to-crown-corporations.md)
+- [Section 12: Application of this Part to the Crown generally](sections/0012-application-of-this-part-to-the-crown-generally.md)
+- [Section 13: Trade practices deemed contrary to the public interest](sections/0013-trade-practices-deemed-contrary-to-the-public-interest.md)
+- [Section 14: Orders of Commission against certain trade practices](sections/0014-orders-of-commission-against-certain-trade-practices.md)
+- [Section 15: Trade practices against which Commission may make orders](sections/0015-trade-practices-against-which-commission-may-make-orders.md)
+- [Section 16: Recommendations as to price restraint](sections/0016-recommendations-as-to-price-restraint.md)
+- [Section 17: Individual resale price maintenance arrangements](sections/0017-individual-resale-price-maintenance-arrangements.md)
+- [Section 18: Approval of collective pricing agreements and individual resale price maintenance agreements](sections/0018-approval-of-collective-pricing-agreements-and-individual-resale-price.md)
+- [Section 19: Inquiry by Commission](sections/0019-inquiry-by-commission.md)
+- [Section 20: Persons entitled to appeal](sections/0020-persons-entitled-to-appeal.md)
+- [Section 21: Provisions pending determination of appeal](sections/0021-provisions-pending-determination-of-appeal.md)
+- [Section 22: Pyramid selling schemes](sections/0022-pyramid-selling-schemes.md)
+- [Section 23: Misrepresentations regarding home-operated businesses](sections/0023-misrepresentations-regarding-home-operated-businesses.md)
+- [Section 24: Supply of trading stamps](sections/0024-supply-of-trading-stamps.md)
+- [Section 25: Interpretation in relation to mergers and takeovers](sections/0025-interpretation-in-relation-to-mergers-and-takeovers.md)
+- [Section 26: Certain mergers and takeovers to be notified](sections/0026-certain-mergers-and-takeovers-to-be-notified.md)
+- [Section 27: Action on notification of merger or takeover proposal](sections/0027-action-on-notification-of-merger-or-takeover-proposal.md)
+- [Section 28: Examiner may refer mergers or takeovers (including mergers or takeovers within Schedule 3A) to Commission](sections/0028-examiner-may-refer-mergers-or-takeovers-including-mergers-or-takeovers.md)
+- [Section 29: Examiner to report to Commission after investigation](sections/0029-examiner-to-report-to-commission-after-investigation.md)
+- [Section 30: Inquiry by Commission](sections/0030-inquiry-by-commission.md)
+- [Section 31: Powers in relation to certain contraventions](sections/0031-powers-in-relation-to-certain-contraventions.md)
+- [Section 32: Price control](sections/0032-price-control.md)
+- [Section 33: Commission may hear appeals](sections/0033-commission-may-hear-appeals.md)
+- [Section 34: Validity of decision of Secretary pending determination of appeal](sections/0034-validity-of-decision-of-secretary-pending-determination-of-appeal.md)
+- [Section 35: Commission may refer appeals back to Secretary](sections/0035-commission-may-refer-appeals-back-to-secretary.md)
+- [Section 36: Display of prices of services](sections/0036-display-of-prices-of-services.md)
+- [Section 37: Documents under seal or Chairman’s signature to be judicially noticed](sections/0037-documents-under-seal-or-chairmans-signature-to-be-judicially-noticed.md)
+- [Section 38: Case may be stated for Administrative Division of Supreme Court](sections/0038-case-may-be-stated-for-administrative-division-of-supreme-court.md)
+- [Section 39: Registers](sections/0039-registers.md)
+- [Section 40: First Schedule amended](sections/0040-first-schedule-amended.md)
+- [Section 41: Repeals](sections/0041-repeals.md)
+
+### Schedules
+
+- [Schedule : Consequential Amendments to Principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
