@@ -1,0 +1,15 @@
+# Section 3: Charges for electrical energy supplied by State
+
+- **((1))** Subject to the provisions of this section, for the period commencing with the first day of April, nineteen hundred and fifty-eight, and ending with the day immediately preceding the date of the commencement, in accordance with section two of this Act, of section three a of the principal Act, the following provisions shall apply with respect to electrical energy supplied and sold to supply authorities pursuant to section three of the principal Act and section three hundred and eleven of the Public Works Act 1928:
+
+  - **((a))** The price charged for electrical energy supplied and sold to any such supply authority shall be four pounds five shillings a quarter for each kilowatt of maximum combined demand, reducible in accordance with paragraph (b) of this subsection:
+
+  - **((b))** Where any such supply authority supplies electrical energy to domestic consumers, the price charged under paragraph (a) of this subsection shall be reduced to four pounds a quarter for each kilowatt of maximum combined demand in each case where the supply authority concerned satisfies the Minister that the rates of charges by the supply authority to its domestic consumers and to any other supply authorities to which it supplies electrical energy in bulk for resale to domestic consumers (whether or not other consumers are also supplied) have been so fixed as to ensure that the total amount of the reduction provided for by this paragraph will be passed on to those domestic consumers and other supply authorities:
+
+  - **((c))** Except as otherwise provided by this section or as other-wise agreed under subsection two of this section, the terms and conditions relating to the supply and sale of electrical energy by the Minister as aforesaid to any supply authority shall be the same as the terms and conditions which applied to that authority immediately before the first day of April, nineteen hundred and fifty-eight:
+
+    Provided that any such term or condition relating to the adjustment of the price payable or relating to any rebate to be granted or surcharge to be levied shall not apply to the supply and sale of electrical energy by the Minister as aforesaid.
+
+- **((2))** Notwithstanding the provisions of subsection one of this section, the Minister may enter into an agreement with any supply authority providing for such special circumstances as, in the opinion of the Minister, require a variation of or an addition to the provisions of this section and, where any such agreement is entered into, the provisions of subsection one of this section, so far as they are inconsistent with the provisions of the agreement, shall have no application to the supply authority.
+
+- **((3))** Where, before the commencement of this section, the Minister has entered into an agreement with a supply authority for the supply and sale of electrical energy, the agreement, if it is still in force and contains terms and conditions inconsistent with the provisions of subsection one of this section, shall be deemed to have been entered into under subsection two of this section.
