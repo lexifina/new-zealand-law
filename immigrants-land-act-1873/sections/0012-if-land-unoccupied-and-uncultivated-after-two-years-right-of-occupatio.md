@@ -1,0 +1,4 @@
+# Section 12: If land unoccupied and uncultivated after two years, right of occupation to cease.Provision in case of death of immigrant.
+
+If at any time during the period of two years ensuing one month after the date of purchase the land has been unoccupied, or if at the expiration of such period one-fifth of the said land is not under cultivation as aforesaid, the right of occupation of such registered immigrant shall cease and determine; and his right to such land, and all buildings thereon, shall be forfeited to Her Majesty:
+Provided, however, that in case of the death of the registered immigrant during the said period of two years, any devise of such land made by him to any of the members of the family who emigrated with him shall be valid and take effect as if such immigrant had received a Crown grant thereof before his death.
