@@ -1,0 +1,3 @@
+# Section IV: Superintendents incorporated.
+
+The Superintendent of each of the Provinces now existing or which hereafter shall exist in New Zealand and his Successor shall for the purposes of this Act and also in respect of any Lands and hereditaments which shall hereafter be granted conveyed demised or otherwise assured to him as such Superintendent and his Successors be deemed and taken to be a Body Corporate and shall take and bear the name of The Superintendent of the Province of ______ as the case may be and by that name shall have perpetual succession and shall be capable in Law to do and suffer whatever may be lawfully done and suffered by a Body Corporate.
