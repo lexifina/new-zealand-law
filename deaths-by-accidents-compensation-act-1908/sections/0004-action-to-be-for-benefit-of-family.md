@@ -1,0 +1,5 @@
+# Section 4: Action to be for benefit of family.
+
+### Ibid, sec. 4
+
+Every such action shall be for the benefit of the wife, husband, parent, and child of the person whose death has been so caused

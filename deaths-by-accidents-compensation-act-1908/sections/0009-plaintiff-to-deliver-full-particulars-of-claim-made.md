@@ -1,0 +1,5 @@
+# Section 9: Plaintiff to deliver full particulars of claim made.
+
+### Ibid, sec. 9
+
+In every such action the plaintiff on the record shall be required to deliver to the defendant or his solicitor, together with the statement of claim, full particulars of the person or persons for whom and on whose behalf the action is brought, and of the nature of the claim in respect of which damages are sought to be recovered.
