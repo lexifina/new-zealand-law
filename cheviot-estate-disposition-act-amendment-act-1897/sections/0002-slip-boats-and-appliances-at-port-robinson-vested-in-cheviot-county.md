@@ -1,0 +1,3 @@
+# Section 2: Slip, boats, and appliances at Port Robinson vested in Cheviot County.
+
+Notwithstanding anything to the contrary contained in The Cheviot Estate Disposition Act, 1893, the Governor, by Order in Council gazetted, may vest in the Corporation of the Chairman, Councillors, and Inhabitants of the Cheviot County, as from the first day of April, one thousand eight hundred and ninety-six, the following property, that is to say, the slip, boats, sheds, engine, machinery, protective works, and all other appliances or things used in connection with the landing-service now in existence at Port Robinson, together with such area of land in the vicinity required for such landing-service, either above or below high-water mark, as may be considered desirable.

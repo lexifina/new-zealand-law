@@ -1,0 +1,3 @@
+# Section 8: Revenue collected since 1st April, 1896. payable to Council.
+
+The net surplus of the revenue collected by the Government at Port Robinson in respect of the said slip and landing-service, between the first day of April, one thousand eight hundred and ninety-six, and the gazetting of the Order in Council under section two hereof shall, after deducting all expenses incurred by the Government in and about the collection of such revenue and the construction and maintenance of all works connected with such slip and landing-service, be paid to the Council without further appropriation than this Act.
