@@ -1,0 +1,3 @@
+# Section 3: Maintenance of road on which is a water-race.
+
+When any part of a road is vested in the corporation of a county as a water-race by virtue of the principal Act or its amendments, or any other Act, but is not for the time being used by the County Council for the purposes of a water-race, the fact that such part of the road is so vested in the corporation of the county shall not take away or affect the control and jurisdiction of the Road Board or of any other local authority over that part of the road, or the duty of the Road Board or other local authority to construct and maintain the same as a road.
