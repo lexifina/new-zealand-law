@@ -1,0 +1,3 @@
+# Section 39: Appropriation of rents and proceeds thereof.
+
+The said parcel of land shall be held and administered as Crown lands under such of the leasing provisions of The Land Act, 1892, as the Minister of Lands from time to time thinks fit; and the net rents and other proceeds derived therefrom and remaining after payment thereout of all necessary expenses attendant on the management and administration of the said land (including the expenses of survey and roading) shall, without further authority or appropriation than this Act, be paid over from time to time to the Council for the purposes of the College.
