@@ -1,0 +1,3 @@
+# Section 20: Extension of authority to pay interest on moneys held in Public Account to credit of Board established to administer certain canteen and regimental funds.
+
+The authority conferred on the Minister of Finance by section twenty-one of the Finance Act, 1920, to pay interest on moneys to which that section relates shall extend, and be deemed at all times since the passing of that Act to have extended, so as to empower the said Minister to pay interest at the rate therein provided on all moneys for the time being held in the Public Account to the credit of the Board established pursuant to that section.

@@ -1,0 +1,3 @@
+# Section 46: Validating certain expenditure of Auckland Harbour Board.
+
+The sum of money, amounting to seventy-nine pounds four shillings and one penny, expended by the Auckland Harbour Board for the purpose of taking part in the reception, welcome, and entertainment of the delegates to the Medical Conference held in Auckland in the month of March, nineteen hundred and twenty-four, and the sum of sixty pounds ten shillings and elevenpence expended or otherwise incurred by the said Board for services rendered to the Japanese warships Iwate, Asama, and Yakumo, and to His Majesty’s Australian Ship Melbourne, shall be and be deemed to have been lawfully expended and incurred respectively.

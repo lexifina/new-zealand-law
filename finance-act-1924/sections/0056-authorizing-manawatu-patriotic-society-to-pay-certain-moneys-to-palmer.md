@@ -1,0 +1,3 @@
+# Section 56: Authorizing Manawatu Patriotic Society to pay certain moneys to Palmerston North Returned Soldiers’ Association.
+
+Notwithstanding anything contained in the War Funds Act, 1915 (hereinafter referred to as the said Act), or the rules of the society, the Manawatu Patriotic Society (Incorporated), being a society under the said Act, is hereby authorized to pay to the Palmerston North Returned Soldiers’ Association the sum of three hundred and thirty-three pounds eight shillings and ninepence, being moneys donated to the society, as the balance of a fund known as The Mayoress Guild Fund.

@@ -1,0 +1,3 @@
+# Section 18: Appropriation out of Land Assurance Fund Account for purposes of Land Transfer Office.
+
+There shall be payable out of the Land Assurance Fund Account under the Land Transfer Act, 1915, without further appropriation than this section, such sums as the Minister of Finance may from time to time approve, not exceeding in the aggregate in any year the sum of ten thousand pounds, for the purpose of making adequate provision for carrying into effect the provisions of the Land Transfer (Compulsory Registration of Titles) Act, 1924, including the provision of additional office accommodation, the salaries and wages of additional staff, and other expenses incidental to the initiation and conduct of procedure under the said Act.

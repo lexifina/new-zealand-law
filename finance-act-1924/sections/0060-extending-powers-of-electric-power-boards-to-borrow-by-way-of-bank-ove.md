@@ -1,0 +1,3 @@
+# Section 60: Extending powers of Electric-power Boards to borrow by way of bank overdraft.
+
+Notwithstanding anything to the contrary in the Local Bodies’ Finance Act, 1921–22, or in the Electric-power Boards Act, 1918, or any amendments of the same, it shall be lawful for any Electric-power Board, in any financial year prior to the year in which the Board commences the supply of electrical energy, to borrow such amount from its bankers by way of overdraft, or from any other person or persons, and owe at the end of any such financial year such amount as may be approved by the Minister of Public Works.
