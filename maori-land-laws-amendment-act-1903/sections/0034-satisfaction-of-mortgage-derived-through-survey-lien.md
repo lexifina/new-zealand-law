@@ -1,0 +1,3 @@
+# Section 34: Satisfaction of mortgage derived through survey lien.
+
+After the passing of this Act the equity of redemption of any land owned by Maoris shall not be sold under any mortgage derived through a survey lien, but the Court may, on the application of any person claiming to be interested, make an order as provided by section sixty-five of The Native Land Court Act, 1894, vesting in the person entitled under the mortgage a defined portion of or interest in any such land, including an area equal in value to the estimated cost of the survey of such additional lines as are necessary to comprise such area in a separate title, in the person entitled under the mortgage, and thereupon the mortgage shall be discharged.

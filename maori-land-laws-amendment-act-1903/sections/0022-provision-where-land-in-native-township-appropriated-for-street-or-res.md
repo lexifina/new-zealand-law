@@ -1,0 +1,5 @@
+# Section 22: Provision where land in Native township appropriated for street or reserve.
+
+- **((1.))** In case any block or section of land forming part of a Native township proclaimed under The Native and Maori Land Laws Amendment Act, 1902, that at the time of the Proclamation was held by any Maori or Maoris under a separate title is wholly or partially appropriated for the purpose of any street, roadway, or reserve in connection with such township, the Council may register the Maori owner or owners of such block or section as beneficial owner or owners of the land within an area to be decided upon by the Council in any part of the township benefited by the appropriation of the block, or part of block, or section aforesaid, provided that such area has not already contributed *pro rata* for such purposes.
+
+- **((2.))** The decision of the Council as to the boundaries and extent of the land so benefited, and of the land to which the owners of the land appropriated are to be joined as beneficial owners, and the limit of their term of beneficial ownership, shall be final.

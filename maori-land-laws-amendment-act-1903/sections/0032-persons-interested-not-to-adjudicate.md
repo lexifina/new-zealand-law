@@ -1,0 +1,5 @@
+# Section 32: Persons interested not to adjudicate.
+
+- **((1.))** If any Judge of the Court, or any President or European or Maori member of the Council, knowingly adjudicates on any matter wherein he has directly or indirectly any pecuniary interest, or if he or any European officer or servant of the Court or Council shall, without the previous consent of the Minister, purchase from the Natives to whom the Court or the Council has awarded any land within one year from the date of such award, he shall be liable on conviction upon indictment in any competent Court to imprisonment with or without hard labour for any term not exceeding two years, or to a penalty not exceeding two hundred pounds, and every such purchase shall be null and void.
+
+- **((2.))** The provisions of this section shall, *mutatis mutandis*, apply to the acquirement of any estate or interest by any President or European member or European officer or servant as aforesaid in any lands administered by the Council under the provisions of The Maori Lands Administration Act, 1900.
