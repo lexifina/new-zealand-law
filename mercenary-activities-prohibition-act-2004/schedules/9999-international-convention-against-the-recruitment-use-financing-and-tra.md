@@ -2,7 +2,7 @@
 
 *Made under s 4*
 
-*The States Parties to the present Convention*,
+*The States Parties to the present Convention,*
 
 *Reaffirming* the purposes and principles enshrined in the Charter of the United Nations and in the Declaration on the Principles of International Law concerning Friendly Relations and Co-operation among States in accordance with the Charter of the United Nations,
 
@@ -26,31 +26,31 @@ For the purposes of the present Convention,
 
 - **(1.)** A mercenary is any person who:
 
-  - **((a))** Is specially recruited locally or abroad in order to fight in an armed conflict;
+  - **(a)** Is specially recruited locally or abroad in order to fight in an armed conflict;
 
-  - **((b))** Is motivated to take part in the hostilities essentially by the desire for private gain and, in fact, is promised, by or on behalf of a party to the conflict, material compensation substantially in excess of that promised or paid to combatants of similar rank and functions in the armed forces of that party;
+  - **(b)** Is motivated to take part in the hostilities essentially by the desire for private gain and, in fact, is promised, by or on behalf of a party to the conflict, material compensation substantially in excess of that promised or paid to combatants of similar rank and functions in the armed forces of that party;
 
-  - **((c))** Is neither a national of a party to the conflict nor a resident of territory controlled by a party to the conflict;
+  - **(c)** Is neither a national of a party to the conflict nor a resident of territory controlled by a party to the conflict;
 
-  - **((d))** Is not a member of the armed forces of a party to the conflict; and
+  - **(d)** Is not a member of the armed forces of a party to the conflict; and
 
-  - **((e))** Has not been sent by a State which is not a party to the conflict on official duty as a member of its armed forces.
+  - **(e)** Has not been sent by a State which is not a party to the conflict on official duty as a member of its armed forces.
 
 - **(2.)** A mercenary is also any person who, in any other situation:
 
-  - **((a))** Is specially recruited locally or abroad for the purpose of participating in a concerted act of violence aimed at:
+  - **(a)** Is specially recruited locally or abroad for the purpose of participating in a concerted act of violence aimed at:
 
-    - **((i))** Overthrowing a Government or otherwise undermining the constitutional order of a State; or
+    - **(i)** Overthrowing a Government or otherwise undermining the constitutional order of a State; or
 
-    - **((ii))** Undermining the territorial integrity of a State;
+    - **(ii)** Undermining the territorial integrity of a State;
 
-  - **((b))** Is motivated to take part therein essentially by the desire for significant private gain and is prompted by the promise or payment of material compensation;
+  - **(b)** Is motivated to take part therein essentially by the desire for significant private gain and is prompted by the promise or payment of material compensation;
 
-  - **((c))** Is neither a national nor a resident of the State against which such an act is directed;
+  - **(c)** Is neither a national nor a resident of the State against which such an act is directed;
 
-  - **((d))** Has not been sent by a State on official duty; and
+  - **(d)** Has not been sent by a State on official duty; and
 
-  - **((e))** Is not a member of the armed forces of the State on whose territory the act is undertaken.
+  - **(e)** Is not a member of the armed forces of the State on whose territory the act is undertaken.
 
 ### *Article 2*
 
@@ -66,9 +66,9 @@ Any person who recruits, uses, finances or trains mercenaries, as defined in art
 
 An offence is committed by any person who:
 
-- **((a))** Attempts to commit one of the offences set forth in the present Convention;
+- **(a)** Attempts to commit one of the offences set forth in the present Convention;
 
-- **((b))** Is the accomplice of a person who commits or attempts to commit any of the offences set forth in the present Convention.
+- **(b)** Is the accomplice of a person who commits or attempts to commit any of the offences set forth in the present Convention.
 
 ### *Article 5*
 
@@ -82,9 +82,9 @@ An offence is committed by any person who:
 
 States Parties shall co-operate in the prevention of the offences set forth in the present Convention, particularly by:
 
-- **((a))** Taking all practicable measures to prevent preparations in their respective territories for the commission of those offences within or outside their territories, including the prohibition of illegal activities of persons, groups and organizations that encourage, instigate, organize or engage in the perpetration of such offences;
+- **(a)** Taking all practicable measures to prevent preparations in their respective territories for the commission of those offences within or outside their territories, including the prohibition of illegal activities of persons, groups and organizations that encourage, instigate, organize or engage in the perpetration of such offences;
 
-- **((b))** Co-ordinating the taking of administrative and other measures as appropriate to prevent the commission of those offences.
+- **(b)** Co-ordinating the taking of administrative and other measures as appropriate to prevent the commission of those offences.
 
 ### *Article 7*
 
@@ -98,9 +98,9 @@ Any State Party having reason to believe that one of the offences set forth in t
 
 - **(1.)** Each State Party shall take such measures as may be necessary to establish its jurisdiction over any of the offences set forth in the present Convention which are committed:
 
-  - **((a))** In its territory or on board a ship or aircraft registered in that State;
+  - **(a)** In its territory or on board a ship or aircraft registered in that State;
 
-  - **((b))** By any of its nationals or, if that State considers it appropriate, by those stateless persons who have their habitual residence in that territory.
+  - **(b)** By any of its nationals or, if that State considers it appropriate, by those stateless persons who have their habitual residence in that territory.
 
 - **(2.)** Each State Party shall likewise take such measures as may be necessary to establish its jurisdiction over the offences set forth in articles 2, 3 and 4 of the present Convention in cases where the alleged offender is present in its territory and it does not extradite him to any of the States mentioned in paragraph 1 of this article.
 
@@ -113,21 +113,21 @@ Any State Party having reason to believe that one of the offences set forth in t
 
 - **(2.)** When a State Party, pursuant to this article, has taken a person into custody or has taken such other measures referred to in paragraph 1 of this article, it shall notify without delay either directly or through the Secretary-General of the United Nations:
 
-  - **((a))** The State Party where the offence was committed;
+  - **(a)** The State Party where the offence was committed;
 
-  - **((b))** The State Party against which the offence has been directed or attempted;
+  - **(b)** The State Party against which the offence has been directed or attempted;
 
-  - **((c))** The State Party of which the natural or juridical person against whom the offence has been directed or attempted is a national;
+  - **(c)** The State Party of which the natural or juridical person against whom the offence has been directed or attempted is a national;
 
-  - **((d))** The State Party of which the alleged offender is a national or, if he is a stateless person, in whose territory he has his habitual residence;
+  - **(d)** The State Party of which the alleged offender is a national or, if he is a stateless person, in whose territory he has his habitual residence;
 
-  - **((e))** Any other interested State Party which it considers it appropriate to notify.
+  - **(e)** Any other interested State Party which it considers it appropriate to notify.
 
 - **(3.)** Any person regarding whom the measures referred to in paragraph 1 of this article are being taken shall be entitled:
 
-  - **((a))** To communicate without delay with the nearest appropriate representative of the State of which he is a national or which is otherwise entitled to protect his rights or, if he is a stateless person, the State in whose territory he has his habitual residence;
+  - **(a)** To communicate without delay with the nearest appropriate representative of the State of which he is a national or which is otherwise entitled to protect his rights or, if he is a stateless person, the State in whose territory he has his habitual residence;
 
-  - **((b))** To be visited by a representative of that State.
+  - **(b)** To be visited by a representative of that State.
 
 - **(4.)** The provisions of paragraph 3 of this article shall be without prejudice to the right of any State Party having a claim to jurisdiction in accordance with article 9, paragraph 1(b) to invite the International Committee of the Red Cross to communicate with and visit the alleged offender.
 
@@ -170,9 +170,9 @@ The State Party where the alleged offender is prosecuted shall in accordance wit
 
 The present Convention shall be applied without prejudice to:
 
-- **((a))** The rules relating to the international responsibility of States;
+- **(a)** The rules relating to the international responsibility of States;
 
-- **((b))** The law of armed conflict and international humanitarian law, including the provisions relating to the status of combatant or of prisoner of war.
+- **(b)** The law of armed conflict and international humanitarian law, including the provisions relating to the status of combatant or of prisoner of war.
 
 ### *Article 17*
 
@@ -186,7 +186,7 @@ The present Convention shall be applied without prejudice to:
 
 ### *Article 18*
 
-- **(1.)** The present Convention shall be open for signature by all States until 31 December 1990 at United Nations Headquarters in New York.
+- **(1.)** The present Convention shall be open for signature by all States until 31 December 1990 at United Nations Headquarters in New York.
 
 - **(2.)** The present Convention shall be subject to ratification.
   The instruments of ratification shall be deposited with the Secretary-General of the United Nations.
@@ -210,4 +210,4 @@ The present Convention shall be applied without prejudice to:
 
 The original of the present Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations, who shall send certified copies thereof to all States.
 
-IN WITNESS WHEREOF the undersigned, being duly authorized thereto by their respective Governments, have signed the present Convention, opened for signature at New York on 4 December 1989.
+IN WITNESS WHEREOF the undersigned, being duly authorized thereto by their respective Governments, have signed the present Convention, opened for signature at New York on 4 December 1989.
