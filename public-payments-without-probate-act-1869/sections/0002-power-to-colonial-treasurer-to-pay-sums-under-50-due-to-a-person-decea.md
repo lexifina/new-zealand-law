@@ -1,0 +1,3 @@
+# Section 2: Power to Colonial Treasurer to pay sums under £50 due to a person deceased without requiring probate.
+
+On the death of any person to whom any sum of money not exceeding fifty pounds may be payable by a Public Department it shall be lawful for the Colonial Treasurer on being satisfied of the expediency of dispensing with probate or letters of administration to authorize the payment of such sum or any part or parts thereof to any person or persons whom the Colonial Treasurer may consider entitled thereto without requiring the production of probate or of letters of administration under such regulations as shall be made by the Governor in Council under this Act and shall from time to time be in force hereunder.
