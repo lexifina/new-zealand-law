@@ -1,0 +1,3 @@
+# Section 26: Authority to pay forfeited allowance to dependants when veteran in prison or public institution.1935, No. 41936, No. 27
+
+Where the provisions of paragraph (*a*) or paragraph (*b*) of section nine of the War Veterans’ Allowances Act, 1935, apply to any veteran there may, in the discretion of the Board, be paid to or on behalf of his wife or his dependent children (if any) the whole or such part as the Board thinks fit of the portion of the veteran’s allowance that is forfeited pursuant to the said section nine as affected by subsection two of section six of the War Pensions Amendment Act, 1936.

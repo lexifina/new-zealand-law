@@ -1,0 +1,3 @@
+# Section 7: Repeal.Authorizing payment of £1,000 from Housing Account for roading in Dart Street and Leith Street, Oamaru.
+
+Without limiting the purposes for which moneys may be paid out of the Housing Account under section twenty-nine of the Housing Act, 1919, it is hereby declared that it shall be lawful and be deemed to have been lawful to pay out of that account under that section a sum or sums not exceeding in the aggregate the sum of one thousand pounds for the formation and construction of roading to complete portions of Dart Street and Leith Street, in the Township of Casanova, Extension No. 3, being part Section 11, Block I, Oamaru Survey District.
