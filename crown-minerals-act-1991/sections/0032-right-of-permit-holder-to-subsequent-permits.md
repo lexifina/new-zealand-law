@@ -1,0 +1,17 @@
+# Section 32: Right of permit holder to subsequent permits
+
+- **((1))** Subject to sections 22, 27, and 43, and unless the prospecting permit expressly provides otherwise, if the holder of a prospecting permit satisfies the Minister that the results of his or her prospecting under the prospecting permit justifies the granting of an exploration permit in respect of any land and mineral to which the prospecting permit relates, the permit holder shall have the right, on applying under section 23 before the expiry of the prospecting permit, to surrender the permit insofar as it relates to that land and to be granted in exchange an exploration permit for that land and mineral.
+
+- **((2))** If an exploration permit is granted in accordance with subsection (1), and the prospecting permit in respect of which it is granted specified any condition to be included in such exploration permit, no other or additional condition which modifies or conflicts with that condition shall be included in the exploration permit without the consent of the permit holder.
+
+- **((3))** Subject to sections 22, 27, and 43, and unless the exploration permit expressly provides otherwise, if the holder of an exploration permit satisfies the Minister that he or she has, as a result of activities authorised by the permit, discovered a deposit or occurrence of a mineral to which the permit relates, the permit holder shall have the right, on applying under section 23 before the expiry of the exploration permit, to surrender the permit insofar as it relates to the land in which the deposit or occurrence exists and to be granted in exchange a mining permit for that land and mineral.
+
+- **((4))** A permit granted under this section may be limited to such part of the land to which the current permit relates as the Minister determines is reasonably adequate to enable the activities authorised by the subsequent permit to be carried out.
+
+- **((5))** If a mining permit is granted in accordance with subsection (3) and the initial permit or any subsequent permit specified any condition to be included in such mining permit, no other or additional condition which modifies or conflicts with that condition shall be included in the mining permit without the consent of the permit holder.
+
+- **((6))** For the purposes of this section—
+
+  - **((a))** An exploration permit shall be deemed to be an exploration permit and a prospecting permit; and
+
+  - **((b))** A mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
