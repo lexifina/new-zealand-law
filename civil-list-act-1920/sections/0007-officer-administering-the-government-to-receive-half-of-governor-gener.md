@@ -1,0 +1,3 @@
+# Section 7: Officer administering the government to receive half of Governor-General’s salary.
+
+The officer or person administering the government of New Zealand during the absence or incapacity of the Governor-General or during a vacancy in the office shall receive salary at one-half the rate of five thousand pounds, together with the full establishment and travelling-allowances payable to the Governor-General under this Act at the rate specified in the Second Schedule hereto, proportioned to the period of his administration, and if he is the holder of any other office, then also salary at one-half the rate prescribed in respect of such other office.
