@@ -1,0 +1,3 @@
+# Section 32: Removal of body out of New Zealand or for anatomical examination.
+
+Before the body of any deceased person in respect of whose death an inquest has not been held is removed for the purposes of anatomical examination under Part II of the Medical Act 1908, or is removed for burial outside New Zealand, the funeral director or other person proposing to remove the body or to cause it to be removed shall, within three days after the date of the death, inform the Registrar whose office is nearest to the place from which the body is to be removed, according to the best of his knowledge and belief, of the particulars required to be registered concerning the death, and shall attend at the Registrar’s office and sign the register.

@@ -1,0 +1,3 @@
+# Section 24: Provisions of this Part to apply to adoptions prior to commencement of Act. 1924, No. 13, s. 27(6) Ibid., Vol. VI, p. 179
+
+The foregoing provisions of this Part of this Act relating to the registration of particulars as to adopted children shall apply in the case of children in respect of whom orders of adoption under Part III of the Infants Act 1908, or under the Maori Land Act 1931, or the corresponding provisions of any former Acts, were made at any time before the commencement of this Act, if the Registrar-General is satisfied as to the truth of the particulars required to be registered.

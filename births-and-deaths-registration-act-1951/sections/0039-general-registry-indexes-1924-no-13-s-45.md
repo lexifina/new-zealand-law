@@ -1,0 +1,3 @@
+# Section 39: General registry indexes. 1924, No. 13, s. 45
+
+The Registrar-General shall cause indexes of the certified duplicates transmitted to him by the Registrars under this Act to be made and kept in his office, and shall, upon request, cause a search to be made of any such index or of any register kept by him, and permit any person to inspect any entry and to have a copy, certified under his hand or under his seal, of any entry of a birth or death duly returned and certified to him by any Registrar or included in any register kept by the Registrar-General under this Act, or a certificate in the prescribed form of the date of any birth or death.

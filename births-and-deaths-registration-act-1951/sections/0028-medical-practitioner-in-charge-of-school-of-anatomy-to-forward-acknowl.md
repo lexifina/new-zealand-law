@@ -1,0 +1,3 @@
+# Section 28: Medical practitioner in charge of school of anatomy to forward acknowledgment of receipt of body received for anatomical examination.
+
+Where the body of any deceased person is removed for anatomical examination under Part II of the Medical Act 1908, the medical practitioner in charge of the school of anatomy to which the body is removed shall, on the day the body is received at the school, forward to the Registrar whose office is nearest to the place from which the body was removed as aforesaid an acknowledgment signed by the said medical practitioner of the receipt of the body into the said school of anatomy.”
