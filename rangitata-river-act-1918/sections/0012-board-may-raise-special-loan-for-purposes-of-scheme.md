@@ -1,0 +1,3 @@
+# Section 12: Board may raise special loan for purposes of scheme.
+
+So soon as maybe after the adoption of the scheme the Board shall submit to the ratepayers of the district in accordance with the Local Bodies’ Loans Act, 1913, a proposal to raise for the purposes of the scheme a special loan under that Act of an amount sufficient to meet the cost of the preparation and execution of the scheme as estimated in manner aforesaid, together with the estimated cost of raising the loan, and if such proposal is carried by the ratepayers the Board may thereupon raise the loan so authorized either in one sum or by such instalments as may be required having regard to the progress of the works.

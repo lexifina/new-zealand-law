@@ -1,0 +1,3 @@
+# Section 24: Supplementary loans authorized.
+
+If the moneys borrowed with the authority of the ratepayers for the purposes of the scheme, as approved by the Minister of Public Works and adopted by the Board under this Act, are found to be insufficient for the completion of that scheme, the Board may from time to time with the approval of the Minister borrow under the Local Bodies’ Loans Act, 1913, without a poll of the ratepayers, such further sums as may be estimated to be required for the completion of the scheme, and all moneys so borrowed shall be dealt with in the same manner as moneys borrowed under section twelve of this Act.

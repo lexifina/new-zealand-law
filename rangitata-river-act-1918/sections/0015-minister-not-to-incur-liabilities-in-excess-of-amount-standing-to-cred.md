@@ -1,0 +1,3 @@
+# Section 15: Minister not to incur liabilities in excess of amount standing to credit in the said account.
+
+In constructing and maintaining the said works and in carrying out the said scheme it shall not be lawful for the Minister of Public Works to incur any expenditure or liabilities in excess of the sum standing for the time being to the credit of the Rangitata River Account; but if by mistake, accident, or otherwise any expenditure or liability is so incurred in excess of that sum the amount thereof shall nevertheless constitute a debt due and payable by the Rangitata River Board to the Crown and charged upon any moneys which may thereafter be standing to the credit of the said account.
