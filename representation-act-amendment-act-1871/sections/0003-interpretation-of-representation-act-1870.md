@@ -1,0 +1,3 @@
+# Section 3: Interpretation of Representation Act 1870.
+
+The said Act shall be construed and read as if the substituted Schedule had been originally annexed to the said Act in lieu of the Schedule thereto annexed Wherever in the said Act the expressions the Schedule to this Act or the said Schedule occur the said Act shall be deemed to refer to the substituted Schedule Wherever in the said Act reference is made to the First Part of the Schedule to the said Act the said Act shall be deemed to refer to the First Part of the substituted Schedule and wherever in the said Act reference is made to the Second Part of the Schedule to the said Act the said Act shall be deemed to refer to the Second Part of the substituted Schedule.

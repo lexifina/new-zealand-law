@@ -1,0 +1,3 @@
+# Section 5: Registration and Returning Officers to remain in office for Districts as redefined.
+
+Immediately upon the passing of this Act the Registration and Returning Officers appointed to or acting for each of the Electoral Districts as constituted by the said Act shall become and be Registration Officers for that one of the Electoral Districts as defined in the substituted Schedule which bears the same name as the Electoral District to or for which at the time of the passing of this Act he was appointed or acting and immediately on the passing of this Act such Registration Officers shall respectively prepare new Electoral Rolls for the districts as defined in the said substituted Schedule.
