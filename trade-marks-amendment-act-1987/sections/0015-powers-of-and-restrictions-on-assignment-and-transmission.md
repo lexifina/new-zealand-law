@@ -1,0 +1,29 @@
+# Section 15: Powers of, and restrictions on, assignment and transmission
+
+- **((1))** Section 31(2) of the principal Act is hereby amended by inserting, after the word goods in each place where it occurs, the words or services.
+
+- **((2))** Section 31(3) of the principal Act is hereby amended by inserting, after the word goods in each place where it occurs, the words or services.
+
+- **((3))** Section 31 of the principal Act is hereby amended by repealing subsection (4) (including the proviso thereto), and substituting the following subsections:
+
+  - **(“(4))** Notwithstanding anything in the foregoing provisions of this section, a trade mark shall not be, or be deemed to have been, assignable or transmissible in a case in which as a result of an assignment or transmission there would in the circumstances subsist or have subsisted, whether under the common law or by registration,—
+
+    - **(“(a))** In the case of a trade mark relating to goods, exclusive rights in more than one of the persons concerned to the use in relation to the same goods, goods of the same description or services that are closely related to such goods, of trade marks nearly resembling each other, or of identical trade marks, if having regard to the similarity of the goods and services and of the trade mark, the use of the trade marks in exercise of those rights would be, or have been, likely to deceive or cause confusion:
+
+    - **(“(b))** In the case of a trade mark relating to services, exclusive rights in more than one of the persons concerned to the use in relation to the same services, services of the same description or goods that are closely related to such services, of trade marks nearly resembling each other, or of identical trade marks, if having regard to the similarity of the goods and services and of the trade mark, the use of the trade marks in the exercise of those rights would be, or have been, likely to deceive or cause confusion.
+
+  - **(“(4a))** Where a trade mark is, or has been, assigned or transmitted in such a case as aforesaid, the assignment or transmission shall not be deemed to be, or to have been, invalid under subsection (4) of this section if the exclusive rights subsisting as a result thereof in the persons concerned respectively are, or were, having regard to limitations imposed thereon, such as not to be exercisable by 2 or more of those persons in relation to goods to be sold, or otherwise traded in, within New Zealand (otherwise than for export therefrom) or in relation to goods to be exported to the same market outside New Zealand or in relation to services to be provided in New Zealand.”
+
+- **((4))** Section 31(5) of the principal Act is hereby amended by inserting, after the word goods in each place where it occurs, the words or services.
+
+- **((5))** Section 31 of the principal Act is hereby amended by repealing subsection (6) (including the proviso thereto), and substituting the following subsections:
+
+  - **(“(6))** Notwithstanding anything in subsections (1) to (3) of this section, a trade mark shall not, after the 1st day of January 1940, be or have been assignable or transmissible in a case in which as a result of an assignment or transmission thereof, there would in the circumstances subsist or have subsisted, whether under the common law or by registration,—
+
+    - **(“(a))** In the case of a trade mark relating to goods, an exclusive right in one of the persons concerned to the use of the trade mark limited to use in relation to goods to be sold or otherwise traded in, in a place or places in New Zealand, and an exclusive right in another of those persons to the use of a trade mark nearly resembling the first-mentioned trade mark or of an identical trade mark in relation to the same goods, goods of the same description or services that are closely related to such goods limited to use in relation to goods to be sold, or otherwise traded in, or services to be provided in another place or other places in New Zealand:
+
+    - **(“(b))** In the case of a trade mark relating to services, an exclusive right in one of the persons concerned to the use of the trade mark limited to use in relation to services to be provided in a place or places in New Zealand, and an exclusive right in another of those persons to the use of a trade mark nearly resembling the first-mentioned trade mark or of an identical trade mark in relation to the same services, services of the same description or goods that are closely related to such services limited to use in relation to services to be provided or goods to be sold or otherwise traded in, in another place or other places in New Zealand.
+
+  - **(“(6a))** Notwithstanding subsection (6) of this section, on application in the prescribed manner by the proprietor of a trade mark who proposes to assign it, or of a person who claims that a trade mark has been transmitted to that person or to a predecessor in title of that person after the 1st day of January 1940, in any such case, the Commissioner, if the Commissioner is satisfied that in all the circumstances the use of the trade marks in exercise of the said rights would not be contrary to the public interest, may approve the assignment or transmission, and an assignment or transmission so approved shall not be deemed to be, or to have been, invalid under that subsection or under subsection (4) of this section, so, however, that in the case of a registered trade mark this provision shall not have effect unless application for the registration under section 34 of this Act of the title of the person becoming entitled is made within 6 months from the date on which the approval is given or, in the case of a transmission, was made before that date.”
+
+- **((6))** Section 31(7) of the principal Act is hereby amended by inserting, after the word goods in each place where it occurs, the words or services.
