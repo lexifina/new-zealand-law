@@ -1,0 +1,3 @@
+# Section 2: Alteration of District of the Westland Boroughs.
+
+For the purpose of any future election of Members for the House of Representatives instead of the Electoral District of the Westland Boroughs as defined in The Westland Representation Act 1867 and the Schedule thereto and for which district it is by the said Act provided that one Member shall be returned to the House of Representatives there shall be an Electoral District to be called The Westland Boroughs the boundaries whereof are defined and set forth in the Schedule hereto for which one Member shall be returned to the said House of Representatives.

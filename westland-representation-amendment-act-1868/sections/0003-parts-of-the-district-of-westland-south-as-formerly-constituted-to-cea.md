@@ -1,0 +1,3 @@
+# Section 3: Parts of the District of Westland South as formerly constituted to cease to belong to that district.
+
+All portions of the Colony hitherto comprised within the Electoral District of Westland South and now included within the Electoral District of the Westland Boroughs as defined in the Schedule to this Act shall for the purposes of all future elections of Members of the House of Representatives cease to form part of the Electoral District of Westland South and the district of Westland South as hitherto constituted (with the exception of those parts so now included in the district of the Westland Boroughs) shall remain and be an Electoral District under the name of Westland South for which one Member shall be returned to the said House of Representatives.
