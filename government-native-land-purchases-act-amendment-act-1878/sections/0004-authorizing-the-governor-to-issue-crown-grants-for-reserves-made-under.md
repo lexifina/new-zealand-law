@@ -1,0 +1,4 @@
+# Section 4: Authorizing the Governor to issue Crown grants for reserves made under land-purchase agreements.
+
+When the claim of the Governor to any piece or parcel of land shall be heard under the provisions of the one hundred and seventh section of The Native Land Act, 1873, or the sixth section of The Native Land Act Amendment Act, 1877, it shall be lawful for the Court to award all or any portion of such land to the Governor; and, if any agreement shall have been entered into for reserving for the use and occupation of any person of the Native race any lands comprised within any such block, it shall be lawful for the Governor to execute a Crown grant or other instrument vesting such reserve or reserves in the persons interested therein:
+Provided that it shall be lawful for the Governor to insert in such Crown grant or other instrument such restrictions as he shall deem fit as to the alienability of such reserve, either by sale, lease, or otherwise.
