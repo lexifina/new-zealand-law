@@ -1,0 +1,3 @@
+# Section 6: Alienated lands may be used for mining purposes.
+
+All lands which, from the date of passing of this Act, may hereafter become alienated from Natives in any existing mining district, or in any district which may hereafter be proclaimed a mining district, shall be liable to be resumed for mining purposes by Her Majesty, on paying full compensation to the licensee, lessee, or owner of the fee-simple thereof, for the value, other than auriferous or argentiferous, of the land and improvements so resumed, upon the terms and conditions provided in The Mining Act, 1886, or any amendments thereof.
