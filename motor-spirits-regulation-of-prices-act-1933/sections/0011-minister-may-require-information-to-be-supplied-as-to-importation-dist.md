@@ -1,0 +1,7 @@
+# Section 11: Minister may require information to be supplied as to importation, distribution, or sale of motor-spirits.
+
+- **((1))** Every person engaged in or in connection with the business of the importation, sale, or distribution of motor-spirits shall, as and when required by the Minister, furnish to the Minister in writing such information as the Minister may require in relation to the price of motor-spirits, either in New Zealand or elsewhere, or particulars with respect to the importation, sale, or distribution of motor-spirits.
+
+- **((2))** All information supplied in accordance with this section shall be furnished in such form as the Minister may require and, if the Minister so requires, shall be certified by the person supplying the same as being correct to the best of his knowledge and belief.
+
+- **((3))** If any person without sufficient reason (the proof whereof shall be on him) fails to furnish any such information within the time limited in the notice requiring the same, or furnishes any information which to his knowledge is false or misleading in any material particular, or refuses or fails to furnish any such information in the form in which the Minister requires it to be furnished, he shall be guilty of an offence against this Act, and shall be liable on summary conviction to a fine of one hundred pounds and to a further fine of ten pounds for each day during which the default continues.

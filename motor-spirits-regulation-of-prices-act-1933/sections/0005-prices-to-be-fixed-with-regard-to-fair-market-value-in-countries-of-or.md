@@ -1,0 +1,5 @@
+# Section 5: Prices to be fixed with regard to fair market value in countries of origin.
+
+- **((1))** In fixing maximum prices or minimum prices in accordance with the foregoing provisions of this Act regard shall be had to all such considerations as the Governor-General in Council thinks proper, including the fair market values of motor-spirits in the several countries of origin, or in other countries from which motor-spirits are commonly imported into New Zealand, and also the fair and reasonable costs of importation (including any duties of Customs or other charges levied on importation into New Zealand), and the fair and reasonable costs of insurance, storage, sale, and distribution.
+
+- **((2))** No Order in Council under the foregoing pro visions of this Act shall be deemed invalid on the ground that any of the matters referred to in the last preceding subsection has not been taken into account, or that insufficient or excessive allowance has been made for or in respect of any of the aforesaid matters.
