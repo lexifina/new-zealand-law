@@ -1,0 +1,3 @@
+# Section 15: Powers and duties of Boards.
+
+Every Board shall exercise a general supervision over all the public schools which have been already established within the district, and over all schools which shall be therein established by the Board under the provisions of this Act; and the Board shall promote the formation of school districts, and the establishment of schools within such district, as near as circumstances will admit in accordance with such Ordinances or Acts as immediately before the coming into operation of this Act are in force within the province within which such district is comprised.

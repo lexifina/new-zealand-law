@@ -1,0 +1,3 @@
+# Section 26: Boards to keep accounts of moneys in connection with lands vested in them.
+
+Every Board shall keep accurate accounts of all costs charges expenses and disbursements in connection with the management and administration of all lands vested in them, and also of all sums of money received as rents issues profits or proceeds of or from the said lands, and shall cause such accounts to be made up as the Governor in Council may order, and shall prepare a balance sheet of the said accounts; and such accounts and balance sheet, audited in such manner as the Governor in Council may order, shall be forwarded to the Minister along with the report of the Board hereinafter mentioned.

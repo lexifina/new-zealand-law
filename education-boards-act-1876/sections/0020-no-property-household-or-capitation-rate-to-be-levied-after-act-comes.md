@@ -1,0 +1,5 @@
+# Section 20: No property, household, or capitation rate to be levied after Act comes into operation.
+
+Prom and after the coming into operation of this Act, every rate, except capitation rates for children, authorized to be levied for educational purposes by any Ordinance or Act of a Provincial Legislature shall be abolished, whether such rate is in respect of annual or other valuation of property, or is a household rate, or is a capitation rate for adults, or is leviable in any other way or in any other name.
+
+Nothing herein contained shall interfere with the recovery of any such rates levied by or payable to the Education Board (by whatever name designated), or by or to the Superintendent of any province, or any other person or persons, before the coming into operation of this Act, and then remaining unpaid, and any portion of which rates have been collected; but such rates shall nevertheless be payable to and recoverable by the Board of the district within which such province is comprised, as if the Board constituted by this Act had been the original Board of the district, or the person or persons originally appointed to receive such rates.
