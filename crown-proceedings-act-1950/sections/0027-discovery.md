@@ -1,0 +1,13 @@
+# Section 27: Discovery.
+
+- **((1))** Subject to and in accordance with rules of Court,—
+
+  - **((a))** In any civil proceedings to which the Crown is a party or third party, the Crown may be required by the Court to answer interrogatories if the Crown could be required to do so if it were a private person of full age and capacity; and
+
+  - **((b))** In any such proceedings as aforesaid the Crown may be required by the Court to make discovery of documents and produce documents for inspection if the Crown could be required to do so if it were a private person of full age and capacity:
+
+  Provided that this section shall be without prejudice to any rule of law which authorizes or requires the withholding of any document or the refusal to answer any question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
+
+- **((2))** Any order of the Court made under the powers conferred by paragraph (*a*) of the last preceding subsection shall direct by what officer of the Crown the interrogatories are to be answered.
+
+- **((3))** Without prejudice to the proviso to subsection one of this section, any rules made for the purposes of this section shall be such as to secure that the existence of a document will not be disclosed if, in the opinion of a Minister of the Crown, it would be injurious to the public interest to disclose the existence thereof.
