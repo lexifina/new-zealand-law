@@ -1,0 +1,3 @@
+# Section 25: Annual report furnished under the principal Act to include particulars as to persons registered in accordance with this Act.
+
+In addition to the matters specified in section seventy-eight of the principal Act, the Director-General, in the annual report which he is required to make to the Minister pursuant to that section, shall give particulars as to the number of persons of each sex and class registered by the Board pursuant to the foregoing provisions of this Act, with such other particulars as the Minister may require with respect to the work of the said Board, during the year to which the report relates.

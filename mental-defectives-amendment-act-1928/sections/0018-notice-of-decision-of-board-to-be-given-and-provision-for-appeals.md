@@ -1,0 +1,5 @@
+# Section 18: Notice of decision of Board to be given, and provision for appeals.
+
+- **((1))** If the Board after inquiry as aforesaid determines that the name of any person should be entered on the register it shall, before directing that such entry be made, give to such person or to one of his parents or to his guardian, or, if there is no parent or guardian, to any other person appearing to have the control or care of him, not less than fourteen days’ notice in writing of its decision, together with information as to the right of appeal from such decision hereinafter provided for.
+
+- **((2))** Any person to whom the decision of the Board relates, or any other person entitled to receive a notice under the last preceding subsection, may within fourteen days after the decision of the Board has been communicated to him object to the registration of the said person by notice in writing given to the Board; and in any case where objection is so made registration shall not be effected unless and until the decision of the Board is confirmed by a Judge of the Supreme Court in Chambers.
