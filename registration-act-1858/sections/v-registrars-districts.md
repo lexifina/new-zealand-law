@@ -1,0 +1,6 @@
+# Section V: Registrar’s Districts.
+
+It shall be lawful for the Governor from time to time by Proclamation in the *New Zealand Gazette*, to divide the Colony, for the purposes of this Act, into such and so many Districts as he shall think fit, and every such District shall be called by a distinct name, and shall be a Registrar’s District:
+Provided always, that the Governor may, at any time, revoke the whole, or any part of any such Proclamation, and issue a new Proclamation, dividing the Colony, or any portion of it, a new into Districts, or increasing the number, or altering the boundaries of Districts, as from time to time he may think requisite; and all Births and Deaths shall be registered in the District in which they respectively occur:
+Provided always, that it shall be lawful, for the Registrar of any District, to register any Birth or Death according to the provisions of this Act, if it shall be shown to his satisfaction that the person upon whom it is obligatory to give the information herein required, could not without considerable difficulty, delay, or expense, attend at the office of the Registrar of the District, in which the Birth or Death has actually taken place:
+Provided also, that the Districts now existing, shall, until duly altered, be deemed to be Districts proclaimed under this Act.

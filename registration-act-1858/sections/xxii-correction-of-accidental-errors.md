@@ -1,0 +1,3 @@
+# Section XXII: Correction of Accidental Errors.
+
+Any person upon whose information any Birth or Death shall have been registered, who shall discover any error to have been committed in the form or substance of such entry, shall not be liable to any penalty on account thereof, if, within three months next after the discovery of such error, he shall in the presence of the Registrar, and two credible witnesses who shall respectively attest the entry, truly correct the error by signing a new entry in the margin, or in another part of the Register Book to which a distinct reference shall be made by writing across the original entry, and adding the date of such correction, but in either case without alteration or obliteration of the original entry.

@@ -1,0 +1,3 @@
+# Section XIII: Case of a new born child or a dead body being found exposed.
+
+In case any new-born child or any dead body shall be found exposed, a Constable of the District shall forthwith inform the Registrar thereof, and of the place where such child or dead body was found, and where an inquest shall be held on any dead body, the Coroner or Justice of the Peace holding the same shall notify to the Registrar of the District the Verdict of the Jury, with all other particulars required to be registered concerning the Death, and such Registrar shall make the entry in his Register Book accordingly, and the same shall be signed by the Coroner or Justice of the Peace, by whom the information has been given.

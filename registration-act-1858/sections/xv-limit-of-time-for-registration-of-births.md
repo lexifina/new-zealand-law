@@ -1,0 +1,3 @@
+# Section XV: Limit of time for Registration of Births.
+
+After the said period of sixty-two days, following the day of the Birth of any Child born in the Colony, it shall not be lawful for any Registrar to register such Birth, unless the parent, or some person who was present at such Birth, shall make a solemn declaration according to the best of his knowledge and belief, of the particulars required to be registered; and upon such Declaration being made, and a Fee of Ten Shillings and Sixpence paid, it shall then be lawful for the Registrar before whom such declaration is made, to register the Birth according to the information of the person making the same.
