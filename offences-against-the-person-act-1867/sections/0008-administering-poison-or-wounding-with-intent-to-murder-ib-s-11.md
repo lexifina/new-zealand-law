@@ -1,0 +1,3 @@
+# Section 8: Administering poison or wounding with intent to murder. Ib. s. 11.
+
+Whosoever shall administer to or cause to be administered to or to be taken by any person any poison or other destructive thing or shall by any means whatsoever wound or cause any grievous bodily harm to any person with intent in any of the cases aforesaid to commit murder shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

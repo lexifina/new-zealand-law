@@ -1,0 +1,3 @@
+# Section 35: Assault with intent to commit felony or on peace officers &c. 24 and 25 Vic c. 100 s. 38.
+
+Whosoever shall assault any person with intent to commit felony or shall assault resist or wilfully obstruct any peace officer in the due execution of his duty or any person acting in aid of such officer or shall assault any person with intent to resist or prevent the lawful apprehension or detainer of himself or of any other person for any offence shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour.

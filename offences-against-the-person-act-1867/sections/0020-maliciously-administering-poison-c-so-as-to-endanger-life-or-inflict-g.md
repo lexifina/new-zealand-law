@@ -1,0 +1,3 @@
+# Section 20: Maliciously administering poison &c. so as to endanger life or inflict grievous bodily harm. Ib. s. 23.
+
+Whosoever shall unlawfully and maliciously administer to or cause to be administered to or taken by any other person any poison or other destructive or noxious thing so as thereby to endanger the life of such person or so as thereby to inflict upon such person any grievous bodily harm shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding ten years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour.

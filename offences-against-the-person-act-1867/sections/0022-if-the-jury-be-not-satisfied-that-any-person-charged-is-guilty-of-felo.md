@@ -1,0 +1,3 @@
+# Section 22: If the jury be not satisfied that any person charged is guilty of felony but guilty of misdemeanour they may find him guilty accordingly. Ib. s. 25.
+
+If upon the trial of any person for any felony in the last but one preceding section mentioned the jury shall not be satisfied that such person is guilty thereof but shall be satisfied that he is guilty of any misdemeanour in the last preceding section mentioned then and in every such case the jury may acquit the accused of such felony and find him guilty of such misdemeanour and thereupon he shall be liable to be punished in the same manner as if convicted upon an indictment for such misdemeanour.

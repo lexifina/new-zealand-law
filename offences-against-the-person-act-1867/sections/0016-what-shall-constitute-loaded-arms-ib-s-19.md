@@ -1,0 +1,3 @@
+# Section 16: What shall constitute loaded arms. Ib. s. 19.
+
+Any gun pistol or other arms which shall be loaded in the barrel with gunpowder or any other explosive substance and ball shot slug or other destructive material shall be deemed to be loaded arms within the meaning of this Act although the attempt to discharge the same may fail from want of proper priming or from any other cause.

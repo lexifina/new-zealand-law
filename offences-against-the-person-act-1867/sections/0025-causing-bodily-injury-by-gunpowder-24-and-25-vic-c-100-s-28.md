@@ -1,0 +1,3 @@
+# Section 25: Causing bodily injury by gunpowder. 24 and 25 Vic, c. 100 s. 28.
+
+Whosoever shall unlawfully and maliciously by the explosion of gunpowder or other explosive substance burn maim disfigure disable or do any grievous bodily harm to any person shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

@@ -1,0 +1,3 @@
+# Section 10: Setting fire to or casting away a ship with intent to murder. Ib. s. 13.
+
+Whosoever shall set fire to any ship or vessel or any part thereof or any part of the tackle apparel or furniture thereof or any goods or chattels being therein or shall cast away or destroy any ship or vessel with intent in any of such cases to commit murder shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

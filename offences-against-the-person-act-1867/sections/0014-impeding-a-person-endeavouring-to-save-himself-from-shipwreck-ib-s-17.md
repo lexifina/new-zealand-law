@@ -1,0 +1,3 @@
+# Section 14: Impeding a person endeavouring to save himself from shipwreck. Ib. s. 17.
+
+Whosoever shall unlawfully and maliciously prevent or impede any person being on board of or having quitted any ship or vessel which shall be in distress or wrecked stranded or cast on shore in his endeavour to save his life or shall unlawfully and maliciously prevent or impede any person in his endeavour to save the life of any such person as in this section first aforesaid shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 66: Solitary confinement and whipping. Ib. s. 70.
+
+Whenever solitary confinement may be awarded for any offence under this Act the Court may direct the offender to be kept in solitary confinement for any portion or portions of any imprisonment or of any imprisonment with hard labour which the Court may award not exceeding one month at any one time and not exceeding three months in any one year and whenever under the provisions hereinbefore contained whipping may be awarded for any offence under this Act the Court may sentence the offender to be once privately whipped and the number of strokes and the instrument with which they shall be inflicted shall be specified by the Court in the sentence.

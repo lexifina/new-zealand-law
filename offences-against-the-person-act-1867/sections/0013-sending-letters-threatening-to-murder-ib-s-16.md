@@ -1,0 +1,3 @@
+# Section 13: Sending letters threatening to murder. Ib. s. 16.
+
+Whosoever shall maliciously send deliver or utter or directly or indirectly cause to be received knowing the contents thereof any letter or writing threatening to kill or murder any person shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding ten years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

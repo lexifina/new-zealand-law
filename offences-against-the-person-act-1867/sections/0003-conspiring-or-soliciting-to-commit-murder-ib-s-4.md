@@ -1,0 +1,3 @@
+# Section 3: Conspiring or soliciting to commit murder. Ib. s. 4.
+
+All persons who shall conspire confederate and agree to murder any person whether he be a subject of Her Majesty or not and whether he be within the Queen’s dominions or not and whosoever shall solicit encourage persuade or endeavour to persuade or shall propose to any person to murder any other person whether he be a subject of Her Majesty or not and whether he be within the Queen’s dominions or not shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not more than ten and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour.
