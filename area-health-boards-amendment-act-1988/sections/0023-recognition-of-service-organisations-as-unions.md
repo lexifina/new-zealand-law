@@ -1,0 +1,5 @@
+# Section 23: Recognition of service organisations as unions
+
+- **((1))** Every organisation recognised immediately before the commencement of this Act as a service organisation under the State Services Conditions of Employment Act 1977 shall be deemed to be registered under the Labour Relations Act 1987 as a union of workers with the coverage recognised under the State Services Conditions of Employment Act 1977 on the 31st day of March 1988, notwithstanding that it may have fewer than 1,000 financial members, and section 30 of the Labour Relations Act 1987 shall apply to each such organisation accordingly.
+
+- **((2))** For the purposes of this section, the New Zealand Medical Association and the New Zealand Hospital Boards Dental Surgeons Association shall each be deemed to have been recognised immediately before the commencement of this Act as a service organisation under the State Services Conditions of Employment Act 1977 in relation to the class or group of persons that it represented before the commencement of this Act under section 12 of the Health Service Personnel Act 1983.
