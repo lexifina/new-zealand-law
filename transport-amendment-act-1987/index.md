@@ -1,0 +1,51 @@
+# Transport Amendment Act 1987
+
+- Act 1987 No 96
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: New sections relating to traffic officers and parking wardens inserted](sections/0003-new-sections-relating-to-traffic-officers-and-parking-wardens-inserted.md)
+- [Section 4: Penalties for offences](sections/0004-penalties-for-offences.md)
+- [Section 5: Court orders relating to persons convicted twice or more of alcohol or drug related traffic offences](sections/0005-court-orders-relating-to-persons-convicted-twice-or-more-of-alcohol-or.md)
+- [Section 6: New sections relating to infringement offences and infringement fees substituted](sections/0006-new-sections-relating-to-infringement-offences-and-infringement-fees-s.md)
+- [Section 7: Speed limit of 50 kilometres an hour](sections/0007-speed-limit-of-50-kilometres-an-hour.md)
+- [Section 8: Definition of terms relating to breath-alcohol and blood-alcohol offences](sections/0008-definition-of-terms-relating-to-breath-alcohol-and-blood-alcohol-offen.md)
+- [Section 9: Driving with excessive breath-alcohol or blood-alcohol concentration or while under influence of drink or drugs](sections/0009-driving-with-excessive-breath-alcohol-or-blood-alcohol-concentration-o.md)
+- [Section 10: Breath tests](sections/0010-breath-tests.md)
+- [Section 11: Blood tests](sections/0011-blood-tests.md)
+- [Section 12: Hospital blood tests](sections/0012-hospital-blood-tests.md)
+- [Section 13: Reasonable compliance](sections/0013-reasonable-compliance.md)
+- [Section 14: Arrest of drivers under influence of drink or drugs](sections/0014-arrest-of-drivers-under-influence-of-drink-or-drugs.md)
+- [Section 15: New sections relating to powers of arrest inserted](sections/0015-new-sections-relating-to-powers-of-arrest-inserted.md)
+- [Section 16: Constable or traffic officer may prohibit or prevent driving](sections/0016-constable-or-traffic-officer-may-prohibit-or-prevent-driving.md)
+- [Section 17: Traffic officer may arrest where information not given](sections/0017-traffic-officer-may-arrest-where-information-not-given.md)
+- [Section 18: Owner or hirer to give information as to identity of driver or passenger](sections/0018-owner-or-hirer-to-give-information-as-to-identity-of-driver-or-passeng.md)
+- [Section 19: Fees payable where Court orders driving test](sections/0019-fees-payable-where-court-orders-driving-test.md)
+- [Section 20: Powers of constables and traffic officers](sections/0020-powers-of-constables-and-traffic-officers.md)
+- [Section 21: Powers of parking wardens](sections/0021-powers-of-parking-wardens.md)
+- [Section 22: Powers of traffic officers in respect of heavy motor vehicles](sections/0022-powers-of-traffic-officers-in-respect-of-heavy-motor-vehicles.md)
+- [Section 23: New sections relating to overloading offences substituted](sections/0023-new-sections-relating-to-overloading-offences-substituted.md)
+- [Section 24: New sections relating to driving hours and logbooks inserted](sections/0024-new-sections-relating-to-driving-hours-and-logbooks-inserted.md)
+- [Section 25: Bylaws](sections/0025-bylaws.md)
+- [Section 26: Regulations](sections/0026-regulations.md)
+- [Section 27: Manufacture or sale of devices, fittings, or equipment for bicycles requiring approval](sections/0027-manufacture-or-sale-of-devices-fittings-or-equipment-for-bicycles-requ.md)
+- [Section 28: Experimental traffic control signs, lights, notices, and markings](sections/0028-experimental-traffic-control-signs-lights-notices-and-markings.md)
+- [Section 29: Certificates of fitness and certificates of loading](sections/0029-certificates-of-fitness-and-certificates-of-loading.md)
+- [Section 30: Conditions relating to driving hours and logbooks](sections/0030-conditions-relating-to-driving-hours-and-logbooks.md)
+- [Section 31: Form and effect of transport licence](sections/0031-form-and-effect-of-transport-licence.md)
+- [Section 32: Appeals in relation to review of taxicab services](sections/0032-appeals-in-relation-to-review-of-taxicab-services.md)
+- [Section 33: Regulations](sections/0033-regulations.md)
+- [Section 34: Time for instituting proceedings](sections/0034-time-for-instituting-proceedings.md)
+- [Section 35: Admissibility of certain statements](sections/0035-admissibility-of-certain-statements.md)
+- [Section 36: Evidence of testing and accuracy of weighing devices and sites, and speed-measuring devices](sections/0036-evidence-of-testing-and-accuracy-of-weighing-devices-and-sites-and-spe.md)
+- [Section 37: Regulations](sections/0037-regulations.md)
+- [Section 38: Infringement fees increased](sections/0038-infringement-fees-increased.md)
+- [Section 39: Transitional provision](sections/0039-transitional-provision.md)
+- [Section 40: Repeals](sections/0040-repeals.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: New Schedule 2a to Principal Act](schedules/0001-new-schedule-2a-to-principal-act.md)
+- [SECOND SCHEDULE: New Second Schedule to Principal Act](schedules/0002-new-second-schedule-to-principal-act.md)
