@@ -1,0 +1,3 @@
+# Section 6: Restriction of mining rights
+
+As from the commencement of this Act, no rights shall be granted under the Mining Act 1926 or under the Coal Mines Act 1925 to any person, authority, or body over the said lakes or over the portions of the said rivers and all tributaries thereof from their respective sources to a point five miles below the confluence of those rivers or over any land within half a mile of the said lakes or portions of rivers or their tributaries or over any land taken, purchased, or set apart by the Governor-General or the Minister pursuant to this Act without the consent of the Minister of Works and the Minister of Mines.

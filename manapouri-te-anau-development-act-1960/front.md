@@ -1,0 +1,7 @@
+# Manapouri - Te Anau Development Act 1960: long title
+
+An Act to validate an agreement between Her Majesty the Queen and Consolidated Zinc Proprietary Limited in respect of the utilisation of the water resources of Lakes Manapouri and Te Anau and of the Waiau and Mararoa Rivers for the generation of electrical energy for the development of industry
+
+WHEREAS Her Majesty the Queen, acting by and through the Minister of Works, and Consolidated Zinc Proprietary Limited, the registered office of which is in North Melbourne in the State of Victoria in the Commonwealth of Australia, have executed an agreement, a copy whereof is set out in the Schedule to this Act, whereby the Company has agreed (among other things) to make an investigation and an economic appraisal of the potential for the development of electrical or mechanical energy of the water resources of Lakes Manapouri and Te Anau and of the Waiau and Mararoa Rivers, and the Minister has agreed, subject to the Company (among other things) continuing the investigations, to grant the Company certain rights in respect of the said water resources, and to acquire, and grant on lease or licence to the Company, such land, rights, and easements as may be necessary to give effect to the agreement: and whereas it is necessary to validate the agreement and to authorise and empower the Minister to carry out and perform the terms of the agreement:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
