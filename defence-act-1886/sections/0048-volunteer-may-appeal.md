@@ -1,0 +1,5 @@
+# Section 48: Volunteer may appeal.
+
+Any Volunteer thus summarily dealt with by the commanding officer of his battalion or corps may, at any time within seven days, notify to such commanding officer in writing that he appeals against his decision to the officer commanding the district, and the officer commanding the corps shall thereupon report the case to the district commanding officer, who shall on the first convenient opportunity inquire into such appeal.
+
+If it should appear on inquiry that such Volunteer has been unjustly dealt with, or that the offence is not proved or only partially proved, the district commanding officer may cancel or reduce such summary sentence, or if the offence be proved may confirm it; but should he be of opinion that such Volunteer has not been adequately punished, or that the appeal is frivolous or vexatious, he may increase the fine, provided such fine increased does not exceed two pounds, or dismiss the offender from the force as provided in section forty-six.

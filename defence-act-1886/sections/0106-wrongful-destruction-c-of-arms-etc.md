@@ -1,0 +1,3 @@
+# Section 106: Wrongful destruction, &c., of arms, etc.
+
+If any person designedly makes away with, wrongfully destroys, wrongfully damages, or negligently loses anything issued to him as a member of any branch of the Forces, he shall for every such offence be liable, on the prosecution of the commanding officer of the corps issuing the thing made away with or destroyed, to a penalty not exceeding twenty pounds, and to pay the double value thereof which shall be recoverable from him with costs as a penalty is recoverable, or in a civil action at the suit of the commanding officer of the corps to which such member belongs.

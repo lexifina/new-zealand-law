@@ -1,0 +1,3 @@
+# Section 98: Provisions of Imperial Army Act to apply to Courts-martial.
+
+The provisions of the Army Act of the Imperial Parliament of Great Britain and Ireland shall apply to all Courts-martial convened, under the authority of the Governor, and to all proceedings by such Courts in the same manner, so far as the same may be applicable, as such provisions apply to Courts-martial convened by any officer authorized to convene Courts-martial by the Commander of the Forces, or the person or persons Commanding-in-Chief any body of troops belonging to Her Majesty’s Army, and commissioned by Her Majesty to authorize officers to convene Courts-martial.

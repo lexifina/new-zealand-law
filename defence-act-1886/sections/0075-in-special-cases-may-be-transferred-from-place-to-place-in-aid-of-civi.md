@@ -1,0 +1,3 @@
+# Section 75: In special cases may be transferred from place to place in aid of Civil Police.
+
+In the case of any sudden or extraordinary disturbance of the peace, and also whensoever any such disturbance is immediately apprehended, and also for the fresh pursuit of offenders, and also for the conveyance of prisoners, the Governor may order the whole or any part of the permanent Militia to proceed to any part of the colony, and to act therein either in aid of or as a Police Force; and, when so acting, every member of such permanent Militia, although not sworn as a constable, shall have the same rights, powers, and authorities, and be subject to the same rules, regulations, and orders, and be in all respects in the same situation as if forming part of the Police Force.

@@ -1,0 +1,3 @@
+# Section 52: Penalty of officer failing to attend annual inspection.
+
+If any officer of Volunteers or Volunteer fails to appear at the annual inspection parade of the Commander of the Forces, or other officer appointed to hold such annual inspection, without reasonable excuse, the commanding officer of his corps shall order him to pay a fine, if an officer of five pounds, and if a Volunteer of one pound, and if such fine be not paid within seven days after a copy of such order shall be served upon him in the manner hereinbefore mentioned, such fine may be recovered, as provided in section forty-nine.

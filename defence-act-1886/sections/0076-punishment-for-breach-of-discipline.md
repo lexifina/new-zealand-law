@@ -1,0 +1,3 @@
+# Section 76: Punishment for breach of discipline.
+
+For the purpose of promoting proper discipline, and of securing obedience to the regulations existing from time to time, the Commanding Officer of the permanent Militia, or any officer commanding a detachment thereof, may stop from the pay of any member thereof, not being a commissioned officer, who shall offend against any such regulations, any sum not exceeding one pound in respect of every such offence; or may direct any such member to be placed under arrest for the purpose of being tried by a Resident Magistrate or two Justices of the Peace, or by a Board of inquiry as hereinafter constituted.

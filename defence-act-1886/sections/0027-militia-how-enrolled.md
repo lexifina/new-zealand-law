@@ -1,0 +1,3 @@
+# Section 27: Militia, how enrolled.
+
+The enrolment of the Militia shall be made in each company division by the adjutant or other officer appointed by him, or the officer commanding an independent troop, corps, or company, as the case may be, and such officer shall, by actual inquiry at each house in the company division, if necessary, or by any other means in his power, obtain and keep at all times a correct roll of his company, in such form as may be directed by the officer commanding the district, and copies of the said roll shall be posted in conspicuous places at least once in every six months, so long as the Militia shall remain called out for training and exercise or for actual service.

@@ -1,0 +1,3 @@
+# Section 116: Costs.
+
+If a verdict passes for the defendant in any action referred to in the next-preceding section, or the plaintiff becomes non-suited, or discontinues the action after issue joined, or, if judgment is given against the plaintiff, the defendant shall recover his full costs as between solicitor and client, and shall have the same remedy therefor as any defendant hath in other cases; and though a verdict is given for the plaintiff, he shall not have costs against the defendant unless the Judge before whom the trial has been had certifies his approbation of the action and verdict therein.

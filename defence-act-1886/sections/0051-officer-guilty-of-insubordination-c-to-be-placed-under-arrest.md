@@ -1,0 +1,5 @@
+# Section 51: Officer guilty of insubordination, &c., to be placed under arrest.
+
+If any officer of the Volunteer Force is guilty of insubordination, disobedience, neglect of duty, or any of the offences mentioned in section forty-seven, he shall be placed in arrest, and the commanding officer of the corps shall prefer charges against him to the commanding officer of the district, who shall make a preliminary inquiry into them, and may reprimand such officer therefor, or if the offence seem to him to require more severe punishment, he shall report the circumstance to the Minister of Defence, who thereupon shall direct a Court of inquiry to examine into the matter, and on receipt of the proceedings of such Court of inquiry shall lay the same before the Governor, who will dismiss such officer or reprimand him, or deprive him of a portion of his seniority in the rank he holds, or acquit him, as he may deem fit.
+
+Any officer reported as aforesaid shall be deemed to be under arrest until the decision of the Governor upon the Court of inquiry is made known.

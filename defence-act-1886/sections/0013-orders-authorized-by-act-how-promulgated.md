@@ -1,0 +1,3 @@
+# Section 13: Orders authorized by Act, how promulgated.
+
+All orders relating to any particular blanch of the Defence Forces given under the authority of or in execution of this Act by the Commander-in-Chief, or by any officer of the said Forces, shall be valid and effectual if verbally given on parade, or advertised in a newspaper circulating in the district, or by a printed or written notice affixed at a previously appointed place for such purpose, or issued in any other manner customary in Her Majesty’s military service, unless in cases where this Act specially requires any such order to be in writing.

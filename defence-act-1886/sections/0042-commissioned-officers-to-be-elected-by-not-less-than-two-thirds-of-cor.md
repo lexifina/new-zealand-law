@@ -1,0 +1,3 @@
+# Section 42: Commissioned officers to be elected by not less than two-thirds of corps.
+
+Every Volunteer corps may elect all the company officers thereof below the rank of Field Officer, as also all the honorary, but not any other, staff officers of such corps; and before the name of any person shall be submitted to the Governor for commission as an officer of any corps of the Volunteer Force, such person shall have been elected by not less than two-thirds of the enrolled members of such corps present at a meeting convened by advertisement published once at least in a newspaper circulating in the district.

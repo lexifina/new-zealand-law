@@ -1,0 +1,3 @@
+# Section 65: If no trustees, Public Trustee may be appointed to act.
+
+If there shall, in respect of any such property of a corps as aforesaid, be no trustees, or no trustees willing to act, or if the trustees shall refuse or neglect so to act for one month after being rqeuired to do so by the Colonial Treasurer or by any person entitled in that behalf, the Governor in Council may appoint the Public Trustee to perform and discharge all such duties and functions, and do, execute, and sign all such acts, things, deeds, and instruments as would have devolved upon or could have been done, executed, or signed under the foregoing provisions of this Act by trustees or a quorum or majority thereof.

@@ -1,0 +1,3 @@
+# Section 103: Wrongful sale, &c., of arms and accoutrements.
+
+Every person who shall sell, pawn, give in exchange, or give away any arms, appointments, clothes, or ammunition intrusted to him as a member of any branch of the Forces, and every person who shall knowingly buy, receive, or take in pawn, or exchange, or by way of gift, or who, having bought, received, or taken in pawn or exchange or by way of gift, shall knowingly conceal or make away with any such arms, appointments, clothes, or ammunition shall be guilty of a misdemeanour, and, being convicted thereof, shall be liable, at the discretion of the Court, to be imprisoned for any term not exceeding two years.

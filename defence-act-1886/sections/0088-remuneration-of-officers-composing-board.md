@@ -1,0 +1,3 @@
+# Section 88: Remuneration of officers composing Board.
+
+All officers comprising a Board as hereinbefore constituted shall, if they are not at the time being in receipt of consecutive pay from Her Majesty’s Government in the colony, be paid out of any moneys appropriated by the General Assembly for the general benefit of the Defence Force a remuneration of one guinea for each day or part of day during which they shall respectively sit as members of such Board; and all witnesses duly summoned by the President of a Board of officers shall be entitled to the same fees and privileges as if such witnesses had been duly summoned or subpoenaed to attend on a trial in any proceeding before the Supreme Court of New Zealand.

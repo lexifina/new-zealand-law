@@ -1,0 +1,5 @@
+# Section 45: Efficient Volunteers at time of passing of Act may be enrolled upon reserve list.
+
+Volunteers who have been returned as efficient before the passing of this Act for not less than three consecutive years, and have had exemption in consequence for each of two succeeding years thereafter, and volunteers who may be returned under this Act, or under this Act together with their service under any former Act, as efficient for not less than five consecutive years, may be enrolled upon a reserve list, but shall remain upon the rolls of their respective corps, and be liable to be called out for actual service, and shall attend inspection parades four times a year, at such times as the officer commanding the district shall appoint.
+
+If the officer commanding shall, on inspection, deem any Volunteer for the time being on such reserve list to be inefficient, from failing to keep up to the standard of drill, his name shall be struck off the reserve list of his corps, and shall not be replaced thereon until he shall again have served five years as an efficient Volunteer.
