@@ -1,0 +1,3 @@
+# Section 4: Bringing down encumbrances on registration of new lease
+
+Section one hundred and seventeen of the principal Act is hereby amended by omitting from subsection one the words he shall, if the lessee so requests and if the new lease is registered not later than one year, and substituting the words or the personal representative of that person, he shall, on the request of the lessee or of the registered proprietor of any encumbrance or lien or interest to which the prior lease was subject at the time of its expiry or surrender or of the personal representative of that registered proprietor, and if the new lease is registered not later than three years.
