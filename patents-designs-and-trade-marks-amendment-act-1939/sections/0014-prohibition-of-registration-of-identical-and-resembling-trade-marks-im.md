@@ -1,0 +1,7 @@
+# Section 14: Prohibition of registration of identical and resembling trade-marks.Imp. s. 12 N.Z. ss. 84, 85, 86
+
+- **((1))** Subject to the provisions of subsection two of this section, no trade-mark shall be registered in respect of any goods or description of goods that is identical with a trade-mark belonging to a different proprietor and already on the Register in respect of the same goods or description of goods, or that so nearly resembles such a trade-mark as to be likely to deceive or cause confusion.
+
+- **((2))** In case of honest concurrent use, or of other special circumstances which in the opinion of the Court or the Commissioner make it proper so to do, the Court or the Commissioner may permit the registration of trade-marks that are identical or nearly resemble each other in respect of the same goods or description of goods by more than one proprietor subject to such conditions and limitations, if any, as the Court or the Commissioner, as the case may be, may think it right to impose.
+
+- **((3))** Where separate applications are made by different persons to be registered as proprietors respectively of trade-marks that are identical or nearly resemble each other, in respect of the same goods or description of goods, the Commissioner may refuse to register any of them until their rights have been determined by the Court, or have been settled by agreement in a manner approved by him or on an appeal by the Court.
