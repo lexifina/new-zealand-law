@@ -1,0 +1,4 @@
+# Section 14: Amendment of The Maori Real Estate Management Act, 1867.
+
+The Maori Real Estate Management Act, 1867, and The Maori Real Estate Management Act Amendment Act, 1877, shall be hereafter read and construed as though there was expressed therein the provision following, namely:
+All moneys to become payable under the said Acts, or under any contract made thereunder shall be paid to the credit of an account, to be opened for the purpose by the Public Trustee, whose receipt alone shall be a good discharge to any person paying the same, and whose certificate alone shall be recognized by any Trust Commissioner as evidence of any payment having been made under the said Acts; and such Public Trustee shall not pay any money out of such account without the written authority of a Judge of the Native Land Court.
