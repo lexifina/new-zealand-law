@@ -1,0 +1,3 @@
+# Section I: Governor to sell allotments of land specified in Schedule.
+
+It shall be lawful for the Governor, whenever he shall think fit, to sell and dispose of by Public Auction all or any of the said Allotments or parcels of land, specified in the Schedule to this Act annexed, together with the Cottages thereon erected, and in the name and on behalf of Her Majesty to make and execute under the Public Seal of the Colony, grants, in the usual form, to purchasers thereof; and every such grant shall be deemed to convey an estate in fee simple free from incumbrances, and without liability on the part of the purchaser to see to the application of the purchase money.
