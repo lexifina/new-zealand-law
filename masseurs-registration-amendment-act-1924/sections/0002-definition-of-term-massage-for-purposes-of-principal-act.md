@@ -1,0 +1,3 @@
+# Section 2: Definition of term massage for purposes of principal Act.
+
+The term massage, as used in the principal Act, means the use by external application to the human body of manipulation, remedial exercises, electricity, heat, or light, for the purpose of curing or alleviating any abnormal condition of the body, or the use for such purpose of any other method of treatment that may be recognized by the Governor-General in Council as an approved method of performing massage, but does not include the internal use of any drug or medicine, or the application of any medical or surgical appliance except so far as the application of such appliance is necessary in the use as aforesaid of manipulation, remedial exercises, electricity, heat, light, or other approved method.
