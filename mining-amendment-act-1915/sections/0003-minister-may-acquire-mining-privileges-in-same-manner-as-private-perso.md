@@ -1,0 +1,7 @@
+# Section 3: Minister may acquire mining privileges in same manner as private person.
+
+- **((1.))** The Minister of Mines or any person authorized by him may, on behalf of His Majesty, apply for, lease, purchase, or otherwise acquire and hold, or sell, lease, or otherwise dispose of, any mining privilege under the principal Act in the same manner in all respects as if he were a private person.
+
+- **((2.))** Any mining privilege heretofore or hereafter acquired on behalf of His Majesty shall confer upon His Majesty the same rights, benefits, and privileges as would be conferred upon a private person if such person were the holder thereof; but such mining privilege shall not be liable to be revoked, cancelled, forfeited, or declared abandoned for any cause whatever without the consent of the Minister of Mines, and any transfer or mortgage of any mining privilege to his Majesty shall not operate as a merger of the term and interest created by such mining privilege.
+
+- **((3.))** So long as His Majesty or any person on his behalf is the holder of a water-race license, whether acquired before or after the commencement of this Act, the provisions of section one hundred and seventeen of the principal Act shall not apply to such license, but His Majesty or any person on his behalf may use or authorize the use of such water-race for any purpose he may deem fit, anything in the principal Act to the contrary notwithstanding.
