@@ -1,0 +1,3 @@
+# Section 7: Judgment to cease to bind unless a sale within six months after registry of memorial.
+
+Every such judgment as aforesaid shall cease to bind charge or affect any such land or hereditaments and any estate or interest therein unless some deed or instrument of transfer upon a sale under a writ issued thereupon shall be left for registration in the registry of deeds for the district in which the land is if the title to such land shall not have been brought under the operation of The Land Registry Act 1860 or if it shall have been brought under the operation of the said Act in the land registry under the said Act for the district within which the land is within six months from the day of the registry of the memorial as aforesaid.

@@ -1,0 +1,3 @@
+# Section 14: Sheriff to convey lands sold.
+
+In case of any sale by the sheriff or other person as aforesaid of any lands hereditaments or real estate or of any right estate or interest of the execution debtor therein respectively such sheriff or person is hereby empowered and required to execute a proper deed of conveyance assignment or transfer to the purchaser of such lands hereditaments or real estate or of the right estate or interest of the execution debtor therein (as the case may require) and such deed shall be sufficient to convey to the purchaser all the estate and interest of the execution debtor in the property so sold as aforesaid.

@@ -1,0 +1,3 @@
+# Section 4: What the memorial shall contain.
+
+Every memorial so to be registered as aforesaid shall specify the names of the plaintiff and defendant the sum recovered by such judgment rule decree or order and the time of signing or entering up the same together with the date of the delivery to the Sheriff (or other officer charged with the execution of the process of the Court) for the execution of the writ of *fieri facias* upon such judgment rule decree or order and shall also refer to the land or hereditaments intended to be affected or charged thereby and shall contain or have indorsed thereon or annexed thereto a plan of such land showing its extent boundaries and relative position.

@@ -1,0 +1,3 @@
+# Section 6: Memorial of satisfaction.
+
+Upon depositing with the Registrar of Deeds of the district within which the lands are situate a memorial of the satisfaction of any such judgment if the title to such land shall not have been brought under the operation of The Land Registry Act 1860 or in the case of land the title to which has been brought under The Land Registry Act 1860 upon producing to the District Registrar of Lands for the Land Registry District within which the lands are sufficient evidence of such satisfaction the appropriate entries in the respective registers shall be made and thereupon such judgment and any writ of *fieri facias* issued thereupon shall be deemed to be satisfied.

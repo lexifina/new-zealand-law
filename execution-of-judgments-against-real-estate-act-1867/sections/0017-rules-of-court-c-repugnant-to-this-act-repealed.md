@@ -1,0 +1,3 @@
+# Section 17: Rules of Court &c. repugnant to this Act repealed.
+
+All general rules of the Supreme Court and all provisions of any Act or Ordinance so far as such rules or provisions are repugnant to or inconsistent with this Act shall respectively be cancelled and repealed Provided that this Act shall not apply to any judgment recovered before the passing of this Act and registered against any land under the laws relating to the registration of deeds or under The Land Registry Act 1860 but every such registered judgment shall give to the judgment creditor and all persons claiming under him all rights and remedies which it would have given if this Act had not been passed.
