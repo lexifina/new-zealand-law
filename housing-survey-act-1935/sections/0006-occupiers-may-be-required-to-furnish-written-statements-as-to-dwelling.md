@@ -1,0 +1,4 @@
+# Section 6: Occupiers may be required to furnish written statements as to dwellinghouses.
+
+For the purposes of any housing survey to be made under this Act, the local authority or the Minister of Internal Affairs, as the case may be, may serve on the occupier of any dwellinghouse a notice requiring him to furnish a statement in writing disclosing the number, ages, and sexes of the persons habitually living in the house and any other particulars with reference to the dwellinghouse that may be reasonably required.
+If the occupier makes default for more than fourteen days in furnishing any of the particulars required, or furnishes a statement which to his knowledge is false in any material particular, he shall be guilty of an offence, and be liable on summary conviction to a fine of five pounds.
