@@ -1,0 +1,3 @@
+# Section 9: Destroying or damaging a house with gunpowder any person being therein. Ib. s. 9.
+
+Whosoever shall unlawfully and maliciously by the explosion of gunpowder or other explosive substance destroy throw down or damage the whole or any part of any dwelling-house any person being therein or of any building whereby the life of any person shall be endangered shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

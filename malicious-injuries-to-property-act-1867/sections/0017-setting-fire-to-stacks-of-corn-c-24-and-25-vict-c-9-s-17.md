@@ -1,0 +1,3 @@
+# Section 17: Setting fire to stacks of corn &c. 24 and 25 Vict. c. 9 s. 17.
+
+Whosoever shall unlawfully and maliciously set fire to any stack of com grain pulse tares hay straw haulm stubble or of any cultivated vegetable produce or of furze gorse heath fern turf peat coals charcoal wood or bark or to any steer of wood or bark shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

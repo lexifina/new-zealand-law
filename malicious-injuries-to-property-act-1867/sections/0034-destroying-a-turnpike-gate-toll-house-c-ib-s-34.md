@@ -1,0 +1,3 @@
+# Section 34: Destroying a turnpike gate toll house &c. Ib. s. 34.
+
+Whosoever shall unlawfully and maliciously throw down level or otherwise destroy in whole or in part any turnpike gate or toll bar or any wall chain rail post bar or other fence belonging to any turnpike gate or toll bar or set up or erected to prevent passengers passing by without paying any toll payable or directed to be paid by or under any Act or Ordinance relating thereto or any house building or weighing engine erected for the better collection ascertainment or security of any such toll shall be guilty of a misdemeanour.

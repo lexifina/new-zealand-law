@@ -1,0 +1,3 @@
+# Section 54: Making or having gunpowder &c. with intent to commit any felony against this Act. Ib. s. 54.
+
+Whosoever shall make or manufacture or knowingly have in his possession any gunpowder or other explosive substance or any dangerous or noxious thing or any machine engine instrument or thing with intent thereby or by means thereof to commit or for the purpose of enabling any other person to commit any of the felonies in this Act mentioned shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

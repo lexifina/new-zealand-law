@@ -1,0 +1,3 @@
+# Section 49: Destroying wrecks or any articles belonging thereto. Ib. s. 49.
+
+Whosoever shall unlawfully and maliciously destroy any part of any ship or vessel which shall be in distress or wrecked stranded or cast on shore or any goods merchandise or articles of any kind belonging to such ship or vessel shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

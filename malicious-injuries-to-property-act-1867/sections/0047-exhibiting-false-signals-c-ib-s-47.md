@@ -1,0 +1,3 @@
+# Section 47: Exhibiting false signals &c. Ib. s. 47.
+
+Whosoever shall unlawfully mask alter or remove any light or signal or unlawfully exhibit any false light or signal with intent to bring any ship vessel or boat into danger or shall unlawfully and maliciously do anything tending to the immediate loss or destruction of any ship vessel or boat and for which no punishment is hereinbefore provided shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

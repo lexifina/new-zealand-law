@@ -1,0 +1,3 @@
+# Section 63: Abettors in offences punishable on summary conviction Ib. s. 63.
+
+Whosoever shall aid abet counsel or procure the commission of any offence which is by this Act punishable on summary conviction either for every time of its commission or for the first and second time only or for the first time only shall on conviction before a Justice of the Peace be liable for every first second or subsequent offence of aiding abetting counselling or procuring to the same forfeiture and punishment to which a person guilty of a first second or subsequent offence as a principal offender is by this Act made liable.

@@ -1,0 +1,5 @@
+# Section 41: Killing or maiming other animals. 24 and 25 Vict. c. 97 s. 41.
+
+### Second offence.
+
+Whosoever shall unlawfully and maliciously kill maim or wound any dog bird beast or other animal not being cattle but being either the subject of larceny at common law or being ordinarily kept in a state of confinement or for any domestic purpose shall on conviction thereof before a Justice of the Peace at the discretion of the Justice either be committed to any public gaol there to be imprisoned only or to be imprisoned and kept to hard labour for any term not exceeding six months or else shall forfeit and pay over and above the amount of injury done such sum of money not exceeding twenty pounds as to the Justice shall seem meet and whosoever having been convicted of any such offence shall afterwards commit any of the said offences in this section before mentioned and shall be convicted thereof in like manner shall be committed to any public gaol there to be kept to hard labour for such term not exceeding twelve months as the convicting Justice shall think fit.

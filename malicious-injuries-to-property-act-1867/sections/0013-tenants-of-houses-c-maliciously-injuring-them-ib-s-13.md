@@ -1,0 +1,3 @@
+# Section 13: Tenants of houses &c. maliciously injuring them. Ib. s. 13.
+
+Whosoever being possessed of any dwelling-house or other building or part of any dwelling-house or other building held for any term of years or other less term or at will or held over after the termination of any tenancy shall unlawfully and maliciously pull down or demolish or begin to pull down or demolish the same or any part thereof or shall unlawfully and maliciously pull down or sever from the freehold any fixture being fixed in or to such dwelling-house or building or part of such dwelling-house or building shall be guilty of a misdemeanour.

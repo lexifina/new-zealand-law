@@ -1,0 +1,3 @@
+# Section 46: Damaging ships otherwise than by fire. 24 and 25 Vict. c. 97 s. 46.
+
+Whosoever shall unlawfully and maliciously damage otherwise than by fire gunpowder or other explosive substance any ship or vessel whether complete or in an unfinished state with intent to destroy the same or render the same useless shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding seven years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

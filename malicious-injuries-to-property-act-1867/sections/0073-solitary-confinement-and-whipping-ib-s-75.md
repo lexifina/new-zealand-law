@@ -1,0 +1,3 @@
+# Section 73: Solitary confinement and whipping. Ib. s. 75.
+
+Whenever solitary confinement may be awarded for any indictable offence under this Act the Court may direct the offender to be kept in solitary confinement for any portion or portions of his imprisonment or of his imprisonment with hard labour not exceeding one month at any one time and not exceeding three months in any one year and whenever whipping may be awarded for any indictable offence under this Act the Court may sentence the offender to be once privately whipped and the number of strokes and the instrument with which they shall be inflicted shall be specified by the Court in the sentence.

@@ -1,0 +1,3 @@
+# Section 67: A summary conviction shall be a bar to any other proceeding for the same cause. Ib. s. 67.
+
+When any person convicted of any offence punishable upon summary conviction by virtue of this Act shall have paid the sum adjudged to be paid together with costs under such conviction or shall have received a remission thereof from the Crown or the Governor of the Colony or shall have suffered the imprisonment awarded for the non-payment thereof or the imprisonment awarded in the first instance or shall have been so discharged from his conviction by any Justice as aforesaid he shall be released from all further or other proceedings for the same cause.

@@ -1,0 +1,3 @@
+# Section 27: Attempting to set fire to a mine. Ib. s. 27.
+
+Whosoever shall unlawfully and maliciously by an overt act attempt to set fire to any mine under such circumstances that if the mine were thereby set fire to the offender would be guilty of felony shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

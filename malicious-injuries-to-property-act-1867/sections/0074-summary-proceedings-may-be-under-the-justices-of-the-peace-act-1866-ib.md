@@ -1,0 +1,3 @@
+# Section 74: Summary proceedings may be under The Justices of the Peace Act 1866. Ib. s. 76.
+
+Every offence hereby made punishable on summary conviction may be prosecuted in the manner directed by The Justices of the Peace Act 1866 so far as no provision is hereby made for any matter or thing which may be required to be done in the course of such prosecution or in such other manner as may be directed by any Act that may be passed for like purposes and all provisions contained in the said Act or in such other Act as aforesaid shall be applicable to such prosecutions in the same manner as if they were incorporated in this Act.
