@@ -1,0 +1,5 @@
+# Section 42: Possession of accommodation on termination of service of officer. 1908, No. 149, s. 7
+
+- **((1))** Where any living accommodation is provided for an officer of any institution, or for his family, by virtue of his office, and he subsequently ceases to be an officer of the institution or dies, he, or, as the case may require, his family, shall quit the accommodation when required to do so by notice given by the Secretary for Justice.
+
+- **((2))** Notwithstanding anything in any other enactment, where any such officer or the family of any such officer refuses or neglects to quit the accommodation within forty-eight hours after the giving of the notice, any two Justices, on proof made to them of the facts authorizing the giving of the notice and of the service of the notice and of the refusal or neglect to comply with it, may by warrant under their hands direct any constable, within any period specified in the warrant, to enter, by force if necessary, into the accommodation and deliver possession of it to some person appointed by the Secretary for Justice or by the Superintendent of the institution to receive it.

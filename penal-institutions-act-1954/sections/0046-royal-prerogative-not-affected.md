@@ -1,0 +1,3 @@
+# Section 46: Royal prerogative not affected.
+
+Nothing in this Act shall be construed to limit or affect in any way the Royal prerogative of mercy.
