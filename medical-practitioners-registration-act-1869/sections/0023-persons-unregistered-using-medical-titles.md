@@ -1,0 +1,3 @@
+# Section 23: Persons unregistered using medical titles.
+
+Any person who shall wilfully and falsely pretend to be or take or use the name or title of a physician doctor of medicine licentiate in medicine and surgery bachelor of medicine surgeon general practitioner or apothecary or any name title addition or description implying that he is registered under this Act or that he is recognized by law as a physician or surgeon or licentiate in medicine and surgery or a practitioner in medicine or an apothecary shall for every such offence pay a sum not exceeding fifty pounds to be recovered in a summary way.

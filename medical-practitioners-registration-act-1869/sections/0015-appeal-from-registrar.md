@@ -1,0 +1,3 @@
+# Section 15: Appeal from Registrar.
+
+If any such applicant as aforesaid or any person objecting and appearing before the Registrar-General or Registrar as aforesaid shall be dissatisfied with the decision of the Registrar-General or Registrar it shall be lawful for him respectively by motion in the Supreme Court to apply to such Court for an order to the Registrar-General or Registrar and the Court may order that the person applying shall be registered or that he shall be registered conditionally or upon terms or may decline to make such or any order and with or without costs and the Supreme Court may in such case and in any other motion for the rectification of the Register make such order with or without costs as it shall think fit.

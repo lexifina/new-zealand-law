@@ -1,0 +1,3 @@
+# Section 24: Persons fraudulently procuring themselves to be registered or forging certificates.
+
+If any person fraudulently or by false representations shall procure himself to be registered as a Medical Practitioner or shall forge alter or counterfeit any such certificate or shall utter or use any such forged altered or counterfeited certificate knowing the same to have been forged altered or counterfeited or shall falsely advertise or publish himself as having been registered as a Medical Practitioner he shall be deemed guilty of a misdemeanour and being convicted thereof shall be liable to imprisonment with or without hard labour for any term not exceeding three years.

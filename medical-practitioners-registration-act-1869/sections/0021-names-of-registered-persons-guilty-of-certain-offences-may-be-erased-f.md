@@ -1,0 +1,3 @@
+# Section 21: Names of registered persons guilty of certain offences may be erased from Register.
+
+If any person shall have procured himself to be registered by making or producing or causing to be made or produced any false or fraudulent representation or declaration either verbally or by writing or if any person not entitled to be registered shall have been registered or if any registered person shall be or shall have been convicted of any felony or misdemeanour in Great Britain or Ireland or in any of the British Dominions the Registrar-General and Registrar respectively shall erase the name of any such person from the Register and such erasure shall be notified by the Registrar-General in the *New Zealand Gazette*.
