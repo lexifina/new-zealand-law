@@ -1,0 +1,3 @@
+# Section 6: Saving of appointments, &c.
+
+All Proclamations, Orders in Council, regulations, by-laws, offices, appointments, resolutions, agreements, licenses, lists, rolls, rate-books, registers, registrations, maps, records, documents, and generally all acts of authority which originated before the date of the coming into force of this Act in relation to the Board and are subsisting or in force on such date shall enure for the purposes of the Council as fully and effectually as if they had been originated by or in respect of the Council, and accordingly shall, where necessary, be deemed to have so originated.

@@ -1,0 +1,5 @@
+# Section 12: Reducing rate of interest payable for any period prior to 1st April, 1938.
+
+- **((1))** Notwithstanding anything to the contrary in any Act, interest hereafter payable to the debenture-holders of the loans of the Board shall be payable in two half-yearly instalments on the first day of April and the first day of October in each year, the first instalment of such interest after the commencement of this Act to be payable on the first day of April, nineteen hundred and thirty-seven.
+
+- **((2))** In respect of the period intervening between the thirtieth day of September, nineteen hundred and thirty-six, and the first day of April, nineteen hundred and thirty-eight, the said interest shall be computed at the rate of four pounds five shillings per centum per annum, and every payment of interest at the said rate to any debenture-holder in respect of any debenture of the said loans shall be in full satisfaction of the interest due under such debenture for the period for which such interest is paid.

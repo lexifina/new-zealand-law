@@ -1,0 +1,3 @@
+# Section 8: Council to exercise powers of Harbour Board.
+
+All powers, functions, duties, and authorities conferred or imposed upon Harbour Boards by the Harbours Act, 1923, or any other Act, and all powers, functions, duties, and authorities heretofore conferred or imposed upon the Board by any Act and subsisting on the coining into force of this Act may be exercised and performed by the Council in as full and effectual a manner as if the Council had been constituted a Harbour Board within the meaning of the Harbours Act, 1923, and the Council shall, for all purposes not inconsistent with the provisions of this Act, be deemed to be a Harbour Board accordingly.
