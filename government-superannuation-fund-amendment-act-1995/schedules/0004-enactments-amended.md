@@ -1,0 +1,28 @@
+# FOURTH SCHEDULE: Enactments Amended
+
+*Made under Section 31*
+
+| Enactment | Amendment |
+| --- | --- |
+| 1947, No. 16—The District Courts Act 1947 (R.S. Vol. 28, p. 57) | By repealing paragraph (b) of the definition of the term employing department in section 84l, and substituting the following paragraph:“(b)In relation to a person to whom any retiring allowance or pension or other payment of a similar nature is payable—“(i)Out of the Government Superannuation Fund, the Superintendent:“(ii)Out of the National Provident Fund, the Board of Trustees of the National Provident Fund:”. |
+| 1957, No. 87—The Summary Proceedings Act 1957 (R.S. Vol. 9, p. 583) | By repealing paragraph (b) of the definition of the term employing department in section 106b (as substituted by section 14 of the Summary Proceedings Amendment Act 1987), and substituting the following paragraph:“(b)In relation to a person to whom any retiring allowance or pension or other payment of a similar nature is payable—“(i)Out of the Government Superannuation Fund, the Superintendent:“(ii)Out of the National Provident Fund, the Board of Trustees of the National Provident Fund:”. |
+| 1958, No. 109—The Police Act 1958 (R.S. Vol. 26, p. 669) | By omitting from section 28(5a)﻿(a) (as inserted by section 5(2) of the Police Amendment Act 1992) the words Government Superannuation Board, and substituting the words Superintendent of the Government Superannuation Fund. |
+| By omitting from section 28a(1) the words Government Superannuation Board, and substituting the words Superintendent of the Government Superannuation Fund. |  |
+| By omitting from section 28c(1a)﻿(a) (as inserted by section 8(2) of the Police Amendment Act 1992) the words Government Superannuation Board, and substituting the words Superintendent of the Government Superannuation Fund. |  |
+| By omitting from section 28D(lA)﻿(a) (as inserted by section 9(2) of the Police Amendment Act 1992) the words Government Superannuation Board, and substituting the words Superintendent of the Government Superannuation Fund. |  |
+| 1959, No. 85—The Government Superannuation Fund Amendment Act 1959 | By repealing sections 3 and 4. |
+| 1961, No. 120—The Finance Act 1961 (R.S. Vol. 2, p. 520) | By omitting from section 9(5) the words the Government Superannuation Board may allow in that behalf, such sum as the Board may fix, and substituting the words the Superintendent of the Government Superannuation Fund may allow in that behalf, such sum as the Superintendent may fix. |
+| 1962, No. 130—The Government Superannuation Fund Amendment Act 1962 | By repealing section 3. |
+| 1966, No. 38—The Niue Act 1966 (Reprinted 1976, Vol. 5, p. 3957) | By omitting from section 670(5) the words the Government Superannuation Board determines, such sum as the Board fixes, and substituting the words the Superintendent of the Government Superannuation Fund determines, such sum as the Superintendent fixes. |
+| 1969, No. 52—The Administration Act 1969 (R.S. Vol. 19, p. 1) | By omitting from the definition of the term trustees of a superannuation fund in section 65(1) the words and includes the Government Superannuation Fund Board and the National Provident Fund Board, and substituting the words and includes the Superintendent of the Government Superannuation Fund and the Board of Trustees of the National Provident Fund. |
+| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By omitting from Part II of the First Schedule the item relating to the Government Superannuation Board, and substituting the following item:“The Government Superannuation Appeals Board.” |
+| 1976, No. 30—The Government Superannuation Fund Amendment Act 1976 | By repealing section 4. |
+| 1976, No. 65—The Income Tax Act 1976 (R.S. Vol. 29–1 and 29–2) | By repealing section 232e (as inserted by section 17 of the Income Tax Amendment Act 1989), and substituting the following section:“232eGovernment Superannuation FundIncome tax shall be payable in respect of the Government Superannuation Fund in the same manner in all respects as if the Fund were a superannuation scheme that is a trust, and the custodian from time to time appointed under section 19a(1) of the Government Superannuation Fund Act 1956 were the trustee of that scheme.” |
+| 1986, No. 132—The Government Superannuation Fund Amendment Act 1986 | By repealing section 5. |
+| 1988, No. 119—The Trustee Amendment Act 1988 | By repealing so much of the Third Schedule as relates to the Superannuation Regulations 1957 and the Superannuation Regulations 1957, Amendment No. 3. |
+| 1989, No. 44—The Public Finance Act 1989 | By repealing so much of the First Schedule as relates to section 16 of the Government Superannuation Fund Act 1956. |
+| By omitting from the Fourth Schedule the item relating to the Government Superannuation Board. |  |
+| 1989, No. 143—The Regulations (Disallowance) Act 1989 | By repealing so much of the Schedule as relates to the Government Superannuation Fund Act 1956. |
+| 1990, No. 77—The Government Superannuation Fund Amendment Act (No. 2) 1990 | By repealing sections 6 and 13. |
+| 1991, No. 142—The Child Support Act 1991 | By repealing section 186(1)﻿(b), and substituting the following paragraph:“(b)In relation to a person to whom any retiring allowance or pension or other payment of a similar nature is payable—“(i)Out of the Government Superannuation Fund, the Superintendent:“(ii)Out of the National Provident Fund, the Board of Trustees of the National Provident Fund:”. |
+| 1992, No. 61—The Government Superannuation Fund Amendment Act (No. 2) 1992 | By repealing sections 2(1), 3, and 23. |
