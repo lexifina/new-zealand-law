@@ -1,0 +1,3 @@
+# Section 41: Notice of poll to be given.
+
+Not less than fourteen clear days before any poll on a proposal to be submitted to the vote of the electors entitled to vote thereon (hereinafter referred to as a poll) the Returning Officer shall give public notice thereof.
