@@ -1,5 +1,7 @@
 # Clause 22: Validity of transactions
 
-- **((1))** Subject to clause 21, the validity or enforceability of any deed, agreement, right, or obligation entered into, conferred on, or incurred by, the Orchestra is not affected by a failure of the Crown, the responsible Minister, the Orchestra, or its board to comply with any provision of this Act.
+*[repealed]*
 
-- **((2))** A person purporting to execute any documentation on behalf of the Orchestra under any authority is, in the absence of proof to the contrary, presumed to be acting in accordance with that authority.
+## History
+
+- Schedule 1 Part 2 clause 22: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

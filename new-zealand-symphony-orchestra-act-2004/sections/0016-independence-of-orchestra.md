@@ -1,7 +1,7 @@
 # Section 16: Independence of Orchestra
 
-In all artistic matters, the Orchestra—
+The Minister may not give a direction to the Orchestra in relation to cultural matters.
 
-- **((a))** must act independently; and
+## History
 
-- **((b))** is not subject to directions from the Minister.
+- Section 16: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,9 +1,7 @@
 # Clause 29: Quorum
 
-- **((1))** A quorum for a meeting of the board is—
+*[repealed]*
 
-  - **((a))** 4 members if the board has 8 members; or
+## History
 
-  - **((b))** 3 members if the board has fewer than 8 members.
-
-- **((2))** No business may be transacted at a meeting of the board if a quorum is not present.
+- Schedule 1 Part 3 clause 29: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

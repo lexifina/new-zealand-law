@@ -18,6 +18,8 @@
 
 #### Subpart 1: Key provisions about establishment of Orchestra
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 
 *Establishment of Orchestra*
 
@@ -28,11 +30,11 @@
 
 - [Section 8: Principal objectives of Orchestra](sections/0008-principal-objectives-of-orchestra.md)
 - [Section 9: Functions of Orchestra](sections/0009-functions-of-orchestra.md)
-- [Section 10: Limitation applying to principal objectives and functions](sections/0010-limitation-applying-to-principal-objectives-and-functions.md)
+- [Section 10: Limitation applying to principal objectives and functions](sections/0010-limitation-applying-to-principal-objectives-and-functions.md) *(repealed)*
 
 *Powers of Orchestra*
 
-- [Section 11: Capacity and powers of Orchestra](sections/0011-capacity-and-powers-of-orchestra.md)
+- [Section 11: Capacity and powers of Orchestra](sections/0011-capacity-and-powers-of-orchestra.md) *(repealed)*
 
 #### Subpart 2: Key provisions about governance of Orchestra
 
@@ -40,15 +42,25 @@
 *Board is governing body of Orchestra*
 
 - [Section 12: Board of Orchestra](sections/0012-board-of-orchestra.md)
-- [Section 13: Role of board](sections/0013-role-of-board.md)
+- [Section 13: Role of board](sections/0013-role-of-board.md) *(repealed)*
 
 *Other provisions relating to governance of Orchestra*
 
-- [Section 14: Role of Minister](sections/0014-role-of-minister.md)
-- [Section 15: Orchestra to have regard to government policy on matters of general administration](sections/0015-orchestra-to-have-regard-to-government-policy-on-matters-of-general-ad.md)
+- [Section 14: Role of Minister](sections/0014-role-of-minister.md) *(repealed)*
+- [Section 15: Orchestra to have regard to government policy on matters of general administration](sections/0015-orchestra-to-have-regard-to-government-policy-on-matters-of-general-ad.md) *(repealed)*
 - [Section 16: Independence of Orchestra](sections/0016-independence-of-orchestra.md)
 
 #### Subpart 3: Key provisions about operation of board
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 
 *Collective duties of board members*
@@ -57,40 +69,48 @@
 
 *Individual duties of board members*
 
-- [Section 18: Individual duties of board members](sections/0018-individual-duties-of-board-members.md)
+- [Section 18: Individual duties of board members](sections/0018-individual-duties-of-board-members.md) *(repealed)*
 
 *Effect of breach of duties*
 
-- [Section 19: Effect of breach of duties](sections/0019-effect-of-breach-of-duties.md)
+- [Section 19: Effect of breach of duties](sections/0019-effect-of-breach-of-duties.md) *(repealed)*
 
 *Financial and accountability provisions*
 
-- [Section 20: Funds of Orchestra](sections/0020-funds-of-orchestra.md)
-- [Section 21: Bank accounts](sections/0021-bank-accounts.md)
+- [Section 20: Funds of Orchestra](sections/0020-funds-of-orchestra.md) *(repealed)*
+- [Section 21: Bank accounts](sections/0021-bank-accounts.md) *(repealed)*
 
 *Powers to invest and borrow*
 
-- [Section 22: Restrictions on investments](sections/0022-restrictions-on-investments.md)
-- [Section 23: Restrictions on borrowing](sections/0023-restrictions-on-borrowing.md)
+- [Section 22: Restrictions on investments](sections/0022-restrictions-on-investments.md) *(repealed)*
+- [Section 23: Restrictions on borrowing](sections/0023-restrictions-on-borrowing.md) *(repealed)*
 
 *Reporting requirements*
 
-- [Section 24: Annual report](sections/0024-annual-report.md)
+- [Section 24: Annual report](sections/0024-annual-report.md) *(repealed)*
 
 #### Subpart 4: Provisions relating to interests in other bodies and subsidiaries of Orchestra
+
+> Subpart 4 heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 
 *Limits on power of Orchestra to hold shares or other interests in other bodies or associations*
 
-- [Section 25: Shares in bodies corporate or interests in associations of persons](sections/0025-shares-in-bodies-corporate-or-interests-in-associations-of-persons.md)
+- [Section 25: Shares in bodies corporate or interests in associations of persons](sections/0025-shares-in-bodies-corporate-or-interests-in-associations-of-persons.md) *(repealed)*
 
 *Subsidiaries of Orchestra*
 
-- [Section 26: Limits to functions and powers of subsidiaries](sections/0026-limits-to-functions-and-powers-of-subsidiaries.md)
+- [Section 26: Limits to functions and powers of subsidiaries](sections/0026-limits-to-functions-and-powers-of-subsidiaries.md) *(repealed)*
 
 *Remuneration and allowances for directors of subsidiaries*
 
-- [Section 27: Remuneration and allowances](sections/0027-remuneration-and-allowances.md)
+- [Section 27: Remuneration and allowances](sections/0027-remuneration-and-allowances.md) *(repealed)*
 
 #### Subpart 5: Protection of names
 

@@ -1,5 +1,7 @@
 # Clause 18: Effect of non-compliance with disclosure obligation
 
-- **((1))** If a member fails to comply with the obligation under clause 15, the validity of the transaction entered into by the board is not affected.
+*[repealed]*
 
-- **((2))** The chairperson of the board must, as soon as practicable after becoming aware of a failure, report to the Minister any failure by members (including that of the chairperson) to disclose interests in accordance with this Act.
+## History
+
+- Schedule 1 Part 2 clause 18: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

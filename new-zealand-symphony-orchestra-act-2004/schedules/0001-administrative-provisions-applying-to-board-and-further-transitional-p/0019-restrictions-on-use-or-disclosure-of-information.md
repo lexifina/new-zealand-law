@@ -1,11 +1,7 @@
 # Clause 19: Restrictions on use or disclosure of information
 
-A member who, in his or her capacity as a member, has confidential information that would not otherwise be available to the member must not disclose that information to any person, or make use of, or act on, that information, except—
+*[repealed]*
 
-- **((a))** for the purposes of the Orchestra; or
+## History
 
-- **((b))** as required or permitted by law; or
-
-- **((c))** in complying with the requirement for members to disclose interests; or
-
-- **((d))** if the member is required or authorised to disclose, use, or act on the information by the Orchestra.
+- Schedule 1 Part 2 clause 19: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

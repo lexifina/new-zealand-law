@@ -1,9 +1,7 @@
 # Section 15: Orchestra to have regard to government policy on matters of general administration
 
-- **((1))** In exercising its powers and performing its functions and duties under this Act, the Orchestra must have regard to government policies on matters of general administration that are—
+*[repealed]*
 
-  - **((a))** communicated in writing to the Orchestra by the Minister; and
+## History
 
-  - **((b))** consistent with the principal objectives and the functions of the Orchestra.
-
-- **((2))** Subsection (1) is subject to section 16.
+- Section 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

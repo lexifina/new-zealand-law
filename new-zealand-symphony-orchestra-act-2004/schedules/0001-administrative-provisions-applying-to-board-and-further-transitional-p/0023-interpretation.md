@@ -1,9 +1,7 @@
 # Clause 23: Interpretation
 
-In clauses 24 to 26,—
+*[repealed]*
 
-**board member** includes a former board member
+## History
 
-**employee** includes a former employee
-
-**indemnity** includes relief of, or excuse from, liability, whether before or after the liability arises.
+- Schedule 1 Part 2 clause 23: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

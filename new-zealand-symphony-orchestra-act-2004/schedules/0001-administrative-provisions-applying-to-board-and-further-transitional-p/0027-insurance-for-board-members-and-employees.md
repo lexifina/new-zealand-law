@@ -1,7 +1,7 @@
 # Clause 27: Insurance for board members and employees
 
-The Orchestra may effect insurance (including paying, directly or indirectly, the costs of the insurance) for a board member or employee in relation to—
+*[repealed]*
 
-- **((a))** liability (other than criminal liability) for any act or omission in the performance or intended performance of the functions of the Orchestra; and
+## History
 
-- **((b))** costs incurred in any proceeding relating to that liability or in any criminal proceedings.
+- Schedule 1 Part 2 clause 27: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 23: Restrictions on borrowing
 
-The Orchestra must not borrow or contract to borrow money, or renew a loan, or amend the terms of a loan made to it, without the prior written consent of the Minister of Finance.
+*[repealed]*
+
+## History
+
+- Section 23: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,11 +1,7 @@
 # Clause 39: Appointment of chief executive
 
-- **((1))** The board may appoint a chief executive of the Orchestra.
+*[repealed]*
 
-- **((2))** The chief executive must not be a member of the board.
+## History
 
-- **((3))** The chief executive is responsible to the board for—
-
-  - **((a))** ensuring the efficient and effective administration of the affairs of the Orchestra; and
-
-  - **((b))** acting in accordance with the lawful policies and directions given to the chief executive by the board.
+- Schedule 1 Part 4 clause 39: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,7 +1,7 @@
 # Clause 13: Remuneration and allowances
 
-A board member is entitled to receive, from the funds of the Orchestra,—
+*[repealed]*
 
-- **((a))** remuneration and other benefits for services as a board member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+## History
 
-- **((b))** in addition, actual and reasonable allowances for travelling and other expenses incurred in performing the functions and duties of a member.
+- Schedule 1 Part 1 clause 13: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

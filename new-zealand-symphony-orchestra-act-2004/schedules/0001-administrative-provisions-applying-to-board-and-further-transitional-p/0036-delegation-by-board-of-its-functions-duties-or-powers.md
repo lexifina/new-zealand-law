@@ -1,9 +1,7 @@
 # Clause 36: Delegation by board of its functions, duties, or powers
 
-The board may delegate any of the functions and powers of the Orchestra or the board, either generally or specifically, by written notice to any of the following persons:
+*[repealed]*
 
-- **((a))** a board member:
+## History
 
-- **((b))** the chief executive of the Orchestra:
-
-- **((c))** an employee of the Orchestra.
+- Schedule 1 Part 3 clause 36: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

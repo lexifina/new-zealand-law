@@ -1,3 +1,7 @@
 # Clause 8: Effect of vacancy
 
-The functions and powers of the Orchestra and of the board are not affected by a vacancy in the membership of the board.
+*[repealed]*
+
+## History
+
+- Schedule 1 Part 1 clause 8: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

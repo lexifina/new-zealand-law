@@ -1,9 +1,7 @@
 # Clause 41: Employment of staff
 
-The chief executive may—
+*[repealed]*
 
-- **((a))** appoint employees of the Orchestra (including employees on secondment from other organisations) that he or she thinks necessary or desirable to enable the Orchestra to achieve its principal objectives and perform its functions; and
+## History
 
-- **((b))** negotiate the terms and conditions of employment of those employees; and
-
-- **((c))** subject to those terms and conditions of employment, terminate or suspend the employment of an employee of the Orchestra.
+- Schedule 1 Part 4 clause 41: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

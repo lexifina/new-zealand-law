@@ -1,7 +1,7 @@
 # Clause 24: Protection from liability for members and employees
 
-A board member or employee of the Orchestra is not, by reason only of being a board member or employee of the Orchestra, personally liable—
+*[repealed]*
 
-- **((a))** for any liability of the Orchestra; or
+## History
 
-- **((b))** for any act or omission in the exercise of its powers or the performance of its functions or duties by the Orchestra or by any person acting under a delegation, unless done in bad faith.
+- Schedule 1 Part 2 clause 24: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

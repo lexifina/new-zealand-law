@@ -1,5 +1,7 @@
 # Section 26: Limits to functions and powers of subsidiaries
 
-- **((1))** The board must ensure, to the extent of its powers, that a subsidiary does not do anything that is inconsistent with the principal objectives, and the functions and powers, of the Orchestra.
+*[repealed]*
 
-- **((2))** Part 4 of Schedule 1 applies to a subsidiary as if every reference to the board or a board member were a reference to a subsidiary or a director of a subsidiary.
+## History
+
+- Section 26: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

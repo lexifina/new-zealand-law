@@ -1,9 +1,7 @@
 # Clause 33: Who presides at meetings
 
-- **((1))** At a meeting of the board,—
+*[repealed]*
 
-  - **((a))** the chairperson must preside; or
+## History
 
-  - **((b))** if there is no chairperson, or if he or she is not present, an acting chairperson must be elected to preside by the board members present at the meeting.
-
-- **((2))** The acting chairperson has and may perform all the functions and duties and exercise all the powers of the chairperson for the purposes of the meeting.
+- Schedule 1 Part 3 clause 33: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Clause 4: Resignation
 
-A board member may resign from office by giving written notice to the Minister.
+*[repealed]*
+
+## History
+
+- Schedule 1 Part 1 clause 4: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

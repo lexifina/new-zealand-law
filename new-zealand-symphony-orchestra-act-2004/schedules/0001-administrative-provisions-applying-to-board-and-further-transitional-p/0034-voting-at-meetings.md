@@ -1,13 +1,7 @@
 # Clause 34: Voting at meetings
 
-- **((1))** Each board member has 1 vote.
+*[repealed]*
 
-- **((2))** In addition to his or her general vote, the chairperson at a meeting has a casting vote.
+## History
 
-- **((3))** A resolution of the board is passed if—
-
-  - **((a))** it is agreed to unanimously by the board members present; or
-
-  - **((b))** a majority of the votes cast are in favour of it.
-
-- **((4))** A member present at a board meeting is presumed to have agreed to, and to have voted in favour of, a resolution of the board unless he or she expressly dissents from, or votes against, the resolution at the meeting.
+- Schedule 1 Part 3 clause 34: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

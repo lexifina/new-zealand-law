@@ -1,11 +1,7 @@
 # Clause 31: Notice requirements
 
-- **((1))** A notice of a meeting—
+*[repealed]*
 
-  - **((a))** must be in writing; and
+## History
 
-  - **((b))** may be given by post, hand delivery, or electronic communication; and
-
-  - **((c))** must be sent to the board member’s last known address in New Zealand.
-
-- **((2))** An irregularity in a notice of a meeting is waived if all board members entitled to receive the notice attend the meeting without objecting to the irregularity or agree to the waiver.
+- Schedule 1 Part 3 clause 31: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

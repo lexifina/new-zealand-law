@@ -1,7 +1,7 @@
 # Section 13: Role of board
 
-- **((1))** The board has the authority, in the name of the Orchestra, to exercise the powers and perform the functions of the Orchestra.
+*[repealed]*
 
-- **((2))** All decisions relating to the operation of the Orchestra must be made by or under the authority of the board.
+## History
 
-- **((3))** The board has all the powers necessary for carrying out its role.
+- Section 13: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

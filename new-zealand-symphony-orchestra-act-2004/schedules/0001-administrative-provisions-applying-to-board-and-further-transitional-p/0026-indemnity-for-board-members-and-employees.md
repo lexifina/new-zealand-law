@@ -1,7 +1,7 @@
 # Clause 26: Indemnity for board members and employees
 
-The Orchestra may indemnify a board member or employee for costs incurred by that person in a proceeding—
+*[repealed]*
 
-- **((a))** that relates to acts or omissions by that person in good faith in the performance or intended performance of the functions of the Orchestra; and
+## History
 
-- **((b))** in which judgment is given in that person’s favour, in which he or she is acquitted, or that is discontinued.
+- Schedule 1 Part 2 clause 26: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

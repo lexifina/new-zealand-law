@@ -1,9 +1,7 @@
 # Clause 7: Vacancy on board
 
-- **((1))** If for any reason a board member ceases to hold office as a member, the Minister may appoint another person as a member.
+*[repealed]*
 
-- **((2))** A board member who is appointed under subclause (1) may be appointed either—
+## History
 
-  - **((a))** for the balance of the term for which the vacating member was appointed; or
-
-  - **((b))** for a new term, as provided for by clause 2.
+- Schedule 1 Part 1 clause 7: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

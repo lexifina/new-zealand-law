@@ -1,7 +1,7 @@
 # Clause 30: Methods of holding meetings
 
-A meeting of the board may be held—
+*[repealed]*
 
-- **((a))** by a quorum of the board members being assembled together at the appointed time and place; or
+## History
 
-- **((b))** by means of audio, audio and visual, or electronic communication that reasonably allows all the members participating and constituting a quorum simultaneously to engage in the meeting.
+- Schedule 1 Part 3 clause 30: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

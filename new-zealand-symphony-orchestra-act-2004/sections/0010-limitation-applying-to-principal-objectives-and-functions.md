@@ -1,7 +1,7 @@
 # Section 10: Limitation applying to principal objectives and functions
 
-The Orchestra’s principal objectives and its functions are subject to the Orchestra—
+*[repealed]*
 
-- **((a))** operating in a financially responsible manner; and
+## History
 
-- **((b))** maintaining its financial viability.
+- Section 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

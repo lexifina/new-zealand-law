@@ -2,14 +2,20 @@
 
 The purpose of the Act is to—
 
-- **((a))** establish the Orchestra as a body corporate under this Act and as a Crown entity for the purposes of the Public Finance Act 1989:
+- **(a)** establish the Orchestra as a Crown entity for the purposes of section 7 of the Crown Entities Act 2004:
 
-- **((b))** set out the principal objectives of the Orchestra and its functions and powers:
+- **(b)** set out the principal objectives of the Orchestra and its functions and powers:
 
-- **((c))** provide that the Orchestra must have regard to government policy on matters of general administration, subject to it being independent in all artistic matters:
+- **(c)**
 
-- **((d))** provide for the governance of the Orchestra, the duties of the board, and for administrative matters:
+- **(d)**
 
-- **((e))** repeal the New Zealand Symphony Orchestra Act 1988 and provide that the New Zealand Symphony Orchestra Limited ceases to exist:
+- **(e)** repeal the New Zealand Symphony Orchestra Act 1988 and provide that the New Zealand Symphony Orchestra Limited ceases to exist:
 
-- **((f))** transfer the property, money, and liabilities of the New Zealand Symphony Orchestra Limited to the Orchestra.
+- **(f)** transfer the property, money, and liabilities of the New Zealand Symphony Orchestra Limited to the Orchestra.
+
+## History
+
+- Section 3(a): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(d): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
