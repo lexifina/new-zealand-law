@@ -1,0 +1,5 @@
+# Section 56: Disputes to be referred to arbitration.
+
+### Ibid, sec. 47
+
+If any dispute arises between any such bank, or any person acting on behalf thereof, and any individual depositor therein, or any executor, administrator, next-of-kin, or creditor of any deceased depositor, or any person claiming to be such executor, administrator, next-of-kin, or creditor, then and in every such case the matter so in dispute shall be referred to the arbitration of two indifferent persons, one to be chosen and appointed by the trustees of the bank and the other by the party with whom the dispute arose; and in case the arbitrators so appointed do not agree, then such matter in dispute shall be referred in writing to an umpire, having no interest in such matter or in the bank, to be elected by the said arbitrators previously to entering upon the consideration of the matter referred to them; and whatever award, order, or determination is made by the said arbitrators or by the said umpire shall be binding and conclusive on all parties, and shall be final to all intents and purposes without any appeal.

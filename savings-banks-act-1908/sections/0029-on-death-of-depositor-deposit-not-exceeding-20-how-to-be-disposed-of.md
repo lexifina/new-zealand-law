@@ -1,0 +1,5 @@
+# Section 29: On death of depositor, deposit not exceeding £20, how to be disposed of.
+
+### Ibid, sec. 29
+
+In case any depositor in any bank dies leaving a sum of money in the bank which, with the interest thereon, does not exceed in the whole twenty pounds, the trustees are hereby authorised, in case they are satisfied that no will was made and left by such deceased depositor, and that no letters of administration will be taken out of his goods and chattels, to pay the same at any time after the decease of such depositor according to the rules and regulations of the bank; and in the event of there being no rules or regulations made in that behalf, then the trustees are hereby authorised to pay out of such sum of money all just debts due or owing by such deceased depositor, and to defray the expenses of his funeral, so far as the said sum of money will extend, and to pay and divide the surplus (if any) to and amongst the persons entitled to the effects of the deceased intestate according to the law relating to the distribution of intestate estates.
