@@ -1,0 +1,3 @@
+# Section 10: Improvements on land included in pasturage licenses to be paid for when land purchased.
+
+If the holder of any pasturage license shall have erected or made or shall hereafter erect or make any building fencing enclosure or other improvement on Crown Land included within his license but not included in any pre-emptive right and such land shall be purchased by any other person than such holder he shall be entitled to remove such building fencing enclosure or other improvement within three months from the date of his receiving a written notice of such purchase from the Waste Lands Board.

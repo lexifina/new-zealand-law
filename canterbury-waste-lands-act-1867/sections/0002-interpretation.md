@@ -1,0 +1,3 @@
+# Section 2: Interpretation.
+
+The words the regulations in this Act shall mean all regulations Acts and Ordinances now in force in the Province of Canterbury relating to the sale letting disposal or occupation of the Waste Lands of the Crown in the said Province The clauses hereinafter mentioned and denoted by their numbers shall refer to the clauses of that part of the regulations which was brought into operation and enacted under and by the various Acts Ordinances Bills and regulations mentioned in the Schedule to The Waste Lands Act 1858 as relating to the Province of Canterbury and which the said Act declared should have the force and effect of law and which part of the regulations is contained in eighty-two clauses numbered consecutively.

@@ -1,0 +1,3 @@
+# Section 11: Gateways to be provided in fences.
+
+If any person shall have erected or shall hereafter erect any fence upon any Waste Lands of the Crown within the said Province of Canterbury it shall be lawful for the Superintendent with the advice and consent of the Executive Council by writing under his hand to direct such person to make such gates or other openings at such places in such fence as shall be thought necessary and if such person shall not comply with such direction within one calendar month after the receipt thereof he shall be liable to a penalty not exceeding twenty pounds to be recovered in a summary way.
