@@ -1,0 +1,4 @@
+# Section 23: Service of Midland Railway employees for superannuation purposes.
+
+Whereas doubts have arisen whether certain employees of the New Zealand Midland Railway Company who, on the taking-over of the railway owned by that company, joined the Government Railways Department are entitled for the purposes of The Government Railways Superannuation Fund Act, 1902, to count their service from the date of such taking-over or from the date when the railway of the said company actually became vested in the Crown, and it is expedient that such doubts should be set at rest:
+Be it therefore enacted that for the purposes of The Government Railways Superannuation Fund Act, 1902, the said employees shall be deemed to have been employed in the said Department as from the twenty-seventh day of May, one thousand eight hundred and ninety-five (being the date of such taking-over as aforesaid), and shall be entitled to count their service accordingly.
