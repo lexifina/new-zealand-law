@@ -1,0 +1,3 @@
+# Section C: Provision as to married persons chargeable with legacy or succession duties.
+
+Where any person chargeable with duty under this Act in respect of any succession as well as persons chargeable with duty under Part III. of this Act in respect of any legacy bequeathed by a testator dying after the commencement of this Act or in respect of the personal estate of any person dying after the same period shall have been married to any wife or husband of nearer consanguinity than himself or herself to the predecessor testator or deceased person then the person taking such succession legacy or personal estate shall pay in respect thereof the same rate of duty only as such his wife or her husband would have been chargeable with if she or he had taken the same.

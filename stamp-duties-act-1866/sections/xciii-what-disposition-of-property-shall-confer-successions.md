@@ -1,0 +1,5 @@
+# Section XCIII: What disposition of property shall confer successions.
+
+### Definition of terms successor predecessor.
+
+Every past or future disposition of property by reason whereof any person has or shall become beneficially entitled to any property or the income thereof upon the death of any person dying after the commencement of this Act either immediately or after any interval either certainly or contingently and either originally or by way of substitutive limitation and every devolution by law of any beneficial interest in property or the income thereof upon the death of any person dying after the commencement of this Act to any other person in possession or expectancy shall be deemed to have conferred or to confer on the person entitled by reason of any such disposition or devolution a succession and the term successor shall denote the person so entitled and the term predecessor shall denote the settlor disponer testator obligor ancestor or other person from whom the interest of the successor is or shall be derived.

@@ -1,0 +1,3 @@
+# Section XLVIII: Duties of Registrars of Supreme Court as to issue of probates and letters of administration.
+
+Every Registrar and Deputy Registrar of the Supreme Court and every Clerk of any District Court shall transmit to the Commissioners all probates of walls and letters of administration granted by such Courts in order that the proper stamp duty may be affixed thereto and the Commissioners shall affix to such probates or letters of administration a stamp denoting that such duty has been duly paid as required by this Act and the said Registrar Deputy Registrar and clerk shall not issue such probate or letters of administration except upon payment of the said duty.

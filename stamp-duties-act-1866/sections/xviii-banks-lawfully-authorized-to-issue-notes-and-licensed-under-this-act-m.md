@@ -1,0 +1,4 @@
+# Section XVIII: Banks lawfully authorized to issue notes and licensed under this Act may issue and re-issue notes.
+
+Any Bank or Banking Company authorized by any Ordinance or Act in force in New Zealand to issue or continue to issue its own Bank notes and taking out such license as hereinafter mentioned may continue to issue such notes in the same manner in all respects as before the passing of the Act subject nevertheless to the payment of the duty hereby charged thereon but this Act or anything therein contained shall not affect or be taken or construed to affect the Ordinance Session VIII.
+No. XIV. intituled An Ordinance to authorize the establishment of a Colonial Bank of Issue by the Government of New Zealand to make and issue Paper Currency and to prohibit the making and issuing of Paper Currency by private individuals or anything in such Ordinance contained in any manner howsoever.

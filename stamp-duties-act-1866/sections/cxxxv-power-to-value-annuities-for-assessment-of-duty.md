@@ -1,0 +1,3 @@
+# Section CXXXV: Power to value annuities for assessment of duty.
+
+Where a valuation of any interest acquired by way of annuity is necessary for the purpose of assessing the duty chargeable thereon the value of such interest shall be determined by the Commissioners who may at the request of the party chargeable submit the valuation of such annuity to the arbitration of two indifferent persons one to be appointed by the Commissioners and the other by the person chargeable and such arbitrators shall have power to appoint an umpire and the award of the said arbitrators or of such umpire shall be final and conclusive.

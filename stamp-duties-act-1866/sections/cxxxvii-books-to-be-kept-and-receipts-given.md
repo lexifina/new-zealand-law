@@ -1,0 +1,3 @@
+# Section CXXXVII: Books to be kept and receipts given.
+
+Whenever any payment of duty shall be made under this Act the same shall be entered in a book to be kept by the Commissioners for this purpose and they shall give a receipt for the same in such form as shall be provided by the regulations to be issued under the authority of this Act stamped with the proper stamp for denoting the rate of duty and the Commissioners shall from time to time deliver to any person interested in any property affected by such duty on applying for the same for any reasonable purpose approved by them a certificate of such payment in such form as in the said regulations may be directed.

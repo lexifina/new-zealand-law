@@ -1,0 +1,3 @@
+# Section XXXII: Commissioners may stamp instruments executed out of Colony without penalty if brought within two months after arrival.
+
+The Commissioners shall order and direct any deed or instrument signed or executed by any party thereto at any place out of the Colony to be duly stamped upon payment of the proper stamp duty payable thereon and without payment of any additional duty or fine Provided that such deed or instrument shall be brought to the Commissioners to be stamped within two months from the time when the same shall have been received in this Colony Provided further that proof shall be first made to the satisfaction of the Commissioners of the facts aforesaid.

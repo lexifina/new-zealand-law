@@ -1,0 +1,3 @@
+# Section CXII: Duty payable by corporations taking real estate.
+
+Where any body corporate company or society shall become entitled as successors to any real property the duty in respect thereof shall be assessed upon the principal value of such property but shall be payable by such instalments at such times and in such manner as the same would be payable if assessed in respect of property devolving on a successor in fee simple and such body corporate company or society or any trustee thereof may raise the amount of any duty due in respect of their succession upon the security thereof at interest with power for them to give effectual discharges for the money so raised.

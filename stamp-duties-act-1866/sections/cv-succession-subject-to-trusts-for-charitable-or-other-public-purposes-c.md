@@ -1,0 +1,3 @@
+# Section CV: Succession subject to trusts for charitable or other public purposes chargeable with duty.
+
+Where property shall become subject to a trust for any charitable or public purpose under any past or future disposition which if made in favour of an individual would confer on him a succession there shall be payable in respect of such property upon it becoming subject to such trust a duty at the rate of ten pounds per centum upon the amount or principal value of such property and the trustee of any such property may raise the amount of any duty in respect thereof with all reasonable expenses upon the security of the charity property at interest with power for him to give effectual discharges for the money so raised.

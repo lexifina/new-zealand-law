@@ -1,0 +1,3 @@
+# Section XXXIX: One stamp may be used to denote total amount of duty and two or more stamps may be used to denote one duty &c.
+
+Any single stamp may be used to denote the total amount of any duties and two or more stamps may be used to denote any one duty until a single stamp be provided and all instruments stamped with one two or more stamps for denoting the amount of duty charged thereon shall be as valid as if the same had been stamped with a single stamp or any number of stamps for denoting such duty but no stamp appropriated to denote the duty charged on a particular instrument and bearing the name of such instrument on the face thereof shall be used for denoting any other duty of the same amount and if so used the same shall be of no avail.

@@ -1,0 +1,3 @@
+# Section XIII: No penalty unless the duty paid be less than the duty payable.
+
+No party solicitor or other person whosoever shall be liable to any penalty disability or forfeiture whatever by reason of the full purchase or consideration money or premium not being truly expressed and set forth in or upon any such deed lease bond or other instrument as aforesaid unless the duty or duties actually paid for the same shall be less than would have been payable for the same in case the full purchase or consideration money or premium had been truly expressed and set forth according to the directions of this Act.

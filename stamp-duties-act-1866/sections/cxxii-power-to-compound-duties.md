@@ -1,0 +1,3 @@
+# Section CXXII: Power to compound duties.
+
+Where in the opinion of the Commissioners any succession shall be of such a nature or so disposed or circumstanced that the value thereof shall not be fairly ascertainable under any of the preceding directions or where from the complication of circumstances affecting the value of a succession or affecting the assessment or recovery of the duty thereon they shall think it expedient to exercise this present authority they may compound the duty payable on the succession upon such terms as they shall think fit and may give discharges to the successor upon payment of duty according to such composition and may in any special cases in which it may be deemed expedient enlarge the time for payment of any duty.

@@ -1,0 +1,3 @@
+# Section CXXIV: Power to commute future duties.
+
+The Commissioners upon application made by any person who shall be entitled to a succession in expectancy may commute the duty presumptively payable in respect of such succession for a certain sum to be presently paid and for assessing the amount which shall be so payable they shall cause a present value to be set upon such presumptive duty regard being had to the contingencies affecting the liability to such duty and the interest of money involved in such calculation being reckoned at the rate for the time being allowed by them in respect of duties paid in advance and upon the receipt of such certain sum they shall give discharges to the successor accordingly.

@@ -1,0 +1,3 @@
+# Section CXXXI: Power to use adhesive stamps.
+
+The Minister may use for the purposes of this Act adhesive stamps of the requisite denomination to be affixed to the paper or parchment on which matter is written which is chargeable with a duty thereunder and in such case the officer issuing the stamp shall affix such stamp and immediately cancel it by obliteration so as to prevent such stamp from being used for any other purpose but the provisions of this section shall not apply to the Stamp Duties on agreements bills of lading policies of insurance bills of exchange promissory notes drafts orders and receipts by this Act imposed.

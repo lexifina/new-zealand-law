@@ -1,0 +1,3 @@
+# Section VIII: Parchment or paper to be stamped before written on.
+
+All parchment and paper to which any stamp is required to be affixed according to this Act or the first Schedule hereto is subject nevertheless to the provisions contained in the sixteenth section of this Act to be brought to the Commissioners at the office to be appointed for that purpose to be stamped and the officers appointed for that purpose shall forthwith upon demand made stamp any quantities or parcels of parchment or paper on payment of the duties without any fee or reward such stamp to be sufficient discharge for the duties.

@@ -1,0 +1,3 @@
+# Section XCVI: Extinction of determinable charges to confer successions.
+
+Where any property shall at or after the commencement of this Act be subject to any charge estate or interest determinable by the death of any person or at any period ascertainable only by reference to death the increase of benefit accruing to any person upon the extinction or determination of such charge estate or interest shall be deemed to be a succession accruing to the person then entitled beneficially to the property or income thereof according to his estate or interest therein or beneficial enjoyment thereof and the person from whom such successor shall have derived title to the property so charged shall be deemed to be the predecessor.
