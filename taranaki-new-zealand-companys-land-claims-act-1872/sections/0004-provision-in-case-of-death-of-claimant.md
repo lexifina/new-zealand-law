@@ -1,0 +1,4 @@
+# Section 4: Provision in case of death of claimant.
+
+In the event of the death of any such claimant heretofore or before the expiration of the period aforesaid, and before such land order shall be issued, or before the expiration of the period aforesaid and before such land order shall be fully exercised, such order may be issued to or exercised as to the whole or the residue as the case may be by the executors or administrators of such claimant, or by any person appointed in writing for the purpose by him, respectively, and in case of the issue of the said land order to any executor or administrator or to any person so appointed, the form thereof may be altered to meet the circumstances of the case:
+Provided that the said order shall not in any case be exercised after the expiration of the period of two years aforesaid.
