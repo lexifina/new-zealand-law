@@ -1,0 +1,10 @@
+# Section 239: Land to be divided into equal portions for sale and for lease.
+
+- **((1.))** From time to time, when any area of land has by any Order in Council, whether made before or after the commencement of this Act, become subject to this Part of this Act in pursuance of a report of the aforesaid Commission, the Board in which that land is vested shall, with the approval of the Native Minister, divide that land into two portions approximately equal, and set apart one of those portions for sale, and the other portion for leasing in accordance with this Part of this Act.
+
+- **((2.))** Any such division may from time to time be varied with the consent of the Native Minister, but every such alteration shall preserve a due proportion as aforesaid between the portions set apart for sale or leasing respectively.
+
+- **((3.))** Notwithstanding anything hereinbefore contained in this section, the Governor may by Order in Council, on the recommendation of the Board in whose district the land is situated, in any case in which he is of opinion that an equal division of that land in manner aforesaid would be impracticable or inexpedient in the public interest or in the interests of the owners, authorise the division of that land in any other proportion, or authorise the whole of that land to be disposed of either by sale or lease.
+  Any such authority may be granted either in the Order in Council by which the land is declared to be subject to this Part of this Act, or in any other Order in Council made subsequently thereto, and may at any time, on the recommendation of the Board, be varied or revoked.
+
+- **((4.))** When any Order in Council has been made under the last preceding subsection, the Board in dealing with other areas of land vested in it in pursuance of any report of the aforesaid Commission shall take into consideration the alterations made by that Order, and adjust in respect of those other areas the proportion of land to be set apart for sale or leasing respectively, so as to conform in any one year as nearly as possible, in respect of all land so vested in the Board, to the requirements of subsection one of this section.

@@ -1,0 +1,5 @@
+# Section 379: Certain Native land, or interests in Native land, purchased by the Crown may be resold to Natives.
+
+- **((1.))** Whenever, whether before or after the commencement of this Act, the Crown has become entitled to an undivided share or other partial interest in any Native land, that share or interest may, at any time while the land continues to be Native land, be sold by the Crown to any Native on the recommendation of the Native Land Purchase Board, notwithstanding anything in this or any other Act to the contrary.
+
+- **((2.))** Whenever, whether before or after the commencement of this Act, the Crown has become the owner of any separate area of Native land not exceeding fifty acres in extent, whether by way of purchase of that land or by way of purchase of an undivided share in Native land and a subsequent partition thereof, the land so acquired, or any part thereof, may be sold by the Crown to any Native on the recommendation of the Native Land Purchase Board, notwithstanding anything in this or any other Act to the contrary.

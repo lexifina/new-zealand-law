@@ -1,0 +1,5 @@
+# Section 352: In pursuance of a confirmed resolution the Governor may vest land in the Board under Part XIV of this Act.
+
+- **((1.))** On the confirmation of any such resolution as is referred to in paragraph (*a*) or paragraph (*b*) of section three hundred and forty-six of this Act, the Governor may, if he thinks fit, by Order in Council vest the land affected by the resolution in the Maori Land Board of the district in which that land is situated; and the land shall thereupon become subject to Part XIV of this Act, and all the provisions of that Part shall apply thereto accordingly in the same manner as if all of that land had been set aside for leasing in the case of a resolution within the said paragraph (*a*), or for sale in the case of a resolution within the said paragraph (*b*).
+
+- **((2.))** Every such Order in Council shall be conclusive proof that all conditions precedent to the making thereof have been duly fulfilled, and the validity of any such Order shall not be questioned in any Court.

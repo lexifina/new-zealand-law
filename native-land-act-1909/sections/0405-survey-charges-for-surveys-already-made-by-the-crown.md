@@ -1,0 +1,3 @@
+# Section 405: Survey charges for surveys already made by the Crown.
+
+If at the commencement of this Act any survey of Native land is in course of being made at the cost of the Crown, or if, before the commencement of this Act, any survey of Native land has been made at the cost of the Crown, but a charge in respect thereof has not been imposed on the land under any Act hereby repealed, the cost thereof, whether incurred before or after the commencement of this Act, shall constitute a charge on the land in the same manner as if the survey had been authorised and made in accordance with this Act; and all the provisions of this Part of this Act shall, with all necessary modifications, apply to any such survey and charge accordingly.

@@ -1,0 +1,3 @@
+# Section 142: Native freehold land or customary land not available for payment of debts.
+
+The beneficial freehold interest of a Native in Native land, and the interest of any person in customary land, shall not upon his death be assets available for the payment of his debts and liabilities, whether to the Crown or otherwise; but this section shall not be so construed as to affect the operation of any mortgage or charge to which that land is subject at the death of the deceased, or any liability for the payment of rates or taxes or the operation of any will by which the Native freehold land of the testator is expressly devised in trust for or charged with the payment of debts.

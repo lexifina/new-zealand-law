@@ -1,0 +1,3 @@
+# Section 316: Incorporated owners under other Acts to be subject to this Part of this Act.
+
+Every body corporate of the owners of Native land constituted under section one hundred and twenty-two of the Native Land Court Act, 1894, or under section thirty of the Maori Lands Administration Act, 1900, or under section twenty-nine of the Maori Land Laws Amendment Act, 1903, or under section sixty-one of the Native Land Settlement Act, 1907, or under section twenty-eight of the Maori Land Claims Adjustment and Laws Amendment Act, 1907, shall be deemed to have been constituted under this Part of this Act, and all the provisions of this Act shall apply thereto accordingly.

@@ -1,0 +1,5 @@
+# Section 172: Court may appoint Public Trustee or other person as trustee of person under disability.
+
+- **((1.))** If any Native, being a person under disability, is entitled at law or in equity to any interest in any real or personal property (other than customary land), or if any European, being a person under disability, is entitled at law or in equity to any undivided share in Native freehold land, the Court may, if it thinks fit, on the application of that person or of any other person, make an order appointing the Public Trustee or any other person or persons to be the trustee or trustees of the person so under disability in respect of the property or any part thereof to which he is so entitled (hereinafter called the trust property).
+
+- **((2.))** No person other than the Public Trustee shall be so appointed as the trustee of a person under disability, except in cases where it appears to the Court that the appointment of some person other than the Public Trustee is advisable in the interests of the person under disability.
