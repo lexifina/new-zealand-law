@@ -1,0 +1,3 @@
+# Section 9: Distress not to be unlawful for want of form.
+
+No distress to be made under the authority of this Ordinance shall be deemed unlawful nor shall any party making the same be deemed a trespasser on account of any defect or want of form in the information summons warrant of apprehension conviction warrant of distress or other proceeding relating thereto, nor shall such party be deemed a trespasser from the beginning by reason of any irregularity which shall be afterwards committed by him, but all persons aggrieved by such defect or irregularity may recover satisfaction for the special damage by action at law.

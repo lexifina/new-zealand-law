@@ -1,0 +1,3 @@
+# Section 5: Attendance of witnesses
+
+Every Justice of the Peace may issue a summons to be served in manner aforesaid on any witness to appear and give evidence before him upon the matter of any offence cognizable in a summary way at the time and place appointed for hearing the information or complaint, and may by warrant, upon proof of the service of such summons, require any person to be brought before him who shall neglect or refuse to appear to give evidence, and may imprison any person so brought before him who shall refuse to give evidence for any term not exceeding fourteen days, or until such person shall sooner submit himself to be examined.

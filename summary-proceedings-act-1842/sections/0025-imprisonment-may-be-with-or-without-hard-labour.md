@@ -1,0 +1,3 @@
+# Section 25: Imprisonment may be with or without hard labour.
+
+In all cases of summary conviction where the party convicted shall be sentenced to imprisonment, such imprisonment shall be with or without hard labour, at the discretion of the Court.
