@@ -1,0 +1,11 @@
+# SECOND SCHEDULE: Consequential Amendments
+
+*Made under Section 62(2)*
+
+| Enactment | Amendment |
+| --- | --- |
+| 1950, No. 52—The Machinery Act 1950 (R.S. Vol. 18, p. 409) | By repealing the definitions in section 2 of the terms boiler, crane, hoist, lift, lifting machine, lifting tackle, lifting vehicle, noise, and winding engine. |
+| 1950, No. 53—The Boilers, Lifts, and Cranes Act 1950 (R.S. Vol. 1, p. 377) | By repealing the definitions in section 2(1) of the terms crane and lift. |
+| 1974, No. 14—The Marine Pollution Act 1974 (R.S. Vol. 24, p. 499) | By omitting from section 17(3) the words and every inspector appointed under section 33 of the Petroleum Act 1937. |
+| 1975, No. 122—The Disabled Persons Community Welfare Act 1975 (R.S. Vol. 26, p. 143) | By repealing paragraphs (z) and (za) of section 25(4) (as substituted by section 92(1) of the Building Act 1991), and substituting the following paragraphs: “(z)Other buildings, premises, or facilities where 10 or more people work, whether for gain or reward or otherwise:“(za)Other buildings, premises, or facilities to which the public are admitted, whether on payment or otherwise:”. |
+| 1983, No. 143—The Wages Protection Act 1983 | By inserting, after section 12, the following section: “12aNo premium to be charged for employment“(1)No employer shall seek or receive any premium in respect of the employment of any person, whether the premium is sought or received from the person employed or proposed to be employed or from any other person.“(2)Where an employer receives any amount of money in contravention of subsection (1) of this section, whether by way of deduction from wages or otherwise, then, irrespective of any penalty to which the employer thereby becomes liable, the person by whom the money was paid or, as the case may be, from whose wages it was deducted, may recover that amount from the employer as a debt due to the person; and civil proceedings for the recovery of the amount may be instituted in the Employment Tribunal by the person or, notwithstanding any disability to which the person is subject, by a Labour Inspector designated under section 143(1) of the Employment Contracts Act 1991 on behalf of the person.“(3)Any such proceedings instituted by any Labour Inspector may be continued or conducted by the same or any other Labour Inspector”. |
