@@ -1,0 +1,3 @@
+# Section 26: Annual abstract to be prepared.
+
+An annual abstract shall be prepared of the total receipts and expenditure of all funds levied under this Act, or received for the purposes hereof, during the past year, under the several distinct heads of receipts and expenditure, with a statement of the balance of the said accounts duly audited and certified by the company, and also by the auditor or auditors thereof; and a copy of such annual account shall be lodged in the office of the Minister of Public Works at Wellington, on or before the thirty-first day of January in each year, and such accounts shall be open at all reasonable times to the inspection of the public without payment of any fee.

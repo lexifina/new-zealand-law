@@ -1,0 +1,3 @@
+# Section 12: Company to proceed forthwith with construction of works.
+
+The company shall without any inexcusable delay, immediately after possession shall be given by the Governor as aforesaid, commence or resume the construction of the railway works, and shall prosecute the same to completion without delay or intermission unless hindered or prevented by some unforeseen cause or impediment; and the company shall also in like manner, and as the state of the said railway works shall permit and require, proceed with the erection of all buildings, and supply the necessary accommodation for the safe proper and convenient conduct of passengers and goods traffic on the said railway.

@@ -1,0 +1,3 @@
+# Section 7: Compensation to be awarded.
+
+Subject to the provisions of this Act, all persons being owners of or having any less estate or interest in any lands so taken under authority of this Act, or which may be damaged by the construction of the branch railway, shall be entitled to receive compensation for such land or damage, the amount whereof shall be ascertained in the manner set forth in the Act of the General Assembly of New Zealand called The Lands Clauses Consolidation Act, 1863, which Act, and any Act amending the same for that and other purposes, are incorporated with and shall form part of this Act.
