@@ -1,0 +1,3 @@
+# Section 38: No first year depreciation allowance for previously exempt taxpayers
+
+No person or body specified in any of sections 197a to 197j of the principal Act is eligible to be allowed a deduction on account of depreciation of any property under section 112 of the principal Act (as applying before its repeal by section 27(b) of the Income Tax Amendment Act 1993), whether in respect of the 1986–87 income year or any subsequent income year, where the person or body was exempt from income tax at the time the property was acquired or, where appropriate in terms of the said section 112, at the time the person or body entered into the relevant binding contract in respect of the property.
