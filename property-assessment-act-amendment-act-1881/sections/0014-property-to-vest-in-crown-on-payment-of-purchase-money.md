@@ -1,0 +1,3 @@
+# Section 14: Property to vest in Crown on payment of purchase-money.
+
+The property or interest therein so purchased shall belong to the Crown from the date of the payment of the purchase-money thereof, and the title thereto shall absolutely vest in the Crown, without any conveyance or assignment, from the date of the publication of a Gazette containing a notice by the Governor that he has so purchased it as aforesaid; and the same shall be sold or otherwise dealt with in such manner as the Governor in Council may direct; and the Governor in Council is hereby empowered, in the name of Her Majesty, to convey, assure, assign, or otherwise transfer the same to the purchaser thereof.

@@ -1,0 +1,3 @@
+# Section 12: Goods on consignment to be included in statement of consignee.
+
+All goods received by any person or company on consignment from any person not a bonâ fide resident in the colony, or from a company not carrying on business in the colony, shall be included in the statement of the person or company to whom the same are consigned as if they were his or its own property, unless be or it shall show to the satisfaction of the Commissioner that the person or company consigning them to him or it has an agent in the colony responsible for the payment of the property-tax, and who such agent is.
