@@ -1,0 +1,3 @@
+# Section 43: Deputy Commissioner may make alterations in register upon changes of ownership.
+
+The Deputy Commissioner shall, from time to time, as he may be informed of any change in the ownership of land, make such alterations as may be necessary in the register; and, for the purposes of this provision, every District Land Registrar or Registrar of Deeds in each district shall, at the prescribed time and manner, furnish the Deputy Commissioner with all such information with respect to instruments registered or recorded in their respective offices, which would work any change in the ownership of land within the meaning of this Act.

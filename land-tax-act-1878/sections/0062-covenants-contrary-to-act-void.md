@@ -1,0 +1,3 @@
+# Section 62: Covenants contrary to Act void.
+
+Every covenant or agreement heretofore made or hereafter to be made between landlord and tenant, mortgagor and mortgagee, or between any other persons, altering or attempting to alter the nature of the estate in any land so liable to duty for the purpose of defeating or in any other manner evading the payment of land-tax imposed by this Act, or which shall be in any manner contrary to the true intent of this Act, or calculated to prevent its operation in any respect, shall, so far as regards any such covenant or agreement, be void and of no effect as between the parties thereto.

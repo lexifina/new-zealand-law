@@ -1,0 +1,3 @@
+# Section 30: Duty of Deputy Commissioner as to objections sent to him.
+
+The Deputy Commissioner shall, at the prescribed time, examine the notices of objection received by him, and ascertain whether any of them relate to the same land, and shall make out an alphabetical list thereof, and of the claims to exemption from land-tax as aforesaid, and, save as hereinafter provided, such list shall be arranged and numbered consecutively, in the order in which the notices were lodged; but where two or more notices relate to the same land, every such notice shall be numbered with the same number as the one which was first lodged.

@@ -1,0 +1,3 @@
+# Section 56: Mortgagee if compelled to pay may add same to security, or recover as a debt.
+
+If the mortgagor of any land fails to pay the land-tax due in respect thereof, the mortgagee of such land may on demand pay the same, and if he shall so pay such tax the amount thereof shall be added to the amount of his mortgage, and shall be deemed to form part of the principal or other moneys due thereon, and shall be payable and recoverable, with interest at the rate mentioned in the mortgage, as if the same had been originally secured thereby; or he may forthwith recover the same by an action of debt against the mortgagor as for money paid to his use.
