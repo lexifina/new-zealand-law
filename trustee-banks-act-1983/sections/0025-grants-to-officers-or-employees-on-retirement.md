@@ -1,0 +1,7 @@
+# Section 25: Grants to officers or employees on retirement
+
+- **((1))** On the retirement from the service of any trustee bank of any officer or employee whose length of service has not been less than 10 years, the Board may pay to that officer or employee by way of gratuity an amount not exceeding an amount equal to his pay for a period of 6 months, or such longer period or periods as the Minister from time to time determines, at the rate payable to him at the time of his retirement.
+
+- **((2))** On the death of any such officer or employee (whether before or after his retirement, but before he has received a gratuity under subsection (1) of this section), the Board may pay to his dependants or any of them by way of gratuity an amount not exceeding an amount equal to his pay for a period of 6 months, or such longer period or periods as the Minister from time to time determines, at the rate payable to him at the time of his retirement or (if he died before retirement) at the time of his death.
+
+- **((3))** On the retirement from the service of any trustee bank of any officer or employee whose total length of service is less than 10 years, or on the death of any such officer or employee (whether before or after his retirement), the Board may pay to him or to his dependants or any of them, by way of gratuity, such amount as may be approved from time to time or in any particular case by the Minister.
