@@ -1,0 +1,3 @@
+# Section 24: Brewing may be prohibited on non-payment of duty
+
+Every brewer who fails to pay any duty which is properly due may, by notice under the hand of the Collector, be prohibited from brewing, and every brewer who brews beer without the permission of the Collector after the receipt of such notice shall be deemed to have brewed beer without a licence.
