@@ -1,0 +1,3 @@
+# Schedule B
+
+- **(1.)** All that parcel of land in the City of Auckland on which stand the buildings occupied by the Resident Magistrate’s Court, being the western part of Police Court site, situated in Section No. 4 of the City of Auckland; and bounded towards the North by Lot No. 4 of Section No. 4 aforesaid, fifty-eight (58) feet seven (7) inches; towards the East by a passage about 10 feet wide fifty-four (54) feet nine (9) inches; towards the South by Chancery Street, fifty-nine (59) feet; and towards the West by High Street fifty-four (54) feet nine (9) inches: and containing eleven (11) perches, more or less.

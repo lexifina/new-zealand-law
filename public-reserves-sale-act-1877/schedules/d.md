@@ -1,0 +1,4 @@
+# Schedule D
+
+- **(1.)** All that parcel of land in the City of Auckland on which stand the buildings known as the Wesleyan Chapel and School, being portions of Lots Nos. 27 and 26 of Section No. 4 of the City of Auckland.
+  Bounded towards the North by portion of Lot No. 27, seventy-one (71) feet and twenty-one (21) feet; towards the North-east by portions of Lot No. 26, one hundred and thirteen (113) feet; again towards the North by portion of Lot No. 26 aforesaid, fifty-one (51) feet; towards the East by a proposed street 66 feet wide, one hundred and eighty-three (183) feet; towards the South by Lot No. 28 of Section No. 4 aforesaid, three hundred and nineteen (319) feet five (5) inches; and towards the West by High street, fifty-seven (57) feet: and containing two (2) roods and twenty (20) perches.
