@@ -1,16 +1,7 @@
-# Section 29: Making provision with respect to remission or postponement of rents due in respect of certain land vested in Oamaru Harbour Board.
+# Section 29: Making provision with respect to remission or postponement of rents due in respect of certain land vested in Oamaru Harbour Board
 
-Whereas by the Oamaru Harbour Board Ordinance, 1874, a corporate body styled the Oamaru Harbour Board was constituted for the purpose expressed in the said Ordinance:
-And whereas by the Oamaru Harbour Board Act, 1876, the land described in subsection three hereof was set apart as an endowment for the said Board for the purposes of the said Act and the said Ordinance:
-And whereas by the Oamaru Harbour Board Act, 1881, it was enacted that the said land should be and remain subject in all respects to, *inter alia*, the provisions of the Land Act, 1877, and the Schedules thereto, so far as the said Act and Schedules were applicable or in force within the Otago Land District, and that the Land Board of the Otago Land District should cease to exercise or perform any powers, duties, or functions in or over the said land; but that the same should thereafter be exercised and performed by the Oamaru Harbour Board as though it had originally been named and designated in the said Act and Schedules instead of the said Land Board:
-And whereas the Oamaru Harbour Board has, in exercise of the powers conferred upon it, issued licenses to occupy parts of the said land for pastoral purposes, and application has been made to the said Harbour Board to remit or postpone the payment of certain of the rents payable under such licenses, but doubts have arisen as to the Board’s power so to do and it is expedient to set such doubts at rest:
-Be it therefore enacted as follows:—
+*[expired]*
 
-- **((1))** While this section continues in force, and subject to the next succeeding subsection, the provisions of section one hundred and twenty-four of the Land Act, 1924, and of any amendments thereof for the time being in force, shall extend and apply to the holder of any license granted by the Oamaru Harbour Board in respect of any part of the said land; and the Minister of Lands and the said Harbour Board shall have and may exercise in respect of any such license all the powers and authorities conferred by the said provisions upon the Minister of Lands and a Land Board respectively as if the holder of such license were a Crown tenant as defined in section one hundred and twenty-three of the Land Act, 1924.
+## History
 
-- **((2))** This section shall continue in force until the expiration of a period of five years from the passing of this Act, and shall then expire.
-  The expiry of this section shall not affect anything theretofore done, but this section shall not be deemed to authorize the remission of any rent payable in respect of a period after such expiry, or to authorize the postponement of the payment of any rent to a date later than such expiry.
-
-- **((3))** The land to which this section relates is particularly described as follows:—
-
-  All that parcel of land in the Provincial District of Otago, containing sixty-five thousand acres, more or less, being Run Number 160 on the map of the said district: bounded towards the north by Run Number 1 of C; towards the east by the Waitaki River and Run Number 243; towards the south by the west branch of the Otamatakau River; and towards the west by Runs Numbers 403 and 322; excepting from the above description all freeholds, pre-emptive rights, roads, or other reserves: as the same is delineated on the maps of the said provincial district deposited in the Survey Office in Dunedin.
+- Section 29: expired, on 11 November 1936, by section 29(2).

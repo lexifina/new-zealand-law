@@ -1,3 +1,3 @@
-# Section 7: Empowering the Kaitieke County Council to pay certain loans out of Manganui Riding Account.
+# Section 7: Empowering the Kaitieke County Council to pay certain loans out of Manganui Riding Account
 
 Notwithstanding any enactment to the contrary, the Kaitieke County Council may from time to time, with the consent of the Audit Office, and pursuant to a special order, pay out of the Manganui Riding Account the whole or any part of the interest and sinking fund on the Waimarino-Retaruke Loans, secured by a special rate over portion of the Manganui Riding, and to the extent to which such payments are so made it shall not be necessary for the Council to collect the said special rate securing the said loans.
