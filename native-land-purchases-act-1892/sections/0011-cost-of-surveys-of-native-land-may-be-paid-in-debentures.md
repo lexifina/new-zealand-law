@@ -1,0 +1,3 @@
+# Section 11: Cost of surveys of Native land may be paid in debentures.
+
+The cost of any survey of Native land made from time to time under the direction of the Surveyor-General, whether or not in anticipation of purchase by Her Majesty, or for or on behalf of any Natives for any purpose of the Native Land Court, may be defrayed by the issue of debentures under this Act to an amount equivalent in value to the amount of such cost; and every survey paid for as aforesaid shall, for the purpose of recovering the amount of such cost, or registering any lien or charge upon land in respect thereof, be deemed to have been paid in money.

@@ -1,0 +1,3 @@
+# Section 12: Deposit of half of purchase-money in Public Trust Office as endowment for vendors.
+
+Where any block of Native land shall be purchased from more than six Natives collectively, the Colonial Treasurer may deposit in the Public Trust Office, as an endowment in perpetuity for all those of the vendors whose respective individual shares in the total consideration to be paid for such block of land exceeds one hundred pounds in value, debentures issued under this Act to an amount equivalent to not less than one-half of the total value of the aforesaid shares: debentures so deposited as aforesaid shall be inalienable, and shall not be liable to any judgment of any Court nor any process of law.
