@@ -1,0 +1,3 @@
+# Section 10: Renewal of lease may be applied for.
+
+Should the land for which a lease has been issued not be required for mining purposes, or, if a reserve, for the purpose for which it was originally reserved, on the lessee applying for the same at least twelve months before the expiration of his lease, a new lease for a further term of twenty-one years, to date from the expiration of his lease, shall be offered to the lessee at a rental to be assessed by arbitrators in manner provided by The Land Act, 1892; and in like manner, at every recurring period of twenty-one years, a new lease shall be offered to the lessee.

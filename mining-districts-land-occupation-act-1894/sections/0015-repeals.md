@@ -1,0 +1,3 @@
+# Section 15: Repeals.
+
+Sections two hundred and thirty and two hundred and thirty-one of The Mining Act, 1891; clause eighty-one, subclauses (*a*) to (*s*), of the regulations made thereunder, dated the twenty-third day of December, one thousand eight hundred and ninety-one; the amendment in subclause (*o*) made by regulation dated the twenty-seventh day of February, one thousand eight hundred and ninety-two; the whole of subsection six of section three of The Mining Act Amendment Act, 1892, in respect of occupation licenses; and the regulations made thereunder, dated the first day of March, one thousand eight hundred and ninety-three, arc hereby repealed.
