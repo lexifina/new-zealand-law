@@ -1,4 +1,7 @@
-# Section 24: Validating certain retiring-allowances granted by Porirua College Trust Board.
+# Section 24: Validating certain retiring allowances granted by Porirua College Trust Board
 
-The retiring-allowances granted by the Porirua College Trust Board to Mr.
-Webster Harold Wills and Captain Pirimi Perarika Tahiwi, the principal and assistant teachers of the Otaki School, on the closing of the school at the end of the year nineteen hundred and thirty-nine are hereby validated and declared to have been lawfully granted.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 1 October 1943, by section 20(1) of the Otaki and Porirua Trusts Act 1943 (1943 No 4 (P)).

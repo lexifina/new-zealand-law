@@ -1,7 +1,7 @@
-# Section 4: Restoring exemption of charitable gifts from death duties and gift duty.
+# Section 4: Restoring exemption of charitable gifts from death duties and gift duty
 
-- **((1))** Section twenty-nine of the Finance Act, 1940, is hereby repealed and the enactments repealed thereby are hereby revived, as from the passing of the said section twenty-nine.
+*[repealed]*
 
-### 1940, No. 6
+## History
 
-- **((2))** Section twenty-seven of the Finance Act, 1940, is hereby consequentially amended, as from the passing thereof, by repealing the second proviso to subsection seven.
+- Section 4: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).

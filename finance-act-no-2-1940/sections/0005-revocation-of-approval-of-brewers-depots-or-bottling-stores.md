@@ -1,5 +1,7 @@
-# Section 5: Revocation of approval of brewers’ depots or bottling-stores.
+# Section 5: Revocation of approval of brewers' depots or bottling stores
 
-- **((1))** The Minister of Customs may at any time revoke any approval given by the Collector of Customs (whether before or after the passing of this Act) under subsection two of section forty-six of the Finance Act, 1917.
+*[repealed]*
 
-- **((2))** The said subsection two is hereby amended by inserting, before the word approved, the words for the time being.
+## History
+
+- Section 5: repealed, on 1 April 1978, by section 56 of the Beer Duty Act 1977 (1977 No 71).
