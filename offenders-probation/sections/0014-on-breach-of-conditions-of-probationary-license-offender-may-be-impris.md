@@ -1,0 +1,5 @@
+# Section 14: On breach of conditions of probationary license offender may be imprisoned for original offence.
+
+- **((1.))** Every person who commits a breach of the conditions of his probationary license as aforesaid may be arrested without warrant by any Probation Officer or constable in any part of New Zealand, and brought before a Judge of the Supreme Court or a Magistrate, as the case may require; and the Judge or Magistrate, after taking the evidence of the Probation Officer and considering the record of the facts adduced at the trial or hearing, and any other evidence that may be tendered, may, subject to the provisions of the last preceding section, thereupon either commit the offender to prison for any period allowed by law in respect of the offence whereof he was originally convicted or may again release him on probation.
+
+- **((2.))** If any such person is committed to prison as provided in the last preceding subsection the time between his release on probation and his committal to prison shall not be taken to be part of the term of his sentence.

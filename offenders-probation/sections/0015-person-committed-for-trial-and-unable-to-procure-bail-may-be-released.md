@@ -1,0 +1,3 @@
+# Section 15: Person committed for trial and unable to procure bail may be released under this Act.
+
+If any person committed for trial for any offence within the meaning of this Act is unable to obtain bail for his appearance when required, the committing Magistrate or Justices may, if he or they think fit, release him on probation instead of sending him to prison to await his trial, and in such case the provisions of this Act shall, with the necessary modifications, apply in respect of the person so released in like manner as if he had been convicted of the offence for which he was committed as foresaid.
