@@ -1,0 +1,3 @@
+# Section 1: Ordinance not to extend to persons authorized by Speaker of Legislative Council or House of Representatives.
+
+Be it enacted by the General Assembly of New Zealand, that nothing in the said Ordinance contained shall extend to render any person liable to the penalties therein mentioned who shall, under the written authority of the Speaker of the Legislative Council or of the Speaker of the House of Representatives in the said General Assembly, sell fermented or spirituous liquors within any building used for the purposes of the meeting of the General Assembly of New Zealand, or to render liable to forfeiture any liquors exposed to sale by any such person within any such building.
