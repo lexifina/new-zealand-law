@@ -1,0 +1,3 @@
+# Section 73: Access by Minister or Board officials
+
+The Minister or any person duly authorised in that behalf by him, or any officer or employee or agent of the Board, or any director of the Board, or any other person duly authorised in that behalf by the Board shall, at all reasonable times during business hours, have full and free access to all premises used for the storage, scouring, or marketing of wool, for the purpose of inspecting any wool or any books, accounts, documents, or other papers relating to the storage, scouring, or marketing of wool, and may take copies of or extracts from any such books, accounts, documents, or other papers.
