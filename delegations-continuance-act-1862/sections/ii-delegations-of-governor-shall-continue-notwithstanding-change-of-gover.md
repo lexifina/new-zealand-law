@@ -1,0 +1,3 @@
+# Section II: Delegations of Governor shall continue notwithstanding change of Governor.
+
+Where under and by virtue of any Act of the General Assembly or any delegation in pursuance thereof any powers vested in the Governor shall have been or shall be delegated to the Superintendent of a Province or otherwise such delegation shall continue in force notwithstanding any change of Governor subject to the conditions and restrictions contained in such delegation or prescribed in respect thereof as effectually as if the like delegation of powers subject to the like restrictions and conditions had been made by the Governor or Officer Administering the Government for the time being unless and until such delegation shall be revoked or altered in due course of law.
