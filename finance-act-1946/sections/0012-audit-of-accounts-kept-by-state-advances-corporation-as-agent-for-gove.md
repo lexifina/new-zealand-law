@@ -1,5 +1,7 @@
-# Section 12: Audit of Accounts kept by State Advances Corporation as agent for Government.
+# Section 12: Audit of accounts kept by State Advances Corporation as agent for Government
 
-### 1936, No. 12
+*[repealed]*
 
-Where two persons appointed under section forty-three of the State Advances Corporation Act,1936, are acting, in lieu of the Audit Office, as auditors for the State Advances Corporation of New Zealand, the Audit Office may from time to time, as it thinks fit, authorize those auditors, in lieu of the Audit Office, to audit any accounts kept by the Corporation, notwithstanding that those accounts may relate wholly or partly to the receipt, custody, or expenditure of public moneys or public stores within the meaning of section twelve of the Public Revenues Act, 1926.
+## History
+
+- Section 12: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).

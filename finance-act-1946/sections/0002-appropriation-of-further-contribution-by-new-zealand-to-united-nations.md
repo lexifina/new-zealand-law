@@ -1,5 +1,7 @@
-# Section 2: Appropriation of further contribution by New Zealand to United Nations Relief and Rehabilitation Administration.
+# Section 2: Appropriation of further contribution by New Zealand to United Nations Relief and Rehabilitation Administration
 
-### 1944, No. 21
+*[repealed]*
 
-Section three of the United Nations Relief and Rehabilitation Act, 1944, is hereby amended by omitting from subsection one the words two million six hundred thousand pounds, and substituting the words five million twohundred thousand pounds.
+## History
+
+- Section 2: repealed, on 4 December 1982, by section 3(1) of the Finance Act 1982 (1982 No 122).

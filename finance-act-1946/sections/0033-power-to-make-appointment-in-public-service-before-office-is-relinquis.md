@@ -1,5 +1,7 @@
-# Section 33: Power to make appointment in Public Service before office is relinquished by former appointee.
+# Section 33: Power to make appointment in Public Service before office is relinquished by former appointee
 
-- **((1))** Notwithstanding anything to the contraryin any enactment other than this section, the power conferred by the Public Service Act, 1912, or by anyother enactment, to appoint any person to any officein the Public Service shall be deemed to include a power to appoint that person as from a date to be specified in the instrument of appointment, being not earlier than the date on which he actually enters on or has entered on the duties of that office, notwithstanding that any other person previously appointed to that position may at that first-mentioned date and for any time thereafter continue to hold that office though (by reason of leave of absence duly granted or other lawful circumstances) not actually performing the duties thereof.
+*[repealed]*
 
-- **((2))** Every person shall be entitled to receive the salary attached to any such office as from the date of his appointment thereto, and no person who has been duly appointed to any such office shall cease to be entitled to receive the salary attached thereto by reason only of the appointment of any other person to the office.
+## History
+
+- Section 33: repealed, on 1 January 1963, by section 77(1) of the State Services Act 1962 (1962 No 132).
