@@ -1,0 +1,3 @@
+# Section 9: Commissioner may submit case to a Judge where doubt exists as to disputed claims.
+
+It shall also be lawful for any Commissioner, in cases in which he shall have any doubt respecting any disputed claims, at the request of either party and at such Commissioner’s discretion, to submit a case for the opinion of a Judge of the Supreme Court, either generally upon the whole case or confined to such points respecting which such doubts shall have arisen, whereupon such Judge shall certify to such Commissioner his opinion according to the justice and equity of the case and according to the true intent and meaning of this Ordinance.

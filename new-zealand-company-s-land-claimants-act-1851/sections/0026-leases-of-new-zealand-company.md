@@ -1,0 +1,4 @@
+# Section 26: Leases of New Zealand Company.
+
+And whereas certain leases of lands in the New Zealand Company’s settlements have been made by the Resident Agents for the time being of the said Company in the name or on the behalf of the said Company, but the said leases have not been sealed with the seal of the said Company:
+Be it enacted that every lease of land in the said settlements, made or purporting to be made in the name or on the behalf of the said Company and signed by any such Agent, shall be deemed and taken to be to all intents and purposes a good valid and effectual lease of the land comprised therein; and that every deed of grant to be made or to be deemed to be made under the authority of this Ordinance in respect of any land comprised in such lease shall be deemed and taken to be subject thereto.
