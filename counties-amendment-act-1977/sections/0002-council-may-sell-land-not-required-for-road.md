@@ -1,0 +1,11 @@
+# Section 2: Council may sell land not required for road
+
+- **((1))** Section 191f of the principal Act (as inserted by section 2 of the Counties Amendment Act 1972) is hereby amended by repealing subsection (1), and substituting the following subsection:
+
+  - **(“(1))** Subject to subsection (3) of this section, where in diverting or stopping or diminishing the width of any road any part thereof is no longer required for public use, the Council may sell that part to the owner or owners of any adjoining land for a price to be fixed by a competent valuer appointed by the Council to value the same, or may grant a lease of that part to the owner or owners of any adjoining land for a term and at a rental and subject to such conditions as the Council thinks fit; and, if no such owner or owners is or are willing to purchase the land at the price fixed or, as the case may be, take a lease of the land for the term and at the rental and subject to the conditions fixed, the Council may sell or lease the land by public auction or public tender; and a transfer, conveyance, or lease under the seal of the Corporation shall constitute a good and valid title to the land.”
+
+- **((2))** The said section 191f of the principal Act is hereby further amended by repealing subsection (3), and substituting the following subsection:
+
+  - **(“(3))** Where any road along the bank of a river or stream with an average width of not less than 3 metres or along the margin of any lake with an area in excess of 8 hectares or along the high-water mark of the sea or of any of its bays, inlets, or creeks, or any portion of any such road, is stopped or diminished in width, the land which thereby ceases to be road shall become a public reserve for recreation purposes vested in the Corporation subject to the Reserves and Domains Act 1953:
+
+    “Provided that the Council, with the consent of the Minister of Lands, may waive this requirement in respect of the whole or any part or parts of the land which ceases to be road, subject to such conditions as the Council may impose or as the Minister may require, and thereupon, subject to any such conditions, subsections (1) and (2) of this section shall apply with respect to the land or, as the case may be, that part or those parts thereof.”
