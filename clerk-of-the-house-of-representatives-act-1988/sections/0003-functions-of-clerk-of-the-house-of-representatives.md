@@ -2,14 +2,20 @@
 
 The functions of the Clerk of the House of Representatives shall be—
 
-- **((a))** To note all proceedings of the House of Representatives and of any committee of the House:
+- **(a)** to note all proceedings of the House of Representatives and of any committee of the House:
 
-- **((b))** To carry out such duties and exercise such powers as may be conferred on the Clerk of the House of Representatives by law or by the Standing Orders and practice of the House of Representatives:
+- **(b)** to carry out such duties and exercise such powers as may be conferred on the Clerk of the House of Representatives by law or by the Standing Orders and practice of the House of Representatives:
 
-- **((c))** To act as the principal officer of the Office of the Clerk of the House of Representatives and, in that capacity, to manage that office efficiently, effectively, and economically:
+- **(c)** to act as the principal officer of the Office of the Clerk of the House of Representatives and, in that capacity, to manage that office efficiently, effectively, and economically:
 
-- **((d))** To ensure that the members of the staff of the Office of the Clerk of the House of Representatives carry out their duties (including duties imposed on them by law or by the Standing Orders or practice of the House of Representatives) and maintain—
+- **(d)** to ensure that the members of the staff of the Office of the Clerk of the House of Representatives carry out their duties (including duties imposed on them by law or by the Standing Orders or practice of the House of Representatives) and maintain—
 
-  - **((i))** Proper standards of integrity and conduct; and
+  - **(i)** proper standards of integrity and conduct; and
 
-  - **((ii))** Concern for the public interest.
+  - **(ii)** concern for the public interest:
+
+- **(e)** to be responsible, under the direction of the Speaker of the House of Representatives, for the official report of the proceedings of the House of Representatives and its committees.
+
+## History
+
+- Section 3(e): added, on 1 February 1992, by section 10 of the Parliamentary Service Amendment Act 1991 (1991 No 146).

@@ -37,7 +37,7 @@
 - [Section 16: Responsibility of Clerk](sections/0016-responsibility-of-clerk.md)
 - [Section 17: Functions of State Services Commission in relation to Office](sections/0017-functions-of-state-services-commission-in-relation-to-office.md)
 
-*Other Officers of the House of Representatives*
+*Other officers of the House of Representatives*
 
 - [Section 18: Appointment of staff](sections/0018-appointment-of-staff.md)
 - [Section 19: Appointments on merit](sections/0019-appointments-on-merit.md)
@@ -47,37 +47,37 @@
 - [Section 23: Removal from office](sections/0023-removal-from-office.md)
 - [Section 24: Employment principles](sections/0024-employment-principles.md)
 
-*Labour Relations*
+*Employment relations*
 
-- [Section 25: Application of Labour Relations Act 1987](sections/0025-application-of-labour-relations-act-1987.md)
-- [Section 26: Negotiations of conditions of employment](sections/0026-negotiations-of-conditions-of-employment.md)
+- [Section 25: Application of Employment Relations Act 2000](sections/0025-application-of-employment-relations-act-2000.md)
+- [Section 26: Negotiation of conditions of employment](sections/0026-negotiation-of-conditions-of-employment.md)
 
-*State Sector*
+*State sector*
 
-- [Section 27: Application of provisions of State Sector Act 1988](sections/0027-application-of-provisions-of-state-sector-act-1988.md)
+- [Section 27: Application of provisions of State Sector Act 1988](sections/0027-application-of-provisions-of-state-sector-act-1988.md) *(repealed)*
 
-*Government Service*
+*Government service*
 
 - [Section 28: Government service](sections/0028-government-service.md)
 
-*Financial Provisions*
+*Financial provisions*
 
 - [Section 29: Money to be appropriated by Parliament for purposes of this Act](sections/0029-money-to-be-appropriated-by-parliament-for-purposes-of-this-act.md)
 - [Section 30: Audit](sections/0030-audit.md)
 
-*Official Information*
+*Official information*
 
 - [Section 31: Right of access to personal information](sections/0031-right-of-access-to-personal-information.md)
 
-*Transitional Provisions*
+*Transitional provisions*
 
 - [Section 32: Transitional provisions](sections/0032-transitional-provisions.md)
 
-*Amendments to Other Acts*
+*Amendments to other Acts*
 
-- [Section 33: Amendments to Parliamentary Service Act 1985](sections/0033-amendments-to-parliamentary-service-act-1985.md)
-- [Section 34: Amendment to Constitution Act 1986](sections/0034-amendment-to-constitution-act-1986.md)
+- [Section 33: Amendments to Parliamentary Service Act 1985](sections/0033-amendments-to-parliamentary-service-act-1985.md) *(repealed)*
+- [Section 34: Amendment to Constitution Act 1986](sections/0034-amendment-to-constitution-act-1986.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule : Application of Provisions of State Sector Act 1988](schedules/9999-application-of-provisions-of-state-sector-act-1988.md)
+- [Schedule : Application of provisions of State Sector Act 1988](schedules/9999-application-of-provisions-of-state-sector-act-1988.md) *(repealed)*

@@ -1,5 +1,7 @@
 # Section 30: Audit
 
-- **((1))** The Audit Office shall be the auditor of all money and stores of the Clerk of the House of Representatives and of all books and accounts and transactions relating thereto.
+The Office of the Clerk of the House of Representatives is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
-- **((2))** The provisions of the Public Finance Act 1977 shall apply to the money and stores of the Clerk of the House of Representatives as if they were public money and public stores within the meaning of that Act.
+## History
+
+- Section 30: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
