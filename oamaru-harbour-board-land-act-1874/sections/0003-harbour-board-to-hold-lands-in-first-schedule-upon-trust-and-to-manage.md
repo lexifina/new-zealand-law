@@ -1,0 +1,3 @@
+# Section 3: Harbour Board to hold lands in First Schedule upon trust, and to manage same in same manner as other lands vested in the Board.
+
+The lands described in the said First Schedule hereto, when and after the same shall be granted to the Oamaru Harbour Board, shall be held in trust by the said Board, and shall be subject to the provisions of the said Oamaru Harbour Board Ordinance, 1874, and may be leased mortgaged or otherwise dealt with charged and encumbered in the same manner and to the same extent as any other lands vested in the said Board may be dealt with charged or encumbered under the provisions of the said Ordinance.
