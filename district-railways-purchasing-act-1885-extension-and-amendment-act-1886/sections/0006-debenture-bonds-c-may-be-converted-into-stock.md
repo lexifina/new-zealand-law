@@ -1,0 +1,4 @@
+# Section 6: Debenture-bonds, &c., may be converted into stock.
+
+The Governor in Council may from time to time order and direct that any scrip, debenture-bonds, or short-dated debentures authorized to be issued under The District Railways Purchasing Act, 1885, or this Act, shall be converted into stock, and inscribed in the manner provided by The New Zealand Consolidated Stock Act, 1877, and The Consolidated Stock Act, 1884; or in lieu of issuing such securities, the Governor in Council may order and direct that stock shall be created under The New Zealand Consolidated Stock Act, 1877, to an amount which, together with the amount of such securities outstanding and unpaid, shall not in the whole exceed the amounts authorized to be issued by The District Railways Purchasing Act, 1885, and by this Act.
+Any such order and direction may be made and given to the Agents for the time being acting under The New Zealand Consolidated Stock Act, 1877.

@@ -1,0 +1,3 @@
+# Section 12: Amending section 8 of The District Railways Purchasing Act, 1885.
+
+Section eight of The District Railways Purchasing Act, 1885, shall be read as if the words within six months after the thirty-first day of March in the year one thousand eight hundred and eighty-six, and within the same period in each succeeding year had originally been inserted in the place of the words within forty days after the thirty-first day of March in the year one thousand eight hundred and eighty-six, and on the same day in each succeeding year; and such section and every part thereof shall be construed as if the alterations hereby made had been originally enacted by the said Act.

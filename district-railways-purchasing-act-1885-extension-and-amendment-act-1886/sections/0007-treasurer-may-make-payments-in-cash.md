@@ -1,0 +1,3 @@
+# Section 7: Treasurer may make payments in cash.
+
+The Colonial Treasurer may, without further appropriation, pay out of the Public Account all such moneys as may under the contract for the purchase of the railway become payable to the company in cash, and may at any time pay out of the same account whatever sum is agreed upon, subject to the certificate before mentioned, between the Government and the Association as the amount to be paid to the Association for the redemption of the mortgages aforesaid; and may also, without further appropriation, pay out of the same account from time to time whatever sums become due as interest on the said mortgages after the first day of April, one thousand eight hundred and eighty-six.

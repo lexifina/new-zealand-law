@@ -1,0 +1,5 @@
+# Section 10: Property-tax Commissioner to raise rate on railway district.
+
+It shall be the duty of the Property-tax Commissioner forth with, upon the receipt of the account hereinbefore mentioned to raise, by means of rates upon all rateable property within the railway district, a sum equal to one-half of the amount of such deficiency, together with the amount of the estimated cost of making and collecting such rate:
+Provided that the amount so to be raised shall not in any case exceed half the amount of the interest payable as set forth in the ninth section, and the liability of the ratepayers in the Waimea Plains Railway District in respect of rates after the thirty-first day of March, one thousand eight hundred and eighty-six, shall extend to amount above provided for, notwithstanding anything to the contrary which may be contained in The Waimea Plains Railway Rating Act, 1885, or in any other Act:
+And provided also that it shall not be incumbent on the Property-tax Commissioner to collect rates of less than two shillings in amount.
