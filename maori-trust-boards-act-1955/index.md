@@ -1,0 +1,130 @@
+# Maori Trust Boards Act 1955
+
+- Act 1955 No 37
+
+## Contents
+
+- [Section 1: Short Title and commencement.](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+
+### Part I: Constitution of Maori Trust Boards
+
+
+*Aorangi Maori Trust Board*
+
+- [Section 3: Aorangi Maori Trust Board.](sections/0003-aorangi-maori-trust-board.md)
+
+*Arawa Maori Trust Board*
+
+- [Section 4: Arawa Maori Trust Board.](sections/0004-arawa-maori-trust-board.md)
+
+*Aupouri Maori Trust Board*
+
+- [Section 5: Aupouri Maori Trust Board.](sections/0005-aupouri-maori-trust-board.md)
+
+*Ngaitahu Maori Trust Board*
+
+- [Section 6: Ngaitahu Maori Trust Board.](sections/0006-ngaitahu-maori-trust-board.md)
+
+*Tainui Maori Trust Board*
+
+- [Section 7: Tainui Maori Trust Board.](sections/0007-tainui-maori-trust-board.md)
+
+*Taitokerau Maori Trust Board*
+
+- [Section 8: Taitokerau Maori Trust Board.](sections/0008-taitokerau-maori-trust-board.md)
+- [Section 9: Taranaki Maori Trust Board.](sections/0009-taranaki-maori-trust-board.md)
+
+*Tuwharetoa Maori Trust Board*
+
+- [Section 10: Tuwharetoa Maori Trust Board.](sections/0010-tuwharetoa-maori-trust-board.md)
+
+*Wairoa Maori Trust Board*
+
+- [Section 11: Wairoa Maori Trust Board.](sections/0011-wairoa-maori-trust-board.md)
+
+*Whakatohea Maori Trust Board*
+
+- [Section 12: Whakatohea Maori Trust Board.](sections/0012-whakatohea-maori-trust-board.md)
+
+### Part II: General Provisions Relating to Maori Trust Boards
+
+- [Section 13: Boards to be bodies corporate.](sections/0013-boards-to-be-bodies-corporate.md)
+- [Section 14: Membership of Boards.](sections/0014-membership-of-boards.md)
+- [Section 15: Term of office of members.](sections/0015-term-of-office-of-members.md)
+- [Section 16: Extraordinary vacancies.](sections/0016-extraordinary-vacancies.md)
+- [Section 17: Appointment of Chairman and Deputy Chairman.](sections/0017-appointment-of-chairman-and-deputy-chairman.md)
+- [Section 18: Meetings of Board.](sections/0018-meetings-of-board.md)
+- [Section 19: Officers of Board.](sections/0019-officers-of-board.md)
+
+*Committees*
+
+- [Section 20: Board may appoint Committees.](sections/0020-board-may-appoint-committees.md)
+- [Section 21: Chairman of Committee.](sections/0021-chairman-of-committee.md)
+- [Section 22: Meetings of Committees.](sections/0022-meetings-of-committees.md)
+- [Section 23: Committee to be subject to control of Board.](sections/0023-committee-to-be-subject-to-control-of-board.md)
+
+*Functions and Powers of Boards*
+
+- [Section 24: Functions of Board.](sections/0024-functions-of-board.md)
+- [Section 25: Loans by Board.](sections/0025-loans-by-board.md)
+- [Section 26: Power to acquire lands and to farm.](sections/0026-power-to-acquire-lands-and-to-farm.md)
+- [Section 27: Power to borrow money and guarantee loans.](sections/0027-power-to-borrow-money-and-guarantee-loans.md)
+
+*Accounts*
+
+- [Section 28: Bank accounts.](sections/0028-bank-accounts.md)
+- [Section 29: Minister may authorize countersigning officer.](sections/0029-minister-may-authorize-countersigning-officer.md)
+- [Section 30: Books of account.](sections/0030-books-of-account.md)
+- [Section 31: Yearly statements of account, and report.](sections/0031-yearly-statements-of-account-and-report.md)
+- [Section 32: Statement of estimated receipts, and of proposed payments of Board to be furnished to Minister.](sections/0032-statement-of-estimated-receipts-and-of-proposed-payments-of-board-to-b.md)
+
+*Miscellaneous*
+
+- [Section 33: Minister may direct investigation of Board’s affairs.](sections/0033-minister-may-direct-investigation-of-boards-affairs.md)
+- [Section 34: Seals.](sections/0034-seals.md)
+- [Section 35: Beneficiaries not to acquire vested interest.](sections/0035-beneficiaries-not-to-acquire-vested-interest.md)
+- [Section 36: Contracts of Board.](sections/0036-contracts-of-board.md)
+- [Section 37: Members of Board not personally liable, and not debarred from benefits.](sections/0037-members-of-board-not-personally-liable-and-not-debarred-from-benefits.md)
+- [Section 38: Mortgages to Boards.](sections/0038-mortgages-to-boards.md)
+- [Section 39: Assignment of rents to Boards.](sections/0039-assignment-of-rents-to-boards.md)
+- [Section 40: Change of name not to affect rights or obligations.](sections/0040-change-of-name-not-to-affect-rights-or-obligations.md)
+- [Section 41: Fees and travelling allowances.](sections/0041-fees-and-travelling-allowances.md)
+
+### Part III: Elections
+
+
+*Roll of Beneficiaries*
+
+- [Section 42: Boards to have rolls prepared.](sections/0042-boards-to-have-rolls-prepared.md)
+- [Section 43: Inclusion in roll onus of beneficiaries.](sections/0043-inclusion-in-roll-onus-of-beneficiaries.md)
+- [Section 44: Initial preparation.](sections/0044-initial-preparation.md)
+- [Section 45: Inclusion in roll.](sections/0045-inclusion-in-roll.md)
+
+*Nomination of Members*
+
+- [Section 46: Invitation of nominations.](sections/0046-invitation-of-nominations.md)
+- [Section 47: Making of nominations.](sections/0047-making-of-nominations.md)
+- [Section 48: Necessity for elections.](sections/0048-necessity-for-elections.md)
+- [Section 49: Names of persons elected to be transmitted to Secretary for Maori Affairs.](sections/0049-names-of-persons-elected-to-be-transmitted-to-secretary-for-maori-affa.md)
+
+*Election by Postal Ballot*
+
+- [Section 50: Elections to be by postal ballot unless regulations provide otherwise.](sections/0050-elections-to-be-by-postal-ballot-unless-regulations-provide-otherwise.md)
+- [Section 51: Ballot papers to be sent out.](sections/0051-ballot-papers-to-be-sent-out.md)
+- [Section 52: Returning Officer.](sections/0052-returning-officer.md)
+- [Section 53: Results of ballots.](sections/0053-results-of-ballots.md)
+
+*Minor Irregularities at Elections*
+
+- [Section 54: Election not invalid by reason of certain irregularities.](sections/0054-election-not-invalid-by-reason-of-certain-irregularities.md)
+- [Section 55: Validation of certain irregularities.](sections/0055-validation-of-certain-irregularities.md)
+
+### Part IV: Miscellaneous
+
+- [Section 56: Regulations.](sections/0056-regulations.md)
+- [Section 57: Repeals and savings.](sections/0057-repeals-and-savings.md)
+
+### Schedules
+
+- [Schedule : Enactments Repealed](schedules/9999-enactments-repealed.md)
