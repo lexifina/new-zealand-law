@@ -1,0 +1,5 @@
+# Section 17: Act as to office of a Minister of the Crown applicable to persons temporarily filling such office.
+
+Whenever in any Act any act, matter, or thing, or powers, functions, or duty is required to be exercised, done, or performed by a responsible Minister of the Crown, being a Member of the Executive Council, and designating such Minister by his title of office, such act, matter, or thing, or power, function, or duty may, in the case of vacancy in the office or absence from any cause of the aforesaid Minister, be exercised, done, or performed by any Member of the Executive Council of the colony, being a responsible Minister of the Crown, and holding any of the offices hereinafter mentioned, or any other Ministerial office hereafter created by Statute, that is to say,—
+
+Colonial Secretary, Colonial Treasurer, Native Minister, Minister for Public Works, Postmaster-General and Commissioner of Telegraphs, Commissioner of Customs, Minister of Justice, Attorney-General, Commissioner of Stamp Duties, Minister of Education, Minister for Lands, Minister for Immigration, Minister for Mines, or Minister for Agriculture.

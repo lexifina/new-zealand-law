@@ -1,0 +1,3 @@
+# Section 18: Power of appointment implies any successive exercise thereof.
+
+Whenever in any Act power is given to Her Majesty or to the Governor to make appointments to any office or place, unless such Act shall otherwise direct, it shall imply that such power shall be capable of being exercised from time to time as occasion may require, and shall include authority to suspend or remove the person appointed, as circumstances may require, and to appoint, temporarily or permanently, another in his stead, and in like manner to appoint another in the place of any deceased, absent, or otherwise incapacitated holder of such appointment.
