@@ -1,0 +1,8 @@
+# Section 7: Applications for licenses.
+
+- **((1))** Every application for a wholesaler’s poison license, a storekeeper’s poison license, or a storekeeper’s extended poison license shall be in the prescribed form, shall contain the prescribed particulars and information and, accompanied by the prescribed fee, shall be made to a Medical Officer of Health or an Inspector of Health under the Health Act, 1920, or to the officer in charge of a police station, who shall forthwith on receipt of any such application forward the same to the Registrar.
+
+- **((2))** No application for any such license shall be made by any person under the age of twenty-one years.
+  No application for a storekeeper’s poison license shall be made by any person who does not keep open shop for the sale of goods by retail; and no application for a storekeeper’s extended poison license shall be made by any person unless he is the holder of a wholesaler’s poison license or a storekeeper’s poison license and the place of business in respect of which the application is made is not less than five miles by the nearest practicable route from the open shop of the nearest chemist or from the open shop of any other holder of a storekeeper’s extended poison license.
+
+- **((3))** Any application for a license under this section for the period ending on the thirty-first day of March, nineteen hundred and thirty-six, may be made and dealt with in accordance with the provisions of this Act at any time after the first day of January, nineteen hundred and thirty-five, but no license issued as a result of such application shall take or be expressed to take effect before the commencement of this Act.

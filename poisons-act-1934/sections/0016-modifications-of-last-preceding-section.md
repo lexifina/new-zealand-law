@@ -1,0 +1,15 @@
+# Section 16: Modifications of last preceding section.
+
+- **((1))** A package of any medicine containing poison which, is dispensed or supplied by any medical practitioner or by any chemist for internal use by human beings need not comply with the requirements of paragraphs (*a*), (*d*), (*e*), and (*f*) of the last preceding section if it bears the name of the person for whom it is so dispensed or supplied.
+
+- **((2))** A package of any medicine for external application containing poison which is dispensed or supplied by any medical practitioner or chemist for human use need not comply with the requirements of paragraphs (*d*) and (*f*) of the last preceding section if it bears the name of the person for whom it is so dispensed or supplied.
+
+- **((3))** A package of any medicine containing poison dispensed or supplied by any veterinary surgeon or chemist for any animal under treatment need not comply with the requirements of paragraphs (*a*), (*d*), and (*f*) of the last preceding section if such package bears the name of the owner of the animal and also, in conspicuous Gothic type, or in such other way as may be prescribed, the words Not for human use.
+
+- **((4))** A package of compounds or mixtures which weigh or measure not less than twenty ounces and contain in the aggregate a less amount of any poisons or poisonous substances than an amount prescribed by regulations under this Act or otherwise authoritatively recognized as a poisonous dose if taken by an adult, need not comply with any of the requirements of the last preceding section.
+
+- **((5))** A package containing any substance or substances included in the Third Schedule hereto, or any mixture of the same and not containing any other poison, need not comply with the requirements of paragraph (*e*) of the last preceding section if such package complies with the requirements of that Schedule as to labelling and description and contains more than four imperial pints by measure, or more than five pounds avoirdupois by weight, as the case may be, of such substance or substances, or mixture, and is sold to a purchaser to be used by him solely for horticultural or farming purposes.
+
+- **((6))** A package containing any poisonous substance or substances included in the Fourth Schedule hereto, or any mixture of the same, and not containing any poison included in the First, Second, or Third Schedule hereto, need not comply with the requirements of paragraphs (*c*), (*e*), and (*f*) of the last preceding section if such package contains more than four imperial pints by measure, or more than five pounds avoirdupois by weight, as the case may be, of such poisonous substance or substances, or mixture, and is sold to a purchaser to be used by him solely for industrial, manufacturing, or laboratory purposes.
+
+- **((7))** Nothing in paragraph (*f*) of the last preceding section shall operate to prohibit any chemist from selling in packages prepared by or for himself any poisons or poisonous substances or any mixture thereof.
