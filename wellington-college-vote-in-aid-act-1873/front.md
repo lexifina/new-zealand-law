@@ -1,0 +1,8 @@
+# Wellington College Vote in Aid Act 1873: long title
+
+An Act to authorize the Appropriation for certain Purposes of the Annual Sum of One Thousand Pounds for Four Years out of the Provincial Revenue of the Province of Wellington.
+
+Preamble.WHEREAS at a sitting of the Provincial Council of the Province of Wellington, on the fourteenth day of May, one thousand eight hundred and seventy-three, the following Resolutions were duly passed, that is to say:—In Committee, fourteenth May, one thousand eight hundred and seventy-three, on the motion of Mr.
+Brandon:Resolved, That an address be presented to His Honor the Superintendent requesting that he will recommend to this Council an appropriation to be made out of Provincial Revenue of the sum of one thousand pounds (£1,000) per annum for four successive years, including the current year, for the salary of Head Master of the Wellington College, and for the establishment of one or more Professional Lectureships on Natural Science and Chemistry in connection with that Institution.“That with a view to the removal of any doubt which exists as to the power of a Provincial Legislature making an appropriation beyond the period of one year, His Honor be further requested to cause to be proposed to the General Assembly a Bill authorizing and requiring him to pay such Provincial appropriation to the Governors of the Wellington College for the respective purposes above named.“Resolutions agreed to fifteenth May, one thousand eight hundred and seventy-three.”And whereas it is expedient to give effect to such Resolutions:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
