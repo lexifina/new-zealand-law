@@ -1,0 +1,3 @@
+# Section 20: Registrars to give effect to provisions of this Act
+
+Notwithstanding anything in any other enactment, the District Land Registrar and the Registrar of the Maori Land Court shall, without fee, make all such entries in any register or other record kept by him, and do all such other things, as may be necessary to give full effect to the provisions of this Act, and shall, on request, issue to the Crown or the Housing Corporation of New Zealand or the Board (as the case may require) a certificate of title or other instrument of title in respect of any land vested in the Crown or the said Corporation or the Board by this Act.
