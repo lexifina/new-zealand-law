@@ -1,0 +1,3 @@
+# Section 81: Or keeping fraudulent accounts. Ib. s. 82.
+
+Whosoever being a director public officer or manager of any body corporate or public company shall as such receive or possess himself of any of the property of such body corporate or public company otherwise than in payment of a just debt or demand and shall with intent to defraud omit to make or to cause or direct to be made a full and true entry thereof in the books and accounts of such body corporate or public company shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to any of the punishments which the Court may award as hereinbefore last mentioned.

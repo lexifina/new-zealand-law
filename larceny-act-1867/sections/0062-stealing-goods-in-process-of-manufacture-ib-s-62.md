@@ -1,0 +1,3 @@
+# Section 62: Stealing goods in process of manufacture. Ib. s. 62.
+
+Whosoever shall steal to the value of ten shillings any woollen linen hempen or cotton yarn or any goods or article of silk woollen linen cotton alpaca or mohair or of any one or more of those materials mixed with each other or mixed with any other material whilst laid placed or exposed during any stage process or progress of manufacture in any building field or other place shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

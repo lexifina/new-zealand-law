@@ -1,0 +1,3 @@
+# Section 92: Separate receivers may be included in the same indictment in the absence of the principal. 24 and 25 Vict. c. 96 s. 93.
+
+Whenever any property whatsover shall have been stolen taken extorted obtained embezzled or otherwise disposed of in such a manner as to amount to a felony either at common law or by virtue of this Act any number of receivers at different times of such property or of any part or parts thereof may be charged with substantive felonies in the same indictment and may be tried together notwithstanding that the principal felon shall not be included in the same indictment or shall not be in custody or amenable to justice.

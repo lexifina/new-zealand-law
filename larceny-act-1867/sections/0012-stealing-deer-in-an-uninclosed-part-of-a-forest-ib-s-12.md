@@ -1,0 +1,5 @@
+# Section 12: Stealing deer in an uninclosed part of a forest. Ib. s. 12.
+
+### Second offence.
+
+Whosoever shall unlawfully and wilfully course hunt snare or carry away or kill or wound or attempt to kill or wound any deer being the private property of any person kept or being in or upon any uninclosed land shall for every such offence on conviction thereof before a Justice of the Peace forfeit and pay such sum not exceeding fifty pounds as to the Justice shall seem meet and whosoever having been previously convicted of any offence relating to deer for which a pecuniary penalty shall have been imposed by this or by any former Act shall afterwards commit any of the offences hereinbefore in this section enumerated whether such second offence be of the same description as the first or not shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and if a male under the age of sixteen years with or without whipping.

@@ -1,0 +1,3 @@
+# Section 76: Persons under powers of attorney fraudulently selling property. Ib. s. 77.
+
+Whosoever being intrusted either solely or jointly with any other person with any power of attorney for the sale or transfer of any property shall fraudulently sell or transfer or otherwise convert the same or any part thereof to his own use or benefit or the use or benefit of any person other than the person by whom he was so intrusted shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to any of the punishments which the Court may award as hereinbefore last mentioned.

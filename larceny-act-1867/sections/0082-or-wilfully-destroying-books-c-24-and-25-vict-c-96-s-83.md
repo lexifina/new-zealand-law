@@ -1,0 +1,3 @@
+# Section 82: Or wilfully destroying books &c. 24 and 25 Vict. c. 96 s. 83.
+
+Whosoever being a director manager public officer or member of any body corporate or public company shall with intent to defraud destroy alter mutilate or falsify any book paper writing or valuable security belonging to the body corporate or public company or make or concur in the making of any false entry or omit or concur in omitting any material particular in any book of account or other document shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to any of the punishments which the Court may award as hereinbefore last mentioned.

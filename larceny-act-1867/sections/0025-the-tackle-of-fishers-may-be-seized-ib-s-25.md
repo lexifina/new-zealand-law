@@ -1,0 +1,3 @@
+# Section 25: The tackle of fishers may be seized. Ib. s. 25.
+
+If any person shall at any time be found fishing against the provisions of this Act the owner of the ground water or fishery where such offender shall be so found his servant or any person authorized by him may demand from such offender any rod line hook net or other implement for taking or destroying fish which shall then be in his possession and in case such offender shall not immediately deliver up the same every such offender shall on conviction thereof before a Justice of the Peace forfeit and pay such sum not exceeding twenty pounds as to the Justice shall seem meet.

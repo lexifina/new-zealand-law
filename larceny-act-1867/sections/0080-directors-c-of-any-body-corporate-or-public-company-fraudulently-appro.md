@@ -1,0 +1,3 @@
+# Section 80: Directors &c. of any body corporate or public company fraudulently appropriating property. Ib. s. 81.
+
+Whosoever being a director member or public officer of any body corporate or public company shall fraudulently take or apply for his own use or benefit or for any use or purposes other than the use or purposes of such body corporate or public company any of the property of such body corporate or public company shall be guilty of a misdemeanour and being convicted thereof shall be liable at the discretion of the Court to any of the punishments which the Court may award as hereinbefore last mentioned.

@@ -1,0 +1,3 @@
+# Section 38: Ore of metal coal &c. Ib. s. 38.
+
+Whosoever shall steal or sever with intent to steal any gold or the ore of any metal or any lapis calaminaris manganese or mundick or any wad black cawke or black lead or any coal or cannel coal from any mine bed or vein thereof respectively or from any claim or from any land comprised in any lease for mining purposes granted or to be granted by or on behalf of the Crown or the Governor or the Governor in Council shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

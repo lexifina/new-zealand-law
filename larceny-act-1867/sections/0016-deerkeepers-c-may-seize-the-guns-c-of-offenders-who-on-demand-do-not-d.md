@@ -1,0 +1,3 @@
+# Section 16: Deerkeepers &c. may seize the guns &c. of offenders who on demand do not deliver up the same. Ib. s. 16.
+
+If any person shall enter into or upon any inclosed land where deer shall be usually kept with intent unlawfully to hunt course wound kill snare or carry away any deer every person intrusted with the care of such deer and any of his assistants whether in his presence or not may demand from every such offender any gun fire- arms snare or engine in his possession and any dog there brought for hunting coursing or killing deer and in case such offender shall not immediately deliver up the same he shall on conviction thereof before a Justice of the Peace forfeit and pay such sum not exceeding twenty pounds as to the Justice shall seem meet.

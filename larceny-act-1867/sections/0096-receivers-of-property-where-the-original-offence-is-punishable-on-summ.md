@@ -1,0 +1,3 @@
+# Section 96: Receivers of property where the original offence is punishable on summary conviction. 24 and 25 Vict. c. 96 s. 97.
+
+Where the stealing or taking of any property whatsoever is by, this Act punishable on summary conviction either for every offence or for the first and second offence only or for the first offence only any person who shall receive any such property knowing the same to be unlawfully come by shall on conviction thereof before a Justice of the Peace be liable for every first second or subsequent offence of receiving to the same forfeiture and punishment to which a person guilty of a first second or subsequent offence of stealing or taking such property is by this Act made liable.

@@ -1,0 +1,3 @@
+# Section 57: House-breaking &c. with intent to commit any felony. Ib. s. 57.
+
+Whosoever shall break and enter any dwelling-house church chapel meeting-house or other place of divine worship or any building within the curtilage schoolhouse shop warehouse or counting-house with intent to commit any felony therein shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding seven years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

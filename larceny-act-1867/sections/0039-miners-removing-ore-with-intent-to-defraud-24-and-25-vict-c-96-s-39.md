@@ -1,0 +1,3 @@
+# Section 39: Miners removing ore with intent to defraud. 24 and 25 Vict. c. 96 s. 39.
+
+Whosoever being employed in or about any mine or claim or any land comprised in any such lease as aforesaid shall take remove or conceal any gold or the ore of any metal or any lapis calaminaris manganese mundick or other mineral found or being in such mine claim or land with intent to defraud any proprietor of or any adventurer in such mine claim or land or any workman or miner employed therein shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

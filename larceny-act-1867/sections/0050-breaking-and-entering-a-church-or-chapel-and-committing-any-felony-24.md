@@ -1,0 +1,3 @@
+# Section 50: Breaking and entering a church or chapel and committing any felony. 24 and 25 Vict. c. 96 s. 50.
+
+Whosoever shall break and enter any church chapel meeting house or other place of divine worship and commit any felony therein or being in any church chapel meeting-house or other place of divine worship shall commit any felony therein and break out of the same shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,5 @@
+# Section 36: Stealing &c. any fruit or vegetable production in a garden &c. punishable on summary conviction for first offence. Ib. s. 36.
+
+### Second offence felony.
+
+Whosoever shall steal or shall destroy or damage with intent to steal any plant root fruit or vegetable production growing in any garden orchard pleasure ground nursery ground hothouse greenhouse or conservatory shall on conviction thereof before a Justice of the Peace at the discretion of the Justice either be committed to any public gaol there to be imprisoned only or to be imprisoned and kept to hard labour for any term not exceeding six months or else shall forfeit and pay over and above the value of the article or articles so stolen or the amount of the injury done such sum of money not exceeding twenty pounds as to the Justice shall seem meet and whosoever having been convicted of any such offence either against this or any former Act shall afterwards commit any of the offences in this section before mentioned shall be guilty of felony and being convicted thereof shall be liable to be punished in the same manner as in the case of simple larceny.
