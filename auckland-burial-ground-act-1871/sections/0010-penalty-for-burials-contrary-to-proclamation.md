@@ -1,0 +1,3 @@
+# Section 10: Penalty for burials contrary to Proclamation.
+
+After the day so fixed it shall not be lawful to bury the dead in any burial-ground in which interment has by any such Proclamation been ordered to be discontinued except as therein mentioned and any person who shall after such time as aforesaid bury any body or in anywise aid or assist in the burial of any body in any burial-ground in which burials are ordered to be discontinued by such Proclamation as aforesaid except as in such Proclamation excepted shall forfeit and pay for any such offence any sum not exceeding one hundred pounds to be recovered in a summary way.
