@@ -1,0 +1,3 @@
+# Section 26: Forging debentures. 24 and 25 Vict. c. 98 s. 26.
+
+Whosoever shall forge or fraudulently alter or shall offer utter dispose of or put off knowing the same to be forged or fraudulently altered any debenture issued under any lawful authority whatsoever either within Her Majesty’s dominions or elsewhere shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 6: Forging an East India bond. Ib. s. 7.
+
+Whosoever shall forge or alter or shall offer utter dispose of or put off knowing the same to be forged or altered any bond commonly called an East India bond or any bond debenture or security issued or made under the authority of any Act of the Imperial Parliament passed or to be passed relating to the East Indies or any endorsement on or assignment of any such bond debenture or security with intent to defraud shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

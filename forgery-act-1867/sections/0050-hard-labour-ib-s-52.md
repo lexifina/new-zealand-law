@@ -1,0 +1,3 @@
+# Section 50: Hard labour. Ib. s. 52.
+
+Whenever imprisonment with or without hard labour may be awarded for any offence under this Act the Court may sentence the offender to be imprisoned or to be imprisoned and kept to hard labour in any public gaol.

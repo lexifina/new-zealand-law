@@ -1,0 +1,3 @@
+# Section 22: Forging bills of exchange or promissory notes. Ib. s. 22.
+
+Whosoever shall forge or alter or shall offer utter dispose of or put off knowing the same to be forged or altered any bill of exchange or any acceptance endorsement or assignment of any bill of exchange or any promissory note for the payment of money or any endorsement or assignment of any such promissory note with intent in any of the cases aforesaid to defraud shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 43: Intent to defraud particular persons need not be alleged or proved. Ib. s. 44.
+
+It shall be sufficient in any indictment for forging altering uttering offering disposing of or putting off any instrument whatsoever where it shall be necessary to allege an intent to defraud to allege that the party accused did the act with intent to defraud without alleging an intent to defraud any particular person and on the trial of any such offence it shall not be necessary to prove an intent to defraud any particular person but it shall be sufficient to prove that the party accused did the act charged with an intent to defraud.
