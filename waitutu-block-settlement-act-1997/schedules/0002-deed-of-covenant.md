@@ -1,10 +1,10 @@
 # Schedule 2: Deed of Covenant
 
-*Made under Section 3 Preamble, recital H*
+*Made under Preamble recital H, s 3*
 
 *THIS DEED OF COVENANT* is made this 29th day of March 1996 *BETWEEN THE PROPRIETORS OF WAITUTU INCORPORATED* hereinafter called the Incorporation of the one part *AND HER MAJESTY THE QUEEN* acting by and through her *MINISTER OF CONSERVATION* (hereinafter called the Crown) of the other party.
 
-## : *WHEREAS*:
+*WHEREAS:*
 
 - **(A.)** The Incorporation is a Maori Incorporation duly constituted under Part IV of the Maori Affairs Amendment Act 1967 and continued by the Te Ture Whenua Maori Act 1993.
 
@@ -14,7 +14,7 @@
 
 - **(D.)** The parties acknowledge that the Waitutu Block has significant cultural and historic value and is taonga to the owners.
 
-## : *NOW IT IS HEREBY AGREED BETWEEN THE PARTIES*
+*NOW IT IS HEREBY AGREED BETWEEN THE PARTIES*
 
 - **(1.)** In this Deed of Covenant the term owners means the beneficial owners of the Incorporation.
 
@@ -30,7 +30,7 @@
 
   - **(ii))** The Incorporation may remove such vegetation as may be necessary for the purpose of building the hut and providing for its surround.
 
-  - **(iii))** If the Incorporation at any time desires to build any additional huts for its owners’ use the Incorporation shall obtain the consent of the Crown who shall not unreasonably withhold such consent provided that the erection of any hut is not inconsistent with any relevant Conservation Management Strategy or Conservation Management Plan or Management Plan for the Waitutu Block.
+  - **(iii))** If the Incorporation at any time desires to build any additional huts for its owners' use the Incorporation shall obtain the consent of the Crown who shall not unreasonably withhold such consent provided that the erection of any hut is not inconsistent with any relevant Conservation Management Strategy or Conservation Management Plan or Management Plan for the Waitutu Block.
 
   - **(iv))** The Incorporation may construct a helicopter landing site on open land on the true right bank close to the mouth of the Wairaurahiri River as shown on the said plan.
 
@@ -91,8 +91,8 @@
   - **(vi))** The erection of any fence, building, structure or other improvements on the Waitutu Block for the purposes of either the Crown or the Incorporation or for other private or public purposes
 
 - **(13.)** Except as otherwise provided in this Deed of Covenant members of the public may have access to and entry onto the Waitutu Block for purposes consistent with the National Parks Act 1980.
-  The Crown may specify conditions of entry and may decline entry in order to achieve principles and purposes of the National Parks Act 1980.
-  Nothing herein contained shall interfere with any right of the Incorporation’s owners as set out in clause 3 hereof.
+  The Crown may specify conditions of entry and may decline entry in order to achieve the principles and purposes of the National Parks Act 1980.
+  Nothing herein contained shall interfere with any right of the Incorporation's owners as set out in clause 3 hereof.
 
 - **(14.)** The Incorporation grants the Crown and any officer or duly authorised agent of the Crown in perpetuity access without notice to the Waitutu Block for purposes of managing and administering the Waitutu Block or for carrying out protection or maintenance work in or on the Waitutu Block consistent with the principles of the National Parks Act 1980.
 
@@ -106,7 +106,7 @@
 
 - **(19.)** The Incorporation shall not sell, lease or otherwise part with possession of the Waitutu Block without first informing the Crown of such intention and inviting the Crown to make an offer to purchase the Waitutu Block.
 
-- **(20.)** On being informed of the Incorporation’s desire to sell, lease or otherwise dispose of the Waitutu Block the Crown may make an offer for the Waitutu Block.
+- **(20.)** On being informed of the Incorporation's desire to sell, lease or otherwise dispose of the Waitutu Block the Crown may make an offer for the Waitutu Block.
 
 - **(21.)** If either the Crown does not within a reasonable time make an offer pursuant to clause 20 for the Waitutu Block or if any offer by the Crown is not accepted by the Incorporation, the Incorporation shall ensure that the agreement of the purchaser, lessee or assignee to comply with the terms of this covenant is obtained including an agreement by the purchaser or assignee to ensure on any subsequent sale or assignment (whether by sale, lease or otherwise) that any subsequent purchaser, lessee or assignee shall also comply with the terms of this Deed of Covenant.
 
@@ -115,18 +115,15 @@
 - **(23.)** The Crown shall at its cost carry out any survey work necessary for this Deed of Covenant to be registered against the Certificates of Title for the Waitutu Block.
 
 - **(24.)** This Deed of Covenant shall be signed by both parties and the Incorporation shall undertake all reasonable endeavours to make available to the Minister the Certificates of Title to the Waitutu Block.
-  If the Incorporation cannot produce any Certificate of Title it shall at its expense obtain a duplicate of such Certificate of Tide.
+  If the Incorporation cannot produce any Certificate of Title it shall at its expense obtain a duplicate of such Certificate of Title.
   The Crown shall then at its expense register this Deed of Covenant on the Certificates of Title to the Waitutu Block.
 
 - **(25.)** The parties acknowledge that legislation is necessary to enable the provisions of this Deed of Covenant to be registered and to enable the Waitutu Block to become subject to the National Parks Act 1980.
 
 - **(26.)** The Crown in consultation with the Incorporation shall promote legislation to give effect to the terms of this Deed of Covenant.
 
-- **(27.)**
-
-  - **(i))** Notwithstanding any other provision of this Deed of Covenant the Crown or the Minister may institute proceedings against the Incorporation to enforce compliance with this Deed of Covenant by the Incorporation.
-
-  - **(ii))** Notwithstanding any other provision of this Deed of Covenant the Incorporation may institute proceedings against the Crown or the Minister to enforce compliance by the Crown with this Deed of Covenant.
+| 27. | i)Notwithstanding any other provision of this Deed of Covenant the Crown or the Minister may institute proceedings against the Incorporation to enforce compliance with this Deed of Covenant by the Incorporation.ii)Notwithstanding any other provision of this Deed of Covenant the Incorporation may institute proceedings against the Crown or the Minister to enforce compliance by the Crown with this Deed of Covenant. |
+| --- | --- |
 
 - **(28.)** The Crown shall at all times indemnify and save harmless the Incorporation from and against:
 
@@ -134,7 +131,7 @@
 
   - **(ii))** Any and all loss damage cost or expense suffered or incurred by the Incorporation which are based upon, or arise out of or are connected with any act, commission, neglect, breach or default on the part of the Crown and any visitors or licensees of the Crown.
 
-- **(29.)** The Crown shall, during the term of this Deed of Covenant, duly and punctually pay all general, water, special and other rates and all taxes (including land tax if any) and assessments levied upon or payable in respect of the Waitutu Block irrespective of the ownership thereof but excluding income tax or any tax or rents or licence fees or other tax assessed in respect of Waitutu Block.
+  - **(29.)** The Crown shall, during the term of this Deed of Covenant, duly and punctually pay all general, water, special and other rates and all taxes (including land tax if any) and assessments levied upon or payable in respect of the Waitutu Block irrespective of the ownership thereof but excluding income tax or any tax or rents or licence fees or other tax assessed in respect of Waitutu Block.
 
 - **(30.)** The reference to any Act in this Deed of Covenant extends and includes any amendment to or re-enactment of that Act.
 
@@ -149,36 +146,19 @@
 
 *IN WITNESS* whereof the parties have hereto set their hands on the day and year aforementioned.
 
-*SIGNED* on behalf of *HER MAJESTY THE QUEEN* by *DENIS WILLIAM ANSON MARSHALL Minister of Conservation in the presence of*
+| *SIGNED* on behalf of Her Majesty the Queen by Denis William Anson Marshall Minister of Conservation in the presence of | ))))) |  | Denis Marshall |  |
+| --- | --- | --- | --- | --- |
+| Witness | T K Mansfield |  |  |  |
+| Address | Wellington |  |  |  |
+| Occupation | Office Solicitor |  |  |  |
+| Signed by the proprietors of Waitutu Incorporated by |  |  |  |  |
+| J E E SoutherwoodChairman |  |  |  | [Seal] |
+| L Gale |  |  |  |  |
 
-Denis Marshall
-
-Witness
-
-T. K. Mansfield
-
-Address
-
-Wellington
-
-Occupation
-
-Office Solicitor
-
-SIGNED BY THE PROPRIETORS OF WAITUTU INCORPORATED BY
-
-J E E Southerwood
-
-Chairman
-
-L Gale
-
-[L.S.]
-
-### FIRST SCHEDULE: WAITUTU BLOCK
+### First Schedule—Waitutu Block
 
 [*The First Schedule to the Deed of Covenant has been omitted.
-That Schedule contains a description of the land comprising the Waitutu Block.
-A description of that land is set out in Schedule 1 of this Act*]
+That schedule contains a description of the land comprising the Waitutu Block.
+A description of that land is set out in Schedule 1 of this Act.*]
 
-### SECOND SCHEDULE
+### Second Schedule

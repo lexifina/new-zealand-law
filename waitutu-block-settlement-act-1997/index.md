@@ -17,7 +17,7 @@
 - [Section 11: Registration of deed of covenant](sections/0011-registration-of-deed-of-covenant.md)
 - [Section 12: References to Incorporation in documents and registers under Land Transfer Act 1952](sections/0012-references-to-incorporation-in-documents-and-registers-under-land-tran.md)
 - [Section 13: No further inquiries into claim by Incorporation to Waitangi Tribunal](sections/0013-no-further-inquiries-into-claim-by-incorporation-to-waitangi-tribunal.md)
-- [Section 14: Waitutu Block deemed not to be rateable property for purposes of Rating Powers Act 1988](sections/0014-waitutu-block-deemed-not-to-be-rateable-property-for-purposes-of-ratin.md)
+- [Section 14: Waitutu Block not rateable](sections/0014-waitutu-block-not-rateable.md)
 - [Section 15: Validity of deed of settlement and deed of covenant](sections/0015-validity-of-deed-of-settlement-and-deed-of-covenant.md)
 - [Section 16: Deed of settlement varied](sections/0016-deed-of-settlement-varied.md)
 - [Section 17: Validity of certain actions of the Crown and Incorporation prior to commencement of this Act](sections/0017-validity-of-certain-actions-of-the-crown-and-incorporation-prior-to-co.md)
@@ -25,5 +25,5 @@
 
 ### Schedules
 
-- [Schedule 1: WAITUTU BLOCK LAND](schedules/0001-waitutu-block-land.md)
+- [Schedule 1: Waitutu Block land](schedules/0001-waitutu-block-land.md)
 - [Schedule 2: Deed of Covenant](schedules/0002-deed-of-covenant.md)
