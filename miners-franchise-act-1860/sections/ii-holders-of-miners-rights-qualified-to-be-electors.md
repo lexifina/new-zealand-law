@@ -1,0 +1,3 @@
+# Section II: Holders of Miners’ Rights qualified to be Electors.
+
+Every man at the age of 21 years or upwards being the holder of a Miners’ Right and who shall have held a Miner’s Right not less than three months before the time of registration, in any Gold Field constituted or to be constituted under, the Gold Fields Act, 1858–1860, or any other Act for the time being in force for the management of Gold Fields, shall, if duly registered, be entitled to vote at the election of Members of the House of Representatives, of the Superintendent of the Province, and of the Members of the Provincial Council for the Electoral District or Division and the Province respectively in which such Gold Field is situate.
