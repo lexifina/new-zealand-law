@@ -1,0 +1,3 @@
+# Section IX: Catching or dredging for oysters in natural beds without a license.
+
+If any person shall by any means whatsoever take or catch any oysters in or from any natural oyster bed lying below the level of the lowest water of spring tides or shall dredge for oysters or use any oyster dredge or any net instrument or engine whatsoever in or upon any such natural oyster bed for the purpose of taking or catching oysters although no oysters shall be actually taken or shall with any net instrument or engine drag upon the ground or soil of any such natural oyster bed without having a license under this Act every such person shall forfeit and pay a penalty not exceeding five pounds.
