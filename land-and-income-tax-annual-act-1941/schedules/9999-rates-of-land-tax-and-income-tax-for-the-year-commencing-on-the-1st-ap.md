@@ -1,0 +1,15 @@
+# Schedule : Rates of Land-tax and Income-tax for the Year Commencing on the 1st April, 1941
+
+### Part I.—Land-tax
+
+- **(1.)** Where the unimproved value on which land-tax is payable does not exceed £5,000, the rate of land-tax shall be 1d. for every £1 thereof.
+
+- **(2.)** Where the unimproved value on which land-tax is payable exceeds £5,000, the rate of land-tax shall be 1d. for every £1 thereof, increased by d. for every £1 in excess of £5,000, but so as not to exceed in any case the rate of 6d. in the £1.
+
+### Part II.—Income-tax
+
+- **(1.)** Subject to the provisions of this Part of this Schedule and to the limitation imposed by subsection (4) of section 2 of the Land and Income Tax Amendment Act, 1940, the rates of income-tax shall be the basic rates specified in the Schedule to that Act.
+
+- **(2.)** Subject to the limitation imposed as aforesaid the basic rates specified in clauses 2 and 3 of the said Schedule shall be deemed to be increased by 15 per cent.
+
+- **(3.)** Subject to the limitation imposed as aforesaid the basic rates prescribed by clause 4 of the said Schedule shall be computed as if the rates specified in Part B of that Schedule were increased by 15 per cent.
