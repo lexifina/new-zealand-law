@@ -1,0 +1,5 @@
+# Section 19: Payments before passing of this Act
+
+- **((1))** The provisions of section 203u and of section 203v of the principal Act (as enacted by section 17 of this Act) shall not apply to any payment of non-resident withholding income made on or after the twenty-sixth day of June, nineteen hundred and sixty-four, and before the passing of this Act; but nothing in this section shall be construed as preventing the Commissioner from recovering the amount of the non-resident withholding tax relating to any such non-resident withholding income from the person chargeable with that non-resident withholding tax.
+
+- **((2))** Notwithstanding anything in subsection (1) of this section, every person who has made deductions of non-resident withholding tax from payments consisting of non-resident withholding income referred to in that subsection shall, not later than the twentieth day of the month next after the month in which this Act is passed or on such later date as the Commissioner, in his discretion, may in any case allow, pay to the Commissioner the amount of the deductions.
