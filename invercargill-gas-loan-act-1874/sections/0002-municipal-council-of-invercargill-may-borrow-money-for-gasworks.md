@@ -1,0 +1,5 @@
+# Section 2: Municipal Council of Invercargill may borrow money for gasworks.
+
+The Municipal Council of the Town of Invercargill may borrow and raise any sum or sums of money, not exceeding in the whole the sum of twelve thousand pounds, and may secure the repayment of the same, with interest not exceeding six pounds per centum per annum, in manner herein provided, and may apply the same in the construction or purchase of gasworks for the supply of the Town of Invercargill with gas.
+
+The moneys hereby authorized to be borrowed and raised may be borrowed and raised in manner provided by Part XVI. of The Municipal Corporations Act, 1867, and such moneys hereby authorized to be borrowed and raised shall be in addition to any moneys which the Council is by the said Act authorized to borrow or raise for any other purpose; and save where it is herein otherwise expressly provided, or there is something in the context repugnant thereto, all the provisions of The Municipal Corporations Act, 1867, and any Act or Acts amending the same relating to rates, shall, so far as the same shall be applicable, extend and apply to this Act.
