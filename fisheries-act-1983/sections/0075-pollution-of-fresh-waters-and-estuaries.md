@@ -1,11 +1,7 @@
 # Section 75: Pollution of fresh waters and estuaries
 
-- **((1))** It shall be unlawful to disturb, injure, poison, kill, or detrimentally affect any fish, fish spawning ground, or food of fish in any river, stream, lake, or any other water, by casting, discharging, or allowing to fall, flow, or percolate into such waters, any sawdust or sawmill refuse, sheep dip, flax mill refuse, oil, milk or milk product, chlorinated hydrocarbon, pesticide, toxic or any other substance (including heavy metal or solid debris), or other material or rubbish which could lie on the bed of such waters.
+*[repealed]*
 
-- **((2))** For the purposes of this section, a person shall be deemed to discharge water into natural water if he places or discharges or causes or permits to be placed or discharged, any waste or natural water containing waste in a position where that waste or any other waste emanating as a result of a natural process from that waste, is liable to fall or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any natural water.
+## History
 
-- **((3))** Every person who commits a breach of subsection (1) or subsection (2) of this section commits an offence, and commits a further offence if he neglects or refuses to remove as much as may be practicable of the material in respect of which the breach arose immediately upon having been ordered to do so by a Fishery Officer.
-
-- **((4))** Where any person is convicted of an offence under this section he shall be liable to a fine not exceeding $10,000, and to a further fine of $500 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the effluent discharged was in terms of the conditions of a current water right granted or otherwise authorised pursuant to the Water and Soil Conservation Act 1967 or any other Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the Regional Water Board in the area of which the right was purported to be granted or otherwise authorised.
-
-- **((5))** This section shall apply in respect of all fresh and estuarine waters in New Zealand, which shall include the mouth of every river or stream; and every river and stream shall be deemed to include every outlet thereof and the seashore between those outlets and the waters of the sea or of any harbour lying within a distance of 500m from any place where at low tide the waters of a river or stream meet the waters of the sea or of any harbour.
+- Section 75: repealed, on 10 April 1990, by section 136 of the Conservation Law Reform Act 1990 (1990 No 31).

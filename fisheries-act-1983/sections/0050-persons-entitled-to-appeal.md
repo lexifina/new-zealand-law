@@ -1,13 +1,7 @@
 # Section 50: Persons entitled to appeal
 
-The following persons and no others may exercise the aforesaid right of appeal:
+*[repealed]*
 
-- **((a))** The person in respect of whose application the decision of the Authority was given:
+## History
 
-- **((b))** The holder of a licence in respect of which the decision of the Authority was given:
-
-- **((c))** The Director-General:
-
-- **((d))** Any other licensee or applicant affected by the decision:
-
-- **((e))** Any incorporated body which has as its principal object the protection of the interests of licensees.
+- Section 50: repealed, on 11 July 2002, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).

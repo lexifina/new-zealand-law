@@ -1,9 +1,7 @@
 # Section 4: Purposes of fishery management plans
 
-The purpose of any fishery management plan under this Part of this Act is to conserve, enhance, protect, allocate, and manage the fishery resources within New Zealand fisheries waters having regard to the need for—
+*[repealed]*
 
-- **((a))** Planning, managing, controlling, and implementing such measures as may be necessary to achieve those purposes:
+## History
 
-- **((b))** Promoting and developing commercial and recreational fishing:
-
-- **((c))** Providing for optimum yields from any fishery and maintaining the quality of the yield without detrimentally affecting the fishery habitat and environment.
+- Section 4: repealed, on 1 October 1995, by section 9(1) of the Fisheries Amendment Act 1995 (1995 No 51).

@@ -1,6 +1,7 @@
 # Section 82: Fish unfit for human consumption to be condemned and vessel prohibited
 
-- **((1))** If a Fishery Officer is of the opinion on reasonable grounds that any fishing vessel, or any equipment on that vessel, used for the taking, storing, or processing of fish, is by reason of its insanitary, defective, or other condition unsuitable for the taking, storing, or processing of fish for human consumption he may, by writing addressed to the master of the vessel, prohibit the use of the vessel or equipment for the aforesaid purposes either absolutely, or until the insanitary, defective, or other condition has been remedied to his satisfaction.
-  Any prohibition under this subsection may be expressed to take effect as from a date to be stated by the Fishery Officer.
+*[repealed]*
 
-- **((2))** A Fishery Officer shall, by writing addressed to the master of the vessel, condemn any fish intended for human consumption found on that vessel where he is satisfied that the fish, by reason of any defect in the taking, handling, or processing, or any insanitary condition of the vessel or equipment, is unfit for human consumption, and the fish so condemned shall be disposed of in such manner as the Fishery Officer may direct.
+## History
+
+- Section 82: repealed, on 1 October 2001, by section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).

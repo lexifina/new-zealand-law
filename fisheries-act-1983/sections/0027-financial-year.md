@@ -1,3 +1,7 @@
 # Section 27: Financial year
 
-The financial year of the Authority shall end with the 31st day of March or with such other date as the Authority, with the approval of the Minister, may determine.
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 1 October 2001, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).

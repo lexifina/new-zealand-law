@@ -1,3 +1,7 @@
 # Section 5: Declaration of fishery management area
 
-The Minister, for the purposes specified in section 4 of this Act, may from time to time by notice in the *Gazette*, declare any area of New Zealand fisheries waters to be a fishery management area for the management of such species of aquatic life as are specified in the notice.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 1 October 1995, by section 9(1) of the Fisheries Amendment Act 1995 (1995 No 51).

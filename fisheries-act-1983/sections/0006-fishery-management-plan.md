@@ -1,3 +1,7 @@
 # Section 6: Fishery management plan
 
-Where any fishery management area has been declared, the Director-General shall, as soon as practicable after the declaration, consult and have regard to the views and responsibilities of appropriate public authorities, acclimatisation societies, the Fishing Industry Board, and such organisations and persons representing commercial, recreational, Maori, traditional, and other interests in fisheries as he considers appropriate, and prepare a proposed plan for the whole or any part of that fishery management area for the purposes specified in section 4 of this Act, and the need for the co-ordination of interrelated fisheries.
+*[repealed]*
+
+## History
+
+- Section 6: repealed, on 1 October 1995, by section 9(1) of the Fisheries Amendment Act 1995 (1995 No 51).

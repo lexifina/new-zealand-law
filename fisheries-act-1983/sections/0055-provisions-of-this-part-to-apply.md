@@ -1,3 +1,7 @@
 # Section 55: Provisions of this Part to apply
 
-The provisions of this Part of this Act shall continue to apply, notwithstanding anything in Part I of this Act or any operative plan made pursuant to that Part.
+*[repealed]*
+
+## History
+
+- Section 55: repealed, on 1 October 2001, by section 314(1)(q) of the Fisheries Act 1996 (1996 No 88).

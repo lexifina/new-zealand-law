@@ -1,5 +1,7 @@
 # Section 73: Fishing rights not to be sold or let
 
-- **((1))** Every person commits an offence against this Act who sells or lets the right to fish in any waters.
+*[repealed]*
 
-- **((2))** Subsection (1) of this section shall not apply to the selling or letting of fishing rights on any licensed fish farm to the general public.
+## History
+
+- Section 73: repealed, on 10 April 1990, by section 136 of the Conservation Law Reform Act 1990 (1990 No 31).

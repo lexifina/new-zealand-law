@@ -1,14 +1,7 @@
-# THIRD SCHEDULE: Enactments Amended
+# Schedule 3: Enactments amended
 
-*Made under Section 108(5)*
+*Made under s 108(5)*
 
-| Enactment Amended | Amendment |
-| --- | --- |
-| 1959, No. 90—The Maori Purposes Act 1959 | By repealing section 14 (as amended by section 9(4) of the Maori Purposes Act 1977), and substituting the following:“14Modification of provisions of Fisheries Act 1983(1)The operation of the Fisheries Act 1983, in its application to the Lake, is hereby modified as follows:“(a)Section 74 of that Act shall not apply:“(b)Section (71)﻿(5)﻿(b) of that Act shall apply as if the Trustees were an acclimatisation society, and the words ‘the district’ in that paragraph were the words ‘the Lake’.” |
-| 1971, No. 29—The Marine Farming Act 1971 | By inserting in section 7 (as amended by section 4 of the Marine Farming Amendment Act 1975 and section 4 of the Marine Farming Amendment Act 1976), after subsection (1), the following subsections:“(1a)The controlling authority shall not grant a lease or licence under section 8 of this Act until the Director-General, in any case where the Minister is the controlling authority, or the controlling authority in any other case, has considered any objections made in accordance with section 6 of this Act, and, if he or it thinks fit, refers the application and objection to the Fisheries Authority established under the Fisheries Act 1983.“(1b)In any case where objections are referred to the Fisheries Authority, the provisions of sections 9 and 10 of the Fisheries Act 1983 shall apply (including the right of further appeal to the Planning Tribunal) as if the application for a lease or licence under this Act were a plan applied for under the Fisheries Act 1983.” |
-| By repealing sections 14a, 14b, 14c, and section 14d (as inserted by section 5 of the Marine Farming Amendment Act 1975), and substituting the following section:“14aSpecial permits“(1)Notwithstanding anything to the contrary in this Act, the Director-General may, on application being made to him in writing, grant to any person named in the application a special permit, subject to such conditions as the Director-General may from time to time impose, for the purpose of carrying out in the area specified in the permit research into the requirements and habits of any specified species of fish or marine vegetation suitable for cultivation or to enable any specified species of fish or marine vegetation to be cultivated.“(2)The Director-General may at any time withdraw any permit given under subsection (1) of this section by notice in writing to the holder of the permit.” |  |
-| By omitting from section 14e(3) (as inserted by section 6 of the Marine Farming Amendment Act 1975) the words including a licensee under a research licence granted pursuant to section 14a of this Act or under a pilot commercial scheme licence granted pursuant to section 14b of this Act. |  |
-| By adding to section 41 the following subsection:“(4)Any person exercising a power of entry or inspection conferred on him by this section shall observe the provisions of subsections (2) and (5) of section 79 of the Fisheries Act 1983 (which relate to entry into private dwelling places and certain other places and to the production of warrants of appointment or other evidence of identity) in the same manner as if that person were a Fishery Officer under that Act.” |  |
-| By inserting in section 49, after the word fish wherever it occurs, the words or seaweed. |  |
-| 1975, No. 51—The Marine Farming Amendment Act 1975 | By repealing section 5. |
-| 1977, No. 103—The Maori Purposes Act 1977 | By omitting from the Schedule so much as relates to section 14 of the Maori Purposes Act 1959. |
+## History
+
+- Schedule 3: repealed, on 1 October 2001, by section 314(1)(zl) of the Fisheries Act 1996 (1996 No 88).

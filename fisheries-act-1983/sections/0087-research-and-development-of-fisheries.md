@@ -1,3 +1,7 @@
 # Section 87: Research and development of fisheries
 
-The Minister may from time to time enter into agreements or arrangements with any person for the purposes of joint research and development work on fishery resources; and any such agreement or arrangement may include the use of facilities owned by that person.
+*[repealed]*
+
+## History
+
+- Section 87: repealed, on 1 October 1996, by section 314(1)(s) of the Fisheries Act 1996 (1996 No 88).

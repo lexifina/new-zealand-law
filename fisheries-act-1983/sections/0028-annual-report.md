@@ -1,5 +1,7 @@
 # Section 28: Annual report
 
-- **((1))** As soon as reasonably practicable after the end of each financial year, the Authority shall deliver a general report of its operations during the year to the Minister.
+*[repealed]*
 
-- **((2))** A copy of the general report shall be laid before Parliament as soon as practicable after its receipt by the Minister.
+## History
+
+- Section 28: repealed, on 1 October 2001, by section 314(1)(e) of the Fisheries Act 1996 (1996 No 88).

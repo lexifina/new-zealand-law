@@ -1,5 +1,0 @@
-# Section 63: Possession of fish, etc., by vessels that are not New Zealand ships
-
-- **((1))** Notwithstanding anything to the contrary in this Act, no offence of being in possession of fish, aquatic life, or seaweed in contravention of this Act shall be deemed to be committed by the master or any crew member of any ship that is not a New Zealand ship (within the meaning of the Shipping and Seamen Act 1952) if the fish, aquatic life, or seaweed were taken beyond the territorial sea or internal waters of New Zealand and either remain on board the vessel, or with the prior consent of the Minister, are landed in New Zealand.
-
-- **((2))** Any fish, aquatic life, or seaweed landed in New Zealand with the prior consent of the Minister may, with the prior consent of the Minister, be sold; and, notwithstanding anything in this Act, no offence of buying or selling or being in possession of any fish, aquatic life, or seaweed shall be deemed to have been committed in respect of any fish, aquatic life, or seaweed sold pursuant to that consent and in compliance with any conditions imposed by the Minister in granting that consent.
