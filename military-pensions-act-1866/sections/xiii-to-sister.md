@@ -1,0 +1,3 @@
+# Section XIII: To sister.
+
+If such officer non-commissioned officer or private shall have left no widow child nor mother but shall have left a sister or sisters being orphans having no parent nor surviving brother and having been dependent for support upon the deceased officer noncommissioned officer or private an allowance equal to the ordinary rate of widow’s pension may be granted to such sister or to such sisters collectively under extraordinary and special circumstances to be judged of by the Governor but the allowance in such case shall cease when the person receiving it shall marry or shall be in any other manner sufficiently provided for.

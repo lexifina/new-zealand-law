@@ -1,0 +1,3 @@
+# Section IV: Governor may appoint Board.
+
+It shall be lawful for the Governor from time to time to constitute and appoint a Board or Boards of Medical Officers and to cancel or vary any appointment at pleasure for the purpose of examining every officer and man who is an applicant for a pension or gratuity under this Act and to report upon his case which report with a certificate of examination must be signed by each member of the Board in every instance before any pension or gratuity is granted such Board or Boards shall in each case consist of not less than three duly qualified medical practitioners.
