@@ -1,0 +1,4 @@
+# Section 3: Half-yearly balance-sheet to be forwarded to shareholders, &c.
+
+The manager or secretary of every such company shall, as early as possible after the thirtieth day of June and the thirty-first day of December in each year, make out a true and faithful statement setting forth the names of all shareholders whose calls are in arrear, with the amounts owing by each, set against their respective names; and shall within thirty days next after the aforesaid days respectively transmit a copy of such statement as aforesaid to each shareholder in the company.
+If any such manager or secretary shall fail to make out and forward such statement as aforesaid, he shall be liable to a penalty not exceeding twenty pounds, to be recovered by any person in a summary manner; and, if any such manager or secretary shall knowingly insert in such statement or list of shareholders in arrears of calls any matter which is false, he shall be guilty of a misdemeanour.
