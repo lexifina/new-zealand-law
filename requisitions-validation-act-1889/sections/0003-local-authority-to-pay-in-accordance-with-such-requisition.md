@@ -1,0 +1,3 @@
+# Section 3: Local authority to pay in accordance with such requisition.
+
+The aforesaid local authority shall, upon receipt of such amended requisition, forthwith pay the amount of the contribution thereby required in manner as provided in section twenty-six of The Hospitals and Charitable Institutions Act, 1885; and, if necessary for the purpose of raising any rate, as in the said section mentioned, the Governor in Council is hereby empowered to fix all times and to authorise all things to be done under The Rating Act, 1876, or The Rating Act, 1882, to enable such rate to be made, levied, and collected as nearly as may be in accordance with the provisions of the herein last-mentioned Acts respectively.
