@@ -1,0 +1,4 @@
+# Section 5: How reserves to be dealt with.
+
+When any grant has been made in pursuance of the last preceding section, the lands comprised in such grant shall be managed and dealt with in such manner as shall from time to time be provided by any Ordinance of the Superintendent and Provincial Council of the Province of Otago, made in the manner required by The Public Reserves Act, 1854, and The Public Reserves Act Amendment Act, 1862.
+And until other provision shall be so made, the said lands shall be dealt with and managed in the same manner in all respects as if the same had been so granted before the day on which the Ordinance of the Superintendent and Provincial Council of the Province of Otago, shortly intituled The Education Reserves Management and Leasing Ordinance, 1869, was passed, and the said lands had been included in the Schedule to the said Ordinance.
