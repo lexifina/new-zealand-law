@@ -1,0 +1,3 @@
+# Section 10: Governor in Council to make regulations.
+
+It shall be lawful for the Governor in Council to make Regulations not inconsistent with the provisions of this Act directing the manner in which and the times at which and the Bank or Banks into which all such moneys shall be paid into the Public Account and for the return of full and sufficient accounts relating to all such moneys and for the guidance of all persons in the public service concerned in the receipt custody and expenditure thereof and all such Regulations shall be published in the *New Zealand Gazette* and shall come into force upon a day to be named therein and a copy of such Regulations shall be laid before both Houses of the General Assembly.

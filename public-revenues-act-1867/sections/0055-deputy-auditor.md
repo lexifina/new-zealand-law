@@ -1,0 +1,3 @@
+# Section 55: Deputy Auditor.
+
+In case of the illness suspension or absence of the Auditor it shall be lawful for the Governor to appoint some person to act as the deputy of such Auditor and every such Deputy shall during the time that he shall act as such Deputy have all the powers and perform all the duties of such Auditor and shall receive such remuneration as the Governor in Council shall determine not exceeding the amount of salary which the Auditor is entitled by law to receive and every such Deputy before acting shall take and subscribe before the Governor an oath similar to that hereinbefore required to be taken by the Auditor.

@@ -1,0 +1,3 @@
+# Section 50: Governor to appoint Auditor.
+
+The Governor shall in the name and on the behalf of Her Majesty appoint some fit and proper person to be the Auditor of the accounts of the receipt and expenditure of the Public Revenues of the Colony hereinafter called the Auditor and from time to time in case of the death resignation or removal of any such Auditor shall in like manner appoint some other fit and proper person in his stead Provided also that the person holding the office of Auditor at the time of the passing of this Act shall be taken and deemed to have been duly appointed to such office under the authority hereof.

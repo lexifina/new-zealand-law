@@ -1,0 +1,3 @@
+# Section 19: Governor to appoint Comptroller.
+
+The Governor shall in the name and on behalf of Her Majesty appoint a fit and proper person to be the Comptroller of the Public Account of the Colony of New Zealand hereinafter called The Comptroller and from time to time in the case of the death resignation or removal of any such Comptroller shall in like manner appoint some other fit and proper person in his stead Provided also that the person holding the office of Comptroller at the time of the passing of this Act shall be taken and deemed to have been duly appointed to the office of Comptroller under the authority of this Act.

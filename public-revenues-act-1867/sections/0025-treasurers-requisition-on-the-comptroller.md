@@ -1,0 +1,3 @@
+# Section 25: Treasurer’s Requisition on the Comptroller.
+
+The Colonial Treasurer shall so often as occasion may require prepare a Requisition in the form set forth in the Schedule B. to this Act setting forth the amount of moneys likely to be required for payment out of each Branch of the Public Account during period not exceeding one month next after the date of such Requisition under the authority of each vote of the House of Representatives for the current year or under the authority of any Act permanently appropriating money to the public service and having signed such Requisition shall transmit it to the Comptroller.

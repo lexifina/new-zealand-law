@@ -1,0 +1,5 @@
+# Section 12: Receiver’s accounts.
+
+### Receiver’s Declaration.
+
+Every Receiver shall at such times and in such form as shall be directed by the Regulations aforesaid transmit to the Colonial Treasurer a Return showing the several amounts which he shall have received and the amounts which he shall have paid into the Bank day by day and shall accompany such Return with one of the duplicate Bank receipts in support of every such payment Provided that where any Receiver shall have been directed to pay his receipts otherwise than by daily payments into the Bank under the ninth clause of this Act such Receiver shall transmit with the said Return such vouchers in support thereof as shall be directed by the Regulations aforesaid and every such Return shall be accompanied by a Declaration which the Receiver shall make and sign before a competent witness to the effect that the moneys so stated by him to have been paid into the Public Account were the whole of the moneys received by him and so legally payable during the period named in such Declaration.

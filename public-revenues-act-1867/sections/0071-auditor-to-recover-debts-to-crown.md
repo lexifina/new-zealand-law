@@ -1,0 +1,3 @@
+# Section 71: Auditor to recover debts to Crown.
+
+If any such last-mentioned debt to Her Majesty shall remain outstanding and unpaid for a period of three months after the Receiver or other person owing the same shall have received the notice from the Auditor mentioned in the last clause it shall be the duty of the Attorney-General upon the instructions of the Auditor which instructions the Auditor is hereby authorized and required immediately to issue to take all such steps as to him may seem most fitting to recover such debt to the use of Her Majesty and all such moneys so recovered shall be paid into the Public Account.

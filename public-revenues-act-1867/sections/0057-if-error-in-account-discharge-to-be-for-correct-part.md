@@ -1,0 +1,3 @@
+# Section 57: If error in account discharge to be for correct part.
+
+If any error shall appear in any such account in the receipt or expenditure or unexpended balance of any public money or if any such money shall appear to have been expended without the authority of law the Auditor shall issue his Certificate of Discharge for such part only of such account as he shall find to be complete and accurate and according to law Provided always that the Auditor shall not withhold his Certificate of Discharge from any Paymaster or other person on account of any payment which shall have been made in obedience to instructions from the Colonial Treasurer notwithstanding that such payment shall not have been sanctioned by an Act of the General Assembly.

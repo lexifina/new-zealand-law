@@ -1,0 +1,3 @@
+# Section 46: Case in which Land Fund may be taken to meet Provincial Charges.
+
+Provided always that if it shall appear upon making up the monthly account required by the forty-fourth clause of this Act that a balance is due from the Provincial Government of any Province to the General Government the Colonial Treasurer shall withhold all further payments out of the Land Fund to the Provincial Account of such Province until the said balance shall have been repaid And all moneys of the Land Fund so withheld from the Provincial Account of any Province shall be transferred to the Consolidated Fund and shall be issued and applied in liquidation of the expenditure charged in such monthly account against such Province.

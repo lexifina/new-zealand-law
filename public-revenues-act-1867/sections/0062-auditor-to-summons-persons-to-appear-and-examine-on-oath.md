@@ -1,0 +1,3 @@
+# Section 62: Auditor to summons persons to appear and examine on oath.
+
+The Auditor is hereby authorized and empowered by precept under his hand in the form set forth in the Schedule H. to this Act to require any such person as he may think fit to appear personally before him at a time and place to be named in such precept and to produce any accounts vouchers books or papers in the possession or control of such person And the Auditor shall have full power and authority to examine such person upon oath touching the receipt and expenditure of any public moneys and touching all other matters necessary for the due execution of the power vested in him by this Act.

@@ -1,0 +1,3 @@
+# Section 70: Auditor to call upon Receiver to pay debts to Her Majesty.
+
+So often as and so soon as the Auditor shall ascertain that any public money is lying in the hands of any Receiver Paymaster Sub-paymaster or other person contrary to the provisions of this Act and for which he shall not have received a Certificate of Discharge as hereinbefore provided it shall be the duty of the Auditor forthwith by a notice in writing to call upon such Receiver or other person aforesaid to pay into the Public Account as a debt due to Her Majesty any such sum so remaining in his hands or for which he shall not have received a Certificate of Discharge.

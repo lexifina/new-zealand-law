@@ -1,0 +1,3 @@
+# Section 66: Trials to be held before the Judges without Jury.
+
+The trial of every such information shall be held at the Supreme Court House or at such other place at the Seat of Government as the Chief Justice shall appoint before all the Judges of the Supreme Court or such of them not being less than four in number as shall be present at the time and place fixed for such trial and all questions of fact as well as of law shall be determined by such Judges at such trial without a jury and all proceedings upon and after such trial shall be as nearly as may be the same as in the case of a trial by jury.

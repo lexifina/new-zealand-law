@@ -1,0 +1,3 @@
+# Section 4: The Consolidated Fund.
+
+All revenue now or hereafter so legally payable under the authority of any Act of the General Assembly on account of taxes duties rates imposts fees except such fees as by any law now or hereafter to be in force are declared to be Territorial Revenue fines penalties forfeitures and the proceeds of all Treasury or Deficiency Bills issued in aid of the current revenues and all interest or other produce of such revenue shall be deemed and taken to be Her Majesty’s Consolidated Revenue of the Colony of New Zealand subject to be appropriated to the public uses thereof and shall be paid into the Public Account to the credit of the Consolidated Fund.

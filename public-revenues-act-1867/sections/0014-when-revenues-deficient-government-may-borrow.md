@@ -1,0 +1,3 @@
+# Section 14: When revenues deficient Government may borrow.
+
+If the current income of the Consolidated Fund shall be at any time insufficient to provide the sums which may have been appropriated to the public service by the General Assembly or which may be required for the public service under the provisions of the twenty-seventh clause of this Act it shall be lawful for the Colonial Treasurer under the authority of an Order in Council to be issued in that behalf from time to time during the recess of Parliament but not otherwise to borrow from any Bank or other person any sums of money provided that the total amount so borrowed shall not at any one time exceed the sum of sixty thousand pounds.

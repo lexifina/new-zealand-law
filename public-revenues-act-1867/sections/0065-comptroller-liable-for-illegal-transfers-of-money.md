@@ -1,0 +1,3 @@
+# Section 65: Comptroller liable for illegal transfers of money.
+
+All public money which shall be so expended having been transferred from the Public Account in virtue of any order of the Comptroller directing such transfer otherwise than in accordance with the provisions of this Act and all moneys raised upon the security of any Debenture Deficiency Bill or Treasury Bill countersigned by the Comptroller except in accordance with any law authorizing and requiring him to countersign the same shall be deemed to be money owing to Her Majesty by the Comptroller and all such sums shall be recoverable in the Supreme Court by information in the manner provided by The Crown Debts Act 1866 subject to the provisions hereinafter mentioned.
