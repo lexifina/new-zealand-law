@@ -1,0 +1,3 @@
+# Section 11: Constable may detain vehicles, etc.
+
+Where a constable arrests any person on a charge of an offence under this Act committed by that person in respect of any animal drawing or being conveyed in any vehicle of which he is for the time being in charge, the constable may take possession of the vehicle or animal or both, and may lodge the same in some place of safe custody until the information in respect of the offence has been heard and determined, or until such time as a Magistrate orders that the vehicle or the animal or both be delivered to the owner thereof or to the person charged.
