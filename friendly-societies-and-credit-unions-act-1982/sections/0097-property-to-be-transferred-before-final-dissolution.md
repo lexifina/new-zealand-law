@@ -1,0 +1,3 @@
+# Section 97: Property to be transferred before final dissolution
+
+Where a registered society or branch amalgamates or transfers its engagements pursuant to section 83 of this Act, converts to a company pursuant to section 84 of this Act, or is to be dissolved in accordance with section 94 or section 95 of this Act, the society shall not be dissolved, and the registration of the society shall not be cancelled, until there has been lodged with the Registrar a certificate signed by the liquidator or by the secretary or some other officer of the society approved by the Registrar that all property vested in the society has been duly conveyed or transferred by the society to the persons entitled.
