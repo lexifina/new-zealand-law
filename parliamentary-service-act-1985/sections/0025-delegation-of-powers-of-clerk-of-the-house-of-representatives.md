@@ -1,0 +1,5 @@
+# Section 25: Delegation of powers of Clerk of the House of Representatives
+
+- **((1))** On the occurrence from any cause of a vacancy in the office of Clerk of the House of Representatives (whether by reason of death, resignation, or otherwise), and in the case of absence from duty of the Clerk of the House of Representatives (from whatever cause arising), and so long as any such vacancy or absence continues, the Deputy Clerk of the House of Representatives or any other person for the time being performing, pursuant to the Standing Orders of the House of Representatives or by direction of the Speaker of the House of Representatives, the duties of the Clerk shall have and may exercise all the functions, duties, and powers of the Clerk of the House of Representatives.
+
+- **((2))** The fact that the Deputy Clerk or any other person exercises any function, duty, or power of the Clerk of the House of Representatives shall, in the absence of proof to the contrary, be conclusive evidence of the authority of the Deputy Clerk or other person to do so.

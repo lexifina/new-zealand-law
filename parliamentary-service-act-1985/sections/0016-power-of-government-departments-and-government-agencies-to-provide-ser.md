@@ -1,0 +1,3 @@
+# Section 16: Power of Government Departments and Government agencies to provide services or supplies for Parliamentary Service Commission and members of House of Representatives
+
+Any Government Department or Government agency may from time to time, at the request of the Parliamentary Service Commission, enter into contracts or arrangements for the execution or provision by the Department or agency for the Parliamentary Service Commission or for members of the House of Representatives of any work or service, or for the supply to the Parliamentary Service Commission or members of the House of Representatives of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed upon.
