@@ -1,0 +1,5 @@
+# Section 16: Dairy-produce acquired for export may be withheld from export.
+
+- **((1))** Any dairy-produce that has become the property of the Crown in accordance with section eighteen of the principal Act may be withheld from export if the Minister determines that it is required for consumption in New Zealand.
+
+- **((2))** Where by Order in Council under section twenty of the principal Act prices are fixed in respect of dairy-produce exported from New Zealand, such prices shall apply with respect to all dairy-produce that becomes the property of the Crown, in accordance with section eighteen of the principal Act, at any time within the period to which such Order in Council relates, and payment shall be made therefor in accordance with section nineteen of that Act notwithstanding that such dairy-produce has not at the time of payment been exported, or notwithstanding that any such dairy-produce may have been withheld from export in accordance with the foregoing provisions of this section.
