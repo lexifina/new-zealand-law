@@ -19,4 +19,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Amended](schedules/9999-enactments-amended.md)
+- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)
