@@ -1,0 +1,3 @@
+# Section 2: Governor may appoint Commissioners to inquire into Native grievances in connection with land on the West Coast, North Island.
+
+The Governor in Council may, by Commission under the Seal of the Colony, appoint three persons to be Commissioners for the purpose of inquiring into all promises and engagements that have been made or are alleged to have been made by or on behalf of the Government of the colony to or with any person or persons in respect of the matters hereinbefore stated, or any of them, in so far as affects any lands or territory situated between the White Cliffs and the River Waitotara, on the West Coast of the North Island.
