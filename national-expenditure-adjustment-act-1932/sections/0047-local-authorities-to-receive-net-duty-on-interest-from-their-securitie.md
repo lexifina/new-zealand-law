@@ -1,5 +1,7 @@
-# Section 47: Local authorities to receive net duty on interest from their securities after deduction of administrative expenses.
+# Section 47: Local authorities to receive net duty on interest from their securities after deduction of administrative expenses
 
-- **((1))** The net amount received by way of stamp duty under this Part of this Act on account of income from securities issued by local authorities (including deposits with such local authorities) after the deduction of an amount equal to five per centum thereof in respect of administrative expenses, shall, on application by the local authority by which such securities were issued and without further appropriation than this section, be paid to such local authority and, if such local authority is a rating authority, shall be applied by it in reduction of rates.
+*[repealed]*
 
-- **((2))** The net amount received by way of stamp duty under this Part of this Act on account of income from securities issued by the State Advances Superintendent or the Rural Intermediate Credit Board, after the deduction of an amount equal to five per centum thereof in respect of administrative expenses, shall, without further appropriation than this section, be paid to the Superintendent or Board, as the case may be, to the credit of the account out of which the interest from such securities is payable.
+## History
+
+- Section 47: repealed, on 1 January 1972, by section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).

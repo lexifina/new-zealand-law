@@ -1,3 +1,7 @@
-# Section 60: Form and verification of statements.
+# Section 60: Form and verification of statements
 
-Every such statement shall be in such form as may from time to time be required by the Minister of Finance, and shall be certified by the auditors of the company or by an auditor nominated for the purpose by the Controller and Auditor-General.
+*[repealed]*
+
+## History
+
+- Section 60: repealed, on 6 December 1951, by section 36(1) of the Finance Act 1951 (1951 No 78).

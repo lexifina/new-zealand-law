@@ -1,15 +1,21 @@
-# Section 57: Interpretation.
+# Section 57: Interpretation
 
-- **((1))** In this Part of this Act, unless the context otherwise requires,—
+- **(1)** In this Part, unless the context otherwise requires,—
 
-  “Contract of deposit” means any contract or agreement, written or verbal, express or implied, relating to the receipt of money by a borrower upon the terms that the same shall be repaid either at a fixed date, or by instalments, or at call, and bearing interest until repayment at an agreed rate, except that no contract or agreement shall be a contract of deposit for the purposes of this Part of this Act if—
+  **contract of deposit** means any contract or agreement, written or verbal, express or implied, relating to the receipt of money by a borrower upon the terms that the same shall be repaid either at a fixed date, or by instalments, or at call, and bearing interest until repayment at an agreed rate, except that no contract or agreement shall be a contract of deposit for the purposes of this Part if—
 
-  - **((a))** Such contract or agreement is expressed in a mortgage or other instrument by way of security; or
+  - **(a)** such contract or agreement is expressed in a mortgage or other instrument by way of security; or
 
-  - **((b))** Such contract or agreement is expressed in debentures issued in a series by an incorporated company; or
+  - **(b)** such contract or agreement is expressed in debentures issued in a series by an incorporated company; or
 
-  - **((c))** If the money was received in the course of a mercantile current account:
+  - **(c)** if the money was received in the course of a mercantile current account
 
-  “Trading-company” means any person, firm, or company engaged in any profession or in any trade or business other than the acceptance of moneys on deposit and the investment of such moneys.
+  **trading company** means any person, firm, or company engaged in any profession or in any trade or business and whose principal business is not the acceptance of moneys on deposit and the investment of such moneys.
 
-- **((2))** The Governor-General may from time to time, by Order in Council, exempt from the operation of this Part of this Act any trading-company of a class specified in such Order in Council.
+- **(2)** The Governor-General may from time to time, by Order in Council, exempt any trading company or class of trading companies from the operation of this Part either generally or in respect of any deposits or class of deposits and either unconditionally or upon or subject to such conditions as may be specified in the Order in Council.
+  Any such Order in Council may in like manner be at any time amended or revoked.
+
+## History
+
+- Section 57(1) *trading company*: amended, on 9 December 1932, by section 13(1) of the National Expenditure Adjustment Amendment Act 1932 (1932 No 18).
+- Section 57(2): replaced, on 7 December 1945, by section 50(2) of the Finance Act (No 2) 1945 (1945 No 45).

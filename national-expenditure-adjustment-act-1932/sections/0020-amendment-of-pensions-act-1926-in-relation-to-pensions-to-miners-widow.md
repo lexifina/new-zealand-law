@@ -1,5 +1,7 @@
-# Section 20: Amendment of Pensions Act, 1926, in relation to pensions to miners’ widows.
+# Section 20: Amendment of Pensions Act 1926 in relation to pensions to miners' widows
 
-- **((1))** The Pensions Act, 1926, is hereby amended in respect of pensions to miners’ widows by omitting from subsection one of section thirty-five the words during widowhood and substituting the words for the period of two years immediately following her husband’s death; and also by omitting from the same subsection the words seventeen shillings and sixpence and substituting the words fifteen shillings and ninepence.
+*[repealed]*
 
-- **((2))** Notwithstanding anything contained in the said section thirty-five, as amended by the last preceding subsection, every pension granted thereunder more than eighteen months before the passing of this Act shall, unless sooner determined, continue to be payable until the expiration of six months from the date of the passing of this Act, but the rate of such pension shall be reduced in accordance with this section.
+## History
+
+- Section 20: repealed (with effect on 1 July 1936), on 4 September 1936, by section 13(2) of the Pensions Amendment Act 1936 (1936 No 26).

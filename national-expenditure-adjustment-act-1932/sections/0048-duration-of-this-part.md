@@ -1,3 +1,7 @@
-# Section 48: Duration of this Part.
+# Section 48: Duration of this Part
 
-This Part of this Act shall apply with respect to interest that becomes due on or at any time after the fourteenth day of May, nineteen hundred and thirty-two, but not later than the thirty-first day of March, nineteen hundred and thirty-five.
+*[repealed]*
+
+## History
+
+- Section 48: repealed, on 1 January 1972, by section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).

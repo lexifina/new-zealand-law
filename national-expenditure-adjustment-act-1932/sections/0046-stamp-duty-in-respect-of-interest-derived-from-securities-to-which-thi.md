@@ -1,24 +1,7 @@
-# Section 46: Stamp duty in respect of interest derived from securities to which this Part applies.
+# Section 46: Stamp duty in respect of interest derived from securities to which this Part applies
 
-- **((1))** Every interest coupon or interest warrant which has been issued in respect of any security to which this Part of this Act applies and which on or after the fourteenth day of May, nineteen hundred and thirty-two, becomes due and is presented for payment in New Zealand, shall be chargeable with stamp duty under the Stamp Duties Act, 1923, at the rate of threepence for every two shillings and sixpence or fractional part thereof included in the amount of such coupon or warrant:
+*[repealed]*
 
-  Provided that where, in accordance with regulations made for the purposes of this Part of this Act, the holder of any interest coupons or interest warrants in respect of the same loan presents the same simultaneously for payment, the stamp duty chargeable in accordance with this section shall be assessed on the total amount of interest comprised in such coupons or warrants.
+## History
 
-- **((2))** If any payment in respect of a security to which this Part of this Act applies consists partly of principal and partly of interest, stamp duty in accordance with this section shall be payable only on so much of such payment as consists of interest.
-  If in any such case the amount or rate of interest is not specified, the payment shall be apportioned between principal and interest in accordance with regulations made under this Part of this Act.
-
-- **((3))** Where interest on any security to which this Part of this Act applies is paid in New Zealand otherwise than on presentation of an interest coupon or interest warrant, stamp duty shall be chargeable at the rate prescribed by subsection one hereof on the amount of such interest.
-  If any interest payable in New Zealand is in fact paid out of New Zealand otherwise than pursuant to an express contractual right to have such interest so paid, stamp duty at the rate prescribed by this section shall be payable on or before collection in New Zealand of the amount so paid out of New Zealand.
-
-- **((4))** Where interest is paid by any local authority on moneys deposited with such local authority, stamp duty shall be chargeable at the rate prescribed by subsection one hereof on the amount of such interest.
-
-- **((5))** All stamp duty payable in accordance with this section shall, unless the Minister of Stamp Duties otherwise agrees, be denoted by an adhesive stamp or adhesive stamps which shall be affixed and cancelled by the holder of the coupon or warrant at or before presentation of the same for payment, or, in cases where interest is paid otherwise than on presentation of a coupon or warrant, shall be affixed to the receipt for such interest.
-  The duty of twopence prescribed for receipts by section one hundred and seventy-seven of the Stamp Duties Act, 1923, shall not be payable on any coupons, warrants, or receipts on which duty is paid under this Part of this Act.
-
-- **((6))** Notwithstanding anything in the foregoing provisions of this section, where the ownership of any securities has been transferred within the period of six months ending on the fourteenth day of March, nineteen hundred and thirty-two, or where within such period a contract for the transfer of any securities has been entered into, the Commissioner of Stamp Duties may, on application, refund the whole or any portion of the stamp duty paid under this Part of this Act in respect of the interest payable for any period prior to the transfer of such securities, but no such refund shall be made unless the Commissioner is satisfied that the applicant is unable for any reason to recover the amount of the duty from a former owner of the securities.
-  The amount of any refund allowed under this subsection may, by direction of the Minister of Finance, be recovered from the seller of the securities as a debt due by him to the Crown.
-
-- **((7))** If the Minister of Finance is satisfied with respect to any person who has paid any stamp duty as aforesaid that the annual income of that person from all sources, whether in New Zealand or elsewhere, does not exceed one hundred pounds, exclusive of the amount of such stamp duty, he may, without further appropriation than this section, refund to such person the amount of such stamp duty.
-  Where the amount refunded under this subsection is in respect of interest derived from securities issued by any local authority the amount thereof shall be deductible from any moneys thereafter payable out of the Public Account to such local authority.
-
-- **((8))** The amount paid by any person as stamp duty in any year pursuant to this section in respect of interest included in his assessable income shall be deductible by way of special exemption under the Land and Income Tax Act, 1923, from the assessable income of such person for that year, and the amount paid by any banking company as stamp duty in any year in respect of interest which is not exempt from income-tax shall be deductible from the taxable income of that company for that year, as computed in accordance with section ninety-one of the said Act.
+- Section 46: repealed, on 1 January 1972, by section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).

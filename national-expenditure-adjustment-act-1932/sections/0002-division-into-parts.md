@@ -1,15 +1,20 @@
-# Section 2: Division into Parts.
+# Section 2: Division into Parts
 
-This Act is divided into Parts, as follows:—
+This Act is divided into Parts, as follows:
 
-Part I.—Public Expenditure Adjustment.
+Part 1—Public expenditure adjustment
 
-Part II.—Reduction of Pensions and Allowances payable out of Consolidated Fund.
+Part 2—Reduction of pensions and allowances payable out of Consolidated Fund
 
-Part III.—Reduction of Interest, Rent, and other Fixed Charges.
+Part 3—Reduction of interest, rent, and other fixed charges
 
-Part IV.—Stamp Duty on Receipts of Interest from Government and Local Bodies Securities.
+Part 4—Stamp duty on receipts of interest from government and local bodies securities
 
-Part V.—Rates of Interest on Deposits payable by Savings-banks and Building or Investment Societies.
+Part 5—Rates of interest on deposits payable by investment societies
 
-Part VI.—Trading-companies Deposits.
+Part 6—Trading companies deposits.
+
+## History
+
+- Section 2: amended, on 1 January 1966, pursuant to section 139(2) of the Building Societies Act 1965 (1965 No 22).
+- Section 2: amended, on 1 April 1949, pursuant to section 39(1) of the Trustee Savings Banks Act 1948 (1948 No 62).

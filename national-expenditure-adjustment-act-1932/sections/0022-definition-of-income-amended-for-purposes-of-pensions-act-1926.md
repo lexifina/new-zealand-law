@@ -1,3 +1,7 @@
-# Section 22: Definition of income amended for purposes of Pensions Act, 1926.
+# Section 22: Definition of income amended for purposes of Pensions Act 1926
 
-Section two of the Pensions Act, 1926, is hereby amended by omitting from paragraph (*b*) of the definition of the term income the words sick-allowance or; and by repealing paragraphs (*g*) and (*h*) of the same definition.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on 14 September 1938, by section 76(1) of the Social Security Act 1938 (1938 No 7).

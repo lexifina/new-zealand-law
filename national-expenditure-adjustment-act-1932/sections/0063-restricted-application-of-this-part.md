@@ -1,11 +1,11 @@
-# Section 63: Restricted application of this Part.
+# Section 63: Restricted application of this Part
 
-Nothing in this Part of this Act shall apply to—
+Nothing in this Part shall apply to—
 
-- **((a))** Any bank carrying on business under the Banking Act, 1908; or
+- **(a)** any bank carrying on business under the Banking Act 1908; or
 
-- **((b))** The Post Office Savings-bank; or
+- **(b)** the Post Office Savings Bank; or
 
-- **((c))** Any savings-bank within the meaning of the Saving-banks Act, 1908; or
+- **(c)** any savings bank within the meaning of the Savings-banks Act 1908; or
 
-- **((d))** Any local authority or public body.
+- **(d)** any local authority or public body.

@@ -1,3 +1,7 @@
-# Section 49: Regulations.
+# Section 49: Regulations
 
-The Governor-General may from time to time, by Order in Council, make all such regulations as may be deemed necessary for the purpose of giving full effect to the provisions of this Part of this Act.
+*[repealed]*
+
+## History
+
+- Section 49: repealed, on 1 January 1972, by section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).

@@ -1,3 +1,3 @@
-# Section 28: This Part to bind the Crown.
+# Section 28: This Part to bind the Crown
 
-This Part of this Act shall bind the Crown.
+This Part shall bind the Crown.
