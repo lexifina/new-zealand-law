@@ -1,0 +1,3 @@
+# Section 9: Publication of name by a society.
+
+Every society registered under this Act shall paint or affix and shall keep painted or affixed its name on the outside of every office or place in which the business of the society is carried on in a conspicuous position in letters easily legible and shall have its name engraven in legible characters on its seal and shall have its name mentioned in legible characters in all notices advertisements and other official publications of such society and in all bills of exchange promissory notes endorsements cheques and orders for money or goods purporting to be signed by or on behalf of such society and in all bills of parcels invoices receipts and letters of credit of the society.

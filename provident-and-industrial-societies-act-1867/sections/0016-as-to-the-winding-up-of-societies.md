@@ -1,0 +1,3 @@
+# Section 16: As to the winding-up of societies.
+
+Any society registered under this Act may be wound up either by the Court or voluntarily in the same manner and under the same circumstances under and in which any company may be wound up under The Joint Stock Companies Act 1860 and all the provisions of the said Act with respect to winding up shall apply to such society with this exception that when the office of the society shall be situated in a District Court District the Court having jurisdiction in the winding-up shall be the District Court of the district in which the office of the society is situated.

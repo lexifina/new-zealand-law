@@ -1,0 +1,3 @@
+# Section 15: Power to member to nominate persons into whose name his interest may be transferred at his death.
+
+The provisions of The Friendly Societies Act 1867 whereby a member of any society registered thereunder is allowed to nominate any persons to whom his investment in such society shall be paid shall extend in the case of societies registered under this Act to allow any member thereof to nominate any persons into whose name his interest in such society at his decease shall be transferred Provided nevertheless that any such society may in lieu of making such transfer elect to pay to any persons so nominated the full value of such interest.
