@@ -1,26 +1,7 @@
 # Section 20: Amending section 5(3) of the Paritutu Centennial Park Act 1938 in respect of certain lands adjacent to the park
 
-Whereas the Taranaki Harbour Board (in this section referred to as the Board) is the owner of all the lands abutting on the road known as Paritutu Crescent, excepting the areas described in the First Schedule to the Paritutu Centennial Park Act 1938:
-And whereas the Board holds part of such first-mentioned lands (in this section referred to as the said lands) in trust for the construction and maintenance of such docks, piers, and other works as may be deemed advisable by the Board for facilitating the trade and commerce of the City of New Plymouth, and another part of the said lands in trust for the construction and maintenance of a harbour or breakwater or any other works for the accommodation of vessels, or for facilitating the loading and shipping of goods and passengers at or near the City of New Plymouth:
-And whereas the said lands are not required for the aforesaid purposes:
-And whereas the Board proposes to subdivide from time to time the said lands into allotments with a view to leasing the same:
-And whereas subsection three of section five of the Paritutu Centennial Park Act 1938 provides that the District Land Registrar shall refuse to register any instrument affecting any allotment or subdivision of the said lands until Paritutu Crescent aforesaid has been formed to proper county standards in terms of the Public Works Act 1928:
-And whereas it is considered that it is in the interests of the district that the said allotments be made available, but it is unnecessary and uneconomic for the Board to comply strictly with the provisions imposed by the said subsection three of section five of the Paritutu Centennial Park Act 1938, and it is considered sufficient that the Board should only be required to comply with the provisions of the said subsection three so as to ensure that before any instrument affecting any allotment referred to in the said subsection three is registered the Board has complied with the requirements imposed by the said subsection three in respect of:
+*[repealed]*
 
-- **((a))** That part of Paritutu Crescent from Ngamotu Road to the farthest point of the western boundary of such allotment if such allotment abuts on Paritutu Crescent and does not abut on any other street or road; or
+## History
 
-- **((b))** From Ngamotu Road aforesaid to the farthest point of the western boundary of the junction with Paritutu Crescent of any street or road leading from Paritutu Crescent to such allotment, whether or not such allotment abuts on Paritutu Crescent:
-
-Be it therefore enacted as follows:
-
-- **((1))** Subsection three of section five of the Paritutu Centennial Park Act 1938 is hereby amended by omitting the words or subdivision.
-
-- **((2))** Subsection three of section five of the Paritutu Centennial Park Act 1938 is hereby further amended by omitting the words in respect of the lands by this section vested in His Majesty the King for the purposes of a public road, and substituting therefor the words ‘in respect of that part of the lands by this section vested in His Majesty the King for the purposes of a public road from:
-
-  - **(“(a))** The Ngamotu Road to the farthest point of the western boundary of such allotment, if such allotment abuts on Paritutu Crescent and does not abut on any other street or road; or
-
-  - **(“(b))** From Ngamotu Road to the farthest point of the western boundary of the junction with Paritutu Crescent of any street or road leading from Paritutu Crescent to such allotment whether or not such allotment abuts on Paritutu Crescent.”
-
-- **((3))** Nothing in the foregoing provisions of this section shall be construed to release the Board from the obligations in respect of the portion of Paritutu Crescent referred to as Eden Street in section fifteen of the Reserves and Other Lands Disposal Act 1955, which would otherwise have been imposed upon it by the provisions of subsection five of section one hundred and twenty-five of the Public Works Act 1928, nor affect the obligations of the Board under the Land Subdivision in Counties Act 1946 in respect of any subdivision, nor to release the Board from its obligations to form to the standard required by the Taranaki County Council any other portion of Paritutu Crescent along the frontage of which further subdivision shall be made by the Board.
-
-- **((4))** On being satisfied that the Board has complied with the provisions of subsection five of section one hundred and twenty-five of the Public Works Act 1928 in respect of that part of Paritutu Crescent from Ngamotu Road to the farthest point of the western boundary of any allotment referred to in the said subsection three of section five of the Paritutu Centennial Park Act 1938 if such allotment abuts on Paritutu Crescent and does not abut on any other street or road, or from Ngamotu Road aforesaid to the farthest point of the western boundary of the junction with Paritutu Crescent of any street or road leading from Paritutu Crescent to such allotment, whether or not such allotment abuts on Paritutu Crescent, the District Land Registrar for the Land Registration District of Taranaki is hereby authorised and directed to deposit such plans, to accept such documents for registration, to make such entries in the register books in respect of the said lands, and to do all such other things as may be necessary to give effect to the provisions of this section.
+- Section 20: repealed, on 21 September 1968, by section 7(1) of the Paritutu Centennial Park Act 1968 (1968 No 8 (L)).
