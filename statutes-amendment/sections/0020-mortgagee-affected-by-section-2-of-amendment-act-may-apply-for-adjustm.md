@@ -1,0 +1,6 @@
+# Section 20: Mortgagee affected by section 2 of Amendment Act may apply for adjustment of liabilities of guarantor in certain cases.
+
+### 1937, No. 30
+
+Where no application for the adjustment of the liabilities of any person liable as mentioned in section two of the Mortgagors and Lessees Rehabilitation Amendment Act, 1937 (hereinafter referred to as the guarantor), was filed within the time limited in that behalf under the principal Act, and no notice was served on him pursuant to subsection two of section fifty-four of that Act by the person to whom he was liable (hereinafter referred to as the mortgagee), and it appears to the Court that the mortgagee has been prejudicially affected by the passing of the said section two, the Court may, on application in that behalf made by the mortgagee within two months after the passing of this Act, make an order for the adjustment of the liabilities of the guarantor.
+Upon an order being made under this section the mortgagee shall be deemed to have filed within the time limited by section thirty of the principal Act an application under that section for an adjustment of the guarantor’s liabilities, and the provisions of the principal Act shall apply accordingly.
