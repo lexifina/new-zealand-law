@@ -1,0 +1,3 @@
+# Section 19: Variation of conditions of leave of absence
+
+Where a patient is on leave of absence under paragraph (c) of subsection (1) of section 17 of this Act, the Minister, Committee, or superintendent who released the patient on leave of absence may, on the application of the patient, vary or revoke all or any of the terms and conditions on which the patient has been released and where a patient is on leave of absence under subsection (3) of section 18 of this Act, any Judge may, on the application of the patient, make an order varying or revoking all or any of the conditions on which the patient has been released.
