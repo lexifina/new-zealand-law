@@ -1,0 +1,50 @@
+# Income Tax Amendment Act (No 2) 1987
+
+- Act 1987 No 104
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Rates of income tax for year commencing on 1 April 1987](sections/0002-rates-of-income-tax-for-year-commencing-on-1-april-1987.md)
+- [Section 3: Rate of excess retention tax for year commencing 1 April 1987](sections/0003-rate-of-excess-retention-tax-for-year-commencing-1-april-1987.md)
+- [Section 4: Repeal](sections/0004-repeal.md)
+- [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 6: When objections may be referred in the first instance to the High Court](sections/0006-when-objections-may-be-referred-in-the-first-instance-to-the-high-cour.md)
+- [Section 7: Rebate from tax payable by non-resident companies in respect of income from special development projects](sections/0007-rebate-from-tax-payable-by-non-resident-companies-in-respect-of-income.md)
+- [Section 8: Incomes wholly exempt from tax](sections/0008-incomes-wholly-exempt-from-tax.md)
+- [Section 9: Interpretation](sections/0009-interpretation.md)
+- [Section 10: Accruals in relation to income and expenditure in respect of financial arrangements](sections/0010-accruals-in-relation-to-income-and-expenditure-in-respect-of-financial.md)
+- [Section 11: Excepted financial arrangement that is part of financial arrangement](sections/0011-excepted-financial-arrangement-that-is-part-of-financial-arrangement.md)
+- [Section 12: Determinations](sections/0012-determinations.md)
+- [Section 13: Base price adjustment](sections/0013-base-price-adjustment.md)
+- [Section 14: Accrued income written off](sections/0014-accrued-income-written-off.md)
+- [Section 15: Inter-related arrangements](sections/0015-inter-related-arrangements.md)
+- [Section 16: Transitional provision for variable principal debt instruments](sections/0016-transitional-provision-for-variable-principal-debt-instruments.md)
+- [Section 17: Relationship with rest of Act](sections/0017-relationship-with-rest-of-act.md)
+- [Section 18: Application](sections/0018-application.md)
+- [Section 19: Treatment of shortages of bailed or leased specified livestock](sections/0019-treatment-of-shortages-of-bailed-or-leased-specified-livestock.md)
+- [Section 20: Standard value of livestock](sections/0020-standard-value-of-livestock.md)
+- [Section 21: Valuation of herd livestock](sections/0021-valuation-of-herd-livestock.md)
+- [Section 22: Deduction in respect of livestock revaluation](sections/0022-deduction-in-respect-of-livestock-revaluation.md)
+- [Section 23: Spreading of income from livestock revaluation](sections/0023-spreading-of-income-from-livestock-revaluation.md)
+- [Section 24: Valuation of bloodstock](sections/0024-valuation-of-bloodstock.md)
+- [Section 25: Accrual expenditure](sections/0025-accrual-expenditure.md)
+- [Section 26: Certain deductions not permitted](sections/0026-certain-deductions-not-permitted.md)
+- [Section 27: Certain expenditure on land used for forestry purposes](sections/0027-certain-expenditure-on-land-used-for-forestry-purposes.md)
+- [Section 28: Expenditure on land improvements used for forestry](sections/0028-expenditure-on-land-improvements-used-for-forestry.md)
+- [Section 29: Revised assessments where land or fish farms or certain assets are sold within 10 years of acquisition after deductions in respect of certain expenditure](sections/0029-revised-assessments-where-land-or-fish-farms-or-certain-assets-are-sol.md)
+- [Section 30: Loss incurred in specified activities](sections/0030-loss-incurred-in-specified-activities.md)
+- [Section 31: Companies included in a group of companies](sections/0031-companies-included-in-a-group-of-companies.md)
+- [Section 32: Special partnerships](sections/0032-special-partnerships.md)
+- [Section 33: Determination of specified exemption](sections/0033-determination-of-specified-exemption.md)
+- [Section 34: Family support credit of tax](sections/0034-family-support-credit-of-tax.md)
+- [Section 35: Guaranteed minimum family income credit of tax](sections/0035-guaranteed-minimum-family-income-credit-of-tax.md)
+- [Section 36: Credit of tax by instalments](sections/0036-credit-of-tax-by-instalments.md)
+- [Section 37: Offences](sections/0037-offences.md)
+- [Section 38: Penal tax](sections/0038-penal-tax.md)
+- [Section 39: Additional tax to be charged if default made in payment of tax](sections/0039-additional-tax-to-be-charged-if-default-made-in-payment-of-tax.md)
+- [Section 40: Twelfth Schedule](sections/0040-twelfth-schedule.md)
+
+### Schedules
+
+- [Schedule : NEW TWELFTH SCHEDULE TO PRINCIPAL ACT](schedules/9999-new-twelfth-schedule-to-principal-act.md)
