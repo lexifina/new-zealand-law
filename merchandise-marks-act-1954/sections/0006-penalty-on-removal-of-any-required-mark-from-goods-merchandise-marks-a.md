@@ -1,0 +1,3 @@
+# Section 6: Penalty on removal of any required mark from goods. Merchandise Marks Act 1926 (U.K.), s. 8
+
+If any person removes, alters, or obliterates an indication of origin which, in compliance with the requirements of section four of this Act or an Order in Council made under section three of this Act, was borne by the goods at the time of their importation or exposure for sale wholesale, he shall be deemed to have acted in contravention of that provision or Order in Council unless he proves to the satisfaction of the Court dealing with the case that the removal, alteration, or obliteration was not for the purpose of concealing the origin of the goods at the time of their sale or exposure for sale.
