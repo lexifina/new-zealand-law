@@ -1,0 +1,3 @@
+# Section 80: Notice of intention to carry out works to be published.
+
+Before any Council shall take or adopt any proceedings for or towards the construction or purchase of waterworks under the provisions of this Act, and in the case of construction not less than three calendar months before the commencement of the three calendar months mentioned in the fourth section of this Act, Such Council shall cause a notice in the form or to the effect mentioned in Schedule B to this Act to be published at least once in each week for four successive weeks in some newspaper published and current within the borough, if any newspaper be published within the borough; but if no newspaper be published within the borough, then in some newspaper current within the same.

@@ -1,0 +1,3 @@
+# Section 66: Third arbitrator.
+
+In case each party shall have appointed an arbitrator, the arbitrators shall before they enter upon the reference appoint by writing under their hands a third person to be a third arbitrator; and if the person so appointed die or refuse or become incapable or for seven days neglect to act, the arbitrator first appointed shall forthwith appoint another person in his stead; and in case the arbitrators neglect or refuse to appoint such third arbitrator within seven days after being requested So to do by any party to the arbitration, any Resident Magistrate acting in and for the city shall on the application of any such party appoint such third arbitrator.

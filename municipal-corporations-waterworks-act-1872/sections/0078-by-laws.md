@@ -1,0 +1,3 @@
+# Section 78: By-laws.
+
+The Council may from time to time make by-laws for securing the due carrying out of the purposes of this Act, and may by some other by-law repeal alter or vary any by-law so to be made, and the Council may by any by-law to be made under this section impose reasonable penalties not exceeding five pounds for any one offence, and every such by-law shall be so framed as to allow the Court or the Justice or Justices, as the case may be, before whom any such penalty may be sought to be recovered, to order a part only of such penalty to be paid; and the provisions of Part XIII. of the Municipal Corporations Act, so far as the same relates to by-laws, shall, so far as the same are applicable, apply to by-laws under this Act.

@@ -1,0 +1,3 @@
+# Section 36: Water supply, how regulated.
+
+In respect of such water rates as aforesaid, the quantity of water to be supplied to any building within the borough or to the inhabitants thereof shall be from time to time regulated and prescribed by the Council, and for any water supplied beyond such regulated and prescribed quantity the Council shall be entitled to charge and recover from the person taking the same, after such rate as the Council shall from time to time fix and agree in that behalf, which additional charge shall in all cases be recoverable by the Council in like manner as the water rates payable for and in respect of ordinary supply.

@@ -1,0 +1,3 @@
+# Section 23: Debentures and mortgages to be prior charge on moneys receivable under Act.
+
+All debentures and mortgages which may be issued or made under the authority of this Act shall, so far as regards the rates and moneys accruing under this Act, have priority over all mortgages or charges subsisting at the time of the passing of this Act, and granted by the Council under the authority of The Municipal Corporations Act, 1867, or any Act supplemental thereto, or otherwise relating to Municipal Corporations in New Zealand, and over all mortgages or charges to be hereafter granted by the Council under the like authority, not expressly charged upon the rates and moneys accruing under this Act.

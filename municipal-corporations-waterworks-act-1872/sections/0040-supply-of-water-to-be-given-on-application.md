@@ -1,0 +1,3 @@
+# Section 40: Supply of water to be given on application.
+
+It shall be the duty of the Council, on the application of the owner or occupier of any building within the borough who shall be desirous of being supplied with water from any water pipe available for the purpose of such supply, to lay on at the expense of the person requiring the same all necessary service pipes for affording such supply; and every person shall, when such service pipes shall have been laid on and paid for, be entitled to demand and receive from the Council a supply of water proportionate to the amount of water rates payable by him under the provisions of this Act.

@@ -1,0 +1,3 @@
+# Section 16: Power to borrow money for purposes of undertaking.
+
+For the purpose of carrying out the undertaking, or for the purchase of any such existing waterworks as aforesaid, the Council may borrow and take up at interest not exceeding eight per cent per annum any sum of money not exceeding in the whole such sum as shall be authorized by any special Act for that purpose, and the money which the Council shall be expressly authorized to borrow shall be in addition to any moneys which it is authorized to raise or borrow for any purpose other than waterworks under The Municipal Corporations Act, 1867, or any other Act relating to Municipal Corporations in New Zealand.

@@ -1,0 +1,4 @@
+# Section 82: Non-delivery of notice of objection to be notified in New Zealand Gazette.
+
+It shall be the duty of the Superintendent of such Province as aforesaid, at the expiration of the period hereinbefore fixed for the delivery to him of the notice in Schedule C to this Act, in case such notice shall not have been duly delivered pursuant to the provisions of this Act, to publish in the *New Zealand Gazette* a notification that such notice has not been delivered, and that the undertaking will be carried out under the provisions of this Act, and from and after the publication of such last-mentioned notification the undertaking shall be deemed to be to all intents and purposes a duly-authorized undertaking.
+It shall be lawful for the Superintendent to whom any such notice has been delivered to ascertain, by such ways and means as he shall think fit, whether the notice has been signed by the requisite number of ratepayers.

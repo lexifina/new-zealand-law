@@ -1,0 +1,3 @@
+# Section 31: Provisions of The Municipal Corporations Act, 1867, to apply to rates under this Act.
+
+Save where it is herein otherwise expressly provided or there is something in the context repugnant thereto, all the provisions contained in The Municipal Corporations Act, 1867, and any Act or Acts amending the same relating to rates, shall apply to every such special rate as aforesaid; and every such special rate shall be deemed, for the purposes of the said provisions, to have been made, in each year, upon each such rateable tenement as aforesaid, at and upon the expiration of each successive period of twelve months from the date of the special order by which such rate shall have been first made.
