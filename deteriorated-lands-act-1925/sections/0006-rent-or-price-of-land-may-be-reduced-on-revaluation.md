@@ -1,0 +1,7 @@
+# Section 6: Rent or price of land may be reduced on revaluation.
+
+- **((1.))** Where the rent or the periodical instalments of purchase-money and interest payable under any lease or license in respect of land to which an application under this Act relates have been based on the original capital value of that land, then, if the value of the land as determined for the purposes of this Act, exclusive of the value of improvements as so determined, is less than such original capital value, the rent, or the price and the instalments of purchase-money and interest payable under the lease or license, shall be proportionately reduced as from the first day of January, nineteen hundred and twenty-three, or the date of acquisition, whichever is the later.
+
+- **((2.))** Where the rent or price payable under any such lease or license as aforesaid has been fixed otherwise than by reference to the original capital value as aforesaid, and is excessive having regard to the revaluation of the land made for the purposes of this Act, such rent or price and the instalments of purchase-money and interest payable in respect of the price shall, as from the first day of January, nineteen hundred and twenty-three, or the date of acquisition, whichever is the later, be reduced to such amount as the Land Board considers reasonable.
+
+- **((3.))** The provisions of this section shall be given effect to by resolution of the Land Board.

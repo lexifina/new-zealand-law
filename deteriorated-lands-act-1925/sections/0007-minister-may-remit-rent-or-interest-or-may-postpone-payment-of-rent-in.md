@@ -1,0 +1,3 @@
+# Section 7: Minister may remit rent or interest, or may postpone payment of rent, interest, or purchase-money.
+
+With respect to recommendations made by the Committee for the remission of any rent or interest, or for the postponement of any rent or instalment of purchase-money and interest, as provided in paragraph (*b*) of subsection four of section five hereof, the Minister may, on the recommendation of the Land Board, remit any such rent or interest, or postpose the payment of any such rent or instalment of purchase-money and interest, but so that the value of the relief afforded in any such case shall not exceed the value of the relief recommended by the Special Revaluation Committee.
