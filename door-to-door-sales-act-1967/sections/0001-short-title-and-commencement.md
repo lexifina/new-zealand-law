@@ -1,5 +1,5 @@
 # Section 1: Short Title and commencement
 
-- **((1))** This Act may be cited as the Door to Door Sales Act 1967.
+- **(1)** This Act may be cited as the Door to Door Sales Act 1967.
 
-- **((2))** This Act shall come into force on the first day of April, nineteen hundred and sixty-eight.
+- **(2)** This Act shall come into force on 1 April 1968.
