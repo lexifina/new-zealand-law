@@ -1,0 +1,15 @@
+# Section 2: Buildings hired by Crown to remain property of Crown
+
+- **((1))** Notwithstanding anything to the contrary in any enactment or rule of law, any building hired by the Crown to—
+
+  - **((a))** A person—
+
+    - **((i))** Whose principal occupation is the carrying out of agricultural, horticultural, or pastoral operations, or the keeping of bees, poultry, or other livestock (whether personally or by a manager or other person on that person’s behalf) on land used exclusively or principally for one or more of those purposes and owned or leased by that person; and
+
+    - **((ii))** Whose income, or a substantial part of it, is derived from the use of that land for one or more of those purposes; or
+
+  - **((b))** The personal representatives of such a person who is deceased,—
+
+  for removal to that land for the purpose of providing accommodation for any other person whose principal occupation is working on that land for wages, or of sharemilking or sharecropping on that land, shall remain the property of the Crown until the Housing Corporation of New Zealand or the Rural Banking and Finance Corporation of New Zealand (as the case may be) issues a certificate under its common seal that the Crown’s ownership has ceased; and that building may at any time be removed by that Corporation after the termination of the hiring concerned, or otherwise pursuant to that hiring, without liability for payment of compensation to the owner of the land on which it is situated or to any other person, even if it has been so attached to that land as to form part of it.
+
+- **((2))** Nothing in the Hire Purchase Act 1971 shall apply to any such hiring.
