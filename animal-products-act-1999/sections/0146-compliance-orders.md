@@ -1,0 +1,21 @@
+# Section 146: Compliance orders
+
+- **((1))** A compliance order is an order made by a District Court that may do any 1 or more of the following things:
+
+  - **((a))** Require a person to cease, or prohibit a person from commencing, anything done or to be done by or on behalf of that person that, in the opinion of the Court, contravenes or is likely to contravene this Act or any requirement imposed by or under this Act, and thus—
+
+    - **((i))** Is likely to endanger the health of humans or animals through the sale of defective or noncomplying animal material or product; or
+
+    - **((ii))** Is likely to prejudice the integrity or reputation of New Zealand exports of animal material or products, or the integrity of official assurances given under this Act:
+
+  - **((b))** Require a person to remedy or mitigate any adverse effect arising from any action or matter that may be the subject of an order under paragraph (a):
+
+  - **((c))** Require a person to do something that, in the opinion of the Court, is necessary in order to avoid, remedy, or mitigate any actual or likely adverse effect arising from any action or matter that may be the subject of an order under paragraph (a):
+
+  - **((d))** Require a person to pay money to or reimburse the Crown for any actual and reasonable costs and expenses that the Crown has incurred or is likely to incur in avoiding, remedying, or mitigating any adverse effect arising from the failure of the person to comply with a compliance order earlier made against them under paragraph (a) or paragraph (b) or paragraph (c).
+
+- **((2))** For the purposes of subsection (1)﻿(d), actual and reasonable costs include the costs of investigation, supervision, and monitoring of the relevant situation, and the costs of any actions required to avoid, remedy, or mitigate the relevant adverse effect.
+
+- **((3))** A compliance order may be made on such terms and conditions as the Court thinks fit, including the provision of security or the entry into a bond for performance.
+
+- **((4))** If the Court so orders, a compliance order applies to the personal representatives, successors, and assigns of the person to whom the order is addressed to the same extent that it applies to the person.

@@ -1,0 +1,29 @@
+# Section 22: Registration of risk management programme
+
+- **((1))** The Director-General must register a risk management programme submitted by an applicant if satisfied that—
+
+  - **((a))** The content of the risk management programme—
+
+    - **((i))** Complies with the requirements imposed by or under this Act; and
+
+    - **((ii))** Ensures that, as far as practicable, the animal product to be produced under the programme will be fit for intended purpose; and
+
+  - **((b))** The applicant is a fit and proper person to operate an animal product business, taking into account whether the applicant or any directors or managers of the business concerned have been convicted, whether in New Zealand or overseas, of any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of businesses of a kind (whether in New Zealand or elsewhere) that are regulated under this Act; and
+
+  - **((c))** The business, or its operator, is resident in New Zealand within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994.
+
+- **((2))** Registration may be subject to such reasonable conditions as the Director-General may specify, including conditions relating to the commencement of operations under the programme.
+
+- **((3))** The Director-General must, as soon as practicable after registering a risk management programme, supply the applicant with—
+
+  - **((a))** A notice of registration; and
+
+  - **((b))** A notice of any conditions imposed under subsection (2); and
+
+  - **((c))** A registration number or other unique identifier; and
+
+  - **((d))** An authorised copy of the registered risk management programme.
+
+- **((4))** The Director-General must, as soon as practicable after registering a risk management programme, supply the operator’s recognised verifying agency with an authorised copy of the registered risk management programme.
+
+- **((5))** Registration of a programme under this section continues in force until the programme is deregistered under section 28 or its registration is surrendered under section 29.
