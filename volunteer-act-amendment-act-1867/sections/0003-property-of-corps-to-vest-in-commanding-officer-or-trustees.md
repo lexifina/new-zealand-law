@@ -1,0 +1,3 @@
+# Section 3: Property of corps to vest in commanding officer or trustees.
+
+All money subscribed by or for the use of any corps except where duly vested in trustees and all arms stores ammunition or musical instruments or other articles whatever belonging to or used by any such corps not being the property of any one member of the corps shall be vested in the Commanding Officer of such corps for all purposes of any proceeding criminal or civil at law or in equity and shall for such purposes be deemed to be his property and may be so laid in any information action or suit and no such information action or suit shall be discontinued by the death resignation or removal of a Commanding Officer but the same may be proceeded in by the succeeding Commanding Officer.
