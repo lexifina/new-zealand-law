@@ -1,0 +1,3 @@
+# Section 5: Power to lay out road-lines in consolidation schemes.
+
+The Native Land Court may, as part of any scheme for the consolidation of the interest of owners of Native land, by order lay out road-lines over any of the lands included in the scheme, or may create private rights-of-way as provided by subsection two of, section forty-eight of the Native Land Amendment Act, 1913; and the Governor-General may, by Proclamation, at any time thereafter proclaim as a public road any road-line so laid out by the order, and the same shall thereupon vest in the Crown and become a public road accordingly.

@@ -1,0 +1,6 @@
+# Section 22: Provisions for vesting the cemetery on the Rotohokahoka E Block belonging to the Ngati-Whakaue Tribe in a Board of Trustees composed of an equal number of Europeans and Natives.
+
+Whereas portion of the land known as Rotohokahoka E Block, containing twenty acres, more or less, situated in Block XVI, Rotorua Survey District, was set aside by the owners thereof by request of the Ngati-Whakaue Tribe for the purposes of a combined Native and European cemetery:
+And whereas such land has been used by Europeans and Natives for over thirty years for the purposes of the above-mentioned cemetery, and there has been no proper control established during that period:
+And whereas on account of the rapid ettlement of population in the surrounding district it is expedient that some tribunal or Board of Trustees be legally established to effectively control the said cemetery:
+Now, therefore, the Judge of the Waiariki Native Land Court District is hereby authorized, after due inquiry, to make an order vesting the said cemetery on behalf of the Native owners thereof in a Board of Trustees composed of an equal number of Europeans and Natives, such Natives to be members of the Ngati-Whakaue Tribe, and also to make all necessary rules and regulations for the conduct of the said cemetery as he may deem fit.

@@ -1,0 +1,7 @@
+# Section 18: Conferring jurisdiction on Native Land Court to hear and determine the claim of certain Natives in respect of the administration and disposition of a certain trust fund derived from sale of the Okahuatiu Nos. 1 and 2 and Tangihanga Blocks.
+
+Whereas on the eighteenth day of June, nineteen hundred and eighteen, an Order in Council was issued purporting to confer jurisdiction on the Native Land Court under section twenty-five of the Native Land Act, 1909, with respect to the claim of Himiona Katipa and certain other Natives relative to the administration and disposition of a certain trust fund originally-derived from the sale of certain Native lands—namely, Okahuatiu No. 1, Okahuatiu No. 2, and Tangihanga Blocks:
+And whereas doubts have arisen as to the validity of the said Order in Council, and it is desired to settle the same:
+Be it therefore enacted as follows:—
+
+Jurisdiction is hereby conferred on the Native Land Court to hear and determine the claim of the said Himiona Katipa and certain other Natives in respect of the administration and disposition of a certain trust fund originally derived from the sale of the Okahuatiu No. 1, Okahuatiu No. 2, and Tangihanga Blocks, and in hearing and determining the said claim pursuant to this section the said Court shall, in addition to the special jurisdiction hereby conferred, have all the jurisdiction exercisable by the Supreme Court under the Judicature Act, 1908.

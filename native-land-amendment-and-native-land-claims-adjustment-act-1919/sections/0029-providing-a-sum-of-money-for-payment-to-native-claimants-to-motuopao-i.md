@@ -1,0 +1,5 @@
+# Section 29: Providing a sum of money for payment to Native claimants to Motuopao Island.
+
+Whereas claims have been made on behalf of Natives of the Aupouri Tribe that the Island of Motuopao, upon which the Cape Maria van Diemen Lighthouse is erected, was not included in the original purchase by the Crown of the adjoining lands:
+And whereas the Native Minister on behalf of His Majesty, while insisting that the title of the Crown to the said island is indisputable, has agreed to provide a sum of one hundred and fifty pounds to be applied at the request of representative members of the said Aupouri Tribe as by this section is provided upon the understanding that all such claims shall be deemed finally settled and disposed of:
+Be it therefore enacted that in pursuance of the said agreement there may be paid out of the Consolidated Fund, without further appropriation than this Act, the sum of one hundred pounds to the trustees of the fund known as the Ngapuhi Patriotic Fund, and a further sum of fifty pounds to the Reverend Mutu Kapa, Eru Ihaka, and Murupaenga Rewiri, all of Te Kao.

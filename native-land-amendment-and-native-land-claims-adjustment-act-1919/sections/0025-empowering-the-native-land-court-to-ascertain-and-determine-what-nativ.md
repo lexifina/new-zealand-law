@@ -1,0 +1,5 @@
+# Section 25: Empowering the Native Land Court to ascertain and determine what Natives included in a certain agreement have been omitted from the titles to Tarawera and Tatarakina Blocks.
+
+- **((1.))** The Native Land Court is hereby authorized and directed to ascertain and determine what Natives included in a certain agreement entered into between the Government and certain loyal claimants to the land known as Waikari-Mohaka, which agreement was declared by the Mohaka and Waikari District Act, 1870, to be and to have been valid since the thirteenth day of June, eighteen hundred and seventy, have been omitted from the titles to Tarawera and Tatarakina Blocks, part of the said Waikari-Mohaka district, and to ascertain and determine the reasons for such omission and for the omission of the descendants of such Natives.
+
+- **((2.))** The Court shall report its findings to the Native Minister, together with such recommendations as it may think fit, and that report shall be laid before Parliament and be referred to the Native Affairs Committee of the House of Representatives.

@@ -1,0 +1,3 @@
+# Section 28: Enabling the Public Trustee to disburse among the Native beneficial owners all compensationmoneys paid for Sections 237, 238, and 239, Palmerston North Native Reserve.
+
+The Public Trustee is hereby authorized and directed to disburse among the Native beneficial owners (after deducting the costs and charges of the Public Trustee in accordance with the regulations of the Public Trust Office) all compensation-moneys received by him in respect of the taking under the Public Works Act, 1908, by the Palmerston North Borough Council of Sections 237, 238, and 239, Palmerston North Native Reserve.
