@@ -1,0 +1,3 @@
+# Section 14: Clerk to give notice of meetings.
+
+The Clerk of the Licensing Court in every licensing district at which any quarterly licensing meeting is to be held, shall, one calendar month at least before the holding of such meeting, cause a notice thereof to be fixed to the outer door of every Court House within the licensing district, whether the same be a Court House where meetings of the Licensing Court are held or not, and shall also cause an advertisement of the time and place of holding such licensing meeting to be inserted at least thrice in at least one newspaper circulating in the district.

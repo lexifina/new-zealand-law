@@ -1,0 +1,5 @@
+# Section 37: Fees of Court may be charged.
+
+The fees of Court mentioned in the Schedule hereto marked H, or such other fees as the Governor in Council shall from time to time prescribe, shall and may be taken from every person making any application for a license, or a renewal transfer or removal thereof, under the said Act and this Act, or otherwise in respect of the matters in such Schedule mentioned.
+Such fees shall be paid to the Clerk of the Licensing Court before the time when the proceedings for which such fees are payable are taken, and all such fees shall be paid into the New Zealand Public Account, and form part of the Consolidated Revenue of the colony:
+Provided that no such fees shall be charged to any chief officer of police or to any other officer of police who may lodge any notice of objection to the grant of a certificate or the issue of any license under the said Act or this Act, or for or in respect of any other proceeding taken by any such chief officer of police, or other officer of police, under the provisions of the said Act or this Act.

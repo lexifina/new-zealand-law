@@ -1,0 +1,3 @@
+# Section 38: All licenses to be deemed to be granted under Provincial Ordinances in force.
+
+Every license granted or issued under or in pursuance of the said Act, as amended by this Act shall, subject to the said Act and this Act, be deemed to have been granted under any Act or Ordinance of any Provincial Legislature in force for the time being in the province where such license shall have been so granted or issued for the purpose of regulating the sale of spirituous or fermented liquors, but only so far as any such Act or Ordinance shall be applicable to the particular kind of license, and so far as such Ordinance shall not be inconsistent with or repugnant to the said Act and this Act.

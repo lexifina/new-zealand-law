@@ -1,0 +1,4 @@
+# Section 13: Quarterly licensing meetings.
+
+On the first Tuesday at noon, in the months of December, March, June, and September, in each year, there shall be holden in each licensing district a meeting of the Licensing Court appointed for such district, to be called the quarterly licensing meeting, for the purpose of taking into consideration all applications for certificates for such licenses as by the said Act (as amended by this Act) are authorized to be granted by Licensing Courts, and the transfer or renewal or removal of such licenses of which due notice shall have been given to the Clerk of the Licensing Court for the district in which the premises in respect of which such application is made are situated:
+Provided that after the end of the present year a license for any house that has not been previously licensed shall be granted only at the quarterly licensing meetings to be held in the month of June of each year.

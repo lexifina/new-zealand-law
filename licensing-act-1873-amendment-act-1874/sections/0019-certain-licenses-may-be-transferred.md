@@ -1,0 +1,3 @@
+# Section 19: Certain licenses may be transferred.
+
+If any holder of a license (except a wholesale license, a brewer’s license, or a packet license) shall desire to transfer his license to any other person, he shall, in the manner provided in section fifteen of this Act, deliver in duplicate a notice in writing, in the form in the Schedule hereto marked B, to the Clerk of the Licensing Court for the district within which the house or premises in respect of which the license is held is or are situate; and such Clerk shall cause one of such notices to be posted up in the same manner as is hereinbefore-directed in respect to the application for granting a publican’s license, and such application for transfer of licenses shall be heard at the usual quarterly meeting.
