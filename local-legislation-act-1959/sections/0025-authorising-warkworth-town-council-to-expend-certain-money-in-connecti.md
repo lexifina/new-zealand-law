@@ -1,0 +1,3 @@
+# Section 25: Authorising Warkworth Town Council to expend certain money in connection with hundredth anniversary of Warkworth Town Library
+
+The Warkworth Town Council is hereby authorised and empowered to expend out of its General Account, during the financial year ending on the thirty-first day of March, nineteen hundred and sixty, a sum not exceeding seventy pounds for the purpose of celebrating the hundredth anniversary of the Warkworth Town Library and the expenditure by the Council for that purpose of any part of that sum before the passing of this Act is hereby validated and declared to have been lawfully incurred.
