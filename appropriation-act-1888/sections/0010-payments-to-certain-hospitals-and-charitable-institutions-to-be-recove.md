@@ -1,0 +1,5 @@
+# Section 10: Payments to certain hospitals and charitable institutions to be recovered.
+
+Whereas certain moneys amounting in the whole to the sum of two thousand two hundred and forty pounds twelve shillings and ninepence were issued and paid out of the Public Account to the several hospitals and benevolent institutions mentioned in Schedule G to this Act by way of subsidy in respect of contributions received from District and Charitable Aid Boards by the said institutions before they became incorporated as separate institutions under The Hospitals and Charitable Institutions Act, 1885; and whereas it is expedient to give the said institutions time to repay the moneys so paid to them as aforesaid:
+
+Be it therefore enacted that the issue of the said moneys is hereby sanctioned, and the same shall be recovered by, and paid to, the Consolidated Fund by ten equal annual instalments to be retained by the Colonial Treasurer out of any subsidies which may from time to time hereafter become payable to the said separate institutions.
