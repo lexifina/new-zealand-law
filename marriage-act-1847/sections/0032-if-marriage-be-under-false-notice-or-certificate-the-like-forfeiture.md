@@ -1,0 +1,3 @@
+# Section 32: If marriage be under false notice or certificate, the like forfeiture.
+
+If any valid marriage shall be had, under the provisions of this Ordinance, by means of any wilfully false notice certificate or declaration made by either party to such marriage, as to any matter to which a notice certificate or declaration is herein required, it shall also be lawful for the Attorney-General to sue for a forfeiture of all estate and interest in any property recurring to the offending party by such marriage, and the proceedings thereupon and the consequences thereof shall be the same as are hereinbefore provided.

@@ -1,0 +1,3 @@
+# Section 30: All settlements &c. on any such marriage to be void.
+
+All agreements settlements and deeds entered into or executed by the parties to any marriage, in consequence of or in relation to which marriage such information as aforesaid shall be filed, by either of the said parties, before and in contemplation of such marriage, or after such marriage, for the benefit of the parties or either of them or their issue, so far as the same shall be contrary to or inconsistent with the provisions of such security and settlement as shall be made by or under the direction of the Supreme Court as aforesaid under the authority of this Ordinance, shall be absolutely null and have no force or effect.

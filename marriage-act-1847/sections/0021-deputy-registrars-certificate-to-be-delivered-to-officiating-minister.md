@@ -1,0 +1,3 @@
+# Section 21: Deputy Registrar’s certificate to be delivered to officiating minister.
+
+The Deputy Registrar’s certificate shall be delivered to the officiating minister, and the said certificate or license shall be delivered to the registering officer of the people called Quakers for the place where the marriage is solemnized according to the usages of the said people, or to the officer of a synagogue by whom the marriage is registered if the same shall be solemnized according to the usages of the people professing the Jewish religion, and in all other cases shall be delivered to the minister officiating or to the Deputy Registrar present at such marriage, as is hereinafter provided.

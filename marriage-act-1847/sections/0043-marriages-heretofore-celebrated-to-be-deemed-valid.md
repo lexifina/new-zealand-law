@@ -1,0 +1,4 @@
+# Section 43: Marriages heretofore celebrated to be deemed valid.
+
+Every marriage heretofore *bond fide* celebrated in New Zealand by any clergyman, minister, or other person, whether the same was so celebrated in any church chapel or building set apart for worship or other building or place, shall be deemed as valid as if such marriage had been performed under the provisions of this Ordinance; and all marriages solemnized under this Ordinance shall be valid and cognizable in like manner as marriages solemnized before the passing hereof, or when celebrated according to the rites of the United Church of England and Ireland:
+Provided always that nothing in this Ordinance contained shall extend or be construed to extend to render valid any marriage in respect to which a lawful impediment may have existed at the time of such marriage, or any marriage after the celebration whereof either of the parties to the same shall have married again before the passing hereof.

@@ -1,0 +1,3 @@
+# Section 42: Registrar-General to file certificates and enter names of officiating ministers in book, and publish list.
+
+The Registrar-General shall file all such certificates and keep them with the records of his office, and shall also forthwith enter all names sent to him as hereinbefore mentioned in a parchment book to be furnished him by the Government, and to be called the List of Officiating Ministers, and shall from time to time so alter and correct the said list as occasion shall require, and shall once at least in every year cause a copy of such list to be published in the Government *Gazette*.

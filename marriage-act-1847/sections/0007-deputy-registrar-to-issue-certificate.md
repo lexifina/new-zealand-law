@@ -1,0 +1,4 @@
+# Section 7: Deputy Registrar to issue certificate.
+
+After the expiration of twenty-one days after the entry of such notice the Deputy Registrar, upon being requested so to do by and on behalf of the party by whom the notice was given, shall issue under his hand a certificate in the form in Schedule B to this Ordinance annexed:
+Provided that no lawful impediment be shown, to the satisfaction of the Deputy Registrar, why such certificate should not issue, and provided that the issue of such certificate shall not have been sooner forbidden in manner hereinafter mentioned by any person or persons authorized in that behalf as hereinafter is provided; and every such certificate shall state the particulars set forth in the notice,—the day on which the notice was entered, and that the full period of twenty- one days has elapsed since the entry of such notice, and that the issue of such certificate has not been forbidden by any person or persons authorized in that behalf.

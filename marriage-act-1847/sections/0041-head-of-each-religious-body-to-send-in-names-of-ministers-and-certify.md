@@ -1,0 +1,3 @@
+# Section 41: Head of each religious body to send in names of ministers, and certify suspension or deprivation of any minister.
+
+The several heads of the said religious bodies shall, upon the suspension or deprivation of any minister whose name shall have been sent in to the Registrar-General in manner hereinbefore mentioned by him or them or by his or their predecessor, forthwith certify such suspension or deprivation to the Registrar-General, who shall forthwith make a minute of such suspension or deprivation in the list hereinafter mentioned, and no such person shall be deemed an officiating minister until his name shall have been again sent in to the said Registrar- General in manner hereinbefore required.
