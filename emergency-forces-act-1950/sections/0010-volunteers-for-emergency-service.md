@@ -1,0 +1,3 @@
+# Section 10: Volunteers for emergency service.
+
+For the purpose of fulfilling the obligations undertaken by New Zealand in the Charter of the United Nations, the Governor-General may from time to time accept the offer of any officers or airmen of the Territorial Air Force or the Air Force Reserve to subject themselves to liability for continuous service within and outside New Zealand, and accept the offer of any other persons to enlist in the Air Force for continuous service within and outside New Zealand; and upon any such offer being accepted they shall be liable to serve accordingly whenever required during the period to which the offer relates.
