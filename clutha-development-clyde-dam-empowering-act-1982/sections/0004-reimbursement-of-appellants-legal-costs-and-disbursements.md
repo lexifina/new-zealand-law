@@ -1,0 +1,5 @@
+# Section 4: Reimbursement of appellants’ legal costs and disbursements
+
+- **((1))** In addition to any costs and disbursements awarded by the judgment of the High Court (number M. 183/81, Christchurch Registry), given on the 13th day of May 1982, to the appellants who appealed to the High Court pursuant to section 162 of the Town and Country Planning Act 1977, and in addition to any costs and disbursements awarded by the Planning Tribunal to those appellants, the Minister shall pay to those appellants, from the Consolidated Account out of money appropriated by Parliament for the purpose, such further sums as will fully indemnify the appellants for legal costs and disbursements relating to that appeal to the High Court and the related appeal to the Planning Tribunal, actually incurred before the commencement of this Act.
+
+- **((2))** If any dispute arises as to any sum payable pursuant to subsection (1) of this section, the claim shall be referred to the Registrar of the High Court at Christchurch to be taxed and allowed by him pursuant to the Code of Civil Procedure as if subsection (1) of this section were a judgment of the High Court to similar effect.
