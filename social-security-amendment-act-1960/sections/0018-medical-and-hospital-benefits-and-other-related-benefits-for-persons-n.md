@@ -1,0 +1,5 @@
+# Section 18: Medical and hospital benefits and other related benefits for persons not ordinarily resident in New Zealand
+
+Section 80 of the principal Act is hereby amended by adding the following subsection:
+
+- **(“(3))** Where the Minister is satisfied that persons ordinarily resident in New Zealand are or will be, while in any other country or territory, entitled (whether by agreement with the Government of that country or territory or otherwise) to claim benefits which substantially correspond to benefits provided for by this Part of this Act or to any of those benefits, he may, by notice in the *Gazette*, declare that persons ordinarily resident in that country or territory, not being the master or an officer or any other member of the crew of any ship, shall be entitled while in New Zealand to claim the several benefits provided for in this Part of this Act or any one or more of those benefits specified in the notice, and those persons shall be entitled accordingly to claim the benefit or benefits specified in the notice as if they were ordinarily resident in New Zealand.”

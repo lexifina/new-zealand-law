@@ -1,0 +1,3 @@
+# Section 12: Authority to pay an additional benefit in certain cases
+
+Notwithstanding anything in the principal Act, where any person is in receipt of a superannuation benefit in respect of the whole or any part of the period commencing with the thirtieth day of March, nineteen hundred and sixty, and ending with the eleventh day of October, nineteen hundred and sixty, and that person was previously in receipt of an age benefit, the Commission may in its discretion, on receipt of an application from the beneficiary, pay an additional benefit to that person not exceeding five shillings for every week or part thereof during the period that that person was in receipt of a superannuation benefit.
