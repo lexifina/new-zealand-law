@@ -1,0 +1,3 @@
+# Section 1: Power to Governor to establish public pounds.
+
+It shall be lawful for His Excellency the Governor, when and as often as he may deem necessary, and at such places and for such districts as may appear convenient, to erect and maintain and to authorize any private person to erect and maintain or to appoint any suitable premises already elected, adjoining to some public highway, to be established and maintained as public pounds for the purposes of this Ordinance, and for the greater convenience of resort to such pounds, from time to time to cause any such pound to be removed to and erected at any other place.

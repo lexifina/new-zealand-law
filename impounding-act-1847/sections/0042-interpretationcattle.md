@@ -1,0 +1,3 @@
+# Section 42: Interpretation―Cattle.
+
+And be it further enacted that in the construction of this Ordinance the word Cattle shall be deemed and taken to mean and to include horses mares fillies asses mules bulls cows oxen heifers steers calves deer rams ewes sheep lambs goats and swine, and shall be deemed and taken to mean and include and apply to any one animal of the said several kinds; and that when any word or words is or are used denoting the singular number or the masculine gender only, yet the same shall be understood to include and apply to several persons as well as to one person, and to females as well as to males.

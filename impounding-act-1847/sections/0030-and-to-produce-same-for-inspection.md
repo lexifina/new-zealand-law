@@ -1,0 +1,3 @@
+# Section 30: And to produce same for inspection.
+
+A copy of this Ordinance and of the said pound-book shall at all reasonable times be produced by the said poundkeeper to and be open for the inspection of any person desiring to see the same upon payment to the said poundkeeper of the sum of sixpence for every such inspection, and the said poundkeeper shall grant extracts (signed by himself) from the said pound-book upon payment of one shilling for every such extract not exceeding one hundred words, and for every subsequent number of words not exceeding one hundred, sixpence, and shall preserve and keep for not less than twelve calendar months all orders made by Justices concerning any cattle impounded.

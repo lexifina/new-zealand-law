@@ -1,0 +1,3 @@
+# Section 18: Time of sale.
+
+All sales of impounded cattle shall take place on the tenth day after the same shall have been impounded in all cases where notice of impounding shall have been affixed as aforesaid or given to the owner, or his agent or bailiff, by delivering the same to him personally or by leaving the same at his usual place of abode, and in all other cases on the twenty-fourth day after such notice shall have been despatched through the post or inserted in the Government *Gazette* or affixed as aforesaid, unless the said tenth or twenty-fourth day as the case may he shall happen to be Sunday or Christmas Day or Good Friday, and then on the following day, and unless the sale be suspended by order of a competent judge.

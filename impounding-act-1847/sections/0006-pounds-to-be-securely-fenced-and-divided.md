@@ -1,0 +1,3 @@
+# Section 6: Pounds to be securely fenced and divided.
+
+Every such pound shall be properly fenced and enclosed and adapted as far as may be for keeping cattle infected with any contagious disease separate and apart from those in health, and if any poundkeeper shall not keep up and maintain the said enclosures in proper repair, or shall knowingly keep or permit to be kept any cattle infected with disease in the same enclosure with cattle not so infected, or shall not keep the said pound clean or in good order, or the cattle which from time to time shall be impounded therein supplied with sufficient wholesome food and water, every such poundkeeper shall upon conviction of any such neglect forfeit and pay a sum not exceeding five pounds nor less than one pound.

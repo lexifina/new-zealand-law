@@ -1,0 +1,5 @@
+# Section 11: And other fees.
+
+It shall also be lawful for any such keeper to demand have and receive for the impounding of any cattle, and for feeding and maintaining the same whilst impounded, and for giving notice thereof to the owner, and for all other matters and things which are by this Ordinance required to be done by him, all such fees and charges as shall at any time be authorized to be taken and charged as herein provided.
+Such fees and charges so to be taken as aforesaid shall be duly and faithfully accounted for and paid over by such poundkeeper once in every quarter of a year, or on or before the first days of January April July and October respectively, to the Colonial Treasurer, to be applied to the public uses of the Colony and support of the Government thereof:
+Provided always it shall be lawful for the Governor from time to time to appoint and declare that such fees and charges or any or what proportion thereof shall go to and be applied by any such poundkeeper as aforesaid in full payment or on account of salary and remuneration.

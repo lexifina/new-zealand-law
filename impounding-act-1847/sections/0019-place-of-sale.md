@@ -1,0 +1,3 @@
+# Section 19: Place of sale.
+
+All such sales shall take place at the public pound where the said cattle shall have been impounded and shall commence at the hour of noon, and not more than ten head of sheep or goats or five pigs shall be put up in any one lot, and not more than one horse or one head of any other cattle; and neither the person who impounded the said cattle, nor the keeper of the said pound, nor his surety, nor the Justice who made the order for the sale, shall, either personally or by any other, purchase the said cattle nor any part thereof, upon pain that every person offending therein shall forfeit and pay for every such purchase contrary to the true intent and meaning hereof the sum of five pounds over and above restitution of the animals so purchased.

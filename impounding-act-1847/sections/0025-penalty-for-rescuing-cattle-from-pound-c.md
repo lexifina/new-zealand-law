@@ -1,0 +1,3 @@
+# Section 25: Penalty for rescuing cattle from pound &c.
+
+If any person shall rescue any cattle which shall have been lawfully seized for the purpose of being impounded, or shall break down injure or destroy any pound legally constructed, whether any cattle shall be impounded therein or not, or shall commit any pound breach or rescue, whereby any cattle of any description shall escape or be enlarged from any such pound, every such person shall be deemed guilty of a misdemeanour, and upon conviction of such offence before any competent Court shall be liable to suffer fine and imprisonment with or without hard labour at the discretion of the Court before whom such offender shall be tried and convicted.

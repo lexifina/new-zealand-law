@@ -1,0 +1,3 @@
+# Section 31: Penalty for default.
+
+If any poundkeeper shall neglect or refuse to produce a copy of this Ordinance or of the said pound-book for the inspection of any person desirous to see the same, upon his lawful fee for the same being first paid or offered to be paid, or shall neglect to make any lawful entry therein, he shall forfeit and pay for every such default a sum not exceeding twenty shillings; and if any poundkeeper shall wilfully delay making any entry, or shall knowingly make any false entry in the said pound-book, or shall wrongfully erase or destroy any entry previously made therein, he shall forfeit and pay for every such offence the sum of ten pounds.

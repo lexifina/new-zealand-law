@@ -1,0 +1,3 @@
+# Section 14: Or be taken to the pound.
+
+It shall also be lawful for any person, or the agent, bailiff, or servant of any person upon whose land so enclosed and being within any such district as aforesaid any cattle shall be found trespassing, to drive or lodge or cause the same to be driven or lodged in the public pound nearest to the said land, and the person impounding any such cattle shall specify in writing to the keeper of the said pound the number and kinds of the cattle impounded and the name of the owner, if he be known, or supposed owner, or that he is wholly unknown, the place where the said cattle were trespassing, and the amount of damages claimed for the trespass.

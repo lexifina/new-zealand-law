@@ -1,0 +1,3 @@
+# Section 10: Pound fees and charges may be received by poundkeeper.
+
+It shall be lawful for the keeper of any public pound to demand and receive as pound fees and charges for the cattle of the several descriptions which shall be impounded therein, the several and respective sums which may from time to time be appointed in manner herein provided, and if the owner of any cattle impounded shall release the same upon payment to the keeper of the said pound of the sum of money for which the said cattle were impounded, the said poundkeeper shall pay the same to the party who impounded such cattle on his demand thereof; and if such poundkeeper shall fail so to do, he shall on conviction forfeit and pay for such his default the penalty of five pounds.
