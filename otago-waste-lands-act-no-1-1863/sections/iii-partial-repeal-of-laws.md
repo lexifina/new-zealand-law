@@ -1,0 +1,3 @@
+# Section III: Partial repeal of laws.
+
+As to any Sale or other disposition of land hereafter to be made the Order made by the Governor in Council on the 19th day of September 1860 and the 6th 7th 8th 9th 10th 11th and 18th Clauses of the Waste Lands Regulations for the Province of Otago proclaimed by the Governor on the 12th day of February 1856 are hereby repealed Provided always that the said Order in Council and Clauses shall subject to the provisions hereinafter contained remain in force as to all engagements contracts or obligations heretofore entered into thereunder and as yet uncompleted.

@@ -1,0 +1,3 @@
+# Section XII: Land in Gold Field subject to Waste Land Laws.
+
+It shall be lawful for the Governor by Proclamation from time to time to declare that any District of country to be therein described which may be or have been proclaimed a Goldfield under the provisions of the Gold-fields Act 1862 or any Gold-fields Act for the time being in force the pastoral licenses over which shall have been suspended or cancelled shall from a date to be therein stated be subject to the provisions of the Waste Lands Act 1858 and to the provisions of the several Acts Ordinances and Regulations for the time being in force within the said Province for the sale letting occupation or disposal of the Waste Lands anything in such Gold Fields Act to the contrary notwithstanding.
