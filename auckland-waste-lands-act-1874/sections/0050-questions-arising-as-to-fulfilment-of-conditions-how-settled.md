@@ -1,0 +1,3 @@
+# Section 50: Questions arising as to fulfilment of conditions, how settled.
+
+If any question shall at any time arise as to whether any persons who shall have selected land under either the homestead or the deferred-payment system, shall at any time during the term of five years hereinbefore mentioned have failed or neglected to carry out and perform the conditions of selection or any one of them, such question shall be referred to the Commissioner for inquiry and decision, and such inquiry shall be conducted under oath, and such decision shall be final and binding, and shall not be liable to be questioned in any Court of law upon any ground whatsoever.

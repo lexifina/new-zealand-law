@@ -1,0 +1,4 @@
+# Section 69: This Part of Act not to apply to gold, or authorize gold mining.
+
+Nothing in this Part of this Act contained shall apply to gold, or authorize the lessees to mine or dig for gold upon any land demised under the powers herein contained; and it shall be lawful for the Governor of New Zealand, and for any delegate appointed by him, in exercise of the powers given by the Gold Fields Laws in force in the province, and by such delegation respectively, to constitute any of the land comprised in any such lease as may not be required by the lessee for efficiently and satisfactorily carrying on mining operations on the demised lands, to be a gold field under such Gold Fields Laws:
+Provided that provision shall at the same time be made for compensating and indemnifying the lessee from any loss or damage to be hereby occasioned.

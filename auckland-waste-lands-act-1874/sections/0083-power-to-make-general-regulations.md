@@ -1,0 +1,5 @@
+# Section 83: Power to make general regulations.
+
+In addition to and in furtherance of any powers already given in that behalf, it shall be lawful for the Superintendent, in order to facilitate and effectually carry out the objects of this Act, from time to time, by Proclamation in the Provincial Government *Gazette*, to make vary alter amend revoke and repeal regulations:
+And any such regulations may provide for the imposition of penalties for breaches thereof or any part thereof, not exceeding the sum of twenty pounds for any one breach; and any such penalty may be recoverable upon conviction in a summary manner before any Resident Magistrate or two Justices of the Peace in manner provided by The Justices of the Peace Act, 1866:
+Provided, however, that no regulations to be made hereunder shall be repugnant to the provisions of this Act, and that they shall receive the approval of the Governor in Council, and be notified in the Provincial Government *Gazette* for fourteen days before coming into force.

@@ -1,0 +1,3 @@
+# Section 76: Resident occupiers in highway districts may graze cattle on waste lands.
+
+The ratepayers and resident occupiers of land within any highway district shall be entitled to depasture on the waste lands within such district such number and description of great cattle in proportion to their, several holdings as the Trustees for such district shall prescribe, on payment to the Trustees of such annual fee, not less than two shillings and sixpence per head of such cattle over six months old, as the Trustees shall fix; and all fees received under this section shall be applied to local improvements within the district:

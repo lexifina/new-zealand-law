@@ -1,0 +1,3 @@
+# Section 19: Reserves may be made for use of Provincial Government, and for public purposes.
+
+Reserves for the uses of the Provincial Government and for other public purposes of a specific character may, upon the recommendation of the Provincial Council, be made by the Superintendent out of any waste lands, and shall not be alienated from the specific purposes to which they shall have been severally dedicated except under the provisions of The Public Reserves Act, 1854; and a full and complete description of every such reserve, and of the purposes to which it shall have been dedicated, shall forthwith be published in the Provincial Government *Gazette*, and shall also be set forth in the authenticated maps in the Land Office.

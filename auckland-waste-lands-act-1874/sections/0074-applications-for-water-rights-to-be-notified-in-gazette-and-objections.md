@@ -1,0 +1,3 @@
+# Section 74: Applications for water rights to be notified in *Gazette*, and objections may be heard.
+
+Upon any application being made for a water right as aforesaid, such application shall be publicly notified in each Provincial Government *Gazette* for two months prior to the recommendation of the grant; and any person objecting thereto shall be entitled to have such objection referred by the Superintendent to the Commissioner and two Justices of the Peace, and the decision of the Commissioner and Justices shall be final provided they are unanimous, otherwise no recommendation shall be made.

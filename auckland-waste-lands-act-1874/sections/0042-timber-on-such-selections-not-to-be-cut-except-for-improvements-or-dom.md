@@ -1,0 +1,3 @@
+# Section 42: Timber on such selections not to be cut except for improvements or domestic use.
+
+Without the special consent of the Commissioner first had and obtained, no timber or forest growing upon any homestead or deferred-payment selection shall be allowed to be cut until final completion of the conditions under which such selection shall have been made, excepting such timber as shall be required and be necessary for improvements or for domestic purposes upon the selection; and any breach of this provision shall be deemed and taken to amount to an absolute forfeiture of the selection and of the rights of the selector therein.

@@ -1,0 +1,3 @@
+# Section 12: Statement of country lands to be published annually.
+
+The Commissioner of Crown Lands shall cause a statement specifying the area and locality of all the surveyed lands of the province (excepting town and village lands) for the time being open for selection to be published in the Provincial Government *Gazette*, and circulated once in every twelve months; and every such statement shall specify as near as may be the distance and direction of such lands respectively from the nearest town village or navigable river or public road, and also the quality of the land, whether bush or open land, and, if open, the distance from bush.
