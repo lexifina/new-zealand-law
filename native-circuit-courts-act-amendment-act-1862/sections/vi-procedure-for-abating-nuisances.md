@@ -1,0 +1,3 @@
+# Section VI: Procedure for abating Nuisances.
+
+Upon the presentation of a nuisance by a Jury as referred to in Section IX of the said Act of 1858 a Resident Magistrate appointed under the said Act or two Native Assessors appointed under Section XXXI thereof may make an Order that the same shall be abated and if not abated within the time limited in the Order for the purpose may cause the same to be abated and may issue his or their Warrant of distress against the goods and chattels of the person having caused the same and against any other person concerned therein for the amount of fine inflicted (if any) and for the expense of abating the nuisance together with costs.
