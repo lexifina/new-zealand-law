@@ -1,0 +1,3 @@
+# Section 5: Creditors and others may apply for rectification of register.
+
+Besides the parties mentioned in the thirty-fifth section of the said Act as being entitled to make application for the rectification of the register of shareholders, the following persons, that is to say, any person claiming to be a member of the company, or being a creditor of the company, and any person whose name appears on the aforesaid register, may apply in the manner provided by the section for such rectification; and the Court, on any such application, may decide on any question relating to the rectification of the register, irrespective of the manner how, or the parties between whom, the question shall arise.
