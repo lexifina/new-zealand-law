@@ -1,0 +1,5 @@
+# Section 7: Limitation of powers under Resident Magistrates’ Ordinance.
+
+And whereas it is now lawful, under and by virtue of an Ordinance intituled *The Resident Magistrates’ Ordinance,* Session VII., No. 16, for any Resident Magistrate or any two or more Justices of the Peace to hear and determine in a summary way any claim or demand whatsoever of a civil nature in which neither of the parties are of the Native race, and where the debt or damage shall not exceed twenty pounds:
+And whereas it is expedient that such jurisdiction should be restricted:
+Be it further enacted as follows:—It shall not be lawful for any Resident Magistrate nor Justices of the Peace to take cognizance of any such claim or demand in which the validity of any devise bequest or limitation under any will or settlement may be disputed, or for any malicious prosecution, or for any libel or slander, or when any title to land is in dispute, or of any action for criminal conversation, or for seduction or breach of promise of marriage.

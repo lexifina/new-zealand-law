@@ -1,0 +1,5 @@
+# Section 5: Process to be served by bailiff if one appointed.
+
+In all cases where a bailiff shall have been appointed for any Resident Magistrate’s Court, all process from the said Court shall be served by the bailiff or his assistants when the person upon whom the process is to be served shall reside within ten miles in a straight line from the place where the said Court is usually held, and the said bailiff or his assistants shall be entitled to receive the fees specified in Schedule A to this Act annexed, which fees shall be accounted for to the Clerk of the said Court, who shall pay over the same in like manner as other fees received by such Clerk:
+Provided always that all such fees shall be prepaid:
+Provided further that it shall be lawful for the said Resident Magistrate to refund to the said bailiff or his assistants, out of the fees which shall be received in respect of Schedule A to this Act annexed, any amount actually expended by him or them in serving such process as aforesaid.
