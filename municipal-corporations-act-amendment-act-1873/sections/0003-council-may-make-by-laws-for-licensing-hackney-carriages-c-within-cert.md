@@ -1,0 +1,4 @@
+# Section 3: Council may make by-laws for licensing hackney carriages, &c., within certain radius.
+
+It shall be lawful for the Council to make by-laws for the licensing and regulation of hackney carriages and borough stage coaches plying for hire within the circumference of a circle whose radius shall be of a length not exceeding ten miles measured from the principal post office of such city or borough, and by any other by-law to repeal such by-laws:
+And the Council may, by any by-law to be made under this Act, or under The Municipal Corporations Act, 1867, (hereinafter called the said Act,) impose reasonable penalties, not exceeding five pounds, for any one offence against such by-law committed within such circle; and every such by-law shall be so framed as to allow the Justices before whom any such penalty may be sought to be recovered to order a part only of such penalty to be recovered, if such Justices shall think fit.
