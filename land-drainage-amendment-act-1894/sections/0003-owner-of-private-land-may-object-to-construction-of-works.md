@@ -1,0 +1,5 @@
+# Section 3: Owner of private land may object to construction of works.
+
+Before constructing any drain or other work through private land the Board shall give one month’s notice in writing to the owner of such land of the intention to construct such work, and shall deposit at then office for public inspection plans of the proposed work.
+If the said owner does not lodge with the clerk of the Board within the said month a notice of objection of the said work, it may be proceeded with; but if an objection is lodged, either to the work or to the mode of executing it, then the matter shall be referred to the decision of a duly-qualified engineer, to be appointed jointly by the Board and the said owner, whose decision shall be final.
+But if the Board and owner cannot agree as to the engineer so to be appointed, then the matter shall be referred to the decision of a Stipendiary Magistrate sitting with two Assessors, one to be appointed by the Board and the owner respectively; and the decision of the said Magistrate shall be final.

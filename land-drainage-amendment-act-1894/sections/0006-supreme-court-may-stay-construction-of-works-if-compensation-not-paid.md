@@ -1,0 +1,3 @@
+# Section 6: Supreme Court may stay construction of works if compensation not paid.
+
+On the application in a summary manner of any person entitled to compensation in respect of injury to be sustained by the construction of any proposed work, if it shall be made to appear to the satisfaction of the Supreme Court or to any Judge thereof that such compensation has not been paid, or that the Board is unable to pay the same when assessed, the said Court or Judge may issue an injunction to restrain the Board from proceeding with the work until the said compensation is assessed and paid, or security given to the satisfaction of the Court or Judge for its payment within a limited time.
