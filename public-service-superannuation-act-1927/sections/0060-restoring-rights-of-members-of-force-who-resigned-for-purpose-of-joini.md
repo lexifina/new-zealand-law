@@ -1,0 +1,3 @@
+# Section 60: Restoring rights of members of Force who resigned for purpose of joining Expeditionary Force. 1919, No. 48, sec. 6 1924, No. 18, sec. 6
+
+Where any contributor who resigned from the Police Force for the purpose of joining an Expeditionary Force, and to whom the provisions of section six of the Police Force Amendment Act, 1919, as extended by section six of the Police Force Amendment Act, 1924, applied, has complied with the provisions of those sections, or hereafter complies with those provisions, then his period of continuous service for the purposes of superannuation shall be deemed to include the period elapsing between the date of his retirement as specified in the said sections and the date of his reappointment.

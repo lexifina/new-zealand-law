@@ -1,0 +1,5 @@
+# Section 103: Provisions with respect to deductions under Civil Service Reform Act, 1886. 1908, No. 250, sec. 30
+
+- **((1))** Where any person who has had or is liable to have had any part of his salary deducted under the Civil Service Reform Act, 1886, has become or becomes a contributor, the deduction shall thereupon cease, and the moneys already deducted and remaining in the hands of the Public Trustee to his credit shall be invested for his benefit independently of the Fund, and shall on his retirement from the Education service or his death be paid as provided by the Act under which the deductions have been made, in addition to the benefits to which he is entitled under this Act.
+
+- **((2))** This section shall extend and apply to any person who became a contributor under section twenty-four of the Public Service Classification and Superannuation Amendment Act, 1908, and to all moneys standing to his credit in the hands of the Public Trustee in respect of deductions made before he so became a contributor.

@@ -1,0 +1,9 @@
+# Section 78: On re-entering service, new salary and retiring-allowance not to exceed former salary. 1908, No. 250, sec. 14 1909, No. 32, sec. 13 1916, No. 13, sec. 35
+
+- **((1))** When a former contributor while in receipt of a retiring-allowance under the last preceding section re-enters the Education service and becomes permanently employed therein, his retiring-allowance shall cease, and he shall again become a contributor to the Fund at such rate of contribution as the Board determines, and if he subsequently retires from the Education service his retiring-allowance shall be calculated separately in respect of his two successive periods of service and of the salary received by him in each of those periods.
+
+- **((2))** In any case other than that provided for in the last preceding subsection, when a former contributor re-enters the Education service while in receipt of a retiring-allowance, or receives payment for services rendered by him to or for any branch of the Government service, or to or for any of the bodies named in the definition of Education service in section sixty-five hereof, while in receipt of a retiring-allowance, then no more of that retiring-allowance shall be paid in respect of any month than is equivalent, when added to the remuneration so received by him in that month, to one-twelfth of his annual salary at the date of his retirement:
+
+  Provided that no deduction shall be made from any retiring-allowance under this section so as to reduce the amount payable in any month to the contributor, by way of remuneration for services and retiring-allowance, taken together, to less than fifteen pounds.
+
+- **((3))** This section shall extend and apply to any person who before the commencement of this Act has retired on a retiring-allowance under the provisions of the Teachers’ Superannuation Act, 1905, or Part IX of the Education Act, 1908.

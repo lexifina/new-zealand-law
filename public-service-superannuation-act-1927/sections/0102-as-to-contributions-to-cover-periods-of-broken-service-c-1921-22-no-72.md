@@ -1,0 +1,3 @@
+# Section 102: As to contributions to cover periods of broken service, &c. 1921-22, No. 72. sec. 32
+
+Where any person has, whether before or after the commencement of this Act, paid into the Fund any sum as a condition on which he has been or may hereafter be deemed to have become a contributor as from a date antecedent to the date on which he did in fact become a contributor, or as a condition under which he has been or may hereafter be allowed to count, for the purpose of computing a retiring-allowance, service prior to the date on which he became a contributor, the Board shall determine what portion of the sum so paid or to be paid by the contributor into the Fund shall be deemed to be contributions for the purposes of this Part of this Act.

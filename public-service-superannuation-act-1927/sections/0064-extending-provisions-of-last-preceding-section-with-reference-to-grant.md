@@ -1,0 +1,9 @@
+# Section 64: Extending provisions of last preceding section with reference to grant of retiring-allowances to Magistrates. 1925, No. 51, sec. 35
+
+- **((1))** Save as herein provided, the last preceding section in its application to Magistrates in office at the commencement of the Finance Act, 1924, shall not apply and shall be deemed never to have applied to any Magistrate who was not at the time of the commencement of that Act a contributor to the Public Service Superannuation Fund, unless such Magistrate has elected, under subsection two of section thirty-five of the Finance Act, 1925, to accept the benefits provided for by the last preceding section on terms fixed by the Governor-General in Council.
+
+- **((2))** In lieu of complying with the requirements of subsection seven of the last preceding section, the moneys to which that subsection applies may be held in the Public Service Superannuation Fund as an investment, and all contributions to the Consolidated Fund, whether received before or after the commencement of the Finance Act, 1925, may in like manner be paid to the Public Service Superannuation Board for administration on behalf of the Consolidated Fund.
+
+- **((3))** So far as practicable the charges on the Consolidated Fund arising out of the last preceding section may be paid out of moneys so held by the Public Service Superannuation Board.
+
+- **((4))** For the purposes of the last preceding section every Magistrate who, whether before or after the commencement of the Finance Act, 1924, has been engaged or employed in any capacity in Western Samoa or in the Cook Islands while holding office as a Stipendiary Magistrate shall be entitled to count such service as part of his service as a Magistrate, and every year of service in Western Samoa or the Cook Islands shall be computed as one year and a half.

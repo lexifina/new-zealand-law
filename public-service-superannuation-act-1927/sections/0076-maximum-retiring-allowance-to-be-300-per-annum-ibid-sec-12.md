@@ -1,0 +1,5 @@
+# Section 76: Maximum retiring-allowance to be £300 per annum. Ibid., sec. 12
+
+- **((1))** Notwithstanding anything in the last preceding section, or in section two hundred and thirty-three of the Education Act, 1908, no person who has become a contributor to the Fund after the twenty-fourth day of December, nineteen hundred and nine (being the date of the passing of the Public Service Classification and Superannuation Amendment Act, 1909), or becomes a contributor to the Fund after the commencement of this Act, shall be entitled on his retirement from the Education service to a retiring-allowance exceeding three hundred pounds per annum.
+
+- **((2))** This section shall not apply to any person who has become or becomes a contributor to the Fund by way of transfer under the provisions of section forty-eight of the Public Service Classification and Superannuation Amendment Act, 1908, or section one hundred and twenty hereof, and who at the passing of the Public Service Classification and Superannuation Amendment Act, 1909, was a contributor to any other superannuation fund within the meaning of those sections.

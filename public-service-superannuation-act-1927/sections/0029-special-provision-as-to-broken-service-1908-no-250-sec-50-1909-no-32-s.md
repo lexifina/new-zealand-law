@@ -1,0 +1,5 @@
+# Section 29: Special provision as to broken service. 1908, No. 250, sec. 50 1909, No. 32, sec. 10
+
+- **((1))** If in the case of any person who was a contributor to the Fund at the commencement of the Public Service Classification and Superannuation Amendment Act, 1908, there has been at any time before the commencement of the Public Service Superannuation Act, 1907, any break or interval in his employment in the Government service which, notwithstanding the provisions of the last preceding section, makes his employment discontinuous, and if he has paid into the Fund such sum as is provided for in subsection two of section fifty of the Public Service Classification and Superannuation Amendment Act, 1908, then he shall be entitled to count for all the purposes of this Part of this Act the same period of service as if he had been in the employment of the Government during the said break or interval.
+
+- **((2))** The sum so paid into the Fund by a contributor in pursuance of the said section fifty shall form part thereof, and shall be computed for the purposes of this Act as part of his contributions to the Fund.

@@ -1,0 +1,3 @@
+# Section 24: Discretionary powers of Board defined. 1920, No. 83, sec. 51
+
+The power conferred on the Board by the last preceding section to determine whether any person is a member of the Public Service, or whether any person is, or is entitled or bound to become, a contributor to the Fund, or as to the length of service of any contributor, is hereby declared to include, and at all times since the passing of the Public Service Classification and Superannuation Act, 1908, to have included, the power to allow, as portion of the length of service of any contributor, any period by which his service may have been interrupted.
