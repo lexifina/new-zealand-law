@@ -1,0 +1,3 @@
+# Section V: Superintendent to notify when general country land will be open for sale.
+
+The Superintendent shall from time to time notify a certain day on and after which any general country land shall be open for selection and sale and previous to that day any person desirous of purchasing any of the same shall send in a written application during office hours under a sealed cover directed to the Commissioner or his Deputy at such place as shall be stated in such notification Every such application shall have legibly written thereon the words Application for land and the name of the intending purchaser and the number of acres he proposes to purchase.

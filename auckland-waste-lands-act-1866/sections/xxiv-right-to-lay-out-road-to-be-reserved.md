@@ -1,0 +1,3 @@
+# Section XXIV: Right to lay out road to be reserved.
+
+When general country land shall be purchased in a district in which lines of road shall not be determined on and laid out a right of laying out roads over the said land shall be reserved in the grant but not more than five per centum of the land shall be taken for such purpose without payment of compensation for the excess to be fixed by arbitration in the usual way Provided that if such right be not exercised within five years from the date when the block within which such land is situate was first offered for sale under this Act then and in such case compensation for the whole area taken shall be given to be fixed by arbitration in the usual way.

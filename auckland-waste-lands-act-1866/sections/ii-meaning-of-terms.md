@@ -1,0 +1,3 @@
+# Section II: Meaning of terms.
+
+In the construction of this Act the terms following shall have the meanings here respectively assigned to them Waste Lands shall mean Waste Lands of the Crown other than lands taken under The New Zealand Settlements Act 1863 over which the Native title has been or shall hereafter be extinguished Superintendent shall mean the Superintendent of the Province of Auckland Commissioner shall mean the Waste Lands Commissioner of the Province of Auckland Executive Council shall mean the Executive Council of the Province of Auckland Province shall mean the Province of Auckland.

@@ -1,0 +1,3 @@
+# Section XXIII: When survey to be completed.
+
+Every survey to be made at the expense of the applicant must be completed to the satisfaction of the Commissioner and the plans thereof delivered to him with as little delay as possible and within a time to be fixed by him which shall in no case exceed six calendar months and in default thereof it shall be lawful for the Commissioner either to have the land surveyed at the applicant’s cost which shall be repaid by him within one month of the completion of the survey or it shall he lawful for the Commissioner to sell the land to some other person and in such latter case the purchase money paid by the first applicant shall be returned to him on demand after deducting therefrom one-fifth part as a forfeiture for the default.
