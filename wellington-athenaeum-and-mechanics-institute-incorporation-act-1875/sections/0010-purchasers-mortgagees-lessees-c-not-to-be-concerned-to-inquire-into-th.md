@@ -1,0 +1,3 @@
+# Section 10: Purchasers mortgagees lessees &c. not to be concerned to inquire into the necessity or propriety of any sale mortgage lease &c., nor as to the application of the moneys.
+
+No purchaser mortgagee lessee or person taking by way of exchange, or other person dealing with the body corporate, shall be concerned to inquire into the necessity or propriety of any such sale mortgage lease or exchange, or whether any resolution has been passed or notice or advertisement given, or be concerned to see to the application of the purchase moneys mortgage moneys or rents or other moneys, or be answerable for the misapplication or non-application thereof.

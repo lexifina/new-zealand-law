@@ -1,0 +1,3 @@
+# Section 8: Power to sell or exchange, and application of moneys.
+
+It shall be lawful for the body corporate to sell or exchange-the said piece of land specified in the Schedule hereto, or any part or parts thereof, and any other real or personal property now or hereafter to be acquired by gift purchase or otherwise, and to apply the proceeds thereof in purchasing other land to be held for the objects and purposes of the body corporate, or to invest such proceeds on the security of any loan stocks bonds bills or debentures of the General Government of the colony, or at interest upon freehold property situate in the colony, and from time to time to vary such investments or to apply such proceeds in discharging any moneys for the time being secured by mortgage.
