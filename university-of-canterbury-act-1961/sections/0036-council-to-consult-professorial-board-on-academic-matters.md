@@ -1,0 +1,5 @@
+# Section 36: Council to consult Professorial Board on academic matters
+
+The Council shall not make any statute or regulation or decision in relation to entrance to the University or to any course of study or to the prescription of any subject for any degree or other academic qualification or certificate, or to any fellowship, scholarship, bursary, prize, or award or the examination or qualification therefor, or to the admission, attendance, and discipline of students, or to examinations and other academic tests, or to the appointment of examiners, assessors, or moderators, or to honorary degrees and other academic distinctions, or to the affiliation of any institution or branch or department thereof, or any other academic matter, until it has first received and considered any recommendation that the Professorial Board may make in that behalf, unless that Board, having had a reasonable opportunity to make such a recommendation, has failed to do so:
+
+Provided that nothing in this section shall apply to any decision to confer any honorary degree or academic distinction.
