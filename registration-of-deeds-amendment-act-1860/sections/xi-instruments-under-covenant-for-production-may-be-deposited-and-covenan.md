@@ -1,0 +1,3 @@
+# Section XI: Instruments under covenant for production may be deposited, and covenantors thereby released.
+
+Any person having possession of any Instrument authorised to be registered by the said Ordinance No. 9 of Session 2, The Deeds Registration Act, 1856, and The Deeds Registration Amendment Ordinance, 1857, or by this Act, or of any Power of Attorney, which he or any other person may have covenanted to produce, may deposit such Instrument or Power of Attorney in the Register Office, for safe custody and reference, and such deposit shall operate as a release and discharge from every covenant which may have been entered into for the production of the same.

@@ -1,0 +1,3 @@
+# Section XIV: Registrar shall keep instruments and arrange same, and make indices.
+
+The Registrar shall securely keep in the Register Office, and not permit to be removed therefrom (except in obedience to legal process for the production thereof), all Instruments and Powers of Attorney so deposited as aforesaid, and shall cause the same to be arranged in some convenient manner, and an alphabetical index made thereto, for easy reference, which index shall shew the number marked by the Registrar, the date of the deposit, and the marks and numbers (if any) on such Instruments or Power of Attorney by which the land comprised therein is designated.
