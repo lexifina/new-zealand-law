@@ -1,0 +1,3 @@
+# Section V: Application for new license to be in writing and accompanied by a plan.
+
+Every application for a new or separate license shall be in writing and shall be signed by the applicant or by his agent or solicitor and shall state the names of the person or persons to whom the original license or licenses was or were granted and also the names of the persons then entitled to the different portions of the lands comprised in such license or licenses and shall be accompanied by a plan of the lands showing thereon the boundaries of the different portions for which separate or new licenses are required.
