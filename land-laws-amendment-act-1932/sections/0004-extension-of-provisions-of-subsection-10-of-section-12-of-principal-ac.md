@@ -1,0 +1,3 @@
+# Section 4: Extension of provisions of subsection (10) of section 12 of principal Act.
+
+The power conferred on the Governor-General by subsection ten of section twelve of the principal Act is hereby extended to authorize the resumption of any land vested in the Crown and comprised in any lease or license, where by reason of the Proclamation of any adjacent land as a road or street such first-mentioned land is rendered unsuitable or inconvenient for profitable occupation by the lessee or licensee, and any land resumed under the said section twelve as extended by this section may accordingly be dealt with as if it were acquired under the said subsection ten.
