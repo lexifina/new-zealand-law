@@ -1,0 +1,3 @@
+# Section 2: Grant for public libraries to be in proportion to population, and under control of Education Boards.
+
+It shall be the duty of the Colonial Treasurer to apportion the grant for public libraries among the several provincial districts in proportion to the population of such districts, and to intrust to the Education Boards thereof the distribution, in books or in cash, as they shall think fit, of such sums as shall be allotted by such Boards to libraries maintained or partly maintained by voluntary subscriptions in their respective districts, in accordance with, and in proportion to, the amount of voluntary subscriptions received by the respective libraries.

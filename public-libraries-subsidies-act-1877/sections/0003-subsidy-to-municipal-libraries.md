@@ -1,0 +1,3 @@
+# Section 3: Subsidy to municipal libraries.
+
+There shall be issued and paid from the Consolidated Fund, out of moneys to be appropriated by the General Assembly for public libraries, to every municipal or governing body that shall cause The Public Libraries Act, 1869, to be brought into operation, a sum equal to the amount raised by way of library rate under that Act; such rate and subsidy to be expended in pursuance of the provisions of the said Act, by the governing body levying the rate, in the establishment and maintenance of free public libraries in the city, town, village, or district contributing the rate.
