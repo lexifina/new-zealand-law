@@ -1,0 +1,3 @@
+# Section 23: Provisions of Land Act 1948 as to land on seashore, lakes, and rivers, and as to minerals reserved from sale, to apply to dispositions under this Act
+
+Where under the provisions of this Act the licensee under any licence of unalienated Crown land or the proprietor of a residence area grant acquires the fee simple, or the proprietor of a residence area grant acquires a renewable lease, of the whole or part of the land comprised in his licence or grant, the provisions of sections 58 and 59 of the Land Act 1948 shall apply with respect to the acquisition of the fee simple or the granting of the lease as if it were a disposition of Crown land under that Act.
