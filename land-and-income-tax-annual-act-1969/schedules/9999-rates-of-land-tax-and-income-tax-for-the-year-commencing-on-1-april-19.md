@@ -1,0 +1,32 @@
+# Schedule : Rates of Land Tax and Income Tax for the Year Commencing on 1 April 1969
+
+### Part I: Land Tax
+
+## 1
+
+Subject to the provisions of clause 2 of this Part of this Schedule, the rates of land tax shall be as follows:
+
+| On so much of the unimproved value on which land tax is payable as— | The rate of tax for every $1 shall be— |
+| --- | --- |
+| Does not exceed $20,000 | 5/12c |
+| Exceeds $20,000 but does not exceed $30,000 | 5/6c |
+| Exceeds $30,000 but does not exceed $40,000 | 1/4c |
+| Exceeds $40,000 | 1⅔c |
+
+## 2
+
+In the assessment of every taxpayer, there shall be allowed from the land tax assessed in accordance with clause 1 of this Part of this Schedule a rebate of a sum equal to 50 percent of the tax so assessed.
+
+### Part II: Income Tax
+
+## 1
+
+Subject to the provisions of this Part of this Schedule, the rates of income tax shall be the basic rates of income tax as specified in the First Schedule to the Land and Income Tax Act 1954 (as substituted by section 4 of the Land and Income Tax Amendment Act (No. 3) 1968).
+
+## 2
+
+This Part of this Schedule shall not apply to—
+
+- **((a))** Any income tax where the amount of that income tax is determined exclusively and finally pursuant to any provision of Part II or Part III of the Income Tax Assessment Act 1957; or
+
+- **((b))** Any non-resident withholding tax.
