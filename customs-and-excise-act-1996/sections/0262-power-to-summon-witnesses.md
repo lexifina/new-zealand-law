@@ -1,0 +1,3 @@
+# Section 262: Power to summon witnesses
+
+For the purposes of dealing with the matters before it, an Authority may of its own motion, or on application, issue in writing a summons requiring any person to attend at the time and place specified in the summons and to give evidence, and to produce any papers, documents, records, or things in that person’s possession or under that person’s control that are relevant to the matters before the Authority.

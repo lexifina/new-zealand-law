@@ -1,0 +1,3 @@
+# Section 175: Protection of persons acting under authority of Act
+
+Neither the Crown nor a Customs officer, member of the Police, a member of the Armed Forces, an authorised person, or a person lawfully assisting any such person is liable for the loss of or damage to any document, goods, vehicle, or craft occasioned by anything done or omitted to be done or purporting to have been done by a Customs officer, member of the Police, member of the Armed Forces, authorised person, or person lawfully assisting in the exercise of any power conferred on him or her by this Act unless he or she has not acted in good faith or has acted without reasonable care.

@@ -1,0 +1,3 @@
+# Section 53: Time of exportation
+
+For the purposes of this Act, the time of exportation is the time when the exporting craft leaves the last Customs place at which that craft calls immediately before proceeding to a point outside New Zealand.

@@ -1,0 +1,3 @@
+# Section 269: Authority may dismiss frivolous or vexatious appeal
+
+An Authority may at any time dismiss an appeal if it is satisfied that the appeal is frivolous or vexatious.

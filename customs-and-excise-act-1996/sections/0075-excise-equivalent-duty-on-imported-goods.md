@@ -1,0 +1,13 @@
+# Section 75: Excise-equivalent duty on imported goods
+
+- **((1))** Subject to this Act, and in addition to any other duties or levies payable on imported goods, excise-equivalent duty at the appropriate rate specified in Part B of the Third Schedule to this Act shall be levied, collected, and paid on all goods specified in Part B of the Third Schedule to this Act, that are imported.
+
+- **((2))** Where goods on which excise-equivalent duty is payable under this section are dutiable in accordance with the volume of alcohol present in the goods, the person making the entry in respect of those goods shall specify the volume of alcohol in the prescribed manner.
+
+- **((3))** Excise-equivalent duty becomes payable—
+
+  - **((a))** When entry for home consumption is passed; or
+
+  - **((b))** If, before entry for home consumption, the goods are dealt with in breach of a provision of this Act.
+
+- **((4))** If the excise-equivalent duty applicable to such goods is an ad valorem duty, the value of the goods for the purposes of that excise-equivalent duty shall be determined in accordance with the Second Schedule to this Act.

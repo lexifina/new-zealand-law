@@ -1,0 +1,11 @@
+# Section 70: Entry of excisable goods
+
+- **((1))** Subject to any regulations made under section 71 of this Act, all goods that are specified in Part A of the Third Schedule to this Act must, on removal from a Customs controlled area, be entered by the licensee of that area—
+
+  - **((a))** In such form and manner (including by electronic means into a computer or other device) as may be prescribed; and
+
+  - **((b))** Within such time as may be prescribed.
+
+- **((2))** Where any entry required by this section relates to goods that are dutiable in accordance with the volume of alcohol present in the goods, the person making the entry shall specify the volume of alcohol in the prescribed manner.
+
+- **((3))** Goods in respect of which entry has been made and passed must forthwith be dealt with in accordance with the entry and with the provisions of this Act in respect of the goods so entered.

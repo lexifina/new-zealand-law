@@ -1,0 +1,3 @@
+# Section 219: Attempts
+
+An attempt to commit an offence against this Act is an offence punishable in the same manner and gives rise to the same cause for seizure as if the offence attempted had been committed.

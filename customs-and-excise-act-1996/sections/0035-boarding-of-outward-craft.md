@@ -1,0 +1,3 @@
+# Section 35: Boarding of outward craft
+
+The person in charge of a craft departing from a Customs place, whether or not the immediate destination of the craft is a point outside New Zealand, shall, if required to do so by any Customs officer, by all reasonable means, facilitate boarding by Customs officers.

@@ -1,0 +1,5 @@
+# Section 13: Variation or revocation of conditions
+
+- **((1))** The Chief Executive may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which the licence is subject or revoke those terms, conditions, or restrictions and impose new terms, conditions, or restrictions.
+
+- **((2))** A licensee who is dissatisfied with a decision of the Chief Executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.

@@ -1,0 +1,3 @@
+# Section 238: Application of forfeiture provisions
+
+All the provisions of this Act with respect to the forfeiture of goods extend and apply to any craft, vehicle, or other thing forfeited under this Act.

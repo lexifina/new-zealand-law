@@ -1,0 +1,3 @@
+# Section 114: Power to apply refunds towards payment of other duties
+
+Where under any provision of this Act duty is or becomes refundable to any person, the Chief Executive may, in his or her discretion, apply the whole or any part of the sum so refundable towards the payment of any other duty that is payable by that person, or may refund the whole sum to that person.

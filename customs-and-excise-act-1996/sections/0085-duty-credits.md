@@ -1,0 +1,15 @@
+# Section 85: Duty credits
+
+- **((1))** Where the licensee of a manufacturing area purchases materials or goods for use in manufacture, the licensee may, at the time of making an entry for home consumption as required by section 70 of this Act, claim, as a credit, excise duty paid in respect of those materials or goods.
+
+- **((2))** Where the licensee of a manufacturing area repurchases goods manufactured by the licensee at the same price at which the goods were sold, the licensee may, in such circumstances as may be prescribed, claim, as a credit in the home consumption entry required by section 70 of this Act, excise duty paid in respect of the goods.
+
+- **((3))** The amount of the excise duty that may be claimed by the licensee of a manufacturing area as a credit relating to materials—
+
+  - **((a))** To which subsection (1) of this section applies, is the amount of excise duty originally paid by the licensee of a Customs controlled area, importer, or owner in respect of the materials; or
+
+  - **((b))** To which subsection (2) of this section applies, is the amount of excise duty paid by the licensee—
+
+  but, in either case, does not include any additional excise duty paid pursuant to section 87 of this Act.
+
+- **((4))** Where the amount of the credit exceeds the amount of excise duty payable by the licensee in the home consumption entry in which the credit is claimed, the amount of the excess may, at the discretion of the Chief Executive, be applied towards any other excise duty that is payable by the licensee or may be refunded to the licensee.

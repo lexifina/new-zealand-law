@@ -1,0 +1,5 @@
+# Section 206: Possession of incomplete documents
+
+- **((1))** Every person commits an offence who, without lawful authority or excuse, has in his or her possession or brings into New Zealand any uncompleted document or form capable of being used for any purpose under this Act if the document is signed or certified or bears any such mark or inscription to indicate that it is correct or authentic.
+
+- **((2))** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.

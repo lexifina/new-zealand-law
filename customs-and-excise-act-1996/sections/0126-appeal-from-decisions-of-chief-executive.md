@@ -1,0 +1,3 @@
+# Section 126: Appeal from decisions of Chief Executive
+
+An applicant who is dissatisfied with a Customs ruling, or a decision to decline to make a Customs ruling, or a decision to amend a Customs ruling, under this Part of this Act may, within 20 working days after the date on which notice of the ruling or decision is given, appeal to a Customs Appeal Authority against that ruling or decision.
