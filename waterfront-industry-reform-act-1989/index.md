@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part I: Dissolution of Waterfront Industry Commission
+### Part 1: Dissolution of Waterfront Industry Commission
 
 - [Section 4: Dissolution of Waterfront Industry Commission](sections/0004-dissolution-of-waterfront-industry-commission.md)
 - [Section 5: Functions of Commission](sections/0005-functions-of-commission.md)
@@ -16,7 +16,7 @@
 - [Section 7: Final report of Commission](sections/0007-final-report-of-commission.md)
 - [Section 8: Final accounts of Commission](sections/0008-final-accounts-of-commission.md)
 
-### Part II: Liquidator
+### Part 2: Liquidator
 
 - [Section 9: Appointment of liquidator](sections/0009-appointment-of-liquidator.md)
 - [Section 10: Duties and functions of liquidator while Commission in existence](sections/0010-duties-and-functions-of-liquidator-while-commission-in-existence.md)
@@ -40,24 +40,24 @@
 - [Section 28: Reports](sections/0028-reports.md)
 - [Section 29: Access to property and records](sections/0029-access-to-property-and-records.md)
 - [Section 30: Distribution of accumulated funds](sections/0030-distribution-of-accumulated-funds.md)
-- [Section 31: Conclusion of liquidator’s role](sections/0031-conclusion-of-liquidators-role.md)
+- [Section 31: Conclusion of liquidator's role](sections/0031-conclusion-of-liquidator-s-role.md)
 - [Section 32: Application for directions](sections/0032-application-for-directions.md)
 
-### Part III: Staff of Commission
+### Part 3: Staff of Commission
 
 - [Section 33: Staff](sections/0033-staff.md)
 - [Section 34: General Manager](sections/0034-general-manager.md)
 
-### Part IV: Waterside Workers
+### Part 4: Waterside workers
 
 - [Section 35: Effect of dissolution of Commission](sections/0035-effect-of-dissolution-of-commission.md)
 
-### Part V: Repeals and Savings
+### Part 5: Repeals and savings
 
 - [Section 36: Repeals](sections/0036-repeals.md)
 - [Section 37: Consequential amendment](sections/0037-consequential-amendment.md)
 
-*Savings and Transitional Provisions*
+*Savings and transitional provisions*
 
 - [Section 38: Savings in respect of union rules](sections/0038-savings-in-respect-of-union-rules.md)
 - [Section 39: Savings in respect of awards and agreements](sections/0039-savings-in-respect-of-awards-and-agreements.md)
@@ -69,4 +69,4 @@
 
 ### Schedules
 
-- [Schedule : Repeals](schedules/9999-repeals.md)
+- [Schedule: Repeals](schedules/schedule-repeals.md)
