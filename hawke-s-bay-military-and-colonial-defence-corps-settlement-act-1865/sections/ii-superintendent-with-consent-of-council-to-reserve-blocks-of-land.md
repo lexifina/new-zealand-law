@@ -1,0 +1,3 @@
+# Section II: Superintendent with consent of Council to reserve blocks of land.
+
+It shall be lawful for the Superintendent of the Province of Hawke’s Bay with the advice and consent of the Provincial Council of the said Province from time to time to define set apart and reserve for the purposes hereinafter mentioned out of the Waste Lands of the Crown in the said Province blocks of land of extent sufficient in each case to provide for the location of not less than forty men of the rank of privates with the commissioned and non-commissioned officers required for the number of men so to be located.
