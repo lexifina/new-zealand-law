@@ -1,0 +1,3 @@
+# Section 10: Authority to pay an equal sum out of Consolidated Fund.
+
+Subject to any such agreement being made, the Governor is hereby authorized to pay out of the Consolidated Fund to any contractor for the completion of the Mikonui Water-race, after the portion of the race usually known as the tunnel section of that race is constructed, a sum of equal amount to that so paid by any such local body; and the said sums payable out of Consolidated Fund, and by any such local body, shall be paid and payable to such contractor in accordance with the provisions of any contract for the completion of the race.

@@ -1,0 +1,3 @@
+# Section 9: Local bodies in Westland may guarantee a percentage on cost of Mikonui Waterrace.
+
+The Council of the County of Westland, the Council of the Borough of Ross, or the Road Board of the Totara District (each of which bodies is hereinafter included in the term local body) may enter into an agreement or undertaking with the Governor to pay to the Colonial Treasurer year by year such a sum as, together with the net annual profits of working the Mikonui Water-race, will make up an annual sum of three per centum upon the amount agreed to be expended, and actually expended, in the completion of the race as hereinafter mentioned.

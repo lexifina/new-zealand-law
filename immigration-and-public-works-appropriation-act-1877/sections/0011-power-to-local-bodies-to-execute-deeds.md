@@ -1,0 +1,3 @@
+# Section 11: Power to local bodies to execute deeds.
+
+Every such local body shall have full power, either alone or jointly with any other such local body, to enter into any agreement or undertaking as aforesaid, and, under the common seal of the body corporate which it represents, may execute all necessary deeds or instruments for the purpose of giving effect thereto; and if such local body or bodies, as the case may be, shall make default in paying to the Colonial Treasurer any sum or sums accruing due under any such agreement or undertaking, the Colonial Treasurer may from time to time deduct the same from any subsidies or other moneys payable to such local body or bodies under the authority of this or any other Act of the General Assembly.
