@@ -1,0 +1,3 @@
+# Section 2: Societies in existence at passing of principal Act deemed to have been formed under it.
+
+Notwithstanding anything in the said Act contained all Societies formed pursuant to the Ordinance and Acts thereby repealed and existing at the time of the passing of the said Act shall be deemed to have been formed in pursuance of the said Act and the rules of every such subsisting Society formed and established pursuant to the said Ordinance and Acts and certified thereunder shall until altered under the said Act be deemed valid and in force without revision or registration under the said Act.
