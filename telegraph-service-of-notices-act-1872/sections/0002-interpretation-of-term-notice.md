@@ -1,0 +1,5 @@
+# Section 2: Interpretation of term notice.
+
+The term notice, when used in this Act, means any notice or other document which by law or the agreement of parties is required to be served upon any person, or at his house or place of abode or business, in order that such person may be affected thereby; and to the end that the application of this Act may be put beyond doubt, the Governor in Council may by order from time to time prescribe and define classes and kinds of notices or other documents which shall be included within the said term and thereupon the said term shall be deemed to include all notices and documents falling within such classes and kinds so defined and prescribed as if the same were in this Act expressly mentioned as so included; and the Governor in Council may from time to time revoke or alter any such Order.
+
+Such definitions so contained in any such Order or Orders in Council shall limit the definition hereinbefore contained to the classes and kinds of documents so specified, and this Act shall apply to none other.
