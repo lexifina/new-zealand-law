@@ -1,0 +1,3 @@
+# Section 12: Proceeds from sale of buildings, &c., may be applied towards erecting others.
+
+Whenever, under the eighteenth section of the said Act, an Education Board shall sell or exchange any school site having thereon any buildings or other erections, a separate valuation of such buildings and erections shall be made by some person appointed by the Minister of Education, and so much of the proceeds of any such sale or exchange as shall equal the amount of such valuation may be applied by the aforesaid Board towards the cost of erecting other school-buildings, in the stead of being invested as proceeds from land, as required by the aforesaid section.
