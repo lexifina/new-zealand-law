@@ -1,15 +1,7 @@
-# Section 26: Provision with respect to lease of land by Otago Harbour Board to British Sailors’ Society (Otago Branch) Incorporated, and provisions incidental thereto
+# Section 26: Provision with respect to lease of land by Otago Harbour Board to British Sailors' Society (Otago Branch) Incorporated, and provisions incidental thereto
 
-Whereas the Otago Harbour Board (in this section referred to as the Board) is required by section 73 of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1921–22 to pay to the British Sailors’ Society (Otago Branch) Incorporated (in this section referred to as the Society) the sum of two hundred pounds, if and whenever the Society shall erect a sailors’ home or sailors’ rest in Dunedin, and, until such home or rest is built, is required to pay to the Society the sum of ten pounds a year:
-And whereas by section 27 of the Local Legislation Act 1947 the Board is empowered to lease to the Society the whole, or such part as may be agreed on, of Section 23, Block LXIII, City of Dunedin, as shown on Deposited Plan Number 1900 in the Land Registry Office at Dunedin, and as from the commencement of the term of the said lease the Board is freed and discharged from its liability for the payment to the Society of the said annual sum of ten pounds:
-And whereas the Board is registered as the proprietor of an estate in fee simple in Lot 1 as shown on Deposited Plan Number 7743 in the Land Registry Office at Dunedin, being part Section 9, Block LXI, City of Dunedin:
-And whereas the Board and the Society desire that, instead of the Board leasing to the Society the said section 23 or any part thereof, the Board shall lease to the Society such part of the said Lot 1 as may be agreed upon at a peppercorn annual rental, and, as from the commencement of the term of any such lease the Board shall be freed and discharged from its liability for the payment to the Society of the said annual sum of ten pounds:
-Be it therefore enacted as follows:
+*[repealed]*
 
-- **((1))** If and whenever the Society shall erect a sailors’ home or sailors’ rest in Dunedin the Board shall pay to the Society the sum of two hundred pounds, and, subject to subsection (3) of this section, shall, until such home or rest is built, continue to pay to the Society the sum of ten pounds a year and so in proportion for any less period than a year.
+## History
 
-- **((2))** The Board is hereby empowered to lease to the Society such part of the said Lot 1 on Deposited Plan Number 7743, as may be agreed upon with the Society, for a term of twenty-one years at a peppercorn annual rental and upon and subject to such other terms, conditions, and provisions as may be agreed upon with the Society, including provision for renewal of the lease for one or more recurring periods at the same rental or otherwise as may be agreed upon between the Board and the Society.
-
-- **((3))** As from the commencement of the term of the said lease the Board shall be freed and discharged from its liability, under subsection (1) of this section, for the payment to the Society of the annual sum of ten pounds.
-
-- **((4))** Section 73 of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1921–22 and section 27 of the Local Legislation Act 1947 are hereby repealed.
+- Section 26: repealed, on 1 December 1961, by section 39(5) of the Local Legislation Act 1961 (1961 No 127).
