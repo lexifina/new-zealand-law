@@ -1,0 +1,3 @@
+# Section 4: Contributions in aid of Board of united fire district.
+
+Where any united fire district constituted under the foregoing provisions of this Act includes the City of Auckland, the City of Wellington, the City of Christchurch, or the City of Dunedin, there shall, in lieu of the sum payable in accordance with the provisions of section twenty-six of the principal Act, be paid annually to the Board of the united fire district out of moneys to be appropriated by Parliament for the purpose such sum, not exceeding four hundred pounds, as may from time to time be prescribed in that behalf by the Governor-General in Council.

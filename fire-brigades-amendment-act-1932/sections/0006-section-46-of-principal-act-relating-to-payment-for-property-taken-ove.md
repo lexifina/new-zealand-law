@@ -1,0 +1,5 @@
+# Section 6: Section 46 of principal Act (relating to payment for property taken over from local authority by Fire Board) may be modified in its application to a united fire district.
+
+- **((1))** Notwithstanding anything to the contrary in section forty-six of the principal Act, the Board of a united fire district may, in respect of any property vested in or transferred to that Board by virtue of the said section, agree with the local authority as to the time and manner within which and the conditions subject to which payment for such property shall be made, and every such agreement on confirmation by the Governor-General in Council shall be binding on the parties thereto.
+
+- **((2))** Any agreement made for the purposes of section forty-six of the principal Act and this Act may provide for the taking-over by the Board of the united fire district of any loan liabilities or other liabilities of a local authority incurred in respect of the acquisition of any property, and for the taking-over of any sinking fund held in respect of any such loan.
