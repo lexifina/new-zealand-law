@@ -1,0 +1,3 @@
+# Section 14: Imported birds except game not to be killed.
+
+No imported bird not being game shall be shot taken or killed in any part of the Colony except as hereinafter mentioned that is to say—it shall be lawful for the Governor in Council by order published in the *New Zealand Gazette* from time to time to declare that such birds or any of them may be shot taken or killed in such part or parts of the Colony as in such proclamation shall be described and if any person shall offend against the provisions of this section he shall be liable to a penalty not exceeding ten pounds and in default of payment to be imprisoned for a period not exceeding one month.

@@ -1,0 +1,3 @@
+# Section 6: Animals turned out to be vested in chairman of society
+
+In case any registered Acclimatization Society shall turn out at large any animals not indigenous for the purpose of increase it shall be the duty of such society forthwith to notify the same in one or more newspaper or newspapers circulating within the district in which such animals shall have been turned at large not less than twice in two successive weeks and it shall be lawful for the Governor in Council by proclamation published in the *New Zealand Gazette* to declare that the property in every such animal so turned at large shall for the purposes of this Act be deemed to be absolutely vested in the chairman of the said society for any period not exceeding two years.

@@ -1,0 +1,3 @@
+# Section 19: Form of license and license fee.
+
+Every license to take kill or pursue game shall be in the form in Schedule I. to this Act and shall be issued by the Superintendent of the Province in which the person requiring the same shall reside or desire to exercise such license upon payment of the sum of fifty shillings to the Treasurer of such Province and shall be signed by the Superintendent or Treasurer and dated on the day when the same was actually issued and shall be in force from the day of the date until the thirty-first day of July next following the date thereof and any such license may be issued at any date subsequent to the thirtieth day of June in any year upon payment of the sum of one pound.

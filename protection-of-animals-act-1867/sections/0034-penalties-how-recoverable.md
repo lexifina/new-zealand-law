@@ -1,0 +1,3 @@
+# Section 34: Penalties how recoverable.
+
+All penalties created by this Act shall be recoverable in the manner directed by any Act for the time being in force for the regulation of summary proceedings before Justices of the Peace and any offence against any of the provisions of this Act for which no punishment is herein specially provided shall be punished on conviction before a Resident Magistrate or Justice of the Peace by a fine not exceeding twenty pounds and one-half of any fine recovered under this Act shall be paid to the person or persons who shall be instrumental in procuring any such conviction in such proportion as the convicting Resident Magistrate or Justice shall specify.

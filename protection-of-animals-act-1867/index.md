@@ -1,0 +1,52 @@
+# Protection of Animals Act 1867
+
+- Act 1867 No 35
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Repeal clause.](sections/0002-repeal-clause.md)
+- [Section 3: Acclimatization Societies may register their rules.](sections/0003-acclimatization-societies-may-register-their-rules.md)
+- [Section 4: Rules not to be repugnant to this Act.](sections/0004-rules-not-to-be-repugnant-to-this-act.md)
+- [Section 5: Property to be vested in chairman of society.](sections/0005-property-to-be-vested-in-chairman-of-society.md)
+- [Section 6: Animals turned out to be vested in chairman of society](sections/0006-animals-turned-out-to-be-vested-in-chairman-of-society.md)
+- [Section 7: What shall be deemed animals and birds.](sections/0007-what-shall-be-deemed-animals-and-birds.md)
+- [Section 8: Governor may declare that other animals and birds come under operation of this Act.](sections/0008-governor-may-declare-that-other-animals-and-birds-come-under-operation.md)
+- [Section 9: What shall be deemed game.](sections/0009-what-shall-be-deemed-game.md)
+- [Section 10: Governor may proclaim that animals or birds cease to come within provisions of this Act.](sections/0010-governor-may-proclaim-that-animals-or-birds-cease-to-come-within-provi.md)
+- [Section 11: Time for killing game and native game.](sections/0011-time-for-killing-game-and-native-game.md)
+- [Section 12: Governor may declare that provisions of Act relating to native game shall not be in force &c.](sections/0012-governor-may-declare-that-provisions-of-act-relating-to-native-game-sh.md)
+- [Section 13: Governor may declare district where native game not to be killed.](sections/0013-governor-may-declare-district-where-native-game-not-to-be-killed.md)
+- [Section 14: Imported birds except game not to be killed.](sections/0014-imported-birds-except-game-not-to-be-killed.md)
+- [Section 15: Governor may declare in what part of Colony game may not be killed.](sections/0015-governor-may-declare-in-what-part-of-colony-game-may-not-be-killed.md)
+- [Section 16: Shooting &c. on Sunday prohibited.](sections/0016-shooting-c-on-sunday-prohibited.md)
+- [Section 17: Animals and birds not to be trapped.](sections/0017-animals-and-birds-not-to-be-trapped.md)
+- [Section 18: Game not to be taken or killed without license under a penalty of £20.](sections/0018-game-not-to-be-taken-or-killed-without-license-under-a-penalty-of-20.md)
+- [Section 19: Form of license and license fee.](sections/0019-form-of-license-and-license-fee.md)
+- [Section 20: No person to sell game unless licensed under this Act.](sections/0020-no-person-to-sell-game-unless-licensed-under-this-act.md)
+- [Section 21: Superintendent may except certain districts over which licenses shall extend.](sections/0021-superintendent-may-except-certain-districts-over-which-licenses-shall.md)
+- [Section 22: Penalty for destroying eggs.](sections/0022-penalty-for-destroying-eggs.md)
+- [Section 23: Game kept in confinement may be killed.](sections/0023-game-kept-in-confinement-may-be-killed.md)
+- [Section 24: When animals or birds may be sold.](sections/0024-when-animals-or-birds-may-be-sold.md)
+- [Section 25: Governor may cause animals &c. to be taken.](sections/0025-governor-may-cause-animals-c-to-be-taken.md)
+- [Section 26: Persons not to have in possession any such animals or birds.](sections/0026-persons-not-to-have-in-possession-any-such-animals-or-birds.md)
+- [Section 27: Trespasser in pursuit of game liable to penalty.](sections/0027-trespasser-in-pursuit-of-game-liable-to-penalty.md)
+- [Section 28: Trespassing with dog or gun.](sections/0028-trespassing-with-dog-or-gun.md)
+- [Section 29: Certain animals or birds not to be introduced.](sections/0029-certain-animals-or-birds-not-to-be-introduced.md)
+- [Section 30: Penalty for selling or buying hen pheasant.](sections/0030-penalty-for-selling-or-buying-hen-pheasant.md)
+- [Section 31: Who may demand production of license.](sections/0031-who-may-demand-production-of-license.md)
+- [Section 32: Rangers may be appointed.](sections/0032-rangers-may-be-appointed.md)
+- [Section 33: Application of fees and lines.](sections/0033-application-of-fees-and-lines.md)
+- [Section 34: Penalties how recoverable.](sections/0034-penalties-how-recoverable.md)
+- [Section 35: Boys may be whipped.](sections/0035-boys-may-be-whipped.md)
+- [Section 36: Governor may issue license to officers of Navy.](sections/0036-governor-may-issue-license-to-officers-of-navy.md)
+- [Section 37: Such license to have same effect as license to kill game.](sections/0037-such-license-to-have-same-effect-as-license-to-kill-game.md)
+- [Section 38: Delegation clause.](sections/0038-delegation-clause.md)
+
+### Schedules
+
+- [Schedule I](schedules/i.md)
+- [Schedule II](schedules/ii.md)
+- [Schedule III](schedules/iii.md)
+- [Schedule IV](schedules/iv.md)
+- [Schedule V](schedules/v.md)

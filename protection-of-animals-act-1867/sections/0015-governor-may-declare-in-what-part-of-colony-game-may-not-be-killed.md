@@ -1,0 +1,3 @@
+# Section 15: Governor may declare in what part of Colony game may not be killed.
+
+It shall be lawful for the Governor in Council by order published in the *New Zealand Gazette* from time to time to declare in which part or parts of the Colony game shall not be hunted shot taken or killed and by such order further to declare the particular species of game which shall not be so hunted shot taken or killed and it shall be lawful for the Governor in Council by order published in the *New Zealand Gazette* from time to time to declare that any description of imported bird is established in any district and is to be considered as native game.
