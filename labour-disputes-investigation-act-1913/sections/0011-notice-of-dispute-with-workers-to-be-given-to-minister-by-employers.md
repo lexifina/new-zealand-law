@@ -1,0 +1,3 @@
+# Section 11: Notice of dispute with workers to be given to Minister by employers.
+
+In the case of a dispute relating to conditions of employment between any employer or employers and a society of workers to which this Act applies, or any of the members of such society who are employed by such employer or employers, any employer may give to the Minister notice in writing specifying the parties to such dispute and setting out the claims of the employer or employers in respect thereof, and thereupon the provisions of sections four, five, and six hereof shall, *mutatis mutandis*, extend and apply.
