@@ -1,0 +1,9 @@
+# Section 9: Funding of net urban transport expenditure of united councils
+
+- **((1))** Subject to subsections (2) and (3) of this section, the net urban transport expenditure of a united council that is a regional authority shall be met in the same way as all other net expenditure of the council is met pursuant to Part VIII and any other appropriate provisions of the Local Government Act 1974; and those provisions shall, as far as they are applicable and with all necessary modifications, apply accordingly as if any part of the region of the united council that is outside the urban transport area were outside the region.
+
+- **((2))** Section 123(2) of the Local Government Act 1974 shall not apply in respect of the net urban transport expenditure of a united council that is a regional authority.
+  The basis on which such expenditure shall be apportioned among the constituent authorities and territorial authorities shall be determined by resolution of the united council, after consultation with the constituent authorities and territorial authorities, and shall fairly reflect the benefits to the respective districts of those authorities; and section 125(2) and subsections (1), (2), and (4) to (9) of section 125a of the Local Government Act 1974 shall, as far as they are applicable and with all necessary modifications, apply in respect of such a determination as if it were an alteration of the basis on which net expenditure of the council is apportioned pursuant to section 125(1) of the Local Government Act 1974.
+
+- **((3))** No territorial authority shall be required to contribute to the net urban transport expenditure of a united council that is a regional authority if the district of the territorial authority is outside the council’s region, unless the territorial authority has by resolution agreed to so contribute.
+  An agreement given for the purposes of this subsection may not be revoked unless the united council agrees to the revocation.
