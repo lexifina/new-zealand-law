@@ -1,0 +1,3 @@
+# Section 2: Making provision for enforcement in New Zealand of maintenance orders made in British Protectorates, &c.
+
+The term His Majesty’s dominions as used in the Maintenance Orders (Facilities for Enforcement) Act, 1921, shall in every case be deemed to include all British Protectorates and all territories in respect of which a mandate on behalf of the League of Nations has been accepted by His Majesty; and the term Governor as therein used in relation to any part of His Majesty’s dominions shall be deemed to include the Administrator or other principal representative of His Majesty in any territory, by whatever designation he may be known.
