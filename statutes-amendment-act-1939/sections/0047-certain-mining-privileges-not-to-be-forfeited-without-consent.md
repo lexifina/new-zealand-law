@@ -1,0 +1,3 @@
+# Section 47: Certain mining privileges not to be forfeited without consent.
+
+In any case where moneys are advanced or paid to any person who has an interest in a mining privilege and. any instrument referring to the mining privilege is completed between that person and the Minister on behalf of His Majesty and duly registered under the principal Act, the mining privilege shall not, so long as any moneys remain payable to the Minister on behalf of His Majesty, be liable to forfeiture for any cause whatsoever except with the consent in writing of the Minister, and no certificate of abandonment shall be given in respect of the mining privilege without the like consent.

@@ -1,0 +1,3 @@
+# Section 11: Date for making declaration of solvency where private company passes winding-up resolution by entry in minute-book.
+
+In the application of subsections one and two of section two hundred and twenty-six of the principal Act to a private company where a resolution for a voluntary winding-up of the company is proposed to be passed or is passed by means of an entry in its minute-book in accordance with section three hundred of the principal Act, the said subsections one and two shall be construed as if the date mentioned in subsection one were the date on which the resolution is passed.
