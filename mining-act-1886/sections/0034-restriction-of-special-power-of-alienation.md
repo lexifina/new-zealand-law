@@ -1,0 +1,4 @@
+# Section 34: Restriction of special power of alienation.
+
+Notwithstanding any express or implied power in any Act, no trustees shall hereafter have any power to sell, mortgage, charge, lease, or otherwise dispose of any public reserve or endowment brought under the operation of this Act without the previous express consent of the Governor in Council:
+Provided, however, that all sales at any time, and all mortgages, leases, licenses, contracts, or agreements made, executed, granted, or entered into before the passing of this Act, or relating to any estate or interest in any such public reserve or endowment, and in force at the date of the passing of this Act, shall be valid and effectual to all intents and purposes; but any such licenses, leases, or contracts as aforesaid may, nevertheless, be brought under any special regulations made under this Act to such extent or in such manner as may be specified therein.

@@ -1,0 +1,3 @@
+# Section 182: Hearing.
+
+At the time and place appointed for the hearing of any application for any of the claims, rights, or privileges specified in section one hundred and seventy-eight, the name of the applicant shall be called, and the application and objections (if any) heard, and if no valid objection has been lodged, and if the Warden sees no valid objection, he may grant the application upon such terms as he may think necessary or desirable for the public good; and the same shall be registered, and a certificate of registration, or, in the case of a water-race, a license shall be issued to the applicant.

@@ -1,0 +1,3 @@
+# Section 121: Effect of license.
+
+Subject to the provisions of section thirty-eight, and to the provisions in respect of forfeiture hereinafter contained, every license to work a gold mine issued under this Act shall give to the licensee, for a time not exceeding twenty-one years, an indefeasible right to all gold and silver within the boundaries of the land therein comprised, and an indefeasible and exclusive right to dig and mine for gold and silver therein and thereon and dispose of the same, to erect machinery on such land and to construct works connected therewith, and to do all lawful acts incident or conducive to the carrying out of those objects.

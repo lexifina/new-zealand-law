@@ -1,0 +1,3 @@
+# Section 108: Unoccupied claim may be taken up.
+
+Any claim which shall be unoccupied, and upon which there is no plant or machinery, and has been unworked for a longer period than is allowed by the regulations for the district, or for the part thereof in which such claim is situated, shall be deemed to be actually abandoned ground, and may without any adjudication of forfeiture or abandonment be taken up as a claim in accordance with the regulations by any holder of a miner’s right, and the rights of any previous occupant of such ground, whether the claim was registered or not, shall be deemed to have expired.

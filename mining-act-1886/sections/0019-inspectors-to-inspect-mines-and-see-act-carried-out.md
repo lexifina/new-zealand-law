@@ -1,0 +1,4 @@
+# Section 19: Inspectors to inspect mines, and see Act carried out.
+
+It shall be the duty of the Inspector generally to see that the provisions of this Act, and any regulations made thereunder, are complied with and carried out, and from time to time to visit and inspect mines and all machinery used therein other than steam engines and boilers.
+For this object he, or any person whom he may appoint in writing, may at all convenient times inspect any mine and any workings connected therewith, and for that purpose may use all convenient means and appliances belonging to the mine by which such inspection may be facilitated; and the owner and manager of the mine, and all miners, workmen, and others employed by such manager or owner, shall afford such assistance as may be reasonably required for facilitating such inspection.

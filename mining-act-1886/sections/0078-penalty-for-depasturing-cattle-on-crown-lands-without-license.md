@@ -1,0 +1,3 @@
+# Section 78: Penalty for depasturing cattle on Crown lands without license.
+
+Any person depasturing any horses, cattle, sheep, goats, or other animals upon any Crown land within a mining district without a license authorizing the holder thereof in that behalf, and any person depasturing a greater number of animals than under any regulations he may be entitled to depasture by virtue of a miner’s right, business license, or agricultural lease, or of any other lease or license authorizing the occupation of land for mining purposes, shall upon conviction be liable, for each offence, to a penalty not exceeding five shillings per head, for every animal so depastured.

@@ -1,0 +1,3 @@
+# Section 65: License to be for twenty-one years, with right of renewal.
+
+Subject to the provisions of sections one hundred and twenty-eight and one hundred and twenty-nine, such license shall give the licensee for so long as he may require the same, not exceeding twenty-one years, the exclusive right to the possession of the surface of the land therein described for the purpose therein mentioned, and for no other; with the right, at the expiration of the aforesaid term, to a renewal of his license for a similar term, and so on at the expiration of every succeeding term, subject, however, in each case to such increased rent and other conditions as may from time to time be prescribed by regulations.

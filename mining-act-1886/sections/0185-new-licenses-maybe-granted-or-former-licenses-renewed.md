@@ -1,0 +1,5 @@
+# Section 185: New licenses maybe granted, or former licenses renewed.
+
+The Warden, with the consent of the Governor, on being satisfied that the conditions of the previous license have been satisfactorily complied with by the licensees, may grant a new license under this Act to any person surrendering his license, or may grant to any licensee a renewal of his license on the expiration thereof, in either case for a term not exceeding twenty-one years, of the whole or any part of the land held under such surrendered or expired license, and any such new license or renewed license may, with the like consent, be renewed from time to time for any period not exceeding twenty-one years (as the case may be) at each renewal.
+
+Every such new or renewed license shall be at the rent which shall then be chargeable by law in respect of licenses, according to the nature of such new or renewed license, and shall be subject to the covenants and conditions prescribed by the regulations which shall at the time of the granting thereof be in force and applicable to the particular license required, or such other covenants and conditions as to the Governor may seem fit.

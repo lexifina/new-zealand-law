@@ -1,0 +1,3 @@
+# Section 193: Unregistered deeds void as against registered deeds.
+
+Every deed, contract, or other instrument relating to the title to or transfer of any claim, water-race, water right, dam, reservoir, residence site, land, tenement, or easement, by any such regulations required to be registered, shall, as far as regards any such property affected or to be affected thereby, be void as against any person claiming *bonâ fide* and for valuable consideration under any subsequent deed, contract, or instrument duly registered, unless the prior deed, contract, or instrument shall have been registered before the registration of the subsequent deed, contract, of instrument.

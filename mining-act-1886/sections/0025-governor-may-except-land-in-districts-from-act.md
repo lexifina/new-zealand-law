@@ -1,0 +1,3 @@
+# Section 25: Governor may except land in districts from Act.
+
+The Governor, in any Proclamation constituting a mining district, and also from time to time by Proclamation subsequently issued, either by general or particular description, may set apart for mining purposes exclusively any portion of Crown lands within a mining district, and in like manner may exempt from occupation for mining purposes, or for water-races, dams, or reservoirs, or for machine, business, or residence sites, any land within the boundaries of such mining district, and from time to time may revoke any such exemption, or may alter the limits and extent of such exempted land as he may think fit.

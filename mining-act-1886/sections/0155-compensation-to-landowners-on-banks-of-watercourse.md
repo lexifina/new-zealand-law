@@ -1,0 +1,5 @@
+# Section 155: Compensation to landowners on banks of watercourse.
+
+From and after any such Proclamation taking effect, all persons being owners of, or having any lesser estate or interest in, any lands through, in, or past which any such watercourse may flow, whose rights may be injuriously affected by any such Proclamation, shall be entitled to receive compensation for such injury, to be ascertained and settled by arbitration in the manner herein prescribed, unless the amount of such compensation shall be otherwise agreed upon between the Governor and the person claiming the same; and failing the arbitration such compensation shall be determined under Part III. of The Public Works Act, 1882.
+
+All claims for compensation shall be made in writing, addressed to the Minister, within six months from the date when the same shall have arisen where the claimant shall reside within the colony, and within twelve months where the claimant shall reside elsewhere, and no claims for compensation shall be allowed unless made within such respective periods.

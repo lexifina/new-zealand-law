@@ -1,0 +1,5 @@
+# Section 233: Powers of Court.
+
+Every Court, in cases within its jurisdiction, shall have power to enforce contracts, to award damages, to appoint receivers to take partnership accounts, to dissolve partnerships, to grant injunctions, to impose penalties, to cause gold, metals, or minerals improperly or unlawfully removed to be summarily seized and restored, or to be deposited for custody with any person or in any place, to summon witnesses, to award costs, and generally to give such judgments and make such orders in connection with any of the aforesaid matters as may be necessary or proper, as well as in all matters within its jurisdiction.
+
+Every Court and the Warden thereof, in cases within its jurisdiction and where no sufficient provision in that behalf is provided by this Act, shall be deemed to have and may exercise all the powers of the Supreme Court or District Court or of a Judge of such Courts respectively, for making any necessary order or decree and for enforcing obedience thereto, or for punishing any disobedience thereof.

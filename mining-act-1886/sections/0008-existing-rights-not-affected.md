@@ -1,0 +1,3 @@
+# Section 8: Existing rights not affected.
+
+Every miner’s right, business license, and lease issued under any Act hereby repealed shall respectively continue in force, and confer the same rights and privileges, and entail the same obligations and penalties, as if this Act had not been passed; and all questions arising in relation to any Act hereby repealed or any title acquired thereunder shall, notwithstanding such repeal, be determined under such Act and not under this Act; and the said Acts, so far as may be necessary for the determination of such questions, shall be deemed to be unrepealed and in full force.

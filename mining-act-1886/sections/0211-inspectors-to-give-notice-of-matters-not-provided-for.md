@@ -1,0 +1,3 @@
+# Section 211: Inspectors to give notice of matters not provided for.
+
+If in any respect (which is not provided against by any express provision of this part of this Act, or by any regulation) any Inspector find any mine or any part thereof, or any matter, thing, or practice in or connected therewith, to be dangerous or defective, so as in his opinion to threaten or tend to the bodily injury of any person, he shall give notice in writing to the owner, agent, or manager of the mine of the particular grounds on which he is of opinion that such mine or any part thereof, or any portion of the particulars aforesaid, is dangerous or defective, and shall also report the same to the Minister.
