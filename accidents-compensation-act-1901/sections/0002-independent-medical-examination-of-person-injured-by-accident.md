@@ -1,0 +1,3 @@
+# Section 2: Independent medical examination of person injured by accident.
+
+Where any person injured or alleged to have been injured by an accident, through the wrongful act, neglect, or default of any other person, claims compensation or damages on account of the injury, any Judge of the Court in which proceedings to recover such compensation or damages are taken may order that the person injured be examined by one or more duly qualified medical practitioners named in the order, and not being witnesses on either side, and may make such order with respect to the costs of such examination as he thinks fit.
