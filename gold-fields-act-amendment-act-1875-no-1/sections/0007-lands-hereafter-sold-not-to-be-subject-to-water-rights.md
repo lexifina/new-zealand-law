@@ -1,0 +1,3 @@
+# Section 7: Lands hereafter sold not to be subject to water rights.
+
+From and after the passing of this Act no person who shall hereafter purchase or acquire any waste lands of the Crown under any law for the time being in force regulating the sale or acquisition of such lands shall be deemed to have any right or title to the flow of any watercourse which shall have been at any time proclaimed under section two of this Act, running through in or upon such lands which would interfere with or prejudice the right of any holder of a miner’s right or mining lease to discharge into such watercourse any tailings mining *débris* or waste water produced or used in or upon any claim as aforesaid.
