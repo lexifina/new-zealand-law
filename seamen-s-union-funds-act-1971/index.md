@@ -13,4 +13,4 @@
 - [Section 7: Disposal of assets](sections/0007-disposal-of-assets.md)
 - [Section 8: Offences](sections/0008-offences.md)
 - [Section 9: Regulations](sections/0009-regulations.md)
-- [Section 10: Act to be administered in the Department of Labour](sections/0010-act-to-be-administered-in-the-department-of-labour.md)
+- [Section 10: Act to be administered in the Department of Labour](sections/0010-act-to-be-administered-in-the-department-of-labour.md) *(repealed)*
