@@ -1,0 +1,5 @@
+# Section 51: Suspending certain payments required to be made to Depreciation Fund by Malvern Electric-power Board
+
+- **(1)** It shall not be necessary for the Malvern Electric-power Board in any financial year prior to that beginning on 1 April 1936 (hereinafter referred to as the **said financial year**), to make any payment to the Depreciation Fund Commissioners as provided by section 22 of the Electric-power Boards Amendment Act 1927 in respect of the several amounts credited and to be credited in each financial year to the Depreciation Fund of the said Board.
+
+- **(2)** The said Board shall pay to the Depreciation Fund Commissioners the total amount remaining unpaid under the said section as at the beginning of the said financial year either in the said financial year, or by successive annual instalments, each being equal to at least one-fourteenth of such total amount, payable respectively in each financial year until such total amount is paid, commencing in the said financial year.

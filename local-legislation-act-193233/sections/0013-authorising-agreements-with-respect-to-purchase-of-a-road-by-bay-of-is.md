@@ -1,0 +1,5 @@
+# Section 13: Authorising agreements with respect to purchase of a road by Bay of Islands County Council
+
+- **(1)** The Bay of Islands County Council (hereinafter called the **Council**) is hereby empowered and authorised to enter into and carry out an agreement upon such terms and conditions as may be specified in such agreement for the purchase, by instalments extending over a period of not more than 10 years free of interest, of a strip of land of an average width of a chain upon which is situated the road through Tuwhakino Block and Sections 1, 8, 10, and 11, Block XVI, Omapere Survey District, at present giving access to the Ngawha Hot Springs.
+
+- **(2)** The Kaikohe Town Board (hereinafter called the **Board**) is hereby authorised to pay to the Council such annual sum of money as may be agreed upon between the Board and Council towards the purchase price payable by the Council under such agreement as aforesaid, and the amount so agreed upon shall be payable by the Board to the Council annually from the date of such agreement, and shall be a debt payable by the Board to the Council and recoverable in any court of competent jurisdiction.
