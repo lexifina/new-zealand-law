@@ -1,0 +1,3 @@
+# Section 35: References to Board of Trustees deemed references to Museum of New Zealand Te Papa Tongarewa Board
+
+Subject to section 18 of the National War Memorial Act 1992, every reference to the Board of Trustees of the National Art Gallery and the Dominion Museum, or to the Board of Trustees of the National Art Gallery, the National Museum, and the National War Memorial in any enactment passed before the commencement of this Act, or in any document executed before that date, shall, unless the context otherwise requires, be deemed to be a reference to the Board constituted by section 6 of this Act.
