@@ -1,0 +1,3 @@
+# Section 11: Validating payments to retired public servant for special services.
+
+Notwithstanding anything in the Public Service Classification and Superannuation Act, 1908, payment may be made to Andrew Duncan Thomson, Esquire, of a sum equal to the amount deducted or deductible from his superannuation allowance under the said Act in respect of fees received or receivable by him for special services rendered in connection with a departmental inquiry into the alleged irregular conduct of a Postal official, and also as Deputy President of the Assessment Court under the Valuation of Land Amendment Act, 1920.

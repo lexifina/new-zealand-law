@@ -1,0 +1,5 @@
+# Section 2: Grant and appropriation of £15,157,272, and fees, out of Ordinary Revenue Account of Consolidated Fund.
+
+- **((1.))** The Minister of Finance may issue and apply out of the Ordinary Revenue Account of the Consolidated Fund, towards making good the supplies granted to His Majesty for the services of the year ending on the thirty-first day of March, nineteen hundred and twenty-three, any sums which, together with the sums that have been issued and paid under the provisions of section forty-three of the Public Revenues Act, 1910, and the several Imprest Supply Acts passed during this present session, do not exceed the sum of fifteen million one hundred and fifty-seven thousand two hundred and seventy-two pounds, together with the amount of the fees hereinafter mentioned.
+
+- **((2.))** The sum of fifteen million one hundred and fifty-seven thousand two hundred and seventy-two pounds as aforesaid, together with the fees collected by such public officers as are authorized to retain the same in lieu of salary, is hereby appropriated for the services and purposes expressed in the several votes specified in the First Schedule hereto.
