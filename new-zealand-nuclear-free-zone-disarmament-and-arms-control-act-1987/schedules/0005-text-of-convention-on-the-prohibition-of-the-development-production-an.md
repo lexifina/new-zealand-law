@@ -1,6 +1,6 @@
-# FIFTH SCHEDULE: Text of Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on Their Destruction of 10 April 1972
+# Schedule 5: Text of Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on their Destruction of 10 April 1972
 
-### CONVENTION ON THE PROHIBITION OF THE DEVELOPMENT, PRODUCTION AND STOCKPILING OF BACTERIOLOGICAL (BIOLOGICAL) AND TOXIN WEAPONS AND ON THEIR DESTRUCTION
+### Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on their Destruction
 
 The States Parties to this Convention,
 
@@ -10,7 +10,7 @@ Recognising the important significance of the Protocol for the Prohibition of th
 
 Reaffirming their adherence to the principles and objectives of that Protocol and calling upon all States to comply strictly with them,
 
-Recalling that the General Assembly of the United Nations has repeatedly condemned all actions contrary to the principles and objectives of the Geneva Protocol of 17 June 1925,
+Recalling that the General Assembly of the United Nations has repeatedly condemned all actions contrary to the principles and objectives of the Geneva Protocol of 17 June 1925,
 
 Desiring to contribute to the strengthening of confidence between peoples and the general improvement of the international atmosphere,
 
@@ -30,9 +30,9 @@ Have agreed as follows:
 
 Each State Party to this Convention undertakes never in any circumstances to develop, produce, stockpile or otherwise acquire or retain:
 
-- **((1))** microbial or other biological agents, or toxins whatever their origin or method of production, of types and in quantities that have no justification for prophylactic, protective or other peaceful purposes;
+- **(1)** microbial or other biological agents, or toxins whatever their origin or method of production, of types and in quantities that have no justification for prophylactic, protective or other peaceful purposes;
 
-- **((2))** weapons, equipment or means of delivery designed to use such agents or toxins for hostile purposes or in armed conflict.
+- **(2)** weapons, equipment or means of delivery designed to use such agents or toxins for hostile purposes or in armed conflict.
 
 ### Article II
 
@@ -54,10 +54,10 @@ Consultation and co-operation pursuant to this Article may also be undertaken th
 
 ### Article VI
 
-- **((1))** Any State Party to this Convention which finds that any other State Party is acting in breach of obligations deriving from the provisions of the Convention may lodge a complaint with the Security Council of the United Nations.
+- **(1)** Any State Party to this Convention which finds that any other State Party is acting in breach of obligations deriving from the provisions of the Convention may lodge a complaint with the Security Council of the United Nations.
   Such a complaint should include all possible evidence confirming its validity, as well as a request for its consideration by the Security Council.
 
-- **((2))** Each State Party to this Convention undertakes to co-operate in carrying out any investigation which the Security Council may initiate, in accordance with the provisions of the Charter of the United Nations, on the basis of the complaint received by the Council.
+- **(2)** Each State Party to this Convention undertakes to co-operate in carrying out any investigation which the Security Council may initiate, in accordance with the provisions of the Charter of the United Nations, on the basis of the complaint received by the Council.
   The Security Council shall inform the States Parties to the Convention of the results of the investigation.
 
 ### Article VII
@@ -74,10 +74,10 @@ Each State Party to this Convention affirms the recognised objective of effectiv
 
 ### Article X
 
-- **((1))** The State Parties to this Convention undertake to facilitate, and have the right to participate in, the fullest possible exchange of equipment, materials and scientific and technological information for the use of bacteriological (biological) agents and toxins for peaceful purposes.
+- **(1)** The State Parties to this Convention undertake to facilitate, and have the right to participate in, the fullest possible exchange of equipment, materials and scientific and technological information for the use of bacteriological (biological) agents and toxins for peaceful purposes.
   Parties to the Convention in a position to do so shall also co-operate in contributing individually or together with other States or international organisations to the further development and application of scientific discoveries in the field of bacteriology (biology) for the prevention of disease, or for other peaceful purposes.
 
-- **((2))** This Convention shall be implemented in a manner designed to avoid hampering the economic or technological development of States Parties to the Convention or international co-operation in the field of peaceful bacteriological (biological) activities, including the international exchange of bacteriological (biological) agents and toxins and equipment for the processing, use or production of bacteriological (biological) agents and toxins for peaceful purposes in accordance with the provisions of the Convention.
+- **(2)** This Convention shall be implemented in a manner designed to avoid hampering the economic or technological development of States Parties to the Convention or international co-operation in the field of peaceful bacteriological (biological) activities, including the international exchange of bacteriological (biological) agents and toxins and equipment for the processing, use or production of bacteriological (biological) agents and toxins for peaceful purposes in accordance with the provisions of the Convention.
 
 ### Article XI
 
@@ -91,27 +91,27 @@ Such review shall take into account any new scientific and technological develop
 
 ### Article XIII
 
-- **((1))** This Convention shall be of unlimited duration.
+- **(1)** This Convention shall be of unlimited duration.
 
-- **((2))** Each State Party to this Convention shall in exercising its national sovereignty have the right to withdraw from the Convention if it decides that extraordinary events, related to the subject matter of the Convention, have jeopardised the supreme interests of its country.
+- **(2)** Each State Party to this Convention shall in exercising its national sovereignty have the right to withdraw from the Convention if it decides that extraordinary events, related to the subject matter of the Convention, have jeopardised the supreme interests of its country.
   It shall give notice of such withdrawal to all other States Parties to the Convention and to the United Nations Security Council three months in advance.
   Such notice shall include a statement of the extraordinary events it regards as having jeopardised its supreme interests.
 
 ### Article XIV
 
-- **((1))** This Convention shall be open to all States for signature.
-  Any State which does not sign the Convention before its entry into force in accordance with paragraph 8 of this Article may accede to it at any time.
+- **(1)** This Convention shall be open to all States for signature.
+  Any State which does not sign the Convention before its entry into force in accordance with paragraph 3 of this Article may accede to it at any time.
 
-- **((2))** This Convention shall be subject to ratification by signatory States.
+- **(2)** This Convention shall be subject to ratification by signatory States.
   Instruments of ratification and instruments of accession shall be deposited with the Governments of the United Kingdom of Great Britain and Northern Ireland, the Union of Soviet Socialist Republics and the United States of America, which are hereby designated the Depositary Governments.
 
-- **((3))** This Convention shall enter into force after the deposit of instruments of ratification by twenty-two Governments, including the Governments designated as Depositaries of the Convention.
+- **(3)** This Convention shall enter into force after the deposit of instruments of ratification by twenty-two Governments, including the Governments designated as Depositaries of the Convention.
 
-- **((4))** For States whose instruments of ratification or accession are deposited subsequent to the entry into force of this Convention, it shall enter into force on the date of the deposit of their instruments of ratification or accession.
+- **(4)** For States whose instruments of ratification or accession are deposited subsequent to the entry into force of this Convention, it shall enter into force on the date of the deposit of their instruments of ratification or accession.
 
-- **((5))** The Depositary Governments shall promptly inform all signatory and acceding States of the date of each signature, the date of deposit of each instrument of ratification or of accession and the date of the entry into force of this Convention, and of the receipt of other notices.
+- **(5)** The Depositary Governments shall promptly inform all signatory and acceding States of the date of each signature, the date of deposit of each instrument of ratification or of accession and the date of the entry into force of this Convention, and of the receipt of other notices.
 
-- **((6))** This Convention shall be registered by the Depositary Governments pursuant to Article 102 of the Charter of the United Nations.
+- **(6)** This Convention shall be registered by the Depositary Governments pursuant to Article 102 of the Charter of the United Nations.
 
 ### Article XV
 

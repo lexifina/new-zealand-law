@@ -9,7 +9,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: New Zealand Nuclear Free Zone](sections/0004-new-zealand-nuclear-free-zone.md)
 
-*Prohibitions in Relation to Nuclear Explosive Devices and Biological Weapons*
+*Prohibitions in relation to nuclear explosive devices and biological weapons*
 
 - [Section 5: Prohibition on acquisition of nuclear explosive devices](sections/0005-prohibition-on-acquisition-of-nuclear-explosive-devices.md)
 - [Section 6: Prohibition on stationing of nuclear explosive devices](sections/0006-prohibition-on-stationing-of-nuclear-explosive-devices.md)
@@ -40,21 +40,21 @@
 
 *Amendments to Marine Pollution Act 1974*
 
-- [Section 22: Interpretation](sections/0022-interpretation.md)
-- [Section 23: Application of Part II of Marine Pollution Act 1974](sections/0023-application-of-part-ii-of-marine-pollution-act-1974.md)
-- [Section 24: New sections inserted](sections/0024-new-sections-inserted.md)
-- [Section 25: Permits](sections/0025-permits.md)
+- [Section 22: Interpretation](sections/0022-interpretation.md) *(repealed)*
+- [Section 23: Application of Part 2 of Marine Pollution Act 1974](sections/0023-application-of-part-2-of-marine-pollution-act-1974.md) *(repealed)*
+- [Section 24: New sections inserted](sections/0024-new-sections-inserted.md) *(repealed)*
+- [Section 25: Permits](sections/0025-permits.md) *(repealed)*
 
-*Amendments to Other Acts*
+*Amendments to other Acts*
 
 - [Section 26: Amendment to Diplomatic Privileges and Immunities Act 1968](sections/0026-amendment-to-diplomatic-privileges-and-immunities-act-1968.md)
 - [Section 27: Amendment to Official Information Act 1982](sections/0027-amendment-to-official-information-act-1982.md)
-- [Section 28: Amendment to Foreign Affairs and Overseas Service Act 1983](sections/0028-amendment-to-foreign-affairs-and-overseas-service-act-1983.md)
+- [Section 28: Amendment to Foreign Affairs Act 1983](sections/0028-amendment-to-foreign-affairs-act-1983.md) *(repealed)*
 
 ### Schedules
 
-- [FIRST SCHEDULE: Text of South Pacific Nuclear Free Zone Treaty of 6 August 1985](schedules/0001-text-of-south-pacific-nuclear-free-zone-treaty-of-6-august-1985.md)
-- [SECOND SCHEDULE: TEXT OF TREATY BANNING NUCLEAR WEAPON TESTS IN THE ATMOSPHERE, IN OUTER SPACE AND UNDER WATER OF 5 AUGUST 1963](schedules/0002-text-of-treaty-banning-nuclear-weapon-tests-in-the-atmosphere-in-outer.md)
-- [THIRD SCHEDULE: Text of Treaty on the Non-Proliferation of Nuclear Weapons of 1 July 1968](schedules/0003-text-of-treaty-on-the-non-proliferation-of-nuclear-weapons-of-1-july-1.md)
-- [FOURTH SCHEDULE: Text of Treaty on the Prohibition of the Emplacement of Nuclear Weapons and other Weapons of Mass Destruction on the Sea-Bed and the Ocean Floor and in the Subsoil thereof of 11 February 1971](schedules/0004-text-of-treaty-on-the-prohibition-of-the-emplacement-of-nuclear-weapon.md)
-- [FIFTH SCHEDULE: Text of Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on Their Destruction of 10 April 1972](schedules/0005-text-of-convention-on-the-prohibition-of-the-development-production-an.md)
+- [Schedule 1: Text of South Pacific Nuclear Free Zone Treaty of 6 August 1985](schedules/0001-text-of-south-pacific-nuclear-free-zone-treaty-of-6-august-1985.md)
+- [Schedule 2: Text of Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water of 5 August 1963](schedules/0002-text-of-treaty-banning-nuclear-weapon-tests-in-the-atmosphere-in-outer.md)
+- [Schedule 3: Text of Treaty on the Non-Proliferation of Nuclear Weapons of 1 July 1968](schedules/0003-text-of-treaty-on-the-non-proliferation-of-nuclear-weapons-of-1-july-1.md)
+- [Schedule 4: Text of Treaty on the Prohibition of the Emplacement of Nuclear Weapons and Other Weapons of Mass Destruction on the Sea-Bed and the Ocean Floor and in the Subsoil Thereof of 11 February 1971](schedules/0004-text-of-treaty-on-the-prohibition-of-the-emplacement-of-nuclear-weapon.md)
+- [Schedule 5: Text of Convention on the Prohibition of the Development, Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons and on their Destruction of 10 April 1972](schedules/0005-text-of-convention-on-the-prohibition-of-the-development-production-an.md)

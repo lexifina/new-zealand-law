@@ -1,12 +1,12 @@
-# SECOND SCHEDULE: TEXT OF TREATY BANNING NUCLEAR WEAPON TESTS IN THE ATMOSPHERE, IN OUTER SPACE AND UNDER WATER OF 5 AUGUST 1963
+# Schedule 2: Text of Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water of 5 August 1963
 
 ### Treaty banning nuclear weapon tests in the atmosphere, in outer space and under water
 
-The Governments of the United Kingdom of Great Britain and Northern Ireland, the Union of Soviet Socialist Republics, and the United States of America hereinafter referred to as the “Original Parties,”
+The Governments of the United Kingdom of Great Britain and Northern Ireland, the Union of Soviet Socialist Republics, and the United States of America hereinafter referred to as the Original Parties,
 
 Proclaiming as their principal aim the speediest possible achievement of an agreement on general and complete disarmament under strict international control in accordance with the objectives of the United Nations which would put an end to the armaments race and eliminate the incentive to the production and testing of all kinds of weapons, including nuclear weapons,
 
-Seeking to achieve the discontinuance of all test explosions of nuclear weapons for all time, determined to continue negotiations to this end, and desiring to put an end to the contamination of man’s environment by radioactive substances,
+Seeking to achieve the discontinuance of all test explosions of nuclear weapons for all time, determined to continue negotiations to this end, and desiring to put an end to the contamination of man's environment by radioactive substances,
 
 Have agreed as follows:
 
@@ -14,9 +14,9 @@ Have agreed as follows:
 
 - **(1.)** Each of the Parties to this Treaty undertakes to prohibit, to prevent, and not to carry out any nuclear weapon test explosion, or any other nuclear explosion, at any place under its jurisdiction or control:
 
-  - **((a))** in the atmosphere; beyond its limits, including outer space; or underwater, including territorial waters or high seas; or
+  - **(*a*)** in the atmosphere; beyond its limits, including outer space; or underwater, including territorial waters or high seas; or
 
-  - **((b))** in any other environment if such explosion causes radioactive debris to be present outside the territorial limits of the State under whose jurisdiction or control such explosion is conducted.
+  - **(*b*)** in any other environment if such explosion causes radioactive debris to be present outside the territorial limits of the State under whose jurisdiction or control such explosion is conducted.
     It is understood in this connection that the provisions of this subparagraph are without prejudice to the conclusion of a treaty resulting in the permanent banning of all nuclear test explosions, including all such explosions underground, the conclusion of which, as the Parties have stated in the Preamble to this Treaty, they seek to achieve.
 
 - **(2.)** Each of the Parties to this Treaty undertakes furthermore to refrain from causing, encouraging, or in any way participating in, the carrying out of any nuclear weapon test explosion, or any other nuclear explosion, anywhere which would take place in any of the environments described, or have the effect referred to, in paragraph 1 of this Article.
@@ -58,10 +58,11 @@ It shall give notice of such withdrawal to all other Parties to the Treaty three
 This Treaty, of which the English and Russian texts are equally authentic, shall be deposited in the archives of the Depositary Governments.
 Duly certified copies of this Treaty shall be transmitted by the Depositary Governments to the Governments of the signatory and acceding States.
 
-In witness whereof the undersigned, duly authorized, have signed this Treaty.
+IN WITNESS WHEREOF the undersigned, duly authorized, have signed this Treaty.
 
-Done in triplicate at the city of Moscow the fifth day of August, one thousand nine hundred and sixty-three.
+DONE in triplicate at the city of Moscow the fifth day of August, one thousand nine hundred and sixty-three.
 
-| For the Government of the United Kingdom of Great Britain and Northern Ireland | For the Government of the Union of Soviet Socialist Republics | For the Government of the United States of America |
+|  |  |  |
 | --- | --- | --- |
-| Home | A. ГРОМЬІКО | Dean Rusk |
+| For the Government of the United Kingdom of Great Britain and Northern Ireland | For the Government of the Union of Soviet Socialist Republics | For the Government of the United States of America |
+| HOME | A ΓPOMbIKO | DEAN RUSK |

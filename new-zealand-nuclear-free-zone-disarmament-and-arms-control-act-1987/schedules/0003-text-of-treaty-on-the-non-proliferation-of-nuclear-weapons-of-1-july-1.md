@@ -1,8 +1,8 @@
-# THIRD SCHEDULE: Text of Treaty on the Non-Proliferation of Nuclear Weapons of 1 July 1968
+# Schedule 3: Text of Treaty on the Non-Proliferation of Nuclear Weapons of 1 July 1968
 
-### TREATY ON THE NON-PROLIFERATION OF NUCLEAR WEAPONS
+### Treaty on the Non-Proliferation of Nuclear Weapons
 
-The States concluding this Treaty, hereinafter referred to as the “Parties to the Treaty”,
+The States concluding this Treaty, hereinafter referred to as the Parties to the Treaty,
 
 Considering the devastation that would be visited upon all mankind by a nuclear war and the consequent need to make every effort to avert the danger of such a war and to take measures to safeguard the security of peoples,
 
@@ -26,13 +26,13 @@ Recalling the determination expressed by the Parties to the 1963 Treaty banning 
 
 Desiring to further the easing of international tension and the strengthening of trust between States in order to facilitate the cessation of the manufacture of nuclear weapons, the liquidation of all their existing stockpiles, and the elimination from national arsenals of nuclear weapons and the means of their delivery pursuant to a Treaty on general and complete disarmament under strict and effective international control,
 
-Recalling that, in accordance with the Charter of the United Nations, States must refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any State, or in any other manner inconsistent with the Purposes of the United Nations, and that the establishment and maintenance of international peace and security are to be promoted with the least diversion for armaments of the world’s human and economic resources,
+Recalling that, in accordance with the Charter of the United Nations, States must refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any State, or in any other manner inconsistent with the Purposes of the United Nations, and that the establishment and maintenance of international peace and security are to be promoted with the least diversion for armaments of the world's human and economic resources,
 
 Have agreed as follows:
 
 ### Article I
 
-Each nuclear weapon State Party to the Treaty undertakes not to transfer to any recipient whatsoever nuclear weapons or other nuclear explosive devices or control over such weapons or explosive devices directly, or indirectly; and not in any way to assist, encourage, or induce any non-nuclear-weapon State to manufacture or otherwise acquire nuclear weapons or other nuclear explosive devices, or control over such weapons or explosive devices.
+Each nuclear-weapon State Party to the Treaty undertakes not to transfer to any recipient whatsoever nuclear weapons or other nuclear explosive devices or control over such weapons or explosive devices directly, or indirectly; and not in any way to assist, encourage, or induce any non-nuclear-weapon State to manufacture or otherwise acquire nuclear weapons or other nuclear explosive devices, or control over such weapons or explosive devices.
 
 ### Article II
 
@@ -40,18 +40,19 @@ Each non-nuclear-weapon State Party to the Treaty undertakes not to receive the 
 
 ### Article III
 
-- **(1.)** Each non-nuclear-weapon State Party to the Treaty undertakes to accept safeguards, as set forth in an agreement to be negotiated and concluded with the International Atomic Energy Agency in accordance with the Statute of the International Atomic Energy Agency and the Agency’s safeguards system, for the exclusive purpose of verification of the fulfilment of its obligations assumed under this Treaty with a view to preventing diversion of nuclear energy from peaceful uses to nuclear weapons or other nuclear explosive devices.
+- **(1.)** Each non-nuclear-weapon State Party to the Treaty undertakes to accept safeguards, as set forth in an agreement to be negotiated and concluded with the International Atomic Energy Agency in accordance with the Statute of the International Atomic Energy Agency and the Agency's safeguards system, for the exclusive purpose of verification of the fulfilment of its obligations assumed under this Treaty with a view to preventing diversion of nuclear energy from peaceful uses to nuclear weapons or other nuclear explosive devices.
   Procedures for the safeguards required by this Article shall be followed with respect to source or special fissionable material whether it is being produced, processed or used in any principal nuclear facility or is outside any such facility.
   The safeguards required by this Article shall be applied on all source or special fissionable material in all peaceful nuclear activities within the territory of such State, under its jurisdiction, or carried out under its control anywhere.
 
 - **(2.)** Each State Party to the Treaty undertakes not to provide:
-  (a) source or special fissionable material, or (b) equipment or material especially designed or prepared for the processing, use or production of special fissionable material, to any non-nuclear-weapon State for peaceful purposes, unless the source or special fissionable material shall be subject to the safeguards required by this Article.
+  (*a*) source or special fissionable material, or (*b*) equipment or material especially designed or prepared for the processing, use or production of special fissionable material, to any non-nuclear-weapon State for peaceful purposes, unless the source or special fissionable material shall be subject to the safeguards required by this Article.
 
 - **(3.)** The safeguards required by this Article shall be implemented in a manner designed to comply with Article IV of this Treaty, and to avoid hampering the economic or technological development of the Parties or international co-operation in the field of peaceful nuclear activities, including the international exchange of nuclear material and equipment for the processing, use or production of nuclear material for peaceful purposes in accordance with the provisions of this Article and the principle of safeguarding set forth in the Preamble of the Treaty.
 
 - **(4.)** Non-nuclear-weapon States Party to the Treaty shall conclude agreements with the International Atomic Energy Agency to meet the requirements of this Article either individually or together with other States in accordance with the Statute of the International Atomic Energy Agency.
   Negotiation of such agreements shall commence within 180 days from the original entry into force of this Treaty.
-  For States depositing their instruments of ratification or accession after the 180-day period, negotiation of such agreements shall commence not later than the date of such deposit Such agreements shall enter into force not later than eighteen months after the date of initiation of negotiations.
+  For States depositing their instruments of ratification or accession after the 180-day period, negotiation of such agreements shall commence not later than the date of such deposit.
+  Such agreements shall enter into force not later than eighteen months after the date of initiation of negotiations.
 
 ### Article IV
 
@@ -86,7 +87,7 @@ Nothing in this Treaty affects the right of any group of States to conclude regi
   Thereafter, it shall enter into force for any other Party upon the deposit of its instrument of ratification of the amendment.
 
 - **(3.)** Five years after the entry into force of this Treaty, a conference of Parties to the Treaty shall be held in Geneva, Switzerland, in order to review the operation of this Treaty with a view to assuring that the purposes of the Preamble and the provisions of the Treaty are being realised.
-  At intervals of five years thereafter, a majority of the Parties to the Treaty may obtain, by submitting a proposal to this effect to the Depositary Governments, die convening of further conferences with the same objective of reviewing the operation of the Treaty.
+  At intervals of five years thereafter, a majority of the Parties to the Treaty may obtain, by submitting a proposal to this effect to the Depositary Governments, the convening of further conferences with the same objective of reviewing the operation of the Treaty.
 
 ### Article IX
 
@@ -108,7 +109,7 @@ Nothing in this Treaty affects the right of any group of States to conclude regi
 ### Article X
 
 - **(1.)** Each Party shall in exercising its national sovereignty have the right to withdraw from the Treaty if it decides that extraordinary events, related to the subject matter of this Treaty, have jeopardized the supreme interests of its country.
-  It shall give notice of such withdrawal to ail other Parties to the Treaty and to the United Nations Security Council three months in advance.
+  It shall give notice of such withdrawal to all other Parties to the Treaty and to the United Nations Security Council three months in advance.
   Such notice shall include a statement of the extraordinary events it regards as having jeopardized its supreme interests.
 
 - **(2.)** Twenty-five years after the entry into force of the Treaty, a conference shall be convened to decide whether the Treaty shall continue in force indefinitely, or shall be extended for an additional fixed period or periods.

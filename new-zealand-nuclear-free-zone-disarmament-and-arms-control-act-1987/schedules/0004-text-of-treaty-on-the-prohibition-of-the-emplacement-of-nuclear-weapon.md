@@ -1,6 +1,6 @@
-# FOURTH SCHEDULE: Text of Treaty on the Prohibition of the Emplacement of Nuclear Weapons and other Weapons of Mass Destruction on the Sea-Bed and the Ocean Floor and in the Subsoil thereof of 11 February 1971
+# Schedule 4: Text of Treaty on the Prohibition of the Emplacement of Nuclear Weapons and Other Weapons of Mass Destruction on the Sea-Bed and the Ocean Floor and in the Subsoil Thereof of 11 February 1971
 
-### TREATY ON THE PROHIBITION OF THE EMPLACEMENT OF NUCLEAR WEAPONS AND OTHER WEAPONS OF MASS DESTRUCTION ON THE SEA-BED AND THE OCEAN FLOOR AND IN THE SUBSOIL THEREOF
+### Treaty on the Prohibition of the Emplacement of Nuclear Weapons and Other Weapons of Mass Destruction on the Sea-Bed and the Ocean Floor and in the Subsoil Thereof
 
 The States Parties to this Treaty,
 
@@ -30,7 +30,7 @@ For the purpose of this Treaty, the outer limit of the sea-bed zone referred to 
 
 ### Article III
 
-- **(1.)** In order to promote the objectives of and ensure compliance with the provisions of this Treaty, each State Party to the Treaty shall have the right to verify through observation the activities of other States Parties to the Treaty on the sea bed and the ocean floor and in the subsoil thereof beyond the zone referred to in Article I, provided that observation does not interfere with such activities.
+- **(1.)** In order to promote the objectives of and ensure compliance with the provisions of this Treaty, each State Party to the Treaty shall have the right to verify through observation the activities of other States Parties to the Treaty on the sea-bed and the ocean floor and in the subsoil thereof beyond the zone referred to in Article I, provided that observation does not interfere with such activities.
 
 - **(2.)** If after such observation reasonable doubts remain concerning the fulfilment of the obligations assumed under the Treaty, the State Party having such doubts and the State Party that is responsible for the activities giving rise to the doubts shall consult with a view to removing the doubts.
   If the doubts persist, the State Party having such doubts shall notify the other States Parties, and the Parties concerned shall co-operate on such further procedures for verification as may be agreed, including appropriate inspection of objects, structures, installations or other facilities that reasonably may be expected to be of a kind described in Article I. The Parties in the region of the activities, including any coastal State, and any other Party so requesting, shall be entitled to participate in such consultation and co-operation.
@@ -48,7 +48,7 @@ For the purpose of this Treaty, the outer limit of the sea-bed zone referred to 
 
 ### Article IV
 
-Nothing in this Treaty shall be interpreted as supporting or prejudicing the position of any State Party with respect to existing international conventions, including the 1958 Convention on the Territorial Sea and the Contiguous Zone, or with respect to rights or claims which such State Party may assert, or with respect to recognition or non-recognition of rights or claims asserted by any other State, related to waters of its coasts, including inter alia, territorial seas and contiguous zones, or to the sea-bed and the ocean floor, including continental shelves.
+Nothing in this Treaty shall be interpreted as supporting or prejudicing the position of any State Party with respect to existing international conventions, including the 1958 Convention on the Territorial Sea and the Contiguous Zone, or with respect to rights or claims which such State Party may assert, or with respect to recognition or non-recognition of rights or claims asserted by any other State, related to waters of its coasts, including *inter alia*, territorial seas and contiguous zones, or to the sea-bed and the ocean floor, including continental shelves.
 
 ### Article V
 
@@ -57,7 +57,7 @@ The Parties to this Treaty undertake to continue negotiations in good faith conc
 ### Article VI
 
 Any State Party may propose amendments to this Treaty.
-Amendments shall enter into force for each State Party accepting the amendments upon their acceptance by a majority of the States Parties to the Treaty and, thereafter, for each remaining State Party on the date of acceptance by it
+Amendments shall enter into force for each State Party accepting the amendments upon their acceptance by a majority of the States Parties to the Treaty and, thereafter, for each remaining State Party on the date of acceptance by it.
 
 ### Article VII
 
@@ -87,7 +87,7 @@ The provisions of this Treaty shall in no way affect the obligations assumed by 
 
 - **(4.)** For States whose instruments of ratification or accession are deposited after the entry into force of this Treaty, it shall enter into force on the date of the deposit of their instruments of ratification or accession.
 
-- **(5.)** The Depositary Governments shall promptly inform the Governments of all signatory and acceding States of the date of each signature, of the date of deposit of each instrument of ratifiction or of accession, of the date of the entry into force of this Treaty, and of the receipt of other notices.
+- **(5.)** The Depositary Governments shall promptly inform the Governments of all signatory and acceding States of the date of each signature, of the date of deposit of each instrument of ratification or of accession, of the date of the entry into force of this Treaty, and of the receipt of other notices.
 
 - **(6.)** This Treaty shall be registered by the Depositary Governments pursuant to Article 102 of the Charter of the United Nations.
 
