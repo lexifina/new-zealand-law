@@ -1,0 +1,3 @@
+# Section 46: Where licence holder prevented from exhibiting films in theatre specified in licence
+
+Where the holder of an exhibitor’s licence is prevented from exhibiting films in any cinematograph theatre specified in the licence, whether by action of the owner of that theatre or by reason of other circumstances not brought about by voluntary action or by default of the holder of the licence, the Licensing Authority may authorise the licence holder to exhibit films elsewhere in the same locality, and may refuse to grant any further exhibitor’s licence relating to the first-mentioned cinematograph theatre, but in so doing the Licensing Authority shall not act arbitrarily without due regard to any rights possessed by the owner of the cinematograph theatre.

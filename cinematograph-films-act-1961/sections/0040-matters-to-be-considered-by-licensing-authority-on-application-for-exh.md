@@ -1,0 +1,3 @@
+# Section 40: Matters to be considered by Licensing Authority on application for exhibitor’s licence
+
+In hearing and determining any application for the grant of any exhibitor’s licence, the Licensing Authority shall have regard to and shall require to be satisfied concerning the site or proposed site of any cinematograph theatre, the seating accommodation and general amenities provided or to be provided, the number of days in each week on which exhibitions are given or to be given, the entertainment value and date of release of the films exhibited or to be exhibited, and any other considerations it considers relevant affecting the public interest.

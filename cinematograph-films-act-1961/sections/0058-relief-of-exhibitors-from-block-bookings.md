@@ -1,0 +1,9 @@
+# Section 58: Relief of exhibitors from block bookings
+
+- **((1))** Notwithstanding anything in any contract entered into by any holder of an exhibitor’s licence, whether before or after the commencement of this Act, for the supply to him for exhibition of any quota films exceeding four in number, the holder of an exhibitor’s licence shall, subject to the provisions of this section and without incurring any liability for breach of contract, have the right to reject up to twenty-five per cent of the total number of quota films proposed to be delivered to the exhibitor in terms of that contract.
+
+- **((2))** Where for the purposes of subsection (1) of this section twenty-five per cent of any number of films is not a whole number, any fraction not less than a half shall be deemed to be the succeeding whole number.
+
+- **((3))** The number of quota films that may be rejected by any holder of an exhibitor’s licence pursuant to this section shall be inclusive of and not in addition to the number of quota films (if any) that may be rejected by the holder of the exhibitor’s licence in terms of any contract with the renter, but no contract between the holder of the exhibitor’s licence and the renter shall be effective to restrict the licence holder’s choice of quota films that may be rejected by him within the limits hereinbefore prescribed by this section.
+
+- **((4))** For the purpose of determining the extent of the right of rejection exercisable by the holder of an exhibitor’s licence under this section, all contracts made between a renter and the holder of an exhibitor’s licence shall be deemed to be one contract, if those contracts provide for the supply to the holder of the exhibitor’s licence for exhibition in any one cinematograph theatre, or in any one of a number of specified cinematograph theatres, of films released or to be released by the renter during any film-renting season.

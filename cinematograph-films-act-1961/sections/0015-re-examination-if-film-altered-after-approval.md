@@ -1,0 +1,9 @@
+# Section 15: Re-examination if film altered after approval
+
+- **((1))** If any matter other than the particulars prescribed pursuant to subsection (3) of section 28 of this Act is added to a film after it has been approved by the Censor, the film shall, before exhibition or further exhibition, be again submitted to the Censor for examination, and unless and until it has been again approved by the Censor it shall be deemed not to have been approved.
+
+- **((2))** If any length exceeding five per cent of the total length of the film is deleted from any film after it has been approved by the Censor, the person for the time being entitled to distribute or exhibit the film shall, before the film is exhibited or further exhibited, notify the Censor of the fact and nature of the deletion, and shall, if so requested by the Censor, return the film to the Censor for further examination; and, unless and until that film has been again approved by the Censor, it shall be deemed not to have been approved.
+
+- **((3))** Where any film is exempted from censorship and any matter is added thereto after the Censor has exempted the film from examination for censorship, the film shall, before exhibition or further exhibition, be again submitted to the Censor, and, unless and until it has been again exempted from examination for censorship or approved by the Censor, it shall be deemed not to be exempt from examination for censorship and not to have been approved.
+
+- **((4))** Where any film is exempted from censorship and any matter is deleted therefrom after the Censor has exempted the film from examination for censorship, then, if the Censor so requires, the film shall, before exhibition or further exhibition, be again submitted to the Censor, and in that case, unless and until it has been again exempted from examination for censorship or approved by the Censor, it shall be deemed not to be exempt from examination for censorship and not to have been approved.

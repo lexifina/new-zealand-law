@@ -1,0 +1,5 @@
+# Section 48: Suitability of premises intended for exhibition of films
+
+- **((1))** The Licensing Authority shall not grant or issue any exhibitor’s licence or exhibitor’s permit in respect of the exhibition of films of gauge greater than sixteen millimetres and having effect before the first day of October, nineteen hundred and sixty-four, unless it is satisfied that, in the opinion of the Chief Inspector, the premises in respect of which the licence or permit is applied for are suitable for the exhibition of such films.
+
+- **((2))** Before granting or issuing any exhibitor’s licence or exhibitor’s permit the Licensing Authority may, in its discretion, require the applicant for the licence or permit to produce evidence to the effect that the premises in relation to which the licence or permit is applied for conform or will conform to the provisions of any Act, or of the bylaws of the local authority in whose district the premises are situated, relating to premises used for the purposes of a theatre.

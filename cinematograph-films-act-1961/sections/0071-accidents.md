@@ -1,0 +1,3 @@
+# Section 71: Accidents
+
+Where any accident, by way of fire or explosion involving cinematograph film, occurs, the person for the time being authorised or entitled to distribute that film in New Zealand and any person who had that film in his possession at the time of the accident for the purpose of exhibiting it under the authority of an exhibitor’s licence or exhibitor’s permit shall forthwith send or cause to be sent to the office of the Chief Inspector at Wellington a written report of the accident and of any loss of life, personal injury, or damage to property occasioned thereby, and shall answer all such inquiries into the cause and result of the accident as may be made by any Inspector of Films.
