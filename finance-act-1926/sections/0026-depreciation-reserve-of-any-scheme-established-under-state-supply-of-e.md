@@ -1,0 +1,3 @@
+# Section 26: Depreciation Reserve of any scheme established under State Supply of Electrical Energy Act, 1917, may be used for purposes of scheme.
+
+Notwithstanding anything to the contrary in section fourteen of the State Supply of Electrical Energy Act, 1917, as amended by section fifteen of the Finance Act, 1925, the Minister of Public Works may allow any moneys for the time being standing to the credit of the Depreciation Reserve established in connection with any scheme under such first-mentioned Act to be used for the purposes of the scheme, and all such moneys shall bear interest at such rate as the said Minister from time to time determines, and such interest shall be credited to the Reserve.

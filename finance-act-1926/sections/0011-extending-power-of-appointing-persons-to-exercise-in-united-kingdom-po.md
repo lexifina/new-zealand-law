@@ -1,0 +1,3 @@
+# Section 11: Extending power of appointing persons to exercise in United Kingdom powers or functions of Governor-General or Minister of Finance.
+
+Where by any Act authority is given for the appointment of any person or persons to exercise in the United Kingdom any power or function of the Governor-General, the Governor-General in Council, or the Minister of Finance, such authority shall be deemed to include, and at all times heretofore to have included, authority to appoint for such purpose the holder for the time being of any office in the New Zealand Government Service in England (including the office of High Commissioner), and it shall not be necessary to appoint or to have appointed any such person by name.
