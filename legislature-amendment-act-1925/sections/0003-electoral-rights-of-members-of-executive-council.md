@@ -1,0 +1,5 @@
+# Section 3: Electoral rights of members of Executive Council.
+
+- **((1.))** For all the purposes of the principal Act a person appointed to the Executive Council shall be deemed, so long as he holds that office, to continue to reside in the electoral district on the electoral roll whereof he was registered at the time of such appointment (hereinafter referred to as the original roll) notwithstanding his absence therefrom at the seat of Government or elsewhere, unless and until he elects by notice in writing to the Chief Electoral Officer to be transferred from the original roll to the roll of another electoral district wherein he has actually resided for a period of three months.
+
+- **((2.))** Upon the receipt of any such notice in writing as aforesaid the Chief Electoral Officer shall cause all necessary steps to be taken to effect such transfer, and thereupon the person giving such notice shall cease to be entitled to continue to be registered under this section as an elector upon the original roll.
