@@ -1,0 +1,95 @@
+# Section 4: Interpretation
+
+- **((1))** In this Act, unless the context otherwise requires,—
+
+  **Board** means the New Zealand Parole Board established under section 108; and includes a panel of the Board, a panel convenor, and the chairperson acting within their respective jurisdictions
+
+  **chairperson** means the chairperson of the Board appointed under section 112
+
+  **chief executive** means the chief executive of the Department of Corrections
+
+  **commencement date** means the date specified in section 2(1)
+
+  **compassionate release** means release under section 41
+
+  **detention conditions** means the standard detention conditions and any special conditions imposed by the Board on an offender who is on home detention
+
+  **determinate sentence** means a sentence of imprisonment for a fixed term
+
+  **final recall order** means a final recall order made under section 66
+
+  **final release date** means the final release date of a pre-cd sentence, or the final release date of an offender who is subject to a pre-cd sentence, as determined under Parts IV and VI of the Criminal Justice Act 1985 and varied (if applicable) under section 106 of this Act
+
+  **home detention** means detention under a sentence of imprisonment in a residence (including a marae)
+
+  **hospital** means a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+
+  **indeterminate sentence** means a sentence of imprisonment that is imprisonment for life or preventive detention
+
+  **interim recall order** means an interim recall order made under section 62
+
+  **key date,** in relation to a sentence of imprisonment, means the start date, sentence expiry date, and release date of the sentence
+
+  **long-term sentence** means a sentence of imprisonment that is—
+
+  - **((a))** a determinate sentence of more than 24 months imposed on or after the commencement date; or
+
+  - **((b))** a notional single sentence of more than 24 months; or
+
+  - **((c))** an indeterminate sentence imposed before, on, or after the commencement date; or
+
+  - **((d))** in the case of a pre-cd sentence, a sentence of more than 12 months
+
+  **non-parole period** means the term within, or proportion of, a long-term sentence during which the offender who is subject to the sentence is not eligible to be released on parole from the sentence
+
+  **non-release day** means a Thursday, a Friday, a Saturday, a Sunday, Christmas Day, Boxing Day, New Year’s Day, the second day of January, Waitangi Day, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and, in respect of release from a particular place, the anniversary day of the region in which that place is situated
+
+  **notional single sentence** means the notional single sentence of imprisonment that is created when one determinate sentence is directed to be served cumulatively on another determinate sentence (*see* section 75)
+
+  **parole eligibility date** means the date on and after which an offender who is subject to 1 or more long-term sentences of imprisonment is eligible to be released on parole (*see* section 20)
+
+  **penal institution** means a penal institution established under the Penal Institutions Act 1954
+
+  **postponement order** means an order made under section 27 that postpones the date of an offender’s next parole hearing
+
+  **pre-cd sentence** means a sentence of imprisonment that is imposed before the commencement date
+
+  **release conditions** means the standard release conditions and any special conditions imposed by the Board or the sentencing court and that apply to an offender released from detention
+
+  **release date** means, in relation to a determinate sentence of imprisonment, the date on which the offender who is subject to the sentence ceases to be liable to be recalled to continue serving that sentence in a penal institution (*see* sections 86 and 87)
+
+  **sentence expiry date** means the date on which the offender who is subject to the sentence has served its full term and therefore ceases to be subject to it (*see* sections 82 and 83)
+
+  **sentence of imprisonment—**
+
+  - **((a))** includes, in relation to a pre-cd sentence, preventive detention and corrective training; but
+
+  - **((b))** does not include a sentence of imprisonment imposed under the Armed Forces Discipline Act 1971, except in section 55
+
+  **short-term sentence** means a sentence of imprisonment that is—
+
+  - **((a))** a determinate sentence of 24 months or less imposed on or after the commencement date; or
+
+  - **((b))** a notional single sentence of 24 months or less; or
+
+  - **((c))** in the case of a pre-cd sentence, a sentence of 12 months or less
+
+  **special conditions** means conditions of a type referred to in section 15(3)
+
+  **standard detention conditions** means the standard conditions of detention applying to home detention, as set out in section 36(2)
+
+  **standard release conditions** means the standard conditions of release set out in section 14
+
+  **start date,** in relation to a sentence of imprisonment, means the date on and from which an offender who is subject to the sentence begins to be subject to it (*see* sections 76 to 81)
+
+  **statutory release date** means the date on which an offender who is subject to 1 or more sentences of imprisonment—
+
+  - **((a))** must be released from detention (*see* section 17); and
+
+  - **((b))** ceases to be liable to be recalled to continue serving any sentence in a penal institution (*see* sections 59 to 66)
+
+  **variation,** in relation to the variation by the Board of release conditions or detention conditions, includes the suspension and addition of conditions, and the variation of their duration
+
+  **victim** means (unless provided otherwise), in relation to an offender, a person who has made a request under section 11(1) of the Victims of Offences Act 1987.
+
+- **((2))** In this Act, a reference to section 2 of the Criminal Justice Act 1985, or to Part IV or Part VI (or any provision within those Parts) of the Criminal Justice Act 1985, is a reference to that section, Part, or provision as it was immediately before the commencement date.
