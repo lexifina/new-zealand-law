@@ -1,0 +1,3 @@
+# Section 27: Transitional provision
+
+Notwithstanding the amendments effected by section 12 and section 26 of this Act the enactments amended by those sections shall continue to apply as if this Act had not been passed in any case where before the commencement of those sections a sum has been adjudged by a Magistrate’s Court to be paid by conviction and a Magistrate has fixed a term of imprisonment for default in paying that sum or has issued a summons or warrant under section 10 of the Criminal Justice Amendment Act 1962 for the appearance before a Court of the person adjudged to pay that sum.
