@@ -1,0 +1,3 @@
+# Section 22: How offences to be tried.
+
+All offences committed within proclaimed localities shall be tried before the ordinary Courts of competent jurisdiction, excepting that, in cases of drunkenness of Natives, or of riotous or indecent conduct by intoxicated Natives, the offenders may be apprehended and taken before the Committee of the locality, who are hereby empowered to hear and adjudicate thereon; and may impose in respect thereof, and recover, by seizure and sale of the goods and chattels of the offender, if necessary, any penalty not exceeding the aforesaid sum of forty shillings for every such offence.

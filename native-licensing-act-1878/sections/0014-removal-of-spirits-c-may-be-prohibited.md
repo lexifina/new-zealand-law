@@ -1,0 +1,3 @@
+# Section 14: Removal of spirits, &c., may be prohibited.
+
+It shall be lawful, by any regulation made in pursuance of this Act, to order that any intoxicating liquors (whereof the sale, removal, and disposal shall be prohibited), and all casks and vessels containing the same, which shall be sold, removed, or disposed of, or be in progress of being sold, removed, or disposed of, contrary to such regulations, may be seized by any person to be appointed by any Resident Magistrate in that behalf, and, being so seized, the same shall be detained in such manner as such Resident Magistrate shall direct, until the same shall be disposed of by or by direction of the Governor, and the Governor is hereby empowered to dispose thereof at his pleasure accordingly.

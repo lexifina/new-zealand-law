@@ -1,0 +1,3 @@
+# Section 10: Penalty for illicit sale of liquor.
+
+Any person who, within a proclaimed locality, sells or supplies in any manner, or allows to be supplied in or from his house or premises, by purchase or otherwise, any intoxicating liquor to a Native, or to any person for consumption by Natives, shall be liable to forfeit and pay a penalty of not less than twenty nor more than one hundred pounds for every such offence, to be recovered in a summary way before a Resident Magistrate or any two Justices of the Peace; and, if such first-mentioned person is a licensed person, he shall forfeit his license forthwith on conviction for a first or any subsequent such offence.
