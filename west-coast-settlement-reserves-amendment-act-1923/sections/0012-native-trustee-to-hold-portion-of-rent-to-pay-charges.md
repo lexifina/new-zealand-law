@@ -1,0 +1,3 @@
+# Section 12: Native Trustee to hold portion of rent to pay charges.
+
+In order to provide for payment of land-tax, stamp duty, and registration fees incidental to the transfer to the beneficial owners of the lands comprised in any existing lease (where a new lease is not being issued under this Act) or incidental to the registration of memorials of charge and all other fees and expenses in connection therewith, the Native Trustee is hereby authorized and directed to retain the whole of the rent received in respect of the last six months of the term of the existing lease, and to pay such charges out of the same, and shall pay the balance to the owners.

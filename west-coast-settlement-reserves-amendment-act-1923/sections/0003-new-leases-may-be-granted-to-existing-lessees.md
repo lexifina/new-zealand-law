@@ -1,0 +1,3 @@
+# Section 3: New leases may be granted to existing lessees
+
+In lieu of paying any compensation to which the lessee may be entitled as provided by section seventeen of the said Act, the Native Trustee may, with the consent of the Native owners or of a majority in interest of the Native owners of any land comprised in an existing lease, grant to the lessee a new lease of the land or any part of the land comprised in his existing lease for a further term not exceeding five years from the date of the expiration of such existing lease, subject to the same terms and conditions as are contained therein, save only as the same are altered or modified by this Act.
