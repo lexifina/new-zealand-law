@@ -1,0 +1,3 @@
+# Section 42: Unsold cattle not worth keep may be destroyed.
+
+When any cattle have been offered for sale at any pound sale, and no bid has been made at such sale for such cattle, and the same are not worth the sustenance fees that would be payable in respect thereof during the interval between such sale and the next day appointed for holding a sale at such pound, the poundkeeper may cause such cattle to be destroyed, and dispose of such carcases in such way as he may think best, and any proceeds of any sale of such carcases or any portion thereof shall be deemed the proceeds of the sale of impounded cattle.

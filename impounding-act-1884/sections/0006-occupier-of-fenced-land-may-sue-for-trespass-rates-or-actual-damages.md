@@ -1,0 +1,3 @@
+# Section 6: Occupier of fenced land may sue for trespass rates or actual damages.
+
+Every occupier of any fenced land trespassed upon by cattle may claim on account of such trespass the trespass rates provided in the First Schedule to this Act, or he may claim in any competent Court full satisfaction for any actual damage sustained by him in consequence of such trespass; but in case he shall claim such actual damage, although the cattle committing the trespass may be impounded in a pound, or dealt with as provided in sections eleven and twelve of this Act, such cattle shall not be detained in the pound until payment be made of such actual damages.

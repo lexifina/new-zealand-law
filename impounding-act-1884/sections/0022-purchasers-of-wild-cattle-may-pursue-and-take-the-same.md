@@ -1,0 +1,5 @@
+# Section 22: Purchasers of wild cattle may pursue and take the same.
+
+In either of the cases mentioned in the two last-foregoing sections the purchaser of such cattle, on obtaining a written authority for that purpose from the Commissioner of Crown Lands or the pound-keeper, as the case may be, shall be at liberty, within such time and in such manner as may be mentioned in such authority, with necessary and proper assistance to take possession of such cattle, and for that purpose to enter upon any Crown lands or private lands, as the case may be, where the same may be depasturing, and such purchaser shall be at liberty to destroy any of such cattle that may by their wildness be preventing or impeding him in the recovery of the remainder thereof:
+
+Any such purchaser shall, in the removal or mustering of any such cattle, be responsible and liable in respect of any damage occurring through such removal to any cattle or sheep other than the proper cattle that are so being removed or mustered.

@@ -1,0 +1,3 @@
+# Section 18: Penalty for entire animals wandering at large.
+
+Any person may impound any bull or entire horse or entire ass or entire mule, respectively above the age of nine months, or any ram or boar, respectively above the age of four months, which shall be found wandering at large on land not being in the lawful occupation of the owner of such animal, or upon any road or other place of public resort, and the owner of the animals so found wandering shall be liable to a penalty not exceeding twenty pounds, in addition to any other penalty, rates, and charges imposed by this Act in respect of cattle wandering at large.

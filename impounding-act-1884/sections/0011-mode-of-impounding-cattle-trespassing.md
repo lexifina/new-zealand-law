@@ -1,0 +1,3 @@
+# Section 11: Mode of impounding cattle trespassing.
+
+Except as hereinafter provided, no cattle shall be impounded under the provisions of this Act except in the nearest accessible pound to the place where such cattle were found trespassing, and the person by whom or by whose order any cattle are sent to the pound shall specify in writing to the poundkeeper the description, number, brands or apparent brands, and ear-marks of such cattle, the place where they were found trespassing, and the amount of damage claimed for such trespass according to the provisions of this Act, and, so far as the person impounding can state the same, the name of the owner of such cattle; and such animals may be either led, conveyed, or driven to such pound.
