@@ -1,0 +1,5 @@
+# Section 11: Recovery of wages
+
+- **((1))** Without affecting any other remedies for the recovery of wages or other money payable by an employer to any worker whose wages are prescribed under this Act, where there has been any default in payment of any such wages or other money or where any payment of any such wages or other money has been made at a rate lower than that prescribed under this Act or otherwise legally payable to the worker, the whole or any part, as the case may require, of any such wages or other money may be recovered to the use of the worker in the same manner as a penalty for a breach of an award or agreement, by action commenced in the Arbitration Court under section 151 of the Industrial Relations Act 1973, notwithstanding the acceptance by the worker of any payment at a lower rate or any express or implied agreement to the contrary.
+
+- **((2))** Notwithstanding section 157 of the Industrial Relations Act 1973, an action under this section may be commenced within 6 years after the date on which the money became due and payable.
