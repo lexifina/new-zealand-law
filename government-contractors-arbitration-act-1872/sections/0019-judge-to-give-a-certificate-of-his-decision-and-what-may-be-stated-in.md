@@ -1,0 +1,5 @@
+# Section 19: Judge to give a certificate of his decision, and what may be stated in certificate.
+
+The Judge before whom such reference shall be had shall, by a certificate under his hand and the seal of the Supreme Court, addressed to the Governor of the Colony, certify to him the decision at which he shall have arrived upon the matters so referred to him.
+
+In and by any such certificate the Judge may order the payment of money by one of the parties to the other of them, whether as damages or costs, and in and by any such certificate or instrument may prescribe and direct what shall be done and performed by either of the said parties or by both of them, or what shall be refrained from being done by either of them or both of them, whether such direction or performance shall have reference to the subject-matter of any such contract and is specified or referred to therein, or as to any act matter or thing connected with or arising out of such contract or the proceedings had on any such reference.

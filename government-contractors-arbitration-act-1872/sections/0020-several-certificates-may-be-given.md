@@ -1,0 +1,3 @@
+# Section 20: Several certificates may be given.
+
+If the Judge shall think fit he may give several certificates, each on part of the matters referred to him as aforesaid, instead of one certificate on all the matters referred, and every such certificate on part of the matters shall for such time and for such purposes as is or are mentioned therein, be binding as to all the matters to which it extends as if the matters therein mentioned were all the matters referred, and notwithstanding no certificate shall then or thereafter be given in respect of the other matters in dispute and reference as aforesaid.

@@ -1,0 +1,3 @@
+# Section 24: Costs.
+
+The costs charges and expenses of whatsoever nature, of and attending such reference, and of all proceedings consequent upon or incidental thereto, and of all necessary acts matters and things which shall or may be had made done or performed by any such Judge or by his direction under the powers hereof, or by either of the parties, shall be borne and paid by and between the said parties, in such proportions as to the Judge shall seem meet or as he shall in his discretion think fit; and the allowance or award of such costs, and the direction by and to whom the same shall be paid, shall be included in and form part of the certificate so to be made as aforesaid.

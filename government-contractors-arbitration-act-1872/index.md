@@ -1,0 +1,37 @@
+# Government Contractors Arbitration Act 1872
+
+- Act 1872 No 17
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Disputes between Government and Contractors to be referred to decision of Judge of the Supreme Court.](sections/0003-disputes-between-government-and-contractors-to-be-referred-to-decision.md)
+- [Section 4: Where dispute between Chief Engineer and Contractor, to be referred to the Minister.](sections/0004-where-dispute-between-chief-engineer-and-contractor-to-be-referred-to.md)
+- [Section 5: Statement of claim and proposition of law or fact to be made and signed by parties, and filed in Supreme Court office.](sections/0005-statement-of-claim-and-proposition-of-law-or-fact-to-be-made-and-signe.md)
+- [Section 6: Party desiring a reference to apply to Judge to fix day and place for proceeding therein.](sections/0006-party-desiring-a-reference-to-apply-to-judge-to-fix-day-and-place-for.md)
+- [Section 7: Notice to be given to the Minister.](sections/0007-notice-to-be-given-to-the-minister.md)
+- [Section 8: Judge may direct how reference to be carried on.](sections/0008-judge-may-direct-how-reference-to-be-carried-on.md)
+- [Section 9: May require the attendance of witnesses.](sections/0009-may-require-the-attendance-of-witnesses.md)
+- [Section 10: On appointed day, the parties to attend before Judge and proceed in reference.](sections/0010-on-appointed-day-the-parties-to-attend-before-judge-and-proceed-in-ref.md)
+- [Section 11: Judge may hear evidence, and may require production of plans, &c.](sections/0011-judge-may-hear-evidence-and-may-require-production-of-plans-c.md)
+- [Section 12: Judge may direct inspection by skilled persons.](sections/0012-judge-may-direct-inspection-by-skilled-persons.md)
+- [Section 13: May obtain opinions of Engineers, &c.](sections/0013-may-obtain-opinions-of-engineers-c.md)
+- [Section 14: Payment of fees &c. to skilled witnesses and engineers, &c.](sections/0014-payment-of-fees-c-to-skilled-witnesses-and-engineers-c.md)
+- [Section 15: Parties not attending, Judge may proceed *ex parte*.](sections/0015-parties-not-attending-judge-may-proceed-ex-parte.md)
+- [Section 16: Parties may appear by counsel or solicitor.](sections/0016-parties-may-appear-by-counsel-or-solicitor.md)
+- [Section 17: Parties may apply for leave to amend statements, &c.](sections/0017-parties-may-apply-for-leave-to-amend-statements-c.md)
+- [Section 18: Notices, &c., how to be served.](sections/0018-notices-c-how-to-be-served.md)
+- [Section 19: Judge to give a certificate of his decision, and what may be stated in certificate.](sections/0019-judge-to-give-a-certificate-of-his-decision-and-what-may-be-stated-in.md)
+- [Section 20: Several certificates may be given.](sections/0020-several-certificates-may-be-given.md)
+- [Section 21: Certificate to be filed in Court.](sections/0021-certificate-to-be-filed-in-court.md)
+- [Section 22: Effect of certificate.](sections/0022-effect-of-certificate.md)
+- [Section 23: Certificate not to be set aside for informality.](sections/0023-certificate-not-to-be-set-aside-for-informality.md)
+- [Section 24: Costs.](sections/0024-costs.md)
+- [Section 25: Penalty for non-attendance as witness, or for neglect to obey order of Judge.](sections/0025-penalty-for-non-attendance-as-witness-or-for-neglect-to-obey-order-of.md)
+- [Section 26: Procedure of Supreme Court to be applicable.](sections/0026-procedure-of-supreme-court-to-be-applicable.md)
+- [Section 27: No power to parties to revoke.](sections/0027-no-power-to-parties-to-revoke.md)
+- [Section 28: Parties not to bring action or prosecute writ of error.](sections/0028-parties-not-to-bring-action-or-prosecute-writ-of-error.md)
+- [Section 29: No appeal from Judge’s decision.](sections/0029-no-appeal-from-judges-decision.md)
+- [Section 30: Judges to make rules, &c.](sections/0030-judges-to-make-rules-c.md)
+- [Section 31: Limitation of time within which reference may be had.](sections/0031-limitation-of-time-within-which-reference-may-be-had.md)

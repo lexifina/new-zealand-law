@@ -1,0 +1,3 @@
+# Section 17: Parties may apply for leave to amend statements, &c.
+
+At any time during the proceedings on any such reference it shall be lawful for either of the parties to apply to the Judge to amend any statement of claim or propositions of law or fact delivered or filed by such party under the powers herein contained; and if the other of such parties shall mot consent to such amendment, the Judge shall decide as to the reasonableness of the application, and may either grant or refuse the application, upon such terms as to adjournment of the proceedings and as to the allowance of costs to the last-mentioned party as to the Judge shall seem meet.

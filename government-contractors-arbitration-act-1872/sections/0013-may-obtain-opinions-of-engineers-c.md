@@ -1,0 +1,3 @@
+# Section 13: May obtain opinions of Engineers, &c.
+
+If it shall become necessary, in the opinion of the Judge, whether in the course of the reference or at any time thereafter, before he shall finally have decided on the matters so referred to him as aforesaid, it shall be lawful for him to call before him such engineers surveyors architects accountants or other skilled persons as may seem to him requisite or necessary for the purpose of obtaining from them or any of them opinions upon any question or questions in respect of any matter or thing arising out of or in relation to the subject of such reference, and upon which he may desire the same on any of the matters to be so submitted to him as aforesaid.

@@ -1,0 +1,5 @@
+# Section 14: Payment of fees &c. to skilled witnesses and engineers, &c.
+
+The fees and charges to be allowed to any persons making any such inspection or report, or giving any such opinions as in the two last preceding sections mentioned, shall be settled by the Judge in accordance with any scale to be fixed as hereinafter is provided, and the Judge shall, by order under his hand directed to the Colonial Treasurer, require him to pay such fees and charges out of the Consolidated Revenue of the Colony in the first instance; and the Colonial Treasurer is hereby authorized to pay the amount expressed in any such order accordingly.
+
+Upon the final determination of the matters referred, the Judge shall decide by whom such fees and charges shall be paid, either wholly or in part; and if the same are directed, by the certificate to be given by the Judge as hereinafter provided, to be paid by the Contractor, the same may be deducted out of any moneys payable to him, or otherwise may be recovered as hereinafter provided.
