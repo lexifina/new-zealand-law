@@ -1,7 +1,12 @@
 # Section 31: Accounts
 
-- **((1))** The Board shall keep full and correct accounts of all money received and expended by the Trust.
+- **(1)** The board shall keep full and correct accounts of all money received and expended by the Trust.
 
-- **((2))** The Board shall, as soon as possible after the end of every financial year, cause the accounts of the Trust for that financial year to be balanced, and cause to be prepared a statement of the assets and liabilities of the Trust as at the end of that financial year, together with an account of income and expenditure showing the financial transactions of the Trust for that year.
+- **(2)** Sections 153 to 156 of the Crown Entities Act 2004 apply to the Trust as if it were a Crown entity within the meaning of that Act.
 
-- **((3))** The balance sheet, statement, and other accounts of the Trust shall be submitted to and audited by the Audit Office, which for that purpose shall have the same powers as it has under the Public Revenues Act 1953 in respect of public money and stores and the audit of local authorities’ accounts.
+- **(3)**
+
+## History
+
+- Section 31(2): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 31(3): repealed, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).

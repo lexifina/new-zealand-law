@@ -1,21 +1,20 @@
 # Section 30: Exemptions from duties and taxes
 
-- **((1))** Section 13 of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting in subsection (1), after paragraph (cb) (as inserted by section 34(1) of the Recreation and Sport Act 1973), the following paragraph:
+- **(1)**
 
-  - **(“(cc))** The Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977; or”.
+- **(2)**
 
-- **((2))** Section 14 of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting in subsection (1), after paragraph (ha), (as inserted by section 34(2) of the Recreation and Sport Act 1973) the following paragraph:
+- **(3)**
 
-  - **(“(hb))** The Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977; or”.
+- **(4)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((3))** Section 33 of the Estate and Gift Duties Act 1968 is hereby amended by adding, as subsection (2), the following subsection:
+- **(5)**
 
-  - **(“(2))** Where the whole of the estate or interest of the deceased in any land becomes on or before his death indefeasibly vested in possession in the Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977 free of any trust for the benefit of any person, that estate or interest shall not be included in his dutiable estate.”
+- **(6)** The income of the Trust shall be exempt from income tax.
 
-- **((4))** Section 73 of the Estate and Gift Duties Act 1968 is hereby amended by adding to subsection (2) (as amended by section 34(3) of the Recreation and Sport Act 1973) the following paragraph:
+## History
 
-  - **(“(j))** Any gift to the Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977.”
-
-- **((5))** All land owned by the Trust shall be exempt from land tax.
-
-- **((6))** The income of the Trust shall be exempt from income tax.
+- Section 30(1): repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 30(2): repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 30(3): repealed, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 30(5): repealed, on 31 July 1989 (applying with respect to the land tax for the year of assessment commencing on 1 April 1990 and for every subsequent year), by section 10 of the Land Tax Amendment Act 1989 (1989 No 50).

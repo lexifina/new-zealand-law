@@ -1,45 +1,37 @@
-# Section 9: Meetings of Board
+# Section 9: Meetings of board
 
-- **((1))** The first meeting of the Board shall be held at a time and place to be determined by the Minister.
+- **(1)** The first meeting of the board shall be held at a time and place to be determined by the Minister.
 
-- **((2))** Subsequent meetings of the Board shall be held at such times and places as it determines.
+- **(2)** Subsequent meetings of the board shall be held at such times and places as it determines.
 
-- **((3))** Notwithstanding subsection (2) of this section, the Chairman may at any time and shall, whenever required in writing to do so by any 3 directors, call a special meeting of the Board.
+- **(3)** Notwithstanding subsection (2), the chairperson may at any time and shall, whenever required in writing to do so by any 3 directors, call a special meeting of the board.
 
-- **((4))** The Executive Officer of the Trust shall give to every director, and to the persons specified in paragraphs (a) to (f) of subsection (5) of this section, not less than 7 days’ notice in writing of every meeting of the Board and of the business to be transacted at the meeting, but an inadvertent failure to comply with this subsection shall not invalidate the proceedings of the meeting.
+- **(4)** The chief executive officer of the Trust shall give to every director, and to the Director-General of Conservation, not less than 7 days' notice in writing of every meeting of the board and of the business to be transacted at the meeting, but an inadvertent failure to comply with this subsection shall not invalidate the proceedings of the meeting.
 
-- **((5))** Any of the following officers, namely—
+- **(5)** The Director-General of Conservation or a senior officer of the Department of Conservation authorised by the Director-General to represent him or her for the purpose may attend any meeting of the board and speak on any question before the meeting, but may not vote on any question before the meeting.
 
-  - **((a))** The Director-General of Lands;
+- **(6)** No business may be transacted at a special meeting of the board unless it is specified in the notice required under subsection (4) or all the directors for the time being in New Zealand agree to its transaction at that meeting.
 
-  - **((b))** The Director-General of Forests;
+- **(7)** At every meeting of the board, 4 directors shall be a quorum.
 
-  - **((c))** The Commissioner for the Environment;
+- **(8)** The chairperson shall preside at every meeting of the board.
 
-  - **((d))** The Secretary for Internal Affairs;
+- **(9)** Where for any reason the chairperson is unable to preside at any meeting of the board, the directors present shall elect one of their number to preside at that meeting.
 
-  - **((e))** The Secretary for Maori Affairs; and
+- **(10)** Every question before a meeting of the board shall be decided by a majority of the votes of the directors present at the meeting.
 
-  - **((f))** The Commissioner of Works—
+- **(11)** On every question before a meeting, the person presiding shall have a deliberative vote, and in the case of an equality of votes he shall also have a casting vote.
 
-  or a senior officer of his department authorised by him to represent him for the purpose, may attend any meeting of the Board and speak on any question before the meeting, but may not vote on any question before the meeting.
+- **(12)** A resolution signed or assented to by letter or telegram by every director for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the board.
 
-- **((6))** No business may be transacted at a special meeting of the Board unless it is specified in the notice required under subsection (4) of this section or all the directors for the time being in New Zealand agree to its transaction at that meeting.
+- **(13)** Subject to the other provisions of this Act, the board may regulate its own procedure as it thinks fit.
 
-- **((7))** At every meeting of the Board, 5 directors shall be a quorum.
+## History
 
-- **((8))** The Chairman shall preside at every meeting of the Board.
-
-- **((9))** Where for any reason the Chairman is unable to preside at any meeting of the Board—
-
-  - **((a))** The Deputy Chairman shall preside if he is able to do so; and
-
-  - **((b))** If the Deputy Chairman is unable to preside, the directors present shall elect one of their number to preside.
-
-- **((10))** Every question before a meeting of the Board shall be decided by a majority of the votes of the directors present at the meeting.
-
-- **((11))** On every question before a meeting, the person presiding shall have a deliberative vote, and in the case of an equality of votes he shall also have a casting vote.
-
-- **((12))** A resolution signed or assented to by letter or telegram by every director for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the Board.
-
-- **((13))** Subject to the other provisions of this Act, the Board may regulate its own procedure as it thinks fit.
+- Section 9(3): amended, on 12 June 1991, by section 6(1) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(4): amended, on 22 October 2003, by section 3 of the Queen Elizabeth the Second National Trust Amendment Act 2003 (2003 No 96).
+- Section 9(4): amended, on 12 June 1991, by section 6(2) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(5): substituted, on 12 June 1991, by section 6(3) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(7): amended, on 12 June 1991, by section 6(4) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(8): amended, on 12 June 1991, by section 6(5) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(9): substituted, on 12 June 1991, by section 6(6) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).

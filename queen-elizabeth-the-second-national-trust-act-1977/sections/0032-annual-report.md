@@ -1,7 +1,7 @@
 # Section 32: Annual report
 
-- **((1))** As soon as practicable after the 30th day of June in every year, the Board shall furnish to the Minister a report of the proceedings and operations of the Trust for the preceding financial year, together with a copy of its audited accounts for that year.
+As soon as practicable after the end of every financial year, the board shall send to the Minister and to every member a report of the proceedings and operations of the Trust for the preceding financial year, together with a copy of its audited financial statements for that year.
 
-- **((2))** Copies of the report and of the audited accounts shall be laid before Parliament as soon as practicable after they have been received by the Minister.
+## History
 
-- **((3))** A copy of the report and of the audited accounts shall also be sent by the Board to every member as soon as practicable after the Board has complied with subsection (1) of this section.
+- Section 32: substituted, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).
