@@ -1,0 +1,3 @@
+# Section 22: Erection of still, etc.
+
+Any person who erects or sets up in any brewery, vineyard, or vinegar factory any still, vessel, or other apparatus intended or suited for any process of distillation, or for heating or cooling purposes, without first giving to the Chief Inspector notice in writing stating the number of gallons that the still is capable of containing, the name and address of the owner of it, the place in which it is intended to erect and set up the still, vessel, or other apparatus, and the purpose for which it is to be used, commits an offence and shall be liable to a fine not exceeding $1,000.

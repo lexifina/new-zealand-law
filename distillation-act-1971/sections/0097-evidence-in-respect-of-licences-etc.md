@@ -1,0 +1,3 @@
+# Section 97: Evidence in respect of licences, etc.
+
+Without limiting the application, for the purposes of this Act, of section 299 of the Customs Act 1966 (as applied by section 96 of this Act), in any proceedings for an offence against this Act, or for the recovery of fees or charges or duty payable under this Act, every allegation in any information for any such offence, or made by or on behalf of the Crown in any statement of claim, that a person is not the holder of a licence, permit, or authority under this Act, or that the fees or duty have not been paid, shall be presumed to be true unless the contrary is proved.

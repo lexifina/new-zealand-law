@@ -1,0 +1,5 @@
+# Section 38: Spirits for flavouring
+
+- **((1))** The Collector may, subject to any regulations made under this Act, grant permission for the removal of imported spirits from any warehouse licensed under the Customs Act 1966 to the spirit store of any distiller, for flavouring spirits distilled by the distiller; and the spirits so received and used for flavouring shall be subject to the like allowance for natural waste as if they had been distilled in the distillery.
+
+- **((2))** If the spirits to be so removed from any such warehouse are intended for flavouring spirits distilled and vatted for export, no duty shall be chargeable on the spirits so removed; but if they are intended for flavouring spirits distilled and vatted for home consumption, then, if the duty on imported spirits is for the time being greater than that payable on spirits distilled in New Zealand, the difference between those rates of duty shall be paid on every proof gallon and fraction of a gallon of the imported spirits before removal from the warehouse to the spirit store.
