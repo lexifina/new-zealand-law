@@ -1,7 +1,9 @@
 # Section 61: Multi-rate calculation for attributed fringe benefits
 
-*[repealed]*
+- **((1))** In section ND 5(1), in the item *tax on cash remuneration*, section KC 1 is replaced by section KC 1, applied as if the employee were resident in New Zealand for the full income year for the purpose of that section,.
 
-## History
+- **((2))** Subsection (1) applies to a fringe benefit provided or granted by an employer—
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+  - **((a))** on or after 1 April 2000, for an employer who pays fringe benefit tax on a quarterly or an annual basis; and
+
+  - **((b))** during the 2000–01 or a subsequent income year, for an employer who pays fringe benefit tax on an income year basis.

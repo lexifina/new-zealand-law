@@ -1,7 +1,7 @@
 # Section 4: Exempt income—interest
 
-*[repealed]*
+- **((1))** After section CB 1(1)﻿(c), the following is inserted:
 
-## History
+  - **(“(d))** interest payable under Schedule 4, clause 12 of the Dairy Industry Restructuring Act 2001 to an exiting company, as defined in section 5 of the Act, as a result of the buy-out of the company’s interests in the New Zealand Dairy Board:”.
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies on and after 1 June 2001.

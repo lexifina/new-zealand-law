@@ -1,7 +1,5 @@
 # Section 17: Pensions payable to former employees
 
-*[repealed]*
+- **((1))** In section DF 4(1), section FF 17 is replaced by section FF 17(1).
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to the 2000–01 and subsequent income years.

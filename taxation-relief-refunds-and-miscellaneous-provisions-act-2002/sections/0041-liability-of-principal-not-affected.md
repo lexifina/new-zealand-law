@@ -1,7 +1,5 @@
 # Section 41: Liability of principal not affected
 
-*[repealed]*
+- **((1))** In section HK 3(1), , furnish returns is inserted after assessments.
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to the 2002-03 and subsequent income years.

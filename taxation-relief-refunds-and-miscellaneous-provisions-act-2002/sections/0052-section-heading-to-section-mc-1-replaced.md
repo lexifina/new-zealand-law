@@ -1,7 +1,7 @@
 # Section 52: Section heading to section MC 1 replaced
 
-*[repealed]*
+- **((1))** The section heading to section MC 1 is replaced by:
 
-## History
+  *“Payment of terminal tax by provisional taxpayer”*.
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.

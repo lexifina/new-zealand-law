@@ -1,7 +1,29 @@
 # Section 31: Forgiveness of debt
 
-*[repealed]*
+- **((1))** In section EH 52(2), , including a distribution of beneficiary income, is inserted after distribution.
 
-## History
+- **((2))** After section EH 52(2), the following is inserted:
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+  *“Application*
+
+  - **(“(2A))** Subsection (3) does not apply when a trustee of a trust *(trust A)* to which subsection (1)﻿(b) applies makes a distribution to another trust *(trust B)* if—
+
+    - **(“(a))** trust B is a trust described in subparagraphs (i), (ii) or (iii) of subsection (1)﻿(b); and
+
+    - **(“(b))** subsection (1)﻿(b) would apply to trust B if, at the time the distribution is made, the creditor of trust A were a creditor of trust B, and the creditor had forgiven a debt owing by trust B.”
+
+- **((3))** After section EH 52(3), the following is inserted:
+
+  *“Distributed amounts not gross income for purpose of beneficiary income definition*
+
+  - **(“(3A))** If subsection (3) applies, the gross income derived by the trustee is not gross income for the purpose of the *beneficiary income* definition.”
+
+- **((4))** In section EH 52(3)﻿(b) and EH 52(4), creditors is replaced by the creditor.
+
+- **((5))** In section EH 52, in the list of defined terms—
+
+  - **((a))** beneficiary income, is inserted after amount,:
+
+  - **((b))** , trustee is inserted after person.
+
+- **((6))** Subsections (1) to (5) apply on and after the date this Act receives the Royal assent.

@@ -1,7 +1,11 @@
 # Section 22: Section DM 6 replaced
 
-*[repealed]*
+- **((1))** Section DM 6 is replaced by:
 
-## History
+## “DM 6: No deduction for cost of ownership interests in controlled petroleum mining entity
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+A person is not allowed a deduction for the cost of shares or trust interests in a controlled petroleum mining entity.”
+
+- **((2))** Subsection (1) applies on and after 3 December 2001.
+
+- **((3))** Despite subsection (2), subsection (1) does not apply if section 13(3) applies.

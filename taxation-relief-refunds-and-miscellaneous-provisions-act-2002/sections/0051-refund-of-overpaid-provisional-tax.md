@@ -1,7 +1,5 @@
 # Section 51: Refund of overpaid provisional tax
 
-*[repealed]*
+- **((1))** In section MB 8(1) and MB 8(2), in accordance with a taxpayer’s, or their agent’s, request under section 173T of the Tax Administration Act 1994 or otherwise is inserted after earlier income year.
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to the 2002-03 and subsequent income years.

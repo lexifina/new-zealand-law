@@ -1,7 +1,5 @@
 # Section 42: Rents, royalties, or interest derived by Maori trustee and not distributed
 
-*[repealed]*
+- **((1))** In section HK 14, or to any deduction by way of special exemption is omitted.
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.

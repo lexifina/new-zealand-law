@@ -1,7 +1,5 @@
 # Section 8: Exclusions from term dividends
 
-*[repealed]*
+- **((1))** In section CF 3(14), in paragraph (b) of the definition of *ineligible capital amount*, the second reference to acquired company is replaced by acquiring company.
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.

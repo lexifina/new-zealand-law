@@ -1,7 +1,7 @@
 # Section 46: Calculation of family tax credit
 
-*[repealed]*
+- **((1))** Section KD 3(4) is replaced by.
 
-## History
+  - **(“(4))** If a person has a spouse and is the principal caregiver during an eligible period, the person is allowed a credit of tax for the income year containing the eligible period of an amount calculated using the formula in subsection (5).”
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to the 2003-04 and subsequent income years.

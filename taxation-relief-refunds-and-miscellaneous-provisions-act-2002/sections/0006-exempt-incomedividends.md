@@ -1,7 +1,7 @@
 # Section 6: Exempt income—dividends
 
-*[repealed]*
+- **((1))** After section CB 10(5), the following is added:
 
-## History
+  - **(“(6))** A dividend derived by an exiting company, as defined in section 5 of the Dairy Industry Restructuring Act 2001, as a result of the buy-out of the company’s interests in the New Zealand Dairy Board under Schedule 4 of the Act is exempt income.”
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies on and after 1 January 2002.

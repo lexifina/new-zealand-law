@@ -1,7 +1,9 @@
 # Section 23: Accounting for goods and services tax
 
-*[repealed]*
+- **((1))** In section ED 4(3)﻿(a) and ED 4(4)﻿(b), section 21(1) is replaced by section 21.
 
-## History
+- **((2))** In section ED 4(7)﻿(a), *services*, and *taxable supply* is replaced by and *services*.
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((3))** Subsection (1) applies on and after 10 October 2000.
+
+- **((4))** Subsection (2) applies to the 2002-03 and subsequent income years.

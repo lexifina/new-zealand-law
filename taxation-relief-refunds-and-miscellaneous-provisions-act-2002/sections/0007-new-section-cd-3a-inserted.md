@@ -1,7 +1,9 @@
 # Section 7: New section CD 3A inserted
 
-*[repealed]*
+- **((1))** After section CD 3, the following is inserted:
 
-## History
+## “CD 3A: Monetary remuneration may be gross income of purchaser of business
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+If section DF 10 applies in respect of a sale of a business to a purchaser who is not associated with the vendor and the provisions for actual and contingent monetary remuneration transferred to the purchaser are more than the amount actually paid by the purchaser, the excess is gross income of the purchaser at the time generally accepted accounting practice recognises the actual or contingent provision as being reduced.”
+
+- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.

@@ -1,7 +1,9 @@
 # Section 5: New section CB 3A inserted
 
-*[repealed]*
+- **((1))** After section CB 3, the following is inserted:
 
-## History
+## “CB 3A: Application of section CB 3 to New Zealand Teachers Council
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+Despite clause 18(4) of the Seventh Schedule to the Education Act 1989, for the purpose of section CB 3(a), the New Zealand Teachers Council is a public authority.”
+
+- **((2))** Subsection (1) applies on and after 1 February 2002.

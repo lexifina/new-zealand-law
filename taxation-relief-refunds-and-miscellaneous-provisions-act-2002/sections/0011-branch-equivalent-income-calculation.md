@@ -1,7 +1,9 @@
 # Section 11: Branch equivalent income calculation
 
-*[repealed]*
+- **((1))** In section CG 11(21)—
 
-## History
+  - **((a))** BC 3, is inserted before DN 1:
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+  - **((b))** IB 2, IB 3, is omitted.
+
+- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.

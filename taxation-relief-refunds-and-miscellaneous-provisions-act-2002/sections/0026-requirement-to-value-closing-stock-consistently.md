@@ -1,7 +1,5 @@
 # Section 26: Requirement to value closing stock consistently
 
-*[repealed]*
+- **((1))** In section EE 16(2), principles is replaced by practice.
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.

@@ -1,7 +1,7 @@
 # Section 64: Liability to make deduction in respect of foreign withholding payment dividend
 
-*[repealed]*
+- **((1))** After section NH 1(2), the following is added:
 
-## History
+  - **(“(3))** In section NH 1(2)﻿(a), dividends paid by a foreign company exclude dividends that would be exempt income under section CB 4 if section CB 10 did not apply.”
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to the 1997-98 and subsequent income years.

@@ -1,7 +1,5 @@
 # Section 15: Exception for withdrawal when member ceases employment
 
-*[repealed]*
+- **((1))** In section CL 8(2)﻿(b), either is replaced by each.
 
-## History
-
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((2))** Subsection (1) applies to a withdrawal from a superannuation fund on or after the date this Act receives the Royal assent.

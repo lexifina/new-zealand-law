@@ -1,7 +1,7 @@
 # Section 71: References to particular regimes in former Act, etc
 
-*[repealed]*
+- **((1))** In section OZ 1(1), in the definition of *PAYE rules*, Parts IC and NC and sections GC 18, LD 1, LD 4, and LD 5 is replaced by Part NC and sections BC 2, GC 18 and LD 1.
 
-## History
+- **((2))** In section OZ 1(3)﻿(h), IB 2, IB 3, is omitted.
 
-- Part 1 (sections 3 to 71) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- **((3))** Subsections (1) and (2) apply on and after the date this Act receives the Royal assent.
