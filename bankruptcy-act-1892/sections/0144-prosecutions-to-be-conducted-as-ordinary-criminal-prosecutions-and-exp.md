@@ -1,0 +1,3 @@
+# Section 144: Prosecutions to be conducted as ordinary criminal prosecutions, and expenses paid by Crown.
+
+Where any person is charged with a misdemeanour under this Act, and the certificate of the Crown Solicitor or Crown Prosecutor has been obtained to the prosecution as hereinbefore mentioned, the prosecution shall be conducted as an ordinary criminal prosecution, and all the expenses of the prosecution, including the expenses of the proceedings before the Justices, shall be allowed and paid out of any moneys appropriated by the General Assembly for criminal prosecutions, unless the Court shall order the same to be paid out of the bankrupt’s estate.

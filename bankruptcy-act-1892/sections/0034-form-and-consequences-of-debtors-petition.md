@@ -1,0 +1,3 @@
+# Section 34: Form and consequences of debtor’s petition.
+
+A debtor’s petition shall be in or to the effect of the form in the First Schedule to this Act; and no order adjudging the debtor a bankrupt shall be required thereupon, but the filing of such a petition shall in itself operate as and be in all respects equivalent to an order of Court adjudging the debtor a bankrupt; and all terms in this Act, or in any rules made thereunder, referring to adjudication and its consequences, shall, where not inconsistent with the context, be deemed to include the case of a debtor becoming bankrupt on his own petition.

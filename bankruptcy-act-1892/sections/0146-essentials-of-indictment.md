@@ -1,0 +1,3 @@
+# Section 146: Essentials of indictment.
+
+In an indictment for a misdemeanour under this Act it shall be sufficient to set forth the substance of the offence charged, in or to the effect of the words of this Act, specifying the offence or as near thereto as circumstances admit, without alleging or setting forth any debt, act of bankruptcy, adjudication, or any proceedings in, or order, warrant, or document of, any Court acting under this Act.

@@ -1,0 +1,3 @@
+# Section 147: Indictments not to be quashed by technicalities.
+
+No indictment shall be quashed for any technical defect therein, or any formal defect therein appearing on the face thereof, but every such indictment shall, either before or after verdict, as may be required, be amended by the Judge and the trial proceed as if such defects respectively had not occurred, and a conviction shall be had in every case where the evidence at the trial manifests that an offence has been committed.
