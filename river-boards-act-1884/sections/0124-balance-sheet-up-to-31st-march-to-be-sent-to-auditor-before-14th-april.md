@@ -1,0 +1,3 @@
+# Section 124: Balance-sheet up to 31st March to be sent to Auditor before 14th April.
+
+On or before the fourteenth day of April in each year the Clerk shall prepare and send to one of the auditors a yearly balance-sheet, being an abstract of all the transactions in the accounts during the year ending on the thirty-first day of March previous, together with a statement of the whole assets and liabilities of the Board upon the said thirty-first day of March; and the Board shall, in the month of May, hold a special meeting for considering such balance-sheet and settling the same, and when so settled the Chairman shall sign the balance-sheet so settled.

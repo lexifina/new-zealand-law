@@ -1,0 +1,3 @@
+# Section 102: Hearing of appeals.
+
+Within three days after the expiration of such seven days as last aforesaid, in case any notices of appeal shall have been given as aforesaid, the Resident Magistrate of the aforesaid Court shall give public notice of a day for the hearing of such appeals, and such appeals may be heard at the Resident Magistrate’s Court, to be notified in such notice; and such Court may, after hearing such appeals, cause the classification to be amended in such manner as may appear to it to be reasonable, and the Resident Magistrate shall sign such amended classification, and the determination of the said Court shall be final and conclusive.

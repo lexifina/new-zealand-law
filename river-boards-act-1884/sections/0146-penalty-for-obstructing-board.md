@@ -1,0 +1,3 @@
+# Section 146: Penalty for obstructing Board.
+
+Every person who wilfully obstructs the Board or any officer thereof in the performance of anything which they are respectively empowered by this or any other Act to do, shall be liable to a penalty of not more than ten pounds for every such offence.

@@ -1,0 +1,9 @@
+# Section 105: Local authorities to collect general rate within their respective jurisdictions. Adjustment of rate on capital value to annual value.
+
+When the Board shall, by special order, have directed any general rate to be levied and have fixed the amount in the pound of such rate, according to The Rating Act, 1882, it shall cause a copy of such special order to be forwarded separately to each local authority within the limits of whose jurisdiction the river district or any part or parts thereof may be situate.
+
+- **((1.))** Every such local authority shall forthwith proceed to make, levy, and collect such rate in the part or parts of the river district within their jurisdiction in such manner, as nearly as may be, and with such powers, and the rate shall be payable by and recoverable from such persons and in such manner, in every respect as if the limits of the jurisdiction of such local authority were coincident with such part or parts of the river district, and as if the rate were to be levied by such local authority for their own purposes under the powers of rating then by law vested in them.
+
+- **((2.))** When any person is liable to be rated in respect of property lying partly within and partly without the river district, the local authority within whose jurisdiction such property is situate shall deduct, from the amount of the rates that would be levied on the property if it were wholly within the district, such part as they may, in their absolute discretion, think fit.
+
+- **((3.))** Any local authority may, for the purpose of collecting any such rate, make an adjustment thereof so as to admit of its being collected under The Rating Act, 1876, in districts where the said Act is in force, upon the basis that one shilling in the pound upon the annual value shall be deemed to be equivalent to three farthings in the pound upon the capital value of any property.

@@ -1,0 +1,3 @@
+# Section 38: Resident Magistrate may issue summons for ouster of office against member or Chairman.
+
+Upon *primâ facie* proof, by affidavit or otherwise, that the Chairman or any member of the Board is or has become incapable under the provisions of this Act of holding his office, the Resident Magistrate of the Resident Magistrate’s district within which is the place where the Board usually holds its meetings may grant a summons, calling upon the person holding such office to show cause, on a day and at an hour to be stated in the summons, why he should not be adjudged to be ousted of the same.

@@ -1,0 +1,3 @@
+# Section 83: Board may join with other local authorities in making contracts.
+
+The Board may join with any other one or more local authorities in contracting with any person or persons for the execution of any works the construction of which will be either wholly or partially within or without its district which, in the opinion of the Board, will be beneficial to the ratepayers of its district; and such contract may provide for the apportionment of the cost of such works among the local authorities parties thereto in such proportions as shall be thought fair and equitable by the parties thereto.
