@@ -1,0 +1,3 @@
+# Section 20: Further penalty for carrying on business after notice prohibiting.
+
+If any such foreign company as aforesaid, or any person as attorney, general agent, or other agent of such company or otherwise for or on behalf of such company, after the publication of such notice as last aforesaid, receives any application for insurance, or accepts any premium for insurance, or otherwise carries on the business of such company within the colony, then, in addition to and irrespective of the penalty specified in section eighteen of this Act, such company and person are respectively and severally liable to a penalty of one hundred pounds for each and every act done in breach of this provision.

@@ -1,0 +1,5 @@
+# Section 11: Where deposits under maximum, further deposits to be made as business increases.
+
+- **((1.))** If in any case the deposit made by any foreign company pursuant to subsection two of sections three or eight of this Act, within the time therein limited, do not amount to the maximum sum thereby prescribed, then further deposits shall be made half-yearly thereafter, according to the scale in the said Schedule, as the case may be, until the maximum sum is reached.
+
+- **((2.))** For the purpose of ascertaining the amounts of such further deposits as aforesaid, every such foreign company shall, until it has deposited the prescribed maximum sum, send in to the Colonial Treasurer half-yearly, from and after the passing of this Act, a return, verified by the statutory declaration of the attorney or agent of the company within the colony, showing the total amount covered by all policies current at the end of such half-year, and that amount shall be deemed the total amount assured by current policies within the meaning of the Schedule hereto.
