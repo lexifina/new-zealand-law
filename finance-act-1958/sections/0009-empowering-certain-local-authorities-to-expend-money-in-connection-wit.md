@@ -1,0 +1,3 @@
+# Section 9: Empowering certain local authorities to expend money in connection with Hawke’s Bay centennial celebrations
+
+It shall be lawful and be deemed always to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of the Provincial District of Hawke’s Bay to expend money out of its general fund or account towards celebrating and commemorating the hundredth anniversary of the settlement of Hawke’s Bay and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Hawke’s Bay Centennial Council for any such purpose.

@@ -1,0 +1,3 @@
+# Section 3: Exemption from duty in certain cases of simultaneous deaths
+
+Where, before the commencement of the Simultaneous Deaths Act 1958, two or more persons have died at the same time or in circumstances which give rise to reasonable doubt as to which of them survived the other or others and, after the commencement of that Act, a person who became entitled to any property on the death of any of them makes a gift of the whole or part of that property (or of property representing that property) to the person who would have become entitled to that property on that death if that Act had then been in force, the gift shall not be taken into account as such under the Estate and Gift Duties Act 1955 either for the purposes of gift duty or for the purposes of estate duty.
