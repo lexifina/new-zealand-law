@@ -1,0 +1,11 @@
+# Section 21: Registration compulsory.
+
+- **((1.))** From and after the coming into operation of this Act, no person other than a person registered under this Act or other than a medical practitioner shall, nor shall any company or association (other than an association consisting wholly of dentists), take or use or by inference adopt the name, title, word, letters, addition, or description of dentist, or dental practitioner, or dental surgeon, or surgeon dentist, or use or have attached to or exhibited at his or its place of business or residence (either alone or in combination with any other word, or words, or letters) the words dental company, or dental institute, or dental hospital, or dental college, or college or school of dentistry, or mechanical dentist, or any name, title, word, letters, addition, or description implying or tending to the belief that he or such company or association is registered under this Act, is qualified to practise dentistry, or is carrying on the practice of dentistry, or is entitled to or to use such name, title, word, letters, addition, or description:
+
+  Provided that, with respect to any association which has carried on the practice of dentistry for a period of not less than three months immediately preceding the passing of this Act, the persons who have been members of such association during such period shall be permitted, though not registered as dentists, to continue as members thereof after the passing of this Act, but no other persons except dentists shall be so permitted; and such association may continue to practise as aforesaid after the passing of this Act, but no dental operations shall be performed by any member of such association who is not a dentist, or by any person other than a dentist on behalf of such association.
+
+- **((2.))** In the case of an association carrying on the practice of dentistry, the names of the dentists forming such association shall be legibly and conspicuously affixed outside the premises where the association is practising.
+
+### Penalty.
+
+- **((3.))** Every person, company, or association guilty of a breach of this section is liable to a fine not exceeding twenty pounds for every such offence, and after any conviction for any such offence shall be liable to a further penalty of five pounds for every day during which such breach is continued.
