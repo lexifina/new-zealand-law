@@ -1,0 +1,9 @@
+# Section 2: Authority to pay £150,000 in satisfaction of all grievances.
+
+- **((1.))** It shall be lawful for the Colonial Treasurer without further appropriation than this Act to pay out of the Public Works Fund to the aforesaid Receiver the sum of one hundred and fifty thousand pounds in full settlement, discharge, and satisfaction of all questions and grievances raised by the debenture-holders or the company in their respective petitions, which sum shall be held by him in trust for the debenture-holders and the company respectively in such proportions as is agreed upon between the aforesaid Receiver and the attorney in New Zealand of the company, or as, in default of such agreement, is determined by such tribunal as the Governor in Council appoints.
+
+- **((2.))** For the purpose of providing funds to enable the aforesaid payment to be made, or in satisfaction of the payment, the Colonial Treasurer is hereby empowered to create and issue inscribed stock under The New Zealand Consolidated Stock Act, 1877, or debentures, or other Government securities, as he thinks fit, at par, bearing interest at the rate of three and a quarter per centum.
+
+- **((3.))** On the issue of the securities referred to in the last preceding subsection, receipts shall be obtained from the said Receiver and from the attorney in New Zealand of the company acknowledging that such securities are received in full satisfaction of all questions and grievances raised by the respective petitions of the parties receiving the same.
+
+- **((4.))** The provisions of The Aid to Public Works and Land Settlement Act, 1902, relating to the raising of the loan authorised under that Act, and the creation and issue of the securities therefor, shall, *mutatis mutandis*, apply to the raising of the loan authorised by this section, and to the creation and issue of the securities therefor, or for the purpose of effecting the settlement aforesaid.
