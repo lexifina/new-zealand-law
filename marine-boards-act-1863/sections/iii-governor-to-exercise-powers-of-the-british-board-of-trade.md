@@ -1,0 +1,3 @@
+# Section III: Governor to exercise powers of the British Board of Trade.
+
+The Governor shall have and exercise within the Colony all the powers *mutatis mutandis* which are in and by the Acts of the Imperial Parliament entitled The Merchant Shipping Act 1854 the Merchant Shipping Act 1855and the Merchant Shipping Act Amendment Act 1862 vested in the Board of Trade Provided always that it shall not be lawful for the Governor to alter or interfere with any provisions or rules now or at any time hereafter to be in force relating to the ownership measurement or registry of British Ships under or by virtue of the said Acts or any of them.

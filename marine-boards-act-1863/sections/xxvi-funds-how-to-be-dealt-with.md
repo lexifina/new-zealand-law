@@ -1,0 +1,3 @@
+# Section XXVI: Funds how to be dealt with.
+
+All Light-house Dues and Pilotage Rates leviable under the authority of this Act shall be paid by the master of the vessel in respect of which the same shall be payable to the Collector of Customs of the port who shall from time to time pay the amount of such Light-house Dues to the Colonial Treasurer And all such Light-house Dues shall be carried by the Colonial Treasurer to a separate account and shall be by him paid from time to time upon the warrant of the Governor to the Marine Board and such Pilotage Rates shall be paid by the Collector of Customs to the Provincial Treasurer of the Province in which the same are levied for the public service of the said Province.

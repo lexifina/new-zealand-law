@@ -1,0 +1,3 @@
+# Section XIX: Board to Manage and control Coast-Lights.
+
+The Marine Board shall have the management and control of and is hereby charged with the maintenance and reparation of the several Light-Houses Light-Ships Sea-Marks and Beacons erected or to be erected on the Coast of this Colony and subject to the provisions of this Act shall have all the powers and jurisdiction in respect of such light-houses and light-ships which the Guild or Fraternity commonly called the Corporation of the Trinity House of Deptford Strond has and exercises or may hereafter have and exercise within the United Kingdom.
