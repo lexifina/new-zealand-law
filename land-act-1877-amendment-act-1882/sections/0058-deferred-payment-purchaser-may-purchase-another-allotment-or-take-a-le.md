@@ -1,0 +1,3 @@
+# Section 58: Deferred-payment purchaser may purchase another allotment or take a lease under Act.
+
+Notwithstanding anything to the contrary in The Land Act, 1877, contained, any selector who has, for a period of two years prior to the date of the purchase hereby authorized, duly fulfilled all the conditions on which the lands previously sold to him on deferred payments were so sold, shall he capable of purchasing another allotment of deferred-payment rural land, and so on from time to time, so long as for a period of two years prior to each purchase he has duly fulfilled the conditions aforesaid, but so that such selector does not thereby become the selector in the whole, including his original purchase, of more than three hundred and twenty acres.

@@ -1,0 +1,3 @@
+# Section 69: Lessee who shall erect homestead may select 150 acres adjacent.
+
+Wherever a lessee or licensee has erected a homestead on the land included in his lease or license, he shall have the right, with the consent of the Board, to select and occupy during the currency of his lease or license an area of not exceeding in the whole one hundred and fifty acres adjacent to such homestead, which shall be exempt from the right of determination, as provided for by the one hundred and twenty-first section of The Land Act, 1877; but this right shall not exist in respect of more than one homestead on the lands comprised in one lease or license.

@@ -1,0 +1,3 @@
+# Section 44: Provisions as to first lease apply to renewals or new leases.
+
+All the provisions of this Act, except sections thirty-four to thirty-seven, both inclusive, as regards the tenders for sale, form, and conditions of first leases made under this Act, and otherwise howsoever as regards such leases, shall, *mutatis mutandis*, apply to the sale, form, and conditions of the new or renewal leases above mentioned, and to the lessees thereunder, and otherwise howsoever, except that in all such new or renewal leases the term shall be twenty-one years and not thirty years, and except as herein is otherwise expressly provided.

@@ -1,0 +1,3 @@
+# Section 63: Provisions of section 73 of Land Act, 1877, to apply under certain circumstances.
+
+Upon such selector paying the interest at the times aforesaid, and also paying the whole of such capitalized value or the then unpaid portion thereof on the day fixed for the last payment of his license-fee, or on or before such other day, not being later than four years thereafter, as the Board may agree upon, or prior thereto, in one sum or by instalments as aforesaid, and upon all the other conditions of such license having been fulfilled, the provisions of the seventy-third section of The Land Act, 1877, shall apply to such selector.

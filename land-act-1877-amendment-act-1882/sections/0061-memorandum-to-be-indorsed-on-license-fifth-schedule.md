@@ -1,0 +1,3 @@
+# Section 61: Memorandum to be indorsed on license. Fifth Schedule.
+
+The Commissioner shall, upon such selector producing his license to him for the purpose, indorse upon such license a memorandum in the form in the Fifth Schedule hereto; and thereafter such selector shall be deemed to have complied with all the conditions of his license relating to payments to be made by him if he shall, on the first day of January and the first day of July in each year, pay half-yearly, in advance, to the Receiver of Land Revenue interest on the said capitalized value so ascertained as aforesaid at the rate of five pounds per centum per annum, and shall also pay the amount of such capitalized value as aforesaid, in accordance with the two following sections hereof.

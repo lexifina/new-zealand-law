@@ -1,0 +1,3 @@
+# Section 48: Lease to be determined on default of observance of conditions, &c.
+
+If any lessee hereunder shall make default in the payment of rent or in the observance or performance of any of the conditions herein contained, or which may be expressed in his lease, and shall allow such default to continue for six months, or shall be convicted of making any false declaration hereunder, his lease shall he capable of being absolutely determined, on an order being made to that effect by a Judge of the Supreme Court, which he is hereby authorized to make on application, in a summary way, by the Commissioner, and the lands included in the same, with all improvements thereon, shall absolutely revert to Her Majesty, without any payment whatsoever to the lessee.
