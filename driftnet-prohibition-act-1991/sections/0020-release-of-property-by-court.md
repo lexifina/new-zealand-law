@@ -1,9 +1,9 @@
-# Section 20: Release of property by Court
+# Section 20: Release of property by court
 
-Where any information or charge has been laid in respect of the alleged offence for which property was seized pursuant to section 15 of this Act, and that property remains in the custody of the Crown, the Court may at any time, on application by—
+Where any information or charge has been laid in respect of the alleged offence for which property was seized pursuant to section 15, and that property remains in the custody of the Crown, the court may at any time, on application by—
 
-- **((a))** The person from whom the property was seized; or
+- **(a)** the person from whom the property was seized; or
 
-- **((b))** The owner or person entitled to the possession of the property seized,—
+- **(b)** the owner or person entitled to the possession of the property seized,—
 
-release the property to any such person, and any such release may be subject to such sureties and conditions as the Court may specify.
+release the property to any such person, and any such release may be subject to such sureties and conditions as the court may specify.
