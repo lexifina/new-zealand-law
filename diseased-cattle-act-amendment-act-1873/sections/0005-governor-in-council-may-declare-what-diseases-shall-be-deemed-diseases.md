@@ -1,0 +1,3 @@
+# Section 5: Governor in Council may declare what diseases shall be deemed diseases within meaning of Acts.
+
+The Governor in Council may in like manner from time to time declare what diseases shall be considered diseases to which cattle or other animals subject to the said Act and this Act shall be deemed to be liable, and which shall be diseases for the purposes of the said Act and this Act; and until any such Order in Council shall be made as aforesaid, the diseases mentioned in the second column of the Schedule hereto shall be deemed to be diseases peculiarly affecting the animals the description or kind of which is set forth in the first column of the said Schedule, opposite the names of such diseases respectively.

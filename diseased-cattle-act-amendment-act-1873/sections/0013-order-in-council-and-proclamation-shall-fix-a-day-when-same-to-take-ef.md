@@ -1,0 +1,3 @@
+# Section 13: Order in Council and Proclamation shall fix a day when same to take effect, and may prescribe a limit to operation.
+
+Every Order in Council, and every Proclamation made under the said Act or this Act, shall fix a time within which the same shall come into force, and may also prescribe a period during which the same shall be and remain in force; and if any period shall be so prescribed, such Order in Council or Proclamation, as the case may be, shall cease to have any effect after the expiration thereof, and it shall not in such case be necessary expressly to revoke any such Order in Council or Proclamation.
