@@ -1,0 +1,3 @@
+# Section 14: Amendment of valuation on subdivision of land. 1940, No. 18, s. 57
+
+The powers conferred by section twelve hereof on the Valuer-General in consequence of any subdivision of land shall be deemed to authorize him to make fresh valuations of the separate parcels of any subdivided land if he is of opinion that, by reason of the subdivision or of any alienation upon subdivision, the value of the parcels would not be correctly represented by an apportionment of the valuation then in force and that the fresh valuations would preserve uniformity with existing roll values of comparable parcels of land.

@@ -1,0 +1,5 @@
+# Section 40: Copies of entries in district rolls to be supplied. Ibid., s. 49
+
+On application in the prescribed form, and on payment of the prescribed fee, the Valuer-General shall, in the prescribed form, supply to any person a certified copy of any entry in the district valuation roll:
+
+Provided that in every case where the copy is required for lending purposes by any of the aforesaid offices or Departments it shall be the duty of the Valuer-General to satisfy himself that the entry is correct as to the then value and other prescribed particulars of the property to which the entry relates; and for that purpose he shall amend the roll where necessary.
