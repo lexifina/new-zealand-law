@@ -1,0 +1,3 @@
+# Section 31: Penalty for abandoning infected sheep.
+
+Every person who abandons any infected sheep, whether the same be live or dead, upon or along any highway, or upon any land whatever not being in the actual occupation of such person, and does not, in the case of any such infected sheep which may become helpless or die, immediately destroy or bury the same, is liable to a penalty of fifty pounds, or to be imprisoned for any period not exceeding six months; and any Inspector, or the occupier of such land, or of any land adjoining such highway, may seize, destroy, or bury such sheep, or cause the same to be seized, destroyed, or buried.

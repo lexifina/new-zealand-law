@@ -1,0 +1,5 @@
+# Section 74: Saving of operation of section 72.
+
+So much only of the provisions of section seventy-two as relates to the instruments to be used for making ear-marks shall not take effect until the first day of April, one thousand eight hundred and ninety-one; and it shall be sufficient defence to any prosecution for an offence under the said section of making an ear-mark with any instrument other than as required by that section for the defendant to prove that the said offence was committed before the aforesaid first day of April.
+
+Provided that sections seventy-two, seventy-three, and seventy-four shall not come into effect until a petition of the majority of the owners of sheep in any district or subdivision of a district shall have been presented to the Governor, who shall, on the receipt of such petition, declare by Order in Council that such district or subdivision, from a date to be fixed by the Order in Council, shall be subject to the operation of sections seventy-two, seventy-three, and seventy-four.

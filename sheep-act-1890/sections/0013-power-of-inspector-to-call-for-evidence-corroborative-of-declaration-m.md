@@ -1,0 +1,3 @@
+# Section 13: Power of Inspector to call for evidence corroborative of declaration made.
+
+Any inspector before whom any of the declarations referred to in any section of this Act have been made, in any case in which he deems it necessary so to do, may call upon the person making such declaration to furnish to such Inspector evidence corroborative of the truth of the statements made in such declaration; and, unless such evidence is produced as shall be satisfactory to such Inspector, and also unless such Inspector is satisfied that the sheep referred to in any such declaration are not infected sheep, he shall refuse to grant a clean certificate.

@@ -1,0 +1,3 @@
+# Section 12: Inspector may require declaration from owner. Schedule B. Penalty for refusing to make declaration.
+
+Any Inspector, when it appears to him to be necessary for the purpose of enabling him to decide satisfactorily upon the condition of any sheep, may call upon the owner of such sheep to make a declaration in the form or to the effect specified in Schedule B to this Act; and every such owner who refuses or neglects to make such declaration when so called upon is liable to a penalty not exceeding fifty pounds nor less than ten pounds; and every person who makes any such declaration, knowing the same to be false, is liable to a penalty of one hundred pounds, or to be imprisoned for any term not exceeding six months.

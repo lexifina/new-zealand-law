@@ -1,0 +1,6 @@
+# Section 45: Sheep from infected district to clean district.
+
+It shall not be lawful for any person to introduce by land any sheep from an infected district into a clean district, unless within fourteen days previous to such introduction such sheep have been examined by an Inspector and he has granted a clean certificate for the same, nor unless such person has given to the Inspector of the district into which such sheep are to be introduced at least seven days’ previous notice of his intention so to introduce them, stating in such notice the number of such sheep, and the point at which and the day on which it is intended they shall cross the boundary of the district.
+
+Every person who offends against the provisions of this section is liable to a penalty of one hundred pounds, and, in the case of the number of sheep exceeding one hundred, then to a further penalty not exceeding one pound nor less than five shillings for every sheep so introduced contrary to the provisions of this section.
+The before-mentioned certificate may be lodged with the Inspector of the district in which the sheep were introduced, and if not so lodged shall at any time within two months after the date thereof be produced by the owner of such sheep to any Inspector, Justice of the Peace, constable, or sheepowner demanding the same, under a penalty of five pounds.
