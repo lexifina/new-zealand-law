@@ -1,0 +1,3 @@
+# Section IX: Governor to declare prohibited Porte.
+
+If at any time it shall be made to appear to the Governor that any infectious or contagious disease has broken out in any district out of the Colony it shall be lawful for the Governor by Order in Council to declare that such district is infected within the meaning of this Act and from time to time to make such Regulations as to him shall seem fit for prohibiting the importation of Cattle into the Colony from such district and the landing or driving of such Cattle and for destroying Cattle imported landed or driven contrary to such Regulations.

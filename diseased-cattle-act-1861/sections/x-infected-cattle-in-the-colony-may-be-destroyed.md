@@ -1,0 +1,3 @@
+# Section X: Infected Cattle in the Colony may be destroyed.
+
+If at any time it shall be made to appear to the Governor that any infectious or contagious disease has broken out amongst Cattle in any district of the colony it shall be lawful for the Governor by Order in Council to declare that such district is infected within the meaning of this Act and from time to time to make such regulations for destroying Diseased Cattle therein and for prohibiting the removal or transportation of Cattle from one part of the Colony to another and for preventing the further spread of such disease as to him shall seem fit.
