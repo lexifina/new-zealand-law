@@ -1,0 +1,3 @@
+# Section 3: Land Purchase Commissioners appointed.
+
+There shall be a Board, to be called The Board of Land Purchase Commissioners, consisting of the Surveyor-General of the colony, who shall be Chairman of the Board, the Commissioner of Taxes, and the Commissioner of Crown Lands for the land district in which is situated any land proposed to be acquired, whose duties shall be to ascertain, by the valuation of one or more competent valuers and by such other means as seem to them fit, the value of any lands which it may be proposed to acquire for the purposes of this Act, and to report to the Minister as to the character of the land and its suitableness for settlement, and the demand for land for settlement in the locality where it is proposed to purchase the same.

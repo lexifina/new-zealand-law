@@ -1,0 +1,5 @@
+# Section 20: Governor may prohibit sale of pastoral land in Nelson and Marlborough.
+
+Notwithstanding any right accrued or reserved to any lessee or licensee of pastoral land under The Nelson Crown Lands Leasing Act, 1867, or The Marlborough Waste Lands Act, 1867, to purchase such land or any part thereof, the Governor, on the recommendation of the Board as aforesaid, by notification in the *Gazette*, may declare any such land to be required for any of the purposes mentioned in section four of this Act; and after the publication of any such notification no sale of any land described therein shall be made by any Commissioner of Crown Lands until notice has been given to the Minister of such intended sale, who, if he think fit, may at any time within twelve months after the receipt of such notice acquire for Her Majesty, under the provisions of this Act, such land or any part thereof.
+
+Subject, nevertheless, that the lessee shall be entitled to compensation for any loss he may sustain by reason of such acquisition, and that such compensation shall be ascertained by agreement or in the manner provided by The Public Works Act, 1882.
