@@ -1,0 +1,3 @@
+# Section 3: Amendment of section 10 of The Corrupt Practices Prevention Act, 1881.
+
+From and after the passing of this Act, section ten of The Corrupt Practices Prevention Act, 1881, shall be read as applying to persons committing illegal practices, as well as to persons committing corrupt practices, save that the fine to be imposed on conviction of the commission of an illegal practice shall not exceed one hundred pounds; and that the incapacities specified in clauses (*a*) and (*b*) of subsection one of the said section ten shall not continue for more than three years from the date of conviction of an illegal practice; and that subsection two of the said section ten shall not apply to illegal practices.
