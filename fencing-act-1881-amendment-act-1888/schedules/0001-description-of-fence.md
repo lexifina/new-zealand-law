@@ -1,0 +1,3 @@
+# FIRST SCHEDULE: Description of Fence.
+
+A fence consisting of not less than one barbed wire and five plain wires, or two barbed wires and four plain wires tightly stretched, with in either case posts of durable wood or iron standards; the posts or standards not to be more than 9 feet apart; the top wire not to be less than 4 nor more than 5 feet from the surface of the ground; or a fence commonly called the swing fence, with posts or standards half a chain apart, and slabs or battens not less than 4 feet 3 inches in length, stapled at distances of not less than 6 feet between the standards or posts, on to wires, which shall be not less than seven in number.
