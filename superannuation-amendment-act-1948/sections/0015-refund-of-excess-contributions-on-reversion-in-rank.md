@@ -1,0 +1,3 @@
+# Section 15: Refund of excess contributions on reversion in rank.
+
+Section sixty-one of the principal Act is hereby amended by adding to paragraph (c) of subsection three the words but in the case of every such reversion at any time after the third day of September, nineteen hundred and thirty-nine, the contributor shall receive a refund, without interest, of the amount of his contributions to the Fund in respect of the excess of his salary over the salary for the rank to which he reverts, (except in respect of any period before the said date), and the amount of that excess shall not be deemed to form part of his salary for the purposes of this Act.
