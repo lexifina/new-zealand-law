@@ -1,0 +1,7 @@
+# Section 3: Confession after promise, threat, or other inducement.
+
+The principal Act is hereby further amended by repealing section twenty, and substituting the following section:—
+
+## “20
+
+A confession tendered in evidence in any criminal proceeding shall not be rejected on the ground that a promise or threat or any other inducement (not being the exercise of violence or force or other form of compulsion) has been held out to or exercised upon the person confessing, if the Judge or other presiding officer is satisfied that the means by which the confession was obtained were not in fact likely to cause an untrue admission of guilt to be made.”
