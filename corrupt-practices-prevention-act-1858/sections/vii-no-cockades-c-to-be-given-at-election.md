@@ -1,0 +1,4 @@
+# Section VII: No Cockades, &c., to be given at election.
+
+No Candidate before, during, or after any Election, shall in regard to such Election, by himself or Agent, directly or indirectly, give or provide to or for any Elector, or to or for any other person whomsoever, any Cockade, Ribbon, or other mark of distinction, and every person so giving or providing shall for every such offence forfeit the sum of Forty Shillings to such person as shall sue for the same with full costs of suit.
+And every person who shall during such Election display or cause to be displayed any flag, banner or party emblem, or shall employ or cause to be employed publicly any band of music or musical instruments, shall for every such offence forfeit the sum of forty shillings to such person as shall sue for the same.
