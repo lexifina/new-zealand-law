@@ -1,0 +1,3 @@
+# Section 12: Validating certain expenditure by Temuka Borough Council and Geraldine Borough Council
+
+The expenditure by the Temuka Borough Council of the sum of two hundred and sixty-two pounds nineteen shillings and elevenpence, and the expenditure by the Geraldine Borough Council of the sum of two hundred and seventy-three pounds thirteen shillings and ninepence, during the financial year ended on the thirty-first day of March, nineteen hundred and fifty-seven, in celebration of the hundredth anniversary of the settlement of the Temuka and Geraldine districts, is hereby validated and declared to have been lawfully incurred.
