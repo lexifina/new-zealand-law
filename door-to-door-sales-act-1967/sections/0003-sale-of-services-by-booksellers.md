@@ -1,0 +1,6 @@
+# Section 3: Sale of services by booksellers
+
+- **((1))** Every agreement whereby a person (in this section hereinafter referred to as a bookseller) agrees for valuable consideration to perform services for, or to supply information or printed matter to, a person to whom he has sold, supplied, or given, or agreed to sell, supply, or give, books in the ordinary course of his business shall (subject to paragraphs (a) to (d) of the definition of the term credit agreement) be deemed to be a credit agreement within the meaning of this Act, and the provisions of this Act shall apply accordingly with all necessary modifications, and as if the services, information, or matter were goods within the meaning of this Act.
+
+- **((2))** Without limiting the generality of the provisions of sub section (1) of this section, it is hereby declared that for the purposes of that subsection a bookseller which is a company shall be deemed to sell, supply, or give, or to agree to sell, supply, or give, books to a person if they are sold, supplied, or given, or agreed to be sold, supplied, or given, to that person by a subsidiary or the holding company or a subsidiary of the holding company of the bookseller.
+  In this subsection the terms subsidiary and holding company have the same meaning as in section 158 of the Companies Act 1955.
