@@ -1,7 +1,9 @@
-# Schedule : Railway Authorised
+# Schedule : Railway authorised
 
-*Made under Section 2*
+*[repealed]*
 
-| Name of Railway | Extent Authorised |
-| --- | --- |
-| North Island Main Trunk (Utiku-Mangaweka Deviation) | A deviation, generally on the eastern side of the existing railway and leaving the existing line at about 272 miles 05 chains, on the railway chainage, crossing the Rangitikei River on to the eastern bank, crossing the Kawhatau River, re-crossing the Rangitikei River, and proceeding through Mangaweka to a junction with the existing line at about 277 miles 65 chains. Length about 5 miles 51 chains. |
+*Made under s 2*
+
+## History
+
+- Schedule: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
