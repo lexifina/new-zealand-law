@@ -1,0 +1,3 @@
+# Section 1: General Rules in Schedule to be sole authority in all matters of practice pleading and procedure in civil proceedings in Supreme Court.
+
+The said General Rules of Procedure and the Schedules thereto annexed (which General Rules and Schedules are set forth in the Schedule to this Act annexed) shall henceforth be the sole authority by which all matters and questions of practice pleading and procedure in all actions suits and other civil proceedings in the said Court shall be regulated and determined, except only those matters as to which the practice of any of the Superior Courts of England is in the said Rules expressly retained.
