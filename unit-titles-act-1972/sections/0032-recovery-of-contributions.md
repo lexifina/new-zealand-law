@@ -1,0 +1,3 @@
+# Section 32: Recovery of contributions
+
+Any contribution levied in accordance with the provisions of paragraph (c) of subsection (2) of section 15 of this Act shall be due and payable in accordance with the terms of the relevant determination; and so much of the amount as from time to time becomes payable may be recovered as a debt by the body corporate in an action in any Court of competent jurisdiction from the person who was the proprietor of the unit at the time when the amount became payable or (subject to the provisions of section 36 of this Act) from the proprietor of the unit at the time when the proceedings are instituted.
