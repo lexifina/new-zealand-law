@@ -1,0 +1,3 @@
+# Section 4: Corporate identity of Reserve Bank not affected by cancellation of shares.
+
+Notwithstanding the cancellation of its shares in accordance with the foregoing provisions of this Act, the Bank, on and after the commencement of this Act, shall be and shall continue to be the same body corporate as that which was constituted by section seven of the principal Act (being a body corporate with perpetual succession and a common seal, and being capable of holding real and personal property, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer).
