@@ -1,0 +1,7 @@
+# Section 26: Assets Board may transfer flour-mill and land to Bank.
+
+Whereas amongst the assets which, pursuant to the provisions of The Bank of New Zealand and Banking Act, 1895, were sold by the Estates Company to and vested in the Assets Board was included a property described in the Schedule to that Act as Lots 12 to 16, Section 3, Fort Street, Shortland Street, Emily Place, Auckland, with cottage and fish-house:
+And whereas such description is inaccurate, inasmuch as portion of that property consists of a flour-mill and the land appurtenant thereto, which should have remained in the Estates Company, and have been afterwards transferred by it to the Bank:
+And whereas the value of such portion was not included in the consideration passing from the Assets Board to the Estates Company on the aforesaid sale:
+Now, therefore, for the purpose of rectifying the error that has been made, the Assets Board is hereby empowered and directed to have the land appurtenant to the said flour-mill surveyed, and the boundaries thereof fixed to the mutual satisfaction of the Assets Realisation Board and the Bank, and, when such boundaries are so fixed as aforesaid, to transfer and assure to the Bank the said last-mentioned land, with the flour-mill and all other buildings erected thereon, without requiring any payment for the same.
+The memorandum of transfer for effectuating the purpose aforesaid shall be exempt from stamp duty.

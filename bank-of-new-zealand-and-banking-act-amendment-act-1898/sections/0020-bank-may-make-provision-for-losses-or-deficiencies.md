@@ -1,0 +1,3 @@
+# Section 20: Bank may make provision for losses or deficiencies.
+
+Notwithstanding anything to the contrary contained in The Bank of New Zealand Share Guarantee Act, 1894, or The Bank of New Zealand and Banking Act, 1895, the Bank may from time to time, as and when it thinks fit, out of its profits, make such provision as it deems desirable for ascertained losses or estimated deficiencies in respect of such of its assets as consist of trading concerns, properties and other assets taken over or acquired from the Bank of New Zealand Estates Company (Limited), buildings acquired from the Colonial Bank of New Zealand, good-will paid to the Colonial Bank of New Zealand, and expenses incurred in connection with the conversion or payment of debentures.
