@@ -1,0 +1,3 @@
+# Section 18: Public Trustee may purchase new premises.
+
+The Public Trustee, with the sanction of the Public Trust Office Board, may, notwithstanding anything contained in section forty of the Public Trust Office Act, 1908, or in any other Act, out of any balance to the credit of the Profit and Loss Account, apply any sum not exceeding thirty-five thousand pounds in the purchase of land with buildings thereon, and in any alterations thereto, or in the purchase of land and the erection of buildings thereon, in the City of Wellington or the City of Christchurch, and in providing office accommodation and furniture for the purpose of carrying on the business of the Public Trust Office.
