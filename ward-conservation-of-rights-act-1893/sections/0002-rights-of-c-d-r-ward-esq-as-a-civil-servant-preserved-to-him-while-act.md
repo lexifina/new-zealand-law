@@ -1,0 +1,5 @@
+# Section 2: Rights of C. D. R. Ward, Esq., as a Civil servant, preserved to him while acting temporarily as a Judge of the Supreme Court.
+
+The said Charles Dudley Robert Ward shall not on either of the two occasions hereinbefore mentioned be deemed to have quitted the Civil Service of the Crown in New Zealand by his acceptance of the office of a Judge of the Supreme Court temporarily as hereinbefore recited, and his services whilst holding such last-mentioned office shall be deemed to have been and to be continuous service as a Civil servant of the colony as respects the status and emoluments which the said Charles Robert Dudley Ward held, enjoyed, or was entitled to immediately previous to his accepting such temporary office on such occasions respectively as aforesaid.
+
+Nothing herein shall be construed to confer on the said Charles Dudley Robert Ward any rights other than such as he would have been entitled to as a Civil servant had be not accepted such temporary office as aforesaid.
