@@ -1,0 +1,3 @@
+# Section 319: Transfers of claim costs between certain accounts
+
+Where any person is receiving any entitlement payable out of any Account and, because of a further personal injury that extends the incapacity, that person becomes entitled to any payment out of any other Account, then so long as the incapacity resulting from the further personal injury remains, all payments under Parts 2 and 5 of Schedule 1 that are made in respect of periods after that further personal injury must be made out of the Account that relates to the further personal injury until that further personal injury has no effect on incapacity.
