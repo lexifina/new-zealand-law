@@ -1,0 +1,3 @@
+# Section 12: Substance of offence in indictment to be sufficient.
+
+In an indictment for an offence under this Act it shall be sufficient to set forth the substance of the offence charged, in the words of this Act, specifying the offence or as near thereto as circumstances admit, without alleging or setting forth any declaration of insolvency, or any debt, or any act upon which proceedings have been or might have been taken to obtain adjudication under The Debtors and Creditors Act, 1876, or any deed of arrangement under the one hundred and twenty-eighth section of that Act, or any proceedings in, or order, warrant, or document of, any Court acting under The Debtors and Creditors Act, 1876.

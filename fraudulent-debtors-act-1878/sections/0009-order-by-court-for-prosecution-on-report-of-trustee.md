@@ -1,0 +1,3 @@
+# Section 9: Order by Court for prosecution on report of trustee.
+
+Where any trustee in any bankruptcy or under a deed of arrangement as aforesaid reports to any Court exercising jurisdiction in bankruptcy that in his opinion a debtor has been guilty of any offence under this Act, or where the Court is satisfied, upon the representation of any creditor or trustee in the bankruptcy, or under any deed of arrangement as aforesaid, that there is ground to believe that the debtor has been guilty of any offence under this Act, the Court shall, if it appears to the Court that there is a reasonable probability that the debtor may be convicted, order the trustee to prosecute the debtor for such offence.
