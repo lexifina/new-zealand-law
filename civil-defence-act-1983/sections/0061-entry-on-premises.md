@@ -1,0 +1,3 @@
+# Section 61: Entry on premises
+
+Where a state of national emergency or civil defence emergency is in force in any area, the Civil Defence Commissioner, the Regional and Local Controllers, any constable, or any person acting under the authority of any such person may enter upon, and if necessary break into, any premises or place within the area in respect of which the state of national emergency or civil defence emergency is in force, where he believes on reasonable grounds that such action is necessary for saving life, or preventing injury, or rescuing and removing injured or endangered persons, or permitting or facilitating the carrying out of any urgent measure in respect of the relief of suffering or distress.

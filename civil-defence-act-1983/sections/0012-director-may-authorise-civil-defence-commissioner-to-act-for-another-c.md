@@ -1,0 +1,3 @@
+# Section 12: Director may authorise Civil Defence Commissioner to act for another Civil Defence Commissioner
+
+On the occurrence of a vacancy in the office of any Civil Defence Commissioner, or in the absence from duty of any Civil Defence Commissioner for any reason, and so long as the vacancy or absence continues, the Director may authorise any other Civil Defence Commissioner to perform and exercise the functions, duties, and powers of that Civil Defence Commissioner, until the appointment of a new Civil Defence Commissioner is made or, as the case may be, the Civil Defence Commissioner resumes duty.

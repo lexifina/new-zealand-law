@@ -1,0 +1,7 @@
+# Section 68: Contracts in urgent cases
+
+- **((1))** Notwithstanding anything in the Public Bodies Contracts Act 1959 or in section 33(b) of this Act, the Chairman, Deputy Chairman, principal administrative officer, treasurer, engineer, or any other employee of a regional or united council specified in the operative plan of the regional or united council or the Regional Controller may from time to time during a state of national emergency or regional civil defence emergency enter into any contract on behalf of the regional or united council for any of the purposes of this Act.
+
+- **((2))** Notwithstanding anything in the Public Bodies Contracts Act 1959 or section 42(b) of this Act, the Chairman, Deputy Chairman, principal administrative officer, treasurer, engineer, or any other employee of a territorial authority specified in the operative local civil defence plan or the Local Controller may from time to time during a state of national emergency or local civil defence emergency enter into any contract on behalf of the territorial authority for any of the purposes of this Act.
+
+- **((3))** Any person who exercises the power conferred upon him by this section shall report the full circumstances of its exercise to the regional or united council or the territorial authority, as the case may be, at its next ordinary meeting or, where that is not practicable, at its next succeeding ordinary meeting.
