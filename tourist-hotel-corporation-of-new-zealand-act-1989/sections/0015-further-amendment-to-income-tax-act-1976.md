@@ -1,5 +1,7 @@
 # Section 15: Further amendment to Income Tax Act 1976
 
-- **((1))** The Fourteenth Schedule to the Income Tax Act 1976 (as substituted by section 23 of the State Services Conditions of Employment Amendment Act 1987 and amended by section 14 of this Act) is hereby amended by omitting the name Tourist Hotel Corporation of New Zealand Limited.
+*[repealed]*
 
-- **((2))** Section 14 of this Act is hereby consequentially repealed.
+## History
+
+- Section 15: repealed, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
