@@ -1,0 +1,3 @@
+# Section 2: If borrowed money not paid when due, Receiver may be appointed.
+
+If any money, or any instalment of principal or interest of money, which has already been or which hereafter may be borrowed by the Board from any person or body corporate upon the security of a mortgage of the rates to be raised in the district, is not paid at the time appointed for the payment thereof, the person or body corporate holding such security may apply to a Judge of the Supreme Court by petition in a summary way for relief under this Act; and the Judge shall, if satisfied of the truth of the matters alleged in such petition, appoint a Receiver of such rates within the district, the Board of which is liable for the payment of the principal and interest secured by such mortgage.
