@@ -1,0 +1,3 @@
+# Section 11: Moneys voted for additions to open lines to be under the control of the Commissioners, and other moneys voted to be under the control of the Minister for Public Works.
+
+All moneys appropriated by or under this Act for expenditure on additions to open lines mentioned in the Second Schedule shall be applied and expended by the New Zealand Railway Commissioners; and all moneys appropriated for construction of new works by or under this Act on or in connection with any railway, whether vested in the Commissioners or not, shall be applied and expended under the control and direction of the Minister for Public Works; but the Minister may nevertheless apply and expend such moneys, or any part thereof, through the agency of the said Commissioners.
