@@ -1,0 +1,3 @@
+# Section 4: Scheme plans and conditions to accord with schemes under Town-planning Act, 1926.
+
+Notwithstanding anything in this Act or in any regulations made pursuant to section nineteen of this Act, where there is an approved town-planning or extra-urban planning scheme under the Town-planning Act, 1926, affecting any locality, no scheme plan of land in that locality shall be approved or varied under this Act, nor shall any conditions be imposed or varied, if the scheme plan or the conditions, or any variations thereof, are inconsistent with the approved town-planning or extra-urban planning scheme.
