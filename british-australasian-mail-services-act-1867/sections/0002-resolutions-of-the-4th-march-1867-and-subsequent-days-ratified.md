@@ -1,0 +1,3 @@
+# Section 2: Resolutions of the 4th March 1867 and subsequent days ratified.
+
+The Governor with the advice of the Executive Council of the Colony may and he is hereby authorized by Order in Council on behalf of this Colony to confirm subject to any modifications hereby authorized to be made the arrangement adopted on behalf of the Colony at the Conference aforesaid by the said John Hall and Crosbie Ward and the same subject to such modifications being so confirmed shall be valid and effectual and shall bind the Government of the Colony as fully as if the said arrangement had been made under or by virtue of an Act of the General Assembly.

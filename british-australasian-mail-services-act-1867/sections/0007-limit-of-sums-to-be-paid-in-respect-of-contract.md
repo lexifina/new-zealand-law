@@ -1,0 +1,3 @@
+# Section 7: Limit of sums to be paid in respect of Contract.
+
+Provided always that the amount of money to be expended by or taken from the revenues of the Colony in any one year for the purposes of the said arrangement or contract or any alteration thereof shall not in any case exceed one-fourth part of the sum of £200,000 (two hundred thousand pounds) mentioned in the said arrangement with such further sum (if any shall be required to complete the said sum of two hundred thousand pounds) after the proportionate sums agreed to be contributed by the several Colonies shall have been contributed as may be equal to one-fourth part of the deficiency.
