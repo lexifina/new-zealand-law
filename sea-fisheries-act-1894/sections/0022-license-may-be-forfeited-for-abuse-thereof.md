@@ -1,0 +1,5 @@
+# Section 22: License may be forfeited for abuse thereof.
+
+If at any time during the currency of any exclusive license as aforesaid any Collector shall certify under his hand to the Minister that the holder thereof, or any person by his direction or permission, is not properly cultivating the oyster-fishery within the limits of such license, or is managing or using the oyster-fishery in such manner that the same is likely to be exhausted or greatly reduced in value, the Governor, on the recommendation of the Minister, may, by public notice gazetted, cancel and revoke such license; and the licensee shall not be entitled to claim or receive any compensation in respect of any such cancellation or revocation, or of any expenses he may have incurred in acting or with a view to act under such license.
+
+On the gazetting of such public notice, the license affected thereby, and all rights and privileges acquired thereunder, shall absolutely cease and determine; and all the provisions of this Act shall cease to operate in relation to such license as an exclusive oyster-fishery or otherwise.

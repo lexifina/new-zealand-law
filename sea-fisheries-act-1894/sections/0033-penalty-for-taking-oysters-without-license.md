@@ -1,0 +1,3 @@
+# Section 33: Penalty for taking oysters without license.
+
+Every person who, by any means whatsoever, takes any oysters from any natural oyster-bed lying below the level of the lowest water of spring-tides, or dredges for oysters, or uses any oyster-dredge or any net, instrument, or engine whatsoever in or upon any such natural oyster-bed for the purpose of taking or catching oysters, although no oysters shall be actually taken, or with any net, instrument, or engine drags upon the ground or soil of any such natural oyster-bed, or takes any oysters for the purpose of sale or export, without having a license under this Act, is liable to a penalty not exceeding five pounds.

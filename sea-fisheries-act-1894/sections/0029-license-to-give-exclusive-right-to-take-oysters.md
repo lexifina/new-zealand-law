@@ -1,0 +1,3 @@
+# Section 29: License to give exclusive right to take oysters.
+
+Every licensee as aforesaid shall have, by virtue of his license, within the limits of the fishery, the exclusive right of depositing, propagating, dredging, fishing for, and taking oysters; and in the exercise of that right may, within the limits of the exclusive fishery, make and maintain oyster-beds, and (notwithstanding anything contained in this or any other Act) at any season collect oysters and remove the same from place to place, and deposit the same as and where he thinks fit, and do all other things which he may think proper for obtaining, storing, and disposing of the produce of the fishery.

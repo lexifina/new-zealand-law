@@ -1,0 +1,7 @@
+# Section 28: Collector may authorise oysters or oyster-brood to be taken for purposes of propagation.
+
+- **((1.))** Any Collector or Inspector, with the sanction of the Minister, may, by writing under his hand, authorise any person to be named in such writing to take oysters and oyster-brood from natural oyster-beds for the purpose of supplying and replenishing any artificial oyster-bed in his occupation, if seven days’ notice of the purpose of taking such oysters or oyster-brood is published in a newspaper circulating in the neighbourhood, stating the places from and to which respectively the said oysters are to be taken.
+
+- **((2.))** The holder or holders of any exclusive license for an oyster-fishery, or their assigns, their agents, servants, and workmen, may, with the sanction of the Collector, at any season dredge for and take oysters from any unleased natural public oyster-bed for the purpose of supplying or replenishing therewith any oyster-bed held or made, or in course of being made, under any such lease or license, and may apply the oysters so taken accordingly.
+
+- **((3.))** Any person who applies or uses, and any lessee or licensee who knowingly authorises or permits to be applied or used, otherwise than in manner authorised by this section, any oysters so taken, is liable to all the like penalties and consequences to which he would have been liable if this section had not been passed.

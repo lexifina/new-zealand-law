@@ -1,0 +1,5 @@
+# Section 71: Limitation of actions.
+
+- **((1.))** No action shall be brought against any Collector or officer appointed under this Act for anything done in pursuance of this Act unless such action be commenced within three months after the cause of action has arisen, nor unless notice in writing of such action and the cause thereof be given to the defendant one month at least before the commencement of the action; and the defendant may plead the general issue and give this Act and the special matter in evidence, and the plaintiff shall not recover in such action if tender of sufficient amends has been made before action brought, or if a sufficient sum of money has been paid into Court after action brought.
+
+- **((2.))** If a verdict is given for the defendant, or if the plaintiff is nonsuited or discontinues his action, or if judgment is given against the plaintiff, the defendant shall recover his full costs as between solicitor and client, and, though a verdict is given against the defendant, the plaintiff shall not have costs against the defendant unless the Judge who tries the case certifies his approbation of the action and of the verdict.
