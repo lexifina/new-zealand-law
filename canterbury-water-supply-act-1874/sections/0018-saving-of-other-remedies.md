@@ -1,0 +1,3 @@
+# Section 18: Saving of other remedies.
+
+Notwithstanding anything herein contained, it shall be lawful for the Superintendent to bring commence and prosecute any action suit or other proceeding in any Court having competent jurisdiction against any person or persons for the recovery of damages which may be sustained by him by reason or in consequence of the doing of any act matter or thing which is hereby made penal; and in any such action suit or other proceeding the conviction of any offender or offenders, or the payment of any penalty or penalties incurred under the provisions hereof, shall not be pleadable; nor shall any such conviction, or the payment of any such penalty or penalties, be matter for mitigation of damages.

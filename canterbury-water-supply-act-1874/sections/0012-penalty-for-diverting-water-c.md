@@ -1,0 +1,3 @@
+# Section 12: Penalty for diverting water, &c.
+
+No person shall divert dam take away or impound any water in or from any waterworks, nor do any act whereby such water may be drawn or allowed to flow out of such waterworks, or whereby the flow of such water may be intercepted or diminished, without authority in writing for that purpose under the hand of the Superintendent; and every person offending against any of the provisions of this section shall for every such offence forfeit and pay a penalty not exceeding one hundred pounds sterling for every day or part of a day during which such water or the flow thereof shall be so affected as aforesaid.
