@@ -1,0 +1,5 @@
+# Section 35: Amount of contribution may be lessened or increased.
+
+### Ibid, sec. 35
+
+Any Magistrate may, on the application of any parent, or of the manager for the time being the guardian of the inmate for whose maintenance the contribution is payable, or on the application of any person appointed by the Minister for the purpose, either generally or for any particular case, at any time while any order made under section thirty-three or thirty-four hereof continues in force, make further inquiry into such parent’s ability to contribute as aforesaid, and, by order in the prescribed form, may remit or lessen the amount of the weekly payments adjudged by the then existing order, or increase the same if he sees cause so to do, and such remission, lessening, or increase may also apply to any period prior to the making of such application; but the amount shall not in any case be such that a parent shall be compelled to pay in the whole a larger sum than at the rate of eight shillings for every week for which such inmate has been or may be detained.
