@@ -1,0 +1,5 @@
+# Section 33: Manager of licensed premises deemed to be licensee for certain purposes.
+
+- **((1))** For the purposes of such of the provisions of the Licensing Act 1908, and its amendments, as are specified in the Second Schedule to this Act, the person for the time being approved under this Act as the manager of the business of any licensed premises shall be deemed to be a licensed person in respect of those premises, and those provisions shall apply to him, with the necessary modifications, as if he were the holder of a licence in respect of the premises and as if the certificate of approval of his appointment as manager were a licence and the entry in Part I of the Register of Licences relating to the certificate were an entry relating to a licence; and those provisions may accordingly be enforced against him and given effect to pursuant to the Licensing Act 1908.
+
+- **((2))** Nothing in this section or in the last preceding section shall limit in any way the application of the Licensing Act 1908 to the Corporation or the rights, duties, and liabilities of the Corporation under that Act.
