@@ -1,0 +1,5 @@
+# Section 107: Where special district merged.
+
+- **((1.))** Where the whole or any part of a special rating district in respect of any loan is merged in the district of a local authority other than the local authority that raised the loan, then the local authority in whose district such special rating district or part thereof becomes merged may, by special order, and without taking a poll of the ratepayers of such special rating district or part thereof, make and levy special rates on the rateable property therein for the purpose of providing the interest and other charges upon the loan or portion thereof which, in consequence of the merger, has become a liability of such local authority.
+
+- **((2.))** In every such case all such entries may, with the previous consent and approval of the Auditor, be made in the register prescribed by section one hundred hereof as are necessary to duly adjust or apportion the liability in respect of such loan amongst the respective local authorities concerned.

@@ -1,0 +1,3 @@
+# Section 94: Security for persons lending moneys.
+
+No person from whom any money is raised, or who is the holder of any debenture, scrip, or inscribed stock created or issued under the respective powers in that behalf conferred by this Act, shall be concerned to see or inquire whether or to what extent such powers have been previously exercised, or are intended to be exercised; and all moneys raised or purporting to be raised, and all debentures, scrip, and inscribed stock created or issued, or purporting to be created or issued, under such powers shall, so far as concerns the lender or holder, be deemed to have been lawfully raised, created, or issued under such powers.
