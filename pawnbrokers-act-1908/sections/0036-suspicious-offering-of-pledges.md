@@ -1,0 +1,11 @@
+# Section 36: Suspicious offering of pledges.
+
+### Ibid, sec. 38
+
+- **((1.))** In case any person who offers by way of pledge, exchange, or sale any article is not able or refuses to give a satisfactory account of himself or of the means by which he became possessed of such article, or wilfully gives any false information to the pawnbroker or to his servant as to whether such article is his own property or not, or of his name or place of abode, or of the name and place of abode of the owner of the article, or if there is any other reason to suspect that such article is stolen or otherwise illegally or clandestinely obtained, or if any person not entitled nor having any colour of title by law to redeem any article in pledge attempts or endeavours to redeem the same, the pawnbroker,, or his servants or agents, to whom such article is so offered or with whom it is in pledge may seize and detain such person and the said article so offered as aforesaid, and deliver such person immediately into the custody of a constable.
+
+- **((2.))** Such constable shall, as soon as may be, convey such person and the article so offered before some Justice or Justices near to the place where such person is apprehended.
+
+- **((3.))** If such Justice or Justices on examination and inquiry have cause to suspect that the said article was stolen or illegally or clandestinely obtained, or that the person offering or endeavouring to redeem the same has not pretence or colour of right to redeem the same, such Justice or Justices may commit such person into safe custody for such reasonable time as is necessary for obtaining proper information on the subject in order to be further examined.
+
+- **((4.))** If on either of the said examinations it appears to the satisfaction of such Justice or Justices that the article was stolen or illegally obtained, or that the person offering or endeavouring to redeem the same has no pretence or colour of right so to do, the said Justice or Justices shall commit the party offending to any prison, there to be dealt with according to law where the nature of the offence authorises such commitment by any other law, and where the nature of the offence does not authorise such commitment by any other law, then such commitment shall be for any term not exceeding three months, at the discretion of the Justice or Justices.

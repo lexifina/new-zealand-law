@@ -1,0 +1,53 @@
+# Pawnbrokers Act 1908
+
+- Act 1908 No 141
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Pawnbrokers to obtain license.](sections/0003-pawnbrokers-to-obtain-license.md)
+- [Section 4: Mode of obtaining license.](sections/0004-mode-of-obtaining-license.md)
+- [Section 5: Record of licenses.](sections/0005-record-of-licenses.md)
+- [Section 6: Proof of license.](sections/0006-proof-of-license.md)
+- [Section 7: Burden of proof.](sections/0007-burden-of-proof.md)
+- [Section 8: Name on premises.](sections/0008-name-on-premises.md)
+- [Section 9: Unlicensed persons pretending to be licensed.](sections/0009-unlicensed-persons-pretending-to-be-licensed.md)
+- [Section 10: Extent of license.](sections/0010-extent-of-license.md)
+- [Section 11: Production of license.](sections/0011-production-of-license.md)
+- [Section 12: Lending license.](sections/0012-lending-license.md)
+- [Section 13: Forged license.](sections/0013-forged-license.md)
+- [Section 14: Justices in certain cases may deprive pawnbroker of license.](sections/0014-justices-in-certain-cases-may-deprive-pawnbroker-of-license.md)
+- [Section 15: Rates of interest limited.](sections/0015-rates-of-interest-limited.md)
+- [Section 16: Pawnbroker to exhibit rates of profit in his shop.](sections/0016-pawnbroker-to-exhibit-rates-of-profit-in-his-shop.md)
+- [Section 17: Pledges to be entered in books.](sections/0017-pledges-to-be-entered-in-books.md)
+- [Section 18: Pledges to be numbered same as in book.](sections/0018-pledges-to-be-numbered-same-as-in-book.md)
+- [Section 19: Pledge-tickets.](sections/0019-pledge-tickets.md)
+- [Section 20: Forging or stealing pledge-ticket.](sections/0020-forging-or-stealing-pledge-ticket.md)
+- [Section 21: Holders of pledge-tickets to be deemed owners of goods pledged.](sections/0021-holders-of-pledge-tickets-to-be-deemed-owners-of-goods-pledged.md)
+- [Section 22: Copy of lost pledge-ticket](sections/0022-copy-of-lost-pledge-ticket.md)
+- [Section 23: Pledges not to be sold within a certain time of being pawned.](sections/0023-pledges-not-to-be-sold-within-a-certain-time-of-being-pawned.md)
+- [Section 24: Sale of pledges.](sections/0024-sale-of-pledges.md)
+- [Section 25: Mode of sale.](sections/0025-mode-of-sale.md)
+- [Section 26: Surplus after payment.](sections/0026-surplus-after-payment.md)
+- [Section 27: Inspection of entry.](sections/0027-inspection-of-entry.md)
+- [Section 28: Production of books before Court.](sections/0028-production-of-books-before-court.md)
+- [Section 29: Justices may grant warrants for certain purposes.](sections/0029-justices-may-grant-warrants-for-certain-purposes.md)
+- [Section 30: Hours of business](sections/0030-hours-of-business.md)
+- [Section 31: Days prohibited.](sections/0031-days-prohibited.md)
+- [Section 32: Pledging the property of others.](sections/0032-pledging-the-property-of-others.md)
+- [Section 33: Infants’ or drunkards’ or exchanged pledges.](sections/0033-infants-or-drunkards-or-exchanged-pledges.md)
+- [Section 34: Restoration of in lawful pledges.](sections/0034-restoration-of-in-lawful-pledges.md)
+- [Section 35: Payment of compensation or otherwise.](sections/0035-payment-of-compensation-or-otherwise.md)
+- [Section 36: Suspicious offering of pledges.](sections/0036-suspicious-offering-of-pledges.md)
+- [Section 37: Recovery of penalties.](sections/0037-recovery-of-penalties.md)
+- [Section 38: License fees, how to be applied.](sections/0038-license-fees-how-to-be-applied.md)
+- [Section 39: Act to extend to executors and administrators](sections/0039-act-to-extend-to-executors-and-administrators.md)
+- [Section 40: Actions against officials.](sections/0040-actions-against-officials.md)
+- [Section 41: No *certiorari*.](sections/0041-no-certiorari.md)
+- [Section 42: Exceptions from Act.](sections/0042-exceptions-from-act.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: Enactments consolidated](schedules/0001-enactments-consolidated.md)
+- [SECOND SCHEDULE](schedules/0002.md)
