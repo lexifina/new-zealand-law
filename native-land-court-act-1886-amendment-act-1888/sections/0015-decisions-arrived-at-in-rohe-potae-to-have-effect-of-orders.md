@@ -1,0 +1,8 @@
+# Section 15: Decisions arrived at in Rohe-Potae to have effect of orders.
+
+In the investigation of the title to Rohe-Potae now before the Court, any interlocutory orders or decisions already made or arrived at declaring the ownership of parts of Rohe-Potae, shall be deemed to be, and as to such respective parts shall have the effect of orders made under clause twenty of the said Act, declaring the ownership of the land the subject of each such order, and which orders shall be deemed to have been made on the day of the passing of this Act.
+
+And as to interlocutory orders or decisions declaring the ownership of other parts of Rohe-Potae aforesaid, which may be hereafter made by the Court during the investigation aforesaid, such orders or decisions shall be deemed to be like orders as aforesaid and to have been made under the said clause twenty, and shall have effect on and from the day of the making thereof respectively.
+
+Notwithstanding any interlocutory order or decision already made or given, or which may hereafter be made or given, in respect of Rohe-Potae, or any part thereof, no part of the said land shall in any way be dealt or interfered with before the expiration of three years from the passing of this Act, and, until the expiration of that time, the said land shall be deemed to be Native land within the meaning of the clauses numbered five and seven of The Native Lands Frauds Prevention Act 1881 Amendment Act, 1888, and the said several clauses shall apply and be in force in respect of the said land and every part thereof.
+But this provision shall not apply to or affect the Crown, or to any person acting for or on behalf of the Crown, under the authority of a Minister of the Crown.

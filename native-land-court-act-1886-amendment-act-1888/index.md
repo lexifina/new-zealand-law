@@ -1,0 +1,35 @@
+# Native Land Court Act 1886 Amendment Act 1888
+
+- Act 1888 No 37
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: How certain conveyances by Natives of land not held by Crown grant may be registered.](sections/0003-how-certain-conveyances-by-natives-of-land-not-held-by-crown-grant-may.md)
+- [Section 4: Title to be brought under Land Transfer Act.](sections/0004-title-to-be-brought-under-land-transfer-act.md)
+- [Section 5: How leases may be registered.](sections/0005-how-leases-may-be-registered.md)
+- [Section 6: Restrictions on alienation may be annulled or varied.](sections/0006-restrictions-on-alienation-may-be-annulled-or-varied.md)
+- [Section 7: Crown claims in respect of acquired shares may be satisfied.](sections/0007-crown-claims-in-respect-of-acquired-shares-may-be-satisfied.md)
+- [Section 8: How rent may be paid in default of direction in lease.](sections/0008-how-rent-may-be-paid-in-default-of-direction-in-lease.md)
+- [Section 9: Shares of rent payable to individual lessors.](sections/0009-shares-of-rent-payable-to-individual-lessors.md)
+- [Section 10: How rent may be paid where rights of lessors disputed among themselves.](sections/0010-how-rent-may-be-paid-where-rights-of-lessors-disputed-among-themselves.md)
+- [Section 11: Until relative interests determined they shall, as to rent, be deemed equal.](sections/0011-until-relative-interests-determined-they-shall-as-to-rent-be-deemed-eq.md)
+- [Section 12: If more than twenty owners land to be partitioned.](sections/0012-if-more-than-twenty-owners-land-to-be-partitioned.md)
+- [Section 13: Court, on making order, empowered to make portions of land inalienable.](sections/0013-court-on-making-order-empowered-to-make-portions-of-land-inalienable.md)
+- [Section 14: Proceedings not to abate by inability of Judge or Assessor.](sections/0014-proceedings-not-to-abate-by-inability-of-judge-or-assessor.md)
+- [Section 15: Decisions arrived at in Rohe-Potae to have effect of orders.](sections/0015-decisions-arrived-at-in-rohe-potae-to-have-effect-of-orders.md)
+- [Section 16: Land or shares in land deemed to be transferable.](sections/0016-land-or-shares-in-land-deemed-to-be-transferable.md)
+- [Section 17: Conveyance of undivided shares.](sections/0017-conveyance-of-undivided-shares.md)
+- [Section 18: Amendment to section 14, Native Committees Act, 1883.](sections/0018-amendment-to-section-14-native-committees-act-1883.md)
+- [Section 19: Application of Native Equitable Owners Act, 1886, to *cestuis que trust* in Bay of Plenty District.](sections/0019-application-of-native-equitable-owners-act-1886-to-cestuis-que-trust-i.md)
+- [Section 20: In determining succession, child of a half-caste deemed a Native.](sections/0020-in-determining-succession-child-of-a-half-caste-deemed-a-native.md)
+- [Section 21: Court, on making order, to decide relative interests.](sections/0021-court-on-making-order-to-decide-relative-interests.md)
+- [Section 22: Deputy Registrar may be appointed.](sections/0022-deputy-registrar-may-be-appointed.md)
+- [Section 23: Repeal of section 43 of said Act.](sections/0023-repeal-of-section-43-of-said-act.md)
+- [Section 24: Repeal of sections 76 and 77 of said Act.](sections/0024-repeal-of-sections-76-and-77-of-said-act.md)
+- [Section 25: Amended provision in lieu of section 86 of The Native Land Court Act, 1886.](sections/0025-amended-provision-in-lieu-of-section-86-of-the-native-land-court-act-1.md)
+- [Section 26: Amendments of clauses in The Native Land Court Act, 1886. Amendment of section 17.](sections/0026-amendments-of-clauses-in-the-native-land-court-act-1886-amendment-of-s.md)
+- [Section 27: Concerning Porangahau, Mangamaire, Waipiro, and Ngarara lands.](sections/0027-concerning-porangahau-mangamaire-waipiro-and-ngarara-lands.md)
+- [Section 28: Assent of Governor to alienation of land deemed to have been given by the Governor in Council.](sections/0028-assent-of-governor-to-alienation-of-land-deemed-to-have-been-given-by.md)
+- [Section 29: Licensed interpreters.](sections/0029-licensed-interpreters.md)

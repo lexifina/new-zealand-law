@@ -1,0 +1,4 @@
+# Section 17: Conveyance of undivided shares.
+
+Deeds purporting to convey undivided shares in land held by Natives, and executed under or on the authority of any certificate issued under section twenty-live of The Native Land Administration Act, 1886, shall, if the land the subject of such deed was not by the instrument under which it is held made or recommended to be made inalienable, be and be deemed to have been as effectual a conveyance of such undivided shares as it would have been had the land the subject of such deed been held by the Native owners under grant from the Crown:
+Provided that nothing in this section shall validate or give effect to any conveyance, transfer, gift, contract, or promise affecting or relating to any Native land made before a certificate of title or memorial of ownership had been issued by the Native Land Court, or which is void or illegal under any Act of the General Assembly for the time being in force.

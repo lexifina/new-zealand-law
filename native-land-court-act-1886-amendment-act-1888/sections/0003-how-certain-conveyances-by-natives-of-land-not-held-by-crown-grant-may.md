@@ -1,0 +1,3 @@
+# Section 3: How certain conveyances by Natives of land not held by Crown grant may be registered.
+
+Any conveyance of land held by memorial of ownership or certificate of title issued by the Court may be lodged with a Native Land Court Registrar, together with a true copy of such deed and of any indorsements thereon; and, if such deed have indorsed thereon a Trust Commissioner’s certificate and is duly stamped and executed, it shall be a duty of such Registrar to make a minute of the contents of such deed upon any memorial or certificate of title in his custody, and having relation to the land the subject of such deed.

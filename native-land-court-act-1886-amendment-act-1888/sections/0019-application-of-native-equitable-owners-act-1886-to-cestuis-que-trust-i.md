@@ -1,0 +1,3 @@
+# Section 19: Application of Native Equitable Owners Act, 1886, to *cestuis que trust* in Bay of Plenty District.
+
+To enable *cestuis que trus*t to become the certificated owners of the lands to which they arc entitled, the provisions of, clauses two, three, four, and five of The Native Equitable Owners Act, 1886, shall apply to lands in the Bay of Plenty District which have been recommended to be granted, or which have been granted, to persons who were selected from other known owners to be trustees for themselves and others, but who have been placed by such grants in the position of absolute owners of such lands.
