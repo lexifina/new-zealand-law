@@ -1,0 +1,3 @@
+# Section 7: Application of sums for payment of moneys owing in respect of College.
+
+The Board is hereby authorised to use and apply the sum of two thousand seven hundred and six pounds eleven shillings and eleven pence which it now has to the credit of the Endowment Fund for superior education, and the sum of two thousand two hundred and ten pounds two shillings and one penny which it now has to the credit of the Endowment Account for a classical school (such respective sums being sums belonging to the trust for the College), in and towards paying off the said sum of twelve thousand pounds now owing to the said bank in respect of the College.

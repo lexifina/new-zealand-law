@@ -1,0 +1,3 @@
+# Section 4: Authority to borrow £5,000 to repay money lent by bank.
+
+The Board is hereby authorised and empowered to borrow or take up, at such interest and for such period as the Board thinks fit, but in every case from a lending department of the Government, and not otherwise, the sum of five thousand pounds for the purpose of repaying the said sum of five thousand pounds owing by the College to the said bank in respect of the Christchurch Boys’ High School, and to secure the repayment of the money so borrowed and the interest thereon by giving a mortgage over all or any of the lands vested in the College in trust for the said Boys’ High School.
