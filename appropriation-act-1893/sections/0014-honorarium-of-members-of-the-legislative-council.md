@@ -1,0 +1,3 @@
+# Section 14: Honorarium of members of the Legislative Council.
+
+The twelve persons appointed to the Legislative Council by the Governor by writs of summons gazetted on the fifteenth day of October, one thousand eight hundred and ninety-two, shall severally be deemed to have been members of the said Council and entitled to be paid honorarium in respect of such membership from the first day of January, one thousand eight hundred and ninety-three, notwithstanding they had not taken their seats in the said Council at such last-mentioned date, and notwithstanding the resignation and reappointment of any such persons to the said Council, anything in any other Act contained notwithstanding.

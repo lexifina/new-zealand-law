@@ -1,0 +1,3 @@
+# Section 7: Government Insurance Department and Public Trust Office may make payments out of Unauthorised.
+
+Whenever it becomes necessary that money should be expended on account of the Government Insurance Department or of the Public Trust Office in excess of or without the appropriation of Parliament, the Government Insurance Commissioner, or the Public Trustee, or either of them, may, with the sanction of the Colonial Treasurer, but not otherwise, pay such money in excess of or without the appropriation of Parliament; and such expenditure shall be charged to the Unauthorised Expenditure Account, and a statement thereof, certified by the Controller and Auditor-General, shall be laid before Parliament within ten days after the then next meeting thereof.
