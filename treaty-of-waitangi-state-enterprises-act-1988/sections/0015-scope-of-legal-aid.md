@@ -1,5 +1,7 @@
 # Section 15: Scope of legal aid
 
-Section 15(1) of the principal Act is hereby amended by inserting, after paragraph (h), the following paragraph:
+*[repealed]*
 
-- **(“(ha))** Proceedings before the Waitangi Tribunal:”.
+## History
+
+- Section 15: repealed, on 1 February 1992, by section 159(2) of the Legal Services Act 1991 (1991 No 71).
