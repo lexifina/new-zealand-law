@@ -1,0 +1,3 @@
+# Section 2: Interpretation.
+
+For the purposes of this Act, unless the context otherwise requires, the expression member of the Forces means any person ordinarily resident in New Zealand who is for the time being a member of any of His Majesty’s Naval, Military, or Air Forces, and includes any such person who has not returned to New Zealand since his discharge from any such Force after service overseas in connection with the present war, and also includes any person ordinarily resident in New Zealand who is actually serving with any of His Majesty’s Forces as a member of any voluntary aid or other voluntary organization.
