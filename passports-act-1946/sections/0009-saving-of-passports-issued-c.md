@@ -1,0 +1,3 @@
+# Section 9: Saving of passports issued, &c.
+
+All passports and all renewals, endorsements, and *visas* in respect of passports, issued, made, or granted in New Zealand or by any New Zealand representative in any other country before the commencement of this Act, and generally all acts of authority in relation to any such passports, renewals, endorsements, or *visas*, which are subsisting or in force at the commencement of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
