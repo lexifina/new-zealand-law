@@ -1,0 +1,3 @@
+# Section 9: After 31st December next balances to be transferred to and moneys issued out of Consolidated Fund.
+
+At the close of business on the thirty-first day of December, one thousand eight hundred and seventy-seven, the Colonial Treasurer shall transfer to the Consolidated Fund the balances standing to the credit of the several accounts which, by the operation of The Public Revenues Act, 1877, become thereafter part of the Consolidated Fund; and the several sums appropriated by this Act and payable out of such several accounts shall, after the said thirty-first day of December, be paid out of the Consolidated Fund.
