@@ -1,0 +1,9 @@
+# Section 8: Boats to be registered and licensed.
+
+Every boat engaged in the taking of oysters shall be licensed, and for that purpose every such boat which is not of tonnage sufficient to require entry on the register under any Act relating to the registry of British ships shall be entered in a register for sea-fishing boats by the Collector at the port of the place to which such boat belongs, or at the port nearest to such place; but entry on such register shall not confer, take away, or affect any title or interest in any sea-fishing boat.
+
+- **((1.))** The owner of a sea-fishing boat of any tonnage may obtain a license for the same by delivering to the aforesaid Collector a written application for such license, describing the boat, her name, size, tonnage, gear, and fittings, with true particulars of her ownership, and verifying such application by a statutory declaration, which the said Collector is hereby empowered to take; and
+
+- **((2.))** The Collector aforesaid shall issue to the owner, on payment of a fee of twenty shillings, a license in general terms authorising such boat to be used in oyster-fishing, and such license shall be in force so long as the boat described therein remains in the possession of the same owner; but on every change of ownership a new license shall be issued, and, if such license is not applied for within one month after the change of ownership, the boat shall be deemed not to be licensed.
+
+  If any sea-fishing boat required to be licensed and registered under this Act, and not being so licensed and registered, is used as a sea-fishing boat for the taking of oysters, the owner and master of such boat shall each be liable to a penalty not exceeding twenty pounds; and any fishery officer may seize and detain such boat and prevent it from sea-fishing until it is duly licensed and registered.

@@ -1,0 +1,3 @@
+# Section 14: Special order as regards taking of oysters by Natives.
+
+The Governor may, by Order in Council, from time to time declare any bay, or portion of a bay, estuary, or tidal waters in the colony in the vicinity of any Native pa or village to be an oyster-fishery where Natives exclusively may take oysters for their own food at all times, irrespective of any of the provisions of this Act, and may from time to time revoke the same; and may prescribe regulations for preventing the sale by Natives of any oysters from such beds, and for protecting any such bay, estuary, or tidal waters from trespassers, and the oysters therein from destruction.
