@@ -1,0 +1,3 @@
+# Section 14: Provision in case of failure to elect on day of annual meeting.
+
+If in any case the householders in any district shall, from any cause whatever, fail to elect a Committee upon the annual day of meeting as hereinbefore provided, the Board of the education district in which such school district is comprised, if it shall see fit, may fix another time for the nominations and election respectively of a Committee for such district, and the like notices of such meeting, with all necessary changes of dates for the several matters incident to the election, shall be given and the like proceedings taken thereat as are prescribed by the preceding sections of this Act for an annual election.
