@@ -1,0 +1,3 @@
+# Section 147: Transfer of interest by selector.
+
+The Board, on compliance with the provisions of section eighty-three, or on their being satisfied by a statutory declaration that the transferor is unable or not in a condition to make the improvements on the land required by this Act, may sanction a transfer, either by way of mortgage or otherwise, of land other than cash land, or of any interest in such land, held under this Part of this Act, at any time after the first selection thereof, to any person not disqualified who shall make the declaration under the particular system under which the land is held, as given in the Schedules to this Act.

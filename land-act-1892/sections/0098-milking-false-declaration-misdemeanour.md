@@ -1,0 +1,3 @@
+# Section 98: Milking false declaration, misdemeanour.
+
+Any person who, in any statutory declaration required under this Act, or under any other Act relating to sales for cash or other disposal or occupation of Crown lands by lease or license, or under any regulations thereunder respectively, wilfully declares to anything which is false, shall be deemed to be guilty of a misdemeanour, and on conviction shall be liable to a penalty not exceeding two hundred pounds or to be imprisoned for any term not exceeding one year with or without hard labour; and any lease or license acquired through any such declaration shall become thereby absolutely forfeited.

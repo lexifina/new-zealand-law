@@ -1,0 +1,3 @@
+# Section 69: Offering money to abstain from bidding, misdemeanour.
+
+Every person who shall directly or indirectly offer or propose to accept or receive money or other valuable consideration as an inducement to abstain from bidding or competing as a purchaser or intending purchaser of any Crown laud, or of any lease or license of such land, advertised for sale by public auction, and whether or not the land shall actually be put up for sale, shall be deemed to be guilty of a misdemeanour, and shall, on conviction thereof, be liable to be imprisoned for any period not exceeding twelve months, with or without hard labour, or to be fined any sum not exceeding two hundred pounds.

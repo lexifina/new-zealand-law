@@ -1,0 +1,27 @@
+# Section 222: Occupation licenses may be granted for special purposes.
+
+The Board may issue licenses, in forms to be by the Board prescribed, authorising the holders to occupy, for any period not exceeding seven years from the granting thereof, so much of the Crown lands as shall be specified therein, not exceeding eighty acres in any case, for any of the under-mentioned purposes, namely:—
+
+Cutting, felling, or removing timber or bark;
+
+Cutting or removing flax;
+
+Removal of clay for bricks or pottery;
+
+Removal of sand, gravel, or stone;
+
+Removal of guano or other substances;
+
+Working of quarries;
+
+Sites for saw-mills, flour-mills, flax-mills;
+
+Sites for tanneries, fellmongers’ yards;
+
+Sites for slaughteryards, brick-kilns;
+
+Sites for potteries, ferries, jetties;
+
+Sites in thinly-inhabited districts for inns and accommodation houses;
+
+Sites for tramways and for rope-walks.

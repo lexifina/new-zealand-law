@@ -1,0 +1,5 @@
+# Section 156: On fulfilment of conditions of license grant may issue.
+
+Upon the application of a licensee at any time after the expiration of ten years of the term of his license, but before the expiry thereof, the Board, upon being satisfied that all the conditions of such license up to that time have been fulfilled, and upon payment of the cash price of the land, shall certify to the Minister that the licensee is entitled to a Crown grant of the land held by him, and a Crown grant accordingly shall in due course be issued to him.
+
+At the expiration of the term of the license, if the licensee shall not have exercised his right of purchase, he shall have a prior right to have a lease in perpetuity of the same land issued to him under this Act, subject to a yearly rent of four per centum on the cash price of the land at the time of the expiration of the license, which shall be ascertained by a revaluation of such lauds, without buildings or fencing, to be made in such a manner as the Board may direct, but no license issued under section one hundred and fifty-one shall be renewed in any case.

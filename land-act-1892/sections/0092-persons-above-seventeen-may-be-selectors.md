@@ -1,0 +1,3 @@
+# Section 92: Persons above seventeen may be selectors.
+
+Any person of the age of seventeen years and upwards may become a selector under Parts III., IV., and V. of this Act; but no person who has forfeited the right to hold the land selected by him by reason of the wilful breach of any of the conditions of his lease or license for occupation with right of purchase, or under the perpetual-lease or small grazing-runs systems, shall be allowed, without the consent of the Board, at any time to make a new selection under this Act, within a period not exceeding two years from such forfeiture as may be determined by the Land Board.

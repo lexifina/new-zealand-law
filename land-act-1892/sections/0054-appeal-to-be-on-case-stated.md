@@ -1,0 +1,3 @@
+# Section 54: Appeal to be on case stated.
+
+Such appeal shall be in the form of a case agreed on by such Board and the appellant, and, if they cannot agree upon the case to be stated, then such appeal shall not be in the form of a case, but the Court shall hear such appeal, and may receive evidence either orally or by affidavit or by both of such means; and the Court, if it shall think fit, instead of deciding any matter of fact in dispute upon affidavits or personal examination by it of witnesses, may order any such question of fact to be found and determined by a jury, and may settle an issue or issues for that purpose.

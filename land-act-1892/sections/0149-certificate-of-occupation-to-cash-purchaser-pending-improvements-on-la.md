@@ -1,0 +1,3 @@
+# Section 149: Certificate of occupation to cash purchaser pending improvements on land. Schedule F.
+
+Immediately on the payment of the purchase-money for cash land to the Receiver of Land Revenue, the purchaser shall receive a certificate of occupation, in the form set forth in Schedule F; and as soon as the Board are satisfied, either by the report of a ranger or by any other evidence they may require to be produced to them in proof that the improvements required by the last-preceding section have been put upon the land, the Crown grant for the land shall be issued to the purchaser, who shall return to the Commissioner the certificate when the Crown grant is issued.

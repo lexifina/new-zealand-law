@@ -1,0 +1,3 @@
+# Section 244: Right of renewal of lease to present tenants.
+
+On the expiration of every lease of any endowment or educational reserve which has been leased prior to the commencement of this Act, the person or body in whom is vested the administration of such reserve may grant to the present lessee, in priority, a new lease, with or without right of renewal, of so much of the land comprised in his former lease as shall not exceed six hundred and forty acres, subject to the payment of such rental under the new lease as shall be assessed by arbitrators to be appointed in manner provided by section seventy-nine of this Act.

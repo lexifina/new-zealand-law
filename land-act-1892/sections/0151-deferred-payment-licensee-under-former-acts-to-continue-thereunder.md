@@ -1,0 +1,3 @@
+# Section 151: Deferred-payment licensee under former Acts to continue thereunder.
+
+After the commencement of this Act no land shall be selected under the deferred-payment or perpetual-lease systems in force prior to the said commencement, but all licensees under such systems respectively shall continue in occupation of their respective selections, subject to the Acts under which their licenses or leases were granted respectively, as if this Act had not been passed, subject, however, also to any special provisions of this Act relating to deferred-payment lands and licensees thereof, or to perpetual-lease lands and lessees thereof.
