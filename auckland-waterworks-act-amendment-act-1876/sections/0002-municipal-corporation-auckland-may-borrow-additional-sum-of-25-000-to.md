@@ -1,0 +1,3 @@
+# Section 2: Municipal Corporation, Auckland, may borrow additional sum of £25,000 to complete waterworks.
+
+The Municipal Council of the City of Auckland may borrow any sum or sums of money not exceeding on the whole the sum of twenty-five thousand pounds in addition to the sums authorized to be raised by The Auckland Waterworks Act, 1872, aforesaid, and may secure the repayment of the same with interest in manner provided by The Municipal Corporations Waterworks Act, 1872, and may apply the same in the construction or purchase of waterworks, under the provisions of the said Act, for the supply of the City of Auckland with water.
