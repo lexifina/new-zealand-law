@@ -1,0 +1,5 @@
+# Section 45: Power to come in and defend proceedings against other person.
+
+### Ibid, sec. 44
+
+Any person may come in and defend any proceeding under this Act against any other person where by reason of the proceeding such first-mentioned person might ultimately incur any liability, and may in such proceeding avail himself of any defence that such other person might set up.
