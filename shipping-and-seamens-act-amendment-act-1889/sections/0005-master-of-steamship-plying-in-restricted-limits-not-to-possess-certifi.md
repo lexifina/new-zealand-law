@@ -1,0 +1,3 @@
+# Section 5: Master of steamship plying in restricted limits not to possess certificate of competency in certain cases.
+
+Notwithstanding anything in the said Act provided, it shall not be necessary for the master of a steamship plying in restricted limits, which ship does not hold a certificate of survey authorising the carriage of passengers, to possess a certificate of competency or service; and it shall be lawful for the Minister from time to time in writing to permit any steamship carrying passengers on any navigable lake or inland navigable water of the colony to do so without being under the charge of a master holding such certificate of competency or service, and such permission may at any time be revoked.

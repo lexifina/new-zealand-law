@@ -1,0 +1,3 @@
+# Section 2: Application of The Shipping and Seamen’s Act, 1877, to all vessels on inland navigable waters.
+
+The provisions of The Shipping and Seamens Act, 1877 (hereinafter termed the said Act), except those provisions thereof which relate exclusively to foreign-going ships, shall extend to every description of vessel used in navigation not propelled by oars, trading or plying on, or being at any place in or upon, any navigable lake or other inland navigable water of New Zealand, and whether registered pursuant to the Act of the Imperial Parliament known as The Merchant Shipping Act, 1854, or not so registered.
