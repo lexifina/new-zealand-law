@@ -1,0 +1,9 @@
+# Section 124: Special provisions where insufficient survey plan or no prior registration
+
+- **((1))** Where any order to which this Part of this Act applies is presented for registration under the Land Transfer Act 1952 but is not supported by a plan of the land affected thereby prepared in form and manner sufficient for the purposes of such registration, the District Land Registrar shall, instead of registering the order, note the making of the order in the register upon the folium constituted by the existing grant or certificate of title of each parcel of land appearing to the Registrar to be affected by the order.
+
+- **((2))** Where the making of an order to which this Part of this Act applies is noted under subsection (1) of this section, any person in whom the beneficial ownership of land or any interest in land is vested by that order may, in accordance with section 167(5) of the Land Transfer Act 1952 and in accordance with the regulations in force in that behalf, deposit a plan in relation to the land or interest in land to which the note relates, which plan shall define the pieces of land affected.
+
+- **((3))** On the deposit of a plan in relation to any land in respect of which the District Land Registrar has, under subsection (1) of this section, noted the making of an order to which this Part of this Act applies, the District Land Registrar shall register that order against the title to that land.
+
+- **((4))** Where any order to which this Part of this Act applies is presented for registration under the Land Transfer Act 1952 and the title to the land affected by the order is not registered or provisionally registered under that Act, the District Land Registrar shall embody the order in the provisional register as a separate folium, and all the provisions of that Act relating to provisional registration shall thereupon apply accordingly.

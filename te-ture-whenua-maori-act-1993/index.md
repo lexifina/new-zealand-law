@@ -1,0 +1,520 @@
+# Te Ture Whenua Maori Act 1993
+
+- Act 1993 No 4
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation of Act generally](sections/0002-interpretation-of-act-generally.md)
+- [Section 3: Interpretation of Maori terms](sections/0003-interpretation-of-maori-terms.md)
+- [Section 4: Interpretation of English terms](sections/0004-interpretation-of-english-terms.md)
+- [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
+
+### Part I: The Maori Land Court
+
+
+*Constitution of Court*
+
+- [Section 6: Maori Land Court to continue](sections/0006-maori-land-court-to-continue.md)
+- [Section 7: Appointment of Judges](sections/0007-appointment-of-judges.md)
+- [Section 8: Chief Judge and deputy](sections/0008-chief-judge-and-deputy.md)
+- [Section 9: Temporary Judges](sections/0009-temporary-judges.md)
+- [Section 10: Former Judges](sections/0010-former-judges.md)
+- [Section 11: Certificate by Chief Judge and one other Judge prerequisite](sections/0011-certificate-by-chief-judge-and-one-other-judge-prerequisite.md)
+- [Section 12: Tenure of office](sections/0012-tenure-of-office.md)
+- [Section 13: Salaries and allowances of Judges](sections/0013-salaries-and-allowances-of-judges.md)
+- [Section 14: Administration of Court](sections/0014-administration-of-court.md)
+- [Section 15: Court districts](sections/0015-court-districts.md)
+- [Section 16: Seal of Court](sections/0016-seal-of-court.md)
+
+*Objectives, Jurisdiction, and Powers*
+
+- [Section 17: General objectives](sections/0017-general-objectives.md)
+- [Section 18: General jurisdiction of Court](sections/0018-general-jurisdiction-of-court.md)
+- [Section 19: Jurisdiction in respect of injunctions](sections/0019-jurisdiction-in-respect-of-injunctions.md)
+- [Section 20: Jurisdiction in actions for recovery of land](sections/0020-jurisdiction-in-actions-for-recovery-of-land.md)
+- [Section 21: Power of Court to grant relief against forfeiture](sections/0021-power-of-court-to-grant-relief-against-forfeiture.md)
+- [Section 22: Power of Court to grant relief against refusal to grant renewal](sections/0022-power-of-court-to-grant-relief-against-refusal-to-grant-renewal.md)
+- [Section 23: Power of Court to authorise entry for erecting or repairing buildings, etc.](sections/0023-power-of-court-to-authorise-entry-for-erecting-or-repairing-buildings.md)
+- [Section 24: Power of Court to grant relief in cases of encroachment](sections/0024-power-of-court-to-grant-relief-in-cases-of-encroachment.md)
+- [Section 25: Power of Court to make order to restore effect of lost instruments of alienation](sections/0025-power-of-court-to-make-order-to-restore-effect-of-lost-instruments-of.md)
+- [Section 26: Jurisdiction of Court under Fencing Act 1978](sections/0026-jurisdiction-of-court-under-fencing-act-1978.md)
+- [Section 27: Governor-General may confer special jurisdiction](sections/0027-governor-general-may-confer-special-jurisdiction.md)
+- [Section 28: Additional members for purposes of Court’s special jurisdiction](sections/0028-additional-members-for-purposes-of-courts-special-jurisdiction.md)
+- [Section 29: Reference to Court for inquiry](sections/0029-reference-to-court-for-inquiry.md)
+- [Section 30: Power of Maori Land Court to give advice or make determination as to representatives of class or group of Maori](sections/0030-power-of-maori-land-court-to-give-advice-or-make-determination-as-to-r.md)
+- [Section 31: Additional members for purposes of inquiry](sections/0031-additional-members-for-purposes-of-inquiry.md)
+- [Section 32: Additional members in relation to matter of tikanga Maori](sections/0032-additional-members-in-relation-to-matter-of-tikanga-maori.md)
+- [Section 33: Additional members in relation to matter of representation](sections/0033-additional-members-in-relation-to-matter-of-representation.md)
+- [Section 34: Oath to be taken by additional member](sections/0034-oath-to-be-taken-by-additional-member.md)
+- [Section 35: Fees and allowances](sections/0035-fees-and-allowances.md)
+- [Section 36: Quorum and decisions](sections/0036-quorum-and-decisions.md)
+- [Section 37: Exercise of jurisdiction generally](sections/0037-exercise-of-jurisdiction-generally.md)
+- [Section 38: Powers of Court may be exercised by any Judge](sections/0038-powers-of-court-may-be-exercised-by-any-judge.md)
+- [Section 39: Powers of Registrars](sections/0039-powers-of-registrars.md)
+- [Section 40: Power of Judge to refer matter to Registrar](sections/0040-power-of-judge-to-refer-matter-to-registrar.md)
+
+*Orders and Rehearings*
+
+- [Section 41: Orders to be pronounced in open Court, and minute recorded](sections/0041-orders-to-be-pronounced-in-open-court-and-minute-recorded.md)
+- [Section 42: Commencement of orders](sections/0042-commencement-of-orders.md)
+- [Section 43: Rehearings](sections/0043-rehearings.md)
+
+*Special Powers of Chief Judge*
+
+- [Section 44: Chief Judge may correct mistakes and omissions](sections/0044-chief-judge-may-correct-mistakes-and-omissions.md)
+- [Section 45: Applications for exercise of special powers](sections/0045-applications-for-exercise-of-special-powers.md)
+- [Section 46: Powers of Chief Judge in respect of applications](sections/0046-powers-of-chief-judge-in-respect-of-applications.md)
+- [Section 47: Administrative and consequential matters](sections/0047-administrative-and-consequential-matters.md)
+- [Section 48: Matters already finalised or pending](sections/0048-matters-already-finalised-or-pending.md)
+- [Section 49: Appeals](sections/0049-appeals.md)
+
+### Part II: The Maori Appellate Court
+
+
+*Constitution of Court*
+
+- [Section 50: Maori Appellate Court to continue](sections/0050-maori-appellate-court-to-continue.md)
+- [Section 51: Constitution of Court](sections/0051-constitution-of-court.md)
+- [Section 52: Officers of Maori Land Court to be officers of Maori Appellate Court](sections/0052-officers-of-maori-land-court-to-be-officers-of-maori-appellate-court.md)
+- [Section 53: Seal](sections/0053-seal.md)
+
+*Procedural Provisions*
+
+- [Section 54: Successive appeals in respect of same matter](sections/0054-successive-appeals-in-respect-of-same-matter.md)
+- [Section 55: Appeals to be by way of rehearing](sections/0055-appeals-to-be-by-way-of-rehearing.md)
+- [Section 56: Powers of Court on appeal](sections/0056-powers-of-court-on-appeal.md)
+- [Section 57: Decision of majority to be decision of Court](sections/0057-decision-of-majority-to-be-decision-of-court.md)
+
+*Jurisdiction and Orders*
+
+- [Section 58: Appeals from Maori Land Court](sections/0058-appeals-from-maori-land-court.md)
+- [Section 59: Appeals from provisional determinations](sections/0059-appeals-from-provisional-determinations.md)
+- [Section 60: Maori Land Court may state case for Maori Appellate Court](sections/0060-maori-land-court-may-state-case-for-maori-appellate-court.md)
+- [Section 61: High Court may state case for Maori Appellate Court](sections/0061-high-court-may-state-case-for-maori-appellate-court.md)
+- [Section 62: Additional members with knowledge and experience in tikanga Maori](sections/0062-additional-members-with-knowledge-and-experience-in-tikanga-maori.md)
+- [Section 63: Quorum and decision of Court](sections/0063-quorum-and-decision-of-court.md)
+- [Section 64: Commencement of orders](sections/0064-commencement-of-orders.md)
+
+### Part III: Provisions Relating To Both Courts
+
+- [Section 65: Application](sections/0065-application.md)
+
+*Procedural Provisions*
+
+- [Section 66: Conduct of proceedings generally](sections/0066-conduct-of-proceedings-generally.md)
+- [Section 67: Powers of Judge to call conference and give directions](sections/0067-powers-of-judge-to-call-conference-and-give-directions.md)
+- [Section 68: Parties and witnesses may use Maori language](sections/0068-parties-and-witnesses-may-use-maori-language.md)
+- [Section 69: Evidence in proceedings](sections/0069-evidence-in-proceedings.md)
+- [Section 70: Representation of parties, etc.](sections/0070-representation-of-parties-etc.md)
+- [Section 71: Court may amend proceedings](sections/0071-court-may-amend-proceedings.md)
+- [Section 72: Case may be stated for High Court](sections/0072-case-may-be-stated-for-high-court.md)
+
+*General Provisions as to Orders*
+
+- [Section 73: Orders may be made subject to conditions](sections/0073-orders-may-be-made-subject-to-conditions.md)
+- [Section 74: Orders not invalid for want of form, etc.](sections/0074-orders-not-invalid-for-want-of-form-etc.md)
+- [Section 75: Orders nominally in favour of deceased persons](sections/0075-orders-nominally-in-favour-of-deceased-persons.md)
+- [Section 76: Persons bound by orders affecting land](sections/0076-persons-bound-by-orders-affecting-land.md)
+- [Section 77: Orders affecting Maori land conclusive after 10 years](sections/0077-orders-affecting-maori-land-conclusive-after-10-years.md)
+- [Section 78: Exemptions from stamp duty](sections/0078-exemptions-from-stamp-duty.md)
+- [Section 79: Orders as to costs](sections/0079-orders-as-to-costs.md)
+- [Section 80: Taxation of costs](sections/0080-taxation-of-costs.md)
+- [Section 81: Enforcement of orders for payment of money](sections/0081-enforcement-of-orders-for-payment-of-money.md)
+- [Section 82: Charging orders](sections/0082-charging-orders.md)
+- [Section 83: Appointment of receiver to enforce charges, etc.](sections/0083-appointment-of-receiver-to-enforce-charges-etc.md)
+- [Section 84: Court may order repayment out of money held by trustee, etc.](sections/0084-court-may-order-repayment-out-of-money-held-by-trustee-etc.md)
+- [Section 85: Enforcement by High Court of injunctions](sections/0085-enforcement-by-high-court-of-injunctions.md)
+
+*Amendment of Orders, Warrants, and Records*
+
+- [Section 86: Amendment of orders, warrants, etc.](sections/0086-amendment-of-orders-warrants-etc.md)
+- [Section 87: Amendment of names of land owners in Court records and titles](sections/0087-amendment-of-names-of-land-owners-in-court-records-and-titles.md)
+- [Section 88: Amendment or cancellation of orders not to affect acquired rights](sections/0088-amendment-or-cancellation-of-orders-not-to-affect-acquired-rights.md)
+
+*Contempt of Court*
+
+- [Section 89: Failure to comply with summons, etc.](sections/0089-failure-to-comply-with-summons-etc.md)
+- [Section 90: Power to remove for contempt](sections/0090-power-to-remove-for-contempt.md)
+- [Section 91: Obstructing officers of Court](sections/0091-obstructing-officers-of-court.md)
+
+*Rules of Court*
+
+- [Section 92: Constitution of Rules Committee](sections/0092-constitution-of-rules-committee.md)
+- [Section 93: Fees and travelling allowances](sections/0093-fees-and-travelling-allowances.md)
+- [Section 94: Principal function of Rules Committee](sections/0094-principal-function-of-rules-committee.md)
+- [Section 95: Rules of Court](sections/0095-rules-of-court.md)
+
+*Fees*
+
+- [Section 96: Regulations](sections/0096-regulations.md)
+
+*Miscellaneous Provisions*
+
+- [Section 97: Practice notes](sections/0097-practice-notes.md)
+- [Section 98: Maori Land Court Special Aid Fund](sections/0098-maori-land-court-special-aid-fund.md)
+
+### Part IV: Administration of Estates
+
+- [Section 99: Interpretation](sections/0099-interpretation.md)
+- [Section 100: Application of this Part](sections/0100-application-of-this-part.md)
+- [Section 101: General law to apply subject to this Part](sections/0101-general-law-to-apply-subject-to-this-part.md)
+
+*Grant of Administration and Settlement of Claims*
+
+- [Section 102: Jurisdiction of High Court continued](sections/0102-jurisdiction-of-high-court-continued.md)
+- [Section 103: Jurisdiction of High Court where administration granted by Maori Land Court](sections/0103-jurisdiction-of-high-court-where-administration-granted-by-maori-land.md)
+- [Section 104: Liability of Maori land for payment of debts of estate](sections/0104-liability-of-maori-land-for-payment-of-debts-of-estate.md)
+- [Section 105: Duty payable on succession to Maori land](sections/0105-duty-payable-on-succession-to-maori-land.md)
+- [Section 106: Special provisions relating to testamentary promises and family protection](sections/0106-special-provisions-relating-to-testamentary-promises-and-family-protec.md)
+- [Section 107: Special provisions relating to status of children, etc.](sections/0107-special-provisions-relating-to-status-of-children-etc.md)
+
+*Distribution of Estates*
+
+- [Section 108: Disposition by will](sections/0108-disposition-by-will.md)
+- [Section 109: Succession to Maori freehold land on intestacy](sections/0109-succession-to-maori-freehold-land-on-intestacy.md)
+- [Section 110: Succession on intestacy to property other than Maori land](sections/0110-succession-on-intestacy-to-property-other-than-maori-land.md)
+- [Section 111: Interests in General land of deceased Maori](sections/0111-interests-in-general-land-of-deceased-maori.md)
+- [Section 112: Transmission of Maori land to administrator](sections/0112-transmission-of-maori-land-to-administrator.md)
+- [Section 113: Maori Land Court to determine beneficial entitlements to Maori land](sections/0113-maori-land-court-to-determine-beneficial-entitlements-to-maori-land.md)
+- [Section 114: Succession to Maori land on intestacy where no person primarily entitled](sections/0114-succession-to-maori-land-on-intestacy-where-no-person-primarily-entitl.md)
+- [Section 115: Court may make provision for whangai](sections/0115-court-may-make-provision-for-whangai.md)
+- [Section 116: Court may make special provision relating to income](sections/0116-court-may-make-special-provision-relating-to-income.md)
+- [Section 117: Vesting in persons beneficially entitled following grant of administration](sections/0117-vesting-in-persons-beneficially-entitled-following-grant-of-administra.md)
+- [Section 118: Vesting in persons beneficially entitled where no grant of administration](sections/0118-vesting-in-persons-beneficially-entitled-where-no-grant-of-administrat.md)
+- [Section 119: Court’s powers in relation to whanau and putea trusts](sections/0119-courts-powers-in-relation-to-whanau-and-putea-trusts.md)
+- [Section 120: Special succession fee where death occurred before 1 April 1968](sections/0120-special-succession-fee-where-death-occurred-before-1-april-1968.md)
+- [Section 121: Special provisions relating to succession to shares in Maori incorporations](sections/0121-special-provisions-relating-to-succession-to-shares-in-maori-incorpora.md)
+
+### Part V: Recording of Ownership
+
+- [Section 122: Application of Part](sections/0122-application-of-part.md)
+- [Section 123: Orders affecting title to Maori freehold land to be registered](sections/0123-orders-affecting-title-to-maori-freehold-land-to-be-registered.md)
+- [Section 124: Special provisions where insufficient survey plan or no prior registration](sections/0124-special-provisions-where-insufficient-survey-plan-or-no-prior-registra.md)
+- [Section 125: Alterations in registration of title](sections/0125-alterations-in-registration-of-title.md)
+- [Section 126: No registration without prior confirmation](sections/0126-no-registration-without-prior-confirmation.md)
+- [Section 127: Registrar of Court to record ownership](sections/0127-registrar-of-court-to-record-ownership.md)
+- [Section 128: Court may issue declaratory consolidated order](sections/0128-court-may-issue-declaratory-consolidated-order.md)
+
+### Part VI: Status of Land
+
+- [Section 129: All land to have particular status for purposes of Act](sections/0129-all-land-to-have-particular-status-for-purposes-of-act.md)
+- [Section 130: Certain status not to change otherwise than in accordance with this Part](sections/0130-certain-status-not-to-change-otherwise-than-in-accordance-with-this-pa.md)
+- [Section 131: Court may determine status of land](sections/0131-court-may-determine-status-of-land.md)
+- [Section 132: Change from Maori customary land to Maori freehold land by vesting order](sections/0132-change-from-maori-customary-land-to-maori-freehold-land-by-vesting-ord.md)
+- [Section 133: Change from General land to Maori freehold land by status order](sections/0133-change-from-general-land-to-maori-freehold-land-by-status-order.md)
+- [Section 134: Change to Maori freehold land by vesting order on change of ownership](sections/0134-change-to-maori-freehold-land-by-vesting-order-on-change-of-ownership.md)
+- [Section 135: Change from Maori land to General land by status order](sections/0135-change-from-maori-land-to-general-land-by-status-order.md)
+- [Section 136: Power to change status of Maori land owned by not more than 10 persons](sections/0136-power-to-change-status-of-maori-land-owned-by-not-more-than-10-persons.md)
+- [Section 137: Power to change status of Maori land](sections/0137-power-to-change-status-of-maori-land.md)
+- [Section 138: Alternative or additional power of Court](sections/0138-alternative-or-additional-power-of-court.md)
+- [Section 139: Registration of vesting orders where land formerly Maori customary land](sections/0139-registration-of-vesting-orders-where-land-formerly-maori-customary-lan.md)
+- [Section 140: Registration of other orders](sections/0140-registration-of-other-orders.md)
+- [Section 141: Effect of vesting orders upon registration](sections/0141-effect-of-vesting-orders-upon-registration.md)
+- [Section 142: Effect of status orders upon registration](sections/0142-effect-of-status-orders-upon-registration.md)
+- [Section 143: Other land deemed Maori freehold land for succession purposes in certain circumstances](sections/0143-other-land-deemed-maori-freehold-land-for-succession-purposes-in-certa.md)
+- [Section 144: Maori customary land deemed Crown land for certain purposes](sections/0144-maori-customary-land-deemed-crown-land-for-certain-purposes.md)
+
+### Part VII: Alienation of Maori Land
+
+- [Section 145: Maori customary land inalienable](sections/0145-maori-customary-land-inalienable.md)
+- [Section 146: Alienation of Maori freehold land](sections/0146-alienation-of-maori-freehold-land.md)
+- [Section 147: Alienation of whole or part of block](sections/0147-alienation-of-whole-or-part-of-block.md)
+- [Section 148: Alienation of undivided interests](sections/0148-alienation-of-undivided-interests.md)
+- [Section 149: Alienation of equitable interests](sections/0149-alienation-of-equitable-interests.md)
+- [Section 150: Manner of alienation of undivided interests](sections/0150-manner-of-alienation-of-undivided-interests.md)
+
+### Part VIII: Duties and Powers of Court in Relation to Alienations of Maori Freehold Land
+
+
+*Confirmation*
+
+- [Section 151: Application for confirmation](sections/0151-application-for-confirmation.md)
+- [Section 152: Court not to grant confirmation unless satisfied of certain matters](sections/0152-court-not-to-grant-confirmation-unless-satisfied-of-certain-matters.md)
+- [Section 153: Court’s general discretion](sections/0153-courts-general-discretion.md)
+- [Section 154: Grounds on which Court may refuse confirmation](sections/0154-grounds-on-which-court-may-refuse-confirmation.md)
+- [Section 155: Manner of confirmation](sections/0155-manner-of-confirmation.md)
+- [Section 156: Effect of confirmation](sections/0156-effect-of-confirmation.md)
+- [Section 157: Execution of instrument of alienation to give effect to resolution](sections/0157-execution-of-instrument-of-alienation-to-give-effect-to-resolution.md)
+- [Section 158: Special valuation required except in special cases](sections/0158-special-valuation-required-except-in-special-cases.md)
+- [Section 159: Proceeds of alienation to be paid to Maori Trustee, Court appointed agent, or trustees](sections/0159-proceeds-of-alienation-to-be-paid-to-maori-trustee-court-appointed-age.md)
+- [Section 160: Certain instruments require only certificate of confirmation by Registrar](sections/0160-certain-instruments-require-only-certificate-of-confirmation-by-regist.md)
+- [Section 161: Certain instruments require only noting by Registrar](sections/0161-certain-instruments-require-only-noting-by-registrar.md)
+- [Section 162: Failure to act on resolution](sections/0162-failure-to-act-on-resolution.md)
+- [Section 163: Jurisdiction of High Court to rectify instruments](sections/0163-jurisdiction-of-high-court-to-rectify-instruments.md)
+
+*Vesting Orders*
+
+- [Section 164: Transfer of land or undivided interest by Court vesting orders](sections/0164-transfer-of-land-or-undivided-interest-by-court-vesting-orders.md)
+- [Section 165: Vesting of interest held in representative capacity](sections/0165-vesting-of-interest-held-in-representative-capacity.md)
+- [Section 166: Other powers of Court to make vesting orders preserved](sections/0166-other-powers-of-court-to-make-vesting-orders-preserved.md)
+- [Section 167: Interests to remain subject to existing charges after vesting](sections/0167-interests-to-remain-subject-to-existing-charges-after-vesting.md)
+- [Section 168: Liability of vesting orders to conveyance duty](sections/0168-liability-of-vesting-orders-to-conveyance-duty.md)
+
+### Part IX: Powers of Assembled Owners
+
+- [Section 169: Application of this Part](sections/0169-application-of-this-part.md)
+- [Section 170: Owners and assembled owners defined](sections/0170-owners-and-assembled-owners-defined.md)
+- [Section 171: Sale of timber, etc., to constitute alienation for purposes of this Part](sections/0171-sale-of-timber-etc-to-constitute-alienation-for-purposes-of-this-part.md)
+- [Section 172: Matters that may be dealt with by assembled owners](sections/0172-matters-that-may-be-dealt-with-by-assembled-owners.md)
+- [Section 173: Calling of meetings](sections/0173-calling-of-meetings.md)
+- [Section 174: Notice of meetings](sections/0174-notice-of-meetings.md)
+- [Section 175: Confirmation required](sections/0175-confirmation-required.md)
+- [Section 176: Court may confirm resolution passed at informal family gathering](sections/0176-court-may-confirm-resolution-passed-at-informal-family-gathering.md)
+- [Section 177: Security for calling meeting to reconsider rejected proposal](sections/0177-security-for-calling-meeting-to-reconsider-rejected-proposal.md)
+- [Section 178: Court may review meeting](sections/0178-court-may-review-meeting.md)
+- [Section 179: Regulations](sections/0179-regulations.md)
+
+### Part X: Representation of Owners of Maori Land
+
+- [Section 180: Purpose of this Part](sections/0180-purpose-of-this-part.md)
+- [Section 181: Notice to owners of Maori land may be given to Registrar in certain cases](sections/0181-notice-to-owners-of-maori-land-may-be-given-to-registrar-in-certain-ca.md)
+- [Section 182: Action of Court on receipt of notice](sections/0182-action-of-court-on-receipt-of-notice.md)
+- [Section 183: Court may appoint agent of owners for purposes of notices, etc.](sections/0183-court-may-appoint-agent-of-owners-for-purposes-of-notices-etc.md)
+- [Section 184: Provisions applicable where meeting of owners to be summoned](sections/0184-provisions-applicable-where-meeting-of-owners-to-be-summoned.md)
+- [Section 185: Appointment of agents for purposes of alienation, etc.](sections/0185-appointment-of-agents-for-purposes-of-alienation-etc.md)
+- [Section 186: Order of appointment](sections/0186-order-of-appointment.md)
+- [Section 187: Powers of agents](sections/0187-powers-of-agents.md)
+- [Section 188: Service of notice on agents](sections/0188-service-of-notice-on-agents.md)
+- [Section 189: Court may call for account](sections/0189-court-may-call-for-account.md)
+- [Section 190: Costs of agents](sections/0190-costs-of-agents.md)
+- [Section 191: Termination of agency](sections/0191-termination-of-agency.md)
+
+### Part XI: Leases
+
+- [Section 192: Interpretation](sections/0192-interpretation.md)
+- [Section 193: Application of certain provisions of this Part](sections/0193-application-of-certain-provisions-of-this-part.md)
+- [Section 194: Leases not to contain option to purchase](sections/0194-leases-not-to-contain-option-to-purchase.md)
+- [Section 195: Maori Trustee to exercise certain powers and duties if no other agent appointed](sections/0195-maori-trustee-to-exercise-certain-powers-and-duties-if-no-other-agent.md)
+- [Section 196: Execution of renewals](sections/0196-execution-of-renewals.md)
+- [Section 197: Appointment of valuers for purposes of lease](sections/0197-appointment-of-valuers-for-purposes-of-lease.md)
+- [Section 198: Enforcement of covenants of lease](sections/0198-enforcement-of-covenants-of-lease.md)
+- [Section 199: Assignment or sublease of lease](sections/0199-assignment-or-sublease-of-lease.md)
+- [Section 200: Execution of instruments](sections/0200-execution-of-instruments.md)
+- [Section 201: Valuations for revision of rent](sections/0201-valuations-for-revision-of-rent.md)
+- [Section 202: New rent payable pending objections](sections/0202-new-rent-payable-pending-objections.md)
+- [Section 203: Apportionment of rent](sections/0203-apportionment-of-rent.md)
+- [Section 204: Service of notices](sections/0204-service-of-notices.md)
+- [Section 205: Special savings provision](sections/0205-special-savings-provision.md)
+- [Section 206: Application of sections 207 to 209](sections/0206-application-of-sections-207-to-209.md)
+- [Section 207: Compensation to be ascertained by valuation](sections/0207-compensation-to-be-ascertained-by-valuation.md)
+- [Section 208: Notice of valuation and right of objection](sections/0208-notice-of-valuation-and-right-of-objection.md)
+- [Section 209: Record of improvements, etc.](sections/0209-record-of-improvements-etc.md)
+
+### Part XII: Trusts
+
+- [Section 210: Interpretation](sections/0210-interpretation.md)
+
+*Constitution of Trusts*
+
+- [Section 211: Maori Land Court to have exclusive jurisdiction](sections/0211-maori-land-court-to-have-exclusive-jurisdiction.md)
+- [Section 212: Putea trusts in respect of land interests](sections/0212-putea-trusts-in-respect-of-land-interests.md)
+- [Section 213: Interests of beneficiaries of putea trust](sections/0213-interests-of-beneficiaries-of-putea-trust.md)
+- [Section 214: Whanau trusts](sections/0214-whanau-trusts.md)
+- [Section 215: Ahu whenua trusts](sections/0215-ahu-whenua-trusts.md)
+- [Section 216: Whenua topu trusts](sections/0216-whenua-topu-trusts.md)
+- [Section 217: Kai tiaki trusts](sections/0217-kai-tiaki-trusts.md)
+- [Section 218: Maori community purposes](sections/0218-maori-community-purposes.md)
+- [Section 219: Trust order](sections/0219-trust-order.md)
+- [Section 220: Vesting order](sections/0220-vesting-order.md)
+- [Section 221: Power of Court to amalgamate trusts](sections/0221-power-of-court-to-amalgamate-trusts.md)
+
+*Appointment and Powers of Trustees*
+
+- [Section 222: Appointment of trustees](sections/0222-appointment-of-trustees.md)
+- [Section 223: General functions of responsible trustees](sections/0223-general-functions-of-responsible-trustees.md)
+- [Section 224: Special provisions where advisory trustee appointed](sections/0224-special-provisions-where-advisory-trustee-appointed.md)
+- [Section 225: Special provisions where custodian trustee appointed](sections/0225-special-provisions-where-custodian-trustee-appointed.md)
+- [Section 226: General powers of trustees](sections/0226-general-powers-of-trustees.md)
+- [Section 227: Trustees may act by majority](sections/0227-trustees-may-act-by-majority.md)
+- [Section 228: Trustees’ powers of alienation](sections/0228-trustees-powers-of-alienation.md)
+
+*Miscellaneous Provisions Relating to Trusts Constituted Under this Part*
+
+- [Section 229: Court may authorise new ventures](sections/0229-court-may-authorise-new-ventures.md)
+- [Section 230: Keeping of accounts](sections/0230-keeping-of-accounts.md)
+- [Section 231: Trusts to be reviewed periodically](sections/0231-trusts-to-be-reviewed-periodically.md)
+- [Section 232: Reports of trustees of kai tiaki trusts](sections/0232-reports-of-trustees-of-kai-tiaki-trusts.md)
+- [Section 233: Reports required where Maori Trustee trustee of kai tiaki trust](sections/0233-reports-required-where-maori-trustee-trustee-of-kai-tiaki-trust.md)
+- [Section 234: Kai tiaki trusts to be reviewed periodically](sections/0234-kai-tiaki-trusts-to-be-reviewed-periodically.md)
+- [Section 235: Trusts not subject to rule against perpetuities](sections/0235-trusts-not-subject-to-rule-against-perpetuities.md)
+
+*Provisions Relating to Trusts Generally*
+
+- [Section 236: Application of sections 237 to 245](sections/0236-application-of-sections-237-to-245.md)
+- [Section 237: Jurisdiction of Court generally](sections/0237-jurisdiction-of-court-generally.md)
+- [Section 238: Enforcement of obligations of trust](sections/0238-enforcement-of-obligations-of-trust.md)
+- [Section 239: Addition, reduction, and replacement of trustees](sections/0239-addition-reduction-and-replacement-of-trustees.md)
+- [Section 240: Removal of trustee](sections/0240-removal-of-trustee.md)
+- [Section 241: Termination of trust](sections/0241-termination-of-trust.md)
+- [Section 242: Orders for payment of money held in trust](sections/0242-orders-for-payment-of-money-held-in-trust.md)
+- [Section 243: Acquisition of land by trustees](sections/0243-acquisition-of-land-by-trustees.md)
+- [Section 244: Variation of trust](sections/0244-variation-of-trust.md)
+- [Section 245: Power of Court to approve charitable trust](sections/0245-power-of-court-to-approve-charitable-trust.md)
+
+### Part XIII: Maori Incorporations
+
+- [Section 246: Interpretation](sections/0246-interpretation.md)
+
+*Constitution and Powers*
+
+- [Section 247: Owners may be incorporated](sections/0247-owners-may-be-incorporated.md)
+- [Section 248: Terms of order](sections/0248-terms-of-order.md)
+- [Section 249: Court to fix total number of shares](sections/0249-court-to-fix-total-number-of-shares.md)
+- [Section 250: Effect of order](sections/0250-effect-of-order.md)
+- [Section 251: Inclusion in incorporation of owners of additional Maori land](sections/0251-inclusion-in-incorporation-of-owners-of-additional-maori-land.md)
+- [Section 252: Incorporations may be amalgamated](sections/0252-incorporations-may-be-amalgamated.md)
+- [Section 253: Capacity and powers of incorporation](sections/0253-capacity-and-powers-of-incorporation.md)
+- [Section 254: Incorporation’s powers of alienation](sections/0254-incorporations-powers-of-alienation.md)
+- [Section 255: Certain instruments require noting by Registrar](sections/0255-certain-instruments-require-noting-by-registrar.md)
+- [Section 256: Acquisition of land by incorporation](sections/0256-acquisition-of-land-by-incorporation.md)
+- [Section 257: Allocation of land to shareholders](sections/0257-allocation-of-land-to-shareholders.md)
+- [Section 258: Power to declare charitable trust](sections/0258-power-to-declare-charitable-trust.md)
+- [Section 259: Application of revenues](sections/0259-application-of-revenues.md)
+
+*Shares and Dividends*
+
+- [Section 260: Nature of shares in incorporation](sections/0260-nature-of-shares-in-incorporation.md)
+- [Section 261: Equitable interests not to be separately dealt with](sections/0261-equitable-interests-not-to-be-separately-dealt-with.md)
+- [Section 262: Shareholders not personally liable](sections/0262-shareholders-not-personally-liable.md)
+- [Section 263: Incorporation to have share register](sections/0263-incorporation-to-have-share-register.md)
+- [Section 264: Method of transfer of shares](sections/0264-method-of-transfer-of-shares.md)
+- [Section 265: Special rules relating to share registration in certain cases](sections/0265-special-rules-relating-to-share-registration-in-certain-cases.md)
+- [Section 266: Procedure where Court makes order relating to ownership of shares](sections/0266-procedure-where-court-makes-order-relating-to-ownership-of-shares.md)
+- [Section 267: Unclaimed dividends](sections/0267-unclaimed-dividends.md)
+
+*Internal Management*
+
+- [Section 268: Maori incorporations to have constitution](sections/0268-maori-incorporations-to-have-constitution.md)
+- [Section 269: Committee of management](sections/0269-committee-of-management.md)
+- [Section 270: Manner in which powers are to be exercised](sections/0270-manner-in-which-powers-are-to-be-exercised.md)
+- [Section 271: Effect of exercise of powers](sections/0271-effect-of-exercise-of-powers.md)
+- [Section 272: Qualification, disqualification, and removal of members](sections/0272-qualification-disqualification-and-removal-of-members.md)
+- [Section 273: Election of chairman of committee and appointment of secretary](sections/0273-election-of-chairman-of-committee-and-appointment-of-secretary.md)
+- [Section 274: Expenses and remuneration of members of committee](sections/0274-expenses-and-remuneration-of-members-of-committee.md)
+- [Section 275: Conduct of meetings of shareholders](sections/0275-conduct-of-meetings-of-shareholders.md)
+- [Section 276: Accounts and balance sheet](sections/0276-accounts-and-balance-sheet.md)
+- [Section 277: Appointment and duties of auditor](sections/0277-appointment-and-duties-of-auditor.md)
+- [Section 278: Appointment of share valuer](sections/0278-appointment-of-share-valuer.md)
+
+*Duties and Powers of Court*
+
+- [Section 279: Register of Maori incorporations](sections/0279-register-of-maori-incorporations.md)
+- [Section 280: Investigation of incorporation’s affairs](sections/0280-investigation-of-incorporations-affairs.md)
+- [Section 281: Power of Court to require officers to attend to explain non-compliance with statutory requirements](sections/0281-power-of-court-to-require-officers-to-attend-to-explain-non-compliance.md)
+- [Section 282: Winding up of incorporation](sections/0282-winding-up-of-incorporation.md)
+- [Section 283: Disposal of land on winding up of incorporation](sections/0283-disposal-of-land-on-winding-up-of-incorporation.md)
+- [Section 284: Regulations](sections/0284-regulations.md)
+
+### Part XIV: Title Reconstruction and Improvement
+
+- [Section 285: Interpretation](sections/0285-interpretation.md)
+- [Section 286: Purpose of this Part](sections/0286-purpose-of-this-part.md)
+- [Section 287: Jurisdiction of Courts](sections/0287-jurisdiction-of-courts.md)
+- [Section 288: Matters to be considered](sections/0288-matters-to-be-considered.md)
+
+*Partition*
+
+- [Section 289: Partition orders](sections/0289-partition-orders.md)
+- [Section 290: Modes of partition](sections/0290-modes-of-partition.md)
+- [Section 291: Discretionary powers of Court in making partitions](sections/0291-discretionary-powers-of-court-in-making-partitions.md)
+- [Section 292: Allotment of interests on partition](sections/0292-allotment-of-interests-on-partition.md)
+- [Section 293: Power to award additional land as compensation for improvements, etc.](sections/0293-power-to-award-additional-land-as-compensation-for-improvements-etc.md)
+- [Section 294: Saving of interests charged on partitioned land](sections/0294-saving-of-interests-charged-on-partitioned-land.md)
+- [Section 295: Court may apportion rights and obligations](sections/0295-court-may-apportion-rights-and-obligations.md)
+- [Section 296: Dwelling sites for Maori](sections/0296-dwelling-sites-for-maori.md)
+- [Section 297: Partition orders may be made in respect of land held in trust](sections/0297-partition-orders-may-be-made-in-respect-of-land-held-in-trust.md)
+- [Section 298: Partition of combined areas](sections/0298-partition-of-combined-areas.md)
+- [Section 299: Registration of partition orders](sections/0299-registration-of-partition-orders.md)
+- [Section 300: Plan approved by Court prerequisite to partition of Maori land](sections/0300-plan-approved-by-court-prerequisite-to-partition-of-maori-land.md)
+- [Section 301: Compliance with provisions of Resource Management Act 1991 relating to subdivisions](sections/0301-compliance-with-provisions-of-resource-management-act-1991-relating-to.md)
+- [Section 302: Contributions for reserve purposes](sections/0302-contributions-for-reserve-purposes.md)
+- [Section 303: Subdivision consent and conditions of subdivision consent](sections/0303-subdivision-consent-and-conditions-of-subdivision-consent.md)
+- [Section 304: Power to impose restrictions in respect of other partitions](sections/0304-power-to-impose-restrictions-in-respect-of-other-partitions.md)
+- [Section 305: Reserves contributions, roads, etc.](sections/0305-reserves-contributions-roads-etc.md)
+- [Section 306: Cancellation of partition orders](sections/0306-cancellation-of-partition-orders.md)
+
+*Amalgamation and Aggregation*
+
+- [Section 307: Amalgamation orders](sections/0307-amalgamation-orders.md)
+- [Section 308: Aggregation orders](sections/0308-aggregation-orders.md)
+- [Section 309: Orders to specify relative interests of owners](sections/0309-orders-to-specify-relative-interests-of-owners.md)
+
+*Exchange Orders*
+
+- [Section 310: Court may make exchange orders](sections/0310-court-may-make-exchange-orders.md)
+- [Section 311: Land and interests that may be exchanged](sections/0311-land-and-interests-that-may-be-exchanged.md)
+- [Section 312: Conditions precedent to making of exchange orders](sections/0312-conditions-precedent-to-making-of-exchange-orders.md)
+- [Section 313: Effect of exchange order](sections/0313-effect-of-exchange-order.md)
+- [Section 314: Money payable by way of equality of exchange to be charge on land](sections/0314-money-payable-by-way-of-equality-of-exchange-to-be-charge-on-land.md)
+
+*Easements and Roadways*
+
+- [Section 315: Court may create easements](sections/0315-court-may-create-easements.md)
+- [Section 316: Court may lay out roadways](sections/0316-court-may-lay-out-roadways.md)
+- [Section 317: Required consents](sections/0317-required-consents.md)
+- [Section 318: Effect of laying out roadway](sections/0318-effect-of-laying-out-roadway.md)
+- [Section 319: Compensation in respect of roadway](sections/0319-compensation-in-respect-of-roadway.md)
+- [Section 320: Roadways may be declared roads or streets](sections/0320-roadways-may-be-declared-roads-or-streets.md)
+- [Section 321: Land that has been used but not set apart as a road may be declared a road or street](sections/0321-land-that-has-been-used-but-not-set-apart-as-a-road-may-be-declared-a.md)
+- [Section 322: Court may cancel roadways](sections/0322-court-may-cancel-roadways.md)
+- [Section 323: Powers of Court on cancellation of roadway](sections/0323-powers-of-court-on-cancellation-of-roadway.md)
+- [Section 324: Unused road or street over Maori land may be stopped by Court](sections/0324-unused-road-or-street-over-maori-land-may-be-stopped-by-court.md)
+- [Section 325: Court may make vesting orders for lands comprised in roads or streets stopped otherwise than under foregoing provisions](sections/0325-court-may-make-vesting-orders-for-lands-comprised-in-roads-or-streets.md)
+- [Section 326: Alienation of land to include alienation of interest in roadway giving access to that land](sections/0326-alienation-of-land-to-include-alienation-of-interest-in-roadway-giving.md)
+- [Section 327: Part XXI of Local Government Act 1974 modified in its application to Maori land](sections/0327-part-xxi-of-local-government-act-1974-modified-in-its-application-to-m.md)
+
+### Part XV: Occupation Orders
+
+- [Section 328: Occupation orders](sections/0328-occupation-orders.md)
+- [Section 329: Matters to be considered](sections/0329-matters-to-be-considered.md)
+- [Section 330: Power to amend or cancel occupation order](sections/0330-power-to-amend-or-cancel-occupation-order.md)
+- [Section 331: Regulations](sections/0331-regulations.md)
+
+### Part XVI: Surveys of Maori Land
+
+- [Section 332: Power to require surveys](sections/0332-power-to-require-surveys.md)
+- [Section 333: Power of Court to make charging orders on land in respect of costs of survey](sections/0333-power-of-court-to-make-charging-orders-on-land-in-respect-of-costs-of.md)
+- [Section 334: Interest on survey charges](sections/0334-interest-on-survey-charges.md)
+- [Section 335: Power of Minister of Lands to remit survey charges](sections/0335-power-of-minister-of-lands-to-remit-survey-charges.md)
+- [Section 336: Contribution from owners in respect of surveys](sections/0336-contribution-from-owners-in-respect-of-surveys.md)
+- [Section 337: Survey notices](sections/0337-survey-notices.md)
+
+### Part XVIII: Maori Reservations
+
+- [Section 338: Maori reservations for communal purposes](sections/0338-maori-reservations-for-communal-purposes.md)
+- [Section 339: Court may consider proposal for Maori reservation on application of Minister](sections/0339-court-may-consider-proposal-for-maori-reservation-on-application-of-mi.md)
+- [Section 340: Maori reservation may be held for common use and benefit of people of New Zealand](sections/0340-maori-reservation-may-be-held-for-common-use-and-benefit-of-people-of.md)
+- [Section 341: Further provisions relating to Maori reservation for marae or meeting place](sections/0341-further-provisions-relating-to-maori-reservation-for-marae-or-meeting.md)
+
+### Part XVIII: Miscellaneous Provisions
+
+- [Section 342: Protection of Maori land against execution for debt](sections/0342-protection-of-maori-land-against-execution-for-debt.md)
+- [Section 343: Maori land available in bankruptcy](sections/0343-maori-land-available-in-bankruptcy.md)
+- [Section 344: Co-owners of Maori land not bound by Limitation Act 1950](sections/0344-co-owners-of-maori-land-not-bound-by-limitation-act-1950.md)
+- [Section 345: Presumptions as to Maori freehold land held by 2 or more owners](sections/0345-presumptions-as-to-maori-freehold-land-held-by-2-or-more-owners.md)
+- [Section 346: Prevention of waste on Maori land](sections/0346-prevention-of-waste-on-maori-land.md)
+- [Section 347: Orders in Council and Proclamations affecting title to be registered](sections/0347-orders-in-council-and-proclamations-affecting-title-to-be-registered.md)
+
+*Transitional and Consequential Provisions*
+
+- [Section 348: Savings of effect of Land Titles Protection Act 1908](sections/0348-savings-of-effect-of-land-titles-protection-act-1908.md)
+- [Section 349: Declaratory Judgments Act 1908 not affected](sections/0349-declaratory-judgments-act-1908-not-affected.md)
+- [Section 350: Trustees of persons under disability](sections/0350-trustees-of-persons-under-disability.md)
+- [Section 351: Periodic review of trusts constituted under section 488 of Maori Affairs Act 1958](sections/0351-periodic-review-of-trusts-constituted-under-section-488-of-maori-affai.md)
+- [Section 352: Representation of owners of Maori land](sections/0352-representation-of-owners-of-maori-land.md)
+- [Section 353: Existing trusts of Maori land not affected](sections/0353-existing-trusts-of-maori-land-not-affected.md)
+- [Section 354: Existing trusts to continue as ahu whenua trusts](sections/0354-existing-trusts-to-continue-as-ahu-whenua-trusts.md)
+- [Section 355: Provision for completion of sales and subdivisions](sections/0355-provision-for-completion-of-sales-and-subdivisions.md)
+- [Section 356: Part IX not to apply to Maori reserves](sections/0356-part-ix-not-to-apply-to-maori-reserves.md)
+- [Section 357: Maori incorporations in existence at commencement of Act](sections/0357-maori-incorporations-in-existence-at-commencement-of-act.md)
+- [Section 358: Land acquired by Maori incorporation before commencement of Act](sections/0358-land-acquired-by-maori-incorporation-before-commencement-of-act.md)
+- [Section 359: Provisions of certain enactments not affected by this Act](sections/0359-provisions-of-certain-enactments-not-affected-by-this-act.md)
+- [Section 360: Application of Limitation Act 1950 to Maori customary land](sections/0360-application-of-limitation-act-1950-to-maori-customary-land.md)
+- [Section 361: Limitation of actions in relation to Maori customary land](sections/0361-limitation-of-actions-in-relation-to-maori-customary-land.md)
+- [Section 362: Amendments and repeals](sections/0362-amendments-and-repeals.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: Enactments Amended](schedules/0001-enactments-amended.md)
+- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)

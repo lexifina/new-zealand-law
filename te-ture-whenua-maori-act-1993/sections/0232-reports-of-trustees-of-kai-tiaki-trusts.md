@@ -1,0 +1,3 @@
+# Section 232: Reports of trustees of kai tiaki trusts
+
+Unless the trust order or any other order of the Court requires the trustees of a kai tiaki trust to file reports at shorter intervals, the trustees for the time being of any kai tiaki trust constituted under this Act shall, within 3 months after the end of the period of 12 months beginning with the date on which the trust was constituted, and within 3 months after each subsequent anniversary of that date, file with the Registrar of the Court, a report on the operations of the trust during the immediately preceding period of 12 months ending with that date or the anniversary of that date, as the case may require.

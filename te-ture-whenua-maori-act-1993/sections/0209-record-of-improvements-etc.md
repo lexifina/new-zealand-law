@@ -1,0 +1,15 @@
+# Section 209: Record of improvements, etc.
+
+- **((1))** Any lease providing for the payment of compensation for improvements effected by the lessee may stipulate that a record of the state and condition of the land and of any improvements existing on it as at the commencement of the lease, and a valuation of the land, shall be made in accordance with this section.
+
+- **((2))** On the request of any party to any such lease made within 2 months after the grant of the lease, the Maori Trustee or the Court appointed agent shall cause to be made, in such manner as he or she thinks fit, the record referred to in subsection (1) of this section, and a valuation under subsection (3) of this section.
+
+- **((3))** The Valuer-General shall, at the request of the Maori Trustee or the Court appointed agent, and on payment to the Valuer-General of any fee prescribed by the Valuer-General, cause to be made, as at the date of the commencement of the lease, a special valuation of the land comprised in the lease, and the provisions of sections 207 and 208 of this Act, shall, as far as they are applicable and with the necessary modifications, apply to any such valuation.
+
+- **((4))** The cost of making any such record and valuation shall be deemed to be an expense properly deductible, by instalments or otherwise, from any rent received from the lease of the land in respect of which the record is made.
+
+- **((5))** Where the lessee under a farm lease makes, or proposes to make, any improvements in respect of which the lessee will be entitled to compensation, the lessee shall be entitled, on application to the Maori Trustee, to have a record made by the Maori Trustee of particulars of the nature of those improvements and of the state and condition of the land before the making of the improvements.
+
+- **((6))** Every such record shall be made at the cost in all things of the lessee.
+
+- **((7))** Every record made under this section shall be retained by the Maori Trustee, and shall at all times be receivable as sufficient evidence of the facts so recorded in all matters and proceedings relating to the value of the improvements effected by the lessee.

@@ -1,0 +1,25 @@
+# Section 108: Disposition by will
+
+- **((1))** Except as provided by subsections (2) and (3) of this section, no owner of any beneficial interest in any Maori freehold land has the capacity to dispose of that interest by will.
+
+- **((2))** An owner of a beneficial interest in Maori freehold land may leave that interest by will to any person who belongs to any one or more of the following classes:
+
+  - **((a))** Children and remoter issue of the testator:
+
+  - **((b))** Any other persons who would be entitled under section 109(1) of this Act to succeed to the interest if the testator died intestate:
+
+  - **((c))** Any other persons who are related by blood to the testator and are members of the hapu associated with the land:
+
+  - **((d))** Other owners of the land who are members of the hapu associated with the land:
+
+  - **((e))** Whangai of the testator:
+
+  - **((f))** Trustees of persons referred to in any of paragraphs (a) to (e) of this section.
+
+- **((3))** Subsection (2)﻿(e) of this section shall have effect notwithstanding anything in section 19 of the Adoption Act 1955.
+
+- **((4))** Any owner of a beneficial interest in Maori freehold land may by will leave that interest to the owner’s spouse for life or for any shorter period.
+
+- **((5))** Any provision in a will purporting to leave a beneficial interest in Maori freehold land to any person otherwise than in accordance with subsection (2) or subsection (4) of this section shall be void and of no effect; and that interest shall, unless disposed of in accordance with either of those subsections by some other provision of the will, pass to the persons entitled on intestacy.
+
+- **((6))** Where any beneficial interest in Maori freehold land is left by will to any trustee, the trustee shall not have power under the will or under any Act to sell the interest; and any provision in the will purporting to confer such power shall be void and of no effect.
