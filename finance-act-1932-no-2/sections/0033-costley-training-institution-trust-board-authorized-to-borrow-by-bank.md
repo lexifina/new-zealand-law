@@ -1,0 +1,3 @@
+# Section 33: Costley Training Institution Trust Board authorized to borrow by bank overdraft in anticipation of revenue.
+
+The Costley Training Institution Trust Board, established under the Costley Training Institution Act, 1885, as amended by the Costley Training Institution Act Amendment Act, 1907, may from time to time, in anticipation of its revenue, borrow from its bankers by way of overdraft such sum or sums as the Board deems necessary for more effectually carrying out the purposes of the trust, but so that the total amount so borrowed and remaining unpaid shall not at any time exceed an amount equal to one-half of the Board’s income during the previous year.

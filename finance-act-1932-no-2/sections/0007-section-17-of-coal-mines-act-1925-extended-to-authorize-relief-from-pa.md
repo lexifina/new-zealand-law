@@ -1,0 +1,3 @@
+# Section 7: Section 17 of Coal-mines Act, 1925, extended to authorize relief from payment of royalities.
+
+Section seventeen of the Coal-mines Act, 1925, is hereby extended so as to authorize the Minister of Mines, on the recommendation of the Warden or Commissioner of Crown Lands, as the case may be, to grant relief in respect of the royalties payable under any coal-mining lease as if such royalties were rent, and is hereby further extended to apply in respect of way-leaves and other easements granted under section thirty of the said Act and the payments to be made thereunder as if such easements were coal-mining leases and as if the royalties or other payments reserved thereby were rent.
