@@ -1,21 +1,21 @@
 # Section 23: Protection of names
 
-- **((1))** No body shall be incorporated or registered under any other enactment or in any other manner, under the following names:
+- **(1)** No body shall be incorporated or registered under any other enactment or in any other manner, under the following names:
 
-  - **((a))** “Museum of New Zealand”:
+  - **(a)** Museum of New Zealand:
 
-  - **((b))** “Te Papa Tongarewa”:
+  - **(b)** Te Papa Tongarewa:
 
-  - **((c))** “National Art Gallery”:
+  - **(c)** National Art Gallery:
 
-  - **((d))** “National Museum”:
+  - **(d)** National Museum:
 
-  - **((e))** Any other name that so resembles any name listed in paragraphs (a) to (d) of this subsection, as to be likely to mislead any person.
+  - **(e)** any other name that so resembles any name listed in paragraphs (a) to (d), as to be likely to mislead any person.
 
-- **((2))** No person other than the Board shall, either alone or with any other person or persons,—
+- **(2)** No person other than the Board shall, either alone or with any other person or persons,—
 
-  - **((a))** Trade or carry on business under any name listed in paragraphs (a) to (d) of subsection (1) of this section; or
+  - **(a)** trade or carry on business under any name listed in paragraphs (a) to (d) of subsection (1); or
 
-  - **((b))** Trade or carry on business under any other name, knowing that that name so resembles any name listed in paragraphs (a) to (d) of subsection (1) of this section, as to be likely to mislead any person.
+  - **(b)** trade or carry on business under any other name, knowing that that name so resembles any name listed in paragraphs (a) to (d) of subsection (1), as to be likely to mislead any person.
 
-- **((3))** Every person who contravenes subsection (2) of this section commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.
+- **(3)** Every person who contravenes subsection (2) commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence continues.

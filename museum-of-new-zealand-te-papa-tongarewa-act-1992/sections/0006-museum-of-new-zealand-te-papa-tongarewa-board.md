@@ -1,5 +1,15 @@
 # Section 6: Museum of New Zealand Te Papa Tongarewa Board
 
-- **((1))** There is hereby constituted a board to be called the Museum of New Zealand Te Papa Tongarewa Board.
+- **(1)** There is hereby constituted a board to be called the Museum of New Zealand Te Papa Tongarewa Board.
 
-- **((2))** The Board shall be a body corporate with perpetual succession and a common seal, and, subject to this Act and to any other Act or rule of law, shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+- **(2)** The Board is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
+
+- **(3)** The Crown Entities Act 2004 applies to the Board except to the extent that this Act expressly provides otherwise.
+
+- **(4)** Members of the Board are the board for the purposes of the Crown Entities Act 2004.
+
+## History
+
+- Section 6(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

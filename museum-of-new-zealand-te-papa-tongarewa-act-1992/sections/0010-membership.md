@@ -1,15 +1,16 @@
 # Section 10: Membership
 
-- **((1))** The Board shall consist of not fewer than 6 nor more than 8 members to be appointed from time to time by the Governor-General on the recommendation of the Minister of Cultural Affairs.
+- **(1)** The Board consists of not fewer than 6, nor more than 8, members.
 
-- **((2))** One member of the Board shall be appointed as Chairperson by the Governor-General on the recommendation of the Minister of Cultural Affairs.
+- **(2)**
 
-- **((3))** In recommending persons for appointment as members of the Board, the Minister of Cultural Affairs—
+- **(3)** In making appointments to the Board, the Minister must have regard to the need for members to have knowledge and experience of, and commitment to, the functions of the Board, and the specific activities of the Museum.
 
-  - **((a))** Shall ensure that the members of the Board have between them the range of skills and experience required for the carrying out of the functions of the Board; and
+- **(4)** This section does not limit section 29 of the Crown Entities Act 2004.
 
-  - **((b))** Shall have regard, in particular, to—
+## History
 
-    - **((i))** The need for the members of the Board to have between them a blend of management and financial skills:
-
-    - **((ii))** The need for members to have knowledge and experience of, and commitment to, the functions of the Board, and the specific activities of the Museum.
+- Section 10(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

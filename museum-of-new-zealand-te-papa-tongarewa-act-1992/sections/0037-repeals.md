@@ -1,3 +1,3 @@
 # Section 37: Repeals
 
-The enactments specified in the Fourth Schedule to this Act are hereby repealed.
+The enactments specified in Schedule 4 are hereby repealed.

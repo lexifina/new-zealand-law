@@ -1,9 +1,7 @@
 # Section 32: Amendments to Stamp and Cheque Duties Act 1971
 
-- **((1))** Section 13(1) of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting, after paragraph (a), the following paragraph:
+*[repealed]*
 
-  - **(“(aa))** The Museum of New Zealand Te Papa Tongarewa for the purposes of the Museum of New Zealand Te Papa Tongarewa Act 1992; or”.
+## History
 
-- **((2))** Section 14(1) of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting, after paragraph (a), the following paragraph:
-
-  - **(“(aa))** The Museum of New Zealand Te Papa Tongarewa for the purposes of the Museum of New Zealand Te Papa Tongarewa Act 1992; or”.
+- Section 32: repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
