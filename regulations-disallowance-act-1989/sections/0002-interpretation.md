@@ -2,24 +2,22 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Act of Parliament” includes an Act of the General Assembly:
+**Act of Parliament** includes an Act of the General Assembly
 
-“Imperial Act” means any Act of the Parliament of England, or of the Parliament of Great Britain, or of the Parliament of the United Kingdom:
+**Imperial Act** means any Act of the Parliament of England, or of the Parliament of Great Britain, or of the Parliament of the United Kingdom
 
-“Regulations” means—
+**regulations** means—
 
-- **((a))** Regulations, rules, or bylaws made under the authority of any Act—
+- **(a)** regulations, rules, or bylaws made under an Act by the Governor-General in Council or by a Minister of the Crown:
 
-  - **((i))** By the Governor-General in Council; or
+- **(b)** an Order in Council, Proclamation, notice, Warrant, or instrument, made under an enactment that varies or extends the scope or provisions of an enactment:
 
-  - **((ii))** By any Minister of the Crown:
+- **(c)** an Order in Council that brings into force, repeals, or suspends an enactment:
 
-- **((b))** Instruments, other than Acts of Parliament, which revoke regulations:
+- **(d)** regulations, rules, or an instrument made under an Imperial Act or the Royal prerogative and having the force of law in New Zealand:
 
-- **((c))** Orders in Council, Proclamations, notices, Warrants, and instruments of authority made under any Act by the Governor-General in Council or by any Minister of the Crown which extend or vary the scope or provisions of any Act:
+- **(e)** an instrument that is a regulation or that is required to be treated as a regulation for the purposes of the Regulations Act 1936 or Acts and Regulations Publication Act 1989 or this Act:
 
-- **((d))** Orders in Council bringing into force, or repealing, or suspending any Act or any provisions of any Act:
+- **(f)** an instrument that revokes regulations, rules, bylaws, an Order in Council, a Proclamation, a notice, a Warrant, or an instrument, referred to in paragraphs (a) to (e).
 
-- **((e))** Rules or regulations made under any Imperial Act or under the prerogative rights of the Crown and having force in New Zealand:
-
-- **((f))** Instruments deemed by any Act to be regulations for the purposes of the Regulations Act 1936 or this Act.
+> Section 2 *regulations*: substituted, on 1 November 1999, by section 37 of the Interpretation Act 1999 (1999 No 85).
