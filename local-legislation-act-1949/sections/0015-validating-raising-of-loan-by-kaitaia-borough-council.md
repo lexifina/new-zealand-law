@@ -1,0 +1,11 @@
+# Section 15: Validating raising of loan by Kaitaia Borough Council.
+
+Whereas by Order in Council made on the twenty-second day of October, nineteen hundred and thirty-six, consent was given to the raising by the Kaitaia Town Board of a loan of twelve thousand three hundred and sixty pounds, to be known as the Kaitaia Water Supply Loan, 1936 (in this section referred to as the loan):
+And whereas the said Board, in pursuance of the consent, raised by way of loan the sum of twelve thousand and sixty-two pounds one shilling and tenpence for the purposes authorized by the said Order in Council:
+And whereas, to secure the repayment of the loan, the said Board issued twenty debentures each for the sum of three hundred and sixty-three pounds nineteen shillings and threepence, payable half-yearly, and one debenture for eight thousand eight hundred and sixty pounds three shillings and sixpence, payable on the twelfth day of July, nineteen hundred and forty-seven:
+And whereas the Kaitaia Borough Council (in this section referred to as the Council), as successor to the Kaitaia Town Board, on the fourteenth day of July, nineteen hundred and forty-seven, without first complying with the provisions of the Local Government Loans Board Act, 1926, raised a further loan for the purpose of repaying the said sum of eight thousand eight hundred and sixty pounds three shillings and sixpence:
+And whereas to secure repayment of the said further loan the Council issued forty debentures each for the sum of three hundred pounds two shillings and ninepence, numbered one to forty inclusive:
+And whereas it is expedient that the action of the Council in raising the said further loan and issuing the said debentures in respect thereof should be validated:
+Be it therefore enacted as follows:—
+
+The action of the Council in raising a further loan to repay the balance of the loan authorized by the said Order in Council is hereby validated, the moneys received by the Council in respect thereof shall be deemed to have been lawfully borrowed, and the debentures issued in respect thereof shall be deemed to have been lawfully executed and issued by the Council, and shall have full force and effect according to their tenor.
