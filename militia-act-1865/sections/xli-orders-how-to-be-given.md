@@ -1,0 +1,3 @@
+# Section XLI: Orders how to be given.
+
+All orders by the Commander-in-chief or by any officer authorized to be given by this Act or given in execution of this Act shall be valid and effectual if verbally given on parade or issued in any other manner customary in Her Majesty’s military service unless in cases where this Act specially requires any such order to be in writing and the production of an order in writing purporting to be made according to the provisions of this Act shall be *prima facie* evidence of such order without proving the signature thereto or the authority of the person making such order.

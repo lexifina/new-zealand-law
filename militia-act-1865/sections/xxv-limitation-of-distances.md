@@ -1,0 +1,3 @@
+# Section XXV: Limitation of distances.
+
+No militiaman when on actual service shall except in case of emergency be liable to march to or serve at any place more distant than twenty miles from the head quarters of his regiment Provided always that if he be of the second or third class he shall not be liable to march to or serve at any place more distant than five miles from the head quarters of his regiment Provided also that nothing herein contained shall prevent any person from volunteering to serve in any part of the Colony of New Zealand and any person so volunteering shall be deemed to be on actual service for all the purposes of this Act until released by the Governor’s authority.

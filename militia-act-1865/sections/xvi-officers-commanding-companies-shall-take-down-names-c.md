@@ -1,0 +1,3 @@
+# Section XVI: Officers commanding companies shall take down names &c.
+
+Upon the assembling of the inhabitants of any district as provided in the last preceding section the officer commanding companies shall take down the names (showing whether married or single) ages and occupations of every person belonging to the company then present and shall transmit the roll so made out to the officer commanding within seven days after such assembling or failing to do so shall be liable to a penalty not exceeding thirty pounds But it is hereby expressly provided that no person liable to be enrolled in the militia shall be relieved from training or service by the omission from or erroneous entry of his name in such roll.

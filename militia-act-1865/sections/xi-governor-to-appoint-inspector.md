@@ -1,0 +1,3 @@
+# Section XI: Governor to appoint inspector.
+
+The Governor may in the name and on behalf of Her Majesty by commission under the public seal of the Colony from time to time appoint officers to inspect the militia and such officers shall once in each year inspect the militia of each district and annually prepare a report of their proceedings and of the efficiency and condition in all respects of the militia of each district which report shall be presented to each House of the General Assembly within fourteen days from the commencement of each session Provided always that any officer by virtue of such appointment and while inspecting any corps shall be senior in rank to all officers of such corps.
