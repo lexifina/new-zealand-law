@@ -1,0 +1,3 @@
+# Section 59: Certificates of registrar to be evidence
+
+A certificate under the hand of the registrar to the effect that any person was or was not registered or enrolled, or the holder of an annual practising certificate or of a provisional certificate or a certificate of temporary registration or enrolment, at any particular time or during any period specified in the certificate of the registrar, or as to any entry in the register or roll, or as to any act or proceeding of the Council or any committee of the Council, shall for all purposes be sufficient evidence of the matters specified in it in the absence of proof to the contrary.

@@ -1,0 +1,7 @@
+# Section 26: Rectification of incorrect registration or enrolment
+
+- **((1))** If any person has been registered or enrolled by reason of any false or fraudulent representation or declaration, made either orally or in writing, or if any person not entitled to be registered has been registered, or if any person not entitled to be enrolled has been enrolled, the Council shall order the name of that person to be removed from the material part of the register or from the roll, as the case may require; and the registrar shall thereupon amend the register or roll accordingly.
+
+- **((2))** If any particulars appearing in the register or roll in respect of the qualifications of any person who is registered or enrolled are proved to the satisfaction of the Council to be, or are to the knowledge of the Council, false or erroneous in any respect, the Council shall order the registrar to remove those particulars from the material part of the register or from the roll, as the case may require, or otherwise amend the register or roll, and the registrar shall thereupon amend the register or roll accordingly.
+
+- **((3))** The provisions of subsection (2) of this section shall apply notwithstanding that at the time when the entry in the register or roll was made the person actually possessed the qualifications particulars of which appear in the register or roll, or that at that time the entry was otherwise correct.

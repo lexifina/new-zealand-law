@@ -1,0 +1,5 @@
+# Section 27: Removal of name after removal overseas
+
+- **((1))** If the Council is satisfied that the name of a registered or enrolled nurse has, since the date of his registration or enrolment, been removed from any register or roll of nurses in the country in which his foreign degree, certificate, diploma, licence or other qualification was granted, it may, by writing under the hand of the chairman, direct his name to be removed from the register or roll, as the case may require, in New Zealand; and the name shall accordingly be removed from every part of the register in which it appears, or from the roll, as the case may require.
+
+- **((2))** Notice of its intention to direct any name to be removed from the register or roll pursuant to this section shall be given by the Council to the person affected, either personally or, if his address is unknown, by advertisement in such manner as the Council thinks sufficient; and his name shall not be removed from the register or roll before the expiration of one month after the date of the notice.
