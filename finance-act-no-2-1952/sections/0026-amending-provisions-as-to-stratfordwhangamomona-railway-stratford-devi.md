@@ -1,9 +1,7 @@
-# Section 26: Amending provisions as to Stratford–Whangamomona Railway (Stratford Deviation).
+# Section 26: Amending provisions as to Stratford–Whangamomona Railway (Stratford Deviation)
 
-### 1950, No. 93
+*[repealed]*
 
-The Third Schedule to the Finance Act 1950 is hereby amended as from the passing of that Act as follows:—
+## History
 
-- **((a))** By omitting from that part of the Schedule that relates to the Stratford–—Whangamomona Branch Railway (Stratford Deviation) the words 1 mile 10 chains, and substituting the words 1 mile 48 chains:
-
-- **((b))** By omitting from the same part of the Schedule the words length about 1 mile 40 chains, and substituting the words length about 1 mile 68 chains.
+- Section 26: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).

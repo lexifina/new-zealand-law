@@ -1,7 +1,7 @@
-# Section 29: Duration of Emergency Forces Act 1950 extended.
+# Section 29: Duration of Emergency Forces Act 1950 extended
 
-### 1950, No. 6 1951, No. 50
+*[repealed]*
 
-- **((1))** Section two of the Emergency Forces Act 1950 (as amended by the Emergency Forces Amendment Act 1951) is hereby further amended by omitting the words end of the year nineteen hundred and fifty-two, and substituting the words end of the year nineteen hundred and fifty-three.
+## History
 
-- **((2))** The Emergency Forces Amendment Act 1951 is hereby consequentially repealed.
+- Section 29: repealed, on 30 April 1953, by section 3(1) of the Emergency Forces Rehabilitation Act 1953 (1953 No 3).

@@ -1,5 +1,7 @@
-# Section 21: Extending powers of County Councils as to purchase and distribution of weedkillers for eradication of noxious weeds.
+# Section 21: Extending powers of County Councils as to purchase and distribution of weedkillers for eradication of noxious weeds
 
-### 1933, No. 41
+*[repealed]*
 
-Section forty-eight of the Finance Act 1933 (No. 2) is hereby amended by inserting in subsection one and also in subsection two and subsection three, after the words sodium chlorate wherever they appear, the words or other suitable substances.
+## History
+
+- Section 21: repealed, on 1 April 1957, by section 453(1) of the Counties Act 1956 (1956 No 64).

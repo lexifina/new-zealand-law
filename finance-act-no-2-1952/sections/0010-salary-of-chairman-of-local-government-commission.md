@@ -1,7 +1,7 @@
-# Section 10: Salary of Chairman of Local Government Commission.
+# Section 10: Salary of Chairman of Local Government Commission
 
-### 1946, No. 28
+*[repealed]*
 
-- **((1))** While the person holding office as the Chairman of the Local Government Commission on the sixth day of December, nineteen hundred and fifty-one, continues to hold that office, subsection one a of section four of the Local Government Commission Act 1946 (as enacted by section thirteen of the Finance Act 1951) shall be read as if for the words two thousand two hundred and fifty pounds there were substituted the words two thousand six hundred pounds.
+## History
 
-- **((2))** This section shall be deemed to have come into force on the sixth day of December nineteen hundred and fifty-one.
+- Section 10: repealed, on 1 March 1954, by section 43(1) of the Local Government Commission Act 1953 (1953 No 110).

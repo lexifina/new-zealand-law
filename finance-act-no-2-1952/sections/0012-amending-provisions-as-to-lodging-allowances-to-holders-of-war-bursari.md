@@ -1,3 +1,7 @@
-# Section 12: Amending provisions as to lodging allowances to holders of war bursaries.
+# Section 12: Amending provisions as to lodging allowances to holders of war bursaries
 
-Section thirty of the War Legislation Act 1917 is hereby amended by omitting from subsection two the words not exceeding in any case an allowance at the rate of thirty pounds a year.
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 1 April 1972, by section 89(2) of the Defence Act 1971 (1971 No 52).
