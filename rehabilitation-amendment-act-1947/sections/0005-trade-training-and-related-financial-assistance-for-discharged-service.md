@@ -1,0 +1,5 @@
+# Section 5: Trade training and related financial assistance for discharged servicemen of His Majesty’s Forces (other than New Zealand Forces).
+
+- **((1))** This section shall apply with respect to every person, not being a discharged serviceman within the meaning of the principal Act, who on or before the thirty-first day of March, nineteen hundred and forty-six, served, whether in New Zealand or elsewhere, as a member of any of His Majesty’s Naval, Military, or Air Forces established elsewhere than in New Zealand, or served in any capacity in any British ship which was not a home-trade ship within the meaning of the Shipping and Seamen Act, 1908, and who, whether before or after the passing of this Act, has lawfully ceased so to serve.
+
+- **((2))** The Board may make available to any person to whom this section applies any training, and any financial assistance in connection therewith, that may be made available by the Board to discharged servicemen under any scheme of trade training at any training centre established and carried on by the Board or any Government Department on behalf of the Board under section twelve of the principal Act.
