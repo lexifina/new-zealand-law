@@ -1,0 +1,3 @@
+# Section 3: Power to take land for accommodation works.
+
+The promoters or proprietors for the time being of any railway authorized to be constructed, or already constructed, either wholly or in part, under the provisions of the said Act, may in manner provided by the said Act take any lands adjacent to the said railway, but not beyond a distance of ten chains on either side of the centre line thereof, which may from time to time be required for the purposes of the said railway, or of any road-approaches thereto, or works connected therewith; and shall make to the owners and occupiers of land so taken full compensation for the same, to be ascertained in the manner provided by the said Act in relation to lands taken for the purposes of the said railway.
