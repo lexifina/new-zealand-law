@@ -1,0 +1,53 @@
+# Section 4: Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+**approved financial reporting standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+
+**appointed auditor** means an auditor appointed under either of section 32 or section 33
+
+**Auditor-General** means the Controller and Auditor-General appointed under section 7 and, in sections 21 and 24 to 30, includes every employee of the Controller and Auditor-General or every appointed auditor who has been authorised under this Act to act under the section concerned
+
+**Crown**—
+
+- **((a))** means Her Majesty the Queen in right of New Zealand; and
+
+- **((b))** includes all Ministers of the Crown and all departments; but
+
+- **((c))** does not include—
+
+  - **((i))** an Office of Parliament; or
+
+  - **((ii))** a Crown entity; or
+
+  - **((iii))** a State enterprise named in the First Schedule of the State-Owned Enterprises Act 1986
+
+**Crown entity** has the same meaning as in section 2(1) of the Public Finance Act 1989
+
+**Deputy Auditor-General** means the Deputy Controller and Auditor-General appointed under section 11
+
+**document** means any record of information; and includes—
+
+- **((a))** anything on which there is writing or any image; and
+
+- **((b))** anything on which there are marks, figures, symbols, or perforations having a meaning for persons qualified to interpret them; and
+
+- **((c))** anything from which sounds, images, or writing can be reproduced, with or without the aid of anything else
+
+**employee,** in section 16, includes any person who is engaged to work, or works, under a contract of service or a contract for services
+
+**entity** means any person, whether corporate or unincorporate
+
+**local authority** has the same meaning as in section 2(1) of the Local Government Act 1974
+
+**office of Parliament** has the same meaning as in section 2(1) of the Public Finance Act 1989
+
+**public entity** has the meaning set out in section 5
+
+**State enterprise** means an entity that is a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986
+
+**subsidiary**—
+
+- **((a))** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
+
+- **((b))** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard.
