@@ -1,0 +1,3 @@
+# Section 4: Notice of appointments of experts to be submitted to Parliament.
+
+When any person is appointed under the authority of section two of this Act as a person possessing expert knowledge, the Minister having charge of the Department in which the appointment is made shall lay before Parliament, within ten days after the appointment if Parliament is then sitting, and if not, then within ten days after the commencement of the next ensuing session, a notice of the appointment, stating the name of the person so appointed, the office to which he has been appointed, and his qualification for the office.
