@@ -1,0 +1,3 @@
+# Section 3: Register to be kept.
+
+It shall be the duty of every company, on the first day of January in each year, to enter in an alphabetical register, to be kept by such company at its head or principal office in New Zealand, in the form set forth in the Schedule to this Act, and with the particulars therein specified, all unclaimed moneys in the colony in an account which has not been operated upon for six years; and from and after the eighth day of January in each year such register shall be open to the inspection of all persons at such head or principal office during the hours within which the company transacts its ordinary business, on payment of a fee of two shillings.
