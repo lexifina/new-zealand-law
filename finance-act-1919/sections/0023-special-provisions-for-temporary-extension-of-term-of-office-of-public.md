@@ -1,0 +1,13 @@
+# Section 23: Special provisions for temporary extension of term of office of Public Service Commissioner and Assistant Commissioner.
+
+- **((1.))** Notwithstanding anything to the contrary in the Public Service Act, 1912, the Commissioner and the Assistant Commissioner who hold office under that Act at the commencement of this Act shall on the expiry of their existing terms of office continue thereafter to hold office until the thirty-first day of December, nineteen hundred and twenty, or until the earlier appointment of their respective successors in office, but subject to the provisions of the said Act as to resignation and the vacation of office otherwise than by effluxion of time.
+
+- **((2.))** The said Commissioner and Assistant Commissioner shall on the expiry of their said existing terms of office be deemed to have retired from the Government Service within the meaning and for the purposes of the Public Service Classification and Superannuation Act, 1908, notwithstanding their continuance in office under this section; and such continuance in office shall be deemed to be temporary re-employment in the Government Service within the meaning and for the purposes of the said Act.
+
+- **((3.))** On the termination of such temporary continuance in office under this section there may be paid to the said Commissioner and Assistant Commissioner respectively, without further appropriation than this Act, a sum equal to six months’ salary in lieu of leave of absence on retirement.
+
+- **((4.))** At any time when the office of Commissioner under the Public Service Act, 1912, or the office of either of the Assistant Commissioners under that Act is vacant the Governor-General may appoint and retain in office an Acting-Commissioner or an Acting Assistant Commissioner, as the case may be, who shall hold office during the pleasure of the Governor-General, and who shall have and exercise the powers and functions and receive, without further appropriation than this Act, the salary of the Commissioner or of an Assistant Commissioner, as the case may be, under that Act.
+
+- **((5.))** If any person so appointed as Acting-Commissioner or as Acting Assistant Commissioner already holds any other office in the Government Service, he shall, so long as he holds office as Acting-Commissioner or as Acting Assistant Commissioner, be deemed to be absent on leave without pay from such other office.
+
+- **((6.))** Any person so appointed as Acting-Commissioner or as Acting Assistant Commissioner shall not as such be deemed to be a permanent officer of the Government Service within the meaning of any Act.

@@ -1,0 +1,5 @@
+# Section 13: Extension of principal Act to persons who served in South African War, and to their dependants.
+
+- **((1.))** Every person permanently resident in New Zealand who on the passing of this Act is in receipt of a pension or allowance payable under Part IX of the Defence Act, 1909, in respect of military service in South Africa shall be entitled to a pension under the War Pensions Act, 1915, in the same manner as if the person in respect of whose death or disablement the existing pension or allowance is payable, had been a member of the Forces within the meaning of that Act and as if his death or disablement were due to service with those Forces,.
+
+- **((2.))** No pension shall be granted under this section to any person of such an amount that the total amount receivable by or on account of that person by way of pension (including any Imperial pension) shall exceed the amount that would have been payable if the member in respect of whose death or disablement the pension is granted had been a member of the Forces within the meaning of the War Pensions Act, 1915.

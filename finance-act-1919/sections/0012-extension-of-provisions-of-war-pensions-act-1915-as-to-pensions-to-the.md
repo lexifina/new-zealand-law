@@ -1,0 +1,6 @@
+# Section 12: Extension of provisions of War Pensions Act, 1915, as to pensions to the wives of members of Forces.
+
+- **((1.))** Section fifteen of the War Pensions Amendment Act, 1917, is hereby amended by omitting the words Any other woman who becomes by marriage in New Zealand the wife of a member of the Forces after and within two years from the date of his discharge, and substituting the following:
+  Any woman who becomes by marriage elsewhere than in New Zealand the wife of a member of the Forces at any time before his discharge; or any woman who becomes by marriage in New Zealand the wife of a member of the Forces at any time before the expiry of two years after the date of his discharge; or any woman who becomes by marriage in New Zealand the wife of a member of the Forces at any time after the expiry of two years from the date of his discharge if, having regard to all the circumstances of the case, the Board is of opinion that she should be entitled to the benefits of a dependant.
+
+- **((2.))** The said section is hereby further amended by inserting in the proviso to paragraph (*cc*), after the words his wife, the words (not being a dependant otherwise than by virtue of this paragraph).

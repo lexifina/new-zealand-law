@@ -1,0 +1,3 @@
+# Section 4: Authorizing transfer of moneys from special accounts to Consolidated Fund in satisfaction of moneys paid out of Consolidated Fund as interest and sinking-fund charges on account of loans.
+
+The Minister of Finance may, without further authority than this section, transfer or cause to be transferred to the Consolidated Fund from revenues accrued to any special fund or account in the Public Account such sum or sums as may (whether before or after the passing of this Act) have been paid out of the Consolidated Fund as interest or sinking fund in respect of any loan raised for the purposes of and paid into such special fund or account.
