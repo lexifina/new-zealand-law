@@ -1,0 +1,7 @@
+# Railways Act 1869: long title
+
+An Act to remove Doubts as to the Construction of Terms in certain Railway Acts.
+
+Preamble.WHEREAS by the several Acts of the General Assembly of New Zealand mentioned in the Schedule to this Act it is among other things enacted that the Railways referred to in the said Acts respectively shall be constructed along the lines thereof respectively set forth in the plans of the said Railways deposited in the Private Bill Office And whereas on the said plans divers level crossings are described And whereas in the same Acts it is provided that certain sections of the Act of the Imperial Parliament intituled The Railway Clauses Consolidation Act 1845 shall be incorporated in the said Acts respectively And whereas by the forty-sixth section of the last-named Act it is provided that unless where otherwise provided by the special Act Railways must pass over or under roads and highways at such depths or heights as therein provided And whereas doubts have been raised whether the descriptions and delineations made on or contained in the said plans so deposited as aforesaid do within the meaning of the said Railways Clauses Consolidation Act 1845 form part of the Acts mentioned in the Schedule hereto And whereas it is expedient to remove all such doubts and all doubts as to the effect of the plans referred to in the Acts mentioned in the Schedule hereto annexed authorizing the construction of Railways
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled and by the authority of the same as follows—
