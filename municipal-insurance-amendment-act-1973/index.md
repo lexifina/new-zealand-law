@@ -1,0 +1,8 @@
+# Municipal Insurance Amendment Act 1973
+
+- Act 1973 No 78
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Definition of Council](sections/0002-definition-of-council.md)
