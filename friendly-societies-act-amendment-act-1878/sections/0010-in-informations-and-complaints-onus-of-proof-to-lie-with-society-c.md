@@ -1,0 +1,3 @@
+# Section 10: In informations and complaints, onus of proof to lie with society, &c.
+
+In all informations and complaints under the said Act or this Act made by or on behalf of the Registrar against a society or branch, or any officer thereof, or member of the committee of management thereof respectively, the onus of proving that any return, report, notice, or document required to be sent or given to the Registrar has been so sent or given, or that any return, report, notice, or document has been compiled or made as required by the said Act or this Act, shall lie with the society, branch, officer, or member against which or whom the information or complaint is laid or made.
