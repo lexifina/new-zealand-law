@@ -1,0 +1,3 @@
+# Section 23: Amount of duty upon prepayment whereof in certain cases bonus granted lowered to five pounds.
+
+The allowance not exceeding the rate of fifty shillings in every one hundred pounds to be granted in respect of paper or parchment not previously written upon presented to be stamped shall in respect of stamps denoting payment of duties chargeable upon agreements bills of exchange promissory notes bills of lading drafts or orders for payment of money receipts policies of insurance and transfers of shares in corporations be granted whenever the stamps so applied for shall amount to the sum of five pounds and upwards.
