@@ -1,0 +1,5 @@
+# Section 17: All copies to be periodically re-verified.
+
+### 5 and 6 Wm. IV. c. 63 s. 5. Ordinance s. 4. Re-verified copies to be returned or destroyed.
+
+Every authorized copy of the said standard weights and measures respectively shall in every fifth year and at any time when the same are suspected to be defective or require to be repaired and at such other times as the Colonial Secretary directs be transmitted by the Inspector to the office of the Colonial Secretary at Wellington aforesaid for the purpose of being again compared as aforesaid and if not so transmitted they shall upon notice given in that behalf by the Colonial Secretary in the Government *Gazette* cease to be authorized copies and the date and cause of their so ceasing shall be entered in the register aforesaid and every authorized copy so transmitted shall if found or when made to agree with the standard weight or measure be re-issued unless the Colonial Secretary shall deem it unfit to be used for the purposes of this Act in which case it shall be forthwith destroyed.

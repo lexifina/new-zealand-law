@@ -1,0 +1,3 @@
+# Section 40: Falsifying &c. weights.
+
+If any person falsify or otherwise wilfully or negligently injure any of the said standard weights and measures or any of the authorized copies thereof or any stamp or brand or other property issued under this Act or without being duly authorized in that behalf remove any of the same from the buildings where the same are deposited under this Act such person shall upon conviction forfeit and pay any sum not exceeding fifty pounds in addition to the cost of repairing or replacing such weight measure stamp or brand which costs shall be assessed by the adjudicating Justices.

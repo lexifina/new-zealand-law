@@ -1,0 +1,3 @@
+# Section 50: Appropriation of penalties and fees.
+
+All penalties and forfeitures imposed by this Act shall be recovered before any two or more Justices of the Peace in a summary way in the manner provided by The Justices of the Peace Act 1866 and all penalties and the proceeds of all forfeitures under this Act shall be paid one half to the Inspector or other person suing for the same and the other half into the Public Account to the credit of the Consolidated Fund and all fees paid to any Inspector shall be accounted for as the Colonial Treasurer shall direct and be paid into the Public Account to the credit of the Consolidated Fund.

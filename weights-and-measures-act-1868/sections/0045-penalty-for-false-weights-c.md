@@ -1,0 +1,5 @@
+# Section 45: Penalty for false weights &c.
+
+### Ib s. 21.
+
+If any person use or have in his possession any weight or measure other than those authorized by this Act or some aliquot part thereof or which has not been marked as aforesaid or which (not being in the possession of a seller of weights and measures for the purpose of sale only) has not been stamped as aforesaid except as hereinbefore excepted or which is found to be light or otherwise unjust or if any person use or have in his possession any false or imperfect scales balance steelyard beam or other weighing machine he shall on conviction forfeit any sum not exceeding ten pounds and any contract bargain or sale made by any such unstamped weights and measures or such false or imperfect scales balance steelyard beam or weighing machine shall be wholly null and void and every such light unjust or unstamped weight or measure or false or imperfect scales balance steelyard beam or weighing machine shall on being discovered by any Justice or Inspector of Weights and Measures be seized and on conviction of the person using or possessing the same shall be forfeited.

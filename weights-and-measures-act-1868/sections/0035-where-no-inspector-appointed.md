@@ -1,0 +1,3 @@
+# Section 35: Where no Inspector appointed.
+
+Any person who keeps or uses any weight measure beam scales balances steelyard or other weighing machine in any place for which there is no Inspector and who is desirous of adjusting the same shall have access to the authorized copies deposited nearest to such place and it shall be the duty of the Inspector in whose charge the said authorized copies shall be to compare and stamp any such weight measure beam scales balance steelyard or other weighing machine in the same manner upon the same terms and subject to the same penalties for failure neglect or refusal on the part of such Inspector as if such person kept or used the same within the limits for which such Inspector shall have been appointed.
