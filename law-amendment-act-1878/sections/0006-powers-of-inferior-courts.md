@@ -1,0 +1,3 @@
+# Section 6: Powers of inferior Courts.
+
+Every inferior Court which now has, or which may after the passing of this Act have, jurisdiction in equity, or at law and in equity respectively, shall, as regards all causes of action within its jurisdiction for the time being, have power to grant, and shall grant in any proceeding before such Court, such relief, redress, or remedy, or combination of remedies, either absolute or conditional, and shall in every such proceeding give such and the like effect to every ground of defence or counter-claim, equitable or legal (subject to the provisions next hereinafter contained), in as full and ample a manner as might and ought to be done in the like case by the Supreme Court.

@@ -1,0 +1,3 @@
+# Section 9: Power to Judges to make new rules.
+
+In addition to the powers now vested in the Judges of the Supreme Court by the twentieth section of The Supreme Court Act, 1860, and the sixteenth section of The Supreme Court Amendment Act, 1862, to make and alter rules, it shall be lawful for such Judges, or any three of them, but only with the approval of the Governor in Council, from time to time to make new rules of practice, pleading, and procedure, which shall be valid and effectual notwithstanding that such rules may modify or alter or conflict or be inconsistent with any Statute now in force regulating the practice, pleading, or procedure of the Supreme Court.
