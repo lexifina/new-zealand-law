@@ -1,0 +1,3 @@
+# Section 12: Duration of Act.
+
+This Act shall continue in force for five years after the passing thereof Provided that any person who shall have been duly elected under the authority hereof shall continue to be a member of the House of Representatives or of a Provincial Council as the case may be after the expiration of this Act until he shall resign his seat or until the then next dissolution of the House of Representatives or of the Provincial Council as the case may be of which he shall be a member Provided also that any Act or Ordinance of any Superintendent and Provincial Council passed under the authority of this Act shall continue in force notwithstanding the expiration of this Act for such time as shall in such Provincial Act or Ordinance be provided.
