@@ -1,0 +1,7 @@
+# Section 10: Termination of contract of agency or service
+
+- **((1))** The manager of any company to which this Act applies or of the pooled property may at any time terminate any contract of service or agency between the company or the said Arthur Scott Cornish and any person who is its or his servant or agent, notwithstanding that by law, apart from this Act, the company or the said Arthur Scott Cornish could not have so terminated the contract until some future date; and where a contract is so terminated under this section the company or the said Arthur Scott Cornish, as the case may be, shall thereupon be discharged from the further performance of the contract, and from all liabilities for subsequent nonperformance of the contract:
+
+  Provided that, after the termination of his contract, the person may, within 6 months of receiving notice of the termination, apply to the Court for compensation in respect of the contract; and the Court may award such compensation in respect of the contract as it considers just and reasonable having regard to the value of the consideration provided by the person, and to all amounts and benefits which the person has received under the contract, and to the conduct of the parties.
+
+- **((2))** Every award of compensation made under subsection (1) of this section shall be accorded a priority in accordance with subsection (4) of section 13 of this Act.
