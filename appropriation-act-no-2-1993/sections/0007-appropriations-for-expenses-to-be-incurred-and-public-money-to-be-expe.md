@@ -1,0 +1,7 @@
+# Section 7: Appropriations for expenses to be incurred and public money to be expended for classes of outputs and capital contributions pursuant to Mode B in relation to security and intelligence departments
+
+- **((1))** Expenses may be incurred, in relation to the appropriations for classes of outputs and capital contributions pursuant to Mode B enumerated in column 4 of the Second Schedule to this Act, which expenses include the expenses that have been incurred under the Imprest Supply Acts passed in relation to this year.
+
+- **((2))** The Minister of Finance may issue and apply sums of public money for the purposes of the appropriations for outputs and capital contributions pursuant to Mode B enumerated in column 4 of the Second Schedule to this Act, which sums include sums for the purpose of meeting expenses incurred under the authority of subsection (1) of this section and the sums of public money that have been issued and applied under the Imprest Supply Acts passed in relation to this year.
+
+- **((3))** The expenses to which subsection (1) of this section relates and the sums of public money to which subsection (2) of this section relates are hereby appropriated for each class of outputs and capital contribution against which an amount of expenses and public money is shown in the several Votes contained in the Estimates and as set out in columns 2 and 4 of the Second Schedule to this Act.
