@@ -1,0 +1,3 @@
+# Section 35: Penalty on receiving annuity after death of annuitant treble the amount received.
+
+If any person shall for his own use or for the use of any other person receive any payment, otherwise than as is authorized by law, upon or in respect of any annuity after the death of any annuitant on the continuance of whose life such annuity was payable, or after the death of either annuitant in case of an annuity on joint lives, knowing such annuitant to be dead, and contrary to the true intent and meaning of the said repealed Acts or of this Act, every person so offending shall forfeit to Her Majesty, her heirs and successors, treble the amount of all money so received.

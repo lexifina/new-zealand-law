@@ -1,0 +1,3 @@
+# Section 41: Annual accounts to be laid before General Assembly.
+
+There shall be prepared by the Commissioner and be laid annually before both Houses of the General Assembly, on or before the first day of August in every year if the General Assembly shall be then sitting, and if the General Assembly shall not be then sitting then within fourteen days after the commencement of the then next Session of Parliament, accounts in the forms prescribed in the Second and Third Schedules of this Act, for the year ended on the thirtieth day of June preceding, and these accounts shall be accompanied with a report from the Commissioner.

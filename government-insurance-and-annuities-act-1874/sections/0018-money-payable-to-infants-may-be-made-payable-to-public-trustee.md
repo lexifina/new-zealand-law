@@ -1,0 +1,3 @@
+# Section 18: Money payable to infants may be made payable to Public Trustee.
+
+If it be expressed in any policy made under the sixteenth section of this Act, that any money payable to or for the benefit of any child or children may be paid to the Public Trustee in the event of such child or children being under age when such moneys become payable by the Commissioner, then such moneys may, in the event of any such child being an infant at the time when such moneys become payable by the Commissioner under such policy, be paid to the Public Trustee in trust for such child, and the Public Trustee may apply the same as he thinks fit to or for the benefit of such child, and the receipt of such Public Trustee shall be a sufficient discharge to the Commissioner.

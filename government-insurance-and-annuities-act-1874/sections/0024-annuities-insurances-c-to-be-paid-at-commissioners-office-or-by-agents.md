@@ -1,0 +1,3 @@
+# Section 24: Annuities, insurances, &c., to be paid at Commissioner’s office or by Agents.
+
+All moneys becoming due on account of such annuities, and all payments on death and other payments, shall be paid to the several parties respectively entitled by the said Commissioner at his office, or by agents specially authorized by the Governor in Council to make such payment, under such regulations as shall from time to time be issued by the Governor in Council; and the Colonial Treasurer shall pay out of the Government Insurance Account (hereafter mentioned) to the Commissioner, on his certificate, such sums as may be required to make the aforesaid payments.

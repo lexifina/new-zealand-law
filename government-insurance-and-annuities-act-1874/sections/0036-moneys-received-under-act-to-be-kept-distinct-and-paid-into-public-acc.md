@@ -1,0 +1,3 @@
+# Section 36: Moneys received under Act to be kept distinct and paid into Public Account.
+
+All moneys received under the provisions of the said repealed Acts or of this Act, or of regulations issued thereunder, including repayment of loans made hereunder and interest thereon, shall be paid to the credit of the Public Trust Fund, under such regulations as the Governor in Council shall from time to time prescribe in that respect; and a distinct and separate account of all such moneys shall be kept, which account shall be called The Government Insurance Account, and all moneys now standing to the credit of the Public Trust Fund under the said repealed Acts shall be transferred to The Government Insurance Account.

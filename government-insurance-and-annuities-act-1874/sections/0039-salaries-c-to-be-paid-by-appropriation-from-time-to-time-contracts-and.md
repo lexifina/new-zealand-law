@@ -1,0 +1,3 @@
+# Section 39: Salaries, &c., to be paid by appropriation from time to time.Contracts and certain expenses to be paid under authority of this Act.
+
+The salary of the Commissioner and other officers, and the other contingent expenses, shall be paid out of moneys from time to time appropriated from the Government Insurance Account for the purpose by the General Assembly, by the Colonial Treasurer on the certificate of the Commissioner; but payments under contracts under the said repealed Acts or this Act for annuities insurance endowments or for loans, shall be payable under the authority of this Act without any other appropriation.

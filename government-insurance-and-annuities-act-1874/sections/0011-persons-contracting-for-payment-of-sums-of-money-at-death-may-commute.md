@@ -1,0 +1,3 @@
+# Section 11: Persons contracting for payment of sums of money at death may commute the same into annuities, payable after death to nominees.
+
+Any person having contracted under the said repealed Act or this Act for the payment of a sum of money on death, may, subject to the approval of and to regulations made from time to time by the Commissioner, direct in writing that the sum payable at his death be commuted for an annuity for life, to commence at his death, and to be paid to any person nominated in such writing; and thereupon the person so nominated shall be entitled to such life annuity as shall be equivalent to such sum of money so payable after death as aforesaid.
