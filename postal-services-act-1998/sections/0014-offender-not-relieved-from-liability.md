@@ -1,0 +1,3 @@
+# Section 14: Offender not relieved from liability
+
+The detention, destruction, or disposal under this Act of a postal article does not relieve any person from liability for any offence against this Act or any other enactment.
