@@ -1,3 +1,7 @@
-# Section 6: Authority for payment of cost-of-living allowances out of public moneys.
+# Section 6: Authority for payment of cost of living allowances out of public moneys
 
-Notwithstanding anything to the contrary in any Act, the moneys payable by way of cost-of-living allowances to any persons whose salaries or wages are payable out of public moneys may without further authority than this section be paid to those persons out of the several funds or accounts available for the payment of such salaries or wages.
+*[repealed]*
+
+## History
+
+- Section 6: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
