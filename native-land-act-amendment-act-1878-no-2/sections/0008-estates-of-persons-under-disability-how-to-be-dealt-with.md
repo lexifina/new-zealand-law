@@ -1,0 +1,3 @@
+# Section 8: Estates of persons under disability, how to be dealt with.
+
+The interest or estate of any person under disability shall be dealt with in accordance with the provisions of The Maori Real Estate Management Act Amendment Act, 1877, as well as The Maori Real Estate Management Act, 1867; and trustees appointed under either of the said Acts shall have the same power to deal with private persons for the sale or lease of any interest so held in trust by them as they have in cases where the Crown is concerned; and all moneys arising or accruing from such sale or lease to private persons shall be applied in the manner set forth in the said before-recited Acts.
