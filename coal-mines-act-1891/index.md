@@ -1,0 +1,110 @@
+# Coal-mines Act 1891
+
+- Act 1891 No 46
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+
+*COAL-MINING LEASES*
+
+- [Section 3: Leases in the Westland and Nelson Coalfields to be granted subject to this Act.](sections/0003-leases-in-the-westland-and-nelson-coalfields-to-be-granted-subject-to.md)
+- [Section 4: Warden or Commissioner of Crown Lands may grant leases for raising coal.](sections/0004-warden-or-commissioner-of-crown-lands-may-grant-leases-for-raising-coa.md)
+- [Section 5: May grant leases or licenses for raising lignite.](sections/0005-may-grant-leases-or-licenses-for-raising-lignite.md)
+- [Section 6: Applications for leases. Priority.](sections/0006-applications-for-leases-priority.md)
+- [Section 7: Person aggrieved may petition the Governor for a review of his case.](sections/0007-person-aggrieved-may-petition-the-governor-for-a-review-of-his-case.md)
+- [Section 8: Power to lessee to assign or surrender.](sections/0008-power-to-lessee-to-assign-or-surrender.md)
+- [Section 9: Assignments, transfers, or leases to be sanctioned by Parliament.](sections/0009-assignments-transfers-or-leases-to-be-sanctioned-by-parliament.md)
+- [Section 10: Leases may be amalgamated.](sections/0010-leases-may-be-amalgamated.md)
+- [Section 11: Area, rent, and royalties of leases.](sections/0011-area-rent-and-royalties-of-leases.md)
+- [Section 12: Reservations and exceptions in leases.](sections/0012-reservations-and-exceptions-in-leases.md)
+- [Section 13: Power reserved to construct public works.](sections/0013-power-reserved-to-construct-public-works.md)
+- [Section 14: Leases may be subject to prior existing rights.](sections/0014-leases-may-be-subject-to-prior-existing-rights.md)
+- [Section 15: Rents and royalties to form part of Consolidated Fund.](sections/0015-rents-and-royalties-to-form-part-of-consolidated-fund.md)
+- [Section 16: Monthly return of leases to be sent to Minister of Mines.](sections/0016-monthly-return-of-leases-to-be-sent-to-minister-of-mines.md)
+- [Section 17: Owners and lessees bound to supply coal.](sections/0017-owners-and-lessees-bound-to-supply-coal.md)
+
+*REGULATION OF MINES*
+
+- [Section 18: Governor may appoint Inspectors.](sections/0018-governor-may-appoint-inspectors.md)
+- [Section 19: Mining manager to be appointed.](sections/0019-mining-manager-to-be-appointed.md)
+- [Section 20: Board of Examiners.](sections/0020-board-of-examiners.md)
+- [Section 21: Manager or other person in charge of underground workings to have certificate of competency.](sections/0021-manager-or-other-person-in-charge-of-underground-workings-to-have-cert.md)
+- [Section 22: Engine-drivers to have certificate of competency.](sections/0022-engine-drivers-to-have-certificate-of-competency.md)
+- [Section 23: Certificates from beyond colony.](sections/0023-certificates-from-beyond-colony.md)
+- [Section 24: Service certificates.](sections/0024-service-certificates.md)
+- [Section 25: Disqualification of engine-drivers.](sections/0025-disqualification-of-engine-drivers.md)
+- [Section 26: Penalty for acting without certificate.](sections/0026-penalty-for-acting-without-certificate.md)
+- [Section 27: Certain persons not to be employed in mines.](sections/0027-certain-persons-not-to-be-employed-in-mines.md)
+- [Section 28: Youth not to be employed as lander or braceman at brace set over shaft. Hours of work for youths and boys.](sections/0028-youth-not-to-be-employed-as-lander-or-braceman-at-brace-set-over-shaft.md)
+- [Section 29: No person under eighteen years old to work engine, winding-gear, &c.](sections/0029-no-person-under-eighteen-years-old-to-work-engine-winding-gear-c.md)
+- [Section 30: Person in charge of steam machinery to be employed certain number of hours only.](sections/0030-person-in-charge-of-steam-machinery-to-be-employed-certain-number-of-h.md)
+- [Section 31: Register to be kept.](sections/0031-register-to-be-kept.md)
+- [Section 32: Penalty for employing persons in contravention of Act.](sections/0032-penalty-for-employing-persons-in-contravention-of-act.md)
+- [Section 33: General rules:](sections/0033-general-rules.md)
+- [Section 34: Special rules in Appendix to apply to all mines.](sections/0034-special-rules-in-appendix-to-apply-to-all-mines.md)
+- [Section 35: Additional rules for particular mines. Saving of existing special rules.](sections/0035-additional-rules-for-particular-mines-saving-of-existing-special-rules.md)
+- [Section 36: Publication of rules and provisions of Act.](sections/0036-publication-of-rules-and-provisions-of-act.md)
+- [Section 37: Penalty for destroying or defacing rules when posted.](sections/0037-penalty-for-destroying-or-defacing-rules-when-posted.md)
+- [Section 38: Rules certified by Inspector to be evidence.](sections/0038-rules-certified-by-inspector-to-be-evidence.md)
+- [Section 39: False statement by owner, agent, or manager, as to posting up rules, deemed an offence.](sections/0039-false-statement-by-owner-agent-or-manager-as-to-posting-up-rules-deeme.md)
+- [Section 40: Openings in mines to be provided.](sections/0040-openings-in-mines-to-be-provided.md)
+- [Section 41: No agreement to bar liability.](sections/0041-no-agreement-to-bar-liability.md)
+- [Section 42: Shafts with vertical or over-hanging ladders to have platforms.](sections/0042-shafts-with-vertical-or-over-hanging-ladders-to-have-platforms.md)
+- [Section 43: Persons employed in mines to satisfy themselves, and to report as to safety of mine.](sections/0043-persons-employed-in-mines-to-satisfy-themselves-and-to-report-as-to-sa.md)
+- [Section 44: Inspector to make inquiry on complaint of miner.](sections/0044-inspector-to-make-inquiry-on-complaint-of-miner.md)
+- [Section 45: Plans of mines to be kept.](sections/0045-plans-of-mines-to-be-kept.md)
+- [Section 46: Plans of abandoned mines to be sent to Minister.](sections/0046-plans-of-abandoned-mines-to-be-sent-to-minister.md)
+- [Section 47: Notice to be given of abandonment or opening of mine.](sections/0047-notice-to-be-given-of-abandonment-or-opening-of-mine.md)
+- [Section 48: Powers of Inspectors.](sections/0048-powers-of-inspectors.md)
+- [Section 49: Inspector to give notice to owner of causes of danger not provided for by rules.](sections/0049-inspector-to-give-notice-to-owner-of-causes-of-danger-not-provided-for.md)
+- [Section 50: Failure by owner to comply with notice of danger an offence against the Act.](sections/0050-failure-by-owner-to-comply-with-notice-of-danger-an-offence-against-th.md)
+- [Section 51: Person committing breach of Act by which any person injured or killed deemed guilty of an offence.](sections/0051-person-committing-breach-of-act-by-which-any-person-injured-or-killed.md)
+- [Section 52: Accident deemed evidence of neglect.](sections/0052-accident-deemed-evidence-of-neglect.md)
+- [Section 53: Employer to compensate employe injured through non-observance of Act.](sections/0053-employer-to-compensate-employe-injured-through-non-observance-of-act.md)
+- [Section 54: In case of proceedings against manager, burden of proof to lie on defendant that he is not manager.](sections/0054-in-case-of-proceedings-against-manager-burden-of-proof-to-lie-on-defen.md)
+- [Section 55: In case of accident in mine, manager to report to Inspector, who is to further report to Minister.](sections/0055-in-case-of-accident-in-mine-manager-to-report-to-inspector-who-is-to-f.md)
+- [Section 56: Inspector to attend inquest.](sections/0056-inspector-to-attend-inquest.md)
+- [Section 57: As to Coroners’ inquests.](sections/0057-as-to-coroners-inquests.md)
+- [Section 58: As to whether mine is coal-mine or not.](sections/0058-as-to-whether-mine-is-coal-mine-or-not.md)
+
+*RESUMPTION OF LAND OR MINES. ENCROACHMENTS*
+
+- [Section 59: Private lands may be resumed for coal-mining purposes.](sections/0059-private-lands-may-be-resumed-for-coal-mining-purposes.md)
+- [Section 60: Coal-mines on private lands or on Crown lands held under lease may be resumed. Compensation.](sections/0060-coal-mines-on-private-lands-or-on-crown-lands-held-under-lease-may-be.md)
+- [Section 61: Works on private lands.](sections/0061-works-on-private-lands.md)
+- [Section 62: Interpretation of Public Works Act under this Act.](sections/0062-interpretation-of-public-works-act-under-this-act.md)
+- [Section 63: As to encroachment.](sections/0063-as-to-encroachment.md)
+
+*MISCELLANEOUS*
+
+- [Section 64: Arbitration.](sections/0064-arbitration.md)
+- [Section 65: Injury to adjoining mine by flood-water.](sections/0065-injury-to-adjoining-mine-by-flood-water.md)
+- [Section 66: Power to make regulations.](sections/0066-power-to-make-regulations.md)
+- [Section 67: Inspector to make annual report.](sections/0067-inspector-to-make-annual-report.md)
+- [Section 68: Annual returns by owners, &c., of mines.](sections/0068-annual-returns-by-owners-c-of-mines.md)
+- [Section 69: Owner to make quarterly contribution to Coal-miners’ Relief Fund.](sections/0069-owner-to-make-quarterly-contribution-to-coal-miners-relief-fund.md)
+- [Section 70: Wages not to be paid at publichouse, &c.](sections/0070-wages-not-to-be-paid-at-publichouse-c.md)
+- [Section 71: As to payment of persons employed in mines, by weight or otherwise.](sections/0071-as-to-payment-of-persons-employed-in-mines-by-weight-or-otherwise.md)
+- [Section 72: Appointment or removal of check-weigher on part of men.](sections/0072-appointment-or-removal-of-check-weigher-on-part-of-men.md)
+- [Section 73: Where persons employed to be paid by measure.](sections/0073-where-persons-employed-to-be-paid-by-measure.md)
+- [Section 74: Weights and Measures Act to apply.](sections/0074-weights-and-measures-act-to-apply.md)
+- [Section 75: Penalties for offences against general or special rules by owner or agent.](sections/0075-penalties-for-offences-against-general-or-special-rules-by-owner-or-ag.md)
+- [Section 76: Penalty for offences against special or general rules by miners.](sections/0076-penalty-for-offences-against-special-or-general-rules-by-miners.md)
+- [Section 77: Penalty for obstructing Inspectors.](sections/0077-penalty-for-obstructing-inspectors.md)
+- [Section 78: Defacing notices.](sections/0078-defacing-notices.md)
+- [Section 79: What shall be offences against Act.](sections/0079-what-shall-be-offences-against-act.md)
+- [Section 80: General penalty for offences against Act.](sections/0080-general-penalty-for-offences-against-act.md)
+- [Section 81: Penalty for offences not expressly provided for.](sections/0081-penalty-for-offences-not-expressly-provided-for.md)
+- [Section 82: Penalties, how recoverable, and to be applied.](sections/0082-penalties-how-recoverable-and-to-be-applied.md)
+- [Section 83: Governor may direct how penalty may be paid.](sections/0083-governor-may-direct-how-penalty-may-be-paid.md)
+- [Section 84: As to description of offence in legal proceedings.](sections/0084-as-to-description-of-offence-in-legal-proceedings.md)
+- [Section 85: Notices may be served by post.](sections/0085-notices-may-be-served-by-post.md)
+- [Section 86: Cost of working Act, how defrayed.](sections/0086-cost-of-working-act-how-defrayed.md)
+- [Section 87: Repeal.](sections/0087-repeal.md)
+- [Section 88: Contracts suspended during strikes.](sections/0088-contracts-suspended-during-strikes.md)
+
+### Schedules
+
+- [Schedule APPENDIX: SPECIAL RULES APPLICABLE TO ALL COAL-MINES.](schedules/appendix-special-rules-applicable-to-all-coal-mines.md)
