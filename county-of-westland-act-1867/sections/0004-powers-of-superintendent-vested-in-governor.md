@@ -1,0 +1,3 @@
+# Section 4: Powers of Superintendent vested in Governor.
+
+All powers now by law vested in the Superintendent of the said Province either solely or with the advice and consent of the Executive Council of the said Province shall within the said county become vested in the Governor Provided that the Governor in Council may from time to time delegate all or any of the said powers to such person or persons as he may think fit and subject to such limitations as he may think fit and may in like manner alter or revoke such delegations and any act which is now by law required to be done by any public officer of the Province of Canterbury shall be done within the said county by such person or persons as the Governor shall appoint or direct.

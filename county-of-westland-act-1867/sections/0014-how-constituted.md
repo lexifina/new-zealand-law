@@ -1,0 +1,3 @@
+# Section 14: How constituted.
+
+The said council shall consist of seven members whereof one member who shall be the chairman thereof shall be appointed by the Governor in Council four members shall be elected for the electoral district of Westland two members for the town of Hokitika and two members for the town of Greymouth as the said electoral district and towns are severally defined by an Ordinance of the Superintendent and Provincial Council of the Province of Canterbury intituled The Provincial Council Extension Ordinance 1866 and all the laws applicable to the election of members of Provincial Councils shall apply to the election of the council hereby constituted.

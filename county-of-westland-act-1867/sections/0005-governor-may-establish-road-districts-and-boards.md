@@ -1,0 +1,3 @@
+# Section 5: Governor may establish road districts and boards.
+
+In order to provide for the construction establishment and maintenance of roads bridges wharves ferries and other public works within the said county the Governor in Council may from time to time constitute and define road districts therein and such districts may from time to time alter or abolish and may provide for the constitution of boards for the management of the business of such districts and may from time to time make regulations for the election of such boards and for defining the number of members thereof and such regulations may from time to time alter or repeal.

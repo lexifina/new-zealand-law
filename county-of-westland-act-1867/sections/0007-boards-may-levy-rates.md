@@ -1,0 +1,3 @@
+# Section 7: Boards may levy rates.
+
+The Governor in Council may from time to time authorize any such board to levy rates upon all lands buildings and tenements within its district and may make regulations for the due and impartial levying and collection thereof and for limiting the amount of such rates to be levied in any one year and may alter or revoke any such regulations and such rates shall be expended in the works and for the purposes hereinbefore described and for the payment of the salaries of the officers of the board and all other expenses incident to the proper transaction of its business.
