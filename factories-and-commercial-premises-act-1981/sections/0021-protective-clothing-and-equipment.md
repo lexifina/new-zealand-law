@@ -1,0 +1,7 @@
+# Section 21: Protective clothing and equipment
+
+- **((1))** The occupier of an undertaking shall provide for workers who are engaged in any process or activity that involves a risk of bodily injury to them, or a danger to their health, from flying particles or fragments, or from falling objects, or from scalding, corrosive, irritant, toxic, or explosive substances, or from electromagnetic or ionising radiation, or from any similar cause, such protective clothing and equipment as may be necessary to afford them reasonable protection against that risk or danger.
+
+- **((2))** The occupier of an undertaking where any worker is required to work in or upon, or in the vicinity of, any pile, heap, tank, silo, load, or other aggregation, of any solid material that is in such a form or state, or composed of pieces or particles so small, that it is capable of subsiding or flowing, in such a manner as to trap or engulf that worker, shall ensure that there is provided for the use of that worker a suitable safety harness or lifeline, securely fastened at its extremity, and sufficiently strong to enable that worker to be pulled from that material if trapped or engulfed as aforesaid.
+
+- **((3))** The occupier of an undertaking shall ensure that workers use the protective clothing, equipment, and hearing-protection devices, provided by him so often as the circumstances for which they are provided arise.
