@@ -1,0 +1,3 @@
+# Section 8: Commissioner not personally liable.
+
+The Commissioner shall not be personally liable in respect of anything done or omitted to be done in the performance or intended performance of his obligations under this Act, except in the cases in which and to the extent to which the Chairman or any Councillor of a county would be personally liable in respect of the same matter.

@@ -1,0 +1,3 @@
+# Section 9: Rights, liabilities, etc., of Commissioner to vest in or bind County Council.
+
+All property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Commissioner shall, on the date when the members of the County Council elected at the first election of members of the County Council come into office, be the property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Corporation or the Council of the county, as the case may require, and shall be enforceable by or against the Corporation or Council of the county, as the case may be.
