@@ -1,0 +1,3 @@
+# Section V: Service of Summons.
+
+Every Summons in cases of a Civil nature issued by any Resident Magistrate or Justice of the Peace may be served by delivering the same personally to the person to whom it is directed and where such person cannot conveniently be found then by leaving the same at his last or usual place of abode Provided that before such personal service is dispensed with proof shall first be given to the satisfaction of a Justice of the Peace that reasonable efforts have been made to effect such personal service and in every such case where personal service is dispensed with service at the last or usual place of abode shall be effected at least fourteen days before the day fixed for the trial of the Cause.
