@@ -1,0 +1,3 @@
+# Section 3: Superintendent to issue warrant for amount of judgment.
+
+In case the Provincial Council shall either appropriate or refuse to appropriate the amount recommended to them by the Superintendent as aforesaid or in case the Provincial Council shall not at the time when such judgment or decree ought to be paid and satisfied be in session it shall be the duty of the Superintendent forthwith to issue his warrant to the Treasurer of the Province directing the payment to the party entitled to receive the same of the sum of money payable under and by virtue of such judgment or decree and it shall be the duty of the Treasurer of the said Province to pay the amount of such warrant out of the first moneys coming to his hands as part of the revenues of the said Province.
