@@ -1,0 +1,3 @@
+# Section II: Governor in Council may in certain cases award compensation or increased compensation.
+
+In any case in which under the said Act the Compensation Court shall have refused to award compensation or shall have awarded less compensation than may have been claimed or in any other case if the Governor in Council shall be of opinion that the circumstances of the case would render it expedient that compensation or larger compensation should be awarded it shall be lawful for the Governor in Council to award and direct that compensation or increased compensation shall be paid to any person or persons who in the judgment of the Governor in Council shall be reasonably entitled thereto.
