@@ -1,0 +1,5 @@
+# Section 11: Extended hours permit
+
+Section 216 of the principal Act is hereby amended by inserting, after subsection (1a) (as inserted by section 12 of the Sale of Liquor Amendment Act 1965), the following subsection:
+
+- **(“(1b))** “Notwithstanding anything in this Act, any Magistrate may from time to time, in his discretion, on application made to him in the prescribed manner, grant to the holder of a theatre licence, or to the manager of the licensed premises conducted under any such licence, a permit authorising the holder thereof to supply liquor, for consumption on the licensed premises or in any other part of the theatre specified in the permit, after such time on any day as may be so specified, including any day when the licensed premises are required to be closed for the sale of liquor, to persons attending any social gathering, being a gathering to be held on a day specified in the permit, held or promoted by the committee or other governing body of the theatre, or by any person or body of persons (whether incorporated or not).”
