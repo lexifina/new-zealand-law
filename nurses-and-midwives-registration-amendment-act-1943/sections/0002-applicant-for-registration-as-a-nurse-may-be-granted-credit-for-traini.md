@@ -1,0 +1,9 @@
+# Section 2: Applicant for registration as a nurse may be granted credit for training elsewhere than in New Zealand.
+
+- **((1))** Notwithstanding anything contained in paragraph (*a*) of subsection one of section ten of the principal Act, where any person seeking registration as a nurse under that section, not being the holder of a certificate of the kind referred to in paragraph (*b*) of subsection one thereof, has undergone elsewhere than in New Zealand any period of training as a nurse, the Nurses and Midwives Registration Board may from time to time, in its discretion, direct that it shall not be necessary for that person to undergo and receive such portion or portions as the Board may determine of the period of approved training as a nurse referred to in subparagraph (i) of the said paragraph (*a*) and of the approved course of instruction referred to in subparagraph (ii) thereof.
+
+- **((2))** In giving any direction under this section the Board may make such other modifications and impose such conditions as it thinks fit in respect of the training and instruction to be undergone by the person in respect of whom the direction is given.
+
+- **((3))** Every person in respect of whom the period of approved training and the approved course of instruction hereinbefore referred to are modified by any direction, modification, or condition given, made, or imposed by the Board under this section shall, upon completing the training and instruction as so modified, be deemed for the purposes of the said paragraph (*a*)to have undergone the period of approved training and to have received the approved course of instruction, and shall generally for the purposes of the principal Act be deemed to have been trained in New Zealand.
+
+- **((4))** Nothing in this section shall be so construed as to render it unnecessary for any person to pass the examination prescribed by the said paragraph (*a*).
