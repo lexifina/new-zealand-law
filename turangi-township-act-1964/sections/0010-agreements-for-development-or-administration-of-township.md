@@ -1,0 +1,3 @@
+# Section 10: Agreements for development or administration of township
+
+The Council and the Minister of Works may from time to time enter into and carry out any agreement or arrangement which they consider necessary for the development of the whole or part of the township or for the administration of the township during the construction of the Development, including, but without limiting the foregoing provisions of this section, the provision or maintenance of any roads, any drainage, sewerage, or water supply systems, or any other services for the benefit of the whole or part of the township.
