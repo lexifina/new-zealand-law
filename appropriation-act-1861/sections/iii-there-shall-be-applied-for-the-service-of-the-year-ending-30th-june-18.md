@@ -1,0 +1,3 @@
+# Section III: There shall be applied for the service of the year ending 30th June 1862 the sum of £142,336 0s. 6d. Appropriation to services hereinafter expressed.
+
+Out of the Ordinary Revenue of the Colony for the year ending the 30th day of June 1862 there shall and may be issued and applied towards making good the Supply granted to Her Majesty for the Service of the year ending the 30th day of June 1862 in addition to the sums mentioned in the Civil List Act and other Acts the sum of one hundred and forty-two thousand three hundred and thirty-six pounds and sixpence out of the Ordinary Revenue to be appropriated towards or for the purposes hereinafter expressed having regard to the detailed items in this Act.

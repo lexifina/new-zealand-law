@@ -1,0 +1,3 @@
+# Section XIII: There shall be applicable for the service of the year 1861–2 the the sum of £30,000 out of sums to be raised under the New Zealand Loan Act. Appropriation to services hereinafter expressed.
+
+There shall and may be issued and applied for the Services of the year 1861–2 out of the sum of one hundred and eighty thousand pounds authorised to be raised by the New Zealand Loan Act 1856 for the purpose of extinguishing the Native Title to land in the Provinces of Auckland Wellington and Taranaki the sum of thirty thousand pounds to be appropriated towards or for the Services hereinafter expressed.
