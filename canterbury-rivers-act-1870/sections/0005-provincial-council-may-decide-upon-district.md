@@ -1,0 +1,3 @@
+# Section 5: Provincial Council may decide upon district.
+
+The Provincial Council may by resolution from time to time decide that any part or parts of the Province shall be constituted a district for the purposes of this Act Such resolution shall describe the limits of such district and designate the name by which such district shall be known and mention the number of Conservators being not less than three nor more than five of which the Board of the district shall be constituted Forthwith on any such resolution being passed the Superintendent shall take the necessary steps for the constitution of a Board of Conservators for the district as hereinafter provided.

@@ -1,0 +1,3 @@
+# Section 7: Election by Road Boards.
+
+Every member of any Road Board (but not of any City or Borough Council) within whose jurisdiction the district or any part thereof may be situate shall be entitled to vote at the election of a member or members of the Board If at any election any two or more candidates have the same number of votes the member shall be chosen from such candidates by lot Any Commissioner appointed by the Superintendent to administer the affairs of any road district shall have the same number of votes at any election as the members of the Road Board whose place he occupied would have had collectively if such Road Board had been in existence and had contained its full number of members.
