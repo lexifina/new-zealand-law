@@ -1,0 +1,3 @@
+# Section 2: Governor empowered by Order to exempt any Loan from management of Public Debts Sinking Funds Commissioners.
+
+If it shall appear to the Governor expedient that the Sinking Fund created for the payment of any Loan or portion of a Loan raised under any of the Acts or Ordinances mentioned in either of the Schedules to the said Act the Sinking Fund of which has been invested outside the Colony should be exempted from the management of the Commissioners of the Public Debts Sinking Funds it shall be lawful for the Governor by Order in Council published in the *New Zealand Gazette* to direct that the Sinking Funds of any such Loan or portion of a Loan shall be exempted from the management of the said Commissioners.
