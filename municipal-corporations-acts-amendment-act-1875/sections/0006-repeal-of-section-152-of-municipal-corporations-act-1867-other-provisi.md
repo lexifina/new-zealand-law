@@ -1,0 +1,9 @@
+# Section 6: Repeal of section 152 of Municipal Corporations Act, 1867. Other provisions in lieu thereof.
+
+Section one hundred and fifty-two of the said Act is hereby repealed, and in lieu thereof it is enacted as follows:—The Council shall cause entries of the proceedings of every meeting of the Council, and of every meeting of every Committee appointed by them, with the names of the Councillors who shall attend at each meeting, and the numbers of all Councillors voting on either side upon any question for the decision of which a division shall be called, to be duly made in books to be provided for the purpose, which books shall be kept by the Town Clerk under the superintendence of the Council.
+
+Every such entry of the proceedings of the Council shall be signed by the Mayor if present, or if he be not present by such other person as shall act as Chairman of such meeting, and every such entry of the proceedings of any Committee appointed by the Council shall be signed by the Chairman of such Committee.
+
+Every entry purporting to be such entry as aforesaid, and to be so signed, shall be received as evidence in all Courts, and before all Judges, Justices, and others, without proof of the meeting to which the same shall refer having been duly convened or held, or of the persons attending such meeting having been or being Councillors or members of Committee respectively, or of the signature of the Mayor or person acting as Chairman of such Council or being Chairman of such Committee, or of the fact of his having been Mayor or acting as Chairman of Council or being appointed Chairman of such Committee, all which last-mentioned matters shall be presumed until the contrary is proved.
+
+The said books shall at all reasonable times be open to the inspection of any of the Councillors or ratepayers, and of any holder of debentures in the said Act and in this Act mentioned, or other creditor of the body corporate.

@@ -1,0 +1,3 @@
+# Section 14: When present office vacant, Mayors of boroughs to be elected by ratepayers.
+
+And whereas it is expedient to make other provisions than those which by law now exist for the election of Mayors of boroughs, be it therefore enacted, so soon as the present Mayor of any borough shall, under the provisions of the said Act or of any Act passed subsequently thereto relating to Municipal Corporations in New Zealand, cease to be Mayor of such borough, either by the effluxion of the term of office or from or by any other cause or means, then and from thenceforward the Mayor for the time being of such borough shall be elected in manner hereinafter provided.
