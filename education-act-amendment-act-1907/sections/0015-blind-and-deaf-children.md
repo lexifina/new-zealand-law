@@ -1,0 +1,5 @@
+# Section 15: Blind and deaf children.
+
+Section one hundred and fifty-nine of the principal Act is hereby amended by inserting, after the word deaf wherever it occurs therein, the words or defective or epileptic, and by adding thereto the following subsection:—
+
+- **(“(7.))** For the purposes of this section a ‘blind child’ means a child who on account of his defective sight cannot be efficiently taught with other children in an ordinary school; and similarly a ‘deaf child’ means a child who on account of his defective hearing cannot be taught orally with other children in an ordinary school; and, further, a ‘defective child’ means a child who, not being idiot or imbecile, and not being merely backward, is by reason of mental or physical defect incapable of receiving proper benefit from instruction in an ordinary school, but is not incapable by reason of such defect of receiving benefit from instruction in a special school or class; and an ‘epileptic child’ means an epileptic child who, not being idiot or imbecile, is unfit by reason of severe or frequent epilepsy to attend an ordinary school, but is not a proper person to be sent to a mental hospital.”
