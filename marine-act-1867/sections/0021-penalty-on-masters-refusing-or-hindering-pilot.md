@@ -1,0 +1,3 @@
+# Section 21: Penalty on masters refusing or hindering pilot.
+
+If the master of any vessel not exempt from pilotage arriving from any place beyond the sea at or off any port for which a pilot is so licensed as aforesaid and intending to enter such port does not immediately upon demand receive on board such vessel the licensed pilot who first offers himself to conduct her into port or does not forthwith upon demand and upon the pilot producing if required his license give the vessel in charge to such pilot the master offending shall over and above the amount which would have been payable for pilotage if the pilot’s services had actually been accepted forfeit a penalty not exceeding fifty pounds.

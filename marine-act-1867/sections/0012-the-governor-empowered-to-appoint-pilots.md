@@ -1,0 +1,3 @@
+# Section 12: The Governor empowered to appoint pilots.
+
+The Governor is hereby empowered to appoint all pilots and to provide for the maintenance of pilot establishments and remuneration of pilots and to regulate the duties and conduct of pilots and to fix the pilotage rates which shall be payable at each port not being greater than the rates specified in the Schedule to this Act and to determine the nature of the services for which such rates respectively shall be payable the time of payment and the amount to be paid for detention of pilots on board vessels under quarantine or otherwise Provided that the Governor may at any time suspend or dismiss any pilot from acting.

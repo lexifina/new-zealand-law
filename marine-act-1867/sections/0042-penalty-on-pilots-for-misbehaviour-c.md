@@ -1,0 +1,3 @@
+# Section 42: Penalty on pilots for misbehaviour &c.
+
+Any pilot who refuses neglects or delays to take charge of a vessel without good and sufficient cause in that behalf or quits any vessel departing before the vessel has passed the point or distance which may be fixed for that purpose by the Governor or who by drunkenness renders himself incapable of conducting the vessel or by ignorance or from want of due care does or occasions any injury to the vessel or to the tackle or furniture thereof or makes use of any threatening or abusive language to the master shall on proof of the offence forfeit a penalty not exceeding fifty pounds and shall besides be liable to suspension and dismissal as hereinbefore provided.

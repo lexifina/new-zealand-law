@@ -1,0 +1,3 @@
+# Section 34: Offence incurring penalty.
+
+If any person fails refuses or neglects to do or in any manner obstructs impedes or interferes with the doing of anything enjoined or authorized to be done or wilfully does anything prohibited by this Act or molests or makes use of any threatening or abusive language to any harbour master pilot or other officer whilst in the execution of his duty under this Act or in any other respect offends against any of the provisions of this Act or any bye-law or regulation duly made under authority of this Act every such person in any such case so offending shall where no other penalty is in that behalf specifically provided forfeit a penalty not exceeding fifty pounds.
