@@ -1,3 +1,7 @@
-# Section 2: Extending period of appointment of Commissioner for County of Matakaoa.
+# Section 2: Extending period of appointment of Commissioner for County of Matakaoa
 
-Subsection eleven of section ten of the Local Legislation Act, 1932–33, is hereby amended by omitting the words nineteen hundred and thirty-five, and substituting the words nineteen hundred and thirty-eight.
+*[repealed]*
+
+## History
+
+- Section 2: repealed, on 11 December 1937, by section 11(2) of the Local Legislation Act 1937 (1937 No 25).

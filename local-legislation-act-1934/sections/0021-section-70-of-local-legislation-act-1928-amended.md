@@ -1,7 +1,7 @@
-# Section 21: Section 70 of Local Legislation Act, 1928, amended.
+# Section 21: Section 70 of Local Legislation Act 1928 amended
 
-- **((1))** Subsection five of section seventy of the Local Legislation Act, 1928, is hereby amended by inserting, after the words Art Gallery, the words or articles or exhibits for the Dominion Museum.
+- **(1)** Subsection (5) of section 70 of the Local Legislation Act 1928 is hereby amended by inserting, after the words Art Gallery, the words or articles or exhibits for the Dominion Museum.
 
-- **((2))** The Dominion Museum and the Dominion Art Gallery for the purposes of the said section shall mean and include the Dominion Museum and the National Art Gallery directed to be established under the National Art Gallery and Dominion Museum Act, 1930.
+- **(2)** The Dominion Museum and the Dominion Art Gallery for the purposes of the said section shall mean and include the Dominion Museum and the National Art Gallery directed to be established under the National Art Gallery and Dominion Museum Act 1930.
 
-- **((3))** Subject to the aforesaid amendment and interpretation, and notwithstanding section eleven of the said National Art Gallery and Dominion Museum Act, 1930, or any other enactment, the said section seventy shall have and be deemed always to have had full force and effect according to the tenor thereof.
+- **(3)** Subject to the aforesaid amendment and interpretation, and notwithstanding section 11 of the said National Art Gallery and Dominion Museum Act 1930 or any other enactment, the said section 70 shall have and be deemed always to have had full force and effect according to the tenor thereof.

@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-This Act may be cited as the Local Legislation Act, 1934.
+This Act may be cited as the Local Legislation Act 1934.
