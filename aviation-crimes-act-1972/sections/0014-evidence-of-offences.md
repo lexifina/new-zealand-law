@@ -1,0 +1,3 @@
+# Section 14: Evidence of offences
+
+Nothing found in the course of a search or examination made pursuant to section 12 or section 13 of this Act shall be admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the Narcotics Act 1965.
