@@ -1,0 +1,4 @@
+# Section 49: Board may sell or lease lands of special value.
+
+It shall at any time be lawful for any Board to offer for sale by auction, or to dispose of the lease thereof by auction in such manner and at such price as the Board may think fit, not being less than the price at present authorized by law within the land district, any land which may be deemed to possess special value owing to its superior quality for agricultural purposes, or owing to proximity of constructed or projected lines of railways, or on account of minerals or timber, or from improvements or otherwise, or in respect whereof compensation shall have been paid to any person under any Act:
+Provided that the ground on which the Board shall deem such land to possess special value shall in every case be recorded on the minutes of the proceedings of the Board.

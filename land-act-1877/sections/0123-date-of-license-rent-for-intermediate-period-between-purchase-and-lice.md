@@ -1,0 +1,4 @@
+# Section 123: Date of license.Rent for intermediate period between purchase and license.
+
+Every license of a run purchased at auction as aforesaid shall, if the run is held under license at the time of sale, hear date on the next first day of March following the determination of such license, and in respect of lands not held under license shall bear date on the next first day of March following the date of such auction:
+Provided always that the purchaser of the license shall pay, over and above the first year’s rent required to be paid in advance, and at the same time as such rent is paid, a further sum equal to the amount of rent that shall be payable in respect of the run described in such license for the whole period that may intervene between the date of the auction and the date of the license.

@@ -1,0 +1,3 @@
+# Section 99: Carrying capacity to be ascertained and gazetted.
+
+The Board shall, not later than the first day of November, one thousand eight hundred and seventy-eight, determine the grazing capability of each run held under license in the Canterbury Land District, and shall within the maximum and minimum hereinbefore prescribed, according to the value of the run, decide the rate to be paid on the stock depastured thereon, and shall cause to be inserted in the *Gazette* a notice of the amount of rent to be paid in respect of each run in such district, and unless appealed against, as hereinafter provided, the amount therein mentioned shall be binding and conclusive upon the occupier.

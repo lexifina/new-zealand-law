@@ -1,0 +1,3 @@
+# Section 102: Application to Judge to allow appeal.
+
+The Minister or the occupier may, at any time within three months after the first publication in the *Gazette* of such notice, cause a summons to be taken out, returnable before a Judge of the Supreme Court in Chambers, to show cause why, on one or more of the grounds hereinafter mentioned, and which shall be specified in the summons, an appeal should not be allowed against such determination; and if, on the hearing of such summons, it shall appear by affidavit or oral testimony, or both, to the said Judge that the said determination was fraudulent or erroneous or unjust, the Judge shall make an order, without costs, that such determination may be appealed against by the Minister or the occupier.

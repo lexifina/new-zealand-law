@@ -1,0 +1,3 @@
+# Section 98: Rent of runs assessed on carrying capacity.
+
+From and after the first day of May, one thousand eight hundred and eighty, the rent to be paid by every licensee in respect of a run held under the provisions of any Waste Lands Acts or Regulations heretofore in force within the Land District of Canterbury shall be determined according to the value of the run; such rent shall not be more than two shillings nor less than ninepence for every head of sheep, and not more than ten shillings nor less than four shillings for every head of cattle which such run shall be determined by the Board to be capable of carrying.

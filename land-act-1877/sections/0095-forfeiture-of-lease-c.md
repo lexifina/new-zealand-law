@@ -1,0 +1,4 @@
+# Section 95: Forfeiture of lease, &c.
+
+Every lease or license or grant of privilege made under this Part of this Act shall be subject to forfeiture for infraction of any one of the conditions to which it is subject; and in such case the Commissioner of Crown Lands shall have the right, without any suit or other proceeding at law or in equity, or compensation to the lessee, licensee, or grantee, to cancel the same, and to make a new lease, license, or disposition of the land, timber, or limits described therein to any other person, at any time during the term of the lease, license, or grant so cancelled:
+Provided always that the licensee or lessee may appeal to the Governor against the decision of the Commissioner of Crown Lands in cancelling such license or lease, and the Governor may vary, reverse, or affirm such decision.

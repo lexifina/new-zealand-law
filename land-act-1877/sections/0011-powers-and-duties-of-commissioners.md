@@ -1,0 +1,23 @@
+# Section 11: Powers and duties of Commissioners.
+
+The powers and duties of a Commissioner of Crown Lands, in respect of all Crown lands within his district without any exception, shall be as follow, viz.,—
+
+For and on behalf of the Crown,—
+
+- **((a.))** To prevent unlawful trespassing or intrusion upon or occupation of Crown lands.
+
+- **((b.))** To remove and expel all trespassers and intruders on and persons unlawfully occupying Crown lands, and to remove or cause to be removed therefrom all cattle, stock, goods, chattels, and effects whatsoever of such persons, and such cattle, stock, goods, chattels, and effects to impound in some public pound, and sell by public auction if the same be not replevied or redeemed within twenty-one days after being so impounded by payment of all expenses incurred by the removal and impounding thereof and incidental thereto, and also of all penalties which may have been incurred in consequence of the trespass or intrusion by such cattle, stock, goods, chattels, and effects; and the proceeds of any sale, after payment of the costs thereof, of the removal and impounding of such cattle and incidental thereto, and of all penalties aforesaid, shall be paid to the party entitled thereto on application to the Commissioner.
+
+- **((c.))** To ascertain the limits and define according to the laws in force relating thereto the boundaries of all Crown lands held under or effected by any lease or license.
+
+- **((d.))** To enter on any Drown lands in order to take possession thereof in the name of the Crown.
+
+- **((e.))** To distrain, sue for, and recover money due to the Crown for rent or for use and occupation in respect of any Crown lands.
+
+- **((f.))** To enforce contracts respecting sales, leases, licenses, or other disposition of Crown lands, and to compel payment of money due to the Crown in respect thereof.
+
+- **((g.))** To determine any determinable contracts respecting Crown lands.
+
+- **((h.))** To resume possession of Crown lands on non-performance of contracts.
+
+- **((i.))** To recover and receive rents, purchase-moneys, and other moneys due to the Crown in respect of any sales, licenses, leases, or other dispositions of Crown lands.

@@ -1,0 +1,5 @@
+# Section 75: Lands to be classified as agricultural and pastoral respectively.
+
+In this portion of this Act relating to the sale of pastoral lands on deferred payments, the term pastoral lands shall include only such lands as shall be classified in manner herein provided as lands not being suited for agriculture.
+
+Por the purpose of such classification the Governor may from time to time appoint three Commissioners in any district, of whom the Chief Surveyor of the district shall be one, to report to him upon any rural lands in the district on which the Governor may require such Commissioners to report, and the said Commissioners shall furnish to the Governor accordingly a description of the boundaries of the land within such district on which they may be required to report as aforesaid, classified by them as agricultural and pastoral land respectively, which description shall be published in the *Gazette*, and for the purposes of this portion of this Act the land described in such publication as pastoral land, or such portions thereof as the Governor may determine, may be dealt with as herein provided for the sale and disposal of pastoral land.

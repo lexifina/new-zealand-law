@@ -1,0 +1,3 @@
+# Section 113: Fencing, buildings, and other improvements may be removed on termination of lease.
+
+If the holder of any depasturing license shall have erected or made, or shall hereafter erect or make, any building, fencing, enclosure, or other improvement on Crown lands included within his license but not included in any pre-emptive right, and such land shall be purchased by any other person than such holder, he shall be entitled to remove such building, fencing, enclosure, or other improvement within three months from the date of his receiving a written notice of such purchase from the Board.

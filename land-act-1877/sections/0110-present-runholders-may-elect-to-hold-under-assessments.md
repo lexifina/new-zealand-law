@@ -1,0 +1,3 @@
+# Section 110: Present runholders may elect to hold under assessments.
+
+Every holder of a depasturing license whose rent has been determined as hereinbefore provided, who shall on or before the first day of May, one thousand eight hundred and eighty, pay the first year’s rent in advance, and in other respects comply with the provisions of this Act, shall be entitled from thenceforth to hold his run as from the first day of May, one thousand eight hundred and eighty, until the first day of May, one thousand eight hundred and ninety, subject to the provisions of this Act, and thereafter the depasturing license and all rights (if any) created thereunder shall absolutely cease and determine.

@@ -1,0 +1,3 @@
+# Section 37: References to arbitration.
+
+Where it is provided or agreed that any matter arising under this Act shall be referred to arbitration, then such reference, unless herein otherwise provided, shall be to one or more arbitrators appointed by the parties on each side respectively and an umpire to be appointed by such arbitrators; and every such arbitration shall be carried on in the manner provided by The Supreme Court Practice and Procedure Amendment Act, 1866, and be subject to the said Act in the same manner as if such reference had been a reference made by consent of parties under a deed.
