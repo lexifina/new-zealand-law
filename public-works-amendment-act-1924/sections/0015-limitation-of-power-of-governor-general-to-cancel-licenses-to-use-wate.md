@@ -1,0 +1,3 @@
+# Section 15: Limitation of power of Governor-General to cancel licenses to use water-power or to erect electric lines.
+
+The power conferred on the Governor-General in Council by section eight of the Public Works Amendment Act, 1923, to cancel licenses issued under section five of the Public Works Amendment Act, 1908, or section two of the Public Works Amendment Act, 1911, shall not be exercised unless in any case the licensee has made default in complying with the terms of the license, and unless the terms of the license or the regulations relating thereto provide that the license may be cancelled in the event of default of that nature being made by the licensee.
