@@ -1,0 +1,5 @@
+# Section 14: Profession of supernatural powers by Maoris deemed a breach of Tribal Executive by-laws.
+
+- **((1))** Any Maori who, in any Tribal Committee area, whether in a Maori village or not, gathers Maoris around him by practising on their superstition or credulity, or who misleads or attempts to mislead any Maori by professing or pretending to possess super-natural powers in the treatment or cure of disease, or in the foretelling of future events, or otherwise, shall be deemed to have committed the breach of a by-law that has been duly made and has come into force in accordance with the provisions of the principal Act and for the breach of which a fine not exceeding twenty pounds has been prescribed and may be dealt with accordingly by a Tribal Committee under section forty-seven of the principal Act.
+
+- **((2))** Nothing in this section shall be construed to prevent a penalty being imposed on any person under the Justices of the Peace Act, 1927, in respect of an offence committed against the Tohunga Suppression Act, 1908.
