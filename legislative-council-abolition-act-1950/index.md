@@ -4,9 +4,9 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement.](sections/0001-short-title-and-commencement.md)
-- [Section 2: Abolition of Legislative Council.](sections/0002-abolition-of-legislative-council.md)
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Abolition of Legislative Council](sections/0002-abolition-of-legislative-council.md)
 
 ### Schedules
 
-- [Schedule : Enactments Repealed](schedules/9999-enactments-repealed.md)
+- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
