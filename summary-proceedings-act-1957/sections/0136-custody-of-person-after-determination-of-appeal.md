@@ -1,0 +1,10 @@
+# Section 136: Custody of person after determination of appeal
+
+- **((1))** Where the decision of the Supreme Court on any appeal has been given, or where an appeal has been dismissed for non-prosecution or a certificate has been given under section one hundred and seven of this Act that an appeal has not been prosecuted, any person who is liable under that decision or, as the case may be, under the decision appealed from to serve a sentence of detention and who is not in custody may be arrested without warrant by any constable or any officer of a penal institution.
+
+- **((2))** Where the Supreme Court in giving any such decision quashes a sentence of detention imposed by the Magistrate’s Court and does not impose another sentence of detention, the Registrar of the Supreme Court at the place where the decision is given shall send to the Superintendent of the penal institution in which the appellant is detained or from which he was released on bail a certificate setting out the result of the appeal, and, if the appellant is in the custody of the Superintendent and is not in custody for any other matter, he shall be released.
+
+- **((3))** Where the Supreme Court in giving any such decision varies a sentence of detention imposed by the Magistrate’s Court, or amends the conviction in respect of which a sentence of detention was imposed by the Magistrate’s Court, the Registrar of the Supreme Court at the place where the decision is given shall send to the Superintendent a certificate as aforesaid, and the warrant issued in execution of the sentence of the Magistrate’s Court shall have effect as if it were amended in accordance with the certificate.
+
+- **((4))** Where under section one hundred and seven of this Act a Magistrate or Justice or Justices have certified that an appeal has not been prosecuted, the Registrar of the Magistrate’s Court shall send that certificate to the Superintendent of the penal institution at which the appellant is detained.
+  Where an appeal has been dismissed for non-prosecution, the Registrar of the Supreme Court shall send a certificate to that effect to the Superintendent.

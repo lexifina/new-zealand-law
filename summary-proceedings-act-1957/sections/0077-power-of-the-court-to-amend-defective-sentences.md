@@ -1,0 +1,5 @@
+# Section 77: Power of the Court to amend defective sentences
+
+- **((1))** If on the conviction of the defendant the Court imposes a sentence that is not within the jurisdiction of the Court to impose, or does not impose a sentence or make an order that it is required by law to impose or make, then, at any time thereafter, unless proceedings in relation to the conviction are pending in the Supreme Court, the Magistrate who presided over the Court, or, if that Magistrate is not available or if the Court was presided over by one or more Justices, any Magistrate, may set aside any sentence or order imposed or made and impose a sentence and make an order that is within the jurisdiction of the Court or that the Court is required by law to impose or make, and all necessary alterations shall be made in any warrant or other document and in the Criminal Record Book to give effect thereto.
+
+- **((2))** The powers conferred by this section may be exercised from time to time in respect of the same conviction.

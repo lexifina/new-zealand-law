@@ -1,0 +1,3 @@
+# Section 70: Order for restitution of stolen property or payment of its value
+
+Where any person is summarily convicted of the theft of any property, or of receiving any property dishonestly obtained, or of having obtained or procured any property by means of any false pretence, the Court may order that person to restore the property forthwith to the owner thereof or his representative, and in default of that restitution to pay to the owner or his representative such sum as in the opinion of the Court is equivalent to the value of the property, or may in any case order that person to pay to the owner or his representative such sum as aforesaid.
