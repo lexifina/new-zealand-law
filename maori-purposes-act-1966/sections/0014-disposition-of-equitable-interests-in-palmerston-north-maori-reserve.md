@@ -1,6 +1,7 @@
 # Section 14: Disposition of equitable interests in Palmerston North Maori Reserve
 
-Subsection (7) of section 20 of the Maori Purposes Act 1963 (as inserted by section 16 of the Maori Purposes Act 1964) is hereby amended by repealing paragraph (f), and substituting the following paragraph:
+*[repealed]*
 
-- **(“(f))** A notice given under paragraph (a) of this subsection by a lessee whose lease does not contain a provision under which he is entitled to a perpetual right of renewal shall have effect only if it incorporates an offer to pay to the Maori Trustee, in addition to the price ascertained in accordance with that paragraph, a specified amount equal to the value of the reversionary interest of the Maori Trustee in the improvements on the land comprised in the lease, estimated in the manner provided in subsection (2) of section 27 of the Maori Reserved Land Act 1955.
-  The further amount offered as aforesaid shall not be taken into account for the purpose of calculating a deposit pursuant to paragraph (b) of this subsection nor shall the provisions of paragraph (d) of this subsection apply thereto, but any such amount shall, when received, be distributed to the beneficial owners in accordance with section 88 of the Maori Reserved Land Act 1955.”
+## History
+
+- Section 14: repealed, on 1 April 1968, by section 157(c) of the Maori Affairs Amendment Act 1967 (1967 No 124).
