@@ -1,0 +1,3 @@
+# Section 10: Authority required for surveys and lines not authorized.
+
+The Minister for Public Works is hereby authorized to cause such inquiries reports and surveys to be made, and such acts and proceedings to be done and taken, as he may think fit for enabling the Governor to determine what lines of railway he will propose or recommend to the General Assembly for construction; and all necessary expenses in causing such inquiries reports and surveys to be made, not exceeding ten thousand pounds in the whole, shall be defrayed out of any moneys for the time being standing to the credit of the Public Works Account on account of Railways.

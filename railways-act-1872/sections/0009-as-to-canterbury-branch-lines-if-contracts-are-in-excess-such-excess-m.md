@@ -1,0 +1,3 @@
+# Section 9: As to Canterbury branch lines, if contracts are in excess, such excess may be issued out of Provincial appropriations.
+
+If any contract, under the authority contained in the preceding section, be entered into for the construction of any of the branch railways in the Province of Canterbury specified in the Third Schedule to the said Act as amended by this Act, at or for any sum in excess of the sum authorized by the said Act to be issued and applied thereto, in that case any moneys appropriated by the Superintendent and Provincial Council of Canterbury to the construction of such railways shall, so far as such appropriation extends, be applicable to the payment of such sums in excess, as well as to the payment of the sums authorized by the said Act.

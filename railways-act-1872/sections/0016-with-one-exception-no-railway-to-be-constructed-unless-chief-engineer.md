@@ -1,0 +1,3 @@
+# Section 16: With one exception, no railway to be constructed unless Chief Engineer report it likely to pay working expenses.
+
+Nothing in this Act contained shall authorize the Governor to construct any of the railways in the Schedules of this Act, except that portion of the Wanganui and Waitara Railway which lies between New Plymouth and Waitara, unless the Chief Engineer shall officially report that such railways are likely to pay working expenses from the date of their construction; and it shall be the duty of the Minister for Public Works, at the commencement of each Session, to lay upon the Table of both Houses of the General Assembly such official reports within ten days of the meeting thereof.
