@@ -1,0 +1,11 @@
+# Section 7: Retirement of members of groups.
+
+- **((1.))** On the first day of July, nineteen hundred and thirteen, of the members appointed under the provisions of the principal Act by the Governor in Council, the one who has been longest in office shall retire, and the other two members so appointed shall be deemed to have been appointed by the Governor under this Act; in like manner of the members elected under the principal Act by the members of the General Assembly resident in the Provincial District of Auckland, the one who has been longest in office shall retire on the first day of July, nineteen hundred and thirteen, and the other two members shall be deemed to have been elected in accordance with paragraph of section two of this Act; and in like manner of the members elected under the principal Act by the graduates of the University on the books of the College, the one who has been longest in office shall retire, and the other two shall be deemed to have been elected under this Act by the District Court of Convocation of the Auckland University District.
+
+- **((2.))** The members of the Council who come into office on the first day of July, nineteen hundred and thirteen, shall continue to hold office subject as hereinafter in this section mentioned.
+
+- **((3.))** On the first day of July, nineteen hundred and fourteen, and on the same day in each year thereafter one of the members comprising each of the groups mentioned in paragraphs (*a*) and (*d*) of section two hereof shall retire from office, and the members so to retire shall be those who have been longest in office without reappointment or re-election.
+
+- **((4.))** On the first day of July, nineteen hundred and fifteen, and on the same day in each second year thereafter one-half of the members comprising each of the groups mentioned in paragraphs (*b*) and (*c*) of section two hereof shall retire from office, and the members so to retire shall be those who have been longest in office without reappointment or re-election:
+
+  Provided that on or before the first day of May, nineteen hundred and fifteen, the Registrar shall decide by lot in the presence of the Chairman or other member of the Council which of the members appointed by the Professorial Board shall retire on the first day of July, nineteen hundred and fifteen.
