@@ -1,0 +1,3 @@
+# Section 3: If land subject to lease, *&c*., such lease &c. not to be affected.
+
+If any lands reserved under this Act are at the time of the reservation thereof subject to any license or lease for pastoral or other purposes, such lands shall be dealt with under The Otago Waste Lands Act, 1872, and any Act amending the same, subject to such license or lease; and such license or lease shall not be affected thereby, but the rents license fees or other moneys payable under or in respect of such license or lease shall be paid to the said Board of Conservators in such manner as may be specified in the Ordinance constituting the said Board.
