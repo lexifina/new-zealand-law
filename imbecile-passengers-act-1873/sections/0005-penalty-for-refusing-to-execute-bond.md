@@ -1,0 +1,3 @@
+# Section 5: Penalty for refusing to execute bond.
+
+If the owner charterer or master of any ship on board which such passengers certified as aforesaid shall have been carried shall neglect or refuse to execute a bond as aforesaid within seven days after being so required as aforesaid, he shall be liable to a penalty not exceeding one hundred pounds sterling in addition to his liability under the said bond; and such ship shall not, either during or after the expiration of the said period of seven days, be cleared out, unless and until the said bond shall have been executed and the said penalties shall have been paid.
