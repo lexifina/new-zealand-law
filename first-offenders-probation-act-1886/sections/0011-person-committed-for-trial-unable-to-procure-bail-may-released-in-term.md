@@ -1,0 +1,3 @@
+# Section 11: Person committed for trial unable to procure bail may released in terms of Act.
+
+When any person is committed for trial for an offence as defined by this Act, and is unable to procure bail for his appearance when required, the committing Justices or Resident Magistrate may, if they or he think fit, release such person on probation in terms of this Act instead of sending him to prison to await his trial, and in any such case the provisions of this Act shall apply in respect of the person so released in the same manner as if he had been convicted of the offence for which he has been committed as aforesaid.
