@@ -1,0 +1,3 @@
+# Section 37: Powers of Minister of Finance unaffected by earlier exercise of other powers
+
+The exercise by the Minister of Finance of any of the powers conferred on him by this Part of this Act shall not preclude that Minister from exercising at any time subsequently in respect of the same matter, whether in conjunction with the power previously exercised or in substitution therefor, such other of the powers so conferred on him as he may, after consultation with the Board, deem necessary or desirable; and the said Minister may make all such arrangements and give all such directions as he thinks fit in order that full effect may be given to the power so exercised.
