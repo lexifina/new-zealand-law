@@ -1,0 +1,3 @@
+# Section 9: Crown Grant and Land Scrip to be issued.
+
+It shall be lawful for the Governor in satisfaction of the award of the said arbitrators to issue to the said James Busby a Crown Grant or Crown Grants of any lands comprised within his original claims and remaining unsold and further to issue in respect of the aforesaid claims or damages such amount of Land Scrip in such form and for such sums as shall be awarded and directed by the said arbitrators which Land Scrip shall be received in payment for any lands to be selected by the said James Busby within the said Province of Auckland out of any lands open for sale or selection under the provisions of the laws for the time being in force within the said Province relating to the disposal of Waste Lands of the Crown.

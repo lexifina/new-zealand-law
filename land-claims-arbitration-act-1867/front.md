@@ -1,0 +1,7 @@
+# Land Claims Arbitration Act 1867: long title
+
+An Act to empower the Governor to submit certain land claims to arbitration.
+
+Preamble.Whereas James Busby of Waitangi in the Province of Auckland gentleman did in or about the year one thousand eight hundred and thirty-nine and at divers other times purchase from the Native chiefs of the North Island of New Zealand certain tracts of land at the Bay of Islands Ngunguru Whangarei and Waipu in the Province of Auckland in the said North Island of New Zealand for which said land he paid to the said Native chiefs large sums of money and gave other consideration for the same And whereas a considerable portion of the lands so purchased by the said James Busby as aforesaid have been sold by the Government to other persons whereby the said James Busby has been deprived of the same And whereas certain of the lands so purchased are withheld by the Government from the said James Busby and his title to others has been impaired by the Government And whereas other complications have arisen And whereas the said James Busby has special claims against the Crown of a nature which are distinct from the claims of any other persons whomsoever And whereas it is expedient that provision should be made for the final settlement of the said claims of the said James Busby in manner hereinafter mentioned
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled and by the authority of the same as follows—

@@ -1,0 +1,3 @@
+# Section 4: Judgment to go by default if arbitrator not appointed.
+
+That if the said James Bushy or the said Colonial Secretary shall neglect or refuse to appoint an arbitrator pursuant to the foregoing provisions for sixty days after the other of them shall have appointed such arbitrator on his part and shall have served a written notice to make the same on the party so neglecting or refusing to make such appointment then the arbitrator appointed by the party serving such notice shall at the request of such party proceed to hear and determine the claims of the said James Busby and in such case the award of such arbitrator shall be final and conclusive and shall not be set aside on any grounds whatever.

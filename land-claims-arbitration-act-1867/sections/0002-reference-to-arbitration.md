@@ -1,0 +1,3 @@
+# Section 2: Reference to arbitration.
+
+If within sixty days after the passing of this Act the said James Busby shall by a notice in writing signed by him and attested by two witnesses signify to the Colonial Secretary of the Colony of New Zealand for the time being that he is willing that his claims against the Crown in respect of the matters referred to in the preamble to this Act shall be finally settled it shall be lawful for the Governor any Act or Ordinance of the New Zealand Legislature notwithstanding and for the said James Busby to refer the said matters to arbitration in manner hereinafter mentioned.

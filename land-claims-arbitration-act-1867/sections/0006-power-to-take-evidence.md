@@ -1,0 +1,3 @@
+# Section 6: Power to take evidence.
+
+The said arbitrators or arbitrator as the case may he shall have power to examine witnesses on oath to determine by whom and in what manner the costs of the arbitration shall be paid and to receive and reject evidence at their or his discretion and shall also be at liberty to proceed *ex parte* in case the said James Busby or the said Colonial Secretary or his or their solicitors attorney or attorneys after sixty days’ notice shall at any time neglect or refuse to attend on the reference without having previously shown to the said arbitrators or arbitrator what they or he shall consider good and sufficient cause for omitting to attend.
