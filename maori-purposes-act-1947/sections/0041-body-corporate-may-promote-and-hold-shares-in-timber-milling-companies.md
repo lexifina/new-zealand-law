@@ -1,5 +1,7 @@
-# Section 41: Body corporate may promote and hold shares in timber-milling companies.
+# Section 41: Body corporate may promote and hold shares in timber milling companies
 
-The body corporate may promote, and acquire and hold shares in, any limited-liability company for the purpose of milling any timber or timber-trees on the said land and adjoining lands:
+*[repealed]*
 
-Provided that this power shall not be exercised except with the precedent consent of the Minister.
+## History
+
+- Section 41: repealed, on 1 April 1954, by section 23(4) of the Maori Purposes Act 1953 (1953 No 112).

@@ -1,4 +1,7 @@
-# Section 43: Accounts and audit.
+# Section 43: Accounts and audit
 
-The Committee shall once in each year submit to the equitable owners in general meeting an account of all the income, expenditure, assets, and liabilities of the body corporate and of every business carried on by it.
-The accounts shall be taken and made up to the thirtieth day of June in each year and shall be audited by a duly qualified public accountant and auditor appointed annually by the equitable owners in general meeting.
+*[repealed]*
+
+## History
+
+- Section 43: repealed, on 1 April 1954, by section 23(4) of the Maori Purposes Act 1953 (1953 No 112).

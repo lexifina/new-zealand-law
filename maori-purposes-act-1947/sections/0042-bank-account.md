@@ -1,3 +1,7 @@
-# Section 42: Bank account.
+# Section 42: Bank account
 
-All moneys received by the Committee from all or any of the property vested in the body corporate shall be paid into one banking account in the name of the body corporate.
+*[repealed]*
+
+## History
+
+- Section 42: repealed, on 1 April 1954, by section 23(4) of the Maori Purposes Act 1953 (1953 No 112).

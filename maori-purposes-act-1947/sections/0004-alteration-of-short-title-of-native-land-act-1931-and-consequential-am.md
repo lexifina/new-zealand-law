@@ -1,9 +1,7 @@
-# Section 4: Alteration of Short Title of Native Land Act, 1931, and consequential amendments.
+# Section 4: Alteration of Short Title of Native Land Act 1931 and consequential amendments
 
-- **((1))** The Native Land Act, 1931, may hereafter be cited as the Maori Land Act, 1931.
+*[repealed]*
 
-- **((2))** The Native Land Court constituted under the Maori Land Act, 1931, shall hereafter be called the Maori Land Court.
+## History
 
-- **((3))** The Native Appellate Court constituted under the Maori Land Act, 1931, shall hereafter be called the Maori Appellate Court.
-
-- **((4))** The Native Department shall hereafter be called the Department of Maori Affairs.
+- Section 4: repealed, on 1 April 1954, by section 473(1) of the Maori Affairs Act 1953 (1953 No 94).

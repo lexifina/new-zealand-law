@@ -1,3 +1,7 @@
-# Section 40: Body corporate may acquire shares in companies.
+# Section 40: Body corporate may acquire shares in companies
 
-The body corporate may acquire, hold, and dispose of shares in any dairy company, freezing company, shipping company, stock and station agency company, produce company, transport company, or any other company, membership in which in the opinion of the Committee may assist in carrying on farming operations more cheaply or economically or be otherwise beneficial to the operations of the body corporate.
+*[repealed]*
+
+## History
+
+- Section 40: repealed, on 1 April 1954, by section 23(4) of the Maori Purposes Act 1953 (1953 No 112).

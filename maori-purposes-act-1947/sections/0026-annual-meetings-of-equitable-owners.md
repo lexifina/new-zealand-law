@@ -1,4 +1,7 @@
-# Section 26: Annual meetings of equitable owners.
+# Section 26: Annual meetings of equitable owners
 
-The first annual meeting of equitable owners shall be held in the month of October, nineteen hundred and forty-eight, upon a date to be fixed by the Committee and thereafter annual meetings shall be held in the month of October in each year upon a date to be fixed by the Committee.
-A special general meeting of the equitable owners may be convened by the Committee at any time.
+*[repealed]*
+
+## History
+
+- Section 26: repealed, on 1 April 1954, by section 23(4) of the Maori Purposes Act 1953 (1953 No 112).

@@ -1,3 +1,7 @@
-# Section 44: Travelling-expenses.
+# Section 44: Travelling expenses
 
-Members of the Committee shall be entitled to be paid usual and reasonable travelling-expenses incurred by attendance at meetings of the Committee and, in addition, such fee (if any) for their services as the equitable owners in general meeting shall determine in respect of their services for the past year.
+*[repealed]*
+
+## History
+
+- Section 44: repealed, on 1 April 1954, by section 23(4) of the Maori Purposes Act 1953 (1953 No 112).

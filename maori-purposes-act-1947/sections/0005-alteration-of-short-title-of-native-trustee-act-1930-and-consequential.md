@@ -1,7 +1,7 @@
-# Section 5: Alteration of Short Title of Native Trustee Act, 1930, and consequential amendments.
+# Section 5: Alteration of Short Title of Native Trustee Act 1930 and consequential amendments
 
-- **((1))** The Native Trustee Act, 1930, may hereafter be cited as the Maori Trustee Act, 1930.
+*[repealed]*
 
-- **((2))** The office established under the Maori Trustee Act, 1930, known as the Native Trust Office, shall hereafter be called the Maori Trust Office.
+## History
 
-- **((3))** The Native Trustee and the Deputy Native Trustee appointed under the Maori Trustee Act, 1930, shall hereafter be called the Maori Trustee and the Deputy Maori Trustee respectively.
+- Section 5: repealed, on 1 April 1954, by section 53(1) of the Maori Trustee Act 1953 (1953 No 95).

@@ -1,5 +1,3 @@
 # Maori Purposes Act 1947: long title
 
-An Act to provide for the Alteration of the Statutory Description of Persons belonging to the Maori Race from Native to Maori, to make Consequential Amendments to various Enactments relating to the Maori People, to amend the Law relating to Maoris and Maori Land, to confer Jurisdiction upon the Maori Land Court, and for other Purposes.
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to provide for the alteration of the statutory description of persons belonging to the Maori race from Native to Maori, to make consequential amendments to various enactments relating to the Maori people, to amend the law relating to Maori and Maori land, to confer jurisdiction upon the Maori Land Court, and for other purposes

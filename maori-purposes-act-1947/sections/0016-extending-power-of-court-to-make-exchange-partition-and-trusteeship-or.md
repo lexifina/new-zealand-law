@@ -1,5 +1,7 @@
-# Section 16: Extending power of Court to make exchange, partition, and trusteeship orders in respect of land in respect of which a succession order has been made in favour of Europeans.
+# Section 16: Extending power of court to make exchange, partition, and trusteeship orders in respect of land in respect of which a succession order has been made in favour of Europeans
 
-- **((1))** Where any Maori has died, whether before or after the passing of this Act, and whether testate or intestate, possessed of a beneficial freehold interest in land, the Court may, at the time of making any succession order or orders in favour of any persons who are not Maoris and who are entitled to succeed to the interest, or at any time thereafter, if it thinks fit, exercise with respect to the interest acquired by those persons by virtue of the succession order or orders the same powers and jurisdiction as are vested in the Court by Parts VII and X of the principal Act in respect of Maoris.
+*[repealed]*
 
-- **((2))** Any final order heretofore made by the Court which would have been valid if this section had been in force at the time of the making of the order is hereby validated and shall be deemed to be and at all times to have been of full force and effect according to the tenor thereof.
+## History
+
+- Section 16: repealed, on 1 April 1954, by section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
