@@ -1,0 +1,3 @@
+# Section 7: Oath to be taken by an Authority
+
+Before entering upon the exercise of the duties of his or her office, every person appointed as an Authority shall take and subscribe an oath before a Judge of the High Court that the person will faithfully and impartially perform the duties of that office.
