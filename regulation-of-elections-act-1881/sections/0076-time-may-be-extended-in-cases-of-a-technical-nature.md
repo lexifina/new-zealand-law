@@ -1,0 +1,3 @@
+# Section 76: Time may be extended in cases of a technical nature.
+
+Within twenty-one days before or after the day appointed for doing any act, matter, or thing by this Act required to be done on or before a day certain, it shall be lawful for the Governor in Council to extend the time allowed for doing any such act, matter, or thing, and to adopt or cause to be adopted such measures as may be necessary to remove any obstacle or difficulty of a technical or formal nature by which the carrying out of the provisions of this Act may be impeded, and to supply any deficiency which may be required to be supplied in order to enable the said provisions to be carried out.

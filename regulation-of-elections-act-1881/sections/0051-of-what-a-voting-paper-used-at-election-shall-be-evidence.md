@@ -1,0 +1,3 @@
+# Section 51: Of what a voting paper used at election shall be evidence.
+
+Every such voting paper so certified shall be evidence of a vote given at such election, and the correspondence of the number appearing on such voting paper with the number appearing on any roll so certified as of the same election and booth, and according to the tenor of the said voting paper; except in the case of the voting papers set aside or selected and set aside by a Deputy Returning Officer or by the Returning Officer, when such correspondence shall be evidence only of some person having voted in the name appearing on such roll.

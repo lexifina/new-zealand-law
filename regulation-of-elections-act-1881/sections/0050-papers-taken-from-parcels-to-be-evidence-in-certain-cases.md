@@ -1,0 +1,3 @@
+# Section 50: Papers taken from parcels to be evidence in certain cases.
+
+Any voting papers, and any copy of a roll, and any book purporting to be taken from any such parcel as aforesaid, and having written thereon respectively, under the hand of the Clerk of the House of Representatives for the time being, a certificate of the several particulars hereby required to be indorsed upon such parcel, and that the same was so taken from such parcel, shall be evidence in any Court of Justice, or before any Committee of the House of Representatives, that the same was so taken, and that the same, if a voting paper, was deposited, and, if a roll or book, was kept or used at the election and booth to which such indorsement and writing relate.
