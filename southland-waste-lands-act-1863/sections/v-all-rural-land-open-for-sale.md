@@ -1,0 +1,3 @@
+# Section V: All rural land open for sale.
+
+All Rural Land shall hereafter be open for sale or disposal except such as at the time application is made for the purchase of the same is leased or reserved for leasing or is included or comprised within any license to depasture stock or is reserved from sale by virtue of any power or authority in that behalf given by any Act Ordinance or Regulations for the time being in force but it shall be lawful for the Superintendent with the advice and consent of the Executive Council to reserve or withdraw from sale any land the sale of which may appear to him to be prejudicial to the public interests.
