@@ -1,0 +1,3 @@
+# Section 11: Exemption of certain medical advertisements
+
+Nothing in section 9, or in paragraphs (c) to (f) of subsection (1) of section 10 of this Act, and nothing in any regulations made under the Medical Advertisements Act 1942 which continue in force after the commencement of this Act, shall apply to any advertisement which is distributed only to members of the professions or occupations referred to in subparagraph (ii) of paragraph (f) of subsection (1) of section 10 of this Act or which is contained in a publication which in the ordinary course circulates solely or mainly or is distributed solely or mainly to members of those professions or occupations.
