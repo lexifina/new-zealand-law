@@ -1,0 +1,4 @@
+# Section 7: Proceedings on appeal.
+
+The appeal shall be in the form of a special case agreed on by the parties who were actually before, or represented by counsel, solicitor, or agent in or before, the District Court, or a Judge thereof, on the original hearing of the matter appealed against, or their solicitors; and if they cannot agree within fourteen days from the time such decision was made or given, then the Judge of the District Court, on being applied to by either party, shall settle the case.
+The case, when agreed to or settled, shall be transmitted by the party appealing to the Registrar of the Supreme Court at the place where such appeal is to be heard, and the party so appealing shall set down the same for hearing, and serve notice thereof upon all parties who were actually before, or represented by counsel, solicitor, or agent in or before, the District Court or a Judge thereof on the original hearing of the matter appealed against.
