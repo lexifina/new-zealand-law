@@ -1,0 +1,14 @@
+# Section 3: Deposits to be made by agents of underwriters.
+
+- **((1))** Every agent in New Zealand of a British underwriter or of British underwriters in respect of any class of insurance business specified in the Schedule hereto, and every person in New Zealand who acts as an underwriter in respect of any such class of insurance business, shall in accordance with this section deposit with the Public Trustee in money the sum Specified in that Schedule in respect of that class of insurance business.
+  Every such deposit made in respect of any class of insurance business shall be held as security in respect of all policies or other contracts of insurance of that class effected or negotiated by such agent or underwriter, as the case may be.
+
+- **((2))** Every agent in New Zealand of a foreign underwriter shall in accordance with this section deposit with the Public Trustee in money the sum of fifty thousand pounds, to be held as security in respect of all policies or other contracts of insurance effected or negotiated by such agent.
+
+- **((3))** In the case of agents or underwriters who at the passing of this Act are carrying on business as such the deposit required by this section shall be made on or before the thirty-first day of March, nineteen hundred and twenty-eight.
+  In every other case the deposit required by this section shall be made before the agent or underwriter concerned commences to act as such agent or underwriter.
+
+- **((4))** Nothing in the foregoing provisions of this Act shall impose an obligation to make a deposit under this section on any person who in negotiating or attempting to negotiate any contract of insurance acts as the servant or authorized agent of an agent or underwriter by whom a deposit has been made under this section in respect of the class of insurance business represented by such contract.
+
+- **((5))** Every cover-note and every receipt or other document acknowledging the receipt of a premium in respect of a contract of insurance issued by any agent or underwriter required to make a deposit under this section in respect of the class of insurance business represented by such contract, or issued by any person acting as the servant or agent of any such agent or underwriter, at any time after such deposit is required to be made shall bear on the face thereof the name of the agent or underwriter by whom the deposit has been made, together with a statement to the effect that a deposit has been so made and is available as security for the contract of insurance evidenced by such cover-note, receipt, or other document as aforesaid.
+  Every person who issues any such cover-note, receipt, or other document as aforesaid that does not conform to the requirements of this subsection commits an offence, and is liable on summary conviction to a fine of fifty pounds.
