@@ -1,0 +1,11 @@
+# Section 4: Control of technical school
+
+- **((1))** Section 12 of the Education Amendment Act 1924, as amended by section 12 of the Education Amendment Act 1952, is hereby further amended by inserting, after subsection (2), the following subsection:
+
+  - **(“(2a))** Notwithstanding anything in subsection (2) of this section, at any time before the expiry of three years from the date on which any technical school is established, the Minister may, on the joint application of the controlling authority of the school and of the special committee or any other committee of the school to which powers have been delegated by the controlling authority, by written notice to the controlling authority of the school, give any direction that he could have given under subsection (2) of this section.”
+
+- **((2))** The said section 12 of the Education Amendment Act 1924 is hereby further amended by adding the following subsections:
+
+  - **(“(6))** Notwithstanding anything in the principal Act, in any case where technical classes or courses of a special or advanced character are being provided in a technical school, being a school of which the sole control has been vested in a Board of Managers, to such an extent that the Minister deems it desirable to recognise those classes and courses as a separate technical school, the Minister may, on the application of the Board of Managers, by notice in the *Gazette*, direct that from a date to be specified in the notice the sole control of those classes and courses as a separate technical school shall be vested in a separate Board of Managers, as for a technical school, which Board shall be constituted in accordance with section 113 of the principal Act, as that section is substituted by section 31 of the Education Amendment Act 1920 and is for the time being amended or affected by any other enactment.
+
+  - **(“(7))** As from the date specified in any such notice published in the *Gazette*, the Board of Managers so constituted shall be deemed to be the controlling authority of the classes and courses recognised by the Minister as a separate technical school, and the provisions of the principal Act relating to controlling authorities shall, as far as they are applicable and with the necessary modifications, apply to that Board of Managers.”
