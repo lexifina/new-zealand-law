@@ -1,0 +1,3 @@
+# Section 37: Distress not unlawful for want of form.
+
+When any distress shall be made for any money to be levied by virtue of the warrant of any Justices under this Act the distress shall not be deemed unlawful nor shall any party making the same be deemed a trespasser on account of any defect or want of form in the information, summons, warrant of apprehension, conviction, warrant of distress, or other proceeding relating thereto, nor shall such party be deemed a trespasser from the beginning on account of any irregularity which shall be afterwards committed by him, but all persons aggrieved by such defect or irregularity may recover full satisfaction for the special damage by an action on the case in any Court of record.

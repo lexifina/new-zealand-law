@@ -1,0 +1,7 @@
+# Section 3: Warrant to enter, search, and seize on premises.
+
+### Schedule.
+
+Any Justice of the Peace, upon complaint made before him on oath that there is reason to suspect any house, room, premises, or place to be kept or used as a common gaming house, and that it is commonly reported and believed by the deponent so to be, may give authority, by special warrant under his hand in the form contained in the Schedule hereto, when in his discretion he shall think fit, to any constable or peace officer to enter with such assistance as may be found necessary into such house, room, premises, or place, and if necessary to use force for making such entry, whether by breaking open doors or otherwise, and to arrest, search, and bring before any two Justices all such persons found therein, and to seize all tables and instruments of gaming found in such house, room, premises, or place, and also to seize all moneys and securities for money found therein.
+
+The constable or peace officer making such entry as aforesaid, in obedience to any such warrant, may search all parts of the house, room, premises, or place which he shall have so entered, where he shall suspect that tables or instruments of gaming are concealed, and all persons whom he shall find therein, and may seize all tables and instruments of gaming found in such house, room, premises, or place, and also may seize all moneys found therein.

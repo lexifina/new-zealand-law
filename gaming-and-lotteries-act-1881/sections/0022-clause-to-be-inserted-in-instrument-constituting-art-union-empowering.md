@@ -1,0 +1,3 @@
+# Section 22: Clause to be inserted in instrument constituting Art Union, empowering the Governor in Council to annul the instrument so far as relates to disposal by lottery.
+
+In every deed or instrument constituting any Art Union there shall be inserted a clause that it shall be lawful for the Governor in Council, whenever it shall appear that any Art Union has ceased to be an Art Union within the meaning and for the purposes of this Act, to annul the deed or instrument of association under which such Art Union shall have been constituted, so far as relates to the powers of allotment, disposal, or distribution aforesaid.

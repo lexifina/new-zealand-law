@@ -1,0 +1,3 @@
+# Section 39: Limitation of actions.
+
+No action, suit, or information, or any other proceeding of what nature soever shall be brought against any person for anything done or omitted to be done in pursuance of the provisions of this Act, or in the execution of the authorities thereunder, unless notice in writing be given by the party intending to prosecute such suit, information, or other proceeding to the intended defendant one month at least before prosecuting the same, nor unless such action, suit, or information, or other proceeding be brought or commenced within three months next after the act or omission complained of, or, in case there be a continuation of damage, then within three months next after the doing such damage shall have ceased.

@@ -1,0 +1,3 @@
+# Section 27: Penalty on persons apprehended for giving false names or addresses.
+
+If any person found in any house, room, or place entered by any constable or officer authorized as aforesaid to enter the same, upon being arrested by any such constable or officer, or upon being brought before any Justices, on being required by such constable or officer or by such Justices to give his name and address, shall refuse or neglect to give the same, or shall give any false name or address, he shall be liable, on conviction before the same or any other Justice, to a penalty of not more than fifty pounds, or, in the discretion of the Justices before whom he shall be convicted of the offence, to be committed to the nearest gaol for any term not exceeding one month.
