@@ -1,0 +1,3 @@
+# Section 505: Cancellation of trustee orders
+
+The Court may at any time make an order cancelling or varying a trustee order.

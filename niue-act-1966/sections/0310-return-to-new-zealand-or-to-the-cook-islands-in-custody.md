@@ -1,0 +1,3 @@
+# Section 310: Return to New Zealand or to the Cook Islands in custody
+
+Any person against whom an order of return to New Zealand or to the Cook Islands has been so made shall, so soon as practicable thereafter, be taken from Niue to New Zealand or to the Cook Islands, as the case may be, in the custody of such person as a Judge of the High Court may approve, and, in the case of a person against whom an order of return to New Zealand has been made, shall on arrival in New Zealand be there delivered into the custody of a constable, to be dealt with in the same manner as if he had been arrested in New Zealand in pursuance of the original warrant issued there for his arrest.

@@ -1,0 +1,13 @@
+# Section 192: Punishment of theft
+
+- **((1))** Every one who commits theft is liable—
+
+  - **((a))** To imprisonment for a term not exceeding three months if the value of the property stolen does not exceed two pounds:
+
+  - **((b))** To imprisonment for a term not exceeding one year if the value of the property stolen exceeds two pounds but does not exceed fifty pounds:
+
+  - **((c))** To imprisonment for a term not exceeding five years if the value of the property stolen exceeds fifty pounds.
+
+- **((2))** In computing for the purposes of this section the value of the property stolen, where several thefts are charged in the same information against the same person, the aggregate value of all such property shall be computed, and the sentence shall be determined accordingly, and cumulative sentences in respect of the several thefts so charged shall not be imposed.
+
+- **((3))** For the purposes of this section a valuable security shall be deemed to be of the same value as the property to which it relates.

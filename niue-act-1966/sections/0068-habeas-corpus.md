@@ -1,0 +1,3 @@
+# Section 68: Habeas corpus
+
+The High Court may, on the application of any person, make an order for the release of any person from unlawful imprisonment or detention, or for the production before the Court of any person alleged to be unlawfully imprisoned or detained, and every person who disobeys any such order shall be guilty of contempt of the High Court.

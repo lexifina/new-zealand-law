@@ -1,0 +1,5 @@
+# Section 726: Banking
+
+- **((1))** It shall not be lawful for any person, firm, or company to carry on the business of banking in Niue, except under the authority of an Order in Council and in accordance with the terms and conditions prescribed by that order.
+
+- **((2))** It shall not be lawful for any bank to issue bank notes in Niue.

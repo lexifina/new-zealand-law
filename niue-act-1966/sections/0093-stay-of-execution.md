@@ -1,0 +1,3 @@
+# Section 93: Stay of execution
+
+The High Court may in any civil proceedings stay the execution of any judgment for such term as the Court thinks fit.
