@@ -1,0 +1,7 @@
+# Section 373: Savings.
+
+- **((1.))** All Orders in Council in force at the commencement of this Act and made under the authority of the Treaties of Peace Act, 1919, with respect to the peace, order, and good government of Western Samoa, or under the authority of the Western Samoa Order in Council, 1920 (being an Order in Council made by His Majesty on the eleventh day of March, nineteen hundred and twenty, under the Foreign Jurisdiction Act, 1890), or under the authority jointly of the said Act and Order in Council, save the Samoa Constitution Order and its amendments, shall continue in force as if they had been made by the Governor-General in Council under the authority of this Act; and all references in any of the said Orders in Council to the Samoa Constitution Order shall, so far as necessary, be construed as references to this Act.
+
+- **((2.))** All offices, appointments, licenses, Orders in Council, orders, instruments, and generally all acts of authority which originated under the Samoa Constitution Order and are subsisting or in force on the commencement of this Act shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
+
+- **((3.))** All matters and proceedings commenced under the Samoa Constitution Order and pending or in progress on the commencement of this Act may be continued, completed, and enforced under this Act.

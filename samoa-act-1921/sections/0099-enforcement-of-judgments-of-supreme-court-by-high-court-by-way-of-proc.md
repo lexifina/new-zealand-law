@@ -1,0 +1,5 @@
+# Section 99: Enforcement of judgments of Supreme Court by High Court by way of proceedings for contempt.
+
+- **((1.))** When by any judgment of the Supreme Court of New Zealand any person has been ordered to do or abstain from doing any act in Samoa, other than the payment of money, the Supreme Court may then or any time thereafter direct a memorial of such judgment under the seal of the Court to be filed in the High Court of Western Samoa.
+
+- **((2.))** On the filing of such memorial any disobedience to such judgment, whether before or after the filing of the memorial, shall be deemed to be a contempt of the High Court, and may be dealt with by that Court accordingly.

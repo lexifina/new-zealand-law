@@ -1,0 +1,3 @@
+# Section 18: Contributions to superannuation fund.
+
+So long as an officer so holds concurrent offices in both services and is a contributor to any superannuation fund in respect of his office in the New Zealand Public Service the salary received by him in respect of his office in the Samoan Public Service (exclusive of any tropical or other special allowance received by him in respect of his residence in Samoa) shall be deemed to be his salary for the purposes of the Superannuation Act by which that superannuation fund is governed, and his contributions shall be payable and his retiring-allowance shall be computed accordingly.

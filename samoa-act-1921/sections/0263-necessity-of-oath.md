@@ -1,0 +1,3 @@
+# Section 263: Necessity of oath.
+
+Subject to the provisions of this Act, all witnesses in any judicial proceeding, civil or criminal, shall be examined on oath.

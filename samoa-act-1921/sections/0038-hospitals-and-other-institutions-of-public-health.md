@@ -1,0 +1,3 @@
+# Section 38: Hospitals and other institutions of public health.
+
+The Administrator shall establish and maintain in Samoa such hospitals and other institutions as he may deem necessary for the public health, and all institutions so established shall be under the control of the Chief Medical Officer.
