@@ -1,0 +1,4 @@
+# Section XXV: Surplus Funds.
+
+Provided always, that whenever the Surplus Profits of any such Bank, after paying all Salaries, Charges, and Expenses in the Management thereof, together with all Interest due to the Depositors of any such Bank, shall be sufficient to Build proper Offices for the purpose of carrying on the Business of such Bank, the same may be, and the Trustees are hereby empowered to Select and Purchase a suitable Site, and Erect thereon such Offices, but should such Surplus Profits admit only of the Purchase of a Site for the same, then the Trustees are hereby authorised and empowered to Mortgage the same for the purpose of Erecting a suitable Building upon the Site so Purchased, or for completing any Building thereon:
+Provided also that all Land so to be purchased shall be Conveyed and Vested in the Vice-President for the time being, upon Trust, for the Benefit of the said Bank for which the same shall have been so purchased.

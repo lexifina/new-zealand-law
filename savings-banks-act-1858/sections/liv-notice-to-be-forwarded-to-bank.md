@@ -1,0 +1,3 @@
+# Section LIV: Notice to be forwarded to Bank.
+
+Upon the receipt of such Notice, the District Manager, Accountant, or Clerk, shall forth with transmit the same, verified under the hand or bands of one or more of the said District Trustees, respectively, to the Manager or Accountant of such Bank, in order that proper steps may be taken for transmitting the money to such District Manager, Accountant, or Clerk, for the payment to the party lawfully claiming the same, which Manager, Accountant, or Clerk shall take from such party a proper receipt in writing for the money so paid, and transmit the same to the Manager or Accountant of the said Bank.

@@ -1,0 +1,3 @@
+# Section VI: Managers, Accountants, Clerks, and Sub-ordinate Officers.
+
+It shall be lawful for the Trustees of any such Savings Bank, subject to the approval of the Governor, to appoint fit Persons to be Managers, Accountants, Clerks, or other subordinate Officers of any such Bank, or of any Branch thereof, and from time to time to remove from Office any such Manager, Accountant, Clerk, or subordinate Officer, and to re-appoint him or them, or to appoint others in his or their place, as such Trustees shall think fit; and any such appointment, re-appointment, or fresh appointment of any such Manager, Accountant, Clerk, or subordinate Officer, shall be signified by the publication thereof by a notice to that effect in the *Government Gazette*.

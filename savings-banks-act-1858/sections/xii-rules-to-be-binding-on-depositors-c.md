@@ -1,0 +1,3 @@
+# Section XII: Rules to be binding on Depositors, &c.
+
+The Rules and Regulations so deposited, shall be binding on the several Members and Officers of such Bank, and upon all Depositors therein, and their Representatives, all of whom shall be deemed to have full Notice thereof; and the Transcript thereof, so deposited as aforesaid, or a true Copy thereof examined with the Original, and proved to be a true Copy, shall be received as Evidence of such Rules and Regulations as aforesaid; and every Copy of such Transcript so deposited as aforesaid, shall be made without Fee or Reward, except the actual expense of such Copy.

@@ -1,0 +1,3 @@
+# Section XLIII: Action, &c., not to abate on death of Manager or Accountant.
+
+No such Suit, Action, or Prosecution, shall be discontinued, or abated by the death of such Manager or Accountant, or by his resignation or removal from the Office, which he held at the time when such Action, Suit, or Prosecution was commenced, but the same shall and may be proceeded with in the name of any person who may be or become Manager or Accountant of such Bank for the time being, and such person shall pay or receive like costs, as if such Action or Suit had been commenced in his name, for the benefit of, or to be re-imbursed from the Funds of the said Bank.

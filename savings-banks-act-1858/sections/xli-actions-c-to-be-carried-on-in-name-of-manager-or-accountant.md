@@ -1,0 +1,3 @@
+# Section XLI: Actions, &c., to be carried on in name of Manager or Accountant.
+
+Every such Action, Suit, Prosecution, and Proceeding shall be commenced, or instituted, and carried on, in the name of the Manager or Accountant of such Bank, for the time being as the nominal Plaintiff, Complainer, or Petitioner for and on behalf of the said Bank; and all Actions, Suits, and Proceedings, as aforesaid, to be commenced, instituted, or prosecuted against any such Bank, shall be defended by the said Vice-President, but the same shall be commenced, instituted, and prosecuted against the said Manager or Accountant for the time being of such Bank, as the nominal Defendant for, and on behalf of the said Bank.

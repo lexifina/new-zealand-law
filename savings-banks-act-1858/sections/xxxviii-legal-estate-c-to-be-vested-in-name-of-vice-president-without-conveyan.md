@@ -1,0 +1,3 @@
+# Section XXXVIII: Legal estate, &c., to be vested in name of Vice-President without conveyance.
+
+The legal estate in all Lands and Tenements belonging to or mortgaged to any such Bank, shall become vested in every new Vice-President thereof, to all intents and purposes, immediately upon the recording of the Memorial of the name of such new Vice-President in the Supreme Court, as herein directed, and so on *toties quoties* whenever any new appointment of Vice-President of any such Bank shall take place, and such new Memorial shall have been enrolled and recorded in the Supreme Court as herein directed.

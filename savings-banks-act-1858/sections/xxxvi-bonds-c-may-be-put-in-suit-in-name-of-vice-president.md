@@ -1,0 +1,3 @@
+# Section XXXVI: Bonds, &c., may be put in suit in name of Vice-President.
+
+All Bonds, Mortgages, Warrants of Attorney, and other Securities which shall be taken in the name of any person as Vice-President of any such Bank, for and on account of the same, shall and may be put in suit, and be sued and prosecuted at law, or in equity, in the name of the Vice-President in whose name the same may have been taken, or in the name of any person who shall have succeeded to that Office at the time of such proceedings being instituted, notwithstanding that the name of any such succeeding Vice-President be not inserted in such Bond, Mortgage, Warrant of Attorney, or other such Security as an Obligee, Mortgagee, Assignee, or Payee.

@@ -1,0 +1,4 @@
+# Section XLII: In case of prosecution for fraud, &c., name of Manager or Accountant to be used.
+
+All Prosecutions for Fraud upon, or against any such Bank, or for embezzlement, robbery, or stealing the Bills, Notes, Bonds, Monies, Goods, Chattels, Effects or Property of the said Bank, or for any other offence against the said Bank, shall be commenced or instituted, and carried on in the name of the said Manager or Accountant for the time being, of the said Bank.
+And in all Indictments and Informations, it shall be lawful to state the Property of any such Bank to be the Property of the said Manager or Accountant for the time being, and any offence committed with intent to injure or defraud the said Bank, shall, and lawfully may, in any Prosecution on account of the same, be stated or laid to have been committed with intent to injure and defraud such Manager or Accountant, and any Offender or Offenders may thereupon be lawfully convicted of any such offence.

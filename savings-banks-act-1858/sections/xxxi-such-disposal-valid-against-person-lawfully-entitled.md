@@ -1,0 +1,3 @@
+# Section XXXI: Such disposal valid against person lawfully entitled.
+
+If any payment shall be made from the funds of any such Bank, by the Trustees thereof, as hereinbefore directed, and the Party claiming and receiving the same shall afterwards be proved not to be the lawful Representative of the Depositor so Deceased, as aforesaid, or otherwise not entitled to the same, such payment shall be valid against any demand of any person as Representative of the said deceased Depositor or any other person whomsoever; nevertheless, such lawful Representative or other person shall have a remedy for such monies so paid as aforesaid, against the person who shall have so wrongfully received the same.

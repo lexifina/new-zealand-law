@@ -1,0 +1,4 @@
+# Section IX: Provision for Salaries
+
+It shall also be lawful for the Trustees, out of the Interest received by them on Monies lent out as hereinafter directed, to pay the Salaries so appointed to be paid to the Manager, Accountants, Clerks, or other subordinate Officers of any such Banks, as the said Trustees, with the consent and approbation of the Governor, shall think fit and allow, and all other incidental Charges and Expenses as shall be necessarily incurred in conducting the Business and keeping of the accounts of any such Savings Bank, shall be paid by the Trustees out of the same source and no other:
+Provided always that if at any time the Interest arising from Money so lent out as aforesaid be insufficient for the purposes hereby appointed, all such Salaries and other Charges shall be reduced rateably, and if no Interest at all be received, the Business of any such Bank shall at once cease and determine.

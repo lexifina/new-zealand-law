@@ -1,0 +1,3 @@
+# Section LII: And to remit the same to Bank.
+
+It shall be the duty of such District Manager, Accountant, or Clerk, and he is hereby required at such times and in such manner as the Trustees of such Bank may direct, to remit all sums of money, so deposited, to the Manager or Accountant of such Bank, together with an account verified by one or more of the District Trustees, respectively, of the names, residences, and descriptions of the Depositors, and of the sums received by such District Manager, Accountant, or Clerk, as aforesaid, in order that such Depositors may be entitled to the benefit of this Act.
