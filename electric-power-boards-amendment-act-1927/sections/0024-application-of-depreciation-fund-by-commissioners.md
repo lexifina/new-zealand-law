@@ -1,0 +1,3 @@
+# Section 24: Application of Depreciation Fund by Commissioners.
+
+All moneys received by the Commissioners as aforesaid in respect of the undertaking, together with all accumulations thereof, shall be held by the Commissioners upon trust to pay the same to the Board, either in one sum or from time to time by instalments in respect of that undertaking, for the purpose of renewing or replacing the plant of the undertaking or any part or parts thereof that may from time to time become worn out, obsolete, or incapable from any other cause of further economical usefulness in connection with the undertaking.

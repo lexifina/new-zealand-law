@@ -1,0 +1,36 @@
+# Electric-power Boards Amendment Act 1927
+
+- Act 1927 No 76
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Section 2 of principal Act amended.](sections/0002-section-2-of-principal-act-amended.md)
+- [Section 3: Extending power of Governor-General to include area in an outer area of a district.](sections/0003-extending-power-of-governor-general-to-include-area-in-an-outer-area-o.md)
+- [Section 4: Expenses of Power Board elections.](sections/0004-expenses-of-power-board-elections.md)
+- [Section 5: Section 21 of principal Act amended.](sections/0005-section-21-of-principal-act-amended.md)
+- [Section 6: Section 22 of principal Act amended.](sections/0006-section-22-of-principal-act-amended.md)
+- [Section 7: Interest in contract made before election or appointment not to disqualify member of Board in certain cases.](sections/0007-interest-in-contract-made-before-election-or-appointment-not-to-disqua.md)
+- [Section 8: Partial exemption from general rates levied by Board in respect of properties in district for which electric power has not been made available.](sections/0008-partial-exemption-from-general-rates-levied-by-board-in-respect-of-pro.md)
+- [Section 9: Section 64 of principal Act amended.](sections/0009-section-64-of-principal-act-amended.md)
+- [Section 10: Board may suspend sinking-fund payments in certain cases.](sections/0010-board-may-suspend-sinking-fund-payments-in-certain-cases.md)
+- [Section 11: Section 72 of principal Act amended.](sections/0011-section-72-of-principal-act-amended.md)
+- [Section 12: Disposal of certain moneys held for purposes of section 72 of principal Act.](sections/0012-disposal-of-certain-moneys-held-for-purposes-of-section-72-of-principa.md)
+- [Section 13: Section 73 of principal Act amended.](sections/0013-section-73-of-principal-act-amended.md)
+- [Section 14: Board may authorize an Imprest Account.](sections/0014-board-may-authorize-an-imprest-account.md)
+- [Section 15: Section 88 of principal Act amended.](sections/0015-section-88-of-principal-act-amended.md)
+- [Section 16: Section 94 of principal Act amended.](sections/0016-section-94-of-principal-act-amended.md)
+- [Section 17: Restricting application of section 119 of principal Act.](sections/0017-restricting-application-of-section-119-of-principal-act.md)
+- [Section 18: Fire-insurance funds.](sections/0018-fire-insurance-funds.md)
+- [Section 19: Board may establish accident funds.](sections/0019-board-may-establish-accident-funds.md)
+- [Section 20: Board to make charge to provide for depreciation in respect of its undertaking.](sections/0020-board-to-make-charge-to-provide-for-depreciation-in-respect-of-its-und.md)
+- [Section 21: Board to appoint Commissioners of Depreciation Fund](sections/0021-board-to-appoint-commissioners-of-depreciation-fund.md)
+- [Section 22: Moneys to be paid to Commissioners.](sections/0022-moneys-to-be-paid-to-commissioners.md)
+- [Section 23: How fund to be invested by Commissioners.](sections/0023-how-fund-to-be-invested-by-commissioners.md)
+- [Section 24: Application of Depreciation Fund by Commissioners.](sections/0024-application-of-depreciation-fund-by-commissioners.md)
+- [Section 25: Demands on Commissioners.](sections/0025-demands-on-commissioners.md)
+- [Section 26: Commissioners may call for report in respect of demand made upon them.](sections/0026-commissioners-may-call-for-report-in-respect-of-demand-made-upon-them.md)
+- [Section 27: Commissioners may pay amount of demand by instalments, or may decline to pay except on order of Supreme Court](sections/0027-commissioners-may-pay-amount-of-demand-by-instalments-or-may-decline-t.md)
+- [Section 28: Commissioners may advance moneys out of Depreciation Fund for extensions of undertaking.](sections/0028-commissioners-may-advance-moneys-out-of-depreciation-fund-for-extensio.md)
+- [Section 29: Commissioners not to be responsible to see to application of fund by Board.](sections/0029-commissioners-not-to-be-responsible-to-see-to-application-of-fund-by-b.md)
+- [Section 30: Board may establish Reserve Fund for its undertaking.](sections/0030-board-may-establish-reserve-fund-for-its-undertaking.md)
