@@ -1,0 +1,5 @@
+# Section 17: Increasing rates of pensions to soldiers’ dependants.Ibid, p. 796
+
+- **((1))** Save as provided in subsection two hereof, the rate of every pension (other than an economic pension) payable under the War Pensions Act, 1915, or any Act amending the same to any dependant within the meaning of that Act (not being the widow or a child or the widowed mother of a deceased member of the Forces) or to the guardian of any child of a deceased member of the Forces is hereby increased by an amount equal to seven and one-half per centum thereof.
+
+- **((2))** Notwithstanding anything in the last preceding subsection, if any person to whom that subsection applies is the holder of an unexpired pension-certificate referred to in section sixteen of the National Expenditure Adjustment Act, 1932, the rate of the pension payable to him after the commencement of this Part of this Act shall, while such pension-certificate remains in force, be the rate fixed in such pension-certificate or the rate that would have been payable to him if the said section sixteen had not been passed, increased by seven and one-half per centum of that rate (whichever is the greater).

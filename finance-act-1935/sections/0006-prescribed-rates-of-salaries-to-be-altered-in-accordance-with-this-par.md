@@ -1,0 +1,3 @@
+# Section 6: Prescribed rates of salaries to be altered in accordance with this Part.
+
+All rates of salaries which by any Act or by any scheme of classification are appropriate to any office or position shall be deemed to have been increased as from the thirty-first day of July, nineteen hundred and thirty-five, by the amount of any increase effected by or pursuant to this Part of this Act in the rate of remuneration of any person holding such office or position, or, in the case of any office or position that was then vacant, that would have been effected if any person had been holding such office or position on that date.
