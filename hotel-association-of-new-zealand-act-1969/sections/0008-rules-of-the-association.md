@@ -1,35 +1,40 @@
-# Section 8: Rules of the Association
+# Section 8: Rules of the association
 
-- **((1))** The Association in general meeting may from time to time make rules, not inconsistent with this Act, prescribing or providing for all or any of the following matters:
+- **(1)** The association in general meeting may from time to time make rules, not inconsistent with this Act, prescribing or providing for all or any of the following matters:
 
-  - **((a))** The regulation and good government of the Association and of its members and affairs:
+  - **(a)** the regulation and good government of the association and of its members and affairs:
 
-  - **((b))** The constitution of the Executive Council, a Committee of Management, and any other committees of the Association:
+  - **(b)** the constitution of the board of management and any committees of the association:
 
-  - **((c))** The election, appointment, resignation, or removal of the President, Vice-Presidents, and any other officers, servants or agents of the Association, and their respective powers, duties, and functions:
+  - **(c)** the election, appointment, resignation, or removal of the president, vice-presidents, and any other officers, servants or agents of the association, and their respective powers, duties, and functions:
 
-  - **((d))** The filling of extraordinary vacancies in any office in the Association:
+  - **(d)** the filling of extraordinary vacancies in any office in the association:
 
-  - **((e))** The holding of meetings of the Association and of any committees thereof and the procedure and manner of voting at such meetings:
+  - **(e)** the holding of meetings of the association and of any committees thereof and the procedure and manner of voting at such meetings:
 
-  - **((f))** The use and custody of the common seal of the Association:
+  - **(f)** the use and custody of the common seal of the association:
 
-  - **((g))** Life memberships, honorary memberships, and other special classes of membership of the Association, or other distinctions:
+  - **(g)** life memberships, honorary memberships, and other special classes of membership of the association, or other distinctions:
 
-  - **((h))** The fees or other payments, annual or otherwise, which shall be payable to the Association by the several classes of members:
+  - **(h)** the fees or other payments, annual or otherwise, which shall be payable to the association by the several classes of members:
 
-  - **((i))** The custody, investment, and expenditure of the funds and property of the Association:
+  - **(i)** the custody, investment, and expenditure of the funds and property of the association:
 
-  - **((j))** The formation of branches of the Association in New Zealand, the powers of such branches, and the manner in which their constitutions or rules shall be established, made, or amended:
+  - **(j)** the formation of branches of the association in New Zealand, the powers of such branches, and the manner in which their constitutions or rules shall be established, made, or amended:
 
-  - **((k))** The admission to membership of persons who are not members by virtue of subsection (2) of section 3 of this Act, the retention of membership by persons who would otherwise cease to be members under subsection (3) of that section, and the admission to membership of persons who have ceased to be members under section 4 of this Act and who subsequently apply for membership:
+  - **(k)** the admission of persons to membership of the association and the retention of membership by persons who would otherwise cease to be members under section 3(3):
 
-  - **((l))** A code of ethics for regulating the business conduct of members of the Association:
+  - **(l)** a code of ethics for regulating the business conduct of members of the association:
 
-  - **((m))** The procedure whereby rules may be made or amended:
+  - **(m)** the procedure whereby rules may be made or amended:
 
-  - **((n))** Generally for carrying into full effect the purposes of the Association.
+  - **(n)** generally for carrying into full effect the purposes of the association.
 
-- **((2))** No rules made under paragraph (h) or paragraph (1) of subsection (1) of this section shall come into force until they have been approved by the Minister.
+- **(2)** No rules made under paragraph (h) or paragraph (l) of subsection (1) shall come into force until they have been approved by the Minister.
 
-- **((3))** All sums payable pursuant to rules made under paragraph (h) of subsection (1) of this section shall be debts due from the member to the Association, and shall be recoverable accordingly.
+- **(3)** All sums payable pursuant to rules made under paragraph (h) of subsection (1) shall be debts due from the member to the association, and shall be recoverable accordingly.
+
+## History
+
+- Section 8(1)(b): substituted, on 1 July 1994, by section 8(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 8(1)(k): substituted, on 1 July 1994, by section 8(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).

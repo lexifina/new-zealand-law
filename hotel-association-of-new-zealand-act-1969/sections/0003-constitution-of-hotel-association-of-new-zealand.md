@@ -1,25 +1,38 @@
 # Section 3: Constitution of Hotel Association of New Zealand
 
-- **((1))** There shall be an Association to be called the Hotel Association of New Zealand.
+- **(1)** There shall be an association to be called the Hotel Association of New Zealand.
 
-- **((2))** Subject to section 4 of this Act, every person (including a body corporate, but excluding any licensing trust and any employee of a licensing trust) holding a hotelkeeper’s, tourist-house keeper’s, or tavernkeeper’s licence, or a manager’s certificate (other than that of the manager of a restaurant), for the time being in force under the Sale of Liquor Act 1962 shall be a member of the Association, whether or not he applies for membership thereof.
+- **(2)** Every person (including a body corporate, but excluding a licensing trust and an employee of a licensing trust) who is the holder of—
 
-- **((3))** Every member of the Association who ceases to hold such a licence or manager’s certificate shall cease to be a member of the Association, unless he retains his membership in accordance with its rules.
+  - **(a)** an on-licence; or
 
-- **((4))** The Association shall be a body corporate with perpetual succession and a common seal, and with power to sue and be sued and to hold real and personal property and to do and suffer all that bodies corporate may do and suffer.
+  - **(b)** an off-licence; or
 
-- **((5))** The purposes of the Association shall be—
+  - **(c)** a general manager's certificate—
 
-  - **((a))** To promote in any manner which the Association thinks fit the general advancement of the hotel industry and the interests of those engaged therein in New Zealand:
+  granted under the Sale of Liquor Act 1989 in respect of a hotel, a tavern, or a tourist-house, is eligible to be a member of the association.
 
-  - **((b))** To encourage, promote, or assist in any manner which the Association thinks fit improvements and developments in the hotel industry and in the provision of facilities and services for the public and overseas visitors in licensed hotels, tourist houses, and taverns in New Zealand:
+- **(3)** Every member of the association who ceases to hold such a licence or general manager's certificate shall cease to be a member of the association, unless he retains his membership in accordance with its rules.
 
-  - **((c))** To establish and enforce a code of ethics for regulating the business conduct of its members:
+- **(4)** The association shall be a body corporate with perpetual succession and a common seal, and with power to sue and be sued and to hold real and personal property and to do and suffer all that bodies corporate may do and suffer.
 
-  - **((d))** To make representations to any authorities concerned directly or indirectly with the hotel industry:
+- **(5)** The purposes of the association shall be—
 
-  - **((e))** To procure or assist in the dissemination, by a journal or otherwise, of information relating to the hotel industry:
+  - **(a)** to promote in any manner which the association thinks fit the general advancement of the hotel industry and the interests of those engaged therein in New Zealand:
 
-  - **((f))** To grant pecuniary or other assistance to or to collaborate with any other person or body of persons (whether incorporated or not) in matters which the Association considers to affect in any way the interests of the Association or any of its members as such:
+  - **(b)** to encourage, promote, or assist in any manner which the association thinks fit improvements and developments in the hotel industry and in the provision of facilities and services for the public and overseas visitors in licensed hotels, tourist houses, and taverns in New Zealand:
 
-  - **((g))** To establish branches of the Association in such parts of New Zealand as it thinks fit and to provide for the constitution and powers of such branches.
+  - **(c)** to establish and enforce a code of ethics for regulating the business conduct of its members:
+
+  - **(d)** to make representations to any authorities concerned directly or indirectly with the hotel industry:
+
+  - **(e)** to procure or assist in the dissemination, by a journal or otherwise, of information relating to the hotel industry:
+
+  - **(f)** to grant pecuniary or other assistance to or to collaborate with any other person or body of persons (whether incorporated or not) in matters which the association considers to affect in any way the interests of the association or any of its members as such:
+
+  - **(g)** to establish branches of the association in such parts of New Zealand as it thinks fit and to provide for the constitution and powers of such branches.
+
+## History
+
+- Section 3(2): substituted, on 1 July 1994, by section 3(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 3(3): amended, on 1 July 1994, by section 3(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
