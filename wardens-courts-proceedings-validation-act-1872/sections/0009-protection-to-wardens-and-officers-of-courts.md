@@ -1,0 +1,3 @@
+# Section 9: Protection to Wardens and officers of Courts.
+
+If any action suit proceeding or prosecution has been or shall hereafter be commenced against any Warden, or the officer of a Warden’s Court, or any other person or persons whomsoever who may have acted or been concerned in any such proceedings as in the last preceding section mentioned, for or in respect of any trespass by reason thereof, be or they may plead the general issue, and give this Act and the special matter in evidence, or may apply to a Judge of the Supreme Court in a summary way, or to the Court in which proceedings are pending to stay such action suit prosecution or proceeding as aforesaid, and the same shall be stayed by the said Court accordingly.

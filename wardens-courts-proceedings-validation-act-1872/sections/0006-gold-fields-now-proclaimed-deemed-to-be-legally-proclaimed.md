@@ -1,0 +1,3 @@
+# Section 6: Gold Fields now proclaimed deemed to be legally proclaimed.
+
+All Gold Fields now reputed to have been proclaimed and constituted within the Colony, and whether proclaimed and constituted by the Governor under the said Act, or by any Superintendent or other person lawfully acting under the powers delegated to him under the said Act, shall, in so far as respects the observance of any formality in the proclamation or constitution thereof, be deemed to be and to have been at all times duly proclaimed and constituted as such Gold Fields as aforesaid, subject however to the terms of the Proclamation constituting and appointing the same.
