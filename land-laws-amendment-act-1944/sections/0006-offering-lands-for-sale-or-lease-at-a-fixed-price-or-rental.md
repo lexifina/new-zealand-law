@@ -1,0 +1,3 @@
+# Section 6: Offering lands for sale or lease at a fixed price or rental.
+
+Where under the provisions of the principal Act, the Land for Settlements Act, 1925, the Education Reserves Act, 1928, the Hanmer Crown Leases Act, 1928, the Hutt Valley Lands Settlement Act, 1925, or of any other Act, any land administered by a Land Board may be offered for sale or lease by auction or tender, it may under the same provisions be offered by public application for sale or lease at a fixed price or rental to be determined by the Board, and all the provisions of any such Act shall, so far as applicable and with the necessary modifications, apply accordingly.
