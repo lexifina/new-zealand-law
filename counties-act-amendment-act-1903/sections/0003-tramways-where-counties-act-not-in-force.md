@@ -1,0 +1,8 @@
+# Section 3: Tramways where Counties Act not in force.
+
+- **((1.))** In counties in which the principal Act is not in force an order authorising the construction of a tramway may, notwithstanding the provisions of clause one of the Second Schedule to The Tramways Act, 1894, be granted to any person applying to the Governor for the same, and the provisions of the last-mentioned Act shall be construed accordingly, and any person in whose favour any such order is made shall for all purposes be deemed to be a promoter as defined by that Act; and the Governor may in respect of any such county, in and by any such order, and subject to such conditions as he thinks fit, confer upon any such person all or any of the powers conferred by the last-mentioned Act upon a local authority.
+
+- **((2.))** Where in any district as defined by the last-mentioned Act it is proposed to lay down a tramway that extends into any county referred to in the last preceding subsection, the Governor, on the application of the local authority of such district, may make an order authorising the construction of such tramway, and the form of the authorising order may be adapted to the circumstances of the case.
+
+- **((3.))** For the purpose of giving effect to any order made under either of the two preceding subsections, but subject to such conditions and limitations as the Governor thinks fit, any such county shall be deemed to be a district within the meaning of the last-mentioned Act, and the local authority or person obtaining such order the local authority thereof:
+  Provided that the provisions of clauses twelve and thirteen of the Second Schedule to the last-mentioned Act shall not apply in any such case.
