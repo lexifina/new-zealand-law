@@ -1,0 +1,3 @@
+# Section XXI: Iron steamer to be divided by watertight partitions under penalty.
+
+The owner of every steam vessel built of iron the building of which shall have been commenced on or after the first day of January One thousand eight hundred and sixty three except vessels used solely as steam tugs shall cause the same to be divided by transverse water-tight partitions so that the forepart of the vessel shall be separated from the engine room by one of such partitions and so that the after part of such vessel shall be separated from the engine room by another of such partitions and if any such vessel so required to be divided proceeds to sea without being so divided the owner shall be liable to a penalty not exceeding one hundred pounds.

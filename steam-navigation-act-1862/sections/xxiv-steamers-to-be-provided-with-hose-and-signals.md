@@ -1,0 +1,3 @@
+# Section XXIV: Steamers to be provided with hose and signals.
+
+Every steam vessel shall be provided with a Hose (to be kept constantly in working order) in connection with the engine and of a length adapted for the purpose of extinguishing fire in any part of the vessel and no steam vessel if carrying passengers shall proceed to sea without being provided with the following means of making signals of distress that is to say twelve Blue Lights or twelve Port Fires and one Cannon with ammunition for at least twelve charges or in the discretion of the Master or Owner of such vessel with such other means of making signals as shall have been previously approved by the Board besides the regular lights and signals hereinafter prescribed.

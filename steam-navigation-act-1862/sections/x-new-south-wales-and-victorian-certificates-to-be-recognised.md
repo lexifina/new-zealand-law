@@ -1,0 +1,3 @@
+# Section X: New South Wales and Victorian Certificates to be recognised.
+
+A Sea-going certificate duly issued to any Steam vessel under the provisions of the New South Wales Steam Navigation Act 1852 or the Victoria Steam Navigation Act 1853 or any act of a similar character which may hereafter be passed by the Legislature of any of the Australian Colonies and which the Governor may by Proclamation declare to be in force for that purpose shall so long as the same shall be in force be deemed as valid and effectual for the purposes of this Act as a similar Certificate duly issued and in force under the provisions of this Act.
