@@ -1,0 +1,3 @@
+# Section 7: Fresh valuation or estimation may be made and valuers appointed.
+
+It shall be lawful for such Commissioner, if he shall think fit, to order a fresh valuation or estimation to be made of the value or measurement of any property enumerated in any valuation rate book or ratepayers’ roll, whether any objection shall have been made thereto or not, and to appoint such valuers or assessors as he shall think fit to make such valuation or estimation, and to order the cost of making such new valuation or estimation to be paid out of any moneys at the disposal of the rating authority for the purposes for which such rate may be disposed.

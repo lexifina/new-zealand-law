@@ -1,0 +1,4 @@
+# Section 9: When Act brought into force certain provisions of the Highway Boards Empowering Act to cease to have effect.
+
+Whenever this Act shall have been brought into force in the said Province in the manner hereinbefore provided, then, if the Third Part of The Highway Boards Empowering Act, 1871, shall have been extended to such Province, the provisions contained in the sixth to the twelfth sections of that Act, both inclusive, except the proviso to the sixth section, shall, as to any district to which this Act shall be made applicable, cease to have any force or effect therein:
+Provided that no act or proceeding which may be pending under the said sections at the time of the coming into operation in any district of the provisions of this Act shall be affected thereby, but the same may be continued and concluded as if this Act had not been passed.
