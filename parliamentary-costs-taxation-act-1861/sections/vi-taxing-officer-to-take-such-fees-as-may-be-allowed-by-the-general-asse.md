@@ -1,0 +1,3 @@
+# Section VI: Taxing Officer to take such fees as may be allowed by the General Assembly. Application of fees.
+
+It shall be lawful for the Taxing Officer to demand and receive for any such Taxation such fees as the Legislative Council and the House of Representatives respectively may from time to time by any Standing Order authorise and direct and to charge the said fees and also to award costs of such Taxation against either party to such Taxation or in such proportion against each party as he may think fit and he shall pay and apply the fees so received by him in such manner as shall be directed by any such Standing Order as aforesaid.

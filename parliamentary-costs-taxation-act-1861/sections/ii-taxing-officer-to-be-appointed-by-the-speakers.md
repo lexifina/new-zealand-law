@@ -1,0 +1,3 @@
+# Section II: Taxing Officer to be appointed by the Speakers.
+
+The Speaker of the Legislative Council and the Speaker of the House of Representatives shall appoint a fit person to be the Taxing Officer of the Houses of the General Assembly and in case they do not make such appointment after ten days notice of the necessity having arisen given by one to the other of them the Governor shall make such appointment and every person so appointed shall hold his office during the pleasure of the Governor and shall execute the duties of his office conformably to such directions as he may from time to time receive from the said Speakers.
