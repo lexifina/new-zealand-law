@@ -1,0 +1,4 @@
+# Section 7: Salaries of Commissioners of Crown Lands.
+
+Out of such portion of the Special Fund as may have arisen or may hereafter arise from the proceeds of the sale or other disposal of lands taken under The New Zealand Settlements Act 1863 or any Acts amending the same there shall and may be issued and applied any sum or sums not exceeding in the whole six thousand three hundred and seventy pounds eleven shillings (£6,370 11s.) for and towards the services and purposes specified in the Sixth Schedule hereto and out of the said portion of the Special Fund there may also he issued and applied the sum of six thousand and sixty-one pounds three shillings and fivepence (£6,061 3s. 5d.) for the purpose of repaying to the Consolidated Fund the moneys issued therefrom in respect of the services specified in the Third.
+Part of the Eighth Schedule hereto.

@@ -1,0 +1,3 @@
+# Section 2: Application of moneys.
+
+In addition to the sum of one hundred and fifty thousand pounds (£150,000) already authorized to be applied to the service of the year ending on the thirtieth day of June one thousand eight hundred and seventy-two by The Imprest Supply Act 1871 there shall and may be applied out of the Consolidated Fund and out of the moneys authorized to be raised by The Treasury Bills Act 1871 for and towards making good the supply granted to Her Majesty a further sum of two hundred and forty-nine thousand and eighty-eight pounds five shillings and fourpence (£249,088 5s. 4d.) for the service of the said year.
