@@ -1,0 +1,10 @@
+# Section 9: On hearing of informations laid under this Act, Magistrate may require production of books and documents.
+
+- **((1))** In any proceedings under this Act the Magistrate, in addition to any powers that he may have under the Justices of the Peace Act, 1927, in the exercise of his jurisdiction as a Justice of the Peace, shall have all the powers that he would have if, in exercising jurisdiction under this Act, he were exercising his civil jurisdiction as a Magistrate under the Magistrates’ Courts Act, 1928.
+
+- **((2))** In particular, and without limiting the operation of the last preceding subsection, the Magistrate may require any person to produce any books or other documents relative to the subject-matter of the proceedings, or to permit any person nominated by the Magistrate in that behalf to inspect and to make copies of or extracts from any such books or documents.
+
+- **((3))** Any information obtained by any person in the course of the examination of any books or documents in accordance with the foregoing provisions of this section shall be treated by him as confidential except for the purposes of the proceedings.
+  On application made by or on behalf of the defendant during the course of the proceedings or at any time thereafter, the Magistrate, if he is satisfied that the publication of any information produced to the Court or of any evidence given in the course of the proceedings would be unduly detrimental to the defendant in the conduct of his business, may make an order prohibiting the publication of any such information or evidence.
+
+- **((4))** Every person shall be guilty of contempt of Court, and shall be punishable accordingly, and shall also be liable on summary conviction to a fine of one hundred pounds, who fails to comply with any order made by the Magistrate for the purposes of this section, or who refuses to permit the inspection of any books or documents or the making of any copies thereof or extracts therefrom, or who divulges or publishes any information or evidence contrary to the provisions of this section.
