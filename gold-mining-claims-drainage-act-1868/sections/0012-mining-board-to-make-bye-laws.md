@@ -1,0 +1,13 @@
+# Section 12: Mining Board to make bye-laws.
+
+Every Mining Drainage Board constituted under this Act notwithstanding any vacancy therein shall have power from time to time (but subject to the provisions of this Act) to make bye-laws for the district for which it shall have been appointed and to revoke alter and amend the same such bye-laws not to affect any right interest liability or obligation existing at the time of the making thereof and such bye-laws may be for any of the following purposes—
+
+- **((1.))** For regulating their own proceedings
+
+- **((2.))** For enforcing and regulating the drainage of quartz reefs and of alluvial mining claims occupied under any Act passed or to be passed regulating mining for gold on waste lands of the Crown or other lands or under any Mining Regulations heretofore or hereafter to be made under any such Act and of lands held under gold mining or mineral leases heretofore or hereafter to be granted and for imposing on such claims and lands such reasonable and periodical rates as may be necessary for such drainage aforesaid whether before or after the commencement or completion of any drainage and for determining the mode in which such rates shall be computed and levied and for regulating the payment of such rates to the person or persons entitled to receive the same and for imposing such terms and conditions on such last-mentioned person or persons as shall secure the effectual drainage of any claims or land upon which such rates shall be made
+
+- **((3.))** For determining whether and under what circumstances and upon what conditions in cases where any water shall by means of any appliances for raising or lifting or otherwise removing water be drawn from any land held or occupied under the provisions of any such Act as last aforesaid or Regulations made thereunder for the purpose of mining for gold the owner for the time being of such land (including in that term a mortgagee in possession thereof) shall pay any sum by way of contribution whether annual or otherwise towards the expense of such appliances and of the working thereof by means of which such water shall have been so drawn and for determining the principle upon which the amount of such contribution is to be ascertained and generally for carrying out the powers by this section conferred
+
+- **((4.))** For imposing on all such land such reasonable rates periodical or otherwise as shall be necessary for the remuneration of the officers which each such Board is empowered to appoint for regulating the manner of imposing and collecting such rates and for disbursing the same for the purposes aforesaid
+
+- **((5.))** For securing the baling of water from mines so as to prevent injury from such water to any mining workings.

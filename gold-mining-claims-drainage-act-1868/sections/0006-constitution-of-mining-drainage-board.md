@@ -1,0 +1,3 @@
+# Section 6: Constitution of Mining Drainage Board.
+
+When a drainage district shall have been proclaimed as aforesaid it shall be lawful for the Governor by writing under his hand to appoint for such district from the persons occupying for mining purposes or employed in mining upon waste lands of the Crown within such district a Mining Drainage Board consisting of not less than three nor more than five members and from time to time to remove the members of such Board or any of them and appoint other members of the Board in addition to or in the stead of those already appointed and who shall have died resigned or been removed.

@@ -1,0 +1,3 @@
+# Section 3: Petition to Governor to proclaim district.
+
+If a majority of the persons being holders of miners’ rights and occupying for mining purposes or employed in mining upon waste lands of the Crown for mining purposes within such part of New Zealand shall sign and cause to be presented to the Governor a petition praying him to constitute such part a mining drainage district under this Act and shall set forth the boundaries of the part to which such petition shall refer it shall be lawful for the Governor if he shall think fit by Proclamation published in the *New Zealand Gazette* to constitute such part or any portion thereof a mining drainage district under this Act by such name as in and by such Proclamation shall be assigned to the same.
