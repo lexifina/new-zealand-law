@@ -1,0 +1,3 @@
+# Section 32: Exempting Maori agricultural college from rates.
+
+The land containing ten acres in extent, being part of that comprised and described in certificate of title, Volume 54, folio 248, of the Hawke’s Bay Registry, and being part of Lot 1, on Deposited Plan No. 2142 of the Ngatarawa No. 4 Block, situate in the Hawke’s Bay Registration District, and the buildings erected thereon and used for the purpose of a Maori agricultural college, shall cease to be rateable property within the meaning of the Rating Act, 1925, and be exempted from the levy or payment of rates thereon while used for the purpose of the said agricultural college.

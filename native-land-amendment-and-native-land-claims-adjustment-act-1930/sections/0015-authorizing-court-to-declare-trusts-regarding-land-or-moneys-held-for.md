@@ -1,0 +1,18 @@
+# Section 15: Authorizing Court to declare trusts regarding land or moneys held for Natives.
+
+Whereas certain lands and moneys have from time to time been set aside or reserved by the Crown for the use, support, or education of aboriginal Natives, or for the physical, social, moral, or pecuniary benefit of Natives, or for some purpose having for its object the benefit, betterment, and welfare of Natives:
+And whereas in many of such cases the nature of the trust is either insufficiently defined or is uncertain or incapable of being administered in the way it was intended, or it has become expedient that for some reason the object of the trust should be changed:
+And whereas the Native Land Court has made orders for various reserves the original purpose of which requires to be changed:
+Be it therefore enacted as follows:—
+
+- **((1))** If and whenever any land or any sum of money has been heretofore or may hereafter be set aside by the Crown or was intended so to be upon trust for any of the purposes referred to in the preamble to this section, and it appears to the Native Minister that it is desirable that the trusts affecting the said land or money should be more expressly defined or should be altered or changed in any respect, the Native Minister may from time to time apply to the Court, and the Court shall have jurisdiction, to make an order determining and declaring upon what trust and for what purpose applicable to Natives the said land or money shall be held; and thenceforth the land or money referred to in such order shall be held upon the trusts and subject to the conditions set forth in the said order.
+
+- **((2))** Where in any order made by the Court land has been set aside for some purpose not being for the benefit of individual Natives, and except in the case of any Native graveyard or burial place, the Court may, upon the application of any person claiming to be interested or upon the application of the Native Minister, make an order declaring upon what trusts and conditions the land shall be held, and the land shall thenceforth be held upon the trusts and conditions set forth in the order of the Court made under this section, notwithstanding that they may differ from those originally laid down by the Court.
+
+- **((3))** Any order made under this section may from time to time be annulled or varied by the Court upon the Court being satisfied that the order ought to be annulled or varied, and the Court may thereupon or at any time thereafter make a new order declaring the trusts and conditions upon which the land or money affected shall be held, and such subsequent order shall supersede all earlier orders so far as they are inconsistent therewith.
+
+- **((4))** The Court shall as far as possible be guided by the original purpose for which the land or money was reserved, but no order shall be invalidated by reason of any variance from any former trust under which the land or money affected was held.
+
+- **((5))** Where there is any revenue arising from any land or money under the circumstances set out in the preamble hereto and there is any doubt as to what purpose such revenue should be applied, the Court may, on the application of the Native Minister, make an order that it be paid to the Native Trustee or such statutory Board as the Native Minister shall approve for expenditure on behalf of Natives in accordance with the terms of the order directing the payment or any further order that may be made in the premises.
+
+- **((6))** Nothing in the Public Reserves, Domains, and National Parks Act, 1928, or any other Act to the contrary shall affect or prevent the operation of this section.
