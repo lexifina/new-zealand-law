@@ -1,0 +1,3 @@
+# Section 8: Indemnity for over-expenditure of £8,143 6s. 2d. in year 1867-8.
+
+And whereas the actual expenditure of the General Government for the year ending on the thirtieth day of June One thousand eight hundred and sixty-eight exceeded the sum authorized by law by the sum of Eight thousand one hundred and forty-three pounds six shillings and twopence (£8,143 6s. 2d.) And whereas the said expenditure in excess was reasonable and necessary Be it therefore enacted the several Colonial Treasurers and all persons whatsoever are hereby indemnified for the expenditure of the said sum of Eight thousand one hundred and forty-three pounds six shillings and twopence (£8,143 6s. 2d.) and the Colonial Treasurer shall receive credit in his Accounts for the said sum accordingly.
