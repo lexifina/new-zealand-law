@@ -1,0 +1,3 @@
+# Section 13: Notices to be given in case of appeal.
+
+In all cases where such appeal to the Supreme Court shall be demanded, notice thereof in writing shall be given to the presiding Judge, and also to the opposing party in the action, within forty-eight hours after the trial shall have concluded; and such notice may be given either personally or by leaving the same at the office or residence of the presiding Judge, or, in the case of the plaintiff or defendant, by leaving the same at his ordinary place of business or abode, or at the office of the counsel or attorney appearing for him at the trial.
