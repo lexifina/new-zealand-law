@@ -1,0 +1,3 @@
+# Section 3: Land in Schedule constituted a new land and deeds registration district.
+
+On and after the first day of January, one thousand eight hundred and ninety-seven, the district the boundaries whereof are defined in the Schedule hereto (hereinafter called the said district) shall cease to be within the limits of the Hawke’s Bay and Auckland Land and Deeds Registration Districts, and shall be a separate land registration district within the meaning of The Land Transfer Act, 1885, and shall also be a separate deeds registration district within the meaning of The Deeds Registration Act, 1868, under the name of The Poverty Bay Land and Deeds Registration District.
