@@ -1,0 +1,3 @@
+# Section 17: Seizure and disposal of certain animals and animal products on ships and aircraft
+
+Where any animal or animal product is found by an Inspector on any ship or aircraft and the animal or animal product is not being imported or introduced into New Zealand in accordance with this Act or listed on the inward report in respect of the ship or aircraft, the animal or animal product shall be deemed to be smuggled; and, unless an Inspector directs that it be retained on the ship or aircraft and reshipped therewith, the animal or animal product shall be seized and destroyed by the Inspector, and no compensation shall be payable in respect of it.

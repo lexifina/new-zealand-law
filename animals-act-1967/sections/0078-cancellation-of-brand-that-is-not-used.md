@@ -1,0 +1,8 @@
+# Section 78: Cancellation of brand that is not used
+
+Where it is brought to the notice of the Registrar that any owner of a registered brand for sheep has not owned sheep during the immediately preceding two years, or that any owner of a registered brand for cattle has not owned cattle during the immediately preceding two years, the Registrar shall ask the owner in writing if the brand may be cancelled.
+If the owner does not agree to the brand being cancelled, the registration of the brand shall enure; but if he consents to the cancellation, or if after a further year the owner of a brand is still not the owner of animals of the class to which the registration relates, the brand shall be cancelled:
+
+Provided that, where it is proved to the satisfaction of the Registrar that any such cancellation has been made in error, the cancelled registration may be reinstated without fee, and the registration shall be deemed to have enured as if it had not in fact been cancelled:
+
+Provided also that, where any registration is to be so reinstated but since the cancellation the brand has been reallotted to some other owner, the Registrar may cancel the registration for that other owner and require him to make application without payment for registration of a brand in substitution for the brand so reallotted and cancelled.

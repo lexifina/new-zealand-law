@@ -1,0 +1,3 @@
+# Section 8: Liability for causing Inspector to incur expense
+
+Where any person causes an Inspector or any other officer or employee in the State services to incur any expense that he would not otherwise have incurred, by failing to comply with or acting in contravention of any provision of this Act or any regulations made under this Act, or by failing to comply with or acting in contravention of any order or direction or requirement or conditions reasonably and properly given or imposed in accordance with this Act or any such regulations, that person shall reimburse the Crown for the amount of any such expense that is reasonably and properly incurred, and that amount shall be recoverable from that person as a debt due to the Crown.

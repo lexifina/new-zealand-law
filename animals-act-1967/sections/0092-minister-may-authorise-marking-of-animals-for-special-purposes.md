@@ -1,0 +1,3 @@
+# Section 92: Minister may authorise marking of animals for special purposes
+
+Notwithstanding anything in this Act relating to the use of an unregistered brand on animals or the placing of any mark or marks on animals, the Director-General may at any time, by notice published in the *Gazette*, declare that, for the purpose of enabling any animals, whether or not they are of a kind to which this Part of this Act applies, to be permanently identified for any purpose specified in the notice, the animals shall be marked by or under the supervision of an Inspector, or, as the case may be, a veterinary surgeon registered under the Veterinary Surgeons Act 1956, in accordance with such system of marking as may be prescribed by regulations made under this Act.

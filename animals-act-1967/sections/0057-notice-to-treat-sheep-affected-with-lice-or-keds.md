@@ -1,0 +1,7 @@
+# Section 57: Notice to treat sheep affected with lice or keds
+
+- **((1))** If an Inspector is satisfied that any sheep in a flock is affected with lice or keds, he may give the owner notice to treat that flock for the removal of lice or keds, as the case may be, forthwith to the satisfaction of the said Inspector or any other Inspector; but if the Inspector is satisfied that the sheep in that flock are intended and fit for slaughter, he may postpone the giving of the notice to treat for a period not exceeding fourteen days.
+
+- **((2))** Every such owner who refuses, neglects, or fails to comply with the notice on or before the date specified therein commits an offence and is liable on summary conviction to a fine not exceeding one hundred dollars; and if immediately after the date of that conviction the sheep are not treated to the satisfaction of the Inspector the owner commits a further offence and is liable on summary conviction to a further fine not exceeding one hundred dollars, and if immediately after the date of the second conviction the sheep are not treated to the satisfaction of the Inspector he shall cause the sheep to be treated at the owner’s expense and to this end may take all steps necessary.
+
+- **((3))** Where an Inspector incurs any expense in causing any sheep to be treated as aforesaid, the amount of that expense shall be recoverable as a debt due to the Crown from the owner of the sheep.
