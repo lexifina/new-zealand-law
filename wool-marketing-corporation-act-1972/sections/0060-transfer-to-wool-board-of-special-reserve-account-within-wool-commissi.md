@@ -1,0 +1,3 @@
+# Section 60: Transfer to Wool Board of special reserve account within Wool Commission Account
+
+All money which on the commencement of this Part of this Act is standing to the credit of the special reserve account referred to in section 20a of the Wool Commission Act 1951 (as inserted by section 2 of the Wool Commission Amendment Act 1954) shall, forthwith after its transfer to the Corporation under section 59 of this Act, be paid by the Corporation to the Wool Board, and shall be dealt with by the Wool Board in accordance with section 19a of the Wool Industry Act 1944 (as substituted by subsection (1) of section 61 of this Act).
