@@ -1,0 +1,3 @@
+# Section 2: Indemnity to Treasurer.
+
+There shall be charged upon the fifth division of the Special Fund the sum of fifteen thousand six hundred and fifty-seven pounds thirteen shillings and ninepence (£15,657 13s. 9d.) expended during the year ending the thirtieth June one thousand eight hundred and sixty-eight in excess of appropriation for departmental expenditure and outstanding liabilities attaching to the said lands and the Colonial Treasurer is hereby indemnified for such unauthorized payment and against any suit commenced or to be commenced under section sixty-four of The Public Revenues Act 1867 in respect of the amount so paid or any part thereof and every such suit shall from and after the date hereof be discharged and made void.
