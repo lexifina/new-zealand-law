@@ -1,5 +1,7 @@
 # Section 10: Consent to laying out of roadways by Maori Land Court
 
-- **((1))** Section 415 of the principal Act is hereby amended by omitting from paragraph (a) of subsection (3) (as substituted by section 22(3) of the Maori Affairs Amendment Act 1967) the words outside a borough.
+*[repealed]*
 
-- **((2))** Section 421 of the principal Act is hereby amended by omitting from paragraph (a) of subsection (3) the words outside a borough.
+## History
+
+- Section 10: repealed, on 1 April 1979, by section 4(1) of the Local Government Amendment Act 1978 (1978 No 43).

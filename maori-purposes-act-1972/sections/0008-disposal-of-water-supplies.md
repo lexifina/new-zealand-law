@@ -1,3 +1,7 @@
 # Section 8: Disposal of water supplies
 
-Section 371A of the principal Act (as inserted by section 10 of the Maori Purposes Act 1960) is hereby amended by omitting from subsection (8) the words to a local authority or Department of State.
+*[repealed]*
+
+## History
+
+- Section 8: repealed, on 1 October 1989, by section 13(2) of the Maori Affairs Restructuring Act 1989 (1989 No 68).
