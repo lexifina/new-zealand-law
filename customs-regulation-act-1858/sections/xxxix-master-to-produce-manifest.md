@@ -1,0 +1,3 @@
+# Section XXXIX: Master to produce Manifest.
+
+The Master of every such Ship shall produce such Manifest or other Clearance as last aforesaid to any Officer of Customs who may board such Ship after her arrival within one league of the coast of the Colony, or within the limits of any port thereof, and who may demand the same for inspection; and any such Master, being thereunto required by any such Officer shall also deliver to him a true copy of such Manifest or Clearance signed by the Master; and if such Master shall not produce such Manifest or Clearance, or shall not deliver such copy, being thereunto duly required, he shall forfeit and pay for every such offence any sum not exceeding £50.

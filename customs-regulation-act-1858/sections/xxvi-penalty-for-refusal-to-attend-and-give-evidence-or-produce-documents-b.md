@@ -1,0 +1,3 @@
+# Section XXVI: Penalty for refusal to attend and give evidence or produce documents before Commission of Inquiry.
+
+Every person summoned to attend as a Witness upon any such Commission of Inquiry who shall refuse or neglect without sufficient cause to appear according to the exigency of the summons, or duly to produce any Books, Papers, Writings, or Documents in his possession or power required by such summons to be produced, and also every person present at any sitting of such Commissioner or Commissioners of Inquiry who being required to give evidence, shall refuse to be sworn or to give evidence, shall, for every such default forfeit the sum of £20.

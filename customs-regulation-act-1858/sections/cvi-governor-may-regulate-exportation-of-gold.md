@@ -1,0 +1,4 @@
+# Section CVI: Governor may regulate exportation of gold.
+
+The Governor may from time to time, by Proclamation, require that Exporters of Gold, other than Gold Coin, or their Agents, shall notify in such manner and form as shall in that behalf be prescribed, their intention to export the same, and the Governor may also in like manner from time to time make provision for the Examination of Exported Gold, not being Gold Coin, and respecting the mode of packing and securing the same, and may prohibit the exportation thereof, except from specified Ports, and generally may regulate and restrict as may seem meet, the Export of Gold, other than Gold Coin.
+And every person who shall knowingly contravene any provision of any such Proclamation, shall for every such offence forfeit a sum not exceeding the sum of one hundred pounds in addition to any other punishment or penalty to which he may become liable by reason of such contravention.

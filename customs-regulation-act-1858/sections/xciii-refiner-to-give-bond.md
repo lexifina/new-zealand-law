@@ -1,0 +1,3 @@
+# Section XCIII: Refiner to give bond.
+
+Upon the Entry of any Sugar to be refined in any premises approved under this Act, the Proprietor or Occupier shall give bond to the satisfaction of the Officers of the Customs in a sum equal to double the amount of the Duty payable upon a like quantity of Sugar, with a condition that the whole of such Sugar shall be subjected to the process of refinement upon the said premises, and that within four months from the date of such Bond the whole of the refined Sugar and Treacle produced by such process shall be either Exported from the premises, or delivered into an approved Bonded Warehouse under the locks of the Crown, for the purpose of being eventually so exported.

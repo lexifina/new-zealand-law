@@ -1,0 +1,3 @@
+# Section CXXV: Coasting ship confined to coasting voyage.
+
+No goods shall be carried in any Coasting Ship except such as shall be laden to be so carried at some Port or place in the Colony, and, unless with the permission of the Commissioner, no goods shall be laden on board any Ship to be carried Coastwise, until all goods brought in such Ship from parts beyond the Seas, shall have been unladen, and if any goods shall be taken into, or put out of any Coasting Ship at Sea, or if any Coasting Ship shall deviate from her Voyage, unless forced by unavoidable circumstances, the Master of such Ship, shall forfeit the sum of One Hundred Pounds.

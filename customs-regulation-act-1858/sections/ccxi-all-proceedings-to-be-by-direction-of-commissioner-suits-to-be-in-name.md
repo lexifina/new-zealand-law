@@ -1,0 +1,3 @@
+# Section CCXI: All proceedings to be by direction of Commissioner. Suits to be in name of Commissioner or of some Officer of Customs.
+
+No Indictment or Information shall be preferred for any offence against this or any other Act relating to the Customs, nor shall any suit be commenced for the recovery of any Penalty or Forfeiture for any such offence, except in the cases of persons detained and carried before Justices in pursuance of this or any other such Act, unless such Indictment or Information shall be preferred under the direction of the Commissioner, or unless such suit be commenced in the name of the Commissioner or of some Officer of Customs.

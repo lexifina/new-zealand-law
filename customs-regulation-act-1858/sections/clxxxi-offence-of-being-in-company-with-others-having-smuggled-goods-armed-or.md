@@ -1,0 +1,3 @@
+# Section CLXXXI: Offence of being in company with others having smuggled goods armed or disguised.—Felony.
+
+If any person, in company with more than four others, be found with any goods liable to forfeiture under this or any other Act relating to the Customs, or if any person, in company with one other person, be found with any such goods within five miles of the sea coast, or of any tidal river, carrying fire arms, or other offensive weapons, or disguised in any way, every such person shall be guilty of Felony, and shall be liable, at the discretion of the Court before which he shall be convicted, to be kept, in penal servitude for any term nor exceeding four years.

@@ -1,0 +1,3 @@
+# Section CV: Goods cleared for drawback, or from the Warehouse to be shipped by licensed lighterman in ports where license requisite.
+
+If any goods cleared for Drawback, or from the Warehouse shall be carried or water-borne to be shipped for Exportation by any person not at the time duly licensed and authorised to act as a licensed lighterman, or carrier, in any Port at which lightermen are required to be so licensed, or by any person not being in the employ of such lighterman or carrier at the time duly authorized to act as such, every such person shall for every offence forfeit the sum of twenty pounds.

@@ -1,0 +1,3 @@
+# Section CXXX: Officers may board coasting ships.
+
+Any Officer of the Customs may go on board any Coasting Ship, in any Port or place in the Colony, or at any period of her Voyage search such Ship, and examine all goods on board, and all goods then lading, or unlading, and demand all Documents or Papers which ought to be on board such Ship, and the Collector may require that all, or any such Documents or Papers shall be brought to him for Inspection, and the Master of any Ship refusing to produce such Documents or Papers on demand, or to bring the same to the Collector when required, shall forfeit the sum of Twenty Pounds.

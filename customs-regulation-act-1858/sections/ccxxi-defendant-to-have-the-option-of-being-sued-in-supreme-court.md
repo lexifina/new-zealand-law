@@ -1,0 +1,4 @@
+# Section CCXXI: Defendant to have the option of being sued in Supreme Court.
+
+In the event of any party so complaining as aforesaid resorting for redress to any Inferior Court of Civil jurisdiction, the proceedings and conduct of the suit shall be regulated, as nearly as the circumstances of the case shall allow, in conformity with the ordinary procedure of such Court;
+Provided always that no such action shall be brought in any Inferior Court, if before being served with a summons in any such action, the person on whom such notice shall have been served, or his attorney or agent, shall give a written notice to the party so complaining as aforesaid that he objects to being sued in such Court for such cause of action, and if any such action shall be so brought in such Court after such notice, all proceedings in such action shall be stayed.

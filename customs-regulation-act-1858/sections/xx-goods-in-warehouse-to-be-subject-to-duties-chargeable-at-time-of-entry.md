@@ -1,0 +1,3 @@
+# Section XX: Goods in warehouse to be subject to duties chargeable at time of Entry for Home Consumption.
+
+All goods whatsoever which now are or may be deposited in any Warehouse without payment of Duty upon the first importation thereof or which may be imported and on board any ship shall upon being entered for Home Consumption be subject to such and the like Duties as may at the time of passing such Entry be due and payable on the like sort of goods under any Act or Acts passed for imposing any Duty or Duties of Customs which shall or may be in force at the time of passing such entry, save and except in cases where special provision shall be made in any such Act or Acts to the contrary.

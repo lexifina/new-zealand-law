@@ -1,0 +1,3 @@
+# Section CIV: Shipping Bill for free goods to be delivered.
+
+Before any goods in respect of which no bond is required shall be shipped or water-borne to be shipped for Exportation, the Exporter, or his Agent, shall deliver to the Collector a Bill of Entry thereof, with such duplicates as may be required by him, in the form in the Sixth Schedule to this Act, or to that effect, and containing the several particulars indicated in or required thereby; and any Exporter who, or whose Agent shall fail so to do, shall forfeit the sum of twenty pounds for every such default; and the Shipping Bill or Bills of Entry, when filled up and signed by the Exporter or his Agent, and countersigned by the proper Officer, shall be the clearance for all the goods enumerated therein.

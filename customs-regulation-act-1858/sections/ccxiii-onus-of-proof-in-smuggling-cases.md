@@ -1,0 +1,3 @@
+# Section CCXIII: Onus of proof in Smuggling cases.
+
+If in any suit or prosecution, in respect of any goods seized for non-payment of duties, or any other cause of forfeiture, or for the recovering any penalty or penalties under this or any other Act relating to the Customs, any question shall arise whether the Duties of Customs have been paid in respect of such goods, or the same have been lawfully imported, or unshipped, or lawfully shipped or water-borne to be shipped, then, and in every such case, the burden of proof shall be on the party alleging that such goods are duty-paid, lawfully imported or unshipped, or lawfully shipped or water-borne to be shipped, as the case may be.

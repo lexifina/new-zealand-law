@@ -1,0 +1,3 @@
+# Section CXCIV: Persons previously convicted may on second offence be imprisoned.
+
+When any verdict shall pass against any person in the Supreme Court in any case in which a pecuniary penalty is imposed by this or any other Act relating to the Customs, and it shall appear that such person had been previously adjudged to pay the penalty in a like case, the presiding Judge may order that such person shall, in lieu of payment of any penalty, be imprisoned in any Gaol for a period not less than six nor more than twelve months, and the keeper of such Gaol is hereby required to receive any person committed under such order.

@@ -1,0 +1,3 @@
+# Section LXIX: Unshipping, &c., to be at expense of importer.
+
+The unshipping, carrying, and landing of all goods, and bringing them to the proper place for examination, the weighing, putting into the scales, opening, unpacking, repacking, bulking, sorting, lotting, marking, and numbering the same, the piling, or placing the same in such manner as the Collector may deem necessary to enable the Officers to measure and take account of the same, and the soaking of Tobacco as aforesaid where such operations respectively are necessary or permitted, and also the removing goods to, and placing the same in, the proper place of deposit until duly delivered, shall be performed by or at the expense of the Importor or Proprietor.

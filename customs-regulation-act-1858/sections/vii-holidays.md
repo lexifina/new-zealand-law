@@ -1,0 +1,3 @@
+# Section VII: Holidays.
+
+No day shall be kept as a public Holiday by the Customs Department except every Christmas Day, New Year’s Day, and Good Friday, and such other days as shall be appointed to be kept as public Fast Days or Holidays by the Governor’s Proclamation, and such days as shall have been or may be appointed for the celebration of the Birthdays of Her Majesty and Her Successors, and in each Port and Sub-Port such Holiday (if any) as the Governor shall permit to be kept by the Department at such Port or Sub-Port as the Anniversary of the Foundation of the Colony, or of any particular Settlement.

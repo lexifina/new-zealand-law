@@ -1,0 +1,3 @@
+# Section CLXV: Persons shipping, unshipping, or concealing dutiable goods to forfeit 100*l*. and may he detained.
+
+Every person who shall ship or unship, or be aiding or concerned in the shipping or unshipping of any goods liable to forfeiture under this or any other Act relating to the Customs, or who shall carry or conceal, or be aiding or concerned in the carrying or concealing of any such goods, shall forfeit for every such offence treble the value of such goods, or the sum of One Hundred Pounds, at the election of the Commissioner, and every such person may be detained to be dealt with as hereinafter directed.

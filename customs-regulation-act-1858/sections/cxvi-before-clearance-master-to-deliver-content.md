@@ -1,0 +1,3 @@
+# Section CXVI: Before clearance Master to deliver content.
+
+Before any Ship shall be cleared Outwards from the Colony, the Master shall deliver to the Collector a Content or Manifest of such Ship, in the form contained in the seventh Schedule to this Act, or to that effect, and containing the several particulars therein required, as far as the same can be known by him, and with the Declaration at the foot thereof, made by him in the presence of the Collector, and if required, the Bill of Lading, or a copy thereof, for every part of the Cargo laden on board, and shall answer such questions concerning the Ship, the Cargo, and the intended Voyage, as shall be demanded of him by such Collector.

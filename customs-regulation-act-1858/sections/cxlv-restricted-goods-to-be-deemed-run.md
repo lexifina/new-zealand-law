@@ -1,0 +1,3 @@
+# Section CXLV: Restricted goods to be deemed run.
+
+All goods, the Importation of which is in any way way restricted, which are of a description admissible to duty, and which shall be found or seized in the Colony, under any law relating to the Customs, shall for the purpose of proceeding for the forfeiture of them, or for any penalty incurred in respect of them, be in any information exhibited on account of such forfeiture or penalty described as, and on the trial of hearing thereof be deemed and taken to be, goods liable to and unshipped without payment of duties, unless the contrary be proved.

@@ -1,0 +1,3 @@
+# Section CXVII: Time of clearance.
+
+The Collector shall not be compellable to grant a Clearance Outwards of any Ship, unless all the Documents or Papers of such Ship duly completed and certified where necessary, shall have been deposited at the Custom House of the Port at or before the hour of one o’clock in the afternoon on the day of Clearance, but nothing herein contained shall prevent the Collector from granting, if he shall think fit, such Clearance on any day, although such Documents or Papers shall not have been deposited before the hour aforesaid; and if any Ship shall depart without such Clearance, the Master thereof shall forfeit any sum not exceeding One Hundred Pounds, nor less than Twenty Pounds.

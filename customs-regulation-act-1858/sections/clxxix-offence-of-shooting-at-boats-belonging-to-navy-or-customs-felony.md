@@ -1,0 +1,3 @@
+# Section CLXXIX: Offence of shooting at Boats belonging to Navy or Customs.—Felony.
+
+If any person shall maliciously shoot at any Vessel or Boat belonging to Her Majesty’s Navy, or in the Service of the Revenue, within one league of any part of the Colony, or shall maliciously shoot at, maim, or wound, any Officer of Customs, or any person acting in his aid or assistance, or duly employed for the prevention of smuggling, in the execution of his office or duty, every person so offending, and every person aiding, abetting, or assisting therein, shall be guilty of Felony, and shall be liable, at the discretion of the Court before which he shall be convicted, to be kept in penal servitude for life, or for any term not less than six years.

@@ -1,0 +1,3 @@
+# Section CXXIV: Definition.
+
+All Trade by Sea, from any one part of the Colony to any other part thereof, shall be deemed to be a Coasting Trade, and all Ships while employed therein, shall be deemed to be Coasting Ships, within the meaning of this and every other Act relating to the Customs: and if any doubt should at any time arise, as to what, or to or from what parts of the Colony shall be deemed a Passage by Sea, the Governor may determine in what cases the Trade by Water from one Port or place in the Colony to another of the same, shall or shall not be deemed a trade by Sea within the meaning of this or any other Act relating to the Customs.

@@ -1,0 +1,3 @@
+# Section LXXII: Duty to be paid according to such account.
+
+The account of the goods so taken as aforesaid shall be the account upon which the Duties payable upon such goods shall be ascertained when the same shall ultimately come to be delivered upon due entry for that purpose; and the same shall be entered, and the full Duties due thereon be paid, according to the quantity taken in such account without any abatement for any deficiency, except as hereinafter provided.

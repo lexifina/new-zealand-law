@@ -1,0 +1,3 @@
+# Section CCV: Persons previously convicted may in lieu of penalty be imprisoned.
+
+If it shall appear that any person convicted before a Justice in any Penalty for an offence against this or any other Act relating to the Customs, has been before convicted of any similar offence, or of any other offence against this or any other Act relating to the Customs, it shall and may be lawful for the said Justice if he shall think fit, to order and adjudge that such person shall in lieu of such penalty be imprisoned in any Gaol, and there kept to hard labour for any period not less than Six nor more than Twelve Months.

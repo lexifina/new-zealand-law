@@ -1,0 +1,3 @@
+# Section LXVIII: Tobacco for sheep-wash.
+
+At such time and place, and under such regulations, conditions, and restrictions as the Commissioner shall from time to time require and direct, it shall be lawful for the Importer or Proprietor of any Tobacco, to soak the same on landing thereof from the importing Ship, or on the delivery thereof, from the Warehouse in turpentine, oil of tar, or other fluid, in the presence of some Officer of Customs, so that the same shall and may, to the satisfaction of the Commissioner or of such Officer, be effectually rendered unfit and useless for human consumption, and for every other purpose, except that of sheep dressing.

@@ -1,0 +1,3 @@
+# Section I: Commissioner and Subordinate Officers to be appointed by Governor.
+
+It shall be lawful for the Governor, in the name, and on behalf of Her Majesty, from time to time to appoint and remove a superior Officer of Customs, who shall have the control and direction of all other Officers and persons employed in or about the collection and management of the Revenue of Customs, and shall be styled Commissioner of Customs; and also in like manner from time to time to appoint and remove or to depute to the Commissioner the power to appoint and remove Officers and Persons subordinate to the Commissioner, to collect and manage the Customs Revenue, and to perform the several duties incident to, and connected with, the collection and management thereof.

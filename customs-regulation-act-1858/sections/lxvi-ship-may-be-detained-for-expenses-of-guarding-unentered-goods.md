@@ -1,0 +1,3 @@
+# Section LXVI: Ship may be detained for expenses of guarding unentered goods.
+
+Whenever any goods shall remain on board any importing ship beyond the period hereinbefore limited for the discharge of such vessel, or beyond such further period as the Commissioner may allow, such Ship may be detained by the proper Officer of Customs until all expenses of watching or guarding such goods beyond such period, or extended period, if any, allowed as aforesaid, not exceeding ten shillings per diem, and of removing the goods, or any of them, to the Queen’s Warehouse, in case the Officers shall so remove them, be paid.

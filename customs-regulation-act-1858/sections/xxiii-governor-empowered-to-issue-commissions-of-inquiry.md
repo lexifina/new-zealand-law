@@ -1,0 +1,3 @@
+# Section XXIII: Governor empowered to issue Commissions of Inquiry.
+
+It shall be lawful for the Governor from time to time whenever he shall see occasion so to do, by Commission under the Great Seal of the Colony, to appoint any person or persons to make inquiry into the conduct of any Officer of Customs, or into any dispute or question, or alleged offence or irregularity, withdrawal of Agent’s License, or other matter whatsoever relative to the business of the Customs, and every such Commission at pleasure to revoke; and every such Commission may either be limited to some specified subject, or may give cognizance of all such matters as may from time to time be referred by the Governor for investigation thereunder, and may be subject to any restrictions whatever.

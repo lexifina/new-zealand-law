@@ -1,0 +1,3 @@
+# Section CXCI: Defendant in proceedings in Supreme Court may on application of Commissioner, be arrested on mesne process.
+
+In every action in the Supreme Court, at the suit or on behalf of the Crown, for the recovery or enforcement of any Duty, Penalty, or Forfeiture incurred under or imposed by this or any other Act relating to the Customs, a Writ of Arrest shall issue, as of course, on the application of the Commissioner, at the time of taking out the Writ of Summons whereby such action shall be commenced, or at any time thereafter, for the purpose of holding the Defendant to Bail, in like manner as a Defendant who is about to quit the Colony may be held to Bail.

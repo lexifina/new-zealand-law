@@ -1,0 +1,3 @@
+# Section CXIX: Ships may be boarded after clearance. Penalties for irregular clearance.
+
+Any proper Officer of Customs may go on board any Ship after Clearance Outwards within the limits of any Port in the Colony, or within four leagues of the Coast thereof, and may demand the Ship’s Clearance, and if there be any goods on board in respect of which Certificates are required not contained in such Certificates, or any Stores not endorsed on the Victualling Bill, such goods or Stores shall be forfeited, and if any goods contained in such Certificates be not on board, the Master shall forfeit the sum of Twenty Pounds for every Package or Parcel of goods contained in such Certificates, and not on board.

@@ -1,0 +1,3 @@
+# Section LX: Surplus stores may be entered as merchandize.
+
+The proper Officer may permit any Surplus Stores, not being merchandize, nor by him deemed excessive in quantity, to be entered for private use under and subject to the same Duties, rules, and regulations, as the like sort of goods would be subject to on importation as merchandize, or permit the Master, Owner, Purser, or other Officer of any Ship, or any Passenger of such Ship to whom any Surplus Stores belong, to enter and warehouse such Surplus Stores for future use as Ship’s Stores although the same could not be legally imported by way of merchandize.
