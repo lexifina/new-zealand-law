@@ -1,3 +1,7 @@
 # Section 10: Testamentary annuities charged on property
 
-Section 148(1) of the Income Tax Act 1976 is hereby amended by omitting the words “and that also forms part of the succession of that person in that estate for the purposes of the Estate and Gift Duties Act 1968”.
+*[repealed]*
+
+## History
+
+- Section 10: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
