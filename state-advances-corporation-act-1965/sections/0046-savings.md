@@ -1,0 +1,5 @@
+# Section 46: Savings
+
+- **((1))** Notwithstanding the provisions of subsection (1) of section 45 of this Act the provisions of subsections (2) to (4) of section 3, subsection (3) of section 4, subsection (2) of section 5, and section 9 of the Finance Act 1937 which were consequential on and incidental to the abolition of the office of the State Advances Superintendent and to the abolition of the State Advances Account on the thirty-first day of March, nineteen hundred and thirty-eight, shall continue to have effect as if they were still in force.
+
+- **((2))** Notwithstanding the provisions of subsection (1) of section 45 of this Act, the securities transferred to the Corporation under Part V of the State Advances Corporation Act 1934–35 and all stock issued by the Corporation under section 38 of that Act and in force immediately before the passing of this Act shall continue in force and all persons who have rights under or in respect of those securities or that stock shall, subject to subsection (3) of section 45 of this Act, have the same rights as they would have had if this Act had not been passed.
