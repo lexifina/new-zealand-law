@@ -1,0 +1,3 @@
+# Section 3: Penalty for attempting to unlawfully export or import goods.
+
+Any person who does any act with intent to export any goods from New Zealand, or to import any goods into New Zealand, in violation of any Order in Council for the time being in force under the principal Act or this Act, or who makes, or does any act with intent to make, on behalf of himself or any other person, any contract which involves or contemplates any such exportation or importation of goods in violation of any such Order in Council, shall be deemed guilty of an attempt to export or import such goods contrary to the provisions of section forty-seven or section forty-six, as the case may be, of the Customs Act, 1913; and all the provisions of that Act shall apply accordingly.
