@@ -1,0 +1,3 @@
+# Section 6: Adopting parent.
+
+When such order has been made, the adopting parent shall, for all purposes, civil, criminal, and otherwise howsoever, be deemed in law to be the parent of such adopted child, and subject to all liabilities affecting such child as if such child had been born to such adopting parent in lawful wedlock; and such order shall thereby terminate all the rights and legal responsibilities and incidents existing between the said child and his or her natural parents, except the right of such child to take property as heir or next of kin of his or her natural parents, directly or by right of representation.
