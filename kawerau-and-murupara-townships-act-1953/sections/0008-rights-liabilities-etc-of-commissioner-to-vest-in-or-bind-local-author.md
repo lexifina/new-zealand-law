@@ -1,0 +1,3 @@
+# Section 8: Rights, liabilities, etc., of Commissioner to vest in or bind local authority.
+
+All property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Commissioner shall, on the date when the members of the local authority of the district elected at the first election of members of the local authority come into office, be the property, rights, powers, authorities, claims, obligations, liabilities, contracts, and engagements of the Corporation or local authority of the district, as the case may require, and shall be enforceable by or against the Corporation or the local authority, as the case may be.
