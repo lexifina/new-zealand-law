@@ -1,0 +1,5 @@
+# Section 2: Vesting reserves in the Auckland City Council.
+
+- **((1.))** The several reserves enumerated in the First Schedule hereto are forest reserves under The New Zealand State Forests Act, 1885, and are hereby vested in the Auckland City Council as reserves for purposes of recreation and for the conservation of the Native fauna and flora, and shall be held by the said Council as public domains, under The Public Domains Act, 1881, with all the powers which under that Act may be delegated by the Governor to a local authority.
+
+- **((2.))** The Governor may grant Teases of any land not covered by forest-trees under section five of the last-mentioned Act, and subject to the provisions thereof; saving that, and notwithstanding anything contained in section seven of the last-mentioned Act, the proceeds of any such lease may be applied in managing, administering, and improving either the lands in respect of which such proceeds are received, or any other lands enumerated in the First Schedule hereto and vested in the Auckland City Council under this Act.

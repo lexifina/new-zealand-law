@@ -1,0 +1,4 @@
+# Section 24: Exchange of a public reserve in the Town of Mataura for a public reserve in the Town of Mataura Bridge.
+
+The School Commissioners for the Otago Provincial District are hereby empowered to exchange with the Mataura Town Board all that piece or parcel of land in the Provincial District of Otago, situate in the Town of Mataura, being Section Seven, Block XIII., on the map of the said town, for all that piece or parcel of land in the Provincial District of Otago, situate in the Town of Mataura Bridge, being Sections One and Fifteen, Block V., on the map of the said town.
+By the exchange the purpose of Section Seven, Block XIII., Town of Mataura, will be changed from an education reserve to a reserve for a site for an athenæum, and Sections One and Fifteen, Block V., Town of Mataura Bridge, from a reserve for a site for an athenæum to an education reserve.

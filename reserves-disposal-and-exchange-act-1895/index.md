@@ -1,0 +1,53 @@
+# Reserves Disposal and Exchange Act 1895
+
+- Act 1895 No 65
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Vesting reserves in the Auckland City Council.](sections/0002-vesting-reserves-in-the-auckland-city-council.md)
+- [Section 3: Validating closing, and sale of a public road.](sections/0003-validating-closing-and-sale-of-a-public-road.md)
+- [Section 4: Reserving land as an endowment for the Whangarei Harbour.](sections/0004-reserving-land-as-an-endowment-for-the-whangarei-harbour.md)
+- [Section 5: Exchange of Native reserves, Oakura District, authorised.](sections/0005-exchange-of-native-reserves-oakura-district-authorised.md)
+- [Section 6: Changing purpose of portions of Napier Cemetery and Botanical Garden Reserves.](sections/0006-changing-purpose-of-portions-of-napier-cemetery-and-botanical-garden-r.md)
+- [Section 7: Authorising the granting of land on Sunday Island.](sections/0007-authorising-the-granting-of-land-on-sunday-island.md)
+- [Section 8: Changing purpose of a reserve in the Township of Shannon.](sections/0008-changing-purpose-of-a-reserve-in-the-township-of-shannon.md)
+- [Section 9: Authorising transfer of Section 1041, City of Wellington, for a Cottage Home for Orphan Girls.](sections/0009-authorising-transfer-of-section-1041-city-of-wellington-for-a-cottage.md)
+- [Section 10: Exchange of education reserves in Town of Wanganui for other land.](sections/0010-exchange-of-education-reserves-in-town-of-wanganui-for-other-land.md)
+- [Section 11: Sale of domain at Palmerston North and acquiring other land for a domain.](sections/0011-sale-of-domain-at-palmerston-north-and-acquiring-other-land-for-a-doma.md)
+- [Section 12: Sale of ferry reserve, Section 18, Block IX., Nuhaka Survey District.](sections/0012-sale-of-ferry-reserve-section-18-block-ix-nuhaka-survey-district.md)
+- [Section 13: Taking land in the Murimotu No. 2 Block for accommodation-house and other purposes.](sections/0013-taking-land-in-the-murimotu-no-2-block-for-accommodation-house-and-oth.md)
+- [Section 14: Land in Rangipo North Block may be taken for accommodation of travellers.](sections/0014-land-in-rangipo-north-block-may-be-taken-for-accommodation-of-travelle.md)
+- [Section 15: Grant of 2,000 acres to Nelson Institute.](sections/0015-grant-of-2-000-acres-to-nelson-institute.md)
+- [Section 16: Her Majesty empowered to resume possession of Adele and Fisherman’s Islands and reserve them for scenery preservation.](sections/0016-her-majesty-empowered-to-resume-possession-of-adele-and-fishermans-isl.md)
+- [Section 17: Granting land to Mayor, Councillors, and Burgesses of the Borough of Westport for fire-brigade station.](sections/0017-granting-land-to-mayor-councillors-and-burgesses-of-the-borough-of-wes.md)
+- [Section 18: Sale of Cemetery Reserve in the Borough of Lyttelton.](sections/0018-sale-of-cemetery-reserve-in-the-borough-of-lyttelton.md)
+- [Section 19: Charges for admission to Sydenham Park may be levied on not more than twenty days in the year.](sections/0019-charges-for-admission-to-sydenham-park-may-be-levied-on-not-more-than.md)
+- [Section 20: Reserving land in Ellesmere Survey District for aboriginal natives of Ngaitahu Tribe.](sections/0020-reserving-land-in-ellesmere-survey-district-for-aboriginal-natives-of.md)
+- [Section 21: Vesting land in the South Canterbury Hospital and Charitable Aid Board.](sections/0021-vesting-land-in-the-south-canterbury-hospital-and-charitable-aid-board.md)
+- [Section 22: Trustees of Milton Athenæum empowered to exchange their endowment for Crown lands.](sections/0022-trustees-of-milton-athenum-empowered-to-exchange-their-endowment-for-c.md)
+- [Section 23: Lease of public reserve in the Town of Naseby.](sections/0023-lease-of-public-reserve-in-the-town-of-naseby.md)
+- [Section 24: Exchange of a public reserve in the Town of Mataura for a public reserve in the Town of Mataura Bridge.](sections/0024-exchange-of-a-public-reserve-in-the-town-of-mataura-for-a-public-reser.md)
+- [Section 25: Authorising the lease of a reserve in the Oreti Hundred.](sections/0025-authorising-the-lease-of-a-reserve-in-the-oreti-hundred.md)
+- [Section 26: Conditions as to residence on certain lands may be waived.](sections/0026-conditions-as-to-residence-on-certain-lands-may-be-waived.md)
+- [Section 27: Exchange of certain sections in Borough of Parnell for recreation reserve.](sections/0027-exchange-of-certain-sections-in-borough-of-parnell-for-recreation-rese.md)
+- [Section 28: Endowment reserve for improvement of Mangawai Harbour.](sections/0028-endowment-reserve-for-improvement-of-mangawai-harbour.md)
+- [Section 29: Authorising the exchange of Sections 128, 135, Carterton District, for Crown lands.](sections/0029-authorising-the-exchange-of-sections-128-135-carterton-district-for-cr.md)
+- [Section 30: Authorising the granting of land for town-hall site at Carterton.](sections/0030-authorising-the-granting-of-land-for-town-hall-site-at-carterton.md)
+- [Section 31: Changing purpose of reserve in Waiopehu Survey District.](sections/0031-changing-purpose-of-reserve-in-waiopehu-survey-district.md)
+- [Section 32: Power to vest section in Township of Pohangina in trustees as site for town hall.](sections/0032-power-to-vest-section-in-township-of-pohangina-in-trustees-as-site-for.md)
+- [Section 33: Divesting and revesting of lands described in the First and Second Schedules of The Hokitika Racecourse Reserve Act, 1884;](sections/0033-divesting-and-revesting-of-lands-described-in-the-first-and-second-sch.md)
+- [Section 34: Waitara West Road Board may sell site for dairy factory.](sections/0034-waitara-west-road-board-may-sell-site-for-dairy-factory.md)
+- [Section 35: Authorising Wellington Harbour Board to extend lease to Wellington Meat Export Company (Limited).](sections/0035-authorising-wellington-harbour-board-to-extend-lease-to-wellington-mea.md)
+- [Section 36: Execution of deeds to give effect to Act.](sections/0036-execution-of-deeds-to-give-effect-to-act.md)
+
+### Schedules
+
+- [FIRST SCHEDULE](schedules/0001.md)
+- [SECOND SCHEDULE](schedules/0002.md)
+- [THIRD SCHEDULE](schedules/0003.md)
+- [FOURTH SCHEDULE](schedules/0004.md)
+- [FIFTH SCHEDULE](schedules/0005.md)
+- [SIXTH SCHEDULE](schedules/0006.md)
+- [SEVENTH SCHEDULE](schedules/0007.md)
+- [EIGHTH SCHEDULE](schedules/0008.md)
