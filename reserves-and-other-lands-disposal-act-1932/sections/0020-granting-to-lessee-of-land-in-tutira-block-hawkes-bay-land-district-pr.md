@@ -1,8 +1,0 @@
-# Section 20: Granting to lessee of land in Tutira Block, Hawke’s Bay Land District, protection for improvements.
-
-Whereas by deed of lease dated the eleventh day of April, nineteen hundred and eleven, and registered in the Deeds Register Office at Napier under number 45417, the Ikaroa District Maori Land Board leased an area of approximately thirteen hundred acres of the Tutira Block to Arama Pohio for the term of twenty-six years and a half from the fifth day of February, nineteen hundred and eleven:
-And whereas the said lease is now vested in William Raeburn Paterson:
-And whereas the Crown has acquired from the Native owners their interests in portion of the Tutira Block aforesaid, including the land comprised in the said lease, and it is desirable that the aforesaid lessee should be afforded protection for his improvements in the exercise by him of any rights conferred by section four hundred and seventy-one of the Native Land Act, 1931:
-Be it therefore enacted as follows:—
-
-The rights conferred by section four hundred and seventy-one of the Native Land Act, 1931, on the aforesaid lessee, William Raeburn Paterson, with respect to the land comprised in the said lease dated the eleventh day of April, nineteen hundred and eleven, shall, when exercisable by him, be deemed to be the rights of a tenant who holds under a lease containing a provision for payment of compensation for improvements, save that the improvements valued by the Valuer-General at one thousand two hundred and ninety pounds, in respect of which the Crown purchased from the Native owners the reversionary and other interests therein, shall not be deemed to be improvements effected by the tenant or improvements for which the tenant is entitled to be compensated.

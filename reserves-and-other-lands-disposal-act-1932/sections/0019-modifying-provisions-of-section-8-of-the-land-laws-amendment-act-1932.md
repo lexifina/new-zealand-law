@@ -1,3 +1,7 @@
-# Section 19: Modifying provisions of section 8 of the Land Laws Amendment Act, 1932.
+# Section 19: Modifying provisions of section 8 of the Land Laws Amendment Act 1932
 
-Where application is made for a new lease under section eight of the Land Laws Amendment Act, 1932, for the purpose of the growing, cutting, or removing of flax, and the Land Board and the Minister of Lands are of the opinion that the land comprised in the surrendered lease is suitable only for the growing of flax, and that, having regard to financial reasons it is expedient that the term of the new lease should be for a longer term than the maximum term of any lease that may be granted under the authority of that section, the new lease may, notwithstanding anything contained in that section, be for any term not exceeding sixty-six years, with or without a right of renewal for a like term.
+*[repealed]*
+
+## History
+
+- Section 19: repealed, on 1 April 1949, by section 185(1) of the Land Act 1948 (1948 No 64).
