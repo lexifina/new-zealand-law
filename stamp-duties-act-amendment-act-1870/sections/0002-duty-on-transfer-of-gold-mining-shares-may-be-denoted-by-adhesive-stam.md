@@ -1,0 +1,3 @@
+# Section 2: Duty on transfer of gold mining shares may be denoted by adhesive stamp.
+
+The duty by The Stamp Duties Act 1866 (hereinafter referred to as the said Act) and The Stamp Duties Act Amendment Act 1867 imposed upon the transfer of any share or shares in the stocks or funds of any corporation company or society whatsoever in New Zealand upon such transfer may in the case of shares in any gold mining company carrying on business within the limits of any proclaimed gold field or of the transfer of any property held by virtue of miners’ rights be denoted by an adhesive stamp affixed thereto and the Minister shall provide stamps for that purpose.
