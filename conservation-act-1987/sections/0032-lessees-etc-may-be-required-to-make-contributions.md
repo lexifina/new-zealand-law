@@ -1,0 +1,5 @@
+# Section 32: Lessees, etc., may be required to make contributions
+
+- **((1))** Where any service, benefit, or facility has been provided by the Department, whether within or outside any conservation area, for the benefit of lessees or licensees occupying any part of the area under any lease or licence granted under this Act, the Minister may assess the amount of the contribution to be paid to the Department by lessees, licensees, or permittees towards the cost of providing and maintaining the service, benefit, or facility, and recover from the lessees or licensees the amount of any contribution assessed.
+
+- **((2))** If the lessee or licensee concerned does not agree with the Minister’s assessment of the amount of a contribution payable under subsection (1) of this section, the Minister may make a claim, and if so it shall be determined, within the time and in the manner provided by the Public Works Act 1981 for claims for compensation; and the provisions of that Act, so far as they are applicable and with the necessary modifications, shall apply to claims made under this subsection.
