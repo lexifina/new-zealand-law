@@ -1,0 +1,5 @@
+# Section 56: Change of place for payment of principal or interest.
+
+- **((1))** At the request of the holder of any security charged upon the public revenues of New Zealand (whether issued under this Act or any former Act), the Minister may in his discretion direct that payment of the principal moneys or any interest (including arrears) payable thereunder shall be made at a place or places, in New Zealand or elsewhere, other than the place or places theretofore provided for the payment of such principal moneys or interest, as the case may be, and may from time to time revoke any such direction and give other directions, and all such directions shall have effect according to their tenor.
+
+- **((2))** All such directions heretofore given by the Minister, and all changes heretofore made in the place for the payment of any such principal or interest and approved by the Minister before or after the making thereof (whether before or after the commencement of this Act) are hereby declared to have been lawfully given and made respectively.
