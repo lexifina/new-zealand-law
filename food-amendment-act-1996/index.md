@@ -1,0 +1,37 @@
+# Food Amendment Act 1996
+
+- Act 1996 No 41
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Meaning of *food safety programme*](sections/0003-meaning-of-food-safety-programme.md)
+- [Section 4: General prohibitions on sales](sections/0004-general-prohibitions-on-sales.md)
+- [Section 5: Misleading labelling and packaging](sections/0005-misleading-labelling-and-packaging.md)
+- [Section 6: Restrictions on advertising](sections/0006-restrictions-on-advertising.md)
+- [Section 7: Contravention of Act, etc, knowing that will create risk to human health](sections/0007-contravention-of-act-etc-knowing-that-will-create-risk-to-human-health.md)
+- [Section 8: Repeal of section 11A (relating to raw milk)](sections/0008-repeal-of-section-11a-relating-to-raw-milk.md)
+- [Section 9: New Part 2A inserted](sections/0009-new-part-2a-inserted.md)
+- [Section 10: Powers of officers](sections/0010-powers-of-officers.md)
+- [Section 11: Powers of local authority inspectors](sections/0011-powers-of-local-authority-inspectors.md)
+- [Section 12: Further provisions relating to seizure and detention of articles](sections/0012-further-provisions-relating-to-seizure-and-detention-of-articles.md)
+- [Section 13: Power to issue search warrant even though offence not imprisonable](sections/0013-power-to-issue-search-warrant-even-though-offence-not-imprisonable.md)
+- [Section 14: Power of Medical Officer of Health to require information](sections/0014-power-of-medical-officer-of-health-to-require-information.md)
+- [Section 15: Evidence of analysis](sections/0015-evidence-of-analysis.md)
+- [Section 16: Special provisions relating to imported consignments](sections/0016-special-provisions-relating-to-imported-consignments.md)
+- [Section 17: Jurisdiction of District Courts](sections/0017-jurisdiction-of-district-courts.md)
+- [Section 18: Copy of analyst's certificate or report to be served with summons](sections/0018-copy-of-analyst-s-certificate-or-report-to-be-served-with-summons.md)
+- [Section 19: General penalty](sections/0019-general-penalty.md)
+- [Section 20: Liability of principal for acts of agents, etc](sections/0020-liability-of-principal-for-acts-of-agents-etc.md)
+- [Section 21: Strict liability](sections/0021-strict-liability.md)
+- [Section 22: Further defences](sections/0022-further-defences.md)
+- [Section 23: Courts may order withdrawal of goods from circulation](sections/0023-courts-may-order-withdrawal-of-goods-from-circulation.md)
+- [Section 24: Records](sections/0024-records.md)
+- [Section 25: Regulations](sections/0025-regulations.md)
+- [Section 26: Regulations for fees and charges](sections/0026-regulations-for-fees-and-charges.md)
+- [Section 27: Consequential amendment to Dairy Industry Act 1952](sections/0027-consequential-amendment-to-dairy-industry-act-1952.md)
+- [Section 28: Amendment to Summary Proceedings Act 1957](sections/0028-amendment-to-summary-proceedings-act-1957.md)
+- [Section 29: Consequential amendments to Wine Makers Act 1981](sections/0029-consequential-amendments-to-wine-makers-act-1981.md)
+- [Section 30: Consequential amendments to Sale of Liquor Act 1989](sections/0030-consequential-amendments-to-sale-of-liquor-act-1989.md)
+- [Section 31: Power to issue food standards between passage and commencement of this Act](sections/0031-power-to-issue-food-standards-between-passage-and-commencement-of-this.md)
