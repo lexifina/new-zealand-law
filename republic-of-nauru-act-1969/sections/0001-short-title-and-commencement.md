@@ -1,0 +1,5 @@
+# Section 1: Short Title and commencement
+
+- **((1))** This Act may be cited as the Republic of Nauru Act 1969.
+
+- **((2))** This Act shall be deemed to have come into force on the 31st day of January 1968.
