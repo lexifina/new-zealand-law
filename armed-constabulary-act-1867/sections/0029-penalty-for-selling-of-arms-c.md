@@ -1,0 +1,3 @@
+# Section 29: Penalty for selling of arms &c.
+
+If any constable of the Armed Constabulary shall sell or pawn any of his arms clothes accoutrements or ammunition or if any person shall knowingly and wilfully buy take in exchange conceal or otherwise receive any arms clothes accoutrements or ammunition whatever belonging to the Armed Constabulary every such offender shall forfeit and pay for every such offence any sum not exceeding twenty pounds to be recovered in a summary way before any Justice of the Peace in addition to the value of such arms or other things so sold or otherwise dealt with as aforesaid.

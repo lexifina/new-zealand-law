@@ -1,0 +1,3 @@
+# Section 24: Remuneration to officers comprising Boards and to witnesses.
+
+All officers comprising a Board as hereinbefore constituted shall if they are not at the time being in receipt of consecutive pay from the Colonial Government be entitled to a remuneration of one guinea for each day or part of day during which they shall respectively sit as members of such Board and all witnesses duly summoned by the President of a Board of Officers shall be entitled to the same fees and privileges as if such witnesses had been duly summoned or subpœnaed to attend on a trial in any proceeding before the Supreme Court of New Zealand.

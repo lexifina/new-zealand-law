@@ -1,0 +1,3 @@
+# Section 13: All persons taking the oath shall be deemed to have entered into Written agreement.
+
+Every person taking and subscribing such oath as aforesaid shall be deemed and taken to have thereby entered into a written agreement and shall be thereby bound to serve Her Majesty in New Zealand as a member of the Armed Constabulary until legally discharged from the day on which such oath shall have been taken and subscribed no such agreement shall be annulled cancelled or set aside for want of reciprocity but every such agreement may be cancelled at any time by the lawful discharge dismissal or other removal from office of any such person or by the acceptance of the resignation of any such person by the Governor or commandant as herein provided.
