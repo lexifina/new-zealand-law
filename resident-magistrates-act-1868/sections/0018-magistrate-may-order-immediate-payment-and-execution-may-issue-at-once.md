@@ -1,0 +1,3 @@
+# Section 18: Magistrate may order immediate payment and execution may issue at once.
+
+In any case in which any Resident Magistrate hears and finally adjudicates upon the claim of any plaintiff under the power contained in the preceding section and gives judgment for the plaintiff it shall be lawful for him to made an order for the immediate payment of the amount of such judgment with costs not exceeding forty shillings and execution may be at once issued notwithstanding that the sum received for debt or damages does not amount to ten pounds and such other proceedings may be had thereon as if the same were a judgment obtained in the ordinary course of procedure.

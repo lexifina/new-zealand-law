@@ -1,0 +1,3 @@
+# Section 10: Power to rescind or alter any order.
+
+It shall be lawful for the Court Resident Magistrate or Justices of the Peace before which or whom any such summons shall be heard if it he or they shall think fit to rescind or alter any order that shall have been previously made against any defendant so summoned before it him or them for the payment by instalments or otherwise of any debt or damages recovered and to make any further or other order either for the payment of the whole of such debt or damages and costs forthwith or by any instalments or in any other manner as the Court Resident Magistrate or Justices may think reasonable and just.

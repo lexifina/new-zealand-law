@@ -1,0 +1,3 @@
+# Section 3: Where more than one Resident Magistrate appointed to a district all may be ordered to exercise extended jurisdiction.
+
+It is hereby declared and enacted that when the limit of jurisdiction of any Resident Magistrate’s Court of any district has been or shall be extended under the provisions contained in the said Act and more than one Resident Magistrate shall have been appointed for such district it has been and shall hereafter be lawful for the Governor to order under the provisions contained in the eighth section of the said Act that all or any or any one of the Resident Magistrates appointed for such district shall exercise the extended jurisdiction therein.
