@@ -1,0 +1,3 @@
+# Section 49: Transfer of men to the New Zealand (Samoan) Expeditionary Force.
+
+Every person who has been called up from the Reserve for service with the New Zealand Expeditionary Force under this Act may, whether before or after he has been attached to any unit of that Force, and whether with or without his consent, be transferred by the Minister of Defence to the New Zealand (Samoan) Expeditionary Force, and shall thereupon be and remain a member thereof accordingly until duly discharged, in the same manner in all respects as if he had voluntarily enlisted therein under the principal Act and taken the oath of allegiance.

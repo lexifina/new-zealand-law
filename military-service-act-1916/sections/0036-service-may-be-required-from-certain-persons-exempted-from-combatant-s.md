@@ -1,0 +1,5 @@
+# Section 36: Service may be required from certain persons exempted from combatant service.
+
+- **((1.))** The nature of the work or service to be required from persons exempted from combatant service upon the ground specified in paragraph (*e*) of subsection one of section eighteen hereof, and the rate or rates of payment for such work or service, and the person or persons by whom such work or service is to be directed, and all such other matters as may be deemed by the Governor in Council to be necessary or expedient in order to enforce the requirement from such persons so exempted of work or service in lieu of combatant service, shall be prescribed by regulations under this Act.
+
+- **((2.))** Every person exempted from combatant service on the ground aforesaid who refuses or neglects to do such work or perform such service as shall be required of him pursuant to such regulations, or fails to do such work or perform such service with due diligence, shall be liable on summary conviction to a fine not exceeding one hundred pounds, or to a term of imprisonment not exceeding twelve months.

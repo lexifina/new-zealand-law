@@ -1,0 +1,5 @@
+# Section 44: Power of police to question Reservists.
+
+- **((1.))** After the enrolment of the First Division of the Reserve, or of any class thereof, has been proclaimed and directed, any constable may question any man who may reasonably be supposed to be of military age as to any or all of the following matters, namely: his name, occupation, and abode, the date and place of his birth, his enrolment in the Reserve, and any other matters relevant to the question of his membership of the Reserve or of any division or class thereof, or his membership of the Expeditionary Force.
+
+- **((2.))** Any man who fails or refuses forthwith to answer any question so put to him, or who answers any such question in a false or wilfully misleading manner, shall be guilty of an offence punishable on summary conviction by imprisonment for any term not exceeding three months, or by a fine not more than fifty pounds, and any man reasonably suspected of any such offence may be detained by any constable and brought before a Justice of the Peace to be dealt with according to law.

@@ -1,0 +1,7 @@
+# Section 34: Men failing to make application for enrolment may be called up for service.
+
+- **((1.))** If during the present war with Germany any man is convicted of an offence against the last preceding section, the Commandant may, by notice delivered to him, call him up for service with the Expeditionary Force, and he shall thereupon become a member of that Force, and all the provisions of this Act shall, so far as applicable, apply to him in the same manner as if he had been selected from the Reserve by lot and had been called up by a notice published by the Minister of Defence in the *Gazette*.
+
+- **((2.))** Any man so convicted and called up while undergoing imprisonment, whether in default of payment of a fine or otherwise, shall be released on the warrant of an authorized officer; but if he is subsequently discharged from the Expeditionary Force because medically unfit for service or because of the allowance of an appeal by a Military Service Board, he shall, on the warrant of an authorized officer, be returned to the custody from which he was so released, and shall complete the term of his imprisonment in the same manner as if he had not been so released, and the period during which he has been at large shall not be computed as part of that term.
+
+- **((3.))** Service with the Expeditionary Force beyond the seas, or actual service for three months as a member of that Force in any camp of military training, shall constitute a pardon for any offence committed against the last preceding section.

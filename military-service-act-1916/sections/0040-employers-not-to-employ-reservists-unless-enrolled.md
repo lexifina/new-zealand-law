@@ -1,0 +1,3 @@
+# Section 40: Employers not to employ Reservists unless enrolled.
+
+Every person shall be guilty of an offence, punishable on summary conviction by a fine not less than twenty pounds and not more than one hundred pounds, who at any time after the enrolment of any division or class of the reserve has been proclaimed and directed employs in his service or continues in such employment for more than seven days any man who belongs to that division or class and who is not enrolled therein, unless the defendant proves that he believed on reasonable grounds that the man so employed or retained in his service did not belong to that division or class or was enrolled therein.

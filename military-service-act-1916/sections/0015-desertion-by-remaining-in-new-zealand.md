@@ -1,0 +1,3 @@
+# Section 15: Desertion by remaining in New Zealand.
+
+If a member of the Expeditionary Force remains in New Zealand after the unit to which he is attached has left New Zealand for military service beyond the seas, he shall, unless he proves that he so remained in New Zealand through circumstances over which he had no control or with the leave or by the orders of an officer of the Defence Forces having military command over him or that an appeal against his being called up for military service had been duly lodged and had not been determined, be deemed guilty of desertion from that Force, and shall be liable under the Army Act and this Act accordingly.

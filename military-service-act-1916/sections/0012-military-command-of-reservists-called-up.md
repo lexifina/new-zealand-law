@@ -1,0 +1,3 @@
+# Section 12: Military command of Reservists called up.
+
+Every man who is so called up for service with the Expeditionary Force, or who has voluntarily enlisted therein and taken the oath of allegiance, shall at all times thereafter, both before and after he has been attached to some unit of that Force, be under the military command of the Commandant and of all authorized officers, and for all disobedience to such command shall be liable under the Army Act accordingly; but nothing in this section shall take away or affect his subjection to any military command which would exist independently of this section or his liability for disobedience thereto.
