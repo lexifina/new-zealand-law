@@ -1,0 +1,7 @@
+# Section 20: Preventing removal of child from New Zealand
+
+- **((1))** Any Judge or Magistrate or, if no Judge or Magistrate is available, any Registrar of the Supreme Court or of a Magistrate’s Court (not being a constable) who has reason to believe that any person is about to take a child out of New Zealand with intent to defeat the claim of any person who has applied for or is about to apply for custody of or access to the child, or to prevent any order of any Court as to custody of or access to the child from being complied with, may issue a warrant directing any constable or Child Welfare Officer to take the child (using such reasonable force as may be necessary) and place it in the care of some suitable person pending the order or further order of the Court having jurisdiction in the case.
+
+- **((2))** Any person who without the leave of the Court takes or attempts to take any child out of New Zealand knowing that proceedings are pending or are about to be commenced under this Act in respect of the child or that an order of any Court conferring custody of or access to the child on any other person is in force or with intent to prevent any order of any Court as to custody of or access to the child from being complied with commits an offence and shall be liable on summary conviction to a fine not exceeding five hundred dollars or to imprisonment for a term not exceeding three months or to both.
+
+- **((3))** No proceedings for contempt of Court shall be taken against any person in respect of any act to which this section applies.
