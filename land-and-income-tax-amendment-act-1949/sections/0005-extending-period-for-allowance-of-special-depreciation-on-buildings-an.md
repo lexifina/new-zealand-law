@@ -1,0 +1,9 @@
+# Section 5: Extending period for allowance of special depreciation on buildings and plant.
+
+### 1945, No. 37
+
+- **((1))** Section fifteen of the Land and Income Tax Amendment Act, 1945 (as amended by section fourteen of the Finance Act (No. 2), 1948), is hereby further amended by omitting from subsection one the words nineteen hundred and fifty, and substituting the words nineteen hundred and fifty-one.
+
+### 1948, No. 78 Repeal.
+
+- **((2))** Section fourteen of the Finance Act (No. 2), 1948, is hereby consequentially repealed.
