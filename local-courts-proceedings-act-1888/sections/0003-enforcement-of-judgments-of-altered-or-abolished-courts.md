@@ -1,0 +1,3 @@
+# Section 3: Enforcement of judgments of altered or abolished Courts.
+
+Any Judge of a Local Court having jurisdiction within any area comprised within the limits of a Local Court district which has been altered in its boundaries or altogether abolished, on receiving from the late Clerk of the Local Court of the district so altered or abolished, or from the Clerk or officer having custody of the records of such Local Court, if abolished, a certificate of any judgment or order of such last-mentioned Court, and that the same has not been satisfied, may issue a distress or execution, and order such proceedings therein to enforce satisfaction of such judgment or order, as if the same had been originally obtained in his own Court.

@@ -1,0 +1,3 @@
+# Section 6: Validation of proceedings in Westland District Court.
+
+The District Court District of Westland as constituted by Proclamation of the tenth day of July last past shall be deemed to have been so constituted as from the seventeenth day of April last past, notwithstanding any error occurring in the description of the said district as given in the Proclamation of the last-mentioned day; and all proceedings had in the District of Westland, and all jurisdiction of the Judge of such District Court validly exercisable within the District of Westland after the tenth day of July last past, shall be deemed to have been validly exercised by such Judge within such district at any time on and after the seventeenth day of April last past.
