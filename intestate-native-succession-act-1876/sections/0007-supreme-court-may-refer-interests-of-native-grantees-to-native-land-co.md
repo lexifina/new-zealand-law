@@ -1,0 +1,3 @@
+# Section 7: Supreme Court may refer interests of Native grantees to Native Land Court.
+
+Whenever in any action in the Supreme Court, whether already commenced or hereafter to be commenced, any question of fact or of Maori custom or usage relating to any land held under Crown grant, howsoever issued, shall arise, and shall for the purposes of such action require to be ascertained and determined, the said Court, or a Judge thereof, shall have the like power and authority to refer such question of fact custom or usage for hearing and determining by the Native Land Court as the said Court or Judge has under the provisions of The Native Rights Act, 1865, in respect to Native land.
