@@ -1,0 +1,3 @@
+# Section 10: Penalty for neglect to furnish return, or for transmitting false return.
+
+Any candidate failing to transmit, within the time prescribed by this Act, to the Returning Officer the return required by section eight of this Act shall be liable to a penalty of not exceeding twenty pounds, and if he is an elected candidate, to a further penalty of not exceeding twenty pounds for every day thereafter on which he sits or votes in the House of Representatives, until such return is transmitted; and every candidate who transmits a return which is false in any material point is guilty of a corrupt practice unless be satisfies the Court that he had no intention to misstate or conceal the facts.
