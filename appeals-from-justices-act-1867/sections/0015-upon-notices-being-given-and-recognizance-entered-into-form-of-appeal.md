@@ -1,0 +1,3 @@
+# Section 15: Upon notices being given and recognizance entered into form of appeal may be delivered to Appellant.
+
+Whenever the Appellant shall have entered into such recognizance as last aforesaid there shall be delivered to him a Form of Appeal which may be in the form in the fourth Schedule hereto containing a certificate of the conviction or order against which he shall appeal (signed by the Justice who shall have made the same or any other Justice having jurisdiction in the district) and it shall also be therein certified that the said recognizance was duly entered into if the fact be so.

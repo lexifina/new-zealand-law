@@ -1,0 +1,3 @@
+# Section 27: Proceedings on return of the rule.
+
+Where on the return of such rule or order the mistake or error (if any) appears to be amendable the Court shall amend the conviction or order or if there be no such mistake or error shall affirm such conviction or order and in either case shall discharge such rule or order with or without payment of costs as to the Court seems meet but where on such return the Court after considering the evidence adduced before the Justice think that the conviction or order cannot be supported the Court may make such rule or order absolute with or without payment of costs as to the Court seems meet.

@@ -1,0 +1,5 @@
+# Section 19: Defects in statement of ground of appeal. [12 and 13 Vic c. 45 §3.]
+
+### Amendment of grounds of appeal.
+
+Upon the hearing of any appeal to the Supreme or any District Court no objection on account of any defect in the form of setting forth any ground of appeal in the notice of appeal shall be allowed and no objection to the reception of legal evidence offered in support of any ground of appeal shall prevail unless the Court shall be of opinion that such ground of appeal is so imperfectly or incorrectly set forth as to be insufficient to enable the party receiving the same to inquire into the subject of such statement and to prepare for trial Provided always that in all cases where the Court shall be of opinion that any objection to any ground of appeal ought to prevail it shall be lawful for such Court if it shall so think fit to cause any such ground of appeal to be forthwith amended by some officer of the Court or otherwise on such terms as to payment of costs to the other party or postponing the trial or both payment of costs and postponement as to such Court shall appear just and reasonable.

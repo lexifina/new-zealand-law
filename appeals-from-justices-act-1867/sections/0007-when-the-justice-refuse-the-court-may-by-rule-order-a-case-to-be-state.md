@@ -1,0 +1,3 @@
+# Section 7: When the Justice refuse the Court may by rule order a case to be stated. [S.P. Act 1860 § 6.]
+
+When the Justice shall refuse to state a case as aforesaid it shall be lawful for the Appellant to apply to the Supreme Court upon an affidavit of the facts for a rule calling upon such Justice and also upon the Respondent to show cause why such case should not be stated and the Court may make the same absolute or discharge it with or without payment of costs as to the Court shall seem meet and the Justice upon being served with such rule absolute shall state a case accordingly upon the Appellant entering into such recognizance as is hereinbefore provided.

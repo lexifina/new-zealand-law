@@ -1,0 +1,3 @@
+# Section 36: Fees in Appeals to be those fixed under Justices of the Peace Act.
+
+The fees to be taken in respect of appeals and of proceedings and matters relating thereto shall be the fees specified in the third Schedule hereto or such fees as shall hereafter be fixed by the Governor by proclamation published in the *New Zealand Gazette* which fees he is hereby authorized from time to time to fix vary or abolish as he may think fit and from and after the coming into operation of this Act so much of The Justices of the Peace Act 1866 as fixes fees in respect of appeals and of proceedings and matters relating thereto and so much of the said Act as empowers the Governor in Council to fix vary or abolish such fees shall be repealed.
