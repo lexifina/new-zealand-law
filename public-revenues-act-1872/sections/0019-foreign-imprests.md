@@ -1,0 +1,4 @@
+# Section 19: Foreign imprests.
+
+Whenever such Agent or Agents shall withdraw money out of the New Zealand Public Account by way of imprest for expenditure in the public service, the imprestee thereof shall, immediately after the close of each month, prepare and post to the Colonial Treasurer an account showing the expenditure of all such moneys during such month, supported by all such vouchers and other documents as the Colonial Treasurer or the Commissioners may require.
+Such imprest shall be debited to a separate account, called the Foreign Imprest Account; and all duly authorized expenditure of such moneys shall, as soon as the account thereof is received, be credited to the Foreign Imprest Account, and charged against the proper vote or other authority; but it shall not be necessary to repay the balance of such moneys into the New Zealand Public Account at the end of the financial year.

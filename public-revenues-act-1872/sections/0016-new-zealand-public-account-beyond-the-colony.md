@@ -1,0 +1,3 @@
+# Section 16: New Zealand Public Account beyond the Colony.
+
+All moneys the property of the Government of New Zealand in any place beyond the Colony shall be paid into an account, to be called the New Zealand Public Account, at such Bank or Banks as the Governor, or as any person or persons duly authorized by the Governor by warrant under his hand in that behalf, shall direct; and all payments to be made on behalf of the Government of New Zealand beyond the Colony shall be made by such Agent or Agents as the Governor shall appoint for that purpose, by cheque upon, and shall be paid out of, the New Zealand Public Account.
