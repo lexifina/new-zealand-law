@@ -1,0 +1,3 @@
+# Section 6: Rate of discount for prompt payment
+
+Notwithstanding anything in section 21 of the principal Act, as amended by section 23 of the Finance Act 1940, section 15 of the Customs Acts Amendment Act 1942, section 15 of the Customs Acts Amendment Act 1960, and section 11 of the Customs Acts Amendment Act 1967, where sales tax in respect of any goods is payable at the rate of thirty percent of the sale value thereof, and such tax is paid on or before the date on which, in accordance with the provisions of the principal Act, it is payable, the taxpayer shall be entitled only to a discount at the rate of five-sixths percent of the sales tax so payable.
