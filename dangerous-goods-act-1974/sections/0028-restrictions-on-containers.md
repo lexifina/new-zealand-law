@@ -1,0 +1,5 @@
+# Section 28: Restrictions on containers
+
+- **((1))** No person shall pack any dangerous goods otherwise than in containers which comply with any prescribed requirements.
+
+- **((2))** No person shall offer for sale or hire, nor distribute, any container or equipment said to be suitable for dangerous goods unless the container or equipment complies with any prescribed requirements.

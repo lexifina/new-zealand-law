@@ -1,0 +1,3 @@
+# Section 16: Inspectors of dangerous goods
+
+Every Inspector of Explosives appointed under the Explosives Act 1957 (but excluding those deemed to be Inspectors of Explosives under section 2 of the Explosives Act 1957 by virtue of their appointment as Inspectors under the Coal Mines Act 1925, the Quarries Act 1944, or the Mining Act 1971) shall be an Inspector of Dangerous Goods under this Act, and shall be responsible to the Chief Inspector and shall, within the district of a local licensing authority, have the duty of supervising, advising, and assisting the Inspectors of the local licensing authority.
