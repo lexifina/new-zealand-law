@@ -1,0 +1,3 @@
+# Section 32: Appeal to be heard by Justices.
+
+Within three days after the expiration of such seven days as last aforesaid, in case any notices of appeal shall have been given as aforesaid, the Board shall publish a notice in some newspaper published or generally circulated as aforesaid, of a day for the hearing of such appeals, and such appeals may be heard at the nearest Resident Magistrate’s Court or Court of Petty Sessions, to be notified in such notice; and such Court may, after hearing such appeals, cause the classification or assessment to be amended in such manner as may appear to them to be reasonable, and shall sign such amended classification or assessment, and the determination of the said Court shall be final and conclusive.
