@@ -1,0 +1,3 @@
+# Section 17: Amount of contribution payable
+
+If a contribution under section 15(1) is payable under a grant of legal aid, the amount of contribution must be determined in accordance with regulations made under this Act.
