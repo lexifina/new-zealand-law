@@ -1,0 +1,5 @@
+# Section 21: Special exemption of £200 in respect of trustees’ income. 1939, No. 34 1945, No. 37
+
+- **((1))** Section one hundred and two of the principal Act is hereby amended by omitting from paragraph (*b*) (as amended by section twenty-seven of the Land and Income Tax Amendment Act 1939 and by section nine of the Land and Income Tax Amendment Act 1945) the words and that the trustee shall not be entitled to any deduction by way of special exemption, and that no tax shall be payable if the income does not exceed fifty pounds, and that the amount of tax payable in any case shall, where necessary, be reduced so as not to exceed the amount by which the income exceeds fifty pounds, and substituting the words and that the trustee shall be entitled to a deduction by way of special exemption of two hundred pounds and shall not be entitled to any further deduction by way of special exemption.
+
+- **((2))** Section nine of the Land and Income Tax Amendment Act 1945 is hereby consequentially repealed.
