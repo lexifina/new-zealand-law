@@ -1,0 +1,5 @@
+# Section 2: Grant and appropriation of £9,925,555, and fees, out of Consolidated Fund.
+
+- **((1.))** The Minister of Finance may issue and apply out of the Consolidated Fund, towards making good the supplies granted to His Majesty for the services of the year ending on the thirty-first day of March, nineteen hundred and nineteen, any sums which, together with the sums that have been issued and paid under the provisions of section forty-three of the Public Revenues Act, 1910, as amended by Part I of the Finance Act, 1918, do not exceed the sum of nine million nine hundred and twenty-five thousand five hundred and fifty-five pounds, together with the amount of fees hereafter mentioned.
+
+- **((2.))** The sum of nine million nine hundred and twenty-five thousand five hundred and fifty-five pounds as aforesaid, together with the fees collected by such public officers as are authorized to retain the same in lieu of salary, is hereby appropriated for the services and purposes expressed in the several votes specified in the First Schedule hereto.

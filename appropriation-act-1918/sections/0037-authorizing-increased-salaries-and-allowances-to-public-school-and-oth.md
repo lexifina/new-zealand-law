@@ -1,0 +1,9 @@
+# Section 37: Authorizing increased salaries and allowances to public-school and other teachers.
+
+- **((1.))** In addition to the amount appropriated by Parliament for the payment of the salaries and allowances of public-school teachers, Native-school teachers, pupil-teachers, probationers, and training-college students, as authorized by the Education Act, 1914, and regulations thereunder, it shall be lawful for the Minister of Finance to issue and apply out of the Consolidated Fund such amount as may be appropriated by Parliament, not exceeding in any financial year the sum of one hundred and eighteen thousand pounds, for the purpose of increasing the salaries and allowances of the persons aforesaid, and for the purpose of increasing the staffs of public and Native schools.
+
+- **((2.))** Notwithstanding anything to the contrary in the Education Act, 1914, the Governor-General in Council may make regulations under that Act prescribing the salaries and allowances of the persons aforesaid, the grading and staffing of public schools, the positions that shall be filled by male and female assistant teachers respectively, the conditions for the transfer of teachers when the grade of a school is reduced or increased, the conditions of leave of absence of teachers, including the rate of pay during such leave, the allowances payable towards the cost of the removal of teachers from one school to another, and generally making provisions for carrying this section into effect:
+
+  Provided that a teacher employed in a public school at the commencement of this Act shall not, so long as he remains in the same position, receive a salary lower than that to which he would have been entitled had this Act not been passed.
+
+- **((3.))** This section shall remain in force until specifically repealed.

@@ -1,0 +1,3 @@
+# Section 32: Validating advances to dairy companies for butter and cheese.
+
+Whereas during the financial year ended the thirty-first day of March, nineteen hundred and eighteen, sums totalling six hundred thousand pounds were advanced out of the Consolidated Fund to certain dairy companies by the New Zealand Government, on the security of butter and cheese purchased by them for and on behalf of His Majesty’s Government, and, as no funds had been specifically appropriated by Parliament for the purpose, it is hereby enacted that the sums so advanced shall be deemed to have been duly authorized and paid according to law.

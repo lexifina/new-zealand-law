@@ -1,0 +1,3 @@
+# Section 27: Validation of expenditure by local authorities in connection with recruiting.
+
+The authority conferred by section twenty-four of the War Legislation Amendment Act, 1916, on local authorities and other public bodies, to expend money in rendering assistance to the Recruiting Board, shall be deemed to include and at all times since the enactment of that section to have included an authority to expend money in assisting the work of recruiting, and in particular to include and to have included as aforesaid an authority to expend money in respect of the reasonable entertainment of departing and returned soldiers.
