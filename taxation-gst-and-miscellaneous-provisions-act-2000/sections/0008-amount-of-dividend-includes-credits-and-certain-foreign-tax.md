@@ -1,5 +1,7 @@
 # Section 8: Amount of dividend includes credits and certain foreign tax
 
-- **((1))** In section CF 6(1), LE, is replaced by LE, section GC 14D,.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2000–2001 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

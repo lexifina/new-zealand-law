@@ -1,9 +1,7 @@
 # Section 6: New section CD 7 inserted
 
-- **((1))** After section CD 6, the following is inserted:
+*[repealed]*
 
-## “CD 7: Amounts attributed in accordance with section GC 14D
+## History
 
-An amount attributed by person B to person C in accordance with section GC 14D is gross income of person C.”
-
-- **((2))** Subsection (1) applies to income attributed in the 2000–2001 and subsequent income years.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

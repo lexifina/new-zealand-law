@@ -1,5 +1,7 @@
 # Section 56: References to particular regimes in former Act, etc
 
-- **((1))** In section OZ 1(1), in the definition of *trust rules*, DI 3, is replaced by DI 3, DI 3A,.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

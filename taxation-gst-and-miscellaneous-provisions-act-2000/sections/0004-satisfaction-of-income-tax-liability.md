@@ -1,5 +1,7 @@
 # Section 4: Satisfaction of income tax liability
 
-- **((1))** In section BC 9, in the list of defined terms, Commissioner is omitted.
+*[repealed]*
 
-- **((2))** *Subsection (1)* applies on and after the date this Act receives the Royal assent.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

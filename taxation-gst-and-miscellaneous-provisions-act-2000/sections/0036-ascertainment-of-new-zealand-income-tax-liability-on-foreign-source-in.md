@@ -1,7 +1,7 @@
 # Section 36: Ascertainment of New Zealand income tax liability on foreign source income
 
-- **((1))** The section heading to section LC 14 is replaced by:
+*[repealed]*
 
-  *“Ascertainment of New Zealand income tax liability”*.
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

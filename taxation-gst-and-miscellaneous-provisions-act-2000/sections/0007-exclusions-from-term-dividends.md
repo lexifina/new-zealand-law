@@ -1,7 +1,7 @@
 # Section 7: Exclusions from term dividends
 
-- **((1))** After section CF 3(1)﻿(g), the following is inserted:
+*[repealed]*
 
-  - **(“(ga))** any amount distributed by a group investment fund to a trustee company on behalf of, or as agent for, an investor in the fund that relates to management fees:”.
+## History
 
-- **((2))** Subsection (1) applies to amounts distributed during the 1995–96 and subsequent income years.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

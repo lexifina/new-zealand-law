@@ -1,15 +1,13 @@
 # Section 106: Recovery of tax
 
-- **((1))** In section 42(2)﻿(a), an individual is replaced by an individual, whether or not a member of an unincorporated body.
+- **(1)** In section 42(2)(a), an individual is replaced by an individual, whether or not a member of an unincorporated body.
 
-- **((2))** In section 42(2)﻿(c)—
+- **(2)**
 
-  - **((a))** a body (as defined in section 57(1)) is replaced by an unincorporated body:
+- **(3)**
 
-  - **((b))** under any order by the Court is omitted:
+- **(4)** Subsections (1) to (3) apply on and after the date this Act receives the Royal assent.
 
-  - **((c))** the body’s is replaced by the unincorporated body’s in both places where it occurs.
+## History
 
-- **((3))** In section 42(5), a body is replaced by an unincorporated body.
-
-- **((4))** Subsections (1) to (3) apply on and after the date this Act receives the Royal assent.
+- Subsections (2) and (3) were repealed, on 10 October 2000, by section 76(4) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

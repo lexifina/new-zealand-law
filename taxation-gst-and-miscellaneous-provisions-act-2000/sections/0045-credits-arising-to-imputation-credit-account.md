@@ -1,11 +1,7 @@
 # Section 45: Credits arising to imputation credit account
 
-- **((1))** After section ME 4(1)﻿(a), the following is inserted:
+*[repealed]*
 
-  - **(“(ab))** 33% of an amount attributed in accordance with section GC 14D:”.
+## History
 
-- **((2))** After section ME 4(2)﻿(a), the following is inserted:
-
-  - **(“(ab))** in the case of a credit referred to in paragraph (ab) of that subsection, on 31 March of the income year in which the amount is attributed:”.
-
-- **((3))** Subsections (1) and (2) apply to the 2000–2001 and subsequent income years.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

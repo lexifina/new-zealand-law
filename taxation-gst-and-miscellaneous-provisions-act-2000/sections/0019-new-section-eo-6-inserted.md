@@ -1,9 +1,7 @@
 # Section 19: New section EO 6 inserted
 
-- **((1))** After section EO 5, the following is inserted:
+*[repealed]*
 
-## “EO 6: Expenditure relating to amounts attributed in accordance with section GC 14D
+## History
 
-A deduction allowed to person B under section DJ 19 is allowed in the income year to which the attribution relates.”
-
-- **((2))** Subsection (1) applies to the 2000–2001 and subsequent income years.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

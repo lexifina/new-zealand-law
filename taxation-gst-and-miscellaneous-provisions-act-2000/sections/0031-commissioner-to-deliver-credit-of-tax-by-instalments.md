@@ -1,5 +1,7 @@
 # Section 31: Commissioner to deliver credit of tax by instalments
 
-- **((1))** In section KD 7(2A)﻿(a), 20 April is replaced by 20 May.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

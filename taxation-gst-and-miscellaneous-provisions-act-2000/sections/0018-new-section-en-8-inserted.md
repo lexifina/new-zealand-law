@@ -1,9 +1,7 @@
 # Section 18: New section EN 8 inserted
 
-- **((1))** After section EN 7, the following is inserted:
+*[repealed]*
 
-## “EN 8: Gross income from amounts attributed in accordance with section GC 14D
+## History
 
-Gross income of person C under section CD 7 is derived in the income year to which the attribution relates.”
-
-- **((2))** Subsection (1) applies to income attributed in the 2000–2001 and subsequent income years.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

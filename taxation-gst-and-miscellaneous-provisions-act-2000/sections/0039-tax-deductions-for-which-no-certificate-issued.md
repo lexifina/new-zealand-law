@@ -1,5 +1,7 @@
 # Section 39: Tax deductions for which no certificate issued
 
-- **((1))** Section LD 5 is repealed.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on the date this Act receives the Royal assent.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

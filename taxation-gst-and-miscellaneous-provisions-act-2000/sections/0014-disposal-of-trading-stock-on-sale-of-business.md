@@ -1,11 +1,7 @@
 # Section 14: Disposal of trading stock on sale of business
 
-- **((1))** In section EE 18—
+*[repealed]*
 
-  - **((a))** for the purposes of Part EE is replaced by for the purposes of Part EE and section FB 3:
+## History
 
-  - **((b))** the section heading is replaced by:
-
-    *“Consideration for disposal of trading stock”*.
-
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

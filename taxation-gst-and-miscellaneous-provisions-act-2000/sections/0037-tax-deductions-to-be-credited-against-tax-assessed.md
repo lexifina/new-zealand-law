@@ -1,5 +1,7 @@
 # Section 37: Tax deductions to be credited against tax assessed
 
-- **((1))** In section LD 1(2A), the amount of any tax paid to the employee under Part KD is replaced by the amount of a Part KD credit paid to the employee.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

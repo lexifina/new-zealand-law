@@ -1,5 +1,7 @@
 # Section 52: Modifications to measurement of voting and market value interests in cases of continuity provisions
 
-- **((1))** In section OD 5(3)﻿(b)﻿(iii), within the meaning of section 2 of the Trustee Companies Act 1967 is omitted.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

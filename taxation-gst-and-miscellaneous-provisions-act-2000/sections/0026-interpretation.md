@@ -1,5 +1,8 @@
 # Section 26: Interpretation
 
-- **((1))** In section HH l(6)﻿(h), within the meaning of the Trustee Companies Act 1967 is omitted.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.
+## History
+
+- Subsection (2) was amended, by section 268(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the expression 1997-98 for the expression 1995-96, with application as from 10 October 2000.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

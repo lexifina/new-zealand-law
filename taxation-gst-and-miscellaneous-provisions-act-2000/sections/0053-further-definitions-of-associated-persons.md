@@ -1,11 +1,7 @@
 # Section 53: Further definitions of associated persons
 
-- **((1))** In section OD 8(3), in the portion before paragraph (a) and in the proviso to paragraph (a)—
+*[repealed]*
 
-  - **((a))** FH 1(2) is replaced by FH 1(2), GC 14B,:
+## History
 
-  - **((b))** KH 2, is replaced by KH 2, LC 1,.
-
-- **((2))** Subsection (1)﻿(a) applies to the 2000–2001 and subsequent income years.
-
-- **((3))** Subsection (1)﻿(b) applies on and after 5 April 2000.
+- Part 1 (sections 3 to 58) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
