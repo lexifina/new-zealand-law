@@ -1,0 +1,9 @@
+# Section 8: Interim New Zealand Lotteries Commission
+
+- **((1))** In this section the term Interim Commissionmeans the Interim New Zealand Lotteries Commission comprising Christopher George Pottinger of Wellington Solicitor, Margaret Fitzgerald of Wellington Accountant, Ian Way of Auckland Businessman, Lomond Seel of Auckland Accountant, and George Sidwell of Christchurch Bank Manager, appointed by the Minister of Internal Affairs.
+
+- **((2))** All contracts (including contracts for banking and other loans accommodation) entered into by the Interim Commission, or any member or members thereof, as directed by the Minister of Internal Affairs, in relation to the establishment and operation of the New Zealand Lotteries Commission and the game of lotto shall be deemed to have been entered into by the New Zealand Lotteries Commission and shall be as valid and effectual as if they had been entered into by the New Zealand Lotteries Commission.
+
+- **((3))** All members of the Interim Commission are discharged from any liability under the contracts to which subsection (2) of this section applies and under section 86(3) of the Public Finance Act 1977 pursuant to the indemnity given by the Minister of Finance in relation to those contracts.
+
+- **((4))** All real and personal property that, immediately before the commencement of this Act was vested in the Interim Commission or any member or members thereof in relation to the establishment and operation of the New Zealand Lotteries Commission and the game of lotto shall, on the commencement of this Act, without conveyance, transfer, or assignment, vest for the purposes of Part VII of the principal Act in the New Zealand Lotteries Commission for the estate or interest of the Interim Commission or the member or members thereof, subject to all liabilities, charges, obligations, and trusts affecting the property.
