@@ -1,0 +1,5 @@
+# Section 33: Penalty for wrongfully using title of veterinary surgeon
+
+- **((1))** Subject to the provisions of subsection two of this section, every person commits an offence and shall be liable on summary conviction to a fine not exceeding one hundred pounds who, not being registered as a veterinary surgeon, takes, uses, or adopts the name, title, or description of veterinary surgeon, veterinarian, or veterinary practitioner, or who uses or causes to be used in connection with his business, trade, calling, or profession any words whatsoever in such a manner or in such circumstances as to imply that he is a registered veterinary surgeon or that he holds any degree or diploma in veterinary science or that he is otherwise specially qualified to practise or advise on veterinary science or any branch thereof.
+
+- **((2))** Notwithstanding the provisions of subsection one of this section, it shall be lawful for any person who, immediately before the commencement of this Act, was entitled to use the title or description of veterinary practitioner to continue to use that title or description.

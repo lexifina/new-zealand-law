@@ -1,0 +1,3 @@
+# Section 24: Preliminary consideration of disciplinary cases by Committee
+
+If any person informs the secretary to the Board in writing that for reasons stated he has cause to suspect and does suspect that any person who is registered as a veterinary surgeon has been guilty of grave impropriety or infamous conduct in a professional respect, the secretary shall forthwith forward a copy of the written information to each member of the Committee, and the Committee after due inquiry shall decide whether the information ought to be referred to the Board to be dealt with as hereafter provided in this Act.
