@@ -1,0 +1,9 @@
+# Section 35: Duties of the Public Service Commission
+
+- **((1))** The Public Service Commission shall furnish to the Council of State at least once in every year a report on the efficiency and condition of the Western Samoan Public Service; and a copy thereof shall be laid before the Legislative Assembly within twenty-eight days after the date of the receipt of the same by the Council of State if the Assembly is then meeting, and, if it is not then meeting, shall be laid before it during its next meeting.
+
+- **((2))** The Commission shall cause to be kept a record of all persons in the Western Samoan Public Service, and shall in each financial year publish a list of persons permanently employed in that service on the first day of that financial year together with particulars of the salaries and allowances payable to those persons in that financial year; and a copy thereof shall be laid before the Legislative Assembly of Western Samoa within twenty-eight days after the date of the publication thereof if the Legislative Assembly is then meeting and, if it is not then meeting, shall be laid before it during its next meeting, but in any case not later than three months after the beginning of that financial year.
+
+- **((3))** In order to ensure the maintenance of a proper standard of efficiency in the Western Samoan Public Service, the Commission may from time to time make such recommendations to the Government as it thinks fit.
+
+- **((4))** In the exercise of its functions the Commission shall, consonant with the efficient conduct of the Government service of Western Samoa, take such action as it thinks necessary to ensure that the citizens of Western Samoa are afforded a progressively increasing share in the administrative and other services of Western Samoa; and a full statement of action taken in this regard shall be included in each annual report by the Commission to the Council of State.
