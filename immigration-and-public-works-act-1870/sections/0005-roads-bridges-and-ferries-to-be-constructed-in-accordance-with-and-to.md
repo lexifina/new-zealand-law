@@ -1,0 +1,3 @@
+# Section 5: Roads bridges and ferries to be constructed in accordance with and to be subject to provision of the Sixth Part of this Act.
+
+Whenever the Governor deems it expedient to open or make a road or bridge or increase the width or alter any existing road or bridge proclaimed under this Act the regulations and provisions contained in the Sixth Part of this Act shall be observed and as to all roads bridges and ferries proclaimed under this Act and authorized to be formed constructed repaired or maintained hereunder the regulations and provisions contained in the said Sixth Part of this Act shall apply thereto.

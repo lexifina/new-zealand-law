@@ -1,0 +1,3 @@
+# Section 60: Drains &c. may be cut.
+
+Any person appointed by the Governor and any one authorized by such person may cause to be cut through all or any lands, whether adjacent or otherwise to any public road or any road or way made under the provisions hereof such drains or ditches and also may remove such obstructions to the free passage of water off the said roads or ways and may drain and turn water off the said roads or ways on or to any lands and may erect such causeways bridges archways sewers and generally may use such means as to him seems requisite for the carrying this Part and the said First Part of this Act into execution without being deemed a trespasser but making compensation for so doing.

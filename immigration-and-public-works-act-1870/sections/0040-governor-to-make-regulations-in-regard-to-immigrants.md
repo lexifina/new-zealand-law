@@ -1,0 +1,3 @@
+# Section 40: Governor to make regulations in regard to immigrants.
+
+The Governor in Council may from time to time make regulations for the conduct of immigration to New Zealand and for the nomination of immigrants by persons residing therein and for the distribution of any funds which may be available for the purposes of immigration and for the introduction into New Zealand upon such terms and conditions as he may think fit of persons skilled in any description of industry which the Governor in Council may deem it desirable to encourage in New Zealand and of the families of such persons And no action shall be taken upon any such regulation until the same has been laid before Parliament.

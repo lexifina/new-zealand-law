@@ -1,0 +1,5 @@
+# Section 49: Notice to be given of roads to be made.
+
+### Objections may be made.
+
+Whenever the Governor deems it expedient to open or make a new road or to increase the width or alter the line of any existing road or to proceed with the execution of any new work in connection therewith under the powers contained in the First Part of this Act he shall cause a map and survey plan thereof describing the course and bearings and the admeasurements required for the same and through what lands the same is proposed to pass and the names of the owners or occupiers thereof so far as known to be deposited in some office in the Province in which the road is to be from time to time fixed by him and shall cause a notice to be published by advertisement in the *New Zealand Gazette* describing generally the same particulars and referring to such maps and plans to be seen in the said office and calling upon all persons affected to set forth in writing addressed to the Governor or some person appointed by him for the purpose within forty days from the first publication of such notice any well-grounded objections they may have to the work.

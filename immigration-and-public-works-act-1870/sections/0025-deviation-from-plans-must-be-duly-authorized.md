@@ -1,0 +1,3 @@
+# Section 25: Deviation from plans must be duly authorized.
+
+In every contract to be entered into for the construction of any railway under this Act it shall be provided that no deviation from the plans and specifications shall involve an increased expenditure in connection with such work unless distinctly authorized by writing under the hand of the Minister of Public Works who before authorizing any such deviation shall obtain from the Engineer intrusted with the execution of such work an estimate of the increased expenditure arising therefrom Provided that in all cases where such deviation from the said plans and specifications shall involve an outlay exceeding five hundred pounds the consent of the Governor in Council shall first be obtained.

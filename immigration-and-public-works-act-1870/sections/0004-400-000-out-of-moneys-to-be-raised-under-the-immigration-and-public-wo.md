@@ -1,0 +1,3 @@
+# Section 4: £400,000 out of moneys to be raised under The Immigration and Public Works Loan Act 1870 to be applicable to roads &c. at rate not exceeding £100,000 in a year.
+
+The Governor may cause to be expended or contracted for out of such moneys authorized to be raised under The Immigration and Public Works Loan Act 1870 hereinafter referred to as the said Loan Act as may for the time being be applicable to the purposes of the formation construction reparation and maintenance of such roads bridges and ferries any sum of money not exceeding in the whole four hundred thousand pounds but not more than one hundred thousand pounds shall be so expended or contracted for in any one year.

@@ -1,0 +1,3 @@
+# Section 36: Land may be declared to be sold subject to Waste Land Laws in force in the Province in which they are.
+
+The Governor may by Proclamation declare any land so acquired to be Waste Lands of the Crown subject to be sold according to the provisions of the laws for the time being in force in the Province in which such land is regulating the sale and disposal of Waste Lands of the Crown within such Province and thereupon such lands so proclaimed shall become subject to such provisions Provided however that as to such of the lands as are within the Province of Auckland such lands shall not be subject to be proclaimed under the second section of The Auckland Waste Lands Act 1870.

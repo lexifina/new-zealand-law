@@ -1,0 +1,3 @@
+# Section 43: Not more than £150,000 to be expended on immigration prior to December 1871.
+
+In order to facilitate the speedy introduction of immigrants the Governor may until the thirty-first day of December one thousand eight hundred and seventy-one expend out of the sum hereby applicable for immigration purposes such sums of money not exceeding one hundred and fifty thousand pounds as he may deem proper but after the said date the amount to be annually devoted to the introduction of immigrants as well as the salaries to be paid to all officers appointed under this section of the Act shall be voted by Parliament.

@@ -1,0 +1,3 @@
+# Section 50: After notice and hearing objections Governor may order work to be executed.
+
+If after the expiration of such term and the due consideration of all objections set forth as aforesaid (if any) it shall nevertheless appear to the Governor expedient to proceed with the work the Governor may make an order thereupon directing such work to be executed according to such plans as aforesaid and on making compensation (if any) to the person entitled thereto as hereinafter mentioned Provided that nothing in this Part of this Act shall be deemed to give any right to compensation in cases where under any other Act Ordinance or Regulation for the time being in force the Governor has power to make or take the road in over or through the land without compensation.

@@ -1,0 +1,3 @@
+# Section 70: Power to take or use lands.
+
+Subject to the provisions of this Part of this Act and of the Acts incorporated herewith the Governor may exercise all or any of the powers by this Part of this Act or the said incorporated Acts conferred upon him for the construction of any such railway and may enter upon and cause to be entered upon all lands within the Colony for the purpose of making such surveys as may be necessary and may take and hold all the lands required for the railway along the line set forth and described as aforesaid or within the limits of deviation described in the Proclamation relating thereto and may temporarily occupy and use such lands as may be necessary on either side of the railway during the construction thereof.

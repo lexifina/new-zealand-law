@@ -1,0 +1,3 @@
+# Section 58: Any adjoining land may be enclosed for purpose of making road drains, &c.
+
+Any person appointed by the Governor and every person acting under the authority of such person with all necessary cattle and carriages may without being deemed to commit trespass enter upon any land whether adjoining or not any road being formed or repaired under the provisions of the First Part of this Act for the purpose of surveying or opening any new road or making any alteration in the line of any existing road and for the purpose of constructing or repairing any drains sewers or culverts causeways or bridges or performing any repairs that may be required to the road.
