@@ -1,0 +1,5 @@
+# Section 11: Members of Board and local committees may enter into certain contracts with Board or committees.
+
+Notwithstanding anything to the contrary in any Act or in any rule of law, it shall be lawful for any person being a member of the Board, or a member of a local committee, to contract with the Board or such local committee, as the case may be, for the supply of anything to or the doing of any work for the Board or committee where the payment to be made by or on behalf of the Board or committee in respect of any such contract or contracts in which such member is interested does not exceed five pounds in the case of any contract, or ten pounds altogether in any financial year:
+
+Provided that in any special case the Audit Office, where application is made to it in that behalf before the contract is made, may authorize the payment and receipt, in respect of any such contract or contracts in which such member is interested, of such amount as it thinks fit, not exceeding in the aggregate twenty pounds in any financial year.
