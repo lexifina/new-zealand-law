@@ -1,0 +1,3 @@
+# Section 5: Covenant for further assurance to be implied in instruments under Land Transfer Acts.
+
+In any instrument of sale or lease executed in accordance with the provisions of the said Act there shall be implied, on the part of the vendor or lessor, a covenant that he will, when called upon so to do by the vendee or lessee, execute any such further instruments as may be deemed necessary by the vendee or lessee for the farther assuring or perfecting of the title of the vendee or lessee to such estate in the land as purports to be dealt with by the original instrument, the cost of such further assurance to be borne by the vendee or lessee.
