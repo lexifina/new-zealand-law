@@ -1,0 +1,3 @@
+# Section 2: Land in Schedule to be subject to the provisions of The Public Domains Act 1860 and The Public Domains Act Amendment Act 1865.
+
+The parcels of land respectively specified and described in the Schedule hereto are hereby declared to be Crown Lands subject to the provisions of The Public Domains Act 1860 as amended by The Public Domains Act Amendment Act 1865 and shall be managed administered and dealt with by the Governor as directed by the said Acts in the same manner to all intents and purposes as if the said parcels of land had been included and specified in the Schedule to The Public Domains Act 1860 and therein declared to be Crown Lands subject to the provisions thereof.
