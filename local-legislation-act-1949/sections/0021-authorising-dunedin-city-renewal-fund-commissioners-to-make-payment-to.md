@@ -1,0 +1,3 @@
+# Section 21: Authorising Dunedin City Renewal Fund Commissioners to make payment to Dunedin City Council for gasworks purposes
+
+Notwithstanding anything contained in the Dunedin City Council Empowering Act 1914 or in any other Act, the Renewal Fund Commissioners appointed by the Dunedin City Council, pursuant to section 5 of the said Act, are hereby authorised to appropriate out of the funds held by them in respect of the municipal gasworks, a sum not exceeding 35,000 pounds, and to pay the said sum to the Dunedin City Council for the purpose of providing for the purchase and installation of a carburetted-water gas plant at the said gasworks.
