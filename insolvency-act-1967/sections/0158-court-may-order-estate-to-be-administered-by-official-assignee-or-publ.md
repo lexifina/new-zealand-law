@@ -1,0 +1,3 @@
+# Section 158: Court may order estate to be administered by Official Assignee or Public Trustee
+
+If the Court is of the opinion that any estate in respect of which an application for an order to administer under this Part of this Act has been filed is likely to be better administered by the Official Assignee, or by the Public Trustee, or by some person other than the person who is or may become the administrator, the Court, by the original or any subsequent order, may order that the administrator (if any) shall cease to administer the estate, and that the estate be administered by the Official Assignee, or by the Public Trustee, or by such other person as aforesaid.

@@ -1,0 +1,3 @@
+# Section 48: Validity of certain other transactions with bankrupt
+
+A payment of money or delivery of property to or to the order of a person who has been or subsequently is adjudged bankrupt, or to or to the order of a person claiming by assignment from him, shall, notwithstanding anything in this Act, be a good discharge to the person paying the money or delivering the property if payment or delivery was made before the adjudication was advertised and the person making the payment or giving delivery satisfies the Court that he had no knowledge of the adjudication or the presentation of a bankruptcy petition and that the payment or delivery was either in the ordinary course of business or otherwise in good faith.

@@ -1,0 +1,3 @@
+# Section 77: Termination of a contract otherwise than by Assignee
+
+Where a bankrupt is a party to a contract and that contract is on the adjudication terminated by the other party to the contract under the provisions of the contract, then, notwithstanding anything to the contrary in the contract, the Assignee shall be entitled to recover from the other party such sum as the Court thinks just and equitable in all the circumstances, not exceeding the amount by which the amount payable to the bankrupt under the contract exceeds the aggregate of the amount paid to the bankrupt plus the cost of completion of the contract and a reasonable penalty for delay in completion of the contract.
