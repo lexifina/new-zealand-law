@@ -1,0 +1,5 @@
+# Section 34: Offenders to give name and address to officers, etc.
+
+- **((1))** Where any person is found offending against or acting in contravention of this Act or any regulations or notification under this Act, it shall be lawful for any officer or employee of the Forest Service to require the offender forthwith to desist from so doing and also to give his real first name, surname, and place of abode and to show for identification purposes his driving licence, his firearm serial number, his dog registration number, or any other means of identification.
+
+- **((2))** If the person, after being so required, fails to give his real first name or surname or place of abode, or to give a means of identification when called upon to do so, or gives a false name or address, or gives such a description of his place of abode as is illusory for the purpose of discovery, or wilfully continues the offence or contravention, he commits an offence, or (as the case may be) a further offence against this Act.
