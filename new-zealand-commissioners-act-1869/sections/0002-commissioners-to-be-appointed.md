@@ -1,0 +1,3 @@
+# Section 2: Commissioners to be appointed.
+
+It shall be lawful for the Governor with the advice and consent of the Executive Council of New Zealand to appoint persons whether Members of the said Executive Council or not to be Commissioners under this Act and on behalf of the Colony to enter into the negotiations and agreements and make the arrangements mentioned in this Act And the said Commissioners shall lay before the Imperial Government the grounds upon which the Colony asks for assistance and shall ascertain to what extent aid either in men or otherwise will be afforded by the Imperial Government to the Colony.
