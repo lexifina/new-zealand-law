@@ -1,0 +1,3 @@
+# Section 21: Costs.
+
+Any order made under this Act may be made on such terms as to costs, or otherwise, as the authority making the order thinks just.
