@@ -1,0 +1,7 @@
+# Section 14: Surveys of connecting lines in Nelson, Westland, Canterbury, and Marlborough.
+
+Whereas it is expedient that a trunk line of railway through the Middle Island should be completed, and it is necessary to that end that a line of railway connecting the authorized railways in the Province of Nelson with some principal town or authorized railway in Westland, and such town or railway in Westland with the lines of railway in Canterbury, with, if found practicable, a branch line of railway to Picton or Blenheim, in the Province of Marlborough, should be constructed:
+
+Be it enacted that such connecting lines shall be constructed by the Governor under The Immigration and Public Works Act, 1870, and the Acts amending the same, out of such moneys as may from time to time be appropriated by the General Assembly for the purpose, and the cost of such construction shall, as between the Colony and the Province in which the work is constructed, be charged against the Land Fund thereof.
+
+The Minister of Public Works is hereby authorized to cause the necessary surveys to be made preliminary to the construction of such connecting lines; and all necessary expenses in causing such survey to be made shall be defrayed out of any moneys for the time being standing to the credit of the Public Works Account on account of railways, and the cost thereof shall be charged as part of the cost of the construction of the railway.

@@ -1,0 +1,3 @@
+# Section 10: Sections of The Railways Act, 1871, charging cost of construction of railways against land, repealed.
+
+The sections of The Railways Act, 1871, numbered eight, nine, and ten, and so much of the eighth section of The Railways Act, 1872, as refers to the said sections, are hereby repealed, and the said Acts and all other Acts shall be construed and read as if the said sections had never been enacted, and as if the cost of the construction of each of the railways in the said sections referred to had been charged against the Land Fund of the Province in which such railway is or is intended to be, and not against land.
