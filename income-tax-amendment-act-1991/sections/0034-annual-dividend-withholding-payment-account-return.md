@@ -1,0 +1,5 @@
+# Section 34: Annual dividend withholding payment account return
+
+- **((1))** Section 394zzc of the principal Act (as inserted by section 55(1) of the Income Tax Amendment Act (No. 5) 1988) is hereby amended by omitting the words not later than the 31st day of May following the end of each imputation year for which the company was a dividend withholding payment account company, furnish to the Commissioner an annual dividend withholding payment account return for that imputation year in the prescribed form, and substituting the words not later than the time allowed in accordance with section 17 of this Act for the furnishing of a return of income in respect of an income year, furnish to the Commissioner an annual dividend withholding payment account return in the prescribed form for the imputation year which corresponds with that income year.
+
+- **((2))** This section shall apply to annual dividend withholding payment account returns to be furnished in respect of the imputation year commencing on the 1st day of April 1991 and every subsequent imputation year.
