@@ -1,0 +1,9 @@
+# Section 8: Persons in possession of any property belonging to a company to which this Act applies to deliver possession of the same to the Receiver.
+
+- **((1))** It shall be the duty of all persons having possession or control of any books, records, documents, or other moveable property, whatsoever or wheresoever situated, belonging to any company to which this Act applies, forthwith after the passing of this Act (in the case of any company specified in the Schedule hereto), or forthwith after the publication in the *Gazette* of an Order in Council under subsection two of section two hereof (in the case of any company to which this Act is hereafter applied), to deliver all books, records, documents, or other property as aforesaid to the Receiver or to his authorized agent.
+
+- **((2))** If any person fails for not less than fourteen days to comply with the requirements of the last preceding subsection he shall be guilty of an offence, and shall be liable on summary conviction to a fine of one hundred pounds, and to a further fine of ten pounds for every day during which such offence continues.
+
+- **((3))** If any person fails to comply with the requirements of subsection one hereof, the Receiver may at any time certify such failure to the Supreme Court (whether or not an offence has been committed under the last preceding subsection), and the Court may thereupon inquire into the matter of such failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of the Court.
+
+- **((4))** It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was entitled to a lien or other charge over that property.
