@@ -1,0 +1,8 @@
+# Section 32: Modification of Act where election taken overconsecutive days
+
+The Fourth Schedule to the principal Act is hereby amended by omitting the item relating to section 54, and substituting the following item:
+
+| “Section 54 | By omitting paragraphs (b) and (c) of subsection (1), and substituting the following paragraphs:‘(b)At any time, in any polling place, during the hours of voting or, on the last day of the polling period in or in view or hearing of any polling place during those hours, holds or takes part in any demonstration or procession having direct or indirect reference to the election by any means whatsoever:‘(c)At any time, in any polling place, during the hours of voting, or, on the last day of the polling period in or in view of any polling place or within the hearing of any voter in any polling place during those hours, makes any statement or exhibits any material having direct or indirect reference to the election by means of any loudspeaker or public address apparatus or voice amplifying apparatus or cinematograph or television apparatus or by playing or exhibiting any recording of any such material:’. |
+| --- | --- |
+| By omitting paragraph (f) of subsection (1), and inserting the following paragraph:‘(f)At any time, in any polling place, during the hours of voting, or, on the last day of the polling period in or in view of any polling place during those hours, exhibits any statement advising or intended or likely to influence any person as to the candidate or party for whom he should vote:’. |  |
+| By inserting in paragraph (i) of subsection (1), after the words ‘hours of voting’, the words ‘on any day that is part of the polling period’.” |  |
