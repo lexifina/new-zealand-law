@@ -1,0 +1,4 @@
+# Section 3: The A shares to be issued under the said Act may be issued in the form of stock. Provision for exchanging same.
+
+Notwithstanding anything contained in “The New Zealand Bank Act, 1861,” or any Act amending the same, or in the deed of settlement of the Bank, the A shares authorised to be issued by the said Act may be issued in the form of or so as to be represented by negotiable stock certificates or warrants to bearer, of such amounts as the Directors may determine, with dividend coupons attached; and such certificates or warrants and coupons shall be transferable by delivery.
+The holders of any such stock certificates or warrants shall have the option of exchanging the same respectively for registered stock, which shall be transferable in such amounts as the Directors may sanction.
