@@ -1,0 +1,3 @@
+# Section 6: Applicant for registration as a nurse to receive credit for training as a psychiatric nurse.
+
+Where any person who is registered as a psychiatric nurse in accordance with this Act applies for registration as a nurse under Part II of the principal Act she shall be deemed to have satisfied the requirements of subparagraph (i) of paragraph (*a*) of subsection one of section ten of the principal Act if she satisfies the Board that, since her registration as a psychiatric nurse, she has had an approved course of training as a nurse extending over such period less than three years as may be prescribed by regulations under the principal Act.
