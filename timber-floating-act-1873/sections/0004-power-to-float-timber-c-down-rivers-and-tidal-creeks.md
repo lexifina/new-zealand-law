@@ -1,0 +1,5 @@
+# Section 4: Power to float timber, &c., down rivers and tidal creeks.
+
+It shall be lawful for the licensed owner of any logs lumber timber firewood posts rails or other wood, flax gum or other substances or materials, either by himself or by his servants or workmen, to raft or float the same, or to cause the same to be rafted or floated, down and along the course of any river stream or tidal creek mentioned in his license:
+Provided that in so doing be or they shall do permit or suffer, or cause to be done permitted or suffered, as little injury spoil or damage as possible to the lands on the banks or along the course of any such river stream or tidal creek; and that the owner of the timber or other substances or materials rafted or otherwise floated as aforesaid shall be liable to pay to the owners and occupiers of any such lands compensation in damage for any actual injury spoil or damage which shall be done permitted or suffered in the exercise of the power granted by this Act:
+And provided also that in so doing be or they shall not injuriously interfere with the ordinary navigation of any such river stream or tidal creek.

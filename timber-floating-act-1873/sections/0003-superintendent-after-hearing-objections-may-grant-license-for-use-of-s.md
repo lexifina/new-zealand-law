@@ -1,0 +1,3 @@
+# Section 3: Superintendent, after hearing objections, may grant license for use of stream.
+
+Any person desirous of using any river stream or tidal creek for the purposes intended to be provided by this Act may apply to the Superintendent of the Province within which the same is situated for a license to do so; and the Superintendent, after giving notice to the owners and occupiers of land on the banks of such river stream or creek who may be affected by such user that such application had been made, and hearing any objections which may be made against the granting thereof, may if he think fit grant such license, subject to such conditions and stipulations as he may deem expedient.

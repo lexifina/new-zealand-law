@@ -1,0 +1,3 @@
+# Section 6: Licensee to enter into bond for payment of damages.
+
+Before issuing such license as aforesaid, the Superintendent shall require the licensee and two sufficient sureties to enter into a bond to the Superintendent, conditioned for the payment from time to time of the damages which may be recovered against such licensee under the provisions of this Act; and for the purposes of any such bond the Superintendent shall be deemed to be a corporation with perpetual succession by the name of The Superintendent of the Province of ______, and as such corporation may sue upon or assign such bond.
