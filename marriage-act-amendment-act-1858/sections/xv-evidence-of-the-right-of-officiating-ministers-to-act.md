@@ -1,0 +1,3 @@
+# Section XV: Evidence of the right of Officiating Ministers to act.
+
+The entry of the name of any Officiating Minister heretofore made or hereafter to be made in the Book called the List of Officiating Ministers and the publication in the *New Zealand Gazette* of the name of such Minister in pursuance of the provisions of the said Marriage Act, 1854, shall be deemed and taken to be conclusive evidence of the right of such Officiating Minister to act as such from the date of the Certificate sent in to the Registrar-General in respect of such Officiating Minister, upon which such entry and publication have been or shall be made.

@@ -1,0 +1,5 @@
+# Section XIV: Marriages *bonâ fide* intended to be solemnized under The Marriage Act, 1854 to be valid.
+
+Every Marriage heretofore selemnized which was intended to be *bonâ fide* solemnized under the Marriage Act, 1854, shall be deemed and taken to be and to have been from the date of such solemntzation, a good and valid Marriage, notwithstanding that all the requirements of the said Act shall not have been complied with:
+Provided always that nothing herein contained shall legalize any Marriage in respect to which a lawful impediment existed at the time of such Marriage, nor any Marriage when (the same having been at the time of its solemnization invalid) either of the parties thereto shall afterwards, and before the passing of this Act, have intermarried with some other person:
+Provided also that nothing herein contained shall exempt any person who may have offended against the provisions of The Marriage Act, 1854, from any penalty or punishment which he may have incurred by any breach of the requirements of the said Act.
