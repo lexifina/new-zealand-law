@@ -1,0 +1,5 @@
+# Section 45: Additional compensation where worker requires personal attendance.
+
+- **((1))** In any case where, as the result of an accident for which compensation is payable under the principal Act, a worker suffers an incapacity of such a nature that he must have the constant personal attendance of another person, the worker shall be entitled to receive from his employer, in addition to the compensation and other moneys (if any) payable under the principal Act, additional compensation at the rate of thirty shillings a week for the period during which that personal attendance is necessary, but not including any period during which the worker is maintained in any hospital or other institution without charge to himself or to any other person.
+
+- **((2))** The additional compensation payable to any worker under this section in respect of any accident shall not be taken into account in computing the maximum amount of compensation that may be paid in respect of that accident, but no additional compensation shall be payable under this section after the expiration of the maximum period for the payment of weekly payments of compensation in respect of that accident.
