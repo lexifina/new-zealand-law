@@ -1,0 +1,3 @@
+# Section 27: Powers to be exercised by Superintendent with consent of Governor in Council.
+
+Until the day next after the last day of the first Session of the next or sixth Parliament of New Zealand, all powers duties and functions which, immediately before the passing of this Act, were under or by virtue of any law vested in or to be exercised or performed by the Superintendent of any province on the recommendation or resolution of the Provincial Council of such province, under any law or Ordinance for the time being in force, shall be exercised by the Superintendent, with the consent of the Governor in Council.

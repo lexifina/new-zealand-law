@@ -1,0 +1,5 @@
+# Section 26: Certain contracts and engagements not to be entered into.
+
+No contract or engagement shall be made or entered into after the thirtieth day of September, one thousand eight hundred and seventy-five, by the Superintendent of any province as such Superintendent, for the construction of any railway tramway or harbour works, without the consent of the Governor in Council.
+
+No other contract or engagement shall be made or entered into after the day last aforesaid by the Superintendent of any province as aforesaid, whereby any public money amounting in the whole to one thousand pounds or upwards, shall or may become payable, unless the money required to meet the expenditure to be thereby incurred has been duly appropriated by the Legislature of the province, and the Governor shall have been satisfied previously to the making or entering into such contract or engagement that the provincial revenue receivable before the thirtieth day of September, one thousand eight hundred and seventy-six, will be sufficient to meet such expenditure.

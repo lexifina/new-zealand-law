@@ -1,0 +1,3 @@
+# Section 13: Compensation to officers where services are dispensed with.
+
+If after the date of the abolition hereunder of any province the services of any officer in the employment of the Government of the colony, or of the Provincial Government of the abolished province, are dispensed with in consequence of the abolition of such province, he shall be paid out of the ordinary revenue of the colony such sum as he shall be entitled to under the terms of any engagement with the province entered into previous to the fifteenth September, one thousand eight hundred and seventy-five, and in default of any such agreement, then for each year of service one month’s salary, according to the rate payable to him at the time of such abolition.

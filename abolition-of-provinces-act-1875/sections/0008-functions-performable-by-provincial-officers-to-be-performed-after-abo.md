@@ -1,0 +1,3 @@
+# Section 8: Functions performable by provincial officers to be performed after abolition by persons appointed by Governor.
+
+All powers duties and functions which, immediately before the date of the abolition hereunder of any province are, under or by virtue of any law not expressly or impliedly repealed, hereby vested in or to be exercised or performed by the Provincial Treasurer, Provincial Secretary, or other public officer of such abolished province, shall, from and after the date of the abolition of such province, and for the purpose of the district included within such abolished province, vest in and be exercised or performed by any person or persons from time to time appointed for the purpose by the Governor.

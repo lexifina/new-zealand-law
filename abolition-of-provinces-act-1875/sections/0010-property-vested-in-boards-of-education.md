@@ -1,0 +1,7 @@
+# Section 10: Property vested in Boards of Education.
+
+Immediately on the coming into operation of this Act, all real and personal property whatsoever which is vested in or under the control of the Superintendent of any province comprised within any provincial district, for grammar and common school purposes, or as sites for schools, or for the endowment of primary education, and all lands which shall have been or may hereafter be reserved and set apart for any such purposes or objects as aforesaid, under any Act of the General Assembly, shall be vested in the Board of Education constituted under any Act or Ordinance, or if there shall be more than one such Board in a provincial district, then in such Board or Boards as the Governor in Council shall direct or appoint.
+
+All the functions and duties relating to such property which, immediately before the date of the coming into operation of this Act were, under or by virtue of any Act or Ordinance in force in any province, vested in the Superintendent of such province, either alone or acting with the advice of his Executive Council, shall, on the coming into operation of this Act, be performed by the Chairman of the Board of Education, in whom such property shall be vested as aforesaid.
+
+All lands hereby vested in a Board of Education shall, subject to any leases or contracts theretofore lawfully entered into relating to the same, be held in trust for the like purposes and with the same powers that the same were held by such Superintendent as aforesaid prior to the coming into operation of this Act.
