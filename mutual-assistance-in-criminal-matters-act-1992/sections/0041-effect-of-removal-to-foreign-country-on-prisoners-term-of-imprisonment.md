@@ -1,0 +1,3 @@
+# Section 41: Effect of removal to foreign country on prisoner’s term of imprisonment
+
+Where a prisoner who is serving a term of imprisonment for an offence against the law of New Zealand is released from a New Zealand penal institution pursuant to a request by a foreign country under section 38 of this Act, the prisoner shall, while in custody in connection with the request (including custody outside New Zealand), be deemed to be continuing to serve that term of imprisonment.
