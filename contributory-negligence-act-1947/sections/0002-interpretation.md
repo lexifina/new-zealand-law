@@ -1,13 +1,17 @@
-# Section 2: Interpretation.
+# Section 2: Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-“Court”, in relation to any claim, means the Court or arbitrator by or before whom the claim falls to be determined:
+**court**, in relation to any claim, means the court or arbitrator by or before whom the claim falls to be determined
 
-“Damage” includes loss of life and personal injury:
+**damage** includes loss of life and personal injury
 
-“Dependant” means any person for whose benefit an action could be brought under the Deaths by Accidents Compensation Act, 1908:
+**dependant** means any person for whose benefit an action could be brought under the Deaths by Accidents Compensation Act 1952
 
-“Employer” and “worker” have the same meaning as in the Workers’ Compensation Act, 1922, as amended by any subsequent enactment:
+**employer** and **worker** have the same meaning as in the Workers' Compensation Act 1922 as amended by any subsequent enactment
 
-“Fault” means negligence, breach of statutory duty, or other act or omission which gives rise to a liability in tort or would, apart from this Act, give rise to the defence of contributory negligence.
+**fault** means negligence, breach of statutory duty, or other act or omission which gives rise to a liability in tort or would, apart from this Act, give rise to the defence of contributory negligence.
+
+## History
+
+- Section 2 *dependant*: amended, on 1 January 1953, pursuant to section 23(1) of the Deaths by Accidents Compensation Act 1952 (1952 No 35).
