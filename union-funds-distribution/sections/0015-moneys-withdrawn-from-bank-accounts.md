@@ -1,0 +1,3 @@
+# Section 15: Moneys withdrawn from bank accounts.
+
+Without limiting the powers of the Public Trustee under this Act, it is hereby declared that he shall not be obliged to require any person to account for or pay any moneys withdrawn from any bank account of any union or branch on or after the twenty-second day of February, nineteen hundred and fifty-one, if the Public Trustee is satisfied, on such evidence or information as he deems sufficient, that those moneys have been expended before the passing of this Act for the general purposes of the union or branch or generally for the benefit of members of the union or branch.

@@ -1,0 +1,11 @@
+# Section 13: Members may resolve to transfer property to another union.
+
+- **((1))** Where at a meeting of the members of any union that has no branches, or of any branch, specially called for the purpose and held within two months after the date of the passing of this Act or within such further time as the Public Trustee may in any case allow, a resolution is passed by a majority of not less than three-fourths of the members present and entitled to vote, to the effect that the property of the union or branch be paid or transferred to any other industrial union of workers registered under the Industrial Conciliation and Arbitration Act 1925 in respect of the same industry and in respect of the same locality or any part thereof as the union or branch concerned, the Public Trustee shall pay or transfer the property accordingly:
+
+  Provided that if any member of the union or branch who is not a member of the other union applies in that behalf within one month after the date of the passing of the resolution or within such further time as the Public Trustee may in any case allow, the Public Trustee shall pay to that member out of the property the amount to which he would have been entitled if the resolution had not been passed.
+
+- **((2))** Every meeting under this section shall be called in such manner as may be directed or approved by the Secretary of Labour.
+  An officer of the Department of Labour and Employment appointed in that behalf by the Secretary of Labour shall be present at every such meeting.
+  A certificate by the Chairman of the meeting and that officer to the effect that any resolution has been passed by a specified majority or has not been passed at any such meeting shall be sufficient evidence of the facts stated therein.
+
+- **((3))** Where the property of a union or branch is paid or transferred to another union under this section, and any member of the union or branch who is also a member of the other union had before the date of the cancellation of the registration of the deregistered union paid any subscription for any subscription period that did not expire before that date, the amount of that subscription shall be paid to him by the other union or credited to him on account of any subscription that may be or become payable by him to the other union.
