@@ -1,0 +1,3 @@
+# Section III: General Appropriation for current year £318,868 1s. 0d.
+
+Out of the Ordinary Revenue of the Colony for the year ending the 30th day of June 1864 there shall and may be issued and applied towards making good the Supply granted to Her Majesty for the service of the year ending the the 30th day of June 1864 in addition to the sums mentioned in the Civil List Act and other Acts the sum of three hundred and eighteen thousand eight hundred and sixty-eight pounds and one shilling of the Ordinary Revenue to be appropriated towards or for the purposes hereinafter expressed having regard to the detailed items in this Act.
