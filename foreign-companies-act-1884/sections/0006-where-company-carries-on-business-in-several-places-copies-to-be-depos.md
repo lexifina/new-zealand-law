@@ -1,0 +1,3 @@
+# Section 6: Where company carries on business in several places copies to be deposited in each place.
+
+If the company proposes to carry on business in different places in the colony, or after having commenced business therein shall extend its operations to other parts of the colony, the attorney shall deposit like copies of the power of attorney and certificate of incorporation at each office of the Supreme Court in the district constituted under The Supreme Court Act, 1882, comprising each place where the company so proposes to carry on or desires to extend its business; and all the provisions of the last-preceding section shall apply accordingly.

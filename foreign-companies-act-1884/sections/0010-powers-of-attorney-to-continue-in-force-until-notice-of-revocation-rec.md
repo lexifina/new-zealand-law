@@ -1,0 +1,3 @@
+# Section 10: Powers of attorney to continue in force until notice of revocation received.
+
+Every power of attorney purporting to be granted by any foreign company as before mentioned shall, as between the company, its successors, and assigns on the one hand, and the person or persons dealing with the attorney of such company and all parties claiming through or under such person or persons on the other hand, continue in force (notwithstanding the same power may have been revoked or the company wound up or dissolved) until the attorney of the company or all and every the attorneys, if more than one, to whom the same power is given has or have received notice or information of such revocation, winding-up, or dissolution.
