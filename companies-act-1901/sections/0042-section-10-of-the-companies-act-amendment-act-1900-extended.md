@@ -1,0 +1,3 @@
+# Section 42: Section 10 of The Companies Act Amendment Act, 1900, extended.
+
+Where a company is being wound up and the Registrar has reasonable cause to believe that no liquidator is acting, or that the affairs of the company are fully wound up, and the returns required to be made by the liquidator have not been made for a period of six months after notice by the Registrar demanding the returns has been sent by post to the registered office of the company, or to the liquidator at his last known place of business, the provisions of section ten of The Companies Act Amendment Act, 1900, shall apply in like manner as if the Registrar had not within one month after sending the second letter therein mentioned received any answer thereto.
