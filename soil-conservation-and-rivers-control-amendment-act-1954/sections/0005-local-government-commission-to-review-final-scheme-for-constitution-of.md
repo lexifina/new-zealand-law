@@ -1,0 +1,5 @@
+# Section 5: Local Government Commission to review final scheme for constitution of Marlborough Catchment District. 1953, No. 110
+
+- **((1))** Notwithstanding anything in the Local Government Commission Act 1953, the reorganization scheme that was finally approved by the Local Government Commission on the fifth day of November, nineteen hundred and fifty-three, providing for the constitution of a Marlborough Catchment District under the principal Act is hereby referred back to the Commission for further consideration.
+
+- **((2))** The Local Government Commission, in further considering the scheme, may hold a further public inquiry and may hear such further evidence submitted as the Commission considers relevant, and the Commission may recommend that the scheme be proceeded with in whole or in part or be not proceeded with or may decide to consider whether some alternative proposal should be investigated or may make such other recommendation in relation to the scheme or any part thereof as in the circumstances it thinks fit.

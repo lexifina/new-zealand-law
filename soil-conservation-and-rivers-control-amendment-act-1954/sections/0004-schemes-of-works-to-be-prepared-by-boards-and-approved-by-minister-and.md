@@ -1,0 +1,6 @@
+# Section 4: Schemes of works to be prepared by Boards and approved by Minister and Council.
+
+Section one hundred and twenty-eight of the principal Act is hereby amended by repealing subsection four, and substituting the following subsection:
+
+- **(“(4))** Before the Board proceeds to execute any works for the purpose of carrying out its scheme or any part thereof, it shall submit plans and details of the works to the Minister and the Council for their approval, and shall, where works already exist for the benefit of some or all of the same lands, set forth and describe in the plans and details the method by and extent to which it is proposed that compensation or adjustment in connection with the classification of lands for rating purposes shall be made in respect of those works.
+  The Minister and the Council may withhold their approval until such alterations as they may require are made in the plans and details; and it shall not be lawful for the Board to execute the works or (in a case where works already exist for the benefit of some or all of the same lands) to make the classification, save in accordance with the plans and details approved by the Minister and the Council, and with such conditions as may be prescribed under this section jointly by the Minister and the Council.”
