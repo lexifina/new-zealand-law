@@ -1,0 +1,7 @@
+# Section 46: Mode of dealing with land under Land Transfer Act.
+
+- **((1.))** Land under the Land Transfer Act, 1908, may be transferred, leased, or mortgaged to the registered society or branch by memorandum of transfer, lease, or mortgage made to the trustees (denoted by their official titles and not by their own proper names) in whom the property of the society or branch, or any part of that property, is for the time being vested; and such trustees for the time being shall be deemed to be the registered proprietors of the land so transferred, or of such lease or mortgage.
+
+- **((2.))** Where any instrument affecting the land included in any such transfer, lease, or mortgage is presented to the District Land Registrar for registration, he shall register the same if it purports to be executed by the persons in whom the property thereby affected appears to him to have been vested at the time of the execution of the instrument.
+
+- **((3.))** No person claiming under any such instrument so registered shall be affected by notice, direct or constructive, that the property of the society or branch was not vested in the persons executing the same, or that the instrument was executed in contravention of the rules of the society or branch; and no claim on the Assurance Fund shall arise from the fact that the property was not so vested, or that the instrument was so executed as aforesaid.

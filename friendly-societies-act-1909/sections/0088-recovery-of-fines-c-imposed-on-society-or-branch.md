@@ -1,0 +1,3 @@
+# Section 88: Recovery of fines, &c., imposed on society or branch.
+
+When a fine has been imposed upon a registered society or registered branch in any proceedings under this Act for an offence punishable on summary conviction, or where in any such proceedings any such society or branch has been ordered to pay any costs, the payment of such fine or costs may be enforced and recovered in the same manner as if the society or branch were a body corporate, and as if all property vested in the trustees of the society or branch was vested in the society or branch itself for the estate or interest of the trustees therein.

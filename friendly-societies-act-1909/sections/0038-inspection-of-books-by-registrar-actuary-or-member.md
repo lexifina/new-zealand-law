@@ -1,0 +1,3 @@
+# Section 38: Inspection of books by Registrar, Actuary, or member.
+
+Every registered society and branch shall allow the Registrar, Actuary, or any member or person having an interest in the funds of the society or branch, to inspect its books at all reasonable hours at its registered office, or at any place where the same are kept; but no such member or person, unless he is an officer of the society or branch or is specially authorised by a resolution of the society or branch to do so, shall have the right to inspect the loan account of any other member without the written consent of that member.

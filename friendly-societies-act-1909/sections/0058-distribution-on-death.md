@@ -1,0 +1,5 @@
+# Section 58: Distribution on death.
+
+- **((1.))** Where a member of a registered society or branch, entitled from the funds thereof to a sum not exceeding one hundred and fifty pounds, dies either testate or intestate, the society or branch may, without probate or letters of administration, but subject to any nomination that may have been made in respect of that sum or any part thereof, distribute the sum among such persons as appear to a majority of the trustees in whom those funds are vested, upon such evidence as they deem satisfactory, to be entitled by law to receive the same.
+
+- **((2.))** A payment made by a registered society or branch under this section to any person who at the time appears to a majority of the trustees to be entitled thereto, shall be valid and effectual against any demand made upon the trustees or the society or branch by any other person; but any person to whom the said moneys or any part thereof ought to have been paid shall have remedy for the recovery thereof against the person who has received that money.

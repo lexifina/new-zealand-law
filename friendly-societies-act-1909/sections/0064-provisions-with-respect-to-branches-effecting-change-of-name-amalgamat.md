@@ -1,0 +1,3 @@
+# Section 64: Provisions with respect to branches effecting change of name, amalgamation, or transfer of engagements.
+
+The provisions hereinbefore contained relating to change of name shall apply to all registered branches, and the provisions relating to amalgamation and transfer of engagements shall apply as between registered branches of the same society; but no change of name, amalgamation, or transfer of engagements shall take place in such cases unless it takes place in accordance with the general rules of the society to which the branches belong or with the consent of the central body of the society.

@@ -1,0 +1,3 @@
+# Section 101: Rights of members not to suffer by reason of the performance of military duties.
+
+Notwithstanding anything in the rules of any friendly society or branch, registered or unregistered, no person, by reason of his enrolment or service in the Defence Forces, shall lose or forfeit any interest he possesses in any such society or branch at the time of his being so enrolled or serving, or be fined for absence from or non-attendance at any meeting of the society or branch, if his absence or non-attendance is occasioned by the discharge of his military or naval duty as certified by his commanding officer.
