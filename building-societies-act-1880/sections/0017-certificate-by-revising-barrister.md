@@ -1,0 +1,3 @@
+# Section 17: Certificate by Revising Barrister.
+
+The Registrar shall cause one of such copies to be transmitted to the Revising Barrister, who, if he find that the rules contain all the provisions set forth in section fourteen and that they are in conformity with this Act, shall return the same to the Registrar with a certificate in writing thereon to that effect, and the Registrar shall return one copy of the rules to the secretary or other officer of the society, with a certificate of incorporation in the form (1) contained in the Schedule to this Act, and shall retain and register the other copy.

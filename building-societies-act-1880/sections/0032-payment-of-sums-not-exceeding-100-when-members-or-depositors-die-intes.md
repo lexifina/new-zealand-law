@@ -1,0 +1,3 @@
+# Section 32: Payment of sums not exceeding £100 when members or depositors die intestate.
+
+If any member of or depositor with a society having in the funds there-of a sum of money not exceeding one hundred pounds shall die intestate, then the amount due may be paid to the person who shall appear to the directors or committee of management of the society to be entitled under the Statute of Distributions to receive the same, without taking out letters of administration, upon the society receiving satisfactory evidence of death, and a statutory declaration that the member or depositor died intestate, and that the person so claiming is entitled as aforesaid.
