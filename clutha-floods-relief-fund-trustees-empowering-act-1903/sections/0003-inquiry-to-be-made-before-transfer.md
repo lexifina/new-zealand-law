@@ -1,0 +1,3 @@
+# Section 3: Inquiry to be made before transfer.
+
+Before such payment is made it shall be the duty of the Trustees, in consultation with the Colonial Treasurer, to inquire into the circumstances and necessities of any person or persons who have sustained loss through the aforesaid flood and to apply the whole or parasuch part of the said fund as such Trustees may think fit towards the benefit or relief of such person or persons; and any moneys not so applied shall, with the consent only of the Colonial Treasurer and only upon his being satisfied that the Trustees have complied with the provisions of this section, be transferred as mentioned in section two hereof.
