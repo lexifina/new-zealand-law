@@ -1,0 +1,3 @@
+# Section 49: And may send back to colony letters brought from there for delivery in any foreign country by any such vessel.
+
+Whenever any subsidized mail vessel shall arrive from any colony as to which any prohibitory order is issued, with any mail-bags or letters on board addressed to any person in any country other than New Zealand, or intended to be carried to or delivered at any port or place in any such country, the Postmaster-General may, if he thinks fit, instead of permitting the transmission of such mail-bags or letters to such country, send back the same by the first convenient opportunity to the post office of the colony from which they were brought.

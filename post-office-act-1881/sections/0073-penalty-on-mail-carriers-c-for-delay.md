@@ -1,0 +1,3 @@
+# Section 73: Penalty on mail-carriers, &c., for delay.
+
+If the driver of any carriage or vehicle whatsoever used for the conveyance of a mail, or any person in charge of a mail, whether conveyed by a carriage or vehicle, or on horseback or on foot, shall loiter on the road or wilfully misspend or lose time, so as to retard the arrival of the mail at its proper destination, or shall not in all possible cases convey such mail at the speed fixed by the Postmaster-General for the conveyance thereof, unless prevented by unavoidable circumstances, then and in every such case the driver or the person in charge (as the case may be) so offending shall be liable to a penalty not exceeding fifty pounds for every such offence.

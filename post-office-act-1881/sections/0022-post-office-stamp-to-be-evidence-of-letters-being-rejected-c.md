@@ -1,0 +1,3 @@
+# Section 22: Post-office stamp to be evidence of letters being rejected, &c.
+
+Upon any trial or hearing of any action or proceeding for the recovery of any postage, the production of any letter in respect of which such postage shall be sought to be recovered, having thereupon a post office stamp or mark denoting that such letter had been refused or rejected, or that the person to whom any such letter had been addressed was dead or could not be found, shall be primâ facie evidence of the refusal or rejection of such letter, or that such person was dead or could not be found, according to the import and meaning of the said post office stamp or mark thereon.

@@ -1,0 +1,3 @@
+# Section 36: Officer of Customs may refuse clearance unless a certificate that notice has been given to the post office be produced.
+
+The post officer at the post office at which any notice of intended departure or alteration thereof is given under the last preceding section shall, on demand, give to the master giving any such notice a certificate in writing of the day and hour when each such notice was given; and the proper officer of Customs may refuse a clearance of the vessel in respect of which no such certificate or certificates shall be produced to him, or when it shall appear to him from any such certificate that due notice, as required by this Act, has not been given at the post office.

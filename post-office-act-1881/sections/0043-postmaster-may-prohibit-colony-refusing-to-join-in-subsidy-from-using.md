@@ -1,0 +1,3 @@
+# Section 43: Postmaster may prohibit colony refusing to join in subsidy from using line of vessels for transmission of mails.
+
+In the event of any of the Australasian colonies not agreeing with the Government of New Zealand or the Postmaster-General thereof to contribute to the maintenance of any line of mail vessels plying between New Zealand and any other British possession or foreign country, and subsidized by the Colony of New Zealand (hereinafter called subsidized mail vessels) the Postmaster-General of New Zealand may from time to time order that such colony shall be prohibited from availing itself of such line of mail vessels for the purpose of transmission of mails, and every such order (hereinafter called a prohibitory order) shall be gazetted.

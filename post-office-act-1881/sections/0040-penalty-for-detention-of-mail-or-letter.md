@@ -1,0 +1,3 @@
+# Section 40: Penalty for detention of mail or letter.
+
+Any master, passenger, or other person who shall knowingly or negligently detain or delay on board such vessel, or keep in his possession, any mailbag or any letter (liable to postage) after the master shall have sent any of the letters brought by his vessel to the post office, shall forfeit and pay for every such mail-bag and letter so delayed, detained, or kept, any sum not exceeding ten pounds, and if after such demand made as aforesaid, shall forfeit and pay for every such mail-bag and letter so delayed, detained, or kept, a penalty not exceeding one hundred pounds.

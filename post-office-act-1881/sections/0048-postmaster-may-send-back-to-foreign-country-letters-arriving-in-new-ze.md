@@ -1,0 +1,3 @@
+# Section 48: Postmaster may send back to foreign country letters arriving in New Zealand by such vessels for delivery in any such colony.
+
+Whenever any subsidized mail vessel shall arrive from any British possession or foreign country with any mail bags or letters on board, addressed to any person in any colony as to which any prohibitory order has been issued, or intended to be carried to or to be delivered at any port or place in such colony, the Postmaster-General may, if he thinks fit, instead of permitting the transmission of such mail-bags or letters to such colony, send back the same by the first convenient opportunity to the post office of the country from which they were brought.

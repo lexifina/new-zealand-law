@@ -1,0 +1,3 @@
+# Section 52: Penalty for putting explosive substances or other things into post offices or pillars.
+
+Every person who shall put into any post office, or into any pillar or box for the receipt of letters to be sent by post, any explosive, dangerous, or destructive substance or liquid, or any matter or thing likely to injure any letter or the person of any officer or servant of the post office, shall be deemed guilty of felony, and shall be liable at the discretion of the Court to penal servitude for any term not exceeding seven years, or to be imprisoned for any term not exceeding three years, and with or without hard labour.
