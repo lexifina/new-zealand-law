@@ -1,0 +1,5 @@
+# Section 204: Councils or certain Town Boards may grant right to lay petroleum conduit pipes along or under streets. 1928, No. 51, s. 24
+
+- **((1))** Subject to the provisions of the last preceding section, the Council or, as the case may be, the Town Board of a town district not forming part of any county, may by special order grant to any person, firm, or company an easement or other right for such period not exceeding fifty years, and on such terms and conditions as the Council or Board thinks fit, authorizing such person, firm, or company to lay conduit-pipes for petroleum in the borough or town district under or along any street or other public highway, or (with the consent of the owners) along any private way; but no such grant shall be to the exclusion of like grants to any other person, firm, or company.
+
+- **((2))** The grant of any such right or easement shall be subject to the payment of such rent, and to the observance of such conditions as to size, construction, repair, and maintenance of such conduit-pipes, and as to repair of any street, public highway, or private way under or along which they are laid, as the Council or Board thinks fit.

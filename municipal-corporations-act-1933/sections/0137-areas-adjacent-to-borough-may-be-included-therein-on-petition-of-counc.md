@@ -1,0 +1,9 @@
+# Section 137: Areas adjacent to borough may be included therein on petition of Council. 1920, No. 48, s. 133
+
+- **((1))** If the Council is of opinion that any lands adjacent to the borough, and not being portion of any other borough or of a town district, ought to be included in the borough, the Council may present a petition to the Governor-General praying that the boundaries of the borough may be altered so as to include such adjacent lands therein.
+
+- **((2))** Every such petition shall define with reasonable certainty the boundaries of the lands proposed to be included, and shall be publicly notified not less than one month before presentation.
+
+- **((3))** On presentation to the Governor-General of such petition the Governor-General may, if he thinks fit, direct a Commission, consisting of a Magistrate, the Commissioner of Crown Lands for the land district, and a District Valuer under the Valuation of Land Act, 1925, to inquire and report to him as to whether the lands defined in the petition, or any part thereof, should be included in the borough.
+
+- **((4))** If the Commission reports to the Governor-General that such lands, or any part thereof, ought to be included in the borough, the Governor-General may by Order in Council alter the boundaries of the borough in accordance with the report of the Commission.

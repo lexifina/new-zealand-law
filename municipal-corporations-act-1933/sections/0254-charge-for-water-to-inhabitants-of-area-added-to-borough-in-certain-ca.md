@@ -1,0 +1,3 @@
+# Section 254: Charge for water to inhabitants of area added to borough in certain cases. 1928, No. 51, s. 28
+
+Where any area to which water is supplied by the Council pursuant to the authority conferred by the last preceding section becomes part of the borough at a time when a water rate pursuant to section eighty-two hereof in respect of the ordinary supply is not charged within the borough, the Council may, until it makes and levies such a water rate, continue to supply water to the inhabitants of such area at such rate or charges as were in force immediately before its inclusion in the borough.

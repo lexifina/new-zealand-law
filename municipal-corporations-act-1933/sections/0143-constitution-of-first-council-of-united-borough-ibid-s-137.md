@@ -1,0 +1,6 @@
+# Section 143: Constitution of first Council of united borough. Ibid., s. 137
+
+The Mayor of the borough having the largest population shall be the first Mayor of the united borough, and shall continue in office until the coming into office of the first elected Mayor of the united borough; and the other Mayor or Mayors shall be a Councillor or Councillors of the united borough, and he or they and the Councillors of the several boroughs shall, until the Councillors elected at the first triennial election of Councillors after the said union come into office, be and continue to be the duly constituted Council of such united borough, irrespective of the number of such Councillors, and notwithstanding such number may exceed that allowed by this Act:
+
+Provided that in the case of any borough uniting with any of the Cities of Auckland, Wellington, Christchurch, and Dunedin, only three members of the Borough Council (to be chosen by that Council) shall be Councillors of the united borough in addition to the Mayor and Councillors of the city.
+For the purpose of making such choice, but for no other purpose, any such Borough Council shall, where necessary, continue in office after the constitution of the united borough.

@@ -1,0 +1,3 @@
+# Section 260: Factories, &c., may be examined. Ibid., s. 254
+
+After giving twenty-four hours’ notice to the person carrying on or managing or having charge or control of any works, factory, or business premises, the Council by any authorized officer or servant may enter thereupon and cause the same to be thoroughly examined in order to ascertain whether any foul liquid or matter therefrom is flowing into any such water or watershed or any waterworks; and, if it appears upon such examination that such is the case, the Council may recover from such person all the expenses incurred by making such examination.

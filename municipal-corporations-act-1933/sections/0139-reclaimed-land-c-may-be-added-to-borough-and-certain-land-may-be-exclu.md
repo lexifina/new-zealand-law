@@ -1,0 +1,3 @@
+# Section 139: Reclaimed land, &c., may be added to borough, and certain land may be excluded therefrom, on petition of Council. 1920, No. 48, s. 134 1928, No. 51, s. 17
+
+The Governor-General may from time to time by Order in Council, on the petition of the Council, publicly notified at least one month before presentation, alter the boundaries of a borough so as to include therein any land reclaimed from the sea adjacent to such borough, or to include therein or exclude therefrom any land that in his opinion should be included in or excluded from the borough, as the case may be, and in respect of which there are no electors.

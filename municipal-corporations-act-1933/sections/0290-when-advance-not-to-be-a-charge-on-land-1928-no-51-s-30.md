@@ -1,0 +1,5 @@
+# Section 290: When advance not to be a charge on land. 1928, No. 51, s. 30
+
+- **((1))** Where the total amount of any advance made to the occupier of any premises, pursuant to the last preceding section or heretofore made pursuant to any lawful authority in that behalf after the passing of the Municipal Corporations Amendment Act, 1928, in respect of the cost of installing gas or electricity therein, together with any amount then outstanding in respect of prior advances for a like purpose, exceeds thirty pounds, the amount of such advance shall not be a charge on the land upon which the premises are situated, unless prior to such installation consent in writing is given thereto by or on behalf of the owner (if the occupier is not the owner), and, where the land is subject to any registered mortgage, is also given by or on behalf of the mortgagee or mortgagees.
+
+- **((2))** Subsection three of the last preceding section shall be read subject to the foregoing provisions of this section.
