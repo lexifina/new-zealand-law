@@ -1,3 +1,3 @@
 # Section 35: Amendments to other Acts
 
-The enactments specified in the Third Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in Schedule 3 are hereby amended in the manner indicated in that schedule.

@@ -1,3 +1,7 @@
 # Section 17: Application of Income Tax Act 1976
 
-For the purposes of sections 61(2) and 197b of the Income Tax Act 1976, every transferee company some or all of whose shares are held by, or on behalf of, Ministers of the Crown is deemed to be a company specified in the Fourteenth Schedule to that Act.
+*[repealed]*
+
+## History
+
+- Section 17: repealed, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).

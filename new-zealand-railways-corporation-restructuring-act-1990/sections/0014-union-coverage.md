@@ -1,5 +1,7 @@
 # Section 14: Union coverage
 
-- **((1))** The National Union of Railway Workers of New Zealand, the New Zealand Railway Trades Association, and the New Zealand Railway Officers’ Institute shall each be deemed to have coverage over any worker employed by a transferee company over whom they would separately have coverage if that worker were employed by the Corporation.
+*[repealed]*
 
-- **((2))** The Registrar of Unions under the Labours Relations Act 1987 shall, as soon as possible after each transfer day and with effect from that transfer day, unless the membership rules have been previously amended to that effect, amend the membership rules of each of the unions specified in subsection (1) of this section to include within its coverage all workers employed by a transferee company over whom that union would have had coverage if those workers were still employed by the Corporation and the provisions of the Labour Relations Act 1987 relating to union coverage shall apply thereafter according to their tenor.
+## History
+
+- Section 14: repealed, on 15 May 1991, by section 167 of the Employment Contracts Act 1991 (1991 No 22).
