@@ -1,0 +1,3 @@
+# Section 4: Duty of manager.
+
+It shall be the duty of the person appointed to superintend and carry out the said survey and if required by the Governor so to do from time to time to superintend the formation and establishment of any museum or laboratory intended to be established by any society incorporated with the institution hereinafter mentioned but the necessary travelling and other expenses of such person incident to such superintendence shall be borne and defrayed by and out of the funds of the society establishing the said museum or laboratory and the same shall as nearly as possible be paid in advance.
