@@ -1,0 +1,3 @@
+# Section 90: Service of notices as to caveats
+
+Every notice relating to a caveat and any proceedings in respect of a caveat, if served at the place appointed in the caveat, shall be deemed duly served.

@@ -1,0 +1,5 @@
+# Section 77: Variation of priority of mortgages
+
+- **((1))** Notwithstanding anything in section 15 of this Act, the priority among themselves of the mortgages affecting any management rights or licence may from time to time be varied by a memorandum of priority in the prescribed form and registered under this Act.
+
+- **((2))** The memorandum of priority shall be executed by the mortgagor and also by the mortgagee under every mortgage that, by the memorandum, is postponed to any mortgage over which it previously had priority.

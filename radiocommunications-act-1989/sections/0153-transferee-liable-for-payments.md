@@ -1,0 +1,5 @@
+# Section 153: Transferee liable for payments
+
+- **((1))** Where the rightholder’s rights pursuant to a licence granted to an incumbent pursuant to section 145 of this Act are transferred to any other person, any payment that would have been required by section 149 of this Act to be made in respect of that licence by the incumbent if those rights had not been transferred shall be payable by the transferee, and sections 149 to 152 of this Act shall apply accordingly as if the transferee were the incumbent.
+
+- **((2))** Notwithstanding anything in subsection (1) of this section, where the rightholder’s rights pursuant to a licence granted to an incumbent pursuant to section 145 of this Act are transferred to any other person, and the incumbent and the transferee are associated persons within the meaning of section 8 of the Income Tax Act 1976, any payment that would have been required by subsection (1) of this section to be made in respect of that licence by the transferee shall be payable by the incumbent as if those rights had not been transferred.

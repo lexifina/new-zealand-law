@@ -1,0 +1,3 @@
+# Section 168: Payment for registration as manager
+
+Where, pursuant to section 162(4) of this Act, any person is registered as manager of the frequencies of which a channel is comprised, the provisions of sections 164 to 167 of this Act shall apply as if that person had been granted licences pursuant to section 162(2) of this Act conferring rights to transmit that are identical to the rights conferred by the radio apparatus licences (being licences that were first granted before the 1st day of July 1989 for a period of not less than 12 months) held by that person in relation to those frequencies immediately before a record of management rights was recorded pursuant to section 10(2) of this Act in relation to those frequencies.

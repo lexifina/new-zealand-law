@@ -1,0 +1,13 @@
+# Section 66: Registrar may require production of documents, etc.
+
+- **((1))** The Registrar may require any person making or concurring in any application under this Act to produce any document in that person’s possession or control relating to the radio frequencies the subject of the application, and, if necessary, give any further information or explanation concerning any such document.
+
+- **((2))** Where, pursuant to subsection (1) of this section, the Registrar requires, in respect of any application, the production of any document or the giving of any information or explanation, the Registrar may decline to do any act in relation to that application until that requirement is complied with.
+
+- **((3))** Every person commits an offence who, in purported compliance with any requirement made under subsection (1) of this section, furnishes information, or produces a document, knowing it to be false or misleading in a material respect.
+
+- **((4))** Every person who commits an offence against subsection (3) of this section is liable on summary conviction to a fine not exceeding,—
+
+  - **((a))** In the case of an individual, $10,000:
+
+  - **((b))** In the case of a body corporate, $25,000.

@@ -1,0 +1,3 @@
+# Section 71: Registrar not bound to attend Court or produce Register without Court order
+
+The Registrar shall not be required to produce in any Court of law or elsewhere than in the office of the Registrar any record of management rights or other document in the Registrar’s custody as Registrar, or to attend before any Court or elsewhere to give evidence, except by order of the High Court, which order shall not be made unless the Court is satisfied that the Registrar’s attendance or the production of the record of management rights or document is necessary, and that the required evidence cannot be given by certified copy of the record of management rights or document.

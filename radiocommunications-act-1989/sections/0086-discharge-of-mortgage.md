@@ -1,0 +1,5 @@
+# Section 86: Discharge of mortgage
+
+- **((1))** Where the sum secured by a mortgage has been paid off either wholly or in part, or where for any other reason the mortgagee has become bound to discharge the mortgage either wholly or partially, the mortgagee shall endorse on the mortgage a memorandum in the prescribed form.
+
+- **((2))** A discharge of mortgage, when registered under this Act, shall effectually discharge the management rights or licence from the mortgage to the extent specified in the memorandum of discharge.
