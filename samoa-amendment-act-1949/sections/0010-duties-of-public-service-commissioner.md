@@ -1,0 +1,9 @@
+# Section 10: Duties of Public Service Commissioner.
+
+- **((1))** The Public Service Commissioner shall from time to time take such action as he thinks necessary to ensure a proper standard of efficiency in the Western Samoan Public Service.
+
+- **((2))** The Public Service Commissioner shall furnish to the Minister and to the High Commissioner at least once in every year a report on the efficiency and condition of the Western Samoan Public Service; and a copy thereof shall be laid before both Houses of the New Zealand Parliament within twenty-eight days after the receipt of the same by the Minister, if Parliament is then in session, and, if not, shall be laid before both Houses of the New Zealand Parliament within twenty-eight days after the commencement of the next ensuing session; and a copy thereof shall be laid before the Council of State of Western Samoa and the Legislative Assembly of Western Samoa within twenty-eight days after the receipt of the same by the High Commissioner if (in each case) it is then meeting, and, if it is not then meeting, shall be laid before it during its next meeting.
+
+- **((3))** The Public Service Commissioner shall cause to be kept a record of all persons in the Western Samoan Public Service and shall in each financial year publish a list of persons permanently employed in that service on the first day of that financial year together with particulars of the salaries payable to those persons in that financial year.
+
+- **((4))** In the exercise of his functions the Public Service Commissioner shall, consonant with the efficient conduct of the Government service of Western Samoa, have regard to the obligation of the administering authority under the trusteeship agreement to assure to the inhabitants of Western Samoa a progressively increasing share in the administrative and other services of the territory.

@@ -1,0 +1,3 @@
+# Section 8: Protection of status.
+
+Where any person who is appointed to the office of Public Service Commissioner, Samoan Assistant Public Service Commissioner, or deputy of the Public Service Commissioner or of an Assistant Public Service Commissioner was employed in the Western Samoan Public Service or the New Zealand Government Service immediately before he was appointed to that office that person shall, unless he was removed from office under section nine of this Act, be eligible for any position in the service in which he is so employed as if his status in that service had remained unchanged.
