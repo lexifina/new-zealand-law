@@ -1,0 +1,3 @@
+# Section 15: Exchange of endowment - land of Naseby Athenaeum.
+
+On the surrender to Her Majesty by the Committee of the Naseby Athenaeum of the parcel of land granted to them for the Athenaeum under the authority of The Special Powers and Contracts Act, 1882, being Section two, Block five, Swinburn Survey District, containing two hundred acres, more or less, but which is found unsuitable for the purpose, the Governor may by warrant authorise the issue of a certificate of title to the said Athenaeum of Section eleven, Block eleven, Naseby Survey District, containing five hundred and four acres two roods and four perches, as an endowment for such Athenaeum.
