@@ -1,0 +1,3 @@
+# Section 16: If Order in Council made, then certain provisions of Act as to entry and compensation applicable.
+
+If an Order in Council is made under section fourteen, and subject to the terms thereof, all the provisions of this Act from section seventeen to section twenty-eight, inclusive, shall be deemed to apply to any company availing itself of such Order; and all the provisions respecting compensation for damage done by the exercise of the powers conferred by this Act shall apply to all private lands within the terms of any such Order which may be entered upon for the purposes of survey as aforesaid.

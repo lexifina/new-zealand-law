@@ -1,0 +1,7 @@
+# Section 131: Penalties for trespassing on railways.
+
+Any person trespassing upon any railway after the same has been constructed, or while it is in the course of construction, or upon any land occupied or temporarily occupied for the purpose of such construction under the powers hereby given, shall be liable to a penalty not exceeding two pounds.
+
+Any person riding or driving any animal or vehicle upon any such railway or land without lawful authority shall be liable to a penalty not exceeding five pounds.
+
+Any such person refusing to leave such railway or land, or to remove such animal or vehicle therefrom, when warned so to do by the overseer, contractor, or any other person in charge of or employed upon such railway, may be seized and detained by such overseer or other person until he can be conveniently taken before some Justice of the Peace, to be dealt with according to law.

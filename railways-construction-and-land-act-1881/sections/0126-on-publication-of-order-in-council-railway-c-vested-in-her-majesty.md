@@ -1,0 +1,3 @@
+# Section 126: On publication of Order in Council, railway, &c., vested in Her Majesty.
+
+On the publication of an Order in Council at any time after the expiration of the said three months, to the effect that possession has been taken as aforesaid and will be permanently retained by the Government, the said railway and stations, and all plant, equipments, and appurtenances belonging thereto, shall, unless a satisfactory arrangement be in the meantime made between the Government and the company, become and be absolutely vested in Her Majesty the Queen, without any conveyance or transfer whatsoever.
