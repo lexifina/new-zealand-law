@@ -1,0 +1,5 @@
+# Section 35: Packing of imported poisons, etc.
+
+- **((1))** Every poison or poisonous substance imported into New Zealand by any person shall be strongly and securely packed to the satisfaction of the Minister or in the prescribed manner.
+
+- **((2))** The obligation to comply with the requirements of this section shall lie on the person importing or causing to be imported that poison or poisonous substance.

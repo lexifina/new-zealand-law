@@ -1,0 +1,7 @@
+# Section 37: Valuation and forfeiture of goods not allowed to be landed
+
+- **((1))** The Minister may direct such steps as he thinks fit to be taken for the valuation of any goods which, under section thirty-six of this Act, are not allowed to be landed or are allowed to be landed only for the purpose of being reshipped, destroyed, or otherwise disposed of; and the value so ascertained together with all costs and expenses of the valuation, including the cost of the assistance of any skilled person, shall be recoverable as a debt jointly and severally due to the Crown by the master or pilot and owners of the ship or aircraft.
+
+- **((2))** All such goods shall be forfeited to Her Majesty the Queen, and may be disposed of in such manner as the Minister directs, whether any person is liable to be convicted of an offence against this Act or not.
+
+- **((3))** The value of such goods, if and when ascertained and recovered as hereinbefore provided, shall be paid to the owner of the goods or other person lawfully entitled thereto out of money appropriated by Parliament for the purpose.
