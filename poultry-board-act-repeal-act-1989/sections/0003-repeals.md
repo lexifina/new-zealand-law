@@ -2,12 +2,16 @@
 
 The following enactments are hereby repealed:
 
-- **((a))** The Poultry Board Act 1980:
+- **(a)** the Poultry Board Act 1980:
 
-- **((b))** Section 43(5) of the Pork Industry Board Act 1982:
+- **(b)**
 
-- **((c))** The Poultry Board Amendment Act 1987:
+- **(c)** the Poultry Board Amendment Act 1987:
 
-- **((d))** So much of the Second Schedule to the Higher Salaries Commission Amendment Act 1988 as relates to the Poultry Board Act 1980:
+- **(d)** *Amendment(s) incorporated in the Act(s)*:
 
-- **((e))** So much of the Second Schedule to the Trustee Amendment Act 1988 as relates to the Poultry Board Act 1980.
+- **(e)** *Amendment(s) incorporated in the Act(s)*.
+
+## History
+
+- Section 3(b): repealed, on 17 December 1997, by section 54 of the Pork Industry Board Act 1997 (1997 No 106).
