@@ -1,0 +1,5 @@
+# Section 5: Registration of title.
+
+- **((1))** Where any real or personal property or right becomes vested in His Majesty by virtue of this Act and the title of the company thereto is or should have been entered in any register required by law to be kept, the Registrar or company or other person whose duty it is to keep that register shall, on the request in writing of the Minister of Mines or of any other person authorized by the Minister in that behalf, without payment of any fee, enter in the register the name of His Majesty the King as the owner of that property or right.
+
+- **((2))** No estate or interest of the company in any real or personal property shall upon its vesting in His Majesty pursuant to this Act merge in any other estate or interest in that property already held by His Majesty or be in any way affected by reason of the fact that the title thereto consists in a grant or demise issued by His Majesty or issued in respect of Crown lands; but every such estate or interest shall continue to subsist for the purposes of Part III of the Coal Mines Act, 1925.
