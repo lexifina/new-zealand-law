@@ -1,0 +1,3 @@
+# Section 7: News company to give notice of this Act to members
+
+Every news company carrying on business in New Zealand at the passing of this Act shall within one month after the passing of this Act, and every company that commences to carry on business in New Zealand as a news company after the passing of this Act shall within one month after commencing to carry on that business, give to every member of the company a notice in writing drawing attention to the provisions of this Act and to the obligations and liabilities of members thereunder, and, in particular, to the provisions of section 11 of this Act.
