@@ -1,0 +1,3 @@
+# Section 3: Powers of administration.
+
+In the management and administration of the said Domains, the Superintendent of Canterbury, with the advice and consent of his Executive Council, may exercise all or any of the powers mentioned in subsection one and in subsections numbered from three to eleven both inclusive of section five of The Public Domains Act, 1860, and the said subsections shall be deemed to be incorporated in this Act; and in the construction thereof, for the purposes of this Act, the word Governor shall mean Superintendent with the advice of his Executive Council; and the words Her Majesty shall mean the Superintendent of Canterbury on behalf of the Province of Canterbury.
