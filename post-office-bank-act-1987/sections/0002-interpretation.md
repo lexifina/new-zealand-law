@@ -2,12 +2,13 @@
 
 In this Act, unless the context otherwise requires,—
 
-“The Bank” means Post Office Bank Limited, a company incorporated under the Companies Act 1955:
+**the Bank** means Post Office Bank Limited, a company incorporated under the Companies Act 1955
 
-“Bonus bonds” means interest bearing deposits of money with the Crown where the interest is distributed among the depositors, in whole or in part, by prizes determined by ballot:
+**the Crown** means Her Majesty the Queen in right of New Zealand
 
-“The Crown” means Her Majesty the Queen in right of New Zealand:
+**Minister** means the Minister of Finance.
 
-“Minister” means the Minister of Finance:
+## History
 
-“Post Office bonus bonds” means Post Office bonus bonds issued pursuant to the Post Office Act 1959 before the 1st day of April 1987.
+- Section 2 *bonus bonds*: repealed, on 1 October 1990, by section 11(1) of the Finance Act (No 2) 1990 (1990 No 73).
+- Section 2 *Post Office bonus bonds*: repealed, on 1 October 1990, by section 11(1) of the Finance Act (No 2) 1990 (1990 No 73).
