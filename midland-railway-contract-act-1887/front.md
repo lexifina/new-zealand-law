@@ -1,0 +1,11 @@
+# Midland Railway Contract Act 1887: long title
+
+An Act to empower the Queen to enter into a new Contract with the New Zealand Midland Railway Company (Limited) for the Construction of the Midland Railway.
+
+Preamble.WHEREAS a Select Committee of the House of Representatives of the General Assembly of New Zealand was appointed during the present session of such Assembly, to whom was referred the proposals for amending the contract for the construction of the Midland Railway, and which had been entered into under the provisions of The East and West Coast (Middle Island) and Nelson Railway and Railways Construction Act, 1884:
+And whereas such Committee has reported:
+That in the opinion of the Committee a new contract should be prepared embodying the several provisions of the Acts of 1884 and 1886, the contract of 1885 legalised by the Act of 1886, and the further (draft) contract amending the contract of 1885, and that an Act should be passed empowering the Governor to execute such new contract.
+Such new contract should, so far as practicable, contain provisions in the same words as are used in the said Acts and contracts, and where any deviation is necessary, in order to render the new contract consistent throughout, the alterations required should be to the same purport and effect as the draft contract hereunto annexed:And whereas the said report and the draft contract referred to therein were agreed to by the House of Representatives on the twenty-fourth day of November last past, and are printed in the papers forming part of the Appendix to the Journals of the House of Representatives for the present session, and marked Sess.
+II., 1887, I.-6., and, the same having been transmitted by Message from the House of Representatives to the Legislative Council, with a request for their concurrence therein, were agreed to by such Council with certain amendments, which said amendments were, on the second day of December instant, adopted by the House of Representatives:And whereas it is expedient that an Act should be passed by the General Assembly for the purpose of giving effect to the report of the said Committee as finally adopted as aforesaid:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—

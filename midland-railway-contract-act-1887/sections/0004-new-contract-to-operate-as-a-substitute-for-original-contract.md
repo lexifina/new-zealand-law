@@ -1,0 +1,3 @@
+# Section 4: New contract to operate as a substitute for original contract.
+
+The contract authorised by this Act shall, when executed on behalf of Her Majesty and by the Company, operate as a substitute for the original contract; but all Acts and things lawfully done thereunder before the execution of the new contract shall and be deemed to have been valid, and shall be of the like force and effect as if they had been done under the contract authorised by this Act, and it shall not be necessary that any allocation of land under such new contract shall be approved by the General Assembly, as provided by the said Acts or either of them.
