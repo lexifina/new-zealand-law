@@ -1,0 +1,3 @@
+# Section 2: Solicitors entitled to count period of military service for purpose of qualifying for admission as barristers.
+
+For the purposes of section five of the principal Act the period of continuous practice as a solicitor or managing clerk required in the case of a solicitor making application under that section for admission as a barrister shall be deemed, in the case of a solicitor who, after having qualified for admission as a solicitor and whether admitted as a solicitor or not, has served abroad with any portion of His Majesty’s Forces in the late war, to include the period elapsing between his acceptance for such service and the expiration of twelve months after the date of his discharge.
