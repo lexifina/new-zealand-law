@@ -1,0 +1,3 @@
+# Section 17: Proviso as to notice to parties in a suit.
+
+No banker’s book, and no copies of entries therein contained, shall be adduced or received in evidence under this Act unless five days’ notice in writing, or such other notice as may be ordered by the Court, containing a copy of the entries proposed to be adduced, and of the intention to adduce the same in evidence, shall have been given by the party proposing to adduce the same in evidence, to the other party or parties to the said legal proceeding; and such other party or parties is or are at liberty to inspect the original entries and the accounts of which such entries form a part.
