@@ -1,0 +1,3 @@
+# Section 6: How filled up.
+
+Whenever an extraordinary vacancy shall occur in the office of Mayor of the said borough, the persons by whom such vacancy is to be filled up shall, upon a day which shall be notified by the Town Clerk id some newspaper generally circulating within the said borough, not being less than eight nor more than fourteen days after the occurrence of such vacancy, and in default of such notification then on the fourteenth day after the occurrence of such vacancy if such day shall not be a public holiday, and then on the following day, elect in manner aforesaid a person qualified as aforesaid to fill such vacancy.
