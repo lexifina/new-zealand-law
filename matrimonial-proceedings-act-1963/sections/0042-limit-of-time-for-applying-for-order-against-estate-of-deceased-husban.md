@@ -1,0 +1,7 @@
+# Section 42: Limit of time for applying for order against estate of deceased husband
+
+No application under section 40 or section 41 of this Act for an order against the personal representative of the husband shall be heard by the Court, unless the application is made before the expiration of a period of twelve months from the date of the grant in New Zealand of administration of the husband’s estate:
+
+Provided that the time for making such an application may be extended for a further period by the Court, after hearing such of the persons affected as the Court thinks necessary; and this power shall extend to cases where the time for applying has already expired, including cases where it expired before the commencement of this Act:
+
+Provided also that no such extension shall be granted, unless the application for extension is made before the final distribution of the estate, and no distribution of any part of the estate before the personal representative receives notice that the application for extension has been made to the Court, and after every notice (if any) of an intention to make an application has lapsed in accordance with subsection (6) of section 30a of the Administration Act 1952, shall be disturbed by reason of that application or of any order made thereon, and no action shall lie against the personal representative by reason of his having made any such distribution.
