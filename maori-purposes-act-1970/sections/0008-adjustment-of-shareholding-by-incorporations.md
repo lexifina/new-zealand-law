@@ -1,3 +1,7 @@
 # Section 8: Adjustment of shareholding by incorporations
 
-Section 33 of the Maori Affairs Amendment Act 1967 is hereby amended by inserting in subsection (1), after the words may at any time, the words and from time to time.
+*[repealed]*
+
+## History
+
+- Section 8: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

@@ -1,9 +1,7 @@
 # Section 4: Period for investigation of customary land extended
 
-Section 161A of the Maori Affairs Act 1953 (as inserted by section 136 of the Maori Affairs Amendment Act 1967) is hereby amended—
+*[repealed]*
 
-- **((a))** By omitting from subsection (1) the words nineteen hundred and seventy, and substituting the words nineteen hundred and seventy-three:
+## History
 
-- **((b))** By omitting from subsection (2) the words nineteen hundred and seventy-one, and substituting the words nineteen hundred and seventy-four:
-
-- **((c))** By omitting from subsection (3) the words nineteen hundred and seventy-two, and substituting the words nineteen hundred and seventy-five.
+- Section 4: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

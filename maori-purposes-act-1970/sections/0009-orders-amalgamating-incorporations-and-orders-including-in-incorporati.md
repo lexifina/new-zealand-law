@@ -1,9 +1,7 @@
 # Section 9: Orders amalgamating incorporations and orders including in incorporations owners of additional land owned by Maoris may be retrospective
 
-- **((1))** Section 44 of the Maori Affairs Amendment Act 1967 is hereby amended by adding the following subsection:
+*[repealed]*
 
-  - **(“(7))** Notwithstanding anything to the contrary in section 34 of the principal Act, an order of incorporation may be made to take effect on a date specified by the Court which may be a date earlier than the date of the minute thereof entered in the records of the Court.”
+## History
 
-- **((2))** Section 45 of the Maori Affairs Amendment Act 1967 is hereby amended by adding the following subsection:
-
-  - **(“(5))** Notwithstanding anything to the contrary in section 34 of the principal Act, an amending order may be made to take effect on a date specified by the Court which may be a date earlier than the date of the minute thereof entered in the records of the Court.”
+- Section 9: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
