@@ -1,0 +1,5 @@
+# Section 24: Deprivation of New Zealand citizenship of persons deprived elsewhere.
+
+- **((1))** Where a naturalized person who was a citizen of any country mentioned in subsection three of section three of this Act or an Irish citizen has been deprived of that citizenship on a ground which, in the opinion of the Minister, is substantially similar to any of the grounds specified in subsections two, three, and four of the last preceding section, then, if that person is a New Zealand citizen, the Minister may, by an order made under this section, deprive him of that citizenship, if the Minister is satisfied that it is not conducive to the public good that that person should continue to be a New Zealand citizen.
+
+- **((2))** Before making an order under this section the Minister shall give the person against whom the order is proposed to be made notice in writing informing him of the ground on which it is proposed to be made and may refer the case for inquiry and report in the manner provided by the last preceding section.

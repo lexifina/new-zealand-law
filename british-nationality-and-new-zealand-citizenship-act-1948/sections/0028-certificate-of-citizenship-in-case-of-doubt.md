@@ -1,0 +1,3 @@
+# Section 28: Certificate of citizenship in case of doubt.
+
+The Minister may in such cases as he thinks fit certify that a person with respect to whose New Zealand citizenship a doubt exists, whether on a question of fact or of law, is a New Zealand citizen; and a certificate issued under this section shall, unless it is proved that it was obtained by means of fraud, false representation, or concealment of any material fact, be conclusive evidence that that person was a New Zealand citizen on the date thereof, but without prejudice to any evidence that he was a New Zealand citizen at an earlier date.
