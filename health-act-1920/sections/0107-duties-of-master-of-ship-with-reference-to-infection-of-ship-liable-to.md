@@ -1,0 +1,11 @@
+# Section 107: Duties of master of ship with reference to infection of ship liable to quarantine.
+
+- **((1.))** It shall be the duty of the master of every ship from beyond the seas to make out and deliver to the Port Health Officer a report in the prescribed form as to any sickness, whether infectious or not, which may exist on board, or which may have existed on board within two months before the arrival of the ship in New Zealand, and as to the places from which the ship has come or at which she has touched in the course of her voyage, and as to any other matters which are or may be supposed to be material with regard to the grant of pratique.
+
+- **((2.))** It shall also be the duty of the master of every such ship, and of the medical officer, if any, in the service of such ship, to answer all questions put to him by the Port Health Officer as to any sickness as aforesaid or as to any other matters which are or may be supposed to be material with regard to the grant of pratique.
+
+- **((3.))** Every report under this section shall be signed by the master, and if the ship carries a medical officer shall be signed by the medical officer also.
+
+- **((4.))** If the master of the ship or any such medical officer in the service of the ship refuses or fails to make, sign, or deliver any report as required by subsection one hereof, or refuses to answer any question put to him as aforesaid, or answers any such question in an erroneous, imperfect, or misleading manner, or gives to the Port Health Officer in reply to any such question or in any report aforesaid any information of an erroneous or misleading character touching any of the matters aforesaid, he shall be guilty of an offence against this Act, and shall be liable to a fine of one hundred pounds.
+
+- **((5.))** If the master of such ship or any such medical officer in the service of that ship, or any other person whatever, wilfully deceives or attempts to deceive a Port Health Officer as to any matter whatever with intent to obtain pratique, or with intent to influence in any other respect the exercise by a Port Health Officer of his authority under this Part of this Act, he shall be guilty of an offence against this Act, and shall be liable to a fine of one hundred pounds.

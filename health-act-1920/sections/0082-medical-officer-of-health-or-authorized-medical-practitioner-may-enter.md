@@ -1,0 +1,3 @@
+# Section 82: Medical Officer of Health or authorized medical practitioner may enter premises to investigate causes of notifiable infectious disease.
+
+The Medical Officer of Health, or any medical practitioner authorized in that behalf by the Medical Officer of Health or by the local authority of the district, may at all reasonable times enter any premises in which he has reason to believe that there is or recently has been any person suffering from a notifiable infectious disease or recently exposed to the infection of any such disease, and may medically examine any person on such premises for the purpose of ascertaining whether such person is suffering or has recently suffered from any such disease.

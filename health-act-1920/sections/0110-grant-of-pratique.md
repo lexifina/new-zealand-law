@@ -1,0 +1,3 @@
+# Section 110: Grant of pratique.
+
+If on inspection and inquiry and after receipt of the report required to be given pursuant to section one hundred and seven hereof the Port Health Officer is satisfied, with respect to any ship liable to quarantine, that no infectious disease exists on board the ship, and that no person on board the ship has been so recently exposed to infection that he may suffer from an infectious disease in consequence, he shall grant to the master of the ship a certificate of pratique in the prescribed form, and thereupon the ship shall cease to be liable to quarantine accordingly.
