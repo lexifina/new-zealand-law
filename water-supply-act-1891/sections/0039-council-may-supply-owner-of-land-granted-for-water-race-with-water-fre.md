@@ -1,0 +1,3 @@
+# Section 39: Council may supply owner of land granted for water-race with water free of charge.
+
+Notwithstanding anything herein contained, the Council from time to time may agree and contract with the owner or owners of any private land who shall have granted the use thereof in perpetuity or for a limited term for the construction thereon of a water-race to have the use of any part, not exceeding one-tenth of the water in a water-race, either without charge or on such terms and at such rates and charges as may be agreed upon between the Council and such owner or owners, and every such contract or agreement heretofore made by the Council with any such owner or owners is hereby declared to be valid and effectual.

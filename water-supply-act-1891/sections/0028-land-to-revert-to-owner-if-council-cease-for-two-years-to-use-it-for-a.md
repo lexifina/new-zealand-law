@@ -1,0 +1,3 @@
+# Section 28: Land to revert to owner if Council cease for two years to use it for a water-race.
+
+In case the Council shall at any time cease for a period of two years to use any land over which it has acquired rights as a water-race, such land shall, subject, however, to any special agreement made in respect thereof with the owner or owners from whom such rights were originally acquired, upon the expiration of such period of two years, revert to the then owner or owners of the land from which the same was originally severed; but the Council shall not be liable to such owners or other persons for so ceasing to use such land.

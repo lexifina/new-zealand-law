@@ -1,0 +1,11 @@
+# Section 7: Council to deposit plans of existing water-races in Resident Magistrate’s Court.
+
+Within three months after the commencement of this Act the Council of every county in which any water-race has been constructed, by or on behalf of the Corporation, shall deposit at the office of the Council and at the Resident Magistrate’s Courthouse within such county (if any), and if there be more than one such Courthouse, then in one of such Courthouses, and if there be no such Courthouse, then in such other public office or offices in the county as the Governor may appoint from time to time, plans showing the locality and direction of every water-race constructed by or under the authority of the Council, or which is the property of the Corporation of such county existing within the county at the date of the commencement of this Act, and also showing the outfall of every such water-race; and every such plan shall be certified under the hand of the Chairman of the County and the person acting as Engineer of the Council to be true and correct.
+
+Public notice of the places of such deposit shall be given by the Council within seven days after such deposit is made, and the plans so deposited shall there remain and be open to public inspection free of all charge for a period of not less than two months.
+
+Immediately upon the expiration of the said period of two months every water-race in a county shown in any plan deposited as aforesaid shall be deemed to be a water-race under this Act, and to have been constructed under the provisions thereof, and shall vest in the Corporation of the county in which it is situate, subject to all the rights, powers, obligations, agreements, and liabilities attaching thereto or affecting the same.
+
+The provisions of this section shall apply to all water-races in course of construction by a Council at the date of the commencement of this Act, as well as to water-races constructed prior to such commencement, but without prejudice to any right, remedy, or liability in respect thereof acquired, accrued, or incurred before the said commencement.
+
+For the purposes of the deposit of plans under this section a Courthouse within a borough shall be deemed to be within the county in which such borough is comprised territorially, or to which it is immediately adjacent.

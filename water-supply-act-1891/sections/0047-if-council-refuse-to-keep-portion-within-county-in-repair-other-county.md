@@ -1,0 +1,3 @@
+# Section 47: If Council refuse to keep portion within county in repair, other county interested may do so, and recover cost.
+
+In case the Council of any county shall refuse, neglect, or omit to maintain and keep in good repair the portion of such a water-race which is within such county, the Council of any other county interested in the water-race, at any time after seven days’ notice given to the Council making default, requiring them to make the necessary repairs, may do and execute all works, acts, or things necessary for such purpose, and recover from the Council of the county so refusing, neglecting, or omitting as aforesaid all costs and expenses incurred in such maintenance and repair.

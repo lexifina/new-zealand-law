@@ -1,0 +1,5 @@
+# Section 60: Water-supply Board to have powers of County Councils, under Part I., to be exercised under Road Boards Act.
+
+Every Water-supply Board shall have all the powers, duties, and authorities conferred upon County Councils by the First Part of this Act, which shall be read for such purpose as if the words Water-supply Board or Board, and Water-supply District or district, had been inserted in such Part for the words County Council or Council and county respectively wherever the latter words occur in the said Part.
+
+In the exercise of any such power, duty, or authority, every Water-supply Board shall have all the powers, duties, and authorities conferred upon a Road Board by The Road Boards Act, 1882, and may exercise the same with any road district or part of a road district comprised within the limits of a water-supply district, notwithstanding any change or alteration in the boundaries of such road district, or in the constitution thereof, and notwithstanding also the merger or abolition of any such road district.
