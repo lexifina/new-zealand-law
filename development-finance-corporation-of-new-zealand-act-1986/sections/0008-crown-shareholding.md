@@ -1,23 +1,24 @@
 # Section 8: Crown shareholding
 
-- **((1))** The Minister of Trade and Industry and the Minister of Finance shall not sell or otherwise dispose of any shares in the capital of the company subscribed for by those Ministers under section 4 of this Act and deemed, under that section, to have been allotted to those Ministers on the appointed day.
+- **(1)** The responsible Minister of the Crown and the Minister of Finance each may, on behalf of the Crown, at any time or times—
 
-- **((2))** Where the company proposes to issue voting shares—
+  - **(a)** subscribe for or otherwise acquire shares or other securities in the capital of the company:
 
-  - **((a))** The Minister of Trade and Industry shall be entitled in priority to any other person to subscribe for a proportion of the voting shares to be issued equal to the proportion which the shares carrying the right to vote at any general meeting of the company held by that Minister bears to the total number of shares carrying the right to vote issued by the company; and
+  - **(b)** sell or otherwise dispose of any shares or other securities in the capital of the company (including shares subscribed for by those Ministers under section 4 and deemed, under that section, to have been allotted to those Ministers on the appointed day) to such persons and on such terms and conditions as those Ministers think fit.
 
-  - **((b))** The Minister of Finance shall be entitled in priority to any other person to subscribe for a proportion of the voting shares to be issued equal to the proportion which the shares carrying the right to vote at any general meeting of the company held by that Minister bears to the total number of shares carrying the right to vote issued by the company.
+- **(2)** All money required for the purposes of this section shall be paid out of public money appropriated by Parliament for the purpose.
 
-- **((3))** Subsection (2) of this section shall have effect notwithstanding any enactment or rule of law or the provisions contained in any contract or agreement, instrument, or document.
+- **(3)** Shares in the capital of the company in the name of a person described as the responsible Minister of the Crown or the Minister of Finance shall be held by the person for the time being holding the office of responsible Minister of the Crown or Minister of Finance, as the case may be.
 
-- **((4))** The Minister of Trade and Industry and the Minister of Finance may, from time to time, subscribe for any shares or other securities (not being voting shares) in the capital of the company.
+- **(4)** Notwithstanding any other enactment or rule of law, it shall not be necessary to complete or register a transfer of shares in the capital of the company consequent upon a change in the person holding office as responsible Minister of the Crown or Minister of Finance, as the case may be.
 
-- **((5))** All money required for the purposes of this section shall be paid out of the Consolidated Account or Loans Account from money appropriated by Parliament for the purpose.
+- **(5)** The responsible Minister of the Crown or the Minister of Finance, as the case may be, may exercise all the rights and powers attaching to the shares in the capital of the company held by that Minister.
 
-- **((6))** For the purposes of this section voting shares means—
+## History
 
-  - **((a))** Shares carrying the right to vote at any general meeting of the company:
-
-  - **((b))** Shares or other securities which are convertible or may be converted into shares carrying the right to vote at any general meeting of the company:
-
-  - **((c))** Options to acquire at any future time or times shares which carry the right to vote at any general meeting of the company.
+- Section 8: substituted, on 23 September 1988, by section 6 of the Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141).
+- Section 8(1): amended, on 1 December 1988, pursuant to section 3(1) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
+- Section 8(2): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 8(3): amended, on 1 December 1988, pursuant to section 3(1) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
+- Section 8(4): amended, on 1 December 1988, pursuant to section 3(1) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
+- Section 8(5): amended, on 1 December 1988, pursuant to section 3(1) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).

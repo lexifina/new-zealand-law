@@ -1,15 +1,17 @@
-# Second Schedule: Enactments Repealed
+# Schedule 2: Enactments repealed
 
-*Made under Section 19(2)*
+*Made under s 19(2)*
 
-1973, No. 32—The Development Finance Corporation Act 1973.
+### Credit Contracts Act 1981 (1981 No 27)
 
-1976, No. 133—The Development Finance Corporation Amendment Act 1976.
+*Amendment(s) incorporated in the Act(s)*.
 
-1977, No. 46—The Development Finance Corporation Amendment Act 1977.
+### Development Finance Corporation Act 1973 (1973 No 32)
 
-1977, No. 65—The Public Finance Act 1977:
-Section 122.
+### Development Finance Corporation Amendment Act 1976 (1976 No 133)
 
-1981, No. 27—The Credit Contracts Act 1981:
-Section 48(1)﻿(k).
+### Development Finance Corporation Amendment Act 1977 (1977 No 46)
+
+### Public Finance Act 1977 (1977 No 65)
+
+*Amendment(s) incorporated in the Act(s)*.
