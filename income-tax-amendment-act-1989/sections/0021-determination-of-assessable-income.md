@@ -1,0 +1,7 @@
+# Section 21: Determination of assessable income
+
+Section 374b(1) of the principal Act (as inserted by section 17(1) of the Income Tax Amendment Act (No. 2) 1986) is hereby amended by adding after paragraph (h) (as added by section 11(4) of the Income Tax Amendment Act (No. 3) 1987) the expression ; and, and the following paragraph:
+
+- **(“(i))** Where any person receives, on or after the 1st day of April 1990, any distribution from a superannuation scheme, and an employer of that person (being an employer by whom the person continues to be employed one month after the date of receipt of the distribution) has made contributions to that superannuation scheme in the income year in which the distribution was received or in the immediately preceding 2 income years, the amount of that distribution shall, unless the Commissioner in the Commissioner’s discretion determines otherwise, be included in the person’s assessable income for the income year or years determined by the Commissioner as being the income year or years for which the contributions were appropriate, less an amount that the Commissioner determines is attributable to the member’s contributions for any such year:
+
+  “Provided that this paragraph shall not apply to any person who receives any distribution from a superannuation scheme as a result of and on or after the person’s retirement from employment with an employer who was a contributor to the scheme.”
