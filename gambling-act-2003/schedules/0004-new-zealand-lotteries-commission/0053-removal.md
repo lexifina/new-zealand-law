@@ -1,0 +1,5 @@
+# Clause 53: Removal
+
+- **((1))** The Minister may remove the presiding member from that office by written notice to the person (with a copy to the board).
+
+- **((2))** The notice of removal must state the date on which the removal takes effect.

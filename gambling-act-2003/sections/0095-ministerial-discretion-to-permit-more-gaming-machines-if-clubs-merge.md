@@ -1,0 +1,51 @@
+# Section 95: Ministerial discretion to permit more gaming machines if clubs merge
+
+- **((1))** This section applies to 2 or more corporate societies that the Minister is satisfied are clubs and—
+
+  - **((a))** 2 or more of which hold class 4 venue licences; and
+
+  - **((b))** can each demonstrate a significant history of—
+
+    - **((i))** operating as clubs for club purposes; and
+
+    - **((ii))** operating the number of machines specified in any class 4 venue licences held immediately before making an application to the Minister under subsection (2); and
+
+  - **((c))** can each demonstrate that they intend to merge into a single club operating at a single class 4 venue to which section 92 applies; and
+
+  - **((d))** can demonstrate to the Minister’s satisfaction that the proposed class 4 venue is not a commercial premises; and
+
+  - **((e))** can demonstrate to the Minister’s satisfaction that the merged club will have a substantial active membership; and
+
+  - **((f))** have obtained a territorial authority consent for the venue, either without a condition on numbers of gaming machines or with a condition on numbers that is consistent with the number of gaming machines that it is proposed to operate at the venue.
+
+- **((2))** The corporate societies may apply jointly to the Minister for approval to operate up to the number of gaming machines consented to by the territorial authority at the proposed venue.
+
+- **((3))** The Minister may approve an application under subsection (2) as the Minister thinks fit, but may not consider an application before the earlier of the following dates:
+
+  - **((a))** when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
+
+  - **((b))** 1 January 2005.
+
+- **((4))** The Minister’s approval must specify the number of gaming machines that may be operated, but the number—
+
+  - **((a))** must not exceed the number of gaming machines specified in a territorial authority consent; and
+
+  - **((b))** must not in any case exceed the lesser of—
+
+    - **((i))** 30; or
+
+    - **((ii))** the sum of the number of gaming machines specified in all of the corporate societies’ class 4 venue licences at the time of the application.
+
+- **((5))** The corporate societies may then apply jointly to the Secretary for a class 4 venue licence for the proposed venue in accordance with section 65, but the Secretary must not issue a class 4 venue licence until the corporate societies have—
+
+  - **((a))** merged; and
+
+  - **((b))** obtained a class 4 operator’s licence.
+
+- **((6))** On issue of the class 4 venue licence,—
+
+  - **((a))** the Secretary must cancel the previous class 4 venue licences held by the corporate societies, and there is no right of appeal against that cancellation; and
+
+  - **((b))** the Secretary must not consider an application for a class 4 venue licence for any of the venues for which the corporate societies held class 4 venue licences within 6 months after the cancellation.
+
+- **((7))** The limits in subsection (4) may be reduced by regulations made under section 314(1)﻿(a).
