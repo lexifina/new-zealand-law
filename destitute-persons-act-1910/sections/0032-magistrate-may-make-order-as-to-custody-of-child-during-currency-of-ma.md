@@ -1,0 +1,5 @@
+# Section 32: Magistrate may make order as to custody of child during currency of maintenance order.
+
+- **((1.))** Whenever a Magistrate has made under Part II or Part IV of this Act an order for the maintenance of any child, whether legitimate or illegitimate, the Magistrate may by that order, or he or any other Magistrate may at any subsequent time by any other order, on the application of any person, made *ex parte* or otherwise, appoint some fit person who, with his own consent, shall have the custody of the child so long as the maintenance order remains in force, and the person so appointed shall thereafter have the custody of the child accordingly to the exclusion of any other person, and shall have in respect of the child the same powers, rights, duties, and liabilities as if he had been appointed the guardian of the child by the Supreme Court.
+
+- **((2.))** Any Magistrate may at any time, on the application of any person, made *ex parte* or otherwise, revoke any such appointment and make any other appointment in lieu thereof.

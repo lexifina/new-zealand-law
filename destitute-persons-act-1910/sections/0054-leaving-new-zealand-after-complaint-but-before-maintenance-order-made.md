@@ -1,0 +1,3 @@
+# Section 54: Leaving New Zealand after complaint but before maintenance order made.
+
+Every person against whom any complaint has been made under this Act, and who has been served with a summons issued in pursuance of the complaint, or knows that a complaint has been so made against him, and who thereafter and before the complaint has been heard and determined leaves or attempts to leave New Zealand, with intent to make default in obeying any order that may thereafter be made against him in respect of the matter of the complaint, shall be guilty of an indictable offence punishable by imprisonment with hard labour for any term not exceeding two years.

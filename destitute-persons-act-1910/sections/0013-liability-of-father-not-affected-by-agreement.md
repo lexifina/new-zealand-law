@@ -1,0 +1,3 @@
+# Section 13: Liability of father not affected by agreement.
+
+No agreement between the father of an illegitimate child and the mother of the child, or between the father and any other person, shall operate so as to take away or limit the liability of the father for the maintenance of the child or for any other moneys payable by him in respect of the child, or affect the operation of any affiliation or maintenance order made against the father, or the right of any Magistrate to make any such order; but a Magistrate may, in his discretion, having regard to the existence of the agreement and to all the circumstances of the case, refuse to make any such order.

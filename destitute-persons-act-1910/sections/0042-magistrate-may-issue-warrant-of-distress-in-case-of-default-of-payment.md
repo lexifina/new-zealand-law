@@ -1,0 +1,3 @@
+# Section 42: Magistrate may issue warrant of distress in case of default of payment under order.
+
+Whenever any payment directed to be made by any maintenance order is in arrear and unpaid for one week, any Magistrate may, if he thinks fit in his discretion, issue his warrant of distress for the purpose of levying the same, or so much thereof as shall then remain unpaid, and all proceedings may be had under the Justices of the Peace Act, 1908, for the execution of the warrant and in pursuance thereof as if it were issued in respect of a penalty adjudged upon a conviction; but, save as provided by this Act, no warrant of commitment shall be issued in lieu of or in pursuance of any such warrant of distress.

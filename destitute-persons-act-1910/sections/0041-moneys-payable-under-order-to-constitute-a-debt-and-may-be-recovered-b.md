@@ -1,0 +1,5 @@
+# Section 41: Moneys payable under order to constitute a debt, and may be recovered by action.
+
+- **((1.))** All moneys payable under a maintenance order shall, so soon as they are in arrear and unpaid, constitute a debt due by the person against whom the order was made to the person to whom the moneys are payable in pursuance of the order, and those moneys may be recovered by action accordingly in any Magistrate’s Court or in any other Court of competent jurisdiction.
+
+- **((2.))** On any judgment so recovered the like proceedings by way of execution or otherwise may be taken as in the case of any other judgment for a debt, but no such judgment shall effect any merger of the debt in respect of which it has been recovered, nor shall any such action or judgment so operate as to preclude, restrict, or affect any other proceedings that might have been taken under this Act in pursuance of the order if no such judgment had been obtained; but all other proceedings under this Act may be taken concurrently or successively with proceedings in respect of the said action or judgment.

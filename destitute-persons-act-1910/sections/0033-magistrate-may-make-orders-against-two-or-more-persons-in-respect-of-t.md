@@ -1,0 +1,3 @@
+# Section 33: Magistrate may make orders against two or more persons in respect of the same destitute person.
+
+Where there are two or more persons liable under this Act for the maintenance of the same person, nothing in this Act shall be so construed as to prevent the making of distinct maintenance orders against any or all of the persons so liable, either by the same or by different Magistrates, and either at the same time or at different times, and either under the same or under different provisions of this Act; and any such order may be made and enforced in the same manner in all respects as if no order against any other person was in existence.

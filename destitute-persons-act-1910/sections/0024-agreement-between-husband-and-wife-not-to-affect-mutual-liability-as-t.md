@@ -1,0 +1,3 @@
+# Section 24: Agreement between husband and wife not to affect mutual liability as to maintenance.
+
+No agreement made between a husband and wife shall be effective to take away or restrict any liability imposed by this Act on either of them for the maintenance of the other if and so long as the other is a destitute person, or affect the operation of any maintenance order, separation order, or order of guardianship, or the right of a Magistrate to make any such order; but a Magistrate may, in his discretion, having regard to the existence of the agreement and to all the circumstances of the case, refuse to make any such order.

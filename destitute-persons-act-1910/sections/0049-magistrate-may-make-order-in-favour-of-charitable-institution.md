@@ -1,0 +1,3 @@
+# Section 49: Magistrate may make order in favour of charitable institution.
+
+When any person in respect of whose maintenance any maintenance order is made under this Act is at the time of the making of the order maintained wholly or in part by, in, or at the cost of any public or charitable institution, or in receipt of any pecuniary or other relief from any such institution, the Magistrate making the order may therein direct that the moneys payable thereunder or any part thereof shall be paid to that institution, or to any person on behalf of that institution, or to the person who for the time being and from time to time holds any office in or in respect of that institution.

@@ -1,0 +1,3 @@
+# Section 70: Evidence of maintenance order
+
+In all proceedings under this Act, whether by way of information, complaint, or otherwise, and whether summary or by way of indictment, and whether by way of hearing in the first instance or by way of appeal, or otherwise howsoever, any document purporting to be an order, or a copy or duplicate of an order, made under this Act, or under the Destitute Persons Act, 1908, or under the Destitute Persons Act, 1894, and purporting to be signed by any Magistrate or to be certified as a true copy by the Clerk of any Magistrate’s Court or by any Magistrate, shall be received as sufficient evidence of the existence, validity, and purport of that order, unless the contrary is proved.

@@ -1,0 +1,5 @@
+# Section 34: Recovery by near relative from parent or husband of money paid in respect of destitute child or wife.
+
+- **((1.))** When under the compulsion of a maintenance order any near relative, other than a parent as defined in section twenty-six of this Act, has paid any money in respect of the maintenance of any child, whether legitimate or illegitimate, the amount so paid shall constitute a debt due and payable to that near relative by any person who at the time when the money was so paid was the parent or one of the parents of the child within the meaning of the said section twenty-six, or had been theretofore adjudged under this or any other Act to be the father of the child; and where there are two or more persons so liable for the debt their liability shall be joint and several.
+
+- **((2.))** When under the compulsion of a maintenance order any near relative has paid any money in respect of the maintenance of a married woman, the amount so paid shall constitute a debt due and payable to that near relative by the husband of the married woman.

@@ -1,0 +1,3 @@
+# Section 12: Liability of father not affected by adoption of child.
+
+The adoption of an illegitimate child, whether before or after the commencement of this Act, shall not prevent the making of an affiliation or maintenance order against the natural father of that child, in the same manner as if no such adoption had taken place, and shall not affect the validity or operation of any affiliation or maintenance order made against the natural father before the adoption; but a Magistrate may, in his discretion, having regard to all the circumstances, refuse to make an affiliation or maintenance order against the natural father of a child so adopted.
