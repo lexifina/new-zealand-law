@@ -1,0 +1,7 @@
+# Section 56: Staff of existing institutions
+
+- **((1))** Any person who, immediately before the commencement of this Act, held a salaried office or employment in Massey College or the branch of the Victoria University of Wellington at Palmerston North shall be entitled to be appointed to an office in the Massey University College of Manawatu or to be employed by the Council of that College, as from the commencement of this Act, on terms and conditions (including terms and conditions as to remuneration and duration of employment, but not including terms and conditions prescribing the title, duties, or status of the office or employment) not less favourable than those upon which he held that office or employment in Massey College or the branch of the Victoria University of Wellington at Palmerston North.
+
+- **((2))** No person to whom subsection (1) of this section applies shall have a right to damages or compensation in respect of the termination, by reason of the operation of this Act, of his tenure of any office or employment in Massey College or the branch of the Victoria University of Wellington at Palmerston North.
+
+- **((3))** Where, after the commencement of this Act, any person is appointed to an office or employment in the Massey University College of Manawatu in pursuance of this section the appointment shall be deemed to have had effect from the commencement of this Act.
