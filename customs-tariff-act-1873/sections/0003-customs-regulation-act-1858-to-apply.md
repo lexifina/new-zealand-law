@@ -1,0 +1,3 @@
+# Section 3: Customs Regulation Act, 1858, to apply.
+
+The Duties of Customs imposed by this Act shall be raised levied collected and paid under the provisions of The Customs Regulation Act, 1858, and The Customs Regulation Act Amendment Act, 1868, and subject also to all such provisions and regulations as may for the time being be in force for the collection management and receipt of the duties of import in the Colony of New Zealand; and all fines forfeitures penalties and charges recoverable under this Act, excepting the proceeds of sale of goods under section eleven of The Customs Tariff Act, 1866, may be recovered and applied in the manner directed by The Customs Regulation Act, 1858, and The Customs Regulation Act Amendment Act, 1868.
