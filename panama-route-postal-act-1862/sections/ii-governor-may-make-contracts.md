@@ -1,0 +1,3 @@
+# Section II: Governor may make Contracts.
+
+The Governor in Council may make such arrangements with the Imperial Government and may enter into all such contracts as may be deemed expedient for establishing and maintaining for a period not exceeding five years from the 1st day of January 1864 a regular and expeditious Postal Communication by Steam between this Colony and Great Britain by way of Panama Provided that the whole amount of the proportionate expense thereof to be borne by this Colony shall not in any year exceed the sum of thirty thousand pounds inclusive of all sums that may be paid or the carriage of Mails or for any other such service.
