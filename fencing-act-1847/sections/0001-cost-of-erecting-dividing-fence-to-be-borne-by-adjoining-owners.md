@@ -1,0 +1,3 @@
+# Section 1: Cost of erecting dividing fence to be borne by adjoining owners.
+
+If any person shall heretofore have erected or shall hereafter erect a sufficient fence dividing his land from the land adjoining thereto, and the occupier of the adjoining land shall, after the first day of January, one thousand eight hundred and forty-eight, in enclosing the same avail himself of the dividing fence so erected or of any part thereof, he shall be liable to pay to the owner of the adjoining land by whom the dividing fence was erected, or to the then owner of such land, the half of the then value of so much of such dividing fence as shall be made available as a fence to such adjoining land.
