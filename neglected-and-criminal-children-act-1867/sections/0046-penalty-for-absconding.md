@@ -1,0 +1,3 @@
+# Section 46: Penalty for absconding.
+
+If any inmate of any industrial or reformatory school shall abscond therefrom or wilfully destroy or damage any real or personal property belonging to any such school or wilfully neglect or refuse to obey or conform to any such regulation as aforesaid such inmate (if a male) shall on conviction thereof before two or more justices be liable at the discretion of such justices to be privately whipped and such inmate may if he has absconded be ordered by the said justices to be sent back to the school from which he shall have so absconded and to be there detained until he reaches the age of fifteen years or for such shorter period as to such justices shall seem reasonable.

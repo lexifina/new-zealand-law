@@ -1,0 +1,3 @@
+# Section 5: Superintendent to make regulations.
+
+It shall be lawful for the Superintendent of any Province in which any such school shall have been established from time to time as occasion may require to make regulations for the conduct management and supervision of any such schools established in any such Province under this Act and the employment education and correction of the children detained therein and such regulations from time to time to amend vary or annul but no such regulation as aforesaid shall include or permit any corporal punishment except such as may be lawfully inflicted by schoolmasters.

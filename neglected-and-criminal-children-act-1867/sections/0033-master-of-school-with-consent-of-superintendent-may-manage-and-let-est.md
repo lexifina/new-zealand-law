@@ -1,0 +1,3 @@
+# Section 33: Master of school with consent of Superintendent may manage and let estates of inmates.
+
+The master of every industrial and reformatory school with the consent in writing of the Superintendent of the Province in which any such school shall be established shall and may manage and demise for any term not exceeding three years the lands of or to which any inmate of such school is seized possessed or entitled and shall and may make allowances to and arrangements with all or any of the tenants or occupiers for the time being of the said lands and accept surrenders of leases and tenancies as fully and effectually as such inmate if of the full age of twenty-one years could do.

@@ -1,0 +1,3 @@
+# Section 10: Accounts of such schools to be audited.
+
+The accounts of every school established in any Province by private contributions as in the last section mentioned shall be audited once at least in every year by the Provincial Auditor of such Province who for the purposes of such audit shall have all the powers conferred on him as Auditor by any law now or hereafter to be in force respecting the collection and audit of the public moneys and accounts Provided that such school accounts shall be kept separate and the accounts of the industrial shall be kept distinct from those of the reformatory school.

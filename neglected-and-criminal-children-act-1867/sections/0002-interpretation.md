@@ -1,0 +1,3 @@
+# Section 2: Interpretation.
+
+The following words and expressions shall have the meanings hereby assigned to them respectively unless there be something in the subject or context repugnant to such construction the word justices shall mean any two or more Justices of the Peace acting together also any Resident Magistrate or any other magistrate authorized by statute to do alone whatever is authorized by The Justices of the Peace Act 1866 to be done by any two or more Justices of the Peace and the word parent shall include any person legally liable to maintain a child except the putative father of a bastard child upon whom an order for maintenance has been made.

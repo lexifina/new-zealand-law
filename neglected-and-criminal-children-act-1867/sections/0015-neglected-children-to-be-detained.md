@@ -1,0 +1,3 @@
+# Section 15: Neglected children to be detained.
+
+Whenever any child shall be brought before any justices and charged with being a neglected child such justices shall proceed to hear the matter of the said charge and if the same shall be established to their satisfaction it shall be lawful for them to direct such child to be sent forthwith to any one of the said industrial schools established in the Province in which the adjudicating justices are for the time being sitting and occupied by and used for his or her sex to be there detained for not less than one year nor more than seven years and no convicted child within the meaning of this Act shall be sent to or maintained in any industrial school.
