@@ -1,0 +1,7 @@
+# Section 32: Restriction upon right of registered quantity surveyor to commence private practice
+
+- **((1))** Except with the leave of the Board given under subsection (2) of this section, no person who becomes registered as a quantity surveyor under this Act on or after the first day of April, nineteen hundred and sixty-nine, shall commence practice as a registered quantity surveyor on his own account, whether in partnership or otherwise, unless during the five years immediately preceding the date of his so commencing practice he has had not less than two years’ practical experience in quantity surveying:
+
+  Provided that this subsection shall not be construed to restrict the right of any registered quantity surveyor to resume practice if at any time previously he has lawfully practised as a quantity surveyor on his own account, whether in partnership or otherwise.
+
+- **((2))** Any registered quantity surveyor who is debarred by the foregoing provisions of this section from commencing practice as aforesaid may apply to the Board for leave to commence practice on his own account, whether in partnership or otherwise, and the Board, if it is satisfied that the applicant, by reason of his age, qualifications, and experience, is a fit and proper person to be permitted to practice as a registered quantity surveyor on his own account, whether in partnership or otherwise, may, in its discretion, grant leave accordingly subject to such conditions (if any) as in the circumstances it thinks appropriate.
