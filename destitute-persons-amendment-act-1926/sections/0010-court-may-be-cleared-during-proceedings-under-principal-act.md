@@ -1,0 +1,9 @@
+# Section 10: Court may be cleared during proceedings under principal Act.
+
+- **((1.))** Where in any proceedings under the principal Act the Court is of opinion that the interests of public morality require that all or any persons should be excluded from the Court it may exclude such persons therefrom accordingly:
+
+  Provided that such power shall not be exercised for the purpose of excluding the complainant, or informant, or defendant, or any counsel or solicitor, or any constable, or any accredited newspaper reporter.
+
+- **((2.))** The Court in any such case may also, by order, forbid the publication of any report of the proceedings or any account of the evidence therein, either as to the whole or any portion thereof; and the breach of any such order, or any colourable or attempted evasion thereof, may be dealt with as contempt of Court.
+
+- **((3.))** The powers conferred on the Court by this section shall be exercisable by a Magistrate exercising any jurisdiction conferred on Magistrates by the principal Act.
