@@ -1,0 +1,4 @@
+# Section 11: Moneys received to be expended on harbour works.
+
+The rate so to be levied and collected, together with any moneys that may be paid to the Board under the provisions of this Act, shall be expended and laid out in the carrying out construction maintenance and repair of harbour works for the permanent improvement of the Port of Napier, or for the payment of interest and sinking fund (if any) upon moneys borrowed for the purposes of such works, in such manner and at such times as the said Board may from time to time determine:
+And it is hereby provided that for the purposes of this section the expression harbour works shall mean any works and undertakings which the said Board may be empowered or authorized to carry out construct maintain or repair in or for the said Port of Napier.

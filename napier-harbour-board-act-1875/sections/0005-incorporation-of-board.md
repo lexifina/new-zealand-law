@@ -1,0 +1,3 @@
+# Section 5: Incorporation of Board.
+
+The said Board hereby constituted shall be a corporate body in fact and in law, by the name of The Napier Harbour Board, with perpetual succession and a common seal, and with full power and authority by that name to sue and be sued, plead and be impleaded, defend and be defended, in all Courts, and all causes and suits at law or in equity whatsoever, with power to take purchase and hold all goods chattels and personal property whatsoever which may be required for the improvement or management of the Harbour of Napier, and also to take and hold all such lands hereditaments and possessions as may be transferred to or vested in the said Board as sites for wharves docks or warehouses.

@@ -1,0 +1,3 @@
+# Section 18: Power to construct harbour works.
+
+It shall be lawful for the Board to construct such breakwaters docks quays wharfs piers and jetties as shall be by the Board considered to be necessary for the requirements of the Port of Napier, and also such cranes sheds and works for the improvement of the said port as shall be by the Board judged necessary and proper for the safety convenience or reception of vessels resorting to the said harbour, and for the more convenient loading and unloading of such vessels, or for the safety and protection of any works constructed or proposed to be constructed by the Board.
