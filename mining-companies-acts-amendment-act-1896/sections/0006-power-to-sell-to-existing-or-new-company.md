@@ -1,0 +1,3 @@
+# Section 6: Power to sell to existing or new company.
+
+The provisions of The Mining Companies Act Amendment Act, 1895, shall extend, and be deemed as from the coming into operation of that Act to have extended, to any contract made by any such company or by the directors thereof to sell to an existing company, and also to any contract with any person to sell to a new. company to be formed or promoted by such person, the whole or part of the rights, privileges, property, and effects of the selling company, other than uncalled capital, upon such terms and conditions in all things as the directors of the selling company think fit.
