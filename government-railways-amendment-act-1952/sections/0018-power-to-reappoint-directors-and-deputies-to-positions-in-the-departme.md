@@ -1,0 +1,5 @@
+# Section 18: Power to reappoint Directors and deputies to positions in the Department.
+
+- **((1))** Any person who immediately prior to his appointment as a Director or as a deputy of a Director was a member of the Department may, upon his ceasing to be a Director or a deputy of a Director, be reappointed as a member of the Department at such rate of pay as the Minister may determine, being not less than the rate of pay which the Minister shall determine is then appropriate to the position which the Minister considers would have been occupied by that person if he had not been appointed as a Director or a deputy of a Director.
+
+- **((2))** Any person who immediately prior to his appointment as a Director or as a deputy of a Director was a full time employee of any service organization may, upon his ceasing to be a Director or a deputy of a Director, be reappointed to the Department under section eighty of the principal Act as if his engagement with the service organization had then terminated.

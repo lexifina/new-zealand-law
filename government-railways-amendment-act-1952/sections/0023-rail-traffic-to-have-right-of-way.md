@@ -1,0 +1,9 @@
+# Section 23: Rail traffic to have right of way.
+
+The principal Act is hereby amended by repealing section sixty-five, and substituting the following section:—
+
+## “65
+
+For the purpose of determining the speed at which it is reasonable to travel, every employee responsible for the driving or control of any locomotive, rail-car, carriage, wagon, or other traffic on the railway line shall be entitled to assume that all persons will keep clear, and all vehicles which do not use the railway line and all animals will be kept clear, of traffic using the railway line; and, so long as such care as is reasonable in the circumstances is taken in each case by all employees responsible, all such locomotives, rail-cars, carriages, wagons, and other traffic may proceed past any station, level crossing, or elsewhere on the railway line at a speed which would be reasonable if there was no possibility of that part of the railway line being obstructed by any such vehicle, person, or animal; and neither the Crown, nor the Minister, nor the Commission, nor any employee shall be deemed negligent merely because any employee acts on that assumption for the purpose of determining the speed at which it is reasonable to travel, or merely because any such locomotive, rail-car, carriage, wagon, or other traffic proceeds at such a speed:
+
+“Provided that, where an employee has reason to believe, or by the exercise of reasonable care would have reason to believe, that a collision is about to occur between any such locomotive, rail-car, carriage, wagon, or other traffic, and any such vehicle, person, or animal, that employee shall be responsible to take all steps reasonably possible to prevent the collision, and the provisions of this section relating to negligence shall not apply to any such employee in so far as he fails to do so or to the Crown or the Minister or the Commission in so far as any employee fails to do so.”
