@@ -1,0 +1,9 @@
+# Section 35: Banking of money
+
+- **((1))** The Commission may open at any bank or banks approved by the Minister of Finance, or at any branch or agency of any such bank, an account to be known as the Accident Compensation Commission’s Account and such other accounts (including imprest and subsidiary accounts) as it considers necessary or desirable for the exercise of its functions and powers.
+
+- **((2))** Subject to any special arrangements which may, with the approval of the Minister of Finance, be made by the Commission for funding or reimbursing agents to whom it has delegated authority under section 29 of this Act for the payment of claims, no money shall be withdrawn from any such bank account except by authority of the Commission and by cheque or other instrument signed by a member or officer of the Commission approved by the Commission and countersigned by another such member or officer so approved:
+
+  Provided that it shall be lawful, with the prior consent in writing of the Audit Office and subject to such conditions as the Audit Office prescribes, for any money to be paid by the Commission by cheque bearing a facsimile of the signatures of the persons authorised pursuant to the provisions of this section to sign and countersign cheques, and every such cheque shall be deemed to have been duly signed and countersigned in accordance with the provisions of this section:
+
+  Provided also that, where any money is to be refunded by the Commissioner of Inland Revenue pursuant to this Act as agent of the Commission under section 75 of this Act, it shall be lawful, with the prior consent in writing of the Audit Office and subject to such conditions as the Audit Office prescribes, for the money to be paid by cheque signed by an officer of the Inland Revenue Department authorised by the Commissioner of Inland Revenue in that behalf, and drawn on an imprest account opened under subsection (1) of this section for that purpose.

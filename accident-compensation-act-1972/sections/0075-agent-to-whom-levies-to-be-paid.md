@@ -1,0 +1,19 @@
+# Section 75: Agent to whom levies to be paid
+
+- **((1))** Where any levy is payable by an employer or a self-employed person in accordance with section 71(2) of this Act, it shall be paid to the Commissioner of Inland Revenue as agent for the Commission:
+
+  Provided that, if the Commission in any particular case or class of cases or in any particular circumstances thinks fit to do so, it may, pursuant to sections 25 and 29 of this Act, appoint some other agent or agents to collect the levy in that case or class of cases or in those circumstances, and any levy to which such appointment relates shall, while the appointment subsists, be paid to the agent or any of the agents so appointed to collect it:
+
+  Provided also that nothing in this subsection shall prevent the Commission from arranging for or accepting payment to it of any levy.
+
+- **((2))** Where any levy is payable to the Commissioner of Inland Revenue pursuant to this section, it may be paid to the Post Office and any money so paid shall be dealt with as money received by the Postmaster-General as agent for the Commissioner of Inland Revenue and shall be deemed for the purposes of sections 81 and 82 of this Act to be paid to the Commissioner of Inland Revenue as agent for the Commission.
+
+- **((3))** Where the Commissioner of Inland Revenue is acting as agent for the Commission pursuant to this section, he may investigate the correctness of any statement delivered to him pursuant to sections 76 to 80 of this Act and of any levy paid to him and may also investigate any failure to deliver to him any such statement or to pay to him any levy.
+
+- **((4))** For the purposes of any such investigation, the provisions of sections 13, 14, 15, 16, 16a, and 18(1) of the Inland Revenue Department Act 1952 shall, so far as they are applicable, apply as if this Act were one of the Inland Revenue Acts and the levy were a tax or duty under one of the Inland Revenue Acts, and as if every offence under section 18(1) of the Inland Revenue Department Act 1952 committed in the course of or in relation to any such investigation were an offence against this Act.
+
+- **((5))** Where the Commissioner of Inland Revenue is acting as agent for the Commission pursuant to this section, he may perform or exercise all or any of the powers, functions, and discretions of the Commission conferred by or mentioned in subsection (1) of section 74, subsections (6) and (8) of section 78, section 79, and subsections (2), (6), and (7), of section 80, subsection (2) of section 81, subsections (1), (2), (3), (4), (7), and (8) of section 83, and section 106 of this Act as if references in those subsections and in the said sections 79 and 106 to the Commission included references to the Commissioner of Inland Revenue; but nothing in this subsection shall limit or prejudice the exercise of such powers, functions, and discretions by the Commission.
+
+- **((6))** Where the Commissioner of Inland Revenue is acting as agent for the Commission pursuant to this section, the Commission may, in its discretion and to such extent as it thinks fit, delegate to him the power conferred on the Commission by section 103(5) of this Act to determine any question which may arise as to whether the income or any part of the income of any person is derived directly from his personal exertions.
+
+- **((7))** If, as a result of any investigation conducted pursuant to the foregoing provisions of this section, there are, in the opinion of the Commissioner of Inland Revenue, circumstances which would warrant proceedings being taken under section 171(2) of this Act or in respect of any offence against this Act or any regulation made thereunder, the Commissioner of Inland Revenue may act in the name of and as agent for the Commission in instituting and prosecuting any such proceedings.

@@ -1,0 +1,3 @@
+# Section 87: Accidents to employees travelling between place of employment and premises to which there is right of access
+
+Without limiting the provisions of section 58 of this Act, in any case where an employee suffers personal injury by accident while he is travelling to or from his work by the most direct practicable route between the place of employment and premises (not being his place of residence) to which he has by virtue of his employment the right of access or while he is upon any such premises, or where an employee dies as a result of personal injury so suffered, the accident shall be deemed to arise out of and in the course of employment if the accident would have been deemed so to have arisen had it happened at the place of employment.

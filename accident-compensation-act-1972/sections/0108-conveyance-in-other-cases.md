@@ -1,0 +1,3 @@
+# Section 108: Conveyance in other cases
+
+Where any person suffers personal injury by accident (otherwise than as an employee in the course of his employment) and the person has cover under this Act in respect of the injury, if the injury necessitates his immediate removal to a hospital, or to a medical practitioner for medical attention and then to his residence or a hospital, or to his residence (medical attendance away from his residence not being required) the Commission shall compensate the injured person by paying him, in any case where a charge for the removal is payable, an amount equal to the cost that would reasonably be involved in removing him to the nearest hospital or medical practitioner to which or to whom he could conveniently be taken.
