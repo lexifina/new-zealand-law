@@ -1,0 +1,5 @@
+# Section 8: Evidence receivable in certain proceedings need not be strictly legal evidence.
+
+In all proceedings under the principal Act, or under any regulation made under that Act, or under any by-law relating to the use of motor-vehicles, for an offence punishable on summary conviction by a fine of an amount not exceeding fifty pounds, and whether by way of hearing in the first instance or by way of appeal, or otherwise howsoever, the Magistrate or Court may receive as evidence any affidavit filed in the Court by or on behalf of the defendant, or any letter or statement in writing sent to the Court by or on behalf of the defendant, or any other evidence that the Magistrate or Court thinks fit, whether it would, apart from this section, be legally admissible evidence or not:
+
+Provided that, except by special direction of the Magistrate or Court, this section shall not apply in any case where it appears to the Magistrate or Court that the defendant’s usual place of residence is less than fifty miles by road from the place of hearing.
