@@ -1,0 +1,7 @@
+# Section 7: Powers of Board of Health on default of local authority.
+
+Section one hundred and forty-three of the principal Act is hereby amended by repealing subsection one, and substituting the following subsections:—
+
+- **(“(1))** Subject to the provisions of section twenty-three of this Act, where a local authority is required to provide, alter, or extend any sanitary works pursuant to this Act, and fails to commence, or to complete, the provision, alteration, or extension of the sanitary works within such time as the Board, in approving the proposals under section twenty-two of this Act, may have fixed, or has, in the opinion of the Board, failed to proceed diligently with the provision, alteration, or extension of the sanitary works, or where a local authority otherwise fails to exercise any power or perform any duty under this Act, the Board may itself commence, carry out, and complete the provision, alteration, or extension of the sanitary works or exercise the power or perform the duty, and for that purpose may employ all such officers, servants, contractors, and others as may be necessary.
+
+- **(“(1A))** Subject to the succeeding provisions of this section, when any work is done or any power or duty is exercised or performed by or on behalf of the Board pursuant to subsection one of this section, the work, power, or duty shall be deemed for all purposes to have been done, exercised, or performed, as the case may be, by the local authority.”
