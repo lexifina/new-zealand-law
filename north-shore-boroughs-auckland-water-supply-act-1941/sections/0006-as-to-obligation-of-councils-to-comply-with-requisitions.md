@@ -1,0 +1,8 @@
+# Section 6: As to obligation of Councils to comply with requisitions.
+
+- **((1))** The obligation of the City Council or of any North Shore Borough Council to comply with any requisition issued by the Board of Health under this Act or to perform any contract entered into pursuant to any such requisition shall not be limited by the fact that the Council may not be empowered by any Act other than this Act to enter into or perform the contract, and the Council shall have power and be bound to enter into and perform every such contract in accordance with the provisions of the requisition and of this Act.
+
+- **((2))** If the provisions of any contract required to be entered into under this Act are mutually agreed upon by the parties, or are stipulated by one party and not appealed against, or are settled by the Board of Appeal as hereinbefore provided, and in any such case are in accordance with the provisions of the requisition and of this Act, and any party refuses or fails to execute the contract within such time as the Minister allows in that behalf, the Governor-General may, by Order in Council, declare that the contract containing those provisions, as set out in the Order, shall be binding on the parties in the same manner as if it had been duly executed by the party so refusing or failing.
+  Every such Order in Council shall have effect according to its tenor.
+
+- **((3))** The provisions of the Health Act, 1920, shall, so far as they are applicable and with the necessary modifications, apply with respect to the powers and obligations of any party to a contract entered into pursuant to a requisition under this Act as if they were powers and obligations conferred or imposed by the Health Act, 1920.
