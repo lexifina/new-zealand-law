@@ -1,0 +1,3 @@
+# Section 21: Special provision where advances made under principal Act, and also under Discharged Soldiers Settlement Act on security of same property.
+
+Where application for an advance under Part II or Part III of the principal Act is made, and application for financial assistance is made by the same applicant under the Discharged Soldiers Settlement Act, 1915, or its amendments, to be secured on the same property, a mortgage in the name of the Superintendent may be given and accepted for the total amount advanced on that security to the borrower, and in any such case the Superintendent shall receive the instalments of principal and interest, and shall apportion the same between the Advances Account and the Discharged Soldiers Settlement Account.
