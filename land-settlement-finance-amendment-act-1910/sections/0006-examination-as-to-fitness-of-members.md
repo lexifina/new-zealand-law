@@ -1,0 +1,3 @@
+# Section 6: Examination as to fitness of members.
+
+When considering an application and agreement under section eight of the principal Act, the Board, or any person appointed by it in that behalf, shall have power to examine on oath any of the proposed members of an association as to the means he possesses for purchasing and working the land and erecting suitable buildings thereon, and also as to his general ability to properly cultivate the land and comply with the requirements of the Act and regulations, and also as to any other matters which the Board in its absolute discretion deems relevant with respect to the question whether the agreement is fit and proper to be confirmed under the principal Act.
