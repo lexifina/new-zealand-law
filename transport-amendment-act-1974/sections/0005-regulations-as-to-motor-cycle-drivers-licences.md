@@ -1,0 +1,5 @@
+# Section 5: Regulations as to motor-cycle drivers’ licences
+
+Section 29 of the principal Act (as substituted by section 3 of the Transport Amendment Act 1971) is hereby amended by repealing paragraph (e), and substituting the following paragraph:
+
+- **(“(e))** Providing, notwithstanding anything in this Act, for the issue of provisional, restricted, and full motor drivers’ licences authorising the holders to drive motor cycles only; and prescribing the terms and conditions upon or subject to which those licences may be issued; and prescribing the fees for the issue of those licences; and prescribing that the holders of provisional or restricted licences may drive only motor cycles with engines of limited total piston displacement, or, in the case of motor cycles with an electrically driven engine, with engines of limited power output; and applying to licences to drive a motor cycle, with such modifications as are considered necessary, any of the provisions of this Part of this Act and of any other regulations made pursuant to this section:”.
