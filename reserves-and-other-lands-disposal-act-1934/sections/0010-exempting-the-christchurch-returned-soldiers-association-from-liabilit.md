@@ -1,7 +1,7 @@
-# Section 10: Exempting the Christchurch Returned Soldiers’ Association from liability for rates in respect of part Reserve 212.
+# Section 10: Exempting the Christchurch Returned Soldiers' Association from liability for rates in respect of part Reserve 212
 
-Whereas by section thirteen of the Reserves and other Lands Disposal Act, 1933, the Christchurch City Council (hereinafter called the Council) was authorized to grant to the Christchurch Returned Soldiers’ Association (Incorporated), (hereinafter called the Association), for the purpose of establishing a soldiers’ and sailors’ settlement, a lease of the land described in the said section at a peppercorn rental for a term of thirty years from the first day of October, nineteen hundred and thirty-three:
-And whereas the Council desires to grant the said lease upon the condition that the Association and any person or persons lawfully in occupation of the said land under the said lease shall not be liable to pay to the Council or any other local authority any rates during the said term of thirty years:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-Notwithstanding anything to the contrary in the Rating Act, 1925, or in any other Act, no rates shall be made or levied during the said term of thirty years or until the earlier determination of the said lease in respect of the said land or of any interest therein by the Council or any other local authority now or at any time hereafter having power to make or levy rates of any description on the said land, and the Council and all such other local authorities shall remit all rates (if any) due or payable in respect of the said land by the Association or by any person or persons lawfully under the said lease in occupation of the said land.
+## History
+
+- Section 10: repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
