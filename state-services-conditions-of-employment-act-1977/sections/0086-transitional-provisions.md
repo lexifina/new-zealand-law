@@ -1,0 +1,13 @@
+# Section 86: Transitional provisions
+
+- **((1))** All matters and proceedings commenced under or in accordance with the State Services Remuneration and Conditions of Employment Act 1969 and pending or in progress at the commencement of this Act shall be deemed to have been commenced under or in accordance with this Act and may be continued or completed under or in accordance with this Act.
+
+- **((2))** Every determination or order of a Tribunal made under or in accordance with the State Services Remuneration and Conditions of Employment Act 1969, so far as that determination or order was subsisting immediately before the commencement of this Act, shall continue in force as if it had been made under or in accordance with this Act and shall be deemed to be a determination or order made under or in accordance with this Act, and shall be subject to the provisions of this Act accordingly.
+
+- **((3))** For the purposes of the first review to be conducted under section 31(1) of this Act, the general movement in pay scales (both outside and inside the State services), to be determined under section 32 of this Act, shall be determined in respect of the period beginning with the 11th day of October 1976; and the whole of the interim special allowance introduced in October 1977 shall be deemed to have been paid as a part of the first general adjustment or as a part of any specific adjustment, as the case may be, and may be set off accordingly against any money becoming payable to an employee by way of salary under any such adjustment, whether or not the effective date of that adjustment is the same as the effective date of the interim special allowance.
+
+- **((4))** Until such time as the Chief Judge of the Arbitration Court nominates a Judge of that Court to be the Chairman of the Public Sector Tribunal under section 37(2)﻿(a) of this Act—
+
+  - **((a))** The person holding office as the Chairman of the State Services Tribunal at the commencement of this Act shall, subject to paragraph (b) of this subsection, be deemed for all purposes to be the Chairman of the Public Sector Tribunal; and
+
+  - **((b))** In the event of the incapacity, by reason of illness or absence or other cause, of the Chairman so holding office at the commencement of this Act, the Governor-General in Council, may appoint a person to act in the place of that Chairman as if section 28 of the State Services Remuneration and Conditions of Employment Act 1969 were still in force and every person so appointed shall, while the incapacity continues, be deemed for all purposes to be the Chairman of the Public Sector Tribunal.

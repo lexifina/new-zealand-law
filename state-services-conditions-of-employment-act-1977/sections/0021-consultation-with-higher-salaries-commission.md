@@ -1,0 +1,3 @@
+# Section 21: Consultation with Higher Salaries Commission
+
+Where any employing authority considers that the possible outcome of any negotiations under this Act on pay scales will or may tend to lead to unreasonable disparities or inappropriate relativities with salaries that are within the jurisdiction of the Higher Salaries Commission, that employing authority shall, before making a final decision in those negotiations, consult with the Higher Salaries Commission and have regard to any opinions expressed by the Higher Salaries Commission and to any relevant salaries determined by that Commission.
