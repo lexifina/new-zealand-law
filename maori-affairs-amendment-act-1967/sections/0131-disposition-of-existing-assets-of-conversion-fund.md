@@ -1,0 +1,7 @@
+# Section 131: Disposition of existing assets of Conversion Fund
+
+- **((1))** On the commencement of this Act the Maori Trustee shall, with the agreement of the Minister of Finance, assess the total value of all land and interests in land, as at the commencement of this Act (other than the interests in land which is vested in the Maori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955) which have been acquired by the Maori Trustee and paid for out of the Conversion Fund established by Part XIII of the Maori Affairs Act 1953 and which are at the date of that commencement held by him as assets of the Conversion Fund.
+
+- **((2))** The amount of the value so assessed, together with the amount of all money which at the date of the commencement of this Act is held in the Conversion Fund, shall be transferred to the Maori Trustee’s General Purposes Fund in such amounts and at such times as the Minister of Finance may from time to time direct.
+
+- **((3))** Any interests in land which are vested in the Maori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955, and which have been acquired by the Maori Trustee and paid for out of the Conversion Fund and are, at the commencement of this Act, held as assets of the Conversion Fund, shall, at the commencement aforesaid, be transferred to and held as assets of the Reserved and Vested Land Purchase Fund established by section 41a of the Maori Trustee Act 1953 (as inserted by section 128 of this Act).

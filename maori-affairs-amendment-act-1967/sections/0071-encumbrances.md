@@ -1,0 +1,3 @@
+# Section 71: Encumbrances
+
+Where by reason of the constitution of an incorporation under this Part of this Act or by the operation of section 68 of this Act, any land ceases to be Maori freehold land, the provisions of sections 8 and 9 of this Act shall, with the necessary modifications, apply in respect of any lease, licence, mortgage, charge, or other interest or encumbrance to which the land is subject, as if the status of the land had been changed by the registration of a status declaration under Part I of this Act upon a date which was the date of the order of incorporation or the date of the commencement of this Part of this Act, as the case may be, and as if the status declaration had been made on the date last referred to.
