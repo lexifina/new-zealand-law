@@ -1,0 +1,3 @@
+# Section 8: Deferred-payment selectors acquiring freehold under relief recommended by Waste Lands Committee in report of 30th June, 1880, to be precluded from mating selection under deferred-payment system.
+
+All selectors of land on deferred payments who have acquired the freehold of their respective selections under the relief afforded to them in accordance with the recommendation of the Waste Lands Committee of the House of Representatives, in a report dated the thirtieth day of June, one thousand eight hundred and eighty, shall be deemed to have acquired such freehold under the deferred-payment system, and shall be precluded from making any selection of land under the said system.

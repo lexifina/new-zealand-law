@@ -1,0 +1,3 @@
+# Section 13: Provisions as to residence in casa of marriage of deferred-payment selector with owner or occupier of free- hold land.
+
+Whenever any two persons, one of whom has become a selector of Crown land sold on deferred payments, and the other is an owner or occupier of freehold land, have lawfully intermarried at some period not sooner than twelve months from the issue of the license held by such selector, the Board may authorize such selector to reside on such freehold, and residence on such freehold, if with the permission of the Board, shall be deemed a compliance with the conditions of the fourth subsection of the sixty-third section of The Land Act, 1877, in respect of the lands included in the license issued to such selector.

@@ -1,0 +1,3 @@
+# Section 35: Governor may grant leases of portions of such reserves on certain conditions.
+
+For the above purposes, or in respect of reserves of a like kind formerly made, the Governor may from time to time grant leases of any portion of such reserves not exceeding seven aeres in area for a period not exceeding sixty-three years, conditional on the erection by the lessee of suitable accommodation for visitors; and every such lease shall be subject to such covenants in respect to forfeiture for breach thereof, and to such other conditions, as the Governor shall think fit to be observed by the lessee for the public convenience.

@@ -1,0 +1,3 @@
+# Section 29: One-third of price of deferred-payment lands in Nelson to be expended in opening up land from which revenue derived.
+
+One-third part of the price of any land disposed of on deferred payments within the Land District of Nelson under the provisions of section eight of the Third Schedule of The Land Act 1877 Amendment Act, 1882, shall from time to time be handed over to the County Council or Road Board of the district within which such land is situated, to be expended, subject in all cases to the previous sanction of the Land Board of the district, in opening up or rendering accessible the land from which such revenue is derived.

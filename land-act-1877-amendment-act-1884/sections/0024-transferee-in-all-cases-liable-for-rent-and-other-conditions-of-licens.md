@@ -1,0 +1,3 @@
+# Section 24: Transferee in all cases liable for rent and other conditions of license.
+
+The transferee of any license, as in the last foregoing section mentioned, whether the transfer made be absolute, or by way of mortgage or otherwise, and whether he holds under a new license or not, shall be liable, from the day of the transfer taking effect, to all the conditions upon which the license was held by the transferor, as to payment of rent or otherwise, in the same manner as the transferor was liable previous to such transfer, subject to the special provision in the aforesaid one hundred and twenty-sixth section as to the payment by the transferor of the instalment of rent which shall become due next after the transfer.

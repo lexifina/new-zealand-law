@@ -1,0 +1,5 @@
+# Section 21: Leases of runs in the vicinity of settled districts.
+
+For the purpose of affording grazing accommodation in the vicinity of any settled district the Governor may, upon the maturity of any lease or license, from time to time by Proclamation, set aside any pastoral lands in the vicinity of a settled district, and may prescribe the conditions under which leases of the same shall be disposed of as runs, and the maximum area to be comprised in any one run.
+The Board, with the sanction of the Governor, may offer the lease of such lands for public auction at such price as it thinks fit, subject to the approval of the Governor.
+No person shall be allowed to become the purchaser of more than one such lease in any part of the colony; and the Board may require the purchaser of any lease under this section to take and sign a declaration in the form in the Schedule hereto, before admitting him to the occupation of the run leased by him, and any person making a false declaration or committing any breach of any of the conditions on which such lease is granted shall, if the Land Board so determine, absolutely forfeit all right or title to such lease.
