@@ -1,0 +1,7 @@
+# Section 348: Court of committal to bind over prosecutor and witnesses, and may either commit or bail defendant to appear at substituted Court.
+
+Whenever any order made for the trial of any person in a substituted Court is delivered to any Court of committal or the Judge thereof, or to the Clerk of the Court of committal, such Court of committal—
+
+- **((1.))** Shall require any person who shall be attending such Court of committal under any recognisance or subpœna to prosecute, or to prosecute and give evidence, or to give evidence upon the trial of such person to enter into a recognisance, in such sum of money as to such Court of committal seems fit, to prosecute, or to prosecute and give evidence, or to give evidence, as the case may be, upon the trial at the substituted Court whenever the same shall be held:
+
+- **((2.))** May either require any person who shall be attending such Court of committal under any recognisance to take his trial to enter into such recognisance with so many sureties and in such sum or sums of money, and with such condition for his appearance and taking his trial at such substituted Court whenever the same shall be held as to such Court of committal seems fit, or may commit such person to the prison at, or, if there be not one at, then to the prison nearest to, the town or place where such Court of committal shall be holden, there to remain until he shall be removed, or otherwise delivered in due course of law.

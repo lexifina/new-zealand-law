@@ -1,0 +1,3 @@
+# Section 410: Proceedings on Sunday.
+
+The taking of the verdict of the jury or other proceeding of the Court shall not be invalid by reason of its happening on Sunday.

@@ -1,0 +1,3 @@
+# Section 351: Substituted Court may require new recognisances for further appearance of prosecutor and witnesses.
+
+Whenever any prosecutor or witnesses in any case where any indictment is transmitted or removed to or presented and found at any substituted Court appears before such substituted Court, such substituted Court may from time to time, and as often as to such substituted Court seems fit, require such prosecutor and witnesses to enter into such recognisances in such sum of money and with such condition as to appearance at such substituted Court and otherwise as to such substituted Court seems fit.

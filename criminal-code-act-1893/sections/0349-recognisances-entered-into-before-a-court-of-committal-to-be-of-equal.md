@@ -1,0 +1,9 @@
+# Section 349: Recognisances entered into before a Court of committal to be of equal obligation before a substituted Court.
+
+- **((1.))** Every recognisance entered into for the prosecution of any person, and every recognisance as well of any witness to give evidence as of any person to answer for any offence, shall, in case any such order is made for the trial of such offence at a substituted Court, be obligatory on each of the parties bound by such recognisance to prosecute and give evidence, and to do all other things therein mentioned with reference to the said trial at such substituted Court, in like manner as if such recognisance had been originally entered into for prosecuting such offence, appearing or giving evidence, or doing such other things before such substituted Court.
+
+- **((2.))** Notice in writing shall be given, either personally or by leaving the same at the place of residence as of which the parties bound by such recognisance are therein described, to appear before such substituted Court upon the trial of the said offence.
+
+- **((3.))** The Judge of the Court may cause the party applying for such order, whether he be the prosecutor or party charged with such offence, to enter into a recognisance for such sum, and with or without sureties, as such Judge may direct, conditioned to give such notice to the parties bound by such recognisances to appear before such substituted Court.
+
+- **((4.))** Where it shall appear to any Court of committal to which any order is delivered for the purpose of removing any indictment from such Court of committal that any person so bound by recognisance has been personally served with any such notice as in this section is mentioned, it shall not be necessary for such Court of committal to require such person to enter into a fresh recognisance, unless it shall appear to such Court of committal that it is expedient to the ends of justice that such person should enter into such recognisance.

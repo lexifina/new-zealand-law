@@ -1,0 +1,3 @@
+# Section 25: Ignorance of law.
+
+The fact that an offender is ignorant of the law is not an excuse for any offence committed by him.

@@ -1,0 +1,5 @@
+# Section 355: Every person removed to be deemed to be in legal custody.
+
+Every prisoner so removed as in any of the preceding sections is mentioned shall, for and during the time of such removal, and for and during the time of his being removed back to the prison to which he was originally committed, and from which he has been brought, when and as often as he shall for any reason be so removed back, and also for and during such time as he may be detained in the prison at or near the place of trial, or in any other prison, or any other place to or through which he has been so removed, and until he shall be delivered by due course of law, be to all intents and purposes deemed and considered to be in proper legal custody wherever in the colony he may, in effecting such removal, have been taken or detained.
+
+No action or other proceeding, civil or criminal, shall or may be maintained by such prisoner or any other person against the gaoler of the prison from which such prisoner is removed, or against the gaoler of the prison to which such prisoner is removed, or against any other person, by reason or in consequence of any such removal or detainer of such prisoner.

@@ -1,0 +1,3 @@
+# Section 354: Person removed may be taken to and from Court as often as necessary for trial.
+
+Whenever any person is removed into the custody of the gaoler of the prison at or nearest to the place of trial as aforesaid under any order, or is committed to the custody of such gaoler by the substituted Court, such person shall, without writ of *habeas corpus* or other writ for that purpose, be removed into and from the said substituted Court when and as often as it may be necessary by the gaoler of the said last-mentioned prison with his commitment and detainer, in order that they may be tried, sentenced, or otherwise dealt with according to law, and such removal shall not be deemed an escape.

@@ -1,0 +1,3 @@
+# Section 272: Counterfeiting public or corporate seals.
+
+Every one is liable to imprisonment with hard labour for life who unlawfully makes or counterfeits any public seal in use for the, time being for the United Kingdom or any part thereof, or the public seal of this colony, or of any dominion, possession, or colony of Her Majesty, or the seal or stamp authorised under any law at any time in force within the colony to be used by any Court, public office, public body, public officer, body corporate, or any person whomsoever, or the impression of any such seal or stamp, or uses any such seal, stamp, or impression knowing the same to be counterfeited.

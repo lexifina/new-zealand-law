@@ -1,0 +1,3 @@
+# Section 148: Duty to provide the necessaries of life.
+
+Every one who has charge of any other person, unable, by reason either of detention, age, sickness, insanity, or any other cause, to withdraw himself from such a charge, and unable to provide himself with the necessaries of life, is (whether such charge is undertaken by him under any contract, or is imposed upon him by law, or by reason of his unlawful act) under a legal duty to supply that person with the necessaries of life, and is criminally responsible for omitting without lawful excuse to perform such duty if the death of such person is caused, or if his life is endangered, or his health is permanently injured by such omission.

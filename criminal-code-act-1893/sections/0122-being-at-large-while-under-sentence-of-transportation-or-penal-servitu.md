@@ -1,0 +1,3 @@
+# Section 122: Being at large while under sentence of transportation or penal servitude.
+
+Every one is liable to imprisonment with hard labour for life who, having been sentenced or ordered to be transported or kept in penal servitude by any Court of competent jurisdiction in any part of Her Majesty’s dominions, or having agreed to transport himself on certain conditions, is afterwards at large within the colony without some lawful cause (the proof whereof shall lie on him) before the expiration of the term for which he was ordered to be transported or kept in penal servitude, or for which he agreed to transport himself.

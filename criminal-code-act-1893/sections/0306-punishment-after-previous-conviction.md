@@ -1,0 +1,3 @@
+# Section 306: Punishment after previous conviction.
+
+Every one who, after a previous conviction of any offence relating to the coin under this or any other Act, is convicted of any offence specified in this Part is liable to imprisonment with hard labour for life if he would otherwise have been liable to fourteen years’ imprisonment with hard labour only; or to fourteen years’ imprisonment with hard labour if he would otherwise have been liable to imprisonment with hard labour for less than fourteen but not less than three years; or to five years’ imprisonment with hard labour if he would otherwise have been liable to imprisonment with or without hard labour for less than three years.

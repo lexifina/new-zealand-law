@@ -1,0 +1,3 @@
+# Section 8: Punishment for felony or misdemeanour under other Acts when not stated therein.
+
+Subject to the provisions of this Act, where any offender is tried under any unrepealed Act or part of an Act not inconsistent with this Act for any offence which by such Act or part of such Act is constituted a felony or misdemeanour, but no punishment is therein specially provided for such offences respectively, then and in any such case the punishment shall be, for a felony, imprisonment with hard labour for any term not exceeding five years; and for a misdemeanour, imprisonment with or without hard labour for any term not exceeding two years, or a penalty not exceeding fifty pounds.

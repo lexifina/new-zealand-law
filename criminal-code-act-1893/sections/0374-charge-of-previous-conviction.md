@@ -1,0 +1,5 @@
+# Section 374: Charge of previous conviction.
+
+- **((1.))** When an indictment contains a count charging the accused with having been previously convicted he shall not, at the time of his arraignment, be required to plead to it unless be pleads guilty to the rest of the indictment, nor shall such count be mentioned to the jury when the accused is given in charge to them, nor shall he be tried upon it if he is acquitted on the other counts; but if he is convicted of any other part of the indictment be shall, before he is called upon to say why sentence should not be passed upon him, be asked whether he has been previously convicted as alleged or not, and, if he says that he has not, or does not say that he has been so convicted, the jury shall be charged to inquire into the matter, as in other cases:
+
+- **((2.))** Provided that, if upon the trial of any person for any such subsequent crime as aforesaid evidence is given on the part of the accused of his good character, the prosecutor may, in answer thereto, prove such previous conviction, and the jury shall be charged to inquire thereof, together with the other crime to be tried.

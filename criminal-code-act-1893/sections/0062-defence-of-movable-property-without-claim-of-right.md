@@ -1,0 +1,3 @@
+# Section 62: Defence of movable property without claim of right.
+
+Every one who is in peaceable possession of any movable thing, but neither claims right thereto nor acts under the authority of a person claiming right thereto, is neither justified nor protected from criminal responsibility for defending his possession against a person entitled by law to the possession of such thing; and if the person so entitled attempts to retake any such thing, and the possessor resists, and the person entitled thereto thereupon assaults the possessor, such assault shall be deemed to have been provoked, although the possessor may not have assaulted the person entitled by law to the possession.
