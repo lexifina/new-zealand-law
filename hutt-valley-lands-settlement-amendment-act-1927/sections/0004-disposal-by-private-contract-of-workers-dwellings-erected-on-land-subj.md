@@ -1,0 +1,3 @@
+# Section 4: Disposal by private contract of workers’ dwellings erected on land subject to principal Act.
+
+Notwithstanding anything to the contrary in the principal Act, or in the Land for Settlements Act, 1925, in its application to lands subject to the principal Act, any land to which the last preceding section relates that has not heretofore been disposed of, and any other land that may at any time be subject to the principal Act, may, in cases where a dwellinghouse has been erected on such land for purposes of sale, be disposed of by private contract to any worker qualified to receive a loan from the Superintendent under Part III of the State Advances Act, 1913.
