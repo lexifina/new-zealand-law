@@ -1,0 +1,3 @@
+# Section 5: If action or suit brought, party may plead general denial and give this Act in evidence.
+
+In case any action, suit, bill of indictment, or information shall have been or shall be brought carried or prosecuted against any member of the Legislative Council or House of Representatives for or on account of any penalty forfeiture incapacity or disability whatsoever incurred or to be incurred for or by reason of such infringement of the said Act or of this Act as aforesaid, he may plead a general denial, and upon his defence give this Act, and the special matter, in evidence upon any trial to be had thereupon.
