@@ -1,0 +1,30 @@
+# Hospitals and Charitable Institutions Amendment Act 1920 (No 2)
+
+- Act 1920 No 72
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Director-General of Health to be Inspector-General of Hospitals.](sections/0003-director-general-of-health-to-be-inspector-general-of-hospitals.md)
+- [Section 4: Hospital and Charitable Aid Boards hereafter to be known as Hospital Boards.](sections/0004-hospital-and-charitable-aid-boards-hereafter-to-be-known-as-hospital-b.md)
+- [Section 5: Remuneration of Chairman.](sections/0005-remuneration-of-chairman.md)
+- [Section 6: Hospital Boards may be required to appoint doctors and nurses for treatment of persons, whether in hospitals or elsewhere.](sections/0006-hospital-boards-may-be-required-to-appoint-doctors-and-nurses-for-trea.md)
+- [Section 7: Section 43 of principal Act amended.](sections/0007-section-43-of-principal-act-amended.md)
+- [Section 8: Section 45 of principal Act amended.](sections/0008-section-45-of-principal-act-amended.md)
+- [Section 9: Section 46 of principal Act amended.](sections/0009-section-46-of-principal-act-amended.md)
+- [Section 10: Borrowing-powers of Boards defined.](sections/0010-borrowing-powers-of-boards-defined.md)
+- [Section 11: Additional powers of expenditure of Board’s funds.](sections/0011-additional-powers-of-expenditure-of-boards-funds.md)
+- [Section 12: Moneys available for capital and maintenance expenditure respectively not to be diverted for other purposes.](sections/0012-moneys-available-for-capital-and-maintenance-expenditure-respectively.md)
+- [Section 13: Further restrictions on Board’s powers of expenditure.](sections/0013-further-restrictions-on-boards-powers-of-expenditure.md)
+- [Section 14: Additional powers of Board to make by-laws.](sections/0014-additional-powers-of-board-to-make-by-laws.md)
+- [Section 15: Section 69 of principal Act (relative to accounts to be kept by Board) amended.](sections/0015-section-69-of-principal-act-relative-to-accounts-to-be-kept-by-board-a.md)
+- [Section 16: Contracts under subsection (4) of section 70 of principal Act to be subject to approval of Minister.](sections/0016-contracts-under-subsection-4-of-section-70-of-principal-act-to-be-subj.md)
+- [Section 17: Section 72 of principal Act amended.](sections/0017-section-72-of-principal-act-amended.md)
+- [Section 18: Extension of powers of inspection of institutions.](sections/0018-extension-of-powers-of-inspection-of-institutions.md)
+- [Section 19: Director of Hospitals may summon meetings of Hospital Board.](sections/0019-director-of-hospitals-may-summon-meetings-of-hospital-board.md)
+- [Section 20: Repeal.](sections/0020-repeal.md)
+- [Section 21: Repeals.](sections/0021-repeals.md)
+- [Section 22: Provisions applicable to separate institutions.](sections/0022-provisions-applicable-to-separate-institutions.md)
+- [Section 23: Power to make regulations for benefit of nurses.](sections/0023-power-to-make-regulations-for-benefit-of-nurses.md)
+- [Section 24: Section 2 of Hospitals and Charitable Institutions Amendment Act, 1915, amended.](sections/0024-section-2-of-hospitals-and-charitable-institutions-amendment-act-1915.md)
