@@ -1,0 +1,3 @@
+# Section 84: Resident trustees may delegate certain powers.
+
+Trustees of property in New Zealand appointed by deed or will, whether executed out of New Zealand or not, and residing out of New Zealand, or so many of such trustees as shall for the time being be residing out of New Zealand, may, with the consent in writing of the persons entitled in possession under the trusts, their guardians or committees, where such consent is required to the execution of the powers vested in such trustees, delegate by deed to any persons residing in New Zealand the powers of sale, exchange, mortgage, assignment, and leasing vested in such trustees, so far as such powers affect or are capable of being exercised over property in New Zealand.

@@ -1,0 +1,6 @@
+# Section 41: Court to declare what parties are trustees of lands comprised in any suit.
+
+### And as to the interests of persons unborn.
+
+Where any decree is made by the Court for the specific performance of a contract concerning any lands, or for the partition or exchange of any lands, or generally when any decree is made for the conveyance or assignment of any lands, either in cases arising out of the doctrine of election or otherwise, the Court may declare that any of the parties to the action wherein such decree is made are trustees of such lands or any part thereof within the meaning of this Act, or declare, concerning the interests of unborn persons who might claim under any party to the action or under the will or voluntary settlement of any person deceased who was during his lifetime a party to the contract or transactions concerning which such decree is made, that such interests of unborn persons are the interests of persons who, upon coming into existence, would be trustees within the meaning of this Act:
+And thereupon the Court may make such order or orders as to the estates, rights, and interests of such persons, born or unborn, as the said Court might, under the provisions of this Act, make concerning the estates, rights, and interests of trustees, born or unborn.

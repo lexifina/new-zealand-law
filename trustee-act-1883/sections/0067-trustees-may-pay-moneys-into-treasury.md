@@ -1,0 +1,3 @@
+# Section 67: Trustees may pay moneys into Treasury.
+
+All trustees, executors, administrators, or other person, having in their hands any moneys belonging to any trust whatsoever or the major part of such trustees, shall be at liberty, on filing an affidavit shortly describing the instrument creating the trust according to the best of their knowledge and belief, to pay the same (after notice thereof to the Registrar for the district within which such trustees or other persons, or the major number of them, shall reside) into the Treasury to the account of such Registrar in the matter of the particular trust (describing the same by the names of the parties as accurately as may be for the purpose of distinguishing it) in trust to attend the orders of the said Court.

@@ -1,0 +1,3 @@
+# Section 12: Or as to stock held by infant trustee or mortgagee.
+
+When any infant is solely entitled to any stock upon any trust the Court may make an order vesting in any person or persons the right to transfer such stock or to receive the dividends or income thereof, and when any infant shall be entitled jointly with any other person or persons to any stock upon any trust the Court may make an order vesting the right to transfer such stock or to receive the dividends or income thereof either in the person or persons jointly entitled with the infant, or in him or them together with any other person the Court may appoint.
