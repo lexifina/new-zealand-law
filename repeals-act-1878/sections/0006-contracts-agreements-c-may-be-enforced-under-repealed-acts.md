@@ -1,0 +1,3 @@
+# Section 6: Contracts, agreements, &c., may be enforced under repealed Acts.
+
+Notwithstanding the repeal of any enactment by this Act, every power and act which may be necessary to complete, carry out, or compel the performance of any subsisting contract or agreement which may have been lawfully made, entered into, or commenced under such enactment, may be exercised and performed in all respects as if the said enactment continued in force; and all offences committed, or penalties or forfeitures incurred, before such repeal, may be prosecuted, punished, and enforced as if such enactment had not been repealed.
