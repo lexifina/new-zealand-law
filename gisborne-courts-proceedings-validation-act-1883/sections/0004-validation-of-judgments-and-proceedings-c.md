@@ -1,0 +1,3 @@
+# Section 4: Validation of judgments and proceedings, &c.
+
+Every judgment, sentence, decree, order, process, or proceeding of any kind pronounced, made, ordered, or taken in or about each such sitting of the Supreme Court or the District Court as aforesaid, or in any wise relating thereto respectively, and whether prior to the date of any such sitting or subsequent thereto, shall, in so far as the validity thereof depended or may hereafter depend on the holding of such Court at a place not duly appointed for that purpose, be and be deemed to have been valid and effectual to all intents and purposes whatsoever.
