@@ -1,0 +1,3 @@
+# Section 6: Application of assets on dissolution of club.
+
+No member of any racing club, trotting club, or hunt club shall be deemed to have any personal pecuniary interest, in his capacity as such member, in the property of the club; and on the dissolution of any such club the assets remaining after all legal claims on the club have been satisfied shall be disposed of for public or charitable purposes in such manner as the club may, with the approval of the Minister of Internal Affairs, have determined prior to its dissolution, or, in default of such determination, in manner appointed by the Governor-General in Council.
