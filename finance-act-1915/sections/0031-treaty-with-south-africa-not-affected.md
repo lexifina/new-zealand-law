@@ -1,0 +1,3 @@
+# Section 31: Treaty with South Africa not affected.
+
+Nothing in this Part of this Act shall be so construed or shall so operate as to conflict with the Schedule of Customs duties and exemptions specified in the Order in Council made by the Governor on the seventh day of January, nineteen hundred and seven, and published in the *Gazette* of the same date, as amended by the Order in Council made by the Governor on the thirty-first day of March, nineteen hundred and nine, and published in the *Gazette* of the fifteenth day of April, nineteen hundred and nine, such Orders in Council having been made for the purpose of carrying into effect a certain treaty made between the Government of New Zealand and the Government of certain colonies in South Africa.

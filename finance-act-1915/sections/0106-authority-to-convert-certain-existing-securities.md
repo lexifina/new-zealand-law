@@ -1,0 +1,3 @@
+# Section 106: Authority to convert certain existing securities.
+
+In addition to the powers conferred on the Minister of Finance by the last preceding section, the said Minister is hereby authorized, in his discretion, with the consent of the holder of any security issued under the New Zealand Loans Act, 1908, in exercise of the powers conferred by any authorizing Act within the meaning of that Act, to cancel the said security, and issue in lieu thereof a debenture or debentures for an equivalent amount under the New Zealand Loans Amendment Act, 1915, notwithstanding that the first-mentioned security may not have matured at the date of such cancellation.

@@ -1,0 +1,5 @@
+# Section 17: Apportionment of income received by way of anticipation.
+
+- **((1.))** Where income is derived or received by a taxpayer in any year by way of fines, premiums, or payment for goodwill on the grant of a lease, or in any other like manner by way of anticipation, the Commissioner may, if he thinks fit, in his discretion, at the request of the taxpayer, during the next succeeding year apportion such income between the year in which it was derived or received and any number of subsequent years, not exceeding five, and the part so apportioned to each of those years shall be deemed to have been derived and received in that year, and shall be liable to income-tax accordingly.
+
+- **((2.))** Any such apportionment may be at any time cancelled by the Commissioner, and thereupon the income so apportioned or the part thereof on which income-tax has not yet been paid shall become liable to income-tax as if derived and received during the year preceding that in which the apportionment was so cancelled.
