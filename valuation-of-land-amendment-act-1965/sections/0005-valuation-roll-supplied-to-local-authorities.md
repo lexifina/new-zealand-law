@@ -1,0 +1,7 @@
+# Section 5: Valuation roll supplied to local authorities
+
+Section 28 of the principal Act is hereby amended by repealing subsection (1), and substituting the following subsections:
+
+- **(“(1))** In the case of each district the district valuation roll, so long as it continues in force, shall be the roll from which the valuation roll of every local authority rating on the capital or unimproved value shall be framed; and forthat purpose the Valuer-General, at the request of each such local authority and upon receiving from it an accurate description of the boundaries of its rating district and a list of the rateable property within that district and all the property in that district in respect of which the local authority receives grants from the Crown in lieu of rates, shall, in the prescribed manner and form, compile from the district valuation roll and supply to the local authority a valuation roll of all rateable property in the district and of property in the district in respect of which the local authority receives grants from the Crown in lieu of rates.
+
+- **(“(1a))** The local authority of each such district shall from time to time, on the request of the Valuer-General, supply to the Valuer-General a list of all the rateable property in the district and all the property in the district in respect of which the local authority is in receipt of grants from the Crown in lieu of rates.”
