@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Domicile before commencement](sections/0003-domicile-before-commencement.md)
 - [Section 4: Domicile after commencement](sections/0004-domicile-after-commencement.md)
-- [Section 5: Wife’s dependent domicile abolished](sections/0005-wifes-dependent-domicile-abolished.md)
+- [Section 5: Wife's dependent domicile abolished](sections/0005-wife-s-dependent-domicile-abolished.md)
 - [Section 6: Children](sections/0006-children.md)
 - [Section 7: Attainment of independent domicile](sections/0007-attainment-of-independent-domicile.md)
 - [Section 8: Domicile to continue](sections/0008-domicile-to-continue.md)

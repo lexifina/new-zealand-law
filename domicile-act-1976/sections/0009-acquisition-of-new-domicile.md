@@ -2,10 +2,10 @@
 
 A person acquires a new domicile in a country at a particular time if, immediately before that time,—
 
-- **((a))** He is not domiciled in that country; and
+- **(a)** he is not domiciled in that country; and
 
-- **((b))** He is capable of having an independent domicile; and
+- **(b)** he is capable of having an independent domicile; and
 
-- **((c))** He is in that country; and
+- **(c)** he is in that country; and
 
-- **((d))** He intends to live indefinitely in that country.
+- **(d)** he intends to live indefinitely in that country.
