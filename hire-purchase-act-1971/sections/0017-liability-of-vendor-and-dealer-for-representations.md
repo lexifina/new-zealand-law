@@ -1,0 +1,11 @@
+# Section 17: Liability of vendor and dealer for representations
+
+- **((1))** Every representation, warranty, or statement made to the purchaser or prospective purchaser, whether orally or in writing, by the dealer or any person acting on behalf of the vendor or dealer in connection with or in the course of negotiations leading to the entering into of a hire purchase agreement at any time after the commencement of this Act shall confer on the purchaser—
+
+  - **((a))** As against the vendor, subject to section 18 of this Act, the same rights as the purchaser would have had if the representation, warranty, or statement had been made by the vendor personally:
+
+  - **((b))** As against the person who made the representation, warranty, or statement and any person on whose behalf such person was acting in making it, the same rights against them or any of them personally as the purchaser would have had if the purchaser had entered into the hire purchase agreement with the person who made the representation, warranty, or statement or the person on whose behalf that person was acting (as the case may be) as a result of the negotiations.
+
+- **((2))** Without prejudice to any other rights or remedies to which a vendor may be entitled, a vendor shall be entitled, where the representation, warranty, or statement was made without his express or implied authority, to be indemnified by the person who made the representation, warranty, or statement, and by any person on whose behalf the representation, warranty, or statement was made, against any damage suffered by the vendor through the operation of the foregoing provisions of this section.
+
+- **((3))** Without limiting any other right conferred on the purchaser by this section, no action for damages for deceit shall lie under this section against the vendor in respect of any representation, warranty, or statement made by or on behalf of the dealer without the knowledge or the express or implied authority of the vendor or of a subsidiary or the holding company or a subsidiary of the holding company of the vendor; but the burden of proving that any such representation, warranty, or statement was so made without such knowledge or authority shall lie on the vendor.

@@ -1,0 +1,4 @@
+# Section 39: Existence of representations to be a question of fact
+
+In any proceedings it shall be a question of fact whether any representation, statement, or warranty was made or given to the purchaser or prospective purchaser, whether orally or in writing, by the vendor or dealer or any person acting on behalf of the vendor or dealer in connection with or in the course of negotiations leading to the entering into of a hire purchase agreement and whether, if it was made, it constituted a term of the agreement or was relied on by the purchaser.
+The Court shall not be precluded from inquiring into and determining those questions by any provision in the agreement or in any other document unless the Court considers that in all the circumstances of the case, including the subject-matter and value of the transaction and the respective bargaining strengths of the parties, it is fair and reasonable that the provision should be conclusive between the parties.
