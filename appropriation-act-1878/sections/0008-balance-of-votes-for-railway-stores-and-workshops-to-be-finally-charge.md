@@ -1,0 +1,3 @@
+# Section 8: Balance of votes for railway stores and workshops to be finally charged against Consolidated Fund.
+
+The sum of one hundred and twenty-five thousand pounds, or such other sum as shall be found to be the balance of the Railway Stores and Workshops Account, created by the Appropriation Acts one thousand eight hundred and seventy-five, one thousand eight hundred and seventy-six, and one thousand eight hundred and seventy-seven, shall be finally charged against the Consolidated Fund; and all expenditure hereafter to be made in the purchase of stores, and for the cost of maintaining the workshops, shall be charged against the vote for working the railways.
