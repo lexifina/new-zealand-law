@@ -1,0 +1,3 @@
+# Section XVII: Committee empowered to call for vouchers, &c., and examine witnesses.
+
+Every such Committee is hereby empowered to call for all books, papers, and vouchers, relating to the account referred to it, and also to examine witnesses touching the said account; and every person is hereby required to give such attendance, and procure such books, papers, and vouchers, as the said Committee shall order and direct, by a summons to be signed by the Chairman thereof, stating the object for which such person is required to attend, and specifying the books, papers, and vouchers to be produced.

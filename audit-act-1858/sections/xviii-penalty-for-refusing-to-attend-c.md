@@ -1,0 +1,3 @@
+# Section XVIII: Penalty for refusing to attend, &c.
+
+Every person, who without reasonable cause, shall fail to attend as required by any such summons, or to submit himself to examination, or to produce any such books, papers, or vouchers as aforesaid, or who shall prevaricate in his evidence before any Committee, shall forfeit and pay for every such offence, such fine not exceeding one hundred pounds as the House of Representatives, after hearing the party, if he so desire, shall by Resolution think fit to impose; and in default of payment, the offender may be committed by Warrant under the hand of the Speaker to any Common Gaol for any term not exceeding three months as the House shall determine.
