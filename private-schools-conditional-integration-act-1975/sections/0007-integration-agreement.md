@@ -1,42 +1,54 @@
 # Section 7: Integration agreement
 
-- **((1))** The Minister shall have the sole right to approve the establishment of a private school as an integrated school within a phased programme approved by the Governor-General in Council.
+- **(1)** The Minister has the sole right to approve the establishment of a private school as an integrated school.
 
-- **((2))** When the Minister so approves the integration of a private school, he shall, acting on behalf of Her Majesty the Queen, enter into a deed of agreement with the Proprietors in a form similar to that to be prescribed by regulations made pursuant to this Act; and on the completion of such an agreement the school shall become an integrated school; and, if it is registered under section 186 of the Education Act 1964, that registration shall be deemed to have lapsed.
+- **(2)** The Minister must signify his or her approval by entering into a deed of agreement (an *integration agreement*) with the proprietors.
 
-- **((3))** No Proprietors shall be competent to execute an integration agreement unless the Proprietors are constituted as a body corporate empowered to own land under an enactment of the General Assembly of New Zealand.
-  Any such Proprietors shall have all such powers as are necessary to enable them to enter into an integration agreement.
+- **(3)** No proprietors shall be competent to execute an integration agreement unless the proprietors are constituted as a body corporate empowered to own land under an enactment of the Parliament of New Zealand.
+  Any such proprietors shall have all such powers as are necessary to enable them to enter into an integration agreement.
 
-- **((4))** Every such integration agreement shall record the agreement of the Proprietors that no person employed at the school and paid for his services in whole or in part out of money appropriated by Parliament shall be paid by the Proprietors or their servants or agents any remuneration additional to that provided for by this Act, or shall be granted or permitted any condition of service more favourable than that permitted in the case of a person employed in a State school.
+- **(4)** Every such integration agreement shall record the agreement of the proprietors that no person employed at the school and paid for his services in whole or in part out of money appropriated by Parliament shall be paid by the proprietors or their servants or agents any remuneration additional to that provided for by this Act, or shall be granted or permitted any condition of service more favourable than that permitted in the case of a person employed in a State school.
 
-- **((5))** Any such integration agreement may record such terms and conditions relating to the integration of the school and not contrary to the express provisions of this Act as may be agreed between the Minister and the Proprietors, notwithstanding that specific provision for such terms or such conditions is not provided for in this Act.
+- **(5)** Any such integration agreement may record such terms and conditions relating to the integration of the school and not contrary to the express provisions of this Act as may be agreed between the Minister and the proprietors, notwithstanding that specific provision for such terms or such conditions is not provided for in this Act.
 
-- **((6))** Without restricting the provisions that may be included in an integration agreement, any integration agreement may include provisions for all or any of the following matters:
+- **(6)** Without restricting the provisions that may be included in an integration agreement, any integration agreement may include provisions for all or any of the following matters:
 
-  - **((a))** Specifying the land and buildings which shall constitute the integrated school to which the agreement refers:
+  - **(a)** specifying the land and buildings which shall constitute the integrated school to which the agreement refers:
 
-  - **((b))** Specifying any part of the land or buildings owned by the Proprietors and used in conjunction with the school before integration which shall not constitute part of the integrated school:
+  - **(b)** specifying any part of the land or buildings owned or leased by the proprietors and used in conjunction with the school before integration which shall not constitute part of the integrated school:
 
-  - **((c))** Describing the education with a special character for which the school was originally established:
+  - **(c)** describing the education with a special character for which the school was originally established:
 
-  - **((d))** Naming the controlling authority of the school upon integration:
+  - **(d)**
 
-  - **((e))** The composition of the controlling authority of an integrated secondary, composite, or special school:
+  - **(e)**
 
-  - **((f))** Prescribing the religious instruction and observances which are to form part of the school programme after integration, which instruction and observances may be prescribed in terms providing that they shall be such as accord with practices, rites, and doctrines of a designated religious or philosophical body as from time to time determined by a designated member or designated members of that body:
+  - **(f)** prescribing the religious instruction and observances which are to form part of the school programme after integration, which instruction and observances may be prescribed in terms providing that they shall be such as accord with practices, rites, and doctrines of a designated religious or philosophical body as from time to time determined by a designated member or designated members of that body:
 
-  - **((g))** Providing for the determination from time to time of the maximum number of pupils who may be enrolled in the school:
+  - **(g)** providing for the determination from time to time of the maximum number of pupils who may be enrolled in the school:
 
-  - **((h))** Permitting limitation of the number of children not given preference of enrolment under the provisions of section 29 of this Act who shall be required to be enrolled if places are available:
+  - **(h)** permitting limitation of the number of children not given preference of enrolment under the provisions of section 29 who shall be required to be enrolled if places are available:
 
-    Provided that in determining the basis of such limitation regard shall be had only to the necessity of preserving and safeguarding the education with a special character which the school provides:
+    provided that in determining the basis of such limitation regard shall be had only to the necessity of preserving and safeguarding the education with a special character which the school provides:
 
-  - **((i))** Any other particular matter which bears upon the education with a special character for which the school was originally established:
+  - **(i)** any other particular matter which bears upon the education with a special character for which the school was originally established:
 
-  - **((j))** Any other matter which this Act provides or contemplates may be the subject of provision in the integration agreement.
+  - **(j)** any other matter which this Act provides or contemplates may be the subject of provision in the integration agreement.
 
-- **((7))** Any Proprietor or Proprietors may enter into agreements for the integration of more than one school.
+- **(7)** Any proprietor or proprietors may enter into agreements for the integration of more than 1 school.
 
-- **((8))** There shall be a separate integration agreement for each school that is to become an integrated school.
+- **(8)** There shall be a separate integration agreement for each school that is to become an integrated school.
 
-- **((9))** If the Minister and the Proprietors so agree, the terms of an integration agreement may from time to time be varied by a supplementary agreement.
+- **(9)** If the Minister and the proprietors so agree, the terms of an integration agreement may from time to time be varied by a supplementary agreement.
+
+- **(10)** An integration agreement shall for all purposes be a binding agreement between the proprietors and Her Majesty the Queen.
+
+## History
+
+- Section 7(1): replaced, on 19 December 1998, by section 4(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 7(2): replaced, on 19 December 1998, by section 4(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 7(3): amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
+- Section 7(6)(b): amended, on 19 December 1998, by section 4(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 7(6)(d): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 7(6)(e): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 7(10): inserted, on 29 July 1977, by section 4(3) of the Private Schools Conditional Integration Amendment Act 1977 (1977 No 10).

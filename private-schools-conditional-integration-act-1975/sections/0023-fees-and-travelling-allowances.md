@@ -1,5 +1,7 @@
 # Section 23: Fees and travelling allowances
 
-- **((1))** The Director-General may pay out of money appropriated by Parliament for the purpose to the appointed members of the Integration Standing Committee remuneration by way of fees, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+*[repealed]*
 
-- **((2))** The Integration Standing Committee is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+## History
+
+- Section 23: repealed, on 19 December 1998, by section 18(2)(a) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

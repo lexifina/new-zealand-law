@@ -1,17 +1,30 @@
 # Section 8: Effective date of integration agreement
 
-- **((1))** Every integration agreement shall specify a date on which the integration of the school shall take place (hereafter in this Act referred to as the effective date).
+- **(1)** Every integration agreement shall specify a date on which the integration of the school shall take place (in this Act referred to as the *effective date*).
 
-- **((2))** In every case where it is proposed that the controlling authority of an integrated school shall be an Education Board, the member to represent the Proprietors of integrated schools on that Education Board shall, if he has not already assumed office, be elected before the effective date, and shall assume office on the effective date.
+- **(1A)** An integrated school's controlling authority shall take office on the effective date.
 
-- **((3))** In every such case as aforesaid the School Committee of the integrated school shall be elected or appointed before the effective date, and shall assume office on the effective date.
+- **(2)**
 
-- **((4))** In every case where it is proposed that the controlling authority of an integrated school shall be a Board of Governors, that Board of Governors shall be elected or appointed before the effective date, and shall assume office on the effective date.
+- **(3)**
 
-- **((5))** Any election required by subsection (4) of this section shall be conducted by the Director-General in such manner as he may determine.
+- **(4)**
 
-- **((6))** In every case in which it is proposed that an integrated school shall be controlled and managed in accordance with regulations made pursuant to section 87 or section 100 of the Education Act 1964, the form of control shall be prescribed before the effective date, and the controlling authority shall assume office on the effective date.
+- **(5)**
 
-- **((7))** In every case where pursuant to section 51 of the Education Act 1964 an integrated secondary school is required to be controlled by an Education Board, or by a Secondary Schools Council, or by the governing body of some other secondary school or schools, the member required by section 51a of the Education Act 1964 (as inserted by section 83(6) of this Act) to represent the Proprietors on the Education Board or Secondary Schools Council or governing body shall be elected or appointed before the effective date, and shall assume office on the effective date.
+- **(6)**
 
-- **((8))** In any case where the requirements of this section are not met, the Minister may from time to time give notice to the Proprietors of such new effective date as he thinks fit, and the integration agreement shall be construed accordingly.
+- **(7)**
+
+- **(8)** In any case where the requirements of this section are not met, the Minister may from time to time give notice to the proprietors of such new effective date as he thinks fit, and the integration agreement shall be construed accordingly.
+
+## History
+
+- Section 8(1): amended, on 29 July 1977, by section 5 of the Private Schools Conditional Integration Amendment Act 1977 (1977 No 10).
+- Section 8(1A): inserted, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 8(2): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 8(3): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 8(4): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 8(5): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 8(6): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 8(7): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).

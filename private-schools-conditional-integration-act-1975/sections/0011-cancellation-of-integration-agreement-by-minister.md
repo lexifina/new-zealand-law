@@ -1,5 +1,0 @@
-# Section 11: Cancellation of integration agreement by Minister
-
-- **((1))** When it appears to the Minister on reasonable grounds that the Proprietors or controlling authority of an integrated school are not sufficiently carrying out the functions and obligations accepted by them or it under this Act or under the integration agreement, he may, after consultation with the Proprietors, the controlling authority, and such other interests as he considers appropriate, cancel and annul the integration agreement; and in any such case all the rights and obligations of both parties that arise by virtue of the agreement shall cease with effect from the time of the cancellation.
-
-- **((2))** In the event of the cancellation and annulment of an integration agreement, the school shall be deemed to have been disestablished as an integrated school, but it shall be open to the Proprietors to apply in accordance with section 186 of the Education Act 1964 for the registration of the school as a private school.

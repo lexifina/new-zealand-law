@@ -1,5 +1,7 @@
 # Section 49: Deputies of members
 
-- **((1))** In the case of a member of a Primary Enrolment Review Committee appointed pursuant to any of the provisions of paragraphs (b), (c), (d), (e), and (f) of section 45 of this Act, or of a member of a Secondary Enrolment Review Committee appointed pursuant to any of the provisions of paragraphs (b), (c), (d), and (e) of section 46 of this Act, the authority entitled to nominate the appointment of the member shall be entitled to nominate another suitably qualified person to act at any time as the deputy of that member while the member is incapacitated by illness, absence, removal from office, or other sufficient cause from performing the duties of his office.
+*[repealed]*
 
-- **((2))** Where a deputy appointed pursuant to subsection (1) of this section acts in place of the Principal pursuant to the said subsection (1), the deputy shall, while he acts as such, be deemed to be a member of the Primary Enrolment Review Committee or of the Secondary Enrolment Review Committee, as the case may be, and no acts done by the deputy or by the said Committees while the deputy of a member thereof is acting as such shall in any proceedings be questioned on the ground that the occasion for his so acting had not arisen or had ceased.
+## History
+
+- Section 49: repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).

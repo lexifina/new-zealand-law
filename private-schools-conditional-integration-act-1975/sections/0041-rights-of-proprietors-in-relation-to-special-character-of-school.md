@@ -1,3 +1,7 @@
-# Section 41: Rights of Proprietors in relation to special character of school
+# Section 41: Rights of proprietors in relation to special character of school
 
-If a Proprietor, having visited a school pursuant to section 40(2)﻿(i) of this Act, has cause to believe that the special character of the school as defined in the integration agreement has been or is likely to be jeopardised, or that the education with the special character provided by the school as defined in the integration agreement is no longer preserved and safeguarded, he may refer the matter to the Chairman of the Integration Standing Committee, who shall as soon as practicable call a special meeting of the Committee to consider the matter.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 19 December 1998, by section 18(2)(a) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

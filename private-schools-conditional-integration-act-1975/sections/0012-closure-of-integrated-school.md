@@ -1,3 +1,7 @@
 # Section 12: Closure of integrated school
 
-When it appears to the Minister that for any of the reasons set out in section 11 of this Act the school should be closed, he may, after the consultations required by the said section 11, disestablish and close the school.
+If it appears to the Minister that for the reason set out in section 11A(a) the school should be closed, the Minister may, after the consultation referred to in section 11A(b), disestablish and close the school.
+
+## History
+
+- Section 12: replaced, on 19 December 1998, by section 6 of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

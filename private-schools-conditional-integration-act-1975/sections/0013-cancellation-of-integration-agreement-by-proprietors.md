@@ -1,9 +1,7 @@
-# Section 13: Cancellation of integration agreement by Proprietors
+# Section 13: Cancellation of integration agreement by proprietors
 
-- **((1))** If it appears to the Proprietors that the special character of an integrated school has been or is likely to be jeopardised, or that the Minister or any controlling authority is not carrying out the functions and obligations accepted by him or it under this Act or the integration agreement, the Proprietors, after consultation with the Minister, the controlling authority, and such other interests as the Proprietors consider appropriate, may, by notice to the Minister and subject to subsection (2) of this section, cancel and annul the integration agreement from a time specified therein and in any such case all the rights and obligations of both parties to the agreement shall cease with effect from the time of cancellation so specified.
+*[repealed]*
 
-- **((2))** No cancellation of an integration agreement pursuant to subsection (1) of this section shall become effective until 4 months after the Proprietors have given the required notice to the Minister.
+## History
 
-- **((3))** In the event of the cancellation of an integration agreement pursuant to subsection (1) of this section, the school that was the subject of the agreement shall, if it was before integration registered as a private school in accordance with section 186 of the Education Act 1964, be deemed to be re-established as a registered private school; and in any other case the school shall, subject to application for registration being made to the Director-General and to the school meeting the requirements of the said section 186 relating to registration, be registered as a private school.
-
-- **((4))** When an integration agreement is cancelled pursuant to subsection (1) of this section and the school that is the subject of that agreement is established or re-established as a registered private school, the Proprietors of that school shall be eligible for grants and other assistance as provided for by section 192 of the Education Act 1964 on the same terms and subject to the same conditions as such grants and other assistance are provided to the Proprietors of other registered private schools on the date of the cancellation of the agreement and from time to time thereafter.
+- Section 13: repealed, on 19 December 1998, by section 7 of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
