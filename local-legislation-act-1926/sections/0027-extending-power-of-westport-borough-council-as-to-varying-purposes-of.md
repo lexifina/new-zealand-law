@@ -1,0 +1,3 @@
+# Section 27: Extending power of Westport Borough Council as to varying purposes of expenditure of loan of £3,000.
+
+The authority conferred on the Westport Borough Council by section one hundred and fifteen of the Reserves and other Lands Disposal and Public Bodies Empowering Act, 1925, is hereby extended to enable the said Council to utilize any additional sum, not exceeding five hundred pounds (being portion of the unexpended balance of a loan of three thousand pounds raised for the purpose of advances of moneys to ratepayers for private electric connections), for the purpose of completing the work for which the loan of twenty-three thousand five hundred pounds mentioned in that section was raised.
