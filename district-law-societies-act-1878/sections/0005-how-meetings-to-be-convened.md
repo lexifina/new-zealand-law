@@ -1,0 +1,4 @@
+# Section 5: How meetings to be convened.
+
+A meeting of the solicitors of the said Supreme Court residing and practising within any judicial district shall be deemed, for the purpose of forming a District Law Society under this Act, to be duly convened, if a circular signed by any two or more solicitors residing and practising in such judicial district, stating the purpose for which such meeting is to be held, and the time and place for holding the same, be delivered or sent by post to every solicitor residing and practising within such district seven days at the least before the day named in such circular as that upon which the meeting is to be held, and if notice of such meeting be also given by advertisement in some newspaper published and circulating in such judicial district:
+Provided always that the accidental omission to deliver or send such circular to any one or more of such solicitors shall not render the proceedings at any such meeting invalid.
