@@ -1,0 +1,3 @@
+# Section 142: Personalty out of New Zealand.
+
+Where the bankrupt has any personal property of any kind whatsoever or any right title or interest in any personal property whatsoever anywhere other than in New Zealand of which he may by law dispose he shall if ordered by the court so to do forthwith execute all necessary assurances for granting and assigning the same to the trustees for the time being for the benefit of the creditors of the bankrupt and in case he shall refuse to execute the same he shall be deemed guilty of a misdemeanour and shall be liable to the penalties by this Act imposed for misdemeanours in bankruptcy.

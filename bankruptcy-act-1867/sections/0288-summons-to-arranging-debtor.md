@@ -1,0 +1,3 @@
+# Section 288: Summons to arranging debtor.
+
+In case of arrangement if at any time or from time to time after the filing of the resolution or the declaration of complete execution it appears to the satisfaction of the Supreme Court that there is good cause to believe that after a reasonable allowance for the maintenance of the arranging debtor and his family and the payment of debts claims and demands not payable under the arrangement the debtor is able to pay any sum towards the discharge of debts claims or demands payable and not fully paid thereunder the Court may if it thinks fit issue a summons requiring him to appear and be examined respecting his liability to make such payment.

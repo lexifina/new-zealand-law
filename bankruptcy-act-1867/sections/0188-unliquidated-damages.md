@@ -1,0 +1,3 @@
+# Section 188: Unliquidated damages.
+
+Where the bankrupt is at adjudication liable under a contract or promise to a demand in the nature of unliquidated damages then notwithstanding that such contract or promise has not been broken before the adjudication the court may by consent of all necessary parties assess the damages or if all necessary parties do not consent may on application of the trustee or of the person to whom the bankrupt is liable direct the damages to be assessed by a jury and may give all necessary directions for that purpose and in any case the damages assessed may be proved under the bankruptcy.

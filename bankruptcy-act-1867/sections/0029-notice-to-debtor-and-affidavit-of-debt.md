@@ -1,0 +1,3 @@
+# Section 29: Notice to debtor and affidavit of debt.
+
+Any creditor whether under any judgment or otherwise may deliver to the debtor personally or to some adult inmate at his usual or last known place of abode or business an account in writing of the particulars of his (the creditor’s) demand with a notice subjoined requiring immediate payment of the amount thereof and may file an affidavit of the truth of the debt either in the Supreme Court or any District Court having jurisdiction in the place where the debtor resides at the option of the creditor And in this part of this Act the court in which the affidavit is filed is referred to as the Court.

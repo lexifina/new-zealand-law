@@ -1,0 +1,3 @@
+# Section 247: Confirmation by Court.
+
+The trustee shall report such resolution to the court within four days from the date of its passing and the court on the application of the bankrupt or the trustee or of any creditor who has concurred in the resolution shall if satisfied that the resolution was duly passed by order confirm the resolution and suspend the proceedings in bankruptcy for such period as the court thinks fit and may by the same or any subsequent order give such directions as it thinks fit for the protection and management of the bankrupt’s estate during the period of suspension.

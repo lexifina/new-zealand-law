@@ -1,0 +1,3 @@
+# Section 42: Notice &c. in casee of partnership.
+
+Where the demand of a creditor is against persons carrying on business in partnership the delivery to any one of the partners personally or to some adult inmate at his usual or last known place of abode or business and also at the place of business of the partnership of such an account and notice as are required in the case of a single debtor shall be sufficient to authorize the court to issue a debtor summons not only against the partner to or for whom such account and notice are delivered but also against any other or others of the partners.

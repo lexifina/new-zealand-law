@@ -1,0 +1,3 @@
+# Section 15: Registrar at chambers.
+
+A Registrar of the Supreme Court shall sit at chambers for despatch of such part of the business of the court as he is authorized to carry out either by the provisions of this Act or by any general rules and subject thereto as a judge from time to time directs and while so sitting shall have the same power and jurisdiction as a judge of the court at chambers would have and an order made by him shall be an order of the court but a registrar at chambers shall not commit any person to prison or hear an application for adjudication or respecting an order of discharge if such application is opposed.

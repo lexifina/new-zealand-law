@@ -1,0 +1,3 @@
+# Section 207: Proof in court or in chambers &c.
+
+Every creditor of the bankrupt may also after adjudication prove his debt by deposition in court or in chambers or before a Registrar of the Supreme Court or Clerk of the District Court or at any meeting of creditors elsewhere than in court or by affidavit and such proof may be on his own oath or on that of any clerk or other person in his employment who shall in his deposition or affidavit set forth that he is authorized by his principal to make the deposition or affidavit and that it is within his own knowledge that the debt was incurred and for the consideration stated and that to the best of his knowledge and belief the debt still remains unpaid and unsatisfied.

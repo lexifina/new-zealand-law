@@ -1,0 +1,3 @@
+# Section 343: No action against officers except on demand of copy &c.
+
+No action shall be brought against any provisional trustee bailiff assistant or other person appointed by the court for anything done in obedience to any warrant of the court unless a demand for a perusal of such warrant and for a copy thereof has been left at the usual place of abode of such provisional trustee bailiff assistant or person by the party intending to bring such action or by his solicitor or agent in writing signed by the party demanding the same nor unless compliance with the demand has been refused or neglected for six days after such demand.

@@ -1,0 +1,3 @@
+# Section 195: Debt payable on contingency.
+
+Where the bankrupt has before the filing of the petition for adjudication contracted a debt payable on a contingency which has not happened before the filing of the petition the creditor may before the contingency happens prove for the value of the debt estimated as the court directs and receive dividends or may after the contingency happens prove for the debt and receive dividends not disturbing former dividends provided he had not at the time when the debt was contracted notice of an act of bankruptcy committed by the bankrupt and then available for adjudication against him.

@@ -1,0 +1,3 @@
+# Section 145: Order and disposition
+
+If the bankrupt at the time when he becomes bankrupt has in his possession order or disposition by the consent and permission of the true owner thereof any goods or chattels whereof he was reputed owner or whereof he had taken upon him the sale alteration or disposition as owner the court may order the same to be sold disposed of or applied for the benefit of the creditors under the bankruptcy but nothing herein shall affect any transfer or assignment of any ship or any share thereof made as a security for any debt by way of mortgage duly registered according to the enactments relative to the registration of ships for the time being in force.

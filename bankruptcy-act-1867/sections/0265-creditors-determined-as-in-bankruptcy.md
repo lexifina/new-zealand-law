@@ -1,0 +1,3 @@
+# Section 265: Creditors determined as in bankruptcy.
+
+Every person who would be entitled to prove a debt in bankruptcy shall for the purposes of the computation of the requisite value and for all other purposes be deemed a creditor for the amount and on the terms and condition for and on which his proof would be admitted in bankruptcy and accordingly the value of all securities for his debt held by him on the debtor’s property shall be deducted from the amount of his debt but if the deed provides for the payment in full of all creditors whose respective debts do not exceed ten pounds that class of creditors shall be excluded in the computation of the requisite value.

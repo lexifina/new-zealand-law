@@ -1,0 +1,3 @@
+# Section 268: Effect of complete execution.
+
+Subject to appeal under this Act the declaration of complete execution shall be final and conclusive with respect to the validity and complete execution of the deed and from and after such declaration the deed shall be as binding in all respects on any creditor who has not executed or assented to it as if he had executed or assented to it and shall not be liable to be disturbed or impeached at law or in equity by reason of any prior or subsequent act of bankruptcy or on account of anything being contained therein or omitted therefrom or on any other account whatever.

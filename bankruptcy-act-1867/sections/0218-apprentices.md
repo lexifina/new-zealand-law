@@ -1,0 +1,3 @@
+# Section 218: Apprentices.
+
+Where at the time of the filing of the petition for adjudication any person is apprenticed to the bankrupt the adjudication shall be a complete discharge of the deed or articles of apprentice and if any money has been paid by or on behalf of such apprentice to the bankrupt as an apprentice fee the court on proof thereof may if it thinks fit order such sum as the court thinks reasonable to be paid out of the bankrupt’s estate to or for the use of the apprentice regard being had to the amount paid by him or on his behalf and to the time during which he resided or served with the bankrupt under the deed or articles before the filing of the petition for adjudication.

@@ -1,0 +1,3 @@
+# Section 10: Jurisdiction.
+
+The Supreme Court and each District Court in relation to any case for the time being under the cognizance of such District Court shall hear determine and make order in any matter of bankruptcy as far as the trustee is concerned relating to the disposition of the bankrupt’s estate or of any property taken under the bankruptcy or claimed by the trustee for the benefit of the creditors or relating to any act done or sought to be done by the trustee in his character of trustee by virtue of the bankruptcy and also in any matter of bankruptcy as between the trustee and any creditor or other person appearing and submitting to the jurisdiction of the court.

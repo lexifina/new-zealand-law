@@ -1,0 +1,3 @@
+# Section 295: Power to order payment of money in a court.
+
+If on the hearing of the summons the court is satisfied that the debtor is able to make such payment the court may make an order to the effect that within a time therein specified the debtor do pay into court such a sum as will produce for the benefit of the creditors under the bankruptcy or arrangement such a dividend as the court thinks fit but so that any debtor be not required under this part of this Act to pay more than ten shillings in the pound on the amount of the debts claims and demands probable under the bankruptcy or payable under the arrangement inclusive of any dividend paid thereunder and of the payments from time to time made under this part of this Act.

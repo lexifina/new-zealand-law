@@ -1,0 +1,3 @@
+# Section 129: Contract not to oppose.
+
+Any contract covenant or security made entered into or given by the bankrupt or by any other person with to or in trust for a creditor of the bankrupt for securing the payment of any money as a consideration or with intent to persuade the creditor to forbear opposing the order of discharge or to forbear to apply for a re-hearing of the order shall be deemed to have been given on an illegal consideration and the party sued thereon may plead in general that the cause of action accrued pending proceedings in bankruptcy and may give this Act and the special matter in evidence.

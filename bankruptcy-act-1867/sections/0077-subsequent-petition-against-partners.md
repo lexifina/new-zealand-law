@@ -1,0 +1,3 @@
+# Section 77: Subsequent petition against partners.
+
+After adjudication on a petition against a member or members of a partnership any other petition for adjudication against a member or members of the same partnership shall be filed in the court in which adjudication on the first mentioned petition was made and unless the court otherwise directs immediately after adjudication on such other petition the estate of the bankrupt or bankrupts thereunder shall vest in the trustee in whom the estate of the bankrupt or bankrupts under the first-mentioned adjudication is then vested and the court may give such directions as it thinks fit respecting the proceedings on the petitions.

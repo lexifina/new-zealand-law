@@ -1,0 +1,3 @@
+# Section 208: Examination on oath &c.
+
+The trustee and supervisors of any bankrupt’s estate shall have power to examine on oath or otherwise any person who has tendered or made a proof of a claim against the estate whether preferential or otherwise or who has made an affidavit or statement and may summon any such person or any person capable of giving evidence concerning such proof or the debt sought to be proved and in case any such person so summoned shall neglect or refuse to attend it shall be lawful for the trustee to obtain a judge’s order to bring the person so neglecting or refusing before the court for examination and all costs incident to such order and examination shall be paid by the person so neglecting or refusing.

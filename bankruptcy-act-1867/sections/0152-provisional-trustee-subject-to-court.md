@@ -1,0 +1,3 @@
+# Section 152: Provisional trustee subject to court.
+
+Until the order confirming the choice of trustee is made the provisional trustee shall have and perform and may exercise all the rights duties and powers by this Act vested in and imposed on the trustee and all provisions of this Act relative to the vesting of the estate of the bankrupt and to the rights duties and powers of the trustee shall accordingly be read as extending and applying to the provisional trustee as from adjudication and by virtue thereof but the provisional trustee shall in all respects act subject and according to the directions of the court.

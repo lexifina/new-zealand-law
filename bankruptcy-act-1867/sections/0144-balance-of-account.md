@@ -1,0 +1,3 @@
+# Section 144: Balance of account.
+
+If any person on examination before the court admits that he is indebted to the bankrupt on the balance of accounts the court may if it thinks fit order him at such time and in such manner as to the court seems expedient to pay to the trustee the amount admitted with if the court thinks fit the costs of the examination without prejudice to the recovery in like manner as if this enactment had not been made of any amount not admitted or not ordered by the court to be paid Provided that such an order shall not be made unless there is present at the time of the admission being made a solicitor acting for the person examined either employed by himself or appointed by the court in case of his refusal to employ one.

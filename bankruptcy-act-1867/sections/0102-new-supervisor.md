@@ -1,0 +1,3 @@
+# Section 102: New supervisor.
+
+A supervisor may at any time resign his office by notice in writing signed by him delivered to the trustee and a supervisor may be removed by resolution of a meeting of the creditors (fourteen days notice in writing of such meeting having been given to him by any two creditors who have proved their debts) and on any such resignation or removal or on the death of a supervisor the court shall appoint another meeting of creditors for the choice of a supervisor and like proceeding shall be had as on the original choice and a new supervisor shall have like powers authorities and discretion as an original supervisor and so *toties quoties*.

@@ -1,0 +1,13 @@
+# Section 307: Certificate of court to be evidence.
+
+On the application in case of bankruptcy of the trustee or a supervisor or any creditor who has proved the court may if it thinks fit give a certificate to the effect following—
+
+- **((1.))** That the bankrupt did not on the day limited for his surrender (specified in the certificate) and before three of the clock on that day or on the day and at the hour allowed him for finishing his examination (specified in the certificate) after written notice thereof served on him personally or left at his usual or last known place of abode or business (specified according to the fact) and after the notice by this Act directed is gazetted surrender himself to the court (having no lawful impediment allowed by the court) and sign the surrender and submit to be examined before the court from time to time or
+
+- **((2.))** That the bankrupt did not on his examination fully and truly discover to the best of his knowledge and belief all his property real and personal inclusive of his rights and credits and how and to whom and for what consideration and when he disposed of assigned or transferred any part thereof except such part as has been sold and disposed in the way of his trade or business (if any) or laid out in the ordinary expense of his family and deliver up to the court or dispose of as the court directs all such part thereof as is in his possession custody or power except the necessary wearing apparel of himself his wife and children and deliver up all books and documents in his possession custody or power relating to his property or affairs (the particulars of such offence being specified in the certificate) or
+
+- **((3.))** That a person (specified in the certificate) having to the bankrupt’s knowledge or belief (the facts showing such knowledge or belief being specified in the certificate) proved a false debt (specified in the certificate) under his bankruptcy he fails to disclose the same to the trustee within one month after coming to the knowledge or belief thereof or
+
+- **((4.))** That after the filing of the petition for adjudication with intent to conceal the state of his affairs or to defeat the object of the law of bankruptcy the bankrupt had prevented or withheld the production of a book or document relating to his property or affairs (specified in the certificate)
+
+And on any trial of the bankrupt for any such thing being a misdemeanour under this Act the certificate shall be received in evidence against him and shall be sufficient evidence of the matters therein certified until the contrary is shown.

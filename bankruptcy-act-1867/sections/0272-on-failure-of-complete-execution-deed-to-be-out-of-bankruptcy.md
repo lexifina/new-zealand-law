@@ -1,0 +1,3 @@
+# Section 272: On failure of complete execution deed to be out of bankruptcy.
+
+If a declaration of complete execution is not made within four months after the filing of the deed the execution of the deed by the debtor shall be deemed an act of bankruptcy in case a petition for adjudication of bankruptcy against him is presented within two months after the expiration of that period of four months and in all other respects the deed as among the parties thereto and otherwise shall have such effect only as it would have had if this part of this Act had not been passed but in any case the court may if it thinks fit on good cause shown extend from time to time that period of four months and in that case the period of two months shall be reckoned from such extended time.

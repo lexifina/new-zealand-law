@@ -1,0 +1,3 @@
+# Section 354: General rules of procedure.
+
+General rules shall be from time to time made under this Act by the Judges of the Supreme Court or any two or more of them respecting practice and procedure forms fees costs duties of officers and other matters requiring regulation under this Act and any such general rules may be made at any time after the passing of this Act General rules shall from time to time be made by the Judges of the Supreme Court or any two or more of them to regulate the practice and procedure in the District Courts and in appeals therefrom in the Supreme Court and by the Judges of the Court of Appeal in appeals from the Supreme Court.

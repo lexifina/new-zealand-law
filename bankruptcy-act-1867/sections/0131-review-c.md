@@ -1,0 +1,3 @@
+# Section 131: Review &c.
+
+The order of discharge whether suspended or not shall not be reviewed by the court unless the court sees good cause to believe that the order or the suspension thereof was obtained on false evidence or by reason of the suppression of evidence or otherwise fraudulently in any of which cases the court may if it thinks fit on the application of the trustee or of a creditor who has proved or of the bankrupt and subject to such deposit for costs and to such notice by advertisement or otherwise as the court thinks fit grant a re-hearing of the matter and re-hear it accordingly and on re-hearing the court shall make such order as it thinks fit in like manner as it might on an original hearing.

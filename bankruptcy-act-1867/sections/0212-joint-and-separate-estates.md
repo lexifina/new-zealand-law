@@ -1,0 +1,3 @@
+# Section 212: Joint and separate estates.
+
+Where joint and separate estates are being administered and the court does not otherwise direct dividends of the joint and separate estates shall be declared together and *Gazette* notices respecting such dividends shall be given in the same advertisement and the expenses of and incident to the meetings respecting such dividends shall be fairly apportioned by the trustee between the joint and separate estates regard being had to the work done for and the benefit received by each estate and one charge only shall be allowed to the solicitor to the trustee in respect of any such meeting.

@@ -1,0 +1,3 @@
+# Section 313: Adjudication out of New Zealand.
+
+If any person who has been adjudged or declared bankrupt or insolvent by any British court out of New Zealand and has not obtained his discharge or certificate is seized of or entitled to any real property in New Zealand the assignee trustee or other representative of his creditors may apply for and on proof of such bankruptcy or insolvency and of the absence of the discharge or certificate and without further evidence obtain adjudication against him in the Supreme Court and such adjudication shall have the like effect and consequences as if he had been originally adjudged bankrupt by that court.

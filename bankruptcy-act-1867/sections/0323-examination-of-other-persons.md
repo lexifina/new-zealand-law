@@ -1,0 +1,3 @@
+# Section 323: Examination of other persons.
+
+The court or trustee and supervisors by leave of the court may summon before it and examine the bankrupt’s wife or any person known or suspected to have in his possession any part of the bankrupt’s estate or supposed to be indebted to the bankrupt or believed to be capable of giving information concerning the bankrupt his affairs or his estate and may require her or him to produce any documents in her or his possession custody or power relative thereto and if the person summoned does not obey the summons the court may by warrant authorize any person to apprehend and arrest her or him and bring her or him before the court for examination.

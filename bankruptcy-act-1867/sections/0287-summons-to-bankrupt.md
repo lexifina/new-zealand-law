@@ -1,0 +1,3 @@
+# Section 287: Summons to bankrupt.
+
+In case of bankruptcy if at any time or from time to time after the order of discharge takes effect it appears to the satisfaction of the Supreme Court that there is good cause to believe that after a reasonable allowance for the maintenance of the debtor and his family and the payment of debts claims and demands not provable under the bankruptcy the debtor is able to pay any sum towards the discharge of debts claims or demands provable under the bankruptcy and not fully paid thereunder the Court may if it thinks fit issue a summons requiring him to appear and be examined respecting his ability to make such payment.

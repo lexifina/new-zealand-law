@@ -1,0 +1,3 @@
+# Section 52: Declaration out of bankruptcy in certain cases.
+
+Until the expiration of twenty-one days after the notice has been gazetted the debtor shall not be deemed to have committed an act of bankruptcy by filing the declaration but if within three days after the expiration of that period of twenty-one days proceedings to obtain adjudication against him are taken by a creditor or if proceedings are not so taken by a creditor then if within two days after the expiration of that period of three days such proceedings are taken by the debtor then and in either of those cases but not otherwise the debtor shall be deemed to have committed an act of bankruptcy by filing the declaration.

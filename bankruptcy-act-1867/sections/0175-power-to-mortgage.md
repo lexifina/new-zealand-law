@@ -1,0 +1,3 @@
+# Section 175: Power to mortgage.
+
+If the creditors at a special meeting comprising three-fourths in value of the creditors who have proved resolve that the bankrupt’s debts can be discharged by means of money raised by mortgage or pledge of his property or part thereof the trustee with the approval of the supervisors may execute such mortgage or pledge with or without powers of sale and other powers and in such manner as the court directs and the court may order the execution of such mortgage or pledge by any other necessary parties and give all necessary directions for the purpose of carrying into effect the resolution of the creditors.

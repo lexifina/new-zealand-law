@@ -1,0 +1,3 @@
+# Section 209: Court may examine.
+
+The court may on the application of the trustee or of any creditor or of the bankrupt examine on oath or otherwise any person who has tendered or made a proof of a claim against the estate whether preferential or otherwise or who has made an affidavit or statement and may summon any such person or any person capable of giving evidence concerning such proof or the debt sought to be proved and may at any time expunge or reduce a proof on such application and such evidence as it thinks sufficient and for that purpose may summon and examine on oath or otherwise any person capable of giving evidence concerning the alleged debt and may make such order as to the costs of any application as seems just.

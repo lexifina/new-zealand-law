@@ -1,0 +1,3 @@
+# Section 241: Resolution for taking estate out of bankruptcy.
+
+At the first meeting or at a special meeting it may be resolved by the votes of a majority in number representing three-fourths in value of the creditors present or represented thereat that any proposal made by or on behalf of the bankrupt for taking the estate out of bankruptcy or any modification thereof be accepted or in the absence of any such proposal or in case of any such proposal being made and rejected it may be resolved by the votes of that majority that the estate of the bankrupt be taken out of bankruptcy and on any such resolution being passed the meeting shall be adjourned for fourteen days and no proceedings in bankruptcy shall be taken in the meantime.

@@ -1,0 +1,3 @@
+# Section 200: Bankrupt member of a company.
+
+Where the bankrupt is at the time of adjudication a member of a company registered under The Joint Stock Companies Act 1860 or any Act for the like purposes and not in the course of being wound up under that Act he shall be by virtue of the adjudication absolutely discharged from all liability in respect of such membership and shall be deemed to have ceased to be a member as from the date of adjudication and the company may prove under the bankruptcy for the amount of calls made before the adjudication in respect of the shares held by the bankrupt and not paid and may claim for the value estimated as the court directs of the liability to calls to be made within one year after the adjudication in respect of such shares.

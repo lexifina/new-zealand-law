@@ -1,0 +1,3 @@
+# Section 69: Time for proceeding.
+
+If the petitioner does not proceed and obtain adjudication being a creditor within three days and being a debtor within twenty-four hours after filing his petition or such further time as the court allows any creditor having a sufficient debt may within four days after the expiration of the time limited for the proceedings of the petitioner apply to the court for an order to substitute the applicant as petitioner and the court may if it thinks fit so order and thereupon shall proceed to hear and determine the petition but if within the time allowed by this section adjudication is not made the petition shall stand dismissed.
