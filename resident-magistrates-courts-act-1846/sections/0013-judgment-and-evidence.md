@@ -1,0 +1,4 @@
+# Section 13: Judgment and evidence.
+
+In every such case the said Resident Magistrate together with any one or more Justices of the Peace, or the said Resident Magistrate alone, as the case may be, shall have full power and authority to give such judgment between the parties as he or they shall find to stand with equity and good conscience, and to prescribe such terms and conditions as to the time and mode of satisfying such judgment as he or they shall deem just and reasonable.
+And in the hearing of every such case the said Resident Magistrate together with any one or more Justices of the Peace, or the said Resident Magistrate alone, as the case may be, shall be at liberty to receive or require any such evidence as to him or them shall appear fit whether the same shall be strictly legal evidence or not.
