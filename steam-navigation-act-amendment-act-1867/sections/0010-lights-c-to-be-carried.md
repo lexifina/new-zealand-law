@@ -1,0 +1,3 @@
+# Section 10: Lights &c. to be carried.
+
+Section thirty of the said Act is hereby repealed and from and after the passing of this Act all steam vessels and sailing vessels plying within the ports and harbours or on the rivers and lakes of the Colony or at anchor in the same shall carry and display the several lights and signals prescribed for the respective classes of vessels in and shall conform to and be managed in accordance with the Regulations for preventing Collisions at Sea issued in pursuance of an Act of the the Imperial Parliament intituled The Merchant Shipping Act Amendment Act 1862 and contained in an Order of Her Majesty in Council dated the ninth day of January one thousand eight hundred and sixty-three.

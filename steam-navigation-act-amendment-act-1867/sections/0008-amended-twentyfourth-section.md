@@ -1,0 +1,5 @@
+# Section 8: Amended twenty­fourth section.
+
+The twenty-fourth section of the said Act shall from and after the passing of this Act be read as follows—
+
+It shall not be lawful for any steam vessel of which surveys are required by the provisions of this Act to go to sea from or to ply in or upon any port harbour creek river or lake of the Colony without having upon each boiler in addition to the ordinary or working safety valve a second safety valve so constructed that the pressure on it cannot be increased when the steam is up but provided with proper lifting gear that its working may be tested and the pressure on it diminished at the will of the engineer and having an area not less than the area of the ordinary or working valve and such second safety valve shall be deemed to be a necessary part of the machinery upon the sufficiency of which the Engineer Surveyor is to report as herein provided and if any person shall place an undue weight upon such safety valves or shall by any means unduly increase the pressure in the boilers he shall in addition to any liabilities he may incur by so doing be liable to a penalty not exceeding one hundred pounds.
