@@ -1,0 +1,3 @@
+# Section XI: If next Session not held before 30th June 1859. appropriation to be the same for year ending 30th June 1860.
+
+If the next Session of the General Assembly shall not be held before the thirtieth day of June, One Thousand Eight Hundred and Fifty-nine, there shall, and may be issued and applied out of the ordinary Revenue, and the sums raised under the New Zealand Loan Act, І856, any sum or sums of money not exceeding in the whole the sums hereinbefore appropriated, to defray from the 30th day of June 1859 to the 30th day of June 1860, the like Salaries, Charges, and Expenses as are hereinbefore mentioned.
