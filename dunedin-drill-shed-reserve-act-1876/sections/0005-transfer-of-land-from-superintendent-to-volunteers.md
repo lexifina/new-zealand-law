@@ -1,0 +1,3 @@
+# Section 5: Transfer of land from Superintendent to Volunteers.
+
+The several parcels of land described in the Second and Third Schedules hereto, and every or any part or parts thereof respectively, shall, by virtue of this Act, be transferred to and vested in and held by the said Commissioners and their successors, in trust for the like purposes as in the foregoing section mentioned, without any conveyance or assignment; and the Superintendent of Otago and his successors, in whom such lands were vested immediately before the coming into operation of this Act, shall be discharged from all liability and responsibility which might arise in respect thereof or the trusts upon which any of the said lands were held.
