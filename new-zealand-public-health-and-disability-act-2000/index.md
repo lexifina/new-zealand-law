@@ -1,0 +1,208 @@
+# New Zealand Public Health and Disability Act 2000
+
+- Act 2000 No 91
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 4: Treaty of Waitangi](sections/0004-treaty-of-waitangi.md)
+- [Section 5: Outline](sections/0005-outline.md)
+- [Section 6: Interpretation](sections/0006-interpretation.md)
+- [Section 7: Act to bind the Crown](sections/0007-act-to-bind-the-crown.md)
+
+### Part 2: Responsibilities of Minister
+
+- [Section 8: Health and disability strategies](sections/0008-health-and-disability-strategies.md)
+- [Section 9: Strategies for standards and quality assurance programmes](sections/0009-strategies-for-standards-and-quality-assurance-programmes.md)
+- [Section 10: Crown funding agreements](sections/0010-crown-funding-agreements.md)
+- [Section 11: Ministerial committees](sections/0011-ministerial-committees.md)
+- [Section 12: Information about committees to be made public](sections/0012-information-about-committees-to-be-made-public.md)
+- [Section 13: National advisory committee on health and disability](sections/0013-national-advisory-committee-on-health-and-disability.md)
+- [Section 14: Public health advisory committee](sections/0014-public-health-advisory-committee.md)
+- [Section 15: Health workforce advisory committee](sections/0015-health-workforce-advisory-committee.md)
+- [Section 16: National advisory committee on health and disability support services ethics](sections/0016-national-advisory-committee-on-health-and-disability-support-services.md)
+- [Section 17: National health epidemiology and quality assurance advisory committee](sections/0017-national-health-epidemiology-and-quality-assurance-advisory-committee.md)
+- [Section 18: Mortality review committees](sections/0018-mortality-review-committees.md)
+
+### Part 3: Part 3 District Health Boards
+
+- [Section 19: Establishment of DHBs](sections/0019-establishment-of-dhbs.md)
+- [Section 20: Process for restructuring geographical areas of DHBs](sections/0020-process-for-restructuring-geographical-areas-of-dhbs.md)
+- [Section 21: Body corporate status and powers](sections/0021-body-corporate-status-and-powers.md)
+- [Section 22: Objectives of DHBs](sections/0022-objectives-of-dhbs.md)
+- [Section 23: Functions of DHBs](sections/0023-functions-of-dhbs.md)
+- [Section 24: Co-operative agreements and arrangements](sections/0024-co-operative-agreements-and-arrangements.md)
+- [Section 25: Service agreements](sections/0025-service-agreements.md)
+
+*Boards of DHBs*
+
+- [Section 26: Role of board](sections/0026-role-of-board.md)
+- [Section 27: Duties of board members](sections/0027-duties-of-board-members.md)
+- [Section 28: Shares in bodies corporate or interests in associations](sections/0028-shares-in-bodies-corporate-or-interests-in-associations.md)
+- [Section 29: Membership of boards](sections/0029-membership-of-boards.md)
+- [Section 30: Crown monitors to sit on boards](sections/0030-crown-monitors-to-sit-on-boards.md)
+- [Section 31: Replacement of board by commissioner](sections/0031-replacement-of-board-by-commissioner.md)
+- [Section 32: Minister may give directions](sections/0032-minister-may-give-directions.md)
+- [Section 33: Minister may require provision of services](sections/0033-minister-may-require-provision-of-services.md)
+
+*Committees*
+
+- [Section 34: Community and public health advisory committees](sections/0034-community-and-public-health-advisory-committees.md)
+- [Section 35: Disability support advisory committees](sections/0035-disability-support-advisory-committees.md)
+- [Section 36: Hospital advisory committees](sections/0036-hospital-advisory-committees.md)
+
+*Accountability of DHBs*
+
+- [Section 37: Responsibility of board](sections/0037-responsibility-of-board.md)
+- [Section 38: District strategic plans](sections/0038-district-strategic-plans.md)
+- [Section 39: District annual plans](sections/0039-district-annual-plans.md)
+- [Section 40: Consultation on proposed changes to annual plan](sections/0040-consultation-on-proposed-changes-to-annual-plan.md)
+
+*Financial provisions*
+
+- [Section 41: DHBs to operate in financially responsible manner](sections/0041-dhbs-to-operate-in-financially-responsible-manner.md)
+- [Section 42: Application of Public Finance Act 1989](sections/0042-application-of-public-finance-act-1989.md)
+- [Section 43: Auditor](sections/0043-auditor.md)
+
+*Miscellaneous*
+
+- [Section 44: Provision of information](sections/0044-provision-of-information.md)
+- [Section 45: Other provisions in schedules](sections/0045-other-provisions-in-schedules.md)
+
+### Part 4: Other publicly-owned health and disability organisations
+
+
+*Pharmaceutical Management Agency*
+
+- [Section 46: Pharmac](sections/0046-pharmac.md)
+- [Section 47: Objectives of Pharmac](sections/0047-objectives-of-pharmac.md)
+- [Section 48: Functions of Pharmac](sections/0048-functions-of-pharmac.md)
+- [Section 49: Pharmac to consult in implementing objectives and carrying out functions](sections/0049-pharmac-to-consult-in-implementing-objectives-and-carrying-out-functio.md)
+- [Section 50: Board of Pharmac to establish advisory committees](sections/0050-board-of-pharmac-to-establish-advisory-committees.md)
+- [Section 51: Publication of notices](sections/0051-publication-of-notices.md)
+- [Section 52: Membership of board](sections/0052-membership-of-board.md)
+- [Section 53: Exemption from Part II of Commerce Act 1986](sections/0053-exemption-from-part-ii-of-commerce-act-1986.md)
+
+*New Zealand Blood Service*
+
+- [Section 54: NZBS](sections/0054-nzbs.md)
+- [Section 55: Functions of NZBS](sections/0055-functions-of-nzbs.md)
+- [Section 56: Membership of board](sections/0056-membership-of-board.md)
+
+*Residual Health Management Unit*
+
+- [Section 57: RHMU](sections/0057-rhmu.md)
+- [Section 58: Functions of RHMU](sections/0058-functions-of-rhmu.md)
+- [Section 59: Membership of board](sections/0059-membership-of-board.md)
+
+*Other provisions*
+
+- [Section 60: Interpretation](sections/0060-interpretation.md)
+- [Section 61: Role of board](sections/0061-role-of-board.md)
+- [Section 62: Duties of board members](sections/0062-duties-of-board-members.md)
+- [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md)
+- [Section 64: Annual plans](sections/0064-annual-plans.md)
+- [Section 65: Minister may give directions](sections/0065-minister-may-give-directions.md)
+- [Section 66: Pharmac, NZBS, and RHMU to operate in financially responsible manner](sections/0066-pharmac-nzbs-and-rhmu-to-operate-in-financially-responsible-manner.md)
+- [Section 67: Application of Public Finance Act 1989](sections/0067-application-of-public-finance-act-1989.md)
+- [Section 68: Auditor](sections/0068-auditor.md)
+- [Section 69: Provision of information](sections/0069-provision-of-information.md)
+- [Section 70: Further provisions](sections/0070-further-provisions.md)
+
+### Part 5: Inquiries
+
+
+*Inquiries and investigations under Commissions of Inquiry Act 1908*
+
+- [Section 71: Minister may appoint Commission under Commissions of Inquiry Act 1908 to conduct inquiry or investigation](sections/0071-minister-may-appoint-commission-under-commissions-of-inquiry-act-1908.md)
+
+*Special health inquiries*
+
+- [Section 72: Minister may appoint inquiry board to conduct special health inquiry](sections/0072-minister-may-appoint-inquiry-board-to-conduct-special-health-inquiry.md)
+- [Section 73: Consultation required before inquiry board appointed to inquire into certain matters](sections/0073-consultation-required-before-inquiry-board-appointed-to-inquire-into-c.md)
+- [Section 74: Discussion required before inquiry board appointed](sections/0074-discussion-required-before-inquiry-board-appointed.md)
+- [Section 75: Establishment and alteration of inquiry](sections/0075-establishment-and-alteration-of-inquiry.md)
+- [Section 76: Protection of inquiry board](sections/0076-protection-of-inquiry-board.md)
+- [Section 77: Instructions as to procedure](sections/0077-instructions-as-to-procedure.md)
+- [Section 78: Further requirements as to procedure](sections/0078-further-requirements-as-to-procedure.md)
+- [Section 79: Inquiry hearings and evidence generally to be public](sections/0079-inquiry-hearings-and-evidence-generally-to-be-public.md)
+- [Section 80: Supplementary procedure](sections/0080-supplementary-procedure.md)
+- [Section 81: Evidence](sections/0081-evidence.md)
+- [Section 82: Powers to investigate](sections/0082-powers-to-investigate.md)
+- [Section 83: Power to summon witnesses](sections/0083-power-to-summon-witnesses.md)
+- [Section 84: Service of summons](sections/0084-service-of-summons.md)
+- [Section 85: Protection of witnesses](sections/0085-protection-of-witnesses.md)
+- [Section 86: Offences](sections/0086-offences.md)
+
+### Part 6: Miscellaneous provisions
+
+- [Section 87: Saving of certain transactions](sections/0087-saving-of-certain-transactions.md)
+- [Section 88: Arrangements relating to payments](sections/0088-arrangements-relating-to-payments.md)
+- [Section 89: Principles of national consistency applicable to notices under section 88](sections/0089-principles-of-national-consistency-applicable-to-notices-under-section.md)
+- [Section 90: Exclusion of liability](sections/0090-exclusion-of-liability.md)
+- [Section 91: No compensation for loss of office](sections/0091-no-compensation-for-loss-of-office.md)
+- [Section 92: Regulations](sections/0092-regulations.md)
+
+### Part 7: Transitional and consequential provisions
+
+- [Section 93: Interpretation](sections/0093-interpretation.md)
+
+*Assets and liabilities of dissolved entities to vest in publicly-owned health and disability organisations*
+
+- [Section 94: Health Funding Authority dissolved and assets and liabilities vested in the Crown](sections/0094-health-funding-authority-dissolved-and-assets-and-liabilities-vested-i.md)
+- [Section 95: Hospital and health services dissolved and assets and liabilities vested in DHBs](sections/0095-hospital-and-health-services-dissolved-and-assets-and-liabilities-vest.md)
+- [Section 96: Assets and liabilities of New Zealand Blood Service Limited vested in NZBS](sections/0096-assets-and-liabilities-of-new-zealand-blood-service-limited-vested-in.md)
+- [Section 97: Former directors of New Zealand Blood Service Limited to be transitional members of NZBS](sections/0097-former-directors-of-new-zealand-blood-service-limited-to-be-transition.md)
+- [Section 98: Pharmaceutical Management Agency Limited dissolved and assets and liabilities vested in Pharmac](sections/0098-pharmaceutical-management-agency-limited-dissolved-and-assets-and-liab.md)
+- [Section 99: Former directors of Pharmaceutical Management Agency Limited to be transitional members of board of Pharmac](sections/0099-former-directors-of-pharmaceutical-management-agency-limited-to-be-tra.md)
+- [Section 100: Health Sector (Transfers) Act 1993 to apply to vestings under this Act](sections/0100-health-sector-transfers-act-1993-to-apply-to-vestings-under-this-act.md)
+- [Section 101: Modifications of Health Sector (Transfers) Act 1993 in respect of former employees of dissolved entities and certain employees of Ministry of Health](sections/0101-modifications-of-health-sector-transfers-act-1993-in-respect-of-former.md)
+- [Section 102: References to dissolved entities to be references to their successors](sections/0102-references-to-dissolved-entities-to-be-references-to-their-successors.md)
+- [Section 103: Persons in whom assets and liabilities vested deemed dissolved entities for certain purposes](sections/0103-persons-in-whom-assets-and-liabilities-vested-deemed-dissolved-entitie.md)
+
+*Transitional provisions relating to annual reports and financial statements of dissolved entities*
+
+- [Section 104: Meaning of final report](sections/0104-meaning-of-final-report.md)
+- [Section 105: Final reports of dissolved entities](sections/0105-final-reports-of-dissolved-entities.md)
+
+*All positions on boards of DHBs filled by appointment until first elections*
+
+- [Section 106: Transitional board members](sections/0106-transitional-board-members.md)
+
+*Amendments to other Acts*
+
+- [Section 107: Amendments to Commerce Act 1986](sections/0107-amendments-to-commerce-act-1986.md)
+- [Section 108: Amendments to State Sector Act 1988](sections/0108-amendments-to-state-sector-act-1988.md)
+- [Section 109: Amendment to Mental Health Commission Act 1998](sections/0109-amendment-to-mental-health-commission-act-1998.md)
+
+*Consequential repeals, revocations, and amendments*
+
+- [Section 110: Consequential repeals and revocations](sections/0110-consequential-repeals-and-revocations.md)
+- [Section 111: Consequential amendments](sections/0111-consequential-amendments.md)
+- [Section 112: Saving](sections/0112-saving.md)
+
+*Appropriations for purposes of Act*
+
+- [Section 113: Interim authority of Crown to incur liabilities](sections/0113-interim-authority-of-crown-to-incur-liabilities.md)
+
+*Transitional provisions relating to New Zealand health strategy and New Zealand disability strategy*
+
+- [Section 114: Consultation for first New Zealand health strategy and first New Zealand disability strategy](sections/0114-consultation-for-first-new-zealand-health-strategy-and-first-new-zeala.md)
+
+### Schedules
+
+- [Schedule 1: DHBs and their geographical areas](schedules/0001-dhbs-and-their-geographical-areas.md)
+- [Schedule 2: Membership of boards: Election and appointment of members, and effect of boundary changes on membership](schedules/0002-membership-of-boards-election-and-appointment-of-members-and-effect-of.md)
+- [Schedule 3: Provisions applying to DHBs and their boards](schedules/0003-provisions-applying-to-dhbs-and-their-boards.md)
+- [Schedule 4: Provisions applying to community and public health advisory committees, disability support advisory committees, and hospital advisory committees](schedules/0004-provisions-applying-to-community-and-public-health-advisory-committees.md)
+- [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees.md)
+- [Schedule 6: Further provisions applying to Pharmac, NZBS, and RHMU](schedules/0006-further-provisions-applying-to-pharmac-nzbs-and-rhmu.md)
+- [Schedule 7: Vesting of assets and liabilities of hospital and health services in DHBs](schedules/0007-vesting-of-assets-and-liabilities-of-hospital-and-health-services-in-d.md)
+- [Schedule 8: Consequential revocations of instruments](schedules/0008-consequential-revocations-of-instruments.md)
+- [Schedule 9: Consequential amendments to Acts](schedules/0009-consequential-amendments-to-acts.md)
+- [Schedule 10: Consequential amendments to other instruments](schedules/0010-consequential-amendments-to-other-instruments.md)
