@@ -1,0 +1,3 @@
+# Section 7: Depasturing licenses.
+
+It shall not be lawful during the currency of any depasturing license granted under Schedule I. of the said Act to sell the whole or any part of the land comprised therein and subsection two clause seven of the said Schedule is hereby repealed Provided that this section shall not come into force till by an Act of the Provincial Legislature of the Province of Auckland the moneys received from or on account of such depasturing license or rent of the runs specified therein shall be devoted to the endowment of Common Schools in such Province And provided also that this section shall only continue in force so long as such moneys are by law so applied.
