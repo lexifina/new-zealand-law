@@ -1,0 +1,8 @@
+# Inland Revenue Department Amendment Act 1990
+
+- Act 1990 No 66
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Evidence of financial or property transactions](sections/0002-evidence-of-financial-or-property-transactions.md)
