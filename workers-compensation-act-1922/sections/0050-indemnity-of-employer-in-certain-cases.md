@@ -1,0 +1,5 @@
+# Section 50: Indemnity of employer in certain cases
+
+### Ibid., sec. 44.
+
+Where the injury for which compensation is payable was caused under circumstances creating a legal liability in some person other than the employer to pay damages in respect thereof, the person by whom the compensation is paid or payable, whether directly or by way of an indemnity, shall be entitled to be indemnified by the person so liable to pay damages to the extent of his liability to pay the same.
