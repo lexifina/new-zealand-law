@@ -1,0 +1,3 @@
+# Section 75: Power of search for pillaged goods. 1924, No. 29, s. 9
+
+Any constable who has reasonable ground for believing that any property which has been stolen or unlawfully obtained is in the possession of any person, or is in any conveyance, package, or receptacle of any description found on or about any wharf, quay, dock, or public place adjacent to any port, harbour, river, canal, navigable stream, inland water, or dock, or is on any ship, launch, dredge, yacht, boat, or other vessel in any port, harbour, river, canal, navigable stream, inland water, or dock, may search and detain for the purpose of search such person, conveyance, package, receptacle, or vessel, and may take possession of any such property found thereon or therein.

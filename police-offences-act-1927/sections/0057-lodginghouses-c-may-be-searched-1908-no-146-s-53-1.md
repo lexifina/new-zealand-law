@@ -1,0 +1,3 @@
+# Section 57: Lodginghouses,. &c., may be searched. 1908, No. 146. s. 53(1)
+
+On information on oath that any person hereinbefore described to be an idle and disorderly person, or a rogue and vagabond, or an incorrigible rogue is or is suspected to be in any house, tent, or place kept or purporting to be kept for the reception, lodging, or entertainment of travellers or others, any Justice may enter the same at any time by day or night, or may issue his warrant authorizing any constable or other person in like manner to enter the same and to apprehend and bring before him or any other Justice every such idle and disorderly person, rogue and vagabond, or incorrigible rogue as is found therein, to be dealt with in the manner herein directed.
