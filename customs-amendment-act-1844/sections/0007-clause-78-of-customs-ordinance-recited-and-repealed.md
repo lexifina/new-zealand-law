@@ -1,0 +1,4 @@
+# Section 7: Clause 78 of Customs Ordinance recited and repealed.
+
+And whereas by the said recited Ordinance it is also enacted That if any person shall maliciously shoot at any ship vessel or boat belonging to Her Majesty’s Navy or in the service of the Revenue within one hundred leagues of any part of the coast of the said Colony, or shall maliciously shoot at maim or dangerously wound any officer of the Navy on full pay, or any officer of Customs, or any person acting in his aid or assistance or duly employed for the prevention of smuggling, in the due execution of his office, and every person aiding abetting or assisting therein, shall, being lawfully convicted, be adjudged guilty of a felony and suffer death as a felon:
+Be it enacted, That so much of the said Ordinance as is last hereinbefore recited be repealed.
