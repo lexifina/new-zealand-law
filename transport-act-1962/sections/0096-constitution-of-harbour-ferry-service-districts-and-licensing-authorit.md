@@ -1,0 +1,10 @@
+# Section 96: Constitution of harbour-ferry service districts, and Licensing Authorities therefor
+
+- **((1))** The Governor-General may from time to time, by Order in Council, declare any specified harbour or harbours, or any specified part or parts thereof, to be a harbour-ferry service district for the purposes of this Part of this Act, with such distinctive name as he thinks fit.
+
+- **((2))** Any Order in Council under this section may be at any time in like manner varied or revoked.
+
+- **((3))** Any such Order in Council may declare that the provisions of this Part of this Act shall apply generally to the harbour-ferry service district thereby constituted or only to harbour-ferry services of a particular class or classes or to a specified harbour-ferry service or services.
+
+- **((4))** The Licensing Authority for a harbour-ferry service district shall consist of one person or three persons, as the Minister from time to time determines, to be appointed by the Minister.
+  Where the Minister determines that the Licensing Authority for a harbour-ferry service district shall consist of three persons, he shall appoint one of the members to be the Chairman thereof.

@@ -1,0 +1,5 @@
+# Section 20: Cancellation of registration for not renewing licence for motor vehicle
+
+- **((1))** If no licence is issued for any registered motor vehicle for any licensing year, the Registrar, at any time after the expiration of that year, but before any licence is issued for the motor vehicle for any subsequent licensing year, may cancel the registration of the motor vehicle.
+
+- **((2))** Upon the cancellation under the provisions of this section of the registration of a motor vehicle, any person in possession of the registration plates shall when required by the Registrar surrender those plates to the Registrar or to any person authorised by him.

@@ -1,0 +1,3 @@
+# Section 60: Careless or inconsiderate use of motor vehicle
+
+Every person commits an offence who uses a motor vehicle on any road carelessly or without reasonable consideration for other persons using the road.

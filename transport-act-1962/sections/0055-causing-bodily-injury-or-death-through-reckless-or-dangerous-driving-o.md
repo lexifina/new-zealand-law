@@ -1,0 +1,9 @@
+# Section 55: Causing bodily injury or death through reckless or dangerous driving or driving while under the influence of drink or drugs
+
+- **((1))** Every person commits an offence who causes bodily injury to or the death of any person by the driving of a motor vehicle recklessly or at a speed or in a manner which, having regard to all the circumstances of the case, is dangerous to the public or to any person.
+
+- **((2))** Every person commits an offence who, while under the influence of drink or a drug to such an extent as to be incapable of having proper control of the vehicle, is in charge of a motor vehicle and by an act or omission in relation thereto causes bodily injury to or the death of any person.
+
+- **((3))** Every person who commits an offence against this section is liable, on conviction on indictment, to imprisonment for a term not exceeding five years or to a fine not exceeding five hundred pounds.
+
+- **((4))** It shall be no defence to an indictment for the crime of manslaughter that the guilty act or omission proved against the person charged upon the indictment is an act or omission constituting an offence under this section.
