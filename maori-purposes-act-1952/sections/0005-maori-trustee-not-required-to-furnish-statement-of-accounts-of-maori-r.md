@@ -1,7 +1,7 @@
-# Section 5: Maori Trustee not required to furnish statement of accounts of Maori reserves with balance sheet.
+# Section 5: Maori Trustee not required to furnish statement of accounts of Maori reserves with balance sheet
 
-### Repeal. 1882, No. 52
+*[repealed]*
 
-- **((1))** Section forty-eight of the Maori Trustee Act 1930 is hereby amended by omitting from paragraph (a) of subsection one all words after the word March.
+## History
 
-- **((2))** Section twelve of the Maori Reserves Act 1882 is hereby repealed.
+- Section 5: repealed, on 1 April 1954, by section 53(1) of the Māori Trustee Act 1953 (1953 No 95).
