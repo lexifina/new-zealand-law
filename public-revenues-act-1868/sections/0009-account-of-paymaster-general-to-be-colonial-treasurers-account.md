@@ -1,0 +1,3 @@
+# Section 9: Account of Paymaster-General to be Colonial Treasurer’s Account.
+
+All moneys transferred from the Public Account shall be transferred to the Account of the Paymaster-General and the Account of the Paymaster-General shall within the meaning and for the purposes of the said Act be taken and deemed to be the Account of the Colonial Treasurer Provided that the Paymaster-General shall make such payments only out of his Account and shall be allowed credit in his accounts for such payments only as he shall have been authorized to make thereout by the Colonial Treasurer and all balances required by the said Act to be repaid into the Account of the Colonial Treasurer shall be repaid into the Account of the Paymaster-General.
