@@ -1,0 +1,5 @@
+# Section 22: Power to incorporate for charitable purposes under other Acts
+
+Nothing in this Act shall prevent any company, society, or corporation from being incorporated under any other Act or otherwise for any religious, educational, or other charitable purpose, or from including any such purpose among its objects:
+
+Provided that no Board incorporated under this Part of this Act shall be incorporated under any other Act.
