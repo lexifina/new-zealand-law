@@ -1,0 +1,3 @@
+# Section 4: Copy of warrant of distress to be delivered.
+
+In case such distress shall be made by an agent or bailiff such agent or bailiff shall at the time of making the distress deliver to the tenant in possession of the premises or to the owner of the goods and chattels distrained if at the premises or if absent to some person resident at or near to the premises for such tenant or owner a true copy of the warrant of distress hereinbefore mentioned and in case there shall be no person resident at or near to such premises to whom such copy can be delivered such agent or bailiff shall deliver the same to such tenant or owner if demanded at any time within thirty days next after such distress shall have been made.

@@ -1,0 +1,5 @@
+# Section 9: Writ of replevin.
+
+### Fourth Schedule.
+
+When any action of replevin shall have been commenced in the Supreme Court it shall be lawful for the plaintiff therein to sue out of such Court a writ to be called a writ of replevin directed to the Sheriff of the sheriff’s district in which the goods and chattels shall be under distress requiring him to replevy the said goods and chattels and the said Court or any Judge thereof is hereby authorized to issue such writ which shall be in the form contained in the fourth Schedule to this Act and shall have the same effect as any process or proceedings for such purpose heretofore in use in the Supreme Court at Westminster in England and the said Sheriff upon security being given to him as hereinafter provided shall execute such writ and return the said writ with a correct and proper statement indorsed thereon of the manner in which the same shall have been executed or the cause why the same has not been executed to the said Court within a reasonable time next after such writ shall have been delivered to him.

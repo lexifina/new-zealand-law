@@ -1,0 +1,3 @@
+# Section 13: Appropriation of proceeds of sale.
+
+The money to arise from such sale shall be applied in satisfaction of the charges of making the distress and sale and of the sum demanded and the overplus if any shall be forthwith paid to the said tenant or owner and the person causing such distress to be made shall deliver if demanded at any time within thirty days from the time of such sale a true account in writing of such sale and if any such person shall wilfully neglect or refuse so to do upon demand made within the period aforesaid he shall forfeit a sum not exceeding fifty pounds which may be sued for and recovered in the manner directed by the law now regulating or hereafter to regulate summary convictions.
