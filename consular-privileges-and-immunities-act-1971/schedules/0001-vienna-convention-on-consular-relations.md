@@ -1,57 +1,57 @@
-# FIRST SCHEDULE: VIENNA CONVENTION ON CONSULAR RELATIONS
+# Schedule 1: Vienna Convention on Consular Relations
 
-*Made under Section 2*
+*Made under s 2*
 
-The States Parties to the Present Convention,
+THE STATES PARTIES TO THE PRESENT CONVENTION,
 
-Recalling that consular relations have been established between peoples since ancient times,
+RECALLING that consular relations have been established between peoples since ancient times,
 
-Having in mind the Purposes and Principles of the Charter of the United Nations concerning the sovereign equality of States, the maintenance of international peace and security, and the promotion of friendly relations among nations,
+HAVING IN MIND the Purposes and Principles of the Charter of the United Nations concerning the sovereign equality of States, the maintenance of international peace and security, and the promotion of friendly relations among nations,
 
-Considering that the United Nations Conference on Diplomatic Intercourse and Immunities adopted the Vienna Convention on Diplomatic Relations which was opened for signature on April 18, 1961,
+CONSIDERING that the United Nations Conference on Diplomatic Intercourse and Immunities adopted the Vienna Convention on Diplomatic Relations which was opened for signature on April 18, 1961,
 
-Believing that an international convention on consular relations, privileges and immunities would also contribute to the development of friendly relations among nations, irrespective of their differing constitutional and social systems,
+BELIEVING that an international convention on consular relations, privileges and immunities would also contribute to the development of friendly relations among nations, irrespective of their differing constitutional and social systems,
 
-Realizing that the purpose of such privileges and immunities is not to benefit individuals but to ensure the efficient performance of functions by consular posts on behalf of their respective States,
+REALIZING that the purpose of such privileges and immunities is not to benefit individuals but to ensure the efficient performance of functions by consular posts on behalf of their respective States,
 
-Affirming that the rules of customary international law continue to govern matters not expressly regulated by the provisions of the present Convention,
+AFFIRMING that the rules of customary international law continue to govern matters not expressly regulated by the provisions of the present Convention,
 
-Have agreed as follows:
+HAVE AGREED as follows:
 
 ### Article 1: Definitions
 
 - **(1.)** For the purposes of the present Convention, the following expressions shall have the meanings hereunder assigned to them:
 
-  - **((a))** “consular post” means any consulate-general, consulate, vice-consulate or consular agency;
+  - **(*a*)** “consular post” means any consulate-general, consulate, vice-consulate or consular agency;
 
-  - **((b))** “consular district” means the area assigned to a consular post for the exercise of consular functions;
+  - **(*b*)** “consular district” means the area assigned to a consular post for the exercise of consular functions;
 
-  - **((c))** “head of consular post” means the person charged with the duty of acting in that capacity;
+  - **(*c*)** “head of consular post” means the person charged with the duty of acting in that capacity;
 
-  - **((d))** “consular officer” means any person, including the head of a consular post, entrusted in that capacity with the exercise of consular functions;
+  - **(*d*)** “consular officer” means any person, including the head of a consular post, entrusted in that capacity with the exercise of consular functions;
 
-  - **((e))** “consular employee” means any person employed in the administrative or technical service of a consular post;
+  - **(*e*)** “consular employee” means any person employed in the administrative or technical service of a consular post;
 
-  - **((f))** “member of the service staff” means any person employed in the domestic service of a consular post;
+  - **(*f*)** “member of the service staff” means any person employed in the domestic service of a consular post;
 
-  - **((g))** “members of the consular post” means consular officers, consular employees and members of the service staff;
+  - **(*g*)** “members of the consular post” means consular officers, consular employees and members of the service staff;
 
-  - **((h))** “members of the consular staff” means consular officers, other than the head of a consular post, consular employees and members of the service staff;
+  - **(*h*)** “members of the consular staff” means consular officers, other than the head of a consular post, consular employees and members of the service staff;
 
-  - **((i))** “member of the private staff” means a person who is employed exclusively in the private service of a member of the consular post;
+  - **(*i*)** “member of the private staff” means a person who is employed exclusively in the private service of a member of the consular post;
 
-  - **((j))** “consular premises” means the buildings or parts of buildings and the land ancillary thereto, irrespective of ownership, used exclusively for the purposes of the consular post;
+  - **(*j*)** “consular premises” means the buildings or parts of buildings and the land ancillary thereto, irrespective of ownership, used exclusively for the purposes of the consular post;
 
-  - **((k))** “consular archives” includes all the papers, documents, correspondence, books, films, tapes and registers of the consular post, together with the ciphers and codes, the card-indexes and any article of furniture intended for their protection or safekeeping.
+  - **(*k*)** “consular archives” includes all the papers, documents, correspondence, books, films, tapes and registers of the consular post, together with the ciphers and codes, the card-indexes and any article of furniture intended for their protection or safekeeping.
 
 - **(2.)** Consular officers are of two categories, namely career consular officers and honorary consular officers.
-  The provisions of Chapter II of the present Convention apply to consular posts headed by career consular officers; the provisions of Chapter III govern consular posts headed by honorary consular officers.
+  The provisions of Chapter II of the present Convention apply to consular posts headed by career consular officers; the provisions of Chapter III govern consular posts headed by honorary consular officers.
 
 - **(3.)** The particular status of members of the consular posts who are nationals or permanent residents of the receiving State is governed by Article 71 of the present Convention.
 
-### CHAPTER I.: CONSULAR RELATIONS IN GENERAL
+### Chapter I: Consular relations in general
 
-### SECTION I.: ESTABLISHMENT AND CONDUCT OF CONSULAR RELATIONS
+### Section I: Establishment and conduct of consular relations
 
 ### Article 2: Establishment of consular relations
 
@@ -68,7 +68,7 @@ They are also exercised by diplomatic missions in accordance with the provisions
 
 ### Article 4: Establishment of a consular post
 
-- **(1.)** A consular post may be established in the territory of the receiving State only with that State’s consent.
+- **(1.)** A consular post may be established in the territory of the receiving State only with that State's consent.
 
 - **(2.)** The seat of the consular post, its classification and the consular district shall be established by the sending State and shall be subject to the approval of the receiving State.
 
@@ -82,31 +82,31 @@ They are also exercised by diplomatic missions in accordance with the provisions
 
 Consular functions consist in:
 
-- **((a))** protecting in the receiving State the interests of the sending State and of its nationals, both individuals and bodies corporate, within the limits permitted by international law;
+- **(*a*)** protecting in the receiving State the interests of the sending State and of its nationals, both individuals and bodies corporate, within the limits permitted by international law;
 
-- **((b))** furthering the development of commercial, economic, cultural and scientific relations between the sending State and the receiving State and otherwise promoting friendly relations between them in accordance with the provisions of the present Convention;
+- **(*b*)** furthering the development of commercial, economic, cultural and scientific relations between the sending State and the receiving State and otherwise promoting friendly relations between them in accordance with the provisions of the present Convention;
 
-- **((c))** ascertaining by all lawful means conditions and developments in the commercial, economic, cultural and scientific life of the receiving State, reporting thereon to the Government of the sending State and giving information to persons interested;
+- **(*c*)** ascertaining by all lawful means conditions and developments in the commercial, economic, cultural and scientific life of the receiving State, reporting thereon to the Government of the sending State and giving information to persons interested;
 
-- **((d))** issuing passports and travel documents to nationals of the sending State, and visas or appropriate documents to persons wishing to travel to the sending State;
+- **(*d*)** issuing passports and travel documents to nationals of the sending State, and visas or appropriate documents to persons wishing to travel to the sending State;
 
-- **((e))** helping and assisting nationals, both individuals and bodies corporate, of the sending State;
+- **(*e*)** helping and assisting nationals, both individuals and bodies corporate, of the sending State;
 
-- **((f))** acting as notary and civil registrar and in capacities of a similar kind, and performing certain functions of an administrative nature, provided that there is nothing contrary thereto in the laws and regulations of the receiving State;
+- **(*f*)** acting as notary and civil registrar and in capacities of a similar kind, and performing certain functions of an administrative nature, provided that there is nothing contrary thereto in the laws and regulations of the receiving State;
 
-- **((g))** safeguarding the interests of nationals, both individuals and bodies corporate, of the sending State in cases of succession *mortis causa* in the territory of the receiving State, in accordance with the laws and regulations of the receiving State;
+- **(*g*)** safeguarding the interests of nationals, both individuals and bodies corporate, of the sending State in cases of succession *mortis causa* in the territory of the receiving State, in accordance with the laws and regulations of the receiving State;
 
-- **((h))** safeguarding, within the limits imposed by the laws and regulations of the receiving State, the interests of minors and other persons lacking full capacity who are nationals of the sending State, particularly where any guardianship or trusteeship is required with respect to such persons;
+- **(*h*)** safeguarding, within the limits imposed by the laws and regulations of the receiving State, the interests of minors and other persons lacking full capacity who are nationals of the sending State, particularly where any guardianship or trusteeship is required with respect to such persons;
 
-- **((i))** subject to the practices and procedures obtaining in the receiving State, representing or arranging appropriate representation for nationals of the sending State before the tribunals and other authorities of the receiving State, for the purpose of obtaining, in accordance with the laws and regulations of the receiving State, provisional measures for the preservation of the rights and interests of these nationals, where, because of absence or any other reason, such nationals are unable at the proper time to assume the defence of their rights and interests;
+- **(*i*)** subject to the practices and procedures obtaining in the receiving State, representing or arranging appropriate representation for nationals of the sending State before the tribunals and other authorities of the receiving State, for the purpose of obtaining, in accordance with the laws and regulations of the receiving State, provisional measures for the preservation of the rights and interests of these nationals, where, because of absence or any other reason, such nationals are unable at the proper time to assume the defence of their rights and interests;
 
-- **((j))** transmitting judicial and extra-judicial documents or executing letters rogatory or commissions to take evidence for the courts of the sending State in accordance with international agreements in force or, in the absence of such international agreements, in any other manner compatible with the laws and regulations of the receiving State;
+- **(*j*)** transmitting judicial and extra-judicial documents or executing letters rogatory or commissions to take evidence for the courts of the sending State in accordance with international agreements in force or, in the absence of such international agreements, in any other manner compatible with the laws and regulations of the receiving State;
 
-- **((k))** exercising rights of supervision and inspection provided for in the laws and regulations of the sending State in respect of vessels having the nationality of the sending State, and of aircraft registered in that State, and in respect of their crews;
+- **(*k*)** exercising rights of supervision and inspection provided for in the laws and regulations of the sending State in respect of vessels having the nationality of the sending State, and of aircraft registered in that State, and in respect of their crews;
 
-- **((l))** extending assistance to vessels and aircraft mentioned in subparagraph (*k*) of this Article, and to their crews, taking statements regarding the voyage of a vessel, examining and stamping the ship’s papers, and, without prejudice to the powers of the authorities of the receiving State, conducting investigations into any incidents which occurred during the voyage, and settling disputes of any kind between the master, the officers and the seamen in so far as this may be authorized by the laws and regulations of the sending State;
+- **(*l*)** extending assistance to vessels and aircraft mentioned in subparagraph (*k*) of this Article, and to their crews, taking statements regarding the voyage of a vessel, examining and stamping the ship's papers, and, without prejudice to the powers of the authorities of the receiving State, conducting investigations into any incidents which occurred during the voyage, and settling disputes of any kind between the master, the officers and the seamen in so far as this may be authorized by the laws and regulations of the sending State;
 
-- **((m))** performing any other functions entrusted to a consular post by the sending State which are not prohibited by the laws and regulations of the receiving State or to which no objection is taken by the receiving State or which are referred to in the international agreements in force between the sending State and the receiving State.
+- **(*m*)** performing any other functions entrusted to a consular post by the sending State which are not prohibited by the laws and regulations of the receiving State or to which no objection is taken by the receiving State or which are referred to in the international agreements in force between the sending State and the receiving State.
 
 ### Article 6: Exercise of consular functions outside the consular district
 
@@ -124,13 +124,13 @@ Upon appropriate notification to the receiving State, a consular post of the sen
 
 - **(1.)** Heads of consular posts are divided into four classes, namely:
 
-  - **((a))** consuls-general;
+  - **(*a*)** consuls-general;
 
-  - **((b))** consuls;
+  - **(*b*)** consuls;
 
-  - **((c))** vice-consuls;
+  - **(*c*)** vice-consuls;
 
-  - **((d))** consular agents.
+  - **(*d*)** consular agents.
 
 - **(2.)** Paragraph 1 of this Article in no way restricts the right of any of the Contracting Parties to fix the designation of consular officers other than the heads of consular posts.
 
@@ -146,7 +146,7 @@ Upon appropriate notification to the receiving State, a consular post of the sen
 
 - **(2.)** The sending State shall transmit the commission or similar instrument through the diplomatic or other appropriate channel to the Government of the State in whose territory the head of a consular post is to exercise his functions.
 
-- **(3.)** If the receiving State agrees, the sending State may, instead of a commission or similar instrument, send to the receiving State a notification containing the particulars required by paragraph 1 of this Article.
+- **(3.)** If the receiving State agrees, the sending State may, instead of a commission or similar instrument, send to the receiving State a notification containing the particulars required by paragraph 1 of this Article.
 
 ### Article 12: The exequatur
 
@@ -199,7 +199,7 @@ It shall also ensure that the necessary measures are taken to enable the head of
 - **(1.)** In a State where the sending State has no diplomatic mission and is not represented by a diplomatic mission of a third State, a consular officer may, with the consent of the receiving State, and without affecting his consular status, be authorized to perform diplomatic acts.
   The performance of such acts by a consular officer shall not confer upon him any right to claim diplomatic privileges and immunities.
 
-- **(2.)** A consular officer may, after notification addressed to the receiving State, act as representative of the sending State to any inter-governmental organiszation.
+- **(2.)** A consular officer may, after notification addressed to the receiving State, act as representative of the sending State to any inter-governmental organization.
   When so acting, he shall be entitled to enjoy any privileges and immunities accorded to such a representative by customary international law or by international agreements; however, in respect of the performance by him of any consular function, he shall not be entitled to any greater immunity from jurisdiction than that to which a consular officer is entitled under the present Convention.
 
 ### Article 18: Appointment of the same person by two or more States as a consular officer
@@ -210,11 +210,11 @@ Two or more States may, with the consent of the receiving State, appoint the sam
 
 - **(1.)** Subject to the provisions of Articles 20, 22 and 23, the sending State may freely appoint the members of the consular staff.
 
-- **(2.)** The full name, category and class of all consular officers, other than the head of a consular post, shall be notified by the sending State to the receiving State in sufficient time for the receiving State, if it so wishes, to exercise its rights under paragraph 3 of Article 23.
+- **(2.)** The full name, category and class of all consular officers, other than the head of a consular post, shall be notified by the sending State to the receiving State in sufficient time for the receiving State, if it so wishes, to exercise its rights under paragraph 3 of Article 23.
 
 - **(3.)** The sending State may, if required by its laws and regulations, request the receiving State to grant an *exequatur* to a consular officer other than the head of a consular post.
 
-- **(4.)** The receiving State may, if required by its laws and regulations, grant an *exequatur* to a consular officer other than the head of a consular post.
+- **(4.)** The receiving State may, if required by its laws and regulations, grant an exequatur to a consular officer other than the head of a consular post.
 
 ### Article 20: Size of the consular staff
 
@@ -248,27 +248,27 @@ The order of precedence as between the consular officers of a consular post and 
 
 - **(1.)** The Ministry for Foreign Affairs of the receiving State or the authority designated by that Ministry shall be notified of:
 
-  - **((a))** the appointment of members of a consular post, their arrival after appointment to the consular post, their final departure or the termination of their functions and any other changes affecting their status that may occur in the course of their service with the consular post;
+  - **(*a*)** the appointment of members of a consular post, their arrival after appointment to the consular post, their final departure or the termination of their functions and any other changes affecting their status that may occur in the course of their service with the consular post;
 
-  - **((b))** the arrival and final departure of a person belonging to the family of a member of a consular post forming part of his household and, where appropriate, the fact that a person becomes or ceases to be such a member of the family;
+  - **(*b*)** the arrival and final departure of a person belonging to the family of a member of a consular post forming part of his household and, where appropriate, the fact that a person becomes or ceases to be such a member of the family;
 
-  - **((c))** The arrival and final departure of members of the private staff and, where appropriate, the termination of their service as such;
+  - **(*c*)** The arrival and final departure of members of the private staff and, where appropriate, the termination of their service as such;
 
-  - **((d))** The engagement and discharge of persons resident in the receiving State as members of a consular post or as members of the private staff entitled to privileges and immunities.
+  - **(*d*)** The engagement and discharge of persons resident in the receiving State as members of a consular post or as members of the private staff entitled to privileges and immunities.
 
 - **(2.)** When possible, prior notification of arrival and final departure shall also be given.
 
-### SECTION II.: END OF CONSULAR FUNCTIONS
+### Section II: End of consular functions
 
 ### Article 25: Termination of the functions of a member of a consular post
 
-The functions of a member of a consular post shall come to an end *inter alia:*
+The functions of a member of a consular post shall come to an end *inter alia*:
 
-- **((a))** on notification by the sending State to the receiving State that his functions have come to an end;
+- **(*a*)** on notification by the sending State to the receiving State that his functions have come to an end;
 
-- **((b))** on withdrawal of the *exequatur;*
+- **(*b*)** on withdrawal of the *exequatur*;
 
-- **((c))** on notification by the receiving State to the sending State that the receiving State has ceased to consider him as a member of the consular staff.
+- **(*c*)** on notification by the receiving State to the sending State that the receiving State has ceased to consider him as a member of the consular staff.
 
 ### Article 26: Departure from the territory of the receiving State
 
@@ -279,22 +279,22 @@ In particular, it shall, in the case of need, place at their disposal the necess
 
 - **(1.)** In the event of the severance of consular relations between two States:
 
-  - **((a))** the receiving State shall, even in case of armed conflict, respect and protect the consular premises, together with the property of the consular post and the consular archives;
+  - **(*a*)** the receiving State shall, even in case of armed conflict, respect and protect the consular premises, together with the property of the consular post and the consular archives;
 
-  - **((b))** the sending State may entrust the custody of the consular premises, together with the property contained therein and the consular archives, to a third State acceptable to the receiving State;
+  - **(*b*)** the sending State may entrust the custody of the consular premises, together with the property contained therein and the consular archives, to a third State acceptable to the receiving State;
 
-  - **((c))** the sending State may entrust the protection of its interests and those of its nationals to a third State acceptable to the receiving State.
+  - **(*c*)** the sending State may entrust the protection of its interests and those of its nationals to a third State acceptable to the receiving State.
 
-- **(2.)** In the event of the temporary or permanent closure of a consular post, the provisions of sub-paragraph (a) of paragraph 1 of this Article shall apply.
+- **(2.)** In the event of the temporary or permanent closure of a consular post, the provisions of sub-paragraph (*a*) of paragraph 1 of this Article shall apply.
   In addition,
 
-  - **((a))** if the sending State, although not represented in the receiving State by a diplomatic mission, has another consular post in the territory of that State, that consular post may be entrusted with the custody of the premises of the consular post which has been closed, together with the property contained therein and the consular archives, and, with the consent of the receiving State, with the exercise of consular functions in the district of that consular post; or
+  - **(*a*)** if the sending State, although not represented in the receiving State by a diplomatic mission, has another consular post in the territory of that State, that consular post may be entrusted with the custody of the premises of the consular post which has been closed, together with the property contained therein and the consular archives, and, with the consent of the receiving State, with the exercise of consular functions in the district of that consular post; or
 
-  - **((b))** if the sending State has no diplomatic mission and no other consular post in the receiving State, the provisions of subparagraphs (*b*) and (*c*) of paragraph 1 of this Article shall apply.
+  - **(*b*)** if the sending State has no diplomatic mission and no other consular post in the receiving State, the provisions of sub-paragraphs (*b*) and (*c*) of paragraph 1 of this Article shall apply.
 
-### CHAPTER II.: FACILITIES, PRIVILEGES AND IMMUNITIES RELATING TO CONSULAR POSTS, CAREER CONSULAR OFFICERS AND OTHER MEMBERS OF A CONSULAR POST
+### Chapter II: Facilities, privileges and immunities relating to consular posts, career consular officers and other members of a consular post
 
-### SECTION I.: FACILITIES, PRIVILEGES AND IMMUNITIES RELATING TO A CONSULAR POST
+### Section I: Facilities, privileges and immunities relating to a consular post
 
 ### Article 28: Facilities for the work of the consular post
 
@@ -310,7 +310,7 @@ The receiving State shall accord full facilities for the performance of the func
 
 ### Article 30: Accommodation
 
-- **(1.)** The receiving State shall either facilitate the acquisition on its territory, in accordance with its laws and regulations, by the sending State of premises necessary for its consular post or assist the latter in obtaining accommodation in some other way.
+- **(1.)** The receiving State shall either facilitate the acquisition on its territory, in accordance with its laws and regulations, by the sending State of premises necessary for its consular posts or assist the latter in obtaining accommodation in some other way.
 
 - **(2.)** It shall also, where necessary, assist the consular post in obtaining suitable accommodation for its members.
 
@@ -350,7 +350,7 @@ Subject to its laws and regulations concerning zones entry into which is prohibi
   Official correspondence means all correspondence relating to the consular post and its functions.
 
 - **(3.)** The consular bag shall be neither opened nor detained.
-  Nevertheless, if the competent authorities of the receiving State have serious reason to believe that the bag contains something other than the correspondence, documents or articles referred to in paragraph 4 of this Article, they may request that the bag be opened in their presence by an authorised representative of the sending State.
+  Nevertheless, if the competent authorities of the receiving State have serious reason to believe that the bag contains something other than the correspondence, documents or articles referred to in paragraph 4 of this Article, they may request that the bag be opened in their presence by an authorized representative of the sending State.
   If his request is refused by the authorities of the sending State, the bag shall be returned to its place of origin.
 
 - **(4.)** The packages constituting the consular bag shall bear visible external marks of their character and may contain only official correspondence and documents or articles intended exclusively for official use.
@@ -371,14 +371,14 @@ Subject to its laws and regulations concerning zones entry into which is prohibi
 
 - **(1.)** With a view to facilitating the exercise of consular functions relating to nationals of the sending State:
 
-  - **((a))** consular officers shall be free to communicate with nationals of the sending State and to have access to them.
+  - **(*a*)** consular officers shall be free to communicate with nationals of the sending State and to have access to them.
     Nationals of the sending State shall have the same freedom with respect to communication with and access to consular officers of the sending State;
 
-  - **((b))** if he so requests, the competent authorities of the receiving State shall, without delay, inform the consular post of the sending State if, within its consular district, a national of that State is arrested or committed to prison or to custody pending trial or is detained in any other manner.
+  - **(*b*)** if he so requests, the competent authorities of the receiving State shall, without delay, inform the consular post of the sending State if, within its consular district, a national of that State is arrested or committed to prison or to custody pending trial or is detained in any other manner.
     Any communication addressed to the consular post by the person arrested, in prison, custody or detention shall also be forwarded by the said authorities without delay.
     The said authorities shall inform the person concerned without delay of his rights under this sub-paragraph;
 
-  - **((c))** consular officers shall have the right to visit a national of the sending State who is in prison, custody or detention, to converse and correspond with him and to arrange for his legal representation.
+  - **(*c*)** consular officers shall have the right to visit a national of the sending State who is in prison, custody or detention, to converse and correspond with him and to arrange for his legal representation.
     They shall also have the right to visit any national of the sending State who is in prison, custody or detention in their district in pursuance of a judgment.
     Nevertheless, consular officers shall refrain from taking action on behalf of a national who is in prison, custody or detention if he expressly opposes such action.
 
@@ -388,20 +388,20 @@ Subject to its laws and regulations concerning zones entry into which is prohibi
 
 If the relevant information is available to the competent authorities of the receiving State, such authorities shall have the duty:
 
-- **((a))** in the case of the death of a national of the sending State, to inform without delay the consular post in whose district the death occurred;
+- **(*a*)** in the case of the death of a national of the sending State, to inform without delay the consular post in whose district the death occurred;
 
-- **((b))** to inform the competent consular post without delay of any case where the appointment of a guardian or trustee appears to be in the interests of a minor or other person lacking full capacity who is a national of the sending State.
+- **(*b*)** to inform the competent consular post without delay of any case where the appointment of a guardian or trustee appears to be in the interests of a minor or other person lacking full capacity who is a national of the sending State.
   The giving of this information shall, however, be without prejudice to the operation of the laws and regulations of the receiving State concerning such appointments;
 
-- **((c))** if a vessel, having the nationality of the sending State, is wrecked or runs aground in the territorial sea or internal waters of the receiving State, or if an aircraft registered in the sending State suffers an accident on the territory of the receiving State, to inform without delay the consular post nearest to the scene of the occurrence.
+- **(*c*)** if a vessel, having the nationality of the sending State, is wrecked or runs aground in the territorial sea or internal waters of the receiving State, or if an aircraft registered in the sending State suffers an accident on the territory of the receiving State, to inform without delay the consular post nearest to the scene of the occurrence.
 
 ### Article 38: Communication with the authorities of the receiving State
 
 In the exercise of their functions, consular officers may address:
 
-- **((a))** the competent local authorities of their consular district;
+- **(*a*)** the competent local authorities of their consular district;
 
-- **((b))** the competent central authorities of the receiving State if and to the extent that this is allowed by the laws, regulations and usages of the receiving State or by the relevant international agreements.
+- **(*b*)** the competent central authorities of the receiving State if and to the extent that this is allowed by the laws, regulations and usages of the receiving State or by the relevant international agreements.
 
 ### Article 39: Consular fees and charges
 
@@ -409,7 +409,7 @@ In the exercise of their functions, consular officers may address:
 
 - **(2.)** The sums collected in the form of the fees and charges referred to in paragraph 1 of this Article, and the receipts for such fees and charges, shall be exempt from all dues and taxes in the receiving State.
 
-### SECTION II.: FACILITIES, PRIVILEGES AND IMMUNITIES RELATING TO CAREER CONSULAR OFFICERS AND OTHER MEMBERS OF A CONSULAR POST
+### Section II: Facilities, privileges and immunities relating to career consular officers and other members of a consular post
 
 ### Article 40: Protection of consular officers
 
@@ -436,9 +436,9 @@ Should the latter be himself the object of any such measure, the receiving State
 
 - **(2.)** The provisions of paragraph 1 of this Article shall not, however, apply in respect of a civil action either:
 
-  - **((a))** arising out of a contract concluded by a consular officer or a consular employee in which he did not contract expressly or impliedly as an agent of the sending State; or
+  - **(*a*)** arising out of a contract concluded by a consular officer or a consular employee in which he did not contract expressly or impliedly as an agent of the sending State; or
 
-  - **((b))** by a third party for damage arising from an accident in the receiving State caused by a vehicle, vessel or aircraft.
+  - **(*b*)** by a third party for damage arising from an accident in the receiving State caused by a vehicle, vessel or aircraft.
 
 ### Article 44: Liability to give evidence
 
@@ -480,9 +480,9 @@ Should the latter be himself the object of any such measure, the receiving State
 
 - **(2.)** The exemption provided for in paragraph 1 of this Article shall apply also to members of the private staff who are in the sole employ of members of the consular post, on condition:
 
-  - **((a))** that they are not nationals of or permanently resident in the receiving State; and
+  - **(*a*)** that they are not nationals of or permanently resident in the receiving State; and
 
-  - **((b))** that they are covered by the social security provisions which are in force in the sending State or a third State.
+  - **(*b*)** that they are covered by the social security provisions which are in force in the sending State or a third State.
 
 - **(3.)** Members of the consular post who employ persons to whom the exemption provided for in paragraph 2 of this Article does not apply shall observe the obligations which the social security provisions of the receiving State impose upon employers.
 
@@ -492,17 +492,17 @@ Should the latter be himself the object of any such measure, the receiving State
 
 - **(1.)** Consular officers and consular employees and members of their families forming part of their households shall be exempt from all dues and taxes, personal or real, national, regional or municipal, except:
 
-  - **((a))** indirect taxes of a kind which are normally incorporated in the price of goods or services;
+  - **(*a*)** indirect taxes of a kind which are normally incorporated in the price of goods or services;
 
-  - **((b))** dues or taxes on private immovable property situated in the territory of the receiving State, subject to the provisions of Article 32;
+  - **(*b*)** dues or taxes on private immovable property situated in the territory of the receiving State, subject to the provisions of Article 32;
 
-  - **((c))** estate, succession or inheritance duties, and duties on transfers, levied by the receiving State, subject to the provisions of paragraph (*b*) of Article 51;
+  - **(*c*)** estate, succession or inheritance duties, and duties on transfers, levied by the receiving State, subject to the provisions of paragraph (*b*) of Article 51;
 
-  - **((d))** dues and taxes on private income, including capital gains, having its source in the receiving State and capital taxes relating to investments made in commercial or financial undertakings in the receiving State;
+  - **(*d*)** dues and taxes on private income, including capital gains, having its source in the receiving State and capital taxes relating to investments made in commercial or financial undertakings in the receiving State;
 
-  - **((e))** charges levied for specific services rendered;
+  - **(*e*)** charges levied for specific services rendered;
 
-  - **((f))** registration, court or record fees, mortgage dues and stamp duties, subject to the provisions of Article 32.
+  - **(*f*)** registration, court or record fees, mortgage dues and stamp duties, subject to the provisions of Article 32.
 
 - **(2.)** Members of the service staff shall be exempt from dues and taxes on the wages which they receive for their services.
 
@@ -512,9 +512,9 @@ Should the latter be himself the object of any such measure, the receiving State
 
 - **(1.)** The receiving State shall, in accordance with such laws and regulations as it may adopt, permit entry of and grant exemption from all customs duties, taxes, and related charges other than charges for storage, cartage and similar services, on:
 
-  - **((a))** articles for the official use of the consular post;
+  - **(*a*)** articles for the official use of the consular post;
 
-  - **((b))** articles for the personal use of a consular officer or members of his family forming part of his household, including articles intended for his establishment.
+  - **(*b*)** articles for the personal use of a consular officer or members of his family forming part of his household, including articles intended for his establishment.
     The articles intended for consumption shall not exceed the quantities necessary for direct utilization by the persons concerned.
 
 - **(2.)** Consular employees shall enjoy the privileges and exemptions specified in paragraph 1 of this Article in respect of articles imported at the time of first installation.
@@ -527,9 +527,9 @@ Should the latter be himself the object of any such measure, the receiving State
 
 In the event of the death of a member of the consular post or of a member of his family forming part of his household, the receiving State:
 
-- **((a))** shall permit the export of the movable property of the deceased, with the exception of any such property acquired in the receiving State the export of which was prohibited at the time of his death;
+- **(*a*)** shall permit the export of the movable property of the deceased, with the exception of any such property acquired in the receiving State the export of which was prohibited at the time of his death;
 
-- **((b))** shall not levy national, regional or municipal estate, succession of inheritance duties, and duties on transfers, on movable property the presence of which in the receiving State was due solely to the presence in that State of the deceased as a member of the consular post or as a member of the family of a member of the consular post.
+- **(*b*)** shall not levy national, regional or municipal estate, succession or inheritance duties, and duties on transfers, on movable property the presence of which in the receiving State was due solely to the presence in that State of the deceased as a member of the consular post or as a member of the family of a member of the consular post.
 
 ### Article 52: Exemption from personal services and contributions
 
@@ -580,13 +580,13 @@ Members of the consular post shall comply with any requirement imposed by the la
 
 - **(2.)** Privileges and immunities provided in this Chapter shall not be accorded:
 
-  - **((a))** to consular employees or to members of the service staff who carry on any private gainful occupation in the receiving State;
+  - **(*a*)** to consular employees or to members of the service staff who carry on any private gainful occupation in the receiving State;
 
-  - **((b))** to members of the family of a person referred to in sub-paragraph (*a*) of this paragraph or to members of his private staff;
+  - **(*b*)** to members of the family of a person referred to in sub-paragraph (*a*) of this paragraph or to members of his private staff;
 
-  - **((c))** to members of the family of a member of a consular post who themselves carry on any private gainful occupation in the receiving State.
+  - **(*c*)** to members of the family of a member of a consular post who themselves carry on any private gainful occupation in the receiving State.
 
-### CHAPTER III.: REGIME RELATING TO HONORARY CONSULAR OFFICERS AND CONSULAR POSTS HEADED BY SUCH OFFICERS
+### Chapter III: Regime relating to honorary consular officers and consular posts headed by such officers
 
 ### Article 58: General provisions relating to facilities, privileges and immunities
 
@@ -618,7 +618,7 @@ The consular archives and documents of a consular post headed by an honorary con
 
 The receiving State shall, in accordance with such laws and regulations as it may adopt, permit entry of, and grant exemption from all customs duties, taxes, and related charges other than charges for storage, cartage and similar services on the following articles, provided that they are for the official use of a consular post headed by an honorary consular officer: coats-of-arms, flags, signboards, seals and stamps, books, official printed matter, office furniture, office equipment and similar articles supplied by or at the instance of the sending State to the consular post.
 
-### Article 63: Criminal Proceedings
+### Article 63: Criminal proceedings
 
 If criminal proceedings are instituted against an honorary consular officer, he must appear before the competent authorities.
 Nevertheless, the proceedings, shall be conducted with the respect due to him by reason of his official position and, except when he is under arrest or detention, in a manner which will hamper the exercise of consular functions as little as possible.
@@ -644,7 +644,7 @@ The receiving State shall exempt honorary consular officers from all personal se
 
 Each State is free to decide whether it will appoint or receive honorary consular officers.
 
-### CHAPTER IV.: GENERAL PROVISIONS
+### Chapter IV: General provisions
 
 ### Article 69: Consular agents who are not heads of consular posts
 
@@ -660,9 +660,9 @@ Each State is free to decide whether it will appoint or receive honorary consula
 
 - **(3.)** In the exercise of consular functions a diplomatic mission may address:
 
-  - **((a))** the local authorities of the consular district;
+  - **(*a*)** the local authorities of the consular district;
 
-  - **((b))** the central authorities of the receiving State if this is allowed by the laws, regulations and usages of the receiving State or by relevant international agreements.
+  - **(*b*)** the central authorities of the receiving State if this is allowed by the laws, regulations and usages of the receiving State or by relevant international agreements.
 
 - **(4.)** The privileges and immunities of the members of a diplomatic mission referred to in paragraph 2 of this Article shall continue to be governed by the rules of international law concerning diplomatic relations.
 
@@ -682,9 +682,9 @@ Each State is free to decide whether it will appoint or receive honorary consula
 
 - **(2.)** However, discrimination shall not be regarded as taking place:
 
-  - **((a))** where the receiving State applies any of the provisions of the present Convention restrictively because of a restrictive application of that provision to its consular posts in the sending State;
+  - **(*a*)** where the receiving State applies any of the provisions of the present Convention restrictively because of a restrictive application of that provision to its consular posts in the sending State;
 
-  - **((b))** where by custom or agreement States extend to each other more favourable treatment than is required by the provisions of the present Convention.
+  - **(*b*)** where by custom or agreement States extend to each other more favourable treatment than is required by the provisions of the present Convention.
 
 ### Article 73: Relationship between the present Convention and other international agreements
 
@@ -692,7 +692,7 @@ Each State is free to decide whether it will appoint or receive honorary consula
 
 - **(2.)** Nothing in the present Convention shall preclude States from concluding international agreements confirming or supplementing or extending or amplifying the provisions thereof.
 
-### CHAPTER V.: FINAL PROVISIONS
+### Chapter V: Final provisions
 
 ### Article 74: Signature
 
@@ -718,16 +718,16 @@ The instruments of accession shall be deposited with the Secretary-General of th
 
 The Secretary-General of the United Nations shall inform all States belonging to any of the four categories mentioned in Article 74:
 
-- **((a))** of signatures to the present Convention and of the deposit of instruments of ratification or accession, in accordance with Articles 74, 75 and 76;
+- **(*a*)** of signatures to the present Convention and of the deposit of instruments of ratification or accession, in accordance with Articles 74, 75 and 76;
 
-- **((b))** of the date on which the present Convention will enter in force in accordance with Article 77.
+- **(*b*)** of the date on which the present Convention will enter in force in accordance with Article 77.
 
 ### Article 79: Authentic texts
 
 The original of the present Convention, of which the Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations, who shall send certified copies thereof to all States belonging to any of the four categories mentioned in Article 74.
 
-In witness whereof the undersigned Plenipotentiaries, being duly authorized thereto by their respective Governments, have signed the present Convention.
+IN WITNESS WHEREOF the undersigned Plenipotentiaries, being duly authorized thereto by their respective Governments, have signed the present Convention.
 
-Done at Vienna, this twenty-fourth day of April, one thousand nine hundred and sixty-three.
+DONE AT VIENNA, this twenty-fourth day of April, one thousand nine hundred and sixty-three.
 
 [*Signatures not reproduced*]

@@ -15,11 +15,11 @@
 - [Section 9: Certificate of Minister](sections/0009-certificate-of-minister.md)
 - [Section 10: Saving of legal proceedings](sections/0010-saving-of-legal-proceedings.md)
 - [Section 11: Regulations](sections/0011-regulations.md)
-- [Section 12: Application of Act to Niue and the Tokelau Islands](sections/0012-application-of-act-to-niue-and-the-tokelau-islands.md)
+- [Section 12: Application of Act to Niue and Tokelau](sections/0012-application-of-act-to-niue-and-tokelau.md)
 - [Section 13: Application of Act to Cook Islands](sections/0013-application-of-act-to-cook-islands.md)
 - [Section 14: Consequential amendments](sections/0014-consequential-amendments.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: VIENNA CONVENTION ON CONSULAR RELATIONS](schedules/0001-vienna-convention-on-consular-relations.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended.md)
+- [Schedule 1: Vienna Convention on Consular Relations](schedules/0001-vienna-convention-on-consular-relations.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md) *(repealed)*
