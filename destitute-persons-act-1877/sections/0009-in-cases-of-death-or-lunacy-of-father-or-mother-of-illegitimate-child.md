@@ -1,0 +1,3 @@
+# Section 9: In cases of death or lunacy of father or mother of illegitimate child, how proceedings to be taken.
+
+Notwithstanding that the father or mother of any illegitimate child under fourteen years of age is dead or lunatic, the mother or other reputable person may make complaint on oath to any Justice of the Peace that such deceased or lunatic person is the father or mother of such illegitimate child, and such Justice may issue a summons to the executor or administrator, committee, Public Trustee, or other legal representative of such deceased or lunatic person, to show cause why an order should not be made for the maintenance of such child out of the estate of such deceased or lunatic person.

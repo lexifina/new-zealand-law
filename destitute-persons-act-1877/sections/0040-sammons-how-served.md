@@ -1,0 +1,3 @@
+# Section 40: Sammons how served.
+
+Every summons issued under this Act may be served on the person summoned either personally or (if he or she cannot be found) at his or her last known place of residence, and the person serving such summons may make affidavit of the service thereof, stating therein the mode and time and place of such service (and, if not personally, that the person summoned cannot be found), before any Justice of the Peace, and such affidavit may be received by the Resident Magistrate investigating the case as sufficient proof of due service of the summons, if he shall think fit, and such Resident Magistrate may thereupon proceed in the case *ex parte*, or, at his discretion, may issue a warrant to apprehend the person so summoned.

@@ -1,0 +1,4 @@
+# Section 34: Disposal of moneys, &c., arising from exercise of powers conferred by warrant.
+
+The purchase-moneys, rents, issues, and profits, and other moneys arising from such real or personal property, or from the part thereof affected by such warrant, shall be applied first in paying the expenses of and incidental to the letting, collecting, receiving, or selling such property, and next in payment of the cost of the maintenance of such person not exceeding forty shillings for every week during which such person has been so maintained, and the balance shall be paid to such person when be ceases to be maintained, or to his executors or administrators on his decease.
+No destitute person or deserted and destitute wife or child while so maintained shall, without the consent of the Colonial Secretary or local body, as the case may be, alienate or otherwise dispose of (except by will) such property or any part thereof.

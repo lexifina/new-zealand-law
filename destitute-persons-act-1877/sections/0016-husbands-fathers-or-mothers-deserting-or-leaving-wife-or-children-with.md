@@ -1,0 +1,3 @@
+# Section 16: Husbands fathers, or mothers deserting or leaving wife or children without support may be summoned.
+
+When any husband unlawfully deserts his wife, or leaves her without, or wilfully fails to provide her with, adequate means of support, or when any father or mother deserts his or her children under the age of fourteen years, or wilfully leaves them without, or wilfully fails to provide them with, adequate means of support, if complaint thereof be made on oath to any Justice, by the wife or by any reputable person on her behalf, or, in case of the children, by the mother, or any reputable person, such Justice may issue his summons to such husband, father, or mother, to show cause why be or she should not support his wife or his or her children.

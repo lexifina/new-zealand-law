@@ -1,0 +1,4 @@
+# Section 32: Expenses of maintaining a destitute person to be recoverable as a debt.
+
+When any destitute person shall have been maintained wholly or in part by the Government of the colony or any local body, the expense thereby incurred shall be deemed to be debt due from such person to Her Majesty or the local body, and shall bear interest at the rate of eight pounds per centum per annum, computed from the time or respective times from which such expenses were incurred, and such debt and costs may be recovered in any Court of competent jurisdiction at the suit of the Colonial Secretary or local body, or by any person authorized in writing by him or it:
+Provided that the plaintiff shall be nonsuited unless be proves to the satisfaction of the Court or Judge hearing the case that the defendant is of sufficient means and ability to pay the same.
