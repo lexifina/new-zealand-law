@@ -1,0 +1,3 @@
+# Section 6: Harbour Board may lease land but not sell.
+
+All other lands which by this Act or otherwise now are or hereafter may be vested in the Auckland Harbour Board and their successors as an endowment for the Harbour of Auckland and not required for harbour and defence purposes may be demised and leased by the said Board and their successors for any term or number of years for such reasonable rents as can be obtained for the same without taking any fine or premium for the making of any lease and it shall not be lawful for the said Board except as herein provided to dispose of any of the said lands by way of sale lease or otherwise.
