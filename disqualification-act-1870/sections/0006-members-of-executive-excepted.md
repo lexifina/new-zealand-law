@@ -1,0 +1,5 @@
+# Section 6: Members of Executive excepted.
+
+### Secretary for Crown Lands excepted.
+
+Nothing in the last section shall render incapable of being summoned to the said Council or of being elected to serve as a member of the said House or disqualify to sit or vote in the said Council or House any person being a Member of the Executive Council of the Colony or any person being a Member of the said Executive Council and holding any of the following offices that is to say of Colonial Secretary Colonial Treasurer Commissioner of Customs Postmaster-General or any person being a Member of the said Executive Council and a Responsible Minister of the Crown in New Zealand holding any office other than those of Colonial Secretary Colonial Treasurer Commissioner of Customs or Postmaster-General to which he has been or may hereafter be appointed by the Governor Provided also that nothing in the last section contained shall disqualify to sit or vote in the Legislative Council the person now holding the office of Secretary for Crown Lands whether he at the same time holds any other offices or places of profit such as are specified in the said last section or not.
