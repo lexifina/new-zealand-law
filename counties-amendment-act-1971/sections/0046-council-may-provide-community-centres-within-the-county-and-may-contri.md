@@ -1,0 +1,7 @@
+# Section 46: Council may provide community centres within the county and may contribute toward the establishment and maintenance of community centres outside county
+
+- **((1))** In addition to the powers conferred upon the Council by the principal Act and by the Physical Welfare and Recreation Act 1937, the Council may make such provision for community centres within the county as the Council may from time to time determine, and for that purpose may take, purchase, or otherwise acquire, provide, and maintain land and buildings, and provide, install, and maintain on any such land or in any such building, equipment, apparatus, and facilities.
+
+- **((2))** The provision of a community centre, including the acquisition of land or buildings or an estate or interest in land for that purpose, shall be deemed a public work within the meaning of the Public Works Act 1928.
+
+- **((3))** Where, in the opinion of the Council, residents of the county are using or deriving benefit from or are likely to use or derive benefit from a community centre either established or to be established outside the county by an adjoining local authority, then, and in addition to the powers conferred upon it by the principal Act and the Physical Welfare and Recreation Act 1937, the Council may make such contributions as it may from time to time determine towards the cost of the exercise by that local authority in respect of that community centre of any of the powers mentioned in subsection (1) of this section.
