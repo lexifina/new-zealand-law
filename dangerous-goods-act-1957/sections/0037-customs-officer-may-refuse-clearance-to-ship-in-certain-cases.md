@@ -1,0 +1,3 @@
+# Section 37: Customs officer may refuse clearance to ship in certain cases
+
+Where the owner or master of a ship is convicted in respect of that ship of an offence against the provisions of this Act or of any regulations or bylaws made under this Act, the Court, in addition to any other powers it may have for the purpose of compelling payment of any fine imposed or forfeiture directed in respect of the offence and of any costs connected therewith, may direct the Collector of Customs at any port to refuse clearance to the ship until the fine and costs have been duly paid and the dangerous goods forfeited to the Crown have been delivered to an Inspector.
