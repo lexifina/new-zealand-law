@@ -1,0 +1,3 @@
+# Section 11: As to stock, &c., standing in the joint names of a married woman and others.
+
+It shall not be necessary for the husband of any married woman, in respect of her interest, to join in the transfer of any such annuity or deposit as aforesaid, or any sum forming part of the public stocks or funds of the colony, or of any other stocks or funds transferable as aforesaid, or any share, stock, debenture, debenture stock, or other benefit, right, claim, or other interest of or in any such corporation, company, public body, or society as aforesaid, which is now or shall at any time hereafter be standing in the sole name of any married woman, or in the joint names of such married woman and any other person or persons not being her husband.
