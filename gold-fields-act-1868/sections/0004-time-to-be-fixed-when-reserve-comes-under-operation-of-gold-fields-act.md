@@ -1,0 +1,3 @@
+# Section 4: Time to be fixed when Reserve comes under operation of Gold Fields Act 1866.
+
+Notwithstanding anything in the said Act to the contrary all such land or so much thereof as shall be proclaimed as aforesaid shall during the continuance in operation of the Proclamation whereby the same shall be proclaimed be deemed to form part of the Crown Lands in the Gold Fields within which it shall he situated from and after a day to be fixed in such Proclamation and shall be thenceforth open for occupation for mining purposes and for residence or business under any miner’s right or mining lease or business license.
