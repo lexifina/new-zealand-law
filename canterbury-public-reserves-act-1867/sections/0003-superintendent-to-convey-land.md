@@ -1,0 +1,3 @@
+# Section 3: Superintendent to convey land.
+
+It shall be lawful for the Superintendent of the said Province of Canterbury to convey and assure all such land to the respective trustees and their successors of the several religious denominations bodies or societies in whose favour such respective reserves may have been originally made and the term trustees shall with reference to any such denomination body or society be deemed to mean the person or persons or body ecclesiastical or secular to whom or which in the opinion of the Superintendent such conveyance will according to the usages or practices of such denomination body or society be most fittingly made having regard to the due preservation and observance of the trusts for which such lands were reserved.
