@@ -1,0 +1,3 @@
+# Section 6: Inspection of cemeteries, &c.
+
+The Superintendent may from time to time appoint and authorize any person to inspect any cemetery burial-ground or place of burial, and ascertain the state and condition thereof, and where regulations in relation thereto have been made as in the last preceding section mentioned, to ascertain whether such regulations have been observed and complied with; and if any trustee or other person having the care of any such cemetery or burial-ground or place of burial, subject to such regulations as aforesaid, shall violate or neglect or fail to conform to or obey or to enforce any such regulations, he shall, on conviction before any two Justices, forfeit and pay a sum not exceeding ten pounds.

@@ -1,0 +1,3 @@
+# Section 11: Maintenance of denominational burial-grounds.
+
+Every denomination or sect shall provide for the maintenance and care of any burial-ground appropriated to its exclusive use, and shall have the direction of the order and course in which such ground shall be opened and used for the purpose of interment, and the times at which interments in such burial-grounds may take place, and as to the setting up of headstones and monuments with the inscriptions thereon, and the removal of such headstones or monuments; and the Superintendent shall provide in like manner and have the same powers in respect of burial-grounds not appointed to the exclusive use of any denomination or sect.

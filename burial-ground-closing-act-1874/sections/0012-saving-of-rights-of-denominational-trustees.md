@@ -1,0 +1,3 @@
+# Section 12: Saving of rights of denominational trustees.
+
+Nothing in this Act contained shall be construed to divest alter or affect the right title or interest of any trustees of any religious denomination, or any person or persons, in or to any places in the existing burial-grounds, or in or to any vault monument headstone mortuary chapel or any other place matter or thing in the existing burial-grounds, with free right of ingress and egress as they respectively now have in from and through the same, or such right of control and management of the site of such burying-places, save as to future interments, as provided by clause two of this Act.
