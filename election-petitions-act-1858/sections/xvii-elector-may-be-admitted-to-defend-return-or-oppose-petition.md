@@ -1,0 +1,3 @@
+# Section XVII: Elector may be admitted to defend return or oppose Petition.
+
+If at any time after such Election Petition shall have been presented, the Member petitioned against shall declare in writing to the Speaker that he will not defend his Election or Return (notice whereof shall be given by the Speaker in such manner as he shall deem best calculated to give full publicity to the same) it shall be lawful for any person having a right to vote at any Election to which such Petition shall relate, at any time within ten days after the publication of such notice, to petition the House to be permitted to defend such Return, or oppose the prayer of such Petition, and such person shall thereupon be admitted to defend or oppose the same respectively.

@@ -1,0 +1,3 @@
+# Schedule : FORM OF CONDITION OF BOND
+
+The Condition of the above written Bond is such that if (*here insert the names of all the Petitioners, and if more than one, add, or any of them*) shall well and truly pay all costs and expenses in respect of the Election Petition signed by him (*or them*) relating to the Electoral District of (*here insert name of Electoral District*) which shall become payable to the Petitioner (*or Petitioners*) under the Election Petitions Act, 1858, to any Witness summoned in his (*or their*) behalf, or to the sitting Member, or other party complained of in the said Petition, or to any party who may be admitted to defend the same as provided by the said Act, then the above written Bond to be void otherwise, to be of full force and effect.

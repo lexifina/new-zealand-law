@@ -1,0 +1,3 @@
+# Section I: What shall be deemed Election Petitions.
+
+Every Petition which shall be presented to the House of Representatives, complaining of an undue election, or return of a Member of the House of Representatives, or complaining that no return has been made to any writ issued for the election of any Member of the House of Representatives, or that no return has been made within the time within which any writ is made returnable, or that any return is not according to the requisition of the writ, or complaining of any special matters contained in any such return, shall be deemed an Election Petition.

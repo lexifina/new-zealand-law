@@ -1,0 +1,4 @@
+# Section XLIV: Returning Officer may be sued for neglecting to Return any person duly elected.
+
+If any Returning Officer shall wilfully delay, neglect, or refuse, duly to return any person who ought to be returned as a Member of the House of Representatives, such person may in case it shall have been determined by a Committee that such person was entitled to have been returned, sue the Returning Officer having so wilfully delayed, neglected, or refused duly to make such Return of his election, in the Supreme Court of New Zealand, and shall recover double the damages he has sustained by reason thereof, together with full costs of Action:
+Provided that such Action be commenced within three months after the conclusion of any proceedings in the House of Representatives relating to such election.

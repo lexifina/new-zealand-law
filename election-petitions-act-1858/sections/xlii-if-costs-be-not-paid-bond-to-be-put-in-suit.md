@@ -1,0 +1,5 @@
+# Section XLII: If costs be not paid, Bond to be put in suit.
+
+If such costs and expenses when awarded against any person who may have given a Bond as hereinbefore provided be not paid on demand, the Speaker shall, upon application of the party entitled to such costs and expenses, cause the Bond to be put in suit, and the money recovered on such Bond shall be applied in such order as the Committee shall have directed, in satisfaction, so far as the sum will extend, of all the costs and expenses intended to be secured by such Bond;
+Provided always, that before putting such Bond in suit, the Speaker may, if he think fit, require Security to be given to his satisfaction, to indemnify him against all costs and expenses which he may be put to thereby:
+Provided always, that in lieu of putting such Bond in suit, the Speaker may assign the same to such person as he may think fit, and the endorsement on the Bond of such person’s name, together with the signature of the Speaker, shall be deemed a valid, and effectual assignment of the same.

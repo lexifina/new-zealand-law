@@ -1,0 +1,3 @@
+# Section XXIX: Members absenting themselves without leave, may be censured or punished.
+
+Every Member of a Select Committee appointed to try the merits of any Election Petition who shall absent himself from any Meeting of the Committee, without the leave of the House, may be ordered by the House to be taken into custody by the Sergeant-at-Arms for such neglect of duty, and shall be censured or punished by a fine not exceeding £20, at the discretion of the House, and kept in such Custody for ten days unless the fine be sooner paid, or such Member be discharged by order of the House, unless it shall appear by facts specially stated and verified upon Oath, to be sworn before the Speaker that such Member was by necessity prevented from attending.

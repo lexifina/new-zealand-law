@@ -1,0 +1,4 @@
+# Section XLI: Costs may be awarded.
+
+It shall be lawful for any Committee to award to the party prosecuting, or to the Candidate against whom the Petition shall have been presented, or to the person admitted to defend the Return or Election, or to any Witness who shall, in pursuance of any Summons under the hand of the Chairman of the Committee have attended to give evidence, such reasonable costs and expenses as such Committee shall deem fit; and such costs and expenses shall be assessed and determined by the Committee and a Certificate thereof being given under the hand of the Chairman shall be recoverable by Action of Debt in any Court of competent jurisdiction from the party by such award made liable to pay the same:
+Provided always, that the validity of such Certificate (the handwriting thereto of such Chairman being duly verified) shall not be called in question in any Court.

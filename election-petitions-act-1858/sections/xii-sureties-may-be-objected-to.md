@@ -1,0 +1,4 @@
+# Section XII: Sureties may be objected to.
+
+It shall be lawful for any sitting Member petitioned against, or for any Electors petitioning and admitted parties to defend the Election or Return, to object to the Sureties, or any of them, who shall have entered into such Bond on the ground of insufficiency, or that a Surety is dead, or cannot be found, from the want of a sufficient description in the Bond, or that a person named in the Bond has not duly executed the same:
+Provided that the ground of objection shall be stated in writing, under the hand of the Objecting Party or his Agent, and shall be delivered to the Examiner before twelve o’clock at noon on the tenth day after the presentation of the Petition, and if such tenth day be Sunday, Christmas Day, or Good Friday, then before twelve o’clock at noon on the following day.

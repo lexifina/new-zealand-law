@@ -1,0 +1,3 @@
+# Section XXXV: Committee empowered to send for and examine persons, books, papers, records, and documents.
+
+Every such Committee may send for persons, books, papers, records, and other documentary evidence, and may examine any person they may think fit, whether a party to the proceedings before them or not upon Oath, which Oath the Chairman of the Committee is hereby authorised to administer; and it shall also be competent for any such Committee in its discretion, if it shall think fit to receive Affidavits relative to any of the matters referred to it taken before any Justice of the Peace, which Affidavit Justices of the Peace are hereby authorised and required to take.

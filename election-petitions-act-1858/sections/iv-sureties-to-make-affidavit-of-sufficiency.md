@@ -1,0 +1,3 @@
+# Section IV: Sureties to make Affidavit of sufficiency.
+
+Every such person who shall enter into any such Bond, as surety for any other person, shall testify upon Oath in writing, to be sworn at the time of entering into such Bond, and before the person by whom his Bond shall be taken, that he is seized or possessed of real or personal estate, or both, above what will satisfy his debts of the clear value of the sum for which he shall be bound by the said Bond, and every such Affidavit shall be annexed to the Bond; and in every such Bond shall be mentioned the names and usual places of residence of the persons becoming sureties as aforesaid, with such other descriptions of the sureties, as may be sufficient to identify them readily.
