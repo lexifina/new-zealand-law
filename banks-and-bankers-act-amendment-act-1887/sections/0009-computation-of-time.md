@@ -1,0 +1,3 @@
+# Section 9: Computation of time.
+
+Sunday, Christmas Day, Good Friday, and any bank holiday shall be excluded from the computation of time under this Act.
