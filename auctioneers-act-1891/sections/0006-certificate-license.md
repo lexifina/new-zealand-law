@@ -1,0 +1,3 @@
+# Section 6: Certificate. License.
+
+If such application be granted, the Chairman, Acting Chairman, or Mayor of the said local authority, as the case may be, shall sign a certificate in the form in the Second Schedule hereto, and hand the same to the Clerk of the local authority, and, upon payment to the said Clerk of the sum of forty pounds as license-fee, or such proportionate part of such sum as hereinafter mentioned, he shall issue to such applicant a license in the form in the Third Schedule, signed by such Clerk, which shall, for the period of its continuance, authorise the person therein named to sell by auction in any part of the colony, subject to forfeiture as hereinafter provided.

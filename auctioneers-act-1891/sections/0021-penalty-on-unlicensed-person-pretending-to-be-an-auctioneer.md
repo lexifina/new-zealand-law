@@ -1,0 +1,3 @@
+# Section 21: Penalty on unlicensed person pretending to be an auctioneer.
+
+Any person, not being a licensed auctioneer, who shall have any words written, painted, or inscribed, or which may have been written, painted, or inscribed, and not thoroughly obliterated, over or about his house, window, or premises, which shall lead to the belief or supposition that such person is an auctioneer, or who shall place or cause to be placed any placard, board, writing, matter, or thing in the public view, to the intent that it may be believed or supposed that such person is an auctioneer, or that any property of any kind whatever or any interest therein is to be sold by auction by such person, shall be liable to a penalty not exceeding one hundred pounds.
