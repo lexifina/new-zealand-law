@@ -1,0 +1,5 @@
+# Section 53: Validation of acts done in anticipation of this Act.
+
+- **((1))** All acts of any nature done before the passing of this Act that by virtue of this Act would have been valid and lawful if they had been done after the passing of this Act shall be deemed to have been validly and lawfully done, and, in so far as they are subsisting at the passing of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the appropriate provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
+
+- **((2))** Without limiting the provisions of the last preceding subsection, all payments made, and all liabilities incurred, before the passing of this Act by any Maori Land Board in good faith in pursuance of any Act (whether directly or indirectly, or by virtue of delegation from the Native Minister or any other person or otherwise) in relation to the development or farming or intended development or farming of any land or in relation to advances for any such purpose are hereby validated and declared to have been lawfully made or lawfully incurred, as the case may be.

@@ -1,0 +1,5 @@
+# Section 19: Court may impose charges for betterment.
+
+Where the Board is of opinion that, by reason of the expenditure of money in respect of any land as aforesaid, any other land (whether or not it is subject to this Part of this Act) is being or has been improved or increased in value, the Board may apply to the Court to ascertain what part (if any) of the expenditure ought fairly and justly to be paid by the owner of the other land or of any interest therein in respect of the betterment thereof, and the Court may, in its discretion, subject to all prior encumbrances, make an order charging the other land or any part thereof or any interest therein or in any part thereof with the payment of such amount as may be fixed by the Court, which amount shall thereupon become due and payable to the Crown by the person named in the order or his successors in title:
+
+Provided that no such apportionment or charge shall be made or granted against any land or interest in land owned by a person who is not a Native unless he has consented to contribute to the cost of the work in respect of which the charge is applied for.
