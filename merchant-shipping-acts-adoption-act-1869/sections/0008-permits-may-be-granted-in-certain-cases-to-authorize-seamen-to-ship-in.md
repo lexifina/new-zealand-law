@@ -1,0 +1,3 @@
+# Section 8: Permits may be granted in certain cases to authorize seamen to ship in foreign-going or home-trade ship.
+
+In case any seaman shall be unable to produce a Certificate of Discharge from his last ship it shall be lawful for the Superintendent of any Mercantile Marine Office or any Officer of Customs on being satisfied of the fact of such inability and upon payment of such fee as may be fixed by the Governor in Council to grant to such seaman a permit to engage himself in any foreign-going ship or if any seaman shall prove to the satisfaction of such Officer that without any fault of his own he has lost or been deprived of his Certificate of Discharge such Officer may grant a permit as aforesaid to such seaman to ship in any home-trade ship.

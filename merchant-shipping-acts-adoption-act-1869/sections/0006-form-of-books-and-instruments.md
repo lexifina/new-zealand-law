@@ -1,0 +1,3 @@
+# Section 6: Form of books and instruments.
+
+The various books instruments and papers required to be used under this Act or the provisions of the Acts by this Act adopted shall be supplied at the Custom Houses or Mercantile Marine Offices in New Zealand at such moderate prices as the Governor in Council may from time to time fix and every such book instrument and paper as aforesaid shall be made in the form issued by the Board of Trade and sanctioned by it as the proper form for the time being or shall be in the form sanctioned and approved by the Governor in Council and no such book instrument or paper as aforesaid unless made in such form shall be admissible in evidence in any civil proceeding on the part of any owner or master of any ship.
