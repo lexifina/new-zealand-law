@@ -1,7 +1,7 @@
 # Section 6: Attestation of signatures
 
-- **((1))** Subsections (2), (3), (4), and (5) of section 222 of the principal Act are hereby repealed.
+*[repealed]*
 
-- **((2))** Section 464 of the principal Act is hereby repealed.
+## History
 
-- **((3))** Paragraph (c) of regulation 15 of the Family Benefits (Home Ownership) Regulations 1959 is hereby revoked.
+- Section 6: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

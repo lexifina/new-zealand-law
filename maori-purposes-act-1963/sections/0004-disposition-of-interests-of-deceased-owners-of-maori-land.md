@@ -1,8 +1,7 @@
 # Section 4: Disposition of interests of deceased owners of Maori land
 
-Subsection (2) of section 136 of the principal Act (as substituted by section 2 of the Maori Purposes Act 1957) is hereby amended by repealing paragraphs (d) and (e), and substituting the following paragraphs:
+*[repealed]*
 
-- **(“(d))** Where the value of the interest of a deceased owner in any land does not, in the opinion of the Court, exceed ten pounds, the Court shall, if the Maori Trustee has, pursuant to section 137 of this Act, declined to accept the interest, vest the interest without any payment being required therefor in one of the beneficiaries or in any other person beneficially interested in the land:
+## History
 
-- **(“(e))** Where the value of the interest of a deceased owner in any land, in the opinion of the Court, exceeds ten pounds, but the value of the share or shares to which any one or more of the beneficiaries would be entitled is less than ten pounds, the Court shall not vest those shares in the beneficiaries who would be entitled but shall, if the Maori Trustee has, pursuant to section 137 of this Act, declined to accept the interests, distribute those shares, without any payment being required therefor, amongst the other beneficiaries who are otherwise entitled to shares of a value of ten pounds or more.
-  If none of the beneficiaries is entitled to an interest of the value of ten pounds or more, the Court may, without any payment being required therefor, vest the interest of the deceased in one or more of the beneficiaries to the exclusion of the others in such a manner that no beneficiary in whom an interest is so vested shall receive an interest of a value of less than ten pounds.”
+- Section 4: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

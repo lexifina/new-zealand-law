@@ -1,7 +1,7 @@
 # Section 9: Meetings of incorporated owners
 
-Section 300 of the principal Act is hereby amended by inserting, after subsection (3), the following subsections:
+*[repealed]*
 
-- **(“(3A))** Subject to any regulations under this Act, any owner may attend and vote at any meeting of the incorporated owners either personally or by a proxy appointed by him in writing.
+## History
 
-- **(“(3B))** Any owner who is under disability and for whom a trustee is in office under Part X of this Act shall, for the purposes of this section, be represented by his trustee, who may attend, vote, and act at any meeting either personally or by a proxy, in the same manner and on the same conditions as if the trustee were an owner.”
+- Section 9: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

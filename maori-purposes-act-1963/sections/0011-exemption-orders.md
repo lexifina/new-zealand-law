@@ -1,3 +1,7 @@
 # Section 11: Exemption orders
 
-Subsection (1) of section 433A of the principal Act (as inserted by section 7 of the Maori Purposes Act 1955) is hereby amended by omitting the words The Maori Appellate Court, and substituting the words The Maori Land Court.
+*[repealed]*
+
+## History
+
+- Section 11: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

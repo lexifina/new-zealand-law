@@ -1,3 +1,7 @@
 # Section 10: Declarations as to Maori land
 
-Section 433 of the principal Act is hereby amended by omitting the words the Appellate Court, and substituting the words the Maori Land Court.
+*[repealed]*
+
+## History
+
+- Section 10: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
