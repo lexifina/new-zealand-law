@@ -1,0 +1,3 @@
+# Section 25: Search of land or buildings for arms, ammunition, or explosives
+
+If any commissioned officer of Police has reason to suspect that there is in any house, building, land, vehicle, vessel, or other premises any firearms, ammunition, or explosives in respect of which any offence against this Act or any indictable offence has been or is about to be committed or which may be evidence of any such offence, the commissioned officer, or any member or members of the Police authorised by him in writing, may enter any such house, building, land, vehicle, vessel, or premises, by force if need be, and either by day or by night, and search the same or any part thereof, and may seize any firearms, ammunition, or explosives found therein, and detain the same.
