@@ -1,0 +1,3 @@
+# Section 8: Governor in Council may make regulations as to the application of the Customs Acts to foreign parcels.
+
+The Governor in Council may from time to time make, alter, and revoke regulations for the purpose of modifying or excepting the application of any of the Customs Acts to foreign parcels, and for the purpose of securing, in the case of such parcels, the observance of the Customs Acts, and for enabling the officers of the Post Office to perform for the purpose of those Acts all or any of the duties of the exporter and importer, or for carrying into effect any convention, agreement, or arrangement with any postal authority with reference to foreign parcels, and for punishing any breach of the Customs Acts or of the regulations in this section provided for.
