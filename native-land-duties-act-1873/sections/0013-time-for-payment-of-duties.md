@@ -1,0 +1,4 @@
+# Section 13: Time for payment of duties.
+
+In all cases where the duty payable in respect of any instrument of disposition shall be payable in one sum, the same shall be paid within the period of one calendar month next after the day of the date of the signing or execution or the day of the date of the instrument effecting any alienation of land as hereinbefore provided, whichever day shall be prior in time.
+But if the duty payable in respect thereof shall be payable by annual payments as hereinbefore mentioned, then the first of such annual payments shall be made within the period of one calendar month next after the date of the day of the month on which the same ought to be paid; and each succeeding annual payment shall be made within one calendar month after the anniversary of the date of such certificate.

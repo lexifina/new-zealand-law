@@ -1,0 +1,4 @@
+# Section 15: Transactions invalid until duty paid.
+
+No transfer conveyance lease or other instrument disposing of hereditaments or of Native land on account of the sale letting or other disposition of which duty is payable under the provisions hereof shall be valid or have any effect at law or in equity, except for the purpose of preserving the liability of all persons liable to the payment of the duties payable in respect of such instrument, unless and until a receipt by the Colonial Treasurer, or person duly authorized as aforesaid for the duty payable, shall have been indorsed on the Judge’s certificate as aforesaid:
+Provided always that no transfer conveyance lease or other instrument at any time heretofore made disposing of any hereditaments or of any Native land shall be invalidated, or shall continue invalidated, by reason only of the non-payment of any penalty or forfeiture payable or incurred under any of the parts of the Acts hereby repealed.
