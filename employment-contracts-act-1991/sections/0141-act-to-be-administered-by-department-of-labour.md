@@ -1,0 +1,3 @@
+# Section 141: Act to be administered by Department of Labour
+
+This Act shall be administered by the Department of Labour.

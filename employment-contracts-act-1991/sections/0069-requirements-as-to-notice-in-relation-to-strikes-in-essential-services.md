@@ -1,0 +1,25 @@
+# Section 69: Requirements as to notice in relation to strikes in essential services
+
+- **((1))** No employee employed in an essential service shall—
+
+  - **((a))** Strike, without having given to the employee’s employer, within one month before the date of the commencement of the strike, notice in writing of the employee’s intention to strike; or
+
+  - **((b))** Strike before the expiry of notice of intention to strike given by the employee or on the employee’s behalf under paragraph (a) of this subsection.
+
+- **((2))** The period of notice to be specified in the notice required by subsection (1)﻿(a) of this section shall,—
+
+  - **((a))** In the case of an essential service described in Part A of the Third Schedule to this Act, be not less than 14 days; and
+
+  - **((b))** In the case of an essential service described in Part B of the Third Schedule to this Act, be not less than 3 days.
+
+- **((3))** The notice required by subsection (1)﻿(a) of this section shall specify—
+
+  - **((a))** The nature of the proposed strike, including whether or not the proposed action will be continuous; and
+
+  - **((b))** The place or places where the proposed strike will occur; and
+
+  - **((c))** The date on which the strike will begin.
+
+- **((4))** The notice shall be signed either by the employee or on the employee’s behalf.
+
+- **((5))** Where the notice is given on the employee’s behalf, it not specify by name the employees on whose behalf it is given if it is expressed to be given on behalf of all employees who are employed in the relevant part of the essential service or at any particular place or places at which the essential service is carried on.

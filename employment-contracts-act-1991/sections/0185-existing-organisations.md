@@ -1,0 +1,7 @@
+# Section 185: Existing organisations
+
+- **((1))** Every union, employers organisation, or association that was registered or provisionally registered or deemed to be registered under the Labour Relations Act 1987 immediately before the commencement of this section shall, as from the commencement of this section, become an incorporated society incorporated under the Incorporated Societies Act 1908, with its current rules, and the Registrar of Incorporated Societies shall, on being given by the Secretary of Labour particulars of the registration under the Labour Relations Act 1987 of any such union, employers organisation, or association, issue a new certificate of incorporation attesting to the registration of that union, employers organisation, or association as a society incorporated under the Incorporated Societies Act 1908.
+
+- **((2))** Subject to this Act, the rights, assets, liabilities, and obligations of every such union, employers organisation, or association shall remain rights, assets, liabilities, and obligations of the society incorporated in its stead under this section.
+
+- **((3))** Where the right to continue any proceedings or to bring any action under section 182 or section 183 of this Act is dependent on representation by a particular organisation and that organisation, after the commencement of this section, goes out of existence or becomes inactive, the proceedings may be continued or the action brought by any individual who was being represented or was to be represented by that organisation.
