@@ -1,0 +1,3 @@
+# Section 6: To satisfy himself as to identity of claimant.
+
+Upon every such inquiry the Commissioner, before reporting on any claim, shall satisfy himself of the identity of the claimant, and of his rank and good conduct on retirement from the service for the purpose of settling as aforesaid, or on completion of the term of service in respect whereof be claims, and of his having duly completed such term; and also whether the claimant has at any time previous to the passing of this Act obtained land or compensation of any kind in respect of his services or on retirement as aforesaid, under any Act whatsoever now or any time previously in force in the colony.
