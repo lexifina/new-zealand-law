@@ -1,0 +1,3 @@
+# Section 23: Investigation of holders of certificates
+
+On receiving representations from an Inspector or any other person that the holder of a certificate of competency granted under this Part of this Act has been convicted of an offence against this Act, or is incompetent, or has been guilty of negligence or of misconduct in the performance of his duties under this Act or under any regulations in force under this Act, the Minister may direct that a formal investigation shall be held; and in any such case the provisions of sections 75 to 80 of this Act shall, with the necessary modifications, apply accordingly.
