@@ -1,0 +1,3 @@
+# Section 3: Removal of disability on the admission of solicitors.
+
+No person who now has or hereafter shall have been bound by a contract in writing to serve as a clerk and shall have duly served under such contract as a clerk to a practising solicitor in New Zealand or to a practising attorney solicitor writer or proctor in England or Wales Ireland Scotland Australia or Tasmania for and during the term of years required by the said Act or any Act amending the same shall be prevented or disqualified from being admitted as a solicitor of the Supreme Court of New Zealand by reason only of the omission of the person whom he shall have so served having neglected to take out his annual certificate as required by any Act or Acts now in force.
