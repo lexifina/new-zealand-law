@@ -1,0 +1,3 @@
+# Section 3: Governor to appoint Commissioner to inquire into claims.
+
+For the purposes of this Act the Governor shall appoint a Commissioner for the whole colony, who shall inquire into each claim set out in the report laid before Parliament, H.–23, 1894, other than those referred to in the last-preceding section hereof, and take such further evidence as he deems necessary in order to enable the Government to finally dispose of the same, and of all other claims that have already been sent in, and to which this Act applies, and all other claims sent in up to the first day of December, one thousand eight hundred and ninety-six.
