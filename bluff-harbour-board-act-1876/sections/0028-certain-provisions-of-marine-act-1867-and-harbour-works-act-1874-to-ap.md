@@ -1,0 +1,5 @@
+# Section 28: Certain provisions of Marine Act, 1867, and Harbour Works Act, 1874, to apply.
+
+All harbour works constructed by the Board, or proposed to be constructed, shall be subject to the provisions of the thirty-third section of The Marine Act, 1867, as amended by The Harbour Works Act, 1874.
+
+If at any time the Board shall make or construct any such harbour works as hereinbefore mentioned without the approval of the Governor in Council, or shall without such approval deviate from the plans and specifications which shall have been approved, or shall refuse or neglect to complete any such work after having commenced the same, although the specifications and plans thereof have been approved, it shall be lawful for any person appointed by the Governor in Council to take such steps as shall be necessary to abate and remove every such harbour work (whether in the course of construction or completed), and restore the site thereof to its former condition, at the cost of the Board, and the amount of such cost shall be a debt due to the Crown, and recoverable against the Board accordingly.
