@@ -1,0 +1,7 @@
+# Section 48: Remuneration and administrative expenses.
+
+- **((1))** There shall be paid to the Commissioner, and to the members of the Tribunal, and to the Chairmen of any Committees appointed under this Act, and to the members of National and Port Conciliation Committees, to the members of the National Amenities Committee and Port Amenities Committees, and to the officers and servants of the Commission such remuneration by way of fees, salary, wages, or allowances, and such travelling allowances and expenses as may from time to time be fixed, either generally or in respect of any particular person or persons, by the Minister or, where the payments are made from a grant from the Consolidated Fund under subsection three of this section, by the Minister of Finance.
+
+- **((2))** All such money and the administrative expenses of the Commission shall be paid out of the funds of the Commission.
+
+- **((3))** Subject to appropriation by Parliament grants may from time to time be made to the Commission from the Consolidated Fund for the remuneration and travelling allowances and expenses of the members of the Tribunal, the Commissioner, the Chairmen of Port Conciliation Committees, the Chairmen of Port Amenities Committees, and the Chairmen and other members of National Conciliation Committees, and for such other parts of the administrative expenses of the Commission as may from time to time be determined by the Minister of Finance.

@@ -1,0 +1,7 @@
+# Section 46: Distribution of money held as at 31 March 1951.
+
+- **((1))** Out of the money held in its co-operative contract fund as at the thirty-first day of March, nineteen hundred and fifty-one, the Commission may pay to every non-union waterside worker who was employed in waterside work on vessels worked under the co-operative contracting system before the first day of April, nineteen hundred and forty-seven, and has not already received the same, a bonus equivalent to that paid to union workers.
+
+- **((2))** The balance of the money in the co-operative contract fund as at the thirty-first day of March, nineteen hundred and fifty-one, remaining in respect of each port after making provision for bonuses due to nonunion workers under this section (including all costs and expenses paid by the Commission), shall be distributed among union workers and non-union workers in proportion to the amounts of the bonuses paid to those workers from the first day of April, nineteen hundred and forty-nine, up to the final distribution of bonus for vessels worked under the co-operative contracting system before the first day of April, nineteen hundred and fifty-one.
+
+- **((3))** The amount of the bonus to be paid to any nonunion worker and the amount to be distributed to any worker shall be determined by the Commission according to the records available to it and in such manner as it may consider most practicable, and every such determination shall be final.
