@@ -1,0 +1,3 @@
+# Section 10: Functions of Institute.
+
+The general functions of the Institute shall be to promote and encourage proper conduct among valuers; to suppress illegal, dishonourable, improper, and objectionable practices; to preserve and maintain the integrity and status of valuers generally; to provide opportunities for the acquisition and diffusion of knowledge in relation to the valuing of land and kindred subjects; to consider and suggest amendments in the law relating to the valuing of land; to provide means for the amicable settlement of professional differences; and generally to protect and promote the interests of the profession of valuing and the interests of the public in relation to valuations of land.
