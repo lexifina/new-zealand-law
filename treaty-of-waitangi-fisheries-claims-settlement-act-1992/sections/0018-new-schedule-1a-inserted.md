@@ -1,3 +1,7 @@
-# Section 18: New Schedule 1a inserted
+# Section 18: New Schedule 1A inserted
 
-The principal Act is hereby amended by inserting, after the First Schedule, the Schedule 1a set out in the Schedule to this Act.
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

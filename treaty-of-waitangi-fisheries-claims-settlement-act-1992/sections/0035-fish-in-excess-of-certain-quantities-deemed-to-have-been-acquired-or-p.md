@@ -1,7 +1,7 @@
 # Section 35: Fish in excess of certain quantities deemed to have been acquired or possessed for purposes of sale
 
-- **((1))** Section 103A of the principal Act (as inserted by section 49 of the Fisheries Amendment Act 1990) is hereby amended by omitting the word For, and substituting the words Except as provided in subsection (2) of this section, for.
+*[repealed]*
 
-- **((2))** Section 103A of the principal Act (as so inserted) is hereby amended by adding, as subsection (2), the following subsection:
+## History
 
-  - **(“(2))** Nothing in subsection (1) of this section applies to any person who is in possession of fish taken under the authority of regulations made under subsection (1)﻿(mb) or subsection (3)﻿(b) of section 89 of this Act.”
+- Section 35: repealed, on 1 October 2001, by section 314(2)﻿(p) of the Fisheries Act 1996 (1996 No 88).

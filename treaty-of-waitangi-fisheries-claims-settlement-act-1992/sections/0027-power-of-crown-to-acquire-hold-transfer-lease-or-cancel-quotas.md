@@ -1,5 +1,7 @@
 # Section 27: Power of Crown to acquire, hold, transfer, lease, or cancel quotas
 
-Section 28U(1) of the principal Act (as substituted by section 65 of the Maori Fisheries Act 1989) is hereby amended by repealing paragraph (d), and substituting the following paragraph:
+*[repealed]*
 
-- **(“(d))** Transfer to the Commission any individual transferable quota or transferable term quota held by or on behalf of the Crown.”
+## History
+
+- Section 27: repealed, on 1 October 2001, by section 314(2)﻿(p) of the Fisheries Act 1996 (1996 No 88).

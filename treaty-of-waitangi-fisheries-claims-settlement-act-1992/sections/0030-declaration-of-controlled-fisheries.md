@@ -1,3 +1,7 @@
 # Section 30: Declaration of controlled fisheries
 
-Section 30(1) of the principal Act is hereby amended by omitting the words New Zealand, and substituting the words Commission and the.
+*[repealed]*
+
+## History
+
+- Section 30: repealed, on 1 October 2001, by section 314(2)﻿(p) of the Fisheries Act 1996 (1996 No 88).

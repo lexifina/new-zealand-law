@@ -1,5 +1,7 @@
 # Section 22: Interpretation
 
-Section 2(1) of the principal Act is hereby amended by inserting, after the definition of the term commercial fishing, the following definition:
+*[repealed]*
 
-“‘Commission’ means the Treaty of Waitangi Fisheries Commission established by section 4 of the Maori Fisheries Act 1989:”.
+## History
+
+- Section 22: repealed, on 1 October 2001, by section 314(2)﻿(p) of the Fisheries Act 1996 (1996 No 88).

@@ -1,3 +1,7 @@
 # Section 25: Interpretation
 
-Section 28 of (1) of the principal Act (as inserted by section 15 of the Fisheries Amendment Act 1990) is hereby amended by repealing the definition of the term Commission.
+*[repealed]*
+
+## History
+
+- Section 25: repealed, on 1 October 2001, by section 314(2)﻿(p) of the Fisheries Act 1996 (1996 No 88).

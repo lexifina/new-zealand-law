@@ -1,3 +1,7 @@
 # Section 12: Sections to be read with Maori Fisheries Act 1989
 
-This section and the next 8 succeeding sections shall be read together with and deemed part of the Maori Fisheries Act 1989 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

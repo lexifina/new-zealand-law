@@ -1,3 +1,7 @@
 # Section 21: Sections to be read with Fisheries Act 1983
 
-This section and the next 17 succeeding sections shall be read together with and deemed part of the Fisheries Act 1983 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 21: repealed, on 1 October 2001, by section 314(2)﻿(p) of the Fisheries Act 1996 (1996 No 88).

@@ -1,5 +1,7 @@
 # Section 14: Change of name of Commission
 
-- **((1))** Section 4(1) of the principal Act is hereby amended by omitting the word Maori, and substituting the words Treaty of Waitangi.
+*[repealed]*
 
-- **((2))** Unless the context otherwise requires, every reference in any other enactment or document to the Maori Fisheries Commission shall hereafter be read as a reference to the Treaty of Waitangi Fisheries Commission.
+## History
+
+- Section 14: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
