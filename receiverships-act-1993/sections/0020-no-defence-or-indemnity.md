@@ -1,0 +1,7 @@
+# Section 20: No defence or indemnity
+
+Notwithstanding any enactment or rule of law or anything contained in the deed or agreement by or under which a receiver is appointed,—
+
+- **((a))** It is not a defence to proceedings against a receiver for a breach of the duty imposed by section 19 of this Act that the receiver was acting as the grantor’s agent or under a power of attorney from the grantor:
+
+- **((b))** A receiver is not entitled to compensation or indemnity from the property in receivership or the grantor in respect of any liability incurred by the receiver arising from a breach of the duty imposed by section 19 of this Act.
