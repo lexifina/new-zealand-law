@@ -1,0 +1,3 @@
+# Section 4: Recovery by seamen of difference between wages paid and wages fixed by award.
+
+Where any payment of wages has been made to and accepted by a seaman at a lower rate than that which is fixed by any award or industrial agreement, he may, within two years after the day on which the wages claimed became due and payable, bring an action against his employer to recover the difference between the wages so actually paid and the wages legally payable, notwithstanding that he may have signed a release under section sixty-four of the principal Act without excepting from that release any claim or demand in respect of the wages claimed in the action.

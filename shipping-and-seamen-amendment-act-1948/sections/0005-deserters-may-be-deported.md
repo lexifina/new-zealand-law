@@ -1,0 +1,9 @@
+# Section 5: Deserters may be deported.
+
+Section one hundred and thirty-two of the principal Act is hereby amended by adding the following subsections as subsections two, three, and four thereof:—
+
+- **(“(2))** Every person (other than a seaman who has been engaged in New Zealand) convicted of an offence under paragraph (*a*) of the last preceding subsection may at any time within two years after the commission of that offence be arrested without warrant by any constable and placed and detained on board the ship by which he arrived in New Zealand or on board any other ship belonging to the same owner and about to leave New Zealand, but may, pending his removal to any such ship, be released from custody on his giving security to the satisfaction of the Minister of Justice in a sum not exceeding fifty pounds with not more than two sureties approved by the said Minister, each in a sum not exceeding fifty pounds, to leave New Zealand within a time specified in the document of security.
+
+- **(“(3))** If any person released from custody under the last preceding subsection fails to leave New Zealand within the time specified in the document of security he may be re-arrested under that subsection and, pending his removal to any such ship as aforesaid, may be detained in such custody and in such place as the Minister of Justice may direct.
+
+- **(“(4))** If the owner, charterer, or master of any such ship having knowledge of the conviction refuses to permit the person convicted to remain on board the ship when placed on board under subsection two of this section, or refuses to receive him on board the ship when brought thereto in custody in accordance with that subsection, or connives at or is privy to the escape of that person from the ship, that owner, charterer, or master commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding one hundred pounds.”
