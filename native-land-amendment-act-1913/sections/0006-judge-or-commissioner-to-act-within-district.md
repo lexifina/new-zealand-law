@@ -1,0 +1,9 @@
+# Section 6: Judge or Commissioner to act within district.
+
+- **((1.))** Excepting during the absence, through leave or illness or other cause, of any Judge or Commissioner, and excepting in cases where the convenience of parties renders it expedient that matters arising or affecting property in one district shall be dealt with by the Judge or Commissioner of another district, all matters for judicial determination arising in or affecting property within any district shall be dealt with by the Judge or Commissioner appointed to that district.
+
+- **((2.))** Notwithstanding anything hereinbefore contained, no objection to the jurisdiction shall be tenable in any proceeding in any Court on the ground that any matter is by reason of the foregoing provisions judicially determinable only by the Judge or Commissioner of a particular district or within a particular district.
+
+- **((3.))** The Minister may at any time empower any Judge of the Native Land Court or Commissioner to exercise jurisdiction in any district during the absence therefrom, or during the illness or incapacity, of the Judge or Commissioner appointed to such district, whether the Judge or Commissioner so temporarily appointed is exercising jurisdiction in any other district or not; and such power may be conferred indefinitely or for some fixed period.
+
+- **((4.))** Whenever it shall appear to the Minister that, by reason of the number of applications to the Court in any district, it is expedient that an additional Judge or Judges, or Commissioner or Commissioners, should be appointed to such district, the Minister, on the recommendation of the Chief Judge, may, by writing under his hand, authorize any Judge or Commissioner appointed to any other district to exercise jurisdiction in such first-mentioned district.

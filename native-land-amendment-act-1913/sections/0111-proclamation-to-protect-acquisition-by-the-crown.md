@@ -1,0 +1,4 @@
+# Section 111: Proclamation to protect acquisition by the Crown.
+
+Whenever any share, estate, or interest (whether legal, equitable, or beneficial) in any Native freehold land is purchased, leased, or acquired, or contracted so to be, by or on behalf of the Crown, the Governor may, if the land is already the subject of an Order in Council under section three hundred and sixty-three of the principal Act, extend such Order in Council for a further period, not exceeding twelve months, from the expiration of such current Order in Council, provided that successive Orders in Council under section three hundred and sixty-three shall not operate for a term exceeding two years.
+Nothing herein contained shall be construed as limiting the powers of the Governor under section three hundred and sixty-three.

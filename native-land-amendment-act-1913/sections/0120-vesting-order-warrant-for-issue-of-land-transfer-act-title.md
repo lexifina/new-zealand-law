@@ -1,0 +1,4 @@
+# Section 120: Vesting-order warrant for issue of Land Transfer Act title.
+
+Every valid order made on partition or exchange since the passing of the Native Land Act, 1909, or hereafter to be made, purporting to vest any land in any person, or determining that such person is the owner thereof for a freehold estate, shall (notwithstanding that the title of such land was not, prior to the making of such order, under the Land Transfer Act) entitle such person to be registered as proprietor under the Land Transfer Act, 1908, in respect of the land included in such order and to the issue of a certificate of title to him for such land accordingly, but subject to all leases, charges, incumbrances, or dealings whatsoever, liens, or interests which shall be registered against the lands comprised in such order.
+The issue of any such certificate of title as aforesaid shall, so far as regards the land included therein, effectually cancel any existing Crown grant.

@@ -1,0 +1,3 @@
+# Section 127: Taking of roads without compensation.
+
+Where any Native freehold land, or any estate or interest therein, is or at any time heretofore has been alienated by the Native owners (whether the title to such land was ascertained before or after the passing of this Act), the powers conferred or prescribed by sections three hundred and eighty-eight and three hundred and eighty-nine of Part XX of the principal Act of laying out and taking roads and the power of taking land for a railway without paying compensation therefor shall not be exercisable in respect of such land after the expiration of fifteen years from the date on which the title to such land was ascertained on investigation of title by the Native Land Court or otherwise.

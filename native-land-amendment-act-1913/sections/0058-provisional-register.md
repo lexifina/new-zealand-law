@@ -1,0 +1,3 @@
+# Section 58: Provisional Register.
+
+Until a plan certified as correct for the purposes of the Land Transfer Act shall have been furnished, and a Land Transfer certificate of title issued thereon, every such partition order shall, when received by the District Land Registrar, constitute a folium of the Provisional Register for the registration district in which the land is situated; and any alienation by any person entitled under any order, on the Provisional Register shall, after confirmation of such alienation, be registrable on the Provisional Register; and on the issue of a certificate of title all dealings noted on the Provisional Register shall be brought down on the certificate of title in due order of priority.

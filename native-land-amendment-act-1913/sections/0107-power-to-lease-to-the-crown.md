@@ -1,0 +1,3 @@
+# Section 107: Power to lease to the Crown.
+
+Every provision of Part XIX of the principal Act empowering or authorizing the Crown, or the Native Land Purchase Board on behalf of the Crown, to purchase any Native land, or any estate or interest therein, shall be read and construed as empowering and authorizing the Crown and the Native Land Purchase Board to accept a lease of or otherwise acquire any Native land, or any estate or interest therein, for such term of years and on such terms as to rent, renewal, compensation for improvements, or otherwise howsoever as may be agreed to on behalf of the Crown and the lessor or lessors, and all ancillary provisions of Part XIX of the principal Act shall be read and construed accordingly.

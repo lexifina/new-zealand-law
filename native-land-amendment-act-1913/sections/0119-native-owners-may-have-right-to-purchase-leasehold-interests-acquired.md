@@ -1,0 +1,5 @@
+# Section 119: Native owners may have right to purchase leasehold interests acquired by Crown.
+
+In case the Crown shall acquire any leasehold interest from the lessee of any Native freehold land, and in case none of the Native owners of such land shall have sold or agreed to sell their estate or interest to the Crown, the Minister may, by notice published in the *Kahiti*, give to the Native owners of such land the right to purchase the leasehold interest so acquired by the Crown within such time as the Minister may, having regard to the number of owners interested and the circumstances of the case, consider reasonable; and such notice shall state the price and terms at and upon which such purchase may be completed.
+The amount of the purchase-money shall be the cost to the Crown of acquiring such leasehold interest as certified by the Minister.
+On completion of the purchase by the Native owners in terms of such notice the Crown shall surrender such leasehold interest accordingly to the Native owners purchasing the same.

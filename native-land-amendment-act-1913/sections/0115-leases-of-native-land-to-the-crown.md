@@ -1,0 +1,6 @@
+# Section 115: Leases of Native land to the Crown.
+
+It shall be lawful for the Native Land Purchase Board, in the name of and on behalf of the Crown, to accept a lease of any land as defined by section one hundred and nine hereof, for such term of years, at such rents, and upon such terms and conditions as to payment of rent, renewal, compensation for improvements, or otherwise howsoever, as to the Native Land Purchase Board shall seem proper.
+Any such lease may be upon terms that the Crown shall have the option or right to purchase the freehold in fee simple of such land at such price and upon such terms as shall be specified in such lease.
+Upon the registration of any such lease the lands comprised therein may be subleased either as a whole or in allotments by the Land Board under the Land Act, 1908, which shall, *mutatis mutandis*, apply to such lands as if the same were Crown lands within the meaning of the Land Act, 1908.
+The form of sublease to be granted to tenants shall, as far as practicable, be based on the form of a renewable lease under the Land Act, 1908, and shall embody such modifications thereof, having regard to the length of the Crown’s tenure and the terms of the lease to the Crown, as to the Commissioner of Crown Lands shall seem just and proper.
