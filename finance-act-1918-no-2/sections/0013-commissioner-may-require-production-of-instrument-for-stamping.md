@@ -1,0 +1,3 @@
+# Section 13: Commissioner may require production of instrument for stamping.
+
+If the Commissioner of Stamp Duties or a Deputy Commissioner of Stamp Duties has reason to believe that any instrument chargeable with duty has been executed and has not been presented for stamping, he may, by notice in writing under his hand, require any person whom he believes to be liable for the payment of duty on that instrument forthwith to present the same for stamping, and any person upon whom such notice is served who fails without reasonable cause (the proof whereof shall lie on him) to comply with the requirements of such notice shall be guilty of an offence, and shall be liable to a fine of fifty pounds.

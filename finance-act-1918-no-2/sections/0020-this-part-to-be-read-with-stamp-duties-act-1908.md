@@ -1,0 +1,3 @@
+# Section 20: This Part to be read with Stamp Duties Act, 1908.
+
+This Part of this Act shall be read together with and deemed part of the Stamp Duties Act, 1908.

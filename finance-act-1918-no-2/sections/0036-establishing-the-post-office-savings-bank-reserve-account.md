@@ -1,0 +1,3 @@
+# Section 36: Establishing the Post Office Savings bank Reserve Account.
+
+Notwithstanding anything to the contrary in section one hundred and sixteen of the Post and Telegraph Act, 1908, requiring the profits accruing to the Post Office Account to be transferred from that account to the Consolidated Fund, it shall be lawful for the Postmaster - General to retain in that account profits which have heretofore accrued or may hereafter accrue to that account to the extent in the aggregate of three hundred and fifty thousand pounds, and no more, and a special account, to be known as the Post Office Savings-bank Reserve Account and forming part of the Post Office Account, shall be kept of all moneys so retained.
