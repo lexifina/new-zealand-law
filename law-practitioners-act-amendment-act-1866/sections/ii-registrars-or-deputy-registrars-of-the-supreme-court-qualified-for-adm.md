@@ -1,0 +1,3 @@
+# Section II: Registrars or Deputy Registrars of the Supreme Court qualified for admission.
+
+The provisions of the third and fourth sections of The Law Practitioners Act Amendment Act 1865 shall be deemed to extend to all persons who shall have been at any time heretofore or shall hereinafter be appointed to be Registrars or Deputy Registrars of the Supreme Court of the Colony of New Zealand and the said Act shall be construed and read as if the words Registrar or Deputy Registrar of the Supreme Court had been inserted in the third section of the said Act immediately before the word Secretary where it occurs in the said third section of the said Act.
