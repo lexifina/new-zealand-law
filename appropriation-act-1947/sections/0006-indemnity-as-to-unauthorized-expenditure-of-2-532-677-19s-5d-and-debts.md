@@ -1,0 +1,6 @@
+# Section 6: Indemnity as to unauthorized expenditure of £2,532,677 19s. 5d. and debts irrecoverable, £892,738 19s. 7d.
+
+### Ibid., pp. 11, 28, and 32
+
+Whereas the Minister of Finance has, under the authority of sections three and fifty-eight of the Public Revenues Act, 1926, issued during the twelve months ended the thirty-first day of March, nineteen hundred and forty-seven, in excess of or without the appropriation of Parliament, the respective sums mentioned in the Fourth Schedule hereto, out of the Consolidated Fund and the other accounts mentioned in the said Schedule, amounting in the whole to the sum of two million five hundred and thirty-two thousand six hundred and seventy-seven pounds nineteen shillings and fivepence, and has caused the said sums to be applied to the several purposes and services mentioned in the said Fourth Schedule, and has also discharged from the Public Account and other accounts the sum of eight hundred and ninety-two thousand seven hundred and thirty-eight pounds nineteen shillings and sevenpence mentioned in the said Schedule as being moneys due to but irrecoverable or abandoned by the Crown, together with the value of stores written off departmental accounts:
+Be it enacted that the application and discharge of the said sums are hereby sanctioned.
