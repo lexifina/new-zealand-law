@@ -1,0 +1,5 @@
+# Section 6: Minister may direct local authority to serve a notice under either of last two preceding sections and in default may serve notice on its behalf.
+
+- **((1))** In any case where, in the opinion of the Minister, a notice under either of the last two preceding sections should be served by the local authority having the control of any aerodrome, the Minister may direct the local authority to serve a notice under and to exercise the powers conferred by the section concerned, and if it fails to serve the notice within two months after being so directed, the Minister may serve the notice and exercise the powers on behalf of the local authority, and may recover all costs, charges, and expenses incurred in so doing from the local authority in any Court of competent jurisdiction as a debt due to His Majesty.
+
+- **((2))** For the purposes of compensation, every notice served by the Minister under this section shall, if it contains a statement to that effect, but not otherwise, be deemed to have been served by the local authority specified in the notice.

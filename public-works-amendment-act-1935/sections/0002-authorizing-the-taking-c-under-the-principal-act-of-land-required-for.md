@@ -1,0 +1,7 @@
+# Section 2: Authorizing the taking, &c., under the principal Act of land required for an aerodrome.
+
+- **((1))** The Governor-General or a local authority is hereby empowered to take or otherwise acquire under the provisions of the principal Act any area of land required for the purposes of an aerodrome.
+
+- **((2))** Where any aviation authority that is a body corporate and is recognized under section three of the Local Authorities Empowering (Aviation Encouragement) Act, 1929, requires to take any land for the purposes of an aerodrome, the Governor-General, on the application and at the proper cost and charges of the aviation authority, may take the land or any part thereof under the principal Act, as for a public work under that Act.
+
+- **((3))** All the provisions of the principal Act shall apply accordingly for the purposes of the last preceding subsection, but the effect of the Proclamation taking the land shall be to vest the land in the aviation authority instead of in His Majesty, and all proceedings after the issue of that Proclamation in respect of compensation and otherwise in respect of complying with the principal Act shall be against the aviation authority, and that authority shall be deemed to be the respondent, and shall be liable in respect of the taking in the same manner and to the same extent as His Majesty or the Minister would be liable in respect of the taking of the land for a Government work under the principal Act.
