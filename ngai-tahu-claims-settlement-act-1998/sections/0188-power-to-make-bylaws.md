@@ -1,0 +1,35 @@
+# Section 188: Power to make bylaws
+
+- **((1))** The Minister of Conservation may from time to time, upon the recommendation of Te Rūnanga o Ngāi Tahu, make bylaws prohibiting or regulating public access to, or recreational use and enjoyment of the bed of Muriwai (Coopers Lagoon) for the purpose of protecting the bed of Muriwai (Coopers Lagoon) adverse effects on the conservation values of the bed of Muriwai (Coopers Lagoon) caused by public access or recreational use and enjoyment.
+
+- **((2))** The Minister of Conservation may make bylaws pursuant to subsection (1) only upon being satisfied that—
+
+  - **((a))** Public access to, or recreational use and enjoyment of, the bed of Muriwai (Coopers Lagoon) is having an adverse effect on the conservation values of the bed of Muriwai (Coopers Lagoon); and
+
+  - **((b))** In order to protect those conservation values, public access to, or recreational use and enjoyment of, the bed of Muriwai (Coopers Lagoon) should be prohibited or regulated.
+
+- **((3))** Without limiting subsections (1) and (2), the Minister of Conservation may make bylaws for the following purposes:
+
+  - **((a))** Prohibiting, by public notice, public access to, or recreational use and enjoyment of, the whole or any part of the bed of Muriwai (Coopers Lagoon), either permanently or temporarily:
+
+  - **((b))** Providing for the form of any public notice and the manner in which it must be advertised:
+
+  - **((c))** Prescribing the forms of, and conditions on, public access to, or recreational use and enjoyment of, the bed of Muriwai (Coopers Lagoon):
+
+  - **((d))** Prohibiting or regulating any vehicles or boats using, or aircraft landing on or taking off from, the bed of Muriwai (Coopers Lagoon):
+
+  - **((e))** Prescribing offences in respect of the contravention or non-compliance with any bylaws made pursuant to paragraphs (a) and (d) and prescribing fines not to exceed $1,000:
+
+  - **((f))** Providing for such matters as are contemplated by, or necessary for giving full effect to, any bylaws made pursuant to this provision, and their due administration.
+
+- **((4))** Before bylaws are made pursuant to subsection (1),—
+
+  - **((a))** The Minister of Conservation must consult with the North Canterbury Conservation Board, the appropriate Papatipu Rūnanga (through Te Rūnanga o Ngāi Tahu), the North Canterbury Fish and Game Council, the Canterbury Regional Council, the Selwyn District Council, and such other persons or organisations as the Minister of Conservation and Te Rūnanga o Ngāi Tahu agree are appropriate and practicable, as to the need for and content of the bylaws; and
+
+  - **((b))** Submissions on the draft bylaws must be invited by publishing a notice to this effect in a daily newspaper or newspapers circulating in the area where the bed of Muriwai (Coopers Lagoon) is situated and in such other manner (if any) as the Minister of Conservation and Te Rūnanga o Ngāi Tahu may consider appropriate; and
+
+  - **((c))** The Minister of Conservation must consider any submissions received on the draft bylaws.
+
+- **((5))** For the avoidance of doubt, Te Rūnanga o Ngāi Tahu is an occupier of the bed of Muriwai (Coopers Lagoon) for the purposes of the Trespass Act 1980.
+
+- **((6))** If Te Rūnanga o Ngāi Tahu and the Crown agree pursuant to section 177(2)﻿(e) that the bed of Muriwai (Coopers Lagoon) is to be an area managed pursuant to a joint management plan, section 182 will apply to the bed of Muriwai (Coopers Lagoon), and this section will not apply for so long as it is so managed.
