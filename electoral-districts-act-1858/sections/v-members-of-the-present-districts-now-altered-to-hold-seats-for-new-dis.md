@@ -1,0 +1,3 @@
+# Section V: Members of the present Districts now altered to hold seats for new Districts of same name.
+
+The several persons who have been returned to serve as Members of the said House for the Bay of Islands, the Northern Division, the Wairau, the Christchurch Country, and the Dunedin Country Districts, as constituted before the passing of this Act, shall for all purposes be deemed to be the Members for the said several Districts respectively, as constituted by this Act, and the person who has been returned to serve for the Wairarapa and Hawke’s Bay shall be deemed to be the Member for the County of Hawke, as constituted by this Act.
