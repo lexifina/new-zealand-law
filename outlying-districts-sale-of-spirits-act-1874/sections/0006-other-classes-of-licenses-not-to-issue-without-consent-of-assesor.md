@@ -1,0 +1,3 @@
+# Section 6: Other classes of licenses not to issue without consent of Assesor.
+
+With respect to licenses issued under the last-mentioned Acts and granted by some person or authority other than a Licensing Court, but which licenses are intended to take effect within any outlying district, the Governor may in the manner hereinbefore provided nominate one or more such Assessors as aforesaid for the purpose of assenting to the issue of such licenses within such district; and no such license shall be issued unless the consent of such Assessor or Assessors to the issue thereof has been obtained and signified in the manner herein provided.
