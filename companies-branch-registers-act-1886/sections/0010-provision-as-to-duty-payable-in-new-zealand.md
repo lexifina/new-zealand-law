@@ -1,0 +1,3 @@
+# Section 10: Provision as to duty payable in New Zealand.
+
+Upon the death of a member registered in a branch register under this Act, the share or other interest of the deceased member shall, for the purposes of this Act, so far as relates to any tax or duty payable to the Crown in respect of the estate of a deceased person in New Zealand, be deemed to be part of his estate in New Zealand for or in respect of which probate or letters of administration is or are to be granted in like manner as if he were registered in the register of members kept at the principal office of the company and had been domiciled in New Zealand at the date of his death.
