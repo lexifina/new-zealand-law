@@ -1,0 +1,5 @@
+# Section 8: Borough Council may acquire land for extending, diverting, or widening streets.
+
+When, in order to lay out any new street, or divert, alter the course of, or extend or widen any existing street, if the Council shall deem it expedient to acquire more land on either or both sides of such proposed street or extension, widening, or diversion than is required for such proposed street, extension, widening, or diversion, the Council may take such land in accordance with the provisions contained in sections one hundred and seventy-nine and one hundred and eighty of The Municipal Corporations Act, 1876, and any enactments in amendment of the aforesaid sections, but subject to the limitation contained in section one hundred and eighty-two of the Act last aforesaid.
+
+And when such street shall have been laid out, extended, diverted, or widened as aforesaid, the Council may cause any surplus area so acquired to be sold in the manner prescribed by section fourteen of The Public Works Act, 1882.
