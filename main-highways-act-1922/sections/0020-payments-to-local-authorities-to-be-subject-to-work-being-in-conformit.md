@@ -1,0 +1,3 @@
+# Section 20: Payments to local authorities to be subject to work being in conformity with standard fixed by Board.
+
+Notwithstanding anything to the contrary in the foregoing provisions, no moneys shall be payable to any local authority by the Board or by any other local authority in respect of the construction or reconstruction of any main highway unless the work done or proposed to be done in respect of which the payment is claimed is in conformity with the standard fixed by the Board in respect of that highway, and no moneys shall be payable as aforesaid in respect of the maintenance or repair of any main highway unless the construction of such highway, as well as the work of maintenance or repair, is in conformity with the aforesaid standard.
