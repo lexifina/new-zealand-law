@@ -1,0 +1,5 @@
+# Section 19: Removal of trees causing damage to electric lines
+
+- **((1))** If any tree growing on any land causes or is likely to cause damage to an electric line, the General Manager (in the case of a line erected by the Minister under this Act) or the licensee (in the case of a line licensed under section 20 or section 21 of this Act) may give notice to the owner or occupier of that land to remove the tree or any part thereof, and if the owner or occupier fails to comply with the notice within the time specified therein (being not less than seven days) the Minister or the licensee, as the case may require, may enter upon the land and remove the tree or any part thereof, but so that no unnecessary damage is done or incurred thereby.
+
+- **((2))** Where pursuant to this section any tree or part of a tree is removed, compensation, to be assessed in the manner prescribed by the Public Works Act 1928, shall be payable if the tree was growing on the land before the erection of the electric line, but not in any other case.

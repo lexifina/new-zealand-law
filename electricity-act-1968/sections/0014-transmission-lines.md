@@ -1,0 +1,19 @@
+# Section 14: Transmission lines
+
+- **((1))** For the purposes of this section, the term transmission line means any electric line, wire, cable, or other conductor used or intended to be used for the transmission of electricity; and includes any tower, pylon, gantry, pole, support, insulator, casing, tube, maintenance telephone wire, and any other work, structure, or apparatus forming part of, or used or intended to be used for the support, maintenance, insulation, or protection of, any transmission line.
+
+- **((2))** Where under the powers conferred by this Act or any other Act, it is proposed to construct, erect, or lay down any transmission line over, upon, or under any land, the Governor-General may issue a Proclamation defining the middle line of that transmission line, or of any part thereof, and in any such case the provisions of section 216 of the Public Works Act 1928 shall, as far as they are applicable, and with the necessary modifications, and except so far as they may be inconsistent with the provisions of this section, apply in respect of the construction of the transmission line in like manner as if a railway were to be constructed.
+
+- **((3))** Every Proclamation under this section shall define, by reference either to the distance on each side of the middle line or to the more distant section boundaries, or by reference to both, all land within four chains from the middle line upon or in respect of which it is intended to exercise the powers conferred by this Act or any other Act in respect of the erection, maintenance, and use of the transmission line.
+
+- **((4))** The Minister shall cause a copy of every Proclamation under this section, and of every map and plan prepared in connection therewith, to be deposited without fee in the District Land Registry Office for each district in which is situated any land affected by the Proclamation.
+
+- **((5))** The District Land Registrar shall register against the land a memorial of the Proclamation and of the accompanying maps and plans.
+
+- **((6))** As soon as may be after the public notification of a Proclamation under this section, the Minister shall notify the persons then owning and occupying the land affected by the Proclamation that it is intended to take any part of the land for the transmission line, or that it is intended to construct the transmission line over, upon, under, or close to the land, or that the land will not be affected, as the case may be.
+
+- **((7))** If any land is to be taken, the time for claiming compensation shall run from the date of the Proclamation taking the land; and, if the transmission line is to pass over, upon, under, or close to the land without any part of the land being taken, the time for claiming compensation for any injurious effect thereto shall run as if the claim were a claim for damage under section 45 of the Public Works Act 1928.
+
+- **((8))** At any time after a transmission line has been completed, or after the construction of a proposed transmission line has been abandoned, or after the Minister is satisfied that any transmission line referred to in a Proclamation under this section does not, or will not, pass over, upon, or under, or injuriously affect the land against which the Proclamation has been registered, or if for any other reason the Minister deems it expedient so to do, the Minister may cause to be deposited without fee in the appropriate District Land Registry Office a certificate signed by him or on his behalf authorising the cancellation of the registration of the Proclamation and setting forth a description or reference to all lands in respect of which cancellation of the registration is desired.
+
+- **((9))** On the deposit of any certificate under subsection (8) of this section, the District Land Registrar shall take all necessary steps to discharge or cancel the memorials or entries made under this section in respect of all lands referred to in the certificate.
