@@ -1,0 +1,3 @@
+# Section 11: Provision for divorce or separation.
+
+Where any decree or order is made by a Court of competent jurisdiction for divorce, nullity of marriage, restitution of conjugal rights, judicial separation, or separation, and the decree or order relates to a husband and wife who are joint owners of a joint family home, the Court making the decree or order may, at the same time or thereafter, make such order as it thinks fit for the possession of the joint family home, or for the cancellation of the registration of the Joint Family Home Certificate, or for the sale or lease of the joint family home and the disposal of any moneys received in consequence of the sale or lease thereof.
