@@ -1,0 +1,3 @@
+# Section 5: When any person objects to state whether he belongs to any or what religious denomination the word Objects may be stated instead.
+
+In any Form of Return in which the religious denomination of any person is to be filled in the occupier or person in charge of any dwelling-house or other person whose duty it is to fill up such form may if the person whose religious denomination is to be filled in objects to state whether he belongs to any or what religious denomination fill in the word Objects instead of the religious denomination of such person and that shall be deemed a sufficient compliance with the law.
