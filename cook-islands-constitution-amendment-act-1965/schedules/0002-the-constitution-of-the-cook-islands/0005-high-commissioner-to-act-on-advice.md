@@ -1,0 +1,5 @@
+# Clause 5: High Commissioner to act on advice
+
+- **((1))** Except as otherwise provided in this Constitution, the High Commissioner in the performance of his functions as the representative of Her Majesty the Queen shall act on the advice of Cabinet, the Premier, or the appropriate Minister, as the case may be.
+
+- **((2))** If the Cabinet, the Premier, or an appropriate Minister tenders advice to the High Commissioner as to the performance of any function as the representative of Her Majesty the Queen and if the High Commissioner does not, within fourteen days after the date on which the tendering of that advice comes to his notice, accept that advice or take some other action in relation thereto which he is entitled to take under the provisions of this Constitution or of any other law, the High Commissioner shall be deemed to have accepted that advice; and an instrument under the hand of the Secretary to the Cabinet, acting on the instruction of the Premier, to that effect shall operate as to the performance of the function concerned in accordance with that advice.
