@@ -1,0 +1,3 @@
+# Section V: Catching Birds &c. without written License prohibited.
+
+And whereas by Section VIII of the Protection of certain Animals Act 1861 persons might in certain cases be authorised by the Governor to catch or take certain Animals and Birds or the Eggs of such Birds for the purpose of turning out the same in some other part of the Colony It is hereby provided that no person or persons shall be deemed to be so authorised to catch or take or shall catch or take any Animals or Birds or the Eggs of such Birds unless he or they can show a License so to do under the hand of the Governor of the Colony for the time being And no such License shall in any case have any force or effect for a longer period than twelve calendar months from the date of such License.
