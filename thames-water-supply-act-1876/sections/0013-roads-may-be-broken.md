@@ -1,0 +1,3 @@
+# Section 13: Roads may be broken.
+
+The Committee, or any person authorized by them, may open and break up the soil of any roads streets and bridges in the Borough of Thames, or in all or any of the Highway Districts of Parawai, Kauaeranga, and Waiotahi, and lay down and place pipes, and from time to time repair alter remove and replace the same, and do all other acts which the Committee shall from time to time think necessary for supplying water in the said borough and districts, doing as little damage as possible in the execution of the powers hereby granted, and making good or making compensation for any damage which may be done in the execution of such powers.
