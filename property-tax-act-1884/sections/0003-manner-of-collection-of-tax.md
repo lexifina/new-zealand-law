@@ -1,0 +1,3 @@
+# Section 3: Manner of collection of tax.
+
+The duties hereby charged shall be levied, collected, and paid under or by virtue of The Property Assessment Act, 1879, and the Acts amending the same, which Acts shall be read and construed with this Act and for the purposes of the said Acts, and any statement or assessment made thereunder, or any process or proceeding issued or taken in respect thereof or in relation thereto, the word property shall, in addition to the meaning given thereto by the said Acts, extend to and include every interest of any kind whatever which is or may be the subject of contract, or is capable of being valued or estimated for any purpose whatsoever.
