@@ -1,0 +1,3 @@
+# Section 6: To be accessible to the public for comparison.
+
+Any person who may be desirous of comparing or adjusting any weights or measures shall have access to all such copies or models so to be deposited as aforesaid, at all reasonable times, on payment of such fees as are hereinafter mentioned; and it shall be the duty of the respective persons to be appointed by the Governor as aforesaid for the safe keeping of such copies or models of the standard weights and measures, for the purposes of reference, to compare every such weight or measure as shall be brought before them respectively with such copies or models as aforesaid.

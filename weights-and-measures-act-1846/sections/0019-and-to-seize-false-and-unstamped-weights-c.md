@@ -1,0 +1,3 @@
+# Section 19: And to seize false and unstamped weights, &c.
+
+It shall also be lawful for such Inspector to seize any false balance and any false or unstamped weights or measures, not being according to the standards or the copies or models thereof and not being stamped or marked as hereinbefore provided, which shall be found upon any such search as aforesaid, and to detain the same to be produced before any two or more Justices of the Peace; and such Justices are hereby authorized and required to inquire into hear and determine in a summary way all informations matters and things touching such seizures or in any wise relating thereto.

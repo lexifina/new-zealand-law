@@ -1,0 +1,3 @@
+# Section 18: Power to Inspectors to enter into shops &c.
+
+It shall be lawful for such Inspector to enter in the day time any shop house mill store out-house or other places near to such shop house mill store or out-house, and to enter into or inspect the stall or standing-place of any person or persons within his district who shall sell by retail and by weight or measure any wares provisions goods or merchandise or any liquid or dry goods or other articles whatsoever, and into the cart wheelbarrow or basket of any hawker or vendor of any such articles, and then and there to search for view and examine all balances and all weights and measures of length and capacity therein.

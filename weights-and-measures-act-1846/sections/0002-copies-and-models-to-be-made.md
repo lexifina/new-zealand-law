@@ -1,0 +1,3 @@
+# Section 2: Copies and models to be made.
+
+It shall be lawful for His Excellency the Governor to cause copies and models of the several weights and measures so to be deposited as aforesaid to be carefully made, and upon every such copy or model being verified upon oath before such Governor and approved of by him, to cause a stamp or mark to be legibly impressed or engraven thereon to show that the same hath been so verified and approved, and such mark or stamp shall consist of such letters and figures as are commonly used to signify Her Majesty’s name or mark, together with S.W. or S.M., signifying standard weight or standard measure as the case may be, and the weight or measure of such copy or model.
