@@ -1,0 +1,136 @@
+# Animal Products (Ancillary and Transitional Provisions) Act 1999
+
+- Act 1999 No 94
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+
+### Part 1: Preliminary Provisions
+
+- [Section 2: General outline of this Act](sections/0002-general-outline-of-this-act.md)
+- [Section 3: Continued application of requirements of existing regimes](sections/0003-continued-application-of-requirements-of-existing-regimes.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+
+### Part 2: Repeals and Amendments Ancillary to Animal Products Act 1999
+
+- [Section 5: Repeal of Meat Act 1981 on 1 November 2002](sections/0005-repeal-of-meat-act-1981-on-1-november-2002.md)
+- [Section 6: Meat Act 1981 amended pending repeal](sections/0006-meat-act-1981-amended-pending-repeal.md)
+- [Section 7: Other Acts and regulations repealed or revoked](sections/0007-other-acts-and-regulations-repealed-or-revoked.md)
+- [Section 8: Other Acts and regulations consequentially amended](sections/0008-other-acts-and-regulations-consequentially-amended.md)
+
+### Part 3: Transitional Provisions
+
+
+*Risk Management Programmes*
+
+- [Section 9: Existing businesses have until 1 November 2002 to register risk management programme](sections/0009-existing-businesses-have-until-1-november-2002-to-register-risk-manage.md)
+- [Section 10: Application for registration should be made at least 3 months before 1 November 2002](sections/0010-application-for-registration-should-be-made-at-least-3-months-before-1.md)
+- [Section 11: New businesses](sections/0011-new-businesses.md)
+- [Section 12: Certain foreign-owned fishing vessels have 12-month period in which to register risk management programme](sections/0012-certain-foreign-owned-fishing-vessels-have-12-month-period-in-which-to.md)
+- [Section 13: Meat Act and Apiaries Act regimes cease to apply to operations covered by registered risk management programme or regulated control scheme](sections/0013-meat-act-and-apiaries-act-regimes-cease-to-apply-to-operations-covered.md)
+
+*Regulated Control Schemes*
+
+- [Section 14: Regulated control schemes](sections/0014-regulated-control-schemes.md)
+
+*Animal Product Standards and Specifications*
+
+- [Section 15: Animal product standards and specifications](sections/0015-animal-product-standards-and-specifications.md)
+
+*Regulated Animal Product Equivalence*
+
+- [Section 16: Equivalence of animal product produced under either regime](sections/0016-equivalence-of-animal-product-produced-under-either-regime.md)
+
+*Export of Animal Products*
+
+- [Section 17: Exporters must register within 6-month transitional period](sections/0017-exporters-must-register-within-6-month-transitional-period.md)
+- [Section 18: Export animal product may be produced under either regime](sections/0018-export-animal-product-may-be-produced-under-either-regime.md)
+- [Section 19: Persons who may issue official assurances during transitional period](sections/0019-persons-who-may-issue-official-assurances-during-transitional-period.md)
+
+*Homekill and Recreational Catch Service Providers*
+
+- [Section 20: Homekill and recreational catch service providers must register within 6-month transitional period](sections/0020-homekill-and-recreational-catch-service-providers-must-register-within.md)
+- [Section 21: Dual operator butchers](sections/0021-dual-operator-butchers.md)
+
+*Cost Recovery*
+
+- [Section 22: Fees, charges, and levies](sections/0022-fees-charges-and-levies.md)
+- [Section 23: Part IIIA of Meat Act 1981 continues to apply until regulations otherwise provide, etc](sections/0023-part-iiia-of-meat-act-1981-continues-to-apply-until-regulations-otherw.md)
+- [Section 24: Avoidance of application of 2 separate cost recovery regimes in respect of single plant](sections/0024-avoidance-of-application-of-2-separate-cost-recovery-regimes-in-respec.md)
+
+*Regulations, Etc*
+
+- [Section 25: Regulations in respect of transitional matters](sections/0025-regulations-in-respect-of-transitional-matters.md)
+- [Section 26: Consultation before commencement of Animal Products Act 1999 qualifies as consultation for purposes of that Act](sections/0026-consultation-before-commencement-of-animal-products-act-1999-qualifies.md)
+- [Section 27: Standardisation of requirements under different Acts during transitional period](sections/0027-standardisation-of-requirements-under-different-acts-during-transition.md)
+
+*Miscellaneous Matters*
+
+- [Section 28: Records under Meat Act 1981 to be retained for 3 years](sections/0028-records-under-meat-act-1981-to-be-retained-for-3-years.md)
+- [Section 29: Animal product officers to have powers of Inspectors under Meat Act 1981](sections/0029-animal-product-officers-to-have-powers-of-inspectors-under-meat-act-19.md)
+
+### Part 4: Amendments to Meat Act 1981 Pending its Repeal on 1 November 2002
+
+- [Section 30: Part to be part of Meat Act 1981](sections/0030-part-to-be-part-of-meat-act-1981.md)
+- [Section 31: Interpretation](sections/0031-interpretation.md)
+- [Section 32: Sale of meat for human consumption](sections/0032-sale-of-meat-for-human-consumption.md)
+- [Section 33: Sale of uninspected meat](sections/0033-sale-of-uninspected-meat.md)
+- [Section 34: Conditions in respect of export meat](sections/0034-conditions-in-respect-of-export-meat.md)
+- [Section 35: Certain exports, and re-exports](sections/0035-certain-exports-and-re-exports.md)
+- [Section 36: Sale of game or game meat](sections/0036-sale-of-game-or-game-meat.md)
+- [Section 37: Game and game meat exporters](sections/0037-game-and-game-meat-exporters.md)
+- [Section 38: Licensing not required for premises covered by risk management programme registered under Animal Products Act 1999](sections/0038-licensing-not-required-for-premises-covered-by-risk-management-program.md)
+- [Section 39: Abattoirs and export slaughterhouses](sections/0039-abattoirs-and-export-slaughterhouses.md)
+- [Section 40: Custom-killing premises](sections/0040-custom-killing-premises.md)
+- [Section 41: Other licensed premises](sections/0041-other-licensed-premises.md)
+- [Section 42: Premises proposed as licensed premises](sections/0042-premises-proposed-as-licensed-premises.md)
+- [Section 43: Application for grant of licence may not be made after commencement of Part 2 of Animal Products Act 1999, unless pursuant to undertaking](sections/0043-application-for-grant-of-licence-may-not-be-made-after-commencement-of.md)
+- [Section 44: Local authority abattoirs and slaughterhouses](sections/0044-local-authority-abattoirs-and-slaughterhouses.md)
+- [Section 45: Hygienic condition of licensed premises](sections/0045-hygienic-condition-of-licensed-premises.md)
+- [Section 46: Branding of carcasses](sections/0046-branding-of-carcasses.md)
+- [Section 47: Branding of products](sections/0047-branding-of-products.md)
+- [Section 48: Obligation of licensee to accept certain stock](sections/0048-obligation-of-licensee-to-accept-certain-stock.md)
+- [Section 49: Rural slaughterhouses](sections/0049-rural-slaughterhouses.md)
+- [Section 50: Keeping of records](sections/0050-keeping-of-records.md)
+- [Section 51: New sections inserted](sections/0051-new-sections-inserted.md)
+- [Section 52: Application of this Part](sections/0052-application-of-this-part.md)
+- [Section 53: Interpretation—recovery of inspection costs](sections/0053-interpretationrecovery-of-inspection-costs.md)
+- [Section 54: Meat inspection services](sections/0054-meat-inspection-services.md)
+- [Section 55: Director-General to consult managers](sections/0055-director-general-to-consult-managers.md)
+- [Section 56: Certain decisions of Minister may be considered by committee](sections/0056-certain-decisions-of-minister-may-be-considered-by-committee.md)
+- [Section 57: Offences and penalties](sections/0057-offences-and-penalties.md)
+- [Section 58: Regulations](sections/0058-regulations.md)
+
+### Part 5: Apiaries Act Provisions
+
+
+*Preliminary Matters*
+
+- [Section 59: Part contains former provisions of Apiaries Act 1969](sections/0059-part-contains-former-provisions-of-apiaries-act-1969.md)
+- [Section 60: Repeals and revocation](sections/0060-repeals-and-revocation.md)
+
+*Apiaries Act Provisions*
+
+- [Section 61: Interpretation](sections/0061-interpretation.md)
+- [Section 62: Restriction on drugs for prevention or treatment of disease in bees](sections/0062-restriction-on-drugs-for-prevention-or-treatment-of-disease-in-bees.md)
+- [Section 63: Procuring of samples](sections/0063-procuring-of-samples.md)
+- [Section 64: Analysis of samples and certificate of analyst](sections/0064-analysis-of-samples-and-certificate-of-analyst.md)
+- [Section 65: Analyst’s certificate prima facie evidence](sections/0065-analysts-certificate-prima-facie-evidence.md)
+- [Section 66: Tampering with sample](sections/0066-tampering-with-sample.md)
+- [Section 67: Restricted areas](sections/0067-restricted-areas.md)
+- [Section 68: Keeping of bees in restricted area](sections/0068-keeping-of-bees-in-restricted-area.md)
+- [Section 69: Honey derived from restricted area](sections/0069-honey-derived-from-restricted-area.md)
+- [Section 70: Powers of Inspectors, etc](sections/0070-powers-of-inspectors-etc.md)
+- [Section 71: Proof of consent](sections/0071-proof-of-consent.md)
+- [Section 72: Recovery of expenses incurred by Inspectors](sections/0072-recovery-of-expenses-incurred-by-inspectors.md)
+- [Section 73: Regulations](sections/0073-regulations.md)
+- [Section 74: Expiry of this Part](sections/0074-expiry-of-this-part.md)
+
+### Schedules
+
+- [Schedule 1: Repeal of Meat Act 1981 on 1 November 2002](schedules/0001-repeal-of-meat-act-1981-on-1-november-2002.md)
+- [Schedule 2: Consequential Amendments to Other Acts](schedules/0002-consequential-amendments-to-other-acts.md)
+- [Schedule 3: Regulations Amended](schedules/0003-regulations-amended.md)
+- [Schedule 4: Fees and Charges](schedules/0004-fees-and-charges.md)
+- [Schedule 5: Levies](schedules/0005-levies.md)
