@@ -1,0 +1,3 @@
+# Section 7: Account of transactions under Reserve Account to be annually prepared and laid before the General Assembly.
+
+At the end of each financial year or period in respect of which the said account shall be closed as directed by section six of this Act the Colonial Treasurer shall prepare an account showing the transactions in relation to the said account during the preceding financial year or period and the balance if any returned to Revenue as aforesaid and a copy of the account so to be prepared shall be laid before each House of the General Assembly within thirty days after each closing of the said account if the General Assembly be then in Session and if not then within ten days after the commencement of the then next Session.
