@@ -1,0 +1,7 @@
+# Section 6: Vesting of existing road reserves
+
+- **((1))** All public reserves for road, access way, or service lane purposes in any county (including any town district forming part of the county) that immediately before the date of the passing of this Act were vested in the Crown pursuant to the provisions of any enactment, shall, on the date of the passing of this Act, vest in the Corporation of the county, and shall be held as reserves set apart for the purposes for which they are held at that date and subject to the Reserves and Domains Act 1953.
+
+- **((2))** For the purposes of subsection (5) of section 18 of the Reserves and Domains Act 1953, the title of the Corporation of a county to any reserve that is vested in the Corporation pursuant to subsection (1) of this section shall be deemed to have been derived by the Corporation otherwise than from the Crown.
+
+- **((3))** On the application under the seal of the Corporation of any county, accompanied by a certificate by the Commissioner of Crown Lands for the land district in which the reserve is situated certifying that the reserve has vested in the Corporation of the county under the provisions of this section, the District Land Registrar shall, without fee, register the Corporation as the proprietor of the land comprising the reserve, or, where no certificate of title for the reserve is in existence, on payment of the prescribed fee issue a certificate of title for the land in the name of the Corporation.
