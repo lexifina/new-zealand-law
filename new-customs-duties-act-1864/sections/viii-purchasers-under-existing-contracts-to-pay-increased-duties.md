@@ -1,0 +1,3 @@
+# Section VIII: Purchasers under existing contracts to pay increased duties.
+
+In the event of any increase under this Act in the duties of Customs chargeable upon any goods wares or merchandize after the making of any contract or agreement for the sale or delivery of such goods duty free it shall be lawful for the seller in case such increase shall accrue before the clearance and delivery from the warehouse of such goods at such increased duty and after payment thereof to add so much money to the contract price as will be equivalent to such increase of duty and he shall be entitled to be paid and to sue for and recover the same.

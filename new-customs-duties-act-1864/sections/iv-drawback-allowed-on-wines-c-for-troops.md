@@ -1,0 +1,3 @@
+# Section IV: Drawback allowed on wines &c for troops.
+
+A drawback of the whole of such duties shall be allowed for wines intended for the consumption of the Officers of Her Majesty’s Troops in the Colony of New Zealand and of the Officers of Her Majesty’s Navy serving on hoard any of Her Majesty’s Ships in the seas adjoining thereto or such wines may be landed on first importation or delivered out of bond free of duty subject in all cases to such regulations as the Governor shall from time to time prescribe Provided always that if any such wines shall be subsequently sold in the said Colony except for the use or consumption of any of Her Majesty’s Military or Naval Officers as aforesaid the same shall be forfeited and liable to seizure accordingly.
