@@ -1,0 +1,3 @@
+# Section 3: Auditor’s award to be laid before each House of Assembly.
+
+A copy of every instrument referring any such dispute and of the decision of the Auditor thereon shall be laid before each House of the General Assembly within ten days after the giving of such decision if the Assembly then be sitting if not then within ten days after the commencement of the Session of the General Assembly next ensuing the giving of such decision and the same shall if the House of Representatives so resolve be referred to any Select Committee of such House from time to time appointed to examine into questions relating to the Public Accounts.
