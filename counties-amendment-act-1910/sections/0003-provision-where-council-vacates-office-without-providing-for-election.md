@@ -1,0 +1,5 @@
+# Section 3: Provision where Council vacates office without providing for election of its successors.
+
+- **((1.))** If the Council of any county resigns or vacates office without making the necessary arrangements for the election of its successors in office, the Governor may thereupon do all things necessary for the election of a new Council, in the same manner in all respects as in the case of the first Council of a united county constituted under section eleven of the principal Act; and if the electors thereupon fail to elect a Council or sufficient Councillors to represent the several ridings of the county, the Governor may in any such case appoint a sufficient number of suitable persons as Councillors; and any person so appointed shall be deemed to have been duly elected by the electors, and shall retain office for the same period as if he had been so elected.
+
+- **((2.))** A general election of Councillors of the County of Rotorua shall be held on a day to be fixed by the Governor, and the provisions of the principal Act relating to the first election of Councillors of *a* new county shall, *mutatis mutandis*, apply to such elections.
