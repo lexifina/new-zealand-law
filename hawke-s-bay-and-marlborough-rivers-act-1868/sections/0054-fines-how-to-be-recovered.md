@@ -1,0 +1,3 @@
+# Section 54: Fines how to be recovered.
+
+All fines forfeitures and penalties imposed by this Act or by any Act of the Provincial Council passed under the provisions of this Act shall be recovered before any Resident Magistrate or any two Justices of the Peace at the suit of any Conservator for that purpose appointed at a meeting of the Board and shall be paid over to the Board to be expended by them for the purposes of this Act and it shall be lawful for the Board out of moneys received by them under the provisions of this Act to indemnify any Conservator suing as aforesaid from any costs charges or expenses necessarily incurred by him in respect of any such action or suit.

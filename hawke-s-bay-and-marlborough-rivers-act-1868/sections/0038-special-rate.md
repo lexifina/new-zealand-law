@@ -1,0 +1,3 @@
+# Section 38: Special rate.
+
+The Board may at the request of a majority of the ratepayers of the district for the purpose of providing for the repayment of any such loan as aforesaid make and levy in addition to the ordinary rates hereinbefore authorized to be raised a special rate chargeable in respect of the lands within the district in the same proportion in all respects and payable and recoverable in like manner as the ordinary rates to be levied under this Act but no such special rate shall in any year exceed the amount of principal and interest money payable for such year by virtue of such mortgage.

@@ -1,0 +1,3 @@
+# Section 20: Lands to be rated.
+
+For the purpose of creating and maintaining works to be constructed and maintained by any Board under the provisions of this Act and for the purpose of enabling the Board to carry out any other powers given to them by this Act there may be levied upon all lands within the district except as hereinafter provided the rates following that is to say upon lands in the district situated outside the limits of any town a rate not exceeding in any one year the sum of three shillings per acre and upon lands situated within the limits of any town comprised in such district a rate not exceeding one shilling in the pound upon the annual value of the same to be assessed as hereinafter mentioned.

@@ -1,0 +1,3 @@
+# Section 45: Superintendent and Provincial Council to provide for protection of works.
+
+The Superintendent and Provincial Council of the Province may by any Act or Ordinance to be passed by them in that behalf make all such provisions as may be necessary for ensuring the due protection of any works to be constructed or carried out by any Board and for imposing penalties upon persons obstructing interfering with or injuring such works Provided such provisions he not repugnant to the laws for the time being in force in New Zealand relating to the powers in that behalf of Superintendents and Provincial Councils.
