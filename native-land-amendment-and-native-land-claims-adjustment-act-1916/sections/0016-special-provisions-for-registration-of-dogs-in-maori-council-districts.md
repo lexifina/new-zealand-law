@@ -1,0 +1,3 @@
+# Section 16: Special provisions for registration of dogs in Maori Council districts.
+
+Where in the opinion of the Native Minister any Maori Council has failed properly to carry out the duties imposed upon it by section eight of the Maori Councils Amendment Act, 1903, with respect to the registration of dogs, or to enter into an arrangement with a European local authority as authorized by that section, the Governor may by Order in Council confer upon any such European local authority all the powers and functions of the Maori Council with respect to the registration of dogs in the district of that Maori Council.

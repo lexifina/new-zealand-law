@@ -1,0 +1,3 @@
+# Section 25: Validating transfers of Whakamaru-Maungaiti M No. 1 and other blocks.
+
+The transfers mentioned in the Second Schedule hereto are hereby validated as from the dates thereof respectively, and the District Land Registrar of the Auckland Land Registration District is hereby authorized and directed to register the same, and the lands comprised therein shall be deemed to have been lands owned by a Native or Natives within one of the exceptions mentioned in section one hundred and seventeen of the Native Land Court Act, 1894, and shall be deemed accordingly to have been free from the restrictions upon alienation imposed by that section.

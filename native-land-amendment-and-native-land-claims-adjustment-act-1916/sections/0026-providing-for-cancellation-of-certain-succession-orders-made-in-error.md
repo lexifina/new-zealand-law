@@ -1,0 +1,15 @@
+# Section 26: Providing for cancellation of certain succession orders made in error with respect to interests in Section 1, Block IV, and Section 1, Block VII, Waihi South Survey District, and for the restoration of earlier succession orders.
+
+Whereas on or about the seventh day of August, eighteen hundred and eighty-four, a Crown grant, Volume 21, Folio 123, under section five of the Volunteers and others Land Act, 1877, was issued in favour of certain Natives in respect of an area of land, comprising 1,000 acres, more or less, being Section 1, Block IV, and Section 1, Block VII, Waihi South Survey District, in the Auckland Land District:
+And whereas between the years eighteen hundred and eighty-six and eighteen hundred and eighty-eight succession orders were issued in respect of the interests in the said land of the following Natives—Hamiora, Matahera Paretaua, Rirituku te Puehu, and Ereahara Wetere:
+And whereas the Native Land Court, in ignorance of the fact that such succession orders had been made, did, on or about the twenty-ninth day of June, nineteen hundred and seven, make other succession orders in respect of the same interests of the said Natives:
+And whereas it is desired to provide for the cancellation of the last-mentioned orders and for reviving the succession orders originally made in respect of the said interests:
+Be it therefore enacted as follows:—
+
+- **((1.))** The Native Land Court is hereby authorized to make such inquiry as it thinks proper with respect to the interests of the said Hamiora, Matahera Paretaua, Rirituku te Puehu, and Ereahara Wetere in Section 1, Block IV, and Section 1, Block VII, Waihi South Survey District, in the Auckland Land District, and to cancel the succession orders made on or about the twenty-ninth day of June, nineteen hundred and seven, and to restore the succession orders originally made, with such alterations or modifications (if any) as may be required to bring the said succession orders up to date.
+
+- **((2.))** On production to the District Land Registrar of a succession order under this section in respect of the interest of any person in the land aforesaid the District Land Registrar shall register the same, and shall forthwith cancel the registration of any other succession order in respect of the same interest.
+
+- **((3.))** Nothing in this section shall be deemed to render invalid any alienation by way of lease of any land to which this section relates, and every such lease shall be deemed to be as valid as if the succession orders made on or about the twenty-ninth day of June, nineteen hundred and seven, had been validly made.
+
+- **((4.))** The Waiariki Maori Land Board is hereby directed and authorized to retain all rents and other income in its hands on the passing of this Act or thereafter accruing in respect of the interests of the said deceased Natives until after the succession orders have been dealt with under the provisions of subsection one hereof in trust for the persons who may be found to be entitled thereto.

@@ -1,0 +1,3 @@
+# Section 12: Modification of provisions as to limitation of area in case of discharged Maori soldiers.
+
+For the purposes of the acquisition of land set apart for settlement by discharged soldiers either under the Discharged Soldiers Settlement Act, 1915, or under the foregoing provisions of this Act, the undivided interest (whether legal or equitable) of any discharged Maori soldier in any Native land shall not be taken into account in computing the area of land owned, held, or occupied by him, and the provisions of Part XII of the Native Land Act, 1909 (relating to limitation of area), shall be read subject to the provisions of this section.
