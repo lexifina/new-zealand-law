@@ -12,4 +12,4 @@
 
 ### Schedules
 
-- [Schedule : Description of Land in Which Serpentine Included](schedules/9999-description-of-land-in-which-serpentine-included.md)
+- [Schedule : Description of land in which serpentine included](schedules/9999-description-of-land-in-which-serpentine-included.md)

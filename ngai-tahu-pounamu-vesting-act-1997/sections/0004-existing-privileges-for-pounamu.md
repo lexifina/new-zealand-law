@@ -1,5 +1,5 @@
 # Section 4: Existing privileges for pounamu
 
-- **((1))** Nothing in section 3 affects an existing privilege or the rights or obligations of any holder of an existing privilege and Part II of the Crown Minerals Act 1991 continues to apply in relation to that privilege as if this Act had not been passed.
+- **(1)** Nothing in section 3 affects an existing privilege or the rights or obligations of any holder of an existing privilege and Part 2 of the Crown Minerals Act 1991 continues to apply in relation to that privilege as if this Act had not been passed.
 
-- **((2))** Notwithstanding anything in the Crown Minerals Act 1991, all royalties paid to the Crown after the commencement of this Act by the holder of any existing privilege in respect of pounamu must be paid by the Crown to Te Runanga o Ngai Tahu.
+- **(2)** Notwithstanding anything in the Crown Minerals Act 1991, all royalties paid to the Crown after the commencement of this Act by the holder of any existing privilege in respect of pounamu must be paid by the Crown to Te Runanga o Ngai Tahu.
