@@ -1,8 +1,7 @@
-# Section 53: Extending time within which appeals against classification made by Taieri River Trust may be heard.
+# Section 53: Extending time within which appeals against classification made by Taieri River Trust may be heard
 
-Whereas by section seventeen of the Taieri River Improvement Amendment Act, 1932–33, it is provided, *inter alia*, that any person may appeal against the classification referred to in section sixteen of the said Act on the ground that the works upon which such classification was based have not been substantially carried out and that therefore the classification does not now fairly classify the land of the appellant:
-And whereas notice of appeal in a number of cases was not given within the time limited by the said section seventeen and section ninety-seven of the River Boards Act, 1908:
-And whereas it is desirable that all appeals notice of which was lodged under the said section seventeen prior to the twenty-sixth day of October, nineteen hundred and thirty-three (hereinafter referred to as the said appeals), be heard and determined by a Stipendiary Magistrate, sitting without assessors, notwithstanding that such appeals were not lodged within the required time:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-Within two months after the passing of this Act the Stipendiary Magistrate of the Magistrate’s Court at Mosgiel shall give public notice of a day for the hearing of the said appeals, and such appeals may be heard by such Stipendiary Magistrate, sitting without assessors, at the Magistrate’s Court to be notified in such notice, and determined in all respects as if the requirements of the said sections seventeen and ninety-seven as to notices had been strictly complied with.
+## History
+
+- Section 53: repealed, on 22 September 1939, by section 7(2) of the Taieri River Improvement Amendment Act 1939 (1939 No 15).

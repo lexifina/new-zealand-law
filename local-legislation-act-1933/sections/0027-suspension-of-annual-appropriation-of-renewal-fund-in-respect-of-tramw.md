@@ -1,3 +1,7 @@
-# Section 27: Suspension of annual appropriation of Renewal Fund in respect of Tramways and Power-supply Undertaking and Electric Light and Power-supply Undertaking of Wellington City Council.
+# Section 27: Suspension of annual appropriation of renewal fund in respect of tramways and power supply undertaking and electric light and power supply undertaking of Wellington City Council
 
-It shall not be necessary for the Wellington City Council, in respect of all or any of the financial years falling within the period commencing on the first day of April, nineteen hundred and thirty-three, and ending on the thirty-first day of March, nineteen hundred and thirty-six, to charge the annual appropriation prescribed by section three of the Wellington City Trading Departments Reserve and Renewal Funds Act, 1917, as amended by section three of the Wellington City Empowering and Amendment Act, 1922.
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 31 October 1936, by section 18(2) of the Local Legislation Act 1936 (1936 No 54).

@@ -1,0 +1,3 @@
+# Section 14: Authorising raising of a loan by Blenheim Borough Council for purpose of making advances to property owners
+
+The Blenheim Borough Council may, for the purpose of providing funds out of which advances may be made to owners of premises in the Borough of Blenheim for the purpose of drainage or sanitary works under Part 22 of the Municipal Corporations Act 1920, borrow moneys not exceeding in the aggregate 15,000 pounds by way of special loan under the Local Bodies' Loans Act 1926 by special order and without taking the steps prescribed by sections 9 to 13 of the Local Bodies' Loans Act 1926.

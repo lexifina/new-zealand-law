@@ -1,13 +1,7 @@
-# Section 54: Transfer of certain loans and sinking funds thereof to Auckland Metropolitan Fire Board.
+# Section 54: Transfer of certain loans and sinking funds thereof to Auckland Metropolitan Fire Board
 
-Whereas by paragraph (*e*) of subsection two of section seven of the Fire Brigades Amendment Act, 1932, the Board of the Auckland Metropolitan Fire District (hereinafter called the Board) constituted by that Act, was authorized to take over the liabilities specified in the said paragraph in respect of loans raised by various local authorities for fire-prevention purposes, and was also authorized to take over all sinking funds held in respect of such loans (hereinafter referred to as the said sinking funds):
-And whereas the proper descriptions of the loans described in the said paragraph as Number 17 Loan and Number 25 Loan are, respectively, the £8,000 Loan, 1924, and the £110,000 Loan, 1926:
-And whereas the said sinking funds are held by various Sinking Fund Commissioners duly appointed by the respective local authorities under the Local Bodies’ Loans Act, 1926, and it is doubtful whether the authority contained in the said paragraph is sufficient to enable the said Sinking Fund Commissioners to pay over and transfer the said sinking funds:
-And whereas it is desirable that the said sinking funds should, subject to the provisions of this section, be transferred to and vested in the Sinking Fund Commissioners appointed by the Board:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1))** Notwithstanding anything contained in the Local Bodies’ Loans Act, 1926, or in any other Act, it shall be lawful for the respective Sinking Fund Commissioners (save only the Public Trustee in respect of the Fire Brigade Loan, 1922, raised by the Ellerslie Town Board) to pay and transfer, and they shall pay and transfer, to the Sinking Fund Commissioners appointed by the Board the said sinking funds and interest thereon, and the said sinking funds and interest shall be held by such last-mentioned Commissioners upon the terms and for the purposes, upon and for which they were respectively held by the Sinking Fund Commissioners from whom they were received.
+## History
 
-- **((2))** Where any of the said sinking funds are invested in securities duly appropriated thereto such securities may (save as aforesaid) be transferred to the Sinking Fund Commissioners appointed by the Board.
-
-- **((3))** The references in the said paragraph and in this section to an amount of five thousand one hundred and fifteen pounds, being portion of the Number 17 Loan raised by the Mount Eden Borough Council, and to an amount of two thousand eight hundred and ninety-one pounds sixteen shillings and tenpence, being portion of the Number 25 Loan, raised by the Mount Eden Borough Council, shall be deemed to be references to, respectively, portions of the £8,000 Loan, 1924, raised by the Mount Eden Borough Council, and the £110,000 Loan, 1926, raised by the Mount Eden Borough Council.
+- Section 54: repealed, on 11 October 1949, by section 87 of the Fire Services Act 1949 (1949 No 18).

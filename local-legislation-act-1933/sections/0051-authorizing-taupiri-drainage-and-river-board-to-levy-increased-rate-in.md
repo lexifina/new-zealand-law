@@ -1,3 +1,0 @@
-# Section 51: Authorizing Taupiri Drainage and River Board to levy increased rate in year 1934–35.
-
-Notwithstanding anything to the contrary in section thirty-one of the Land Drainage Act, 1908, or in any other Act, the Taupiri Drainage and River Board may, pursuant to that section, during the financial year ending on the thirty-first day of March, nineteen hundred and thirty-five, make and levy on an acreage basis over all rateable property within the Taupiri Drainage and River District, according to a classification of such rateable property, a rate calculated to produce a sum not greater than the sum that would be produced by a rate of threepence in the pound on the capital value made and levied on a uniform scale over all rateable property within such district.

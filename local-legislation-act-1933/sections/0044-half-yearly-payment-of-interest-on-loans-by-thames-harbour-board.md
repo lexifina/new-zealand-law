@@ -1,3 +1,7 @@
-# Section 44: Half-yearly payment of interest on loans by Thames Harbour Board.
+# Section 44: Half-yearly payment of interest on loans by Thames Harbour Board
 
-Notwithstanding anything to the contrary in any Act, interest hereafter payable to debenture-holders of the Thames Harbour Board shall be paid by two half-yearly instalments on the thirty-first day of March and the thirtieth day of September in each year.
+*[repealed]*
+
+## History
+
+- Section 44: repealed, on 1 November 1936, by section 14(1) of the Thames Harbour Act 1936 (1936 No 52).
