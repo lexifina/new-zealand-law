@@ -1,3 +1,7 @@
-# Section 4: Validating payments of coroners’ fees
+# Section 4: Validating payments of coroners' fees
 
-The Coroners Regulations 1952, Amendment No. 11 are hereby deemed to have come into force on the 15th day of August 1977.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 26 October 1979, by section 5(1)(b) of the Finance Act 1979 (1979 No 31).
