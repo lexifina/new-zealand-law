@@ -1,0 +1,3 @@
+# Section 13: Return of public archives to Government office
+
+Where the administrative head of the Government office by which any public archive was deposited in the National Archives, or the administrative head of the successor of that Government office, satisfies the Chief Archivist that the public archive is required for use in that Government office, the Chief Archivist shall return the public archive to the custody of that Government office for such period as may be agreed upon between the Chief Archivist and the administrative head, and subject to such conditions as the Chief Archivist prescribes to ensure the safe custody and preservation of that public archive during the time it is kept in that Government office.

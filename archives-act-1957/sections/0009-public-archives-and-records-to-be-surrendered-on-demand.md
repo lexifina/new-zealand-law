@@ -1,0 +1,3 @@
+# Section 9: Public archives and records to be surrendered on demand
+
+Where any public archive or public record (being an archive or a record that is the property of the Crown) is in the possession of any person other than a Government office (whether it came into his possession before or after the passing of this Act), and the original of that public archive or public record is not in the possession of any Government office or deposited in the National Archives, that person shall, on demand in writing by the Chief Archivist, deposit that public archive or public record in the National Archives.
