@@ -1,0 +1,3 @@
+# Section II: Penalties for offences may be remitted by the Governor although payable to parties other than the Crown.
+
+It shall be lawful for the Governor to remit in whole or in part any sum of money which, under any Act of the Imperial Parliament, or any Act or Ordinance of the present or any former Legislature of the Colony or of any Province thereof for the time being in force, may be imposed as a Penalty or Forfeiture on a convicted Offender, although such money may be in whole or in part payable to some party other than the Crown, and to extend the Royal Mercy to any person who may be imprisoned for non-payment of any sum of money so imposed although the same may be in whole or in part payable to some party other than the Crown.
