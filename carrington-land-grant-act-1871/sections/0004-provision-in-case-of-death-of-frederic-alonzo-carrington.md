@@ -1,0 +1,3 @@
+# Section 4: Provision in case of death of Frederic Alonzo Carrington.
+
+In the event of the death of the said Frederic Alonzo Carrington before the expiration of the period aforesaid and before such land order shall be issued or before the expiration of the period aforesaid and before such land order shall be fully exercised such order may be issued to or exercised as to the whole or the residue as the case may be by any person appointed in writing for the purpose by the said Frederic Alonzo Carrington and in case of the issue of the said land order to any person so appointed the form thereof may be altered to meet the circumstances of the case Provided that the said order shall not in any case be exercised after the expiration of the period of twelve months aforesaid.
