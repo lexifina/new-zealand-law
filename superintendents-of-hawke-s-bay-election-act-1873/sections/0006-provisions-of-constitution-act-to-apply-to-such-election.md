@@ -1,0 +1,3 @@
+# Section 6: Provisions of Constitution Act to apply to such election.
+
+Upon the election of a Superintendent of the said Province, all the provisions of the Constitution Act and any Act amending the same shall, subject to this Act, apply to such Superintendent as fully and effectually as if he were elected the Superintendent of a Province established under the Constitution Act; but no such Superintendent shall exercise any powers under the twenty-seventh section of the Constitution Act with respect to any Bill passed by the Provincial Council of the said Province; but such Superintendent shall have and may exercise the powers conferred on Superintendents under and by virtue of the twelfth section of The New Provinces Act, 1858.

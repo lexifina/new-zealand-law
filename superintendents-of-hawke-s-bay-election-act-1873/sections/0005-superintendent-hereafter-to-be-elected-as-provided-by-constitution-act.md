@@ -1,0 +1,3 @@
+# Section 5: Superintendent hereafter to be elected as provided by Constitution Act.
+
+On the coming into operation of this Act, the next and every successive Superintendent of the said Province shall be elected by the persons who within such Province are duly qualified to elect Members of the Provincial Council, in the same manner as if the Province of Hawke’s Bay had been a Province of the Colony established under the Constitution Act; and the provisions of The New Provinces Act, 1858, contained in the ninth, tenth, and eleventh sections thereof, shall, from and after the coming into operation of this Act, cease to have any force or effect within the Province of Hawke’s Bay.

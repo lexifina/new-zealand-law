@@ -1,0 +1,3 @@
+# Section 2: Majority of registered electors may petition that Act be brought into force.
+
+Whenever a majority of the registered electors entitled to vote in the election of Members of the House of Representatives, resident within the Province of Hawke’s Bay, shall sign and cause to be presented to the Governor in Council a petition praying that this Act may be brought into operation in the said Province, it shall be lawful for the Governor, by Order in Council, to appoint that as from a day to be fixed in such Order in Council this Act shall come into operation; and every such Order in Council shall be published in the *New Zealand Gazette*.
