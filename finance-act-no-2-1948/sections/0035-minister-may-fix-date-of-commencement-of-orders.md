@@ -1,3 +1,7 @@
-# Section 35: Minister may fix date of commencement of orders.
+# Section 35: Minister may fix date of commencement of orders
 
-The Minister may, in any case where he deems it necessary, direct that any principal order or other order made by the Tribunal shall take effect on a date earlier than that provided for in the order, whereupon the order shall be deemed to have taken effect on that date.
+*[repealed]*
+
+## History
+
+- Section 35: repealed, on 21 October 1949, by section 121(1) of the Government Railways Act 1949 (1949 No 40).

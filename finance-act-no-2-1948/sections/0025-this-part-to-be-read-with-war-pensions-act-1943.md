@@ -1,5 +1,7 @@
-# Section 25: This Part to be read with War Pensions Act, 1943.
+# Section 25: This part to be read with War Pensions Act 1943
 
-### 1943, No. 22
+*[repealed]*
 
-This Part of this Act shall be read together with and deemed part of the War Pensions Act, 1943 (in this Part referred to as the principal Act).
+## History
+
+- Section 25: repealed, on 30 September 1954, by section 97(1) of the War Pensions Act 1954 (1954 No 54).

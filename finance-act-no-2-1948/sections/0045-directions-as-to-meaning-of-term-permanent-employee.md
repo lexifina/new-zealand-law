@@ -1,7 +1,7 @@
-# Section 45: Directions as to meaning of term permanent employee.
+# Section 45: Directions as to meaning of term permanent employee
 
-### 1946, No. 35
+*[repealed]*
 
-Section ten of the National Provident Fund Amendment Act, 1946, is hereby amended by adding the following proviso:—
+## History
 
-“Provided that, without limiting its discretion to make a decision in any particular case, the Board may from time to time give general directions in respect of any class or classes of employees, whether generally or in respect of any local authority or class of local authorities.”
+- Section 45: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

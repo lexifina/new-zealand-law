@@ -1,3 +1,7 @@
-# Section 40: Incorporation of Board.
+# Section 40: Incorporation of Board
 
-The National Provident Fund Board shall be a body corporate with perpetual succession and a common seal, and shall be capable of holding real and personal property, and of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer.
+*[repealed]*
+
+## History
+
+- Section 40: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

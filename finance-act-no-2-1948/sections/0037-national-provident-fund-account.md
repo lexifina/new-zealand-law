@@ -1,11 +1,7 @@
-# Section 37: National Provident Fund Account.
+# Section 37: National Provident Fund Account
 
-- **((1))** All moneys payable to the Fund shall be paid to the credit of an account called the National Provident Fund Account, to be kept at the Reserve Bank of New Zealand.
+*[repealed]*
 
-- **((2))** The National Provident Fund Account shall be operated on by cheque signed by the Superintendent or another member of the Board and by an officer of the Board for the time being authorized in that behalf, and countersigned by or on behalf of the Audit Office.
+## History
 
-- **((3))** For the purposes of the National Provident Fund Account there may be opened at the Reserve Bank of New Zealand such disbursement or other subsidiary accounts as may from time to time be authorized by the Minister of Finance.
-
-- **((4))** Every such subsidiary account shall be operated on by cheque signed as provided by regulations made under the principal Act.
-
-- **((5))** This section shall come into force on the first day of January, nineteen hundred and forty-nine.
+- Section 37: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

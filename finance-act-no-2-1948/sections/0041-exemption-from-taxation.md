@@ -1,7 +1,7 @@
-# Section 41: Exemption from taxation.
+# Section 41: Exemption from taxation
 
-- **((1))** No land-tax or income-tax shall be payable in respect of any securities or other property held by or on behalf of the Board or in respect of income derived from any such securities or property.
+*[repealed]*
 
-### Repeal. 1935, No. 32
+## History
 
-- **((2))** Section two of the Land and Income Tax Amendment Act, 1935, is hereby repealed.
+- Section 41: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

@@ -1,5 +1,7 @@
-# Section 27: Payment of war veterans’ allowances during temporary absence from New Zealand.
+# Section 27: Payment of war veterans' allowances during temporary absence from New Zealand
 
-Section seventy-four of the principal Act is hereby amended by adding to subsection one the following proviso:—
+*[repealed]*
 
-“Provided that the Board may in its discretion, having regard to the circumstances of each case, pay the whole dr any part of any allowance under Part V of this Act in respect of any period during which the person to whom the allowance has been granted is temporarily absent from New Zealand.”
+## History
+
+- Section 27: repealed, on 30 September 1954, by section 97(1) of the War Pensions Act 1954 (1954 No 54).

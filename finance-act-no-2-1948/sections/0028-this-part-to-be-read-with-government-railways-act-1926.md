@@ -1,3 +1,7 @@
-# Section 28: This Part to be read with Government Railways Act, 1926.
+# Section 28: This Part to be read with Government Railways Act 1926
 
-This Part of this Act shall be read together with and deemed part of the Government Railways Act, 1926 (in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 28: repealed, on 21 October 1949, by section 121(1) of the Government Railways Act 1949 (1949 No 40).

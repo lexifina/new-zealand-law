@@ -1,5 +1,7 @@
-# Section 44: Minimum age for contributing employees.
+# Section 44: Minimum age for contributing employees
 
-### 1946, No. 35
+*[repealed]*
 
-Section nine of the National Provident Fund Amendment Act, 1946, is hereby amended as from the passing thereof by omitting the words twenty years, and substituting the words seventeen years.
+## History
+
+- Section 44: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

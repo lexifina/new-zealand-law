@@ -1,5 +1,7 @@
-# Section 7: Trustee Savings Banks Act, 1948, amended.
+# Section 7: Trustee Savings Banks Act 1948 amended
 
-### 1948, No. 62
+*[repealed]*
 
-Section three of the Trustee Savings Banks Act, 1948, is hereby amended, as from the passing thereof, by inserting in subsection four, after the words savings bank, the words and without payment of any fee.
+## History
+
+- Section 7: repealed, on 1 April 1984, by section 53(1) of the Trustee Banks Act 1983 (1983 No 116).

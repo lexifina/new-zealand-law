@@ -1,3 +1,7 @@
-# Section 47: Power of public bodies to become contributors in respect of employees.
+# Section 47: Power of public bodies to become contributors in respect of employees
 
-Where any public body other than a local authority is empowered by any enactment to subsidize any fund or scheme established with the approval of the Governor-General in Council for the purpose of providing superannuation or retiring-allowances for its officers and servants or any other persons, that power shall, in the absence of any express provision to the contrary, be deemed to be and to have always been in addition to and not in derogation of the power of the public body to become a contributor to the Fund under section thirty-eight of the principal Act; and for the purposes of the said section thirty-eight all persons to whom the power conferred by the first-mentioned enactment relates shall be deemed to be persons employed by the public body.
+*[repealed]*
+
+## History
+
+- Section 47: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

@@ -1,7 +1,7 @@
-# Section 33: Power of Government Railways Industrial Tribunal to interpret orders.
+# Section 33: Power of Government Railways Industrial Tribunal to interpret orders
 
-### 1944, No. 2
+*[repealed]*
 
-Section eight of the Government Railways Amendment Act, 1944, is hereby amended by adding the following paragraph:—
+## History
 
-- **(“(c))** To interpret the provisions of the principal order or of any order amending the principal order.”
+- Section 33: repealed, on 21 October 1949, by section 121(1) of the Government Railways Act 1949 (1949 No 40).

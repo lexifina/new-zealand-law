@@ -1,13 +1,7 @@
-# Section 11: Keeping of business records.
+# Section 11: Keeping of business records
 
-- **((1))** Subject to subsection two of this section, every person carrying on business shall keep sufficient records in the English language to enable his assessable income and allowable deductions to be readily ascertained by the Commissioner or any officer authorized by him in that behalf, and shall retain all such records so kept after the passing of this Act, and all records relating to that business in existence at the passing of this Act, for a period of at least seven years after the completion of the transactions, acts, or operations to which they relate.
+*[repealed]*
 
-- **((2))** This section shall not require the retention of any records—
+## History
 
-  - **((a))** In respect of which the Commissioner has notified the taxpayer that retention is not required:
-
-  - **((b))** Of a company which has been wound up and finally dissolved.
-
-- **((3))** For the purpose of this section the term records includes books of account recording receipts or payments or income or expenditure, and also includes vouchers, invoices, receipts, and such other documents as are necessary to verify the entries in any such books of account.
-
-- **((4))** Every person who fails to comply with this section commits an offence against the principal Act.
+- Section 11: repealed, on 1 April 1955, by section 246(1) of the Land and Income Tax Act 1954 (1954 No 67).

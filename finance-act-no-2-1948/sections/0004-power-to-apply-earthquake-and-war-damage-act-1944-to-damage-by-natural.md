@@ -1,7 +1,7 @@
-# Section 4: Power to apply Earthquake and War Damage Act, 1944, to damage by natural disaster.
+# Section 4: Power to apply Earthquake and War Damage Act 1944 to damage by natural disaster
 
-### 1944, No. 15
+*[repealed]*
 
-Section twenty-six of the Earthquake and War Damage Act, 1944, is hereby amended by inserting in subsection two, after paragraph (6), the following paragraph:—
+## History
 
-- **(“(bb))** Applying all or any of the provisions of this Act, with such exceptions and modifications (if any) as may be prescribed in the regulations, to damage arising from tempest, storm, flood, encroachment of the sea, or other natural disaster:”.
+- Section 4: repealed, on 16 December 1983, by section 4(2)(a) of the Earthquake and War Damage Amendment Act 1983 (1983 No 140).
