@@ -1,0 +1,3 @@
+# Section 12: Council may by special order raise special loan.
+
+A local authority may by special order, and without taking the steps prescribed by sections seven to thirteen of the Public Bodies’ Loans Act, 1908, raise a special loan for the purpose of paying the amount of compensation now or hereafter payable by that local authority for or in respect of land dedicated under or by virtue of section one hundred and seventeen of the Public Works Act, 1908, or section one hundred and seventeen of the Public Works Act, 1905, together with the expenses incurred by the local authority in connection with such dedication.
