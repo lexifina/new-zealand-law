@@ -1,0 +1,5 @@
+# Section 6: Appointments to Maori schools and Chatham Islands schools
+
+Section nine of the Education Amendment Act 1955 is hereby amended by adding the following subsection:
+
+- **(“(4))** Notwithstanding anything to the contrary in this section, in any case where an appointment is to be made to a position in a Maori school or in a Chatham Islands school, and, in the opinion of the Director, it is desirable in the interests of the school that a man and his wife should be appointed to the school, the Director may require that the advertisement for the position shall indicate that the only applicants who will be considered for appointment to the position will be those who have in each case a husband or wife (as the case may be) who holds a position, or who is an applicant for some other position, in the school to which the appointment is to be made; and the Appointments Committee, in determining which applicant shall be recommended for the position, shall consider only those applicants who are eligible for consideration as aforesaid.”

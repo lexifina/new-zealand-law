@@ -1,0 +1,5 @@
+# Section 11: Money received by Maori School Committee to be banked
+
+- **((1))** All money received by or belonging to the School Committee for the school district of any Maori school shall be paid into such bank as the Committee from time to time appoints to an account to be called the [*Name of district*] Maori School Committee Account; and no money shall be drawn out of the bank except by authority of the Committee and by cheque signed by the treasurer appointed by the Committee, and by such one or more members of the Committee as the Committee may from time to time authorise to sign cheques.
+
+- **((2))** Notwithstanding anything in subsection one of this section, the Committee may lodge the School Fund in the Post Office Savings Bank; and no money shall be drawn out of that savings bank except by authority of the Committee contained in a written order signed by the Chairman and one other member of the Committee, such written order to be presented to the Postmaster on withdrawal of any money.
