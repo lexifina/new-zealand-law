@@ -1,0 +1,3 @@
+# Section 75: Protection of Institute and other bodies and persons
+
+Neither the Institute nor any branch thereof nor any member or servant of the Institute or of any branch thereof or of the Disciplinary Committee shall be under any criminal or civil liability whatsoever in respect of anything done or omitted to be done, or in respect of any words spoken or written, at or for the purposes of the hearing of any application or inquiry or other proceedings under this Part of this Act, unless it is proved to the satisfaction of the Court before which any proceedings are taken that the defendant in those proceedings has acted in bad faith.

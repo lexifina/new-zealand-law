@@ -1,0 +1,9 @@
+# Section 65: Disciplinary Committee may order payment of costs
+
+After the hearing by the Disciplinary Committee of any application or inquiry under this Part of this Act, the Committee may make such order as to the payment of costs as it thinks fit, and, in particular,—
+
+- **((a))** May order that costs be awarded to any real estate agent in relation to whom an application or inquiry has been made, and that those costs be paid by the Institute or by any branch of the Institute:
+
+- **((b))** May order the real estate agent to pay to the Institute such sums as the Committee may at any time think fit in respect of costs and expenses of and incidental to the inquiry, including all or any part of the costs and expenses of and incidental to any investigation of the real estate agent or, as the case may be, of any director or the general manager or other principal officer of the real estate agent or of the trust account of the real estate agent carried out by or for the Institute:
+
+- **((c))** Without finding a real estate agent or any director or general manager or other principal officer of a company that is a real estate agent guilty of professional misconduct or of a breach of any duty or obligation under this Act, may nevertheless, if the Committee considers that the application or inquiry was justified and that it is just to do so, order the real estate agent to pay to the Institute such sums as the Committee may at any time think fit in respect of costs and expenses of and incidental to the proceedings, including all or any part of the costs and expenses of and incidental to any investigation of conduct of the real estate agent or of any such director or general manager or other principal officer or of the trust account of the real estate agent carried out by or for the Institute.

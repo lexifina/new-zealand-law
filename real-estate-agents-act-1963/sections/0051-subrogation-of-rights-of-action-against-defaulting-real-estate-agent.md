@@ -1,0 +1,3 @@
+# Section 51: Subrogation of rights of action against defaulting real estate agent
+
+On payment out of the Fund of any money in settlement in whole or in part of any claims under this Part of this Act, the Institute shall be subrogated, to the extent of that payment, to all rights and remedies of the claimant against the real estate agent in relation to whom the claim arose, or in the event of the death or insolvency or other disability of the real estate agent, against his personal representatives or other persons having authority to administer his estate, and to all other rights and remedies whatsoever of the claimant in respect of the theft to which the claim relates.

@@ -1,0 +1,5 @@
+# Section 24: Evidence in proceedings for cancellation of licence or suspension of real estate agent
+
+- **((1))** For the purposes of section 23 of this Act, a certificate containing the substance of the conviction of any person of any crime or offence mentioned in paragraph (a) or paragraph (c) of subsection (1) of that section purporting to be signed by the Registrar of the Court or other officer having the custody of the records of the Court by which the offender was convicted shall be sufficient evidence of that conviction without proof of the signature or official character of the person appearing to have signed the certificate.
+
+- **((2))** On any application under section 23 of this Act for the cancellation of any licence or the suspension of any real estate agent, any statement in writing signed by the Chairman of the Disciplinary Committee and by the real estate agent or his solicitor or counsel setting out any facts admitted as having been proved at any inquiry held under section 62 of this Act shall be admissible as evidence of those facts.

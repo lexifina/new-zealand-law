@@ -1,0 +1,7 @@
+# Section 64: Interim suspension pending investigation of charge
+
+- **((1))** Where a charge has been made under section 62 of this Act that any real estate agent or any director or the general manager or other principal officer of any company that is a real estate agent has been guilty of professional misconduct or that any real estate agent has been guilty of a breach of any duty or obligation under this Act, an application by or on behalf of the Disciplinary Committee or the Council may be filed in the Magistrate’s Court nearest by the most convenient route to the place of business or principal place of business of the real estate agent for an order that the real estate agent be suspended from carrying on business as such until the charge has been heard and disposed of, and any Magistrate exercising jurisdiction in that Court may, without the necessity of giving any notice to the real estate agent, make an order accordingly.
+
+- **((2))** Where an order of interim suspension is made under this section, the real estate agent or the Disciplinary Committee or the Council may at any time, by application filed in the Magistrate’s Court in which the order was made, apply for the revocation of the order, and any Magistrate may grant or refuse the application as he thinks fit.
+
+- **((3))** While an order under this section continues in force, the licence of the real estate agent or, as the case may be, the licence of his partner shall cease to have effect, and the licence shall not be renewed and a new licence shall not be granted to the real estate agent.
