@@ -1,5 +1,7 @@
-# Section 8: Power of Court to stay Court proceedings relating to proceedings under Convention
+# Section 8: Power of court to stay court proceedings relating to proceedings under Convention
 
-- **((1))** If any party to proceedings pursuant to the Convention (or any person claiming through or under him) commences any legal proceedings in any Court against any other party to the proceedings pursuant to the Convention (or any person claiming through or under him) in respect of any matter to which the proceedings pursuant to the Convention relate, any party to the legal proceedings may at any time apply to the Court to stay the legal proceedings; and the Court may, if satisfied that there is no sufficient reason why the matter should not be dealt with under the Convention, make an order staying the legal proceedings.
+*[repealed]*
 
-- **((2))** The refusal by any Magistrate’s Court of an application for a stay of proceedings under this section in any action under the Magistrates’ Courts Act 1947 shall not affect the right of the defendant in the action to have the action transferred to the Supreme Court under section 43(1) of that Act or, as the case may require, to apply under section 43(2) of that Act for an order that the action be so transferred, and in any such case the time prescribed under that Act for giving notice under the said section 43 shall not begin to run until the stay of proceedings is refused.
+## History
+
+- Section 8: repealed, on 15 November 2000, by section 3 of the Arbitration (International Investment Disputes) Amendment Act 2000 (2000 No 52).

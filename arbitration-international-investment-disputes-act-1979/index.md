@@ -6,16 +6,18 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
-- [Section 4: Registration of awards in Supreme Court](sections/0004-registration-of-awards-in-supreme-court.md)
-- [Section 5: Effect of registration of award](sections/0005-effect-of-registration-of-award.md)
-- [Section 6: Rules of Court as to registration and execution of awards](sections/0006-rules-of-court-as-to-registration-and-execution-of-awards.md)
-- [Section 7: Taking of evidence for use in proceedings under Convention](sections/0007-taking-of-evidence-for-use-in-proceedings-under-convention.md)
-- [Section 8: Power of Court to stay Court proceedings relating to proceedings under Convention](sections/0008-power-of-court-to-stay-court-proceedings-relating-to-proceedings-under.md)
-- [Section 9: Arbitration Act 1908 not to apply to proceedings under Convention](sections/0009-arbitration-act-1908-not-to-apply-to-proceedings-under-convention.md)
-- [Section 10: Status, immunities, and privileges of Centre and staff](sections/0010-status-immunities-and-privileges-of-centre-and-staff.md)
+- [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
+- [Section 3A: Application of Convention to New Zealand](sections/0003a-application-of-convention-to-new-zealand.md)
+- [Section 4: Recognition and enforcement of awards](sections/0004-recognition-and-enforcement-of-awards.md)
+- [Section 4A: Certificates concerning parties to Convention](sections/0004a-certificates-concerning-parties-to-convention.md)
+- [Section 5: Effect of registration of award](sections/0005-effect-of-registration-of-award.md) *(repealed)*
+- [Section 6: Rules of court as to registration and execution of awards](sections/0006-rules-of-court-as-to-registration-and-execution-of-awards.md) *(repealed)*
+- [Section 7: Taking of evidence for use in proceedings under Convention](sections/0007-taking-of-evidence-for-use-in-proceedings-under-convention.md) *(repealed)*
+- [Section 8: Power of court to stay court proceedings relating to proceedings under Convention](sections/0008-power-of-court-to-stay-court-proceedings-relating-to-proceedings-under.md) *(repealed)*
+- [Section 9: Arbitration Act 1996 does not apply](sections/0009-arbitration-act-1996-does-not-apply.md)
+- [Section 10: Waiver of Centre's immunity](sections/0010-waiver-of-centre-s-immunity.md)
 - [Section 11: Contributions to expenses of Centre](sections/0011-contributions-to-expenses-of-centre.md)
 
 ### Schedules
 
-- [Schedule : Text of Convention](schedules/9999-text-of-convention.md)
+- [Schedule: Text of Convention](schedules/schedule-text-of-convention.md)
