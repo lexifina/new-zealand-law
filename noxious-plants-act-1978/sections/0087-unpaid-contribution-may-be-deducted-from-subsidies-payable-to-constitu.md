@@ -1,0 +1,3 @@
+# Section 87: Unpaid contribution may be deducted from subsidies payable to constituent Council
+
+If any Council liable to make any payment under the last preceding section fails to make the payment, or any part thereof, within the time prescribed, the Minister of Finance may, on the application of the Board, deduct from the subsidies payable to that Council under any Act or authority a sum equal to the amount so unpaid, together with interest thereon at the rate prescribed by the Minister of Finance under that section, and may pay the sum so deducted to the Board in satisfaction or part satisfaction of the amount due to the Board by the Council.
