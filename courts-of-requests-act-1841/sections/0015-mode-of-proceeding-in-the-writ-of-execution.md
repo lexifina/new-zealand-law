@@ -1,0 +1,6 @@
+# Section 15: Mode of proceeding in the writ of execution.
+
+### Proviso as to disputed claim to goods &c.
+
+And be it further enacted and ordained, That for the purpose of preventing any disputes as to the mode of executing the aforesaid writ or precept of the Commissioner, it be executed in the following manner, that is to say,—That the bailiff is directed in the first instance to levy on the goods and chattels of the defendant, and that in the event of such bailiff not being able to find any goods of the defendant, and the defendant failing to point out to his notice any goods whereon to levy the amount, it shall and may be lawful for the said bailiff to enforce the judgment of the Court by the personal imprisonment of the defendant as hereinafter is mentioned:
+Provided that if previous to the sale of the property so levied upon a disputed claim shall be made to it, and such claim shall be deposed to before a Magistrate by any party, the bailiff on payment to him of the costs of the levy by such party shall release it from the execution and proceed to enforce the judgment of the Court by levying upon other goods of the defendant if any can be found and pointed out to him, or by arresting the body of the defendant as hereinbefore is directed.

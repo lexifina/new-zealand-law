@@ -1,0 +1,3 @@
+# Section 12: Witnesses not attending and persons guilty of contempt punishable by fine or imprisonment.
+
+And be it further enacted and ordained, That all persons summoned to attend any of the said Courts shall attend pursuant to such summons, and shall be subject to the like actions and attachments for disobeying such summons as they would be subject to for disobedience to a subpœna out of the Supreme Court, and also that it shall and may be lawful for any of the said Courts to punish in a summary way, by fine not exceeding twenty pounds or by imprisonment for any time not exceeding two calendar months, any person or persons guilty of any contempt before any such Court.

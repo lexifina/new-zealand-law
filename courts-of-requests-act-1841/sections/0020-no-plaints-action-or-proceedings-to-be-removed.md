@@ -1,0 +1,3 @@
+# Section 20: No plaints action or proceedings to be removed.
+
+And be it further enacted and ordained, That from and after the passing of this Ordinance no plaint action or other proceeding entered in the said Courts or commenced therein as aforesaid, nor any order or orders decree or decrees or other process or decision to be had thereon by virtue of this Ordinance, shall be removed out of the said Courts by a writ of *recordari facias, loquelam, certiorari*, or false judgment, or otherwise howsoever, but such order or orders decree or decrees or other decision so to be made by the Commissioner shall be final and conclusive to all intents and purposes whatsoever.

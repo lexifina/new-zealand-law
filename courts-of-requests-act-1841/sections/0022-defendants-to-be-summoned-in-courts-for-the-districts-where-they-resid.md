@@ -1,0 +1,3 @@
+# Section 22: Defendants to be summoned in Courts for the districts where they reside, plaintiff may commence and prosecute his suit in district where he resides.
+
+And be it further enacted and ordained, That defendants shall in general be summoned only to the Courts which shall be held for the districts where they or some of them reside, excepting in cases where the cause of action has occurred in another district wherein plaintiff resides, in any of which last-mentioned cases it shall be lawful for the plaintiff, if he shall think proper so to do, to commence and prosecute his suit in the Court which shall be held for the district where he himself resides.
