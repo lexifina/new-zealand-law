@@ -1,0 +1,3 @@
+# Section 5: Moneys may be issued after 31st March, 1889.
+
+For the purpose of the ninth section of The Public Revenues Act, 1882, as amended by the third section of The Public Revenues Act, 1883, the unexpended balance of any vote under this Act shall be deemed to be the unexpended balance of the vote in the first column of the appropriations, together with an amount not exceeding one-fourth part of the difference between the amount of the vote and the amount to which the Government is authorised to enter into contracts under the provisions of this Act; and notwithstanding anything in The Public Revenues Act, 1878, or any other Act, moneys may be issued under the authority of this section after the thirty-first day of March, one thousand eight hundred and eighty-nine.

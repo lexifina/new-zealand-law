@@ -1,0 +1,7 @@
+# Public Works Appropriation Act 1888: long title
+
+An Act to appropriate certain sums of money for Public Works and Other Purposes.
+
+MOST GRACIOUS SOVEREIGN,—Whereas under the authority of several Acts in that behalf certain unexpended balances of loans raised or to be raised were, upon the thirty-first day of March, in the present year, standing to the credit of the three parts of the Public Works Fund, particularly described in The Immigration and Public Works Appropriation Act, 1887, that is to say, to the credit of Part I., five hundred and fifty thousand three hundred and ninety-one pounds, to the credit of Part II. five hundred and twenty-two thousand pounds, to the credit of Part III. eight hundred and ninety-six thousand two hundred and forty-four pounds, and it is expedient that a portion of such sums severally should be appropriated to the several purposes and services to which the same are applicable:We, Your Majesty’s most dutiful and loyal subjects, the House of Representatives of New Zealand, in Parliament assembled, have resolved to grant unto Your Majesty, towards making good the Supply which we have cheerfully granted to your Majesty in this session of Parliament, the sums hereinafter mentioned, and do therefore most humbly beseech Your Majesty that it may be enacted, and
+
+Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
