@@ -1,0 +1,5 @@
+# Section 74: Obligation to notify
+
+- **((1))** Every person who receives an infant into his care with a view to keeping that infant beyond the periods specified in section 73 of this Act or, having an infant in his care, arranges to retain that infant in his care beyond those periods, shall, within 72 hours after the receipt of the infant or the arrangement, as the case may require, give written notice of the receipt of the infant or the arrangement to the Director of Social Welfare for the district of the Department in which that person resides.
+
+- **((2))** Where any infant who has been the subject of a notice under subsection (1) of this section leaves the care of the person who gave the notice, that person shall, within 72 hours after the time when the infant leaves, notify the Director of the Social Welfare District in which that person resides of the fact that the infant has left, of the circumstances in which the infant left, and, if it is known to that person, of the address where the infant is to be found.

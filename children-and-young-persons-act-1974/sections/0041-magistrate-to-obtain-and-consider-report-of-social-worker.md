@@ -1,0 +1,13 @@
+# Section 41: Magistrate to obtain and consider report of Social Worker
+
+- **((1))** It shall be the duty of every person who lays an information in respect of an offence alleged to have been committed by a young person, or who makes any complaint in relation to any child or young person, forthwith to advise the Director of the Social Welfare District in which the information is laid or the complaint is made of the subject-matter of the information or complaint and of the date set down for the hearing of the matter.
+
+- **((2))** It shall be the duty of the Registrar of a Children and Young Persons Court to which any proceedings have been removed from any other Court forthwith to advise the Director of the Social Welfare District in which the Children and Young Persons Court is situated of the subject-matter of the proceedings, and of the time when and the place where the matter will be dealt with by the Court.
+
+- **((3))** Before the Court makes any order or imposes any fine following a finding that a charge or complaint has been proved, a Social Worker’s report on the circumstances of the case, the personality, behaviour, character, and personal history of the child or young person, and such details of his parentage, family situation, and background as may be of assistance to the Court in determining the most suitable method of dealing with the child or young person, must be available to the Court.
+
+- **((4))** Reasonable time shall be allowed to enable the Social Worker to furnish a report, and the Court shall consider any report furnished by the Social Worker.
+
+- **((5))** Any Social Worker may, in the course of completing his report, apply in writing to the principal or head teacher of any State or private school for a written report in the prescribed form for the guidance of the Court and to assist the Social Worker in completing his report to the Court, and it shall be the duty of the principal or head teacher to supply such written report as will inform the Court of the child’s or young person’s intellectual capacity, scholastic performance, behaviour, and such other details of background as may prove helpful to the Court in reaching a decision about the child or young person.
+
+- **((6))** Notwithstanding the provisions of subsection (3) of this section, no Social Worker’s report shall be required in respect of proceedings brought against young persons concerning the possession, purchase, or consumption of alcoholic liquor by them, or their presence on licensed premises, contrary to any provisions of the Sale of Liquor Act 1962 or the Police Offences Act 1927, unless such a report is specifically requested by the Court.

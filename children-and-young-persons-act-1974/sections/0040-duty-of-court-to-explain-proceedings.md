@@ -1,0 +1,3 @@
+# Section 40: Duty of Court to explain proceedings
+
+When any person, being a young person or a parent or guardian or a person having the care of the young person, appears before a Children and Young Persons Court, the Court shall satisfy itself that he understands the proceedings, and shall, if necessary, explain to him in simple language the nature of the proceedings and of any allegations against the young person or himself, including their legal implications, such as the existence of an intention on the part of the young person or himself to do an act that constitutes an offence or to bring about by his acts a certain result that constitutes an offence or both, but no particular form of words shall be necessary.

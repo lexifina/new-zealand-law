@@ -1,0 +1,5 @@
+# Section 37: Disqualification of drivers
+
+- **((1))** Where a charge against a young person is proved before a Children and Young Persons Court and the offence or the circumstances in which it was committed are such that a Magistrate’s Court would, on entering a conviction for that offence, be required or empowered to make an order disqualifying the offender from holding or obtaining a driver’s licence, then the Children and Young Persons Court shall, unless it discharges the information under section 35 of this Act, be required or empowered, as the case may require, to make such an order in respect of the young person and shall, for that purpose and for the purposes of sections 38 and 39 of the Transport Act 1962, have all the powers of a Magistrate’s Court.
+
+- **((2))** Every order made under subsection (1) of this section shall have effect and may be enforced as if made by a Magistrate’s Court and the provisions of Part IV of the Transport Act 1962 shall apply accordingly with all necessary modifications.

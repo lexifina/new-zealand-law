@@ -1,0 +1,3 @@
+# Section 38: Demerit points
+
+Where a charge against a young person is proved before a Children and Young Persons Court and the offence is such that if the offender were convicted in a Magistrate’s Court the Secretary for Transport would be obliged under section 44 of the Transport Act 1962 to record demerit points in respect of the offender, the young person shall, unless the information is discharged under section 35 of this Act, be deemed, for the purposes of sections 46 to 51 of the Transport Act 1962 and of any regulations made pursuant to subsection (1) of section 51 of that Act, to have been convicted of that offence and the provisions of those sections and regulations shall apply accordingly with all necessary modifications.

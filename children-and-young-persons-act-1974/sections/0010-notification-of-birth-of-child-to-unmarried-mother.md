@@ -1,0 +1,7 @@
+# Section 10: Notification of birth of child to unmarried mother
+
+- **((1))** Where a child is bom to a woman who was not married to the father of the child at the time of the birth of the child it shall be the duty of the Registrar of Births and Deaths, unless the mother and the father were married to each other at, or since, the time when the child was conceived, forthwith after the notification of the birth of the child pursuant to section 10 of the Births and Deaths Registration Act 1951 to notify a Social Worker of the fact of such a birth, and of the name and address of the mother.
+
+- **((2))** On receipt of a notice under this section it shall be the duty of the Social Worker to make such inquiries as may be necessary to ascertain the condition of the child and its mother and to take such steps, if any, as in the circumstances he considers necessary under this Act.
+
+- **((3))** If the notification of any such birth has not disclosed that the mother was not married to the father of the child at the time of the birth of the child then, unless the mother and the father were married to each other at, or since, the time when the child was conceived, the notice required by subsection (1) of this section shall be given by the Registrar of Births and Deaths forthwith after the registration of the birth of the child pursuant to section 11 of the Births and Deaths Registration Act 1951.
