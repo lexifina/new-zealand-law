@@ -1,0 +1,3 @@
+# Section 2: In event of incapacity of Chief Justice the senior Judge of the Supreme Court may be authorized to act in his place.
+
+If and whenever from illness or other cause not mentioned in section five of the principal Act the Chief Justice of New Zealand is prevented from exercising the duties of his office, the Governor-General by warrant under his hand may authorize the senior Judge in New Zealand to act as Chief Justice until the Chief Justice resumes his duties, and during that period to execute the duties of the said office and to exercise all powers which may be lawfully exercised by the Chief Justice.
