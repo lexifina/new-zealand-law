@@ -1,0 +1,9 @@
+# Clause 4: Quorum
+
+- **((1))** A quorum for a meeting of the board is 3 members or, if greater, the number that is—
+
+  - **((a))** half the number of members (if the board has an even number of members); or
+
+  - **((b))** a majority of the members (if the board has an odd number of members).
+
+- **((2))** No business may be transacted at a meeting of the board if a quorum is not present.
