@@ -1,0 +1,5 @@
+# State Insurance Amendment Act 1986: long title
+
+An Act to amend the State Insurance Act 1963
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
