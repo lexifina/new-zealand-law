@@ -1,0 +1,3 @@
+# Section 3: Justice of the Peace or Notary Public may take declarations in the form in the Schedule. Penalty for false declarations.
+
+It shall be lawful for any Justice of the Peace or Notary Public to take and receive the declaration of any person voluntarily making the same before him in the form in the Schedule to this Act annexed, and any person who shall wilfully and corruptly make and subscribe any such declaration knowing the same to be untrue in any material particular, shall be deemed guilty of misdemeanour, and on conviction thereof shall be liable, at the discretion of the Court trying the offence, to be imprisoned, with or without hard labour, for any term not exceeding three years, or to pay such fine, or both, as the said Court shall award.
