@@ -1,0 +1,3 @@
+# Section II: Validity of acts done by R. H. Forman.
+
+All Deeds and other Instruments registered or purported to be registered by the said Robert Henry Forman in the Registry of Deeds in Otago between the 25th day of February and the 2nd day of April 1864 both inclusive shall by virtue of this Act be as well and effectually registered and all acts signatures and things done or made or purported to be done or made by the said Robert Henry Forman during the period aforesaid as Registrar of Deeds shall be as well and effectually done and made as if the said Robert Henry Forman had been duly appointed the Registrar of Deeds for the said Province on the 24th day of February 1864 and had held the same office until 3rd day of April succeeding.
