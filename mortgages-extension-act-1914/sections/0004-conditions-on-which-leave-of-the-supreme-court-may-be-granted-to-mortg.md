@@ -1,0 +1,5 @@
+# Section 4: Conditions on which leave of the Supreme Court may be granted to mortgagee to call up principal or exercise right of re-entry, &c.
+
+- **((1.))** If the ground upon which such leave is prayed is that the mortgagor has failed to pay the principal sum or any part thereof at any date, whether before or after the commencement of this Act, appointed for payment thereof, no such leave shall be granted so long as interest on the principal sum secured at the ordinary rate is paid by the mortgagor within such time or times as the Supreme Court is hereby authorized to appoint in that behalf.
+
+- **((2.))** If the ground upon which such leave is sought is the breach of any covenant, condition, or agreement other than non-payment of the principal sum or any part thereof or non-payment of interest, the Supreme Court shall in every case determine whether such breach is of such a nature as to seriously endanger the security of the mortgagee, and shall not grant such leave unless the Supreme Court determines that the security is so seriously endangered.

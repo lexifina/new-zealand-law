@@ -1,0 +1,3 @@
+# Section 5: Jurisdiction of Court in actions for recovery of interest secured by mortgage.
+
+In every action or proceeding by a mortgagee for the recovery of any sum for interest secured by a mortgage the Court hearing such action or proceeding may, if in its discretion and in the circumstances of the case it deems it just and expedient in lieu of giving judgment for immediate payment, give judgment for payment at a date to be fixed, or by instalments payable at such times as such Court in its discretion determines, and for this purpose such Court shall have jurisdiction to cause judgment to be entered in such form as it deems best to give full effect to the intent of this Act, and to direct the method of enforcement of such judgment.
