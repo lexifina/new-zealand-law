@@ -1,0 +1,3 @@
+# Section 4: Rents and profits how to be applied.
+
+The Board shall apply all the rents and profits of the said lands, after paying the expenses of managing the same, and shall also apply any money received by the Board for equality of exchange, in or towards the maintenance or encouragement of schools established under any Education Acts in force in the said province, or of schools not so established which the Board may in pursuance of any such Acts think fit to assist, and may apply such part thereof as the Board shall think fit as prizes or scholarships for the encouragement of learning in any of the said schools.
