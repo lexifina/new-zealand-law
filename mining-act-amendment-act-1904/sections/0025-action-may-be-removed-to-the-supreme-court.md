@@ -1,0 +1,3 @@
+# Section 25: Action may be removed to the Supreme Court.
+
+Notwithstanding anything in the principal Act, any action, whether now pending or commenced after the passing of this Act, where the amount claimed or the value of the property in dispute exceeds five thousand pounds, commenced in a Warden’s Court, or in a District Court exercising an original jurisdiction concurrently with the Warden’s Court, under section two hundred and ninety-one of the principal Act, may be removed from any such Court into the Supreme Court upon the consent of both parties to the action, if the Supreme Court or a Judge thereof deems it desirable and orders that the action shall be tried in such last-mentioned Court.

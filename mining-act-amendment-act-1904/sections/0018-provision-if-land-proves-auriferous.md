@@ -1,0 +1,11 @@
+# Section 18: Provision if land proves auriferous.
+
+- **((1.))** Subsection nine of section ninety of the principal Act shall not apply to a lease granted under this Act in so far as that, in the event of the land in respect of which such lease is granted, or any part thereof, being proved to be auriferous or to contain any mineral other than that specified in the lease, the lease shall not on that account be cancelled.
+
+- **((2.))** The Warden may from time to time, if it appears to him that the working of the land comprised in such lease for the purpose specified in the lease is not thereby prejudiced, grant licenses or warrants for prospecting for gold or other metal or mineral, or any other mining privilege, over any part of the land comprised in such lease:
+
+  Provided that, if at any time it appears to the Warden that the exercise of any such mining privilege is prejudicial to the working of the land by the lessee, the Warden may forthwith cancel such mining privilege, and the holder thereof shall have no right to compensation in respect of such cancellation either against the Crown or the lessee:
+
+  Provided further that the Warden may, if he thinks fit, grant to the holder of such mining privilege a fresh mining privilege over such part of the land comprised in the lease as will not be prejudicial to the working of the land by the lessee.
+
+- **((3.))** Nothing in this section shall authorise the inclusion in any such lease of any area in respect of which any mining privilege has been heretofore granted and is now in force.
