@@ -1,0 +1,3 @@
+# Section 2: At what date loan deemed to be made.
+
+A loan shall be deemed to be made under The Government Loans to Local Bodies Act, 1886 (in this Act hereinafter referred to as the original Act), when the local authority has complied with all necessary formalities under such Act in respect thereof, and the Treasurer has agreed to make such loan; and the interest to be charged on the same or any advances made in respect thereof shall be at the rate of four pounds per centum per annum until the next ensuing first day of February, but the currency of the debentures to be issued in respect of such loan shall date from such first day of February.

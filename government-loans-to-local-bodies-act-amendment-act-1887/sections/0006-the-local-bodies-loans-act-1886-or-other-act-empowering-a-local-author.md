@@ -1,0 +1,3 @@
+# Section 6: The Local Bodies Loans Act, 1886, or other Act empowering a local authority to borrow money, to be read with the original Act.
+
+The provisions of The Local Bodies Loans Act, 1886, when adopted by a local authority within the meaning of the original Act, or, if that Act has not been adopted by such local authority, then the provisions of such other Act as is mentioned in the sixth section of the original Act, shall be deemed to be incorporated with the original Act, and shall, *mutatis mutandis*, be read as part thereof so far as may be necessary to give effect to the original Act.

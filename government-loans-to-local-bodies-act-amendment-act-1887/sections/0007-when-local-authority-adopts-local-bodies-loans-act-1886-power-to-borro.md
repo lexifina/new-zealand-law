@@ -1,0 +1,3 @@
+# Section 7: When local authority adopts Local Bodies Loans Act, 1886, power to borrow under original Act and raise rate deemed exercised under original Act and such Act, without complying with other Act.
+
+It is hereby declared that when a local authority has heretofore adopted or shall hereafter adopt The Local Bodies Loans Act, 1886, the power to borrow money under the original Act and raise a special rate as security in respect thereof shall be deemed to have been exercised, and may hereafter be exercised, under the original Act and The Local Bodies Loans Act, 1886, without complying with the provisions or requirements of any other Act relating to such power.

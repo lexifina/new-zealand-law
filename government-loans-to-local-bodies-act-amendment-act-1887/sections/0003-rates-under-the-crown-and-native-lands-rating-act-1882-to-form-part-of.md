@@ -1,0 +1,4 @@
+# Section 3: Rates under The Crown and Native Lands Rating Act, 1882, to form part of security for debentures issued under The Roads and Bridges Construction Act, 1882, and converted under Loan Act.
+
+Where rates receivable under The Crown and Native Lands Rating Act, 1882, form or have formed part of the security, or been otherwise available under the provisions of The Roads and Bridges Construction Act, 1882, in respect of debentures issued by a local body under the last-mentioned Act, then such rates shall still continue to be raised, collected, and received, or otherwise made available in respect of debentures converted under the provisions of the twenty-seventh to the thirty-first sections (both inclusive) of the original Act:
+Provided that nothing herein shall be deemed to establish any right or claim to the continuance of The Crown and Native Lands Rating Act, 1882, or the powers conferred thereunder.
