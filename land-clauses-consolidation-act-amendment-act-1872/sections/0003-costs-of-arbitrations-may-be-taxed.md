@@ -1,0 +1,3 @@
+# Section 3: Costs of arbitrations may be taxed.
+
+Where under The Lands Clauses Consolidation Act, 1863, or any Act amending or incorporating the same, any question of disputed compensation is determined by arbitration, in the manner provided by the said Lands Clauses Consolidation Act, 1863, the costs of and incidental to such arbitration and award shall, if either party so requires, be taxed and settled as between the parties by the Registrar, or if there be no Registrar by the Deputy Registrar of the Supreme Court appointed to act in the Province in which the arbitration is conducted; and such fees may be taken in respect of the taxation as may for the time being be demanded and taken by Registrars in other cases of taxation of costs of arbitration.
