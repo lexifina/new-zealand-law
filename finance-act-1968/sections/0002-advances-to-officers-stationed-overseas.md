@@ -1,5 +1,7 @@
 # Section 2: Advances to officers stationed overseas
 
-- **((1))** The Minister of Finance may from time to time, on behalf of Her Majesty the Queen and subject to such conditions as the Minister thinks fit, make advances out of money appropriated by Parliament to any person who is overseas or about to proceed overseas in the service of Her Majesty in respect of the Government of New Zealand.
+*[repealed]*
 
-- **((2))** Section 5 of the Finance Act 1956 is hereby repealed.
+## History
+
+- Section 2: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
