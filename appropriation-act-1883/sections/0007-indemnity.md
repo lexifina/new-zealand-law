@@ -1,0 +1,4 @@
+# Section 7: Indemnity.
+
+And whereas the Colonial Treasurer has, under the authority of sections forty-four and forty-five of The Public Revenues Act, 1878, issued during the twelve months ending the thirty-first day of March, one thousand eight hundred and eighty-three, in excess of or without the appropriation of Parliament, the sum of seventy-seven thousand seven hundred and ninety-five pounds eight shillings and sevenpence from the Consolidated Fund, and has, under the authority of the fourth section of The Appropriation Act, 1882, sanctioned the issue of the sum of three thousand six hundred and fifty-two pounds nine shillings and fivepence from the Government Insurance Account, and has caused the said sums to be applied to the several purposes and services mentioned in the Schedule E hereto annexed:
+Be it enacted that the application of the said sums is hereby sanctioned.
