@@ -1,0 +1,3 @@
+# Section 8: Rules of guidance in warden’s courts.
+
+Whereas by the sixty-eighth section of the said Act it is provided that every warden shall have power in every case brought before him to make such decree or give such judgment as shall be just without regard to any rule of law or the practice of any court of law or equity it is hereby expressly provided that every such warden shall in the exercise of such powers comply with the express provisions of the said Act and every order decree or award of any such warden shall be in accordance with the express provisions of the said Act and this Act and the rules and regulations made or to be made under the said Act or this Act.
