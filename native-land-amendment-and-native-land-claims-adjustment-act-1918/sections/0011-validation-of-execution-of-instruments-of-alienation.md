@@ -1,0 +1,3 @@
+# Section 11: Validation of execution of instruments of alienation.
+
+All instruments of alienation heretofore executed by a Maori Land Board under the seal of the Board and in conformity with a valid resolution or resolutions of owners under Part XVIII of the Native Land Act, 1909, and which are invalid or may be deemed to be or have been invalid by reason only of the fact that no confirmation in writing under the seal of the Board had first been executed are hereby declared to be validly executed and have been validly executed as from the respective dates when they were executed and sealed by the Board.
