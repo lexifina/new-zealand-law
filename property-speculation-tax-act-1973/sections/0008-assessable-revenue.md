@@ -1,0 +1,5 @@
+# Section 8: Assessable revenue
+
+- **((1))** For the purposes of this Act, assessable revenue derived by any person from any land shall consist of all revenue, whether by way of rent, compensation, fees, insurance, or any other receipts whatsoever (other than consideration received or receivable on the disposition of the land), derived by him from the land during the period commencing on the date of its acquisition by him and ending with the date of its disposition by him, not being revenue which has been or is to be taken into account for the purposes of ascertaining his liability to income tax.
+
+- **((2))** For the purposes of this section every person shall be deemed to have derived assessable revenue although it has not been actually paid to or received by him, or already become due or receivable, but has been credited in account, or reinvested, or accumulated, or capitalised, or carried to any reserve, sinking, or insurance fund, or otherwise dealt with in his interest or on his behalf.

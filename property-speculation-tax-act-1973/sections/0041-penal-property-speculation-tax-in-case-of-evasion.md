@@ -1,0 +1,5 @@
+# Section 41: Penal property speculation tax in case of evasion
+
+- **((1))** If any person evades or attempts to evade, or does any act with intent to evade, or makes default in the performance of any duty imposed upon him by this Act or the regulations thereunder with intent to evade, the payment or assessment of any sum which is or may become chargeable against him by way of property speculation tax or further property speculation tax (which sum is hereinafter referred to as the deficient property speculation tax), he shall be chargeable, by way of penalty for that offence, with additional tax (hereinafter called penal property speculation tax) not exceeding an amount equal to treble the amount of the deficient property speculation tax.
+
+- **((2))** Penal property speculation tax imposed under this section shall be in addition to any other penalty to which the person may be liable, and shall for all purposes be deemed to be of the same nature as the deficient property speculation tax and shall be deemed to have become payable on the day on which the deficient property speculation tax became payable, and shall be recoverable accordingly.
