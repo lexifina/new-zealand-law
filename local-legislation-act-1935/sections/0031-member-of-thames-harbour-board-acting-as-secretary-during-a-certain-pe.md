@@ -1,0 +1,3 @@
+# Section 31: Member of Thames Harbour Board acting as Secretary during a certain period not to be disqualified from holding office as member.
+
+Nothing in section thirty-four of the Harbours Act, 1923, or in any other Act, relating to the disqualification of members of a Harbour Board by reason of their holding any paid office under the Board shall apply with respect to the holding by Sidney Ensor of the office of Secretary to the Thames Harbour Board for any period before the passing of this Act; and any payments made or to be made by the Board to the said Sidney Ensor in respect of his services during any such period are hereby validated and declared to be lawfully made and received.
