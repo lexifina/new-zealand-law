@@ -1,0 +1,7 @@
+# Section 21: Previous contributory service otherwise than in Her Majesty’s forces
+
+- **((1))** Section sixty-six of the principal Act is hereby amended by adding to the proviso to subsection two the words and unless he makes such an election any benefit which may become payable during that period shall be computed only as if he had remained a contributor under Part II of this Act.
+
+- **((2))** Section sixty-six of the principal Act is hereby further amended by repealing subsection three, and substituting the following subsection:
+
+  - **(“(3))** Where any contributing member to whom this section applies, but who does not make an election as aforesaid, compulsorily retires as mentioned in section sixty-eight of this Act before becoming entitled to a retiring allowance under Part II of this Act, or becomes entitled to a retiring allowance under section sixty-nine of this Act, he may count for the purposes of a retiring allowance under either of those sections so much of his previous period of contributory service (computed backwards from the end thereof) as is necessary to entitle him to the minimum period for a retiring allowance under the said section sixty-eight but not exceeding ten years; and, if he becomes entitled to such a retiring allowance, then, subject to section sixty-eight or section sixty-nine of this Act, as the case may be, the amount of his contributions to the Fund in respect of the balance of his previous period of contributory service shall be refunded to him without interest.”

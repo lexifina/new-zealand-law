@@ -1,0 +1,36 @@
+# Superannuation Amendment Act 1959
+
+- Act 1959 No 85
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Education service](sections/0002-education-service.md)
+- [Section 3: Discretionary powers of Board](sections/0003-discretionary-powers-of-board.md)
+- [Section 4: Transfer of unclaimed money to Fund](sections/0004-transfer-of-unclaimed-money-to-fund.md)
+- [Section 5: Part-time employees](sections/0005-part-time-employees.md)
+- [Section 6: General provisions as to elections](sections/0006-general-provisions-as-to-elections.md)
+- [Section 7: Contribution in respect of prior period](sections/0007-contribution-in-respect-of-prior-period.md)
+- [Section 8: Election to contribute on higher salary in case of reduction](sections/0008-election-to-contribute-on-higher-salary-in-case-of-reduction.md)
+- [Section 9: Retiring allowance](sections/0009-retiring-allowance.md)
+- [Section 10: Retiring allowance when contributor medically unfit for further duty](sections/0010-retiring-allowance-when-contributor-medically-unfit-for-further-duty.md)
+- [Section 11: Election of variable retiring allowance to secure a level income](sections/0011-election-of-variable-retiring-allowance-to-secure-a-level-income.md)
+- [Section 12: Election to receive refund of contributions instead of retiring allowance](sections/0012-election-to-receive-refund-of-contributions-instead-of-retiring-allowa.md)
+- [Section 13: Refund of contributions](sections/0013-refund-of-contributions.md)
+- [Section 14: Death of contributor](sections/0014-death-of-contributor.md)
+- [Section 15: Computation of contributory service](sections/0015-computation-of-contributory-service.md)
+- [Section 16: Contributors entitled to pensions from University](sections/0016-contributors-entitled-to-pensions-from-university.md)
+- [Section 17: New sections inserted](sections/0017-new-sections-inserted.md)
+- [Section 18: Value of benefits of house, board, or lodging may be added to salary](sections/0018-value-of-benefits-of-house-board-or-lodging-may-be-added-to-salary.md)
+- [Section 19: Superannuation rights of members of Parliament](sections/0019-superannuation-rights-of-members-of-parliament.md)
+- [Section 20: Election to contribute in respect of previous service in Her Majesty’s forces](sections/0020-election-to-contribute-in-respect-of-previous-service-in-her-majestys.md)
+- [Section 21: Previous contributory service otherwise than in Her Majesty’s forces](sections/0021-previous-contributory-service-otherwise-than-in-her-majestys-forces.md)
+- [Section 22: General provisions as to elections](sections/0022-general-provisions-as-to-elections.md)
+- [Section 23: Retiring allowance of permanent members compulsorily retired](sections/0023-retiring-allowance-of-permanent-members-compulsorily-retired.md)
+- [Section 24: Retiring allowance when contributing member medically unfit for further duty](sections/0024-retiring-allowance-when-contributing-member-medically-unfit-for-furthe.md)
+- [Section 25: Election to receive refund of contributions](sections/0025-election-to-receive-refund-of-contributions.md)
+- [Section 26: Election to surrender proportion of retiring allowance and receive cash payment](sections/0026-election-to-surrender-proportion-of-retiring-allowance-and-receive-cas.md)
+- [Section 27: Commencement of sections 28 to 30](sections/0027-commencement-of-sections-28-to-30.md)
+- [Section 28: Contributions of ten per cent by members](sections/0028-contributions-of-ten-per-cent-by-members.md)
+- [Section 29: Subsidy of five per cent from Consolidated Fund](sections/0029-subsidy-of-five-per-cent-from-consolidated-fund.md)
+- [Section 30: Provision for payments](sections/0030-provision-for-payments.md)
