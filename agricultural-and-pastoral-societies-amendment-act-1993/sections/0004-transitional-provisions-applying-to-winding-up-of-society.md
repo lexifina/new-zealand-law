@@ -1,0 +1,5 @@
+# Section 4: Transitional provisions applying to winding up of society
+
+- **((1))** Nothing in section 2 or section 3 of this Act shall apply to or affect the winding up of a society commenced before the commencement of this Act or anything done by or in relation to a society under Part VI of the Companies Act 1955 before the commencement of this Act and sections 14, 15, 16, and 18 of the principal Act and Part VI of the Companies Act 1955, as in force before the commencement of this Act, shall continue in force in relation thereto as if this Act had not been passed.
+
+- **((2))** In the liquidation of a society under Part XVI of the Companies Act 1993, nothing in any of sections 292 to 299 of that Act shall apply in relation to any transaction entered into by a society, or any matter that arose, before the commencement of this Act but sections 309, 310, 311, 311a, 311b, and 311c of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in respect of that transaction or matter as if this Act had not been passed.
