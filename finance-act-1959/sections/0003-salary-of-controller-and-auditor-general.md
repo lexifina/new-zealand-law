@@ -1,7 +1,7 @@
 # Section 3: Salary of Controller and Auditor-General
 
-- **((1))** Section fifteen of the Public Revenues Act 1953, as amended by section two of the Public Revenues Amendment Act 1957, is hereby further amended by omitting the words “two thousand six hundred and forty pounds”, and substituting the words “two thousand eight hundred pounds”.
+*[repealed]*
 
-- **((2))** The Public Revenues Amendment Act 1957 is hereby repealed.
+## History
 
-- **((3))** This section shall be deemed to have come into force on the first day of April, nineteen hundred and fifty-nine.
+- Section 3: repealed (with effect on 1 April 1960), on 25 October 1960, by section 2(2) of the Public Revenues Amendment Act 1960 (1960 No 84).
