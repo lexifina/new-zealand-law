@@ -1,0 +1,3 @@
+# Section 33: Payment by Board to General Manager
+
+Upon the commencement of this Part of this Act, the Board shall pay from the Workers’ Compensation Account to the General Manager a sum to be estimated by the General Manager as being sufficient to ensure that all liabilities imposed on the Board by section 99 of the Workers’ Compensation Act 1956 and devolving on the General Manager in accordance with section 32 of this Act, and the costs, expenses, and remuneration of the General Manager mentioned in paragraphs (a) and (c) of subsection (3) of section 36 of this Act, can be discharged and met from that sum.

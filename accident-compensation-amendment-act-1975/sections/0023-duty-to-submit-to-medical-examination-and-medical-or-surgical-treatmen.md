@@ -1,0 +1,9 @@
+# Section 23: Duty to submit to medical examination and medical or surgical treatment
+
+Section 132 of the principal Act is hereby amended by repealing subsection (6), and substituting the following subsections:
+
+- **(“(6))** Where a person suffers personal injury by accident in respect of which he has cover under this Act or dies as a result of personal injury so suffered, no compensation shall be payable to any person, except so far as the Commission otherwise decides, in respect of or by reason of any loss, expense, incapacity, impairment, pain, or suffering, that results from the injury, or in respect of or by reason of the death, if and so far as the loss, expense, incapacity, impairment, pain, or suffering is caused, continued, or aggravated, or (in the case of death) the death is caused, by an unreasonable failure by the injured person to act in accordance with medical advice or by his unreasonable refusal to submit to medical treatment, or to any surgical treatment the risk of which is, in the opinion of the Commission, inconsiderable in view of the seriousness of the injury, or by his unreasonable refusal to comply with any requirement of the Commission in relation to his rehabilitation:
+
+  “Provided that the Commission may pay or apply the whole or any part of the compensation that would, apart from this subsection, be payable in respect of or by reason of the incapacity of the person for the maintenance and education of any dependant or dependants of the person.
+
+- **(“(7))** Except so far as the Commission otherwise decides, no rehabilitation assistance under this Act in respect of or by reason of the incapacity of a person shall be given, if and so far as his incapacity is caused, continued, or aggravated by any unreasonable failure or unreasonable refusal mentioned in subsection (6) of this section.”
