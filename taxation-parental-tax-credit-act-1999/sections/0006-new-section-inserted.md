@@ -1,9 +1,7 @@
 # Section 6: New section inserted
 
-After section KD 1, the following is inserted:
+*[repealed]*
 
-## “KD 1a: Family support and family plus
+## History
 
-- **(“(1))** Under this subpart a person and their spouse (if any) may be entitled to family support and family plus.
-
-- **(“(2))** Family plus consists of the child tax credit, the parental tax credit and the family tax credit.”
+- Part 1 (sections 3 to 13) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

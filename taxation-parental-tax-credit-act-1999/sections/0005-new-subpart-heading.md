@@ -1,5 +1,7 @@
 # Section 5: New Subpart heading
 
-In Part K, the subpart heading for Subpart D is replaced by:
+*[repealed]*
 
-### “Subpart D: Tax Credits for Family Support and Family Plus”
+## History
+
+- Part 1 (sections 3 to 13) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

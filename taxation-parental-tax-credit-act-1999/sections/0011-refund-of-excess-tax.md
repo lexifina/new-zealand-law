@@ -1,5 +1,7 @@
 # Section 11: Refund of excess tax
 
-Section *MD* 1(4)﻿(a) is replaced by:
+*[repealed]*
 
-- **(“(a))** Part KD (which relates to family support and family plus); or”.
+## History
+
+- Part 1 (sections 3 to 13) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
