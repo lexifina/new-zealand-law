@@ -1,0 +1,3 @@
+# Section 4: Electric Power Boards may acquire gasworks.
+
+In addition to the powers conferred on it by the principal Act, any Board may, subject to the provisions of this Act, enter into and carry out an agreement with any local authority, company, or body of persons, whether incorporated or not, which owns or operates a gasworks situated within the district of the Board for the purchase or other acquisition of the gasworks by the Board or for the carrying on, control, and management of the gasworks by the Board, and, notwithstanding the provisions of any enactment, by-law, or rule, any such local authority, company, or body of persons may enter into and carry out any such agreement.

@@ -1,0 +1,7 @@
+# Section 3: Validation of past construction of electric lines and works in certain cases.
+
+- **((1))** All electric works constructed by any Board before the commencement of this Act shall be deemed to have been constructed with the authority of the Governor-General in Council for the purposes of section seventy-six of the principal Act and of the corresponding provisions of any former Act, notwithstanding that the Board may not have obtained authority to construct certain of its electric works, or that any authority obtained by it may not apply to certain of its electric works or may have lapsed before the construction of the works.
+
+- **((2))** All electric lines laid, constructed, put up, placed, or used by any Board before the commencement of this Act shall be deemed to have been laid, constructed, put up, placed, or used under the authority of a licence issued to the Board by the Governor-General in Council under section three hundred and nineteen of the Public Works Act 1928, notwithstanding that the Board may not have obtained a licence in respect of certain of its electric lines, or that any licence granted to it may not apply to certain of its electric lines or may have lapsed before the lines were so laid, constructed, put up, placed, or used.
+
+- **((3))** Nothing in this section shall be so construed as to relieve or to have relieved any Board from any obligation to comply with the requirements of any regulation or any requirement lawfully imposed under any regulation.
