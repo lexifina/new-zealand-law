@@ -1,0 +1,5 @@
+# Section 24: Section 118 of principal Act amended.
+
+Section one hundred and eighteen of the principal Act is hereby amended by inserting, after subsection two, the following subsection:—
+
+- **(“(2a.))** For every licensed medical and surgical hospital of which the manager is a registered medical practitioner, there shall, in addition to the manager, be at all times resident on the premises of the hospital a registered nurse; and for every licensed maternity hospital of which the manager is a registered medical practitioner, there shall, in addition to the manager, be at all times resident on the premises of the hospital a registered midwife; and for every hospital which is licensed both as a maternity hospital and as a medical and surgical hospital and of which the manager is a registered medical practitioner, there shall, in addition to the manager, be at all times resident on the premises of the hospital a registered nurse who is also a registered midwife or a registered nurse and a registered midwife.”
