@@ -1,0 +1,3 @@
+# Section 6: Notice may be published of lands granted or proposed to be granted.
+
+It shall be lawful for the Governor at any time within thirty days after the passing of this Act to cause to be published in the *New Zealand Gazette* a notice setting forth a short description of the lands of which under the provisions of this Act he has issued or proposes to issue Crown Grants and the name or names of the persons to whom he has made or proposes to make such grants distinguishing between lands granted or proposed to be granted to Natives in fulfilment of promises and lands proposed to be granted in fulfilment of contracts of sale and in fulfilment of contracts for exchange and also setting forth a description of the lands reserved and the purposes for which reserved.
