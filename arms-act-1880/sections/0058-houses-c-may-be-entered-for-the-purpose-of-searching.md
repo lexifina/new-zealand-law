@@ -1,0 +1,3 @@
+# Section 58: Houses, &c., may be entered for the purpose of searching.
+
+Any Justice of the Peace who may have reasonable ground for making such search as aforesaid, and any person holding a warrant from a Justice of the Peace directing a search to be made, and any person acting in his aid or assistance, may enter into any house or place at any time in order to effect such search, and, in case admittance shall be refused to such Justice of the Peace or other person, or shall not be obtained by them within a reasonable time after it shall have been first demanded, then may enter by force into such house or place in order to effect such search.

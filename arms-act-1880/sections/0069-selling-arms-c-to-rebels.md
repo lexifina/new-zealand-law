@@ -1,0 +1,3 @@
+# Section 69: Selling arms, &c., to rebels.
+
+Every person who shall sell or dispose of with or without price or reward any arms, gunpowder, or warlike stores to any person, knowing such person to be in arms or in rebellion against Her Majesty in New Zealand or against the Government of the colony, or knowing such person to be the agent or accomplice of any person so in arms or rebellion, or knowing that such arms, gunpowder, or warlike stores are intended to be used in levying war against Her Majesty in New Zealand or against the Government of the colony, shall be guilty of a capital felony, and being convicted thereof shall suffer death as a felon.

@@ -1,0 +1,3 @@
+# Section 56: Justice of Peace or person with warrant of a Justice may enter and search houses, ships, &c.
+
+Any Justice of the Peace, upon information on oath, may enter and search, or may grant a warrant to any person to enter and search, any ship, house, or place where such Justice shall have reasonable grounds to suspect any arms, gunpowder, or warlike stores to be deposited for any purpose contrary to this Act, and to seize and detain any such arms, gunpowder, or warlike stores until two Justices of the Peace shall have decided whether the same are the subject of any offence under this Act.
