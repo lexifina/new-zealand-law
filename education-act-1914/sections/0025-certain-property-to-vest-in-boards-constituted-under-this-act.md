@@ -1,0 +1,7 @@
+# Section 25: Certain property to vest in Boards constituted under this Act.
+
+- **((1.))** Where the boundaries of any education district existing on the commencement of this Act are coincident with the boundaries of an education district constituted under this Act, all real and personal property immediately before the coming into operation of this Act vested in, belonging to, or under the control of the Education Board of such then existing education district for educational purposes shall, on the coming into operation of this Act, be vested in the Education Board of such district constituted under this Act, to be held by it for the like purposes.
+
+- **((2.))** In any other case all such property within or held in trust for educational purposes within the new district constituted under this Act which was formerly vested in the Board of any district existing under the former Act shall vest in the Board of the new district as from the date of the coming into office of the first members of that Board, and in case of any dispute arising as to the Board in which such property is vested the matter shall be determined by the Governor.
+
+- **((3.))** Nothing in this section shall extend or apply to reserves for educational purposes which by or under any law or authority have been set apart as endowments for educational purposes in any district, but all such endowments shall in any of the cases hereinbefore provided for be dealt with in the manner provided by the Education Reserves Act, 1908.

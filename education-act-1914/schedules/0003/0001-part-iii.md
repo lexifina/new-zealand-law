@@ -1,0 +1,3 @@
+# Clause 1
+
+If on or before the first day of March in any year, being not sooner than twenty calendar months after the establishment of an urban school district, there is received by the Board a request signed by one-fourth of the parents of the children on the rolls of the schools in such urban school district on the first day of December immediately preceding for the disestablishment of the urban school district, then on the date fixed for the next elections of members of the Board for the district and of members of the Committee of the urban school district a poll shall be taken to determine the matter in the manner hereinafter described.

@@ -1,0 +1,3 @@
+# Section 65: Evidence of appointment of officers, &c.
+
+A certificate under the hand of the Secretary of the Board, showing that the person named therein is a Truant Officer, shall be sufficient evidence of the appointment of such Truant Officer; and, similarly, a certificate under the hand of the Chairman of the Committee shall be sufficient evidence of the appointment of the clerk of the Committee or of a member of the same; and in any proceedings under the sections aforesaid the election or appointment of the person acting as Chairman of the Committee or as Secretary of the Board, or the signature to any such certificate, shall not be inquired into or disputed.

@@ -1,0 +1,7 @@
+# Section 121: Programme of work, &c., to be submitted to Minister before recognition of class.
+
+- **((1.))** Before any technical school or any class is recognized by the Minister, the controlling authority shall send to the Minister a statement of the qualifications of the teachers, of the programme of the work to be done in any course for each year of the course, or the work to be done in any class, of the facilities for carrying on such course or class, of the fees to be charged to pupils other than free pupils, the names of the managers, and of such other details as may be prescribed; and in the case of any appointment of a new teacher or of any change of the programme of a course or of a class, the controlling authority shall forward the like statement in respect of such new appointment or change of programme; and no grants or capitation shall be payable in respect of such school or class until such statement is received by the Minister:
+
+  Provided that in special circumstances the Minister may accept such a statement at any time, being not more than three months later than the date hereinbefore referred to.
+
+- **((2.))** Within three months after the close of the instruction in any year the controlling authority shall forward to the Minister such details of the work and attendance, receipts and expenditure of the technical school or of the class as are prescribed by regulations under this Act.
