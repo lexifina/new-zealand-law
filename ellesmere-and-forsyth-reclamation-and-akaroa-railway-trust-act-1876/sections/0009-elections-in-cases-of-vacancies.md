@@ -1,0 +1,3 @@
+# Section 9: Elections in cases of vacancies.
+
+If any member die, or by notice in writing signed by him and delivered to the Chairman, or Clerk of the said Trust, resign his office, or shall be ousted by any Court from his office, or shall be absent from five successive ordinary meetings of the said Trust, without leave obtained from the said Trust in that behalf, or become otherwise legally incapacitated, then the office of such member shall be vacant, and every such vacancy shall be supplied by such person as the constituent body who elected such member whose office has become vacant shall appoint, and any member so appointed shall hold office till the next annual election.

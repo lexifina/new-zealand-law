@@ -1,0 +1,3 @@
+# Section 16: Land revenue to be paid to Trust Account.
+
+The Receiver of Land Revenue for the Province of Canterbury shall, out of the proceeds of the sale or disposal of the first fifty thousand acres of the waste lands of the Crown sold after the passing of this Act within the boundaries of the lands mentioned in the Second Schedule to this Act, pay one-half thereof into the bank at Christchurch, where for the time being the Public Account is kept, to a special account to be called The Ellesmere and Forsyth Reclamation and Akaroa Railway Trust Account; and the Colonial Treasurer may pay out of such account any sum or sums not exceeding in the whole three thousand pounds to the said Trust for the expenses of surveys and managing the said Trust.
