@@ -1,0 +1,3 @@
+# Section 8: Annual reports and balance sheets of societies to be forwarded to Minister
+
+Section 34(1) of the principal Act (as amended by section 6(2)﻿(c) of the Ministry of Transport Amendment Act 1972) is hereby amended by omitting the words not later than 3 months after the close of any financial year, forward to the Secretary for Internal Affairs and also to the Secretary for Transport a report in triplicate of its proceedings during that financial year,, and substituting the words not later than 14 days after its annual general meeting, forward to the Secretary and to the Director-General of Agriculture and Fisheries a report in triplicate of its proceedings during its immediately preceding financial year,.
