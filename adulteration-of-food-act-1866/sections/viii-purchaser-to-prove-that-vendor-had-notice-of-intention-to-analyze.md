@@ -1,0 +1,3 @@
+# Section VIII: Purchaser to prove that vendor had notice of intention to analyze.
+
+On the hearing by the Justices of any complaint under this Act the purchaser shall prove to the satisfaction of such Justices that the seller of the article of food or drink alleged to be adulterated or his servants had such notice of the intention of the purchaser to have such article analyzed and also such opportunity of accompanying the purchaser to the office of the local analyst as the Justices shall think reasonable or of knowing that the said article was properly packed and sealed and committed to safe custody for transmission without delay to the Colonial analyst in order to secure such article from being tampered with by the purchaser.
