@@ -1,0 +1,3 @@
+# Section 368: Operation of by-laws in case of union of boroughs. Ibid., sec. 358
+
+- **((1.))** All by-laws in force in any of the several boroughs at the time of the union of any boroughs which are applicable to the altered circumstances shall become by-laws of the united borough, and may be revoked or altered by the Council of the united borough, but until so revoked or altered every such by-law shall remain in force in the area only in which it was in force prior to such union; and every by-law which cannot be restricted to any particular area shall be deemed inapplicable, and all by-laws which are inapplicable to the altered circumstances shall be deemed to have been revoked by such union.

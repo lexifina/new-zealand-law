@@ -1,0 +1,3 @@
+# Section 92: Harbour rate. Ibid., sec. 91
+
+Any Council authorized by this Act or the Harbours Act, 1908, to construct harbour-works may by special order declare and define the part of the district or districts within the jurisdiction of such Council which will be specially benefited by any harbour-works, and may levy a separate rate in such part for the constructing or maintaining of harbour-works; but no such rate shall be levied save upon a petition as mentioned in section eighty hereof, and no such rate shall exceed in any one year three-eighths of a penny in the pound on the capital value of the rateable property in such part.
