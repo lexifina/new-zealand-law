@@ -1,0 +1,3 @@
+# Section 1: Certain persons may give evidence on affirmation.
+
+Any person of the aboriginal native race of the Islands of New Zealand or of countries adjacent thereto who by reason of defect of religious knowledge and belief would be by law incompetent to give evidence in any Court, shall be permitted to give evidence in any proceeding, civil or criminal, before any Justice of the Peace or before jury, upon making an affirmation that he will speak the truth, the whole truth, and nothing but the truth, and the evidence so given shall have the weight to which such Justice of the Peace or such jury may deem it to be entitled.
