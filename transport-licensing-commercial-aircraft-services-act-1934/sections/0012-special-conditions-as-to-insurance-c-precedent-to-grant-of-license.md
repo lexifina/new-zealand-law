@@ -1,0 +1,3 @@
+# Section 12: Special conditions (as to insurance, &c.) precedent to grant of license.
+
+The Board may, before granting any aircraft-service license, call upon the applicant for such license (whether or not at the time of making such application he was actually carrying-on the service to which it relates) to furnish to the satisfaction of the Board proof that his liability in respect of the death of or bodily injury to passengers and in respect of loss of or damage to any goods that may be conveyed by such service is covered by insurance or otherwise to such extent as the Board deems reasonable, having regard to the nature and extent of such service.
