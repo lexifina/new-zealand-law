@@ -1,0 +1,3 @@
+# Clause 2: Interpretation clause.
+
+In the construction of this Act the word highways shall signify road bridge cartways horseways bridleways causeways footpaths and all other works forming part thereof or being accessory thereto The word Board shall mean Board of Wardens for the management of Highways The word owner shall mean any person other than the occupier having any interest in the land rated and when by this Act any notice or other document shall be directed to be posted it shall signify conspicuously posted in some public place within the district to which such notice or document shall relate.

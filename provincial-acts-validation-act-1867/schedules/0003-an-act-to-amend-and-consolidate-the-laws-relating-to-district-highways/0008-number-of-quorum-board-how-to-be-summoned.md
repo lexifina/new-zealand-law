@@ -1,0 +1,3 @@
+# Clause 8: Number of Quorum Board how to be summoned.
+
+Three members of the Board shall be a quorum but no business shall be transacted by any Board unless at a meeting summoned by written notice under the hands of two Wardens or of the chairman of the Board and left at the usual place of abode of every other Warden at least three clear days before such meeting Provided that when all the members of any Board consent such Board may transact business at any meeting fixed unanimously without being summoned by written notice left at the usual place of abode of every Warden at least three clear days before any such meeting.

@@ -1,0 +1,3 @@
+# Clause 18: Rates recoverable by tenant from landlord.
+
+Such rates if paid as aforesaid by any occupying tenant not a lessee for the term of seven years and upwards shall be recoverable by him from the landlord as money paid to his use or the same may be made a set-off against the rent then due or thereafter to become due and the landlord from whom such sum is recovered or deducted if he be a tenant to another of the same premises may recover or deduct from his landlord out of the annual rent payable to him a sum proportionate to that recovered or deducted from him with reference to the rent received by him and so on between successive landlords and tenants.

@@ -1,0 +1,3 @@
+# Clause 3: Provincial Council may order land to be subject to operation of Act.
+
+It shall be lawful for the Provincial Council on the motion of any member thereof by order or resolution to declare that the lands in respect of which such notice shall have been given as aforesaid or any part thereof shall be subject to the provisions of this Act Provided always that satisfactory proof shall have been first given of the due publication of the said notice and of the depositing of the said plan Provided further that it shall be lawful for any person or persons having any interest in the lands in respect of which notice shall have Been given as aforesaid in person or by counsel to appear at the bar of the council and be heard against the proposed resolution or order.

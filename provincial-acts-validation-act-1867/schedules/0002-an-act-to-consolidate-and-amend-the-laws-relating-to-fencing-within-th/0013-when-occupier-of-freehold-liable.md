@@ -1,0 +1,3 @@
+# Clause 13: When occupier of freehold liable.
+
+Where land shall be in *bona fide* and beneficial occupation but the occupier thereof shall not have a greater interest therein than for two years from the time when a contribution towards making any dividing fence shall be demanded the occupier of the freehold shall be the party liable to contribute towards the expense of making any such fence as aforesaid And the owner of such land shall at the expiration of the lease of such occupier pay to such occupier a sum equal to the value of the fence so erected at the time of the expiration of such lease.

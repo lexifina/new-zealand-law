@@ -1,0 +1,3 @@
+# Clause 38: With respect to dangerous trees Board how to act.
+
+If any tree growing on land adjoining any highway shall be injurious to the same by overhanging it shall be in the power of the Board to require the owner to lop all that portion of such tree so overhanging such highway if any tree growing on land adjoining any highway be dangerous to passengers thereon or shall fall thereon from such land the Board may require the occupier of such land or the owner if it be unoccupied to remove the same within two days after notice in writing left at the usual place of abode of such occupier and if such tree shall not be removed accordingly the Board may remove the same at the cost of such occupier or owner to be summarily recovered.

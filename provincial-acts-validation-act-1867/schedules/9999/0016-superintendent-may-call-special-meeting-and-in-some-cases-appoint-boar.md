@@ -1,0 +1,3 @@
+# Clause 16: Superintendent may call special meeting and in some cases appoint Board.
+
+In case the voters in any district shall at any annual meeting called for that purpose fail or neglect to elect a Board or to fill up the vacancies therein as the case may be it shall be lawful for the Superintendent to call a special meeting for the purpose in manner herein provided for the election of the first Board Provided that if the ratepayers after such second meeting as aforesaid fail to elect a Board the Superintendent shall if he deem it advisable appoint a Board which shall exercise all the functions of Boards elected by ratepayers under the provisions of this Act.

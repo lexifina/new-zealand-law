@@ -1,0 +1,3 @@
+# Clause 20: Rates how to be recovered.
+
+All rates levied under this Act shall be paid on demand to the collector by the occupier or if there be no occupier by the owner of the rated land and shall be recoverable by summary proceedings at the suit of the collector or by distress of chattels on the premises made by the Board or bailiff appointed in writing But if any such rate or part thereof with the cost of recovering the same cannot be recovered by such proceedings or distress for the space of one month after posting of the assessment the same shall be recovered as directed by The Sale for Non-payment of Rates Act 1862.

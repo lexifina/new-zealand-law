@@ -1,0 +1,3 @@
+# Clause 21: Meeting of Justices to be summoned.
+
+The clerk of the Resident Magistrate or of the petty sessional district as the case may he shall on the receipt of such notice as aforesaid summon a meeting of not less than three Justices of the Peace by advertisement in some newspaper in general circulation in the Province or by notice in writing to be given to the Justices and such meeting shall be held within fourteen days next after the expiration of the aforesaid twenty-one days and in case it shall appear to the Justices ou the hearing of the said application that the said roll should be amended the Justices shall amend the same in such manner as shall appear to them just and reasonable.

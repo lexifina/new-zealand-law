@@ -1,0 +1,3 @@
+# Clause 15: If members of Board be reduced below five new members to be elected.
+
+If at any time by reason of death absence resignation bankruptcy or otherwise the number of the Board shall be reduced below five the Board shall forthwith appoint a meeting of the voters for the district at such place as the Board shall think expedient and such voters shall at such meeting after electing a chairman elect from amongst the persons qualified to vote at such meeting in manner hereinbefore provided a number of new members equal to the number of vacancies and the chairman shall report in writing to the Superintendent the names of the members so elected and every member so elected shall hold office for the remainder of the year.

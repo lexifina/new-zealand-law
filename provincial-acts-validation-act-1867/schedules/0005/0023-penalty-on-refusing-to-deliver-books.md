@@ -1,0 +1,3 @@
+# Clause 23: Penalty on refusing to deliver books.
+
+If any person shall refuse or neglect to produce or deliver to the Superintendent the vouchers relating to any payments or shall not deliver to the Superintendent within ten days after being thereunto required all books papers and writings in his custody or power relating to the trust reposed in him or shall refuse or neglect to pay to the Superintendent or to such person as he may appoint to receive the same such moneys as upon the balance of any account shall appear to be in his hands every such person shall for every such neglect forfeit a sum not exceeding fifty pounds to be recovered in a summary manner.

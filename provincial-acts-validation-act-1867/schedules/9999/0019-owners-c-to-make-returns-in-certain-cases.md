@@ -1,0 +1,3 @@
+# Clause 19: Owners &c. to make returns in certain cases.
+
+In all cases where a change of ownership or of occupation of land within the district has occurred every new occupier of land and every purchaser thereof shall forward to the Board at a time to be fixed by the chairman whereof fourteen days notice shall have been given in some newspaper in circulation in the district in every year a statement in writing signed by him of the acreage of the land newly owned or occupied by him Provided that no person who shall neglect or fail to make such return as aforesaid shall be entitled to appeal under the provisions of this Act.

@@ -1,0 +1,3 @@
+# Clause 7: Fences destroyed &c. to be made good.
+
+In case any dividing fence shall be destroyed or injured by reason of the falling of timber thereon or the firing of scrub fern toitoi gorse or flax the owner or occupier of the land on which such timber scrub fern gorse toitoi or flax shall be standing or growing shall be liable to the whole expense of repairing such fence Provided that to make such owners or occupiers liable under this clause it shall be necessary to prove that such owners or occupiers had neglected after due notice been given in writing to clear such timber scrub gorse toitoi fern or flax from off his or their lands adjoining such dividing fence to the distance of at least half a chain.

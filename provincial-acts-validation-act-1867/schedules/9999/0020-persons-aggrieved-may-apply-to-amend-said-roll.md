@@ -1,0 +1,3 @@
+# Clause 20: Persons aggrieved may apply to amend said roll.
+
+If any person shall think himself aggrieved by reason of any error omission irregularity or overcharge in such roll such person may within twenty-one days from the date of the publication of the roll but not after give notice in the form set forth in Schedule C. to this Act to the clerk of the Resident Magistrate or petty sessional district as the case may be of his intention to apply for leave to amend the said roll Provided always that every such person shall where the grounds of his application affect any other person or persons give to him or them or leave at his or their last known place of abode seven days notice in writing of such appeal.

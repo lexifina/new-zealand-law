@@ -1,0 +1,3 @@
+# Clause 21: Superintendent to make contracts and appoint surveyors collectors and others.
+
+The Superintendent shall have power from time to time to enter into any contracts for the execution of any work to be done in pursuance of this Act and to appoint and employ such collectors surveyors clerks and workmen as he may deem necessary and as he shall think proper and necessary to remove any such officers or workman and appoint others in their stead and out of the moneys which shall come into his hands under or by virtue of this Act to pay such officers and workmen such remuneration as may be reasonable.

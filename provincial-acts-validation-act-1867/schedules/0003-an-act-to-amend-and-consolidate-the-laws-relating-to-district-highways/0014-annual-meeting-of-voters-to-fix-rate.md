@@ -1,0 +1,3 @@
+# Clause 14: Annual meeting of voters to fix rate.
+
+There shall be an annual meeting in every district at such time and place as the Board shall fix notice thereof being given by the Board by posting and advertisements in some newspaper published in or near the district if such there be at least one month before the day of meeting at which annual meeting the voters shall fix the amount of the rates for the construction maintenance and repairs severally of the roads in the district during the ensuing year not exceeding one shilling per acre for construction and ninepence for maintenance and repairs as the majority of voters present at the meeting may decide and transact all other business necessary to be done at such meeting under this Act.

@@ -1,0 +1,3 @@
+# Clause 10: Provision in case any owner shall rear live fence.
+
+If the owner or occupier of any lands either before or after the passing of this Act shall have planted upon any dividing line a live fence the owner or occupier so planting and rearing such live fence shall be enabled to recover from the adjoining occupier or owner half the expense of planting and rearing such dividing fence so soon as the same shall become a sufficient fence between their respective lands within the intent and meaning of clause eight of this Act Provided always that any sum which may ' be so recovered shall not exceed the sum of fifteen shillings per chain and the notices as hereinbefore required to be given shall not be deemed requisite nor apply to the planting of live fences.

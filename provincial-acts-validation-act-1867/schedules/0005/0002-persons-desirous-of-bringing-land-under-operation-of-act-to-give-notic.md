@@ -1,0 +1,3 @@
+# Clause 2: Persons desirous of bringing land under operation of Act to give notice and deposit plan.
+
+Whenever any person or persons shall be desirous of bringing any tract of land in the Province within the operation of this Act such person or persons shall cause a notice to be published in the form in the Schedule hereto annexed in some local newspaper published or usually circulated in the Province for a period of six weeks of his or their intention to apply to the Provincial Council to bring such tract of land within the operation of this Act and shall also deposit in the Survey Office a plan of the land intended to be brought under the provisions of this Act.

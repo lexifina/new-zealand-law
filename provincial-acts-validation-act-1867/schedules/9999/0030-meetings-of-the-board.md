@@ -1,0 +1,3 @@
+# Clause 30: Meetings of the Board.
+
+The business of the Board shall be transacted at meetings which shall be holden at such times and places and shall be adjourned in such manner as the Board shall direct or appoint Any three of the members of the Board shall have power to call a special meeting of the Board by giving to the other members leaving at their places of abode notices in writing signed by the members calling the meeting specifying the time and place thereof which notices shall be given three clear days at least before such meeting and no business shall be done at any meeting unless three members at least be present.

@@ -1,0 +1,3 @@
+# Clause 27: Annual accounts to be made up and kept at office of Superintendent and to be open for inspection.
+
+The Superintendent shall in each year cause an account to be prepared of the whole receipt and expenditure of all rates and other moneys levied and received under the powers of this Act for the year preceding under the several distinct heads of receipt and expenditure with the statement of the balance of such account duly audited by two auditors to be appointed by the Superintendent and certified by the auditors thereof and such account shall be kept by him and shall be open to inspection by all persons during office hours on payment of one shilling for each inspection.

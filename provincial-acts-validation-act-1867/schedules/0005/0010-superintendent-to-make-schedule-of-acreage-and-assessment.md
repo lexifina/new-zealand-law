@@ -1,0 +1,3 @@
+# Clause 10: Superintendent to make Schedule of acreage and assessment.
+
+The Superintendent shall as often as may be deemed necessary cause a schedule of acreage and assessment to be made to be called the Assessment Book setting forth in alphabetical order the names and descriptions of all persons seized of or interested in land defined in such proclamation as aforesaid a description of the land of or in which they are so seized or interested the name of the occupier thereof respectively the number of acres of such land and the amount of money payable in respect thereof respectively at the rate imposed and the Superintendent shall cause such schedule of acreage and assessment to be published in some local newspaper published or usually circulated within the district.

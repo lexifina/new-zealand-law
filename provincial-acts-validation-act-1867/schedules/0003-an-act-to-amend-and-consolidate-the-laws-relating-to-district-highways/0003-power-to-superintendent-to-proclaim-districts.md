@@ -1,0 +1,3 @@
+# Clause 3: Power to Superintendent to proclaim districts.
+
+The Superintendent with the advice of his Executive Council may for the purposes of this Act from time to time by proclamation divide the Province or any part thereof into districts and may in like manner subdivide alter or reunite the same Provided always that in ease of any alteration being proposed in the boundaries of districts already proclaimed six months’ notice shall be given in the Government *Gazette* and at least one newspaper published in the Province of the intention to issue such proclamation and the various boards affected shall be communicated with in order to obtain an expression of the opinion of the ratepayers of such districts.

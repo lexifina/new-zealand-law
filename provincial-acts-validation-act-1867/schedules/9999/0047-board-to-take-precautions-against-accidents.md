@@ -1,0 +1,3 @@
+# Clause 47: Board to take precautions against accidents.
+
+The Board shall during the execution of any work take all due and proper precaution against accident by reason of such works and if any person shall without the authority or consent of the Board take down alter or remove any bar chain or other thing placed by the authority of the Board for the purpose of protection against accident or extinguish any light so placed at night for the purpose of public protection he shall for every such *offence upon conviction before any court of competent* jurisdiction *forfeit* and pay any sum of money not exceeding five pounds or be imprisoned for any period not exceeding fourteen days.

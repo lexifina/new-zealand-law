@@ -1,0 +1,3 @@
+# Clause 3: Notice to Inspector requisite before driving sheep into Province.
+
+Before any person shall drive sheep into the Province of Hawke’s Bay from any other Province he shall give twenty-one days’ notice in writing of his intention so to do to the Inspector of the district through which he may propose to drive any such sheep and such notice shall state from what place such sheep have been originally driven and on what day and at what place adjacent to the boundary of the said Province such sheep will be mustered for the inspection of the said Inspector and such notice shall also state the particulars of the tar brand with which such sheep shall be branded every such notice shall be served personally on the said Inspector or left at his usual place of abode.

@@ -1,0 +1,3 @@
+# Clause 14: Superintendent may appoint voting places and make other arrangements.
+
+Provided that if in consequence of the size of the district or from any other cause it shall appear desirable to give the electors an opportunity to record their votes in more than one part of the district it shall be lawful for the Superintendent until a Board for the district shall have been elected and afterwards for the Board at the time of giving notice of such election to appoint other polling places and to make other arrangements similar to those now provided for the election of members for the Provincial Council.

@@ -1,0 +1,3 @@
+# Clause 24: With respect to cost of arbitration by whom payable.
+
+If a larger amount of compensation shall be awarded than was assessed by the Board it shall pay all the costs of the reference If the same or a less sum shall be awarded the party disputing the assessment shall pay the costs Such costs in every case to be subject to taxation if required by either party by the Registrar of the Supreme Court and if payable by the Board may be paid out of the rates levied under this Act if payable by the other party may be deducted by the Board out of the amount of compensation if any awarded by the referees or may be recovered by legal process summons or otherwise according to the amount.

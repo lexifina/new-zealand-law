@@ -1,0 +1,3 @@
+# Clause 5: Sheep driven through infected districts to be deemed infected.
+
+All sheep driven into the said Province of Hawke’s Bay from any district in any other Province and which district shall be known or reputed to be infected with the disease called the scab shall be deemed to be infected with the said disease and the owners of the said sheep shall forthwith be liable to all penalties now imposed by law on persons owning infected sheep and to the provisions and penalties contained in and imposed by clauses eighteen and nineteen of an Act of the Superintendent and Provincial Council of Hawke’s Bay No. 2 of Session No. VI.
