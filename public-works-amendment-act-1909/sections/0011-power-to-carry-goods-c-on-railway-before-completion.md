@@ -1,0 +1,4 @@
+# Section 11: Power to carry goods, &c., on railway before completion.
+
+Notwithstanding anything in the Government Railways Act, 1908, or section two hundred and eight of the principal Act, the Minister of Public Works is hereby authorised to convey goods and passengers on any railway at any time prior to its being opened for traffic under the Government Railways Act, 1908, and also to charge such rates and fares for goods and passengers, and impose and make such conditions, regulations, and by-laws for the carriage thereof, as he may from time to time declare by order in writing under his hand.
+All expenses incurred in respect of such traffic shall be a charge against the vote or votes for the construction of that railway, and all revenue derived therefrom shall be credited to the same vote or votes.
