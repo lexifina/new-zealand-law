@@ -1,0 +1,3 @@
+# Section 6: Remission certificates may be issued to persons in Schedule.
+
+The Governor may grant to the several persons mentioned in the Schedule to this Act, and to such persons as may, under the fore going sections of this Act, be reported to the Governor as having sub stantiated their claim thereto, certificates for the remission of money in the purchase of land in manner provided by section two of the said Act, and subject to all the provisions thereof, saving that every certificate which is issued under the authority of this section shall be barred unless exercised on or before the thirty-first day of March, in the year one thousand eight hundred and ninety-five.
