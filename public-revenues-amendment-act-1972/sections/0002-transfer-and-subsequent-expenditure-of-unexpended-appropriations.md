@@ -1,0 +1,7 @@
+# Section 2: Transfer and subsequent expenditure of unexpended appropriations
+
+- **((1))** Section 50 of the principal Act is hereby amended by inserting, after subsection (1), the following subsection:
+
+  - **(“(1a))** Notwithstanding anything in subsection (1) of this section, where provision has been made in any Appropriation Act for expenditure of a recurring nature forming part of a specified project and that expenditure is shown in the estimates for the financial year to which that Act relates as a separate item that is subject to the provisions of this subsection, the Minister of Finance, on being satisfied that it is desirable to do so, may direct that if the expenditure cannot be made during that financial year, any unexpended balance of the provision be transferred during that financial year to the Trust Account to be held there until payment is required, when the amount may be expended without further appropriation than this section for the purpose for which it was originally appropriated by Parliament.”
+
+- **((2))** Subsection (1a) of section 50 of the principal Act (as inserted by subsection (1) of this section) shall apply with respect to the items of expenditure for the financial year ending with the 31st day of March 1973 that are specified in the Schedule to this Act as if they had been shown in the estimates for that financial year as separate items that are subject to the provisions of the said subsection (1a).
