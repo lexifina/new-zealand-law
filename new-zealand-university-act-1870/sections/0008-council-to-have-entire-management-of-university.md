@@ -1,0 +1,3 @@
+# Section 8: Council to have entire management of University.
+
+The said Council shall have full power to appoint and dismiss all Professors Officers and Servants of the said University and shall have the entire management and superintendence over the affairs concerns and property thereof subject to the statutes and regulations of the said University Provided that the said Council shall have the power of accepting an endowment of any Professorship from any person or public body subject to the right of such person or public body either absolutely or for a limited number of times to nominate the Professorship subject to the veto of the said Council and such other conditions as may be agreed on between the said Council and such person or body.

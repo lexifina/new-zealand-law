@@ -1,0 +1,3 @@
+# Section 15: Stipends to be paid out of Consolidated Revenue.
+
+The Colonial Treasurer shall every year pay out of the Consolidated Revenue the sum of three thousand pounds as a fund for maintaining the said University and towards defraying the several stipends which may be appointed to be paid to the several professors officers and servants to be appointed by such University and for the establishment of lectures in the affiliated Colleges and towards defraying the expense of such fellowships scholarships prizes and exhibitions as shall be awarded for the encouragement of students in such University and towards providing a library for the same and towards discharging all necessary charges connected with the management thereof.
