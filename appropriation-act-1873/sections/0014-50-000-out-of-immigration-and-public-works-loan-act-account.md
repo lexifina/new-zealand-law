@@ -1,0 +1,3 @@
+# Section 14: £50,000 out of Immigration and Public Works Loan Act Account.
+
+During the financial year ending the thirtieth day of June next, there shall be paid out of the moneys authorized to be raised under The Immigration and Public Works Loan Act, 1870, and applicable to immigration, the sum of fifty thousand pounds (£50,000), to be divided amongst the several Provinces in such proportion, and to be allotted and to be divided amongst Road Boards in the like manner and subject to the same regulations and conditions as provided by The Payments to Provinces Act, 1872, with regard to the moneys thereby made divisible amongst Road Boards for the year ending the thirtieth day of June last.

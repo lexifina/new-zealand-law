@@ -1,0 +1,3 @@
+# Section 9: Public Works.
+
+Including all sums which, under the authority of The Imprest Supply Act, 1873, have been issued out of any of the moneys raised under The Immigration and Public Works Loan Act, 1870, there shall and may be issued and applied out of any moneys raised under the said last-named Act and The Immigration and Public Works Loan Act, 1873, any sum or sums not exceeding in the whole one hundred and twenty-seven thousand two hundred and forty-five pounds eight shillings and sixpence (£127,245 8s. 6d.), for or towards the costs charges and expenses of the services and purposes specified in the Seventh Schedule hereto.

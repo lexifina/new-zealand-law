@@ -1,0 +1,3 @@
+# Section 10: Immigration.
+
+Including all sums which under the authority of The Imprest Supply Act, 1873, have been issued out of any of the moneys raised under The Immigration and Public Works Loan Act, 1870, and applicable to Immigration, there shall and may be issued and applied, out of any of the moneys raised and applicable as last aforesaid, any sum or sums not exceeding in the whole two hundred and seventy thousand three hundred and ninety-six pounds five shillings and twopence (£270,396 5s. 2d.), for or towards the costs charges and expenses of the services and purposes specified in the Eighth Schedule hereto.
