@@ -1,0 +1,5 @@
+# Section 9: Powers of Waterworks Company, except borrowing powers, transferred to Corporation.
+
+All powers rights and privileges whatsoever, save and except the power to borrow money granted by The Dunedin Waterworks Act, 1864, The Dunedin Waterworks Act Amendment Act, 1866, and The Dunedin Waterworks Act Amendment Act, 1871, shall he and the same are hereby vested in and transferred to the said Corporation:
+And wherever the expressions the Company, or the said Company, appear in the said Acts, they shall be read and construed as if the expressions the Corporation of the City of Dunedin, or the said Corporation, had occurred instead of the expressions the Company or the said Company:
+Provided always, and it is hereby declared, that nothing herein contained shall preclude the said Company from enforcing and compelling the payment of any arrears of rates due to it at the time of the sale and transfer to the said Corporation of the Company’s property and undertaking, should the said arrears of rates be reserved to the said Company by the terms of any such sale and transfer.
