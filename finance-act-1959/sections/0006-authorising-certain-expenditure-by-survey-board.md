@@ -1,0 +1,3 @@
+# Section 6: Authorising certain expenditure by Survey Board
+
+Notwithstanding anything in section five of the Surveyors Act 1938 or in any other Act, the Survey Board is hereby authorised to pay the sum of five hundred pounds out of its funds to Archibald Hugh Bogle, Esquire, a member of the Board, for his services as Secretary of the Board for the period commencing on the first day of December, nineteen hundred and fifty-eight, and ending with the fifteenth day of July, nineteen hundred and fifty-nine, and it is hereby declared that the receipt of that sum shall not disqualify him from membership of the Board.

@@ -1,0 +1,3 @@
+# Section 5: Empowering certain local authorities to expend money in connection with Westland centennial celebrations
+
+- **((1))** It shall be lawful and be deemed to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of any of the Counties of Westland, Grey, and Inangahua to expend money out of its general fund or account towards celebrating and commemorating the hundredth anniversary of the settlement of Westland, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Westland Centennial Council for any such purpose.
