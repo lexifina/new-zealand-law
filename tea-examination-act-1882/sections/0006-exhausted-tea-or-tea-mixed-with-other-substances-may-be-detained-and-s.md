@@ -1,0 +1,3 @@
+# Section 6: Exhausted tea, or tea mixed with other substances, may be detained, and shall not be delivered.
+
+If upon such examination as aforesaid the samples of tea shall be found to be exhausted tea, or to be mixed with other substances, deleterious or otherwise, or with exhausted tea, and it is so proved to the satisfaction of the Commissioner, he may order that the whole of the packages of tea bearing the same brand or marks as the packages of tea from which the samples were taken shall be detained in any bonding warehouse or examination shed; and such tea shall not be delivered, either for home consumption or for exportation, unless upon such terms and conditions as he shall think fit.

@@ -1,0 +1,3 @@
+# Section 8: Importer or owner of condemned tea to have name published if found guilty of having more than twice imported tea which was subsequently condemned.
+
+If any person, either as owner or importer, be found to have more than twice imported tea which was subsequently found to be unfit for human consumption, or exhausted, or mixed with other substances, or with exhausted tea, the Commissioner may cause such person’s name and place of abode, with the cause of publication, to be published at the expense of such person in some newspaper circulating in the district in which he has his usual place of business, and such expense shall be recoverable as a debt due to the Crown.
