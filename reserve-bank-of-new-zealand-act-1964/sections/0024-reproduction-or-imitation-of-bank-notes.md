@@ -1,0 +1,9 @@
+# Section 24: Reproduction or imitation of bank notes
+
+- **((1))** For the purposes of this section, the term bank note has the same meaning as in section 263 of the Crimes Act 1961.
+
+- **((2))** Every person commits an offence and is liable on summary conviction to a fine not exceeding one hundred pounds who, without the prior authority of the Reserve Bank, makes, designs, engraves, prints, reproduces in any manner, or publishes in any form, whether by way of advertisement or otherwise, any thing purporting to be, or so nearly resembling as to be likely to deceive, the whole or any part of a bank note; and on the conviction of a person for any such offence it shall be lawful for the Court to order the destruction of the thing in respect of which the offence was committed, and any copies thereof, or any plates, blocks, dies, or other instruments used or capable of being used for printing or reproducing any such thing which are in the possession of the offender.
+
+- **((3))** If any person whose name appears on any such thing as aforesaid, or on any document containing any such thing, refuses, without lawful excuse, to disclose to a member of the Police on being so required the name and address of the person by whom the thing or document was made, designed, engraved, printed, reproduced, or published, he commits an offence and is liable on summary conviction to a fine not exceeding one hundred pounds.
+
+- **((4))** The fact that the name of any person appears on any thing in respect of which that or any other person is charged with an offence under subsection (2) of this section, or on any other thing used or distributed in connection with the thing to which the charge relates, shall, in the absence of proof to the contrary, be sufficient evidence that the first-mentioned person caused to be made the thing to which the charge relates.
