@@ -1,0 +1,3 @@
+# Section IV: What land orders to be deemed unexercisedland orders.
+
+Where selection has heretofore been made by virtue of any such land orders of lands within the limits described in the Schedule hereto when the native title was not extinguished at the time of such selection such land orders shall not entitle the holders to claim the land selected although the native title may have thereafter been extinguished and all land orders under which no selection has been made and all land orders under which selection has been made of lands over which at the time of such selection the native title was not extinguished shall be and deemed for the purposes of this Act to be unexercised land orders.
