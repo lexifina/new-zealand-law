@@ -1,0 +1,3 @@
+# Section 2: Proclamation of districts.
+
+It shall be lawful for the Governor by Proclamation in the *New Zealand Gazette* from time to time to divide the Colony or any part thereof into districts for the purposes of this Act and the said Act and the limits and boundaries of such districts from time to time to alter and define as occasion may require Every district proclaimed under this Act shall have a name whereby the same may be distinguished So much of the Colony as shall not he included in any district so proclaimed shall nevertheless be and continue subject to the provisions of the said Act.

@@ -1,0 +1,3 @@
+# Section 28: Governor may suspend all licenses.
+
+It shall be lawful for the Governor by warrant under his hand from time to time whenever and so often as shall seem expedient and for such period of time as shall be expressed in such warrant to recall suspend annul or prohibit the acting under any license to deal in and sell gunpowder and ammunition or to make repair or sell arms and on notice of the same being served at the dwelling-house or shop of the party holding such license such party shall thereafter as long as such warrant shall continue in force and during the time expressed in such warrant be deemed to be without the license in such warrant mentioned.
