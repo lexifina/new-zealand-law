@@ -1,0 +1,3 @@
+# Section 7: Registrar not bound to attend Court or produce register without Judge’s order.
+
+Section two hundred and nineteen of the said Act is hereby repealed, and in lieu thereof it is enacted that no Registrar of Deeds or District Land Registrar shall be bound to produce in any Court of law or elsewhere than in the Land or Deeds Registry for the district any register or other document in his custody as such Registrar, or to attend before any Court or elsewhere to give evidence as such Registrar, except by order of a Judge of the Supreme Court, which order shall not be made unless such Judge is satisfied that such attendance or production is necessary, and that the required evidence cannot be given by certified copy of such register or instrument.

@@ -1,0 +1,3 @@
+# Section 9: Succession order not necessary whore Supreme Court has granted probate.
+
+Every probate heretofore granted or hereafter to be granted by the Supreme Court or by a District Court of the will of any deceased aboriginal native shall have the same effect as regards the real estate of such Native as a probate granted by the same Court of the will of a person not of the Native race; and no order or certificate of the Native Land Court shall be necessary to ascertain or confirm the title of any person claiming under such will or probate, anything in The Native Land Court Act, 1886, to the contrary notwithstanding.
