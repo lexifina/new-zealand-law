@@ -1,0 +1,12 @@
+# Section 53: Appeals from decisions of Disciplinary Committee
+
+- **((1))** An appeal against any order of the Disciplinary Committee, or against any recommendation made by it to the Minister, shall lie to the Medical Council at the instance of the registered medical practitioner or the person conditionally registered to whom the order relates, or who is affected by the recommendation, or, in a case where the proceedings before the Disciplinary Committee have been taken on the complaint of any person other than the practitioner concerned, then at the instance of the complainant.
+
+- **((2))** Every such appeal shall be brought by notice of appeal delivered to the Secretary to the Medical Council within twenty-eight days after the day on which the order or recommendation was notified to the medical practitioner concerned.
+  A copy of the notice of appeal shall be forwarded within the same period to each party directly affected by the appeal and to the Secretary of the Disciplinary Committee.
+
+- **((3))** Every such appeal shall be by way of rehearing and on any such appeal the Council may make such order or recommendation, as the case may be, as it thinks proper, having regard to the merits of the case and the public welfare.
+
+- **((4))** Unless the Council otherwise directs, on any such rehearing the record of the evidence adduced at the hearing before the Disciplinary Committee shall be placed before the Council, and it shall not be permissible to recall witnesses who gave evidence before the Disciplinary Committee or to call other witnesses.
+
+- **((5))** On any appeal under this section the Council may make an order for the payment to the Council by the registered medical practitioner or the person conditionally registered to whom the appeal relates, or who is affected by the recommendation, or, in a case where the proceedings before the Disciplinary Committee were taken on the complaint of the Minister or of a public servant acting in the course of his official duty or some other person, by the Minister or that public servant or other person, as the case may require, of the costs and expenses of the appeal proceedings; and any such costs and expenses so ordered to be paid shall be deemed to be a debt due to the Council from the Crown, if the order is made against the Minister or any such public servant, or from the practitioner or other person, as the case may require, and shall be recoverable accordingly in any Court of competent jurisdiction.

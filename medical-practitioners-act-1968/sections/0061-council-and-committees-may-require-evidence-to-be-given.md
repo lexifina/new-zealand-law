@@ -1,0 +1,7 @@
+# Section 61: Council and Committees may require evidence to be given
+
+- **((1))** The Medical Council, the Penal Cases Committee, the Disciplinary Committee, or any Divisional Disciplinary Committee, by notice in writing under the hand of its Chairman or Secretary or the Convener of the Penal Cases Committee, as the case may require, may require any person to attend and give evidence before it at any inquiry or investigation or appeal under this Act, and to produce all books and documents in that person’s custody or under his control relating to the subject-matter of any such inquiry, investigation, or appeal.
+
+- **((2))** The Council or Committee may require any such evidence to be given on oath, and either orally or in writing, and for that purpose the Chairman of the Council or Committee or the Convener of the Penal Cases Committee, as the case may require, may administer an oath.
+
+- **((3))** Every person who without lawful justification refuses or fails to give evidence when required to do so by the Medical Council, the Penal Cases Committee, the Disciplinary Committee, or a Divisional Disciplinary Committee, or to answer truly and fully any question put to him by the Council or Committee, or to produce to the Council or Committee any book or document required of him, commits an offence against this section, and is liable on summary conviction to a fine not exceeding two hundred dollars.
