@@ -1,0 +1,3 @@
+# Section 6: Incorporation of company.
+
+Upon such registration, the persons whose names shall be contained in the said memorandum, together with such other persons as may thereafter from time to time become members of the company, shall be a body corporate by the name contained in such memorandum, capable forthwith of exercising all the functions of an incorporated company, and having a perpetual succession and a common seal, with power to hold lands, including mining interests, under any Act relating to mining, but with such liability on the part of the members to contribute to the assets of the company as provided in this Act.
