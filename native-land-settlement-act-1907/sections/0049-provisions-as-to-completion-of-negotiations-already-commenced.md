@@ -1,0 +1,3 @@
+# Section 49: Provisions as to completion of negotiations already commenced.
+
+Where any negotiations for the sale, lease, or other disposition of Native land have been lawfully commenced before the said land became subject to this Part of this Act, the Governor may at any time thereafter make an Order in Council authorising the Maori Land Board in which the said land is vested to continue the said negotiations and to complete the same in such manner as the Board thinks fit, notwithstanding anything to the contrary in this Act, but subject to any restrictions and conditions imposed by the said Order in Council, and the said Board may thereupon, if it thinks fit, dispose of the said land accordingly.

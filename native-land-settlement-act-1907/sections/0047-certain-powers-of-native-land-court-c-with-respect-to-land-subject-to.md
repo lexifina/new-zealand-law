@@ -1,0 +1,3 @@
+# Section 47: Certain powers of Native Land Court, &c., with respect to land subject to this Act not affected.
+
+Notwithstanding anything hereinbefore contained, all powers vested by any Act in the Native Land Court, or in a Board, or in any other authority or person, with respect to the partition, exchange, succession, or ascertainment of title of any Native land may be exercised with respect to the equitable interests of Maori owners in land subject to this Part of this Act, in the same manner, *mutatis mutandis*, as if such land had not become subject to this Part of this Act, save that no such partition shall be made without the consent of the Board in which the land is vested.
