@@ -1,0 +1,5 @@
+# Section 316: Chairman of Road Board and Town Board compellable to give evidence.
+
+The Chairman of every Road Board and Town Board shall be compelled to give all information required of him by or on behalf of any County Council on any matter requisite to enable such Council to carry into effect any of the provisions of this Act, and to produce all books, papers, and documents belonging to the Board that relate to any such matter to any person authorized by the County Council to apply for the same; and, in case any such Chairman refuses or neglects to give any such information, or to produce all or any such books, papers, or documents as aforesaid, when called upon to do so, such Chairman shall be personally liable to a penalty not exceeding five pounds for every such refusal or neglect, to be recovered in a sum mary manner before any two Justices of the Peace by any person who may choose to sue for the same.
+
+The word Chairman in this section shall include the Acting-Chairman for the time being, and also the person having the control over the books, papers, and documents belonging to the Road Board or Town Board respectively.

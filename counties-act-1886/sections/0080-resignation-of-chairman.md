@@ -1,0 +1,3 @@
+# Section 80: Resignation of Chairman.
+
+The Chairman may resign his office by writing under his hand delivered to the Council or the Clerk of the Council; and in such case, or in case of his death, incapacity, or ouster from office, his office shall become vacant, and the Clerk shall forthwith call a meeting of the Council, who shall elect a Chairman in his stead.

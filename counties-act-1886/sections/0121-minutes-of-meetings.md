@@ -1,0 +1,3 @@
+# Section 121: Minutes of meetings.
+
+The Clerk shall keep the minutes of the proceedings of the Council in a book, in which he shall enter, subject to the direction of the Council, the names of the Councillors attending each meeting, and the names of the Councillors voting on each question on which there is a division, and every resolution, order, or other proceeding of the Council, and of every Committee when reported to the Council; and the minutes and proceedings of every meeting shall be read at the next ordinary meeting succeeding, and, if approved by the Council or when amended as directed by the Council, shall be signed by the Chairman of such succeeding meeting.

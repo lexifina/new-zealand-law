@@ -1,0 +1,3 @@
+# Section 51: Rights of creditors secured by special rates not affected by alterations of ridings hereunder.
+
+Nothing in this Act shall in any way affect the rights or interests of any creditor of any county or of the Council thereof, if such creditor be secured by a special rate on the rateable property in any riding from which a part has been taken to form a new riding or to add to an existing riding, or shall relieve the county electors for the time being in the area comprised in any such first-mentioned riding from their liability to pay any special rate made under the provisions of any Act now or hereafter to be passed as a security for any loan.

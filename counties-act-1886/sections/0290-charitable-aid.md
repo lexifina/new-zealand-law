@@ -1,0 +1,3 @@
+# Section 290: Charitable aid.
+
+The Council may from time to time, on such terms and conditions as may appear expedient, appropriate such portion of the County Fund as it thinks fit to erect, establish, and maintain, or contribute to the cost of the erection, establishment, or maintenance of, any asylum, hospital, or other charitable institution, whether maintained in the county or without the limits of the county, for the medical or surgical treatment of any persons, including the supply of medicines, or for the relief of sick, aged, infirm, or poor persons, and may also from time to time provide out of the county funds for the relief of such persons as aforesaid at their own homes or elsewhere within the county.

@@ -1,0 +1,5 @@
+# Section 149: In counties divided into road and town districts, general rates to be levied by ridings separately.
+
+The Council shall make and levy the general rates separately in each riding of the county which are wholly or partly, divided into road districts, town districts, and outlying districts respectively, in accordance with the expenditure required to be provided in such ridings respectively; and may do so in manner that the general rates in one riding or ridings shall vary from those in another or others, but so that nevertheless the total amount of such general rates made in any one year in any riding shall not exceed three farthings in the pound on the rateable value therein.
+
+There shall be deducted from such general rates the cost of collecting the same and a proportionate part of the cost of the general expenditure of the county and of its liabilities, as enumerated in the three first subsections of section one hundred and forty-five; and the remainder of such general rates shall be expended for the benefit of the riding wherein they are levied respectively.

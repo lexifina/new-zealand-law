@@ -1,0 +1,3 @@
+# Section 197: When resolution deemed to be carried.
+
+If the number of votes given for the proposal within the several ridings taken together is not less than three-fifths of the total number of votes given at the poll to be taken as aforesaid, and if one-third in number of the ratepayers vote in favour of the proposal, and the number so voting are entitled to more than one-third in number of the votes which can be exercised by the whole number of ratepayers, then and not otherwise the resolution in favour of the proposal shall be deemed to be carried, and the Council may proceed with the proposal accordingly, but if not, then the resolution shall be deemed to be rejected and the Council shall not so proceed.

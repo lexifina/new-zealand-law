@@ -1,0 +1,3 @@
+# Section 74: New rolls on constitution of new counties.
+
+When a new county is constituted, or two or more counties are united, such person as the Governor may appoint shall forthwith, from the electors’ roll or rolls, or ratepayers’ rolls, which, immediately before such constitution or union, were in force in any riding or district included within such new county or united county, make up electors’ rolls for each riding in such county, and shall place on the roll for each riding the name of each county elector who appears from such roll respectively to be entitled to vote in any such riding, and shall assign to each the number of votes to which he is entitled in respect of such property.

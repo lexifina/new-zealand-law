@@ -1,0 +1,3 @@
+# Section 251: Council to have control of main or county road within town district.
+
+Notwithstanding anything contained in any other Act, every portion of a main road or county road which traverses or lies within the limits of a town district shall be under the control of the County Council, who shall bear the cost of making and maintaining the same; but, nevertheless, every such portion of the aforesaid roads shall be subject to the operation of any by-laws for the time being in force, made by the Town Board of the town district wherein such portions of roads may be, as well as of any by-laws made by the County Council in relation to such roads; but if the said by-laws conflict, then those of the County Council shall supersede those of the town district.

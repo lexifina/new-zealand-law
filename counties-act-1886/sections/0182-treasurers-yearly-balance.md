@@ -1,0 +1,9 @@
+# Section 182: Treasurer’s yearly balance.
+
+On or before the fifteenth day of April in each year the Treasurer shall prepare and send to the Auditors a yearly balance-sheet, being an abstract of all the transactions in each of the accounts above mentioned during the year ending on the thirty-first day of March previous, together with the statements following:—
+
+- **((1.))** A statement of the whole assets and liabilities of the county upon the said thirty-first day of March:
+
+- **((2.))** A statement of the public debt of the county, showing the total debt outstanding under the head of each loan raised, and the sinking fund in the bank or invested to provide for the repayment of each such loan:
+
+- **((3.))** A statement of the reserves and other real estate belonging to the county, showing the terms, conditions, and rents for which any parts thereof are let on lease or otherwise, and the amounts of the rents in arrear in each case.
