@@ -1,0 +1,3 @@
+# Section 33: Cost of installing gas or electric light may be paid by instalments.
+
+Where under any provision of Part XXVII of the principal Act any owner or occupier of any building is required to pay to the Council the cost of connecting such building with any main gas-pipe or with any electric-light main, and of laying on all necessary service pipes, fittings, and meters, the Council and such owner or occupier may agree in writing that any moneys so payable to the Council shall be payable by such instalments as the Council thinks fit, with interest at a rate not less than four and not more than six per centum per annum.
