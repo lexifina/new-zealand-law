@@ -1,0 +1,3 @@
+# Section 32: Provisions of Electoral Act 1927 not to apply to H S S Kyle, Esq, by reason of payments to him as member of Stock-remedies Registration Board
+
+The provisions of the Electoral Act 1927, or any other Act, as to disqualification of members of Parliament, shall not apply to any payment which, under the authority of any appropriation now or hereafter made by Parliament, has been or may hereafter be received by Herbert Seton Stewart Kyle, Esquire, member of Parliament, by way of remuneration, or reimbursement of travelling expenses reasonably incurred by him, in respect of his services as a member of the Stock-remedies Registration Board established under the Stock-remedies Act 1934.

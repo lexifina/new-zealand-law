@@ -1,0 +1,3 @@
+# Section 14: Bondholders Incorporation Commission may dispense with payment of fees
+
+Notwithstanding anything to the contrary in section 23 of the Companies (Bondholders Incorporation) Act 1934–35, where the Bondholders Incorporation Commission constituted under that Act is satisfied that any person is unable or ought not to be called upon to pay any fee payable by that person in accordance with any regulations made for the purposes of that section, or any part of that fee, the Commission may by order dispense with the payment of the fee or of any part thereof subject to such conditions as it thinks fit.
