@@ -1,0 +1,3 @@
+# Section 3: Vendor to give duplicate of agreement to purchaser.
+
+The vendor of such book or books or part or parts of a book, engravings, lithographs, pictures, or other printed matter, or his agent, shall at the time of the signing of the agreement aforesaid also hand over to the purchaser a duplicate of the agreement, having printed on it in addition the words Duplicate to be kept by purchaser, and the name and address in full of the vendor; and the vendor shall not be entitled to recover under such agreement unless be produces an acknowledgment by the purchaser that he has received such duplicate of the agreement as aforesaid.
