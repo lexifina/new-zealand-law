@@ -1,0 +1,3 @@
+# Section 8: Power of officer of Customs to enter and search suspected buildings, &c.
+
+If any officer of Customs has reasonable cause to suspect that any methylated spirit which has been, or is being, or is intended to be purified in breach of this Act is in any building or on any premises or place, such officer, if authorised in writing by any Collector of Customs, may enter and search such building, premises, or place and seize and carry away any methylated spirit which he reasonably suspects to have been purified in breach of this Act, and all apparatus, instruments, and materials which he reasonably suspects to have been used for such purpose.
