@@ -1,7 +1,7 @@
 # Section 21: Operation on Maori Trust Board bank accounts
 
-- **((1))** Section 28 of the Maori Trust Boards Act 1955 is hereby amended—
+*[repealed]*
 
-  - **((a))** By inserting, after the word cheques wherever it occurs, the words or other instruments:
+## History
 
-  - **((b))** By inserting in subsection (2), after the word cheque, the words or other instrument.
+- Section 21: repealed, on 30 July 1985, by section 3 of the Maori Purposes Act 1985 (1985 No 113).

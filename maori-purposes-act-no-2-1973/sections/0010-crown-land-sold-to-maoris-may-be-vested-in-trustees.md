@@ -1,5 +1,7 @@
 # Section 10: Crown land sold to Maoris may be vested in trustees
 
-Section 267 of the principal Act is hereby amended by inserting, after subsection (3), the following subsection:
+*[repealed]*
 
-- **(“(3A))** The Court, with the agreement of the Minister of Lands, may, instead of vesting the land in the persons beneficially entitled, vest it in some person or persons or in a body corporate as trustees for the persons beneficially entitled or for some class of persons.”
+## History
+
+- Section 10: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
