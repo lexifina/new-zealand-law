@@ -1,0 +1,3 @@
+# Section XXXIII: Company may be wound up by consent of majority of shareholders.
+
+It shall be lawful for a majority in number and value of the shareholders at an extraordinary meeting to pass special resolutions requiring the company to be wound up under the provisions of this Act and thereupon a petition signed by the shareholders concurring therein and verified as hereinbefore directed may be presented to the District Court if there shall be such Court in the district and if not then to some Judge of the Supreme Court and on the hearing of such petition such Court or Judge may make an order or decree for winding up the company forthwith or such other order as to such Court or Judge shall appear to be just.

@@ -1,0 +1,3 @@
+# Section XXXVI: Agent to publish schedule.
+
+At least one month before making such distribution the official agent shall make and publish in the *New Zealand Gazette* and in the *Gazette* of the Province and in one or more newspapers published and circulating in or near the district wherein mining operations have been carried on by such company a schedule showing the assets and liabilities of the company the amount of moneys collected by him and the mode of distribution thereof and any such official agent who shall knowingly and wilfully falsify such schedule shall be deemed to be guilty of a misdemeanor and shall be dealt with accordingly.

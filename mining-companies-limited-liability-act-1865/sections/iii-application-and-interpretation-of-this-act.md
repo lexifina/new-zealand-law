@@ -1,0 +1,3 @@
+# Section III: Application and interpretation of this Act.
+
+This Act shall extend and apply only to companies formed or to be formed for mining purposes and in the construction and interpretation of this Act the words Mining purposes shall mean the purpose of obtaining any precious or other metal or mineral by any mode or method whatsoever whereby the soil or earth or any rock or stone may be disturbed removed carted carried washed lifted smelted refined crushed or otherwise dealt with for the purpose of obtaining such metal or mineral whether such metal or mineral shall be the property of such company or of any other person whatsoever and the word Company shall include any partnership or co-adventure.

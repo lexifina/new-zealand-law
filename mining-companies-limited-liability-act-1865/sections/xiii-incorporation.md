@@ -1,0 +1,3 @@
+# Section XIII: Incorporation.
+
+Upon the registration of any company under this Act the persons whose names are contained in the memorial lodged with the Warden or Resident Magistrate and Registrar of the Supreme Court and published in the *Gazettes* as hereinbefore provided together with such other persons as may from time to time become members of the company shall be a body corporate by the name contained in such memorial capable forthwith of exercising all the functions of an incorporated company and having a perpetual succession and a common seal with power to hold lands but with such liability on the part of the members to contribute to the assets of the Company as provided in this Act.

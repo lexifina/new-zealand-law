@@ -1,0 +1,3 @@
+# Section XXVII: Directors to be appointed.
+
+After the incorporation of any company the manager shall unless it is otherwise provided by any rules of the company convene an extraordinary meeting of the shareholders for the purpose of deciding the number of directors and for electing the same and the majority in number and value of the shareholders present at such meeting shall decide and select accordingly and such directors shall have the custody and use of the common seal and shall carry on and transact the business and affairs of the company Provided always that every deed or document except as provided in section VIII. of this Act executed in the name of such company shall be signed by two directors and sealed with the common seal of the company.
