@@ -1,0 +1,5 @@
+# Clause 335: Appeal on fact or law.
+
+Every such appeal may, as the appellant thinks fit, be on matter of fact alone, or of law alone, or of both fact and law:
+
+Provided that there shall be no appeal on matter of fact from any summary conviction imposing a penalty, unless the amount of the penalty imposed, exclusive of costs, exceeds five pounds.
