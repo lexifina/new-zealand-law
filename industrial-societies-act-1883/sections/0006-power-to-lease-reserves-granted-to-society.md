@@ -1,0 +1,3 @@
+# Section 6: Power to lease reserves granted to society.
+
+If any Crown lands be set apart and reserved for or be vested in or granted to any society incorporated under this Act for the purposes of the said society, then the said society shall have power to let on lease any portions of the lands so reserved or granted, for any term not exceeding twenty-one years, on such terms and conditions as it shall think fit, subject always that a sufficient portion of such lands shall, if in the opinion of the society the same is suitable for the purpose, always be available for the purposes of the society for holding their meetings and exhibitions, and for other legitimate objects of the society.
