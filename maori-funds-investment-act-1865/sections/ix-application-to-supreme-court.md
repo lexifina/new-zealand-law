@@ -1,0 +1,3 @@
+# Section IX: Application to Supreme Court.
+
+Upon the application by petition to the Supreme Court of any person making claim to the trust funds or any part thereof or the interest and proceeds thereof or to the securities whereon the same shall be invested or any part thereof or to any estate or interest therein the Supreme Court may in a summary way make such order for the distribution of the trust funds or for the investment thereof or payment of the interest and proceeds thereof or any part thereof or any such other order relating thereto or the rights or interests of the several parties thereto or therein as to the Supreme Court shall seem fit.
