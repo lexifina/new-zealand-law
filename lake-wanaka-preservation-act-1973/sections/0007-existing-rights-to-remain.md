@@ -1,0 +1,3 @@
+# Section 7: Existing rights to remain
+
+Where, at the commencement of this Act, there exists any right or power vested, authorised, or conferred by or granted pursuant to any other Act which will allow the holder to take water from the lake, or discharge water or any other substance (whether dissolved or suspended in water or not) into the lake, or disturb or alter the shoreline of the lake, then that right or power shall continue and may be exercised in the same manner and to the same extent as if this Act had not been passed, but the holder shall, in so exercising the right or power, have regard to the purposes of this Act.
