@@ -7,7 +7,7 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Authorising the transfer of certain land to the Prebbleton Public Hall Society Incorporated](sections/0002-authorising-the-transfer-of-certain-land-to-the-prebbleton-public-hall.md)
 - [Section 3: Cancelling the vesting of certain endowment land in the Taranaki Harbour Board and declaring that land to be vested in Her Majesty as an addition to the Corbett Park Domain](sections/0003-cancelling-the-vesting-of-certain-endowment-land-in-the-taranaki-harbo.md)
-- [Section 4: Amending Section 99 of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1914](sections/0004-amending-section-99-of-the-reserves-and-other-lands-disposal-and-publi.md)
+- [Section 4: Amending section 99 of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1914](sections/0004-amending-section-99-of-the-reserves-and-other-lands-disposal-and-publi.md)
 - [Section 5: Declaring certain endowment land vested in the University of Otago to be Crown land subject to the Land Act 1948](sections/0005-declaring-certain-endowment-land-vested-in-the-university-of-otago-to.md)
 - [Section 6: Vesting certain land in Her Majesty as an addition to the Gisborne Domain](sections/0006-vesting-certain-land-in-her-majesty-as-an-addition-to-the-gisborne-dom.md)
 - [Section 7: Declaring certain land in the Whakatane County to be vested in Her Majesty as Crown land subject to the provisions of the Land Act 1948](sections/0007-declaring-certain-land-in-the-whakatane-county-to-be-vested-in-her-maj.md)
