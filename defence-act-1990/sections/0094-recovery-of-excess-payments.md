@@ -1,0 +1,3 @@
+# Section 94: Recovery of excess payments
+
+If any amount in respect of pay, allowances, or other emoluments is paid to a member or discharged member of the Armed Forces, or to the dependant of any member, deceased member, or discharged member of the Armed Forces, or to any other person for the time being entitled to receive any pay, allowance, or other emolument on behalf of any such member, discharged member, or any dependant, in excess of the amount to which the member, discharged member, dependant, or other person is entitled under this Act, the amount so paid in excess or any part of it may be recovered from the member, discharged member, dependant, or other person.
