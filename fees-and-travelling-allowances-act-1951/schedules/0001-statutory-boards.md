@@ -1,162 +1,148 @@
-# FIRST SCHEDULE: STATUTORY BOARDS
+# Schedule 1: Statutory boards
 
-*Made under Section 2*
+*Made under s 2*
 
-| *Title of Statutory Board.* | *Enactment by Which Established.* |
-| --- | --- |
-|  | 1951, No. 25— |
-| The Air Services Licensing Authority | The Air Services Licensing Act 1951. |
-|  | 1948, No. 53— |
-| The Apple and Pear Marketing Board | The Apple and Pear Marketing Act 1948. |
-|  | 1920, No. 45— |
-| The Board of Health | The Health Act 1920. (Reprint of Statutes, Vol. VI, p. 1061.) |
-|  | 1934, No. 44— |
-| The Board of Maori Affairs | The Board of Maori Affairs Act 1934–35. |
-|  | 1950, No. 85— |
-| The Board of Trade | The Board of Trade Act 1950. |
-|  | 1936, No. 40— |
-| The Bureau of Industry | The Industrial Efficiency Act 1936. |
-|  | 1947, No. 63— |
-| The Canteen Fund Board | The Patriotic and Canteen Funds Act 1947. |
-|  | 1944, No. 30— |
-| The Central Milk Council | The Milk Act 1944. |
-|  | 1944, No. 16— |
-| The Clerks of Works Registration Board | The Clerks of Works Act 1944. |
-|  | 1950, No. 37— |
-| The Coal Mining Districts Amenities Council | The Coal Mines Amendment Act 1950. |
-|  | 1949, No. 23— |
-| The Conscientious Objection Committee | The Military Training Act 1949. |
-|  | 1926, No. 28— |
-| The Council of Scientific and Industrial Research | The Scientific and Industrial Research Act 1926. (Reprint of Statutes, Vol. VIII, p. 174.) |
-|  | 1936, No. 57— |
-| The Dental Council of New Zealand | The Dentists Act 1936. |
-|  | 1950, No. 44— |
-| The Dietitians Board | The Dietitians Act 1950. |
-|  | 1944, No. 15— |
-| The Earthquake and War Damage Commission | The Earthquake and War Damage Act 1944. |
-|  | 1925, No. 23— |
-| The Electrical Wiremen’s Registration Board | The Electrical Wiremen’s Registration Act 1925. (Reprint of Statutes, Vol. III, p. 73.) |
-|  | 1924, No. 16— |
-| The Engineers Registration Board | The Engineers Registration Act 1924. (Reprint of Statutes, Vol. I, p. 381.) |
-|  | 1947, No. 34-— |
-| The Fires Appeal Tribunal | The Forest and Rural Fires Act 1947. |
-|  | 1949, No. 18— |
-| The Fire Services Council | The Fire Services Act 1949. |
-|  | 1908, No. 73— |
-| The Government Insurance Investment Board | The Government Life Insurance Act 1908. (Reprint of Statutes, Vol. IV, p. 56.) |
-|  | 1949, No. 40— |
-| The Government Railways Appeal Board | The Government Railways Act 1949. |
-|  | 1949, No. 40— |
-| The Government Railways Industrial Tribunal | The Government Railways Act 1949. |
-|  | 1948, No. 80— |
-| The Government Service Tribunal | The Government Service Tribunal Act 1948. |
-|  | 1944, No. 7 (Local)— |
-| The Hawke’s Bay Crematorium Board | The Hawke’s Bay Crematorium Act 1944. |
-|  | 1921, No. 12— |
-| The Hunter Soldiers Assistance Trust Board | The Hunter Gift for the Settlement of Discharged Soldiers Act 1921. (Reprint of Statutes, Vol. IV, p. 1000.) |
-|  | 1950, No. 33— |
-| The Invercargill Licensing Trust | The Invercargill Licensing Trust Act 1950. |
-|  | 1938, No. 11— |
-| The King George the Fifth Memorial Fund Board | The King George the Fifth Memorial Fund Act 1938. |
-|  | 1948, No. 64— |
-| The Land Settlement Board | The Land Act 1948. |
-|  | 1948, No. 74— |
-| The Licensing Control Commission | The Licensing Amendment Act 1948. |
-|  | 1945, No. 46— |
-| The Linen Flax Corporation of New Zealand | The Linen Flax Corporation Act 1945. |
-|  | 1946, No. 28— |
-| The Local Government Commission | The Local Government Commission Act 1946. |
-|  | 1926, No. 60— |
-| The Local Government Loans Board | The Local Government Loans Board Act 1926. (Reprint of Statutes, Vol. V, p. 415.) |
-|  | 1922, No. 47— |
-| The Main Highways Board | The Main Highways Act 1922. (Reprint of Statutes, Vol. III, p. 693.) |
-|  | 1934, No. 45— |
-| The Maori Purposes Fund Board | The Maori Purposes Fund Act 1934–35. |
-|  | 1950, No. 76— |
-| The Marginal Lands Board | The Marginal Lands Act 1950. |
-|  | 1946, No. 2— |
-| The Marlborough Nassella Tussock Board | The Nassella Tussock Act 1946. |
-|  | 1947, No. 35— |
-| The Masterton Licensing Trust | The Masterton Licensing Trust Act 1947. |
-|  | 1942, No. 11— |
-| The Medical Advertisements Board | The Medical Advertisements Act 1942. |
-|  | 1949, No. 23— |
-| The Medical Committee | The Military Training Act 1949. |
-|  | 1950, No. 50— |
-| The Medical Council | The Medical Practitioners Act 1950. |
-|  | 1950, No. 20— |
-| The Medical Research Council | The Medical Research Council Act 1950. |
-|  | 1947, No. 43— |
-| The National Council of Adult Education | The Adult Education Act 1947. |
-|  | 1937, No. 14— |
-| The National Council of Physical Welfare and Recreation | The Physical Welfare and Recreation Act 1937. |
-|  | 1950, No. 55— |
-| The National Provident Fund Board | The National Provident Fund Act 1950. |
-|  | 1941, No. 25— |
-| The National Rehabilitation Council | The Rehabilitation Act 1941. |
-|  | 1945, No. 26— |
-| The New Zealand Council for Educational Research | The New Zealand Council for Educational Research Act 1945. |
-|  | 1946, No. 3— |
-| The New Zealand Geographic Board | The New Zealand Geographic Board Act 1946. |
-|  | 1947, No. 63— |
-| The New Zealand Patriotic Fund Board | The Patriotic and Canteen Funds Act 1947. |
-|  | 1933, No. 20— |
-| The New Zealand Poultry Board | The Poultry Runs Registration Act 1933. |
-|  | 1948, No. 21— |
-| The New Zealand Trades Certification Board | The Trades Certification Act 1948. |
-|  | 1944, No. 27— |
-| The New Zealand Wool Board | The Wool Industry Act 1944. |
-|  | 1945, No. 33— |
-| The Ngarimu V.C. and 28th (Maori) Battalion Memorial Fund Board | The Ngarimu V.C. and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945. |
-|  | 1946, No. 2— |
-| The North Canterbury Nassella Tussock Board | The Nassella Tussock Act 1946. |
-|  | 1945, No. 7— |
-| The Nurses and Midwives Board | The Nurses and Midwives Act 1945. |
-|  | 1949, No. 9— |
-| The Occupational Therapy Board | The Occupational Therapy Act 1949. |
-|  | 1928, No. 40— |
-| The Opticians Board | The Opticians Act 1928. (Reprint of Statutes, Vol. V, p. 701.) |
-|  | 1949, No. 8— |
-| The Physiotherapy Board | The Physiotherapy Act 1949. |
-|  | 1912, No. 43— |
-| The Plumbers’ Board of New Zealand | The Plumbers Registration Act 1912. (Reprint of Statutes, Vol. VI, p. 1118.) |
-|  | 1928, No. 12— |
-| The Post and Telegraph Appeal Board | The Post and Telegraph Act 1928. (Reprint of Statutes, Vol. VI, p. 854.) |
-|  | 1944, No. 14— |
-| The Post and Telegraph Staff Tribunal | The Post and Telegraph Amendment Act 1944. |
-|  | 1950, No. 4— |
-| The Potato Board | The Potato Growing Industry Act 1950. |
-|  | 1947, No. 51— |
-| The Price Tribunal | The Control of Prices Act 1947. |
-|  | 1910, No. 15— |
-| The Prisons Board | The Crimes Amendment Act 1910. (Reprint of Statutes, Vol. II, p. 335.) |
-|  | 1947, No. 47— |
-| The Rabbit Destruction Council | The Rabbit Nuisance Amendment Act 1947. |
-|  | 1949, No. 42— |
-| The Radiological Advisory Council | The Radioactive Substances Act 1949. |
-|  | 1941, No. 25— |
-| The Rehabilitation Board | The Rehabilitation Act 1941. |
-|  | 1945, No. 10— |
-| The Representation Commission | The Electoral Amendment Act 1945. |
-|  | 1945, No. 36— |
-| The Rural Electrical Reticulation Council | The Electricity Act 1945. |
-|  | 1941, No. 12— |
-| The Soil Conservation and Rivers Control Council | The Soil Conservation and Rivers Control Act 1941. |
-|  | 1941, No. 13— |
-| The Standards Council | The Standards Act 1941. |
-|  | 1934, No. 5— |
-| The Stock Remedies Registration Board | The Stock Remedies Act 1934. |
-|  | 1938, No. 4— |
-| The Survey Board | The Surveyors Act 1938. |
-|  | 1935, No. 38— |
-| The Tobacco Board | The Tobacco Growing Industry Act 1935. |
-|  | 1926, No. 52— |
-| The Town Planning Board | The Town Planning Act 1926. (Reprint of Statutes, Vol. V, p. 488.) |
-|  | 1948, No. 63— |
-| The Valuers Registration Board | The Valuers Act 1948. |
-|  | 1946, No. 26— |
-| The Veterinary Services Council | The Veterinary Services Act 1946. |
-|  | 1926, No. 50— |
-| The Veterinary Surgeons Board | The Veterinary Surgeons Act 1926. (Reprint of Statutes, Vol. V, p. 736.) |
-|  | 1950, No. 84— |
-| The Workers’ Compensation Board | The Workers’ Compensation Amendment Act 1950. |
+| *Title of statutory Board* |  | *Enactment by which established* |
+| --- | --- | --- |
+| The Air Services Licensing Authority |  | Air Services Licensing Act 1951 (1951 No 25) |
+| The Board of Health |  | Health Act 1920 (1920 No 45) (Reprint of Statutes, Vol VI, p 1061) |
+| The Canteen Fund Board |  | Patriotic and Canteen Funds Act 1947 (1947 No 63) |
+| The Clerks of Works Registration Board |  | Clerks of Works Act 1944 (1944 No 16) |
+| The Fire Services Council |  | Fire Services Act 1949 (1949 No 18) |
+| The Government Railways Appeal Board |  | Government Railways Act 1949 (1949 No 40) |
+| The Government Railways Industrial Tribunal |  | Government Railways Act 1949 (1949 No 40) |
+| The Hawke's Bay Crematorium Board |  | Hawke's Bay Crematorium Act 1944 (1944 No 7 (L)) |
+| The Hunter Soldiers Assistance Trust Board |  | Hunter Gift for the Settlement of Discharged Soldiers Act 1921 (1921 No 12) (Reprint of Statutes, Vol IV, p 1000) |
+| The Invercargill Licensing Trust |  | Invercargill Licensing Trust Act 1950 (1950 No 33) |
+| Joint Management Committee |  | Ngāti Awa Claims Settlement Act 2005 (2005 No 28) |
+| The Land Settlement Board |  | Land Act 1948 (1948 No 64) |
+| The Licensing Control Commission |  | Licensing Amendment Act 1948 (1948 No 74) |
+| The Linen Flax Corporation of New Zealand |  | Linen Flax Corporation Act 1945 (1945 No 46) |
+| The Maori Purposes Fund Board |  | Maori Purposes Fund Act 1934–35 (1934 No 45) |
+| The Masterton Licensing Trust |  | Masterton Licensing Trust Act 1947 (1947 No 35) |
+| The National Council of Physical Welfare and Recreation |  | Physical Welfare and Recreation Act 1937 (1937 No 14) |
+| The New Zealand Council for Educational Research |  | New Zealand Council for Educational Research Act 1945 (1945 No 26) |
+| The New Zealand Geographic Board |  | New Zealand Geographic Board Act 1946 (1946 No 3) |
+| The New Zealand Patriotic Fund Board |  | Patriotic and Canteen Funds Act 1947 (1947 No 63) |
+| The New Zealand Wool Board |  | Wool Industry Act 1944 (1944 No 27) |
+| The Ngarimu VC and 28th (Maori) Battalion Memorial Fund Board |  | Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
+| The Ngati Whatua o Orakei Reserves Board |  | Orakei Act 1991 (1991 No 122) |
+| The Price Tribunal |  | Control of Prices Act 1947 (1947 No 51) |
+| The Valuers Registration Board |  | Valuers Act 1948 (1948 No 63) |
+| The Workers' Compensation Board |  | Workers Compensation Amendment Act 1950 (1950 No 84) |
+
+> Schedule 1 The Apple and Pear Marketing Board: repealed, on 16 October 1971, by section 48(1) of the Apple and Pear Marketing Act 1971 (1971 No 33).
+
+> Schedule 1 The Board of Maori Affairs: repealed, on 1 April 1954, by section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
+
+> Schedule 1 The Board of Trade: repealed, on 1 January 1962, by section 15(b) of the Industries Development Commission Act 1961 (1961 No 123).
+
+> Schedule 1 The Bureau of Industry: repealed, on 1 April 1957, by section 21(1) of the Industries and Commerce Act 1956 (1956 No 50).
+
+> Schedule 1 The Central Milk Council: repealed, on 26 November 1953, pursuant to section 2(2) of the Milk Amendment Act 1953 (1953 No 78).
+
+> Schedule 1 The Coal Mining Districts Amenities Council: repealed, on 26 November 1953, by section 26(1) of the Coal Mines Amendment Act 1953 (1953 No 105).
+
+> Schedule 1 The Conscientious Objection Committee: repealed, on 1 April 1959, by section 27(1) of the National Service Registration Act 1958 (1958 No 32).
+
+> Schedule 1 The Council of Scientific and Industrial Research: repealed, on 1 January 1964, by section 13(3) of the National Research Advisory Council Act 1963 (1963 No 25).
+
+> Schedule 1 The Dental Council of New Zealand: repealed, on 18 September 2004, by section 175(4) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+> Schedule 1 The Dietitians Board: repealed, on 21 October 1999, by section 17(a) of the Dieticians Amendment Act 1999 (1999 No 130).
+
+> Schedule 1 The Earthquake and War Damage Commission: repealed, on 1 January 1994, by section 39(1) of the Earthquake Commission Act 1993 (1993 No 84).
+
+> Schedule 1 The Electrical Wiremen's Registration Board: repealed, on 1 April 1953, by section 39(1) of the Electricians Act 1952 (1952 No 73).
+
+> Schedule 1 The Engineers Registration Board: repealed, on 1 January 2004, by section 75(3) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+
+> Schedule 1 The Fires Appeal Tribunal: repealed, on 20 October 1955, by section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
+
+> Schedule 1 The Government Insurance Investment Board: repealed, on 1 January 1954, by section 41(1) of the Government Life Insurance Act 1953 (1953 No 58).
+
+> Schedule 1 The Government Service Tribunal: repealed, on 22 October 1965, by section 19(1) of the Government Service Tribunal Act 1965 (1965 No 69).
+
+> Schedule 1 Joint Management Committee: inserted, on 25 March 2005, by section 81 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+
+> Schedule 1 The King George the Fifth Memorial Fund Board: repealed, on 1 April 1954, by section 34(1)(c) of the King George the Fifth Memorial Children's Health Camps Act 1953 (1953 No 51).
+
+> Schedule 1 The Local Authorities Loans Board: repealed, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+
+> Schedule 1 The Local Government Commission: repealed, on 1 March 1954, by section 43(1) of the Local Government Commission Act 1953 (1953 No 110).
+
+> Schedule 1 The Local Government Loans Board: repealed, on 1 April 1957, pursuant to section 135(5) of the Local Authorities Loans Act 1956 (1956 No 63).
+
+> Schedule 1 The Main Highways Board: repealed, on 1 April 1954, by section 43(1) of the National Roads Act 1953 (1953 No 118).
+
+> Schedule 1 The Marginal Lands Board: repealed, on 21 October 1982, by section 3(5) of the Rural Banking and Finance Corporation Amendment Act 1982 (1982 No 28).
+
+> Schedule 1 The Marlborough Nassella Tussock Board: repealed, on 1 April 1979, by section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
+
+> Schedule 1 The Medical Advertisements Board: repealed, on 1 April 1970, by section 48 of the Food and Drug Act 1969 (1969 No 7).
+
+> Schedule 1 The Medical Committee: repealed, on 1 April 1959, by section 27(1) of the National Service Registration Act 1958 (1958 No 32).
+
+> Schedule 1 The Medical Council: repealed, on 1 April 1963, by section 6(b) of the Medical Practitioners Amendment Act 1962 (1962 No 18).
+
+> Schedule 1 The Medical Research Council: repealed, on 1 October 1990, by section 59 of the Health Research Council Act 1990 (1990 No 68).
+
+> Schedule 1 The National Council of Adult Education: repealed, on 1 January 1964, by section 30 of the Adult Education Act 1963 (1963 No 16).
+
+> Schedule 1 The National Provident Fund Board: repealed, on 1 April 1991, by section 81(1) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+
+> Schedule 1 The National Rehabilitation Council: repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+
+> Schedule 1 The New Zealand Milk Board: repealed, on 16 October 2001, by section 165(4) of the Dairy Industry Restructuring Act 2001 (2001 No 51).
+
+> Schedule 1 The New Zealand Poultry Board: repealed, on 1 January 1981, by section 26(1) of the Poultry Board Act 1980 (1980 No 50).
+
+> Schedule 1 The New Zealand Trades Certification Board: repealed, on 2 September 1966, by section 22(b) of the Trades Certification Act 1966 (1966 No 6).
+
+> Schedule 1 The Ngati Whatua o Orakei Reserves Board: inserted, on 9 December 1991, by section 29(2) of the Orakei Act 1991 (1991 No 122).
+
+> Schedule 1 The North Canterbury Nassella Tussock Board: repealed, on 1 April 1979, by section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
+
+> Schedule 1 The Nurses and Midwives Board: repealed, on 1 April 1972, by section 60(1) of the Nurses Act 1971 (1971 No 78).
+
+> Schedule 1 The Occupational Therapy Board: repealed, on 18 September 2004, by section 175(4) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+> Schedule 1 The Opticians Board: repealed, on 1 April 1977, by section 55(1) of the Optometrists and Dispensing Opticians Act 1976 (1976 No 61).
+
+> Schedule 1 The Physiotherapy Board: repealed, on 18 September 2004, by section 175(4) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+> Schedule 1 The Plumbers' Board of New Zealand: repealed, on 1 April 1965, by section 44(2) of the Plumbers and Gasfitters Registration Act 1964 (1964 No 132).
+
+> Schedule 1 The Post and Telegraph Appeal Board: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+
+> Schedule 1 The Post and Telegraph Staff Tribunal: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+
+> Schedule 1 The Potato Board: repealed, on 9 February 1978, by section 39(1) of the Potato Industry Act 1977 (1977 No 77).
+
+> Schedule 1 The Prisons Board: repealed, on 1 January 1955, by section 56(1) of the Criminal Justice Act 1954 (1954 No 50).
+
+> Schedule 1 The Rabbit Destruction Council: repealed, on 1 April 1968, by section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+
+> Schedule 1 The Radiological Advisory Council: repealed, on 1 April 1973, by section 33 of the Radiation Protection Act 1965 (1965 No 23).
+
+> Schedule 1 The Rehabilitation Board: repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+
+> Schedule 1 The Representation Commission: repealed, on 1 January 1957, by section 190(1) of the Electoral Act 1956 (1956 No 107).
+
+> Schedule 1 The Rural Electrical Reticulation Council: repealed, on 17 December 1968, by section 56 of the Electricity Act 1968 (1968 No 125).
+
+> Schedule 1 The Soil Conservation and Rivers Control Council: repealed, on 1 April 1984, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+
+> Schedule 1 The Standards Council: repealed, on 1 April 1966, by section 47(1)(c) of the Standards Act 1965 (1965 No 59).
+
+> Schedule 1 The Stock Remedies Registration Board: repealed, on 1 January 1968, by section 68(1) of the Animal Remedies Act 1967 (1967 No 51).
+
+> Schedule 1 The Survey Board: repealed, on 2 September 1966, by section 42(1)(d) of the Surveyors Act 1966 (1966 No 15).
+
+> Schedule 1 The Tobacco Board: repealed, on 31 August 1974, by section 53 of the Tobacco Growing Industry Act 1974 (1974 No 50).
+
+> Schedule 1 The Town Planning Board: repealed, on 1 February 1954, by section 53(1) of the Town and Country Planning Act 1953 (1953 No 91).
+
+> Schedule 1 The Veterinary Services Council: repealed, on 1 January 1995, by section 75(3) of the Veterinarians Act 1994 (1994 No 107).
+
+> Schedule 1 The Veterinary Surgeons Board: repealed, on 1 March 1957, by section 35(1) of the Veterinary Surgeons Act 1956 (1956 No 22).
