@@ -1,0 +1,3 @@
+# Section 5: Company to which this Act applies may, on application by Attorney-General be wound up by Court after receipt of Inspectors’ report.
+
+Notwithstanding anything in the Companies Act, 1933, application to the Supreme Court for the winding-up of a company to which this Act applies (being a company incorporated in New Zealand) may be made on petition presented by the Attorney-General, at any time after a report has been made in respect of such company by an Inspector or Inspectors appointed in accordance with this Act, and thereupon the Court shall have the same powers and the provisions of the Companies Act, 1933, shall apply as if a winding-up petition has been duly presented to the Court by the company.
