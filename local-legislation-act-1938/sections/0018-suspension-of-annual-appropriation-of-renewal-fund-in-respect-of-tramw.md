@@ -1,0 +1,3 @@
+# Section 18: Suspension of annual appropriation of Renewal Fund in respect of tramway and power supply undertaking of Wellington City Council.
+
+It shall not be necessary for the Wellington City Council in respect of all or any of the financial years within the period commencing on the first day of April, nineteen hundred and thirty-eight, and ending on the thirty-first day of March, nineteen hundred and forty, to charge the annual appropriation in respect of the tramway and power supply undertaking of the Council prescribed by section three of the Wellington City Trading Departments’ Reserve and Renewal Funds Act, 1917, as amended by section three of the Wellington City Empowering and Amendment Act, 1922.
