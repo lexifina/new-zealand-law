@@ -1,0 +1,8 @@
+# Section 70: Protection of Milk Authority on purchase of personal property.
+
+- **((1))** In any case where a Milk Authority has agreed to purchase any personal property from any person (in this section referred to as the vendor) operating any milk round, business, service, or undertaking, the Milk Authority may cause to be published once in each of two newspapers circulating in the district a notification of the purchase and a request that any person claiming an interest in or charge upon the property or any part thereof shall notify such claim to the Milk Authority in writing within seven days of the publication of the notification.
+
+- **((2))** At any time after the expiration of seven days from the latest publication of the notification aforesaid, if no notice of any claim has then been received by the Milk Authority and there is no person then entitled to any interest in or charge upon the property by virtue of any instrument registered under the Chattels Transfer Act, 1924, or the Companies Act, 1933, the Milk Authority may pay the purchase money to the vendor.
+  If the date fixed by the agreement for payment of purchase money for the property is between the first publication of the notification and the expiration of seven days after the latest publication thereof, the date shall be extended until the day next following the expiration of the said seven days.
+
+- **((3))** Upon payment of the purchase money for any personal property in accordance with the foregoing provisions of this section, the property shall vest in the Milk Authority absolutely free and clear of all estates, interests, or charges whatsoever.

@@ -1,0 +1,3 @@
+# Section 108: Inspections.
+
+The Central Milk Council and any member thereof and any officer of the Milk Marketing Division may at any reasonable time enter and inspect any premises which are believed to be used as dairy premises or milk stores and examine and take notes, copies, or extracts of or from any books, documents, or papers relating to the production, supply, collection, treatment, storage, distribution, or sale of milk, and may examine any scales, measures, appliances, apparatus, utensils, or vehicles used in connection with the production, supply, collection, treatment, storage, distribution, or sale of milk, whether they are situated within a dairy or milk store or not.

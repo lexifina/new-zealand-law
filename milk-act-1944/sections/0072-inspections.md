@@ -1,0 +1,12 @@
+# Section 72: Inspections.
+
+- **((1))** Any Milk Authority may for the purposes of this Act request the local authority of any constituent district and any Government Department to conduct, by its Inspectors or other officers, such inspections as are necessary to ensure that dairy premises and milk stores and scales, measures, appliances, apparatus, utensils, and vehicles used in connection with the production, collection, treatment, storage, distribution, or sale of milk are in a satisfactory condition, and to carry out such tests and take such other steps as are necessary to ensure that the milk sold in the district complies with the requirements of the Sale of Food and Drugs Act, 1908, or of the Milk Authority:
+
+  Provided that nothing in this subsection shall be deemed of itself to confer any powers on any Inspector or other officer.
+
+- **((2))** It shall be lawful for the Milk Authority and any local authority to make arrangements for the use by the Milk Authority of any Inspectors of the local authority and for the payment by the Milk Authority to the local authority of portion of the remuneration of the Inspectors.
+
+- **((3))** Any Milk Authority may with the prior written approval of the Central Milk Council appoint an Inspector or Inspectors for the purposes of this Act.
+  Any Inspector so appointed may at any reasonable time enter and inspect any premises which are believed to be used as a milk store either within the district or outside the district if the Inspector has reason to believe that milk from the premises is sent into the district, and the Inspector may examine and take notes, copies, or extracts of or from any books, documents, or papers relating to the collection, treatment, storage, distribution, or sale of milk, and may examine any scales, measures, appliances, apparatus, utensils, or vehicles used in connection with the collection, treatment, storage, distribution, or sale of milk whether they are situated within the milk store or not.
+
+- **((4))** Any Inspector appointed pursuant to the last preceding subsection may with the consent of any association of producers approved in respect of the district under Part VII of this Act enter any dairy premises occupied by any member of the association and inspect the premises and examine any scales, measures, appliances, apparatus, utensils, or vehicles used on the premises in connection with the production, supply, treatment, or storage of milk.
