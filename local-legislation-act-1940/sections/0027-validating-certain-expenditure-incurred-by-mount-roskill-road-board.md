@@ -1,0 +1,3 @@
+# Section 27: Validating certain expenditure incurred by Mount Roskill Road Board.
+
+The expenditure by the Mount Roskill Road Board of the sum of ten pounds, being membership subscription to the Municipal Association of New Zealand, Incorporated, in respect of the financial year ended on the thirty-first day of March, nineteen hundred and thirty-nine, and of the sum of thirty-nine pounds thirteen shillings and threepence on account of the expenses of the representatives of the Board in attending the annual conference of such association in the month of March, nineteen hundred and thirty-nine, is hereby validated and declared to have been lawfully made.
