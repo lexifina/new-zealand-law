@@ -1,0 +1,19 @@
+# Schedule : Enactments Amended
+
+*Made under Section 4*
+
+| Enactment | Amendment |
+| --- | --- |
+| 1948, No. 64—The Land Act 1948 (R.S. Vol. 23, p. 559) | By repealing subsection (1) of section 167 (as substituted by section 21(1) of the Land Amendment Act 1965), and substituting the following subsection:“(1)The Minister of Conservation may from time to time, with the prior consent in writing of the Minister of Lands, by notice in the *Gazette*, set apart as a reserve any Crown land for any purpose which in his or her opinion is desirable in the public interest. Every such notice shall take effect from the date thereof or from such later date as is specified in the notice.” |
+| By omitting from section 167(4) the words or any foreshore and or foreshore. |  |
+| 1950, No. 34—The Harbours Act 1950 (R.S. Vol. 2, p. 551) | By omitting from section 138 the words Director-General of Lands (as substituted by section 65(1) of the Conservation Act 1987) where they first occur, and substituting the words the Director-General of Conservation (in the case of any foreshore or seabed) and the Commissioner of Crown Lands (in any other case). |
+| By omitting from section 138 the words Director-General of Lands (as so substituted) where they secondly occur, and substituting the words Director-General of Conservation or Commissioner of Crown Lands, as the case may be,. |  |
+| By omitting from section 168(3) (as substituted by section 35 of the Harbours Amendment Act 1977) the word In, and substituting the words Subject to section 9a of the Foreshore and Seabed Endowment Revesting Act 1991, in. |  |
+| 1965, No. 48—The Land Amendment Act 1965 (R.S. Vol. 23, p. 725) | By repealing subsections (1) and (2) of section 21. |
+| 1977, No. 52—The Forest and Rural Fires Act 1977 (R.S. Vol. 27, p. 331) | By inserting in section 2(1), after the definition of the term firebreak, the following definition:“‘Foreshore’ means such parts of the bed, shore, or banks of the sea or a river as are covered and uncovered by the flow and ebb of the tide at mean spring tides:”. |
+| By adding to the definition of the term State area (as substituted by section 2(4) of the Forest and Rural Fires Amendment Act 1989) the following paragraph:“(k)Any foreshore (except to the extent that the fire safety margin of any State area encroaches on that foreshore):”. |  |
+| 1981, No. 35—The Public Works Act 1981 | By inserting in the definition of the term Government work in section 2 (as substituted by section 2(2) of the Public Works Amendment Act (No. 2) 1987), after the words specified in the First Schedule to that Act (as added by section 37 of the Conservation Law Reform Act 1990), the words (except land to which section 9a of the Foreshore and Seabed Endowment Revesting Act 1991 applies). |
+| 1987, No. 65—The Conservation Act 1987 | By repealing so much of the Second Schedule as relates to section 138 of the Harbours Act 1950. |
+| 1989, No. 44—The Public Finance Act 1989 | By inserting in the Fourth and Fifth Schedules (as added by section 41 of the Public Finance Amendment Act 1992), in their appropriate alphabetical order, the following items:“New Zealand Fish and Game Council.“Fish and Game Councils.” |
+| 1991, No. 69—The Resource Management Act 1991 | By repealing subsection (3) of section 239 (as added by section 126(3) of the Resource Management Amendment Act 1998), and substituting the following subsection:“(3)Any land vested in the Crown shall, unless this Act provides otherwise,—“(a)In the case of land to which section 9a of the Foreshore and Seabed Endowment Revesting Act 1991 applies, be vested in the Crown subject to that section:“(b)In any other case, be vested under the Land Act 1948.” |
+| By inserting in section 354(3) (as substituted by section 159 of the Resource Management Amendment Act 1993), after the words the Land Act 1948, the words or the Foreshore and Seabed Endowment Revesting Act 1991. |  |
