@@ -1,0 +1,11 @@
+# Section 5: Contributions to Teachers’ Superannuation Fund and retiring-allowances to be computed on reduced salaries in certain cases where contributors did not elect to contribute on house allowance.
+
+Whereas by section one hundred and fifteen of the Public Service Superannuation Act, 1927, it is provided that if any contributor to the Teachers’ Superannuation Fund is provided in respect of his office with board or lodging, or with the use of a house, or is paid an allowance in lieu thereof, the value of such benefits shall for the purpose of computing the amount of his contributions to the Fund and of his retiring-allowance be deemed to form part of his salary:
+And whereas by virtue of subsections five and six thereof the said section does not apply to any person who was a contributor to the Fund on the first day of October, nineteen hundred and twenty-five, unless he so elected, and paid to the Fund certain arrears of contributions with interest thereon:
+And whereas certain teachers who were contributors to the Fund on that date and could have elected that the said section should apply to them did not so elect:
+And whereas it is proposed to abolish in respect of head teachers and sole teachers in public schools the benefits referred to in the said section, and it is not equitable that as a result thereof the teachers who did not so elect should receive the same retiring-allowances as those who so elected and have accordingly paid contributions in respect of such benefits:
+Be it therefore enacted as follows:—
+
+- **((1))** For the purpose of computing the amount of the contributions to the Fund and of the retiring-allowance of any person who was a contributor to the Fund on the said first day of October, nineteen hundred and twenty-five, and did not elect that the said section one hundred and fifteen should apply to him, and who is employed as the head teacher or the sole teacher of a public school during any period not earlier than the first day of October, nineteen hundred and thirty-eight, his salary for that period shall be deemed to be reduced by an amount to be fixed in accordance with regulations.
+
+- **((2))** If any question arises as to the amount of any reduction to be made under this section, it shall be determined by the Teachers’ Superannuation Board, and the decision of the Board shall be final.
