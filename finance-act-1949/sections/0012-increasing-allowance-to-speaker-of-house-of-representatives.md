@@ -1,5 +1,7 @@
-# Section 12: Increasing allowance to Speaker of House of Representatives.
+# Section 12: Increasing allowance to Speaker of House of Representatives
 
-- **((1))** Section eleven of the Finance Act, 1927, is hereby amended by omitting the words one hundred pounds, and substituting the words two hundred pounds.
+*[repealed]*
 
-- **((2))** This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-nine.
+## History
+
+- Section 12: repealed, on 1 January 1951, by section 29(1) of the Civil List Act 1950 (1950 No 99).

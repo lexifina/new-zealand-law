@@ -1,18 +1,7 @@
-# Section 6: Payment of purchase price for farm land purchased or taken for settlement of discharged servicemen.
+# Section 6: Payment of purchase price for farm land purchased or taken for settlement of discharged servicemen
 
-### 1948, No. 64 1943, No. 16 1948, No. 49
+*[repealed]*
 
-- **((1))** Where any farm land or any interest in farm land is purchased under section forty of the Land Act, 1948, for the purposes of the settlement of discharged servicemen, or is taken under Part II or section fifty-one of the Servicemen’s Settlement and Land Sales Act, 1943, or under section two or section four of the Servicemen’s Settlement and Land Sales Amendment Act, 1948, and the purchase moneys or compensation moneys, as the case may be, exceed one thousand pounds, the owner of the land or interest so purchased or taken may elect as a condition of the sale or, as the case may be, on or before settlement of the claim for compensation that, instead of the purchase moneys or compensation moneys, as the case may be, being paid to him forthwith, the amount payable or any part thereof, being not less than one thousand pounds and being a multiple of one hundred pounds, shall be paid to him in one sum, or by instalments at intervals of not less than a year, at any time within a period of ten years from the date of the purchase or taking.
+## History
 
-### 1941, No. 25
-
-- **((2))** Where the owner of any farm land or of any interest in farm land sells that land or interest to a discharged serviceman who is granted financial assistance under the Rehabilitation Act, 1941, to enable him to complete the purchase, the owner may make an election under the last preceding subsection as if the purchase moneys were payable under a contract of purchase to which that subsection applied.
-  Where an election is made pursuant to this subsection, the vendor shall arrange for the payment of the purchase moneys to which the election relates into the Public Account to the credit of the Land Settlement Account on the completion of the sale, and all moneys payable to the vendor under this section shall be paid out of the Land Settlement Account as if the moneys so paid to the credit of that account were purchase moneys to which subsection one of this section applied.
-
-- **((3))** Where an election is made pursuant to any of the provisions of this section the Minister of Lands on behalf of His Majesty the King shall enter into an agreement with the vendor, or owner, as the case may be, for repayment in the terms of that election of the purchase moneys, or compensation moneys, in respect of which the election is made, together with interest on the amount for the time being remaining unpaid at such rate as shall be fixed from time to time by the Minister of Finance.
-  The interest payable under every such agreement shall be paid half-yearly on the fifteenth day of February and the fifteenth day of August in each year.
-  Every such agreement shall be exempt from stamp duty.
-
-- **((4))** Except in the case of an assignment to the person beneficially entitled thereto under the will or on the intestacy of a deceased vendor, or owner, no agreement made under the last preceding subsection shall be assigned without the prior consent in writing of the Minister of Lands.
-
-- **((5))** Notwithstanding anything contained in an election or agreement under this section, the person for the time being entitled to the benefit of any such agreement may at any time, on giving not less than one month’s notice in writing thereof to the Minister of Lands, require payment of the purchase moneys, or compensation moneys, as the case may be, or of any part thereof being not less than five hundred pounds and being a multiple of one hundred pounds, to be made forthwith, and in every such case payment shall, without further appropriation than this Act, be made accordingly at the expiration of the notice.
+- Section 6: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).

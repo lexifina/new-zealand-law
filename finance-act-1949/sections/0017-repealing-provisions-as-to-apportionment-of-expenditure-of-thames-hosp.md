@@ -1,7 +1,7 @@
-# Section 17: Repealing provisions as to apportionment of expenditure of Thames Hospital Board.
+# Section 17: Repealing provisions as to apportionment of expenditure of Thames Hospital Board
 
-### 1937, No. 36
+*[repealed]*
 
-- **((1))** Section ten of the Finance Act (No. 2), 1937, is hereby repealed.
+## History
 
-- **((2))** This section shall come into force on the first day of April, nineteen hundred and fifty.
+- Section 17: repealed, on 1 April 1958, by section 158(1) of the Hospitals Act 1957 (1957 No 40).
