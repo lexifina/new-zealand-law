@@ -1,0 +1,3 @@
+# Section 3: If estate found to be £50 or more ordinary proceedings to be taken.
+
+If at any time after commencing to administer any estate under the preceding section the assets to be administered shall be found to be of the value of fifty pounds or upwards the Curator having the administration of the estate shall within one m ont after he has notice thereof file in the Supreme Court a memorandum under his hand stating that fact and proceed in the ordinary manner to obtain a rule or order for the administration of the estate And every Curator who shall fail to file any such memorandum when required by this Act shall be liable on conviction to pay a penalty of ten pounds.

@@ -1,0 +1,5 @@
+# Section 4: Indemnity in respect of past transactions.
+
+### Small estates now under administration to be wound up without order.
+
+No action suit or proceeding in any Court or before any Justices of the Peace shall be commenced or carried on against any Curator or against the heirs executors or administrators of any Curator or against his or their estate or effects for the recovery of any penalty or for the recovery of money or for the possession of any land or goods by reason only of such Curator having before the passing of this Act intermeddled with the assets of any deceased person by administering to the same without any rule or order to administer in the case of any estate the assets whereof to be administered were under the value of fifty pounds but every such Curator and the successor in office of every such Curator shall be deemed to have been and to be henceforth duly authorized to administer to every such estate the administration whereof shall have been already commenced without any rule or order to administer.
