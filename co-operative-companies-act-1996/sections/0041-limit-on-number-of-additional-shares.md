@@ -1,0 +1,3 @@
+# Section 41: Limit on number of additional shares
+
+Subject to section 42 of this Act, no such alteration requires a supplying shareholder who did not vote in favour of the resolution to hold, in addition to the number of shares required to be held on the date the alteration is made, a number of shares that exceeds by more than 50 percent the smallest number of shares which that shareholder would have been required to hold at any time during the 5 financial years immediately preceding the date of the alteration in respect of the supply of a quantity of dairy produce equal to that supplied by the shareholder to the company in the financial year immediately preceding the date of the alteration.
