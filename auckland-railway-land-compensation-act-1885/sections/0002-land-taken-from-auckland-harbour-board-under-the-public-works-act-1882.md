@@ -1,0 +1,3 @@
+# Section 2: Land taken from Auckland Harbour Board under The Public Works Act, 1882, vested in Her Majesty.
+
+The several parcels of land described in the Schedule hereto having been taken from the Auckland Harbour Board (hereinafter referred to as the Board) by a Proclamation issued on the fourteenth day of August, one thousand eight hundred and eighty-four, under The Public Works Act, 1882, shall be and be deemed to have been, as from that date, vested in Her Majesty the Queen for all such estate or interest as the Board then had therein, and free from all mortgages, incumbrances, charges, or claims of any kind thereon, or then subsisting in respect thereof.

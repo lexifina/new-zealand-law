@@ -1,0 +1,6 @@
+# Section 4: Compensation to tenants of Harbour Board in certain cases.
+
+- **((1.))** If any part of the land so taken by Proclamation as aforesaid is in the occupation of any person as a tenant of the Board, then such person shall be entitled to receive compensation from Her Majesty for his estate or interest in the land so taken:
+  Provided that in case any tenant or other occupier of any land affected by the operation of this Act shall be the owner or occupier of any jetty or other like work erected on any part of the land so taken as aforesaid, no compensation shall be payable in respect of such jetty or work unless and until the same shall be rendered useless or unworkable by reason of the execution of any works in or on such last-mentioned land by or on behalf of Her Majesty.
+
+- **((2.))** If any person is a tenant of the Board of any land abutting on any part of the land taken by Proclamation as aforesaid, such person shall be entitled to receive compensation for any interest he may have in such adjoining land which shall be injuriously affected by the operation of this Act; but such right to compensation shall be suspended until the actual execution of any works by or on behalf of Her Majesty causing such injury.
