@@ -1,0 +1,3 @@
+# Section 7: And report to be made.
+
+As soon as conveniently may be after the inspection of any such schools, such Inspector or Inspectors shall make a report in writing to the Governor for the time being, setting forth the name or description of such school, the number of children educated therein, the funds out of which the same may be supported and the amount thereof respectively, the salaries paid to the teachers thereof, and the yearly cost incurred for the support and education of each pupil maintained therein, and shall also report upon the discipline and management of the school, the nature and extent of the industrial instruction pursued therein, the attainments of the children, and the state of the school generally as regards its efficiency.

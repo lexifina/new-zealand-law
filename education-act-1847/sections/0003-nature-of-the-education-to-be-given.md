@@ -1,0 +1,3 @@
+# Section 3: Nature of the education to be given.
+
+In every school to be established or supported by public funds under the provisions of this Ordinance, religious education, industrial training, and instruction in the English language shall form a necessary part of the system to be pursued therein; but in order to provide for the instruction of the children of parents dissenting from the religious doctrines to be taught in any such school, such children as shall attend the same as day-scholars only may, upon application to be made in that behalf by their parents or guardians, be taught therein without being instructed in the doctrines of religion.
