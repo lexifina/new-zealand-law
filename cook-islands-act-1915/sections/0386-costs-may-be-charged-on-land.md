@@ -1,0 +1,3 @@
+# Section 386: Costs may be charged on land.
+
+When in any proceeding any order is made by the Native Land Court affecting or relating to the title to Native land or any interest in Native land the Court may, in addition to or in lieu of making an order for the payment of the costs of that proceeding or of any proceedings or matters incidental or preliminary thereto by any party thereto, make an order charging the whole or any part of those costs upon the said land or upon the said interest therein, as the case may be, and every such charge shall be enforceable in manner hereinafter provided with respect to the enforcement of charges imposed upon Native land by the Court.
