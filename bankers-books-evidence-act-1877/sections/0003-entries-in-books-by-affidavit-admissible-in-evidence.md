@@ -1,0 +1,4 @@
+# Section 3: Entries in books by affidavit admissible in evidence.
+
+From and after the commencement of this Act the entries in ledgers, day-books, cash-books, and other account-books of any bank shall be admissible in all legal proceedings as *primâ facie* evidence of the matters, transactions, and accounts recorded therein, on proof being given by the affidavit in writing of one of the partners, managers, or officers of such bank, or by other evidence, that such ledgers, day-books, cash-books, or other account-books are or have been the ordinary books of such bank, and the said entries have been made in the usual and ordinary course of business, and that such books are in or come immediately from the custody or control of such bank.
+Nothing in this clause contained shall apply to any legal proceeding to which any bank whose ledgers, day-books, cash-books, and other account-books may be required to be produced in evidence shall be a party.
