@@ -1,0 +1,3 @@
+# Section XXXII: List of voters to be delivered by revising officer to returning officers.
+
+The list of voters for each electoral district so signed shall forthwith and in every case before the fifteenth day of July in each year be transmitted by the revising officer to the returning officer thereof and the said returning officer shall forthwith cause the said lists to be written or printed in the form numbered 6 in Schedule hereto arranged with the names in alphabetical order according to the surnames and shall in the said lists prefix to every name its proper number beginning the numbers from the first name and continuing them in a regular series down to the last name.

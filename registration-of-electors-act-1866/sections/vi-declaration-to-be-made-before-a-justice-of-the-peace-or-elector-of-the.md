@@ -1,0 +1,3 @@
+# Section VI: Declaration to be made before a Justice of the Peace or elector of the district.
+
+Every such claim shall be signed and the truth thereof declared to by the claimant before a Justice of the Peace or the registration officer who shall attest the same accordingly without fee or before any elector of the district and every person who knowingly and wilfully shall make a false declaration shall forfeit and pay any sum not exceeding twenty pounds to be recovered in a summary way before a Resident Magistrate together with any one or more Justices of the Peace Provided always that when any person shall have more qualifications than one stated on the roll the several qualifications shall be numbered.

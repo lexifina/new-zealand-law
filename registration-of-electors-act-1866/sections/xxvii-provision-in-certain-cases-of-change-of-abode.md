@@ -1,0 +1,3 @@
+# Section XXVII: Provision in certain cases of change of abode.
+
+Where any person whose name appears on any list of voters for any district in respect of a household qualification shall be objected to on the ground of having changed his place of abode or having ceased to occupy the particular tenement in respect of which his name appears on such list without having sent in a fresh notice of claim the revising officer shall retain the name of such person on the list of voters provided that such person or some one on his behalf shall prove that he possessed a household qualification on the last day of April then next preceding and shall also supply his true place of abode and the particulars of his qualification which the said revising officer shall insert in such list.

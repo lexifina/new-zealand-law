@@ -1,0 +1,3 @@
+# Section XX: Revising officer to notify his appointment and registration officer to transmit lists &c.
+
+Every revising officer shall as early as conveniently may be after his appointment notify the same to the registration officers of the several electoral districts for which he shall have been appointed and every such registration officer shall on or about the tenth day of May transmit to such revising officer the list of voters for revision together with an authentic copy of the lists to be published in pursuance of the thirteenth and fourteenth sections respectively of this Act and all the original claims and declarations and notices of objection which such registration officer shall have received.

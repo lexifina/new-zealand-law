@@ -1,0 +1,3 @@
+# Section XXXV: Copy to be kept by returning officer to be electoral roll from the last day of August to the first day of September in the succeeding year.
+
+The said copy so to be signed and kept by the returning officer for his own use shall be the electoral roll of persons entitled to vote at any election which shall take place for the same electoral district between the last day of August in the year wherein such electoral roll shall have been made and the first day of September in the next succeeding year and in case the same shall be lost or mislaid the copy to be transmitted as hereinbefore provided shall be deemed the electoral roll for such purpose.
