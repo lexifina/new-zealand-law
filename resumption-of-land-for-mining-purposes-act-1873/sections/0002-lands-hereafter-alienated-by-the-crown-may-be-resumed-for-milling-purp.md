@@ -1,0 +1,3 @@
+# Section 2: Lands hereafter alienated by the Crown may be resumed for milling purposes.
+
+All lands alienated from the Crown, whether by way of absolute sale or lease or for any lesser interest, after the date of the passing of this Act, shall be liable to be resumed for mining purposes (except lands alienated expressly for mining purposes) by Her Majesty, on paying full compensation to the licensee lessee or owner of the fee-simple thereof for the value other than auriferous or argentiferous of the lands and improvements so resumed; such value in case of disagreement to be ascertained by arbitration, upon the terms and conditions hereinafter provided.

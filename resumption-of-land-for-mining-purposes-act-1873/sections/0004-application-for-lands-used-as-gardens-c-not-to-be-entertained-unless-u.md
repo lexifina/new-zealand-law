@@ -1,0 +1,3 @@
+# Section 4: Application for lands used as gardens, &c., not to be entertained unless under special circumstances.
+
+No application shall be entertained for any land used as a garden orchard vineyard nursery plantation or ornamental pleasure-grounds, or for any land of less extent in area than quarter of an acre within any city town or borough, or for any land which is the site or is within one hundred feet of the site of any house manufactory hospital asylum church public building, or any cemetery dam reservoir or Waterworks, unless the consent in writing of the owners or trustees of such land accompany such application.

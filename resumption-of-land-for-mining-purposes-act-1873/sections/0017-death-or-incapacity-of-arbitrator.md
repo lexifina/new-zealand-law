@@ -1,0 +1,3 @@
+# Section 17: Death or incapacity of arbitrator.
+
+If before the making of such valuation as aforesaid any arbitrator die or refuse or become incapable to act, the party by whom such arbitrator was appointed shall appoint in like manner another in his stead; and if either party fail so to do for the space of fourteen days after notice from the other party in that behalf, the arbitrator appointed by the party giving the notice may proceed alone *ex parte*; and every arbitrator so appointed shall have the same powers and authorities as were vested in the arbitrator in whose stead the appointment is made.
