@@ -1,0 +1,15 @@
+# Section 21: Application of moneys received by Board.
+
+All moneys received by the Board by way of levy hereunder, or in respect of the sale of honey, or otherwise howsoever, shall be paid by the Board into a separate account at a bank to be approved by the Minister of Finance, and shall be applied by the Board as follows:—
+
+- **((a.))** In payment of the expenses, commission, and other charges incurred by the Board or for which the Board may become liable in the course of its business:
+
+- **((b.))** In payment of the salaries and wages of officers and servants of the Board:
+
+- **((c.))** In payment of travelling-allowances, fees, or other remuneration to members of the Board or to its overseas agents (not being persons permanently employed in the service of the Government):
+
+- **((d.))** In payment of advances made by the Board to the owners of any honey on account of the price of that honey:
+
+- **((e.))** In payment into a reserve fund from time to time, as the Board in its discretion determines, of such amounts as the Board may consider necessary to enable it to carry on its operations under this Act:
+
+- **((f.))** In payment of the balance to the owners of the honey controlled by the Board in proportions to be determined by the Board, having regard to the quantity and quality of the honey disposed of by it on account of the several owners, and the respective costs and charges involved in the disposal thereof.
