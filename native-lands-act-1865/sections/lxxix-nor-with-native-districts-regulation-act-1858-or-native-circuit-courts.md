@@ -1,0 +1,3 @@
+# Section LXXIX: Nor with Native Districts Regulation Act 1858 or Native Circuit Courts Act 1858.
+
+Nothing in this Act contained shall be construed to exempt any land which shall be granted or otherwise dealt with under the provisions hereof from the operation of The Native Districts Regulations Act 1858 or The Native Circuit Courts Act 1858 or any Acts amending the same or either of them for the time being in force until and so far only as the Native grantees or their representatives determined under the provisions hereinbefore contained shall have sold or otherwise parted with their estate or interest in any hereditaments comprised within any district constituted under the said Acts or any or either of them.

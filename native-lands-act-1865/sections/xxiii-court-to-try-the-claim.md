@@ -1,0 +1,5 @@
+# Section XXIII: Court to try the claim.
+
+### And order a certificate of title or refuse to do so.
+
+At such sitting of the Court the Court shall ascertain by such evidence as it shall think fit the right title estate or interest of the applicant and of all other claimants to or in the land respecting which notice shall have been given as aforesaid and the Court shall order a certificate of title to be made and issued which certificate shall specify the names of the persons or of the tribe who according to Native custom own or are interested in the land describing the nature of such estate or interest and describing the land comprised in such certificate or the Court may in its discretion refuse to order a certificate to issue to the claimant or any other person Provided always that no certificate shall be ordered to more than ten persons Provided further that if the piece of land adjudicated upon shall not exceed five thousand acres such certificate may not be made in favor of a tribe by name.

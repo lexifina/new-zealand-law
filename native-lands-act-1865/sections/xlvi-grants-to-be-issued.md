@@ -1,0 +1,3 @@
+# Section XLVI: Grants to be issued.
+
+On the receipt by the Governor of the aforesaid certificate of the Court made in favor of persons it shall be lawful for him to cause a grant from the Crown to be made and issued under the public seal of the Colony of the lands comprised in the certificate to the persons named therein for the estate or interest therein described or mentioned and if the certificate shall have been accompanied with any such recommendation of the Court as aforesaid it shall be lawful for the Governor to insert in the grant any such restrictions on alienability limitations or conditions or some of them as may be expressed in such recommendation.

@@ -1,0 +1,3 @@
+# Section VI: Constitution of Court.
+
+The Court shall consist of one Judge to be from time to time appointed by the Governor by letters patent under the public seal of the Colony who shall be called the Chief Judge and of such other Judges as shall in like manner be from time to time appointed who shall hold their office during good behaviour together with such Assessors being aboriginal Natives of New Zealand as the Governor shall from time to time appoint by warrant under his hand who shall hold their office during pleasure Provided always that if it shall appear necessary at any time to reduce the number of Judges it shall be lawful for the Governor in Council to remove any Judge from his office.

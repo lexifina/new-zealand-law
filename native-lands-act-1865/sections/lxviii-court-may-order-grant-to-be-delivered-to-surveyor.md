@@ -1,0 +1,3 @@
+# Section LXVIII: Court may order grant to be delivered to surveyor.
+
+In case it shall be made to appear to the Court that a surveyor who on the request of a claimant to land has made a survey and produced a plan of such land before the Court at the investigation has not been paid for such survey and plan and if it shall be found on the investigation that a certificate of title should be issued in favor of such claimant it shall be lawful for the Court to order that the Crown Grant issuable in pursuance of such certificate shall be delivered into the possession of such surveyor who shall have a lien thereon and may detain the same until his lawful charges as aforesaid shall have been paid.

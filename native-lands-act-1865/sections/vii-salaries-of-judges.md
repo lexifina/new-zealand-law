@@ -1,0 +1,3 @@
+# Section VII: Salaries of Judges.
+
+Salaries shall be paid to the Chief Judge at the rate of eight hundred pounds per annum and to other Judges at the rate of not more than six hundred pounds per annum as the Governor shall in each case and from time to time determine Provided always that if any of them do or shall hold any other office under the Crown to which emolument is or shall be attached the Governor may at his discretion cause the salaries payable to them respectively under this Act to be diminished by the amount of other emolument so received or he may partially reduce such salaries respectively to such amount as he shall think fit.

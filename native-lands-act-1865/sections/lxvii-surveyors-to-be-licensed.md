@@ -1,0 +1,3 @@
+# Section LXVII: Surveyors to be licensed.
+
+It shall not be lawful for the Court in any judicial proceeding to receive in evidence or recognize any surveys of lands not made by a surveyor authorized by the Governor by warrant under his hand to survey lands under this Act Provided that the Court may recognize and receive in evidence at its discretion surveys of lands ceded to the Crown and made by officers of the Government and official surveys of lands which have been granted before the passing of this Act notwithstanding that such surveys shall have been made by a surveyor not licensed under this Act.

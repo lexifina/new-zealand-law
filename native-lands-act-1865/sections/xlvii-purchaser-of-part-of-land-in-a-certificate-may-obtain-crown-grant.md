@@ -1,0 +1,3 @@
+# Section XLVII: Purchaser of part of land in a certificate may obtain Crown Grant.
+
+If any person shall by deed executed and attested as hereafter provided purchase or otherwise acquire the estate or interest of the Native owners of and in any land parcel of any Native Land comprised in any such certificate of title not containing any restrictions conditions or limitations it shall be lawful for the Governor to cause a grant from the Crown to be made and issued of the land comprised in such deed to such purchaser in fee simple Provided that such deed shall be delivered up and surrendered as hereafter provided with respect to Crown Grants on subdivision of hereditaments.

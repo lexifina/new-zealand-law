@@ -1,0 +1,3 @@
+# Section LXXXI: Governor in Council may order a re-hearing
+
+The Governor in Council may order a re-hearing of any matter judicially heard before the Court under this Act before one or more Judges of the Court and two or more Assessors as may be specified in the Order in Council ordering such re-hearing and within such a period of time as may be limited in such order And upon such order being made all proceedings theretofore taken by the Court in such matter shall be annulled and the case shall commence *de novo* and shall proceed in manner provided by this Act with respect to matters of that character Provided that no such order for a re-hearing shall be made after six months shall have elapsed from the date of the original decision by the Court.

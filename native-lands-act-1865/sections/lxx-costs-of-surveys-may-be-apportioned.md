@@ -1,0 +1,3 @@
+# Section LXX: Costs of surveys may be apportioned.
+
+Provided also that if any person shall have made a claim to Native Land and shall have procured at his own cost a proper survey of the same and it shall be found on the investigation of such claim that other persons are according to Native custom entitled to the whole or to any portion of such land it shall be lawful for the Court in case they shall order that a certificate shall be made and issued in favor of such last-mentioned persons to order also that the whole or a proportionate amount of the cost of the survey shall be paid by such persons which amount shall be fixed by the Court.

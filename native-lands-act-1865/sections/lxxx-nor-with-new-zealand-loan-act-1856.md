@@ -1,0 +1,3 @@
+# Section LXXX: Nor with New Zealand Loan Act 1856.
+
+Provided nevertheless that all duty penalties and other moneys payable into the Colonial Treasury under the provisions of this Act after payment thereout of the salaries and expenses hereinbefore charged thereupon shall for the purposes of The New Zealand Loan Act 1856 be deemed and taken to be revenue arising from the disposal of Waste Lands of the Crown within the Colony of New Zealand and shall be at all times hereafter chargeable with so much of the money borrowed and raised under the authority of the said Act as may at the time being remain unpaid and with the interest thereon.

@@ -1,0 +1,3 @@
+# Section XXV: Land to be surveyed and marked off previously to order of certificate.
+
+Subject as hereinafter mentioned the Court shall not proceed to a decision upon any such claim or make any order for a certificate of title unless there shall be produced before the Court during the investigation a survey of the lands the subject of the claim made by a surveyor duly licensed by the Governor on such a scale and in all respects so prepared as shall be provided in the rules aforesaid and unless it shall be proved to the Court that the boundaries of such land have been distinctly marked on the ground.

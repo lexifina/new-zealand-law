@@ -1,0 +1,3 @@
+# Section XLV: Similar jurisdiction as to succession to Native land.
+
+Any Native who may claim to have a right by Native customs to succeed to the ownership of any Native land or of any part thereof whereof a Native may have died possessed may apply to the Court stating in writing the circumstances of his claim and requesting that his right in the premises may be heard and decided by the Court and the like proceedings having been had and the like precautions taken as before specified with respect to succession to hereditaments the Court may hear and determine such claim and may issue a certificate setting forth the decision of the Court thereupon which shall in all Courts of Law be conclusive and final as to the questions therein stated to have been decided.

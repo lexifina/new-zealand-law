@@ -1,0 +1,3 @@
+# Section XXX: Court may ascertain proper representatives of owner dying intestate.
+
+In case any Native shall die or shall have died seized or entitled at law or in equity of or to any hereditaments and without having made a valid disposal of such hereditaments by will or settlement it shall be lawful for the Court upon the application of any person claiming to be interested in such hereditaments to inquire into the matter and ascertain by such evidence as it may think fit who according to law as nearly as it can be reconciled with Native custom ought in the judgment of the Court to succeed to the hereditaments whereof or whereto such person may have died so seized or entitled as aforesaid or to any part thereof.

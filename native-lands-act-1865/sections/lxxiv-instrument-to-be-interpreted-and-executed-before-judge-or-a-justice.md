@@ -1,0 +1,3 @@
+# Section LXXIV: Instrument to be interpreted and executed before Judge or a Justice.
+
+Every conveyance or other disposition of hereditaments or Native Land granted under this Act made by a Native to a person of European race or to another Native shall be interpreted to the conveyor or other disposer and shall be executed by him in the presence of and be attested by a Judge or a Justice of the Peace and shall have written thereon or annexed thereto a statutory declaration by the person so interpreting that his translation was correct and was understood by such Native and such declaration shall be made and taken before the said Judge or Justice of the Peace and shall have the legal effect of a declaration made under the Imperial Statute 5 and 6 William IV. cap. 62.
