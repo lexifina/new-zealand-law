@@ -1,5 +1,7 @@
 # Section 17: Annual report
 
-- **((1))** As soon as practicable after the end of each year ending with the 31st day of March, the Commission shall furnish to the Minister of Justice a report of its operations during that year.
+*[repealed]*
 
-- **((2))** A copy of the report shall be laid before Parliament as soon as practicable after its receipt by the Minister of Justice.
+## History
+
+- Section 17: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

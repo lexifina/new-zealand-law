@@ -1,8 +1,9 @@
-# SECOND SCHEDULE: Enactments Amended
+# Schedule 2: Enactments amended
 
-*Made under Section 18*
+*[repealed]*
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1977, No. 110—The Higher Salaries Commission Act 1977 | By inserting in the Fourth Schedule (as substituted by section 3 of the Higher Salaries Commission Amendment Act 1980), after the item The members of the Information Authority (as inserted by section 50 of the Official Information Act 1982), the item The members of the Law Commission. |
-| 1982, No. 156—The Official Information Act 1982 | By inserting in the First Schedule, after the item relating to the Information Authority, the following item:“Law Commission”. |
+*Made under s 18*
+
+## History
+
+- Schedule 2: repealed, on 1 April 1988, by section 15(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
