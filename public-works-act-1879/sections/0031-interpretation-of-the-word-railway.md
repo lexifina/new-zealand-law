@@ -1,0 +1,3 @@
+# Section 31: Interpretation of the word railway.
+
+In the twenty-eighth, twenty-ninth, and thirtieth sections of this Act the word railway means the land taken, purchased, or used for the purposes of any railway authorized to be made or constructed, or deemed to have been authorized to be made or constructed, under the authority of the said Act, or of The Public Works Act 1876 Amendment Act, 1878, or of The Railways Construction Act, 1878, or of this Act, and includes all works, buildings, and materials of what kind soever on such land, and all wharves and jetties constructed and used in connection with a railway made or constructed, or deemed to have been made or constructed, under the said authority.

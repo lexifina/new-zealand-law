@@ -1,0 +1,5 @@
+# Section 15: In cases of compensation, on application of the Minister summons to issue against owner to have claim heard and determined by a Compensation Court.
+
+In any claim or matter arising for compensation for any lands taken or to be taken under the said Act, The Public Works Act 1876 Amendment Act, 1878, or this Act, and where a written offer on behalf of the Crown has been made therefor to the owner of such lands not less than thirty days previously, and the same has not been accepted, the Minister shall have the same right to require such claim to be heard by a Compensation Court as is given to a claimant by the thirty-ninth section of the said Act.
+And at any time after the said Minister has filed a copy of the notice in the aforesaid section mentioned, such Minister may give notice in the form contained in the Third Schedule to the said Act, amended to meet the case, and requiring such claim to be heard.
+The provisions of Part III. of the said Act shall *mutatis mutandis* apply to any proceedings taken under this section.
