@@ -1,0 +1,3 @@
+# Section 58: Board may supply electric power to consumers within outer area.
+
+Nothing in this Act shall prevent the Board from erecting transmission-lines, transformer-stations, and other works for the distribution and supply of electric power, or from supplying such power to consumers within the area of supply of any licensee under section two of the Public Works Amendment Act, 1911, provided that such area of supply is within the outer area; but the Board shall not supply electric power direct to consumers within any such area of supply included in the district without the consent of the licensee.

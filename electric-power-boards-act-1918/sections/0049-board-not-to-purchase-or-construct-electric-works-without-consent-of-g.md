@@ -1,0 +1,15 @@
+# Section 49: Board not to purchase or construct electric works without consent of Governor-General in Council.
+
+- **((1.))** It shall not be lawful for any Board constituted under this Act to purchase or commence the construction of electric works, or to enter into any contract, matter, or thing authorized by this Act to be done in or about the purchase or construction of electric works, unless and until an Order has been granted by the Governor-General in Council authorizing the purchase or construction of such electric works.
+
+- **((2.))** Every application for such Order shall be in writing under the common seal of the Board, and shall be left at the office of the Minister of Public Works, together with—
+
+  - **((a.))** A plan setting forth the situation of any proposed generating-works; the method of generation, which may be either hydraulic or fuel; an estimate of the length, direction, and voltage of transmission line or lines (such particulars to be set forth separately in respect of the generating-works, transmission-lines, and other works proposed to be constructed by the Board, and those which may already be in existence within the electric-power district, and which the Board proposes to acquire and take over); together with a book of reference showing the lands required to be taken for the same, and the names of the owners and occupiers of such lands so far as the same can be ascertained, together with the names of the owners of the undertakings proposed to be acquired; every such plan shall be on a scale or scales to be fixed by regulations, and shall show the several lands, streets, roads, and places along, through, over, or under which the transmission line or lines is or are intended to or do pass, as described in the said plan and book of reference:
+
+  - **((b.))** An estimate of the cost of any generating or other works proposed to be constructed or acquired, and the equipment thereof, signed by some competent engineer and approved by the Electrical Engineer-in-Chief of the Public Works Department or by such other officer of the Public Works Department as the Minister may authorize in that behalf.
+
+- **((3.))** The Governor-General may require from the Board such further information as he deems necessary to enable him to judge of the necessity of the proposed work and the ability of the Board to carry it out; and may, if he thinks fit, direct an inquiry in the district to which the application relates, or may cause such other inquires to be made as in the circumstances he deems proper.
+
+- **((4.))** Where it appears to the Governor-General in Council expedient and proper that the application should be granted, the Governor-General in Council may issue an Order authorizing the electric works to be constructed or purchased in accordance with the provisions of this Act.
+
+- **((5.))** The issue of an Order in Council shall be conclusive proof for all purposes that all proceedings, matters, and things required by this Act prior to the issue of such Order in Council have been duly taken, done, and fulfilled.
