@@ -1,0 +1,3 @@
+# Section XXVIII: Procedure on summoning Assessors.
+
+Before the Court shall summon any Mercantile Assessor or Assessors under the last section the Registrar of the Court shall cause notice of the intended appointment to be given to the Debtor and to any opposing Creditor and such Debtor or opposing Creditor may at any time within three days after such notice by notice in writing to such Registrar challenge peremptorily such Mercantile Assessor or Assessors and so on for two successive appointments and the Debtor or opposing Creditor may further apply to the Court shewing cause why any other Mercantile Assessor or Assessors should not be summoned as aforesaid and the Court may either grant or may refuse such application.

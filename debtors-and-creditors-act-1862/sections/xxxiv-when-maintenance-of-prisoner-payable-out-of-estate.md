@@ -1,0 +1,3 @@
+# Section XXXIV: When maintenance of Prisoner payable out of Estate.
+
+Where a person in custody shall be maintained at the public charge there shall be paid out of the estate and effects of such prisoner so long as he shall be so detained and so far as such estate and effects will extend the sum of five shillings per week for his maintenance and the same shall be paid to the Keeper of the Gaol towards the maintenance of the Prisoner and accounted for by him accordingly And the Court shall in any order relating to the estate and effects of the Prisoner under this Act make provision for payment of such sums accordingly in preference to any other debt or liability whatsoever.

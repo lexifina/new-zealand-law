@@ -1,0 +1,3 @@
+# Section XXX: Sale &c. by Prisoners must have consent of Court.
+
+No Sale Mortgage Delivery or Disposition whatsoever of any real or personal Estate of any Prisoner in custody shall be of any force or effect whatever unless the same shall be made with the consent of the Court or such person or persons as the Court shall in that behalf from time to time appoint and no such consent shall be given unless it shall appear to the Court or to such person or persons that the same is made *bonâ fide* and is not meant to defeat the Prisoners just Creditors or to give undue preference or with any other fraudulent intent whatever.

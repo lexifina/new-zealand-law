@@ -1,0 +1,3 @@
+# Section XIV: Court shall exercise powers notwithstanding death or absence of Debtor.
+
+In case any Debtor shall pending any proceedings under this Act die or in case any Debtor after notice of proceedings shall leave the Province in which he shall have resided at the commencement of such proceedings or in case he shall fail to attend at any time or place when and at which he was bound to attend pursuant to the provisions of this Act or shall refuse to submit to examination or to obey any order of Court the Court may notwithstanding such death absence failure refusal or neglect forthwith exercise all powers hereby vested in the Court of conveying assigning disposing of and otherwise dealing with the estate and effects of such Debtor.

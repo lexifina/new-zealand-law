@@ -1,0 +1,3 @@
+# Section XLIII: Act not to extend to Crown Debts &c.
+
+This Act shall not extend to discharge any Debtor with respect to any debt due to Her Majesty or Her Successors or to any debt or penalty with which he shall stand charged at the suit of the Crown or of any person for any offence committed against any Act or Ordinance in force within this Colony relative to any branch of the Public Revenue or at the suit of any Sheriff or other Public Officer upon any Bail Bond entered into for the appearance of any person prosecuted for any such offence unless His Excellency the Governor shall certify under his hand his consent that such person may apply to take the benefit of this Act.

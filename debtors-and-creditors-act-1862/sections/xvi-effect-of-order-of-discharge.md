@@ -1,0 +1,3 @@
+# Section XVI: Effect of Order of Discharge.
+
+Any order of the Court under this Act discharging a Debtor from any Debts claims or demands shall have the effect of discharging him from the same and if thereafter he shall be arrested or if any action shall be brought against him for any such debt claim or demand he shall be discharged upon entering an appearance and may plead that the cause of action arose in respect of a debt claim or demand from which he had been discharged under this Act and may give this Act and the special matter in evidence and the order of discharge shall be sufficient evidence of all proceedings precedent thereto.
