@@ -1,0 +1,3 @@
+# Section 14: Appeal Boards under Act of 1894 continued in office
+
+The Appeal Boards constituted under The Government Railways Act, 1894, shall be deemed to be constituted under this Act, and the members thereof in office at the time of the coming into operation of this Act shall be deemed to be elected and appointed under this Act, and shall continue in office until the first Monday in November, one thousand eight hundred and ninety-eight, on which day, and triennially thereafter, the members of the respective Boards who are then in office shall retire, and their successors shall come into office.
