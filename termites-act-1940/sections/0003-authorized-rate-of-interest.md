@@ -1,0 +1,3 @@
+# Section 3: Authorized rate of interest.
+
+If under this Act the amount of any advances made or money expended is payable to or recoverable by a local authority together with interest, then, unless a contrary intention appears, the interest shall be calculated at a rate (hereinafter referred to as the authorized rate) equal to one-half per centum per annum more than the local authority is paying on the moneys advanced or expended if the local authority had previously borrowed those moneys, or equal to one-half per centum per annum more than the local authority would have been paying if it had at the time of the advance or expenditure borrowed the moneys from the Corporation under this Act.

@@ -1,0 +1,7 @@
+# Section 22: Restricting use of second-hand or affected timber.
+
+- **((1))** No person shall use in the erection of any building, whether or not within the district of a local authority to which this Act applies, any timber which is visibly affected by termites.
+
+- **((2))** No person shall use in the erection of any building any timber that has been previously used in any building within the district of a local authority to which this Act applies unless the timber has first been inspected by an Inspector and the Inspector has issued a certificate that the timber is not visibly affected by termites.
+
+- **((3))** Any person who uses any timber in contravention of this section commits an offence and shall be liable on summary conviction to a fine of twenty pounds, and on the certificate of an Inspector that the timber is affected by termites the local authority within whose district the timber has been so used (whether or not this Act applies to that local authority) may cause the timber to be removed and destroyed without complying with the foregoing provisions of this Act as to the removal and destruction of timber, and the cost of such removal and destruction and interest thereon calculated up to the date of payment thereof at the authorized rate shall be recoverable in any Court of competent jurisdiction as a debt due to the local authority by the person using the timber, and shall, until payment, be a charge on the land on which the building was erected.
