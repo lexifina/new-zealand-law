@@ -1,0 +1,4 @@
+# Section 6: Dairy in certain cases deemed factory for purpose of export.
+
+Any owner of a dairy who is manufacturing not less than seven hundred and fifty pounds weight of pure milk per day, on the average of the days during which the dairy is working, into cheese or butter, or both, on receiving a certificate from an Inspector under this Act to the effect that the said Inspector has inspected the said owner’s dairy and is satisfied that it is suitable for the above purpose, shall be entitled to mark the produce of the said dairy with the word Factory or Creamery, as the case may be.
+Such certificate, however, may be suspended for any period not exceeding three months, by the Minister for Agriculture, on the report of an Inspector that the said dairy is not kept or the produce is not manufactured to the satisfaction of such Inspector; and on a second breach such certificate may be cancelled.
