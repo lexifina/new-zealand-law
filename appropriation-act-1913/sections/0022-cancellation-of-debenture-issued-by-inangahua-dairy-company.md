@@ -1,0 +1,5 @@
+# Section 22: Cancellation of debenture issued by Inangahua Dairy Company.
+
+Whereas under Part II of the Dairy Industry Act, 1898, a sum of four hundred and thirty-eight pounds was advanced to the Inangahua Dairy Company, and a debenture maturing on the first day of August, nineteen hundred and fifteen, was issued by the said company to the Post and Telegraph Department for the purpose of raising the said sum:
+And whereas a portion of the said sum of four hundred and thirty-eight pounds amounting to eighty-one pounds ten shillings and tenpence has been repaid to the Public Trustee by the said company, and the balance, amounting to three hundred and fifty-six pounds nine shillings and twopence, is irrecoverable:
+Be it therefore enacted that the said sum of three hundred and fifty-six pounds nine shillings and twopence shall be paid out of the Consolidated Fund to the Public Trustee, and on receipt of such payment the Public Trustee shall repay to the Post and Telegraph Department the amount of the said debenture, and such debenture shall be cancelled as from the date of such repayment.
