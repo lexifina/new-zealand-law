@@ -1,0 +1,6 @@
+# Section 6: Provision for salaries, &c., in Insurance Department, £26,582.
+
+And whereas by the thirty-ninth section of The Government Insurance and Annuities Act, 1874, and the fourth section of The Government Life Insurance Act, 1886, re-enacting the same, it is provided that the salary of the Commissioner and other officers and other contingent expenses shall be paid out of moneys from time to time appropriated from the Government Insurance Account for the purpose by the General Assembly:
+Be it enacted, the said salaries and expenses for the period ending the thirty-first day of March, one thousand eight hundred and eighty-seven, shall be for the amounts set forth in the Schedule F annexed hereto, not exceeding in the whole the sum of twenty-six thousand five hundred and eighty-two pounds.
+
+If within any financial year it becomes necessary to exceed the amounts hereby voted for the salaries of clerks, or for contingent expenses, the Government Insurance Commissioner may, with the sanction of the Colonial Treasurer, but not otherwise, pay such money in excess; and an account of such expenditure in excess, certified by the Controller and Auditor-General, shall be laid before Parliament within ten days after the then next meeting thereof, and the amount of such excess shall be included in the Estimates of the following year.
