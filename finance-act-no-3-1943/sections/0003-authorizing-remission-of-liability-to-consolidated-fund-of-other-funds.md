@@ -1,0 +1,3 @@
+# Section 3: Authorizing remission of liability to Consolidated Fund of other funds and accounts.
+
+Where the Minister of Finance is satisfied that sufficient moneys are not likely to be available in any fund or account to which the Public Revenues Act, 1926, applies, to meet in full any liability of that fund or account to the Consolidated Fund, whether for capital or for interest, the Minister may direct that the whole or any part of the liability be remitted, and in any such case, without further authority than this section, the amount so directed shall be remitted accordingly and all necessary adjustments shall be made in the appropriate accounts or records.
