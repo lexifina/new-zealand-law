@@ -1,0 +1,9 @@
+# Section 50: Improper use of words implying registration, etc.
+
+- **((1))** Every person commits an offence who, not being registered under this Act, uses or causes or permits to be used any written words, titles, or initials, or any abbreviation of any words, titles, or initials, which are intended to cause or are likely to cause any person to believe that he is registered under this Act:
+
+  Provided that no person, being the proprietor of a pharmacy that is under the immediate supervision and control of a pharmacist, shall commit an offence merely because he uses or permits to be used the words pharmacist or pharmaceutical chemist in or in connection with his name or business.
+
+- **((2))** Every person commits an offence against this Act who, not being registered under this Act, and not being the proprietor of a pharmacy that is under the immediate supervision and control of a pharmacist, and not being entitled to take or use the title chemist by virtue of any degree, diploma, or other qualification, the possession of which shall be proved by him, uses or causes or permits to be used the title chemist, either alone or in combination with any other words or letters, in connection with his selling any goods by retail or his supplying any goods in circumstances corresponding to a retail sale.
+
+- **((3))** Every person commits an offence against this Act who, not being registered under this Act and not being the proprietor of a pharmacy that is under the immediate supervision and control of a pharmacist, uses or causes or permits to be used any written words, titles, or initials, or any abbreviation of any words, titles, or initials, or any signs or symbols, which are intended to cause or are likely to cause any person to believe that he is qualified to act as a pharmacist or to sell any drug or to compound or dispense any drug for sale, or that he is carrying on business as a pharmacist.

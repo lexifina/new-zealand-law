@@ -1,0 +1,11 @@
+# Section 26: Suspension from practice because of disability
+
+- **((1))** If it appears to the Council that any pharmacist is by reason of mental or physical disability unable to perform his professional duties satisfactorily, and that because he may attempt to perform those duties it is necessary in the public interest to prevent him from so doing, the Council may by notice in writing signed by the President, Vice-President, or Registrar, and served on the pharmacist, require the pharmacist, at the expense of the Society, to submit himself for examination by a registered medical practitioner specified in the notice within such reasonable time, being not less than 7 days, as may be specified in the notice.
+
+- **((2))** If a registered medical practitioner makes an examination of any pharmacist pursuant to subsection (1) of this section, he shall as soon thereafter as practicable make a report in writing to the Registrar as to the mental and physical condition of the pharmacist examined so far as that affects his capacity to perform his professional duties satisfactorily.
+
+- **((3))** If a notice in writing has been served on any pharmacist under subsection (1) of this section, but the pharmacist has not by the time specified in the notice submitted himself for examination by the medical practitioner named in the notice, or if the Registrar has received a written report in respect of the pharmacist from the medical practitioner named in the notice, the Council may, after considering the report (if any) and all relevant circumstances, and after giving the pharmacist a reasonable opportunity to be heard, suspend the pharmacist from practice as a pharmacist, if it is satisfied that he is by reason of mental or physical disability unable to perform his professional duties satisfactorily, and that because he may attempt to perform those duties it is necessary in the public interest to prevent him from so doing.
+
+- **((4))** Any such suspension shall take effect forthwith, but may at any time be revoked by the Council.
+
+- **((5))** While any person is so suspended from practice under this section, that person shall, for the purposes of Part III, and sections 42 and 43, of this Act, be deemed to be registered as a pharmacist, but for any other purpose of this Act shall be deemed not to be registered as a pharmacist.
