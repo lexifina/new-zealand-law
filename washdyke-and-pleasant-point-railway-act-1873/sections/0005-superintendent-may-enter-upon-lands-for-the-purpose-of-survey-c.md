@@ -1,0 +1,3 @@
+# Section 5: Superintendent may enter upon lands for the purpose of survey, &c.
+
+Subject to the provisions of this Act, and of the Acts incorporated herewith, the Superintendent may exercise all or any of the powers by this Act or the said incorporated Acts conferred upon him for the construction of the railway, and may enter upon or cause to be entered upon all lands within the Province of Canterbury for the purpose of making such surveys as may be necessary, and may take and hold all the lands required for the railway along the line set forth and described as aforesaid, or within the limits of deviation described in section three, and may temporarily occupy and use such lands as may be necessary on either side of the railway during the construction thereof.

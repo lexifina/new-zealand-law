@@ -1,0 +1,3 @@
+# Section 26: By-laws to be painted on board or printed on paper.
+
+The substance of such last-mentioned by-laws, when confirmed or allowed, shall be painted on boards, or printed on paper and pasted on boards, and hung up and affixed and continued on the front or other conspicuous part of every station on the railway, according to the nature or subject of such by-laws respectively, and so as to give public notice thereof to the parties interested therein or affected thereby; and such boards shall from time to time be renewed as often as the by-laws thereon or any part thereof shall be obliterated or destroyed, and no penalty imposed by any such by-law shall be recoverable unless the same shall have been published and kept published in manner aforesaid.

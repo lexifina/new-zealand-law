@@ -1,0 +1,3 @@
+# Section 19: Persons damaging railway to be considered guilty of a misdemeanour.
+
+If any person shall wilfully and maliciously, and to the prejudice of the public, break hinder damage throw down or destroy any part of the railway or other works connected therewith, every such person shall be judged guilty of misdemeanour; and every person so offending, and being thereof lawfully convicted, shall be liable, at the discretion of the Court, to be sentenced to penal servitude for any term not exceeding ten years, or to be imprisoned with or without hard labour in any public gaol for any period not exceeding three years.
