@@ -1,0 +1,3 @@
+# Section 3: Varying provisions as to election of Board of Governors of the Canterbury Agricultural College.1930, No. 31
+
+Where at the time of the closing of the roll of electors prepared for the purposes of any election under paragraph (*c*) of subsection two of section six of the Canterbury Agricultural College Act, 1930, there are, by reason of a dissolution of the General Assembly, no members of the House of Representatives in office, the persons who were in office as members of the House immediately before the dissolution shall be deemed for the purposes of the said election to have remained in office.
