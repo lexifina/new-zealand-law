@@ -1,0 +1,3 @@
+# Section 14: Special allowance to member unfit for farther duty.
+
+In the case of a member who becomes medically unfit for further duty owing to injuries received in the execution of his duty, and by reason thereof retires from the Police Force with the consent or by the direction of the Minister, then, if the Board is of opinion that the benefit provided for under section twelve hereof is not sufficient, it may in lieu thereof grant him out of the Fund an allowance for the rest of his life at such yearly rate as in the special circumstances of the case the Board thinks just, not exceeding three-fifths of a year’s pay.
