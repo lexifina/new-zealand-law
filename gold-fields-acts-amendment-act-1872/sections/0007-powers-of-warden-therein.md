@@ -1,0 +1,3 @@
+# Section 7: Powers of Warden therein.
+
+On the hearing of any such application, the Warden may either wholly suspend the working of such claim or the user of such property, or may permit the same to be carried on or used by the person or persons in possession thereof, on his or their giving security to the satisfaction of the Warden that he or they will account for the proceeds of such claim or the profits of the property when the appeal shall have been determined, or on such other terms as the Warden may consider just and equitable, and calculated to prevent undue injury to such claim or property or any right or interest connected therewith.
