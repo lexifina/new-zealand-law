@@ -1,0 +1,3 @@
+# Section 12: Spirits &c. seized to be forfeited unless claimed.
+
+All spirituous or fermented liquors seized under the provisions of this Act shall be considered as forfeited and condemned unless within ten days after the same shall have been so seized the owner thereof shall give notice in writing to the person seizing the same that the liability to forfeiture of the said spirituous or fermented liquors is disputed and unless an action shall within six weeks from the day of seizure be brought by such owner against the person who seized the same in some Court of competent jurisdiction for the purpose of determining the liability of the same to forfeiture.
