@@ -1,0 +1,3 @@
+# Section 2: Interpretation of word disputes in The Building Societies Act, 1880.
+
+The word disputes in the said Act or in the rules of any society thereunder shall be deemed to refer only to disputes between the society and a member in his character of a member, and not to the disputes between the society and a member as mortgagor and mortgagee; and neither the said Act nor the rules of any society thereunder shall prevent any society or any member thereof, or any person claiming through or under any society or member, from obtaining or enforcing in the ordinary course of law any remedy upon or in respect of any mortgage executed by any member to any society, or upon any covenant, contract, or provision therein expressed or implied.
