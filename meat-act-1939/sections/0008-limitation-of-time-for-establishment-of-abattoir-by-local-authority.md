@@ -1,0 +1,5 @@
+# Section 8: Limitation of time for establishment of abattoir by local authority.
+
+- **((1))** If, on the commencement of this Act, any Borough Council or Town Board that is required by this Act to establish an abattoir has not established an abattoir, it shall establish an abattoir within twelve months after the commencement of this Act or within such extended time (if any) as the Minister may allow.
+
+- **((2))** If any Borough Council or Town Board that on the commencement of this Act is not required by this Act to establish an abattoir and has not established an abattoir, is, at any time thereafter, by reason of an increase of population, required in accordance with the foregoing provisions of this Act to establish an abattoir, it shall establish such abattoir within twelve months after the publication by the Government Statistician, in accordance with the provisions of the Census and Statistics Act, 1926, of the appropriate statistics relative to the population of the borough or town district, or within such extended time (if any) as the Minister may allow.

@@ -1,0 +1,5 @@
+# Section 30: Minimum requirements as to export of meat from stock slaughtered at meat-export slaughterhouse.
+
+- **((1))** Notwithstanding anything in the foregoing provisions of this Act, but subject to the provisions of the next succeeding subsection, no license for a meat-export slaughterhouse shall be granted or renewed unless the local authority is satisfied that not less than twenty-five per centum of the meat to be derived from stock slaughtered in the slaughterhouse during the period for which the license is granted or renewed is intended for export.
+
+- **((2))** Where a meat-export slaughterhouse license or the renewal of such a license is applied for in respect of premises which are used or intended to be used for the slaughter of pigs only, such license shall not be granted or renewed unless the local authority is satisfied that part of the meat to be derived from pigs slaughtered in the slaughterhouse during the period for which the license is granted or renewed is intended for export.

@@ -1,0 +1,3 @@
+# Section 6: General powers of Inspectors.
+
+In addition to any other powers or functions that may be conferred on Inspectors by this Act or by regulations thereunder, every Inspector under this Act shall, for the purpose of his duties, have power to enter at any time, on any day of the week, and whether within the hours of his official duties or not, on any land used for depasturing stock, or on any land or other premises used for the holding of stock or used or intended for use in connection with the slaughter of stock, or used or intended for use for the storage of meat or carcasses or for the carriage of stock or meat or carcasses, and may there inspect such land or other premises and any stock or meat or carcasses found thereon or therein.

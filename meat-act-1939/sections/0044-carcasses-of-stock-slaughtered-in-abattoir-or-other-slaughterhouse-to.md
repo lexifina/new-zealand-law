@@ -1,0 +1,3 @@
+# Section 44: Carcasses of stock slaughtered in abattoir or other slaughterhouse to be branded before removal.
+
+Before the carcass of any stock that has been slaughtered in an abattoir or any other slaughterhouse is removed therefrom, it shall (unless it has been condemned as being unfit for human consumption) be branded in the prescribed manner with a brand approved by the Director-General of Agriculture in respect of the premises, and if any carcass is removed in breach of this section, the Manager of the abattoir or the licensee of the slaughterhouse, as the case may be, shall be guilty of an offence against this Act unless he proves to the satisfaction of the Court that the carcass was removed without his knowledge, consent, or connivance.
