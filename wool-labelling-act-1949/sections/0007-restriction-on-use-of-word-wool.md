@@ -1,0 +1,5 @@
+# Section 7: Restriction on use of word wool.
+
+Every person commits an offence against this Act who sells, or displays, exposes, or offers for sale, any product or substance which does not contain wool if that product or substance is labelled or marked with a trade description which contains the words artificial wool, imitation wool, synthetic wool, substitute wool, or any other expression which includes the word wool, or any abbreviation or variation of that word, or any word or words that incorporate that word, abbreviation, or variation:
+
+Provided that nothing in this section shall prevent any substance which normally bears the trade description cotton wool, steel wool”, wood wool, glass wool or slag wool from being labelled or marked with that trade description, and nothing in this section shall prevent any other substance which the Governor-General, by Order in Council, specifies for the purposes of this section from being labelled or marked with the trade description specified in the Order in Council.
