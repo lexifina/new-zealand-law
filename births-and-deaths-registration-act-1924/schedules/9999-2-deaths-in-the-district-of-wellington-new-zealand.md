@@ -1,0 +1,9 @@
+# Schedule : (2.) Deaths in the District of [*Wellington*], New Zealand.
+
+*Made under Section 12.*
+
+| No. | *Description of Deceased*. | *Cause of Death*. | *Parents*. | *Burial*. | *Where bom*. | *If Deceased was married*. | *Informant*. | *Registrar*. |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. When died. 1. Where died. | 1. Name and Surname. 2. Rank, Profession, or Occupation. | 1. Sex.(M. or F.) 2. Age | 1. Cause of Death. 2. Duration of Last Illness. 3. Medical Attendant by whom certified. 4. When he last saw Deceased (*i.e*., before death). | 1. Name and Surname of Father. 2. Name and Surname of Mother. 3. Malden Surname of Mother. 4. Rank or Profession of Father. | 1. When buried. 2. Where buried. | 1. Name of Minister (or Names of Witnesses). 2. Religion of Minister. | 1. Where born. 2. How long in New Zealand. | 1. Where married. 2. At what Age married 3. To Whom married. 4. Age of Widow, if living. | If Issue living, state Ages each Sex. | 1. Signature of the Informant. 2. His or Her Description. 3. Residence. 4. If Entry a Correction of a Former Entry, Signatures of Witnesses attesting the same. | 1. Signature of the Registrar. 2. Date of Registration. |  |
+| (1.) | (2.) | (3.) | (4.) | (5.) | (6.) | (7.) | (8.) | (9.) | (10.) | (11.) | (12.) | *(13)* |
+| 14 | 1. 1919, 3rd January. 2. 46 Tinakori Road, Wellington | 1. Edward Williams Carpenter | 1. M. 2. 52 years. | 1. Pneumonia. 2 months. 3. Dr. J. H. Thompson. 4. 3rd January, 1919. | 1. James Williams. 2. Jane Williams. 3. O'Neill, 4. Carpenter | 1. 5th January, 1919. 2. Karori. | 1. John Smith. 2. Presbyterian. | 1. Belfast Ireland. 2. 18. years. | 1. Carlow, Ireland. 2. 28 years. 3. Martha Fitzpatrick. 4. 48 years. | M. 22 years. 19 years. F. 20 years. 16 years. | 1. John Brown. Undertaker 3. Wellington. | 1. Thomas Ward, Registrar. 2. 6th January, 1919 |
