@@ -1,0 +1,3 @@
+# Section 10: Permanent harbour works
+
+For the purposes of this Act, permanent harbour works which form an integral part of a harbour system shall be treated as forming part of the coast.
