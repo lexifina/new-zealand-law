@@ -1,0 +1,6 @@
+# Section 3: Power to make rules.
+
+- **((1))** The Governor-General in Council, with the concurrence of the Chief Justice and any four or more of the other members of the Rules Committee, of whom at least one shall be a Judge, may from time to time alter or revoke the rules contained in the Code of Civil Procedure set forth in the Second Schedule to the principal Act, or the Rules of the Court of Appeal set forth in the Third Schedule to the principal Act, or any of them, or any other rules of the Supreme Court or the Court of Appeal which are now or may hereafter be in force, and may also from time to time make such additional rules touching the practice and procedure of the said Courts in all causes and matters within the jurisdiction of such Courts as may be deemed advisable.
+  All rules made under the authority of this section, including rules altered under such authority, shall be deemed to form part of the Code of Civil Procedure or the Rules of the Court of Appeal as if they had been set forth in the Second or Third Schedule to the principal Act, as the case may be.
+
+- **((2))** In this Act the power to make rules of procedure includes the power to fix scales of fees and costs.
