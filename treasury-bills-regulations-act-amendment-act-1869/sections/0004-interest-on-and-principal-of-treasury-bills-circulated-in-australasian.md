@@ -1,0 +1,3 @@
+# Section 4: Interest on and principal of Treasury Bills circulated in Australasian Colonies to be paid at such place as shall be named in such Bills.
+
+As to any such Treasury Bills circulated or exchanged at any place in the Australasian Colonies the notices required by the fifth section of the said Act shall be made and published in the Government *Gazette* of the Colony in which the same shall have been put into circulation or exchanged or in such other manner as the Governor shall from time to time direct and payment of such Bills and the interest thereon shall be made at such place in New Zealand or any of the Australasian Colonies as the Colonial Treasurer shall determine and as shall be named in such Bill.
