@@ -1,0 +1,3 @@
+# Section VII: Mode of obtaining naturalization.
+
+When any person desires to obtain naturalization under this Act he may present to the Governor a memorial signed by himself and verified upon oath stating his name age birth-place residence and occupation the length of his residence in the Colony and his desire to settle therein and praying that letters of naturalization may be granted to him and also a certificate signed by some Resident Magistrate or Justice of the Peace to the effect that the applicant is known to the person so signing and is to the best of such person’s belief and knowledge a person of good repute.

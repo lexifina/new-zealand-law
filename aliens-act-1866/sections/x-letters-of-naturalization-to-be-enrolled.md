@@ -1,0 +1,3 @@
+# Section X: Letters of naturalization to be enrolled.
+
+The Colonial Secretary shall enrol for safe custody as of record all such letters of naturalization and a certified copy of every such certificate as aforesaid and shall demand and receive from every person to whom such letters are granted the fee of one pound in respect of such enrolment and shall cause to be made proper indices to such letters and certificates and shall permit every person desirous of so doing to inspect the same and make copies of such letters and certificates on payment of the fee of one shilling for every such inspection.

@@ -1,0 +1,3 @@
+# Section V: Conditions of naturalization.
+
+When any alien friend now residing in or who shall hereafter reside within the Colony of New Zealand desires to be naturalized if he be of good repute and if he take the oath prescribed in the Schedule hereto the Governor may if he think fit grant to him under the seal of the Colony letters of naturalization subject to such conditions (if any) as he may consider necessary or advisable and may thereby grant to him all the rights and capacities of a natural-born British subject within the Colony except the rights and capacities (if any) specially excepted in and by such letters of naturalization.
