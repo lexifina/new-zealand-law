@@ -1,0 +1,7 @@
+# Section 8: Section 20 of National Provident Fund Amendment Act, 1914 (authorizing persons to contribute to fund on behalf of other persons), extended.
+
+- **((1.))** Any association of persons, whether incorporated or not, may become a contributor to the fund on behalf of any other person pursuant to the provisions in that behalf of section twenty of the National Provident Fund Amendment Act, 1914.
+
+- **((2.))** Where any person or association of persons has become a contributor to the fund on behalf of any other person, such person or association may, by notice in writing addressed to the Superintendent, transfer all his or its rights as a contributor to such last-mentioned person, and thereupon such last-mentioned person shall for all purposes be deemed to be and at all times since the payment of the first contribution on his behalf to have been a contributor to the fund.
+
+- **((3.))** In any case where a person or association of persons as aforesaid is a contributor to the fund on behalf of a person to whom, if he had been a contributor to the fund, the provisions of section two of the National Provident Fund Amendment Act, 1914 (No. 2), would have been applicable, the amount of the contributions payable on behalf of such last-mentioned person shall be reducible in the same manner as if he were the contributor on his own behalf, and the Board may refund the amount of any contributions paid in excess of the amount that would have been so payable if this subsection had been in force when such contributions were paid.
