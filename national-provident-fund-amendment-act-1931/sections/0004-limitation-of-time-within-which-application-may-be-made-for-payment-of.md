@@ -1,0 +1,3 @@
+# Section 4: Limitation of time within which application may be made for payment of special benefits out of Fund.
+
+The Board may in its discretion refuse to receive any application under section seventeen of the principal Act for an allowance from the Fund in respect of any period of incapacity earlier than twelve months before the date of such application, and may also refuse to receive any application under section nineteen or section forty-three of the said Act for payment from the Fund in respect of the birth of any child unless such application is made within twelve months after the date of birth, or, in the case of a child born before the passing of this Act, within twelve months after the passing of this Act.
