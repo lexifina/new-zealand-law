@@ -1,0 +1,3 @@
+# Section XI: Remuneration of Assessors.
+
+Every person who shall be summoned to act as an Assessor in any Court holden under this Act shall be entitled to receive for every day of such attendance the sum of five shillings and the additional sum of five shillings for every issue upon the hearing of which he shall act as Assessor Provided that no such person shall be entitled to receive in the whole more than one pound for any one day but every person summoned to act as an Assessor under section XVIII. of this Act shall be entitled to receive the sum of one pound one shilling in addition to such travelling expenses as the Judge of the Warden’s Court may allow.

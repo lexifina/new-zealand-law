@@ -1,0 +1,5 @@
+# Section XXIII: Construction of roads bridges &c. by private enterprise.
+
+### Tolls may be levied.
+
+And whereas it is desirable to encourage in certain cases the construction of roads bridges wharves and other public works for the use and benefit of the public by means of private enterprise to be remunerated by tolls to be paid for a limited period by all persons using such roads bridges wharves or other public works Be it enacted it shall be lawful for the Governor within the limits of any gold field to authorize the construction of any such road bridge wharf or other public work for the use and benefit of the public and to provide for the payment of such tolls for a limited period by all persons using the same as he shall deem reasonable and the Governor in Council may make and issue alter revoke and make anew regulations for collecting such tolls and for preventing the evasion thereof and generally for the control and management of the said roads bridges wharves or other public works and such regulations upon and after being published in the *New Zealand Gazette* and the *Gazette* of the Province to which they may apply shall have the force of law.

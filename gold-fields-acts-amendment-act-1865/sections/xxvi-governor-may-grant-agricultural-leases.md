@@ -1,0 +1,3 @@
+# Section XXVI: Governor may grant agricultural leases.
+
+Subject to the provisions contained in the said Act it shall be lawful for the Governor in the name and on behalf of Her Majesty by deed from time to time to demise for agricultural or business purposes to any person for any term not exceeding seven years from the making of the lease any land within a gold field not exceeding fifty acres in the whole and in one block subject to such rent costs and conditions on the part of the lessee his executors administrators and assigns to be paid observed and performed as to the Governor shall seem fit.

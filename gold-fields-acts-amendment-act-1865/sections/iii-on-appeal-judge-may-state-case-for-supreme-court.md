@@ -1,0 +1,3 @@
+# Section III: On appeal Judge may state case for Supreme Court.
+
+It shall be lawful for the Judge of any such District Court at any sitting of such Court as a Court of Appeal under the said Act or under the said Amendment Act on any such terms as to the payment of costs or otherwise as he shall think fit upon the hearing of any such appeal to reserve if he shall so think fit any question in the form of a special case for the opinion of the Supreme Court and in such case no decree or order shall be made in respect of any matter in which such question shall have been reserved until such opinion shall have been given and after such opinion given the said District Court shall make a decree or order in accordance therewith.

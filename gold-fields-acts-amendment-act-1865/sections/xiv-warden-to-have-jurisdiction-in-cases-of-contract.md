@@ -1,0 +1,3 @@
+# Section XIV: Warden to have jurisdiction in cases of contract.
+
+The jurisdiction given by the said Act and the said Amendment Act to any Warden shall extend to all cases of any complaint of any person that any other person is indebted to him or withholds from him any sum of money due to the complainant upon any contract relating to mining or in respect of any share or interest in any land occupied for mining purposes or in respect of any gold taken from any such land or upon any mining partnership account or in any way accruing to the complainant from any mining partnership or mining adventure or mining interest.
