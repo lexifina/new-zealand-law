@@ -1,0 +1,5 @@
+# Section 32: Of machinery.
+
+The certificate granted to the owner of machinery shall remain in force for one year, if during that period no material alteration or addition is made in or to the same, and the machinery is at all times kept securely fenced and guarded and in good repair, and fit to be safely used for the purpose for which it is used:
+
+Provided that in the case of machinery used solely for threshing, chaff-cutting, or crushing grain, and not worked for more than six months in any one year, the certificate shall remain in force for two years.

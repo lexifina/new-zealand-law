@@ -1,0 +1,5 @@
+# Section 45: Holders of marine, &c., certificates.
+
+The Board may grant a certificate of the appropriate class, and without examination, to the holder of a certificate either of a third-class marine engineer, or a river engineer, or a marine-engine driver, or driver of a winding-engine, upon the production of satisfactory evidence that the holder thereof has for not less than twelve months been in charge of an engine, either on land or afloat, with cylinders of the area prescribed for such class:
+
+Provided that a restricted second-class certificate of service may be granted to any person who applies for the same before the first day of January, one thousand nine hundred and three, if he has been in charge of a boiler of not less than ten-horse power for a period of not less than two years, but such certificate shall qualify the holder thereof to act only on a gold-dredge where a second-class certificated engine-driver is authorised by his certificate to be employed or in charge of a stationary boiler.

@@ -1,0 +1,3 @@
+# Section 59: Application of part of penalty to person injured.
+
+Any Magistrate or Justices imposing any penalty under this Act may, if he or they think fit, direct that a part not exceeding one moiety thereof shall be applied to compensate any person for any bodily injury or damage sustained by him by reason of the default in respect of which such penalty is imposed.
