@@ -1,0 +1,7 @@
+# Section 4: Consequential amendments
+
+- **((1))** Section fifty-two of the Auckland Electric Power Board Act 1921 is hereby amended by omitting from subsection two the words Department of Public Works, and substituting the words New Zealand Electricity Department.
+
+- **((2))** Every reference to the Minister for the time being charged with the administration of the principal Act in the enactments specified in Part I of the Schedule to this Act or elsewhere in any Act, regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, or other document whatsoever shall, unless inconsistent with the context or with the foregoing provisions of this Act, be hereafter read as references to the Minister of Electricity, whether any such reference is made by virtue of the operation of section six of the principal Act or otherwise.
+
+- **((3))** Every reference to the State Hydro-electric Department in the enactments specified in Part II of the Schedule to this Act or elsewhere in any Act, regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, or other document whatsoever shall, unless inconsistent with the context or with the foregoing provisions of this Act, be hereafter read as references to the New Zealand Electricity Department, whether any such reference is made by virtue of the operation of section six of the principal Act or otherwise.
