@@ -1,0 +1,5 @@
+# Section 115: Moneys received from special-works rates, how applied.
+
+### Ibid, sec. 122
+
+The Board shall apply so much of the moneys received from any such special-works rate as in the opinion of the Board is necessary to defray the expense of making and levying such special-works rate and of the supervision and clerical work necessary in connection with the expenditure of the remainder of such special-works rate as hereinafter directed, including therein a reasonable proportion of the salaries of officers employed generally in the business of the Board but whose services are utilised in the making or levying of such rate or in connection with its expenditure, in such manner as the ordinary revenue of the body corporate may be expended, and the remainder shall be applied towards the expense of such works as are mentioned in sections one hundred and twelve and one hundred and thirteen hereof, as the case may be, or towards recouping itself the expense of any such works which may have been constructed before such special-works rate was so resolved on.

@@ -1,0 +1,5 @@
+# Section 22: When petitions to be dealt with by Governor in Council
+
+### Ibid, sec. 20
+
+If the Council refuses to grant the prayer of any such petition for any reason other than that the same is not in conformity with the provisions of this Act, or unless as provided by subsection four of the last preceding section, or neglects to return any answer to the prayer of such petition, then the Governor in Council, on being requested so to do by any one or more of the petitioners, and on being satisfied that such a petition as ought to have been granted under this Act was presented as aforesaid, shall, at any time after three but not later than six months after the first meeting of the Council subsequent to the presentation of the petition, proceed by Order in Council to grant the prayer of such petition, and for that purpose shall have all the powers and be bound by all the conditions hereby conferred or imposed respectively upon Councils under this Act in connection with the matters dealt with by this Part of this Act.
