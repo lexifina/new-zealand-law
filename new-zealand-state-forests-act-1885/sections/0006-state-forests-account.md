@@ -1,0 +1,3 @@
+# Section 6: State Forests Account.
+
+The Colonial Treasurer shall cause a separate account to be kept in the Consolidated Fund, called the State Forests Account, to which shall be paid all rents, license fees, fines, penalties, awards for damage, the value of articles confiscated, and all other revenue of what kind soever accruing from the management of the State forests under the provisions of this Act, and which shall be charged with the salaries of all persons engaged in such management, and the contingent expenses relating thereto, and with the repayment of all moneys borrowed under the provisions of this Act, and the interest thereon.

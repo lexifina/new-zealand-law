@@ -1,0 +1,3 @@
+# Section 22: Conservator may exercise delegated powers.
+
+The Governor in Council may, from time to time by Order in Council, direct that any of the powers given by this Act to or delegated to any conservator under the provisions of this Act shall, from and after a date to be mentioned in such order, be exercised by such conservator only with the consent and approbation of any local body exercising jurisdiction within any district comprising all or any part of any State forest, and may, by any such order, annex to any such direction as aforesaid any terms or conditions which he shall think fit.

@@ -1,0 +1,3 @@
+# Section 29: Repeal of other Acts.
+
+The Forest Trees Planting Encouragement Act, 1871, The Forest Trees Planting Encouragement Act Amendment Act, 1872, and The Forest Trees Planting Encouragement Acts Amendment Act, 1879, are hereby repealed; but shall, notwithstanding, remain in fall force so far as relates to anything done or commenced, appointment or instrument made, right or privilege accrued or accruing, work authorized, offence committed, forfeiture, penalty, or liability incurred, action, prosecution, or proceeding commenced under the authority of or against the provisions of the said Acts before the passing of this Act.
