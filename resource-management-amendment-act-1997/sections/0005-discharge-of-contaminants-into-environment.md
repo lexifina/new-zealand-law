@@ -1,0 +1,3 @@
+# Section 5: Discharge of contaminants into environment
+
+Section 15(2) of the principal Act is amended by inserting, after the words a resource consent, the words , or regulations,.
