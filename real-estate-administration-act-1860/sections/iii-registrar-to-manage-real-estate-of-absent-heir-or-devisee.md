@@ -1,0 +1,3 @@
+# Section III: Registrar to manage real estate of absent heir or devisee.
+
+All Real Estate and all Rents income and proceeds arising therefrom, accruing or which may have accrued to any Heir-at-Law or Devisee who may be or may have been absent from the Colony at the time of the death of the person from whom such Real Estate is or was immediately derived, may, until such Heir-at-Law or Devisee shall duly establish his right and title to the possession of such Estate to the satisfaction of a Judge of the Supreme Court, or unless such Heir-at-law or Devisee shall have already taken possession of such Estate, be taken possession of managed and received by the Registrar.
