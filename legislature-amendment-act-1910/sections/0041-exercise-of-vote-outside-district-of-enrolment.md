@@ -1,0 +1,22 @@
+# Section 41: Exercise of vote outside district of enrolment.
+
+- **((1.))** For the purpose of exercising his vote the holder of a voting-permit shall apply, at any time between the opening and closing of the poll, to any Deputy Returning Officer outside the district in which he is enrolled, and shall deliver his voting-permit to the Deputy Returning Officer, and sign an application (in the form numbered (9) in the Schedule hereto) for a ballot-paper for the district in which he is enrolled.
+
+- **((2.))** The Deputy Returning Officer shall thereupon fill up a blank ballot-paper with the names of the candidates for the district for which the holder of the voting-permit is entitled to vote, and enter on both the counterfoil and the back of the ballot-paper a number (called a consecutive number) beginning with the number one in the case of the first ballot-paper issued by him under this section, and on all succeeding ballot-papers so issued the numbers shall be consecutive, so that no two ballot-papers issued by him under this section shall bear the same number; on the counterfoil of the ballot-paper he shall also write his initials, the number of the voting-permit, and the name of the electorate in respect of which the ballot-paper is given, and shall then, on both the counterfoil and the back of the ballot-paper, place his official mark, and shall give the ballot-paper to the voter.
+
+- **((3.))** The holder of the permit shall mark the ballot-paper in the manner prescribed by the principal Act, and shall return the same to the Deputy Returning Officer, who shall enclose it in an envelope addressed to the Returning Officer of the district for which the vote is exercised, and, having fastened up the envelope, shall enclose it, together with the application for a ballot-paper, in a second envelope similarly addressed, and shall forthwith post it to its address, and every such letter shall go free by post.
+
+- **((4.))** The Deputy Returning Officer shall then indorse the voting-permit with a note of the exercise thereof, and shall sign and date such indorsement, and then return the permit to the voter.
+
+- **((5.))** Immediately a vote is recorded as mentioned in this section the Deputy Returning Officer shall transmit, by telegraph or other expeditious means, to the Returning Officer of the district for which the vote was exercised a statement of the name, address, and occupation or description of the elector who has recorded his vote, and the number of his voting-permit.
+
+- **((6.))** On receipt of any such statement the Returning Officer shall place on the roll against the name of the holder of the voting-permit a note indicating that he has exercised his vote under the voting-permit.
+
+- **((7.))** The Returning Officer on receiving a ballot-paper transmitted to him as aforesaid shall open the outer envelope only, and compare the signature of the voter on his application for the ballot-paper enclosed therein with the signature on the original application for a voting-permit made by that voter, and if he finds that the signatures correspond shall (unless the voting-permit has been cancelled or has expired) allow the vote, and shall place, unopened, the envelope containing the ballot-paper in a ballot-box provided for the purpose; and such envelope shall be opened by the Returning Officer in the presence of such of the scrutineers as choose to be present, the vote duly recorded, and the ballot - paper placed amongst the ballot-papers recorded at the principal polling-place.
+  If the Returning Officer finds that the signatures do not correspond, or that the voting-permit has been cancelled or has expired, he shall not allow the vote, and shall set aside, unopened, the envelope containing the ballot-paper, after having marked across the envelope the words Rejected as informal.
+
+- **((8.))** If for any reason the holder of a voting-permit applies to vote at any polling-place within the district in which he is enrolled, he shall, before receiving a ballot-paper, deliver his voting-permit to the Deputy Returning Officer, who shall indorse it with a statement that the holder has recorded his vote, and then return the permit to the voter.
+
+### Repeal.
+
+- **((9.))** This section is in substitution for sections one hundred and thirty-four and one hundred and thirty-five of the principal Act, and those sections are hereby accordingly repealed.
