@@ -1,0 +1,3 @@
+# Section 4: Water-race districts when constituted, &c., may be subdivided by the same special order.
+
+Any County Council or Water-supply Board constituting, enlarging, altering, or curtailing the boundaries of any water-race district under the principal Act may, if it think fit, by the same special order as that whereby such district is constituted, enlarged, altered, or curtailed, also divide the district so constituted, enlarged, altered, or curtailed into subdivisions, or abolish or alter existing subdivisions, and may prescribe the boundaries of such subdivisions, and assign names thereto.

@@ -1,0 +1,3 @@
+# Section 3: Reduction of time to elapse between adoption and confirmation of resolution making special order.
+
+When a special order is made by a County Council for any of the purposes mentioned in sections eight, nine, and ten of the principal Act, the period to elapse between the adoption of the resolution making the special order and its confirmation shall not be less than fourteen days, instead of not less than four weeks, as required by the one-hundred-and-twenty-fourth section of The Counties Act, 1886, and the provisions of the said one-hundred-and-twenty-fourth section of The Counties Act, 1886, are hereby modified accordingly.

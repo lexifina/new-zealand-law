@@ -1,0 +1,4 @@
+# Section 15: Prevention of injury to low-lying lands.
+
+In every case where any County Council or Water-supply Board constructs or maintains any water-race, it shall be the duty of such Council or Board to prevent low-lying lands being thereby flooded, water-logged, or otherwise injuriously affected.
+And any person owning or occupying land, whether within the boundaries of a water-supply district or not, which he has reason to believe will be injuriously affected by the construction of any waterrace, may apply to the District Court, if there shall be such a Court exercising jurisdiction in the district, or, if not, to the Supreme Court, for an injunction to prevent such water-race being proceeded with unless adequate provision is made to prevent such land being flooded, water-logged, or otherwise injuriously affected; and the Court may thereupon grant such injunction or make such order as shall best meet the circumstances of the case.

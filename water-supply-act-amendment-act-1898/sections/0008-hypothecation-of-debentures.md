@@ -1,0 +1,3 @@
+# Section 8: Hypothecation of debentures.
+
+In the case of any County Council or Water-supply Board raising any special loan for the purpose of exercising any of the powers conferred on it by the principal Act or any Act amending the same, such Council or Board, or, if agents shall have been appointed by such Council or Board for raising and managing such loan, such agents, may borrow any sum or sums of money not exceeding the whole amount proposed to be borrowed by the hypothecation or mortgage of any debentures authorised to be issued; but all moneys so borrowed shall be a first charge upon and shall be repaid out of the loan when raised.
