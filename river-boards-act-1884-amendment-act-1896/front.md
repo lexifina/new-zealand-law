@@ -1,0 +1,5 @@
+# River Boards Act 1884 Amendment Act 1896: long title
+
+An Act to amend The River Boards Act, 1884.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
