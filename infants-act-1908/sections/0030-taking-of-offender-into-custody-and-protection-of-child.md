@@ -1,0 +1,7 @@
+# Section 30: Taking of offender into custody, and protection of child.
+
+### 1890, No. 21, sec. 6
+
+- **((1.))** Any constable may take into custody without warrant any person who within view of such constable commits an offence against this Part of this Act, where the name and residence of such person are unknown to and cannot be ascertained by such constable; and any constable may take to a place of safety any child in respect of whom an offence against section twenty-eight or paragraph (*a*) of section twenty-nine hereof has been committed, and the child may there be detained until it can be brought before a Justice; and such Justice may cause the child to be dealt with as circumstances admit and require until the charge made against any person in respect of the said offence has been determined by the committal for trial, or conviction, or discharge of such person.
+
+- **((2.))** Where a constable arrests any person without warrant in pursuance of this section, the Inspector or constable in charge of the station to which such person is conveyed shall, unless in his belief the release of such person on bail would tend to defeat the ends of justice, or to cause injury or danger to the child against whom the offence is alleged to have been committed, release the person arrested on his entering into such a recognisance, with or without sureties, as may in his judgment be required to secure the attendance of such person upon the hearing of the charge.
