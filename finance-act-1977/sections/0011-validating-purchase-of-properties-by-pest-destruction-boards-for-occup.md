@@ -1,5 +1,7 @@
 # Section 11: Validating purchase of properties by Pest Destruction Boards for occupation by Agricultural Pests Destruction Council employees
 
-- **((1))** Notwithstanding that the land described in subsection (2) of this section was purchased so that houses on it could be occupied by employees of the Agricultural Pests Destruction Council, the actions of the Ashley Pest Destruction Board in purchasing the land first described in that subsection on the 31st day of October 1975, and the actions of the Manawatu Pest Destruction Board in purchasing the land secondly described in that subsection on the 30th day of March 1976, are hereby validated and declared to have been lawful.
+*[repealed]*
 
-- **((2))** The said land comprises first all that parcel of land containing 25.7 perches, more or less, situated in the Borough of Rangiora, being Lot 1, D.P. 24171, part Rural Section 1062, and being all the land comprised and described in certificate of title No. 6B/271 (Canterbury Registry) and secondly all that parcel of land containing 24.6 perches, more or less, situated in the City of Wellington, being part Section 1, Horokiwi Road District and being also Lot 102, D.P. 26237, and being all the land comprised and described in certificate of title No. F2/372 (Wellington Registry).
+## History
+
+- Section 11: repealed, on 12 October 1978, by section 8 of the Finance Act 1978 (1978 No 56).

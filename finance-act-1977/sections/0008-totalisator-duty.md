@@ -1,19 +1,12 @@
 # Section 8: Totalisator duty
 
-- **((1))** Section 4 of the principal Act is hereby amended by repealing subsection (1) (as substituted by section 4(1) of the Gaming Duties Amendment Act 1976), and substituting the following subsection:
+- **(1)**
 
-  - **(“(1))** There shall be paid to the Crown a duty (in this Act referred to as totalisator duty)—
+- **(2)**
 
-    - **(“(a))** In respect of each race at every race meeting conducted by a totalisator club—
+- **(3)** *Amendment(s) incorporated in the Act(s)*.
 
-      - **(“(i))** At the rate of 8.5 percent of that part of the gross investments attributable to bets made at the racecourse:
+## History
 
-      - **(“(ii))** At the rate of 9 percent of the remainder of the gross investments:
-
-    - **(“(b))** In respect of each race at every race meeting conducted by a restricted totalisator club, at the rate of 5 percent of the gross investments:
-
-    - **(“(c))** At the rate of 9 percent of all special investments.”
-
-- **((2))** Section 4(2) of the principal Act is hereby amended by omitting the words racing club in both places where they occur, and substituting in each case the words totalisator club.
-
-- **((3))** Section 4 of the Gaming Duties Amendment Act 1976 is hereby consequentially repealed.
+- Section 8(1): repealed, on 1 October 1986, by section 2(2) of the Gaming Duties Amendment Act 1986 (1986 No 47).
+- Section 8(2): repealed, on 19 December 1995, by section 4(2)(a) of the Gaming Duties Amendment Act 1995 (1995 No 93).
