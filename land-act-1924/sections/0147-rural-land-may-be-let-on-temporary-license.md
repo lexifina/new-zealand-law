@@ -1,0 +1,5 @@
+# Section 147: Rural land may be let on temporary license.
+
+### 1908, No. 94, sec. 130 1912, No. 31, Schedule. 1913, No. 34, sec. 14
+
+The Board may from time to time grant, or offer for sale by public auction or by tender, a license to occupy for grazing or other purposes, from year to year, or for any term not exceeding five years, on such conditions and at such rental as it thinks fit, any area of Crown lands, whether or not situate within any hundred, or within any commonage, mining, or other reserve; subject, however, to the condition that, without any notice to that effect being necessary to be given to the licensee, and without his being entitled to any compensation, any such license may be determined at any time by the Board in respect of the whole or any portion of the land over which it was granted, in the event of a breach of any of the conditions of such license, or in the event of the whole or such portion of the said land being required for settlement, reservation, sale, or other purposes under this Act, or for any other public or mining purposes, or for coal-mining.

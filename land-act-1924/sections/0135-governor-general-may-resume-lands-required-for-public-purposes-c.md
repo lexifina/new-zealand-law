@@ -1,0 +1,9 @@
+# Section 135: Governor-General may resume lands required for public purposes, &c.
+
+### 1908, No. 94, sec. 144 1913, No. 24, sec. 18
+
+- **((1.))** The Governor-General may, by Proclamation, resume possession of the whole or any portion of any land held under lease or license under Part III, or Part IV, or Part V, or Part VI of this Act, or under the corresponding provisions of any former Land Act, if in his opinion the land is required for any public purpose, or is required for mining or coal-mining purposes, or if it is deemed by him to be auriferous or argentiferous, and in such case the lease or license shall, as from a date to be specified in the Proclamation, be determined in so far as it relates to the lands specified in that behalf in the Proclamation.
+
+- **((2.))** Upon such resumption of any part of the land so held, the rent payable by the lessee or licensee shall be abated in the proportion to the whole rent payable under the lease or license which the area so resumed bears to the whole area so held; and upon resumption of the whole or any part of the land held by him the lessee or licensee shall, except as otherwise provided in section two hundred and fifty-six hereof, be entitled to be paid compensation, to be determined by arbitration, for any substantial improvements of a permanent character then in existence on the land which has been so resumed, and also for the value of his interest in the unexpired term of his lease or license.
+
+- **((3.))** If by reason of such resumption any portion of the land is so severed from the rest as in the opinion of the lessee or licensee greatly to diminish the value thereof, he shall be entitled to surrender any portion so severed, and shall be entitled to a further proportionate abatement of rent and to compensation as if the portion so surrendered had been actually resumed.
