@@ -1,0 +1,8 @@
+# Contagious Diseases Act Repeal Act 1910
+
+- Act 1910 No 33
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Repeal.](sections/0002-repeal.md)
