@@ -1,0 +1,3 @@
+# Section 1: Short Title.
+
+This Act may be cited as the Settled Land Amendment Act, 1915, and shall form part of and be read together with the Settled Land Act, 1908 (hereinafter referred to as the principal Act).
