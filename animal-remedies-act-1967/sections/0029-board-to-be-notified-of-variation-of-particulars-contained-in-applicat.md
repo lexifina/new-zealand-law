@@ -1,0 +1,5 @@
+# Section 29: Board to be notified of variation of particulars contained in application
+
+- **((1))** Where at any time after any licence has been issued in respect of any animal remedy there is any variation or change in any particular contained in the application for the licence or in any statement or other document in support of the application or in any variation or change in any such particular which has previously been notified to and approved by the Board, the licensee shall immediately notify the Board of the variation or change, and that remedy shall not be sold by the licensee until the approval of the Board to the variation or change has been obtained.
+
+- **((2))** Every licensee who fails to notify the Board of any variation or change as provided in subsection (1) of this section, or wilfully sells the animal remedy of which he is the licensee in contravention of the said subsection commits an offence, and is liable on summary conviction to a fine not exceeding two hundred dollars.

@@ -1,0 +1,3 @@
+# Section 12: Members of Board not to divulge secrets
+
+Except as provided in section 55 of this Act, if any member or temporary member of the Board or any member of any advisory or technical committee wilfully divulges to any person (being a person who is neither a member nor a temporary member of the Board, nor a member of any advisory or technical committee, nor an officer of the Department of Agriculture) any information relating to the composition of any animal remedy and that information is not generally available to the public and was obtained by virtue of his membership of the Board or committee, as the case may be, he commits an offence and is liable on summary conviction to a fine not exceeding four hundred dollars.

@@ -1,0 +1,5 @@
+# Section 56: Evidence of documents
+
+- **((1))** A certificate sealed with the seal of the Board and purporting to be signed by the Registrar certifying that any licence has or has not been issued in respect of any animal remedy, or that any other thing which he or the Board is authorised to do under this Act has or has not been done, shall be received in all Courts and at the hearing of any appeal under section 34 of this Act as sufficient evidence of the matter so certified in the absence of proof to the contrary.
+
+- **((2))** A copy of any licence, entry in the register, application, statement, undertaking, or other document kept pursuant to this Act, or an extract from any such licence, register, application, statement, undertaking, or other document, sealed with the seal of the Board and purporting to be certified by the Registrar, shall be admitted in evidence in all Courts and at the hearing of any appeal under section 34 of this Act without further proof and without production of the original.

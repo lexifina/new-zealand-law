@@ -1,0 +1,3 @@
+# Section 62: Notification of conviction of veterinary surgeons and pharmaceutical chemists
+
+Where any person, being a veterinary surgeon or pharmaceutical chemist, is convicted of any offence against this Act or against any regulations made under this Act, the Court shall cause particulars of the conviction to be sent to the person charged with the duty of keeping the register on which the name of the convicted person appears as a veterinary surgeon or pharmaceutical chemist, as the case may require.
