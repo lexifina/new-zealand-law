@@ -1,0 +1,6 @@
+# Section 11: Dam not to be used except for experimental purposes until £10,000 redeposited.
+
+- **((1))** Except as provided in the next succeeding subsection, it shall not be lawful for the said dam to be used for mining operations unless and until the holder for the time being of the license for the said dam has deposited with the Public Trustee the sum of ten thousand pounds to be held by the Public Trustee upon the same trusts, *mutatis mutandis*, as are set out in the said deed dated the twenty-third day of October, nineteen hundred and twenty-six.
+  Every breach of the provisions of this subsection shall be deemed to be a breach of the conditions of the said license.
+
+- **((2))** Subject to the provisions of section thirteen hereof, the holder for the time being of the said license may from time to time, with the consent of the Minister of Public Works granted upon such terms and conditions as he thinks fit, close, open, and use the said dam for the purpose of repairing it, or for experimental purposes, or generally for the purpose of investigating the practicability of mining the said stretch of river, without depositing the said sum of ten thousand pounds, and without complying with the conditions of the said license requiring indemnities and securities to be given to the Crown in respect of the use of the said dam.
