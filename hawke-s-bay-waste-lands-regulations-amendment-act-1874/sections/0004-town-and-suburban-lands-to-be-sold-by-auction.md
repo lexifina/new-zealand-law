@@ -1,0 +1,3 @@
+# Section 4: Town and suburban lands to be sold by auction.
+
+All lands reserved as town and suburban lands shall be sold by public auction in manner hereinafter directed, except such lands as have already been proclaimed as open for selection and purchase under the Land Regulations now in force and known as the General Land Regulations of the Province of Wellington, and dated the fourth day of March, one thousand eight hundred and fifty-three, and the additional Regulations of the said province, dated the sixteenth day of June, one thousand eight hundred and sixty-five, which shall be dealt with as provided by clause ten of this Act.

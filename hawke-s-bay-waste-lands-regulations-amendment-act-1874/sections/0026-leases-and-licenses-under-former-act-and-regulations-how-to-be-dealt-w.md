@@ -1,0 +1,14 @@
+# Section 26: Leases and licenses under former Act and Regulations, how to be dealt with on expiration.
+
+On the expiration of any lease granted under The Hawke’s Bay Waste Lands Act Amendment Act, 1865, or any license granted under the General Land Regulations dated the fourth day of March, one thousand eight hundred and fifty-three, and the additional Land Regulations dated fifteenth June, one thousand eight hundred and fifty-five, the Superintendent may, by Proclamation in the Provincial Government *Gazette*, give three months’ notice of the day hour or, place when the lands mentioned in such Proclamation will be offered to be leased by public auction, for the term of fourteen years, to the person who shall bid the highest rent for the same.
+The Superintendent shall in such Proclamation fix the lowest rents that shall be accepted for the said lands, and thereupon the Commissioner of Crown Lands shall execute to the purchaser a lease of such lands, subject to the following conditions:—
+
+- **((1.))** If at any time during the term of any such lease the land comprised therein, or any part thereof, shall become included in any reserve to be proclaimed by the Superintendent, or in case any of the said land shall be sold under any of the provisions of this Act, then the said lease or leases shall cease to have any effect so far as the land comprised therein shall be comprised within the reserve so to be made as aforesaid, from the date of such Proclamation or from the date of sale respectively, and the rent payable under the said lease shall abate in proportion to the acreage reserved or sold.
+
+- **((2.))** All rents shall be payable to the Crown Lands Commissioner on the first day of January in every year:
+  Provided always that half a year’s rent only shall become payable in respect of leases granted after the first day of July in any year.
+
+- **((3.))** When any arrears of rent shall remain unpaid for the space of three calendar months, in such case the lease shall become forfeited and shall cease and determine, and it shall be the duty of the Crown Lands Commissioner to notify in the Provincial Government *Gazette* the fact of such forfeiture, and to put up the land comprised in such lease so forfeited for lease by public auction in manner hereinbefore directed, subject to the said conditions, for a period of fourteen years:
+  Provided nevertheless that in case any lessee shall depart this life, no lease shall be forfeited until after default exceeds six months from the date of his death.
+
+- **((4.))** The beneficial interest in any lease may be transferred, but no such transfer shall be valid unless and except the conditions contained in or implied by the original lease shall have been performed, and notification of such transfer shall within one calendar month of the date thereof have been given to the said Commissioner.
