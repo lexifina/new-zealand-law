@@ -1,0 +1,3 @@
+# Section 4: Disposal of moneys received by Featherston County Council.
+
+The money to be received by the Featherston County Council by virtue of any by-law made by such Council under section thirty-five of the principal Act, fixing the rates and charges to be paid in the Moroa Water-race District for the supply of water for the period between the thirtieth day of September, one thousand nine hundred and four, and the thirty-first day of March, one thousand nine hundred and five, may be applied, in such proportion as the Council thinks necessary, in payment of liabilities incurred in maintaining or repairing the water-races in the said district between the first day of April, one thousand nine hundred and four, and the coming into operation of such by-law.
