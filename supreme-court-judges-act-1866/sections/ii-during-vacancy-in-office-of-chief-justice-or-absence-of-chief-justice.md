@@ -1,0 +1,3 @@
+# Section II: During vacancy in office of Chief Justice or absence of Chief Justice First Puisne Judge to be deemed principal judicial officer and to execute duties and powers of Chief Justice.
+
+During any vacancy in the office of Chief Justice of the Supreme Court of New Zealand and during any absence from the Colony of the person for the time being holding such office the Senior or First Puisne Judge of the said Court shall be and be deemed to be the Principal Judicial Officer of the Colony and shall be authorized to act as Chief Justice of the said Court and to execute the duties of the said office and to exercise all such powers as by any Act of the Imperial Parliament or the General Assembly are conferred on the Chief Justice of such Court.
