@@ -1,0 +1,5 @@
+# Section 9: Officers of Public Service to attend meetings of Board
+
+- **((1))** The Secretary of Industries and Commerce, or the Comptroller of Customs, or any officer of the Department of Industries and Commerce or of the Customs Department authorised in that behalf by the Permanent Head of his Department, may by arrangement with the Chairman of the Board, or as required by the Minister in charge of his Department, attend such meetings of the Board, or of members of the Board acting under powers delegated by the Board, as may be deemed necessary, and submit such reports and other information as may be required for the deliberations of the Board or of such members as aforesaid.
+
+- **((2))** The Permanent Head of any other Government Department, or any officer of any such Department authorised by the Permanent Head, may by arrangement with the Chairman of the Board and with the approval of the Minister in charge of his Department, attend any such meeting as aforesaid and submit any such report or information as aforesaid.
