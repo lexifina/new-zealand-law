@@ -1,0 +1,35 @@
+# Transport Amendment Act 1968
+
+- Act 1968 No 148
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Invalid carriages](sections/0002-invalid-carriages.md)
+- [Section 3: Pedestrian-controlled machines](sections/0003-pedestrian-controlled-machines.md)
+- [Section 4: Meaning of use](sections/0004-meaning-of-use.md)
+- [Section 5: Meaning of gross weight and weight](sections/0005-meaning-of-gross-weight-and-weight.md)
+- [Section 6: Change of ownership](sections/0006-change-of-ownership.md)
+- [Section 7: Endorsement of drivers’ licences on partial exemption from disqualification](sections/0007-endorsement-of-drivers-licences-on-partial-exemption-from-disqualifica.md)
+- [Section 8: Retention and custody of licence of disqualified driver](sections/0008-retention-and-custody-of-licence-of-disqualified-driver.md)
+- [Section 9: Making of endorsements](sections/0009-making-of-endorsements.md)
+- [Section 10: Particulars of endorsements to be sent to Secretary and local authority](sections/0010-particulars-of-endorsements-to-be-sent-to-secretary-and-local-authorit.md)
+- [Section 11: Disqualification of unlicensed person under demerit points system](sections/0011-disqualification-of-unlicensed-person-under-demerit-points-system.md)
+- [Section 12: Partial exemption from suspension or disqualification under demerit points system](sections/0012-partial-exemption-from-suspension-or-disqualification-under-demerit-po.md)
+- [Section 13: New sections (as to breath tests and blood tests) inserted](sections/0013-new-sections-as-to-breath-tests-and-blood-tests-inserted.md)
+- [Section 14: Repeals consequential on section 13](sections/0014-repeals-consequential-on-section-13.md)
+- [Section 15: Removal of abandoned vehicles from roads](sections/0015-removal-of-abandoned-vehicles-from-roads.md)
+- [Section 16: Closing of roads for processions](sections/0016-closing-of-roads-for-processions.md)
+- [Section 17: Long service medals for traffic officers](sections/0017-long-service-medals-for-traffic-officers.md)
+- [Section 18: Piloting fees](sections/0018-piloting-fees.md)
+- [Section 19: Liability under contract of third-party risks insurance](sections/0019-liability-under-contract-of-third-party-risks-insurance.md)
+- [Section 20: Revocation or amendment of temporary transport licences](sections/0020-revocation-or-amendment-of-temporary-transport-licences.md)
+- [Section 21: Limitation of weight of motor vehicles for use on road](sections/0021-limitation-of-weight-of-motor-vehicles-for-use-on-road.md)
+- [Section 22: Powers of traffic officers in respect of heavy motor vehicles](sections/0022-powers-of-traffic-officers-in-respect-of-heavy-motor-vehicles.md)
+- [Section 23: New sections (as to overloading infringements) inserted](sections/0023-new-sections-as-to-overloading-infringements-inserted.md)
+- [Section 24: Refund of duty on motor spirits](sections/0024-refund-of-duty-on-motor-spirits.md)
+- [Section 25: Additional refund of duty on motor spirits](sections/0025-additional-refund-of-duty-on-motor-spirits.md)
+- [Section 26: Jurisdiction of Justices of the Peace](sections/0026-jurisdiction-of-justices-of-the-peace.md)
+- [Section 27: Parking infringements](sections/0027-parking-infringements.md)
+- [Section 28: Registration and licence fees for self-propelled agricultural machines](sections/0028-registration-and-licence-fees-for-self-propelled-agricultural-machines.md)
+- [Section 29: Disqualification of drivers](sections/0029-disqualification-of-drivers.md)
