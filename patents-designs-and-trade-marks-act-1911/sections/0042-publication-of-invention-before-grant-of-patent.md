@@ -1,0 +1,3 @@
+# Section 42: Publication of invention before grant of patent.
+
+A patent shall not be held to be invalid by reason only of the invention in respect of which the patent was granted, or any part thereof, having been published prior to the date of the patent, if the patentee proves to the satisfaction of the Court that the publication was made without his knowledge and consent, and that the matter published was derived or obtained from him, and, if he learnt of the publication before the date of his application for the patent, that he applied for and obtained protection for his invention with all reasonable diligence after learning of the publication.

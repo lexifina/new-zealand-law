@@ -1,0 +1,5 @@
+# Section 41: Costs and security for costs.
+
+- **((1.))** The Registrar shall, in proceedings relating to an opposition to the grant of a patent, or to an application for the amendment of a specification, have power by order to award to any party such costs as he may consider reasonable, and to direct how and by what parties they are to be paid; and all costs so awarded shall constitute a debt payable in accordance with the order, and recoverable in any Court of competent jurisdiction.
+
+- **((2.))** If a party giving notice of opposition to the grant of a patent or to the amendment of a specification, or applying to the Court for the revocation of a patent, or giving notice of appeal from any decision of the Registrar, neither resides nor carries on business in New Zealand, the Court or, in the case of notice of opposition, the Registrar may require that party to give security for costs of the proceedings; and, in default of such security being given, may treat the proceedings as abandoned.

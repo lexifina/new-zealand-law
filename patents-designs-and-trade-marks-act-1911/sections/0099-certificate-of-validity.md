@@ -1,0 +1,3 @@
+# Section 99: Certificate of validity.
+
+In any legal proceeding in which the validity of the registration of a registered trade-mark comes into question and is decided in favour of the proprietor of that trade-mark, the Court may certify the same, and if it so certifies, then in any subsequent legal proceeding in which such validity comes into question the proprietor of the trade-mark, on obtaining a final order or judgment in his favour, shall have his full costs, charges, and expenses as between solicitor and client, unless in that subsequent proceeding the Court certifies that he ought not to have the same.
