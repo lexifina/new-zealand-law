@@ -1,0 +1,3 @@
+# Section 2: Power for Te Aute College Trustees to apply funds to maintenance of Hukarere Native Girls’ School.
+
+When the site of the said Native Girls’ School at Hukarere aforesaid shall have been duly conveyed to the Trustees of the Te Aute College Trust to be held upon trust as a site for a school to be maintained for the education of Native girls in connection with the Te Aute College Trust, it shall be lawful for the said Trustees and for the Trustees for the time being of the said Te Aute College Trust from time to time to apply so much of the funds arising from the endowments aforesaid as they may deem expedient towards the maintenance of the said school at Hukarere aforesaid.
