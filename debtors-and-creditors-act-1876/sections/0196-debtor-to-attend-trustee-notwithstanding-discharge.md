@@ -1,0 +1,3 @@
+# Section 196: Debtor to attend trustee notwithstanding discharge.
+
+The debtor, after his order of discharge takes effect, shall, notwithstanding such discharge, on demand in writing given to him or left at his usual or last known place of abode or business, attend the trustee to settle any accounts between his estate and any debtor to or creditor of the same, or attend any Court to give evidence respecting the same, or do any act necessary for getting in or protecting his estate; for which attendance he shall be entitled to be paid by the trustee out of the estate such sum as the creditors’ trustee shall reasonably think fit.

@@ -1,0 +1,3 @@
+# Section 121: Debtor to execute deed, and proceedings thereon.
+
+The debtor shall thereupon forthwith execute a deed of arrangement for carrying into effect the proposal; such deed shall be produced to the Court by the bankrupt, or by the trustee, or by some creditor; and the Court, if satisfied that the deed is in conformity with the resolution, shall make a declaration of the complete execution of the deed, and shall direct the deed to be filed in the Court, and shall annul the bankruptcy, and the deed shall thereupon be binding in all respects upon all the creditors of the debtor as if they had severally executed the same; and the property of the debtor shall vest and be dealt with thereafter as provided in the deed.

@@ -1,0 +1,3 @@
+# Section 119: Proposal for payment of debts or composition.
+
+At the first meeting of creditors after the filing of a declaration of insolvency or after adjudication, as the case may be, or at a special meeting of the creditors convened for the purpose pursuant to general rules, the debtor or any person on his behalf may make a proposal for the payment of his debts or of a composition thereon; and at such meeting it may be resolved, by the votes of a majority in number representing three-fourths in value of the creditors present or represented at such meeting, that such proposal or any modification thereof be accepted.

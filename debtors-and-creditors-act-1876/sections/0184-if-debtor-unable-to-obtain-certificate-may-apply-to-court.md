@@ -1,0 +1,4 @@
+# Section 184: If debtor unable to obtain certificate, may apply to Court.
+
+If no meeting of creditors as provided in section one hundred and seventy-nine shall take place, or if at such meeting the debtor shall be unable to obtain a certificate from his creditors, he may apply to the Court for an order of discharge, and the Court, if satisfied that he has complied with the provisions of this Act, and has given up to the trustee all the property which he is required by this Act to give up, and that there does not appear to be any objection to an immediate discharge being made, may make an order of discharge to take effect immediately, or may, after hearing any creditor or creditors in relation thereto, make such other order as it shall think fit.
+Notice of any application by a debtor under this section shall be gazetted by the debtor.

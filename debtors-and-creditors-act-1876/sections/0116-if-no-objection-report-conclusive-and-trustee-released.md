@@ -1,0 +1,3 @@
+# Section 116: If no objection, report conclusive and trustee released.
+
+If no objection be made to such report, balance sheet, and statement within three calendar months from the date of the *Gazette* notice of the same having been filed, or if, after such objection, the creditors in general meeting Shall not declare themselves dissatisfied with such report, balance sheet, and statement, then the same shall be and become final and conclusive as to all matters entered and stated therein, and, the trustee shall be deemed to have been absolutely released from all liability to any action suit or proceeding which might otherwise have been brought or taken against him by the debtor or any creditor.

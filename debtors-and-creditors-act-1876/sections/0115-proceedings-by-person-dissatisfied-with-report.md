@@ -1,0 +1,3 @@
+# Section 115: Proceedings by person dissatisfied with report.
+
+If the debtor or any creditor whose claim amounts to fifty pounds or upwards, or creditors whose claims in the aggregate amount to fifty pounds or Upwards, shall be dissatisfied with such report, balance sheet, or statement, he may give notice thereof in writing to the trustee, specifying the grounds of his dissatisfaction; the trustee shall thereupon convene a general meeting of the creditors to examine into the matter complained Of, and shall produce at the meeting and at every adjournment thereof such vouchers and other evidence as may be required by the creditors.

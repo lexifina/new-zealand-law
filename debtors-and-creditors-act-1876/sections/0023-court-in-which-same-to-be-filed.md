@@ -1,0 +1,3 @@
+# Section 23: Court in which same to be filed.
+
+Such declaration shall be filed in a Court for the district in which the debtor has carried on business or resided for the longest period during the preceding six months; and if the place of business or residence of the debtor as last aforesaid shall not be within any proclaimed district, then such declaration shall be filed in the office of the Court for the district nearest to such place of business or residence, and immediately on the filing of such declaration the person filing the same shall be deemed to be a bankrupt under the provisions of this Act.

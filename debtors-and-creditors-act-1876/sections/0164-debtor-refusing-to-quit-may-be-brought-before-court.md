@@ -1,0 +1,3 @@
+# Section 164: Debtor refusing to quit may be brought before Court.
+
+If the debtor or any member of his family shall refuse when required by the trustee to quit and deliver up possession of any tenement forming part of the property vested in the trustee under the bankruptcy, the trustee may apply to the Court for a summons calling upon such person to show cause why he should not forthwith quit and deliver up possession of the premises, and on the hearing of the said summons the Court may make such order as the case may require, and such order shall be enforceable as any other order of the Court.

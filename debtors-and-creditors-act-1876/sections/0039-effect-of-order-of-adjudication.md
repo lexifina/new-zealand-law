@@ -1,0 +1,3 @@
+# Section 39: Effect of order of adjudication.
+
+Subject to appeal, the order of adjudication shall be final and conclusive with respect to the validity of the adjudication and to the existence of all requisites thereto, and the order shall not be liable to be disturbed or impeached at law or in equity, or otherwise, on any ground whatever, nor shall any of the requisites to adjudication be disputed or required to be proved in any action suit or proceeding; and accordingly, on proof of the adjudication, the debtor shall in all Courts, and to all intents whatsoever, be conclusively deemed to have been duly adjudged bankrupt, and shall be deemed to be a bankrupt unless and until it is shown that the adjudication has been reversed on appeal.

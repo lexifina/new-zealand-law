@@ -1,0 +1,3 @@
+# Section 151: Action against debtor pending application.
+
+If at the time when an application is made for an order declaring any release to be void, an action at law is pending in which the debtor has pleaded the release as a defence to the action, the Court in which the action is brought, or, if that Court is the Supreme Court, then any Judge thereof, may on the application of the plaintiff stay the proceedings in the action until the first-mentioned application is disposed of; and if on such application the release is declared void, such Court or Judge may on the application of the plaintiff make such an order for striking out the plea or otherwise as the Court thinks fit.

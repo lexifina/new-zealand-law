@@ -1,0 +1,4 @@
+# Section 89: Liability to pay money on contingency.
+
+When the debtor has, before the bankruptcy, contracted a liability to pay money on a contingency which has not happened before the bankruptcy, then, if the liability is not provable under any other section of this Act, the person with whom the liability has' been contracted may claim for such sum, and, after the contingency has happened and the demand has been ascertained, may prove in respect thereof and receive dividends as nearly as may be as if the contingency had happened and the demand had been ascertained before the bankruptcy, not disturbing former dividends:
+Provided that in case the claim is not wholly or in part converted into a proof within six months from the bankruptcy, it may at any time thereafter be expunged wholly or in part by order of the Court.

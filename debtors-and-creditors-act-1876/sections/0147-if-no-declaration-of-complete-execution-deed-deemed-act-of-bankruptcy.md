@@ -1,0 +1,3 @@
+# Section 147: If no declaration of complete execution, deed deemed act of bankruptcy.
+
+If a declaration of complete execution is not applied for within two calendar months after the filing of the deed, and is not made within three calendar months after such filing or within such extended time as the Court may direct, the execution of the deed by the debtor shall be deemed an act of bankruptcy, in case a petition for adjudication against him is presented within two months after the expiration of any of the said periods as the case may be, and in all other respects the deed, as among the parties thereto and otherwise, shall have such effect only as it would have had if this Part of this Act had not been passed.

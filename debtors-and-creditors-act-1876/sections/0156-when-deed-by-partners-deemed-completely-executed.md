@@ -1,0 +1,3 @@
+# Section 156: When deed by partners deemed completely executed.
+
+If, where an arrangement is made by the members of a partnership, the separate creditors are parties to or included in the arrangement, the deed shall be deemed completely executed when a resolution assenting thereto shall have been passed in manner aforesaid by a majority in number representing three-fourths in value of the joint creditors, and also by a majority in number representing three-fourths in value of the separate creditors of each of the parties reckoned as a distinct class, and not otherwise, at a meeting of each class of creditors convened for that purpose.

@@ -1,0 +1,3 @@
+# Section 128: Deed of arrangement.
+
+A debtor who has not filed a declaration of insolvency, or who has not been adjudged bankrupt on petition, who after the commencement of this Act, in order to an arrangement with his creditors, executes a deed providing by way of trust inspectorship or otherwise for the distribution or otherwise of all or part of his property among all his creditors (with or without other provisions having reference to the debtor’s liabilities and his release therefrom), or for the payment of a composition to all his creditors out of his property, or otherwise, may file in Court the deed when executed by himself.

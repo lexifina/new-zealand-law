@@ -1,0 +1,3 @@
+# Section 64: Fraudulent preferences.
+
+Every conveyance or transfer of property or charge thereon made, every payment made, every obligation incurred, and every judicial proceeding taken or suffered, by any person unable to pay his debts as they become due from his own moneys in favour of any creditor, or any person in trust for any creditor, with a view of giving such creditor a preference over the other creditors, shall, if the person making taking paying or suffering the same become bankrupt under this Act within three months after the date of making taking paying or suffering the same, be deemed fraudulent and void as against the trustee.
