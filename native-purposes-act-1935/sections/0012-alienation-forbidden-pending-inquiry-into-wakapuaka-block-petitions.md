@@ -1,0 +1,3 @@
+# Section 12: Alienation forbidden pending inquiry into Wakapuaka Block petitions.
+
+Except with the leave of the Court, it shall not be lawful for any person to alienate or otherwise deal with any portion of the land comprised and described in certificates of title, Register-book Volume 61, folio 64, and Register-book Volume 67, folio 109, Nelson Registry, being portions of the Wakapuaka Block mentioned in petition Number 262 of nineteen hundred and thirty-three and petition Number 123 of nineteen hundred and thirty-four, referred to in section nine of the Native Purposes Act, 1934, until the report and recommendation in such section mentioned has been considered by the Native Affairs Committee of the House of Representatives.
