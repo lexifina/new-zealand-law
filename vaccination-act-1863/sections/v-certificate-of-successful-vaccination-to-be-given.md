@@ -1,0 +1,3 @@
+# Section V: Certificate of successful vaccination to be given.
+
+Upon and immediately after the successful vaccination of any child the medical officer or medical practitioner who shall have performed the operation shall deliver to the parent presenting the said child for vaccination a certificate under his hand according to the form of Schedule A hereunto annexed that the said child has been successfully vaccinated and shall also transmit a duplicate of the said certificate to the Registrar of Births of the district in which the operation was performed and such certificate shall be conclusive evidence of the successful vaccination of such child in any information or complaint which shall be brought for noncompliance with the provisions of this Act.
