@@ -1,0 +1,5 @@
+# Section 10: In certain cases engine and boilers to be in charge of different persons
+
+Section 49 of the principal Act is hereby amended by repealing subsection (1), and substituting the following subsection:
+
+- **(“(1))** If on the report of a Surveyor the Chief Surveyor is of the opinion that it is impracticable or dangerous for any certificated engine driver to take sole charge of any boiler with its steam engines or turbines, or any group of boilers, at the same time, the Chief Surveyor may, by notice in writing to the owner of the boiler or group of boilers, require that on and after a date to be stated in the notice the boiler or boilers, if over fifteen horsepower in total output, shall be under the charge of some certificated engine driver independently of the certificated engine driver in charge of the engines or turbines, or that a certificated engine driver or drivers be required for the independent operation of any individual boiler or boilers within any group of boilers”.
