@@ -1,0 +1,3 @@
+# Section 4: Payment of bank-notes by Treasury.
+
+At any time within six months after the expiration of the period limited by an original Proclamation under section two hereof, or by successive Proclamations thereunder if there have been more than one, the Minister of Finance, on being satisfied that a bank-note covered by any such Proclamation has been duly presented for payment at the bank issuing the same and has not been paid, shall, without further appropriation than this Act, pay the same in gold to any *bona fide* holder, not being a bank, who may present the same for payment at the Treasury.
