@@ -1,0 +1,5 @@
+# Section 5: Early information for victims
+
+- **((1))** Members of the Police, officers of the court, and health and social services personnel should inform victims at the earliest practicable opportunity of the services and remedies available to them.
+
+- **((2))** Victims should also be told of available protection against awful intimidation.
