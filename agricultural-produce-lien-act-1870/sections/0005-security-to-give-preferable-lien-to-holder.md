@@ -1,0 +1,3 @@
+# Section 5: Security to give preferable lien to holder.
+
+The person making any advance as aforesaid and duly taking a security under and completed in accordance with the provisions of this Act shall have a preferable lien upon and be entitled to the whole of the agricultural produce therein mentioned and possession thereof by the lienor shall be to all intents and purposes in the law the possession of the person making such advance but upon repayment of such advance with interest as in such security specified the possession of and property in the agricultural produce comprised therein shall revert to and re-vest in the lienor.

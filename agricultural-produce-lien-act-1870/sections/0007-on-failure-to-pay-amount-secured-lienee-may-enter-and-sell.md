@@ -1,0 +1,3 @@
+# Section 7: On failure to pay amount secured lienee may enter and sell.
+
+If the lienor his executors administrators or assigns shall neglect or refuse either to pay off the whole of any advance secured as aforesaid with interest as agreed upon or to give up the agricultural produce contained in any security to the lienee thereof in pursuance of any such security such lienee his executors administrators or assigns may enter into possession thereof and may gather carry away and sell the same and may employ the proceeds in repaying himself the amount then due and owing to him under his security and all expenses incurred by him in connection therewith and shall pay the balance to the lienor his executors administrators or assigns.
