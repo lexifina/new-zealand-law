@@ -1,0 +1,5 @@
+# Section 18: Liability of occupier for basic charge
+
+- **((1))** Except where a water availability agreement referred to in section 20 of this Act is entered into and the annual charge payable under that agreement is not less than the annual basic charge payable in respect of any land, every occupier of land in an irrigation district shall (subject to any exemptions or reductions in charges for the development period as provided for in sections 6 and 22 of this Act) make an annual payment to the Minister calculated by multiplying the basic charge determined under this Part of this Act by the irrigable area of that land as determined in accordance with section 19 of this Act, in respect of each of the 40 consecutive seasons from and including the season in which falls the time of the commencement of availability of supply, as determined by the Minister under section 21 of this Act.
+
+- **((2))** The basic charge referred to in subsection (1) of this section as the liability of an occupier shall become payable to the Minister at the end of the irrigation season to which it relates, and shall be recoverable as a debt due to the Crown.

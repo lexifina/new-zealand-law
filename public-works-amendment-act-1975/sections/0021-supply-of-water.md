@@ -1,0 +1,7 @@
+# Section 21: Supply of water
+
+- **((1))** The Minister, on the advice of the National Authority, shall determine a time as the commencement of availability of supply of water in respect of each irrigation district or each part thereof (being a time when water is made available to a substantial proportion of the district or part thereof, as the case may be), and shall ensure that all occupiers in the district or part thereof are notified in writing of the time of such commencement within 3 months before or after that time.
+
+- **((2))** At any time before the commencement of availability of supply in accordance with subsection (1) of this section, the Minister may supply any person with water from the water supply works on such terms and conditions as he thinks reasonable after considering any recommendations made to him by the National Authority as to terms and conditions appropriate to the circumstances.
+
+- **((3))** If, at any time after the commencement of availability of supply, the National Authority is of the opinion that the supply of water from the water supply works is likely to be in excess of the amount to be supplied in accordance with water availability agreements, it may so advise the Minister and may recommend to him terms and conditions, being not more favourable than those applicable to water availability agreements, on which such surplus water should be supplied and to whom it should be supplied; and the Minister may supply the surplus water to the persons and on the terms and conditions so recommended.
