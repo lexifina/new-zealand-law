@@ -1,0 +1,3 @@
+# Section 17: Power to transfer £425,000 from Consolidated Fund to Public Works Fund.
+
+The Colonial Treasurer may transfer any sum or sums not exceeding in the whole four hundred and twenty-five thousand pounds from the Consolidated Fund to the Public Works Fund, to be issued and applied to the purposes and services provided for in this Act; and out of that sum seventy-five thousand pounds may be applied as follows, that is to say: twenty-five thousand pounds in aid of harbour defences and defence services; twenty-five thousand pounds in aid of the additional requirements of lunatic asylums; and twenty-five thousand pounds in respect of the cost of the new Parliamentary Buildings.
