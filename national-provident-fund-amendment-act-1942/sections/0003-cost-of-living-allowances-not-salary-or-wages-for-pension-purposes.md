@@ -1,0 +1,3 @@
+# Section 3: Cost-of-living allowances not salary or wages for pension purposes.
+
+Notwithstanding anything to the contrary in section two of the National Provident Fund Amendment Act, 1931, or in this Act, if any increases in salary or wages, or any allowances, are granted by any local authority in respect of any increase in the cost of living, whether or not as a result of an application to the Court of Arbitration, those increases or allowances shall for the purposes of the principal Act be deemed not to be salary or wages unless the Board, on the application of the local authority, otherwise directs.

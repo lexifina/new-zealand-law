@@ -1,0 +1,3 @@
+# Section 6: Variation by agreement of method of calculation of local authority’s contributions.
+
+Notwithstanding anything to the contrary in the principal Act, the Board and any local authority may agree to a variation in the contributions payable by the local authority in respect of any class of persons employed by the local authority so that the contributions payable by the local authority shall be sums bearing a fixed proportion to the salary or wages from time to time paid to each person in that class, having regard to his age, or so that the contributions shall cease to be payable in respect of each person when his service with the local authority ceases.
