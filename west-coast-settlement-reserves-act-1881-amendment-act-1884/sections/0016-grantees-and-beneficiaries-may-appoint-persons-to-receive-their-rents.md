@@ -1,0 +1,3 @@
+# Section 16: Grantees and beneficiaries may appoint persons to receive their rents.
+
+Any grantees of or beneficiaries in reserves administered under the said Act and this Act, or any number of such grantees or beneficiaries, whether or not of adult age or under coverture, by a writing under his or their hand signed in the presence of the West Coast Settlement Reserves Trustee, or of such other person as he may appoint in that behalf, may appoint any one or more of such grantees or beneficiaries, to receive the share or shares of the rents due to the person or persons making such appointment; and the receipt of the person or persons so appointed shall be a sufficient discharge for the payment of such share or shares as aforesaid.
