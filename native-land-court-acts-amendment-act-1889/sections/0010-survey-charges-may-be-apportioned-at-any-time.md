@@ -1,0 +1,4 @@
+# Section 10: Survey charges may be apportioned at any time.
+
+The Court may, at any time after having made, in favour of a surveyor or of the Surveyor-General, an order having the effect of a mortgage under the provisions of Part Seven of the said Act, on the application of the person in whose favour such order has been made, or of any person entitled to or who has acquired any estate or interest in the said land or in any part thereof, cancel such order, and by further order direct that the estate and interest of any person in any part of the said land shall be charged with the payment of the whole or any proportional part of the money still owing and unpaid to the surveyor or Surveyor-General.
+Such further order shall have the effect of a mortgage of the land described therein in favour of the person therein mentioned for the amount specified in such order.

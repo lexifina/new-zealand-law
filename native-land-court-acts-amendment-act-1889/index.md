@@ -1,0 +1,38 @@
+# Native Land Court Acts Amendment Act 1889
+
+- Act 1889 No 32
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Repeal of section 11.](sections/0002-repeal-of-section-11.md)
+- [Section 3: Penalty for failing to give evidence.](sections/0003-penalty-for-failing-to-give-evidence.md)
+- [Section 4: Power of committal for contempt.](sections/0004-power-of-committal-for-contempt.md)
+- [Section 5: Repeal of section 27.](sections/0005-repeal-of-section-27.md)
+- [Section 6: Deed must be certified and stamped before partition order signed.](sections/0006-deed-must-be-certified-and-stamped-before-partition-order-signed.md)
+- [Section 7: Addition to powers of section 51.](sections/0007-addition-to-powers-of-section-51.md)
+- [Section 8: Repeal of section 58.](sections/0008-repeal-of-section-58.md)
+- [Section 9: Court may make order in lieu of letters of administration.](sections/0009-court-may-make-order-in-lieu-of-letters-of-administration.md)
+- [Section 10: Survey charges may be apportioned at any time.](sections/0010-survey-charges-may-be-apportioned-at-any-time.md)
+- [Section 11: Amendment of orders on suggestion of surveyor.](sections/0011-amendment-of-orders-on-suggestion-of-surveyor.md)
+- [Section 12: Chief Judge may amend errors and omissions.](sections/0012-chief-judge-may-amend-errors-and-omissions.md)
+- [Section 13: Errors, &c., may be amended after title ascertained.](sections/0013-errors-c-may-be-amended-after-title-ascertained.md)
+- [Section 14: Successors to be tenants in common.](sections/0014-successors-to-be-tenants-in-common.md)
+- [Section 15: Chief Judge may make rules.](sections/0015-chief-judge-may-make-rules.md)
+- [Section 16: Rules deemed to have continued in force.](sections/0016-rules-deemed-to-have-continued-in-force.md)
+- [Section 17: Procedure on removal of restrictions.](sections/0017-procedure-on-removal-of-restrictions.md)
+- [Section 18: Native Equitable Owners Act, 1886. Limit of time.](sections/0018-native-equitable-owners-act-1886-limit-of-time.md)
+- [Section 19: Amendment of section 4 of Amendment Act, 1888. Inquiry may be held by a Judge.](sections/0019-amendment-of-section-4-of-amendment-act-1888-inquiry-may-be-held-by-a.md)
+- [Section 20: Governor may appoint Commissioners.](sections/0020-governor-may-appoint-commissioners.md)
+- [Section 21: Commissioners to give notice.](sections/0021-commissioners-to-give-notice.md)
+- [Section 22: To make rules.](sections/0022-to-make-rules.md)
+- [Section 23: Payment of expenses.](sections/0023-payment-of-expenses.md)
+- [Section 24: Commissioners’ powers.](sections/0024-commissioners-powers.md)
+- [Section 25: Recovery of costs.](sections/0025-recovery-of-costs.md)
+- [Section 26: Equity and good conscience.](sections/0026-equity-and-good-conscience.md)
+- [Section 27: Technical defects.](sections/0027-technical-defects.md)
+- [Section 28: Stay of proceedings.](sections/0028-stay-of-proceedings.md)
+- [Section 29: Concerning Tauponuiatia Block.](sections/0029-concerning-tauponuiatia-block.md)
+- [Section 30: Registration of instruments under The Chattels Transfer Act, 1889.](sections/0030-registration-of-instruments-under-the-chattels-transfer-act-1889.md)
+- [Section 31: Amendment of section 5 of The Native Equitable Owners Act, 1886.](sections/0031-amendment-of-section-5-of-the-native-equitable-owners-act-1886.md)
+- [Section 32: Concerning lands under The Thermal Springs Districts Act, 1881.](sections/0032-concerning-lands-under-the-thermal-springs-districts-act-1881.md)

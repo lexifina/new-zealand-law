@@ -1,0 +1,3 @@
+# Section 31: Amendment of section 5 of The Native Equitable Owners Act, 1886.
+
+All the words after the word lease in the twelfth line of the fifth section of The Native Equitable Owners Act, 1886, are hereby repealed, and the following is enacted in lieu thereof: to the Natives for the time being registered as the owners of the land comprised in such lease, or the proprietors in the proportions in which such Natives appear in the certificate of title to be interested therein; and, in case the respective interests shall not be specified, and in so far as the certificate shall not provide to the contrary, the Natives mentioned in the certificate shall be deemed entitled to receive the rent in equal shares.

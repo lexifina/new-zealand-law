@@ -1,0 +1,3 @@
+# Section 7: Addition to powers of section 51.
+
+In addition to the powers confered by section fifty-one of the said Act, it shall also be and be deemed to have been lawful for the Governor in Council, by order, to declare that any matter or question which may arise in relation to the interests of Natives in any land other than Native laud, or land within the meaning of the said Act and the said amending Act, or in any personal property, over which no jurisdiction is given by the said Act or the said amending Act, shall be within the jurisdiction of the Court, and the provisions of the said section shall apply and be deemed to have applied to such order.
