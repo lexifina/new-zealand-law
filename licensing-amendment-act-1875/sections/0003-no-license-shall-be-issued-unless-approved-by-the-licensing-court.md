@@ -1,0 +1,5 @@
+# Section 3: No license shall be issued unless approved by the Licensing Court.
+
+Notwithstanding anything contained in The Licensing Act 1873 Amendment Act, 1874, no wholesale license or brewer’s license shall be issued to any person by any Provincial Treasurer or any other person under the tenth section of the said Act, to take effect within the respective districts defined under the said Act and mentioned in the Schedule hereto, or in any other district which may hereafter be defined in lieu of or in substitution for the districts mentioned in the said Schedule, unless the issue of such license shall first have been approved of by the Licensing Court having jurisdiction at the place or places where it is intended such license shall take effect.
+
+The production of a certificate in writing under the hand of the Chairman of such Licensing Court as aforesaid, to the effect that such Court approves of the issue of the license therein mentioned to the person to be named therein, shall be sufficient evidence that the Court approves of the issue of such license.

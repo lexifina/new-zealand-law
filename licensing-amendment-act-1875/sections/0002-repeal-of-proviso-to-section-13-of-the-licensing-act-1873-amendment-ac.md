@@ -1,0 +1,3 @@
+# Section 2: Repeal of proviso to section 13 of The Licensing Act 1873 Amendment Act, 1874.
+
+The proviso to the thirteenth section of The Licensing Act 1873 Amendment, Act, 1874, is hereby repealed, and in lieu thereof it is provided that no Court shall grant a license to any applicant at any such meeting if such applicant or any person in his behalf or in his interest has at any previous licensing meeting (whether within the same district or in any other district) been refused a license on the ground that such applicant or such person as aforesaid was an unsuitable person to hold a license under the said Act.
