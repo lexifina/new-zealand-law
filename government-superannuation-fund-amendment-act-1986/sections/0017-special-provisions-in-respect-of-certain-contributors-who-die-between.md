@@ -1,0 +1,15 @@
+# Section 17: Special provisions in respect of certain contributors who die between 1 December 1984 and 5 December 1986 and before retiring
+
+- **((1))** This section shall apply in respect of any person who died on or after the 1st day of December 1984 and before the 5th day of December 1986, and who was a contributor under Part III of the principal Act immediately before the contributor’s death.
+
+- **((2))** The spouse, or, if there is no spouse, the personal representative of any person in respect of whom subsection (1) of this section applies, may elect before the 1st day of July 1987 or such later date as the Board may allow that the provisions of this section shall apply in respect of the deceased person.
+
+- **((3))** Where any election is made under subsection (2) of this section—
+
+  - **((a))** Extra contributions shall be payable in respect of the contributor at the rate of 0.3 percent of salary for the period beginning with the 1st day of December 1984 and ending with the date of the contributor’s death:
+
+  - **((b))** Sections 71m and 91a of the principal Act shall apply as if the contributor had been a contributor under Part IIIa of the principal Act, and as if the contributor had attained the age of 50 years at the date of the contributor’s death:
+
+  - **((c))** Section 71g of the principal Act shall apply with respect to the calculation of the contributor’s retiring allowance:
+
+  - **((d))** Section 71L of the principal Act shall apply with respect to the calculation of any annuity payable in respect of the contributor.
