@@ -1,0 +1,3 @@
+# Section 6: Removal of trees causing damage to electric lines.
+
+If any tree growing on any land causes or is likely to cause damage to an electric line to which this Act relates, the Minister (in the case of a line erected under section five hereof) or the licensee (in the case of a line licensed under section two hereof) may give notice to the owner or occupier of that land to remove the said tree or any part thereof, and if the owner or occupier fails to comply with the terms of such notice within the time specified therein (being not less than seven days) the Minister or licensee, as the case may be, or the agent of either of them, may enter upon that land and remove the tree or any part thereof, but so that no unnecessary damage is done or incurred thereby.
