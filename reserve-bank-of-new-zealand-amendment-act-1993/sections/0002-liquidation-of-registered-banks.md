@@ -1,0 +1,19 @@
+# Section 2: Liquidation of registered banks
+
+The principal Act is hereby amended by repealing section 136, and substituting the following section:
+
+## “136
+
+- **(“(1))** Subject to this Part of this Act, a statutory manager of a registered bank may, with the prior approval of the Bank,—
+
+  - **(“(a))** In the case of a registered bank which may be put into liquidation under the Companies Act 1955 or the Companies Act 1993, apply under either of those Acts to put the registered bank into liquidation:
+
+  - **(“(b))** In the case of a registered bank which is an individual, petition under the Insolvency Act 1967 to have that registered bank declared bankrupt:
+
+  - **(“(c))** In the case of a registered bank constituted under any other Act, take such steps as are provided for in that Act for the winding up, liquidation, or dissolution of that registered bank.
+
+- **(“(2))** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of a statutory manager of a registered bank, not being a registered bank referred to in subsection (1) of this section, order that the registered bank to which the recommendation relates shall be wound up in such manner as may be specified in the order and, in any such case, the registered bank shall be wound up in the manner specified.
+
+- **(“(3))** A statutory manager shall not make a recommendation under subsection (2) of this section without the prior approval of the Bank.
+
+- **(“(4))** Nothing in this section limits or affects any other enactment which provides for the winding up, liquidation, or dissolution, of any body corporate or any class of body corporate.”
