@@ -1,0 +1,17 @@
+# Section 59: Payment in due course.
+
+### Ibid, sec. 59
+
+- **((1.))** A bill is discharged by payment in due course by or on behalf of the drawee or acceptor.
+
+- **((2.))**
+
+  “Payment in due course” means payment to the holder of the bill made at or after the maturity thereof in good faith and without notice that the holder’s title is defective.
+
+- **((3.))** Subject to the provisions hereinafter contained, when a bill is paid by the drawer or an indorser it is not discharged: but
+
+  - **((a.))** Where a bill payable to or to the order of a third party is paid by the drawer, the drawer may enforce payment thereof against the acceptor, but may not reissue the bill;
+
+  - **((b.))** Where a bill is paid by an indorser, or where a bill payable to drawer’s order is paid by the drawer, the party paying it is remitted to his former rights as regards the acceptor or antecedent parties, and may, if he thinks fit, strike out his own and subsequent indorsements, and again negotiate the bill.
+
+- **((4.))** Where an accommodation bill is paid in due course by the party accommodated the bill is discharged.

@@ -1,0 +1,6 @@
+# Section 42: Non-acceptance.
+
+### 1883, No. 8, sec. 42
+
+Where a bill is duly presented for acceptance and is not accepted within the customary time, the person presenting it must treat it as dishonoured by non-acceptance.
+If he does not, the holder shall lose his right of recourse against the drawer and indorsers.
