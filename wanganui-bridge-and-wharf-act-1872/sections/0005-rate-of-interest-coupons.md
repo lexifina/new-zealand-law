@@ -1,0 +1,3 @@
+# Section 5: Rate of interest.Coupons.
+
+Every such debenture shall be payable, both as to principal and interest, at such place as shall be therein mentioned for that purpose, and shall bear interest at a rate not exceeding eight pounds per centum per annum from the date thereof, payable half-yearly at the same place as the principal money secured by such debenture, and separate coupons for each half-year’s interest, in the form in the said First Schedule, shall be attached to every such debenture, and each coupon shall be signed by the Mayor for the time being of the said Borough of Wanganui, and countersigned by the Clerk of the Borough Council.

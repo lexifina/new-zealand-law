@@ -1,0 +1,3 @@
+# Section 29: Regulations to be printed and copies to be sold.
+
+The said regulations shall be printed in a separate form, and copies thereof shall be kept at some place in the Town of Wanganui to be from time to time appointed by the Corporation; and every person shall be entitled to inspect a copy of the said regulations without charge on application at such place between the hours of ten in the morning and three in the afternoon on every day not being a Sunday or holiday, and on the like application a copy of such regulations shall be delivered to every person requiring the same on payment of one shilling.

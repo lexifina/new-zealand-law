@@ -1,0 +1,4 @@
+# Section 31: Grant of foreshore may be made to Corporation.
+
+It shall be lawful for the Governor to cause to be prepared and issued to the Corporation a grant from the Crown of the said wharf as defined by this Act, and such grant shall vest in the Corporation all the estate and interest of Her Majesty the Queen in the said wharf, and shall also confer upon the Corporation the right, with the previous sanction of the Governor in Council, to construct works obstructing all public rights of navigation over so much of the said wharf as is now covered by the water at high tide, without being liable to any action suit information indictment or proceeding by the Crown or by any subject:
+Provided that plans and descriptions of all works intended to be constructed by the Corporation, which shall obstruct or tend to obstruct such rights, shall be submitted by the Corporation to the Governor in Council, who shall declare whether be sanctions the construction thereof or not.

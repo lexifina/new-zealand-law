@@ -1,0 +1,3 @@
+# Section 26: Interpretation of wharf.
+
+And with regard to the said wharf, be it enacted, for the purposes of this Act, the term the wharf shall mean and include all the foreshore of the Wanganui River between Victoria Avenue and Churton Street, containing three acres three roods and thirty-eight perches, more or less, being a portion of the right side of the River Wanganui lying between the production of the north side of Victoria Avenue and the production of the south side of Churton Street, and bounded towards the South-east by a line of three feet in depth at low-water spring tides, and towards the North-west by the line of high-water spring tides and all erections and works for the time being standing upon such foreshore.

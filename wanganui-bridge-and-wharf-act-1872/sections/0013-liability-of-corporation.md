@@ -1,0 +1,3 @@
+# Section 13: Liability of Corporation.
+
+The principal moneys secured by every debenture issued under this Act shall, when the same become payable, be a debt of the Corporation to the holder for the time being of such debenture; and the interest secured by every such debenture shall, when the same becomes payable, be a debt of the Corporation to the holder for the time being of the coupon for such interest; and every sum of money due by the Corporation under this provision shall be recoverable by action against the Corporation, and payable out of any moneys from time to time applicable by. law for the general purposes of the Corporation.
