@@ -1,0 +1,3 @@
+# Section 5: Registration may be effected.
+
+The District Land Registrar of the District of Canterbury shall, as to any piece of land which has been subdivided as aforesaid, upon the production of the order of the Court effecting such subdivision order as aforesaid, issue a certificate of title under The Land Transfer Act, 1885, to the persons named in such order in that behalf for the parcel of land comprised in such order; and, as to any piece of land which has not been subdivided as aforesaid, he shall forthwith upon the passing of this Act issue such certificate to the persons in whom such piece of land is vested by virtue of this Act.
