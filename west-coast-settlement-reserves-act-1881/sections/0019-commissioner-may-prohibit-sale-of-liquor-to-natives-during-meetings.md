@@ -1,0 +1,5 @@
+# Section 19: Commissioner may prohibit sale of liquor to Natives during meetings.
+
+When any Commissioner appointed under the said Act shall find that the selling of spirituous or fermented liquors to Natives by any person holding a publican’s license is interfering with the business of his Commission, it shall be lawful for such Commissioner to issue an order under his hand directing that such person shall not sell any such liquors, or permit the same to be sold, to any Native in his licensed house, so long as the said Commissioner shall consider the same to be obstructive to the business of his Commission.
+
+Any person disobeying such order, after the same shall have been served upon him or upon the person in charge of the bar or other part of his house where such liquor is sold, may be summoned before such Commissioner and fined by him, in any sum not less than ten pounds or more than fifty pounds for each such offence; and the conviction shall be indorsed by such Commissioner on the license of such publican.

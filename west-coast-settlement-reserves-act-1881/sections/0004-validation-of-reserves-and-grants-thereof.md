@@ -1,0 +1,3 @@
+# Section 4: Validation of reserves and grants thereof.
+
+All reserves of land within the confiscated territory made by the Governor in Council under the said Act, and all grants issued or to be issued for any such reserves containing therein respectively any conditions, restrictions, or limitations on alienation, shall, as regards such conditions, restrictions, and limitations, be and be deemed to be valid and of good effect, whether or not the said conditions, restrictions, or limitations, shall be in conformity with the specific terms of any award, promise, or engagement respectively, in fulfilment whereof any such reserve has been made or grant issued.
