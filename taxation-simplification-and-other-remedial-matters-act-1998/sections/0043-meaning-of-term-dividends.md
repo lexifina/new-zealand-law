@@ -1,5 +1,7 @@
-# Section 43: Meaning of term dividends
+# Section 43: Meaning of term *dividends*
 
-- **((1))** In section CF 2(3)﻿(a), designated investment fund is replaced by designated group investment fund.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to a payment made or to a transaction entered into after 3 p.m. on 10 June 1996.
+## History
+
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

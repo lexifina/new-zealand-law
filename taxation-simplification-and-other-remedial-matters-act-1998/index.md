@@ -51,39 +51,41 @@
 
 ### Part 2: Amendments to Income Tax Act 1994
 
-- [Section 42: Income Tax Act 1994](sections/0042-income-tax-act-1994.md)
-- [Section 43: Meaning of term dividends](sections/0043-meaning-of-term-dividends.md)
-- [Section 44: Exclusions from term dividends](sections/0044-exclusions-from-term-dividends.md)
-- [Section 45: Meaning of fringe benefit](sections/0045-meaning-of-fringe-benefit.md)
-- [Section 46: New sections inserted](sections/0046-new-sections-inserted.md)
-- [Section 47: Year in which accident compensation levy and employer premium, etc deductible](sections/0047-year-in-which-accident-compensation-levy-and-employer-premium-etc-dedu.md)
-- [Section 48: Rules for calculating New Zealand group debt percentage](sections/0048-rules-for-calculating-new-zealand-group-debt-percentage.md)
-- [Section 49: Concession for on-lending](sections/0049-concession-for-on-lending.md)
-- [Section 50: Treatment of specified leases](sections/0050-treatment-of-specified-leases.md)
-- [Section 51: Sale of trading stock for inadequate consideration](sections/0051-sale-of-trading-stock-for-inadequate-consideration.md)
-- [Section 52: Group investment funds](sections/0052-group-investment-funds.md)
-- [Section 53: Low income rebate](sections/0053-low-income-rebate.md)
-- [Section 54: Rebate in certain cases for housekeeper](sections/0054-rebate-in-certain-cases-for-housekeeper.md)
-- [Section 55: Rebate in respect of gifts of money](sections/0055-rebate-in-respect-of-gifts-of-money.md)
-- [Section 56: Determination of net income](sections/0056-determination-of-net-income.md)
-- [Section 57: Credit of tax by instalments](sections/0057-credit-of-tax-by-instalments.md)
-- [Section 58: Chief Executive to deliver credit of tax](sections/0058-chief-executive-to-deliver-credit-of-tax.md)
-- [Section 59: Tax deductions to be credited against tax assessed](sections/0059-tax-deductions-to-be-credited-against-tax-assessed.md)
-- [Section 60: Refund of excess tax](sections/0060-refund-of-excess-tax.md)
-- [Section 61: Amounts of tax deductions](sections/0061-amounts-of-tax-deductions.md)
-- [Section 62: Application of tax codes specified in tax code declarations or tax code certificates](sections/0062-application-of-tax-codes-specified-in-tax-code-declarations-or-tax-cod.md)
-- [Section 63: New section inserted](sections/0063-new-section-inserted.md)
-- [Section 64: Payment of tax deductions to Commissioner](sections/0064-payment-of-tax-deductions-to-commissioner.md)
-- [Section 65: Employee to pay deductions to Commissioner](sections/0065-employee-to-pay-deductions-to-commissioner.md)
-- [Section 66: Assessment and payment of tax](sections/0066-assessment-and-payment-of-tax.md)
-- [Section 67: Bond, etc in lieu of tax deductions in case of certain non-resident employees](sections/0067-bond-etc-in-lieu-of-tax-deductions-in-case-of-certain-non-resident-emp.md)
-- [Section 68: New section inserted](sections/0068-new-section-inserted.md)
-- [Section 69: Cancellation of certificates of exemption](sections/0069-cancellation-of-certificates-of-exemption.md)
-- [Section 70: Non-resident withholding tax to be minimum tax in certain cases](sections/0070-non-resident-withholding-tax-to-be-minimum-tax-in-certain-cases.md)
-- [Section 71: Definitions](sections/0071-definitions.md)
-- [Section 72: Meaning of source deduction payment— shareholder-employees of close companies](sections/0072-meaning-of-source-deduction-payment-shareholder-employees-of-close-com.md)
-- [Section 73: Schedule 14 amended](sections/0073-schedule-14-amended.md)
-- [Section 74: Schedule 19 amended](sections/0074-schedule-19-amended.md)
+> Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+
+- [Section 42: Income Tax Act 1994](sections/0042-income-tax-act-1994.md) *(repealed)*
+- [Section 43: Meaning of term *dividends*](sections/0043-meaning-of-term-dividends.md) *(repealed)*
+- [Section 44: Exclusions from term *dividends*](sections/0044-exclusions-from-term-dividends.md) *(repealed)*
+- [Section 45: Meaning of *fringe benefit*](sections/0045-meaning-of-fringe-benefit.md) *(repealed)*
+- [Section 46: New sections inserted](sections/0046-new-sections-inserted.md) *(repealed)*
+- [Section 47: Year in which accident compensation levy and employer premium, etc deductible](sections/0047-year-in-which-accident-compensation-levy-and-employer-premium-etc-dedu.md) *(repealed)*
+- [Section 48: Rules for calculating New Zealand group debt percentage](sections/0048-rules-for-calculating-new-zealand-group-debt-percentage.md) *(repealed)*
+- [Section 49: Concession for on-lending](sections/0049-concession-for-on-lending.md) *(repealed)*
+- [Section 50: Treatment of specified leases](sections/0050-treatment-of-specified-leases.md) *(repealed)*
+- [Section 51: Sale of trading stock for inadequate consideration](sections/0051-sale-of-trading-stock-for-inadequate-consideration.md) *(repealed)*
+- [Section 52: Group investment funds](sections/0052-group-investment-funds.md) *(repealed)*
+- [Section 53: Low income rebate](sections/0053-low-income-rebate.md) *(repealed)*
+- [Section 54: Rebate in certain cases for housekeeper](sections/0054-rebate-in-certain-cases-for-housekeeper.md) *(repealed)*
+- [Section 55: Rebate in respect of gifts of money](sections/0055-rebate-in-respect-of-gifts-of-money.md) *(repealed)*
+- [Section 56: Determination of net income](sections/0056-determination-of-net-income.md) *(repealed)*
+- [Section 57: Credit of tax by instalments](sections/0057-credit-of-tax-by-instalments.md) *(repealed)*
+- [Section 58: Chief Executive to deliver credit of tax](sections/0058-chief-executive-to-deliver-credit-of-tax.md) *(repealed)*
+- [Section 59: Tax deductions to be credited against tax assessed](sections/0059-tax-deductions-to-be-credited-against-tax-assessed.md) *(repealed)*
+- [Section 60: Refund of excess tax](sections/0060-refund-of-excess-tax.md) *(repealed)*
+- [Section 61: Amounts of tax deductions](sections/0061-amounts-of-tax-deductions.md) *(repealed)*
+- [Section 62: Application of tax codes specified in tax code declarations or tax code certificates](sections/0062-application-of-tax-codes-specified-in-tax-code-declarations-or-tax-cod.md) *(repealed)*
+- [Section 63: New section inserted](sections/0063-new-section-inserted.md) *(repealed)*
+- [Section 64: Payment of tax deductions to Commissioner](sections/0064-payment-of-tax-deductions-to-commissioner.md) *(repealed)*
+- [Section 65: Employee to pay deductions to Commissioner](sections/0065-employee-to-pay-deductions-to-commissioner.md) *(repealed)*
+- [Section 66: Assessment and payment of tax](sections/0066-assessment-and-payment-of-tax.md) *(repealed)*
+- [Section 67: Bond, etc in lieu of tax deductions in case of certain non-resident employees](sections/0067-bond-etc-in-lieu-of-tax-deductions-in-case-of-certain-non-resident-emp.md) *(repealed)*
+- [Section 68: New section inserted](sections/0068-new-section-inserted.md) *(repealed)*
+- [Section 69: Cancellation of certificates of exemption](sections/0069-cancellation-of-certificates-of-exemption.md) *(repealed)*
+- [Section 70: Non-resident withholding tax to be minimum tax in certain cases](sections/0070-non-resident-withholding-tax-to-be-minimum-tax-in-certain-cases.md) *(repealed)*
+- [Section 71: Definitions](sections/0071-definitions.md) *(repealed)*
+- [Section 72: Meaning of source deduction payment — shareholder-employees of close companies](sections/0072-meaning-of-source-deduction-payment-shareholder-employees-of-close-com.md) *(repealed)*
+- [Section 73: Schedule 14 amended](sections/0073-schedule-14-amended.md) *(repealed)*
+- [Section 74: Schedule 19 amended](sections/0074-schedule-19-amended.md) *(repealed)*
 
 ### Part 3: Amendments to Estate and Gift Duties Act 1968
 

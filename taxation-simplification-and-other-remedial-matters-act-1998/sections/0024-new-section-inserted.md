@@ -1,35 +1,35 @@
 # Section 24: New section inserted
 
-- **((1))** After section 82, the following is inserted:
+- **(1)** After section 82, the following is inserted:
 
-## “82a: Disclosure of information to prevent cessation of benefit payments
+## 82A: Disclosure of information to prevent cessation of benefit payments
 
-- **(“(1))** This section authorises the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the Social Security Act 1964 to ensure the provision of correct tax file numbers of beneficiaries so as to prevent the cessation of benefit payments.
+- **(1)** This section authorises the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the Social Security Act 1964 to ensure the provision of correct tax file numbers of beneficiaries so as to prevent the cessation of benefit payments.
 
-- **(“(2))** For the purpose of subsection (1), an authorised officer or agent of the department for the time being responsible for the administration of the Social Security Act 1964 may give to the Commissioner any information about a beneficiary that is held by that department if the information may assist in identifying the beneficiary to the Inland Revenue Department.
+- **(2)** For the purpose of subsection (1), an authorised officer or agent of the department for the time being responsible for the administration of the Social Security Act 1964 may give to the Commissioner any information about a beneficiary that is held by that department if the information may assist in identifying the beneficiary to the Inland Revenue Department.
 
-- **(“(3))** A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the Social Security Act 1964 requests, orally or in writing, a beneficiary to supply the beneficiary’s tax file number and the beneficiary does not provide it to the department.
+- **(3)** A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the Social Security Act 1964 requests, orally or in writing, a beneficiary to supply the beneficiary’s tax file number and the beneficiary does not provide it to the department.
 
-- **(“(4))** The Commissioner may compare the information referred to in subsection (2) with other information held by the Inland Revenue Department.
+- **(4)** The Commissioner may compare the information referred to in subsection (2) with other information held by the Inland Revenue Department.
 
-- **(“(5))** If, as a result of a comparison under this section, the beneficiary is identified, the Commissioner may supply the tax file number of the beneficiary to a person authorised under section 81(4)﻿(n) to receive that information.
+- **(5)** If, as a result of a comparison under this section, the beneficiary is identified, the Commissioner may supply the tax file number of the beneficiary to a person authorised under section 81(4)(n) to receive that information.
 
-- **(“(6))** A tax file number provided by the Commissioner under subsection (5) may be used by the department for the time being responsible for the administration of the Social Security Act 1964 as if it were supplied by the beneficiary.
+- **(6)** A tax file number provided by the Commissioner under subsection (5) may be used by the department for the time being responsible for the administration of the Social Security Act 1964 as if it were supplied by the beneficiary.
 
-- **(“(7))** In this section, ‘authorised officer’ (in relation to the department for the time being responsible for the administration of the Social Security Act 1964) has the same meaning as in section 82(9).
+- **(7)** In this section, **authorised officer** (in relation to the department for the time being responsible for the administration of the Social Security Act 1964) has the same meaning as in section 82(9).
 
-- **(“(8))** In this section—
+- **(8)** In this section—
 
-  “‘Beneficiary’ means a person who is receiving, or who has received, a benefit, and includes an applicant for a benefit:
+  **Beneficiary** means a person who is receiving, or who has received, a benefit, and includes an applicant for a benefit
 
-  “‘Beneficiary information’, in relation to a beneficiary, means information that—
+  **Beneficiary information**, in relation to a beneficiary, means information that—
 
-  - **(“(a))** Identifies the beneficiary; and
+  - **(a)** Identifies the beneficiary; and
 
-  - **(“(b))** Identifies a benefit that the beneficiary is receiving, or has received, or for which the beneficiary has applied:
+  - **(b)** Identifies a benefit that the beneficiary is receiving, or has received, or for which the beneficiary has applied:
 
-  “‘Benefit’ includes an allowance paid pursuant to regulations made under section 303 of the Education Act 1989.
+  **Benefit** includes an allowance paid pursuant to regulations made under section 303 of the Education Act 1989.
 
-- **(“(9))** A secrecy obligation or other restriction imposed does not prevent the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or an authorised officer of that department from receiving information disclosed by the Commissioner.”
+- **(9)** A secrecy obligation or other restriction imposed does not prevent the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or an authorised officer of that department from receiving information disclosed by the Commissioner.
 
-- **((2))** Subsection (1) applies on the date on which this Act receives the Royal assent.
+- **(2)** Subsection (1) applies on the date on which this Act receives the Royal assent.

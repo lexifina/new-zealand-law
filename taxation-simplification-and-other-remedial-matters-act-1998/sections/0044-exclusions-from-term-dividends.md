@@ -1,5 +1,7 @@
-# Section 44: Exclusions from term dividends
+# Section 44: Exclusions from term *dividends*
 
-- **((1))** In section CF 3(6), subsections (1)﻿(c) and (7)﻿(a)﻿(i) is replaced by subsections (1)﻿(c) and (7)﻿(a).
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1997–98 and subsequent income years.
+## History
+
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 54: Rebate in certain cases for housekeeper
 
-- **((1))** After section KC 4(1), the following is inserted:
+*[repealed]*
 
-  - **(“(1a))** A refund may be made under this section only if section 41a of the Tax Administration Act 1994 is complied with.”
+## History
 
-- **((2))** Subsection (1) applies to qualifying payments made in the 1999–2000 and subsequent income years.
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

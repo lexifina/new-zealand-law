@@ -1,5 +1,7 @@
-# Section 45: Meaning of fringe benefit
+# Section 45: Meaning of *fringe benefit*
 
-- **((1))** In section CI 1(1a), or income statement is inserted after tax return.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after 1 April 1999.
+## History
+
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

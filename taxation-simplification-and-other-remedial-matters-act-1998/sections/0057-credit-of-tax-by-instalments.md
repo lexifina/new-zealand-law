@@ -1,7 +1,7 @@
 # Section 57: Credit of tax by instalments
 
-- **((1))** Section KD 5(2)﻿(c) is replaced by—
+*[repealed]*
 
-  - **(“(c))** The tax file number of each child in relation to whom a credit of tax is claimed:”.
+## History
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

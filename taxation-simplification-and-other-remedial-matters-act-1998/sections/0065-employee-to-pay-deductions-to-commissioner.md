@@ -1,7 +1,7 @@
 # Section 65: Employee to pay deductions to Commissioner
 
-- **((1))** In section NC 16, paragraph (a) is replaced by—
+*[repealed]*
 
-  - **(“(a))** Not later than the 20th day of the month that next follows the month in which payment of the source deduction payment was made, furnish to the Commissioner an employer monthly schedule containing those particulars that apply to the employee; and”.
+## History
 
-- **((2))** Subsection (1) applies to tax deductions from source deduction payments made on and after 1 April 1999.
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

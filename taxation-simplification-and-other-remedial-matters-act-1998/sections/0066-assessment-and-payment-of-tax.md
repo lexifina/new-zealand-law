@@ -1,5 +1,7 @@
 # Section 66: Assessment and payment of tax
 
-- **((1))** The proviso to section NC 17(1) is repealed.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+## History
+
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,9 +1,7 @@
 # Section 52: Group investment funds
 
-- **((1))** In section HE 2(3), in the definition of designated sources,—
+*[repealed]*
 
-  - **((a))** At the end of paragraph (a), ; or is replaced by ::
+## History
 
-  - **((b))** Paragraph (b) is repealed.
-
-- **((2))** Subsection (1) applies on and after 1 April 1999.
+- Part 2 (comprising sections 42 to 74): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
