@@ -1,0 +1,9 @@
+# Section 8: Authorisation of geophysical surveys on adjacent land
+
+The principal Act is hereby amended by inserting, after section 42, the following section:
+
+## “42a
+
+- **(“(1))** The Minister may, subject to such conditions as the Minister thinks fit to impose, grant written authorisation to a permit holder to carry out geophysical surveys on land adjacent to the land to which the permit relates if another permit is not in force in relation to that adjacent land.
+
+- **(“(2))** Any authorisation granted under this section shall be subject to the provisions of this Act as if the authorisation were a permit.”
