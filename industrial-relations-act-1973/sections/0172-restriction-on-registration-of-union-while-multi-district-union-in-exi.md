@@ -1,0 +1,3 @@
+# Section 172: Restriction on registration of union while multi-district union in existence
+
+Subject to section 168 of this Act, while a multi-district union of employers or of workers exists in respect of any industry or industries, the Registrar shall not, in respect of the whole or any part of the area for which the union is registered, register any society as a union of employers or of workers, as the case may be, in respect of the same industry or industries, unless he is satisfied that not less than two-thirds of all employers or workers, as the case may require, engaged in the same industry or industries in the area to which the application for registration relates are members of the applicant society.

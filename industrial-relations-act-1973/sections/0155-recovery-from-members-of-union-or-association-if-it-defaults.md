@@ -1,0 +1,3 @@
+# Section 155: Recovery from members of union or association if it defaults
+
+If in any action judgment is given under the foregoing provisions of this Act against a union or association, and is not fully satisfied within 1 month thereafter, all persons who were members of that union or association at the time when the offence was committed in respect of which the judgment was given shall be jointly and severally liable on the judgment in the same manner as if it had been obtained against them personally, and all proceedings in execution or otherwise in pursuance of the judgment may be taken against them or any of them accordingly, except that no person shall be liable under this section for a larger sum than $20.

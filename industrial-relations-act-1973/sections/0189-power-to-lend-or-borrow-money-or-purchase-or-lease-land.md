@@ -1,0 +1,3 @@
+# Section 189: Power to lend or borrow money or purchase or lease land
+
+Without further authority than this section, but in pursuance of its objects, a union may lend or borrow money, and may purchase or take on lease, in the name of the union or of trustees for the union, any house or building, and any land, and may sell, mortgage, exchange, or let the whole or any part of any such house, building, or land; and no person shall be bound to inquire whether the union or the trustees have authority for any such loan, borrowing, sale, mortgage, exchange, or letting; and the receipt of the union or the trustees shall be a discharge for any money arising therefrom.
