@@ -1,0 +1,3 @@
+# Section 2: Publication of false statements in order to promote the sale of medicine, preparation, &c., an offence.
+
+Every person commits an offence who publishes or causes to be published any statement which is intended by the defendant or any other person to promote the sale of any article as a medicine, preparation, or appliance for the prevention, alleviation, or cure of any human ailment or physical defect, and which is false in any material particular relating to the ingredients, composition, structure, nature, or operation of that article, or to the effects which have followed or may follow the use thereof.
