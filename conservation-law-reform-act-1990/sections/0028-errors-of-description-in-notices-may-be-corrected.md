@@ -1,0 +1,9 @@
+# Section 28: Errors of description in notices may be corrected
+
+The principal Act is hereby amended by inserting, after section 50, the following section:
+
+## “50a
+
+- **(“(1))** Where in any notice published in the *Gazette* under this Act there has been made any error of description (whether with respect to the boundaries of an area of land or otherwise), the Minister may revoke the notice and issue in its place a fresh notice with amended particulars and descriptions, or may by a further notice amend the original notice to correct any such errors.
+
+- **(“(2))** Every fresh notice or amending notice under this section shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be specified in that behalf in the fresh or amending notice.”

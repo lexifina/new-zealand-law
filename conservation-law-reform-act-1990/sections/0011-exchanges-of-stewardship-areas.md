@@ -1,0 +1,21 @@
+# Section 11: Exchanges of stewardship areas
+
+The principal Act is hereby amended by inserting, after section 16, the following section:
+
+## “16a
+
+- **(“(1))** Subject to subsections (2) and (3) of this section, the Minister may, *by* notice in the *Gazette*, authorise the exchange of any stewardship area or any part of any stewardship area for any other land.
+
+- **(“(2))** The Minister shall not authorise any such exchange unless the Minister is satisfied, after consultation with the local Conservation Board, that the exchange will enhance the conservation values of land managed by the Department and promote the purposes of this Act.
+
+- **(“(3))** All land acquired by the Crown under this section shall be held for such conservation purposes as the Minister may specify in respect of that land by notice in the *Gazette*.
+
+- **(“(4))** The Minister may authorise the payment or receipt by the Crown of money by way of equality of exchange in any case under this section; and all money so received shall be paid into the Department of Conservation Grants and Gifts Trust Account, and shall be applied, without further appropriation than this section, for the acquisition of land under this Act or the Reserves Act 1977 or the National Parks Act 1980.
+
+- **(“(5))** The Minister or the Director-General may, on behalf of the Crown, do all such things as may be necessary to effect any exchange authorised under this section.
+
+- **(“(6))** Upon the transfer of any stewardship area or any part of any stewardship area under this section, that land shall cease to be subject to this Act.
+
+- **(“(7))** Nothing in section 26 or section 49 of this Act shall apply to the exchange of land under this section.
+
+- **(“(8))** District Land Registrars are hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.”
