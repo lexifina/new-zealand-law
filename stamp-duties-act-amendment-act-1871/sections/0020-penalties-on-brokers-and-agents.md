@@ -1,0 +1,3 @@
+# Section 20: Penalties on brokers and agents.
+
+If any broker or other agent of any person or persons upon any such sale or transfer as aforesaid shall make or sign any contract or transfer upon which Stamp duty is chargeable and shall knowingly insert therein any other consideration than the full and true consideration therefor in manner required by the last section he shall be liable to all the penalties and liabilities by the last section imposed upon the persons therein mentioned and in addition thereto shall forfeit all right or claim to any brokerage commission or other remuneration for or in respect of any such sale or transfer as aforesaid.

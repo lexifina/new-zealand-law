@@ -1,0 +1,3 @@
+# Section 4: Stamp duties now payable on instruments in Schedule repealed.
+
+The Stamp duties now payable for and in respect of the several instruments matters and things mentioned or described in the Schedule A to this Act annexed whereon other duties are by this Act granted shall respectively from and after the day of the commencement of this Act cease and determine and the same are hereby repealed Provided that the Stamp duties now chargeable on any of the said instruments matters and things mentioned or described in the said Schedule and not the said other new duties shall be payable in respect of such of them as shall be made signed or dated at any time before the day of the commencement of this Act.

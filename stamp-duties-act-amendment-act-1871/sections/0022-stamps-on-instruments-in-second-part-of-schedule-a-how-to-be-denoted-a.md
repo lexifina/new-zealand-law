@@ -1,0 +1,3 @@
+# Section 22: Stamps on instruments in Second Part of Schedule A how to be denoted and cancelled.
+
+The duty chargeable or imposed upon the several instruments matters and things set forth in the Second Part of the said Schedule A may (subject to the provisions next hereinafter contained with respect to drafts and orders for the payment of money) be denoted either by impressed or adhesive stamps but if adhesive stamps be used thereon the same shall be cancelled by the person making signing giving or using the same respectively or if more than one person then by the person who shall first sign or use the same in the like manner as receipts given for or on payment of money to the amount of five pounds or upwards are now required by law to be cancelled.

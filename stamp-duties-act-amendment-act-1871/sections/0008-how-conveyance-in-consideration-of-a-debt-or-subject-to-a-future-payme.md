@@ -1,0 +1,3 @@
+# Section 8: How conveyance in consideration of a debt or subject to a future payment &c to be charged.
+
+When lands or other property shall be sold and conveyed to any person in consideration wholly or in part of any debt due to him or subject either certainly or contingently to the payment or transfer of any money or stock whether being or constituting a charge or encumbrance upon the property or not such debt money or stock is to be deemed the whole or part as the case may be of the consideration in respect whereof the conveyance is chargeable with *ad valorem* duty and notwithstanding the purchaser shall not be or become personally liable or shall not undertake or agree to pay the same or to indemnify the vendor or any person against the same.

@@ -1,0 +1,3 @@
+# Section 18: Penalty on Company carrying on business without license.
+
+If any incorporated Company by this Act required to obtain an annual license shall at any time after the first day of January next carry on business or operations in New Zealand without having obtained such annual license as aforesaid or if on the expiration of such license any such Company shall neglect to renew the same within one calendar month after the expiration thereof such Company and every director secretary or other person acting in the management thereof shall be liable to a penalty of not less than fifty pounds and not exceeding one hundred pounds.
