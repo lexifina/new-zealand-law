@@ -1,0 +1,5 @@
+# Section 17: Variation of classification
+
+- **((1))** Where the Chief Censor has classified any film under section 15(1)﻿(b) of this Act, he may, in accordance with regulations (if any) made under this Act and applicable to the case, and with the prior consent of the owner, maker, or renter of the film, amend his classification of that film under that provision in respect of any specified exhibition or exhibitions of the film subject to such conditions as he thinks fit.
+
+- **((2))** Where, in terms of its classification, a film cannot be exhibited to persons under the age of 18 years, the Chief Censor may amend that classification under this section by reducing that age, but, if he does so, he shall attach a condition to the effect that the film shall not be exhibited to any person under that age without the written consent of that person’s parent or guardian; and nothing in this subsection shall authorise the exhibition of the film to any person under the age specified in the amended classification.
