@@ -1,0 +1,7 @@
+# Section 3: Unclaimed money in Common Fund
+
+Section 30 of the principal Act (as amended by section 16 of the Maori Purposes Act 1961) is hereby further amended by inserting, after subsection (11), the following subsections:
+
+- **(“(12))** Where the committee of management of a body corporate established under Part XXII of the Maori Affairs Act 1953 has not been able to distribute any money to which paragraph (f) of subsection (1) of section 285 of that Act applies within twelve months after the date on which the money is appropriated for distribution in accordance with that paragraph, the committee of management may pay the undistributed money to the Maori Trustee and shall, in any such case, furnish him with a list showing the persons to whom the money should have been distributed, the amount due to each such person, the date the money was appropriated for distribution, and such other particulars as the Maori Trustee may require and the receipt of the Maori Trustee for the money shall be a sufficient discharge to the body corporate of its obligations under the said section 285 in respect of the money.
+
+- **(“(13))** For the purposes of paragraph (a) of subsection (2) of this section, any money paid to the Maori Trustee under subsection (12) of this section shall be deemed to have been in the possession or under the control of the Maori Trustee from the date on which it was appropriated by the committee of management for distribution in accordance with paragraph (f) of subsection (1) of section 285 of the Maori Affairs Act 1953.”
