@@ -1,0 +1,4 @@
+# Section 24: Additional degrees and diplomas may be entered in register
+
+Every person who is registered as a dentist, and who obtains any degree or diploma other than that by virtue whereof he is registered, may apply to the Council to amend the register so far as it relates to the qualifications of that person; and on any such application the Council shall, if satisfied that the applicant is entitled to the degree or diploma in respect of which the application is made and that the degree or diploma in respect of which the application is made is of sufficient standing and relevance to warrant it being included in the register, direct the Secretary to the Council to amend the register accordingly, and the Secretary shall thereupon insert in the register particulars as to that degree or diploma.
+Honorary degrees or diplomas shall be specified as such.
