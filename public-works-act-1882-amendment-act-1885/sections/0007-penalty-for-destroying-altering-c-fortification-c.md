@@ -1,0 +1,3 @@
+# Section 7: Penalty for destroying, altering, &c., fortification, &c.
+
+Every person who, on land taken or required to be kept free from obstruction under this Act, shall mutilate, deface, take away, destroy, or alter the position of any fortification, building, erection, survey-peg, mark, or pole set up or affixed thereon, or who shall construct or set up any erection of any kind on any such land without authority of the Minister, or who wilfully obstructs any officer, surveyor, or his assistants or workmen engaged in carrying on any works authorized to be executed or constructed under this Act, or any survey of any land taken or required as aforesaid, shall be liable to a penalty not exceeding fifty pounds.

@@ -1,0 +1,3 @@
+# Section 6: Compensation for land taken, how settled.
+
+Compensation for the land taken or required to be kept free from obstruction shall be settled by a compensation Court in the manner provided by Part III. of the said Act; but no person shall have any claim to compensation by reason of the firing of artillery from any fortification or the use or working thereof or otherwise under this Act, except for land actually taken or required to be kept free from obstruction under the powers of this Act; but nothing in this section shall be deemed to prevent any person suffering any damage to the materials of any house or building from pursuing any other remedy he may have at law.

@@ -1,0 +1,5 @@
+# Section 11: If Crown resume land under authority of general or special Act, then, notwithstanding Proclamation under The Public Works Act, 1882, no compensation payable under said Act or otherwise than as provided in enabling Act.
+
+In any case where Her Majesty may be entitled to resume or take possession of land under the authority of any Act of the General Assembly (whether a general Act or a special Act) then, notwithstanding the issue of a Proclamation under The Public Works Act, 1882, taking such land for any public purpose therein mentioned, no compensation shall be paid or payable in respect thereof under The Public Works Act, 1882, or otherwise than as may be specially provided in the Act by virtue of which Her Majesty or any person on Her behalf is entitled to resume or take possession as aforesaid.
+
+This section shall extend and apply to all cases in which a Proclamation under The Public Works Act, 1882, may have issued prior to the passing of this Act under the circumstances hereinbefore set forth.

@@ -1,0 +1,3 @@
+# Section 9: Penalty for refusing to give up possession of land or obstructing Minister.
+
+If, in any case where by this Act the Minister is authorized to take possession of or to enter upon any lands affected by or subject to the operation of this Act, any person refuses to give up possession thereof, or obstructs the Minister or any person or persons authorized by him in taking such possession or entering upon the same for any purpose authorized by or under this Act, any Resident Magistrate may issue his warrant under his hand empowering any constable to deliver possession of such lands to the person named in the warrant, and such warrant shall be sufficient authority to any such constable to enter on the said lands, and deliver possession thereof accordingly.
