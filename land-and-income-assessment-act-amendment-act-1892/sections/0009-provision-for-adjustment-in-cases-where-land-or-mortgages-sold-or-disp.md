@@ -1,0 +1,7 @@
+# Section 9: Provision for adjustment in cases where land or mortgages sold or disposed of before commencement of new year of taxation.
+
+Any person or company, being the owner of any land or the mortgagee of any land liable to tax under the said Act, who in any manner ceases to be the owner of such land, or ceases to be a mortgagee of any such land, may, at any time before the first day of April next ensuing after such cesser, give notice in writing of the facts to the Commissioner, who, after such inquiry therein as he thinks fit, and subject to the provisions of the said Act as amended by this Act, shall adjust the liability occasioned by the altered state of facts so that taxation may be imposed on the person or company liable thereto; and the Commissioner may, subject as aforesaid, make such alterations in any assessment-roll or other record, and may do such other acts and things as may be necessary to give effect to this provision, in such manner and upon such terms and conditions as may be prescribed from time to time.
+
+Every such adjustment or alteration shall take effect as from the first day of April next succeeding the date or time when the transaction necessitating such adjustment or alteration has taken place.
+
+These provisions shall extend and apply to any part alienation or disposal of any estate or interest in any land or mortgage, and such provisions shall, *mutatis mutandis*, be construed accordingly.
