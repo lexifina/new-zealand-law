@@ -1,0 +1,3 @@
+# Section 3: Validation of deeds executed by Attorneys of Trustees.
+
+Every conveyance exchange mortgage lease and assignment of property in New Zealand heretofore executed by persons in New Zealand acting under and pursuant to conveyances and powers of attorney executed by trustees in whom powers to sell mortgage exchange or lease were vested and out of New Zealand shall be and shall be deemed to have been as valid and effectual in law and equity as if the provisions hereinbefore contained had been enacted and in force previous to the execution of such conveyance exchange mortgage lease or assignment.
