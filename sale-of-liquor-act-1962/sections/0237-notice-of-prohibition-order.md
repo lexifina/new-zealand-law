@@ -1,0 +1,3 @@
+# Section 237: Notice of prohibition order
+
+Whenever any prohibition order is made, the Registrar of the Court shall as soon as practicable send notice of the making of the order to the holders of hotelkeepers’, tavernkeepers’, wholesale, restaurant, wine makers’, and wine resellers’ licences, and to the holders of brewers’ licences under Part III of the Finance Act 1915, at such places as are directed by the Court or Magistrate or Justice making the order or, if no such direction is given, at such places as in the opinion of the Registrar are reasonably convenient to the place of residence of the prohibited person.

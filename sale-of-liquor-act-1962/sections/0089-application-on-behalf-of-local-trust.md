@@ -1,0 +1,3 @@
+# Section 89: Application on behalf of local Trust
+
+In any case where the Commission has directed that a Trust poll be taken, and a majority in number of the valid votes recorded at that poll is in favour of the proposal that if a licence is granted it be issued to a local Trust, any local authority, either acting alone or with or on behalf of any other local authority, or any two or more local authorities, authorised by section 82 of this Act to apply for a Trust poll may within sixty days after the last publication of the notice under section 86 of this Act apply for the licence to be issued to a local Trust.

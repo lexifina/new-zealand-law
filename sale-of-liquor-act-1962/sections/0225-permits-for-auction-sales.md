@@ -1,0 +1,3 @@
+# Section 225: Permits for auction sales
+
+Notwithstanding anything in this Act, the Licensing Committee or the Chairman may at any time grant to any auctioneer within the meaning of the Auctioneers Act 1928 a permit authorising the sale by him at public auction of any liquor owned by any other person, if the Committee or, as the case may require, the Chairman is satisfied that it is necessary or expedient that the owner of the liquor to which the permit relates, whether he is a licensed person or not, should dispose of the liquor at public auction and that the sale of the liquor is not by way of trade and is not primarily for the purposes of profit.

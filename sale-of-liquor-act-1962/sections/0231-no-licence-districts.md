@@ -1,0 +1,3 @@
+# Section 231: No-licence districts
+
+Every no-licence district (within the meaning of section 2 of the Licensing Amendment Act 1910) as constituted at the commencement of this Act shall, until it ceases to be a no-licence district by virtue of the determination of the electors of that district in favour of the restoration of licences pursuant to the Licensing Amendment Act 1910, continue to be a no-licence district with the same name and boundaries as at the commencement of this Act, notwithstanding that the whole or any part of the no-licence district forms part of any licensing district constituted under this Act, and the provisions of this Part of this Act shall apply accordingly.

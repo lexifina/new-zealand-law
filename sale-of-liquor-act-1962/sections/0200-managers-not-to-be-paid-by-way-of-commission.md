@@ -1,0 +1,5 @@
+# Section 200: Managers not to be paid by way of commission
+
+- **((1))** It shall not be lawful for any person to enter into any contract relating to the management or control of any premises in respect of which a hotelkeeper’s, tourist-house keeper’s, or tavernkeeper’s licence has been granted if the contract provides for the payment of remuneration to any person at a rate, or at rates, determined or affected by reference, directly or indirectly, to the amount of liquor sold in the premises or to the profits of the business carried on therein.
+
+- **((2))** Every applicant for any such licence as aforesaid, or for any renewal thereof, shall, if required so to do by the Licensing Committee, produce to the Committee every document in which the terms or any of the terms of any contract relating to the management or control of the premises are set out, and shall furnish to the Committee such further information and particulars relating thereto as the Committee may from time to time require.

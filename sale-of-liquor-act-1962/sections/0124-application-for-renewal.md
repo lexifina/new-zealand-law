@@ -1,0 +1,5 @@
+# Section 124: Application for renewal
+
+- **((1))** The holder of any such licence may, on or before the thirty-first day of May in any year, or within such further time as the Chairman of the Licensing Committee may allow, apply in the prescribed form for the renewal of his licence.
+
+- **((2))** In the event of the death, bankruptcy, illness, or absence from New Zealand of the holder of any such licence, or if the holder becomes a mentally defective person within the meaning of the Mental Health Act 1911 or a protected person within the meaning of the Aged and Infirm Persons Protection Act 1912, any person being the trustee (within the meaning of the Trustee Act 1956) of that person’s estate, or being authorised by him or by law to administer his affairs, as the case may require, or any person for the time being authorised under section 135 of this Act to carry on the business of the licensee under the licence, may apply for the renewal of the licence in accordance with subsection (1) of this section.
