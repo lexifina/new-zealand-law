@@ -1,0 +1,5 @@
+# Section 5: Powers of inspection for health purposes.Ibid., Vol. VI, p. 1061
+
+- **((1))** Every Medical Officer of Health and Inspector of Health under the Health Act, 1920, and every other officer of the Department of Health authorized in writing in that behalf by a Medical Officer of Health, shall for the purposes of the principal Act and of any Act relating to the public health have all the powers that are conferred on Inspectors of Factories under section five of the principal Act, and sections six and seven of that Act shall extend and apply as if the references therein to Inspectors of Factories included references to the aforesaid officers of the Department of Health.
+
+- **((2))** If it appears to any such officer of the Department of Health as aforesaid that any matter affecting health should be remedied but appropriate steps are not taken in respect thereof, the matter shall be reported to the Director-General of Health who shall, if he thinks fit, report the matter to the Secretary of Labour.
