@@ -1,0 +1,3 @@
+# Section 3: Industrial School may be declared.
+
+The Governor may from time to time, by Proclamation in the *New Zealand Gazette*, declare that any public school in which orphan children are received and educated, either wholly or partly out of public funds, shall be an Industrial School for the purposes of The Neglected and Criminal Children’s Act, 1867, or for such particular parts of the said Act as shall be mentioned in any such Proclamation; and from and after a date to be fixed in and by such Proclamation, such school shall be deemed to be an Industrial School for the purposes in such Proclamation set forth.
