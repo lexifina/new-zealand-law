@@ -1,0 +1,3 @@
+# Section 20: Limit of quantity of land to be given.
+
+No greater amount than three hundred acres of land shall under the last preceding section, and in any one year, be granted or contracted to be granted as payment or part payment in land to any one person or in respect of any one contract; and the total amount of land which may under the said section be granted or contracted to be granted as payment or part payment in land in any one year shall not, for or in respect of the construction of any one work, exceed two thousand acres; and the total amount of land which may under the said section be granted or contracted to be granted in any one year, on any account whatever, shall not exceed five thousand acres.

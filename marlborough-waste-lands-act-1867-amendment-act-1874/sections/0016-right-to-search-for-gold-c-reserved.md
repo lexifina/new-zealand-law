@@ -1,0 +1,4 @@
+# Section 16: Right to search for gold, &c., reserved.
+
+The right of free entry upon any land held under license or lease for the purpose of searching for gold or any other metal or mineral is reserved to the Board, and to such persons as shall be authorized so to do in writing by the Board, subject to such conditions and to the payment of such deposit as the Board may appoint; and every license or lease shall be subject to a condition that such license or lease may be cancelled or suspended, as regards the whole land held under the same or any part thereof, when any payable gold or other metal or mineral shall be discovered on the land.
+And in either case the licensee or lessee shall be entitled to compensation, the amount of which, failing a settlement by agreement between the Board and the licensee or lessee, shall be settled by arbitration in manner set forth in The Lands Clauses Consolidation Act, 1863.
