@@ -1,3 +1,7 @@
-# Section 23: Contract exceeding twenty pounds to be made only after public tender.
+# Section 23: Contract exceeding twenty pounds to be made only after public tender
 
-No contract the amount whereof exceeds twenty pounds shall be made except after public tender, of which notice shall be given in at least one newspaper circulating in the borough; but the Board shall not be compelled to accept the lowest tender.
+*[repealed]*
+
+## History
+
+- Section 23: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

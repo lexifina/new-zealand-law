@@ -1,3 +1,7 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-The Short Title of this Act shall be The Timaru Harbour Board Act, 1876; and it shall come into operation on the first day of December, one thousand eight hundred and seventy-six.
+*[repealed]*
+
+## History
+
+- Section 1: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

@@ -1,3 +1,7 @@
-# Section 12: Board incorporated under the name of The Timaru Harbour Board.
+# Section 12: Board incorporated under the name of the Timaru Harbour Board
 
-The Board shall be a corporate body by the name of The Timaru Harbour Board, with perpetual succession and a common seal, and with full power and authority by that name to sue and be sued in all Courts whatsoever, and shall be capable in law for the purposes and subject to this Act to do and suffer all such acts and things as bodies corporate may do and suffer, with power to take and hold all such lands tenements or hereditaments as may be in any manner vested *in the Board*.
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

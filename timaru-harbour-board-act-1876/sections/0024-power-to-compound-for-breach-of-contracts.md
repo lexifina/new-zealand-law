@@ -1,3 +1,7 @@
-# Section 24: Power to compound for breach of contracts.
+# Section 24: Power to compound for breach of contracts
 
-The Board may compound with any person for such sum of money or other recompense as it thinks fit in respect of the breach of any contract, or any penalty incurred thereunder, or of any debt due to the Board, whether before or after any action or suit is brought for the recovery of the same.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

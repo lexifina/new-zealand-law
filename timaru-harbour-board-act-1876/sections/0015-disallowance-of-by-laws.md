@@ -1,3 +1,7 @@
-# Section 15: Disallowance of by-laws.
+# Section 15: Disallowance of by-laws
 
-The Governor may within six months after receipt of the copy of any such by-law by the Colonial Secretary, disallow the same, and upon such disallowance being gazetted such by-law shall cease to have any force; but such disallowance shall not affect the validity of anything theretofore done under the by-law so disallowed.
+*[repealed]*
+
+## History
+
+- Section 15: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

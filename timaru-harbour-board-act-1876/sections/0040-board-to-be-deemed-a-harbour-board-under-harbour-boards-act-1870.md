@@ -1,3 +1,7 @@
-# Section 40: Board to be deemed a Harbour Board under Harbour Boards Act, 1870.
+# Section 40: Board to be deemed a Harbour Board under Harbour Boards Act 1870
 
-The Board shall be deemed to be a Harbour Board established under and in pursuance of the provisions of The Harbour Boards Act, 1870, and, in addition to the powers conferred by this Act, shall have all the powers and authorities conferred by the said Act upon Harbour Boards constituted thereunder.
+*[repealed]*
+
+## History
+
+- Section 40: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

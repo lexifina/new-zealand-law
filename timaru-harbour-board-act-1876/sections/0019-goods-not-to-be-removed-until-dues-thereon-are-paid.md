@@ -1,3 +1,7 @@
-# Section 19: Goods not to be removed until dues thereon are paid.
+# Section 19: Goods not to be removed until dues thereon are paid
 
-No goods wares or merchandise shall he permitted to be removed from any warehouse quay or other place where the same may have been stored landed or discharged, until a receipt or other authority be produced from the Board, or by some officer or servant of the Board authorized for that purpose, of the payment or satisfaction of the harbour improvement rate and all other rates dues and charges lawfully levied by the Board.
+*[repealed]*
+
+## History
+
+- Section 19: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

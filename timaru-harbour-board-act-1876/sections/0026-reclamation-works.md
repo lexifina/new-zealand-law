@@ -1,3 +1,7 @@
-# Section 26: Reclamation works.
+# Section 26: Reclamation works
 
-The Board may reclaim from the sea any land which may be or become vested in it, and for such purpose may construct and maintain such works as may be necessary.
+*[repealed]*
+
+## History
+
+- Section 26: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

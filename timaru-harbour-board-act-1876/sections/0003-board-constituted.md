@@ -1,3 +1,7 @@
-# Section 3: Board constituted.
+# Section 3: Board constituted
 
-The Board shall consist of eleven members, of whom the person for the time being holding the office of Mayor of Timaru shall *ex officio* be one, and ten others, of whom six shall be elected and four appointed, as hereinafter provided.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

@@ -1,15 +1,7 @@
-# Section 4: Elective members.
+# Section 4: Elective members
 
-The six elective members shall consist of the following persons:—
+*[repealed]*
 
-- **((1.))** One person elected by the Geraldine Road Board.
+## History
 
-- **((2.))** One person elected by the Mount Peel Roard Board.
-
-- **((3.))** One person elected by the Temuka Road Board.
-
-- **((4.))** One person elected by the Levels Road Board.
-
-- **((5.))** One person elected by the Waimate Road Board.
-
-- **((6.))** One person elected by the Mount Cook Road Board.
+- Section 4: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

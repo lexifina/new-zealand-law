@@ -1,3 +1,7 @@
-# Section 41: Production of *Gazette* to be *primâ facie* evidence of validity of by-laws or regulations.
+# Section 41: Production of *Gazette* to be *prima facie* evidence of validity of by-laws or regulations
 
-Where any by-laws or regulations are required to be published in the *Gazette* the production of the *Gazette* containing such by-laws or regulations shall in all proceedings be alone sufficient *primâ facie* evidence that all the provisions of this Act relating to the making and confirmation of such by-laws have been duly complied with, and that such by-laws or regulations are in full force and effect, and the onus of proving the contrary shall in every case be on the party disputing the validity of such by-laws or regulations.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

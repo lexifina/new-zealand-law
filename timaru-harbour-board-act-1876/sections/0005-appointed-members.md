@@ -1,3 +1,7 @@
-# Section 5: Appointed members.
+# Section 5: Appointed members
 
-The appointed members shall consist of four persons to be from time to time appointed by the Governor, and whose appointment shall be notified in the *Gazette*.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

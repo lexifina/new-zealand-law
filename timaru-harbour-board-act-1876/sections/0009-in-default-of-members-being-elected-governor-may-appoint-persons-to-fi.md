@@ -1,3 +1,7 @@
-# Section 9: In default of members being elected, Governor may appoint persons to fill vacancies.
+# Section 9: In default of members being elected, Governor may appoint persons to fill vacancies
 
-In the event of the electors refusing or neglecting to elect the full number of elective members of the Board required by this Act, or to supply any vacancies in the seats of elective members, it shall be lawful for the Governor to appoint as many members as may be necessary to complete such number or to supply such vacancies, as the case may be.
+*[repealed]*
+
+## History
+
+- Section 9: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).

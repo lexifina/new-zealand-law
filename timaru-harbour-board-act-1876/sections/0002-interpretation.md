@@ -1,13 +1,7 @@
-# Section 2: Interpretation.
+# Section 2: Interpretation
 
-In the construction of this Act the following words and expressions shall have the meanings hereby assigned to them, unless there shall be something in the context repugnant thereto:—
+*[repealed]*
 
-“Port” means the Port of Timaru as defined at the time of the coming into operation of this Act, or as it may hereafter be defined under “The Marine Act, 1867,” or any Act amending the same.
+## History
 
-“Board” means the Harbour Board constituted under the provisions of this Act.
-
-“Borough” means the Borough of Timaru.
-
-*“Gazette*” means the *New Zealand Gazette*.
-
-“Gazetted” means inserted in the *Gazette*.
+- Section 2: repealed, on 1 January 1879, by section 3 of the Harbours Act 1878 (1878 No 35).
