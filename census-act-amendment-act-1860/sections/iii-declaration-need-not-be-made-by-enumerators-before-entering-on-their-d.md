@@ -1,0 +1,3 @@
+# Section III: Declaration need not be made by Enumerators before entering on their duties.
+
+The provisions of the fifth Section of the said Census Act 1858, (by which Enumerators and Sub-Enumerators are required respectively to make a certain Declaration on entering upon the duties of either of the said Offices), together with Schedule C of the said Act, are hereby repealed; but the provisions of the said Act respecting an Affirmation to be made by every Enumerator and Sub Enumerator respectively at the close of the performance of his duties, as contained in the ninth and the twelfth Sections, together with such portion of the thirteenth Section as is applicable to the case of a false Affirmation, shall continue in force.
