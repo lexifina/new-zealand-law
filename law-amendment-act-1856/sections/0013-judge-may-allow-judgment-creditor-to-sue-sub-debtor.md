@@ -1,0 +1,3 @@
+# Section 13: Judge may allow judgment creditor to sue sub-debtor.
+
+If the sub-debtor dispute his liability, the Judge, instead of making an order that execution shall issue, may order that the judgment creditor shall be at liberty to proceed against the sub-debtor by writ, calling upon him to show cause why there should not be execution against him for the alleged debt, or for the amount due to the judgment debtor if less than the judgment debt, and for costs of suit; and the proceedings upon such suit shall be the same as nearly as may be as upon a writ of revivor issued under the general rules of the said Court.
