@@ -1,0 +1,5 @@
+# Section 8: By-laws.
+
+It shall be lawful for the Council (two-thirds thereof being present at any meeting for the purpose), for the more effectual exercise of the powers hereby given and for the good rule and government of the borough, to make from time to time such by-laws as may seem meet, and by such by-laws to impose any fine not exceeding five pounds upon any person offending against the same:
+Provided that no such by-laws shall be of any force until the expiration of three calendar months after a copy thereof sealed with the Seal of the borough shall have been sent to the Colonial Secretary to be submitted by him to His Excellency the Governor, and until a copy thereof shall have been affixed for the like period upon the outside of the Town Hall or place wherein the Council shall meet, unless such by-laws shall previously have received the sanction of His Excellency the Governor and shall have been affixed for one calendar month upon the outside of the Borough Hall.
+If at any time within such period His Excellency the Governor shall disallow such by-laws or any part thereof, the same or the part disallowed shall not come into operation.

@@ -1,0 +1,3 @@
+# Section 61: Constables.
+
+It shall be lawful for the Watch Committee, or if there shall be no such Committee then for the Council, to appoint a sufficient number of fit men (removable at the pleasure of such Committee or Council) to act as constables for keeping the peace by day and by night, who shall within the limits of the borough have all such powers and privileges and be liable to all such duties and responsibilities as any constable may by law have or be liable to, and shall obey all lawful directions touching the execution of their office which they may from time to time receive from any Police Magistrate having jurisdiction within the borough.
