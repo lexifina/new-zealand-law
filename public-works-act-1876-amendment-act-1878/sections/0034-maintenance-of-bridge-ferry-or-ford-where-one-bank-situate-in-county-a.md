@@ -1,0 +1,3 @@
+# Section 34: Maintenance of bridge, ferry, or ford where one bank situate in county and other in borough.
+
+If a bridge, ferry, or ford crosses a river where one bank thereof is situate in a borough and the other bank thereof is situate in a county, the Minister may direct which local governing body shall have the control thereof; but the cost of constructing or maintaining any such bridge, ferry, or ford shall be contributed to *pro rata*, in proportion to the rateable values of property in such borough and county respectively; and such contribution may be recovered in any Court of competent jurisdiction by the borough or county having the control of such bridge, ferry, or ford, from the other local governing body, as the case may be.

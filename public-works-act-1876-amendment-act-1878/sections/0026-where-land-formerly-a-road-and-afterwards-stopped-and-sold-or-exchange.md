@@ -1,0 +1,5 @@
+# Section 26: Where land formerly a road, and afterwards stopped, and sold or exchanged, Governor may perfect same.
+
+Whenever it shall be made to appear to the satisfaction of the Governor that any road has been stopped under the authority of an Act of the General Assembly or Ordinance of a Provincial Council, and the same or any part thereof has heretofore been sold or exchanged, or agreed to be sold or exchanged, whether the contract for such sale or exchange be in writing or not, then it shall be lawful, for the purpose of completing and perfecting such agreement, sale, or exchange, for the Governor to issue such grants or execute such conveyances, transfers, and other assurances as he may deem, advisable.
+Any road stopped under the authority of any Act or Ordinance may be sold or exchanged by the Governor, if the land occupied by the stopped road is not required for public use.
+The Governor may execute all necessary grants and assurances, and do all things requisite to carry into effect any sale or exchange.
