@@ -1,0 +1,3 @@
+# Section 12: Register to be kept.
+
+There shall be kept at the offices of the said Council in the City of Dunedin aforesaid a register of all debentures issued and made under the authority of this Act, and within fourteen days after notice of the sale of any debenture shall have been received by the said Town Clerk an entry shall be made in the said register of the number and date of the debenture so sold and of the particulars relating thereto, and every such register shall be open to public inspection at all reasonable times without fee or reward; and any person having charge of the said register, who shall improperly or without reasonable excuse refuse to allow such inspection, shall be liable to a penalty, to be summarily enforced, not exceeding twenty pounds.

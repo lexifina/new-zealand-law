@@ -1,0 +1,3 @@
+# Section 2: Otago Municipal Corporations Ordinance, 1865, and Dunedin City Council Borrowing Powers Extension Ordinance, 1874, to be read (in part) with this Act.
+
+The provisions of the Ordinances of the Superintendent and Provincial Council of the Province of Otago intituled respectively The Otago Municipal Corporations Ordinance, 1865, and The Dunedin City Council Borrowing Powers Extension Ordinance, 1874, shall be applicable to the moneys to be borrowed under this Act, and the securities for the same and the interest thereon, and, so far as they relate to the moneys to be borrowed under this Act, shall be incorporated with and shall be read and construed as if forming part of this Act.
