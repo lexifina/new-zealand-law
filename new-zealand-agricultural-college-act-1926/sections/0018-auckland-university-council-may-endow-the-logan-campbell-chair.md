@@ -1,0 +1,3 @@
+# Section 18: Auckland University Council may endow the Logan Campbell Chair.
+
+The Council of the Auckland University College is hereby authorized to transfer absolutely to the Council of the College of Agriculture the whole of the moneys received by it from the estate of the late Sir John Logan Campbell, together with moneys received from the Consolidated Fund by way of subsidy thereon, and all accumulated interest, and all other funds held on account of that College for the purpose of higher education in agriculture, and such moneys shall be held by the Council in trust to endow a Chair in some branch of agriculture to be known as the Logan Campbell Chair.
