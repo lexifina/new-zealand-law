@@ -1,0 +1,3 @@
+# Section 3: Parts of Horowhenua inalienable.
+
+Notwithstanding the provisions of any Act to the contrary, the several parcels of land in the Provincial District of Wellington known respectively as Horowhenua number six, Horowhenua number eleven, and Horowhenua number twelve, and every part thereof, shall be inalienable in any manner whatsoever until the termination of the next session of the General Assembly; and any action heretofore commenced or proceedings taken and now pending in relation thereto, or in relation to the payment or distribution of any rents or profits arising therefrom, shall be and the same are hereby stayed until the end of the next session of the General Assembly.
