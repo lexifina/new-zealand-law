@@ -1,0 +1,4 @@
+# Section 6: Commissioners to have full powers of management.
+
+When any lands within the jurisdiction of any Commissioners shall have been or shall be reserved or set apart for the benefit of the said aboriginal inhabitants over which lands the Native title shall have been extinguished, such Commissioners shall have and exercise over such lands full power of management and disposition, subject to the provisions of this Act; and, subject to such provisions, may exchange absolutely, sell lease or otherwise dispose of such lands in such manner as they in their discretion shall think fit, with a view to the benefit of the aboriginal inhabitants for whom the same may have been set apart.
+And no purchaser lessee or other person paying money to such Commissioners shall be afterwards answerable for such money or be bound to see to the application thereof.

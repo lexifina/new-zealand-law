@@ -1,0 +1,3 @@
+# Section 8: Lands may be set apart as special endowments.
+
+The Commissioners with such assent as aforesaid may set apart any such lands as sites for churches chapels or burial-grounds, and also by way of special endowment for schools hospitals or other eleemosynary institutions for the benefit of the said aboriginal inhabitants, and may either manage such lands for the benefit of such special endowments, and may exercise in relation thereto the same powers as are hereby vested in them, or may with such assent as aforesaid transfer such lands to any person or persons body corporate or bodies corporate as Trustees of such endowments, subject to such provisions for insuring the proper application thereof as may be thought fit.
