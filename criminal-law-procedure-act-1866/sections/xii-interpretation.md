@@ -1,0 +1,3 @@
+# Section XII: Interpretation.
+
+The word counsel in this Act shall be construed to apply not only to barristers-at-law but also to attorneys and solicitors in all cases where attorneys and solicitors are allowed by law or by the practice of any court to appear as advocates And the word foreman in this Act shall include any member of such Grand Jury who may for the time being act on behalf of such foreman in the examination of witnesses in support of any Bill of Indictment And the word oath in this Act shall include affirmation when by law such affirmation is required or allowed to be taken in lieu of an oath.
