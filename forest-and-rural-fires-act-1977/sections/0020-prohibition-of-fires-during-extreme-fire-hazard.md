@@ -1,0 +1,7 @@
+# Section 20: Prohibition of fires during extreme fire hazard
+
+- **((1))** On any specified day or days in respect of which the Minister or Director-General has caused to be broadcast a warning of the occurrence or likelihood of the occurrence of weather or other conditions that may present an extreme fire hazard whereby life and property may be endangered by the outbreak or spreading of fires in any specified area, whether in a district or not, no person shall in that area light any fire in the open air or cause or permit any such fire to be lighted notwithstanding any other enactment.
+
+- **((2))** On any specified day or days in respect of which a Fire Officer has, by notice, given a warning to any person of the occurrence or likelihood of the occurrence of weather or other conditions that may present an extreme fire hazard whereby life and property may be endangered by the outbreak or spreading of fires in any specified area, whether in a district or not, that person shall not in that area light any fire in the open air or cause or permit any such fire to be lighted notwithstanding any other enactment.
+
+- **((3))** Every person commits an offence against this Act who, during the currency of any such warning, and without the authority of a special permit issued pursuant to section 24 of this Act, lights any fire in the open air, or causes or permits any such fire to be lighted.
