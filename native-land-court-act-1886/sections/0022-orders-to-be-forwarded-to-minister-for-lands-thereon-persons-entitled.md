@@ -1,0 +1,3 @@
+# Section 22: Orders to be forwarded to Minister for Lands. Thereon persons entitled to have warrant for Land Transfer certificate issued.
+
+It shall be a duty of the Chief Judge forthwith, upon the title to the land the subject of each such order becoming ascertained, to forward to the Minister of Lands one of the duplicate orders aforesaid, either as originally made, if not varied or altered, or as varied or altered on rehearing, and thereon the Natives named in such order as owners shall be entitled to have issued to them a warrant under The Land Transfer Act, 1885, for the issue of a certificate of title for the land the subject of such order.

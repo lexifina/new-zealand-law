@@ -1,0 +1,3 @@
+# Section 35: Ante-vesting of Crown grants.
+
+Where deeds intended to affect land divided under any Act hereby repealed or partitioned under this Act, have by any Natives taking under any such partition or division as aforesaid, been executed since the day when, as to the land divided or partitioned, the certificate of Native Land Court title or memorial of ownership therefor took effect a Crown grant issued or to be issued for any parcel of such land shall, for the purpose of completing the title of parties under such deeds be deemed to have had effect on and from the day when the certificate or memorial took effect as aforesaid.

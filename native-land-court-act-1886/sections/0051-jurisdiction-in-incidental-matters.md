@@ -1,0 +1,3 @@
+# Section 51: Jurisdiction in incidental matters.
+
+As to any matter or question which may arise in relation to land and to Native land or title thereto, or in relation to the ownership of any improvements thereon, over which no jurisdiction is given heretofore, but as to which it may be convenient that such jurisdiction should be possessed by the Court, the Governor in Council may, by order, declare that any such matter or question which shall be specified in such order shall be within the jurisdiction of the Court, and thereon the Court and each Judge thereof shall have full jurisdiction and power to decide and make order as it may deem fit, and which decision or order shall be valid and binding in law.
