@@ -1,0 +1,3 @@
+# Section 3: Land to revest in Corporation on 19th September, 1899.
+
+On the nineteenth day of September, one thousand eight hundred and ninety-nine, the said land shall, without the execution of any instrument, revest in the said Corporation for the same estate and interest as it possessed therein immediately prior to the date upon which it was taken by Proclamation as aforesaid; and the District Land Registrar shall, on the application of the said Corporation, and without cost, make all entries and do all acts necessary in order to register the said Corporation as the proprietor thereof accordingly.
