@@ -1,0 +1,5 @@
+# Section 1: Short Title and commencement
+
+- **((1))** This Act may be cited as the Republic of Zambia Act 1965.
+
+- **((2))** This Act shall be deemed to have come into force on the twenty-fourth day of October, nineteen hundred and sixty-four.
