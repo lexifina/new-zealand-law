@@ -1,0 +1,3 @@
+# Section 84: Spirits may be repacked in bonded warehouse.
+
+With the sanction of the Chief Inspector of Distilleries and after such notice given by the respective proprietors and at such times and under such regulations as the Commissioner of Customs shall from time to time require and direct it shall be lawful in any such bonded warehouse to sort separate pack and repack any such spirits as aforesaid and to make such lawful alterations therein as may be necessary for the preservation sale shipment or legal disposal thereof and also to take such samples of the same as may be allowed by the Commissioner of Customs with or without entry and with or without payment of duty except as the same may eventually become payable as on a deficiency of the original quantity.

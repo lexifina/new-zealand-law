@@ -1,0 +1,3 @@
+# Section 86: Spirits &c. may be removed from Customs warehouses to distillery store to be rectified.
+
+It shall be lawful for the Commissioner of Customs if he shall think fit under such rules and regulations and subject to such conditions as he may make in that behalf to permit any spirits wine beer or other spirituous or fermented liquor lodged or deposited in any bonded warehouse under the control of the Customs to be removed to the cellar or storeroom or bonded warehouse of any licensed distiller for the purpose of being distilled or rectified in bond or of being methylated under the supervision of an officer or officers appointed under this Act.

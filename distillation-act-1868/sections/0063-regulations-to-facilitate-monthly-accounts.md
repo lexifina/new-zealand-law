@@ -1,0 +1,3 @@
+# Section 63: Regulations to facilitate monthly accounts.
+
+Between the hours of ten o’clock in the night time of the last day of every month and six o’clock in the morning thereafter ensuing it shall not be lawful for any distiller to have or keep any feints low wines or spirits in any vessel in his distillery except in the chargers and in the vats in the registered cellar or storeroom for the reception of spirits nor to have or keep in any vessel any wort or wash the lowest specific gravity of which shall have been declared pursuant to this Act and any distiller offending herein shall be liable to a penalty of fifty pounds.

@@ -1,0 +1,3 @@
+# Section 66: Change in form of utensils.
+
+If at any time it shall be made to appear to the Commissioner of Customs that in any distilling apparatus used in any distillery any vessel or utensil is required of a character form and description different from those hereinbefore mentioned and that such vessel or utensil so required will not in any way be conducive to any evasion of the provisions of this Act it shall be lawful for such Commissioner upon the certificate of the Chief Inspector of Distilleries to permit the use of such vessels and utensils as if the same had been expressly authorized by this Act.

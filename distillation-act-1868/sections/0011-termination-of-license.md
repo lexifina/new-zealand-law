@@ -1,0 +1,3 @@
+# Section 11: Termination of license.
+
+All licenses which may be granted under this Act shall continue in force until the thirty-first day of December next following the granting thereof and there shall be paid to the Commissioner of Customs or other person appointed to receive the same by the person obtaining such license in respect of every such license the sums respectively mentioned in the fifth Schedule of this Act and upon such payment and upon the production of a certificate from the Chief Inspector of Distilleries that all the requirements of this Act have been complied with such license shall forthwith issue to the person who shall be entitled to the same and all such sums of money shall go and be paid to the Consolidated Fund.

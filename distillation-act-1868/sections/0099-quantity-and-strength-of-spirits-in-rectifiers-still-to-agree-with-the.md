@@ -1,0 +1,3 @@
+# Section 99: Quantity and strength of spirits in rectifier’s still to agree with the notice.
+
+It shall be lawful for any Inspector of Distilleries at all times to ascertain the quantity and strength of the spirits contained in the still of any rectifier and to take an account thereof and if at the time specified in the notice as last aforesaid the quantity and strength of such spirits so ascertained and taken an account of by such officer shall be found not to agree with the quantity and strength as set forth by such rectifier in such notice as last aforesaid such rectifier shall be liable to a penalty of fifty pounds.

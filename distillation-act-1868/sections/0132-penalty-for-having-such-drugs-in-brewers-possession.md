@@ -1,0 +1,3 @@
+# Section 132: Penalty for having such drugs in brewer’s possession.
+
+Any brewer or retailer of beer who shall have in his possession any cocculus indicus nux vomica tobacco tobacco-juice opium aloes faba amasa grains of paradise cannabis indicus or any extract decoction infusion or other preparation thereof respectively otherwise than for some medicinal or domestic purpose the proof of which shall lie on such brewer or retailer shall be liable to a penalty of fifty pounds and all such deleterious substances so found in the possession of such brewer or retailer of beer may be seized by any Inspector of Distilleries or other authorized officer and shall be forfeited.

@@ -1,0 +1,3 @@
+# Section 39: As to yeast and spent wash.
+
+It shall not be lawful for any distiller to add to the worts contained in any fermenting back any composition for exciting fermentation except after having served one hour’s notice thereof to the officer on duty and in the presence of such officer and in any quantity not exceeding the proportion of ten gallons of any such composition to one hundred gallons of any such worts and any distiller offending against the provision herein contained shall be liable to a penalty of two hundred pounds Provided that at any time before the declaration of the specific gravity first hereinafter mentioned it shall be lawful for the distiller to make use of spent wash in the preparation of worts.

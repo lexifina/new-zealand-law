@@ -1,0 +1,3 @@
+# Section 110: Subsequent arrest of parties escaping.
+
+If any person so liable to be arrested as aforesaid shall not be arrested at the time of committing the offence for which he is liable to be arrested or after arrest shall make his escape it shall and may be lawful for any Inspector or other Officer of Distilleries Officer of Customs Officer of Police or other person appointed as aforesaid or for any Constable to arrest such person so liable to arrest as aforesaid at any time afterwards and to take him before any Judge of the Supreme Court or Justice or Justices of the Peace to be dealt with as aforesaid.

@@ -1,0 +1,3 @@
+# Section 4: License how obtained.
+
+Any person desirous of obtaining a license to distill or to rectify and compound spirits shall make application in writing addressed to the Commissioner of Customs for such license and such application shall describe the premises where such distillation is to be carried on and shall be accompanied by a plan of such premises showing the situation of the still and all other vessels and apparatus to be used on such premises together with the dimensions and capacity of all such vessels and apparatus and such plan shall contain such other particulars as shall from time to time be required and directed by such Commissioner to be given.

@@ -1,0 +1,3 @@
+# Section 88: Spirits may be removed to any Colonial port under bond.
+
+Spirits warehoused as aforesaid being first duly entered at the Custom House may be delivered under the authority of the Collector or other Chief Officer of Customs without payment of duty for the purpose of removal to any port within the boundaries of the Colony under bond to the satisfaction of the said Collector or other Chief Officer of Customs for the due arrival of such goods at such port and for the payment of the duty payable thereon upon being landed to the officer appointed to receive the same or for the safe deposit of the same in some duly approved bonded warehouse at such port.

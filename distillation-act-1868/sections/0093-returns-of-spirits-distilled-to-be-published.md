@@ -1,0 +1,3 @@
+# Section 93: Returns of spirits distilled to be published.
+
+Within three months of the thirty-first day of December in every year after the coming into operation of this Act the Commissioner of Customs shall cause returns to be made and published in the *New Zealand Gazette* specifying the number of imperial gallons of spirits distilled in the Colony received into all bonding warehouses during the previous year the number of imperial gallons of such spirits cleared and taken out of such warehouses for home consumption and for exportation respectively and the number of imperial gallons of such spirits remaining in such warehouses on the thirty-first day of December in each year.

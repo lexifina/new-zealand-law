@@ -1,0 +1,3 @@
+# Section 127: Premises to be open for inspection.
+
+All premises registered and licensed as aforesaid shall be open at all times to the inspection of an Inspector of Distilleries Officer of Customs or person appointed as aforesaid who shall respectively have power to enter into and search all such premises and the Commissioner of Customs may lawfully suspend or revoke the license of a brewer who shall be convicted of obstructing or preventing any officer or his assistant in or from entering into a brewery or any house outhouse store or other place whatsoever of such brewer for the purpose of such inspection as aforesaid.

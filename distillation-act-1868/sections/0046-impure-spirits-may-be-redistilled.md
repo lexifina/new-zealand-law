@@ -1,0 +1,3 @@
+# Section 46: Impure spirits may be redistilled.
+
+If at any time it shall be made to appear to the satisfaction of the Chief Inspector of Distilleries that any spirits distilled have become impure from having passed through pipes or vessels which have become foul it shall be lawful for such Chief Inspector by writing under his hand to permit the re-distillation of such impure spirits and to make an allowance for loss arising from such re-distillation Provided that in no case shall such allowance exceed two per centum on the number of gallons of spirits delivered out of the cellar or storeroom hereinbefore mentioned for such re-distillation.

@@ -1,0 +1,3 @@
+# Section 38: Notice of mashing.
+
+From and after the passing of this Act it shall not be lawful for any distiller to commence mashing without having first served a written notice of at least sixteen hours on the officer on duty specifying therein the back or backs which he intends to set up and the kind of material and the weight thereof which he intends to use during the twenty-four hours next following on the expiration of the said sixteen hours and similar notice shall be given from day to day of every such mashing and if any such distiller shall commence mashing without having given such notice he shall be liable to a penalty of one hundred pounds Provided that for every day after the first day a notice of at least six hours shall be sufficient instead of sixteen.

@@ -1,0 +1,3 @@
+# Section 62: Duty chargeable on deficiency.
+
+Whenever any such deficiency shall be found to exist it shall not be lawful for any distiller after he shall have been served with a copy of such computation and before the production to the officer on duty of a certificate of the due payment of the full duty chargeable on such deficiency signed by the Collector of Customs or other officer appointed to receive the same either to commence the operation of mashing or to remove any spirits out of the registered cellar or storeroom and any distiller offending herein shall be liable to a penalty of two hundred pounds.

@@ -1,0 +1,3 @@
+# Section 144: Offence to be set forth in the words of the Act.
+
+Every information for any penalty or forfeiture under this or any other Act now or hereafter in force relating to the distillation or rectifying of spirits and any conviction or warrant of commitment for any penalty shall be deemed valid and sufficient in which the offence for which such penalty shall be inflicted or the cause of forfeiture is set forth in the words of this or any other such Act as aforesaid or in words to the like effect and no such information shall be quashed for want of form or for any mere literal or clerical errors or omissions not affecting the substantial merits or justice of the case.

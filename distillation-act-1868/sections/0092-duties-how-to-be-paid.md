@@ -1,0 +1,3 @@
+# Section 92: Duties how to be paid.
+
+All duties on spirits distilled in the Colony and deposited in other bonding warehouses under the supervision of the Collector of Customs shall be paid to the Collector of Customs in the same manner and under the same regulations as for imported spirits in bond Provided that in places where there is no Collector of Customs the duties on spirits distilled in the Colony as aforesaid shall be paid to such other officer as the Governor in Council may appoint to receive the same in the same manner and under the same regulations as if paid to a Collector of Customs.

@@ -1,0 +1,3 @@
+# Section 139: Clerk of the Resident Magistrate’s Court to make returns.
+
+The Clerk of the Court at every place where a Resident Magistrate’s Court or Court of Petty Sessions is or shall be established shall within ten days after every such registration as aforesaid make a return thereof to the Chief Inspector of Distilleries which return shall be an exact copy of every such registration certificate and every such clerk of such Court who shall fail or neglect to make any such return as aforesaid shall be liable to a penalty not exceeding five pounds and the Chief Inspector of Distilleries shall cause the name and residences of all persons so registered as aforesaid to be published in the *New Zealand Gazette*.

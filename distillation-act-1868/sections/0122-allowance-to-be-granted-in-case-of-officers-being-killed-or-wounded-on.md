@@ -1,0 +1,3 @@
+# Section 122: Allowance to be granted in case of officers being killed or wounded on service.
+
+If any officer employed under this Act or in the service of the Excise shall be killed maimed wounded or in any way injured in the due execution of his office or if any person acting in his aid or assistance or duly employed for the prevention of smuggling or illicit distillation shall be so killed maimed wounded or in any way injured while so aiding such officer so employed the Governor in Council may make such provision for such officer or person or for the widows and families of such as shall be killed as may seem fit subject in each case to the approval of the General Assembly in its then next ensuing Session.

@@ -1,0 +1,3 @@
+# Section 45: Regulations for production of spirits without previous production of low wines.
+
+If any licensed distiller shall make use of any apparatus for distilling by means of which spirits are capable of being produced without the previous or intermediate production of low wines then the spirits so made shall be conveyed direct from the condensing chamber or safe by means of a close metal pipe into the receiver and from thence conveyed by means of a close metal pipe fixed in the bottom of such receiver and leading into the vat or vats which shall be placed in the spirit cellar or storeroom hereinbefore mentioned.

@@ -1,0 +1,3 @@
+# Section 60: Rate of duty.
+
+From and after the commencement of this Act there shall be paid levied and collected towards the Consolidated Revenue of the Colony upon every gallon of spirits that may be or has been distilled in the Colony from whatever material the same may be made or distilled a duty one-half of that charged for the time being upon a gallon of spirits imported into the Colony and such duties respectively shall be paid upon the gallon standard measure of spirits of the strength of proof by Sykes’s hydrometer and so in proportion for any greater strength than proof and also upon any deficiences ascertained in the manner hereinafter directed.

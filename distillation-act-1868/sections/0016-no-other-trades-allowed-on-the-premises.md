@@ -1,0 +1,3 @@
+# Section 16: No other trades allowed on the premises.
+
+No other business or work except that of a distiller or that of coopering or repairing casks cases or other vessels for the removal of spirits shall be carried on within the premises of a distiller under a penalty of twenty pounds except by the permission in writing of the Commissioner of Customs upon the certificate of the Chief Inspector of Distilleries or other officer acting on his behalf Provided always that it shall be lawful for the distiller to employ workmen for the necessary repairs or alterations of his premises and to have and keep a forge for the working of the iron required in such repairs or alterations.

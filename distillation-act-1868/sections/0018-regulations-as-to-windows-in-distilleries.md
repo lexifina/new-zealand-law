@@ -1,0 +1,3 @@
+# Section 18: Regulations as to windows in distilleries.
+
+Every licensed distiller shall cause windows or convenient apertures to be made in every licensed distillery for the admission of sufficient light into every part thereof and no license shall be granted or renewed until it be certified by the Chief Inspector of Distilleries or other officer that sufficient light has been admitted into the building and every such licensed distiller shall cause lamps or lights to the satisfaction of the officer on duty to be lighted and kept burning at all hours between sunset and sunrise during such times as the distillery shall be in operation and any distiller who shall neglect to keep such lamps or lights burning as aforesaid shall be liable to a penalty of ten pounds.
