@@ -1,0 +1,3 @@
+# Section 14: Saving of existing bylaws
+
+Every bylaw made by any Underground Water Authority specified in the first column of the First Schedule to this Act that is in force immediately before the commencement of this Part of this Act shall, so far as it is not inconsistent with this Act, for all purposes be deemed to have been made by the local authority specified, opposite the name of the Authority, in the second column of the said First Schedule, acting in the capacity of a Regional Water Board, and shall continue in force within those parts of the Regional Water Board’s region to which it related when made until it is superseded by a bylaw made by the Regional Water Board.
