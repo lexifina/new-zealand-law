@@ -1,0 +1,3 @@
+# Section 14: Punishment for rescuing convicts.
+
+If any person shall rescue or attempt to rescue or assist in rescuing or attempting to rescue any convict under sentence of penal servitude from the custody of any Sheriff, Gaoler, Overseer, or other person conveying removing transporting or re-conveying such convict, or if any person shall aid or assist any convict under sentence of penal servitude to escape from the custody of any Sheriff, Gaoler, Overseer, or other person, such person so offending shall, upon conviction thereof, be sentenced to penal servitude for any term not exceeding ten years.

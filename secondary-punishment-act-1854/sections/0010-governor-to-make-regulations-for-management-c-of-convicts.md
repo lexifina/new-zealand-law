@@ -1,0 +1,4 @@
+# Section 10: Governor to make regulations for management &c of convicts.
+
+It shall be lawful for the Governor from time to time to make such rules and regulations as to him shall seem meet for the employment safe custody management and discipline of the convicts under sentence of penal servitude, and to enforce the observance of such rules and regulations by solitary confinement for any period or periods not exceeding fourteen days at any one time, and not to be repeated at a less interval than forty-two days, by placing in irons, and by such other prison discipline as may be prescribed in that behalf:
+Provided always that no rule or regulation awarding any such punishment as aforesaid shall come into operation until a copy thereof shall have been first published in the New Zealand Government *Gazette*.

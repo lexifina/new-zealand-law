@@ -1,0 +1,4 @@
+# Section 7: Convicts already under sentence of transportation to be kept in penal servitude.
+
+And whereas there are divers persons now in custody under sentence or order of transportation, who cannot conveniently be sent beyond the seas:
+Be it therefore enacted that every person who may be under such sentence or order when this Act shall come into operation shall, instead of being transported for the period for which such person shall have been so sentenced or ordered as aforesaid, be kept in penal servitude within the Colony for and during the lowest term hereinbefore provided as an equivalent for the period of transportation to which such person may have been sentenced or ordered as aforesaid, such term of penal servitude being computed to commence from the date of the conviction of such person.
