@@ -1,0 +1,3 @@
+# Section 12: Compensation for land taken or acquired.
+
+In any case where land is taken or acquired under the provisions of The Land for Settlements Act, 1894, or The Public Works Act, 1894, the sum to be offered by the Minister shall be a sum not less than the valuation of the land appearing on the general valuation-roll, and if such offer is not accepted by the owner, then the compensation payable shall, in the case of lands acquired or taken under The Land for Settlements Act, 1894, be ascertained by the Court and in the manner prescribed by that Act, and, in the case of lands acquired or taken under The Public Works Act, 1894, by the Court and in the manner prescribed by that Act.

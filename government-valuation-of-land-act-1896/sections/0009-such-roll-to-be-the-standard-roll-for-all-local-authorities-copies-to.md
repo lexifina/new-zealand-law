@@ -1,0 +1,3 @@
+# Section 9: Such roll to be the standard roll for all local authorities.Copies to be supplied.
+
+The general valuation-roll, so long as it continues in force, shall be the standard roll from which the valuation-rolls of all local authorities having rating-powers and rating on the capital or on the unimproved value shall be framed; and for that purpose the Valuer-General, at the request of each such local authority, and upon receiving from it an accurate description of the boundaries of its rating district, shall, in the prescribed manner and form, compile from the general valuation-roll and supply to such local authority a valuation-roll of all rateable property within such rating district.
