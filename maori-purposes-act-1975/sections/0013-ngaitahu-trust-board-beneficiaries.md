@@ -1,3 +1,7 @@
 # Section 13: Ngaitahu Trust Board beneficiaries
 
-Section 6 of the Maori Trust Boards Act 1955 (as amended by section 16 of the Maori Purposes Act 1966) is hereby amended by omitting from subsection (9) the words “within two years commencing with the first day of January, nineteen hundred and sixty-seven”.
+*[repealed]*
+
+## History
+
+- Section 13: repealed, on 24 April 1996, by section 34(1) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
