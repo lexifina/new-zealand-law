@@ -1,0 +1,4 @@
+# Section 27: Empowering Chief Judge to hear matters affecting Waimarino E9 and E10.
+
+To give effect to a recommendation of the Native Affairs Committee of the House of Representatives upon petition No. 96 of Session II, nineteen hundred and twenty-three, the Chief Judge of the Native Land Court is hereby empowered to inquire into the circumstances affecting the alienations of the lands known as Waimarino E9 and E10 referred to in the said petition, and, if he sees fit, to confirm the said alienations, or any of them, subject to such terms and conditions as may seem fair and reasonable.
+The Chief Judge, in exercising his powers hereunder, shall have all the powers and jurisdiction of the President of the Aotea District Maori Land Board, and may execute and seal in the name of and for the said Board any certificate of confirmation that may be required, and the same shall take effect as if granted or sealed by the Board in its ordinary jurisdiction.

@@ -1,0 +1,5 @@
+# Section 25: Rectifying error in succession orders to Rapata Nepia (deceased).
+
+- **((1.))** The order of the Native Land Court dated the second day of October, nineteen hundred and seven, granting succession to Rapata Nepia (deceased) in respect of his interest in the land known as Houpoto No. 3, is hereby cancelled.
+
+- **((2.))** The said Court is hereby empowered to inquire into the circumstances attending the making of orders dated the nineteenth day of September, nineteen hundred and seven, granting succession to Rapata Nepia (deceased) in respect of his interest in the lands known as Rangitaiki, Lot 28B, and Rangitaiki, Lot 31, and if it finds that any person has been included in either of the said orders that rightly should not have been so included it may make an order vesting so much of the share and interest awarded to any such person wrongly included as has not been the subject of any alienation by way of sale in such person as the Court thinks entitled thereto, subject to any existing lease or encumbrance lawfully entered into.
