@@ -1,0 +1,7 @@
+# Section 24: Benefits on death of survivor of contributor and dependant.
+
+### 1926, No. 16, s. 16
+
+- **((1))** If a contributor dies under such circumstances that no allowance is payable out of the Fund in pursuance of section twenty or section twenty-three of this Act, all the contributions made to the Fund by that contributor (less any moneys received by him from the Fund in his lifetime) shall be paid out of the Fund to the personal representatives of the deceased contributor, in trust for the persons entitled thereto under his will, or, in the case of his intestacy, in trust for the persons entitled to share in the distribution of his intestate estate.
+
+- **((2))** Where a contributor has made an election under section twenty of this Act to receive a pension jointly with an approved dependant and the survivor dies, the amount of the contributions of the contributor to the Fund, less any sums which the contributor has received out of the Fund in his lifetime, and less any sums which have been paid to the approved dependant under the said section twenty, and less any sums which have been paid or may become payable out of the Fund to or on behalf of any wife, child, or children of the contributor, shall be paid to the personal representatives of the deceased survivor in trust for the persons entitled thereto under his will, or, in the case of his intestacy, in trust for the persons entitled to share in the distribution of his intestate estate.
