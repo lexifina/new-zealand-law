@@ -1,0 +1,3 @@
+# Section 2: Time during which Trust Moneys remained unclaimed in Treasury to be counted for the purpose of the eighteenth section of the said Act as if they had during the same period been paid into Public Trust Fund.
+
+For the purposes of the eighteenth section of the said Act the period during which any moneys payable under the said Act into the Public Trust Fund shall have remained unclaimed in the Colonial Treasury before the coming into operation of the said Act shall be counted as if such Public Trust Fund had existed during such period and such moneys had during such period been paid into such Fund and had remained there unclaimed.
