@@ -1,0 +1,3 @@
+# Section 14: When annual payments to sinking fund to cease
+
+As soon as the Colonial Treasurer is satisfied that the accumulations of sinking fund in respect of any securities will suffice to redeem such securities at maturity, he shall notify the Public Trustee and the Commissioner thereof, whereupon the annual payments of sinking fund in respect of such securities shall thereafter cease, and all subsequent accretions of interest shall, without further appropriation than this Act, be paid into the Government Accident Insurance Account, unless and until the Colonial Treasurer otherwise directs.

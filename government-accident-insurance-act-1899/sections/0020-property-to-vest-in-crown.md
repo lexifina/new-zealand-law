@@ -1,0 +1,3 @@
+# Section 20: Property to vest in Crown.
+
+All moneys in the Government Accident Insurance Account, or payable into that account by any person whomsoever, and all real and personal property of any kind whatsoever, which at any time hereafter are acquired for the purposes of or with moneys belonging to the accident insurance branch of the business of the department, shall vest in Her Majesty, and be held and disposed of for the purposes of the accident insurance branch of the business of the department, in the same manner, *mutatis mutandis*, as in the case of moneys and property subject to the Life Insurance Acts.
