@@ -1,0 +1,9 @@
+# Section 243: Minister may make Government drains.
+
+- **((1.))** The Minister may construct Government drains through any lands within the colony.
+
+### All drains upon railway land to be Government drains.
+
+- **((2.))** All drains now or hereafter existing or made upon, above, or under any land on which any railway the property of Her Majesty and open for traffic is constructed, or upon, above, or under any land within the limits of such railway, shall be Government drains.
+
+- **((3.))** The Governor may from time to time, by Order in Council, declare any drain now or hereafter existing or made within the colony to be a Government drain, and may by any subsequent Order in Council revoke any such former Order, and may declare that any such drain shall cease to be a Government drain.

@@ -1,0 +1,3 @@
+# Section 197: Goods left without owner may be sold.
+
+If any goods are left on the premises of a railway, and the owner thereof or the person liable for the charges thereon is not known, the Minister may cause it to be publicly notified that such goods will be sold upon a day named in such notice, not less than one month from the publication thereof; and if such goods are not removed and the charges thereon paid before such day, the said goods may be sold, and the balance of the proceeds of such sale, after paying the charges upon such goods, shall be paid into the Public Trust Office, and shall be paid by the Public Trustee to any person establishing a lawful claim thereto.

@@ -1,0 +1,3 @@
+# Section 60: Case of member of Court dying or unable to act.
+
+If, before the award is given, any member of the Court dies or becomes incapable of acting, in the case of the Judge the Governor shall forthwith appoint some other Judge of the Supreme Court; in a case of a President, not being a Judge of the Supreme Court, the Judge shall forthwith appoint some other Judge of the District Court or Magistrate, as the case may be; and, in the case of an Assessor, the person having made the appointment shall forthwith, or, if he fail to do so, then the President shall appoint a fresh Assessor in the place of the member so dying or becoming incapable of acting: but the inquiry before the Court shall proceed as if no such change in its members had taken place.

@@ -1,0 +1,3 @@
+# Section 185: Railway servants may impound trespassing cattle.
+
+Any person employed on or about any railway, whether vested in Her Majesty, or in any company or other person, may impound cattle trespassing upon such railway; and any act, matter, or thing required under The Impounding Act, 1884, to be performed or done by the occupier of land as defined in such Act may be performed or done in respect of a railway by any person authorised generally or particularly for that purpose by or on behalf of the Minister, the district railway officer, or the General Manager or any District Manager of such railway.
