@@ -1,0 +1,12 @@
+# Imprest Supply (Third for 2001/02) Act 2001
+
+- Act 2001 No 94
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Expiry](sections/0003-expiry.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Authority to incur liabilities](sections/0005-authority-to-incur-liabilities.md)
+- [Section 6: Appropriation required](sections/0006-appropriation-required.md)
