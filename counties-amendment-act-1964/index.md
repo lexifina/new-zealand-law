@@ -1,0 +1,35 @@
+# Counties Amendment Act 1964
+
+- Act 1964 No 129
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Fresh elections of Councillors](sections/0002-fresh-elections-of-councillors.md)
+- [Section 3: Ouster of office of Councillor](sections/0003-ouster-of-office-of-councillor.md)
+- [Section 4: Annual allowance to Chairman](sections/0004-annual-allowance-to-chairman.md)
+- [Section 5: How money to be withdrawn from bank](sections/0005-how-money-to-be-withdrawn-from-bank.md)
+- [Section 6: Travelling allowances to members of committees](sections/0006-travelling-allowances-to-members-of-committees.md)
+- [Section 7: Insurance of persons cutting grass on roads](sections/0007-insurance-of-persons-cutting-grass-on-roads.md)
+- [Section 8: Naturalisation ceremonies](sections/0008-naturalisation-ceremonies.md)
+- [Section 9: Change of name of road](sections/0009-change-of-name-of-road.md)
+- [Section 10: Maximum drainage rate](sections/0010-maximum-drainage-rate.md)
+- [Section 11: Levying of drainage rates on graduated scale](sections/0011-levying-of-drainage-rates-on-graduated-scale.md)
+- [Section 12: Land drainage rating on acreage system](sections/0012-land-drainage-rating-on-acreage-system.md)
+- [Section 13: Classification of land by agreement](sections/0013-classification-of-land-by-agreement.md)
+- [Section 14: Annual charge for fire protection](sections/0014-annual-charge-for-fire-protection.md)
+- [Section 15: Council may purchase and develop land for commercial or industrial purposes](sections/0015-council-may-purchase-and-develop-land-for-commercial-or-industrial-pur.md)
+- [Section 16: Council may contract with owner to subdivide and develop land for housing](sections/0016-council-may-contract-with-owner-to-subdivide-and-develop-land-for-hous.md)
+- [Section 17: Bylaws as to mobile or travelling shops](sections/0017-bylaws-as-to-mobile-or-travelling-shops.md)
+- [Section 18: Contract bonds](sections/0018-contract-bonds.md)
+- [Section 19: Subdivision of land fronting existing narrow road](sections/0019-subdivision-of-land-fronting-existing-narrow-road.md)
+- [Section 20: Minimum frontage and area requirements](sections/0020-minimum-frontage-and-area-requirements.md)
+- [Section 21: Contribution by subdivider towards water supply](sections/0021-contribution-by-subdivider-towards-water-supply.md)
+- [Section 22: Reserves along seashore and banks of lakes, rivers, etc.](sections/0022-reserves-along-seashore-and-banks-of-lakes-rivers-etc.md)
+- [Section 23: Building lines](sections/0023-building-lines.md)
+- [Section 24: Variation or revocation of scheme plan](sections/0024-variation-or-revocation-of-scheme-plan.md)
+- [Section 25: Appeal against refusal to approve scheme plan](sections/0025-appeal-against-refusal-to-approve-scheme-plan.md)
+- [Section 26: Deposit of survey plan](sections/0026-deposit-of-survey-plan.md)
+- [Section 27: Previous approvals of Minister of Lands](sections/0027-previous-approvals-of-minister-of-lands.md)
+- [Section 28: Reserves created under Land Subdivision in Counties Act 1946](sections/0028-reserves-created-under-land-subdivision-in-counties-act-1946.md)
+- [Section 29: Access strips to rear sections](sections/0029-access-strips-to-rear-sections.md)

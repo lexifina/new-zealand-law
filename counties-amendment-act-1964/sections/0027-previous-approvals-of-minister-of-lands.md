@@ -1,0 +1,3 @@
+# Section 27: Previous approvals of Minister of Lands
+
+Section 43 of the Counties Amendment Act 1961 is hereby amended by omitting from subsection (4) the words those enactments shall continue to apply with respect to that scheme plan and that subdivision as if this Part of this Act had not been enacted, and substituting the words that enactment shall continue to apply with respect to that scheme plan and that subdivision, as if this Part of this Act had not been enacted, until the deposit of the survey plan under the Land Transfer Act 1952 or in the Deeds Register Office, as the case may be, and thereafter this Part of this Act shall apply as if the scheme plan and the survey plan had been approved by the Council under this Part of this Act.
