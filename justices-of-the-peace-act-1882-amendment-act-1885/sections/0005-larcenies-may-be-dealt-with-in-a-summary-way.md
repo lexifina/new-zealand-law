@@ -1,0 +1,3 @@
+# Section 5: Larcenies may be dealt with in a summary way.
+
+Notwithstanding anything contained in the said Act, whenever any person shall be charged with any offence mentioned in the second or third parts of the Second Schedule to the said Act, the Justices before whom such charge shall be made, if satisfied that the value of the property being the subject of such charge does not exceed forty shillings, may, in their discretion, hear and determine such charge without giving the person charged the option of being tried by a jury, and, except as herein provided, all the provisions of the said Act and this Act shall apply accordingly.

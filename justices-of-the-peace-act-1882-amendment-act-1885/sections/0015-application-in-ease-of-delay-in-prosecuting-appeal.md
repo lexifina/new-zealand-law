@@ -1,0 +1,3 @@
+# Section 15: Application in ease of delay in prosecuting appeal.
+
+On the application of the appellant or respondent, or of any surety of either of them, in any appeal under Part III. of the said Act to any Justice of the Peace, the said Justice shall cause application to be made by the Clerk of such Justice to the Registrar of the Supreme Court or Clerk of the District Court in which such appeal was to be heard to ascertain if the appeal has been transmitted or delivered to him; and the said Registrar or Clerk of the District Court shall notify accordingly to the Clerk of the said Justice whether or not the appeal has been so transmitted or delivered.
