@@ -1,0 +1,3 @@
+# Section 131: Registrar to notify reason for vacancy in certain cases.
+
+The Registrar or Clerk of any Court in which any member has been adjudged a bankrupt, or has been declared to be a public defaulter, or been attainted of treason, or convicted of felony or of a corrupt practice, shall, within forty-eight hours after such adjudication, declaration, attainder, or conviction, notify the Speaker, or, if there be no Speaker in the colony, then the Governor, thereof; and any Registrar or Clerk failing to send such notification shall be guilty of an offence, and be liable to a penalty not exceeding five pounds for every day he shall neglect to send such notification.

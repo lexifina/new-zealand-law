@@ -1,0 +1,5 @@
+# Section 53: Periodical reprints with additional names.
+
+At any time after the first roll of any district is formed as hereinbefore provided, whenever not less than one hundred names are added to any roll, a new roll shall be formed by inserting therein the additional names in alphabetical order, and may be reprinted; and thereafter the general roll may be reprinted every year with the additional names inserted therein as aforesaid; but it shall be lawful at any time, instead of reprinting the general roll, to print a supplementary roll thereto, according to the form aforesaid.
+
+A supplementary roll shall be printed immediately previous to a general election occurring in the interval between the taking effect of any two consecutive reports of the Representation Commission, or when a vacancy shall occur in the representation of any district; and an extra supplementary roll, formed under section thirty-three of this Act, shall be printed as soon as possible after the issue of the writ for the election.

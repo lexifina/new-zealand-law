@@ -1,0 +1,3 @@
+# Section 16: Claim for change of qualification or residence in same district.
+
+If any person who is registered in respect of a residential or non-residential qualification, having a sufficient non-residential or residential qualification in the same district, desires to be registered in respect of one of the last-mentioned qualifications, he shall for such purposes send a written application to the Registrar, who, if satisfied that the claimant possesses the qualification, may at any time correct the roll by erasing the nature of the claimant’s qualification as stated therein, and inserting thereon the qualification the claimant desires to be so inserted.

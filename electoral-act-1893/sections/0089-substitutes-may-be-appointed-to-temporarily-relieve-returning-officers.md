@@ -1,0 +1,3 @@
+# Section 89: Substitutes may be appointed to temporarily relieve Returning Officers.
+
+Every Returning Officer and Deputy Returning Officer may appoint, in writing, a substitute to act for him, in case of being prevented by illness or other sufficient cause from attending, or from continuing to attend, at his polling-place, or in the event of the death of his principal at any time on the polling-day before the conclusion of the election; and every such substitute shall have full power and authority to do all things required by this Act to be done by his principal, but at his polling-place only; and such substitute shall take the poll at the polling-place during any temporary absence of his principal from the polling-place to which he is appointed.

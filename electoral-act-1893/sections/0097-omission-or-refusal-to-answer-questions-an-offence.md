@@ -1,0 +1,3 @@
+# Section 97: Omission or refusal to answer questions an offence.
+
+If any person, having tendered his vote, to whom the prescribed questions shall be so put as aforesaid, shall refuse or omit distinctly to answer the same and each part thereof, or shall not answer absolutely in the affirmative the first of the prescribed questions, and absolutely in the negative the second and third of the prescribed questions, he shall be and be deemed prohibited from voting then or afterwards at such election, and shall be guilty of an offence, and on summary conviction shall be liable for the same to a penalty not exceeding fifty pounds.

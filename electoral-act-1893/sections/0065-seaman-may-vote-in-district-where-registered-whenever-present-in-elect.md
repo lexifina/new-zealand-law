@@ -1,0 +1,3 @@
+# Section 65: Seaman may vote in district where registered whenever present in election time.
+
+Notwithstanding anything contained in the last-preceding section, every seaman as aforesaid who at the time of any election for the district where an elector’s right has been issued to him shall be present within such district may vote therein by applying to and producing to any Returning Officer the elector’s right issued to him; and the Returning Officer, on being satisfied that the applicant is entitled to vote at such election, shall, after marking a ballot-paper, as in ordinary cases, give such ballot-paper to the voter, and, having indorsed the elector’s right, as mentioned in the last-preceding section, shall return it to such voter.

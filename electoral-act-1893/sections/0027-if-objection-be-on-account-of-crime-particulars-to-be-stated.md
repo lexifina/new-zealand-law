@@ -1,0 +1,5 @@
+# Section 27: If objection be on account of crime, particulars to be stated.
+
+If, in any notice of objection given to the Registrar, as mentioned in the last-preceding section, the objection be that the person objected to has been convicted of any of the offences mentioned in section eight of this Act, the objector shall specify in his notice of objection the Court and the approximate date at which the conviction was had, and, if not so specified, the objection shall not be entertained.
+
+The Registrar, upon receiving a copy of any such last-mentioned objection, shall inquire into the truth of such conviction from the Registrar or Clerk of the Court where the person objected to is stated to have been convicted, who shall either contradict the statement or furnish to the such first-mentioned Registrar a certificate, under the seal of the Court, of such conviction, which shall be sufficient warrant to him to erase from the electoral roll the name of the person so certified to have been convicted.

@@ -1,0 +1,3 @@
+# Section 99: Change of qualification in district not to vitiate right to vote.
+
+After the name of any person is inserted on the roll of any district, if he parts with the whole or any part of his qualifying property in respect whereof he was registered in such district, but retains in the same district property of sufficient value to qualify him as an elector for such district, or if he removes his residence from one part to another of the same district, he shall not be deemed, by reason only of such alienation of property or change of residence, to be dispossessed of the qualification which he had for the district in respect of which he was so registered.

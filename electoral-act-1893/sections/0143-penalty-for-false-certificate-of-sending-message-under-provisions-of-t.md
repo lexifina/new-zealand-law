@@ -1,0 +1,3 @@
+# Section 143: Penalty for false certificate of sending message under provisions of this Act.
+
+Any person who shall wilfully and falsely indorse upon any original document delivered at a telegraph station for the purpose of being transmitted under the provisions of this Act a certificate that a true copy thereof has been sent under section one hundred and thirty-nine of this Act, or who shall by telegraph wilfully and falsely inform any person to whom such document shall have been so sent that a certificate under the provisions of this Act has been indorsed thereon, shall forfeit a sum not exceeding one hundred pounds, which may be sued for and recovered by the first person who shall, for his own benefit and without collusion, sue for the same.

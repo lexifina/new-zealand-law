@@ -1,0 +1,5 @@
+# Section 33: Special Court after writ issued for deciding new claims to vote.
+
+In any case, however, where any election is to be held in any district, any Resident Magistrate may hold a special sitting of such Court within any period not later than four days after the issue of a writ for such election, for the purpose only of hearing and inquiring into the validity of any new claims for registration which may have been received by the Registrar within the fifteen days immediately prior to the issue of the said writ, but for no other purpose.
+
+If any such claims to vote shall be proved, the Magistrate shall order the Registrar to place the names of such claimants, in consecutive order as their claims are respectively decided, upon an extra supplementary roll for the district, and not upon the general roll of the district, and such extra roll shall be printed forthwith as a roll separate from the general or ordinary supplementary roll, but nevertheless shall be deemed to form part of such general roll.

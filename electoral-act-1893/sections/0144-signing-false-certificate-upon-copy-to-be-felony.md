@@ -1,0 +1,3 @@
+# Section 144: Signing false certificate upon copy to be felony.
+
+Any person by this Act required to sign any certificate upon any copy of a document that such copy has been duly received, under the provisions of section one hundred and thirty-nine of this Act, who shall wilfully sign any such certificate knowing the same to be false, shall be guilty of felony, and being convicted thereof shall be liable, at the discretion of the Court, to be kept in penal servitude for any term not exceeding fourteen years and not less than three years, or to be imprisoned for any term not exceeding two years, with or without hard labour and with or without solitary confinement.

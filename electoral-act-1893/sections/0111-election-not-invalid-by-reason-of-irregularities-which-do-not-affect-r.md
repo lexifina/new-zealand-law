@@ -1,0 +1,3 @@
+# Section 111: Election not invalid by reason of irregularities which do not affect result.
+
+No election shall be declared invalid by reason of any irregularity in any of the proceedings preliminary to the polling, or by reason of a failure to hold a poll at any place appointed for holding a poll, or by reason of a non-compliance with the directions contained in this Act as to the taking of the poll or the counting of the votes, or by reason of any mistake in the use of the forms contained in the Schedules to this Act, if it appears to the Court having cognisance of the question that the election was conducted in accordance with the principles laid down in this Act, and that such failure, non-compliance, or mistake did not affect the result of the election.
