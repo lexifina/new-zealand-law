@@ -1,0 +1,3 @@
+# Section 9: Officers to send in accounts to Auditor monthly.
+
+Every Officer shall within three days after the close of each month send to the Auditor appointed under this Act or for the Province or District in which such Officer is employed an account of the receipt and expenditure of all such moneys as shall have come into his custody during such month in such form and supported by such vouchers and authorities as directed in the Regulations aforesaid Provided that in such cases as the Governor shall think fit the Governor may direct any Officer to render such account quarterly instead of monthly.
