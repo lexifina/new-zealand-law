@@ -1,0 +1,9 @@
+# Section 3: Model articles of association.
+
+- **((1))** Any company (whether incorporated before or after the commencement of this Act) which has for its principal object the manufacture of butter, cheese, dried milk, casein, or any other product from milk, cream, or butterfat supplied to the company by its shareholders, or the collection, treatment, and distribution for human consumption of milk or cream so supplied to the company, may by special resolution adopt all or any of the regulations contained in the model articles of association set out in the First Schedule to this Act.
+
+- **((2))** In the case of a company incorporated before the commencement of this Act, those regulations or any of them may be adopted in substitution for all or any of the existing articles of association of the company, notwithstanding that the existing articles of association may constitute a contract or provide evidence of the terms of a contract between the company and its shareholders or any of them, and the undistributed funds of the company at the date of the adoption shall thereupon be administered in accordance with the provisions of the regulations so adopted.
+
+- **((3))** Any company (whether incorporated before or after the commencement of this Act) may from time to time by special resolution modify or exclude any such regulation adopted under subsection one of this section:
+
+  Provided that if, in the case of a company which is registered as a co-operative dairy company under this Act, the company modifies or excludes any of the regulations specified in subsection two or subsection three, as the case may require, of section two of this Act, the company shall thereupon be deemed for the purposes of subsection six of the next succeeding section to have ceased to be a co-operative dairy company within the meaning of this Act.

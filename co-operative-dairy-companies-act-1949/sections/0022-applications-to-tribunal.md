@@ -1,0 +1,5 @@
+# Section 22: Applications to Tribunal.
+
+- **((1))** Any application to the Tribunal to fix the value of shares surrendered to a company under section ten or under subsection two of section eleven of this Act or to fix the terms of repayment by the company of the value of any shares so surrendered may be made by the company or by the shareholder at any time after the shares are surrendered or are deemed to have been surrendered to the company.
+
+- **((2))** Where any surrender of shares to a company pursuant to subsection one of section ten of this Act would increase beyond the limits imposed by subsection one of section fourteen of this Act the number of shares surrendered to the company and not reissued, the company shall, within two months after the receipt by it of written notice by the shareholder of his intention to surrender those shares, make application to the Tribunal for an order under paragraph (*c*) of section twenty of this Act authorizing it to accept the surrender, failing which the shareholder may at any time after the expiration of the said period of two months make application to the Tribunal for an order as aforesaid.
