@@ -1,0 +1,3 @@
+# Section 2: Penalty for felling trees, or obstructing river, stream, &c.
+
+Any owner or occupier of lands who shall wilfully fell any tree into any river, stream, or tidal creek, so as to cause an obstruction, or otherwise wilfully cause any obstruction to such river, stream, or tidal creek, shall be liable to a penalty not exceeding fifty pounds in respect of each tree so felled or obstruction caused; and, in addition thereto, shall be liable to any person holding a license under the said Act who shall have removed such obstruction for all the costs of removing such tree or obstruction if he the said owner or occupier do not forthwith remove the same.
