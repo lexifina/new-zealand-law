@@ -1,0 +1,12 @@
+# Section 3: Act to bind the Crown for certain purposes.
+
+### 1928, No. 35, s. 14
+
+- **((1))** This Act, to the extent that it requires electrical wiring work to be done by or under the supervision of persons registered, licensed, or authorized under this Act, and to the extent that it requires electrical wiring work to be inspected by an authorized person or by the Electrical Supply Authority before connection with the source of supply, shall bind the Crown.
+
+- **((2))** The inspection, testing, and approval of any electrical wiring work done on any Government railway station, Government railway workshop, or to any electrical apparatus on any Government railway line shall in every case be made and given by a person for the time being authorized in that behalf by the General Manager of the State Hydro-electric Department and by no other person.
+  For the purposes of this subsection the term Government railway workshop means any workshop owned or operated by the New Zealand Government Railways Department and used for the manufacture, repair, or maintenance of any locomotive, railcar, carriage, wagon, or other vehicle which uses the railway line, or of any apparatus or equipment associated with the running of any locomotive, railcar, carriage, wagon, or other vehicle which uses the railway line; but does not include a workshop used exclusively for the repair or maintenance of road service vehicles.
+
+- **((3))** The General Manager of the State Hydro-electric Department may, for purposes of defence or public security, direct that the inspection, testing, and approval of any electrical wiring work on or in any land or building owned or occupied by the Crown shall be made and given by a person authorized by him in that behalf; and, while any such direction remains in force in respect of any such land or building, no other person shall inspect, test, or approve any electrical wiring work on or in that land or building.
+
+- **((4))** Notwithstanding anything to the contrary in this Act, the inspection, testing, and approval of any electrical wiring work for which a supply of electrical energy will be obtained from a Department of State may be made and given by a person for the time being authorized in that behalf by the General Manager of the State Hydroelectric Department; and, where for the time being any person is authorized under this subsection to make any such inspection or testing or give any such approval for the purposes of this Act, no other person shall do so.
