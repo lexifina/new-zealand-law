@@ -1,0 +1,15 @@
+# Section 5: Magistrate may confirm provisional orders made out of New Zealand.
+
+- **((1.))** Where a maintenance order has been made by a Court in the United Kingdom or elsewhere in His Majesty’s dominions, and the order is provisional only and has no effect unless and until confirmed in New Zealand, and a certified copy of the order, together with the depositions of witnesses and a statement of the grounds on which the order might have been opposed, has been transmitted in the appropriate manner to the Minister of Justice, the Minister of Justice may cause the said documents to be sent to a Justice of the Peace with a requisition that a summons be issued calling upon the person to appear before a Magistrate to show cause why the order should not be confirmed, and upon receipt of such documents and requisition the Justice shall issue such a summons and cause it to be served upon such person.
+
+- **((2.))** At the hearing it shall be open for the person on whom the summons was served to raise any defence which he might have raised in the original proceedings had he been a party thereto, but no other defence, and the certificate from the Court which made the provisional order stating the grounds on which the making of the order might have been opposed if the person against whom the order was made had been a party to the proceedings shall be conclusive evidence that those grounds are grounds on which objection may be taken.
+
+- **((3.))** If at the hearing the person served with the summons does not appear, or on appearing fails to satisfy, the Magistrate that the order ought not to be confirmed, the Magistrate may confirm the order either without modification or with such modifications as, after hearing the evidence, he may deem just.
+
+- **((4.))** If the person against whom the summons was issued appears at the hearing and satisfies the Magistrate that for the purpose of any defence it is necessary to remit the case to the Court which, made the provisional order for the taking of any further evidence, the Magistrate may so remit the case, and may adjourn the proceedings for the purpose.
+
+- **((5.))** Where a provisional order has been confirmed under this section it may be varied or rescinded in like manner as if it had originally been made by the Magistrate confirming the same, and where on an application for rescission or variation the Magistrate to whom the application is made is satisfied that it is necessary to remit the case to the Court which made the order for the purpose of taking any further evidence, the Magistrate may so remit the case and adjourn the proceedings for the purpose.
+
+- **((6.))** Where an order has been so confirmed it shall be enforceable in all respects as if it were an order made under the principal Act:
+
+  Provided that the person bound thereby shall have the same right of appeal against the confirmation of the order as he would have had against the making of the order had the order been a maintenance order under the principal Act.

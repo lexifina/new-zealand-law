@@ -1,0 +1,3 @@
+# Section 3: Provisions as to the enforcement in New Zealand of orders made in the United Kingdom or elsewhere in His Majesty’s dominions.
+
+Where a maintenance order has, whether before or after the passing of this Act, been made against any person by any Court in the United Kingdom or elsewhere in His Majesty’s dominions a certified copy of the order may be registered in New Zealand in the prescribed manner, and shall from the date of such registration be of the same force and effect, and all proceedings may be taken thereon in the same manner, as if it had been a maintenance order originally made by a Magistrate acting under the authority of the principal Act.
