@@ -1,0 +1,3 @@
+# Section 4: Appropriation of £28,000 out of Consolidated Fund and £285,000 out of Public Works Fund.
+
+There may be issued and applied out of the Public Account, on or before the thirtieth day of September, in addition to the sums appropriated in the Civil List Act, and other Acts, and this Act, any sum or sums of money not exceeding in the whole the sum of twenty-eight thousand pounds out of the Consolidated Fund and the sum of two hundred and eighty-five thousand pounds out of the Public Works Fund; and all sums so issued and applied shall be charged in the manner hereinafter to be expressed in any Act or Acts to be passed in the next session of Parliament for appropriating the public revenues of the colony for the current year.
