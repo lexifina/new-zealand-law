@@ -1,0 +1,3 @@
+# Section 3: Interpretation claues.
+
+This Act, The Presbyterian Church of Otago Incorporation Act, 1875, and the several Acts and Ordinances therein mentioned or referred to, shall be read together, and the word Synod in such Acts and Ordinances shall mean the Synod or other highest Church Court for the time being of the Presbyterian Church, now called the Presbyterian Church of Otago and Southland, in the Province of Otago, such Court having jurisdiction limited to such province exclusively, notwithstanding that the said Church may become united to or form part of any other Presbyterian Church or Churches in the Colony of New Zealand.
