@@ -1,0 +1,3 @@
+# Section 2: Confirmation of certain regulations
+
+The Honey Marketing Authority Regulations 1964 are hereby declared to be valid and are hereby confirmed as required by section 4 of the Primary Products Marketing Act 1953.
