@@ -1,0 +1,50 @@
+# Registration of Electors Act 1879
+
+- Act 1879 No 41
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Appointment of officers.](sections/0003-appointment-of-officers.md)
+- [Section 4: Tenure of office.](sections/0004-tenure-of-office.md)
+- [Section 5: Salaries.](sections/0005-salaries.md)
+- [Section 6: Registrars to form electoral rolls.](sections/0006-registrars-to-form-electoral-rolls.md)
+- [Section 7: Claims to have name placed on roll.](sections/0007-claims-to-have-name-placed-on-roll.md)
+- [Section 8: Registrar to inquire into claims.](sections/0008-registrar-to-inquire-into-claims.md)
+- [Section 9: If Registrar satisfied, name may be placed on roll.](sections/0009-if-registrar-satisfied-name-may-be-placed-on-roll.md)
+- [Section 10: Summons to claimant to substantiate claim.](sections/0010-summons-to-claimant-to-substantiate-claim.md)
+- [Section 11: Service of summons.](sections/0011-service-of-summons.md)
+- [Section 12: Parties may appear by counsel or agent.](sections/0012-parties-may-appear-by-counsel-or-agent.md)
+- [Section 13: If Registrar absent, name to be placed on roll.](sections/0013-if-registrar-absent-name-to-be-placed-on-roll.md)
+- [Section 14: If claimant absent, name not to be placed on roll.](sections/0014-if-claimant-absent-name-not-to-be-placed-on-roll.md)
+- [Section 15: Onus of proof on claimant.](sections/0015-onus-of-proof-on-claimant.md)
+- [Section 16: Power to compel attendance.](sections/0016-power-to-compel-attendance.md)
+- [Section 17: Costs at discretion of Court.](sections/0017-costs-at-discretion-of-court.md)
+- [Section 18: Name may be objected to.](sections/0018-name-may-be-objected-to.md)
+- [Section 19: Sections 11, 12, 16, and to apply. Grounds of objection.](sections/0019-sections-11-12-16-and-to-apply-grounds-of-objection.md)
+- [Section 20: Deposit for costs.](sections/0020-deposit-for-costs.md)
+- [Section 21: Name may be transferred from one roll to another.](sections/0021-name-may-be-transferred-from-one-roll-to-another.md)
+- [Section 22: Certificate to be granted.](sections/0022-certificate-to-be-granted.md)
+- [Section 23: Name to be struck off.](sections/0023-name-to-be-struck-off.md)
+- [Section 24: Penalty for false declaration.](sections/0024-penalty-for-false-declaration.md)
+- [Section 25: Removal of names from roll.](sections/0025-removal-of-names-from-roll.md)
+- [Section 26: Rolls to be arranged alphabetically, and numbered consecutively.](sections/0026-rolls-to-be-arranged-alphabetically-and-numbered-consecutively.md)
+- [Section 27: The legal roll for the district.](sections/0027-the-legal-roll-for-the-district.md)
+- [Section 28: Place of custody to be advertised.](sections/0028-place-of-custody-to-be-advertised.md)
+- [Section 29: Roll to be open for inspection.](sections/0029-roll-to-be-open-for-inspection.md)
+- [Section 30: Roll to be printed.](sections/0030-roll-to-be-printed.md)
+- [Section 31: How notices may be given.](sections/0031-how-notices-may-be-given.md)
+- [Section 32: Registrars exempt from Court fees, &c.](sections/0032-registrars-exempt-from-court-fees-c.md)
+- [Section 33: Penalty on misfeasance of Registrar.](sections/0033-penalty-on-misfeasance-of-registrar.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: Form of Electoral Roll](schedules/0001-form-of-electoral-roll.md)
+- [SECOND SCHEDULE: Claim for Enrolment](schedules/0002-claim-for-enrolment.md)
+- [THIRD SCHEDULE: Summons to prove Claim.](schedules/0003-summons-to-prove-claim.md)
+- [FOURTH SCHEDULE: Form of Objection.](schedules/0004-form-of-objection.md)
+- [FIFTH SCHEDULE: Summons to Answer Objection](schedules/0005-summons-to-answer-objection.md)
+- [SIXTH SCHEDULE](schedules/0006.md)
+- [SEVENTH SCHEDULE](schedules/0007.md)
+- [EIGHTH SCHEDULE](schedules/0008.md)
