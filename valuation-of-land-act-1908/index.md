@@ -1,0 +1,52 @@
+# Valuation of Land Act 1908
+
+- Act 1908 No 203
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Governor may appoint officers.](sections/0003-governor-may-appoint-officers.md)
+- [Section 4: Appointment of Deputy of Valuer-General.](sections/0004-appointment-of-deputy-of-valuer-general.md)
+- [Section 5: Where District Valuers to exercise functions.](sections/0005-where-district-valuers-to-exercise-functions.md)
+- [Section 6: Preparation of district roll, and contents thereof.](sections/0006-preparation-of-district-roll-and-contents-thereof.md)
+- [Section 7: Revision of valuation rolls.](sections/0007-revision-of-valuation-rolls.md)
+- [Section 8: Provisions as to revision of rolls.](sections/0008-provisions-as-to-revision-of-rolls.md)
+- [Section 9: Alterations during currency of rolls](sections/0009-alterations-during-currency-of-rolls.md)
+- [Section 10: Alterations as to and leased.](sections/0010-alterations-as-to-and-leased.md)
+- [Section 11: Notice of alterations to be given.](sections/0011-notice-of-alterations-to-be-given.md)
+- [Section 12: Objections may be made.](sections/0012-objections-may-be-made.md)
+- [Section 13: Objections to be heard before Assessment Court.](sections/0013-objections-to-be-heard-before-assessment-court.md)
+- [Section 14: List of objections to be made.](sections/0014-list-of-objections-to-be-made.md)
+- [Section 15: Alteration in valuation.](sections/0015-alteration-in-valuation.md)
+- [Section 16: Decision of Court final except on points of law.](sections/0016-decision-of-court-final-except-on-points-of-law.md)
+- [Section 17: Appeal on points of law.](sections/0017-appeal-on-points-of-law.md)
+- [Section 18: Notice of appeal.](sections/0018-notice-of-appeal.md)
+- [Section 19: Provisions as to appeals.](sections/0019-provisions-as-to-appeals.md)
+- [Section 20: Order of Supreme Court final.](sections/0020-order-of-supreme-court-final.md)
+- [Section 21: Costs of appeal.](sections/0021-costs-of-appeal.md)
+- [Section 22: Valuation may be acted on while appeal pending, subject to adjustment.](sections/0022-valuation-may-be-acted-on-while-appeal-pending-subject-to-adjustment.md)
+- [Section 23: Powers of District Valuers, and duties of owners and occupiers.](sections/0023-powers-of-district-valuers-and-duties-of-owners-and-occupiers.md)
+- [Section 24: Supplementary roll.](sections/0024-supplementary-roll.md)
+- [Section 25: Purposes for which entries in supplementary roll may be used.](sections/0025-purposes-for-which-entries-in-supplementary-roll-may-be-used.md)
+- [Section 26: District roll to be the roll for local authorities.](sections/0026-district-roll-to-be-the-roll-for-local-authorities.md)
+- [Section 27: Provisions as to valuation rolls.](sections/0027-provisions-as-to-valuation-rolls.md)
+- [Section 28: Purposes for which valuations in district valuation roll to be used.](sections/0028-purposes-for-which-valuations-in-district-valuation-roll-to-be-used.md)
+- [Section 29: Valuation for Stamp Department.](sections/0029-valuation-for-stamp-department.md)
+- [Section 30: Valuer-General may increase assessment, or, if owner does not consent, may acquire land.](sections/0030-valuer-general-may-increase-assessment-or-if-owner-does-not-consent-ma.md)
+- [Section 31: Owner may give notice to Valuer-General to reduce value or acquire land.](sections/0031-owner-may-give-notice-to-valuer-general-to-reduce-value-or-acquire-lan.md)
+- [Section 32: Alterations consequent on alteration in capital value.](sections/0032-alterations-consequent-on-alteration-in-capital-value.md)
+- [Section 33: Moneys payable out of Consolidated Fund.](sections/0033-moneys-payable-out-of-consolidated-fund.md)
+- [Section 34: Local rolls to be altered.](sections/0034-local-rolls-to-be-altered.md)
+- [Section 35: Copies of entries to be supplied.](sections/0035-copies-of-entries-to-be-supplied.md)
+- [Section 36: Owner may require new valuation.](sections/0036-owner-may-require-new-valuation.md)
+- [Section 37: Definition of competent valuer's report.](sections/0037-definition-of-competent-valuer-s-report.md)
+- [Section 38: Valuer-General may appear in person, or by solicitor or other officer.](sections/0038-valuer-general-may-appear-in-person-or-by-solicitor-or-other-officer.md)
+- [Section 39: Estimating various interests in land.](sections/0039-estimating-various-interests-in-land.md)
+- [Section 40: Regulations.](sections/0040-regulations.md)
+- [Section 41: Expenses of administration.](sections/0041-expenses-of-administration.md)
+- [Section 42: Statement of accounts to be laid before Parliament.](sections/0042-statement-of-accounts-to-be-laid-before-parliament.md)
+
+### Schedules
+
+- [Schedule : Enactments consolidated.](schedules/9999-enactments-consolidated.md)
