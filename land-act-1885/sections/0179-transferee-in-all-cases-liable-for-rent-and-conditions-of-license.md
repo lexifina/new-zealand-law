@@ -1,0 +1,3 @@
+# Section 179: Transferee in all cases liable for rent and conditions of license.
+
+The transferee of any lease or license, as in the last-foregoing section mentioned, whether the transfer made be absolute, or by way of mortgage or otherwise, and whether be holds under a new lease or license or not, shall be liable, from the day of the transfer taking effect, to all the conditions upon which the lease or license was held by the transferor, as to payment of rent or otherwise, in the same manner as the transferor was liable previous to such transfer, subject to any special provision as to the payment by the transferor of the instalment of rent which shall, become due next after the transfer.

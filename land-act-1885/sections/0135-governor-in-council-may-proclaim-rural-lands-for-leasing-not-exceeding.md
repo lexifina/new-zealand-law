@@ -1,0 +1,5 @@
+# Section 135: Governor in Council may proclaim rural lands for leasing not exceeding one-third of area of agricultural land open for sale.
+
+The Governor in Council may from time to time, by Proclamation in the *Gazette*, set apart for lease, with right of renewal, as set forth in the next following provisions of this Act, blocks of rural land, or particular sections in or portions of blocks of rural land, or any lands reserved which nevertheless have been authorized under any enactment to be declared open for sale, in such areas as he shall think fit, not exceeding, however, at any time, in any district, one-third of the area of agricultural land open for sale in such district at such time.
+
+All lands so proclaimed from time to time shall be dealt with under the aforesaid provisions and not otherwise, but any such Proclamation may be at any time revoked in whole or in part; whereupon the lands withdrawn from perpetual leasing may be disposed of as if they had never been proclaimed as aforesaid.

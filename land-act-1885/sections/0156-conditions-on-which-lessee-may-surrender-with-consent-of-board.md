@@ -1,0 +1,3 @@
+# Section 156: Conditions on which lessee may surrender with consent of Board.
+
+Any lessee may, with the consent of the Board, surrender the lands leased by him, and thereupon valuations shall be made, and a new lease of the said lands offered for sale, as if the lease so surrendered was about to be determined by effluxion of time, save that it shall not be competent, for the period of three years from the date of such surrender, for the lessee who has so surrendered to become the lessee of the new lease either originally or by transfer or sublease, in case there should be any other tender for the new lease when the same is offered for tender.

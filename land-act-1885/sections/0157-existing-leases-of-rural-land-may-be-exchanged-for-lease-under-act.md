@@ -1,0 +1,3 @@
+# Section 157: Existing leases of rural land may be exchanged for lease under Act.
+
+Any lease of rural lands issued under the authority of any other Part of this Act or any Act repealed by this Act, or under The Mines Act, 1877,or The Gold-Mining Districts Act, 1873, may, if such land be portion of any lands proclaimed under this Part of this Act, be surrendered by the lessee thereof, and a new lease thereof granted by the Board under this Part of this Act, on such terms and conditions in all respects as are not inconsistent with the said Part, save that the same need not be put up to public tender.

@@ -1,0 +1,3 @@
+# Section 47: As to application at local Land Offices.
+
+Where any application for land is made at a local Land Office within any local district, the officer receiving such application shall note the day and hour at which such application is made, and shall without delay transmit such application, together with a note of the time when the same was received by him, to the Board at the Principal Land Office of the land district wherein the land applied for is situate; and the said Board shall deal with such application as an application made to the Board itself at the time at which it was made at the Local Land Office in the local district.

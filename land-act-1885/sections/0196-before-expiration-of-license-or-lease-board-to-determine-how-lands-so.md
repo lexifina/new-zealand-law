@@ -1,0 +1,7 @@
+# Section 196: Before expiration of license or lease, Board to determine how lands so held shall be dealt with.
+
+Before the expiration of any license or lease for depasturing purposes in force at the time of the passing of The Land Act, 1877, the Board shall, with the approval of the Governor, determine whether it is expedient to lease again for depasturing purposes the whole or any part of the lands held under such license or lease; or whether such lands, either as to the whole or as to any part thereof, as the case may be, are required for sale as rural lands, or for sale and settlement on deferred payments.
+
+If it be determined that such lands, either as to the whole or as to any part thereof, as the case may be, are so required, then the Board shall, at any time not later than twelve months before the expiration of the license or lease, cause a notice of such resolution to be served on the licensee or lessee, or to be left at his last or last-known place of abode, or with some person resident upon the lands comprised in such license or lease.
+
+If it be determined that such lands, either as to the whole or part thereof, as the case may be, shall again be let for depasturing purposes, then a new lease of the whole or of such part, as the case may be, shall, subject to the provisions relating to leases of pastoral lands contained therein, be sold by auction at least twelve months before the expiration of the then existing license or lease.

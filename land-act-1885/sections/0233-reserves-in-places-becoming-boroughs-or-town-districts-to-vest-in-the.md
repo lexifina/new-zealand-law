@@ -1,0 +1,3 @@
+# Section 233: Reserves in places becoming boroughs or town districts to vest in the latter.
+
+Wherever any town or other place in the colony has subsequently become a town district or a borough, all reserves for public purposes made within such town or place, or granted to or vested in the Council or Board charged with the administration of its affairs, shall be deemed to have been made for such purposes within the town district or borough for the time being existing in the stead of such first-mentioned town or place, or to have been granted to or vested in the Town Board or Borough Council of such town district or borough respectively as from the date when such first-mentioned town or other place, or the Council or Board thereof, ceased to exist.

@@ -1,0 +1,4 @@
+# Section 31: In Crown suits burden of proof on defendant.
+
+In any action, suit, or proceeding against any person for or in respect of any alleged unlawful occupation, use of, or trespass upon any Crown lands, the proof that the occupation or use in question was authorized by the provisions of this Act, or of any order or regulation made in pursuance thereof, shall lie on the defendant.
+And the averment that any lands in question are Crown lands shall be sufficient without proof of such fact, unless the defendant prove the contrary, and all maps, plans, licenses, certificates, and office copies certified as true under the hand of the Chief Surveyor of the district, or of any Commissioner of Crown Lands, shall, in all matters relating to the said respective offices, be sufficient evidence of their contents without production of original records, and without the personal attendance of such officers, or proof of their signature.

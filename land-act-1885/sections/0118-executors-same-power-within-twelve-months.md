@@ -1,0 +1,5 @@
+# Section 118: Executors same power within twelve months.
+
+In the event of the death of any selector, his executors or administrators shall have the like powers as are given by the last-preceding section to a selector in his lifetime to assign the interest in the land of the deceased selector, provided that such power shall be exercised within and not later than twelve months from the day of the death of the selector.
+
+If such executors or administrators shall fail to avail themselves within the prescribed time of the power hereby granted to them, then, and in every such case, the Commissioner of Crown Lands shall forthwith direct the land, with all improvements thereon, to be sold in the manner herein provided in cases of sales on recovery of possession of land; and shall, if the conditions of the license had not been fulfilled by the deceased, pay the surplus money of the proceeds of such sale in the manner hereinafter provided in such cases; but, if the said conditions have been fulfilled, then and in such case he shall pay the whole surplus to the representatives of the deceased selector.

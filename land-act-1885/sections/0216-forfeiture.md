@@ -1,0 +1,3 @@
+# Section 216: Forfeiture.
+
+If any lessee shall fail to fulfil any of the conditions of his lease within sixty days after the day on which the same ought to be fulfilled, and shall neglect or refuse to give up possession of the land on being required in writing so to do, the Commissioner of Crown Lands may proceed for recovery of possession of the land in manner provided by sections one hundred and twenty-one to one hundred and twenty-four, both inclusive, which sections shall be read as if the word lessee had originally been inserted therein in the place of the word selector, wherever the latter word occurs.

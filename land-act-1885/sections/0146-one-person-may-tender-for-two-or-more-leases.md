@@ -1,0 +1,5 @@
+# Section 146: One person may tender for two or more leases.
+
+Any person may tender for two or more leases at the same time; but, except in the case of adjoining lands, he shall not be capable of becoming the lessee under more than one lease.
+In any such case the deposit of a sum equal to one half-year’s rent of the tender largest in amount shall be sufficient; but, if he be tendering for two or more leases of adjoining lands, the deposit shall in each case be a half-year’s rent at the rate tendered for each such lease, and also the afore-mentioned sum of thirty shillings in respect of each such lease.
+If, upon the opening of the tenders, such person shall be found to be the highest tenderer for more than one lease, be shall, except in the case before mentioned, elect forthwith which of such leases he will accept; and thereupon the Commissioner shall dispose of the lease or leases which the first-mentioned tenderer has elected not to accept, in the manner hereinbefore provided in the case of a lessee forfeiting his right to a lease.

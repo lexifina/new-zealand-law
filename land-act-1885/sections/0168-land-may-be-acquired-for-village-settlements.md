@@ -1,0 +1,3 @@
+# Section 168: Land may be acquired for village settlements.
+
+When it shall be made to appear to him that it is desirable to establish a village settlement in any locality in which there is no Crown land available for the purpose, it shall be lawful for the Minister on the recommendation of the Board, to enter into an agreement or agreements with any owner or owners for the purchase by the Crown of any block or blocks of land not exceeding in each locality the area of one thousand acres; provided always that every such agreement shall be laid before Parliament within ten days of the commencement of the session next succeeding the date thereof, and shall have no force or effect unless and until approved of by resolution of both Houses of Parliament.

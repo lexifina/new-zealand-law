@@ -1,0 +1,3 @@
+# Section 11: Penalty for obstructing, &c., surveyor.
+
+If any person shall wilfully obstruct or hinder any authorized surveyor or any servant or assistant of his, duly authorized by him in writing, in the execution of his duty in or about ascertaining or marking out any boundary or survey lines, or in or about the fixing, placing, restoring, repairing, or setting-up any trigonometrical station, boundary, or survey mark, ranging-peg, post, block, or stone, for the purposes aforesaid, or shall in any way resist such surveyor or other person as aforesaid in the performance of his duty as aforesaid, every person so offending shall forfeit and pay any sum not exceeding fifty pounds, to be recovered in a summary way before any two or more Justices of the Peace.

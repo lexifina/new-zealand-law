@@ -1,0 +1,3 @@
+# Section 245: Right of renewal of lease to present tenants.
+
+Notwithstanding anything contained in the last eight sections of this Act, in case any endowment or educational reserve has been leased prior to the passing of this Act, then on the expiration of such lease the person or body in whom is vested the administration of such reserve may grant to the present lessee, in priority, a new lease, with or without right of renewal, of so much of the land comprised in his former lease as shall not exceed six hundred and forty acres, subject to the payment of such rental under the new lease as shall be assessed by arbitrators to be appointed in manner provided by section sixty-two of this Act.
