@@ -1,0 +1,5 @@
+# Section IV: Judges to have jurisdiction within their judicial districts when absent therefrom.
+
+### Proviso.
+
+It is hereby declared and enacted that every Judge of the Supreme Court of New Zealand to whom any Judicial District has been or shall hereafter be assigned has and shall have when absent from the district assigned to him wherever he may be within the Colony the same jurisdiction and the like powers and authorities as to the Civil and Criminal and other business depending in the Supreme Court in the Judicial District so assigned to him and as to all matters whatsoever as such Judge has or would have if at the time he were sitting or acting within the Judicial District so assigned to him Provided that nothing in this section of this Act contained shall be deemed to alter or affect the present law or the practice of the Supreme Court relating to the holding Courts for hearing and determining cases of crimes or misdemeanours or issues of fact joined in any action or proceeding in the Supreme Court within any district assigned to any Judge or removed to such district for trial out of some other district.

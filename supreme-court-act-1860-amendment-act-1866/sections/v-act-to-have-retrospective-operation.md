@@ -1,0 +1,3 @@
+# Section V: Act to have retrospective operation.
+
+All acts matters and things done or commenced to be done before the passing of this Act by any Judge of the Supreme Court to whom any Judicial District has been assigned when not within the district so assigned to him relating to the Criminal Civil and other business depending in the Supreme Court in such district shall be deemed to have been and to be as valid and effectual for all purposes whatsoever as if such Judge had at the time of doing or commencing to do such act matter or thing been sitting or acting within the Judicial District so assigned to him and in which such business was depending.

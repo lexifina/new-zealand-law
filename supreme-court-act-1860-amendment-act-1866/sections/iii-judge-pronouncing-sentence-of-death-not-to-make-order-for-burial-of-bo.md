@@ -1,0 +1,3 @@
+# Section III: Judge pronouncing sentence of death not to make order for burial of body.
+
+Whenever sentence of death shall be pronounced by any Court or Judge in New Zealand such Court or Judge shall not either in or by such sentence or at any time make any order for the disposition or burial of the body of the person on whom the sentence is to be executed and the body of any person on whom sentence of death shall have been carried into execution shall be either buried within the gaol or place where such execution shall have been had or in such other place as the Governor may direct either as to the particular case or generally as to all executions in the gaol where such execution shall have been had.
