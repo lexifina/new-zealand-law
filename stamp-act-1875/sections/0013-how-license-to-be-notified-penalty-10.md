@@ -1,0 +1,3 @@
+# Section 13: How license to be notified. Penalty £10.
+
+Every person licensed to deal in stamps shall cause to be painted at full length in Roman capital letters one inch at least in height and of a proportionate breadth, on some conspicuous place on the outside of the front of every building at which he is licensed to deal in stamps, and so that the same may be at all times distinctly visible and legible, his Christian or first name and surname together with the words Licensed to sell Stamps, and shall continue such names and words so painted during all the time that he continues licensed as aforesaid, and for every neglect or omission in any of such matters, shall forfeit a sum not exceeding ten pounds.

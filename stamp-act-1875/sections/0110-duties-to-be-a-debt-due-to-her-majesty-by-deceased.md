@@ -1,0 +1,3 @@
+# Section 110: Duties to be a debt due to Her Majesty by deceased.
+
+The said duties shall be deemed to be a debt due to Her Majesty by the deceased, and shall be paid to the Commissioner or Deputy Commissioner by the administrator of such property after the payment of the testamentary and funeral expenses, and in priority to all debts of the deceased; and if the personal estate of the deceased be insufficient to pay such duty, the administrator or any person interested may apply to the Supreme Court, which may order that a sufficient part of the real estate of the deceased may be sold, and the proceeds applied in payment of the said duties, and of the costs of such order and sale consequent thereon.
