@@ -1,0 +1,3 @@
+# Section 4: Proceedings before Coroner.
+
+Where in accordance with this Act an inquest is taken by a Coroner without jurors, the proceedings thereat shall in all respects be taken as nearly as practicable as if the inquest were taken by jurors, and the finding of the Coroner shall for all purposes have the like effect as the finding of a jury; and all references in the principal Act or in any other Act to the verdict or finding of a Coroner’s jury shall be deemed to apply also to the finding of a Coroner under this Act, and a Coroner shall have the like powers in respect of any such finding by himself as Coroners now have in respect of the finding of a jury.
