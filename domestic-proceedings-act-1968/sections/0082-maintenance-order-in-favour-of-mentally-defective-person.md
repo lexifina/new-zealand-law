@@ -1,0 +1,3 @@
+# Section 82: Maintenance order in favour of mentally defective person
+
+Where a maintenance order is made for the payment of a periodical sum in favour of any person who at the date of the making of the order is a mentally defective person within the meaning of the Mental Health Act 1911 and is receiving care and treatment in an institution within the meaning of that Act, the order may, if the Court thinks fit, provide for the payment of a periodical sum in respect of periods while that person is receiving care and treatment in such an institution and a different periodical sum in respect of periods while that person is not receiving care and treatment in such an institution.
