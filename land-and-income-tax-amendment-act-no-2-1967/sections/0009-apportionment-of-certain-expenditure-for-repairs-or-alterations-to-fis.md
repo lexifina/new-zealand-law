@@ -1,0 +1,11 @@
+# Section 9: Apportionment of certain expenditure for repairs or alterations to fishing boats
+
+- **((1))** Section 113 of the principal Act is hereby amended by inserting, after subsection (1), the following subsection:
+
+  - **(“(1a))** Notwithstanding anything in subsection (1) of this section, where a deduction is allowed under this section to any taxpayer, being a taxpayer carrying on in New Zealand any business of fishing (within the meaning of section 117d of this Act), in respect of expenditure incurred by him in any income year in making, pursuant to the requirements of Part IV of the Shipping and Seamen Act 1952 as to survey, any repairs or alterations to the hull, equipments, or machinery of any fishing boat (within the meaning of section 117d of this Act) that is used wholly and exclusively for the purposes of that business, the provisions of the proviso to subsection (1) of section 119d of this Act and of subsections (2) to (4) of that section (which provisions relate to the right of a taxpayer to allocate, for the purposes of deductions, certain classes of expenditure to income years succeeding the income year in which the expenditure is incurred) shall, with any necessary modifications, apply with respect to any expenditure as aforesaid allowed as a deduction under this section, as if the expenditure were expenditure incurred by the taxpayer in carrying on a business to which the said section 119d applies, and as if every reference in those provisions—
+
+    - **(“(a))** To expenditure allowable as a deduction under section 119d of this Act were a reference to expenditure allowed as a deduction under this section; and
+
+    - **(“(b))** To the five income years next succeeding the income year in which the expenditure is incurred were a reference to the four income years next succeeding the income year in which the expenditure is incurred.”
+
+- **((2))** This section shall apply with respect to expenditure incurred on or after the fifteenth day of October, nineteen hundred and sixty-five, and shall be deemed to have come into force on that date, and shall apply with respect to the tax on income derived during the income year that commenced on the first day of April, nineteen hundred and sixty-five, and in every subsequent year.
