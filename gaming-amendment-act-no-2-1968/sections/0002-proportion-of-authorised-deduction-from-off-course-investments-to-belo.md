@@ -1,0 +1,3 @@
+# Section 2: Proportion of authorised deduction from off-course investments to belong to Totalisator Agency Board
+
+Section 5a of the Gaming Amendment Act 1949 (as inserted by section 4 of the Gaming Amendment Act 1950) is hereby amended by omitting from subsection (1) the words such portion of the sum deducted by way of commission, pursuant to section thirty-five of the principal Act, from the amount of that investment as equals seven and a half percent of, and substituting the words the sum deducted by way of commission, pursuant to paragraphs (b) and (c) of subsection (1) of section 35 of the principal Act, from.
