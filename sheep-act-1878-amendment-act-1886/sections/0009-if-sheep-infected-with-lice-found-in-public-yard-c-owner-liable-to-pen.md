@@ -1,0 +1,5 @@
+# Section 9: If sheep infected with lice found in public yard, &c., owner liable to penalty.
+
+If any sheep infected with lice shall be found in any pound, or in any public yard or yards, or in any yard or yards at which sheep are offered for sale, the owner of the sheep so infected shall be liable to a penalty of not less than one pound nor more than five pounds.
+
+But if the aforesaid owner shall, within twenty-four hours after such sheep are so found, deposit with the Inspector a statutory declaration to the effect mentioned in the last-preceding section he shall be exempted from any penalties as aforesaid until the expiration of twenty-one days after so depositing the said declaration; and if at the expiration of the said time such sheep are not slaughtered, the said owner or the then owner of such sheep shall be liable to the aforesaid penalties as if such declaration had not been made, and notwithstanding that the then owner thereof may not be the same person as the owner who had become liable to the said penalties in the first instance.
