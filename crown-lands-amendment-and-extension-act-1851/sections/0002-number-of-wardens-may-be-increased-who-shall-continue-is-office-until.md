@@ -1,0 +1,5 @@
+# Section 2: Number of Wardens may be increased, who shall continue is office until successors are appointed, and shall have regulation of pasturage.
+
+And whereas by the said recited Ordinance power is given to the persons to whom depasturing licenses within the limits of a hundred may have been issued to elect three persons to be called Wardens:
+And whereas it may in certain cases be desirable that a greater number of persons should be elected to act as such Wardens as aforesaid:
+Be it enacted that it shall be lawful for the persons to whom such licenses may have been issued, to elect as Wardens of any hundred such number of persons, not being less than three, as the Governor may from time to time by Proclamation in that behalf direct and appoint, who shall continue in office until the election of their successors, and shall have the regulation and apportionment of the right of pasturage within the hundred for the current year, or until some other regulation and apportionment thereof shall be lawfully made in that behalf.

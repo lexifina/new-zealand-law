@@ -1,0 +1,4 @@
+# Section 9: Power to holders of licenses in pastoral districts to elect Pastoral Wardens.
+
+And whereas it may be expedient that the holders of de pasturing licenses in the pastoral districts of New Zealand should be authorized to take measures for providing as far as may be for the preservation of cattle and sheep, and for the prevention and cure of disease in sheep to be depastured within any such district, and for the preservation of such sheep from destruction by dogs:
+Be it therefore enacted that it shall be lawful for the holders of such licenses within any district which may be proclaimed to come within the operation of this enactment, either in person or by proxy, to elect from among themselves by a majority of votes such number of persons, not less than three, to be and to be called Pastoral Wardens, as the Governor shall in that behalf proclaim and direct.

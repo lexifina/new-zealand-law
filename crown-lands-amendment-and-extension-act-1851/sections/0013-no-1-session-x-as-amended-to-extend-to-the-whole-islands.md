@@ -1,0 +1,3 @@
+# Section 13: No. 1, Session X. as amended, to extend to the whole Islands.
+
+And be it further enacted that the said recited Ordinance, as amended hereby, and this present Ordinance, shall extend and apply to the Islands of New Zealand, save and except that portion of the said Islands described in a Schedule annexed to an Act passed in the Parliament holden in the thirteenth and fourteenth years of the reign of Her Majesty, intituled *An Act empowering the Canterbury Association to Dispose of certain Lands in New Zealand*, until such portion of the said Islands shall be lawfully proclaimed by the Governor to come within the operation of this Ordinance.
