@@ -1,3 +1,7 @@
-# Section 5: General land owned for benefit of Maoris may be declared subject to Part XXIV
+# Section 5: General land owned for benefit of Maoris may be declared subject to Part 24
 
-Section 330(2)﻿(b) of the principal Act is hereby amended by inserting, after the words owned by Maoris, the words , or any general land owned for the benefit of Maoris,.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 1 October 1989, by section 13(2) of the Maori Affairs Restructuring Act 1989 (1989 No 68).

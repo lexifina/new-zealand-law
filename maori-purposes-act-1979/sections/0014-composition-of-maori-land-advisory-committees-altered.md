@@ -1,7 +1,7 @@
 # Section 14: Composition of Maori Land Advisory Committees altered
 
-Section 14(1) of the Maori Affairs Amendment Act 1974 is hereby amended—
+*[repealed]*
 
-- **((a))** By omitting the expression 7, and substituting the expression 8:
+## History
 
-- **((b))** By omitting from paragraph (c) the expression 4, and substituting the expression 5.
+- Section 14: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
