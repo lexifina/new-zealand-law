@@ -1,0 +1,12 @@
+# Section 3: Conditions of negotiations.
+
+The surrender aforesaid, and extension of leases respectively, shall be subject to the conditions following, that is to say:—
+
+- **((1.))** There shall be exempted from surrender an area not exceeding one hundred acres of the Tairua Block for a paddock, to be selected in one block by the said company within twelve months from the date of the passing of this Act, which the company shall continue to occupy under their original lease:
+
+- **((2.))** The aforesaid company shall, notwithstanding the surrender of the aforesaid lands, have, for a period not exceeding four years from the date of the surrender of the leases thereof, the right of ingress, egress, and regress from that part of the surrendered land in the Tairua Block known as McKenzie’s Bush, and from any other part of the surrendered land in the Waiwhakaurunga, the Hihi-Piraunui, the Hotoritori, the Manginahae, the Mangarehu East, the Mangarehu, and the Mangakirikiri No. 2 Blocks, in the First Schedule hereto also described, whereon any timber may be growing, for the purpose of cutting and removing the timber thereon respectively; and shall have a right of road over such portions of any of the surrendered land in the First Schedule described as the Surveyor-General shall mark out, for the purpose of removing timber from any other portion of the said blocks which is included in their leases but not surrendered; and shall also have a general right of floating and driving timber down or along such creeks or rivers running through the surrendered land as may be mutually agreed upon by the Surveyor-General and the company, without being liable for compensation to any person for damage done to the banks of such creeks or rivers, or anything being or growing thereon within a space of two chains from the said banks:
+
+- **((3.))** Notwithstanding any extension of lease or new lease granted under this Act, the aforesaid company shall, as soon as they have denuded of timber the land or any of the lands comprised in any such extended lease or new lease, at the request of the Minister of Lands, forthwith surrender the lease of such land, or part thereof, to Her Majesty.
+
+- **((4.))** All lands comprised within any extension of lease or new lease shall be subject to The Mining Act, 1891, and regulations made thereunder:
+  Provided that no mining operations carried on upon the said lands shall hinder or prevent the said company from cutting down, removing, or driving out any timber standing thereon.
