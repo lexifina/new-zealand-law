@@ -2,6 +2,6 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Premises” includes land:
+**premises** includes land
 
-“Structure” includes any vessel, vehicle, or aircraft.
+**structure** includes any vessel, vehicle, or aircraft.
