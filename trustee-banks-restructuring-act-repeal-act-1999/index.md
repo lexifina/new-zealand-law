@@ -13,5 +13,5 @@
 
 ### Schedules
 
-- [Schedule 1: Enactments Repealed](schedules/0001-enactments-repealed.md)
-- [Schedule 2: Provisions Applying to Trustee Banks and Successor Companies](schedules/0002-provisions-applying-to-trustee-banks-and-successor-companies.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Provisions applying to trustee banks and successor companies](schedules/0002-provisions-applying-to-trustee-banks-and-successor-companies/index.md)

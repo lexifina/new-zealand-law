@@ -1,0 +1,3 @@
+# Clause 4: Status of contracts and other instruments
+
+Contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether in writing or not), entered into by, made with, given to or by, or addressed to a trustee bank (whether alone or with another person) before the appointed day and subsisting immediately before the appointed day are binding on, and enforceable by, against, or in favour of the trustee bank’s successor company as if the company and not the trustee bank had been the person by whom they were entered into, with whom they were made, or to or by whom they were given or addressed.
