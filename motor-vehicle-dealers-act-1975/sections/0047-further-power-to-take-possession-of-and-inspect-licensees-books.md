@@ -1,0 +1,5 @@
+# Section 47: Further power to take possession of and inspect licensee’s books
+
+- **((1))** If the Council has reason to believe that any licensee has failed to comply with section 59 or section 60 of this Act in respect of any money received by him or on his behalf in the course of his business as a motor vehicle dealer, the Council may, if it considers it is expedient to do so, apply to the Court for an order authorising it to take possession of and inspect any ledgers, books of account, passbooks, bank statements, cheques, or other records relating to any money received by him or on his behalf in the course of his business as a motor vehicle dealer, whether the money has been paid into a private or a trust account at a bank or not; and in any such case the Magistrate may make such order as he thinks fit, or may refuse to make an order.
+
+- **((2))** The power conferred on the Council by subsection (1) of this section is in addition to the power conferred on it by subsection (2) of section 46 of this Act.

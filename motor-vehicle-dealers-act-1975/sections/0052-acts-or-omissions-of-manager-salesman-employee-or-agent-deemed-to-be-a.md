@@ -1,0 +1,3 @@
+# Section 52: Acts or omissions of manager, salesman, employee, or agent deemed to be acts or omissions of licensee
+
+For the purposes of this Part of this Act, any act or thing done or omitted to be done, or suspected of having been done or omitted to be done, by any manager employed by a licensee in respect of any of his branch offices, or by any salesman or other employee or agent of the licensee, not constituting an offence against any of the provisions of this Part of this Act, shall be deemed to have been done or omitted to be done, or to be suspected of having been done or omitted to be done, by the licensee.

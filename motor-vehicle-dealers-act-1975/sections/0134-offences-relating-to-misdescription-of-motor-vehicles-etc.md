@@ -1,0 +1,11 @@
+# Section 134: Offences relating to misdescription of motor vehicles, etc.
+
+Every licensee who, with intent to misrepresent the value of any secondhand motor vehicle,—
+
+- **((a))** Alters or causes to be altered the reading on any odometer with which the vehicle is equipped, or removes any such odometer; or
+
+- **((b))** States or represents to any person as the year in which the vehicle was first registered any year other than the actual year in which it was first registered; or
+
+- **((c))** States or represents to any person as the model designation of the vehicle any model designation other than the actual model designation of the vehicle—
+
+commits an offence and is liable to a fine not exceeding $1,000.
