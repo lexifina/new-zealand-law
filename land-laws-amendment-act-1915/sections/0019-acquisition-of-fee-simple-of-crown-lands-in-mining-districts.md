@@ -1,0 +1,5 @@
+# Section 19: Acquisition of fee-simple of Crown lands in mining districts.
+
+- **((1.))** Notwithstanding anything to the contrary in the principal Act, the owner of a lease or license of any Crown land (not being national-endowment land or land in respect of which any mining privilege has been granted and continues in force) issued under Part VIII of that Act, or under the Mining Districts Land Occupation Act, 1894, who has complied with all the conditions of his lease or license, may at any time during the currency thereof acquire the fee-simple of the land comprised in his lease or license, and the provisions of sections twenty-eight and twenty-nine of the Land Laws Amendment Act, 1913 (relating to the acquisition of the fee-simple of pastoral lands in the Hauraki Mining District), shall, *mutatis mutandis*, apply to the acquisition of the fee-simple under this section.
+
+- **((2.))** For the purposes of this section the original capital value of the land comprised in any lease or license to which this section relates shall be deemed to be the amount of the annual rent reserved by the lease or license capitalized at the rate of five per centum.

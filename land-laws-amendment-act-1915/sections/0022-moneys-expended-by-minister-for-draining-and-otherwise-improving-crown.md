@@ -1,0 +1,5 @@
+# Section 22: Moneys expended by Minister for draining and otherwise improving Crown land may be added to capital value.
+
+- **((1.))** All moneys expended by the Crown for the improvement, roading, drainage, or otherwise for the benefit or protection of any Crown land leased under the Land Act, 1908, or any former Land Act, may be apportioned by the Minister, in such proportions as he thinks just, between the several holdings of the land in respect of which such moneys are expended, and in such case shall, as from a date to be determined by the Minister, be added to and deemed to form part of the capital value of the said holdings; and the rent payable in respect of any such holding shall, as from the said date, be based on the increased capital value and not on the capital value named in the lease, and the said lease shall be deemed to be modified accordingly.
+
+- **((2.))** On production to him of a memorandum of any increase of the rental payable under any lease pursuant to this section, signed by the Minister, the District Land Registrar shall endorse the said memorandum on the registered copy of the memorandum of lease.
