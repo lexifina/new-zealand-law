@@ -1,0 +1,3 @@
+# Section 1: Lieutenant-Governor to proclaim district.
+
+Be it enacted, That whenever a majority of the Justices of the Peace residing within any district proclaimed as such for the purposes of the Registration Ordinance shall memorialise His Excellency the Lieutenant-Governor, stating their desire that this Ordinance or any part thereof should be brought into operation within such district or any portion thereof, the Lieutenant-Governor, by and with the advice and consent of the Executive Council, may proclaim the district or portion thereof so indicated by the said Justices to be within the operation of this Ordinance or such part thereof accordingly.

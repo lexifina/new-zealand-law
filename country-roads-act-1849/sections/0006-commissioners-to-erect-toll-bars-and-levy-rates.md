@@ -1,0 +1,4 @@
+# Section 6: Commissioners to erect toll-bars and levy rates.
+
+Be it enacted, That the Board of Commissioners shall have the power within the limits of the district to erect toll-gates or bars on any road within the same, and to assess and levy a rate on all uncultivated land within the same, such rate to be assessed on the estimated value to sell of the said uncultivated land (provided that no rate so to be assessed shall exceed the amount of twopence in the pound), and to keep in repair all roads causeways and bridges, and to make by-roads within the same:
+Provided always that in case the said Commissioners shall not cause the erection of any toll-bars or gates in any such district, any rate or assessment to be levied under this Ordinance shall be levied indiscriminately upon cultivated and uncultivated lands.

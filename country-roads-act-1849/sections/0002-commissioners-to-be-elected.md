@@ -1,0 +1,3 @@
+# Section 2: Commissioners to be elected.
+
+Be it enacted, That every person who shall have to his own use, either as freehold or as the occupier, any land or tenement within any district proclaimed to be within the provisions of this Ordinance, and any person duly appointed in writing as the proxy of any such person for the purposes of this Ordinance shall, being duly enrolled in manner hereinafter provided, be qualified to vote at the election of a Board of Commissioners to be elected for the purpose of levying tolls on any road and levying a rate on uncultivated land, or on cultivated, as the case may be, within the said district, to be expended in repairing the roads and making by-roads within the said district.
