@@ -1,0 +1,3 @@
+# Section 167: Registrar not bound to attend court or produce register without court order
+
+No Registrar shall be required to produce in any court, or elsewhere than in the office of the Registrar, any record in respect of any quota, annual catch entitlement, or any other document in the Registrar’s custody as Registrar, or to attend before any court or elsewhere to give evidence, except by order of the Court, which order shall not be made unless the Court is satisfied that the Registrar’s attendance or the production of the record or document is necessary, and that the required evidence cannot be given by certified copy of the record or document.

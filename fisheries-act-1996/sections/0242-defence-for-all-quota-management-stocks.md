@@ -1,0 +1,5 @@
+# Section 242: Defence for all quota management stocks
+
+- **((1))** Subject to subsection (2) of this section, it shall be a defence in any proceedings against a commercial fisher for an offence against section 69 of this Act if, by the close of the 15th day after the end of the month in which the taking of the fish, aquatic life, or seaweed which is the subject of the proceedings occurred, the commercial fisher holds for the relevant stock an amount of annual catch entitlement applicable to the fishing year in which the catch was taken that is greater than or equal to the amount of fish, aquatic life, or seaweed taken by that commercial fisher in that fishing year up to and including the taking of the fish, aquatic life, or seaweed that is the subject of the offence.
+
+- **((2))** The defence provided by this section is available only if the defendant has complied with all the requirements of this Act in respect of the recording and reporting of the taking, return, or landing of the fish, aquatic life, or seaweed.

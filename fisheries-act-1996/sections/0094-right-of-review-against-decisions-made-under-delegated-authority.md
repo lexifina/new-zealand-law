@@ -1,0 +1,3 @@
+# Section 94: Right of review against decisions made under delegated authority
+
+If any decision in respect of a fishing permit is made under this Part of this Act by any person acting under the delegated authority of the chief executive or by any person or organisation acting pursuant to an arrangement or contract with the chief executive, the applicant for the fishing permit or the fishing permit holder, as the case may be, is entitled to have the decision reviewed by the chief executive or by a person designated by the chief executive who was not involved in the making of the original decision.

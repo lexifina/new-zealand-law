@@ -1,0 +1,3 @@
+# Section 195: Fish in excess of certain quantities deemed to have been acquired or possessed for purpose of sale
+
+For the purpose of this Act, any person in possession of any fish, aquatic life, or seaweed of an amount or quantity exceeding 3 times the amateur individual daily limit (if any) prescribed in respect of that fish, aquatic life, or seaweed, shall, in the absence of proof to the contrary, be deemed to have acquired, or to possess, the fish, aquatic life, or seaweed for the purpose of sale unless the fish, aquatic life, or seaweed was lawfully taken by a person under regulations made under section 186 of this Act.

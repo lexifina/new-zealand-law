@@ -1,0 +1,5 @@
+# Section 269: Consultation on services to be performed by outside agencies
+
+- **((1))** If the Minister or chief executive proposes to enter into any arrangement or contract for the provision of any fisheries services, nothing in section 266 of this Act shall require consultation on the costs of particular projects and activities which are to be the subject of that arrangement or contract, and it shall be sufficient compliance with section 266(4)﻿(c) of this Act if the Minister consults on groups of projects and activities, whether by fishstock, fishstocks, or otherwise, and the estimated maximum total cost of those groups of projects and activities.
+
+- **((2))** If the Minister or chief executive has entered into any arrangement or contract for the provision of any fisheries services, except where that arrangement or contract is to be materially varied, the Minister or chief executive, as the case may be, shall not be required, during the term of that arrangement or contract, to consult on the fisheries services which are the subject of that arrangement or contract.
