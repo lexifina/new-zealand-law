@@ -1,0 +1,3 @@
+# Section 16: Purchaser not to be affected by notice.
+
+Any such purchaser shall not be affected by notice, actual or constructive, of any unregistered mortgage or of any contract therefor; and the knowledge that any such mortgage or contract is in existence shall not of itself be imputed as fraud, and every second or subsequent mortgage of stock shall, if duly registered in accordance with the provisions of this Act within twenty-one days after the date thereof, become, upon such registration and upon satisfaction of all prior mortgages registered in accordance with this Act, a first mortgage, so as to vest the legal ownership of the stock and chattels comprised therein in such second or subsequent mortgagee.

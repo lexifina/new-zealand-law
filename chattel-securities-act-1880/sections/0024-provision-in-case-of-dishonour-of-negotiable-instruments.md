@@ -1,0 +1,3 @@
+# Section 24: Provision in case of dishonour of negotiable instruments.
+
+Whenever any person shall have taken from any holder of land a security upon the terms mentioned in subsections three and four of section twenty-two of this Act, and shall fail to pay any negotiable instrument made, drawn, accepted, or indorsed by him in accordance with the said subsections, and the obligation to pay which shall rest on any such person, then the security so taken shall cease to operate in favour of the lienee, and the agricultural produce therein mentioned shall revert to and revest in the lienor as effectually as if such security had never been given.

@@ -1,0 +1,3 @@
+# Section 54: If not renewed, original registration to cease to be of any effect.
+
+If not so renewed, such registration shall cease to be of any effect at the expiration of any period of five years during which a renewal has not been made as hereby required, subject to this provision, that where a period of five years from the original registration of any instrument under any Act in force requiring the same to be registered or filed has expired before the first day of January, one thousand eight hundred and eighty-one, such instrument shall be as valid to all intents and purposes as it would have been if this Act had not been passed if such registration be renewed in manner aforesaid before the first day of January, one thousand eight hundred and eighty-one.
