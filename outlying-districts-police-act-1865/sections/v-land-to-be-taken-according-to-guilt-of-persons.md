@@ -1,0 +1,3 @@
+# Section V: Land to be taken according to guilt of persons.
+
+In taking any such land regard shall be had so far as possible to the several degrees in which the owners thereof shall have been implicated in the said crimes or in concealing or protecting the perpetrators of the same from justice so that the land of the principals in any such crime shall be taken first and before taking any such land the Governor shall appoint one or more Commissioners being competent persons who shall inquire and report to the Governor what lands are the property of each person concerned in such crime or in concealing or protecting such criminals.

@@ -1,0 +1,3 @@
+# Section VI: Land of innocent persons exempt.
+
+It shall not be lawful for the Governor to take under the authority of this Act any land being the sole property of any person who was absent from the district and was not concerned in such crime or in concealing such criminals or who may have endeavored by giving information or otherwise to aid in giving up such criminals or suspected criminals to justice And if any such person shall have any joint interest or interest in common in any land which shall be taken under the authority of this Act he shall be entitled to compensation for the loss of such interest to be assessed by the Native Lands Court.

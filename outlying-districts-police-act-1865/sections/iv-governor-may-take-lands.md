@@ -1,0 +1,3 @@
+# Section IV: Governor may take lands.
+
+It shall be lawful for the Governor to take so much of the lands within any such proclaimed district as he shall think necessary for the purposes hereinafter mentioned and either to sell the same or any part thereof to purchasers or to convey the same or any part thereof to trustees to be held in trust for the purposes hereinafter mentioned and all lands so taken shall become Demesne Lands of the Crown and it shall be lawful for the Governor to issue Crown Grants for all such lands to such purchasers or trustees And such Crown Grants shall convey the fee simple thereof and shall constitute a valid and effectual title to the lands named therein.

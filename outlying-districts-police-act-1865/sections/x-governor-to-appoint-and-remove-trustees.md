@@ -1,0 +1,3 @@
+# Section X: Governor to appoint and remove trustees.
+
+The Governor shall have power by warrant under his hand at any time and from time to time to remove any trustee to whom any such land has been conveyed on trust as aforesaid and on the death resignation or removal of any such trustee to appoint by warrant under his hand any other person in the place of the trustee who shall have died resigned or been removed and such person so appointed shall immediately upon such appointment become seized of and entitled to such land jointly with any remaining trustee subject however to the trusts upon which the land was originally conveyed by the Governor.
