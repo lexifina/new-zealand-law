@@ -1,0 +1,3 @@
+# Section 5: Provisions of former Acts to apply to certificates under this Act.
+
+And in all other respects the provisions of the said Acts as amended by this Act shall be deemed to apply to certificates granted under the said Acts upon the survey of the machinery of such steam vessels and to the duration of such certificates, and to all persons liable to procure or obtain the same, and to all proceedings and things necessary to be taken and done for the purpose of obtaining the same, and for all other purposes, as fully and effectually as if such steam vessels had originally been required by the said Acts to have their machinery surveyed twice in every year.

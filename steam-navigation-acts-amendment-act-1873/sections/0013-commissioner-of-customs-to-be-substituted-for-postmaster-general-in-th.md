@@ -1,0 +1,4 @@
+# Section 13: Commissioner of Customs to be substituted for Postmaster-General in the said Acts.
+
+Wherever in the said Acts the words Postmaster-General occur, there shall be substituted the words Commissioner of Customs, and all duties imposed upon and all powers and authorities conferred on the Postmaster-General by the said Acts or either of them, are hereby imposed upon and conferred on, and shall be performed and exercised by, the Commissioner of Customs:
+Provided that where the Postmaster-General shall, under the provisions of the said Acts, have delegated all or any of the duties powers or authorities by the said Acts imposed or conferred upon him to any person or persons, every such delegation shall remain in full force until revoked by the said Commissioner under the powers conferred upon him by this Act.

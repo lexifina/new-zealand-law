@@ -1,0 +1,3 @@
+# Section 7: Exemption of certain steam vessels from provisions of Acts with respect to survey, &c.
+
+The Commissioner of Customs may from time to time, by writing under his hand in such form as he may think fit, grant to the owner (or in case there shall be no owner resident in the Colony then to the master) of any steam vessel not employed in carrying passengers, and now or hereafter subject to the provisions of the said Acts, a certificate exempting the steam vessel named therein from the operation of the provisions of the said Acts and this Act relating to the survey of the machinery and the inspection of the hull of any such steam vessel, but not further or otherwise.
