@@ -1,0 +1,3 @@
+# Section 3: Society may elect new Trustees.
+
+The Society may at any time after the passing of this Act elect three or more persons to be Trustees for the purposes of this Act and the Society may also from time to time elect other persons to take the place of any Trustee or Trustees who may die or leave the Province of Southland or refuse or become incapable to act or become bankrupt or insolvent and thereupon the lands and moneys for the time being vested in the Trustees or the surviving Trustees as the case may he shall without any conveyance vest in the new Trustees or in the new Trustees jointly with the surviving or continuing Trustees and upon every appointment of new Trustees the number of Trustees may be increased or diminished to any number not less than three.
