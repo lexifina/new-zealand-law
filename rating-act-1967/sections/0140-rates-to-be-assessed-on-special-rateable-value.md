@@ -1,0 +1,5 @@
+# Section 140: Rates to be assessed on special rateable value
+
+All rates becoming payable to the Council or to any other local authority in respect of any property while an entry in respect thereof made in the valuation roll for the urban district under section 139 of this Act is in force, whether levied before or after the coming into force of the entry, shall be assessed on or by reference to the special rateable value of the property as appearing by that entry:
+
+Provided that where any such rates are assessed on or by reference to a value other than the rateable value on which the general rate of the urban district is assessed, they shall be assessed in respect of each property on or by reference to an amount bearing to the value on or by reference to which they would but for this section be assessed the same proportion as the special rateable value of the property appearing by the entry in the valuation roll for the urban district bears to the ordinary rateable value thereof appearing in the roll.

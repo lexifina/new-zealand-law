@@ -1,0 +1,3 @@
+# Section 101: Notice of change of use or disposal of property
+
+Where any property in respect of which an application under section 88 of this Act has been granted ceases to be used solely as the usual place of residence of the occupier on whose application a postponement of rates was granted, or of his or her spouse or former spouse, whether or not other members of the household of the occupier or of the spouse or former spouse of the occupier also reside on the property, the person who was in actual occupation of the property immediately before it ceased to be so used shall, within one month after the date on which it ceased to be so used, give notice in writing thereof to the territorial authority.

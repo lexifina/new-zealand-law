@@ -1,0 +1,15 @@
+# Section 76: Recovery of rates from persons other than the occupier
+
+- **((1))** If any occupier makes default in the payment of any rate, or of any part of any rate, due by him, the local authority, or the Clerk or Treasurer of the local authority, or any other person authorised by the local authority to collect rates, may recover the rate or part thereof as a debt from the owner, or from any person owning any interest, including an interest as first mortgagee, in the land in respect of which the rate is payable or from any person actually in occupation of the land:
+
+  Provided that no rate shall be recoverable from any tenant of rateable property, not being an occupier within the meaning of this Act, to a greater extent than the rent payable or to be payable by him for the property at the time the assessment is delivered to him, and any such rate so paid by him shall be deducted from his rent.
+
+- **((2))** Where the land in respect of which the rate is payable is let under two or more tenancies, then, subject to the proviso to subsection (1) of this section, each tenant shall be liable under that subsection for only so much of the rate as bears to the total amount of the rate the same proportion that the yearly rent payable under his tenancy bears to the total amount of the yearly rents payable under all the tenancies.
+
+- **((3))** Every person who, pursuant to subsection (1) of this section, pays any rate due by an occupier shall, unless that person has agreed with the occupier to pay the rate, be entitled to recover the amount so paid from the occupier as a debt or to retain or deduct that amount out of or from any money which is or becomes payable by him to that occupier.
+
+- **((4))** Where a mortgagee pays any rate pursuant to subsection (1) of this section in respect of any rateable property under mortgage to him, the amount so paid, until it is repaid to the mortgagee, shall be deemed to form part of the money secured by the mortgage and shall bear interest at the same rate accordingly or, if the mortgagee so elects, shall be recoverable by him from the mortgagor or occupier.
+
+- **((5))** Every person other than the owner who, pursuant to subsection (1) of this section, pays any rate due by an occupier shall, unless that person has agreed with the owner to pay the rate, or has already recovered the rate from the occupier, be entitled to recover the amount so paid from the owner as a debt or to retain or deduct that amount out of or from any money which is or becomes payable by him to that owner, and any such payment so made by the owner shall be deemed to be payment by the owner under subsection (3) of this section.
+
+- **((6))** Nothing in this section shall be construed to affect any contract now or hereafter made between any persons as to the liability for the payment of any rate as between the parties to the contract; and in any case where, as between themselves, the owner has contracted to pay the rate, the occupier or any tenant of the rateable property may pay the rate if the owner has not paid it and deduct the amount from any rent or other money which is or becomes payable by him to the owner.

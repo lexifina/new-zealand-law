@@ -1,0 +1,5 @@
+# Section 61: Apportionment of rateable value on subdivision of land
+
+Where during a rating year but before the making of a rate for that year a local authority receives notice under subsection (1) of section 49 of this Act of the sale or transfer of any part of any rateable property, or of the surrender of any tenancy of any rateable property so far as it relates to part only of the land comprised in the tenancy, the local authority may, with the consent of the occupiers of the several parts of the property, apportion the rateable value of the property among the several parts thereof, and the amounts so apportioned to each such part shall be deemed to be its rateable value for the purposes of this Act until a valuation of that part made under the Valuation of Land Act 1951 or under this Act, as the case may be, comes into force:
+
+Provided that nothing in this section shall apply with respect to any property in a district where the annual value rating system is in force, unless that roll is compiled annually.

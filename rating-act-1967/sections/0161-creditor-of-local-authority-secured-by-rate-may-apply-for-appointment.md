@@ -1,0 +1,3 @@
+# Section 161: Creditor of local authority secured by rate may apply for appointment of Receiver
+
+Where a local authority fails to pay at the proper time and place for so paying any sum of either principal or interest which it ought to pay, and the payment of which is secured by any rate made by it, then, immediately or at any time thereafter, any person to whom that sum is owing may apply to a Judge of the Supreme Court for an order appointing a Receiver of the rate, and the Judge, if he is satisfied of the truth of the matters alleged in the application, may appoint a Receiver of the rate upon such terms as to security and remuneration as the Judge thinks fit.

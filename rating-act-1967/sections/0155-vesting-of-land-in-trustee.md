@@ -1,0 +1,14 @@
+# Section 155: Vesting of land in trustee
+
+- **((1))** Where the Maori Land Court makes a charging order under section 153 of this Act, the Court shall also consider the future use of the land and the payment of future rates thereon, and shall for this purpose hear such evidence and such submissions as may be put forward by the local authority or by any owner of the land.
+
+- **((2))** If on that consideration the Court is satisfied that the alienation of the land or any part thereof, whether by way of lease or sale or otherwise, would not be contrary to the interests of the beneficial owners and would facilitate the payment of future rates on the land, the Court shall, without further application, make an order under section 438 of the Maori Affairs Act 1953 (as substituted by section 142 of the Maori Affairs Amendment Act 1967) vesting the land or any part thereof in a trustee upon trust to lease, sell, or otherwise alienate it in accordance with the provisions of the separate trust order required to be made under that section.
+
+- **((3))** Every such order shall provide for the payment by the trustee, out of the proceeds of the alienation, of rates in respect of which charging orders have been made, and may authorise the trustee on behalf of the beneficial owners to recover from any other person money in respect of past use of the land by that person or the amount of rates payable in respect of the land during the period of his occupation.
+
+- **((4))** Where the Court is satisfied that it would not be contrary to the interests of the beneficial owners of the land so to do, the Court may, in any separate trust order made by it, include a provision to the effect that the trustee, in exercising the power to lease, sell, or otherwise alienate the land or any part thereof, shall, if he receives an offer from an owner or a Maori or a descendant of a Maori which is not less favourable in its terms and is, in the opinion of the trustee, otherwise not less meritorious than any other offer received by the trustee, accept the first-mentioned offer.
+
+- **((5))** If any beneficial owner of the land, within two months after the making of an order under this section, satisfies the Maori Land Court that all outstanding rates have been paid and that proper provision has been made for the payment of future rates, the Court shall cancel the order.
+
+- **((6))** Where the Maori Land Court makes a charging order under section 153 of this Act over any Maori freehold land and the charge remains unsatisfied after the expiration of six months from the making of the order, the local authority may apply to that Court to exercise in respect of the land its jurisdiction under this section.
+  The provisions of subsections (2) to (5) of this section shall apply with respect to the application and to any order made thereon.

@@ -1,0 +1,3 @@
+# Section 23: Powers of Controller and Auditor-General in respect of special rates
+
+Notwithstanding the provisions of section 22 of this Act, where the Controller and Auditor-General is satisfied that any calculation made under that section in respect of any special rate will have the effect of diminishing the security for the loan the subject of the special rate, he may, by notice published in the *Gazette*, fix such a rate as will equal, as nearly as possible, in its producing capacity, the amount that would be raised if that rate were made and levied under the rating system under which it was first prescribed, and the rate so fixed shall be the rate which shall be made and levied.

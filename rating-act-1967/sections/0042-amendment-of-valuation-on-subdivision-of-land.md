@@ -1,0 +1,3 @@
+# Section 42: Amendment of valuation on subdivision of land
+
+In any case where the valuation roll is prepared triennially, the powers conferred by section 40 of this Act on the Valuer in consequence of any subdivision of land shall be deemed to authorise him to make fresh valuations of the separate parcels of any subdivided land, if he is of opinion that, by reason of the subdivision or of any alienation upon subdivision, the value of the parcels would not be correctly represented by an apportionment of the valuation then in force and that the fresh valuations would preserve uniformity with existing roll values of comparable parcels of land.
