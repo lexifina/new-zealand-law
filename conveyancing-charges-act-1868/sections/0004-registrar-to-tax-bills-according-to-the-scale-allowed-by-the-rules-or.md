@@ -1,0 +1,3 @@
+# Section 4: Registrar to tax bills according to the scale allowed by the rules or orders having regard to skill and labour employed.
+
+In the taxation of any bill of costs or fees for conveyancing business the Registrar shall be guided by the general rules and orders for the time being in force for that purpose and pending the issue of any such rules and orders and subject to such rules and orders when issued the Registrar shall have regard not only to the length of any deed contract or other document in respect of which any fees or charges are made but also to the skill and labour employed or required in the preparation or perusal thereof and the responsibility incurred by the solicitor in the transaction.
