@@ -1,0 +1,3 @@
+# Section V: Powers of Attorneys to continue in force until notice of revocation received.
+
+Every power purporting to be granted by any Company incorporated in Great Britain as beforementioned shall as between the Company their successors and assigns on the one hand and the person or persons dealing with the Attorney or Attorneys of the same company and all parties claiming through or under such person or persons on the other hand continue in force (notwithstanding the same power may have been revoked or the Company wound up or dissolved) until all and every the Attorneys to whom the same power is given shall have received notice or information of such revocation winding up or dissolution.

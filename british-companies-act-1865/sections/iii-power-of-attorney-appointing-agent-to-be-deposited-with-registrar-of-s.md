@@ -1,0 +1,3 @@
+# Section III: Power of Attorney appointing Agent to be deposited with Registrar of Supreme Court.
+
+Before any such British Company shall commence business in New Zealand the agent representing such Company in New Zealand shall deposit in the Supreme Court office nearest to the place where such Company purposes commencing business a certified copy of the original Power of Attorney or authority under which he claims to represent such Company and it shall be the duty of the Registrar of the said Supreme Court to ascertain that such copy so deposited is a true copy of the original instrument and such copy so deposited shall be open to the inspection of the public on a payment of a fee of one shilling.
