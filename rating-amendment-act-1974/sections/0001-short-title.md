@@ -1,0 +1,3 @@
+# Section 1: Short Title
+
+This Act may be cited as the Rating Amendment Act 1974, and shall be read together with and deemed part of the Rating Act 1967 (hereinafter referred to as the principal Act).
