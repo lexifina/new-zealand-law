@@ -1,5 +1,7 @@
 # Section 3: Judges to be Justices of the Peace
 
-Section 16 of the principal Act is hereby amended by adding the following subsection:
+*[repealed]*
 
-- **(“(3))** The Chief Judge and every other Judge shall, by virtue of his office, be a Justice of the Peace for New Zealand.”
+## History
+
+- Section 3: repealed, on 1 January 1975, by section 43(2) of the Maori Affairs Amendment Act 1974 (1974 No 73).

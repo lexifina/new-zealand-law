@@ -1,15 +1,7 @@
 # Section 8: Modes of partition
 
-The principal Act is hereby amended by repealing section 180, and substituting the following section:
+*[repealed]*
 
-## “180
+## History
 
-The Court may partition land—
-
-- **(“(a))** Into parcels held by single owners in severalty:
-
-- **(“(b))** Into parcels held by two or more owners as joint tenants:
-
-- **(“(c))** Into parcels held by any number of owners as tenants in common together with owners holding as joint tenants:
-
-- **(“(d))** Into parcels held by two or more owners as tenants in common,— or may partition the land in all of those ways or in any combination of two or more of those ways.”
+- Section 8: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
