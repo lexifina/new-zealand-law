@@ -1,0 +1,3 @@
+# Section 5: All wages to be paid in money.
+
+The entire amount of the wages earned by or payable to any workman shall be actually paid to such workman in money, and not otherwise, at intervals of not more than one month if demanded; and every payment made to any such workman by his employer of or in respect of any such wages by’ the delivering to him of goods, or otherwise than in money, except as hereinafter mentioned, shall be and is hereby declared illegal and void; and every workman shall be entitled to recover from his employer in any Court of competent jurisdiction the whole or so much of the wages earned by such workman as shall not have been actually paid to him by his employer in money.

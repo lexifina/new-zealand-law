@@ -1,0 +1,3 @@
+# Section 17: Partner not to be liable in certain cases.
+
+No person shall be liable to be convicted of any offence against this Act committed by his co-partner in business, and without his knowledge, privity, or consent; but it shall be lawful, when any penalty or sum for wages, or any other sum, is ordered to be paid under the authority of this Act, and the person or persons ordered to pay the same shall neglect or refuse to do so, to levy the same by distress and sale of any goods or chattels belonging to any co-partnership concern or business in the carrying-on of which such wages may have become due or such offence may have been committed.
