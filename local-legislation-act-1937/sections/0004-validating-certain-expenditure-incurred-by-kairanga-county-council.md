@@ -1,0 +1,3 @@
+# Section 4: Validating certain expenditure incurred by Kairanga County Council.
+
+The expenditure by the Kairanga County Council during the financial year ended on the thirty-first day of March, nineteen hundred and thirty-six, of the sum of seventeen pounds and eightpence in connection with the opening ceremony of the new Fitzherbert Bridge at Palmerston North, and of the sum of thirty-one pounds and elevenpence during the financial year ended on the thirty-first day of March, nineteen hundred and thirty-seven, in connection with the ceremony of the inauguration of the Trunk Air Service from Palmerston North to Dunedin, is hereby validated and declared to have been lawfully made.
