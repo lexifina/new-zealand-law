@@ -1,5 +1,7 @@
 # Section 4: Certain securities not to form part of the public debt
 
-Section 50 of the New Zealand Loans Act 1953 is hereby amended by adding to the definition of the term public debt the following paragraph:
+*[repealed]*
 
-- **(“(c))** Securities, notes, or obligations issued under section 7 of the International Finance Agreements Act 1961.”
+## History
+
+- Section 4: repealed, on 16 September 1966, by section 6(3) of the International Finance Agreements Amendment Act 1966 (1966 No 25).
