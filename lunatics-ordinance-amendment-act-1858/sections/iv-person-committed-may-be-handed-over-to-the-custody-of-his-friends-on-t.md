@@ -1,0 +1,3 @@
+# Section IV: Person committed may be handed over to the custody of his friends on their entering into surety that he shall receive proper treatment, and keep the peace.
+
+Provided always that the person so committed to any Lunatic Asylum or other place of safe custody as aforesaid, may at any time be handed over to the care of any of his relatives or friends, upon their making application to that effect, and entering into such sureties as may be deemed sufficient by any Resident Magistrate or any two Justices of the Peace, that the person so proposed to be enlarged shall receive proper treatment while in their custody, and shall keep the peace towards himself and all Her Majesty’s subjects, and such sureties shall only be discharged by two Justices of the Peace.
