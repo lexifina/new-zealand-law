@@ -1,0 +1,3 @@
+# Section 27: Disposal of regimental funds on reconstitution of Territorial Force units.
+
+Where any unit of the Territorial Force of the Army has been abolished, altered, or reconstituted, whether before or after the passing of this Act, its regimental private funds and all other private property of the unit shall be at the disposal of the Army Board, and accordingly shall be transferred to or held or disposed of by such persons, for the benefit of such unit or units of the Territorial Force, or otherwise for such purposes for the benefit of the Army or of any portion thereof, as the Army Board may determine.
