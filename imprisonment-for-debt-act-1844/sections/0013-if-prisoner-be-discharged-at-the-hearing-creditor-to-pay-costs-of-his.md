@@ -1,0 +1,4 @@
+# Section 13: If prisoner be discharged at the hearing, creditor to pay costs of his maintenance in prison.
+
+Where any prisoner shall be found at any such hearing or adjourned hearing to be entitled to be immediately discharged under the provisions of this Ordinance, the Court shall, on the application of the keeper of the prison in which such prisoner shall have been confined, and upon proof that such prisoner has been maintained during his imprisonment or any part thereof at the public expense, order the creditor or creditors at whose suit he shall have been so imprisoned forthwith to pay to such keeper such sum or sums of money after a rate not exceeding in the whole the rate of four shillings by the week for the period during which the prisoner shall have been so maintained, in such proportions as the Court shall direct.
+Every order so made shall have the effect of a judgment of the Court in favour of such keeper as aforesaid.

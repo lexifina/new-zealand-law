@@ -1,0 +1,3 @@
+# Section 3: Sittings of the Court.
+
+The Court shall sit for the hearing of applications for relief and for the despatch of all business arising under the provisions of this Ordinance at the places and times following, that is to say,—At Auckland and Wellington in the months of March June September and December in every year, or at such other periods and on such days as the Judge or Judges of the Supreme Court exercising jurisdiction in the district may appoint, and at any place where a Circuit Court shall be holden on such day during the sitting of such Court as the Judge of Assize shall for that purpose appoint.

@@ -1,0 +1,3 @@
+# Section 14: Ordinance not to extend to Crown debts &c.
+
+This Ordinance shall not extend to discharge any prisoner with respect to any debt due to Her Majesty or her successors, or to any debt or penalty with which he shall stand charged at the suit of the Crown or of any person for any offence committed against any Act of Parliament or Ordinance of this Colony relative to any branch of the public revenue, or at the suit of any Sheriff or other public officer upon any bail bond entered into for the appearance of any person prosecuted for any such offence, unless His Excellency the Governor shall certify under his hand his consent that such person may apply to take the benefit of this Ordinance.

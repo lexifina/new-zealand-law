@@ -1,0 +1,4 @@
+# Section 8: Moneys so received to be paid into Court for benefit of all detaining creditors.
+
+All moneys which shall be received by virtue of such power of attorney as last mentioned shall be paid into Court immediately after the receipt thereof, and after deducting the expense of such power of attorney as aforesaid shall be divided among the creditors at whose suit the prisoner shall have been detained at the time of such hearing as aforesaid, in proportion to the judgment debts in respect whereof he shall have been so detained.
+And in case such moneys shall not have been so paid into Court by the creditors who shall have received the same, it shall be lawful for the Judge who shall have presided at such hearing as aforesaid, upon the application of any other of the detaining creditors last mentioned, to make order for the due payment of the same.

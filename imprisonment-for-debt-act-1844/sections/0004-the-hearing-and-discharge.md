@@ -1,0 +1,3 @@
+# Section 4: The hearing and discharge.
+
+Every prisoner who shall have filed such petition as aforesaid twenty-eight days at least before any day so appointed for the despatch of business arising under this Ordinance, shall be brought up on such day accordingly; and after the hearing of the prisoner’s application for relief, it shall be lawful for the Court, on being satisfied of the truth of the matters contained in such petition, to adjudge that such prisoner shall be entitled to the benefit of this Ordinance immediately, or at such time as the Court shall direct, in pursuance of the provisions hereinafter contained, and to cause such prisoner to be discharged accordingly.
