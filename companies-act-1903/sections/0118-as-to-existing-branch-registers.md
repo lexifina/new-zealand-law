@@ -1,0 +1,3 @@
+# Section 118: As to existing branch registers.
+
+Where a company has heretofore kept a branch register at any place containing the same particulars as are contained in the principal register, such branch register shall be deemed to have been lawfully established and kept, and the transfers recorded therein to have been legally made; and the provisions of this Act shall hereafter apply and be complied with accordingly.

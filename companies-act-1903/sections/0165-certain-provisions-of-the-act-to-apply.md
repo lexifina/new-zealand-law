@@ -1,0 +1,3 @@
+# Section 165: Certain provisions of the Act to apply.
+
+Excepting as in this Part of this Act mentioned, all the provisions of this Act applicable to companies whose liability is limited by shares or by guarantee shall apply to private companies, according to the nature thereof.

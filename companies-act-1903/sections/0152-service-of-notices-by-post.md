@@ -1,0 +1,3 @@
+# Section 152: Service of notices by post.
+
+Any document to be served by post on the company shall be posted in such time as to admit of its being delivered in the due course of delivery within the period (if any) prescribed for the service thereof; and, in proving service of such document, it shall be sufficient to prove that such document was properly directed, and that it was put as a prepaid and registered letter into the post-office.
