@@ -1,0 +1,9 @@
+# Section 6: Consequential amendments
+
+- **((1))** The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+
+- **((2))** The Second Schedule to the principal Act is hereby amended by repealing so much thereof as relates to the New Zealand National Airways Act 1945, to the definition of the term Minister in section 2 of the International Air Services Licensing Act 1947 and to section 24a of that Act, to sections 2 and 40 of the Air Services Licensing Act 1951, to subsection (1) of section 32 of the Civil Aviation Act 1964, and to section 2 of the Airport Authorities Act 1966.
+
+- **((3))** Unless the context otherwise requires, every reference to the Minister of Transport in any enactment specified in Part II of the First Schedule to the principal Act (as substituted by section 3(1) of this Act), not being an enactment specified in Part II of the Second Schedule to this Act, or in any regulation, rule, order, agreement, deed, instrument, application, notice, licence, or other document whatsoever made or given or executed under any such first-mentioned enactment and in force at the commencement of this Act, shall, notwithstanding anything in subsection (3) of section 16 of the principal Act, be read after the commencement of this Act as a reference to the Minister of Civil Aviation and Meteorological Services.
+
+- **((4))** Every act of authority done by the Minister of Transport pursuant to any enactment specified in Part II of the First Schedule to the principal Act (as so substituted), or to any regulation, rule, order, notice, or other authority under any such enactment, and subsisting at the commencement of this Act shall after the commencement of this Act continue and have effect as if it had been done by the Minister of Civil Aviation and Meteorological Services.
