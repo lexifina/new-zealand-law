@@ -1,0 +1,4 @@
+# Section 7: Forfeiture of office for non-attendance.
+
+If any Justice shall fail to attend personally or by substitute on two successive occasions when summoned to attend as aforesaid, the Clerk of the Court shall notify the same to the Minister of Justice; and the said Justice shall, unless he shall, within one month from the date of the second absence, satisfy the Governor that such second absence resulted from some reasonable cause, cease to be a Justice of the Peace as from such day as shall be fixed for that purpose by the Minister of Justice, and notified in the *Gazette*.
+Every Justice of the Peace whose office shall become vacated as aforesaid shall be disqualified from being reappointed for the space of one year from the date on which notification shall be gazetted that he has ceased, by virtue of this Act, to be a Justice of the Peace.
