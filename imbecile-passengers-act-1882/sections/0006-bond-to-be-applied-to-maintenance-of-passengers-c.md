@@ -1,0 +1,3 @@
+# Section 6: Bond to be applied to maintenance of passengers, &c.
+
+If any passenger for whom any bond shall have been given as aforesaid shall, at any time within five years from the execution thereof, receive maintenance or support from any public or charitable institution in New Zealand, the charges incurred for the maintenance and support of such passenger shall be provided for and repaid as hereinafter provided out of the moneys collected under such bond to the extent of the penalty therein mentioned, or such portion thereof as shall be required for the payment of such maintenance or support.
