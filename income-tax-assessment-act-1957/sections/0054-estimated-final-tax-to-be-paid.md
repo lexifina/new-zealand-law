@@ -1,0 +1,5 @@
+# Section 54: Estimated final tax to be paid
+
+- **((1))** The amount of income tax payable in respect of income of an income year by a taxpayer who is liable to pay provisional tax in respect of the income shall, to such extent and in such manner as may be prescribed and subject to adjustment by the Commissioner, be estimated in the first place by the taxpayer in the annual return of that income which he is required to furnish in the next year.
+
+- **((2))** If the amount of income tax as so estimated is greater than the total of the amounts of the instalments of provisional tax paid by him in respect of the income and of any tax deductions made from source deduction payments included in the income, the excess of the income tax as so estimated (hereinafter referred to as the estimated final tax) shall be due and payable by the taxpayer to the Commissioner on the last day on which the taxpayer is required to furnish the return under section fourteen of the principal Act or, as the case may be, to furnish the required return under section forty-eight of this Act.

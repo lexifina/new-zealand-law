@@ -1,0 +1,7 @@
+# Section 9: Benefits and superannuation and other payments deemed to be salary or wages
+
+- **((1))** Where in respect of his employment an employee receives or enjoys a benefit referred to in section eighty-nine of the principal Act, or any other benefit in kind which is included in his salary or wages, or receives a payment by way of superannuation, pension, retiring allowance, or other allowance, or annuity which is included in salary or wages as defined in section two of this Act, the value of the benefit (whether in money or otherwise) or, as the case may be, the amount of the payment shall be deemed to accrue from day to day, and accordingly in each case the amount so accrued for any days in a pay period of the employee shall be deemed to be his salary or wages for the pay period, or, as the case may be, part of his salary or wages for the pay period.
+
+- **((2))** Where a benefit to which subsection one of this section applies is received or enjoyed by an employee otherwise than in money, the value of the benefit for a pay period shall be deemed to be paid to the employee at the time when the residue of the salary or wages for the pay period is paid or deemed to be paid to him, and shall be aggregated with that residue for the purpose of calculating the amount of the tax deduction:
+
+  Provided that, where the value of the benefit constitutes the only salary or wages of the employee for the pay period, the value of the benefit shall be deemed to be paid to the employee on the last day of the pay period.

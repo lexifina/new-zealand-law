@@ -1,0 +1,3 @@
+# Section 51: Reduction of provisional tax in cases of relief from double taxation
+
+Where, by reason of the provisions of section one hundred and seventy of the principal Act or by reason of the provisions of any Order in Council under section one hundred and seventy-one or section one hundred and seventy-two of the principal Act, the amount of income tax payable by a taxpayer in respect of the income of an income year is likely to be less than the amount of provisional tax that, but for this section, would be payable in respect of that income, the Commissioner may reduce the provisional tax by such amount as he thinks reasonable in the circumstances.

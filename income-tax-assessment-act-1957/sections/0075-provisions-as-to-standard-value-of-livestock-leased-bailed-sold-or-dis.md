@@ -1,0 +1,17 @@
+# Section 75: Provisions as to standard value of livestock leased, bailed, sold, or disposed of
+
+- **((1))** Where a transitional taxpayer has carried on a farming business in the transitional income year and in the preceding year, and, during the transitional income year (whether before or after the passing of this Act), the taxpayer has—
+
+  - **((a))** Leased or bailed to any other person the livestock or part of the livestock of that business, and has adopted under subsection three of section ninety-nine of the principal Act a standard value in respect of the livestock comprised in the lease or bailment that is in excess of the standard value last adopted by the taxpayer and in force at the date of the lease or bailment in respect of that livestock; or
+
+  - **((b))** Sold or otherwise disposed of the livestock or part of the livestock of that business otherwise than in the ordinary course of business (whether by way of exchange, or gift, or distribution in terms of a will or on an intestacy, or otherwise howsoever, and whether or not for the purpose of putting an end to that business or any part thereof), and has realised or is deemed under section one hundred or section one hundred and two of the principal Act to have realised a price for the livestock comprised in the sale or other disposition that is in excess of the standard value last adopted by the taxpayer and in force at the date of the sale or other disposition in respect of that livestock; or
+
+  - **((c))** Died, and his executor or administrator in the return of income for the period ending with the date of the taxpayer’s death has adopted as the value of any livestock on hand at that date a value that is in excess of the standard value last adopted by the taxpayer and in force at that date in respect of that livestock—
+
+  the amount of the excess shall in each case (notwithstanding section one hundred and three of the principal Act and whether or not the taxpayer has made an application under that section to the Commissioner) be deemed to be assessable income derived by the taxpayer and to have been derived as to one-fourth thereof in the transitional income year, and as to the remaining three-fourths thereof in such of the three income years immediately preceding the transitional income year as are years in which the taxpayer has carried on the farming business and, if more than one, as to an equal part of that three-fourths in each of those years:
+
+  Provided that the amount of the excess to be taken into account under this subsection shall not in any case be greater than the amount by which the income derived by the taxpayer from the farming business in the transitional income year exceeds the average annual income derived by the taxpayer from the farming business in such of the three income years immediately preceding the transitional income year as are years in which the taxpayer has carried on the farming business.
+
+- **((2))** The foregoing provisions of this section shall, as far as they are applicable and with the necessary modifications, apply in any case where the transaction or matter is in respect of a share or interest in any livestock.
+
+- **((3))** Notwithstanding anything to the contrary in section twenty-four of the principal Act, the Commissioner may for the purpose of giving effect to this section amend any assessment or assessments of the taxpayer at any time.

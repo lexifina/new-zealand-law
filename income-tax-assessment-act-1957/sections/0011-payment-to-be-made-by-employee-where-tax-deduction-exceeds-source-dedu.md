@@ -1,0 +1,5 @@
+# Section 11: Payment to be made by employee where tax deduction exceeds source deduction payment
+
+- **((1))** Where, at the time when a source deduction payment is made or deemed to be made, the amount of the source deduction payment available in money is less than the amount of the tax deduction, or there is no amount available in money, the employee shall forthwith pay to the employer the amount of the deficiency in the tax deduction or, as the case may be, the amount of the tax deduction, and every amount so paid on any date shall be deemed to be a tax deduction made by the employer on that date from the source deduction payment made or deemed to be made to the employee.
+
+- **((2))** If an employee makes default in paying to the employer any amount payable under this section, or any part of any such amount, the amount in respect of which default has been made shall be deemed for the purposes of section twenty-one of this Act to be a tax deduction that should have been made and was not made, and the provisions of that section shall apply accordingly.
