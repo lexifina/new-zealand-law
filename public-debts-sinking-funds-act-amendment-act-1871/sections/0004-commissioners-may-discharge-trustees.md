@@ -1,0 +1,3 @@
+# Section 4: Commissioners may discharge Trustees.
+
+When the Commissioners appointed by the said first-mentioned Act shall have received from the Trustees of any of the Sinking Funds mentioned in the First and Second Schedules thereto all the moneys and securities which the said Trustees shall in the opinion of the Commissioners be required by law to pay and deliver to the said Commissioners the said Commissioners may give to each of the said Trustees a discharge in writing under their hands which shall be a full discharge to each such Trustee of all liabilities in respect of such Sinking Funds.
