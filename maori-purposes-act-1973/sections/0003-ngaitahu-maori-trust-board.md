@@ -1,3 +1,7 @@
 # Section 3: Ngaitahu Maori Trust Board
 
-Section 6 of the Maori Trust Boards Act 1955 is hereby amended by omitting from subsection (2) the words up to and including the year nineteen hundred and seventy-three.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 24 April 1996, by section 34(1) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
