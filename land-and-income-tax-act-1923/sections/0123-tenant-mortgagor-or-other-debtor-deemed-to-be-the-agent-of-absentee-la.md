@@ -1,0 +1,3 @@
+# Section 123: Tenant, mortgagor, or other debtor deemed to be the agent of absentee landlord, mortgagee or other creditor.Ibid., sec. 116
+
+Any tenant, mortgagor, or other person who transmits from New Zealand to any landlord, mortgagee, or other creditor, being an absentee, any rent, interest or other moneys being income derived by that absentee from New Zealand, shall for the purposes of this Act be the agent of that absentee in respect of all moneys so transmitted by him at any time after the Commissioner has given notice to him that he is accountable as the agent of that absentee, and he shall in respect of all such moneys make returns and be assessable and liable for income-tax accordingly.

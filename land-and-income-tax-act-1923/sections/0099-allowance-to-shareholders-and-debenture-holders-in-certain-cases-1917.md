@@ -1,0 +1,11 @@
+# Section 99: Allowance to shareholders and debenture-holders in certain cases.1917, No. 9, sec. 371920, No. 35, sec. 25
+
+- **((1.))** If the Commissioner is satisfied with respect to a shareholder in any company liable to income-tax that the total income of that shareholder from all sources, whether in New Zealand or elsewhere, during the income year did not exceed four hundred pounds, the Commissioner may pay to the shareholder an amount equal to the difference between the amount of tax paid or payable by the company in respect of an amount of its income equal to the dividends paid by it to the shareholder and the amount of tax that would have been payable by the shareholder in respect of those dividends if they had formed part of his taxable income:
+
+  Provided that no payment shall be made by the Commissioner to any shareholder, pursuant to this section, of such an amount that the total amount received by that shareholder by way of dividends on his shares, together with the payment under this section, shall exceed six per centum of the total amount paid up in respect of his shares.
+
+- **((2.))** If the Commissioner is satisfied with respect to the holder of any debenture or debentures issued by any local or public authority or by any company that the aggregate amount of income-tax paid or payable by or on behalf of the debenture-holder (including the tax paid in respect of interest on debentures) exceeds the amount of tax that would have been payable by him if the interest received by him on those debentures had formed part of his taxable income, the Commissioner shall, on application by the taxpayer, pay to him the amount of the excess.
+
+- **((3.))** Nothing in the last preceding subsection shall apply with respect to income-tax paid by a company pursuant to any such contract, agreement, or arrangement as is mentioned in section one hundred and seventy-one hereof, and the said subsection (in so far as it applies to tax paid in respect of interest on debentures) is hereby declared to be applicable only to such tax as is paid by the company as the agent of the debenture-holder and is deducted by the company from the interest expressed by the debenture to be payable to the debenture-holder.
+
+- **((4.))** All payments made by the Commissioner under this section may be paid, as if they were refunds of tax paid in excess.

@@ -1,0 +1,11 @@
+# Section 83: Special exemption in respect of income derived form use of land.1916, No. 5, sec. 871917, No. 9, sec. 31
+
+- **((1.))** When any land in which a taxpayer owns an interest, or any portion of such land, has throughout the income year or any portion thereof been actually used by the taxpayer exclusively for the purposes of his business or for the purpose of deriving rent, royalties, or other profits therefrom, he shall be entitled, by way of special exemption, to deduct from the assessable income derived by him during the income year, so far as derived from such use of the land, a sum computed in respect of the period of such use at the rate of five per centum per annum on the capital value for the time being of his interest in the land or in the portion thereof so actually used by him, as the case may be, and income-tax shall be assessed and payable accordingly.
+
+- **((2.))** When a taxpayer has so used any land or any portion thereof partly for the purposes aforesaid and partly for other purposes, he shall be entitled to deduct such proportion of the amount which would have been allowable under the last preceding subsection, had the use been exclusively for the purposes aforesaid, as the Commissioner determines, in his discretion, to be justly proportionate to the use so made of the land for the purposes aforesaid.
+
+- **((3.))** When the capital value as appearing in the district valuation roll in force under the Valuation of Land Act, 1908, includes the interest of the taxpayer in any other land the Commissioner shall apportion the capital value as so appearing on that roll in such manner as he thinks just and reasonable between the two areas of land, and the deduction provided for by this section shall be computed in accordance with that apportionment.
+
+- **((4.))** This section shall apply only to the interests actually owned at law or in equity by the taxpayer, and shall not extend to interests constructively deemed to be owned by him for the purposes of this Act.
+
+- **((5.))** For the purposes of this section the term capital value, with respect to the interest of a taxpayer in any land, has the same meaning as in the Valuation of Land Act, 1908.
