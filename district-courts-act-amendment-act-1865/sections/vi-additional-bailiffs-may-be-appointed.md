@@ -1,0 +1,3 @@
+# Section VI: Additional bailiffs may be appointed.
+
+It shall be lawful for the said Judge anything in the said District Courts Act to the contrary notwithstanding to appoint if he shall so think fit for any such Court more than one bailiff of whom one may be assigned to each place at which sittings of such Court may be held or otherwise as the said Judge may think fit and every such bailiff shall have all the powers perform all the duties and be subject to all the liabilities and responsibilities of the bailiff provided for under the said District Courts Act And every enactment and rule relating to such last mentioned bailiff shall apply to every bailiff appointed under this Act unless there be something in such enactment or rule repugnant to such construction.
