@@ -1,0 +1,3 @@
+# Section 4: Grant to George Green may be cancelled.
+
+In the event of such new decision and award of the Commissioner containing a recommendation that the said Crown Grant to George Green should be cancelled and should no certificate be given within the said period of six months by a Judge of the Supreme Court of his opinion that the said new decision and award should be reversed or annulled it shall be lawful for the Governor to cancel the grant aforesaid issued to the said George Green in manner and with the effect provided in respect of the cancellation of grants by The Crown Grants Act 1866 and to issue a grant or grants of the aforesaid land claimed by the said George Green and James Spencer or of any part of it in accordance with such new decision or award.
