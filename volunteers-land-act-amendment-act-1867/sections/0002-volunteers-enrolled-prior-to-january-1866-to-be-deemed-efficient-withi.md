@@ -1,0 +1,3 @@
+# Section 2: Volunteers enrolled prior to January 1866 to be deemed efficient within meaning of the Volunteer Land Act.
+
+All persons who were enrolled as Volunteers in any Volunteer Corps within the Colony of New Zealand prior to the first of January one thousand eight hundred and sixty-six shall for all the purposes of The Volunteers Land Act 1865 be deemed during the period of such service prior to the said first day of January to have been efficient Volunteers and shall after five years service inclusive of any service prior to the said first day of January be entitled to all the privileges conferred upon efficient Volunteers by the said Volunteers Land Act 1865.
