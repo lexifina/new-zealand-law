@@ -1,0 +1,3 @@
+# Section 26: Provision with respect to special rates levied by Poverty Bay Catchment Board.
+
+Notwithstanding anything contained in paragraph (*f*) of section fifty-one of the Rating Act 1925, where the total amount of special rates due by any one ratepayer to the Poverty Bay Catchment Board in respect of loans raised or to be raised for the purposes of the Waipaoa River Flood Control Scheme would, according to the valuation on which that ratepayer is assessed, be less than five shillings, he shall be rated at the total amount of those special rates, but in no case shall he be rated at less than one shilling.
