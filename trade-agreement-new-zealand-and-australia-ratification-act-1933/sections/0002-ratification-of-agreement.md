@@ -1,0 +1,10 @@
+# Section 2: Ratification of agreement.
+
+- **((1))** The agreement set out in the Appendix hereto (being an agreement to which section ten of the Customs Amendment Act, 1921, applies) is hereby ratified and confirmed.
+  The ratification by this section of the said agreement shall extend to the alteration of the New Zealand General Tariff (in respect of raisins) referred to in Schedule B to the said agreement, and such alteration shall take effect accordingly on the date fixed pursuant to Article XV of the agreement.
+
+- **((2))** Notwithstanding anything to the contrary in section ten of the Customs Amendment Act, 1921, any agreement modifying the agreement as ratified by this Act may be given effect to by Order in Council under that Act, notwithstanding that such modifying agreement may not have been ratified as required by that section, and every such Order in Council shall come into force according to its tenor.
+
+- **((3))** If at any time hereafter a reduction in the rate of duty is made in respect of confectionery being the manufacture of the United Kingdom of Great Britain and Northern Ireland below the rate prescribed in respect thereof in the First Schedule to the Customs Acts Amendment Act, 1932, a corresponding reduction shall by virtue of this subsection and without further authority be deemed to be made in the rate of duty fixed in respect of confectionery being the manufacture of the Commonwealth of Australia and imported into New Zealand or entered therein for home consumption on or after the date on which such first-mentioned reduction takes effect.
+
+- **((4))** Notwithstanding anything to the contrary in the Customs Acts, and while the agreement ratified by this Act remains in force, dried tree-fruits being the produce of the Commonwealth of Australia and imported into New Zealand or entered therein for home consumption on or after the first day of January, nineteen hundred and thirty-four, shall be admitted at a rate of duty not exceeding the rate for the time being in force on similar dried tree-fruits imported into New Zealand from any other country.
