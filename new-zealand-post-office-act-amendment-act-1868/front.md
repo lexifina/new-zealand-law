@@ -1,0 +1,7 @@
+# New Zealand Post Office Act Amendment Act 1868: long title
+
+An Act to amend The New Zealand Post Office Act Amendment Act 1866.
+
+Preamble.WHEREAS by The New Zealand Post Office Act 1858 it is enacted that it shall he lawful for the Governor in Council from time to time by Proclamation to be published in the *New Zealand Gazette* to fix alter and abolish the rates of postage at any time payable within the Colony for the transmission of Letters (in which term Letters Newspapers were declared to be included) by post either between places within New Zealand or to or from places beyond seas And whereas by The New Zealand Post Office Act Amendment Act 1866 it is enacted that postage upon any Newspaper respectively specified in the Schedule to the now reciting Act shall be levied according to the scale and at the rate set forth and indicated in and by the said Schedule that is to say on all Newspapers posted within the Colony for delivery within the Colony one penny each and on all other Newspapers posted within the Colony for transmission beyond the Colony an additional charge to be fixed by the Governor in Council not exceeding the actual amount paid by the Government to any other Government or to any Company for their transmission And whereas it is expedient to amend the said last-mentioned Act
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled and by the authority of the same as follows—
