@@ -1,0 +1,3 @@
+# Section 5: Regulations for sale of land to be made by Superintendent subject to approval of the Governor in Council.
+
+Such town suburban and rural lands shall be granted without payment of any purchase-money therefor or shall be sold or disposed of for such prices in such manner upon such terms and conditions as hereinafter contained Provided that it shall be lawful for the Superintendent of the said Province with the advice of the Executive Council to make such further Regulations in accordance with this Act as may be requisite for carrying into execution the provisions hereof And provided further that no such regulations shall have any force or effect until the same shall have been approved by the Governor in Council.
