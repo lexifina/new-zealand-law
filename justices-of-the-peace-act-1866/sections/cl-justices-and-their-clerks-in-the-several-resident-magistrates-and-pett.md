@@ -1,0 +1,3 @@
+# Section CL: Justices and their clerks in the several Resident Magistrates and Petty Sessions districts to pay over fees fines &c. to the Clerks of the Courts of those districts.
+
+Every Justice of the Peace or clerk to a Justice of the Peace who shall receive any fees fines or other money by virtue of his office shall once at least in every month deliver a true and exact account thereof and pay over the same to the Clerk of the Resident Magistrate’s Court or Clerk of the Court of Petty Sessions of the district within which such Justice shall reside and such clerk shall receive pay over and account for such fees fines and moneys in like manner as for other moneys received by him by virtue of his office as such clerk.

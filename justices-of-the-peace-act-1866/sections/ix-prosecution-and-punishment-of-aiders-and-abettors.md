@@ -1,0 +1,3 @@
+# Section IX: Prosecution and punishment of aiders and abettors.
+
+Every person who shall aid assist counsel or procure the commission of any offence punishable on summary conviction shall be liable to be proceeded against and convicted for the same either together with the principal offender or before or after his conviction and shall be liable on conviction to the same forfeiture and punishment as such principal offender shall be by law liable to and may be proceeded against and convicted either in the place where such principal offender may be convicted or in the place in which such offence of aiding abetting counselling or procuring may have been committed.

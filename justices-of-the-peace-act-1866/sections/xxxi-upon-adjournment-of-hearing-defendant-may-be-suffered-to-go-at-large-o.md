@@ -1,0 +1,5 @@
+# Section XXXI: Upon adjournment of hearing defendant may be suffered to go at large or may be committed to some gaol or discharged upon bail.
+
+### At adjourned hearing Justices may proceed though parties do not appear.
+
+Whenever the hearing of any such information shall be adjourned for any cause whatever the Justices adjourning the same may suffer the defendant to go at large or may commit him (5) in the meantime to some convenient gaol lock-up house or other place of security or to such other safe custody as such Justices shall think fit or may discharge him upon his entering into a recognizance (53) with or without surety or sureties at the discretion of such Justices conditioned for his appearance at the time and place to which such hearing shall be adjourned and if at the time or place to which such hearing shall be adjourned both of the parties or either of them shall fail to appear it shall be lawful for the Justices who shall then be there to proceed to such hearing as if such parties were present or if the informant shall not appear such Justices may dismiss such information with or without costs as to such Justices shall seem fit.

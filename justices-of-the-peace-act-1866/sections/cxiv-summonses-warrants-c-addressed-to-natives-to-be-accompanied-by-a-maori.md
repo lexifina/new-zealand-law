@@ -1,0 +1,3 @@
+# Section CXIV: Summonses warrants &c. addressed to Natives to be accompanied by a Maori translation.
+
+Every summons order or notice whether in civil or criminal cases issued by any Resident Magistrate or Justice of the Peace and addressed to any person of the Native race shall be in the Maori language or accompanied by a translation thereof into such language and every warrant of distress against the goods and chattels or of arrest or imprisonment of the body of any person of the Native race shall have annexed thereto a translation thereof into the Maori language but the execution of any such warrant shall not be illegal by reason only of its not being accompanied by such a translation.

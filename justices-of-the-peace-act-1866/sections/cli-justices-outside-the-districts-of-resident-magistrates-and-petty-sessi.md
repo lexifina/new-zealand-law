@@ -1,0 +1,3 @@
+# Section CLI: Justices outside the districts of Resident Magistrates and Petty Sessions to account to Colonial Treasurer.
+
+Provided that in places beyond the limits of any Petty Sessions District or Resident Magistrate’s Court District all such fees fines and other moneys as are hereby directed to be paid within such districts to the clerks of such Courts respectively shall be paid to any one of the Justices making such conviction or order or to any person authorized by such Justices to receive the same and the person so receiving the same shall pay over and account for such moneys in like manner as the Clerks of Petty Sessions Courts are hereby required to do with moneys received by them.

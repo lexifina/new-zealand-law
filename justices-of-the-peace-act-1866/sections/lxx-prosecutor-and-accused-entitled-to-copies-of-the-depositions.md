@@ -1,0 +1,3 @@
+# Section LXX: Prosecutor and accused entitled to copies of the depositions.
+
+At any time after all the examinations aforesaid shall have been completed and before the first day of the sittings of the Court at which any person so committed to prison or admitted to bail as aforesaid is to be tried both the prosecutor and the accused may require and shall be entitled to have of and from the person having the custody thereof copies of the depositions on which the accused shall have been committed or bailed on payment of a reasonable sum for the same not exceeding at the rate of four pence for each folio of ninety words Provided that any Justice of the Peace may if he shall think fit order one copy to be supplied to each accused person without any payment.

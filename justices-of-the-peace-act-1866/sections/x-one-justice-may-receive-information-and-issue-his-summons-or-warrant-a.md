@@ -1,0 +1,3 @@
+# Section X: One Justice may receive information and issue his summons or warrant and do other acts preliminary to hearing.
+
+It shall be lawful for one Justice of the Peace to receive any such information and to issue his summons or warrant to compel the attendance of the party charged or of any witness and to do all other necessary acts preliminary to the hearing even in cases where such information must be heard and determined by two or more Justices and it shall not be necessary that the Justice who so acts shall be the Justice or one of the Justices by whom the case shall be heard and determined or that such act shall be done within the place where such Justice has jurisdiction.

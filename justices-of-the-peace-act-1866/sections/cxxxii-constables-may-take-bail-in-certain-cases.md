@@ -1,0 +1,3 @@
+# Section CXXXII: Constables may take bail in certain cases.
+
+Whenever any person charged with an offence of which he is liable to be summarily convicted before Justices of the Peace shall be brought without the warrant of a Justice of the Peace into the custody of any constable in charge of a police station or watch-house and cannot conveniently be taken forthwith before a Justice of the Peace it shall be lawful for such constable if he deem it prudent so to do to take the recognizance of such person with or without sureties conditioned for the appearance of such person before a Justice of the Peace at a certain time and place to be specified in such recognizance not later than seven days from the date of such recognizance.

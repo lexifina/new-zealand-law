@@ -1,0 +1,3 @@
+# Section CVII: Justices may close public houses during riots.
+
+It shall be lawful for any Justice of the Peace where any riot or tumult shall happen or for any two or more Justices of the Peace when any riot or tumult may be expected to take place to order that every person licensed to sell spirituous liquors wine ale or beer and keeping any house in or near the place where such riot or tumult shall happen or be expected to take place shall close his house at any time which such Justice or Justices shall order and every such person who shall keep open his house after the time at which such Justice or Justices shall have so ordered such house to be closed shall be deemed to have offended against the law and the conditions upon which his license was granted.

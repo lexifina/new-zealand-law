@@ -1,0 +1,3 @@
+# Section CXXXIX: Certified or proved copies of convictions or orders made evidence.
+
+Whenever in any proceeding whatever it may be necessary to prove a conviction of any person by Justices of the Peace or an order made by such Justices in their summary jurisdiction a copy of such conviction or order certified by the Registrar of the Supreme Court or other proper officer of the Court within which such conviction or order shall have been lodged or proved to be a true copy shall be sufficient evidence to prove such conviction or order and such conviction or order shall be deemed not to have been reversed upon appeal unless evidence to that effect shall be given.

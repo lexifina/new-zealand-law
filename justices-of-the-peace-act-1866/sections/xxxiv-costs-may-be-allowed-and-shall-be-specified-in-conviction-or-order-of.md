@@ -1,0 +1,3 @@
+# Section XXXIV: Costs may be allowed and shall be specified in conviction or order of dismissal.
+
+In all cases of summary conviction the convicting Justices may order by such conviction that the defendant shall pay to the informant such costs as to such Justices shall seem just and reasonable and in cases where the Justices instead of convicting shall dismiss the information it shall be lawful for them in their discretion by their order of dismissal (16) to award and order that the informant shall pay to the defendant such costs as to the said Justices shall seem just and reasonable And the sums so allowed for costs shall in all cases be specified in such conviction or order of dismissal.

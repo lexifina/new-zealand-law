@@ -1,0 +1,3 @@
+# Section C: Appeal from order of Justices to the Supreme Court.
+
+It shall be lawful for any person who shall have been ordered by any Justice of the Peace in the exercise of his discretionary powers to enter into a recognizance of the peace to appeal at any time from such order to the Supreme Court upon giving to the party upon whose complaint such order shall have been made and to the Justice making the same seven days notice of such appeal but if the party making such appeal has not entered into the required recognizances he shall still remain liable to be arrested and detained in custody till he shall enter into the required recognizances or shall be released by order of the Supreme Court.

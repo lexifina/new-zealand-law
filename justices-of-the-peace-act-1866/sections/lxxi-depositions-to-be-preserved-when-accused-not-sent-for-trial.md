@@ -1,0 +1,3 @@
+# Section LXXI: Depositions to be preserved when accused not sent for trial.
+
+If the evidence shall have appeared insufficient to put the person accused upon his trial the depositions of the witnesses if taken at a Petty Sessions Court or Resident Magistrate’s Court shall be preserved by the Clerk of such Court and if taken elsewhere shall be transmitted by the Justices taking the same to the Clerk of Petty Sessions or Clerk of the Resident Magistrate’s Court of the district within which such depositions shall have been taken or to the nearest Clerk of Petty Sessions or Clerk of a Resident Magistrate’s Court where such depositions shall have been taken beyond the limits of any such district.

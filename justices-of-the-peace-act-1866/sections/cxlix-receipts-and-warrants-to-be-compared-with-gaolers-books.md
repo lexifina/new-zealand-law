@@ -1,0 +1,3 @@
+# Section CXLIX: Receipts and warrants to be compared with gaoler’s books.
+
+The Visiting Justices of any gaol shall at least once in every month and any other person duly authorized by the Colonial Treasurer shall at any other time examine the prison books and shall require to see the receipt of the officer of the Court from which the warrant was issued in any case in which it shall appear that the person committed was discharged before the expiration of the period for which he was committed and shall also compare the sum mentioned in such receipt with the amount in the warrant of committal and shall certify in the said books that such receipt has been produced to him or them and that such sums correspond or otherwise as the case may be.
