@@ -1,0 +1,3 @@
+# Section 3: Arrest and detention in pursuance of warrant of military custody.
+
+On the issue of any such warrant of military custody any constable may (whether such warrant has been delivered to him or not) arrest the offender against whom the warrant has been so issued, and such offender shall thereupon be detained for the period specified in the warrant at such place or places (other than a prison or police-gaol), and in the custody of such officer or officers of the Defence Forces, as may from time to time be appointed in that behalf by the Commandant of the Defence Forces, either generally or in respect of any particular case or classes of cases.

@@ -1,0 +1,3 @@
+# Section 69: Certificate of officer of Defence Forces to be accepted in evidence in certain cases.
+
+In any prosecution for an offence against the principal Act, or any amendment thereof, or against any regulation made thereunder, a certificate under the hand of an officer of the Defence Forces stating that the accused or any other person is or was a member of the Territorial Force, or of the General Training Section, or of the Reserve, or of the Senior Cadets, and stating the date on which he so became a member thereof, shall be received in all Courts (without proof of the signature or of the official position of the person signing the same) as sufficient proof of the facts so certified, unless the contrary is proved by the accused.
