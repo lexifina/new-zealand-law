@@ -1,0 +1,3 @@
+# Section 2: Superintendent and County Chairman to appoint Arbitrators.
+
+Within ninety days after the passing of this Act the Superintendent of the Province of Canterbury and the Chairman of the County Council of Westland shall by writing under their respective hands delivered or forwarded by the post to the Colonial Secretary each appoint an Arbitrator willing to act and in default of such appointment being made by either the Superintendent of Canterbury or the Chairman of the County Council of Westland the Governor of the Colony shall in lieu of the said Superintendent or Chairman of the County Council so making default appoint an Arbitrator or if such Superintendent or Chairman shall each make default then the Governor shall appoint two Arbitrators.
