@@ -2,18 +2,27 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Farm land” means land which is used, or in the opinion of the leasing authority should be used, exclusively or principally for the cultivation of the soil for the production of food products and other useful products of the soil, including the use of the land for horticultural or pastoral purposes or the keeping of pigs, bees, or poultry; and farming purposes has a corresponding meaning:
+**council** means a territorial authority or a regional council within the meaning of the Local Government Act 2002
 
-“Leasing authority” means—
+**farm land** means land which is used, or in the opinion of the leasing authority should be used, exclusively or principally for the cultivation of the soil for the production of food products and other useful products of the soil, including the use of the land for horticultural or pastoral purposes or the keeping of pigs, bees, or poultry; and **farming purposes** has a corresponding meaning
 
-- **((a))** Every borough council, town council, or county council, and the Waiheke Road Board:
+**leasing authority** means—
 
-- **((b))** Every other person or body of persons, whether incorporated or not, declared by or pursuant to the provisions of any other enactment, whether passed before or after the commencement of this Act, to be a leasing authority for the purposes of this Act or for the purposes of the Public Bodies’ Leases Act 1908 or any corresponding former Act:
+- **(a)**
 
-- **((c))** Every person or body of persons declared by the Minister, pursuant to section 3 of this Act, to be a leasing authority for the purposes of this Act:
+- **(b)** every person or body of persons, whether incorporated or not, declared by or pursuant to the provisions of any enactment, whether passed before or after the commencement of this Act, to be a leasing authority for the purposes of this Act or for the purposes of the Public Bodies' Leases Act 1908 or any corresponding former Act:
 
-“Lessee” includes the successors, executors, administrators, and assigns of a lessee:
+- **(c)** every person or body of persons declared by the Minister, pursuant to section 3, to be a leasing authority for the purposes of this Act
 
-“Minister” means the Minister of Internal Affairs:
+**lessee** includes the successors, executors, administrators, and assigns of a lessee
 
-“Public notice” means a notice published in one or more newspapers circulating in the district in which the land to which the notice relates is situated.
+**Minister** means the Minister of Local Government
+
+**public notice** means a notice published in 1 or more newspapers circulating in the district in which the land to which the notice relates is situated.
+
+## History
+
+- Section 2 *council*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *leasing authority* paragraph (a): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *leasing authority* paragraph (b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Minister*: amended, on 1 April 1980, by section 10(7)(a) of the Local Government Amendment Act 1979 (1979 No 59).
