@@ -1,8 +1,8 @@
-# Third Schedule: Apportionment of Money in Interest Account (Conversion Loan1933) of Patea Harbour Board
+# Schedule 3: Apportionment of money in interest account (conversion loan 1933) of Patea Harbour board
 
-*Made under Section 13(1)*
+*Made under s 13(1)*
 
-| Name of Local Authority | Percentage of Money in Account |
+| *Name of local authority* | *Percentage of money in account* |
 | --- | --- |
 | Eltham County Council | 1.2 |
 | Hawera Borough Council | 36.0 |
@@ -11,4 +11,4 @@
 | Patea County Council | 30.5 |
 | Waitotara County Council | 2.4 |
 | Waverley Town Council | 1.7 |
-| Total | 100.0 |
+| *Total* | *100.0* |

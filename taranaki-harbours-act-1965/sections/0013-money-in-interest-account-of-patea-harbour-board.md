@@ -1,5 +1,7 @@
 # Section 13: Money in interest account of Patea Harbour Board
 
-- **((1))** All money standing immediately before the commencement of this Act to the credit of the account of the Patea Harbour Board known as the Interest Account (Conversion Loan 1933), together with interest thereon from and including the first day of December, nineteen hundred and fifty-two, at the rate of three pounds per cent per annum to the date of distribution, shall be distributed by the Taranaki Harbours Board among the local authorities whose district or any part thereof formed part of the Patea Harbour District immediately before the commencement of this Act in the proportions specified in the Third Schedule to this Act.
+*[repealed]*
 
-- **((2))** Money paid to any local authority pursuant to subsection (1) of this section shall be applied by it towards payment of any levy payable by it to the Board pursuant to section 9 of this Act or in relief of any rates that may be levied by or by direction of the Wanganui Harbour Board on rateable property in any part of the district of the local authority forming part of the Wanganui Harbour District in respect of loans raised by that Board after the commencement of this Act.
+## History
+
+- Section 13: repealed, on 18 January 1978, by section 18(1) of the Local Legislation Act 1977 (1977 No 123).
