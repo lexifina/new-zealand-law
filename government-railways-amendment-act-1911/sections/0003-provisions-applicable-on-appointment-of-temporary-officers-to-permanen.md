@@ -1,0 +1,7 @@
+# Section 3: Provisions applicable on appointment of temporary officers to permanent staff.
+
+- **((1.))** Every person who is first appointed to the permanent staff of the Government Railways Department after the passing of this Act and who has any period of continuous service precedent to the date of such appointment shall, on being so appointed, pay contributions to the Government Railways Superannuation Fund as from the third day of January, nineteen hundred and three (being the date on which contributions first became payable to the fund under the Government Railways Superannuation Fund Act, 1902), or from the date on which his precedent period of continuous service commenced if later than the third day of January, nineteen hundred and three, and shall thereupon be entitled to count such continuous service for superannuation purposes.
+
+- **((2.))** The rate of contribution payable under this section shall be determined by reference to the age of the contributor as on the date from which he becomes liable to pay contributions to the fund in accordance with this section.
+
+- **((3.))** Any such person may, in the alternative, elect to pay contributions from the date of his permanent appointment as aforesaid, in which case his service for superannuation purposes shall be deemed to commence as from the date of his appointment, and he shall not be entitled to count any precedent period of service.
