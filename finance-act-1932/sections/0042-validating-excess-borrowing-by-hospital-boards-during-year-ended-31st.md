@@ -1,3 +1,0 @@
-# Section 42: Validating excess borrowing by Hospital Boards during year ended 31st March, 1932.
-
-It shall be deemed to have been lawful for any Hospital Board to have borrowed by way of bank over-draft during the year ended the thirty-first day of March, nineteen hundred and thirty-two, an amount approved by the Minister of Health in excess of that authorized by section sixty of the Hospitals and Charitable Institutions Act, 1926, to the extent of one-fourth of the estimated contributions payable to the Board by contributory local authorities during that year together with one-fourth of the estimated amount receivable by way of subsidy on such contributions.

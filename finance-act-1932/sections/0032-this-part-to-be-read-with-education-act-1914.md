@@ -1,3 +1,7 @@
-# Section 32: This Part to be read with Education Act, 1914.
+# Section 32: This Part to be read with Education Act 1914
 
-This Part of this Act shall be read together with and deemed part of the Education Act, 1914 (hereinafter in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 32: repealed, on 15 October 1965, by section 204(1) of the Education Act 1964 (1964 No 135).

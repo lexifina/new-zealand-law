@@ -1,3 +1,7 @@
-# Section 65: Confirming authority given by certain Orders in Council under section 114 of Local Bodies’ Loans Act, 1926.
+# Section 65: Confirming authority given by certain Orders in Council under section 114 of Local Bodies' Loans Act 1926
 
-If and to the extent that the provisions of any Order in Council heretofore made under the authority of section one hundred and fourteen of the Local Bodies’ Loans Act, 1926, are at variance with any condition or conditions relating to the rate of interest at which moneys may be borrowed and to the term for which they may be borrowed or to either of such matters theretofore imposed by the Governor-General in Council under section eleven of the Local Government Loans Board Act, 1926, in giving his consent to the borrowing of such moneys, then notwithstanding anything contained in the said Local Government Loans Board Act, 1926, the local authority shall, as from the date of such Order, be deemed to have had complete authority of law to borrow such moneys in accordance with the provisions of such Order.
+*[repealed]*
+
+## History
+
+- Section 65: repealed, on 1 November 1954, by section 8(1) of the Local Government Loans Board Amendment Act 1954 (1954 No 75).

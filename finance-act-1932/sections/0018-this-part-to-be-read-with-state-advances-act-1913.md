@@ -1,3 +1,7 @@
-# Section 18: This Part to be read with State Advances Act, 1913.
+# Section 18: This Part to be read with State Advances Act 1913
 
-This Part of this Act shall be read together with and deemed part of the State Advances Act, 1913 (hereinafter in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 31 March 1938, by section 10(1) of the Finance Act 1937 (1937 No 17).

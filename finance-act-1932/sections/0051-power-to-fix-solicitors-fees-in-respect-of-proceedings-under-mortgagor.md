@@ -1,3 +1,0 @@
-# Section 51: Power to fix solicitors’ fees in respect of proceedings under Mortgagors Relief Acts, &c.
-
-The Governor-General may from time to time, on the recommendation of any three Judges of the Supreme Court, of whom the Chief Justice shall be one, by Order in Council fix the maximum fees that may be charged by any solicitor to any client in respect of proceedings in the Court or before a Magistrate or any Adjustment Commission under the Mortgagors Relief Act, 1931, or any Act amending the same, or in respect of any proceedings under Part III of the National Expenditure Adjustment Act, 1932.

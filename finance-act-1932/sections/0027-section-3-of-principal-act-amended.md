@@ -1,11 +1,7 @@
-# Section 27: Section 3 of principal Act amended.
+# Section 27: Section 3 of principal Act amended
 
-Section three of the principal Act is hereby amended as follows:—
+*[repealed]*
 
-- **((a))** By omitting the word January wherever it occurs, and substituting the word June.
+## History
 
-- **((b))** By adding thereto the following provisoes:—
-
-  “Provided that on ceasing to carry on business in New Zealand a company shall deposit its register in the custody of the Clerk of the Magistrate’s Court nearest to the place where such register was theretofore kept:
-
-  “Provided further that any company may at any time so deposit any book or part of its register in which no entry has been made for a period of not less than six years immediately preceding the date of such deposit.”
+- Section 27: repealed (with effect on 1 June 1971), on 16 October 1971, by section 15(1)(b) of the Unclaimed Money Act 1971 (1971 No 28).

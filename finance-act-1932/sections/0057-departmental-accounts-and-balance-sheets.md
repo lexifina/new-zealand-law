@@ -1,4 +1,7 @@
-# Section 57: Departmental accounts and balance-sheets.
+# Section 57: Departmental accounts and balance sheets
 
-There shall be prepared after the end of each financial year in such form and by such Government Departments as the Minister of Finance may from time to time direct or approve, statements of account showing the income and expenditure or profit and loss of the activities or operations conducted by the Department, together with such balance-sheets and particulars of costs as the Minister may require, whether such costs were appropriated by Parliament or not.
-All such accounts shall be examined by the Audit Office and presented to Parliament.
+*[repealed]*
+
+## History
+
+- Section 57: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
