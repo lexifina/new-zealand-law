@@ -1,0 +1,7 @@
+# Section 14: Additional exemptions from sales tax.
+
+- **((1))** Subject to the provisions of this section, goods of a class or kind specified in the Sixth Schedule to this Act shall be exempt from sales tax.
+
+- **((2))** The Governor-General may from time to time, by Order in Council, revoke the exemption from sales tax of any goods of a class or kind exempted under this section.
+
+- **((3))** Every Order in Council under this section shall come into force on the date of its publication in the *Gazette* or on such earlier or later date as may be specified therein in that behalf.
