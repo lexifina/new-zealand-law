@@ -1,0 +1,53 @@
+# Building Societies Act 1876
+
+- Act 1876 No 64
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Commencement of Act.](sections/0002-commencement-of-act.md)
+- [Section 3: Governor may appoint districts.](sections/0003-governor-may-appoint-districts.md)
+- [Section 4: Definition of Court.](sections/0004-definition-of-court.md)
+- [Section 5: Definition of terminating and permanent societies.](sections/0005-definition-of-terminating-and-permanent-societies.md)
+- [Section 6: Repeal of Acts. Saving.](sections/0006-repeal-of-acts-saving.md)
+- [Section 7: Societies under former Acts to continue.](sections/0007-societies-under-former-acts-to-continue.md)
+- [Section 8: Incorporation of societies.](sections/0008-incorporation-of-societies.md)
+- [Section 9: Certificate of incorporation how to be granted.](sections/0009-certificate-of-incorporation-how-to-be-granted.md)
+- [Section 10: Purpose for which societies may be established.](sections/0010-purpose-for-which-societies-may-be-established.md)
+- [Section 11: Limitation of liability of members.](sections/0011-limitation-of-liability-of-members.md)
+- [Section 12: Power to borrow money.](sections/0012-power-to-borrow-money.md)
+- [Section 13: Matters to be set forth in the rules.](sections/0013-matters-to-be-set-forth-in-the-rules.md)
+- [Section 14: Shares not to be sold by auction or tender.](sections/0014-shares-not-to-be-sold-by-auction-or-tender.md)
+- [Section 15: Registration of rules.](sections/0015-registration-of-rules.md)
+- [Section 16: Alteration of rules.](sections/0016-alteration-of-rules.md)
+- [Section 17: Rules may be made to provide forms of conveyance, &c.](sections/0017-rules-may-be-made-to-provide-forms-of-conveyance-c.md)
+- [Section 18: Evidence of registration.](sections/0018-evidence-of-registration.md)
+- [Section 19: Rules to be binding on members and others.](sections/0019-rules-to-be-binding-on-members-and-others.md)
+- [Section 20: Change of name.](sections/0020-change-of-name.md)
+- [Section 21: Officers to give security.](sections/0021-officers-to-give-security.md)
+- [Section 22: Officers to account.](sections/0022-officers-to-account.md)
+- [Section 23: Investment of surplus funds.](sections/0023-investment-of-surplus-funds.md)
+- [Section 24: Property of the society vested without conveyance.](sections/0024-property-of-the-society-vested-without-conveyance.md)
+- [Section 25: Payment of sums not exceeding £100 when members or depositors die intestate.](sections/0025-payment-of-sums-not-exceeding-100-when-members-or-depositors-die-intes.md)
+- [Section 26: Provision for the case of a member dying intestate leaving an infant heir.](sections/0026-provision-for-the-case-of-a-member-dying-intestate-leaving-an-infant-h.md)
+- [Section 27: Punishment of fraud in withholding money, &c.](sections/0027-punishment-of-fraud-in-withholding-money-c.md)
+- [Section 28: Proceedings necessary for the termination or dissolution of a society.](sections/0028-proceedings-necessary-for-the-termination-or-dissolution-of-a-society.md)
+- [Section 29: Societies may unite with others, or one society may transfer its engagements to another.](sections/0029-societies-may-unite-with-others-or-one-society-may-transfer-its-engage.md)
+- [Section 30: Determination of disputes by arbitration.](sections/0030-determination-of-disputes-by-arbitration.md)
+- [Section 31: Determination of disputes by Court.](sections/0031-determination-of-disputes-by-court.md)
+- [Section 32: Determination to be final.](sections/0032-determination-to-be-final.md)
+- [Section 33: Buildings for the purpose may be purchased or leased.](sections/0033-buildings-for-the-purpose-may-be-purchased-or-leased.md)
+- [Section 34: Minors may be elected members.](sections/0034-minors-may-be-elected-members.md)
+- [Section 35: Shares may be held by two or more persons.](sections/0035-shares-may-be-held-by-two-or-more-persons.md)
+- [Section 36: Societies shall make annual audits and statements of the funds to the members.](sections/0036-societies-shall-make-annual-audits-and-statements-of-the-funds-to-the.md)
+- [Section 37: Exemption from stamp duties.](sections/0037-exemption-from-stamp-duties.md)
+- [Section 38: Receipt indorsed on mortgage to be sufficient discharge without reconveyance.](sections/0038-receipt-indorsed-on-mortgage-to-be-sufficient-discharge-without-reconv.md)
+- [Section 39: Penalties.](sections/0039-penalties.md)
+- [Section 40: Regulations.](sections/0040-regulations.md)
+- [Section 41: Recovery of penalties](sections/0041-recovery-of-penalties.md)
+- [Section 42: How application made to the Court.](sections/0042-how-application-made-to-the-court.md)
+
+### Schedules
+
+- [FIRST SCHEDULE](schedules/0001.md)
+- [SECOND SCHEDULE](schedules/0002.md)

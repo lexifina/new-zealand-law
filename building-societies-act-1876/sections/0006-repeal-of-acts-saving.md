@@ -1,0 +1,3 @@
+# Section 6: Repeal of Acts. Saving.
+
+The Acts mentioned in the First Schedule hereto are repealed from the commencement of this Act; but this repeal shall not affect any subsisting society certified under the said Acts until such society shall have obtained a certificate of incorporation under this Act; and this repeal shall not affect the past operation of the said repealed Acts, or the force or operation, validity or invalidity, of anything done or suffered, or any bond or security given, or any right title obligation or liability accrued, or any proceedings taken thereunder, or under the rules of any society which has been certified thereunder.

@@ -1,0 +1,3 @@
+# Section 21: Officers to give security.
+
+Every officer of a society under this Act having the receipt or charge of any money belonging to the society shall, before taking upon himself the execution of his office, become bound with one sufficient surety at the least, in a bond in the form (4) contained in the Second Schedule to this Act, or give the security of a guarantee society, or such other security as the society direct, in such sum as the society require, conditioned for rendering a just and true account of all moneys received and paid by him on account of the society, and for payment of all sums of money due from him to the society, at such times as its rules appoint, or as the society require him to do so.

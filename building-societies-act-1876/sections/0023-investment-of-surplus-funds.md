@@ -1,0 +1,3 @@
+# Section 23: Investment of surplus funds.
+
+Any society under this Act may from time to time, as the rules permit, invest any portion of the funds of the society, not immediately required for its purposes, upon real or leasehold securities, or in debentures or Treasury bills issued by or on behalf of the General Government under any Act of the General Assembly, or in or upon any stock or securities payment of the interest on which is guaranteed by authority of the General Assembly, or in any stocks funds or debentures of any Municipal or other Corporations authorized by special legislation to borrow upon the security of rates, or in the case of terminating societies, with other societies under this Act.
