@@ -1,0 +1,3 @@
+# Section 12: Commissioner may institute inquiries as to conduct of permanent head or other officer without a formal charge or complaint.
+
+If in any case the Commissioner is of opinion that the conduct of any officer (including a permanent head) should be made the subject-matter of inquiry he may, notwithstanding that a formal complaint or charge has not been made against such officer, institute such inquiry, and in any such case the provisions of the last preceding section shall, with the necessary modifications, apply, references in that section to the permanent head being, where necessary for the purposes of this section, construed as references to the Commissioner.
