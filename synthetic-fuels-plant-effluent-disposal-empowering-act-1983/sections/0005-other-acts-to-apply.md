@@ -1,3 +1,0 @@
-# Section 5: Other Acts to apply
-
-Subject to the provisions of this Act, the right granted by section 3(1) of this Act shall have the same force and effect as if it had been granted (pursuant to section 21(3) of the Water and Soil Conservation Act 1967) by Order in Council under section 11 of the National Development Act 1979; and the provisions of those Acts (other than sections 24d, 24i, 26k, and 26ka of the Water and Soil Conservation Act 1967), so far as is practicable and with the necessary modifications, shall accordingly apply in respect of that right and of the terms, conditions, restrictions, and prohibitions set out in the Schedule to this Act.
