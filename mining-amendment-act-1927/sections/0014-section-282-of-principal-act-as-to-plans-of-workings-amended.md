@@ -1,0 +1,5 @@
+# Section 14: Section 282 of principal Act (as to plans of workings) amended.
+
+Section two hundred and eighty-two of the principal Act is hereby amended by omitting paragraph (*a*) of subsection one, and substituting the following:—
+
+- **(“(a))** Shall keep at the office at the mine a full and accurate plan of the underground workings of the mine made to a scale of not less than one inch to two chains by a mine-manager holding a first-class certificate of competency, or by the holder of a diploma in land and mining surveying issued by the Otago University or the University of New Zealand, or by a licensed surveyor under the Surveyors’ Institute and Board of Examiners Act, 1908, and showing, in addition to the workings, the boundaries of the area to which the mining privilege relates, with the position of all trigonometrical stations, public roads, tramways, railways, buildings used in connection with the mining privilege, bridges, rivers, streams, lakes, estuaries, or tidal rivers within such boundaries and in the immediate vicinity thereof, and showing also the longitudinal sections of such workings on the different lodes and levels; and also.”
