@@ -1,0 +1,3 @@
+# Section 3: Superintendent not personally liable. On non-payment of mortgage, receiver to be appointed by Supreme Court.
+
+No such mortgage shall imply any personal liability on the part of the Superintendent as such mortgagor, nor shall any mortgagee have any power of sale by virtue of his mortgage, but shall only be entitled, as his sole remedy on non-payment of principal or interest, to have a receiver appointed by the Supreme Court of New Zealand, who shall thereupon enter into possession and manage such mortgaged estate, and pay over to the mortgagee such income as he may be able to derive therefrom, until repayment of the principal amount and interest.
