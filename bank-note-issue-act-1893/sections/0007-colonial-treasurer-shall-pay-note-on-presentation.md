@@ -1,0 +1,3 @@
+# Section 7: Colonial Treasurer shall pay note on presentation.
+
+At any time within six months after the expiration of the period limited by any original Proclamation under section five, or by successive Proclamations thereunder if there have been more than one, the Colonial Treasurer, on being satisfied that a bank-note covered by any such Proclamation has been duly presented for payment at the bank issuing the same, and has not been paid, shall, without further appropriation than this Act, pay the same in gold to any *bonâ fide* holder, not being a bank, who may present the same for payment at the Treasury.

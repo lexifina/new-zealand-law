@@ -1,0 +1,3 @@
+# Section 3: Notes to be a first charge on assets of bank.
+
+After the passing of this Act all notes payable on demand heretofore, or hereafter to be, issued, circulated, or reissued in the colony by any bank under authority of this or any other Act of this colony in that behalf, shall, to the amount of the issue authorised, be a first charge on all the assets and property of that bank being assets for the payment of debts or other obligations contracted or entered upon, or due and payable in the colony; and shall be payable in gold only at the office of the bank at the place of issue of the said notes respectively, anything contained in any other Act notwithstanding.
