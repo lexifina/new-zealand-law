@@ -1,0 +1,3 @@
+# Section 4: Persons may take possession and hold by virtue of actual occupation.
+
+Upon any lands being so proclaimed open for occupation it shall be lawful for any person or persons to take possession of and hold subject to such regulations as may be made in that behalf in accordance with the Laws relating to the Waste Lands of the said Province for the time being in force and to the conditions hereinafter mentioned by virtue of actual occupation forty acres of such lands in respect of each person of eighteen years of age or upwards so occupying Provided that not more than two hundred acres can be held or occupied by any number of persons living together in one household.

@@ -1,0 +1,3 @@
+# Section 5: Occupant must survey and lodge application within six months.
+
+Any person or persons taking possession of and occupying such land as aforesaid shall within six months after so taking possession lodge with the Waste Lands Commissioner of the Province of Auckland an application for the said land together with a plan thereof prepared by an approved surveyor in conformity with the regulations which may from time to time be prescribed by the Superintendent in respect of such surveys in which application shall be stated the name or names of the person or persons in respect of whose occupation such land is applied for the date of the commencement of their occupation and the name or names of the person or persons in whose favour the land is desired to be granted.

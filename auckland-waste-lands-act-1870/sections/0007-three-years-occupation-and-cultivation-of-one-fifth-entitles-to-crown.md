@@ -1,0 +1,3 @@
+# Section 7: Three years’ occupation and cultivation of one-fifth entitles to Crown Grant.
+
+At the expiration of three years from the date of commencement of occupation the person in whose favour the land was applied for shall be entitled to a Crown Grant or Conveyance of the said land on his proving to the satisfaction of the Waste Lands Commissioner that the persons named in the original application or other adults as substitutes for them have during the whole of the previous three years been in the *bona fide* occupation of the said land by continuous residence thereon and that at least one fifth part thereof is then under cultivation and on payment of the usual costs of a Crown Grant or Conveyance.
