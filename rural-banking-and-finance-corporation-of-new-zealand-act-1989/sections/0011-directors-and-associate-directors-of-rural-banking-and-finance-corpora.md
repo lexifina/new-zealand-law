@@ -1,0 +1,3 @@
+# Section 11: Directors and associate directors of Rural Banking and Finance Corporation not personally liable
+
+No person who, immediately before the appointed day, was a director or associate director of the Rural Banking and Finance Corporation, or who, before the appointed day, ceased to be a director or associate director of the Rural Banking and Finance Corporation, shall be personally liable for any act done or default made in good faith before the appointed day by that Corporation, or by any committee of that Corporation, or by any director or associate director, in the course of operations of that Corporation or of any of its committees.
