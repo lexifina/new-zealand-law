@@ -1,0 +1,3 @@
+# Section 139: Cessation of compensation
+
+The continued eligibility of any person to receive compensation under section 138 of this Act shall be determined in accordance with this Act; and for that purpose section 49 of this Act shall apply as if the incapacity commenced on the 1st day of July 1992, except that section 49 of this Act shall not apply in any case where the Corporation is satisfied that the determination is unlikely to find that the person has a capacity for work equal to or in excess of 85 percent as determined in accordance with the scales prescribed in regulations made under this Act.

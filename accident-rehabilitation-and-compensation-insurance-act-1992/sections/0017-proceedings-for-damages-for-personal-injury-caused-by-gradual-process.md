@@ -1,0 +1,3 @@
+# Section 17: Proceedings for damages for personal injury caused by gradual process, disease, or infection where exposure occurred before 1 April 1974
+
+No proceedings for damages arising directly or indirectly out of personal injury that is caused by gradual process, disease, or infection from exposure of any person before the 1st day of April 1974 arising out of and in the course of employment within the meaning of this Act that ceased before that date shall be commenced in any Court in New Zealand independently of this Act on or after the 1st day of April 1993, whether by that person or any other person, and whether under any rule of law or any enactment.

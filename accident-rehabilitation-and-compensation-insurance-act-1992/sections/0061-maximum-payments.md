@@ -1,0 +1,3 @@
+# Section 61: Maximum payments
+
+The total amount of weekly compensation payable under sections 58 to 60 of this Act shall not exceed the compensation to which the deceased person would have been entitled on the expiry of 5 weeks of incapacity in respect of compensation for loss of earnings and 6 months of incapacity in respect of compensation for loss of potential earning capacity had that person remained alive and had no capacity for work; and, if necessary to achieve this, all compensation calculated under those sections shall be reduced pro rata accordingly and readjusted from time to time as appropriate.

@@ -1,0 +1,3 @@
+# Section 72: Payment of interest where Corporation or exempt employer makes late payment of compensation based on weekly earnings
+
+Where any payment of compensation based on weekly earnings to which a claimant is entitled is not paid by the Corporation or exempt employer within 1 month after the Corporation or exempt employer has received all information necessary to enable calculation of the payment, interest shall be paid on the amount payable by the Corporation or exempt employer at the rate for the time being prescribed by or for the purposes of section 87 of the Judicature Act 1908 from the date on which payment should have been made to the date on which it is made.

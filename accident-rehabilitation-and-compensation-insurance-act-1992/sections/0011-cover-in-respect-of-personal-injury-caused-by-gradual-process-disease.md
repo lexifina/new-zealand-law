@@ -1,0 +1,9 @@
+# Section 11: Cover in respect of personal injury caused by gradual process, disease, or infection where exposure occurred before 1 April 1974
+
+- **((1))** Subject to subsection (2) of this section, where any person suffers personal injury caused by gradual process, disease, or infection from exposure of that person before the 1st day of April 1974 arising out of and in the course of employment within the meaning of section 7 of this Act that ceased before that date, the person shall be entitled to cover under this Act as if that personal injury had been suffered on or after the 1st day of July 1992 or such later date as is determined under section 7(5) of this Act.
+
+- **((2))** Where any person who would have cover by virtue of subsection (1) of this section commences or has commenced any proceedings or receives any sum by way of damages, compensation, or settlement of any claim other than under this Act in respect of that personal injury, that person shall not be entitled to any treatment, service, rehabilitation, related transport, compensation, grant, or allowance under this Act, irrespective of the outcome of those proceedings or the amount received by way of damages, compensation, or settlement.
+
+- **((3))** Subsection (2) of this section shall not apply in any case where the proceedings have been discontinued before the 1st day of April 1993, and no sum of money has been paid or is payable by way of settlement of the proceedings.
+
+- **((4))** Any person who has cover under this Act by virtue of this section and who has lodged a claim with the Corporation in respect of the personal injury before the 1st day of October 1992, shall be eligible for benefits under sections 78 and 79 of the Accident Compensation Act 1982 as if that Act had not been repealed and as if the personal injury was personal injury by accident within the meaning of that Act, and section 147 of this Act shall apply in respect of any such entitlement.
