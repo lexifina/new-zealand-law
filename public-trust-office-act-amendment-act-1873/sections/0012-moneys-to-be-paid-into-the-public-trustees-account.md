@@ -1,0 +1,3 @@
+# Section 12: Moneys to be paid into The Public Trustee’s Account.
+
+The Public Trustee shall pay into The Public Trustee’s Account kept under the said Act, and in such manner and at such intervals as is provided or directed in or under the said Act or this Act, all moneys paid to him or his agents, without any deductions whatever; and there shall be deducted from the moneys so paid such amount as shall from time to time be fixed by the Governor in Council, but not exceeding seven pounds per centum from the moneys so paid to the credit of the Public Trustee’s Account, and the sum so deducted shall be passed to the credit of and shall form part of The Public Trust Office Expenses Account.

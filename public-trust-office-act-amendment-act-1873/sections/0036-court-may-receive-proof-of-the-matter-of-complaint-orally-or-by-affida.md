@@ -1,0 +1,4 @@
+# Section 36: Court may receive proof of the matter of complaint orally or by affidavit, and may make such rule or order as the case may require.
+
+Upon the hearing of any such complaint, such Court or Judge may receive proof of the matters in relation thereto orally or by affidavit, and make such rule or order thereon as the circumstances of the case may require; and as to payment of costs by the complainant, or by the Public Trustee personally, or from the estate administered by him, or the profits of the real estate taken possession of by him, as in the discretion of the Court or Judge shall seem just.
+And such rules and orders shall have the same effect, and be enforceable by the same process and in the same manner, as if made by the Court or Judge in a matter or cause within the ordinary jurisdiction of such Court or Judge.

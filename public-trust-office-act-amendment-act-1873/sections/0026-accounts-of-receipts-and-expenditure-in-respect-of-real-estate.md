@@ -1,0 +1,4 @@
+# Section 26: Accounts of receipts and expenditure in respect of real estate.
+
+The Public Trustee shall, as to the real estate of each deceased person whose real estate he shall have so entered upon or managed, make up for examination and audit annually an account stating therein in detail the gross receipts and the sums expended under the powers of this Act in that behalf contained, with explanatory particulars of each item; and such account shall be examined by a Judge of the Supreme Court sitting in the judicial district in which the real estate dealt with is situate, and being allowed by him as correct, if he shall be satisfied therewith, shall be published in the *New Zealand Gazette*:
+Provided that if the right and title of the heir-at-law or devisee be established as aforesaid before the expiration of any such year, the said account shall be made up to the date of such establishment, and shall be examined delivered and published as aforesaid.

@@ -1,0 +1,5 @@
+# Section 8: No order necessary where assets to be administered are of less value than £50.
+
+The Public Trustee shall not be obliged to obtain any such rule or order as aforesaid in the case of any estate the assets of which to be administered shall be under the value of fifty pounds, and such Public Trustee may administer any estate the assets whereof to be administered shall be under the value of fifty pounds without any such order as aforesaid; and such estate shall be deemed to be placed in the Public Trust Office whenever the Public Trustee elects to administer the same, without an order.
+
+If at any time after commencing to administer any estate under this section the estate to be administered shall be found to be of the value of fifty pounds or upwards, the Public Trustee shall, within one month after be has notice thereof, file in the Supreme Court a memorandum under his hand stating that fact, and proceed in the ordinary manner to obtain an order for the administration of the estate.

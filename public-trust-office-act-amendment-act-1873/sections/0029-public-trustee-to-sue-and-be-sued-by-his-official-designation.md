@@ -1,0 +1,3 @@
+# Section 29: Public Trustee to sue and be sued by his official designation.
+
+In all proceedings at law or in equity by or against the Public Trustee in respect of any estate which he may have been appointed to administer, under this Part of this Act, he shall sue and be sued by and in his name of office of the Public Trustee, and not his individual name, and be described in like manner as if letters of administration of the estate in respect of which he shall so sue or be sued had been granted to him by such name of office in due course of law; and it shall not be necessary to state or prove his appointment as Public Trustee, but it shall be sufficient for that purpose to prove the order hereinbefore mentioned.

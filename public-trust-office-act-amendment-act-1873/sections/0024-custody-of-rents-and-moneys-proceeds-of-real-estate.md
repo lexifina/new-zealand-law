@@ -1,0 +1,4 @@
+# Section 24: Custody of rents and moneys proceeds of real estate.
+
+All rents and other moneys received by the Public Trustee who has taken possession of or is managing any such real estate shall, after the deduction of such moneys as may be expended under the powers hereinbefore contained, be by him paid, at such intervals as the Governor shall from time to time by Rules direct, into the said Public Trustee’s Account:
+Provided that after the payment as aforesaid of the said rents and moneys into the said account, any Judge of the Supreme Court sitting in the judicial district in which such real estate is situate, from time to time may order that such rents and moneys, or any part thereof, shall be applied by the Public Trustee to any of the purposes hereinbefore mentioned; and upon the production of any such order, the money therein specified shall be applied in accordance therewith by the Public Trustee.

@@ -1,0 +1,3 @@
+# Section 6: Judge may order sale of perishable property.
+
+If any person deceased shall have left behind him personal estate of a perishable nature, and whereof the value may be greatly diminished in the interval before letters of administration can be duly granted, a Judge of the Supreme Court may, upon application to him for that purpose, make an order authorizing the sale of such property by some person therein named, or authorizing some person to take charge thereof, and may direct the property to be delivered or the proceeds thereof, if sold, to be paid to the Public Trustee on account of the estate of the deceased, and such property and proceeds, when so delivered, shall be then deemed to be placed in the Public Trust Office within the meaning of the said Act.
