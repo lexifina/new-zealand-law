@@ -1,9 +1,7 @@
 # Section 8: Orders under Customs Act 1966
 
-The following orders are hereby confirmed:
+*[repealed]*
 
-- **((a))** The Excise Duty (Tobacco Products Indexation) Amendment Order (No. 2) 1993:
+## History
 
-- **((b))** The Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1994:
-
-- **((c))** The Excise Duty (Tobacco Products Indexation) Amendment Order 1994.
+- Section 8: repealed, on 19 December 1995, by section 10 of the Subordinate Legislation (Confirmation and Validation) Act 1995 (1995 No 92).
