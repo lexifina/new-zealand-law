@@ -1,0 +1,7 @@
+# Section 57: Procedure on granting of application.
+
+- **((1))** If the Licensing Committee grants any application for a licence made under the foregoing provisions of this Part, it shall forthwith notify the owner of the premises that the application has been granted, and that a certificate authorizing the issue of the licence will be issued under section ninety-eight of the principal Act when all requirements of the Commission and of the Licensing Committee as to the provision of accommodation and other services, being conditions lawfully imposed pursuant to the principal Act and this Act on the granting of the application, have been complied with.
+
+- **((2))** When such requirements as aforesaid have been complied with or provision for compliance therewith has been made to the satisfaction of the Licensing Committee, it shall issue to the owner of the premises, or to a nominee of the owner approved by the Committee, a certificate in the prescribed form pursuant to section ninety-eight of the principal Act, and thereupon the provisions of that section shall, subject to the provisions of subsection three of this section, apply accordingly.
+
+- **((3))** Notwithstanding anything contained in the principal Act, the licence shall not be issued by the local authority until it is satisfied that the fair price fixed by the Commission has been paid to the Licensing Fund or that payment thereof has been secured in the manner prescribed by regulations made under this Act.

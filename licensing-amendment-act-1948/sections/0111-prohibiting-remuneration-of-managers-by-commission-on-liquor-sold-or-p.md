@@ -1,0 +1,9 @@
+# Section 111: Prohibiting remuneration of managers by commission on liquor sold or profits earned.
+
+- **((1))** It shall not be lawful for any person to enter into any contract relating to the management or control of any premises in respect of which a publican’s licence, accommodation licence, or tourist-house licence has been granted if the contract provides for the payment of remuneration to any person at a rate, or at rates, determined or affected by reference, directly or indirectly, to the amount of intoxicating liquor sold in the premises or to the profits of the business carried on therein.
+
+- **((2))** Any such contract as aforesaid entered into before the passing of this Act shall be adjusted so as to provide for the payment of remuneration at a rate or rates not determined or affected by reference, directly or indirectly, to the amount of intoxicating liquor sold in the premises or to the profits of the business carried on therein.
+
+- **((3))** If the parties to any such contract as aforesaid entered into before the passing of this Act cannot agree upon the adjustment thereof as required by subsection two of this section, the matter shall be referred to the arbitration of one arbitrator if the parties can agree upon one, otherwise to two arbitrators, one to be appointed by the party or parties entitled to remuneration under the contract and the other by the other party or parties thereto, under the provisions of the Arbitration Act, 1908.
+
+- **((4))** Every applicant for any such licence as aforesaid, or for any transfer or renewal thereof, shall, if required so to do by the Licensing Committee, produce to the Committee every document in which the terms or any of the terms of any contract relating to the management or control of the premises are set out, and shall furnish to the Committee such further information and particulars relating thereto as the Committee may from time to time require.
