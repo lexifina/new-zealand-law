@@ -1,0 +1,11 @@
+# Section 2: Advances may be made for developing mines.
+
+Where prospecting operations for gold or silver have to be carried on, necessitating the expenditure of not less than five thousand pounds in the erection of pumping and other machinery to test lodes or alluvial drifts at deeper levels than have hitherto been worked, or when it is desirable to complete the construction of any water-races for mining purposes on which at least five thousand pounds have been expended other than from the public funds, the Minister, on satisfying himself that such prospecting operations are likely to open up a considerable area of ground where mining can be profitably carried on, or that any such water-race is being constructed to his satisfaction, may from time to time authorise a sum of money to be applied, out of any moneys that may be appropriated by Parliament specially for such prospecting operations or completion of water-races, to any person or mining company as a loan, on conditions that such moneys are refunded to Her Majesty out of the first profits derived from working the ground so prospected or from the use of such water-race respectively, together with interest at the rate of five per centum per annum.
+
+- **((1.))** In no case shall any sum be so advanced exceeding one-fourth of the actual cost of the prospecting operations, or of the construction of a water-race, nor shall any moneys be so advanced towards carrying on prospecting operations at any places less than five miles apart from each other.
+
+- **((2.))** Before any person or mining company shall apply for a loan for prospecting lodes or alluvial drifts, or for completion of any such water-race, as aforesaid they shall first obtain the consent of the Minister to carry on the proposed works; and no moneys out of any loan shall be applied to the payment of any work done previous to the Minister’s consent as aforesaid.
+
+- **((3.))** Prior to payment of any portion of a loan to any person or mining company a certificate shall be forwarded, signed by an Inspector of Mines, certifying the value of the work done.
+  Payments shall then be made from time to time on receipt of such certificates, as the work progresses.
+  But in no case shall any payment be made exceeding one-fourth of the value of the work certified to have been done.

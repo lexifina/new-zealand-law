@@ -1,0 +1,5 @@
+# Section 3: Money advanced to be a first charge.
+
+Any sum or sums granted by the Minister towards the purposes hereinbefore mentioned shall be a first charge on the special claim, claim, or licensed holding, water-race, or mining right, and on any engines, machinery, plant, gear, or other appliances erected or constructed therein, thereon, or thereupon respectively wholly or partly out of moneys so granted as aforesaid:
+Provided that no engines, machinery, plant, gear, implements, or other appliances whatever shall be removed from the special claim or other mining property or interest so charged without the consent of the Minister.
+Such charge or lien shall on application be registered in the office of the Mining Registrar of the Court in which the title to the said special claim, claim, or licensed holding, water-race, or mining right is registered; and the Mining Registrar shall enter in the register the amounts so advanced; and the same shall be indorsed on the license or certificate, as the case may be.
