@@ -1,0 +1,3 @@
+# Section 8: Clerk of Parliaments to indorse on Acts day of assent, &c.
+
+The Clerk of Parliaments shall insert in every Act, immediately after the title thereof, the day, month, and year when the same is assented to by the Governor in Her Majesty’s name, and, when any Act is reserved by the Governor for the signification of Her Majesty’s pleasure thereon, then the day, month, and year on which the Governor, by such Speech, Message, or Proclamation as aforesaid, signifies that Her Majesty has assented to such Act; and every such date shall be taken to be a part of the Act and to be the date of its commencement when no other commencement is therein provided.
