@@ -1,0 +1,5 @@
+# Section 9: Offence by advertisement to contradict contents of label.
+
+- **((1.))** Every person commits an offence who, being the seller of any food or drug, or the agent or servant of the seller, publishes or causes to be published any statement, design, or device relating to such food or drug, or to any ingredient thereof, which directly or by implication qualifies or is contrary to any particulars required by regulations under the principal Act to be marked on or attached to packages containing any such food or drug, or which is calculated or is likely to deceive a purchaser in regard to the properties of such food or drug.
+
+- **((2.))** For the purposes of this section a statement shall be deemed to be published if it is inserted in any newspaper printed and published in New Zealand, or is publicly exhibited in view of persons in any road, street, or other public place, or is contained in any document which is sent to any person through the Post Office or otherwise, or which is delivered to any person or left upon premises in the occupation of any person.
