@@ -1,0 +1,3 @@
+# Section 22: What shall be sufficient return to *habeas corpus* sued out by person detained.
+
+If any person who shall be detained in custody under the powers created by this Act and hereinbefore contained charged with any offence committed in any proclaimed district as aforesaid shall sue forth a writ of *habeas corpus* within six months from the time of his first arrest it shall be a good and sufficient return to such writ that the party suing forth the same is detained by virtue of the powers in that behalf hereby conferred and when such return shall be made it shall not be necessary to bring up the body of the person so detained.

@@ -1,0 +1,3 @@
+# Section 3: Governor in Council empowered to proclaim districts under this Act.
+
+It shall be lawful for the Governor in Council from time to time by Proclamation published in the *New Zealand Gazette* to declare any district of the Colony a proclaimed district for the purposes of this Act and every such Proclamation from time to time to alter amend and revoke and the production of the *New Zealand Gazette* containing the publication of any Order in Council or Proclamation under this Act shall in all proceedings civil and criminal be received and deemed as conclusive evidence of the issuing and contents of the Order or Proclamation so published.

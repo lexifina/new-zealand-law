@@ -1,0 +1,3 @@
+# Section 9: Case may be brought before Court by indictment signed by Attorney-General or Crown Prosecutor.
+
+For the purpose of bringing any case under the cognizance of the Judge or Judges sitting as aforesaid an information shall be signed by the Attorney-General or by a Crown Prosecutor appointed by the Governor either generally for the purposes of this Act or for such sitting specially and shall be exhibited before such Court and such information shall be deemed to be an indictment and shall be as valid and effectual in all respects as if the same had been a bill of indictment presented by a Grand Jury.

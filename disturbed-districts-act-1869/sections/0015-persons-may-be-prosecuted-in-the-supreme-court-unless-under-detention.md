@@ -1,0 +1,3 @@
+# Section 15: Persons may be prosecuted in the Supreme Court unless under detention or prosecution under this Act.
+
+Nothing in this Act contained shall be deemed to prohibit or prevent the prosecution in the Supreme Court according to the ordinary course of law of any person who shall have committed or shall commit any offence cognizable by the Supreme Court at special sittings thereof to be held for the purposes of this Act Provided that no person under detention under this Act shall be tried in the Supreme Court according to the ordinary course of law without the sanction of the Attorney-General or a Crown Prosecutor appointed under this Act.

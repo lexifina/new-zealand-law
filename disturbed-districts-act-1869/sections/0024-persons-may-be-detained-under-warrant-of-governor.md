@@ -1,0 +1,3 @@
+# Section 24: Persons may be detained under warrant of Governor.
+
+And whereas it is expedient that a power should be given to arrest commit and detain in custody during the continuance in operation of this Act any person or persons reasonably suspected of high treason or treason-felony or treasonable practices or of having committed within any proclaimed district any offence whatever within the meaning of this Act Be it therefore enacted it shall be lawful for the Governor to make and issue his warrant or warrants under his hand for the arrest committal or detention in custody of any person or persons charged with or reasonably suspected of high treason treason-felony or treasonable practices or any offence within the meaning of this Act.

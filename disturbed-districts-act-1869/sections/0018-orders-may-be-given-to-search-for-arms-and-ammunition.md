@@ -1,0 +1,3 @@
+# Section 18: Orders may be given to search for arms and ammunition.
+
+It shall be lawful for the Governor or any such Officer so commissioned as last aforesaid by warrant under his hand to authorize any officer of the Imperial or Colonial Forces with any other officers or privates of the said Forces to enter and search either by day or night any house place ship or boat within any proclaimed district to be named or described therein and if necessary to force an entrance therein and if any such arms as aforesaid or ammunition shall be found in such house place ship or boat to seize and carry away the same and the same shall be disposed of in such manner as the Governor or such Officer so commissioned as last aforesaid shall from time to time direct.

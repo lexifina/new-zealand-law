@@ -1,0 +1,3 @@
+# Section 31: Persons convicted of offences triable under this Act may be deported from Colony.
+
+Whenever any person shall have been convicted by any such Judge or Judges at any such sitting as aforesaid of any offence within the meaning of this Act it shall be lawful for the Governor to order that such person shall be taken and conveyed to any place without the Colony to which the Governor shall by agreement with the Government of such place have obtained permission to send persons convicted of offences and such person shall there undergo the sentence or the remainder of the sentence passed upon him Provided such agreement shall have been approved of by the Queen or other authority under any Act passed or hereafter to be passed by the Imperial Parliament.
