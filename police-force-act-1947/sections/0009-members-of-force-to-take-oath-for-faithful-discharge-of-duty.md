@@ -1,0 +1,8 @@
+# Section 9: Members of Force to take oath for faithful discharge of duty.
+
+- **((1))** No person shall be capable of holding office as a member of the Force, or of acting in any way therein, until he has taken and subscribed the following oath before a Justice or such other person as the Governor-General may appoint to administer the same:—
+
+  “I, A.B., do swear that I will well and truly serve our Sovereign Lord the King in the Police Force, without favour or affection, malice or ill will, until I am legally discharged; that I will see and cause His Majesty’s peace to be kept and preserved; that I will prevent to the best of my power all offences against the same; and that while I continue to hold the said office I will to the best of my skill and knowledge discharge all the duties thereof faithfully according to law.
+  So help me God.”
+
+- **((2))** Every person who has taken and subscribed the oath as aforesaid shall be taken to have, from the day on which the same was taken and subscribed, thereby entered into a written agreement with, and shall be thereby bound to serve, His Majesty as a member of the Force in whatsoever capacity he may, in accordance with the provisions of this Act, be required to serve, and at the current rate of pay of any rank to which he may be appointed or reduced, until legally discharged; and that agreement shall not be set aside, cancelled, or annulled for want of reciprocity; but every such agreement shall be determined by the discharge, dismissal, or other removal from office of any such person, or by the acceptance by the Governor-General of the resignation of the Commissioner or of any other officer, or by the acceptance by the Commissioner of the resignation of any sergeant or constable.

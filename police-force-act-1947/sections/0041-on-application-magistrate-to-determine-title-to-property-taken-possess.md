@@ -1,0 +1,7 @@
+# Section 41: On application, Magistrate to determine title to property taken possession of by any member of the Force otherwise than pursuant to warrant.
+
+- **((1))** Where a member of the Force has taken possession of any property of any kind other than property distrained under the warrant of a Justice, and it is doubtful whether the person claiming the property, or which of any two or more persons so claiming, is entitled to the possession thereof, a Magistrate, on the application of any member of the Force, or of a claimant to the property, and in the presence of all the parties claiming the property, or in the absence of any such parties who, having had reasonable notice of the hearing of the application, do not appear, may receive evidence on oath touching the matter of the application, and make an order for the delivery of the property to any person appearing to the Magistrate to be the owner thereof, or entitled to the possession thereof, or, if the owner or person entitled to possession cannot be ascertained, may make such order with respect to possession of the property as he thinks fit.
+
+- **((2))** If after the making of any such order an action is commenced against any member of the Force for the recovery of the property or the value thereof, the order and the delivery of the property in pursuance thereof may be given and shall be received in evidence in bar of the action:
+
+  Provided that no such order or delivery shall affect the right of any persons entitled by law to possession of the property to recover the same.
