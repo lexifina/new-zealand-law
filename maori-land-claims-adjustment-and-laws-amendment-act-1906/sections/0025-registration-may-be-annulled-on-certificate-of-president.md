@@ -1,0 +1,3 @@
+# Section 25: Registration may be annulled on certificate of President.
+
+A certificate under the hand of the President and the seal of the Board that any transfer to or lease from the Board, or, in the case of a Native township proclaimed under the provisions of The Native Townships Act, 1895, the certificate of the Commissioner of Crown Lands for the district in which the land is situate that any lease has been annulled or determined shall be sufficient evidence of the fact; and the Registrar shall, on the same being produced to him, make, without charge, all necessary alterations on the Land Transfer Register in accordance with such certificate.

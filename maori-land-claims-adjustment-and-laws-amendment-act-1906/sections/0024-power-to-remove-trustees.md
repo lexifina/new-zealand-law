@@ -1,0 +1,5 @@
+# Section 24: Power to remove trustees.
+
+In every case where the Governor has, under The Native Land Laws Amendment Act, 1897, approved of the appointment of a trustee or trustees for lands owned by Natives, he may, upon application being made to him in writing by the beneficiaries or the survivors of them, remove the existing trustee or trustees and appoint such fresh trustee or trustees as the beneficiaries or their survivors may name, to hold the lands affected on such terms and conditions as may be contained in any agreement in writing between the beneficiaries and such new trustee or trustees, signed before a Judge of the Native Land Court, whereupon the title to all such lands shall vest in the new trustee or trustees; subject, nevertheless, to all mortgages, liens, contracts, and other liabilities as affected them in the hands of the former trustee or trustees:
+
+Provided that all stock, cattle, horses, &c., the property of the beneficiaries, whether at law or in equity, held by the former trustee or trustees shall pass, subject as aforesaid, to the new trustee or trustees so to be appointed as aforesaid.

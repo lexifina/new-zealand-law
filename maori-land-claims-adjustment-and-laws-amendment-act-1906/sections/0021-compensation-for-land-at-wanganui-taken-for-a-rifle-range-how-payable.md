@@ -1,0 +1,3 @@
+# Section 21: Compensation for land at Wanganui taken for a rifle range, how payable.
+
+The compensation awarded or to be awarded by the Court in respect of certain land taken under the provisions of The Public Works Act, 1894, for a rifle range at Wanganui may be paid direct to the persons to whom such compensation was awarded or will be awarded, any direction, decision, or recommendation of any Court of law to the contrary notwithstanding; and an acquittance or receipt given by any such person for his share of the compensation shall be a complete indemnity and release of the Colonial Treasurer and all officers and servants of the Government in respect of the compensation so awarded to such person.

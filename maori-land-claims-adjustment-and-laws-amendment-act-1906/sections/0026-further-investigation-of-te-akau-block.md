@@ -1,0 +1,3 @@
+# Section 26: Further investigation of Te Akau Block.
+
+The Appellate Court is hereby authorised and directed to review the report of the Royal Commission in connection with disputes affecting the title to the Te Akau Block (Parliamentary Paper G.-l, 1904), and the subsequent decisions of the Chief Judge, under the provisions of section fourteen of The Maori Land Claims Adjustment and Laws Amendment Act, 1904, thereon, in as far as questions in dispute between the Native owners as to tribal or hapu boundaries are concerned, and to confirm or, if necessary, amend in accordance with the equities of the case any order heretofore made by the Court, the Appellate Court, or the Chief Judge.

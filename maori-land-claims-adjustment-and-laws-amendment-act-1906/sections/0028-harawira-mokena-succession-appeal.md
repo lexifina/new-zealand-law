@@ -1,0 +1,3 @@
+# Section 28: Harawira Mokena succession appeal.
+
+To give effect to the recommendation of the Native Affairs Committee of the House of Representatives, bearing date the fifth day of September, one thousand nine hundred and five, on petition No. 142, of Kaea Rowe (Willison) and another, of Urenui, it is hereby declared that, notwithstanding any Act to the contrary, Kaea Rowe or any other person claiming an interest may within three months after the passing of this Act appeal to the Appellate Court against the order of the Court appointing successors to the late Harawira Mokena, and the said Appellate Court may hear and determine the appeal as if it had been presented within the prescribed time.

@@ -1,0 +1,38 @@
+# Maori Land Claims Adjustment and Laws Amendment Act 1906
+
+- Act 1906 No 51
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Section 16(2) of Act of 1904 amended.](sections/0003-section-16-2-of-act-of-1904-amended.md)
+- [Section 4: Third Schedule to Act of 1904 amended.](sections/0004-third-schedule-to-act-of-1904-amended.md)
+- [Section 5: Section 6 of Act of 1895 amended.](sections/0005-section-6-of-act-of-1895-amended.md)
+- [Section 6: Giving effect to recommendations of Royal Commission under Act of 1904.](sections/0006-giving-effect-to-recommendations-of-royal-commission-under-act-of-1904.md)
+- [Section 7: Cancelling orders in connection with Potaka No. 1 and other blocks, and giving power to rehear.](sections/0007-cancelling-orders-in-connection-with-potaka-no-1-and-other-blocks-and.md)
+- [Section 8: Appeal in Waima South Block.](sections/0008-appeal-in-waima-south-block.md)
+- [Section 9: Court to determine former owners of Motuotera, and amount of compensation due to them.](sections/0009-court-to-determine-former-owners-of-motuotera-and-amount-of-compensati.md)
+- [Section 10: Section 8(7) of The Maori Lands Administration Amendment Act, 1901, amended.](sections/0010-section-8-7-of-the-maori-lands-administration-amendment-act-1901-amend.md)
+- [Section 11: Section 11 of Act of 1904 amended.](sections/0011-section-11-of-act-of-1904-amended.md)
+- [Section 12: Certain transfers of parts of Maungatautari Block validated.](sections/0012-certain-transfers-of-parts-of-maungatautari-block-validated.md)
+- [Section 13: Court to determine questions affecting ownership of Arai Matawai Reserve.](sections/0013-court-to-determine-questions-affecting-ownership-of-arai-matawai-reser.md)
+- [Section 14: Power to determine ownership in Pakowhai Block.](sections/0014-power-to-determine-ownership-in-pakowhai-block.md)
+- [Section 15: Exchange of lands, Township of Kaikoura.](sections/0015-exchange-of-lands-township-of-kaikoura.md)
+- [Section 16: Minister may appoint European member to act in absence of President.](sections/0016-minister-may-appoint-european-member-to-act-in-absence-of-president.md)
+- [Section 17: Court to investigate title to land if Papatupu Committee fails to do so.](sections/0017-court-to-investigate-title-to-land-if-papatupu-committee-fails-to-do-s.md)
+- [Section 18: Powers of Court as to Native townships.](sections/0018-powers-of-court-as-to-native-townships.md)
+- [Section 19: Presiding Judge.](sections/0019-presiding-judge.md)
+- [Section 20: Public Trustee to pay compensation for land taken under Public Works Act to beneficial owners.](sections/0020-public-trustee-to-pay-compensation-for-land-taken-under-public-works-a.md)
+- [Section 21: Compensation for land at Wanganui taken for a rifle range, how payable.](sections/0021-compensation-for-land-at-wanganui-taken-for-a-rifle-range-how-payable.md)
+- [Section 22: East Coast Native trust lands.](sections/0022-east-coast-native-trust-lands.md)
+- [Section 23: Extending powers of incorporated bodies.](sections/0023-extending-powers-of-incorporated-bodies.md)
+- [Section 24: Power to remove trustees.](sections/0024-power-to-remove-trustees.md)
+- [Section 25: Registration may be annulled on certificate of President.](sections/0025-registration-may-be-annulled-on-certificate-of-president.md)
+- [Section 26: Further investigation of Te Akau Block.](sections/0026-further-investigation-of-te-akau-block.md)
+- [Section 27: Inquiry as to Maungatautori Block.](sections/0027-inquiry-as-to-maungatautori-block.md)
+- [Section 28: Harawira Mokena succession appeal.](sections/0028-harawira-mokena-succession-appeal.md)
+- [Section 29: Hemi Rangiahua succession.](sections/0029-hemi-rangiahua-succession.md)
+- [Section 30: Certain contracts entered into by Public Trustee to grant leases under The West Coast Settlement Reserves Act, 1892, not to be effective.](sections/0030-certain-contracts-entered-into-by-public-trustee-to-grant-leases-under.md)
+- [Section 31: Courts and officials authorised to carry out provisions of Act.](sections/0031-courts-and-officials-authorised-to-carry-out-provisions-of-act.md)
+- [Section 32: Scenic reserve at Plimmerton.](sections/0032-scenic-reserve-at-plimmerton.md)
