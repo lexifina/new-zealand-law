@@ -1,0 +1,3 @@
+# Section 5: Such powers may be delegated to any persons Governor may think fit.
+
+Provided always that it shall be lawful for the Governor in Council at any time and from time to time as occasion may require by Warrant under his hand and the public seal of the Colony to delegate for and within any Province or for or within any district in the Colony not lying within the boundaries of any Province to such person or persons as he may think fit and subject or not to any restrictions or limitations as he may think fit all or any of such powers aforesaid as under any such Act or Ordinance as aforesaid may be delegated by the Governor or the Governor in Council and it shall also be lawful for the Governor in Council at any time to revoke any such delegation.
