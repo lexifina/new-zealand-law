@@ -1,0 +1,3 @@
+# Section 2: Governor may transfer reserve in Classes I. or II. to reserve in Class III.
+
+Notwithstanding anything to the contrary contained in The Public Reserves Act, 1881 (herein referred to as the said Act), the Governor, by notification in the *Gazette*, may declare that any land comprised within a reserve in Classes I. or II. which has not been vested in trust in any society, body corporate, or trustees, shall, from a date to be specified in the said *Gazette*, be appropriated for the purposes of a reserve under that part of Class III. of the said Act which relates to Reserves for Education, Charitable Purposes, or Recreation, and thereafter the law affecting reserves in the said Class III. shall apply to any land so appropriated as aforesaid.
