@@ -1,0 +1,3 @@
+# Section 20: Native Minister may refer sale of Waima North A No. 1 to Board for inquiry and validation.
+
+The Native Minister may refer to the Tokerau District Maori Land Board the claims and allegations made by Ellen H. Thomson in Petition No. 266 of nineteen hundred and fifteen, praying for validation of sale of Waima North A No. 1; and the Board is hereby empowered to ascertain whether the statements contained in the petition above referred to are correct, and whether in equity or good conscience the alienation alleged in the said petition should be validated, and, if so, to confirm or validate the same.
