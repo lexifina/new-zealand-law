@@ -1,0 +1,3 @@
+# Section 3: Trustees of savings bank may lend one-third of deposits on securities of local bodies.
+
+The trustees of any savings bank may from time to time cause any proportion of the deposits in such bank (not exceeding one-third part of the total deposits in such bank) to be invested in debentures issued, or mortgages executed, under authority of law by or on behalf of any local body in New Zealand, and secured upon general or special rates, or upon real estate held in fee-simple as by any such law provided, at such rate of interest as may be agreed on between the governing authority of such local body and the trustees of the savings bank.
