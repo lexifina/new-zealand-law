@@ -1,0 +1,3 @@
+# Section 3: Act not to interfere with any part of a road district forming part of a water-supply district, or to prevent the-future formation of such a district.
+
+Nothing herein contained shall be deemed to affect or interfere with any portion of any such road district which has been or may hereafter be constituted part of a water-supply district formed under The Water-supply Act, 1891, or to prevent the whole or any portion of such road district from becoming part of any such water-supply district, in any of which events this Act shall not have any operation so far as respects the road district or portion thereof which forms part of a water-supply district.
