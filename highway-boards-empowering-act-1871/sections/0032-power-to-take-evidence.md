@@ -1,0 +1,3 @@
+# Section 32: Power to take evidence.
+
+The said governing body shall touching all such objections have authority to hear receive and examine evidence and by summons under the hand of the person who shall act as chairman of the meeting of the governing body to require all such persons as the governing body may think fit to appear personally before the governing body at their office at a time to be fixed in and by such summons and to produce to it all such books and papers in their possession or under their control as may appear necessary for the purpose of their examination and the person who shall act as chairman at the meeting shall administer and receive all necessary oaths affirmations and declarations.

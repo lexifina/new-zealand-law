@@ -1,0 +1,3 @@
+# Section 36: Lands Clauses Consolidation Act 1863 incorporated.
+
+The Lands Clauses Consolidation Act 1863 and all Acts amending the same are hereby incorporated with and shall form part of this Part of this Act and be construed together herewith and shall take effect with regard to all such permanent works and undertakings as aforesaid which the governing body shall be authorized to execute and not otherwise and for such purpose the governing body shall be deemed the promoters of the undertaking and the term special Act where used in the said Lands Clauses Consolidation Act shall be deemed to include this Part of this Act and any order and order of confirmation thereof made under this Part of this Act.

@@ -1,0 +1,9 @@
+# Section 23: Before order made Superintendent to call on governing body for plans and estimates to be certified by persons appointed by Superintendent.
+
+Before any order for the formation of any such road as last aforesaid shall be made such Superintendent shall notify to the governing body of the district within which such road is to be formed that it is intended to make such order and he shall describe the road or part of road which is to be the subject of such order with sufficient particularity to enable such governing body to cause a sufficient plan specification and estimate of cost of such road to be prepared.
+
+Upon the receipt of such notification the governing body shall cause to be prepared and transmitted to the Superintendent a plan and estimate of the cost of the work together with a certificate under the hand or hands of such person or persons as the Superintendent shall for the purpose appoint (whose name or names shall be specified in the notification sent by the Superintendent) that the plan is sufficient and such certificate shall also contain a statement that the estimated cost is in the opinion of such person or persons as aforesaid fair and reasonable.
+
+After the receipt of such plan and estimate and certificate if the Superintendent shall approve of the same it shall be lawful for him to make such order as in the last preceding section is provided and the order shall refer to the plan.
+
+If after such notification shall have been made to such governing body such body shall neglect within such time as the Superintendent shall think reasonable to forward such plan estimate and certificate it shall be lawful for the Superintendent to cause a plan and estimate to be prepared and to make such order as aforesaid and the governing body shall comply with such order.

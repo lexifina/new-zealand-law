@@ -1,0 +1,3 @@
+# Section 18: Power to make by-laws.
+
+The governing body of any Highway District within which this Act is in force may from time to time make or revoke by-laws as they think fit for any of the purposes for which they can or may hereafter be able legally to provide And such governing body may by such by-laws impose such reasonable penalties to be recovered in a summary way upon all persons offending against such by-laws as such body think fit not exceeding twenty pounds for any one offence and every such by-law shall be so framed as to allow the Justice before whom any such penalty may be sought to be recovered to order a part only of such penalty to be paid if such Justice think fit.
