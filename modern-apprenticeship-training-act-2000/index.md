@@ -18,22 +18,24 @@
 
 ### Part 2: Apprenticeship training
 
+> Heading: amended, on 1 January 2003, by section 59 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-*Agency’s functions and powers*
 
-- [Section 9: Agency’s main function](sections/0009-agencys-main-function.md)
+*Commission's functions and powers*
+
+- [Section 9: Commission's main function](sections/0009-commission-s-main-function.md)
 - [Section 10: Requirements relating to funding agreements](sections/0010-requirements-relating-to-funding-agreements.md)
 - [Section 11: ITOs may be apprenticeship co-ordinators](sections/0011-itos-may-be-apprenticeship-co-ordinators.md)
-- [Section 12: Additional functions of Agency](sections/0012-additional-functions-of-agency.md)
-- [Section 13: Agency may require co-ordinator to give information](sections/0013-agency-may-require-co-ordinator-to-give-information.md)
-- [Section 14: Agency’s other functions, powers, or duties not affected](sections/0014-agencys-other-functions-powers-or-duties-not-affected.md)
+- [Section 12: Additional functions of Commission](sections/0012-additional-functions-of-commission.md)
+- [Section 13: Commission may require co-ordinator to give information](sections/0013-commission-may-require-co-ordinator-to-give-information.md)
+- [Section 14: Commission's other functions, powers, or duties not affected](sections/0014-commission-s-other-functions-powers-or-duties-not-affected.md)
 
-*Apprenticeship co-ordinators’ functions, duties, and liabilities*
+*Apprenticeship co-ordinators' functions, duties, and liabilities*
 
-- [Section 15: Co-ordinators’ functions](sections/0015-co-ordinators-functions.md)
+- [Section 15: Co-ordinators' functions](sections/0015-co-ordinators-functions.md)
 - [Section 16: Additional functions of co-ordinators](sections/0016-additional-functions-of-co-ordinators.md)
 - [Section 17: Matters co-ordinators to have regard to](sections/0017-matters-co-ordinators-to-have-regard-to.md)
-- [Section 18: Co-ordinators’ liabilities](sections/0018-co-ordinators-liabilities.md)
+- [Section 18: Co-ordinators' liabilities](sections/0018-co-ordinators-liabilities.md)
 
 *Application of Health and Safety in Employment Act 1992*
 

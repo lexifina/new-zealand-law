@@ -1,3 +1,3 @@
 # Section 1: Title
 
-This Act is the Modem Apprenticeship Training Act 2000.
+This Act is the Modern Apprenticeship Training Act 2000.
