@@ -1,0 +1,3 @@
+# Section 13: Powers of mortgagee in respect of past default by mortgagor not revived on expiry of Court’s order.
+
+Where pursuant to the principal Act, as amended by this Act, the Court has, whether before or after the passing of this Act, made any order in relief of a mortgagor, the expiry of such order, or the repeal or expiry of the principal Act, shall not revive any rights or powers of the mortgagee in respect of any default made by the mortgagor before the date of the order of the Court granting such relief as aforesaid unless, in the case of a continuing default, such default has continued after the date of such expiry or repeal.

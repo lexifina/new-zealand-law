@@ -1,0 +1,3 @@
+# Section 16: Where date fixed for repayment has passed, mortgagor may repay principal on three months’ notice.
+
+Where the date appointed by any mortgage to which the principal Act applies, or by any renewal or extension thereof, for the repayment of any principal moneys secured by the mortgage has passed (whether before or after the passing of this Act) and no agreement in writing has been made between the mortgagor and the mortgagee for a renewal or extension of the term thereof, the mortgagor shall be entitled to repay to the mortgagee such principal moneys upon giving to the mortgagee not less than three months’ previous notice in writing of his intention so to repay.

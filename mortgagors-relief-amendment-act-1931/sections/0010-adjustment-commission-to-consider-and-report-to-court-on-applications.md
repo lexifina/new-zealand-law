@@ -1,0 +1,6 @@
+# Section 10: Adjustment Commission to consider and report to Court on applications referred to it.
+
+- **((1))** On reference to an Adjustment Commission, in accordance with this Act, of any application for relief made to the Court by any mortgagor, it shall be the duty of that Commission, subject to any directions of the Court in that behalf, to investigate the financial position of the mortgagor, and, to such extent as may be necessary for that purpose, to investigate also the financial position of any other person.
+  The Commission shall also have regard to the several matters mentioned in section seven of the principal Act, and shall as soon as practicable furnish to the Court its report on the application with such recommendations, if any, as it thinks fit to make.
+
+- **((2))** If as the result of the investigation by an Adjustment Commission the parties agree to enter into a voluntary arrangement for a modification of their respective rights and obligations, the Commission shall report the fact to the Court, with a statement of the nature of the proposed arrangement, and thereupon the Court may, if it thinks fit, dismiss the application for relief or adjourn it to allow effect to be given to the terms of the arrangement by the execution of all necessary instruments.
