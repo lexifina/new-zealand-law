@@ -1,0 +1,3 @@
+# Section 12: Proceedings may be transferred to another Court on creditor’s application.
+
+Where the creditors resolve, by a special resolution, that it will be more convenient that the bankruptcy proceedings in any local Court of Bankruptcy should be transferred to the superior Court of Bankruptcy or to any other local Court, or where the Judge of a local Court certifies that in his opinion the bankruptcy would be more advantageously conducted in the superior Court or in some other local Court, the petition shall be transferred to, and all subsequent proceedings thereon had in, the superior Court or such other local Court.

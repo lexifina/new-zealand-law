@@ -1,0 +1,3 @@
+# Section 90: Court may order payment of debts due to bankrupt.
+
+If any person on examination under the provisions of this Act shall admit that he is indebted to the bankrupt, the Court may at any time thereafter, on application of the Assignee, and on proof that such person has refused to pay the amount admitted to be owing by him to the Assignee when the same had become payable, order him to pay to the Assignee, at such time and in such manner as the Court thinks expedient, the amount admitted or any part thereof, either in full discharge of the whole amount in question or not as the Court thinks fit, with or without the costs of the order.

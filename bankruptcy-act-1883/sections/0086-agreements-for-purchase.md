@@ -1,0 +1,3 @@
+# Section 86: Agreements for purchase.
+
+Where, before the bankruptcy, the bankrupt has entered into an agreement for the purchase of any estate or interest in lands, the vendor thereof, or any person claiming under him, if the Assignee does not within one month, on being required, elect to complete or abandon the agreement, may apply to the Court, and the Court may thereupon order the Assignee to deliver up the agreement and the possession of the property to the vendor or person claiming under him, or may make such other order as the Court thinks fit.

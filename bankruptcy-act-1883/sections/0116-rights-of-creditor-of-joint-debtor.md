@@ -1,0 +1,3 @@
+# Section 116: Rights of creditor of joint debtor.
+
+If one partner of a firm become bankrupt, any creditor to whom the bankrupt is indebted jointly with the other partners of the firm, or any of them, may prove his debt for the purpose of voting at any meeting of creditors, and shall be entitled to vote thereat; but shall not receive any dividend out of the separate property of the bankrupt until all the separate creditors have received the full amount of their respective debts.

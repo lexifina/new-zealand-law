@@ -1,0 +1,3 @@
+# Section 131: Proof for calls.
+
+Where the bankrupt is, at the time of the bankruptcy, a member of a company registered under any Act relating to the registration of joint-stock companies or mining companies, and not in the course of being wound up under that Act, he shall be by virtue of the bankruptcy absolutely discharged from all liability in respect of such membership, and shall be deemed to have ceased to be a member as from the date of the bankruptcy; and the company may prove for the amount of calls made before the bankruptcy in respect of the shares held by the bankrupt and not paid, and may claim for the value, estimated as the Court directs, of the liability to calls to be made within one year after the bankruptcy in respect of such shares.

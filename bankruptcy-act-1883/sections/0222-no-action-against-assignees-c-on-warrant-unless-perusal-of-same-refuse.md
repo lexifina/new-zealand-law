@@ -1,0 +1,3 @@
+# Section 222: No action against Assignees, &c., on warrant, unless perusal of same refused.
+
+No action shall be brought against any Assignee, bailiff, assistant, or other person for anything done in obedience to any warrant of the Court, unless a demand for a perusal of such warrant and for a copy thereof has been left at the usual place of abode of such Assignee, bailiff, assistant, or person by the party intending to bring such action, or by his solicitor or agent, in writing, signed by the party demanding the same, nor unless compliance with the demand has been refused or neglected for six days after such demand.

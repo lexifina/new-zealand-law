@@ -1,0 +1,3 @@
+# Section 203: Petitions, &c., to be admitted as evidence.
+
+Any petition, order, certificate, deposition, or proceeding under this Act purporting to be sealed with the seal of the Court, or any writing purporting to be a copy thereof and to be so sealed, shall, either for purposes of this Act or not, be admitted as evidence of the document which it purports to be or whereof it purports to be a copy, and of the making of the orders and taking of the proceedings therein stated or referred to by the person at the time and in the manner therein or thereon stated or appearing, and shall be a record of the Court under the seal whereof it purports to be without further notice.

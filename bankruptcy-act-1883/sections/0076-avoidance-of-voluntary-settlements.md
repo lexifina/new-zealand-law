@@ -1,0 +1,3 @@
+# Section 76: Avoidance of voluntary settlements.
+
+Any settlement of property made by a debtor, not being a settlement made before and in consideration of marriage, or made in favour of a purchaser or incumbrancer in good faith and for valuable consideration, or a settlement made on or for the wife or children of the settlor of property which has accrued to the settlor after marriage in right of his wife, shall, if the settlor be adjudicated a bankrupt under this Act within three years after the date of such settlement, be void as against the Assignee, unless the parties claiming under such settlement can prove that the settlor was at the time of making the settlement able to pay all his debts without the aid of the property comprised in such settlement.
