@@ -1,0 +1,3 @@
+# Section 117: Overdue interest, &c., on debentures to be recoverable with interest thereon.
+
+In any case where, after the commencement of this Act, default is made by a local authority in the full and punctual payment of any interest or of any instalment of interest and principal on a loan raised under Part I or Part II or Part V hereof, or under the corresponding provisions of any former Act, the amount in respect of which default has been so made, together with an additional charge computed at the rate of five per centum per annum of that amount, shall be recoverable from the defaulting local authority as a debt due to the debenture-holder.

@@ -1,0 +1,3 @@
+# Section 118: Minister may cancel unexercised balance of loan authority not needed for undertaking.
+
+In any case where the undertaking has been completed in respect of which any special loan has been duly authorized, and it has not been found necessary to borrow the whole of the amount so authorized, the Minister, after notifying the local authority in writing of his intention so to do, may, by notice in the *Gazette*, cancel the loan authority in so far as it has not been exercised, and thereupon it shall not be lawful for the local authority to borrow any further moneys pursuant to that authority.
