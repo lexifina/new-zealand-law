@@ -1,0 +1,5 @@
+# Section 4: List of holders of annual practising certificates to be gazetted.
+
+- **((1))** The Board shall in the month of April in each year furnish to the Minister of Works a list of the registered engineers who for the time being are the holders of annual practising certificates, showing the particulars entered on the register in respect of each such engineer, and the Minister shall cause every such list to be published in the *Gazette*.
+
+- **((2))** The *Gazette* containing any such list shall, in the absence of proof to the contrary (whether by a certificate under the hand of the Registrar or otherwise), be sufficient evidence in all judicial proceedings that, on the date of the list, every person whose name appears in the list was the holder of an annual practising certificate and was duly registered as an engineer by virtue of the qualifications set forth in the list, and that no person whose name does not appear in the list was the holder of an annual practising certificate or was registered as an engineer.
