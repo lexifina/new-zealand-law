@@ -1,0 +1,3 @@
+# Section 10: Contracts may be made at office appointed by the Governor or through the medium of Savings Banks &c.
+
+The said Commissioner may make such contracts with such parties for the grant of any Annuities under the authority of this Act either directly at his own office which shall be at such place as the Governor in Council shall from time to time appoint or through the medium of Savings Banks or Societies or Agents duly authorized by the Governor in Council for such purpose and under such regulations as the Governor in Council shall prescribe and in such last-mentioned cases the said Savings Banks and Societies and Agents may be authorized to take and demand such fees as shall be from time to time fixed by the Governor in Council.

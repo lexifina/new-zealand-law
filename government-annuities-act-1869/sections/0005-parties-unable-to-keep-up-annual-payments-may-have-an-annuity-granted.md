@@ -1,0 +1,3 @@
+# Section 5: Parties unable to keep up annual payments may have an Annuity granted in lieu of having money returned.
+
+Where a party who shall have contracted under this Act for the purchase of a deferred Life Annuity by annual payments shall after having made one or more of such payments be unable to pay the residue thereof the said Commissioner may if he think fit at the request of the party beneficially interested in such Annuity grant to such party a Life Annuity immediate or deferred equivalent to the amount of the several payments so made by him instead of returning the amount of such payments in money.
