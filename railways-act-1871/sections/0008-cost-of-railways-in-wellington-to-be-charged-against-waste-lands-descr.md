@@ -1,0 +1,3 @@
+# Section 8: Cost of railways in Wellington to be charged against Waste Lands described in Fourth Schedule.
+
+The cost of the construction of such of the railways specified in the said First Schedule as are to be constructed within the Province of Wellington shall as between the Colony and the said Province be charged against the proceeds of the Waste Lands of the Crown described in the Fourth Schedule hereto and the same are hereby taken for the purpose of providing for such cost and the said lands shall be subject to be dealt with under the thirty-ninth fortieth and forty-first sections of the said Act and the sixtieth and sixty-fifth sections of the said amending Act or any of them.

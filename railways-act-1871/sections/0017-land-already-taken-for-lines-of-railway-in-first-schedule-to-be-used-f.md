@@ -1,0 +1,3 @@
+# Section 17: Land already taken for lines of railway in First Schedule to be used for railways constructed hereunder.
+
+All lands taken or acquired by the Superintendent of any Province under any Act of the General Assembly or otherwise for the purposes of any line of railway from and to any places mentioned in the First Schedule hereto may be surrendered by the Superintendents of the Provinces in which such lands are to Her Majesty for the purposes of the line of railway hereby authorized to be constructed from and to such places and such lands may be used for the purposes of such last-mentioned line of railway and shall be held and dealt with as if acquired under the said Acts for the purposes of such railway.

@@ -1,0 +1,3 @@
+# Section 3: Governor may contract for construction of railways in the First and Second Schedules by way of guarantee.
+
+The Governor may under the provisions of the said Acts contract or enter into arrangements with any person for the construction of any or all the railways mentioned in the First or Second Schedules hereto by guaranteeing to such person for and during a period not exceeding thirty-five years a minimum rate of interest not exceeding five pounds and ten shillings by the year for every hundred pounds of the cost of construction at a rate per mile not exceeding that set down in the said Schedules opposite the name of the railway and such contract or arrangement when entered into shall be deemed to constitute the said person the promoter of the undertaking.
