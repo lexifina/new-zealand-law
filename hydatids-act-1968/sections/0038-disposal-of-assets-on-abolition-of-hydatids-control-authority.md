@@ -1,0 +1,3 @@
+# Section 38: Disposal of assets on abolition of Hydatids Control Authority
+
+Where any local authority or joint committee ceases to be the Hydatids Control Authority for any hydatids control district, whether by reason of the union of its district with any other district or districts or the abolition of its district or otherwise howsoever, all money in its Hydatids Control Account and all assets owned by it in its capacity as such an Authority shall, after payment of its liabilities in that capacity, be disposed of in such manner as the Minister, on the recommendation of the Council and, where the local authority or joint committee continues in existence, after consultation with the local authority or joint committee concerned directs.
