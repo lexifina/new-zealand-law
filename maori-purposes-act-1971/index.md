@@ -6,26 +6,26 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 
-*Amendments to Maori Affairs Act 1953*
+### Part : Amendments to Maori Affairs Act 1953
 
-- [Section 2: Appointment of general agent by transferee of shares in Maori incorporation](sections/0002-appointment-of-general-agent-by-transferee-of-shares-in-maori-incorpor.md)
-- [Section 3: Status of Maori incorporation land on winding up](sections/0003-status-of-maori-incorporation-land-on-winding-up.md)
+- [Section 2: Appointment of general agent by transferee of shares in Maori incorporation](sections/0002-appointment-of-general-agent-by-transferee-of-shares-in-maori-incorpor.md) *(repealed)*
+- [Section 3: Status of Maori incorporation land on winding up](sections/0003-status-of-maori-incorporation-land-on-winding-up.md) *(repealed)*
 
-*Amendment to Maori Reserved Land Act 1955*
+### Part : Amendment to Maori Reserved Land Act 1955
 
 - [Section 4: Trust for Auckland and Onehunga Hostels Endowment](sections/0004-trust-for-auckland-and-onehunga-hostels-endowment.md)
 
-*Amendments to Maori Trustee Act 1953*
+### Part : Amendments to Maori Trustee Act 1953
 
-- [Section 5: Payment by Maori Trustee to New Zealand Maori Council](sections/0005-payment-by-maori-trustee-to-new-zealand-maori-council.md)
+- [Section 5: Payment by Maori Trustee to New Zealand Maori Council](sections/0005-payment-by-maori-trustee-to-new-zealand-maori-council.md) *(repealed)*
 - [Section 6: Maori Trustee may bar small claims](sections/0006-maori-trustee-may-bar-small-claims.md)
 - [Section 7: Miscellaneous amendments to Maori Trustee Act 1953](sections/0007-miscellaneous-amendments-to-maori-trustee-act-1953.md)
 
-*Amendment to Maori Trust Boards Act 1955*
+### Part : Amendment to Maori Trust Boards Act 1955
 
 - [Section 8: Maori Trust Board may accept trusts](sections/0008-maori-trust-board-may-accept-trusts.md)
 
-*Amendments to Maori Welfare Act 1962*
+### Part : Amendments to Maori Welfare Act 1962
 
 - [Section 9: Direct representation of Maori Committee on District Maori Council](sections/0009-direct-representation-of-maori-committee-on-district-maori-council.md)
 - [Section 10: Maori Council Districts](sections/0010-maori-council-districts.md)
