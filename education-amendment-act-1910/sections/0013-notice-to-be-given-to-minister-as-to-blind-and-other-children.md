@@ -1,0 +1,3 @@
+# Section 13: Notice to be given to Minister as to blind and other children.
+
+Every parent, teacher of a school (either public or private), constable, or officer of a charitable or kindred institution who is aware of the place of residence (either temporary or permanent) of a blind, deaf, feeble-minded, or epileptic child, and the householder in whose house any such child resides, shall send notification of the fact to the Minister, giving the name, age, and address of the child; and if any such person neglects or fails to comply with this provision, such person shall on conviction thereof be liable to a fine not exceeding one pound, or in the case of a second or subsequent offence, whether relating to the same or another child, not exceeding five pounds.
