@@ -1,0 +1,3 @@
+# Section 5: References to The Land and Income Assessment Act, 1891, to include amending Acts. References to Schedules to include any other provision applicable.
+
+Whenever in this Act any reference is made to The Land and Income Assessment Act, 1891, such reference shall be deemed to include every Act amending the same, whether heretofore passed or hereafter to be passed; and whenever in this Act any reference is made to any Schedule to The Land and Income Assessment Act, 1891, such reference shall be deemed to include any other provision or enactment of the said Act, or any amendment thereof, or any regulations made or that may hereafter be made under any of such Acts having reference to the subject-matter mentioned in this Act.
