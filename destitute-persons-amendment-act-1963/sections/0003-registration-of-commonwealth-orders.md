@@ -1,0 +1,3 @@
+# Section 3: Registration of Commonwealth orders
+
+Where a maintenance order has been made against any person by any Court in any Commonwealth country outside New Zealand, or where a maintenance order (other than an order in an affiliation order) made provisionally only against any person by any such Court has been confirmed in a Commonwealth country outside New Zealand, it may, in either case, whether the order was made or confirmed before or after the commencement of this Act, be registered in New Zealand by filing a certified copy thereof in the office of a Court in New Zealand in the prescribed manner.
