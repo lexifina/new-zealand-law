@@ -1,0 +1,3 @@
+# Section 10: Operation of by-laws on kauri-gum fields.
+
+The by-laws of the Council of the district within which any kauri-gum field is situated, whether or not such gumfield is on Native, private, or Crown land, shall have full force and effect in all Maori settlements, whether temporary or permanent, on such gum-field, and the Council may, instead of appointing a Village Committee for such settlements, appoint an Inspector or Inspectors who shall, subject to the control of the Council, have and may exercise all the powers of a Village Committee, subject nevertheless to the provisions of section six hereof.

@@ -1,0 +1,3 @@
+# Section 9: Recommendations of General Conference.
+
+In order to give effect to all or any of the recommendations of a General Conference of delegates held under section twenty-nine of the principal Act, regulations may from time to time be made by the Native Minister amending, varying, or revoking the existing by-laws of any Council, or making new by-laws, and such regulations, when approved by the Governor and published in the *Gazette* and *Kahiti*, shall come into operation in such districts as may be specified, and take effect as if such regulations were by-laws duly made by the Councils of such districts.
