@@ -1,0 +1,3 @@
+# Section 6: On default of Board, Chief Health Officer may provide hospital.
+
+Where any Hospital Board fails within a reasonable time to provide, equip, or maintain any such hospital that is certified by the Chief Health Officer to be necessary, the Chief Health Officer may himself cause to be done such things as are necessary in order to carry the provisions of sections thirty-seven and thirty-eight of the principal Act into effect, and the cost of so doing may be recovered by him from the Hospital Board as a debt due to the Crown, and failing recovery from such Board may in like manner be recovered from the contributory local authorities.
