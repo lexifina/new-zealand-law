@@ -1,0 +1,3 @@
+# Section 20: Costs of elections of Licensing Committees may be recovered.
+
+In any case where the Minister of Finance is satisfied that any local authority liable to make any payment in respect of the costs and expenses incident to the election and meetings of the Licensing Committee, as provided in section sixteen of the Alcoholic Liquors Sale Control Act Amendment Act, 1895, has made default in so doing, he may pay the same out of the Consolidated Fund, and may cause the amount so paid to be recovered from the defaulting local authority as a debt due to the Crown, or to be deducted from any subsidy or other moneys at any time payable by the Government to such local authority.
