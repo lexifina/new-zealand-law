@@ -1,0 +1,10 @@
+# Section 22: Authorizing Court to include Rora Kupa in certain titles.
+
+- **((1.))** In order to carry out a recommendation of the Chief Judge of the Native Land Court, the Court is hereby authorized to inquire and determine whether upon the investigation of the title of the Urewera, Raetihi, and Waimarino Blocks, situate in the Aotea Native Land Court District, one Rora Kupa was entitled to be admitted to the titles of the said blocks or any of them, or whether on the grant of any succession order in respect of the said blocks or any portion thereof the said Rora Kupa was wrongly excluded.
+  If it so finds, the Court shall have power to add the names of the children of the said Rora Kupa (now deceased) for such relative shares as it thinks expedient to the title of any one or more of such blocks, and to amend the original title or any subsequent order accordingly.
+
+- **((2.))** No such amendment shall take away or affect any right or interest acquired in good faith and for value before the making of the amendment, and all rights to which the land affected by any such amendment is subject shall pass to and enure for the benefit of the persons found to be entitled under the amendment.
+  The District Land Registrar is authorized to amend or rectify any Land Transfer title in accordance with the order of the Court.
+
+- **((3.))** Any shares to be awarded to the persons so found entitled shall be awarded and adjusted out of the shares of persons called Hiri Manurewa, Te Waonuiatane, and Koromatua, and their descendants or successors, and the Court is authorized to make any adjustments required.
+  The Court is empowered to adjust the matter in any way that may seem to be expedient, notwithstanding that it may not be strictly in accordance with the rules of law, and it may confine its amendments to one or more of the said blocks, or may accept or confirm any settlement or adjustment arrived at by the parties interested or any one purporting to represent them at the hearing.

@@ -1,0 +1,6 @@
+# Section 27: Authorizing Court to investigate title of Te Matai Block
+
+- **((1.))** Whereas by virtue of a Proclamation dated the twelfth day of January, eighteen hundred and sixty-seven, issued under the provisions of the New Zealand Settlements Act, 1863, the Native title to the land known as Te Matai Block, estimated to contain about eight thousand three hundred and twenty-six acres, and situate in Block V of the Tarawera Survey District and Blocks VIII and XIII of the Kaweka Survey District (hereinafter referred to as the said land), became extinguished, and it is desirable in accordance with arrangements made with the Natives by or on behalf of the Crown that the said land should revert to the former Native owners thereof:
+  Be it therefore enacted that any title or claim of the Crown to the said land other than claims arising out of the survey thereof or other monetary claim shall be deemed to be released and extinguished.
+
+- **((2.))** Notwithstanding anything in the principal Act or any other Act to the contrary, the said land shall henceforth be deemed to be Native land subject to the principal Act, and the title thereto may be investigated under the principal Act as fully and effectually to all intents and purposes as if the said land had never ceased to be held under the customs and usages of the Maori people.

@@ -1,0 +1,4 @@
+# Section 31: Extending time for appeal against investigation of Tikitiki Block.
+
+Notwithstanding that the time for appealing against a final order of the Court, dated the twenty-first day of September, nineteen hundred and twenty-one, respecting the investigation of the title of the Tikitiki Block has expired, an appeal against such order may be brought at the suit of Kereama Tihema, of Rangitukia (the petitioner named in petition number two hundred and eighty-two of nineteen hundred and twenty-four to the House of Representatives), to be commenced by notice of appeal given in the prescribed manner within two months from the date of the passing of this Act.
+Such appeal shall be subject in all respects to the Rules of Court, and the Native Appellate Court shall have jurisdiction to hear and determine the same.

@@ -1,0 +1,8 @@
+# Section 34: Permitting an appeal to be lodged in respect of Kawatiri lands.
+
+- **((1.))** To give effect to a recommendation of the Native Affairs Committee of the House of Representatives upon the petition number two hundred and three of nineteen hundred and twenty-three (session II), by Hoani Mahuika and others, it is hereby enacted that, notwithstanding the time for appealing against the final orders made by the Court, dated the twenty-sixth day of January, nineteen hundred and twenty-three, made upon proceedings to ascertain and determine the persons beneficially entitled to the lands referred to in section fifty-three of the Native Land Amendment and Native Land Claims Adjustment Act, 1922, has expired, an appeal against such orders or any of them may be brought at the suit of any of the petitioners who have signed the hereinbefore-mentioned petition, to be commenced by notice of appeal given in the prescribed manner within two months from the date of the passing of this Act.
+  Every such appeal shall be subject in all respects to the Rules of Court.
+
+- **((2.))** The Native Appellate Court is hereby authorized and empowered to hear and determine any appeal hereunder notwithstanding that other appeals against the same orders may have been heard and determined or that there may have been a rehearing of any part of the proceedings.
+
+- **((3.))** Any order of the Native Appellate Court hereunder shall not affect or prejudice any arrangements previously entered into by the Native Trustee or any payments theretofore made by him, save so far as the Native Appellate Court shall expressly order.

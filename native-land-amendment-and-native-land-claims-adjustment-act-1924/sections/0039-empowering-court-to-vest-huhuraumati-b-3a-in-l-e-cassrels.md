@@ -1,0 +1,5 @@
+# Section 39: Empowering Court to vest Huhuraumati B 3a in L. E. Cassrels.
+
+- **((1.))** To give effect to a report of the Native Affairs Committee of the House of Representatives on petition number eighty-two of nineteen hundred and twenty-four, of Lewis Emanuel Cassrels, be it enacted that the Native Land Court shall, upon an application by or on behalf of the said petitioner, and subject to such condition as it shall impose as to the payment of fees and survey charges, make an order vesting in the said Lewis Emanuel Cassrels, of Paeroa, farmer, all that the respective interests of Karauna Poono and Raiha Poono in the parcel of land containing about five acres and nine perches, and being called or known as the Huhuraumati B Number 3a Block: as the same is comprised in a partition order dated the seventh day of December, nineteen hundred and seventeen.
+
+- **((2.))** Upon the making of such order as aforesaid the said land shall thereupon vest in the said Lewis Emanuel Cassrels for an estate of freehold in fee-simple, and the District Land Registrar is hereby authorized to issue a certificate of title therefor accordingly.

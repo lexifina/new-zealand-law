@@ -1,0 +1,3 @@
+# Section 23: Enabling Waerenga East 2a partition to be adjusted
+
+The Native Land Court is hereby directed and empowered to rehear the applications upon which certain partition orders were made on the twenty-first day of March, nineteen hundred and seventeen (subsequently varied by the Native Appellate Court), respecting the land known as the Waerenga East No. 2a Block, in so far as the portions known as Waerenga East No. 2a 2 and Waerenga East No. 2a 3 are concerned, with power to cancel the partition orders so far as regards such blocks and to make fresh partition orders in lieu thereof, or to amend the orders or adjust the boundaries of the parcels in such manner as the Court thinks expedient or just.
