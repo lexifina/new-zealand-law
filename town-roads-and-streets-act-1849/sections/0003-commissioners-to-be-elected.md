@@ -1,0 +1,3 @@
+# Section 3: Commissioners to be elected.
+
+Be it enacted, That every person who shall have to his own use, either in freehold or as the occupier, any lands or tenements within any towns proclaimed to be within the provisions of this Ordinance shall, being duly enrolled in manner hereafter provided, be qualified to vote at the election of a Board of Commissioners, to be elected for the purpose of levying a yearly rate on all houses lands and tenements situated within the town, and for the purpose of superintending and managing the making maintaining and repairing the streets roads quays and highways within the same.

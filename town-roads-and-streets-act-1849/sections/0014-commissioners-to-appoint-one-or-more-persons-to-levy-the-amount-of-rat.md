@@ -1,0 +1,3 @@
+# Section 14: Commissioners to appoint one or more persons to levy the amount of rate.
+
+And be it enacted, That the said Commissioners shall from time to time nominate and appoint one or more persons to be Collectors, who shall levy the amount of rate charged in every such assessment, and duly account for and pay over the amount collected to the Colonial Treasurer, according to the provisions of this Ordinance, or in default thereof shall be deemed and taken to have embezzled the same, and be proceeded against according to law; and all money received by any such Collector may from the receipt thereof by law be deemed the money of the said Treasurer for the time being, and may be so described in any indictment or other proceeding.
