@@ -1,0 +1,3 @@
+# Section II: Petition for establishment of new Province to be signed by at least 201 electors.
+
+The said first sub-section of the first section of the New Provinces Act 1858 is hereby repealed and in lieu thereof every Petition for the establishment of a New Province under the New Provinces Act 1858 shall be signed in duplicate by at least two hundred and one persons registered as Electors entitled to vote in the election of a Member or Members of the House of Representatives for some Electoral District of the Colony and resident within the District proposed to be comprised in the New Province and such Petition shall contain a sufficient description of the District proposed to be comprised in the New Province.
