@@ -1,7 +1,7 @@
 # Section 17: Adjustment required for consecutive or successive leases
 
-- **((1))** In section FC 8h(1), at the end of paragraph (b), life. is replaced by life; and, and the following is inserted:
+*[repealed]*
 
-  - **(“(c))** Their lease is for more than 75% of the lease asset’s estimated useful life.”
+## History
 
-- **((2))** Subsection (1) applies on and after 20 May 1999.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

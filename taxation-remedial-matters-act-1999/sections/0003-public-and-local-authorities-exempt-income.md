@@ -1,7 +1,7 @@
-# Section 3: Public and local authorities’ exempt income
+# Section 3: Public and local authorities' exempt income
 
-- **((1))** Section CB 3(a)﻿(iii) is replaced by:
+*[repealed]*
 
-  - **(“(iii))** Any State enterprise:”.
+## History
 
-- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

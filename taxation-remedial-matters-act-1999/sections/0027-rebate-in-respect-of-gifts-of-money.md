@@ -1,7 +1,7 @@
 # Section 27: Rebate in respect of gifts of money
 
-- **((1))** After section K.C 5(1)﻿(bu), the following is added:
+*[repealed]*
 
-  - **(“(bv))** Karunai Illam Trust.”
+## History
 
-- **((2))** Subsection (1) applies to the 2000–2001 and subsequent income years.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 45: Employee using incorrect tax code
 
-- **((1))** Section NC 12a(3) is replaced by:
+*[repealed]*
 
-  - **(“(3))** An amended tax code specified by the Commissioner under subsection (1) does not apply on and after the date that the employee gives notice to the employer that the employee’s circumstances have changed and a different tax code is applicable.”
+## History
 
-- **((2))** Subsection (1) applies to tax deductions from source deduction payments made on and after 1 April 1999.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

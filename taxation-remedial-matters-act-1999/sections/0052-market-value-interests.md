@@ -1,9 +1,7 @@
 # Section 52: Market value interests
 
-- **((1))** In section OD 4(3)﻿(a)﻿(ii)—
+*[repealed]*
 
-  - **((a))** State-owned enterprise is replaced by State enterprise; and
+## History
 
-  - **((b))** (including a market value interest deemed to arise under paragraph (d)) is added after rights derived from those shares and options.
-
-- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

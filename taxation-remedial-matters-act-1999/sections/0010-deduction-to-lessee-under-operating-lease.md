@@ -1,7 +1,7 @@
 # Section 10: Deduction to lessee under operating lease
 
-- **((1))** Insection EO 2a(2), the portion before the formula is replaced by:
+*[repealed]*
 
-  - **(“(2))** The amount of expenditure incurred by a lessee inmaking lease payments under an operating lease is calculatedusing the formula:”.
+## History
 
-- **((2))** Subsection (1) applies on and after 20 May 1999.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

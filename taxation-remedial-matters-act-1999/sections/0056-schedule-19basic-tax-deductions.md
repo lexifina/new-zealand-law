@@ -1,5 +1,7 @@
 # Section 56: Schedule 19—Basic tax deductions
 
-- **((1))** In Schedule 19, Appendix A, in the table Tax Deductions from Payments for Weekly Pay Periods, the tax using codes T and G are replaced by ML and M respectively.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+## History
+
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

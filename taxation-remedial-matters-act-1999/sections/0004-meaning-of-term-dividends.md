@@ -1,7 +1,7 @@
-# Section 4: Meaning of term dividends
+# Section 4: Meaning of term *dividends*
 
-- **((1))** After section CF 2(13), the following is inserted:
+*[repealed]*
 
-  - **(“(13a))** Despite subsection (13), subsection (1)﻿(k) applies to dividends to which section FC 3 applies.”
+## History
 
-- **((2))** Subsection (1) applies after 20 May 1999.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

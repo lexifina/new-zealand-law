@@ -1,7 +1,7 @@
 # Section 48: Power of Commissioner to grant relief from or vary amount of deductions
 
-- **((1))** After section NG 10(1), the following is inserted:
+*[repealed]*
 
-  - **(“(1a))** Subsection (1)﻿(b) does not apply to non-resident withholding income to which section NG 2(1)﻿(ab) applies.”
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

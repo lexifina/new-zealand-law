@@ -1,5 +1,7 @@
-# Section 31: Transitional rates for interim instalments during period 1 January 1998 to 80 June 1998
+# Section 31: Transitional rates for interim instalments during period 1 January 1998 to 30 June 1998
 
-- **((1))** Section KD 5ac is repealed.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+## History
+
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

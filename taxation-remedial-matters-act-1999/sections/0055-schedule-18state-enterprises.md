@@ -1,5 +1,7 @@
 # Section 55: Schedule 18—State enterprises
 
-- **((1))** In Schedule 18, the heading State-Owned Enterprises is replaced by State Enterprises.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1995–96 and subsequent income years.
+## History
+
+- Part 1 (sections 2 to 56) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
