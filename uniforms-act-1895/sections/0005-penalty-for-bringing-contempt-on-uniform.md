@@ -1,0 +1,3 @@
+# Section 5: Penalty for bringing contempt on uniform.
+
+If any person not serving in Her Majesty’s Naval or Military Forces or the Defence Forces wears without the Governor’s permission the uniform of any of those Forces, or any dress having the appearance or bearing any of the regimental or other distinctive marks of any such uniform, in such a manner or under such circumstances as to be likely to bring contempt upon that uniform, or employs any other person so to wear that uniform or dress, be is liable to a fine not exceeding ten pounds, or to imprisonment for a term not exceeding one month.
