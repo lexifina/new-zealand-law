@@ -1,0 +1,7 @@
+# Section 74: Security interests void for non-registration under other Act
+
+- **((1))** Where any instrument comprising or affecting a motor vehicle that was registrable under the Chattels Transfer Act 1924 was not registered under that Act within the time permitted for registration, any person may, if it is an instrument that creates or evidences a security interest within the meaning of this Act, or an instrument under which a security instrument within the meaning of this Act otherwise arises, apply for the registration under this Act of that security interest.
+
+- **((2))** Where any charge on a motor vehicle that was registrable under the Companies Act 1955 or the Industrial and Provident Societies Act 1908 was not registered under that Act within the time permitted for registration, any person may, if it is a charge that creates or evidences a security interest within the meaning of this Act, or a charge under which a security interest within the meaning of this Act otherwise arises, apply for the registration under this Act of that security interest.
+
+- **((3))** Where the Registrar receives any application for registration pursuant to subsection (1) or subsection (2) of this section, the Registrar shall, if the Registrar is satisfied that the application is in order and notwithstanding section 47 of this Act, register the security interest as if the security interest had only been created or had only otherwise arisen on the date on which the application for registration was received by the Registrar.

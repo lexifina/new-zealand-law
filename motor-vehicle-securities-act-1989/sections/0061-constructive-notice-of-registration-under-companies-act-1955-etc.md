@@ -1,0 +1,3 @@
+# Section 61: Constructive notice of registration under Companies Act 1955, etc.
+
+For the purposes of any Act other than this Act, all persons shall be deemed to have notice of a security interest given wholly or partly in respect of motor vehicles by a company registered under the Companies Act 1955 or by a society registered under the Industrial and Provident Societies Act 1908, and of the contents of that security interest, in so far as it relates to motor vehicles, immediately upon the registration of the security interest in the manner provided by the Companies Act 1955 or the Industrial and Provident Societies Act 1908, as the case may be.
