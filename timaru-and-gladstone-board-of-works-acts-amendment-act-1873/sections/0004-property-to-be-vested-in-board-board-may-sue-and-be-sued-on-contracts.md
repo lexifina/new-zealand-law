@@ -1,0 +1,4 @@
+# Section 4: Property to be vested in Board.Board may sue and be sued on contracts.
+
+All property of whatever kind, whether real or personal, provided by for or at the expense of the said Board, or by the expenditure of the funds at the disposal of the Board, shall be deemed to be and may be described as the property of the Board.
+And upon all contracts for works entered into by the Board before the passing of this Act, the Board shall and may sue or be sued in their corporate name; and all contracts entered into after the passing of this Act shall be entered into by the Board in their corporate name, and the Board shall sue and may be sued upon any such contract in such corporate name, and it shall not be necessary that the Chairman of the Board should sue or be sued upon any such contract as aforesaid.
