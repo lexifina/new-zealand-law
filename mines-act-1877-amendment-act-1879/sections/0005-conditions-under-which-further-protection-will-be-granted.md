@@ -1,0 +1,5 @@
+# Section 5: Conditions under which further protection will be granted.
+
+After a lapse of twelve months from the last day of the protection, any holder of a gold-mining lease who shall prove, in the form above provided, to the Governor that he has expended a further sum of five hundred pounds cash, within such twelve months, in labour, or in labour and machinery, for prospecting and developing such goldmining lease, without deriving any direct benefit from such gold-mining lease, may apply for a renewal of protection for twelve months, and so on every alternate twelve months, upon proof being adduced of five hundred pounds cash having been expended within the preceding twelve months in prospecting the gold-mining lease without having derived any direct benefit from the said lease:
+Provided that it shall be in the discretion of the Governor to grant any such renewal or otherwise as he shall think fit.
+Five pounds shall be paid for every such certificate of renewal, which certificate shall be published in the manner aforesaid.

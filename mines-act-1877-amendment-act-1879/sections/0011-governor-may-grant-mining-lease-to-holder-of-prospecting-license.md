@@ -1,0 +1,3 @@
+# Section 11: Governor may grant mining lease to holder of prospecting license.
+
+Any person, being the holder of a prospecting license under this Act, authorizing him to search for gold on Crown lands not being within any gold field or gold-mining district, who shall discover gold on any Crown lands, may make application to the Governor for a mining lease of such land; and it shall thereupon be lawful for the Governor to grant a lease to the applicant in like manner, and subject to like terms and conditions, as prescribed by sections thirty-seven, thirty-eight, thirty-nine, forty, and forty-one of The Mines Act, 1877; and every such lease shall be valid and effectual against all persons whomsoever.

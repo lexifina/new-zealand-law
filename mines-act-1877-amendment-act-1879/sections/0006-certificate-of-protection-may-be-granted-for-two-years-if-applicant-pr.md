@@ -1,0 +1,3 @@
+# Section 6: Certificate of protection may be granted for two years if applicant proved to have spent £6,000 over and above profits.
+
+Any holder of a gold-mining lease which has not been previously protected under tins Act, and who shall prove to the Governor in the manner above described that he has expended thereon the sum of six thousand pounds cash, over and above all profits derived from such lease, may apply for a certificate of protection for two years, and it shall be in the discretion of the Governor to grant such application; and for every certificate of protection the sum of five pounds shall be prepaid, and every such certificate shall be published in manner aforesaid.
