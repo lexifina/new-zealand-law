@@ -1,0 +1,11 @@
+# Section 5: Authorising raising of special loan by Murchison County Council
+
+Whereas, by Orders in Council made on 2 February 1949 and 6 September 1950 pursuant to the Local Government Loans Board Act 1926, consent was given to the raising by the Murchison County Council (in this section referred to as the **Council**), of loans of 15,600 and 1,560 pounds, to be known respectively as the Maruia Hydro Development Loan 1948, and the Maruia Hydro Development Supplementary Loan 1950:
+
+And whereas, after expending the amount of the said loans, the Council expended, out of its County Fund Account, moneys amounting in the aggregate to the sum of 2,463 pounds 10 shillings and 5 pence in completion of the works for which the aforesaid loans were raised:
+
+And whereas it is desirable to authorise the Council to raise a loan of 2,450 pounds for the purpose of recouping its County Fund Account in respect of portion of the moneys advanced thereout as aforesaid:
+
+Be it therefore enacted as follows:
+
+The Council is hereby authorised and empowered to borrow by way of special loan under the Local Bodies' Loans Act 1926, by special order and without taking the steps prescribed by sections 9 to 13 of that Act, a sum not exceeding 2,450 pounds, and to refund that sum to its County Fund Account.
