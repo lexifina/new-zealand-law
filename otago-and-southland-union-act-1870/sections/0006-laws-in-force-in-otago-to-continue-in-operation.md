@@ -1,0 +1,3 @@
+# Section 6: Laws in force in Otago to continue in operation.
+
+Within that part of the new Province constituted by this Act which immediately before the commencement of this Act was included in the late Province of Otago all Laws and Ordinances in force therein at the coming into operation of this Act shall except so far as the same are altered by this Act be and continue in force in the said part of the new Province constituted hereby until altered by the General Assembly or as to such of the said Laws and Ordinances as are for purposes for which Provincial Councils may make Laws until altered either by the General Assembly or by the Provincial Legislature of the new Province constituted hereby or by other lawful authority.

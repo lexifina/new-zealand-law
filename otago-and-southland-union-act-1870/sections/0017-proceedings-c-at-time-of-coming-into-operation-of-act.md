@@ -1,0 +1,3 @@
+# Section 17: Proceedings &c. at time of coming into operation of Act.
+
+All contracts existing at the time of the coming into operation of this Act and all actions suits proceedings and things begun before the coming into operation of this Act and not completed at the time of the coming into operation of this Act of by or against the Superintendent of the Province of Southland or the Superintendent of the late Province of Otago respectively shall belong and attach to and be enforced by and against the Superintendent of the new Province and be of the same force and effect to all intents and purposes with regard to the new Province as with regard to the said late Province of Otago and the Province of Southland respectively.

@@ -1,0 +1,3 @@
+# Section 16: Compensation to other officers.
+
+If within one year after the coming into operation of this Act the services of any officer in the employment of the Government of the Colony or of the Provincial Government of the Province of Southland are dispensed with in consequence of the union of the late Province of Otago and the Province of Southland he shall be paid out of the revenue of the new Province for each year of service one month’s salary according to the rate payable to him at the time of the coming into operation of this Act and also a further sum equal to three months’ salary according to the said rate if such services be dispensed with without three months’ notice.

@@ -1,0 +1,3 @@
+# Section 5: Laws in force in Southland to continue in operation.
+
+Within that part of the new Province constituted by this Act which before the coming into operation of this Act was included in the Province of Southland all Laws and Ordinances in force therein immediately before the coming into operation of this Act shall except so far as the same are altered by this Act be and continue in force within the said part of the new Province constituted hereby until altered or repealed by the General Assembly or as to such of the said Laws or Ordinances as are for purposes for which Provincial Councils may make Laws until altered either by the General Assembly or by the Provincial Legislature of the new Province or by other lawful authority.
