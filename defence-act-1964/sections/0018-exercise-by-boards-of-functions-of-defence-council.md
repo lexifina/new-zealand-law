@@ -1,0 +1,3 @@
+# Section 18: Exercise by Boards of functions of Defence Council
+
+The functions of the Defence Council under any Act, regulations, rules, or orders (whether passed or made before or after the commencement of this Act) may, subject to any directions of the Council, be discharged by the Navy Board, the Army Board, or the Air Board; and for the purposes of any such enactment (including any other provisions of this Act) anything done by or in relation to any of those Boards or in connection with the discharge of any such functions of the Defence Council shall be of the same effect as if done by or in relation to the Defence Council.
