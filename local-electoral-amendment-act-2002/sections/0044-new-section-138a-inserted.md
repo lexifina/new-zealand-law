@@ -1,0 +1,15 @@
+# Section 44: New section 138A inserted
+
+The principal Act is amended by inserting, after the heading to Part 8 of the principal Act, the following section:
+
+## “138A: Special provision in relation to certain elections to fill extraordinary vacancies and certain polls
+
+- **(“(1))** Despite section 19ZF(3), section 33(3), and section 120(1),—
+
+  - **(“(a))** if an electoral officer receives a notice under section 19ZC(5), section 19ZD(4), section 30(4), section 31(3), or section 120(1)﻿(a) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under section 19ZF or section 33, or for the election under section 120(1), must be a day not earlier than 10 February in the following year; and
+
+  - **(“(b))** if an electoral officer receives a notice under section 19ZC(5), section 19ZD(4), section 30(4), section 31(3), or section 120(1)﻿(a) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under section 19ZF or section 33, or for the election under section 120(1), must be a day not earlier than 7 March in the following year; and
+
+  - **(“(c))** if an electoral officer receives a notice under section 19ZC(5), section 19ZD(4), section 30(4), section 31(3), or section 120(1)﻿(a) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under section 19ZF or section 33, or for the election under section 120(1), must be a day not earlier than 4 April in that following year.
+
+- **(“(2))** In any case to which paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) applies, the requirements of this Act apply as if the notice referred to in the paragraph had been received by the electoral officer on the last day of the period specified in that paragraph.
