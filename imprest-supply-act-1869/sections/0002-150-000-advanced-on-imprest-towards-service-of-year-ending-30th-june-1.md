@@ -1,0 +1,3 @@
+# Section 2: £150,000 advanced on Imprest towards service of year ending 30th June 1870.
+
+Out of the Consolidated Fund there may be issued and applied towards making good the supply granted to Her Majesty by way of Imprest for the service of the year ending the thirtieth day of June one thousand eight hundred and seventy in addition to the sums mentioned in the Civil List Act and other Acts any sums of money not exceeding one hundred and fifty thousand pounds (£150,000) to be charged in the manner hereafter to be expressed in any Act or Acts passed in this present Session of Parliament for appropriating the Consolidated Revenues of the Colony for the year ending the thirtieth day of June one thousand eight hundred and seventy.
