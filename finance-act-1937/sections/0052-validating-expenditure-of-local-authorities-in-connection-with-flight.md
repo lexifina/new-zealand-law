@@ -1,0 +1,3 @@
+# Section 52: Validating expenditure of local authorities in connection with flight of Miss Jean Batten.
+
+Any payment made by a local authority or public body out of its general fund or general account of any sum or sums of money for the purpose of contributing to the testimonial fund established by His Worship the Mayor of Auckland or to any similar fund in recognition of the flight of Miss Jean Batten from England to New Zealand during October, nineteen hundred and thirty-six, or in connection with her reception or entertainment at the conclusion of the flight or during her subsequent tour of New Zealand, is hereby validated and declared to have been lawfully made.

@@ -1,0 +1,3 @@
+# Section 27: As to annuities and other interests included in final balances of estates of deceased persons.
+
+For the purposes of paragraph *(g)* of subsection one of section five of the Death Duties Act, 1921, where an annuity or other interest has been purchased or provided by the deceased, either by himself alone or in concert or by arrangement with any other person, the extent of any beneficial interest therein accruing or arising by survivorship or otherwise on the death of the deceased shall be ascertained and shall be deemed always to have been ascertainable without regard to any interest in expectancy that the beneficiary may have had therein before the death.
