@@ -1,0 +1,3 @@
+# Section 4: Consent of owners of property to be first obtained.
+
+Provided always that no money shall be borrowed under the authority of this Act until it shall be proved to the satisfaction of the Superintendent of the Province of Nelson that two-thirds in number of the owners of the lands and tenements to be specially rated, representing at least one-half of the value of the property liable to the special rate, shall have signified their consent thereto in writing, nor until one month’s notice by advertisement has been given by the Board of their intention to borrow the sum authorized or any portion thereof.
