@@ -1,0 +1,5 @@
+# Section 86: Unpaid vendor’s lien determined on delivery of bond warrants to *bonâ fide* holder for value.
+
+In all cases wherein warrants or certificates for goods liable to the payment of Customs duties shall be issued, importing a receipt of such goods by or on behalf of any bonded warehouseman and an undertaking to deliver the same to the holder of the warrants or certificates upon presentation and demand, and upon payment of the duties, rents, and charges lawfully demandable, and such warrants or certificates shall be delivered over upon a sale of the goods by the person to whom the said warrants or certificates shall be issued by or on behalf of the warehouseman,
+
+The rights legal and equitable of such person, as an unpaid vendor, to stop the actual delivery of the goods comprised in and affected by such warrants or certificates shall be deemed at an end when such warrants or certificates shall be delivered over *bonâ fide* and for value, either upon a sale or pledge of the said goods by any person purchasing from the original bonder thereof.

@@ -1,0 +1,3 @@
+# Section 81: A surety who discharges the liability to be entitled to assignment of all securities held by the creditor.
+
+Every person who, being surety for the debt or duty of another, or being liable with another for any debt or duty, shall pay or satisfy such debt or perform such duty, shall be entitled to have assigned to him, or a trustee for him, every judgment, specialty, or other security which shall be held by the creditor in respect of such debt or duty, whether such judgment, specialty, or other security shall or shall not be deemed at law to have been satisfied by the payment of the debt or performance of the duty.

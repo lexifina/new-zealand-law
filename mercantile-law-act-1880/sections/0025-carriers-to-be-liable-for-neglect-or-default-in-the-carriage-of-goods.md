@@ -1,0 +1,3 @@
+# Section 25: Carriers to be liable for neglect or default in the carriage of goods, notwithstanding notice to the contrary.
+
+Every common carrier for hire by land, or by sea between any ports within the colony, shall be liable for the loss of or for injury done to any horses, cattle, or other animals, or to any articles, goods, or things, in the receiving, forwarding, or delivering thereof, occasioned by the neglect or default of such carrier or his servants, notwithstanding any notice, condition, declaration, or contract given, made, or entered into by such carrier contrary thereto, or in anywise limiting such liability, in the same manner and to the same extent as if no such notice, condition, declaration, or contract had been given, made, or entered into.

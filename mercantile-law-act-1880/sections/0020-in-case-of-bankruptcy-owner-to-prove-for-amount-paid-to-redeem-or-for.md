@@ -1,0 +1,3 @@
+# Section 20: In case of bankruptcy owner to prove for amount paid to redeem, or for value of goods if unredeemed.
+
+In case of the bankruptcy of any such agent, the owner of the goods which shall have been so redeemed by such owner shall, in respect of the sum paid by him on account of such agent for such redemption, be held to have paid such sum for the use of such agent before his bankruptcy, or in case the goods shall not be so redeemed, the owner shall be deemed a creditor of such agent for the value of the goods so pledged at the time of the pledge, and shall, if he shall think fit, be entitled in either of such cases to prove for or set off the sum so paid, or the value of such goods, as the case may be.

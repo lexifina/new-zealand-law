@@ -1,0 +1,3 @@
+# Section 77: As to liability of special partners if books be not kept or be incorrectly kept.
+
+If the books of any special partnership shall, with the knowledge or privity of the special partners or any of them, be kept incorrectly, or contain any false or deceptive entries, whereby the ascertainment of the matters mentioned in the sixty-ninth and seventieth sections of this Act shall or may be affected, the certified capital of such special partners, or such one or more of them having such knowledge or privity, shall as against creditors be deemed to have been withdrawn, and they or he shall be liable accordingly under the provisions of the said seventieth section.
