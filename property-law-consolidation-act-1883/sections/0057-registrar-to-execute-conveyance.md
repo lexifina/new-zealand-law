@@ -1,0 +1,3 @@
+# Section 57: Registrar to execute conveyance.
+
+Every such deed shall be executed by the Registrar by signing his personal name, with the addition of his official description, and thereupon the land therein expressed to be conveyed shall vest in the mortgagee in the same manner as if made by the mortgagee to a purchaser at a sale made in exercise of the power of sale expressed or implied in the mortgage, and such mortgagee shall have the same estate and interest in such land as if he had purchased at such sale, and no rule of law or equity had existed preventing him from purchasing and taking a conveyance.

@@ -1,0 +1,3 @@
+# Section 65: Powers of attorney to continue in force until notice of death or revocation received.
+
+Whenever the person who may have executed or shall hereafter execute any power of attorney (whether such person were or be at the time within the colony or not) shall not have declared or shall not declare therein that such power shall continue in force only until his death or revocation thereof, then and in every such case such power shall, so far as may concern all contracts entered into *bond fide*, and all deeds or instruments of any kind *bond fide* made or signed operate and continue in force until notice of his death or of the revocation of such power shall have been received by the attorney named therein.

@@ -1,0 +1,3 @@
+# Section 83: Judges of Supreme Court may appoint Commissioners for taking acknowledgments of deeds by married women.
+
+All the acts, powers, and duties with respect to the appointment of persons to be Commissioners for taking the acknowledgments by married women of deeds executed by them under the Act of the third and fourth years of the reign of King William IV., chapter seventy-four, to be done by or given to or imposed upon the Chief Justice of the Court of Common Pleas at Westminster, or by, to, or upon any Judge of the said Court may be done, exercised, and performed by any Judge of the Supreme Court.
