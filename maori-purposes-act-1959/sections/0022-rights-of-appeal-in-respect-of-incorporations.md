@@ -1,5 +1,7 @@
 # Section 22: Rights of appeal in respect of incorporations
 
-- **((1))** Section two hundred and seventy-two of the principal Act is hereby amended by omitting the words or other order.
+*[repealed]*
 
-- **((2))** This section shall be deemed to have come into force on the first day of September, nineteen hundred and fifty-nine.
+## History
+
+- Section 22: repealed, on 1 April 1968, by section 73(2)(d) of the Maori Affairs Amendment Act 1967 (1967 No 124).

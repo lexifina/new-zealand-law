@@ -1,3 +1,7 @@
 # Section 26: Dwelling sites
 
-Subsection two of section four hundred and forty of the principal Act is hereby amended by inserting after the word wife the words as joint tenants or.
+*[repealed]*
+
+## History
+
+- Section 26: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

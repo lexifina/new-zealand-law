@@ -1,7 +1,7 @@
 # Section 25: Amalgamated titles
 
-Section four hundred and thirty-five of the principal Act is hereby amended as follows:
+*[repealed]*
 
-- **((a))** By omitting from subsection one the word continuous:
+## History
 
-- **((b))** By repealing subsection two.
+- Section 25: repealed, on 22 November 1967, by section 141(2)(b) of the Maori Affairs Amendment Act 1967 (1967 No 124).

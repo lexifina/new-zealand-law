@@ -2,8 +2,8 @@
 
 The following enactments are hereby repealed:
 
-- **((a))** Section twenty-two of the Maori Purposes Act 1938:
+- **(a)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((b))** Section forty-eight of the Maori Purposes Act 1947:
+- **(b)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((c))** Section twelve of the Maori Purposes Act 1948.
+- **(c)** *Amendment(s) incorporated in the Act(s)*.

@@ -1,7 +1,7 @@
 # Section 30: Removal of restrictions on alienation
 
-- **((1))** All prohibitions or restrictions on the alienation of Maori land or on the alienation of land by a Maori which have been imposed by any Crown grant, certificate of title, order of the Maori Land Court, or other instrument of title under the authority of section eleven of the Native Land Amendment Act 1912 as amended by section thirteen of the Native Land Amendment Act 1914 or of section five hundred and twenty-seven of the Maori Land Act 1931 or of section eighty of the Maori Purposes Act 1931 shall, with respect to any alienation made after the commencement of this Act, be of no force or effect.
+*[repealed]*
 
-- **((2))** The District Land Registrar shall, when any document relating to any dealing affecting any land to which this section applies is presented to him for registration, remove any prohibition or restrictions to which subsection one of this section relates from the certificate of title in respect of the land and the outstanding duplicate thereof.
+## History
 
-- **((3))** Section one hundred and ten of the Maori Purposes Act 1931 is hereby amended by omitting from subsection five the words Notwithstanding anything in the principal Act contained, no alienation hereafter made by way of sale or exchange of land mentioned in the last preceding subsection to any person other than the Crown shall be valid without the consent of the Governor-General in Council.
+- Section 30: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori 1993 (1993 No 4).

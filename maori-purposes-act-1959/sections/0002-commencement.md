@@ -1,3 +1,3 @@
 # Section 2: Commencement
 
-This Part of this Act shall come into force on the first day of November, nineteen hundred and fifty-nine.
+This Part shall come into force on 1 November 1959.
