@@ -1,0 +1,3 @@
+# Section IV: No action to be brought against a Justice of Peace for any act done within his jurisdiction unless such act shall have been done maliciously and without probable cause.
+
+In every action hereafter to be brought against any Justice of the Peace for any act done by him in the execution of his duty as such Justice with respect to any matter within his jurisdiction as such Justice in the declaration or statement of the cause of action it shall be expressly alleged that such act was done maliciously and without reasonable and probable cause and if the defendant shall put in issue such allegation and at the trial of any such action the plaintiff shall fail to prove such allegation he shall be nonsuit or a verdict shall be given for the defendant.

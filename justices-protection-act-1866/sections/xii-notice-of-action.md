@@ -1,0 +1,3 @@
+# Section XII: Notice of action.
+
+No such action shall be commenced against any Justice of the Peace until one calendar month at least after a notice in writing of such intended action shall have been delivered to him or left for him at his usual place of abode by the party intending to commence such action or by his solicitor or agent in which notice the cause of action and the Court in which the same is intended to be brought shall be clearly and explicitly stated and upon the back thereof shall be indorsed the name and place of abode of the party so intending to sue and also the name and place of abode or of business of his solicitor or agent if such notice have been served by such solicitor or agent.

@@ -1,0 +1,3 @@
+# Section VI: If one Justice make a conviction &c. and another grant warrant action must be brought against the former.
+
+Where a conviction or order shall be made by one or more Justice or Justices of the Peace and a warrant of distress or of commitment shall be granted thereon by some other Justice of the Peace *bonâ fide* and without collusion no action shall be brought against the Justice who so granted such warrant by reason of any defect in such conviction or order or for any want of jurisdiction in the Justice or Justices who made the same but the action (if any) shall be brought against the Justice or Justices who made such conviction or order.
