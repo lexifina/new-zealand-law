@@ -1,0 +1,5 @@
+# Section 3: Section 9 of principal Act amended.
+
+- **((1))** Section nine of the principal Act is hereby amended by omitting from subsection two (which relates to the poisons that the holder of a wholesaler’s poison licence may sell) the words to sell by retail any poison for the time being included in the Third Schedule hereto, and substituting the words to sell by retail any poison for the time being included in Part I of the Third Schedule hereto and such of the poisons for the time being included in Part II of the said Third Schedule as are from time to time prescribed in that behalf by regulations under this Act.
+
+- **((2))** Section nine of the principal Act is hereby further amended by omitting from subsection three (which relates to the poisons that the holder of a storekeeper’s poison licence may sell by retail) the words the Third Schedule hereto, and substituting the words Part I of the Third Schedule hereto and such of the poisons for the time being included in Part II of that Schedule as are from time to time prescribed in that behalf by regulations under this Act.
