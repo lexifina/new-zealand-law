@@ -1,0 +1,5 @@
+# Wildlife Amendment Act 1994: long title
+
+An Act to amend the Wildlife Act 1953
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
