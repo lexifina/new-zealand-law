@@ -1,0 +1,3 @@
+# Section 6: How costs of survey of ships in certain cases to be paid.
+
+All moneys payable by the Governor in respect or by reason of the survey or detention of a ship under the provisions of The Merchant Shipping Act, 1873, adopted by this Act, shall, subject to the right provided by the thirteenth section of that Act (also adopted by this Act) of recovering such moneys from the complainant, be paid out of moneys to be appropriated for that purpose by the General Assembly; and the Court to which appeal may be made as provided in the fourteenth and twenty-seventh sections of the last-named Act (also adopted by this Act) shall be the Supreme Court of New Zealand.
