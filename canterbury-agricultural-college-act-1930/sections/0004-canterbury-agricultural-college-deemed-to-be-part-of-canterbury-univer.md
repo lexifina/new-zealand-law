@@ -1,0 +1,3 @@
+# Section 4: Canterbury Agricultural College deemed to be part of Canterbury University College for certain purposes.
+
+For the purpose of complying with the requirements of any Act, or of the University of New Zealand, with respect to the entry of the name of any person on the books of a University college, or the attendance of any student at a University college, or the doing of any work, or the keeping of terms, or with respect to any other matter relative to the grant of a degree by the Senate of the University of New Zealand, the Canterbury Agricultural College shall be deemed part of the Canterbury University College.
