@@ -1,12 +1,7 @@
-# Section 38: Validating provisions of agreement between Teviot and Otago Central Electric-power Boards.
+# Section 38: Validating provisions of agreement between Teviot and Otago Central Electric-power Boards
 
-Whereas by an agreement bearing date the thirteenth day of September, nineteen hundred and thirty-eight, made between the Teviot Electric-power Board and the Otago Central Electric-power Board, and purporting to be made pursuant to the provisions of section one hundred and seventeen of the Electric-power Boards Act, 1925, the said Boards agreed to interchange electrical energy on the terms and subject to the conditions set out in the said agreement and for such purpose each Board agreed to appoint two of its members to a Committee of Supply to carry into effect the provisions of the said agreement:
-And whereas doubts have arisen regarding the power of the parties to enter into certain of the provisions of the said agreement:
-And whereas by the said section one hundred and seventeen of the Electric-power Boards Act, 1925, the approval of the Governor-General in Council is required in respect of any agreement made under that section:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1))** Subject to the provisions of this section, the said agreement shall be deemed to have been lawfully made and entered into by the said Boards, and all appointments made thereunder shall be and be deemed to be lawful notwithstanding anything in the Electric-power Boards Act, 1925, to the contrary, and it shall not be necessary for the said Boards to obtain the approval of the Governor-General in Council to the said agreement or to any arrangement made pursuant to the said agreement.
+## History
 
-- **((2))** This section shall not be deemed to be an authority for the commencement of the construction of any electric works, or for the entering into any contract, matter, or thing to be done in or about the purchase or construction of electric works or a license to use water for the purpose of generating electricity, or to lay, construct, put up, place, or use any electric line.
-
-- **((3))** If sufficient electrical energy is made available to the said Boards from any electrical supply undertaking maintained by the Minister of Public Works to supply the requirements of both such Boards, the Minister may, by notice in writing to the Boards, determine the said agreement, and on the expiration of six months from the receipt by the Boards of such notice the agreement shall be deemed to be determined accordingly.
+- Section 38: repealed, on 15 October 1959, by section 19 of the Otago Central Electric Power Board Empowering Act 1959 (1959 No 15 (L)).
