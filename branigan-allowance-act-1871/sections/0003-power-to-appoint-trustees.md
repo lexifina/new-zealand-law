@@ -1,0 +1,3 @@
+# Section 3: Power to appoint trustees.
+
+The Governor may by warrant under his hand appoint two or more fit and proper persons to be trustees for the purposes of this Act and at any time may in like manner remove any such trustee or trustees and upon the death resignation or removal of any such trustee or trustees a new trustee or new trustees may be from time to time appointed by the Governor in the like manner and upon every such new appointment the trust property shall vest without conveyance or assignment in the continuing or surviving trustee or trustees and the new trustee or trustees so appointed or in the new trustees if there be no surviving or continuing trustees upon the same trusts and with the same powers as the original trustees.
