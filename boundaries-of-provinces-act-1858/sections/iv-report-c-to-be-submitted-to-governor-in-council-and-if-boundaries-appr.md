@@ -1,0 +1,3 @@
+# Section IV: Report, &c., to be submitted to Governor in Council, and if boundaries approved of, to be proclaimed accordingly.
+
+Such Report, evidence, and other information, shall be submitted to the Governor and Executive Council, and if the boundaries set forth in such Report shall be approved of by them the Governor shall by Proclamation declare that the boundaries so set forth in such report shall be, and the same shall be deemed and taken for all purposes whatsoever to be the boundaries of the Province, to which the same may relate, and to have been the boundaries thereof from the day on which such Province was established.

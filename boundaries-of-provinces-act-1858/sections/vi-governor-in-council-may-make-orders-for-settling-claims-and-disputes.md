@@ -1,0 +1,3 @@
+# Section VI: Governor in Council may make orders for settling claims and disputes.
+
+Whenever the boundaries of any Province shall have been defined as aforesaid, it shall be lawful for the Governor, from time to time as occasion shall require, to make any order for removing doubts or settling any claims or disputes which may arise in consequence of the uncertainty which has existed in reference to any boundaries, or in consequence of any proceedings under this Act; and every such order shall be final and conclusive, and shall be obeyed and carried into effect by the person or persons to whom the same shall relate.
