@@ -1,0 +1,3 @@
+# Section 17: Plaintiff not to be nonsuited for want of proof of record of memorial.
+
+And be it enacted that in any action to be brought by any Manager of the said Bank by virtue of this Ordinance, the plaintiff therein shall not be nonsuited nor shall a verdict be given against the plaintiff for want of proof of the record of such memorial as hereinbefore mentioned, but in case the defendant in any such action shall make it appear on any such trial by a certificate of the Registrar of the Supreme Court, verified by the Seal thereof, that no such memorial has been recorded as aforesaid, then a nonsuit shall be entered in such action.

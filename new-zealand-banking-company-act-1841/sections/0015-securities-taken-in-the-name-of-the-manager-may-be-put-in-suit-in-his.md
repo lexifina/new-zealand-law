@@ -1,0 +1,3 @@
+# Section 15: Securities taken in the name of the Manager may be put in suit in his name.
+
+All securities which have been or which shall or may at any time hereafter be taken in the name of any person as Manager of the said Bank, or in the name of any Director or Directors of the said Company, for and on account of the said Company, shall and may be put in suit in the name of the Manager in whose name the same may have been taken, or in the name of any person who shall or may succeed to that office and be the Manager of the said Bank at the time such proceedings shall be instituted, notwithstanding the name of any such succeeding Manager be not inserted in such security.

@@ -1,0 +1,3 @@
+# Section 9: List of members to be recorded on oath in the office of the Registrar of the Supreme Court.
+
+For the purpose of giving effect to the provision hereinbefore contained, the Manager of the said Bank shall, within thirty clear days from the passing of this Ordinance, and thereafter in the month of January in each year, cause a memorial containing a true list of the names of all the then existing members of the said Company, with their respective places of abode and descriptions, to be recorded in the office of the Registrar of the Supreme Court in the form or to the effect set forth in the Schedule hereunto annexed, on oath before the Registrar thereof, who is hereby authorized to administer the same.

@@ -1,0 +1,3 @@
+# Section 8: Who shall have his remedy against the other members.
+
+Every Manager in whose name any such legal proceedings shall be commenced and carried on, and every member against whose goods and chattels lands and tenements execution upon any judgment order or decree shall be issued or levied as aforesaid, shall be reimbursed out of the funds of the said Company all such damages costs charges and expenses as he shall incur or be put to by reason of such execution, and all such remedies shall be allowed, as between the several members of the said Company for the time being, as if this Ordinance had not been passed.
