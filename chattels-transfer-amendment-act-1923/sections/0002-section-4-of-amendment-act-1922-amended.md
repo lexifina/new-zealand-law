@@ -1,0 +1,3 @@
+# Section 2: Section 4 of Amendment Act, 1922, amended.
+
+Section four of the Chattels Transfer Amendment Act, 1922, is hereby amended by inserting, after the words be entitled to require the grantor to execute and give to such grantee an instrument by way of security over the wool growing or to grow upon the sheep for the time being subject to such instrument, the words or be entitled to require the grantor to deliver to the grantee the wool shorn from such sheep in each year during the continuance of such instrument; and by omitting the words such clip, and substituting the words each clip; and by omitting the words such instrument of security, and substituting the words an instrument of security in respect of the wool.
