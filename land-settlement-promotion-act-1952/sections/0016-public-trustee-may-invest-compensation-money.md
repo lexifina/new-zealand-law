@@ -1,0 +1,3 @@
+# Section 16: Public Trustee may invest compensation money.
+
+Until any compensation paid to the Public Trustee under this Part of this Act is paid or applied by the Public Trustee as provided by section fourteen or section fifteen of this Act, the Public Trustee shall invest the same in the Common Fund of the Public Trust Office or upon other investments upon which any moneys held by the Public Trustee may by law be invested, and shall pay the annual proceeds thereof to the party for the time being entitled to the rents and profits of the land in respect of which the compensation was awarded or agreed to be paid.

@@ -1,0 +1,3 @@
+# Section 13: Public Trustee to represent absentee claimants.
+
+In any case where any person who has any right or title to prefer a claim for compensation is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the Public Trustee, if the Court so directs, shall represent the claimant and may act on his behalf in all matters incident to the claim or the hearing thereof, and in every such case the moneys payable as compensation shall be paid to the Public Trustee and shall be held by him subject to the provisions of the next succeeding section.

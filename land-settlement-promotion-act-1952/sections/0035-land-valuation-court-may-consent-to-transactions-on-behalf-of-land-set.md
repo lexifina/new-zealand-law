@@ -1,0 +1,5 @@
+# Section 35: Land Valuation Court may consent to transactions on behalf of Land Settlement Board.
+
+- **((1))** Where any transaction is, as to part of the land affected thereby, a transaction to which this Part of this Act applies and is also, as to any other part of the land affected thereby, a transaction to which this Part does not apply as being a transaction for which the consent of the Land Settlement Board is required, an application for the consent of the Court to the transaction may be made under this Part of this Act, and in any such case the Land Valuation Court may, if it thinks fit, deal with the application as if this Part of this Act applied to the whole of the transaction, but as if the Court were bound by the provisions of any Act or regulations by which the Land Settlement Board would have been bound in dealing with any part of the transaction.
+
+- **((2))** Where the Land Valuation Court makes an order consenting to the whole of any such transaction it shall not be necessary to obtain the consent of the Land Settlement Board to any part of the transaction.
