@@ -2,18 +2,18 @@
 
 The following enactments are hereby repealed, with effect on the appointed day:
 
-- **((a))** The Maori Education Foundation Act 1961:
+- **(a)** the Maori Education Foundation Act 1961:
 
-- **((b))** The Maori Education Foundation Amendment Act 1962:
+- **(b)** the Maori Education Foundation Amendment Act 1962:
 
-- **((c))** The Maori Education Foundation Amendment Act 1963:
+- **(c)** the Maori Education Foundation Amendment Act 1963:
 
-- **((d))** The Maori Education Foundation Amendment Act 1965:
+- **(d)** the Maori Education Foundation Amendment Act 1965:
 
-- **((e))** The Maori Education Foundation Amendment Act 1970:
+- **(e)** the Maori Education Foundation Amendment Act 1970:
 
-- **((f))** The Maori Education Foundation Amendment Act 1975:
+- **(f)** the Maori Education Foundation Amendment Act 1975:
 
-- **((g))** The Maori Education Foundation Amendment Act 1977:
+- **(g)** the Maori Education Foundation Amendment Act 1977:
 
-- **((h))** The Maori Education Foundation Amendment Act 1992.
+- **(h)** the Maori Education Foundation Amendment Act 1992.
