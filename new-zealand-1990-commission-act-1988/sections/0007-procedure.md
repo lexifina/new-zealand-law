@@ -1,0 +1,3 @@
+# Section 7: Procedure
+
+Subject to the provisions of this Act, the Commission may regulate its procedure in such manner as it thinks fit.
