@@ -1,5 +1,7 @@
-# Section 19: Extending the application of section 171 of the Reserves and Other Lands Disposal and Public Bodies Empowering Act, 1924 (as to powers of Selwyn Plantation Board to sell or exchange land).
+# Section 19: Extending the application of section 171 of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1924 (as to powers of Selwyn Plantation Board to sell or exchange land)
 
-### 1924, No. 55
+*[repealed]*
 
-The provisions of section one hundred and seventy-one of the Reserves and Other Lands Disposal and Public Bodies Empowering Act, 1924, as amended by section eighteen of this Act, shall be deemed to apply and to have always applied to all lands which have been vested in the Selwyn Plantation Board in trust for plantation purposes since the third day of December, nineteen hundred and ten, and to any lands which may hereafter be vested in the said Board for those purposes.
+## History
+
+- Section 19: repealed, on 1 April 1954, by section 30(1) of the Selwyn Plantation Board Act 1953 (1953 No 96).
