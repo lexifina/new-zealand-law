@@ -1,0 +1,5 @@
+# Section 9: Transitional provisions
+
+Notwithstanding the amendments made to section 4 of the principal Act by section 5 of this Act, subsection (3) of section 86c of the principal Act (as inserted by section 10(1) of the Land and Income Tax Amendment Act 1964) shall be read and construed as if those amendments had not been made:
+
+Provided that where the Commissioner exercises his power of review under the proviso to subparagraph (iv) of paragraph (c) of subsection (3) of the said section 86c in respect of the capitalisation of any amount that, but for this section, would be a bonus issue, as defined in section 4a of the principal Act, that capitalisation shall be deemed to be a bonus issue; and any assessment of tax made under that proviso in respect thereof shall be made in accordance with the provisions of Part VIB of the principal Act (as inserted by section 3 of this Act), and the company carrying out the capitalisation shall be assessable with and liable for bonus issue tax accordingly.
