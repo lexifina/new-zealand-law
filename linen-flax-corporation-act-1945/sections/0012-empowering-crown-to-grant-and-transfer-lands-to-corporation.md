@@ -1,0 +1,3 @@
+# Section 12: Empowering Crown to grant and transfer lands to Corporation.
+
+His Majesty the King is hereby empowered to grant, convey, or transfer to the Corporation, for such consideration as may be determined by the Minister of Finance, any lands or any interest in land taken or otherwise acquired by His Majesty (whether before or after the passing of this Act) for the purposes of the linen flax industry, and to grant, convey, or transfer to the Corporation, for such consideration as may be determined by the Minister of Finance, such additional or other lands or interests in land vested in His Majesty as the Minister of Lands may agree should be vested in the Corporation.
