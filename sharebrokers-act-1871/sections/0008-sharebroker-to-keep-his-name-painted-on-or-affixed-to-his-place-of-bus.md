@@ -1,0 +1,3 @@
+# Section 8: Sharebroker to keep his name painted on or affixed to his place of business.
+
+Every sharebroker who shall carry on business as such sharebroker shall from time to time paint or affix and keep painted or affixed on the outside of the place or premises where he shall carry on business and on some conspicuous part thereof in easily legible characters his full Christian or first name and surname or the initials of his Christian or first name or names and his full surname and in either case adding thereafter the words Licensed Sharebroker And any sharebroker who shall fail or neglect so to do shall be liable to a penalty not exceeding fifty pounds or not less than ten pounds.

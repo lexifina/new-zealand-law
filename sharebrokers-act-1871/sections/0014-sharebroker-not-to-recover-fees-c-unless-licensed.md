@@ -1,0 +1,3 @@
+# Section 14: Sharebroker not to recover fees &c unless licensed.
+
+No sharebroker shall be entitled to recover any commission fee or reward for any services done or performed by him as such sharebroker unless he shall be duly licensed under this Act and upon the trial or hearing of any action for the recovery of any such commission fee or reward as such sharebroker he shall not be entitled to recover or give evidence therein unless his license is produced to the Court Provided that in case of the loss of any such license or for such cause as the Court may think sufficient it shall be lawful for the Court to accept such evidence as to the issue or existence of such license as it may think fit.
