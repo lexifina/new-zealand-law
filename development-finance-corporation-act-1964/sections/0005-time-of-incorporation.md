@@ -1,0 +1,3 @@
+# Section 5: Time of incorporation
+
+After the amount of one million pounds of the capital of the Corporation has been subscribed, the Minister shall give public notice of the subscription in the *Gazette* and in such other manner as he thinks fit, and on a date to be specified by the Minister by the notice in the *Gazette* the shareholders of the Corporation shall become a body corporate, with perpetual succession and a common seal, and shall be capable of holding real and personal property, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer.
