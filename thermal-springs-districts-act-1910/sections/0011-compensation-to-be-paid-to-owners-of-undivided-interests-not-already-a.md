@@ -1,0 +1,17 @@
+# Section 11: Compensation to be paid to owners of undivided interests not already acquired by the Crown.
+
+- **((1.))** Subject to the provisions of this section, the owners of any undivided interests in the land referred to in the last preceding section which have not before the commencement of this Act been purchased or otherwise acquired by the Crown shall be entitled to compensation for those interests in the same manner as if they were interests in Native land taken by the Crown under the Public Works Act, 1908, for a public work.
+
+- **((2.))** For the purpose of such compensation the Minister of Lands shall, not later than six months after the commencement of this Act, cause application to be made to the Native Land Court under section ninety-one of the Public Works Act, 1908, and that Court shall have jurisdiction accordingly.
+
+- **((3.))** On the hearing and determination of any such application the Native Land Court shall consist of not less than two Judges, whose decisions shall be final and conclusive both as to the amount of compensation to be awarded and as to the right of any person to receive such compensation.
+
+- **((4.))** The compensation so awarded shall be paid out of any moneys available for the purchase of Native land.
+
+- **((5.))** No compensation shall be awarded to any person who or whose predecessor in title has before the commencement of this Act sold his estate or interest in the said land to the Crown, or received payment from the Crown by way of purchase-money for his interest; and all such sales are hereby confirmed and validated for all purposes.
+
+- **((6.))** For the purpose of awarding compensation to the owner of any undivided interest under this section, the Native Land Court shall locate that interest in some defined portion of the land in the same manner as on application for the partition of the land, and shall then award compensation on the basis of the value of the interest as so located.
+
+- **((7.))** In determining the value of any such interest as so located, that interest shall be deemed to be subject to a lease for the term of ninety-nine years, commencing on the twenty-fifth day of February in the year eighteen hundred and eighty-three, at an annual rent which bears the same proportion to the total annual rent receivable by the Crown at the passing of this Act from all leases theretofore granted by the Crown of the land included in the Second Schedule to this Act as the unimproved value of that part of the said land in which the said interest is so located bears to the total unimproved value of all of the land so included in the Second Schedule hereto:
+
+  Provided that if the Native Land Court finds that in respect of any such interest the agreement referred to by the Thermal Springs District Act 1881 Amendment Act, 1883, as having been entered into on the twenty-fifth day of February in the year eighteen hundred and eighty-three between the Government of New Zealand and the chiefs and people of the Ngatiwhakaue Tribe has not at any time been signed, executed, or assented to in writing by the owner of that interest or by his predecessor in title, or by the duly authorized agent of such owner or of his predecessor in title, then and in every such case the value of that interest shall be deemed to be the unimproved value at the passing of this Act of the area of land in which such interest is located by the said Court as aforesaid.

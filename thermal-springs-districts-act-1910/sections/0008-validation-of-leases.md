@@ -1,0 +1,7 @@
+# Section 8: Validation of leases.
+
+- **((1.))** No lease which before the passing of this Act has been granted by the Governor or by a Maori Land Board, of any land which at the time of the grant of that lease was subject to the Thermal Springs Districts Act, 1908, or to the Thermal Springs Districts Act, 1881, shall be questioned or held invalid in any Court or in any proceedings by reason merely of the fact that the grant of that lease may have been *ultra vires* of the Governor or of the Maori Land Board; and every such lease may, if validly granted, or if validated by this section, be registered under the Land Transfer Act, 1908, in the same manner as nearly as may be as if it was a lease of Crown Lands under the Land Act, 1908.
+
+- **((2.))** Every authority given by the Governor before the commencement of this Act under paragraph (*b*) of section fifteen of the Maori Land Laws Amendment Act, 1908, for the leasing of land by the owners thereof may be acted on and shall continue to have the same effect as if this Act had not been passed.
+
+- **((3.))** When any application has been made to the Governor before the commencement of this Act for his authority under paragraph (*b*) of section fifteen of the Maori Land Laws Amendment Act, 1908, the Governor may grant his authority accordingly, and the same may be acted on and shall have the same effect as if this Act had not been passed.
