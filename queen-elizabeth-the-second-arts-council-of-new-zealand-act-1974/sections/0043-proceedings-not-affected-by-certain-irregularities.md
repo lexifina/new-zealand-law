@@ -1,0 +1,3 @@
+# Section 43: Proceedings not affected by certain irregularities
+
+No act or proceeding of the Queen Elizabeth Arts Council, or of any Regional or Community Arts Council, or of any committee of any of those councils, or of any person acting as a member of any such council or committee, shall be invalidated by reason of a vacancy in the membership of that council or committee at the time of the act or proceeding, or because of the subsequent discovery that there was some defect in the appointment of any person so acting, or that he was incapable of being a member or had ceased to be a member, or that an insufficient number of meetings of the Council was held in any financial year.
