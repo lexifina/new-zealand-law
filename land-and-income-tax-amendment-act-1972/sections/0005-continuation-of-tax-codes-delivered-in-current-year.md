@@ -1,0 +1,5 @@
+# Section 5: Continuation of tax codes delivered in current year
+
+- **((1))** Where a tax code S with a number thereafter is applicable to an employee immediately before the commencement of his first pay period commencing on or after the 1st day of July 1972, that tax code shall, on the commencement of that pay period, be deemed to be changed to a tax code S without a number thereafter, and that tax code as so changed shall, subject to the provisions of the Income Tax Assessment Act 1957, apply to that employee until it ceases to apply to him in accordance with the provisions of that Act.
+
+- **((2))** Where a tax code M with a number thereafter is applicable to an employee immediately before the commencement of his first pay period commencing on or after the 1st day of July 1972, that tax code shall, on the commencement of that pay period, be deemed to be changed to a tax code M without a number thereafter, and that tax code as so changed shall, subject to the provisions of the Income Tax Assessment Act 1957, apply to that employee until it ceases to apply to him in accordance with the provisions of that Act.
