@@ -1,0 +1,3 @@
+# Section 8: Liability for damage done through cruelty.
+
+Any person who does or omits to do, or causes or procures to be done or omitted to be done, any act the commission or omission of which is constituted an offence under the last-preceding section, and thereby does any damage or injury to any such animal, or thereby causes any damage or injury to be done to any person or to any property, shall pay to the owner of such animal or property (if the offender be not the owner thereof), or to the person who shall sustain damage or injury as aforesaid, such sum of money by way of compensation, not exceeding the sum of twenty pounds, as shall be ascertained and determined by the Justice by or before whom such person is convicted.

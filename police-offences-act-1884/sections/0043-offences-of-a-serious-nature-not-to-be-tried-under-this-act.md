@@ -1,0 +1,3 @@
+# Section 43: Offences of a serious nature not to be tried under this Act.
+
+If any Justice before whom any information shall be brought under this Act shall be of opinion that the offence so charged does not properly come within the meaning and intention of this Act, but that an indictable offence has been committed, such Justice shall refuse to entertain any such information and complaint as under this Act, and shall deal with such information and complaint if such indictable offence had been directly charged in any such information or complaint, whether the person charged has pleaded or not to such information or complaint.

@@ -1,0 +1,3 @@
+# Section 13: Killing of animals.
+
+If it shall be made to appear to any Justice of the Peace or Resident Magistrate, by personal inspection, or by the testimony of a competent witness, that any animal impounded in any pound, or found elsewhere, is in such a weak, disabled, or diseased state that it ought to be killed, it shall be lawful for him, by writing under his hand, to order that the said animal shall be forthwith killed; and such order shall be sufficient authority to the Poundkeeper or owner of such animal, or any other person authorized by the said Justices or Resident Magistrate, to kill the same.
