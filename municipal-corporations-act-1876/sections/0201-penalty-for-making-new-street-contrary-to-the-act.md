@@ -1,0 +1,3 @@
+# Section 201: Penalty for making new street contrary to the Act.
+
+It shall not be lawful for any person to lay out or make any new street or private street in any borough except by permission of the Council and subject to such conditions as the Council thinks fit, and if any person lays out or makes any new street or private street contrary to the provisions of this Act, he shall be liable to a penalty of not more than ten pounds for every day during which such street or private street is so laid out or made, after a day on which he receives notice from the Council that such street or private street is contrary to this Act.

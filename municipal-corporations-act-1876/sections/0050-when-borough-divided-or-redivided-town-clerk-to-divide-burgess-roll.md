@@ -1,0 +1,4 @@
+# Section 50: When borough divided or redivided, Town Clerk to divide burgess roll.
+
+When a borough is first divided or is redivided into wards under the provisions of the twenty-first, twenty-second, and twenty-third sections, the Town Clerk shall forthwith make up from the burgess roll or rolls in force new burgess rolls for each such new ward, and shall place on the roll of each such ward the name of each burgess who appears from the valuation roll to be liable to be rated in respect of property in such ward, and shall assign to each the number of votes to which he is hereby entitled in respect of such property:
+And such rolls, when corrected by the Council and signed by the Mayor and any two Councillors, shall be the burgess rolls for such new wards until new rolls are made up in the May following.

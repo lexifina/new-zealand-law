@@ -1,0 +1,3 @@
+# Section 352: Lands to be granted in trust.
+
+In respect of lands heretofore reserved for public purposes for the use or endowment of a borough, or for the recreation of its inhabitants, and which have been granted to the Superintendent of a province under The Public Reserves Act, 1854, or any other Act, and which may become vested in the Governor under The Abolition of Provinces Act, 1875$ the Governor shall grant the same to the Corporation of the borough, in trust, for the same purposes for which such land is held at the date of the passing of this Act; but no such grant shall be made contrary to the provisions of any Act or Ordinance for otherwise vesting or dealing with such lands.

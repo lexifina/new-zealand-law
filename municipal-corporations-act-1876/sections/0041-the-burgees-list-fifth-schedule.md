@@ -1,0 +1,3 @@
+# Section 41: The burgees list. Fifth Schedule.
+
+The Town Clerk of every borough shall, on or before the thirty-first day of March in each year, make out in the form in the Fifth Schedule, from the valuation roll, a list to be called the Burgess list, containing the names of all persons, arranged in the alphabetical order of their surnames, whose names appear on the valuation roll as occupiers of the several tenements therein mentioned, omitting therefrom the name of every person whose name is on the defaulters’ list; and he shall enter against each name the particulars indicated in the said Fifth Schedule.

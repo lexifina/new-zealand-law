@@ -1,0 +1,3 @@
+# Section 66: First election of Councillors after borough divided.
+
+At the first annual election of Councillors occurring after any borough has been divided or redivided into wards as above provided, all the Councillors shall go out of office, and the burgesses of each ward shall elect three persons as Councillors; and for the purpose of determining which of such Councillors shall go out of office in each of the two following years, those receiving a lesser number of votes at such election shall be deemed to have been longer in office than those receiving a higher number; and if any two receive an equal number, the Mayor shall decide the matter by lot in the presence of the Council.

@@ -1,0 +1,3 @@
+# Section 33: Commissioners of Audit to decide in case of dispute.
+
+If no such agreement is made in respect to a borough heretofore constituted within three months after the passing of this Act, and in respect to any district hereafter constituted or included in a borough, within two months after the first meeting of the Council of such borough after a district is so constituted or included, the Commissioners of Audit shall, upon the application of either of such Councils or Boards, hold an inquiry, and shall make an award as to the several matters mentioned in the thirty-second section, and their award thereon shall be final.

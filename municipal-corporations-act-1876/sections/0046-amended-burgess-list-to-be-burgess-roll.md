@@ -1,0 +1,3 @@
+# Section 46: Amended burgess list to be burgess roll.
+
+The Council shall amend the burgess list by correcting every error set forth in any such objection and proved to the satisfaction of the Council to exist therein; and the Mayor shall initial every alteration so made in the burgess list, and the Mayor and not less than two other members of the Council shall sign such list and certify thereon to its being correct; and the burgess list so corrected and certified shall be the burgess roll of the borough, and shall come into force upon the first day of June, and shall continue in force until a new burgess roll comes into force in like manner.

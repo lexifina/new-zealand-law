@@ -1,0 +1,3 @@
+# Section 237: If premises not cleaned, Council may clean them.
+
+If any such place is not effectually cleaned and purified, or any such nuisance is not abated, within the time stated in such order, to the satisfaction of the Council, it shall be lawful for the Inspector of Nuisances, under the authority of a warrant under the hand of the Mayor in that behalf, to enter upon any such private street, land or buildings with such assistance as may be necessary, and cause any such place to be effectually cleaned or any such nuisance abated, to the satisfaction of the Council; and the Council may recover the full cost of so doing from the owner or occupier of any private street, land or buildings so cleansed.

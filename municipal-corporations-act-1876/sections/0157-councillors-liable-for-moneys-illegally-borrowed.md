@@ -1,0 +1,3 @@
+# Section 157: Councillors liable for moneys illegally borrowed.
+
+If the Council of any borough at any time hereafter borrows any money or issues any debentures on the credit of the borough in excess of or otherwise than in accordance with the provisions of this Act in that behalf, all moneys so illegally borrowed shall be deemed to be a debt jointly and severally due to the Corporation from each and all of the members of the Council who consented to such illegal borrowing, and may be recovered from such members or any of them in any Court of competent jurisdiction, and may be sued for by any burgess on behalf of the Corporation.

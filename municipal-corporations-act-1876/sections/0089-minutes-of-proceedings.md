@@ -1,0 +1,3 @@
+# Section 89: Minutes of proceedings.
+
+The Town Clerk shall keep the minutes of the proceedings of the Council in a book, in which he shall enter, subject to the direction of the Council, the names of the Councillors attending each meeting, and the names of the Councillors voting on each question for the decision of which a division shall be called, and every resolution, order, or other proceedings of the Council, and of every Committee when reported to the Council; and the minutes and proceedings of every meeting shall be read at the next meeting succeeding, and, if approved by the Council, or when amended as directed by the Council, shall be signed by the Chairman of such succeeding meeting.
