@@ -1,0 +1,3 @@
+# Section 3: Local authorities not to borrow money except under the provisions of this Act.
+
+Notwithstanding anything to the contrary in any Act, it shall not be lawful or competent for any local authority to borrow or contract to borrow any money (otherwise than in anticipation of its revenue within the limits of its powers, if any, in that behalf), whether from the State Advances Office or from any other source whatever, and whether in pursuance of a special Act or under any authority whatever, without the precedent consent of the Governor-General in Council given after compliance with the provisions of this Act.

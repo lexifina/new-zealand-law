@@ -1,0 +1,3 @@
+# Section 8: No poll of ratepayers to be taken before the Board’s sanction is given.
+
+In any case where the authority of a local authority to borrow moneys is dependent upon a proposal so to borrow being carried at a poll of ratepayers, such poll shall not be taken unless and until the Board notifies such local authority of its sanction; and the Board may require such local authority to give public notice in the prescribed manner of such of the Board’s statements with respect to the proposal as it thinks fit, and also to print any such statements on the face of the ballot-paper to be used at the poll.
