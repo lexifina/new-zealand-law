@@ -1,0 +1,3 @@
+# Section 4: Copies of Orders in Council to be laid before both Houses of Assembly.
+
+A copy of every Order in Council made under this Act together with a statement of the facts which caused the Governor in Council to be of opinion that the Superintendent and Provincial Council of any Province or the County Council of Westland as the case may be have failed to make such adequate provision as aforesaid when such opinion is necessary shall be laid upon the tables of the Legislative Council and of the House of Representatives within twenty days after the making of such order if the General Assembly be then sitting and if not then within twenty days after the commencement of the next Session of the General Assembly.
