@@ -1,0 +1,3 @@
+# Section 6: Prescribing year in which land-tax is deductible for income-tax purposes.
+
+For the purpose of calculating the assessable income of any person in accordance with section eighty of the principal Act, land-tax payable for any year of assessment after the year ended on the thirty-first day of March, nineteen hundred and thirty-nine, in respect of land used in the production of assessable income shall be deemed to be an expense incurred during the year in which that land-tax is assessed, and the deduction (if any) allowable in respect thereof under subsection two of the said section eighty shall be computed accordingly.
