@@ -1,0 +1,24 @@
+# Section 445: Court may issue declaratory consolidated order in substitution for orders creating title to Maori land.
+
+### 1952, No. 52
+
+- **((1))** Where any instrument of title issued with respect to any Maori freehold land, whether or not such instrument has been registered under the Land Transfer Act 1952, does not, by reason of changes of ownership effected or evidenced by subsequent orders of the Court, fully disclose the names of the several persons for the time being entitled to any estate or interest in that land and the several shares and interests to which they are so entitled, the Court may, in accordance with the provisions of this section, make an order (hereinafter in this section referred to as a consolidated order) declaring as at the date of the order the names of the persons who, by virtue of the instrument of title or the subsequent orders aforesaid, are then entitled to any estate or interest in the land and the several shares and interests to which they are so entitled.
+
+- **((2))** An order under this section may be made by the Court on the application of the Registrar.
+
+- **((3))** Notice of every consolidated order proposed to be made by the Court pursuant to this section shall be given in such manner as the Court may direct, and a draft of the proposed consolidated order shall be open for public inspection in the office of the Court, without payment of any fee, for such period, being not less than three months in any case, as the Court may direct.
+
+- **((4))** Where a beneficial owner named in the original instrument of title or in any subsequent order has died, whether before or after the commencement of this Act and in respect of his beneficial interest a succession order has been made under any former Act or a vesting order has been made under section one hundred and thirty-six of this Act, vesting the interest of the deceased owner in a trustee pursuant to the will of the deceased, the trustee shall be deemed to be the beneficial owner of that interest for the purposes of the consolidated order, and the existence of the trust shall be disclosed in the order by reference to the will of the deceased owner.
+
+- **((5))** The District Land Registrar, on the application of the Registrar of the Court, shall register the consolidated order against the title to the land affected thereby, and any such registration shall have effect to vest the land in the persons named in the order, for the estate and in the relative shares and interests defined in the order, subject to any existing lease, licence, mortgage, charge, or other encumbrance, and subject to any disposition effected otherwise than by an Order of the Court.
+
+- **((6))** A consolidated order shall not be registered under subsection five hereof in any case where the legal estate in the land is vested in the Maori Trustee or is vested by statute in any other trustee.
+
+- **((7))** Where a consolidated order has been registered in accordance with the foregoing provisions of this section the Court may at any time, on the request in writing of the District Land Registrar, issue a certificate, under the seal of the Court, as to the identity and extent of any interest referred to in the order that is subject to any existing lease, licence, mortgage, charge, or other encumbrance, or is subject to any disposition that was effected, otherwise than by an order of the Court, before the date of the consolidated order, and any such certificate shall, unless and until amended or revoked by the Court, be conclusive evidence as to the facts certified to therein.
+
+- **((8))** In the course of preparing a consolidated order under this section the Court may recommend that any interest comprised therein, being an uneconomic interest as defined in subsection two of section one hundred and eighty-one hereof, be acquired by the Maori Trustee at a price to be fixed by the Court and to be paid out of the Conversion Fund established under Part XIII hereof.
+  Every recommendation so made by the Court shall be attached to the draft of the consolidated order filed in the Court pursuant to subsection three hereof.
+
+- **((9))** On the making of a consolidated order the Registrar shall give to the Maori Trustee notice in writing of any final recommendation made by the Court for the acquisition by the Maori Trustee of any uneconomic interests, and the Maori Trustee may, within twenty-eight days after receipt of any such notice, file in the Court his consent to the acquisition of the interest in terms of the recommendation or his objection to the acquisition.
+
+- **((10))** On the filing of consent under subsection nine hereof, or if no objection is filed within the time prescribed in that behalf in the said subsection, the Court shall make an order vesting in the Maori Trustee the interests in respect of which the Court’s recommendation was made.

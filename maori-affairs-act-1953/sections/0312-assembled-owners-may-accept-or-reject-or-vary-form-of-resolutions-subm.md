@@ -1,0 +1,9 @@
+# Section 312: Assembled owners may accept, or reject, or vary form of resolutions submitted.
+
+### Ibid., s. 435(4)
+
+- **((1))** All resolutions shall be submitted to the meeting in the form in which they were set forth in the notice summoning the meeting.
+
+- **((2))** In considering any such resolution, the owners may accept or reject the same, or may adopt any such resolution with such modifications as they think fit.
+
+- **((3))** Nothing in the foregoing provisions of this section shall be construed to limit the provisions of subsection two of section three hundred and eight hereof.

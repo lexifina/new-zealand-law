@@ -1,0 +1,5 @@
+# Section 276: Property other than land to be held in trust for owners in accordance with their interests in land.
+
+- **((1))** All other property for the time being owned by a body corporate, whether established before or after the commencement of this Act, shall be held by it in trust for the incorporated owners in proportion to their several interests in the land vested in the body corporate as hereinbefore provided.
+
+- **((2))** The disposition by operation of law or otherwise of the equitable interest of any owner in land vested in the body corporate by virtue of the order of incorporation or of an amending order shall, whether so expressed or not in any instrument of disposition, be and be deemed to be a disposition of his corresponding interest in all other property of the body corporate, and the persons beneficially entitled shall not be competent to dispose of their interest in such property otherwise than as provided in this section.

@@ -1,0 +1,3 @@
+# Section 138: Interest vested in Maori Trustee to include other interests passing with land.
+
+Where pursuant to section one hundred and thirty-seven hereof any interest in Maori freehold land owned by a body corporate of owners under Part XXII hereof or administered by the Board of Maori Affairs under Part XXIV hereof is vested in the Maori Trustee, the vesting order, whether so expressly stated therein or not, shall have the effect of vesting in or transferring to the Maori Trustee the share of the beneficiary in all stock or other property to which he was entitled by virtue of his interest in that land.
