@@ -1,0 +1,5 @@
+# Section 199: Rateable reduction or increase in salaries may be recommended by the Governor.
+
+### 1890, No. 25, sec. 7
+
+Notwithstanding anything in this Division of this Act, before transmission of the message accompanying the estimates in any financial year in respect of the Department, the Governor may recommend, by message to the House of Representatives, a rateable reduction or increase, if any such be required, according to a specified rate, in the salary for each person in each class of any division; and if such rate of reduction or increase is adopted by the said House, then the maximum and minimum limits of salary of the respective classes shall be reduced or increased, as the case may be, according to that rate, and a proportionate reduction or increase, of increment shall be attached thereto; and such maximum and minimum limits of salary and of increment shall remain at such reduced or increased sum until another recommendation is made by the Governor in accordance with the provisions herein contained.
