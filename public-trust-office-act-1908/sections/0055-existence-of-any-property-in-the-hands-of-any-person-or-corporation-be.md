@@ -1,0 +1,5 @@
+# Section 55: Existence of any property in the hands of any person or corporation belonging to a deceased person whose estate is being administered by Public Trustee to be disclosed to the Public Trustee.
+
+### 1891. No. 50, sec. 52
+
+Where any corporation, association, or person is in possession of any property of a deceased person, or where there is to the credit of any deceased person in the books or accounts or otherwise of any corporation, association, or partnership any property or money, or where under any partnership or association any deceased person is entitled to a share in the assets thereof, or his representatives are entitled to any payment as his share in such assets, or where any deceased person is the registered proprietor of any shares in any corporation or association; or where any person is indebted to any deceased person, if such property, money, shares, or debts are vested in or belong to the Public Trustee, it shall be obligatory on such corporation, association, or person to forthwith give notice to the Public Trustee or his agent of the extent, nature, and situation of such property.

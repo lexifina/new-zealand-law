@@ -1,0 +1,13 @@
+# Section 50: Provision for closing administration of estate after notice.
+
+### Ibid, sec. 47
+
+- **((1.))** Where a testate or intestate estate is under administration by the Public Trustee, and such administration could be properly closed in a less time than is required by the existing law, the Public Trustee, after giving notice once each week for two weeks in at least two newspapers published or circulating in the locality where the deceased resided or carried on business immediately preceding his decease, or if the deceased died out of New Zealand, then in such a manner as a Judge of the Supreme Court directs, requiring creditors and others to send in to the Public Trustee their claims against the said estate, may, at the expiration of the time limited in such notice, being not less than two months from the first publication thereof, or, in the case of a person dying out of New Zealand, within such time, not being less than six months, as a Judge of the Supreme Court directs, distribute the assets of the deceased, or any part thereof, amongst the persons entitled thereto, having regard to the claims of which the Public Trustee has then notice:
+
+  Provided that if any such estate is of less value than fifty pounds, it may be distributed or conveyed and assured and dealt with without giving any such notices as aforesaid.
+
+- **((2.))** The Public Trustee shall not be liable for the assets, or any part thereof, so distributed, to any person of whose claims he had no notice at the time of distribution of the said assets, or a part thereof, as the case may be; but this provision shall not prejudice the rights of any subsequent claimant to establish his right to receive payment from the persons who have been paid by the Public Trustee any distributive shares, or the whole residue of the estate, or, in the case of real property, from the person who may have received a conveyance or assurance thereof, or any part thereof, from the Public Trustee in or towards satisfaction of such distributive shares or residue.
+
+- **((3.))** The word distribute, as to real estate, means convey and assure the real estate to the person entitled thereto; and the words distributed and distribution mean, as to real estate, conveyed and assured the real estate to the person entitled thereto.
+
+- **((4.))** Nothing herein shall prevent the Public Trustee as executor, or as administrator with or without a will annexed, or otherwise, from making distribution under any other law or statute, or prejudice the protection thereby afforded where he makes distribution pursuant to such law or statute.

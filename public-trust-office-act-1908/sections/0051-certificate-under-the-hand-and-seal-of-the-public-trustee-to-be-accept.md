@@ -1,0 +1,7 @@
+# Section 51: Certificate under the hand and seal of the Public Trustee to be accepted by all Courts, &c., as sufficient proof of death, and that the Public Trustee is administering.
+
+### 1894, No. 50, sec. 48
+
+- **((1.))** Where the Public Trustee is executor or administrator, or is by law authorised to administer the estate of any deceased person, a certificate under his hand, and sealed with his corporate seal, certifying that he has taken out probate or letters of administration, or is authorised to administer, and stating the date when such probate or letters of administration were granted, or when and how he became authorised to administer, and the name, residence, and occupation of the deceased person, shall, notwithstanding any law or statute to the contrary, be accepted by all Courts, officers, and persons, whether acting under any Act or not, as sufficient evidence of the death of the deceased person, and of the appointment of the Public Trustee as executor or administrator, or of his right to administer, without production of any other proof whatever.
+
+- **((2.))** Such certificate shall be sufficient for the purpose of registering the Public Trustee as proprietor of any estate or interest in any land under The Land Transfer Act, 1908, or of any shares, stock, or property in any body or association; and if any land is subject to the provisions of The Deeds Registration Act, 1908, such certificate may be registered against such land as in the case of probate or letters of administration, and shall have the same force and effect.
