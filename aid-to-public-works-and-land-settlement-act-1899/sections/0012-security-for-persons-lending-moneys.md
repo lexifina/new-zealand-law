@@ -1,0 +1,3 @@
+# Section 12: Security for persons lending moneys.
+
+No person from whom any part of the aforesaid moneys is raised, or who is the holder of any debenture, scrip, or other security in respect of such moneys, shall be concerned to see or inquire whether or to what extent the powers conferred by or under this Act have been previously exercised, or are intended to be exercised; and all moneys raised or purporting to be raised, and all debentures, scrip, or other securities created or issued, or purporting to be created or issued, under this Act shall, so far as concerns the lender or holder, be deemed to have been lawfully raised, created, or issued within the powers by this Act conferred in that behalf.

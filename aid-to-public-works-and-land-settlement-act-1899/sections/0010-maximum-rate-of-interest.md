@@ -1,0 +1,3 @@
+# Section 10: Maximum rate of interest.
+
+No debenture, scrip, or other security created or issued in respect of any moneys raised under this Act shall be sold or otherwise disposed of by the Colonial Treasurer, the Agent-General, or the aforesaid Agents at a price that will yield to the purchaser a higher rate of interest by the year than four pounds for every hundred pounds of purchase-money in the case of short-dated debentures, and three pounds ten shillings for every hundred pounds in any other case; but such debentures, scrip, or other securities may, for the purpose of temporary advances pending the raising of the aforesaid moneys, be hypothecated or mortgaged by him or them, upon such terms as to interest and otherwise as are deemed expedient.
