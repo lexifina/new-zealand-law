@@ -1,3 +1,0 @@
-# Section 63: Authorizing Napier Borough Council to refund certain rates to Napier Harbour Board.
-
-The Napier Borough Council is hereby authorized to refund to the Napier Harbour Board the sum of two hundred and forty-eight pounds four shillings and threepence, being a portion of the rates and the penalties on overdue rates paid by the Napier Harbour Board in respect of the period commencing on the first day of April, nineteen hundred and thirty-two, and ending on the thirty-first day of March, nineteen hundred and thirty-six, and levied in respect of the Port Ahuriri Lagoon Reserve, which includes the area known as the North Pond.

@@ -1,16 +1,7 @@
-# Section 49: Provision with respect to raising of a loan of £104,000 by Auckland and Suburban Drainage Board.
+# Section 49: Provision with respect to raising of a loan of £104,000 by Auckland and Suburban Drainage Board
 
-Whereas by Order in Council made on the fourth day of December, nineteen hundred and thirty-three, and subject to the determinations therein set out, consent was given to the raising in London by the Auckland and Suburban Drainage Board (hereinafter called the Board) of the sum of ninety-five thousand pounds by a special loan, therein referred to as Loan No. 11, 1934, for the purpose of redeeming the outstanding liability in respect of a loan of one hundred thousand pounds which matured on the fifteenth day of March, nineteen hundred and thirty-four:
-And whereas by Order in Council made on the twenty-eighth day of February, nineteen hundred and thirty-four, consent was given to the borrowing of the said sum of ninety-five thousand pounds (pending the raising thereof by way of special loan) by the hypothecation or mortgage of the debentures authorized to be issued in respect of the said sum:
-And whereas on the twelfth day of March, nineteen hundred and thirty-four, the Board issued one debenture for ninety-five thousand pounds in respect of the said Loan No. 11, 1934, such debenture being payable at the Bank of New Zealand, London, England, on the fifteenth day of September, nineteen hundred and fifty-eight:
-And whereas the Board hypothecated the said debenture for ninety-five thousand pounds to the Bank of New Zealand and borrowed thereon from the said bank at its branch in London the sum of ninety-one thousand pounds, and the moneys so borrowed were applied in redeeming the outstanding liability in respect of the said loan of one hundred thousand pounds:
-And whereas by Order in Council made on the fourteenth day of July, nineteen hundred and thirty-six, and subject to the determinations therein set out, consent was given to the raising in New Zealand by the Board of a sum of one hundred and four thousand pounds to be known as Loan No. 11:
-And whereas the Board desires to raise the said loan of one hundred and four thousand pounds for the purpose of repaying the moneys so borrowed from the said bank at its branch in London, including the cost of remitting such moneys to London:
-And whereas doubts have arisen as to the power of the Board to raise money for such purpose, and it is desired to remove such doubts:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1))** The Board is hereby authorized and empowered without further authority than this section to raise a loan of one hundred and four thousand pounds pursuant to the said Order in Council made on the fourteenth day of July, nineteen hundred and thirty-six, and subject to the determinations therein set out.
+## History
 
-- **((2))** The Board is hereby authorized and empowered to apply the proceeds of such loan-moneys, together with the sinking fund established in respect of the loan of ninety-five thousand pounds hereinbefore referred to, in or towards repayment of the moneys borrowed from the bank as aforesaid and the cost of remitting such moneys to London.
-
-- **((3))** To enable the Board to repay the moneys borrowed from the bank as aforesaid the Sinking Fund Commissioners appointed by the Board in respect of the said loan of ninety-five thousand pounds shall on demand pay to the Board the whole of the accumulated sinking fund held by them in respect of the said loan.
+- Section 49: repealed, on 1 February 1945, by section 77(1) of the Auckland Metropolitan Drainage Act 1944 (1944 No 8 (L)).

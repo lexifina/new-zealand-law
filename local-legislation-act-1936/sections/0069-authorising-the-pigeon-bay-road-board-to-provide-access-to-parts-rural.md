@@ -1,0 +1,3 @@
+# Section 69: Authorising the Pigeon Bay Road Board to provide access to parts Rural Sections 25249 and 32152, Blocks IX and X, Pigeon Bay Survey District
+
+Notwithstanding anything to the contrary in any Act, the Pigeon Bay Road Board is hereby authorised to expend during the financial year ending on 31 March 1937 a sum not exceeding 50 pounds, for the purposes of providing access to parts Rural Sections 25249 and 32152 owned by William Henry Ashworth, over part Rural Section 4388 occupied by Bernard Waghorn, and over parts Rural Sections 4388, 11295, and 36996 owned by David Norman Waghorn, all the said land being situated within Blocks IX and X, Pigeon Bay Survey District, Canterbury Land District.

@@ -1,0 +1,3 @@
+# Section 3: Authorising Waipa County Council to rate on uniform scale over former Tuatuamoana Drainage District
+
+Notwithstanding anything to the contrary in the Land Drainage Act 1908 or in any other Act, the Waipa County Council may from time to time make and levy rates on a uniform scale on all rateable property within the area comprised in the Tuatuamoana Drainage District immediately prior to the abolition of that district for the purpose of meeting the obligations of the Council pursuant to an award dated 15 August 1934, made under section 87 of the Land Drainage Act 1908, consequent upon the abolition of the said district.

@@ -1,3 +1,0 @@
-# Section 59: Wellington Harbour Board authorized to grant lease of certain land to Wellington City Council.
-
-The Wellington Harbour Board is hereby authorized to lease to the Mayor, Councillors, and Citizens of the City of Wellington, without complying with the provisions of section eight of the Public Bodies’ Leases Act, 1908, for the term of fifty years, at a peppercorn rental, and on such terms as the said Board thinks fit, all that piece of land situate in the City of Wellington, containing twenty-three perches and sixty-four hundredths of a perch, be the same a little more or less, being Lot 1 on Deposited Plan Number 11079, and being all the land comprised and described in certificate of title, Volume 451, folio 274 (Wellington Registry).
