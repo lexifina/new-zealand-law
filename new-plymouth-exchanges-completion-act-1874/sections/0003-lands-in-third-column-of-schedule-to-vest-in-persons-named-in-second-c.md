@@ -1,0 +1,3 @@
+# Section 3: Lands in third column of Schedule to vest in persons named in second column.
+
+The several sections and parcels of land within the original town of New Plymouth, the numbers or other distinguishing marks of which are set forth in the third column of the said Schedule, shall be and the same are hereby vested in the several persons whose names are set forth in the second column of the said Schedule, opposite to such numbers or other distinguishing marks as aforesaid, and their heirs and assigns, for an estate of inheritance in fee-simple as fully and effectually as if conveyances were executed to the said persons their heirs and assigns.
