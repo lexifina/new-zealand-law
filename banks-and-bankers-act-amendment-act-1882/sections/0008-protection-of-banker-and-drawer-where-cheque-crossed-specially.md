@@ -1,0 +1,3 @@
+# Section 8: Protection of banker and drawer where cheque crossed specially.
+
+Where the banker on whom a crossed cheque is drawn has in good faith and Without negligence paid such cheque if crossed generally to a banker, and if crossed specially to the banker to whom it is crossed, or his agent for collection being a banker, the banker paying the cheque and, in case such cheque has come to the hands of the payee, the drawer thereof, shall respectively be entitled to the same rights and be placed in the same position in all respects as they would respectively have been entitled to and have been placed in if the amount of the cheque had been paid to and received by the true owner thereof.
