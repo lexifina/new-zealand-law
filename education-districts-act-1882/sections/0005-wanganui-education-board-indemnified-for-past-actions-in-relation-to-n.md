@@ -1,0 +1,3 @@
+# Section 5: Wanganui Education Board indemnified for past actions in relation to new county.
+
+The Education Board of the District of Wanganui, and every member of such Board, and all other persons whomsoever acting under the powers and authorities of The Education Act, 1877, are hereby, each and every of them, indemnified, freed, and discharged from and against all penalties whatsoever (if any) incurred by them, or any or either of them, for or by reason of any act, matter, or thing done, made, or authorized by them, or any or either of them, under the powers aforesaid, within that part of the Education District of Wanganui now forming the County of Hawera, from and since the date of the constitution of the said county.
