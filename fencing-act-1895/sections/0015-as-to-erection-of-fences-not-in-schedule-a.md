@@ -1,0 +1,3 @@
+# Section 15: As to erection of fences not in Schedule A.
+
+If any person shall desire to erect a dividing-fence of a description different from any fence mentioned in Schedule A hereto, he shall give notice as hereinbefore provided, and if the person served with such notice shall not within twenty-one days of the service of such notice object in writing to the description of fence proposed to be erected, then the person giving such notice may proceed to erect such fence accordingly, and such fence shall be deemed to be a sufficient fence within the meaning of this Act; and in case of objection being made the questions in difference shall be determined by the Magistrate in manner hereinafter provided.
