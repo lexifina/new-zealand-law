@@ -1,0 +1,3 @@
+# Section 8: Drainage works may be undertaken by River Boards instead of County Councils.
+
+If the Council of any county and any River Board within such county shall be satisfied that any drainage works within the district of such River Board, which ordinarily would be constructed and maintained by such County Council, would be better carried out by such River Board, the Council and Board may from time to time agree that such drainage works shall be undertaken by such River Board upon such terms and conditions as may be set forth in any such agreement, including any provision for a contribution by the Council out of the County Fund towards the construction or maintenance of such drainage works by the Board.

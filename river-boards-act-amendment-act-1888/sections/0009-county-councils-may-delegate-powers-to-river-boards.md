@@ -1,0 +1,3 @@
+# Section 9: County Councils may delegate powers to River Boards.
+
+When any such agreement is made, the County Council may, by special order, delegate to the River Board all powers and authorities vested in such County Councils under any Act of the General Assembly for making, constructing, and maintaining such drainage works, or that may be incidental thereto; and such River Board may, upon such order taking effect, and subject to the terms of any such agreement as aforesaid, exercise such powers and authorities, and make, construct, and maintain such drainage works accordingly, in the like manner and subject to the like liabilities as if the same had been undertaken by the County Council.
