@@ -1,0 +1,3 @@
+# Section 29: Bank authorized to provide residences for its officers.
+
+Notwithstanding anything to the contrary contained in the deed of settlement or any enactment, it shall be lawful for the Directors, on behalf of the Bank, to purchase in fee-simple, or for any less estate, or take upon lease, residences for its officers, or to purchase or otherwise acquire land on any tenure, and build thereon residences for its officers, and also at any time or times thereafter to sell, let, demise, exchange, or otherwise dispose of such lands and residences in such manner as they may think most advisable, and to cause the same to be assured and conveyed accordingly.
