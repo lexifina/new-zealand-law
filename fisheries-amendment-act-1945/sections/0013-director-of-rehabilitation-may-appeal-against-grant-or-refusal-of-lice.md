@@ -1,0 +1,3 @@
+# Section 13: Director of Rehabilitation may appeal against grant or refusal of license to any person.
+
+Where under this Act the Licensing Authority grants, or refuses to grant, a license to any person in respect of whose application representations have been made by or on behalf of the Director of Rehabilitation under section nine of this Act, the Licensing Authority shall notify his decision to the Director, and the Director, or any officer in the service of the Crown authorized by the Director in that behalf, may at any time within one month after the decision has been communicated to the Director appeal in the prescribed manner to the Appeal Authority against the decision.
