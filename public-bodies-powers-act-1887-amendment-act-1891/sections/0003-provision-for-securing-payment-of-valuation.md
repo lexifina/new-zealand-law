@@ -1,0 +1,3 @@
+# Section 3: Provision for securing payment of valuation.
+
+Any lease granted under the provisions of the said Act or this Act may provide that the incoming tenant of all or any part of the lands thereby demised shall not be allowed to enter into possession thereof, or of any part thereof, unless and until he shall have paid to or secured to the satisfaction of the lessee therein named, his executors, administrators, or assigns, the valuation (if any) to be paid pursuant to the terms of such lease to such lessee, his executors, administrators, or assigns, by such incoming tenant, in respect of improvements made upon such land.
