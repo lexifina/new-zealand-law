@@ -1,0 +1,4 @@
+# Section 5: Power to Superintendent, on recommendation of Provincial Council, to make reserves as endowment for schools colleges hospitals &c.
+
+The Superintendent of the Province of Otago may from time to time, on the recommendation of the Provincial Council of the said province, set aside and reserve any waste lands of the Crown within the said province, not exceeding five hundred thousand acres in the whole, as an endowment or endowments for any colleges schools or educational institutions.
+Such reserves, or any of them, may be made generally for such endowments as aforesaid, or specially for one or more defined college school or institution; and all reserves made hereafter in the Province of Otago, by virtue of the fifth section of The University Endowment Act, 1868, for endowment, shall go in diminution of such five hundred thousand acres.
