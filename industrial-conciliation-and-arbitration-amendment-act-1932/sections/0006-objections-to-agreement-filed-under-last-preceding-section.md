@@ -1,0 +1,7 @@
+# Section 6: Objections to agreement filed under last preceding section.
+
+- **((1))** At any time within one month after notification has been received of the terms of any agreement filed in accordance with the last preceding section, any employer, trade-union, industrial union, or industrial association bound thereby may apply to the Court for total or partial exemption from such agreement, and the Court may grant such exemption accordingly or may refuse to grant exemption.
+
+- **((2))** The fact that application for exemption from the terms of an agreement has been made under this section and has not been disposed of shall not relieve any person or any union or association from his or its obligation to conform to the agreement:
+
+  Provided that where application for total or partial exemption from the operation of an agreement to which this section refers is made as aforesaid by any employer, trade-union, industrial union, or industrial association that was not bound by, or that was wholly or partially exempted from, the provisions of any former award or industrial agreement for which the first-mentioned agreement has been substantially substituted, such employer, trade-union, industrial union, or industrial association, as the case may be, shall, pending the determination of the Court on the application for exemption, be exempt from the operation of the said agreement to the same extent, as nearly as may be, as he or it was exempt from the operation of the former award or industrial agreement.

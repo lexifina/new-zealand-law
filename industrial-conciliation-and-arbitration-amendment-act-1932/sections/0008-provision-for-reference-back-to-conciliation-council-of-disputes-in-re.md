@@ -1,0 +1,6 @@
+# Section 8: Provision for reference back to Conciliation Council of disputes in respect of which an award has not yet been made.
+
+- **((1))** Where at the passing of this Act a dispute has been referred to the Court for settlement pursuant to section fifty-seven or section fifty-eight of the principal Act but an award in respect thereof has not been made, the Court shall forthwith after the passing of this Act refer the dispute back to the Commissioner, who shall thereupon cause the same to be dealt with in the same manner in all respects as if an application in respect thereof had, after the passing of this Act, been made under section forty-one or section fifty-eight of the said Act, as the case may be.
+
+- **((2))** Where application for the hearing of a dispute by a Council of Conciliation has been made before the passing of this Act, but has not then been finally disposed of either by settlement or by reference to the Court, the proceedings shall be continued and completed as if this Act were in force at the time when the application was made.
+  Any amendment of the proceedings necessary to give effect to this subsection shall be made by the Commissioner on the application of any party thereto.
