@@ -1,0 +1,3 @@
+# Section 11: Proclamations, &c., validated.
+
+The several Proclamations and the Order in Council enumerated in the First Schedule hereto, issued by the Governor for the taking of land for railways, or otherwise relating to railways open for traffic, are hereby validated for all purposes, and shall be and be deemed to have been from the dates thereof respectively of the same effect as if the same respectively had been made by the Railway Commissioners appointed under the said Act; and the Proclamation named in the Second Schedule is cancelled so far as regards the Onehunga Town and Borough endowments mentioned therein.
