@@ -1,0 +1,5 @@
+# Section 8: Trustee may administer property under £250 in value without order.
+
+The Trustee shall not be obliged to obtain an order of the Court to administer any intestate estate, unless the property to be administered shall exceed the estimated value of two hundred and fifty pounds, and the Trustee may administer any estate when the property to be administered shall not exceed the estimated value of two hundred and fifty pounds without any such order as aforesaid; and such estate shall be deemed to be placed in the Public Trust Office whenever the Trustee elects to administer the same, without an order.
+
+If at any time after commencing to administer any estate under this section the property to be administered shall be found to exceed the value of two hundred and fifty pounds, the Trustee shall, as soon as practicable thereafter, file in the Supreme Court a memorandum under his hand stating the fact, and proceed in the ordinary manner to obtain an order for the administration of the estate.

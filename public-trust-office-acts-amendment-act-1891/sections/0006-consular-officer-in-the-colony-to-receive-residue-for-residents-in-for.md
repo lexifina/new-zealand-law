@@ -1,0 +1,3 @@
+# Section 6: Consular officer in the colony to receive residue for residents in foreign States.
+
+The chief consular officer in New Zealand representing any foreign country may, with the sanction of Her Majesty or a principal Secretary of State of the United Kingdom to be signified to the Governor, be nominated for the purpose of receiving any residue of any intestate estate which shall properly come or belong to the next of kin (of any deceased intestate) resident within the jurisdiction of such foreign country; and on such nomination being notified in the *Gazette* such residue may be paid to such consular officer, and his receipt for all moneys so paid to him shall be a sufficient discharge to the Trustee.
