@@ -1,0 +1,3 @@
+# Section 3: Partial repeal of section 9 of The Public Revenues Act, 1872. Balance of imprests not to exceed £120,000 of Special Funds.
+
+So much of the ninth section of The Public Revenues Act, 1872, as provides that the balance of imprests within the colony unaccounted for, issued after the thirtieth June, one thousand eight hundred and seventy-two, shall never at any time exceed seventy-five thousand pounds of moneys of the Special Funds, is hereby repealed; and in lieu thereof it is hereby enacted that the balance of imprests within the colony unaccounted for, issued after the thirtieth day of June in any one year, shall never at any time exceed one hundred and twenty thousand pounds of moneys of the Special Funds.
