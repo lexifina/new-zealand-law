@@ -1,0 +1,3 @@
+# Section 4: Branch line of railway to Oamaru Breakwater subject to The Public Works Act, 1882.
+
+The branch line of railway, constructed by the Oamaru Harbour Board, from the main line of the Waitaki-Bluff Railway at Oamaru to the Oamaru Breakwater, having been purchased by the Government, is hereby declared to be a railway vested in Her Majesty the Queen within the meaning and for the purposes of The Public Works Act, 1882, and its amendments, and all the provisions of such Acts, and all by-laws and regulations from time to time in force thereunder, shall apply to such railway accordingly, as if it had originally been constructed by Her Majesty.
