@@ -1,0 +1,3 @@
+# Section 31: Applications to a Tribunal
+
+An application to a Tribunal under this Act shall be made to the State Services Tribunal in any case where it will significantly affect more than one branch of the State services; and where a Single Service Tribunal by order directs that an application under subsection (5) of section 19, subsection (3) or subsection (4) of section 20, or subsection (2) of section 21, of this Act is an application which will significantly affect more than one branch of the State services, the application shall be deemed to have been made to the State Services Tribunal under this Part of this Act.
