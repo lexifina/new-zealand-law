@@ -1,0 +1,3 @@
+# Section 83: Damage to be made good by persons causing the same.
+
+If through any act, neglect, or default whereby any person shall have incurred any penalty imposed by this Act, any damage to any railway or other property vested in the Commissioners shall have been committed by such person, he shall be liable to make good such damage, as well as to pay such penalty; and the amount of such damages shall, in case of dispute, be determined by the Justices or Resident Magistrate, by whom the party incurring such penalty shall have been convicted; and on non-payment of such damages on demand the same shall be levied by distress, and such Justices or Resident Magistrate shall issue their or his warrant accordingly.

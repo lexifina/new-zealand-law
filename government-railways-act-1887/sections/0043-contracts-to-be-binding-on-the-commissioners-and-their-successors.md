@@ -1,0 +1,3 @@
+# Section 43: Contracts to be binding on the Commissioners and their successors.
+
+All contracts made according to the provisions herein contained shall be effectual in law, and shall be binding on the Commissioners and all other parties thereto, their successors, heirs, executors, or administrators, as the case may be; and on any default in the execution of any such contract, either by the Commissioners or by any other party thereto, such actions may be brought thereon, and damages and costs recovered either by or against the Commissioners or the party failing in the execution thereof, as might be brought and recovered had the same contract been made between private persons only.

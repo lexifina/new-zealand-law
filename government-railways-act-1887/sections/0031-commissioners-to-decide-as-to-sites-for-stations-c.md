@@ -1,0 +1,3 @@
+# Section 31: Commissioners to decide as to sites for stations, &c.
+
+The Commissioners shall be the authority to decide on the position, character, and suitableness of all stations, station platforms, gate-houses, station-yards, sheds, piers, wharves, jetties, buildings, sidings, or other works or accommodation for any purpose of the railway or the convenience of passengers or goods to be carried thereon, and required for or in connection with any railway hereby vested in the Commissioners or hereafter to be vested in the Commissioners, and whether such railway may be constructed by or on behalf of Her Majesty or by the Commissioners.

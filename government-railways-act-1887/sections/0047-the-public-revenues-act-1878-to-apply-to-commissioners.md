@@ -1,0 +1,4 @@
+# Section 47: The Public Revenues Act,1878, to apply to Commissioners.
+
+All moneys payable to or received by the Commissioners under this or any other Act shall be collected and received by them on account of, and shall be paid into, the public account, and shall be deemed to be public moneys within the meaning of The Public Revenues Act, 1878, and its amendments; and the provisions of The Public Revenues Act, 1878, and of its amendments, shall apply to the Commissioners and to all employés, and to all other persons to whom the provisions of the last-mentioned Acts or any of them are or can be applied in respect of all or any such moneys or any part thereof, and the powers given under this Act shall be in addition to those conferred under such last-mentioned Acts:
+Provided that nothing herein shall be deemed to affect the operation of any Order in Council now or hereafter in force under the provisions of the sixth section of The Public Revenues Act, 1885.

@@ -1,0 +1,3 @@
+# Section 58: Penalty on aider and abettor.
+
+And every person so offending as aforesaid, and every person counselling, aiding, or assisting any person in the commission of any offence punishable under the last-preceding section, shall, upon conviction before such Magistrate upon a complaint in writing, be imprisoned, with or without hard labour, for any term not exceeding six months, or shall forfeit any sum not exceeding fifty pounds, and in default of payment thereof shall be imprisoned, with or without hard labour, for such period, not exceeding six months, as such Magistrate shall appoint.

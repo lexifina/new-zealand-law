@@ -1,0 +1,5 @@
+# Section 22: Provision as to legal proceedings already commenced.
+
+- **((1.))** No action or other proceeding whatsoever commenced before the commencement of this Act by or against Her Majesty or the Minister shall abate or be discontinued or be prejudicially affected by this Act, but the same shall continue and take effect in favour of or against the Commissioners, as the case may be.
+
+- **((2.))** All judgments, decrees, or orders made in favour of or against Her Majesty or the Minister, and all fines and penalties imposed or incurred under The Public Works Act, 1882, or under any other Act in respect of any matter or thing by this Act vested in the Commissioners and unsatisfied or unperformed, or that have not been recovered or enforced at the commencement of this Act, shall be respectively enforced, levied, proceeded for, and recovered by, against, with reference to, and in the name of the Commissioners in the same manner as they might have been enforced, levied, proceeded for, and recovered by, against, with reference to, and in the name of Her Majesty or the Minister if this Act had not been passed.

@@ -1,0 +1,3 @@
+# Section 18: Title to lands to be registered in names of Commissioners.
+
+For the purpose of completing the title of the Commissioners to any land included within the terms of the two last-preceding sections, the District Land Registrar in any district constituted under The Land Transfer Act, 1885, shall, upon the production of a statutory declaration by any two of the Commissioners and counter-signed by the Minister, to the effect that the land described therein is subject to the provisions of this Act, cause such land to be registered in the corporate name of the Commissioners, and may make and issue all instruments for that purpose.

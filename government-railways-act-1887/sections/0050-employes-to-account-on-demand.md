@@ -1,0 +1,3 @@
+# Section 50: Employés to account on demand
+
+Every employé shall from time to time, when required by the Commissioners, make out and deliver to them, or to any person appointed by them for that purpose, a true and perfect account, in writing under his hand, of all moneys received by him on behalf of the Commissioners or by virtue of his employment; and such account shall state how, and to whom, and for what purpose such moneys shall have been disposed of; and, together with such account, such employé shall deliver the vouchers and receipts for such payments; and every such employé shall pay to the Commissioners, or to any person appointed by them to receive the same, all moneys which shall appear to be owing from him upon the balance of any such account.

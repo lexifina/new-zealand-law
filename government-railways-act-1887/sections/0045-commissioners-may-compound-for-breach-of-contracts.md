@@ -1,0 +1,3 @@
+# Section 45: Commissioners may compound for breach of contracts.
+
+The Commissioners, at a meeting specially called for that purpose, may compound and agree with any person who has entered into any contract in pursuance of or under the authority of this Act, or against whom any action or suit is brought for any penalty contained in any such contract or in any bond or other security for the performance thereof, or for or on account of any breach or non-performance of any such contract, bond, or security, for such sum of money or other consideration and upon such terms as the Commissioners think proper.

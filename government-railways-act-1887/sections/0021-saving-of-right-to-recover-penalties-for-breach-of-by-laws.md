@@ -1,0 +1,3 @@
+# Section 21: Saving of right to recover penalties for breach of by-laws.
+
+Any penalty, forfeiture, or other punishment incurred or to be incurred for any offence committed against any Act, or by-law or regulation made thereunder, and in force at the commencement of this Act, in respect of any of the railways, or in respect of any such piers, wharves, jetties, stations, yards, buildings, lands, or rolling-stock before the passing of this Act, may be enforced and recovered by or on behalf of the Commissioners in the same way as such penalty, forfeiture, or other punishment might have been enforced and recovered if this Act had not been passed.

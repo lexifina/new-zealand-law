@@ -1,0 +1,3 @@
+# Section 59: Transient offenders.
+
+It shall be lawful for any employé, and all persons called by him to his assistance, to seize and detain any person who shall have committed an offence against the provisions of this Act, or any regulations or by-laws in force thereunder, and whose name and residence shall be unknown to such employé, and to convey him with all convenient despatch before some Justice of the Peace, without any warrant or other authority than this Act; and such Justice shall cause the offender to be remanded for the purpose of being taken before a Resident Magistrate, and such Resident Magistrate shall proceed with all convenient despatch to the hearing and determining of the complaint against such offender.

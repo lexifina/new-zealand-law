@@ -1,0 +1,3 @@
+# Section 55: Treatment of absconding employé. Sureties not to be discharged.
+
+The Justice before whom such employé may be brought may either discharge him, if he think there is no sufficient ground for his detention, or order him to be detained in custody so as to be brought before such Resident Magistrate at a time and place to be named in such order, unless such employé gives bail to the satisfaction of such Justice for his appearance before such Magistrate to answer the complaint of the Commissioners; but no such proceeding against or dealing with any such employé as aforesaid shall deprive the Commissioners of any remedy which they might otherwise have against him, or his surety, or security of any kind given by him or *on* his behalf.

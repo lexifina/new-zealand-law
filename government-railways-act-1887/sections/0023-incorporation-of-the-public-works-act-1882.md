@@ -1,0 +1,3 @@
+# Section 23: Incorporation of The Public Works Act, 1882.
+
+The Public Works Act, 1882, except Parts V., VII., VIII., and IX. thereof, and the several amendments of such Act, now or that may hereafter be in force, are hereby incorporated with this Act; and, subject to the special provisions of this Act, shall, *mutatis mutandis*, extend and apply to the Commissioners appointed under this Act, and who for the purposes thereof shall have and may exercise all such powers, rights, and authorities, and be subject to all such liabilities as under The Public Works Act, 1882, or its amendments as aforesaid, Her Majesty the Queen, the Governor in Council, or the Governor, or the Minister, or any person on her or their behalf would respectively have and be subject to thereunder.
