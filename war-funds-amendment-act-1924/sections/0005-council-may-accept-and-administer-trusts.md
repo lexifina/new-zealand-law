@@ -1,0 +1,3 @@
+# Section 5: Council may accept and administer trusts
+
+The Council may accept and receive any gift, bequest, or devise of money or property in trust for any purpose for which a war fund could be established under the principal Act, and may execute and administer any trust of such money or property in accordance with the provisions of the instrument constituting such trust; and may exercise with reference to such trust all the powers and authorities given to or vested in the Council by the principal Act in respect of war funds under its control so far as the same are or can be made applicable to the administration of such trust.
