@@ -1,0 +1,3 @@
+# Section 39: Notification by Medical Superintendent
+
+In any case where a practitioner is a patient of a hospital of which there is a Medical Superintendent, if the Medical Superintendent considers that the practitioner is unable, because of any mental or physical disability or condition, to perform professional duties satisfactorily, and that, because the practitioner may attempt to perform those duties, it is necessary in the public interest to prevent the practitioner from doing so, the Medical Superintendent shall forthwith give written notice of all the circumstances of the case to the body by which that practitioner is registered.

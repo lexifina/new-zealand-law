@@ -1,0 +1,3 @@
+# Section 14: Restrictions on wrongful description as specialist
+
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who, not being registered under this Act as a specialist in respect of any particular branch of dentistry, uses or causes or permits to be used in connection with his or her business, trade, calling, employment, or profession any words, initials, or abbreviations intended to cause, or that may reasonably cause, any person to believe that the person using any such words, initials, or abbreviations is a specialist, or is registered as a specialist under this Act, in respect of that branch of dentistry.

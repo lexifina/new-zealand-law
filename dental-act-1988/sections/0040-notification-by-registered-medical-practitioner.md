@@ -1,0 +1,3 @@
+# Section 40: Notification by registered medical practitioner
+
+In any case where a registered medical practitioner is in attendance on a practitioner and considers that the practitioner is unable, because of any mental or physical disability or condition, to perform professional duties satisfactorily, and that, because the practitioner may attempt to perform those duties, it is necessary in the public interest to prevent the practitioner from doing so, the medical practitioner in attendance on the practitioner shall forthwith give written notice of all the circumstances of the case to the body by which that practitioner is registered.

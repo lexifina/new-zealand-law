@@ -1,0 +1,3 @@
+# Section 42: Notification in respect of employee by Medical Superintendent or other medical practitioner
+
+In any case where the Medical Superintendent or other registered medical practitioner in charge of any hospital in which a practitioner is employed has reason to believe that the practitioner is unable, because of any mental or physical disability or condition, to perform professional duties satisfactorily, and that, because the practitioner may attempt to perform those duties, it is necessary in the public interest to prevent the practitioner from doing so, the Medical Superintendent or other person shall forthwith give written notice of all the circumstances of the case to the body by which that practitioner is registered.

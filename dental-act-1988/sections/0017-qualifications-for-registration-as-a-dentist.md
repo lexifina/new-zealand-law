@@ -1,0 +1,5 @@
+# Section 17: Qualifications for registration as a dentist
+
+- **((1))** Except as provided in section 22 of this Act, every person shall be entitled to be registered under this Act as a dentist who satisfies the Council that the person is the holder of the degree of Bachelor of Dental Surgery from a university in New Zealand or is qualified to graduate with that degree from such a university.
+
+- **((2))** For the purposes of subsection (1) of this section, a certificate signed by a Registrar, Deputy Registrar, or Assistant Registrar of a university in New Zealand that the person named in the certificate is a graduate in dental surgery or is qualified to graduate in dental surgery at the university, by reason of having passed or having been credited with passing the examinations and having undergone the period of training (if any) required for such graduation, shall be sufficient evidence that the person named is a graduate of the university or is qualified to graduate at the university, as the case may require.

@@ -1,0 +1,3 @@
+# Section 77: Certificates of Secretary to be evidence
+
+A certificate under the hand of the Secretary to the Council or the Board to the effect that any person was or was not registered, or was or was not the holder of a provisional certificate, certificate of temporary registration, or annual practising certificate at any particular time or during any period specified in the certificate, or as to any entry in the register, or as to any act or proceeding of the Council or the Board or a Tribunal, or of any committee of the Council or the Board, shall for all purposes be sufficient evidence of the matters specified in the certificate, in the absence of proof to the contrary.
