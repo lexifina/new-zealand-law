@@ -1,0 +1,3 @@
+# Section 19: Superintendent may except certain districts over which licenses shall extend.
+
+It shall be lawful for the Superintendent of any Province, in any license to kill game issued under the provisions of this Act, to except from the district over which such license shall extend any lands certified in writing by the chairman of any duly registered Acclimatization Society to be then actually and lawfully used by such society for the purposes of the same; and any person hunting or killing or taking any game upon any lands so excepted shall be deemed to be an unlicensed person within the provisions of this Act.

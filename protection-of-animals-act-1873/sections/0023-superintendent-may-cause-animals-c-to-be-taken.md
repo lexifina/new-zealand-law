@@ -1,0 +1,4 @@
+# Section 23: Superintendent may cause animals &c. to be taken.
+
+It shall be lawful for the Superintendent, by writing under his hand, to authorize any person, or the servants of any such person, to catch or take any such animals or birds, or the eggs of any such birds, for the purpose of distributing changing or turning out the same in some other country or part of the Colony:
+Provided that nothing herein contained shall be deemed to authorize any person or persons to commit a trespass; and provided further that no person or persons shall be deemed to be so authorized to catch or to take, or shall catch or take, any animals or birds or the eggs of such birds, unless be or they can show a license so to do under the hand of the Superintendent; and no such license shall in any case have any force or effect for a longer period than twelve calendar months from the date of such license.

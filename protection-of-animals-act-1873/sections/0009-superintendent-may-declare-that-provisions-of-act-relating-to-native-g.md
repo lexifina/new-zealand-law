@@ -1,0 +1,3 @@
+# Section 9: Superintendent may declare that provisions of Act relating to native game shall not be in force, &c.
+
+The Superintendent may from time to time, by Proclamation published in the *Gazette*, proclaim that any of the animals or birds mentioned in the several Schedules to this Act, or which may have been proclaimed to come within the provisions of this Act, shall cease to come within the provisions of this Act; and that any of the animals or birds declared by this Act to be game or native game, or which shall hereafter be proclaimed to be game within the provisions of this Act, shall cease to be deemed game or native game within the provisions of this Act.
