@@ -1,0 +1,3 @@
+# Section 24: Authorising application of moneys received in respect of the Onairo Domain, Taranaki Land District, for the purposes of the Pukemiro and Onairo River Scenic Reserves
+
+Notwithstanding anything to the contrary in the Public Reserves, Domains, and National Parks Act 1928, there may in any year be paid to the New Plymouth Scenic Reserves Board from the moneys received in respect of the Onairo Domain such sum or sums as may from time to time be determined by the Minister of Lands, and all moneys so paid shall be applied by the said Board towards the management, administration, and improvement of the Pukemiro and Onairo River Scenic Reserves, which reserves adjoin the said Onairo Domain.
