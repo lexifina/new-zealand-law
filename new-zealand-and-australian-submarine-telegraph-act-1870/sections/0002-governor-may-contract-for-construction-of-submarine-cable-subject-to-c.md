@@ -1,0 +1,3 @@
+# Section 2: Governor may contract for construction of Submarine Cable subject to conditions.
+
+The Governor with the advice of the Executive Council may and he is hereby empowered on behalf of the Government of New Zealand to contract with any person or company willing at his or their cost to carry out and execute the same for the construction laying maintenance and working of a Submarine Electric Telegraph Cable between New Zealand and any of the Australian Colonies subject nevertheless to the conditions and restrictions hereinafter set forth Provided that such contract shall involve no expenditure of public money unless previously authorized by the General Assembly.
