@@ -1,0 +1,4 @@
+# Section 7: When concurrent applications, land to be put up to auction, &c.
+
+If two or more persons apply on the same day for the same rural land, such land shall be put up for sale by auction at the upset price of one pound per acre, or at such reduced upset price as may be authorized by the Governor acting on the recommendation of the Provincial Council and Waste Lands Board, at the sitting of the Board, when such applications in the usual course of business are called on for consideration, and the highest bidder shall be the purchaser:
+Provided that unless the person who shall be declared the purchaser at such auction shall immediately pay twenty-five per centum of the purchase money to the Receiver of Land Revenue, and the remainder within seven days, such land shall be again put up to auction at the ensuing sitting of the Board, and the said deposit shall be forfeited and paid into the Land Fund of the Province.

@@ -1,0 +1,3 @@
+# Section 4: Application Book to be kept.
+
+A book, to be called the Application Book, shall be kept open during office hours at the Land Office, in which the name of every person desiring to make any application to the Board shall be written in order by himself, or his agent authorized by any writing signed by such person; and such person or his agent shall at the same time give to an officer to be appointed by the Board for that purpose particulars of his intended application, which particulars shall be in writing, and in the case of any application for the purchase or leasing of any land, shall give sufficient information to identify the land applied for.

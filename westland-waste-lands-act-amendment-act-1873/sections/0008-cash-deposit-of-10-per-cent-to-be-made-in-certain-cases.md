@@ -1,0 +1,3 @@
+# Section 8: Cash deposit of 10 per cent. to be made in certain cases.
+
+In all cases wherein applications are made to the Waste Lands Board to recommend the sale of land at a less price than one pound per acre under the said Act, such application shall be accompanied by a cash deposit of ten per centum upon the value of the land, computed at the price at which the applicant is desirous of purchasing such land; and in the event of the assent of the Governor being given to the sale of such land at the price indicated by the applicant, and such applicant not effecting such purchase, the said deposit may be forfeited and paid into the Land Fund of the Province, and if the assent of the Governor to such proposed sale is not obtained the deposit shall be returned.
