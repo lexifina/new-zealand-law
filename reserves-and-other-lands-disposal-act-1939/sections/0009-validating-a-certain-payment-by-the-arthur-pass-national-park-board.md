@@ -1,0 +1,3 @@
+# Section 9: Validating a certain payment by the Arthur Pass National Park Board
+
+Notwithstanding anything to the contrary in any Act or rule of law, the payment made during the financial year ended 31 March 1938 by the Arthur Pass National Park Board to Sylvester and Company, Limited, of the sum of 5 pounds as a grant, in addition to the contract price for the erection of a shelter on the top of the divide between the Canterbury and the Westland Land Districts, is hereby validated and declared to have been lawfully made by the said Board and to have been lawfully received by the said Sylvester and Company, Limited.
