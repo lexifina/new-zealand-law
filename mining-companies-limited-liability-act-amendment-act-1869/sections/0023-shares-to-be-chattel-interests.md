@@ -1,0 +1,3 @@
+# Section 23: Shares to be chattel interests.
+
+And whereas doubts have arisen as to whether shares in Companies registered under the said Act are chattel interests and it is expedient to set such doubts at rest Be it therefore enacted and declared that shares in Companies registered under the said Act shall be deemed and taken in law to be chattel interests and may be inherited assigned and transferred and seized and sold under any writ of *fieri facias* or other writ of execution or warrant accordingly and this enactment shall be deemed and taken to have been in operation from the passing of the said Act.

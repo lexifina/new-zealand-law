@@ -1,0 +1,3 @@
+# Section 15: Fees to be paid on registration and increase of capital.
+
+After the passing of this Act upon the lodging of every memorial of the formation of a Company under the tenth section of the said Act and upon the lodging of a notice of increase of capital under the twenty-fifth section of the said Act there shall be paid to the Warden or Resident Magistrate a fee according to the scale set forth in the Schedule D. hereto annexed and all such fees after payment of the cost of the publication of the memorial as required by section ten of the said Act shall be deemed to be part of the revenue of the Gold Field on which such Company is carrying on mining business.
