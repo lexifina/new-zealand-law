@@ -1,23 +1,28 @@
 # Section 34: Liaison with other organisations
 
-- **((1))** The Council shall develop close and supportive relationships with any charitable, private, or other organisations that fund health research.
+- **(1)** The Council shall develop close and supportive relationships with any charitable, private, or other organisations that fund health research.
 
-- **((2))** For the purpose of subsection (1) of this section, the Council shall set up formal mechanisms of liaison to develop a national health research strategy for New Zealand.
+- **(2)** For the purpose of subsection (1), the Council shall set up formal mechanisms of liaison to develop a national health research strategy for New Zealand.
 
-- **((3))** The Council may make available to other organisations, on a cost-recovery basis, its procedures for—
+- **(3)** The Council may make available to other organisations, on a cost-recovery basis, its procedures for—
 
-  - **((a))** The assessment of applications:
+  - **(a)** the assessment of applications:
 
-  - **((b))** The preparation of contracts:
+  - **(b)** the preparation of contracts:
 
-  - **((c))** The administration of research funds.
+  - **(c)** the administration of research funds.
 
-- **((4))** Liaison under this section may include joint ventures in support of specific research proposals.
+- **(4)** Liaison under this section may include joint ventures in support of specific research proposals.
 
-- **((5))** The Council shall develop and maintain close links with the Department of Health and area health boards to assist those bodies in meeting their research needs.
+- **(5)** The Council shall develop and maintain close links with the Ministry of Health and persons purchasing or providing health services to assist those bodies in meeting their research needs.
 
-- **((6))** The Council may, by agreement with the Director-General of Health or with an area health board,—
+- **(6)** The Council may, by agreement with the Director-General of Health or any person purchasing or providing health services,—
 
-  - **((a))** Act as the agent of the Director-General of Health or of the area health board in letting contracts for health research; or
+  - **(a)** act as the agent of the Director-General of Health or of the person purchasing or providing health services in letting contracts for health research; or
 
-  - **((b))** Perform the scientific assessment of in-house research carried out by or on behalf of the Department of Health or the area health board.
+  - **(b)** perform the scientific assessment of in-house research carried out by or on behalf of the Ministry of Health or the person purchasing or providing health services.
+
+## History
+
+- Section 34(5): amended, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 34(6): substituted, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).

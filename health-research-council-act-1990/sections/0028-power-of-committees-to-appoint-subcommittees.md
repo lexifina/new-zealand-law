@@ -1,3 +1,7 @@
 # Section 28: Power of committees to appoint subcommittees
 
-Each committee of the Council may, with the approval of the Council, establish subcommittees or other working groups which may include or comprise persons who are not members of the Council.
+*[repealed]*
+
+## History
+
+- Section 28: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

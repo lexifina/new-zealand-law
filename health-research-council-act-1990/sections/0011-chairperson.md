@@ -1,5 +1,8 @@
 # Section 11: Chairperson
 
-- **((1))** The Minister shall from time to time appoint one of the appointed members of the Council to be its Chairperson.
+*[repealed]*
 
-- **((2))** If the Chairperson ceases to be an appointed member of the Council, he or she shall thereupon vacate the office of Chairperson.
+## History
+
+- 
+- Section 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 27: Appointment of committees
 
-The Council may establish other committees and appoint the members thereof (whether members of the Council or not).
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

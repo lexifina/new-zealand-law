@@ -1,13 +1,22 @@
 # Section 7: Powers of Council
 
-- **((1))** The Council shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+- **(1)**
 
-- **((2))** Without limiting the generality of subsection (1) of this section, the Council shall have power—
+- **(2)** Without limiting section 17 of the Crown Entities Act 2004, the Council may—
 
-  - **((a))** To expend any of its funds in the exercise of its functions in such manner as, subject to the terms of any trust or endowment, the Council thinks fit:
+  - **(a)** expend any of its funds in the exercise of its functions in such manner as, subject to the terms of any trust or endowment, the Council thinks fit:
 
-  - **((b))** To make, subject to section 31 of this Act, grants to any person, institution, or body of persons (whether incorporated or not) for the purposes of health research:
+  - **(b)** make, subject to section 31 of this Act, grants to any person, institution, or body of persons (whether incorporated or not) for the purposes of health research.
 
-  - **((c))** To expend money in payment of the administration expenses of the Council.
+  - **(c)**
 
-- **((3))** In the exercise of its powers under this Act, the Council shall have regard to the general policy of the Government in relation to health research.
+- **(3)**
+
+## History
+
+- Section 7(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2)(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

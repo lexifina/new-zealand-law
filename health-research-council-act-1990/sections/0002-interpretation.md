@@ -2,26 +2,27 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Appointed member” means a member of the Council who is appointed under any of the provisions of paragraphs (b) to (d) of section 8(1) of this Act:
+**biomedical research** means—
 
-“Biomedical research” means—
+- **(a)** research in the biomedical sciences relevant to human health; and
 
-- **((a))** Research in the biomedical sciences relevant to human health; and
+- **(b)** research into the causes, consequences, diagnosis, and treatment of human illness
 
-- **((b))** Research into the causes, consequences, diagnosis, and treatment of human illness:
+**Council** means the Health Research Council of New Zealand constituted by this Act
 
-“Council” means the Health Research Council of New Zealand constituted by this Act:
+**health research** means research that has or may have relevance to human health; and includes biomedical research and public health research
 
-“Financial year” means a year ending on the 30th day of June:
+**Minister** means the Minister of Health
 
-“Health research” means research that has or may have relevance to human health; and includes biomedical research and public health research:
+**public health research** means research into factors that influence the health of a population; and includes—
 
-“Minister” means the Minister of Health:
+- **(a)** research into health systems and health services; and
 
-“Public health research” means research into factors that influence the health of a population; and includes—
+- **(b)** research into the environmental, socio-economic, cultural, and behavioural factors that determine health status
 
-- **((a))** Research into health systems and health services; and
+**research committee** means a committee established by section 13 or section 15.
 
-- **((b))** Research into the environmental, socioeconomic, cultural, and behavioural factors that determine health status.
+## History
 
-“Research committee” means a committee established by section 13 or section 15 of this Act.
+- Section 2 *appointed member*: repealed, on 20 December 1991, by section 2 of the Health Research Council Amendment Act 1991 (1991 No 153).
+- Section 2 *financial year*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

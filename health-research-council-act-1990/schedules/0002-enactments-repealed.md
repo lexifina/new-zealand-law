@@ -1,35 +1,33 @@
-# SECOND SCHEDULE: Enactments Repealed
+# Schedule 2: Enactments repealed
 
-*Made under Section 59*
+*Made under s 59*
 
-1950, No. 20—The Medical Research Council Act 1950.
-(R.S. Vol. 10, p. 75.)
+### Fees and Travelling Allowances Act 1951 (1951 No 79) (RS Vol 6, p 403)
 
-1951, No. 45—The Medical Research Council Amendment Act 1951.
-(R.S. Vol. 10, p. 87.)
+*Amendment(s) incorporated in the Act(s).*
 
-1951, No. 79—The Fees and Travelling Allowances Act 1951:
-So much of the First Schedule as relates to the Medical Research Council and so much of the Second Schedule as relates to the Medical Research Council Act 1950.
-(R.S. Vol. 6, p. 403.)
+### Land Tax Amendment Act 1989 (1989 No 50)
 
-1956, No. 85—The Medical Research Council Amendment Act 1956.
-(R.S. Vol. 10, p. 87.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1965, No. 29—The Medical Research Council Amendment Act 1965.
-(R.S. Vol. 10, p. 88.)
+### Medical Research Council Act 1950 (1950 No 20) (RS Vol 10, p 75)
 
-1981, No. 77—The Medical Research Council Amendment Act 1981.
-(R.S. Vol. 10, p. 89.)
+### Medical Research Council Amendment Act 1951 (1951 No 45) (RS Vol 10, p 87)
 
-1986, No. 101—The Medical Research Council Amendment Act 1986.
+### Medical Research Council Amendment Act 1956 (1956 No 85) (RS Vol 10, p 87)
 
-1987, No. 39—The Medical Research Council Amendment Act 1987.
+### Medical Research Council Amendment Act 1965 (1965 No 29) (RS Vol 10, p 88)
 
-1988, No. 20—The State Sector Act 1988:
-So much of the Fifth Schedule as relates to the Medical Research Council Act 1950.
+### Medical Research Council Amendment Act 1981 (1981 No 77) (RS Vol 10, p 89)
 
-1988, No. 119—The Trustee Amendment Act 1988:
-So much of the Second Schedule as relates to the Medical Research Council Act 1950.
+### Medical Research Council Amendment Act 1986 (1986 No 101)
 
-1989, No. 50—The Land Tax Amendment Act 1989:
-So much of the Second Schedule as relates to the Medical Research Council Act 1950.
+### Medical Research Council Amendment Act 1987 (1987 No 39)
+
+### State Sector Act 1988 (1988 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Trustee Amendment Act 1988 (1988 No 119)
+
+*Amendment(s) incorporated in the Act(s)*.
