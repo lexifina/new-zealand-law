@@ -1,0 +1,9 @@
+# Section 56: Objections
+
+- **((1))** Any person who has attained the age of 18 years and who has a greater interest in the application than the public generally may object to the grant of a club licence.
+
+- **((2))** Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the notice of the making of the application.
+
+- **((3))** No objection may be made in relation to any matter other than one specified in section 59(1) of this Act.
+
+- **((4))** The Secretary shall send a copy of every objection to the applicant.
