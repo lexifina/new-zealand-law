@@ -1,0 +1,6 @@
+# Section 17: Owners to produce plans.
+
+On the occasion of any examination or inspection of a mine, the owner agent or manager shall produce to the Inspector, or to any other person duly authorized by the Inspector, an accurate plan of the workings thereof; and in default of such production, or if the Inspector or such other authorized person finds that any part of any plan is withheld, or any part of the workings of the mine is concealed from his inspection, or that any plan produced is imperfect or inaccurate, he may require an accurate plan of the actual workings of such mine to be made within a reasonable time, by and at the expense of the owner, on a scale of not less than two chains to the inch, or on such other scale as the plan then in use in the mine is constructed on.
+And every such plan as aforesaid shall show the workings of the mine up to within six months of the time of the inspection, and the owner agent or manager shall, if required by such Inspector or other authorized person, cause to be marked on such plan the progress of the workings of the mine up to the time of such inspection, and shall also permit the Inspector to take a copy or tracing thereof:
+
+Provided that no Inspector shall furnish a copy of any such plan, or permit the same to be open to public inspection.

@@ -1,0 +1,4 @@
+# Section 9: Application of Weights and Measures Act to weights used in mines, &c.
+
+The Weights and Measures Act, 1868, or any Act for the time being in force relating to weights and measures, shall apply to the weights used in any coal mine to which this Act applies for determining the wages payable to any person employed in such mine according to the weight of the mineral gotten by such person in like manner as it applies to weights used for the sale of any article; and the Inspector of Weights and Measures for the district appointed under the said Act shall accordingly from time to time, but without unnecessarily impeding or interrupting the working of the coal mine, inspect and examine, in manner directed by the said Act, the weighing machines and weights used for mines to which this Act applies, or the measures or gauges used for such mines:
+Provided that nothing in this section shall prevent the use of the measures and gauges ordinarily used in such mine.

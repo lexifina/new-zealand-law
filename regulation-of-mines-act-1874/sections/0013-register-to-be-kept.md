@@ -1,0 +1,3 @@
+# Section 13: Register to be kept.
+
+The owner agent or manager of every mine to which this Act applies shall keep a register, and shall cause to be entered in such register the name age residence and date of first employment of all boys under the age of sixteen years who are employed in the mine below ground, and of all women young persons and children employed above ground in connection with the mine, and a memorandum of the certificate of the school attendance of such children, obtained in pursuance of this Act, and shall produce such register to any Inspector under this Act at the mine at all reasonable times, and allow him to inspect and copy the same.

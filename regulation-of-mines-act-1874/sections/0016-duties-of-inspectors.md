@@ -1,0 +1,3 @@
+# Section 16: Duties of Inspectors.
+
+It shall be the duty of the Inspectors of the respective districts, with the aid of such other officers as aforesaid, to ascertain the state and condition of all mines and collieries, and to obtain plans of all workings thereof, and reports of all accidents therein, and other matters of importance connected therewith, and especially of every breach of any of the provisions of this Act in relation thereto, and also touching every discovery relating to the discovery of metals coal or other minerals on any Crown lands, and from time to time as they may deem needful or be required by the Governor to report to him all such matters.
