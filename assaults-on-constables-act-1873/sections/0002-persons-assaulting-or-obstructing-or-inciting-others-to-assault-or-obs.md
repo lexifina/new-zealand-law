@@ -1,0 +1,3 @@
+# Section 2: Persons assaulting or Obstructing, or inciting others to assault or obstruct peace officers, liable to penalty of £10, or, in discretion of Justices, two months’ imprisonment, with or without hard labour.
+
+Whosoever shall assault resist or wilfully obstruct, or incite any person to assault resist or obstruct, any peace officer in the due execution of his duty, or any person acting in aid of such officer, shall be liable, on summary conviction, to a penalty of not exceeding ten pounds, or, in the discretion of a Resident Magistrate or any two Justices before whom he is convicted, may be imprisoned for any term not exceeding two months, with or without hard labour.
