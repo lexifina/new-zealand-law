@@ -1,0 +1,5 @@
+# Section 51: Power to make regulations for fixing temporary speed-limits where risk of injury or damage.
+
+Section thirty-six of the principal Act is hereby amended by inserting in subsection one, after paragraph (*n*), the following new paragraph:—
+
+- **(“(nn))** Providing for the imposition by local authorities or by other bodies or persons having the control of roads or streets of temporary maximum speed-limits for motor-vehicles (not exceeding the maximum in that regard for the time being fixed by any Act or regulation) where the local authority or other body or person concerned considers that a temporary risk of danger to the public or of damage to any road or street exists or is likely to arise, and prescribing the duration of and power to revoke any such temporary speed-limit, the procedure for the imposition and notice to the public thereof, the erection of traffic signs in relation thereto, the fines to be imposed (not exceeding ten pounds) for the breach of any such speed-limit, and such other matters as the Governor-General thinks necessary for the imposition and enforcement of every such temporary speed-limit:”.

@@ -1,0 +1,9 @@
+# Section 21: Evidence in proceedings before Appeal Authority.
+
+- **((1))** The Appeal Authority may receive as evidence any statement, document, information, or matter that may in his opinion assist him to deal effectually with the matters before him, whether or not the same would be otherwise admissible in a Court of law.
+
+- **((2))** Subject to the foregoing provisions of this section, the Evidence Act, 1908, shall apply to the Appeal Authority, and to all proceedings before the Appeal Authority, in the same manner as if the Appeal Authority were a Court within the meaning of that Act.
+
+### Ibid., Vol. I, p. 1036
+
+- **((3))** The Appeal Authority shall within the scope of his jurisdiction be deemed to be a Commission of Inquiry under the Commissions of Inquiry Act, 1908, and, subject to the provisions of this Act, all the provisions of that Act shall apply accordingly.

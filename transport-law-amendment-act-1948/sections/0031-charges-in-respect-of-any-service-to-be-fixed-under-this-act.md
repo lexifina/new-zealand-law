@@ -1,0 +1,7 @@
+# Section 31: Charges in respect of any service to be fixed under this Act.
+
+- **((1))** Subject to the provisions of sections thirty-three and thirty-four of this Act, as from the commencement of this Act the charges which may be made in respect of any transport service shall be fixed, altered, or reviewed by the Committee or by the Appeal Authority, as the case may be, under the provisions of this Act, and no Licensing Authority or other authority shall exercise any jurisdiction to fix or review any such charges.
+
+- **((2))** Every person who in carrying on any such service imposes any charge which differs from the amount in that behalf allowed by any such order for the time being in force or which, in a case where a maximum charge and minimum charge have been fixed by the order, exceeds the maximum charge or is less than the minimum charge, commits an offence against the principal Act and shall be liable to a fine not exceeding ten pounds, and his licence shall be liable to revocation or suspension under the provisions of section thirty-six of the principal Act.
+
+- **((3))** Where the charges payable under any contract or proposed contract are fixed or altered by the Committee or by the Appeal Authority, as the case may be, it shall be deemed to be a condition of every licence to which the order relates that the licensee shall carry out the terms of the contract or proposed contract and carry the passengers or goods to which the contract or proposed contract relates at the charges fixed or altered by the said order.
