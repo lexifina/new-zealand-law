@@ -1,0 +1,3 @@
+# Section 110: Power of Public Trustee to make small payments without order
+
+Where under this Act or any other Act the Public Trustee is directed to make any payment, upon an order of a Court or Judge being obtained, to any person entitled thereto, he may make a payment without such an order if the amount thereof does not exceed two hundred pounds; and any payment so made shall be as valid as if authorised by an order of the Court or a Judge thereof.

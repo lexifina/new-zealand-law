@@ -1,0 +1,5 @@
+# Section 70: Rejection of appointment of Public Trustee to be notified to interested persons
+
+- **((1))** If any appointment of the Public Trustee as administrator or other trustee or as guardian, committee, agent, or attorney is rejected, the Public Trustee shall send notice thereof to such persons as the Public Trustee thinks fit.
+
+- **((2))** If any property has become, by virtue of an appointment which is rejected, vested in the Public Trustee, then by virtue of a rejection as aforesaid the property shall cease to be vested in the Public Trustee and shall become vested in such persons as would have been entitled thereto if the appointment had not been made; and the Public Trustee may execute all such instruments and do all such things as may be necessary to give effect to the rejection.

@@ -1,0 +1,3 @@
+# Section 102: Sale of goods by auction
+
+Where the Public Trustee is realising the goods, chattels, and effects of any estate administered by him, and those goods, chattels, and effects are not in the opinion of the Public Trustee of greater value than two hundred pounds, and are situated at a distance of more than ten miles from the usual place of business of a licensed auctioneer, those goods, chattels, and effects may be offered for sale by auction by some person to be appointed by the Public Trustee, and that person for the purpose of the sale shall not require to take out an auctioneer’s licence.

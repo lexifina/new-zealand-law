@@ -1,0 +1,10 @@
+# Section 80: Mode of appointment
+
+- **((1))** The Court may appoint the Public Trustee as manager of any property under this Part of this Act on application made *ex parte* by the Public Trustee and on being satisfied that the appointment is advisable in the interests of the owner of the property or in the interests of any other person or to secure the development or better utilisation of land.
+  Notice of any such appointment shall be published in the *Gazette*.
+
+- **((2))** Where the gross value (as estimated by the Public Trustee) of the property of which the Public Trustee proposes to become manager does not exceed two thousand pounds and the Public Trustee is satisfied that it is advisable, in the interests of the owner of the property or in the interests of any other person or to secure the development or better utilisation of land, that the Public Trustee should become the manager of the property, the Public Trustee may, by notice in the *Gazette*, elect to be the manager of the property under this Part of this Act; and the Public Trustee shall thereupon become the manager of the property without any order of the Court.
+
+- **((3))** In any case where the Court considers that due inquiry has not been made for the owner of the property specified in any application made under subsection one of this section or for his agent or administrator, or as to whether the property is subject to any trust, it may, before making an order, require further inquiry to be made or advertisements published or notice given, and adjourn the application to enable this to be done.
+
+- **((4))** No property shall vest in the Public Trustee by reason only of the fact that he is appointed or becomes manager thereof under this Part of this Act after the commencement of this Act; but, on application by the Public Trustee, the Court may at any time make an order vesting in the Public Trustee or in any other person any property of which the Public Trustee is for the time being manager under this Part of this Act, whether the Public Trustee was appointed or became manager of the property before or after the commencement of this Act.

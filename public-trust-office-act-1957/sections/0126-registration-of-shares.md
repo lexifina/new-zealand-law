@@ -1,0 +1,12 @@
+# Section 126: Registration of shares
+
+- **((1))** The entry of the Public Trustee by that name in the register of shareholders of a company shall not constitute notice of a trust.
+
+- **((2))** A company shall not be entitled to object to enter the name of the Public Trustee in its register of shareholders by reason only that the Public Trustee is a trustee or is a corporation.
+
+- **((3))** Where shares in any body, whether corporate or not, or in any association are comprised in any trust or estate administered by the Public Trustee, or where any such shares are vested in the Public Trustee under the terms of any trust instrument, or are purchased by him in the exercise of any trust, direction, or authority imposed or conferred upon him, then, notwithstanding any law or provisions affecting the registration of persons holding shares as trustee or in any other representative capacity, the Public Trustee shall be entitled to be registered as the proprietor of the shares as trustee or in any other representative capacity, as he may require; but under no circumstances shall his liability in respect of the shares exceed the value of any other assets which, at the time when any demand is made for the satisfaction of any such liability, are held by the Public Trustee upon the same trusts as are applicable to the shares.
+  If the other assets are insufficient to meet the liability, the body or association and any person lawfully acting on its behalf shall, in respect of any unpaid balance of the liability, have the same rights and remedies against any person or persons so beneficially entitled as if the person or persons were the registered proprietor or registered proprietors of the shares.
+  The Public Trustee, upon registration, shall for all purposes, excepting as to liability as aforesaid, be deemed to be the registered proprietor of any such shares, and neither the body nor association aforesaid, nor any person dealing with the Public Trustee, shall be concerned to see or inquire whether any sales, dealings, or transactions by or with the Public Trustee are or are not within his powers.
+  In this subsection the term shares includes shares, stock, bonds, debentures, and other securities for money.
+
+- **((4))** Notwithstanding the provisions of any Act, charter, deed of settlement, or other instrument, the number of shares in the capital of any bank that may be held by the Public Trustee in his corporate capacity shall not be subject to any limit.

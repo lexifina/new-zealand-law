@@ -1,0 +1,15 @@
+# Section 40: Advances to beneficiaries
+
+- **((1))** Subject to the provisions of this section, where any person entitled to a share in any estate administered in the Public Trust Office desires an advance against his share, the Public Trustee may, with the approval of the Investment Board, make advances out of the Common Fund to that person not exceeding in the whole two-thirds of the value of his share as estimated by the Public Trustee and approved by the Investment Board.
+
+- **((2))** All such advances with interest thereon at such rate as is fixed from time to time by the Public Trustee shall by force of this Act and without any instrument of assignment be a first charge on the share against which the advances are made.
+
+- **((3))** A certificate under seal stating the amount owing for advances and interest on any specified date, the person to whom the advances were made, and the share against which they were made, shall, according to its tenor, be sufficient evidence of the facts stated in the certificate until the contrary is proved.
+
+- **((4))** The provisions of this section shall not apply to the share of any person which is for the time being subject to any contingency or is not indefeasibly vested in interest.
+
+- **((5))** When an advance is made to any person under the provisions of this section, the money so advanced together with all interest, costs, charges, and expenses due in connection therewith shall, in the absence of express agreement, be repayable oh demand and may be recovered from that person in any Court of competent jurisdiction.
+
+- **((6))** The Public Trustee may at any time, without notice, sell, mortgage, charge, or otherwise deal with the share against which the advances are made for the purpose of obtaining repayment of the money so advanced, together with all such interest, costs, charges, and expenses accrued thereon.
+
+- **((7))** Where any such person is beneficially entitled to a share or interest in more than one estate administered in the Public Trust Office, the Public Trustee may exercise the powers conferred by subsection six of this section in respect of the share or interest of the person in all or any of the estates.

@@ -1,0 +1,5 @@
+# Section 24: General Legal Expenses Reserve Fund
+
+- **((1))** There may from time to time be paid, out of the General Legal Expenses Reserve Fund, such costs, charges, expenses, and money as may be incurred or payable by the Public Trustee in obtaining any legal opinions of general interest to the Public Trust Office, or as may be awarded against the Public Trustee, or incurred by the Public Trustee, and which costs, charges, expenses, and money cannot fairly, in the Public Trustee’s opinion, be charged against any particular estate or estates or other fund or funds.
+
+- **((2))** The General Legal Expenses Reserve Fund hereinbefore referred to is hereby declared to be the same as the General Legal Expenses Account constituted under section twenty-eight of the Public Trust Office Amendment Act 1921–22, and the said account shall enure under and for the purposes of this Act, notwithstanding the repeal of that section, and shall hereafter be known as the General Legal Expenses Reserve Fund.

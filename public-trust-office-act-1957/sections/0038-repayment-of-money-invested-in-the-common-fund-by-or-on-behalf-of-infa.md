@@ -1,0 +1,5 @@
+# Section 38: Repayment of money invested in the Common Fund by or on behalf of infant
+
+- **((1))** Where any person under the age of twenty-one years pays or has before the commencement of this Act paid any money to the Public Trustee as agent for the investment thereof in the Common Fund for the use and benefit of the principal or of any other person under the age of twenty-one years, the Public Trustee may pay to that principal or other person the money, or the interest thereon, in the same manner as if that principal or other person receiving the same were of full age, and the receipt of the principal or other person shall be a sufficient discharge for all money paid to him as aforesaid, notwithstanding his incapacity or inability in law to contract or act for himself.
+
+- **((2))** The Public Trustee, acting in good faith under the authority of this section, shall be absolutely discharged from liability in respect of any payments made by him under the authority, but any person to whom the said money ought to have been paid shall have remedy for the recovery thereof against the person to whom the money has been paid.

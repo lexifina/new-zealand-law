@@ -1,0 +1,5 @@
+# Section 76: Revocation of elections filed in error
+
+- **((1))** Where the Public Trustee or a District Public Trustee has, pursuant to any of the provisions of this Part of this Act, filed an election to administer the estate of a deceased person, and the Public Trustee or District Public Trustee subsequently discovers that the election is invalid or ineffective by reason of the discovery of a will or a later will, or of the revocation or invalidity of a will, or for any other reason, then and in any such case either the Public Trustee or an Assistant Public Trustee or a District Public Trustee or the deputy of any of them may file in the registry of the Supreme Court in which the election to administer was filed a memorandum under seal setting out the facts and certifying that the election already filed is invalid or ineffective.
+
+- **((2))** Upon any such memorandum being filed, the election to administer previously filed shall cease to be of any effect whatsoever, and thereafter an application for administration may be made or a fresh election may be filed in all respects as if the election to administer previously filed had not been filed.

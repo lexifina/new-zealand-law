@@ -1,0 +1,7 @@
+# Section 98: Powers of inspection of property
+
+- **((1))** The Public Trustee may from time to time require any farm or property supervisor or other officer of the Public Trust Office to make an inspection of any land or other property forming part of an estate being administered by the Public Trustee or in respect of which the Public Trustee is mortgagee and to furnish a report to him as to the state or condition thereof, or the observance and performance by any occupier, lessee, mortgagor, or other person of the terms and conditions on which the land or property is held, or generally on any matters relating to any land or other property forming part of any estate being administered by the Public Trustee.
+
+- **((2))** For the purpose of making any such report any such farm or property supervisor or officer shall at all reasonable times have free ingress, egress, and regress, and right of inspection in, to, and over any land or other property in the occupation or possession of any person.
+
+- **((3))** Every person who obstructs any such farm or property supervisor or officer in the performance of his duty, or refuses or wilfully neglects to answer any reasonable question put to him in writing by the farm or property supervisor or other officer in connection with his duty, or makes to him any wilful misstatement, commits an offence and shall be liable on summary conviction to a fine not exceeding ten pounds.

@@ -1,0 +1,7 @@
+# Section 132: Consular officers may receive money or chattels for residents in other countries
+
+- **((1))** With respect to money and personal chattels payable or deliverable by the Public Trustee to the subjects of any other country resident in that country, the Governor-General may, by notice in the *Gazette*, notify that the money or personal chattels may be paid or delivered to the Consular Officer for the other country on behalf of those subjects; and the receipt in writing of the Consular Officer shall be a good discharge to the Public Trustee therefor, and the Public Trustee shall not be further concerned to see to the application, payment, or delivery thereof.
+
+- **((2))** In this section the term Consular Officer, in relation to any country, means a Consular Officer for that country who is recognised by the Government of New Zealand as being entitled to exercise consular jurisdiction in New Zealand or in any part of New Zealand.
+
+- **((3))** In addition to the power conferred by the foregoing provisions of this section, where any money or personal chattels are payable or deliverable by the Public Trustee to the subject of any other country, the Governor-General may authorise the Public Trustee to pay or deliver the same to any specified official of that country on behalf of the person entitled, and the receipt of that official shall be a sufficient discharge therefor to the Public Trustee, who shall not be further concerned to see to the application, payment, or delivery thereof.

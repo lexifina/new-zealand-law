@@ -1,0 +1,7 @@
+# Section 13: Contracts by the Public Trustee
+
+- **((1))** Any contract which if made by private persons, and any power which if exercised by private persons, must be made or exercised by deed may, if made or exercised by the Public Trustee under any authority vested in him in that behalf, be in writing and executed under seal by the Public Trustee or by an Assistant Public Trustee or by any District Public Trustee or by the deputy of any of them.
+
+- **((2))** Any contract which if made by private persons, and any power which if exercised by private persons, must be in writing signed by the parties to the contract or the persons exercising the power may, if made or exercised by the Public Trustee under any authority vested in him in that behalf, be in writing signed by the Public Trustee or by an Assistant Public Trustee or any District Public Trustee or by the deputy of any of them or by any other officer or employee of the Public Trust Office to whom authority to make the contract or exercise the power has been delegated under this Act.
+
+- **((3))** Any contract which if made by private persons, and any power which if exercised by private persons, may be made or exercised by parol only without being reduced into writing, may, if made or exercised by the Public Trustee under any authority vested in him in that behalf, be made or exercised by parol, by the Public Trustee or by an Assistant Public Trustee or any District Public Trustee or by the deputy of any of them or by any other person by his direction or acting on his behalf.

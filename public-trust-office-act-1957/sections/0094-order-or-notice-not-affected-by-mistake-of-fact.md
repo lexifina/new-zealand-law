@@ -1,0 +1,3 @@
+# Section 94: Order or notice not affected by mistake of fact
+
+Any order made or any notice published under this Part of this Act, or any thing done in pursuance of this Part of this Act or of any such order or notice, shall not be or become invalid or inoperative merely because it has been made or done under a mistake of fact, or because the owner of the property was dead at the time when the order was made or the notice was published or has died since the making or publication thereof, or because of any disposition of the property made by the owner thereof while the Public Trustee was manager of the property under this Part of this Act, as the case may be.

@@ -1,0 +1,3 @@
+# Section 100: Public Trustee acting in fiduciary capacity may receive remuneration
+
+Notwithstanding the provisions of any other Act or any rule of law prohibiting or limiting or regulating the right of any person acting in a fiduciary capacity to charge, demand, or receive payment or remuneration for so acting, or determining the manner in which any such payment or remuneration is to be ascertained or assessed, it shall be lawful for the Public Trustee when acting in a fiduciary capacity to charge, demand, and receive such remuneration therefor by way of commission or otherwise as may from time to time be fixed or authorised by this or any other Act or by any regulations made under this or any other Act.

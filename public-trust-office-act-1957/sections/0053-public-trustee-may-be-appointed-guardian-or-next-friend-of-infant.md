@@ -1,0 +1,5 @@
+# Section 53: Public Trustee may be appointed guardian or next friend of infant
+
+- **((1))** The Public Trustee (if he consents) may, by deed or will or by an order of the Court (whether on the application of the Public Trustee or of any other person), be appointed to be a guardian of the person of an infant under any law in force for the time being relating to the guardianship and custody of infants.
+
+- **((2))** The Public Trustee shall be capable of being appointed and may, with his consent, be appointed by order of the Court as next friend or as guardian *ad litem* of an infant.
