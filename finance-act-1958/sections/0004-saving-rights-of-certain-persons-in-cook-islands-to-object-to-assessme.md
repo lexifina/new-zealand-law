@@ -1,3 +1,7 @@
 # Section 4: Saving rights of certain persons in Cook Islands to object to assessments for income tax
 
-Nothing in section thirty-four of the Land and Income Tax Amendment Act (No. 2) 1958 shall apply to any person to whom a notice of assessment was given before the passing of that Act in respect of which a notice of objection has been given before the passing of this Act or in respect of which the time for objecting is current at the date of the passing of this Act, and every objection by that person to an assessment shall be heard and determined as if the said section thirty-four had not been passed.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 17 December 1971, by section 32(3)(c) of the Land and Income Tax Amendment Act 1971 (1971 No 146).
