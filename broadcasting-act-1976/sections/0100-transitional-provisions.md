@@ -1,0 +1,5 @@
+# Section 100: Transitional provisions
+
+- **((1))** The accounts of the Corporation to be prepared and audited, pursuant to section 59 of this Act, for the financial year ending with the 31st day of March 1977 shall include the financial operations of the Broadcasting Council of New Zealand, Television Service One, Television Service Two, and Radio New Zealand (established in each case by the Broadcasting Act 1973) for the period that commenced on the 1st day of April 1976 and ended with the 31st day of January 1977, as if the Corporation had been established on the 1st day of April 1976 and those operations were operations of the Corporation.
+
+- **((2))** The report of the Corporation for the year ending with the 31st day of March 1977 required by section 21 of this Act to be sent to the Minister shall include a summary of the activities for the period that commenced on the 1st day of April 1976 and ended with the 31st day of January 1977 of each of the bodies specified in subsection (1) of this section.
