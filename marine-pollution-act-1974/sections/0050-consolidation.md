@@ -1,0 +1,5 @@
+# Section 50: Consolidation
+
+- **((1))** Subject to subsection (2) of this section, where liability to pay compensation is incurred by the Oil Fund for pollution damage, and several claims are made in respect of that liability, then, subject to subsection (5) of section 49 of this Act, the Court shall determine the amount of the Oil Fund’s liability, and distribute that amount rateably among the several claimants.
+
+- **((2))** Where the amount of claims established against the Oil Fund exceeds the aggregate of the amounts specified in paragraph (a) of subsection (6) of section 49 of this Act or, as the case may be, paragraph (b) or paragraph (c) of that subsection, the Court shall order the actual amount available to be distributed in such a way that the ratio between any established claim and the amount actually recovered by a claimant from the owner of a ship (being a ship which is registered in or flies the flag of a Contracting State to the International Convention on Civil Liability for Oil Pollution Damage 1969) and his insurer under section 32 or section 39 of this Act and from the Oil Fund under section 49 of this Act is the same for all claimants.

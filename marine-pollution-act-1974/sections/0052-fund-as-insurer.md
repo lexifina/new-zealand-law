@@ -1,0 +1,7 @@
+# Section 52: Fund as insurer
+
+- **((1))** Where the owner of a Convention ship carrying persistent hydrocarbon mineral oil in bulk as cargo maintains a contract of insurance or other financial security covering his liability for pollution damage under section 32 of this Act up to an amount equivalent to 1,500 francs for each ton of the ship’s tonnage or an amount of 125 million francs, whichever is the less, he may request the Oil Fund to act as insurer for the balance of the aggregate amount of his liability which exceeds an amount equivalent to 1,500 francs for each ton of the ship’s tonnage or an amount of 125 million francs, whichever is the less, but does not exceed an amount equivalent to 2,000 francs for each ton of the ship’s tonnage or an amount of 210 million francs, whichever is the less.
+
+- **((2))** If the Oil Fund agrees to act as insurer, then, in the case of a ship to which section 37 of this Act applies, subsection (4) of that section shall apply accordingly.
+
+- **((3))** Where the Oil Fund, as insurer under the foregoing terms of this section, has paid any money as compensation for pollution damage incurred by the owner of a Convention ship under section 32 of this Act, it may recover from the owner the money so paid to the extent (if any) that the Oil Fund would have been exonerated from indemnifying the owner by the provisions of subsection (2) of section 51 of this Act.

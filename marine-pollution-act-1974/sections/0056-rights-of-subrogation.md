@@ -1,0 +1,7 @@
+# Section 56: Rights of subrogation
+
+- **((1))** Where any person has received payment of compensation from the Oil Fund pursuant to section 49 of this Act, then, subject to sections 51 and 52 of this Act, the Oil Fund shall (up to the amount of compensation so paid) be subrogated to the rights and remedies of that person against the owner of a ship (being a ship which is registered in or flies the flag of a Contracting State to the International Convention on Civil Liability for Oil Pollution Damage 1969, and to which section 32 of this Act applies) or his insurer in respect of the liability incurred by that owner or his insurer under the said section 32 or, as the case may be, section 39 of this Act.
+
+- **((2))** Where the Oil Fund has paid compensation to any person pursuant to section 49 of this Act, the Oil Fund shall (up to the amount of the compensation so paid) be subrogated to any right of action or remedy that that person may have or may have had against any person other than the persons mentioned in subsection (1) of this section:
+
+  Provided that the right of action or remedy against any person to which the Oil Fund is subrogated by the provisions of this subsection shall be no less favourable than any right of action or remedy against that person that the insurer of any of the persons mentioned in subsection (1) of this section may have or may have had by way of subrogation.

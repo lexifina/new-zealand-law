@@ -1,0 +1,5 @@
+# Section 45: Special provisions for offshore installations, etc.
+
+- **((1))** Regulations made under section 68 of this Act may require the owner of an offshore installation, or the owner of a place on land, or the owner of a pipeline, or the person in charge of the operations mentioned in subsection (1) of section 31 of this Act to maintain insurance or other financial security up to the limits of an aggregate amount of liability specified in the regulations.
+
+- **((2))** Regulations made under section 68 of this Act may, subject to such modifications and exceptions as are specified in the regulations, apply the provisions of section 35 (limitation in actions against shipowners), section 36 (restrictions on enforcement of claims against shipowners), section 38(certificates), and section 39 (rights of third parties against insurers) of this Act to any offshore installation or place on land or pipeline or operations for the exploration of the seabed and subsoil and the exploitation of the natural resources thereof, or to all or any of them.

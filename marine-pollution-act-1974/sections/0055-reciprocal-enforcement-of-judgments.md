@@ -1,0 +1,5 @@
+# Section 55: Reciprocal enforcement of judgments
+
+Part I of the Reciprocal Enforcement of Judgments Act 1934 shall apply, whether or not it would so apply apart from this section, to any judgment given by a Court against the Oil Fund in a country in respect of which the International Convention on the Establishment of an International Fund for Oil Pollution Damage 1971 is in force; and, in its application to such a judgment, subsections (3) and (4) of section 6 of that Act shall have no effect:
+
+Provided that where a Court in a country in respect of which the International Convention on the Establishment of an International Fund for Oil Pollution Damage 1969 is in force has directed the distribution of the amounts available for distribution in accordance with the provisions of paragraph 5 of Article 4 of that Convention, then, for the purpose of enforcing the judgment of that Court in New Zealand, the judgment to be enforced shall be the judgment of that Court as modified by the direction as to distribution.

@@ -1,0 +1,5 @@
+# Section 53: Time for bringing proceedings
+
+- **((1))** No action to enforce a claim against the Oil Fund for compensation under section 49 of this Act or for indemnification under section 51 of this Act shall be brought in any Court in New Zealand, unless the proceedings are commenced, or a notice is served on the Oil Fund in accordance with the provisions of section 54 of this Act, not later than 3 years after the claim arose; and in any case no such action shall be brought later than 6 years after the occurrence of the incident, or, as the case may be, the first of the incidents, giving rise to the claim.
+
+- **((2))** Notwithstanding anything in subsection (1) of this section, the right of the owner or his insurer to bring proceedings to enforce a claim for indemnification against the Oil Fund under section 51 of this Act shall not be extinguished until the expiry of a period of 6 months from the date on which the owner or his insurer was served with the revelant documents initiating proceedings brought against the owner or his insurer, as the case may be, under Part III of this Act.
