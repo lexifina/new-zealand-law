@@ -1,0 +1,4 @@
+# Section 42: Power to Governor to assent to, disallow, or reserve Ordinances.
+
+It shall be lawful for the Governor of the Province at his discretion to declare that he assents to such Bills on behalf of the Governor-in-Chief, or that he withholds the assent of the Governor-in-Chief, or that he reserves such Bill for the signification of the Governor-in-Chief’s pleasure thereon:
+Provided that all Bills altering and affecting the divisions and extent of the several districts and towns which shall be represented in the said Council, or establishing new or other divisions of the same, or altering the number of the Members of the Council to be chosen by the said districts and towns respectively, or altering the number of the Members of such Council, shall in every such case be so reserved as aforesaid.

@@ -1,0 +1,4 @@
+# Section 40: Governor may propose laws.
+
+It shall be lawful for the Governor of the Province to transmit to the said Council for their consideration the draft of any such Law as it may appear to such Governor desirable to introduce, and any amendments which he shall desire to be made in any Bill presented to him for the assent of the Governor-in-Chief, and such proposed Law shall thereupon be considered by the Council in like manner as if the same were a Bill which had originated therein.
+And it shall be lawful for the Council to return any Bill to which the Governor shall have so made any amendments, with a message signifying to which of the amendments the Council agree, and those to which they disagree, and thereupon the Governor of the Province shall give or withhold his assent to, or reserve such Bill at his discretion as hereinafter provided.
