@@ -1,0 +1,3 @@
+# Section 3: Crown bound
+
+This Act binds the Crown.
