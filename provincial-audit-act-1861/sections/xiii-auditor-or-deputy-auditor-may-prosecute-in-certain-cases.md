@@ -1,0 +1,3 @@
+# Section XIII: Auditor or Deputy-Auditor may prosecute in certain cases.
+
+Whenever it shall appear to the Auditor or Deputy Auditor that any public money has been expended used or taken by any person for any other purpose than the public service such Auditor or Deputy Auditor shall forthwith commence a criminal prosecution against the person wrongfully expending using or taking such money and also on conviction of such person or on his acquittal of the criminal charge if such Auditor or Deputy Auditor shall think fit shall commence and prosecute an action against such person for the recovery of the money so expended used or taken as aforesaid.

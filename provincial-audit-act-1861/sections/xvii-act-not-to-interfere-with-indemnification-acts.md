@@ -1,0 +1,3 @@
+# Section XVII: Act not to interfere with Indemnification Acts.
+
+Nothing in this Act contained shall prevent any Provincial Council from passing or the Superintendent from giving the assent of the Governor to any Act to indemnify any person so expending money without authority of law or not accounting as aforesaid or from making appropriation by Act to cover any past unauthorised expenditure And any such Act of Indemnity or subsequent appropriation may in any stage of the proceedings in such action as aforesaid be pleaded in bar and shall operate as a full release and discharge from such action.
