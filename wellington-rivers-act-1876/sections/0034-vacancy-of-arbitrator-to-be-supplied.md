@@ -1,0 +1,3 @@
+# Section 34: Vacancy of Arbitrator to be supplied.
+
+If, before the matter so referred shall be determined, any Arbitrator appointed by either party die or become incapable, the party by whom such Arbitrator was appointed may nominate and appoint in manner aforesaid some other person to act in his place, and if for the space of seven days after notice in writing from the other party for that purpose he fail to do so, the remaining or other Arbitrator may proceed *ex parte*, and every Arbitrator so to be substituted as aforesaid shall have the same powers and authorities as were vested in the former Arbitrator at the time of such his death or disability as aforesaid.

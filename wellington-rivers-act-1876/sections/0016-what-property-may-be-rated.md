@@ -1,0 +1,5 @@
+# Section 16: What property may be rated.
+
+All property within the district, which under any law now or hereafter to be in force is or may be liable to be rated for local purposes by any Road Board or City or Borough Council, shall be liable to be rated for the purposes of this Act:
+Provided that the total amount of rates levied under this Act in any one year, other than special rates as hereinafter provided, shall not exceed the value of one shilling in the pound on the annual rateable value of such property, or twopence in the pound on the actual value of such property, calculated according to the provisions of any such law, which rates shall be the property of the Board:
+Provided that no rates levied or to be levied under this Act, nor the making levying or collecting thereof, nor the election of any member of the Board, or any other matter or thing done under this Act, shall be in anywise affected by reason of any irregularity or informality in the election of any Road Board, or City or Borough Council, or any member thereof respectively.

@@ -1,0 +1,5 @@
+# Schedule A: Form of Debenture
+
+By virtue of the Wellington Rivers Act, the Board of Conservators of the ______ District, in consideration of the sum of ______ lent and paid by ______ of ______, do hereby certify that the several rates to be made and levied within the said district under and by virtue of the said Act are become charged with the repayment of the said sum of ______ on the ______ day of ______ in the year 18 ______, together with interest on the said principal money at and after the rate of ______ per centum per annum, until the whole thereof shall be repaid, by equal half-yearly payments on the day of ______ and ______ day of ______ in every year, which sum so lent and advanced as aforesaid is part of a capital sum of ______ which at a meeting of the said Board holden on the ______ day of ______ was decreed and ordered to be taken up and borrowed.
+
+In witness whereof the Common Seal of the Board of Conservators of the ______ District hath been hereunto affixed the ______ day of ______ 18.
