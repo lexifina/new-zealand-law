@@ -1,0 +1,4 @@
+# Section 6: Additional duties may be added to prices agreed on in existing contracts.
+
+And whereas contracts or agreements may have been made for the sale or delivery of some of the goods or commodities on which increased or additional duties of Customs are by this Act imposed, which contracts or agreements may have been made with no reference to such additional duties, and thereby the several contractors may be materially affected:
+For remedy thereof be it enacted that every person who shall have made or entered into any such contract or agreement shall be and is hereby authorized and empowered, in the case of any such contract or agreement, to add so much money as will be equivalent to the increased or additional duty hereby granted on any such goods or commodities respectively to the price thereof, and shall be entitled by virtue of this Act to be paid and to sue for and recover the same accordingly.
