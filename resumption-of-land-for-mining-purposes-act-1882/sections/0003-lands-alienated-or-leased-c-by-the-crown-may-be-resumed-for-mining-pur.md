@@ -1,0 +1,3 @@
+# Section 3: Lands alienated or leased, &c., by the Crown may be resumed for mining purposes.
+
+All lands which since the twenty-ninth day of September, one thousand eight hundred and seventy-three have been or may hereafter be alienated or agreed to be alienated from the Crown, whether by way of absolute sale or lease or for any lesser interest, shall be liable to be resumed for mining purposes (except lands alienated expressly for mining purposes) by Her Majesty, on paying full compensation to the licensee, lessee, or owner of the fee-simple thereof for the value, other than auriferous or argentiferous, of the lands and improvements so resumed, upon the terms and conditions hereinafter provided.

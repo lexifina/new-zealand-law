@@ -1,0 +1,3 @@
+# Section 9: Proofs to be adduced by applicant in absence of occupier or owner.
+
+Upon the hearing of the summons the applicant shall, unless the parties summoned appear, prove the service thereof, or that there is no one in occupation, and that the notice in the Second Schedule has been posted for not less than twenty-eight days upon the land, and that the owner in fee is absent from the colony, or that every reasonable effort has been made to serve him personally; and shall also prove that the land is auriferous or argentiferous, or that the land is required for mining purposes; and shall also produce evidence as to the market value of the land and the improvements thereon at the date of the issue of the summons.
