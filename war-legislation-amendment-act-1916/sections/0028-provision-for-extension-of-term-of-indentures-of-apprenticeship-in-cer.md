@@ -1,0 +1,8 @@
+# Section 28: Provision for extension of term of indentures of apprenticeship in certain cases.
+
+- **((1.))** If any apprentice during the continuance of the term of his apprenticeship hereafter becomes a member of the New Zealand Expeditionary Force, the term of his apprenticeship may, by agreement between the apprentice, his parent or guardian, of the one part, and the master, of the other part, be suspended for the period during which he remains a member of that Force, and for such period thereafter, not exceeding six months, as may be agreed between the parties.
+  On the expiration of the period during which the term of apprenticeship is so suspended the indenture of apprenticeship shall be revived, and shall continue in force until the completion of the apprenticeship, notwithstanding that by the terms of the indenture it may be expressed to expire on an earlier date, and notwithstanding that the apprentice may have attained the age of twenty-one years or any other age at which by any law for the time being in force it is provided that a term of apprenticeship will expire.
+
+- **((2.))** This section may, with the necessary modifications, apply to any indenture of apprenticeship that may have been cancelled or suspended before the passing of this Act by reason of the fact that the apprentice had become or intended to become a member of the Expeditionary Force.
+
+- **((3.))** For the purposes of this section an agreement to suspend or revive an indenture of apprenticeship may be entered into at any time before the expiration of six months after the apprentice to whom it relates has ceased to be a member of the Expeditionary Force.

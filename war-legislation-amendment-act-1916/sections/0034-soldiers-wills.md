@@ -1,0 +1,11 @@
+# Section 34: Soldiers’ wills.
+
+- **((1.))** Every will made by a soldier being in actual military service within the meaning of section eleven of the Imperial Act entitled An Act for the Amendment of the Laws with respect to Wills (7 William IV, and 1 Victoria, Chapter 26) shall, if sufficient by virtue of that section to dispose of personal estate, be sufficient to dispose of real estate also.
+
+- **((2.))** No will which is or has already been made during the present war with Germany, and which depends for its validity on section eleven of the aforesaid Imperial Act, shall have any force or effect unless the testator dies during that war or within six months after the termination thereof; but save as aforesaid, and save so far as a contrary intention may be expressed in any such will, no such will shall be deemed to be inoperative because the testator was not in actual military service at the time of his death.
+
+- **((3.))** Notwithstanding anything contained in this section or in any other enactment, no will made by a Native (within the meaning of the Native Land Act, 1909) which depends for its validity upon section eleven of the aforesaid Imperial Act shall have any operation with respect to his freehold interests in Native land within the meaning of Part VIII of the Native Land Act, 1909, and the persons entitled to succeed to such interests on the death of the testator shall be determined in the same manner as if no such will had been made; but save as aforesaid the said section eleven shall apply to a Native in the same manner as to a European, anything in the Native Land Act, 1909, to the contrary notwithstanding.
+
+- **((4.))** Every member of an Expeditionary Force under the Expeditionary Forces Act, 1916, shall be deemed to be at all times, whether he is in New Zealand or abroad, a soldier in actual military service within the meaning of section eleven of the aforesaid Imperial Act.
+
+- **((5.))** This section shall be deemed to have been in operation at all times since the commencement of the present war with Germany, and shall extend and apply accordingly to the wills and estates of all soldiers who have died between that date and the passing of this Act.

@@ -1,0 +1,3 @@
+# Section 4: No fine or premium to be chargeable in respect of renewal of tenancy.
+
+A person shall not in consideration of the grant, renewal, or continuance of a tenancy of any dwellinghouse to which this Part of this Act applies require the payment of any fine, premium, or other like sum in addition to the rent; and where any such payment is made in respect of any such dwellinghouse after the passing of this Act, then the amount shall be recoverable by the tenant by whom it was made from the landlord, and may without prejudice to any other method of recovery be deducted from any rent payable by him to the landlord; but this provision shall not apply to any payment under an agreement entered into before the fourth day of August, nineteen hundred and fourteen.

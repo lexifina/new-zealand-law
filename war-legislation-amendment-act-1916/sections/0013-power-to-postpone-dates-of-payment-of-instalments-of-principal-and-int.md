@@ -1,0 +1,9 @@
+# Section 13: Power to postpone dates of payment of instalments of principal and interest by licensees of Crown land who are members of the Expeditionary Force.
+
+- **((1.))** While any person, being the holder of a license to occupy any Crown or settlement land pending the completion by him of the purchase of that land pursuant to a contract entered into under any statutory authority, is a member of the New Zealand Expeditionary Force raised for military service beyond New Zealand in connection with the present war the following provisions shall apply.
+
+- **((2.))** The Minister of Lands may postpone, for such period as he thinks fit, the due date of payment of any instalment of the purchase-money that may become due and payable at any time while the licensee is a member of the Expeditionary Force as aforesaid or that may become due and payable at any time within six months after the licensee has ceased to be a member of the said Force; and may, subject to such conditions as he thinks fit, exempt any such licensee either wholly or in part from the payment of any interest on unpaid purchase-money that may become due and payable during the periods aforesaid, or may postpone the date for the payment of any such interest.
+
+- **((3.))** For the purpose of giving effect to the provisions of this section the Minister of Lands may extend the time allowed to a licensee for the completion of his purchase by such period, not exceeding three years, as he thinks fit.
+
+- **((4.))** The District Land Registrar of the district in which is situated any land comprised in a license to which this section relates, on production to him of a certificate under the hand of the Commissioner of Crown Lands certifying that the term of that license has been extended under this section, shall enter on the registered copy of the license a memorial that the term of the license has been so extended to a date to be specified in the said memorial.
