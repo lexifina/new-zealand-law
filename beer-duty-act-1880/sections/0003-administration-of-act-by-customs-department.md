@@ -1,0 +1,3 @@
+# Section 3: Administration of Act by Customs Department.
+
+The Customs Department, as regulated by The Customs Regulation Act, 1858, shall be charged with the administration of this Act, and the Commissioner shall have and may exercise the like powers and authorities in relation to the collection and management of the duties imposed by this Act as he now has and may exercise in relation to the revenue of Customs under The Customs Regulation Act, 1858, and other Acts in force for the collection and management of that revenue, in so far as the same are applicable to the several matters and things in this Act provided.
