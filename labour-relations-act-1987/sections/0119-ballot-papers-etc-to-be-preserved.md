@@ -1,0 +1,5 @@
+# Section 119: Ballot papers, etc., to be preserved
+
+- **((1))** Notwithstanding anything in the rules of the union or employers organisation, every union and every employers organisation and every officer of a union or employers organisation or branch of a union or employers organisation who is able to do so shall take all reasonable steps to ensure that all ballot papers, envelopes, lists, and other documents used in connection with, or relevant to, any ballot conducted by the union or employers organisation are preserved and kept at the registered office of the union or employers organisation, or (if the ballot relates to a branch of the union or employers organisation) at the office of that branch, for a period of at least one year after the completion of the ballot or, where an inquiry is instituted in relation to the ballot, until at least 1 month after the determination of the inquiry.
+
+- **((2))** Every person commits an offence against this Part of this Act who, being a union or employers organisation or an officer thereof, fails to comply with subsection (1) of this section.

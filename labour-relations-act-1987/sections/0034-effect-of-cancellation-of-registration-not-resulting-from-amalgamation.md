@@ -1,0 +1,5 @@
+# Section 34: Effect of cancellation of registration not resulting from amalgamation
+
+- **((1))** In any case in which the registration of a union or employers organisation is cancelled including a case in which cancellation takes place under section 14 of this Act but not including a case in which cancellation takes place on an amalgamation under section 25 of this Act, any award or agreement to which the union or employers organisation is a party shall continue in force for the period specified in it, except, in the case of cancellation of registration of a union, that any union membership clause contained in the award or agreement shall cease to have effect on the date of the cancellation of registration of the union.
+
+- **((2))** Where any award or agreement which is continued in force by subsection (1) of this section is not superseded or replaced before the expiry of the period specified in the award or agreement, it shall, to the extent that it is not superseded or replaced during the period of 1 year beginning with the expiry of the period specified in the award or agreement, continue in force until the expiration of that period of 1 year.

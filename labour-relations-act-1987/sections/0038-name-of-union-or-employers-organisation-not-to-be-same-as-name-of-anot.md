@@ -1,0 +1,5 @@
+# Section 38: Name of union or employers organisation not to be same as name of another union or employers organisation or body corporate
+
+- **((1))** No union or employers organisation shall be registered under a name which is identical with that of any other union or employers organisation registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or which so nearly resembles that name as to be likely to confuse, except where that other union or employers organisation or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the union or employers organisation by the proposed name will not be contrary to the public interest.
+
+- **((2))** Except with the consent of the Labour Court, no union or employers organisation shall be registered by a name which, in the opinion of the Registrar of Unions, is undesirable.

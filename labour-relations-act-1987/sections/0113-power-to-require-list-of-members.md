@@ -1,0 +1,3 @@
+# Section 113: Power to require list of members
+
+Where an application under section 112 of this Act is lodged with the Registrar of the Labour Court, that Registrar may, by notice in writing, require the union or employers organisation to supply to the Registrar of the Court by such date (being not more than 2 months after the date on which the notice is given to the union or employers organisation) as is specified in the notice, a list, as at such date as is specified in the notice, of the names and postal addresses of all financial members of the union or employers organisation to whom the ballot relates.

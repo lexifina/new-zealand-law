@@ -1,0 +1,3 @@
+# Section 71: Effect of failure to comply with union membership clause
+
+Where an adult worker (other than a worker who holds a certificate of exemption from union membership issued under section 95 of this Act or under section 112o of the Industrial Relations Act 1973, or who is exempt for the time being pursuant to section 91 of this Act) fails to become a member of a union within 14 days after having been requested to do so by an officer or authorised representative of the union, the employer may, by reason of that failure, lawfully and justifiably dismiss that worker from the position or employment held by that worker if the request was made pursuant to a union membership clause contained in an award or agreement by which the employer and worker were bound.

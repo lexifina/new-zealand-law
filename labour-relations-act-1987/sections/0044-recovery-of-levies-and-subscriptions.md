@@ -1,0 +1,3 @@
+# Section 44: Recovery of levies and subscriptions
+
+All fees, subscriptions, fines, or levies payable to a union or employers organisation by any member of that union or employers organisation under its rules may, so far as they are owing for any period of membership subsequent to the registration of the union or employers organisation under this Act or any corresponding former Act, be recovered in the name of the union or employers organisation in any Court of competent jurisdiction by the secretary or the treasurer of the union or employers organisation, or by any other person who is authorised in that behalf by the committee of management or by the rules.
