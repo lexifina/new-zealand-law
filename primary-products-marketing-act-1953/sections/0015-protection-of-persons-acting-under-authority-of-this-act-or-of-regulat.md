@@ -1,3 +1,3 @@
-# Section 15: Protection of persons acting under authority of this Act or of regulations thereunder.
+# Section 15: Protection of persons acting under authority of this Act or of regulations thereunder
 
 Except as otherwise expressly provided in regulations under this Act, no action, claim, or demand whatsoever shall lie or be made or allowed by or in favour of any person against the Crown, or any officer or person acting in the execution or intended execution of this Act or any regulations thereunder for or in respect of any damage, loss, or injury sustained or alleged to have been sustained by reason of anything done or purporting to be done under the authority of this Act or of any regulations thereunder.

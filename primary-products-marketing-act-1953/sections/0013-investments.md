@@ -1,9 +1,7 @@
-# Section 13: Investments.
+# Section 13: Investments
 
-Any moneys of a Marketing Authority which are available for investment may be invested in the manner following:
+*[repealed]*
 
-- **((a))** In New Zealand Government securities; or
+## History
 
-- **((b))** On deposit in the Post Office Savings Bank or in any other bank authorized in that behalf by the Minister of Finance; or
-
-- **((c))** In any other securities that may from time to time be authorized by the Minister of Finance.
+- Section 13: repealed, on 29 September 1993, by section 7 of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
