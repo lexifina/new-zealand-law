@@ -1,0 +1,9 @@
+# Section 48: Approval of management plans
+
+- **((1))** The Authority shall consider the plan and the matters referred to it under section 47(4) of this Act and, after modifying the plan in such manner as it thinks fit, shall refer the plan to the Minister.
+
+- **((2))** Before approving any management plan, the Authority shall, without limiting section 19 of this Act, have regard to the views of the Minister.
+
+- **((3))** Every management plan shall have effect on the date on which it is approved by the Authority, or such later date as may be specified by the Authority.
+
+- **((4))** Every approved management plan shall be available for public inspection during ordinary office hours, free of charge, at the office of the Commissioner and at the office of the Director-General at Wellington.
