@@ -1,0 +1,3 @@
+# Section 2: Private burial-ground may be set aside.
+
+On the application by petition of any person the Governor may, if he thinks fit, by notice in the *Gazette* describing the land by metes and bounds and defining the persons or class of persons who may thereafter be buried therein, declare any parcel of land wherein the body of any deceased person has been buried prior to the commencement of this Act to be a private burial-ground subject to the provisions of this Act, to be called and known by a name mentioned in the notice, and thereupon the said parcel of land (hereinafter referred to as the private burial-ground) shall be deemed to be set apart in perpetuity as a private burial-ground for the persons or class of persons defined in the notice.
