@@ -1,0 +1,3 @@
+# Section 3: Cook Islands to be self-governing
+
+The Cook Islands shall be self-governing.
