@@ -1,0 +1,3 @@
+# Section 34: Charges against Natives to be liable to taxation.
+
+If any solicitor shall act in any capacity or in any Court for any Native or half-caste, whether as Native agent or solicitor, all charges made by him shall be liable to taxation and review by a Judge in a summary way, and shall be deemed to have been charges made for services rendered as a solicitor.

@@ -1,0 +1,3 @@
+# Section 31: Power to make rules.
+
+It shall be lawful for the Governor in Council, with the concurrence of the Judges of the said Court or any two of them, from time to time, by other rules to be made for that purpose, to alter or revoke the rules contained in the said code or any of them, or any other rules of the Court which may hereafter be in force, and also from time to time to make such additional rules touching the practice and procedure of the Court in all causes and matters within the jurisdiction of the Court as may be deemed advisable; and all rules so made or altered shall have the same force and effect as if they had been inserted in the Second Schedule to this Act.

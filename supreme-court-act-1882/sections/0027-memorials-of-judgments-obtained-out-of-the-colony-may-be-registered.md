@@ -1,0 +1,4 @@
+# Section 27: Memorials of judgments obtained out of the colony may be registered.
+
+It shall be lawful for any person in whose favour any judgment, decree, rule, or order, whereby any sum of money is made payable, has been obtained in any Court of any of Her Majesty's dominions, to cause a memorial of the same containing the particulars hereinafter mentioned, and authenticated by the seal of the Court wherein such judgment, decree, rule, or order was obtained, to be filed in the office of the Court; and such memorial being so filed shall thenceforth be a record of such judgment, decree, rule, or order, and execution may issue thereon as hereinafter provided:
+Provided further that every seal purporting to be the seal of any such Court shall be deemed and taken to be the seal of such Court until the contrary is proved, and the proof that any such seal is not the seal of such Court shall lie upon the party denying or objecting to the same.
