@@ -1,0 +1,3 @@
+# Section 4: Certain granted reserves vested in Board.
+
+As to such of the parcels of land described in the said Schedule hereto as have been granted to the Superintendent of the Province of Wellington the same shall as to the whole legal and equitable estate and interest therein respectively by virtue of this Act be vested in the said Board (without any conveyance) upon trust for the purposes of this Act and the persons in whom any such lands were vested immediately before the coming into operation of this Act shall be discharged from all liability and responsibility which might thereafter arise or be incurred in respect of any such lands or the trusts upon which the same were held.
