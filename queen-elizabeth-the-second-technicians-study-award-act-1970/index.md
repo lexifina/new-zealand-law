@@ -19,4 +19,4 @@
 
 ### Schedules
 
-- [Schedule : The Queen Elizabeth the Second Technicians’ Study Award](schedules/9999-the-queen-elizabeth-the-second-technicians-study-award.md)
+- [Schedule: The Queen Elizabeth the Second Technicians' Study Award](schedules/schedule-the-queen-elizabeth-the-second-technicians-study-award.md)
