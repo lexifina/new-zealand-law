@@ -1,0 +1,3 @@
+# Section 5: When moneys appropriated for satisfying any judgment Superintendent to issue his warrant to Treasurer for payment thereof.
+
+In case the Provincial Council shall appropriate a sum of money for the purpose of discharging or satisfying the amount payable under or by virtue of such last-mentioned judgment or decree it shall be the duty of the Superintendent to issue his warrant to the Treasurer of the Province directing the payment to the person entitled to receive the same of the sum of money so appropriated and it shall be the duty of the Treasurer of the said Province to pay the amount of such warrant out of the moneys appropriated for that purpose.
