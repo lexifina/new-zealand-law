@@ -1,0 +1,4 @@
+# Section III: Power to Governor to make free grants of land to persons entitled to compensation.
+
+When the Commissioner or Commissioners shall have reported to the Governor that any one of the said persons was at the time of the passing of the said Bill entitled to compensation it shall be lawful for the Governor to make a free grant to such person, his heirs or assigns, of a parcel of land, out of the Crown Lands of the Province either of Nelson or Marlborough aforesaid, within the territory comprised in which such person was at the passing of the said Bill habitually resident:
+Provided always that the land to be included in any such Grant stall in no case exceed in value the amount specified in the Schedule annexed to the aforesaid Bill of the Provincial Council of Nelson in which the name of such person is contained

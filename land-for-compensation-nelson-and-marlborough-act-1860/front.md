@@ -1,0 +1,7 @@
+# Land for compensation (Nelson and Marlborough) Act 1860: long title
+
+An Act to provide compensation in land for certain persons named in the Compensation in Land Act, 1858, of the Provincial Council of Nelson, on account of damages arising from breach of Contract by the New Zealand Company.
+
+Preamble.WHEREAS by a Bill passed by the Provincial Council of Nelson, intituled An Act to authorize the Superintendent to purchase Crown Lands for certain persons as compensation for damages sustained by them, by reason of the non-fulfilment of certain contracts made by the New Zealand Company, it was enacted that it should be lawful for the Superintendent to purchase out of the Public Revenues of the Province, for and in the name of each of the several persons whose names are inserted in the Schedules to the said Bill annexed, Waste Land of the Crown in the Province of Nelson, to the value of the sums specified in the Schedules wherein such names are included respectively, as compensation for all damages sustained by such persons in consequence of the non-fulfilment of the contracts aforesaid.And whereas the assent of the Governor was withheld from the aforesaid Bill.And whereas it is just that such of the said persons as have valid claims as aforesaid should receive compensation in land in respect of the same out of the Crown Lands of the Provinces of Nelson and Marlborough.
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
