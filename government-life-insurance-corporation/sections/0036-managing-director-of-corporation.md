@@ -1,0 +1,3 @@
+# Section 36: Managing Director of Corporation
+
+Notwithstanding section 5 of this Act, the first Managing Director shall be the person holding office as the Managing Director on the day before the specified date, who shall be deemed to be an appointed director within the meaning of this Act and appointed as Managing Director for a term of 18 months from the specified date on the terms and conditions of employment relating to salary and leave applying to the Managing Director on the day before the specified date, until such terms and conditions are otherwise amended by the Board in agreement with the Managing Director.
