@@ -1,0 +1,5 @@
+# Section 93: Debtor may apply for order of discharge.
+
+When the liquidation has by special resolution been declared to be closed, the debtor may apply to the creditors for an order of discharge, and the creditors, if satisfied that the debtor has given up to the trustee all the property which he is required by this Act to give up, and that no prosecution has been commenced or is about to be commenced against him in pursuance of the provisions relating to the punishment of fraudulent debtors contained in The Fraudulent Debtors Act, 1875, in respect of any offence alleged to have been committed by him against the said Act, shall by special resolution grant to the debtor such order of discharge.
+
+If the creditors shall refuse such order of discharge, then, subject to the right of appeal against such decision as hereinafter provided, it shall be lawful for the debtor at any time or from time to time, and subject to any prescribed rules, to renew such application to the creditors for an order of discharge.

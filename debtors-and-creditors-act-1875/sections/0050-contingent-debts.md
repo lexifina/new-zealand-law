@@ -1,0 +1,4 @@
+# Section 50: Contingent debts.
+
+Where the debtor has, before the passing of the liquidation resolution, contracted a liability to pay money on a contingency which has not happened before the passing of such resolution, then if the liability is not provable under any other section of this Act the person with whom the liability has been contracted may claim for such sum, and after the contingency has happened and the demand had been ascertained may prove in respect thereof and receive dividends as nearly as may be as if the contingency had happened and the demand had been ascertained before the passing of the liquidation resolution, not disturbing former dividends:
+Provided that, in case the claim is not wholly or in part converted into a proof within six months from the passing of the liquidation resolution, it may at any time thereafter be expunged wholly or in part.

@@ -1,0 +1,3 @@
+# Section 85: When creditor proves debt after declaration of dividend.
+
+Any creditor who has not proved his debt before the declaration of any dividend or dividends shall be entitled to be paid, out of any moneys for the time being in the hand of the trustee, any dividend or dividends he may have failed to receive, before such moneys are made applicable to the payment of any future dividend or dividends, but he shall not be entitled to disturb the distribution of any dividend declared before his debt was proved by reason that he has not participated therein.

@@ -1,0 +1,3 @@
+# Section 58: How debt proved.
+
+Every creditor of the debtor, who has not at or before the first meeting of creditors proved his debt in the prescribed manner, may after the passing of the liquidation resolution prove his debt by delivering or sending through the general post to the trustee a statement of his debt and of the account, if any, between him and the debtor, with a declaration made as prescribed that such statement is a true and complete statement of accounts between him and the debtor, and that the debt thereby appearing to be due from the debtor’s estate to the creditor is justly due.
