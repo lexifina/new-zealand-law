@@ -1,0 +1,3 @@
+# Section 169: Works on tidal lands or waters not to be constructed without sanction of Governor-General in Council.1908, No. 75, sec. 148
+
+With respect to harbour-works, other than those referred to in the last preceding section, no Board or other body or authority, whether incorporated or not, or any person, shall commence, make, erect, or construct any such works, or place any pile or other structure in, on, over, through, or across tidal lands or a tidal water, or in or upon any part of the bottom or bed of any harbour, without the sanction of the Governor-General in Council first obtained in the manner hereinafter provided.
