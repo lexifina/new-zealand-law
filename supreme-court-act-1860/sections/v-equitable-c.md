@@ -1,0 +1,3 @@
+# Section V: Equitable, &c.
+
+The Court shall also have within the Colony all such Equitable and Common Law Jurisdiction as the Lord High Chancellor of England, the Court of Chancery, or any other Superior Court of Equity hath in England; and also all such Jurisdiction and Control over the persons and estates of Infants, Idiots, Lunatics, and persons of unsound mind, and over the Guardians and Committees of such persons and estates respectively as the Lord High Chancellor of England hath under or by virtue of the Royal Sign Manual or otherwise, so far as the same shall be applicable to the circumstances of the Colony.

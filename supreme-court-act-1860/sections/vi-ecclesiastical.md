@@ -1,0 +1,3 @@
+# Section VI: Ecclesiastical.
+
+The Court shall have within the Colony Jurisdiction and Authority in relation to granting and revoking Probate of Wills, and Letters of Administration of the Effects of deceased persons, and in regard to the hearing and determining of all questions relating to actions testamentary depending, or which shall or may arise or be depending within the Colony as fully as the Court of Probate now hath in England, in relation to those matters and causes testamentary and those Effects of deceased persons, which are within the Jurisdiction of such Court of Frobate, or as any Ecclesiastical Court had in England, previously to the coming into operation of the Act 20 and 21 Vic., c. 77, commonly called "The Court of Probate Act, 1857.”

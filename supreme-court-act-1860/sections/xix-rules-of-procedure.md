@@ -1,0 +1,4 @@
+# Section XIX: Rules of Procedure.
+
+Subject to the power of alteration and revocation hereinafter contained, the General Rules of procedure and the Schedule thereto annexed, specified in the second Schedule to this Act, shall henceforth be the sole authority by which all matters and questions of Practice Pleading and Procedure in all actions, suits and other proceedings, Civil and Criminal in the said Court shall be regulated and determined; except only those matters as to which the Practice of any of the Superior Courts of England is in the said Rules expressly retained:
+Provided always that the Rules of the Supreme Court (May 2, 1844) touching the administration of estates and effects of persons deceased, and the Rules (December 17, 1845) touching official administration shall have the same force and effect as though this Act had not been passed.

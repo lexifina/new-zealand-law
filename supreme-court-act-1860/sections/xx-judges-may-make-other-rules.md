@@ -1,0 +1,3 @@
+# Section XX: Judges may make other Rules.
+
+It shall be lawful for the Judges of the said Court from time to time by other Rules to be made for that purpose to alter or revoke the aforesaid Rules or any of them, or any other Rules of the Court which now may or hereafter shall be in force, and also from time to time to make such additional Rules, touching the Practice Pleading and Procedure of the Court in all matters, both Civil and Criminal, as the Judges may deem advisable; and all Rules so made or altered shall have the same force and effect as if they had been inserted in the 2nd Schedule to this Act.

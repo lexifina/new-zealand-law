@@ -1,0 +1,3 @@
+# Section XVIII: Power of Judges on Circuit.
+
+It shall be lawful for a single Judge of the Court on Circuit or otherwise, to hear and determine all cases of Crimes and Misdemeanors committed within the District which shall have been assigned to him as aforesaid, and any issues of fact joined in any action or proceeding in the Court, within the District or removed to such District for trial out of any other District by virtue of any General Rules of the Court, and to exercise all such powers and jurisdiction as Courts of Oyer and Terminer and Gaol Delivery and Assize and Nisi Prius have in England.
