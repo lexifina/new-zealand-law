@@ -1,5 +1,7 @@
-# Section 29: Joint hearing of claims for compensation under Iron and Steel Industry Act, 1937.
+# Section 29: Joint hearing of claims for compensation under Iron and Steel Industry Act 1937
 
-### 1937, No. 33
+*[repealed]*
 
-The hearings of any of the proceedings upon any two or more claims for compensation under section fifteen of the Iron and Steel Industry Act, 1937, or in respect of the taking by a Proclamation dated the fifteenth day of April, nineteen hundred and forty-one, under that Act and under the Public Works Act, 1928, of lands for the establishment of iron and steel works and subsidiary undertakings may take place at the same time before the Compensation Courts constituted or to be constituted for the determination of such two or more claims respectively sitting together, and in respect of each of such two or more claims the award made by the Compensation Court constituted or to be constituted, for the determination of such claim, and all the proceedings leading up to and following upon such award, shall be as valid and effectual as if such claim had been heard separately by such Compensation Court.
+## History
+
+- Section 29: repealed, on 1 October 1954, by section 37(e) of the Finance Act 1954 (1954 No 90).

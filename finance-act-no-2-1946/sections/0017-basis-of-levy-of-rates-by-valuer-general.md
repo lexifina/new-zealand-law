@@ -1,3 +1,7 @@
-# Section 17: Basis of levy of rates by Valuer-General.
+# Section 17: Basis of levy of rates by Valuer-General
 
-It is hereby declared that it is, and always has been, lawful for the Valuer-General when making and levying any rates pursuant to section fifty-eight or section fifty-nine of the principal Act to take into consideration, in fixing the amount of the rates, the possibility or probability that some of the ratepayers may partly or wholly fail to pay the rates.
+*[repealed]*
+
+## History
+
+- Section 17: repealed, on 1 April 1958, by section 158(1) of the Hospitals Act 1957 (1957 No 40).

@@ -1,7 +1,7 @@
-# Section 10: Amending provisions as to interest on unpaid death duties.
+# Section 10: Amending provisions as to interest on unpaid death duties
 
-- **((1))** The Minister of Stamp Duties or the Commissioner of Stamp Duties, acting with the general or special authority of the Minister, may, if he thinks fit, reduce, remit, or refund the interest payable on any unpaid death duties under subsection two of section twenty-six of the Death Duties Act, 1921, where he is satisfied that the failure to pay the duties was not due to any default of the administrator or other person liable to pay the duties, and that because of the nature of the assets the payment or retention of the interest would create a hardship; but no such refund shall be made unless application therefor is received by the Commissioner within six months after the payment of the interest.
+*[repealed]*
 
-### 1932, No. 11
+## History
 
-- **((2))** Any Order in Council under section sixty-one of the Finance Act, 1932, fixing the rate of interest payable on unpaid death duties may provide for a reduction of the rate so fixed in any case where the death duties are paid within a specified period after the death of the deceased person, and may provide for a reduction of the rate so fixed in any case where the Commissioner is satisfied there has been no undue delay on the part of the administrator or other person liable in the payment of the duties and that the assets of the estate and the income earned therefrom are such that payment of interest at the higher rate would create a hardship.
+- Section 10: repealed (with effect on 21 July 1995), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).

@@ -1,3 +1,7 @@
-# Section 33: Security on loans to employers for workers’ dwellings.
+# Section 33: Security on loans to employers for workers' dwellings
 
-Section forty-five of the Housing Act, 1919, is hereby amended by omitting from subsection four the words and may be further secured, and substituting the words or may be secured.
+*[repealed]*
+
+## History
+
+- Section 33: repealed, on 21 October 1955, by section 42(1) of the Housing Act 1955 (1955 No 51).
