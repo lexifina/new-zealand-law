@@ -1,0 +1,5 @@
+# Section 5: Appropriation of £1,873,350 out of Public Works Fund.
+
+- **((1.))** All sums granted as aforesaid out of the Public Works Fund by this Act, together with the sums granted out of that fund by the other Acts mentioned in the Second Schedule hereto, amounting in the whole to one million eight hundred and seventy-three thousand three hundred and fifty pounds, as appears by the said Second Schedule, are hereby appropriated for the several works and services expressed in the several votes specified in the Abstract in the said Second Schedule.
+
+- **((2.))** Where any of the moneys appropriated by this section for the construction, maintenance, and supervision of roads, bridges, and other public works are by the estimates for the current financial year as approved by the House of Representatives allocated for the construction, maintenance, or supervision of any particular road or bridge, the moneys so allocated, or any portion thereof, may be expended for the construction or maintenance of any other road or bridge (within the district of the same local authority) for which no specific provision is made by the said estimates.
