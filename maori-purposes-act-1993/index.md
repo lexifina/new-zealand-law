@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Mana Enterprises Scheme
+### Part 1: Mana enterprises scheme
 
 - [Section 2: Objects](sections/0002-objects.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
@@ -20,7 +20,7 @@
 - [Section 11: Goods and services tax](sections/0011-goods-and-services-tax.md)
 - [Section 12: Savings in respect of Land Transfer Act 1952](sections/0012-savings-in-respect-of-land-transfer-act-1952.md)
 
-### Part II: Kokiri Centres
+### Part 2: Kokiri Centres
 
 - [Section 13: Commencement](sections/0013-commencement.md)
 - [Section 14: Repeal of provision authorising establishment and maintenance of Kokiri Centres](sections/0014-repeal-of-provision-authorising-establishment-and-maintenance-of-kokir.md)
