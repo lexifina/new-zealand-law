@@ -1,0 +1,3 @@
+# Section 3: Form of sentence in cases of high treason.
+
+In all cases of high treason in which as the law now stands the sentence or judgment ordained by law is as aforesaid the sentence or judgment to be pronounced or awarded from and after the passing of this Act against any person convicted or adjudged guilty of such high treason whether committed before or after the passing of this Act and whether the trial of such person shall have been commenced or concluded before the passing of this Act or not shall be That such person shall be taken to the place of execution and be there hanged by the neck until such person be dead.
