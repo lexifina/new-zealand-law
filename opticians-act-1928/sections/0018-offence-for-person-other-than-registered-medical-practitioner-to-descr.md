@@ -1,0 +1,3 @@
+# Section 18: Offence for person other than registered medical practitioner to describe himself as oculist.
+
+Every person, whether registered under this Act or not, commits an offence and is liable to a fine of twenty pounds who, not being a registered medical practitioner, assumes the title of oculist or eyesight specialist, or uses or causes to be used in connection with his business, trade, calling, or profession any written words, titles, initials, or abbreviation of words, titles, or initials, which are intended or may reasonably cause any person to believe that he is qualified to practise medical or surgical treatment of the eye.
