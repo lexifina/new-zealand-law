@@ -1,0 +1,3 @@
+# Section 2: Additional persons having lawful custody of bodies.
+
+In addition to the persons specified in section nine of The Anatomy Act, 1875 (hereinafter called the said Act), any officer of police shall be a person having the lawful possession of any body of which he has undertaken the charge in the course of his duty, and the keeper of any asylum or public establishment wherein destitute persons are housed shall be a person having the lawful possession of the body of any person who shall die therein; and in interpreting the said section neither the last clause thereof nor this section shall be deemed to restrict the generality of the first clause thereof.
