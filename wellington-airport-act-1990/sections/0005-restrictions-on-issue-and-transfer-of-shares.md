@@ -1,9 +1,7 @@
 # Section 5: Restrictions on issue and transfer of shares
 
-- **((1))** No equity securities in the company shall be issued, allotted, sold, or otherwise disposed of, to any person or body other than the Crown, a local authority, or Airways Corporation of New Zealand Limited.
+*[expired]*
 
-- **((2))** Nothing in subsection (1) of this section applies to redeemable preference shares that—
+## History
 
-  - **((a))** Are not convertible into shares of any other class; and
-
-  - **((b))** Do not confer any rights to vote at any general meeting of the company.
+- Section 5: expired, on 1 May 1992, by clause 2 of the Wellington Airport Act Order 1992 (SR 1992/67).
