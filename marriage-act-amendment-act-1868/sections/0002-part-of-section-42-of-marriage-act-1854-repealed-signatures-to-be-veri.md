@@ -1,0 +1,3 @@
+# Section 2: Part of section 42 of Marriage Act 1854 repealed. Signatures to be verified by solemn declaration before a Justice in prescribed form.
+
+So much of the forty-second section of The Marriage Act 1854 as provides that the certificate in the said section referred to shall be attested by two Justices of the Peace is hereby repealed and in lieu thereof it is enacted that the signatures to any such certificate referred to in the said section of the said Act shall be attested by some person who shall verify the same by solemn declaration before a Justice of the Peace in the form set forth in the Schedule hereto and appended to such certificate and signed by such person and if any person shall make any such declaration falsely he shall be guilty of a misdemeanor.
