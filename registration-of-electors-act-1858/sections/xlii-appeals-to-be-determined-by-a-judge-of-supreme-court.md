@@ -1,0 +1,5 @@
+# Section XLII: Appeals to be determined by a Judge of Supreme Court.
+
+All appeals or matters of appeal, from or in respect of any decision of any Revising Officer, entertained in manner hereinbefore mentioned, shall be determined by a Judge of the Supreme Court in such manner and form, and subject to such rules and regulations, as the Judge of any Judicial District shall from time to time, by any rule or order made for regulating the practice and proceedings in such appeals, order and direct in respect of such Judicial District:
+Provided always, that it shall be lawful for any Judge to determine any such matter of appeal without any argument in open Court, or to direct an argument in open Court, if he shall think fit; and in such latter case, he shall cause notice to be given by the Registrar or Deputy Registrar to the persons who shall, in his opinion, be the proper parties to the appeal, to appear on a day and at a place to be fixed by the said Judge for that purpose:
+Provided always, that if both or either of the parties shall neglect to attend, it shall be lawful for the said Judge to determine the said appeal in their or his absence.

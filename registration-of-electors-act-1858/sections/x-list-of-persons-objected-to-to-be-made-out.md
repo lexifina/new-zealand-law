@@ -1,0 +1,3 @@
+# Section X: List of persons objected to to be made out.
+
+The Registration Officer shall within the first 7 days of the month of May, make out an alphabetical List, in the form numbered 5 in the said Schedule, of all persons objected to as aforesaid, and if he shall have reasonable cause to believe that any person whose name shall be on the said List of Voters is dead, or from any cause whatever is not entitled to be on the Electoral Roll, in respect of any qualification stated in such List, and is not objected to, he shall insert the name of such person in the list of persons so objected to, and shall affix his name as the objector thereto.

@@ -1,0 +1,3 @@
+# Section XVIII: Revising Officer to notify his appointment, and Registration Officer to transmit Lists &c.
+
+Every Revising Officer shall, as early as conveniently may be after his appointment, notify the same to the Registration Officers of the several Electoral Districts for which he shall have been appointed, and every such Registration Officer shall, on or about the 10th day of May, transmit to such Revising Officer the List of Voters for revision, together with an authentic copy of the Lists to be published in pursuance of the eleventh and twelfth sections respectively of this Act, and all the original claims and declarations and notices of objection which such Registration Officer shall have received.

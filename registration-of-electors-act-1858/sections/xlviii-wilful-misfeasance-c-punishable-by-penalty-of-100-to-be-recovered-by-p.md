@@ -1,0 +1,3 @@
+# Section XLVIII: Wilful misfeasance, &c., punishable by penalty of £100, to be recovered by party aggrieved.
+
+Every Public Officer, or other person required by this Act to do any matter or thing shall for every wilful misfeasance, or wilful act of commission or omission contrary to this Act, forfeit to any party aggrieved, the penal sum of £100, or such less sum as the Jury before whom may be tried any action to be brought for the recovery of the before mentioned sum shall consider just, to be recovered by such party, with full costs of suit, by action in Her Majesty’s Supreme Court of New Zealand, and the sum so recovered shall be in full for all damages for such misfeasance, or act of commission or omission.

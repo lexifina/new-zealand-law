@@ -1,0 +1,3 @@
+# Section XXXII: Returning Officer to examine copies and sign sufficient number for persons to take the poll at all the polling places.
+
+The Returning Officer shall carefully examine the written or printed copies with the original Lists so signed as aforesaid, and such copies being made strictly accurate shall sign three copies, one for his own use, one for the use of the Registration Officer, and the third for transmission as hereinafter provided, and shall also sign a sufficient number of accurate copies, so that at any election there may be a signed copy for the use of the person who shall take the Poll at each Polling place for the Electoral District to which the same relates.

@@ -1,0 +1,6 @@
+# Section XXXVI: Revising Officers may give costs in certain cases.
+
+If in any case it shall appear to any Revising Officer that any person under this Act has made, or attempted to sustain, any groundless or frivolous and vexatious claim or objection to have any name inserted or retained in any List of Voters it shall be lawful for the said Revising Officer in his discretion to make such order as he shall think fit for the payment by such person of the costs or of any part of the costs of any person or persons in resisting such claim or objection; and in every such case the said Revising Officer shall make an order in writing, specifying the amount, which he shall order to be paid for such costs, and by and to whom, and when and where the same shall be paid, and shall date and sign the said order, and deliver it to the person to whom the said sum shall therein be ordered to be paid:
+Provided always, that the sum so ordered to be paid by way of costs shall not in any ease exceed the sum of £10.
+Provided also, that no such order shall be made against any Registration Officer.
+Provided further, that no Writ or process for removal of any such order or of any warrant issued in respect of the same into the Supreme Court of New Zealand shall be allowed or granted.

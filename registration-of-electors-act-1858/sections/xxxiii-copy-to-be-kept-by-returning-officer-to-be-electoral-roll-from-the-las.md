@@ -1,0 +1,3 @@
+# Section XXXIII: Copy to be kept by Returning Officer to be Electoral Roll from the last day of September to first day of October in succeeding year.
+
+The said Copy so to be signed and kept by the Returning Officer for his own use, shall be the Electoral Roll of persons entitled to vote at any Election which shall take place for the same Electoral District between the last day of September in the year wherein such Electoral Roll shall have been made, and the first day of October in the next succeeding year but one, and in case the same shall be lost or mislaid, the Copy to be transmitted as hereinbefore provided, shall bedeemed the Electoral Roll for such purpose.

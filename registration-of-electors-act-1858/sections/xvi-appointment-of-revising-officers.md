@@ -1,0 +1,4 @@
+# Section XVI: Appointment of Revising Officers.
+
+The Governor shall, in or about the month of April in every year, appoint so many competent persons as he may deem necessary who shall be called Revising Officers, to revise the lists of voters for that year in the several Electoral Districts of the Colony:
+Provided always, that no member of the House of Representatives, nor any Superintendent, nor any Member of any Provincial Council, shall be appointed a Revising Officer; and that no Revising Officer shall for two years after his appointment be eligible to be elected as a Member of the House of Representatives for any Electoral District for which he shall have been so appointed, nor as Superintendent of the Province in which any such Electoral District shall be situate, nor as a Member of any Provincial Council for any such District, or any District wholly or partially included therein.
