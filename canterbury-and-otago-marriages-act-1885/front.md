@@ -1,0 +1,7 @@
+# Canterbury and Otago Marriages Act 1885: long title
+
+An Act for removing Doubts as to the Validity of certain Marriages solemnized in the Provincial Districts of Canterbury and Otago respectively.
+
+Preamble.WHEREAS by The Marriage Act, 1880, provision is made for the regulation of the solemnization of marriages in New Zealand:And whereas a certain marriage has been solemnized at Amberley, in the Provincial District of Canterbury, by the Reverend William McGregor, a minister of the Presbyterian Church of New Zealand, and other marriages have been solemnized at Hawea Elat and at Lower Hawea, in the Provincial District of Otago, by the Reverend Charles Connor, a minister of the Presbyterian Church of Otago and Southland, and another marriage has been solemnized at Invercargill, also in the Provincial District of Otago, by the Reverend Thomas Harrington, a Baptist minister:And whereas doubts are entertained as to the validity of the said marriages by reason of a non-compliance with the provisions of the said Act, the names of the aforesaid several ministers having been omitted from the List of Officiating Ministers, of which they were not cognizant at the time of the solemnization of such marriages respectively:And whereas such non-compliance has not arisen in consequence of any wilful neglect or default on the part of the parties to the said marriages:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
