@@ -1,0 +1,3 @@
+# Section 17: Workman upon payment to sign a discharge.
+
+The workman shall, upon the request of the person paying to him the demand specified in any order for payment under this Act, and at the time of receiving the same, sign a discharge therefor in the said Form No. 3 set forth in the Schedule hereto or to the effect thereof.

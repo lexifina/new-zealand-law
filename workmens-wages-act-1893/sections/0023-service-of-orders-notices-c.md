@@ -1,0 +1,4 @@
+# Section 23: Service of orders, notices, &c.
+
+All notices, orders, or documents by this Act required to be served on any person shall be served either personally or by registered letter addressed and posted to the last-known place of abode or business of such person, or shall be served in such manner and upon such person as the rules direct, or as the Court or the Judge thereof shall in any particular case by memorandum indorsed on the notice, order, or document served, direct.
+Service by post shall not be deemed to have been effected until the time when the notice, order, or document would be delivered in the ordinary course of the post.

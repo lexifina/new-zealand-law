@@ -1,0 +1,3 @@
+# Section 21: Court may award costs.
+
+In all proceedings under this Act the Court shall have power to award costs to any of the parties to such proceedings.

@@ -1,0 +1,3 @@
+# Section 19: Act not to apply to personal chattels in possession of workman.
+
+Nothing in this Act shall be construed to lessen the security held in respect of work done upon a movable chattel by a workman, who has a right of a lien thereon and may retain or sell the same in payment of his work, under the provisions of sectoin forty-four of The Contractors’ and Workmen’s Lien Act, 1892.
