@@ -1,0 +1,3 @@
+# Section II: Governor may increase the number of members forming a Court.
+
+It shall be lawful for the Governor from time to time by Commission or Order in Council to add an additional or other member or members to the members already constituting any Court or Courts established or to be established under the said Act as to him shall seem fit without reconstituting such Court or Courts as aforesaid *ab initio* and any Court whose members shall be so increased or shall have been so increased before the passing of this Act shall be deemed to be and to have been constituted as if the foregoing provision had formed part of the recited Act.
