@@ -1,0 +1,3 @@
+# Section 49: Allowance for survey.
+
+When land is surveyed by the applicant at his own expense he shall be entitled to an allowance according to a scale to be from time to time fixed by the Commissioner for the cost thereof not exceeding in any case after the rate of one shilling an acre.

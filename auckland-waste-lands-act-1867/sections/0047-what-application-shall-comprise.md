@@ -1,0 +1,3 @@
+# Section 47: What application shall comprise.
+
+Provided always that every application for general country land shall comprise not less than forty acres and shall so far as the features of the country will permit be of a rectangular form and when fronting on a road river lane or coast be of a depth when practicable not less than three times the length of the frontage and no application which does not comply with these requirements shall be granted but it shall be competent for any applicant with the consent of the Commissioner to amend his application so that any such alteration in no way interferes with any other application duly made at the time.

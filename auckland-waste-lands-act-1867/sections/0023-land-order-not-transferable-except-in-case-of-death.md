@@ -1,0 +1,3 @@
+# Section 23: Land order not transferable except in case of death.
+
+No such land order shall be transferable but in the event of the death before the expiration of the five years as hereinafter mentioned of any person to whom any land order shall have been granted in respect of his own emigration all his right and interest under such order shall vest in his appointee constituted in writing or in default of such an appointee in his legal representative who shall be at once entitled to a grant of the land in case all the terms and conditions to which such deceased person was subject have been fulfilled up to the time of his death.

@@ -1,0 +1,3 @@
+# Section 59: If work satisfactorily completed Superintendent may grant authority to give land scrip.
+
+When the said work is completed it shall be examined by a competent person to be appointed by the Superintendent and if such person shall report that the same is constructed in accordance with the plans and specifications and with proper materials and proper workmanship the Superintendent shall give authority to the Commissioner to grant to such person land scrip to the extent of one-half of the value of the work performed such value to be fixed by some competent person to be appointed by the Superintendent in that behalf.

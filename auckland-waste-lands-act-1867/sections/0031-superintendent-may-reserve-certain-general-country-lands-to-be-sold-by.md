@@ -1,0 +1,3 @@
+# Section 31: Superintendent may reserve certain general country lands to be sold by auction.
+
+The Superintendent may from time to time reserve such general country land as he may think fit for sale by auction and the same shall be sold in like manner as is prescribed for the sale of town and suburban land Provided always that the Superintendent may withdraw at any time such land from sale or selection it shall be lawful for the Commissioner to sell at the rate of ten shillings an acre to the grantee or owner of any contiguous land any small piece of country land lying next to such granted property and between it and any block line creek river run or road the piece of land so to be sold not to exceed eighty acres.

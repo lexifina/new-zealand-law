@@ -1,0 +1,3 @@
+# Section 20: Any person may purchase at upset price land not sold at auction.
+
+It shall be lawful for any person within twelve calendar months after any auction to become the purchaser by private contract of any land so put up for sale as aforesaid and not knocked down to any bidder on paying for the same in cash the upset price at which the same was put up for sale Provided always that it shall be lawful for the Superintendent instead of permitting any land to be purchased as authorized by the last two clauses to cause any lands which shall not have been already applied for under the said clauses to be put up again to auction giving such notice thereof as is hereinbefore provided in respect of land to be offered at auction.

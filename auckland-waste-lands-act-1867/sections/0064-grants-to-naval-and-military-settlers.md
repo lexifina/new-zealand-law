@@ -1,0 +1,3 @@
+# Section 64: Grants to Naval and Military Settlers.
+
+It shall be lawful for land to the extent set forth in the clauses relating to naval and military settlers in The Auckland Waste Lands Act 1858 to be granted to any naval and military settler who may have *bond fide* within twelve months prior to the first day of March one thousand eight hundred and sixty-seven retired from Her Majesty’s service with a view to settling in New Zealand notwithstanding that such settler may not have applied for a land order prior to the said date Provided that nothing herein contained shall entitle military officers coming over to New Zealand on duty to obtain land orders for themselves or families.
