@@ -1,0 +1,5 @@
+# Section 6: Employment of transferred employees deemed to be continuous
+
+- **(1)** Every employee of the department who is transferred to Terralink pursuant to section 3(1) shall, on the date of the transfer, become an employee of Terralink but, for the purposes of every enactment, law, contract, and agreement relating to the employment of each such employee, the contract of employment of that employee that applied immediately before the commencement of this section in respect of that person's employment in the department shall be deemed to have been unbroken and that employee's period of service with the department, and every other period of service of that employee that is recognised by the department as continuous service, shall be deemed to have been a period of service with Terralink.
+
+- **(2)** No employee of the department who is transferred to Terralink pursuant to section 3(1) shall be entitled to receive any payment or other benefit for redundancy or otherwise by reason only of that person ceasing by virtue of that transfer to be an employee of the department.
