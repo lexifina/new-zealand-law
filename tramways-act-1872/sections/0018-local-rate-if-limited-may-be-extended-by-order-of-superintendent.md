@@ -1,0 +1,3 @@
+# Section 18: Local rate, if limited, may be extended by order of Superintendent.
+
+Where the local rate is limited by law to a certain amount, and is by reason of such limitation insufficient for the payment of such expenses, and if the local authority shall not have been incorporated under The Municipal Corporations Act, 1867, or if Part XVI. of the said Act shall not have been applied thereto, the limit of such local rate may, for the purposes of payment of such expenses, be extended by a resolution adopted first by the local authority, and afterwards by the ratepayers as hereinafter provided, and such extension shall be to such an amount as shall be specified in such resolution.

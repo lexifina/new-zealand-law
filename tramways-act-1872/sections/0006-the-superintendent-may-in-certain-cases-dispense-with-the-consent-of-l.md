@@ -1,0 +1,3 @@
+# Section 6: The Superintendent may, in certain cases, dispense with the consent of local authority.
+
+Where it is proposed to lay down a tramway in two or more districts, and any local authority having jurisdiction in any of such districts does not consent thereto, the Governor in Council, on the recommendation of the Superintendent, may nevertheless make an order authorizing the construction of such tramway if he is satisfied, after inquiry, that two-thirds of the length of such tramway is proposed to be laid in a district or in districts the local authority or the local authorities of which district or districts do consent thereto.

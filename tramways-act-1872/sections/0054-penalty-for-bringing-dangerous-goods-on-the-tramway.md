@@ -1,0 +1,3 @@
+# Section 54: Penalty for bringing dangerous goods on the tramway.
+
+No person shall be entitled to carry or to require to be carried on any tramway any goods which may be of a dangerous nature; and if any person send by any tramway any such goods without distinctly marking their nature on the outside of the package containing the same, or otherwise giving notice in writing to the book-keeper or other servant with whom the same are left at the time of such sending, he shall be liable to a penalty not exceeding twenty pounds for every such offence; and it shall be lawful for such promoters or lessees to refuse to take any parcel that they may suspect to contain goods of a dangerous nature, or require the same to be opened to ascertain the fact.

@@ -1,0 +1,4 @@
+# Section 93: Superintendent and Provincial Council may by Act or Ordinance set apart land.
+
+In order to encourage the construction of tramways in any Province, grants of Waste Lands of the Crown may be made to the promoters of any tramways, but such grants shall only be made in cases where the Legislature of the Province in which the tramway is proposed to be or has been made shall have by Act or Ordinance specified the land to be granted, and the person to whom the same is to be granted, and the conditions to be performed by such person.
+Every such Act or Ordinance shall be reserved for the assent of the Governor; and if the promoters are a local authority as defined in the First Schedule to this Act, the land shall be dealt with by such local authority in such manner as shall be provided by an Act or Ordinance of the Province in which the local authority has jurisdiction.

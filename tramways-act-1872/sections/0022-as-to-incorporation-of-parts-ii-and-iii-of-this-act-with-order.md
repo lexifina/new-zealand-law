@@ -1,0 +1,3 @@
+# Section 22: As to incorporation of Parts II. and III. Of this Act with order.
+
+Part II. and Part III. of this Act shall apply to every tramway which is hereafter authorized by any order, and shall be incorporated with such order, and all the said provisions of this Act, save so far as they shall be expressly varied or excepted by any such order, shall apply to the undertaking authorized thereby, so far as the same shall be applicable to such undertaking, and shall, with the provisions of every other Act or part of any Act by law authorized to be incorporated therewith and which shall be incorporated therewith, form part of the said order, and be construed therewith as forming one order, as the case may be.

@@ -1,0 +1,3 @@
+# Section 14: Power to authorize joint work.
+
+Subject and according to the provisions of this Act, the Superintendent may, on a joint application or on two or more separate applications, settle and make an order empowering two or more local authorities respectively jointly to construct the whole or separately to construct parts of a tramway, and jointly or separately to own the whole or parts thereof; and all the provisions of this Act which relate to the construction of tramways shall extend and apply to the construction of the whole and the separate parts of such tramway as last aforesaid, and the form of the order may be adapted to the circumstances of the case.

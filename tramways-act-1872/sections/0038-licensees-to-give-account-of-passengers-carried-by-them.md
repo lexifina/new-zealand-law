@@ -1,0 +1,3 @@
+# Section 38: Licensees to give account of passengers carried by them.
+
+Every licensee shall on demand give to an officer or servant authorized in that behalf by the promoters or their lessees entitled to be paid tolls by such licensee, an exact account in writing, signed by such licensee, of the number of passengers conveyed by any and every carriage used by him on the tramways.

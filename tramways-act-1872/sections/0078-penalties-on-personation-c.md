@@ -1,0 +1,3 @@
+# Section 78: Penalties on personation, &c.
+
+Every person who shall wilfully make a false answer to any one of the questions aforesaid, or who shall poll more than once or offer to poll more than once at the same polling, or who shall personate any other person for the purpose of polling, or who shall fabricate alter destroy deface abstract or purloin any voting paper, shall, on conviction before any two or more Justices for any such offence, be imprisoned for any period not exceeding six months, with or without hard labour, but this provision as to voting more than once shall not apply to any person by reason only of his exercising the right of voting as often as he appears by the roll book to be and is entitled so to do.

@@ -1,0 +1,3 @@
+# Section 65: When rate not annual, scale of votes in proportion.
+
+If the rate in force at the time when the poll is to be taken is not an annual rate but a half-yearly rate, then the amount which the ratepayer is rated at shall, for the purpose of fixing the number of votes be is entitled to give, be computed at double the amount at which he is actually rated; and if such rate be a quarterly rate, then for the purpose aforesaid such amount shall be computed at four times the amount at which he is actually rated; and if such rate be struck for any greater or less a period than aforesaid, the amount shall, for the purpose aforesaid, be computed proportionately.

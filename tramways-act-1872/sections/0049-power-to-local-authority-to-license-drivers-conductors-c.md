@@ -1,0 +1,6 @@
+# Section 49: Power to local authority to license drivers, conductors, &c.
+
+The local authority shall have the like power of making and enforcing rules and regulations, and of granting licenses with respect to all carriages using the tramways, and to all drivers conductors and other persons having charge of or using the same, and to the standings for the same, as they are for the time being entitled to make enforce and grant with respect to hackney carriages and the drivers and other persons having the charge thereof, and to the standings for the same in the streets and district of or under the control of the local authority:
+Provided always that in any district in which any of the powers aforesaid in relation to hackney carriages and the matters aforesaid in connection therewith are vested in any authority other than the local authority of such district, such authority shall have and may exercise the powers by this section conferred upon the local authority:
+
+Provided also that, with regard to any fees payable for or in respect of such licenses, the agreement between the local authority and the promoters, not being a local authority, may provide for the payment of a commuted sum by the promoters to the local authority in lieu of such fees, and in that case all such license fees shall, in accordance with such agreement, be payable to the promoters.

@@ -1,0 +1,3 @@
+# Section 58: Resolution to be first approved by local authority, which authority may then give notice of poll.
+
+After the local authority shall itself have approved of such resolution in the manner provided by the Second Schedule to this Act for approving of applications by local authorities, and have in like manner resolved to submit the same for adoption by the ratepayers, the local authority shall give not less than six weeks’ notice that a poll will be taken of the ratepayers of the district on the question of adopting or not adopting such resolution, and in such notice shall be stated the day on which such polling will commence, and the place at which it is to be held.
