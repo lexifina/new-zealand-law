@@ -1,0 +1,5 @@
+# Section 4: Special jury process in criminal cases.
+
+Whenever a criminal case has been duly entered to be tried by a special jury, and whenever any rule or order for the trial of any criminal case by a special jury has been made, the Registrar, Clerk, or other proper officer of the Court at which any such trial is to be held, shall issue a special precept to the Sheriff of the Sheriff’s district within which such trial is to be held, under their respective hands, commanding him to summon a sufficient number of special jurors to attend and serve on such trial.
+
+The precept shall be in the form contained in the Seventh Schedule of the said Act, or to the like effect, and shall be intituled in the prosecution or other matter; and every such precept shall be delivered to the Sheriff or other person to whom the same is directed seven days before the same is returnable, or such other time as shall be fixed by any general rule or order, and shall command the Sheriff to summon not less than thirty-six special jurors.

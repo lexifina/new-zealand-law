@@ -1,0 +1,3 @@
+# Section 5: Selection of special jurors to be summoned.
+
+Upon receipt of any such special jury precept in criminal cases, the Sheriff shall proceed, in manner indicated by section twenty-two of the said Act, in the selection by ballot of the special jurors to be summoned, in the same manner as he is by the aforesaid section directed to proceed in selecting common jurors; and for this purpose the said section shall be read as if the words special jurors, special jury book, and special jurors in reserve, had respectively been inserted therein in lieu of the words common jurors in use, common jury book, and common jurors in reserve.
