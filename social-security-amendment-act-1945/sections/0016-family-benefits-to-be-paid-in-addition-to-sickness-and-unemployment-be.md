@@ -1,0 +1,5 @@
+# Section 16: Family benefits to be paid in addition to sickness and unemployment benefits.
+
+Subject to the provisions of Part II of the principal Act (with the exception of paragraph (*a*) of the proviso to section thirty), where a sickness benefit or an unemployment benefit is payable for any period not later than the thirty-first day of March, nineteen hundred and forty-six, to a beneficiary who is the father or the mother of any child or children within the meaning of section twenty-eight of the principal Act, a family benefit in respect of the child or children shall be paid for the same period:
+
+Provided that in no case shall the amount payable by way of family benefit for any week, together with the amount received by the applicant and his family in that week from all sources (including the value of any benefits in kind and any other benefits under Part II of the principal Act received by them), exceed the sum of six pounds ten shillings increased by ten shillings for each child of the applicant.
