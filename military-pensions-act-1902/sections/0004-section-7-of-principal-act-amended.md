@@ -1,0 +1,3 @@
+# Section 4: Section 7 of principal Act amended.
+
+Section seven of the principal Act is hereby amended by repealing the words six months after his being first certified to be ill, in paragraph (*b*) thereof, and substituting the following in lieu thereof: twelve months after his having first been removed from duty on account of such illness, provided the illness is certified to have commenced during and as the result of active operations; or, if he died in consequence of injuries received in the performance of military duty otherwise than in action, within twelve months after having been injured.
