@@ -1,0 +1,5 @@
+# Section 32: Special provisions as to certain existing licences
+
+- **((1))** Notwithstanding anything in paragraph (cc) of section 72 of the principal Act (as enacted by section 2(1) of the Sale of Liquor Amendment Act 1963), where at the passing of this Act any local authority is the holder of a provisional hotel premises licence issued under section 304 of the principal Act in respect of any premises or part of any premises of which the local authority is, and was at the commencement of the principal Act, the owner, being premises situated on any land vested in or under the control of the local authority, the provisional licence shall be deemed to have been lawfully issued; and a hotel premises licence may be issued to the local authority, in accordance with the principal Act, in respect of such licensed premises and may be held by it, subject to the principal Act, so long as it continues to be the owner of such premises.
+
+- **((2))** Nothing in this section shall authorise any local authority to hold any hotelkeeper’s licence in respect of any such premises or to be the owner of the business of the licensed premises or to conduct such business.
