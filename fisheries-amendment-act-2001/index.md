@@ -1,0 +1,38 @@
+# Fisheries Amendment Act 2001
+
+- Act 2001 No 65
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 4: Meaning of term associated person](sections/0004-meaning-of-term-associated-person.md)
+- [Section 5: Notification of eligibility to receive provisional catch history](sections/0005-notification-of-eligibility-to-receive-provisional-catch-history.md)
+- [Section 6: Notification of allocation of provisional catch history](sections/0006-notification-of-allocation-of-provisional-catch-history.md)
+- [Section 7: Transfer of provisional catch history](sections/0007-transfer-of-provisional-catch-history.md)
+- [Section 8: Administration of sections 56 and 57](sections/0008-administration-of-sections-56-and-57.md)
+- [Section 9: Aggregation limits](sections/0009-aggregation-limits.md)
+- [Section 10: Minister may consent to persons holding quota in excess of aggregation limits](sections/0010-minister-may-consent-to-persons-holding-quota-in-excess-of-aggregation.md)
+- [Section 11: Quota held in excess of aggregation limits to be forfeit](sections/0011-quota-held-in-excess-of-aggregation-limits-to-be-forfeit.md)
+- [Section 12: Provisions relating to forfeit property](sections/0012-provisions-relating-to-forfeit-property.md)
+- [Section 13: Minimum holdings of annual catch entitlement](sections/0013-minimum-holdings-of-annual-catch-entitlement.md)
+- [Section 14: New sections 78 to 79B substituted](sections/0014-new-sections-78-to-79b-substituted.md)
+- [Section 15: Issue of licences](sections/0015-issue-of-licences.md)
+- [Section 16: All fishing to be authorised by fishing permit unless specific exemption held](sections/0016-all-fishing-to-be-authorised-by-fishing-permit-unless-specific-exempti.md)
+- [Section 17: Issue of fishing permit](sections/0017-issue-of-fishing-permit.md)
+- [Section 18: Notification and certification by Secretary of Foreign Affairs and Trade](sections/0018-notification-and-certification-by-secretary-of-foreign-affairs-and-tra.md)
+- [Section 19: Taking and transportation of fish, etc, on high seas using New Zealand ships](sections/0019-taking-and-transportation-of-fish-etc-on-high-seas-using-new-zealand-s.md)
+- [Section 20: Powers for purpose of ascertaining financial status or interest in forfeit property of certain persons](sections/0020-powers-for-purpose-of-ascertaining-financial-status-or-interest-in-for.md)
+- [Section 21: Crown caveats preventing registration of transactions](sections/0021-crown-caveats-preventing-registration-of-transactions.md)
+- [Section 22: New section 240 substituted](sections/0022-new-section-240-substituted.md)
+- [Section 23: Penalties](sections/0023-penalties.md)
+- [Section 24: New section 255 substituted](sections/0024-new-section-255-substituted.md)
+- [Section 25: Forfeiture for section 252(2), (3), and (5) offences, offences carrying fine of $100,000, repeat offences, and serious non-commercial offence](sections/0025-forfeiture-for-section-252-2-3-and-5-offences-offences-carrying-fine-o.md)
+- [Section 26: Forfeiture for section 252(1) or (4) offence](sections/0026-forfeiture-for-section-252-1-or-4-offence.md)
+- [Section 27: General provisions relating to forfeiture](sections/0027-general-provisions-relating-to-forfeiture.md)
+- [Section 28: Provisions relating to forfeit property](sections/0028-provisions-relating-to-forfeit-property.md)
+- [Section 29: Decision of Committee](sections/0029-decision-of-committee.md)
+- [Section 30: General regulations](sections/0030-general-regulations.md)
+- [Section 31: Provision relating to minimum quota holdings](sections/0031-provision-relating-to-minimum-quota-holdings.md)
+- [Section 32: Conversion of holdings from old register to new register](sections/0032-conversion-of-holdings-from-old-register-to-new-register.md)
