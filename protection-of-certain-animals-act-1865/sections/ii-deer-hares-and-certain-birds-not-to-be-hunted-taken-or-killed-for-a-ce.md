@@ -1,0 +1,5 @@
+# Section II: Deer hares and certain birds not to be hunted taken or killed for a certain time.
+
+### Governor may alter protection.
+
+No deer of any kind hare swan wild goose or wild duck of any imported species whatever partridge English plover rook starling thrush or blackbird shall be hunted shot taken or killed at any time whatever before the first day of May which shall be in the year one thousand eight hundred and seventy and after that day only during the months of May June July and August in any year Provided always that it shall be lawful for the Governor by Order in Council published in the *New Zealand Gazette* to declare as to any part or parts of the Colony that the whole or any of the animals or birds specified in this section or any other animals or birds which may be hereafter proclaimed as under the protection of this Act may be hunted shot taken or killed during the months of May June July and August in each year before the first day of May one thousand eight hundred and seventy.
