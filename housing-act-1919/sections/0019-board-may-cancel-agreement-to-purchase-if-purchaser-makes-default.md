@@ -1,0 +1,5 @@
+# Section 19: Board may cancel agreement to purchase if purchaser makes default.
+
+- **((1.))** If the purchaser of any dwelling pursuant to an agreement under this Part of this Act makes default in complying with the terms of his agreement or with any of the provisions of this Part of this Act, the Board may, in its discretion, cancel the agreement upon giving to the purchaser not less than one month’s notice in writing of its intention so to do; and on the cancellation of the agreement the purchaser shall give up possession of the dwelling to the Board.
+
+- **((2.))** Upon the cancellation of any agreement as aforesaid the Board shall refund to the purchaser the amount of purchase-money paid by him, less any amounts due and owing by the purchaser in respect of interest or other charges at the date of cancellation, and any amount properly chargeable to the purchaser in the opinion of the Board in respect of depreciation, and also less any expenditure incurred or loss suffered by the Board in connection with the cancellation of the agreement and the disposal of the dwelling to another purchaser or tenant.
