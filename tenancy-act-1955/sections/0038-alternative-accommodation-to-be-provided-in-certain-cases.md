@@ -1,0 +1,23 @@
+# Section 38: Alternative accommodation to be provided in certain cases.
+
+### 1948, No. 76, s. 25 1950, No. 28, ss. 8(2), 11, 12, 13 1953, No. 47, s. 6(3)
+
+- **((1))** An order to which section thirty-six of this Act relates shall not be made by any Court on any of the grounds specified in paragraphs (*d*), (*e*), (*f*), (*g*), (*k*), or (*o*) of that section unless the Court is satisfied either—
+
+  - **((a))** That suitable alternative accommodation is available for the tenant or will be available for him when the order takes effect; or
+
+  - **((b))** That the hardship caused to the landlord or any other person by the refusal of the Court to make an order for possession or ejectment would exceed the hardship caused to the tenant or any other person by the making of such an order:
+
+    Provided that this subsection shall not apply to any application for an order in respect of any dwellinghouse on the ground specified in paragraph (*d*) of section thirty-six of this Act made by a landlord who has been the landlord or one of the landlords of the premises throughout the period of three years immediately preceding the date of the application or who, being in receipt of an age benefit out of the Social Security Fund, has been the landlord or one of the landlords of the premises throughout the period of two years immediately preceding the date of the application; but nothing in this proviso shall be construed to limit the operation of subsection one of section thirty-seven of this Act:
+
+    Provided also that, where during the period of three years or two years, as the case may be, referred to in the last preceding proviso any person has become entitled to the interest in the premises of his or her wife or husband who had been a landlord thereof since the beginning of that period, that person shall be deemed for the purposes of that paragraph to have been a landlord of the premises throughout that period:
+
+    Provided further that this subsection shall not apply to any application for an order in respect of any property on the ground specified in paragraph (*e*) of section thirty-six of this Act made by a landlord who has after the eighteenth day of September, nineteen hundred and fifty (whether before or after the commencement of this Act) served on the tenant not less than one year’s notice of the landlord’s intention to make the application on that ground, and has been the landlord or one of the landlords of the premises throughout the period of two years immediately preceding the date of service of the notice; but in any such case the Court, in addition to its other powers, shall have power, upon application made by the tenant, to adjourn the proceedings for any period not exceeding six months if the Court considers that in the circumstances of the case it is just and equitable to do so; but nothing in this proviso shall be construed to limit the operation of subsection one of section thirty-seven of this Act.
+
+- **((2))** An order to which section thirty-six of this Act relates shall not be made by any Court on any of the grounds specified in paragraphs (*h*), (*i*), (*p*), or (*q*) of that section unless the Court is satisfied that suitable alternative accommodation is available for the tenant or will be available for him when the order takes effect.
+
+- **((3))** In any proceedings to which this section or paragraph (*r*) of section thirty-six of this Act applies, the burden of proving that suitable alternative accommodation is or will be available for the tenant shall be on the applicant for the order; but the Court may accept as sufficient evidence that such accommodation is or will be available a certificate to that effect signed by a Rents Officer, or a certificate signed by or on behalf of the owner of any dwellinghouse or property that that dwellinghouse or property will be available for the tenant in the event of an order being made.
+
+- **((4))** In any proceedings to which this section applies, where the Court is satisfied that any alternative accommodation is or will be available for the tenant as aforesaid, that accommodation shall be deemed to be suitable unless the Court is satisfied that it is inadequate for the needs of the tenant, or is of an unreasonably low standard, or is for any special reason unsuitable for the tenant:
+
+  Provided that this subsection shall not apply to any application for an order on the ground specified in paragraph (*r*) of section thirty-six of this Act; but in any such case the burden of proving that any alternative accommodation that is or will be available for the tenant is suitable shall be on the applicant for the order.
