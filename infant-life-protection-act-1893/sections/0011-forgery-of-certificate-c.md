@@ -1,0 +1,3 @@
+# Section 11: Forgery of certificate, &c.
+
+If any person make any false representation, or forge any certificate, or make use of any forged certificate knowing it to be forged, with intent to obtain the registration either of such person or of any other person under this Act, or falsify any roll kept in pursuance of the provisions of the last-preceding section, or furnish false particulars of any matter which is required to be entered in such roll, such person shall be guilty of an offence against this Act, and shall on conviction be liable to imprisonment for a period not exceeding six months or to a penalty not exceeding twenty-five pounds.

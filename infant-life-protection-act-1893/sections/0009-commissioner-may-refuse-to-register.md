@@ -1,0 +1,3 @@
+# Section 9: Commissioner may refuse to register.
+
+The Commissioner may refuse to register any person applying for registration under this Act, or to renew any registration, unless he be satisfied by the production of certificates, or, if he think fit to dispense with certificates, by the production of any other evidence, that the person applying to be registered or for a renewal of registration is of good character and able to properly nurse and maintain any infants retained in or received into his or her care or charge in such house; and the Commissioner may refuse to register or renew the registration of any house unless he be satisfied that such house is suitable for the purpose for which it is to be registered, and situated in a suitable locality.
