@@ -1,0 +1,5 @@
+# Section XXVI: Title may be antevested in certain cases.
+
+### Deeds executed before date of grant and after grantee became entitled to be valid.
+
+And whereas it is expedient that the legal estate in lands comprised in grants from the Crown should in certain cases and to a certain extent be deemed to have been in the grantees prior to the dates of such grants Be it therefore enacted that all deeds heretofore or hereafter to be executed by grantees of Crown Lands their heirs and assigns after the dates at which they have or shall become entitled respectively to Crown Grants of the said lands but before the dates of the Crown Grants by which the same have been or shall be subsequently granted shall for the purpose of completing the titles of parties to such deeds but for no other purpose be deemed to have the same force and effect as though the Crown Grants respectively in which such lands are comprised had been executed immediately upon the grantees named therein having become or becoming entitled to receive such Crown Grants respectively.

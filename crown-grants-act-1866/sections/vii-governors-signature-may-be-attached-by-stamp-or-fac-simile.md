@@ -1,0 +1,3 @@
+# Section VII: Governor’s signature may be attached by stamp or fac-simile.
+
+It shall be lawful for the Governor in all Crown Grants of land hereafter to be made by him in the name and on behalf of Her Majesty the Queen or Her successors to cause his signature thereto to be attached by means of a stamp or fac-simile of his sign-manual and grants so signed shall be of the same effect force and validity to all intents and purposes as if the said grants bore the actual autograph or sign-manual of the Governor Provided always that all such grants shall be countersigned by the Secretary for Crown Lands or other person duly appointed by the Governor in that behalf.

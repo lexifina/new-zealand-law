@@ -1,0 +1,3 @@
+# Section XXII: Entries may be amended in certain cases.
+
+With respect to any grant cancelled under the provisions of section sixteen of this Act on account of any error in the name of the grantee it shall be lawful for the Registrar aforesaid at his discretion in lieu of cancelling the entries in his books relating to the land comprised in the grant to correct the name of the grantee wherever it occurs in such entries in accordance with the name in the new grant issued in lieu of the cancelled grant and every entry so corrected shall be of the same force and effect as if it had been originally-made in such corrected form.

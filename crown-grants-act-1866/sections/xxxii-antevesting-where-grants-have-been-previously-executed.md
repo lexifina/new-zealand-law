@@ -1,0 +1,3 @@
+# Section XXXII: Antevesting where grants have been previously executed.
+
+And whereas it may be expedient that the legal estate in lands comprised in Crown Grants should in certain cases be antevested as aforesaid although such grants have been or shall have been previously executed Be it further enacted that it shall be lawful for the Secretary of Crown Lands to indorse on any such grant the day at which the grantee became entitled to receive such grant to be ascertained and certified in manner aforesaid which indorsement shall have the same effect as the insertion of the date in the *habendum* of the grant in manner aforesaid.
