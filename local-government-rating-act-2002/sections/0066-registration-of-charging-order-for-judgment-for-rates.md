@@ -1,0 +1,11 @@
+# Section 66: Registration of charging order for judgment for rates
+
+- **((1))** Despite rule 578 of the High Court Rules, a charging order issued under rule 567 or rule 568 for a judgment for rates, and registered against a rating unit under rule 574, continues in force until a memorandum of satisfaction is registered under rule 577.
+
+- **((2))** Section 20 of the Limitation Act 1950 applies to subsection (1).
+
+- **((3))** If a charging order for a judgment for rates is registered against a rating unit, the ratepayer must not register a dealing against the unit without the consent of the local authority.
+
+- **((4))** This section applies to a charging order made under this Act or under the Rating Powers Act 1988.
+
+- **((5))** This section and sections 67 to 83 do not apply to Māori freehold land or to the rates payable in respect of Māori freehold land.

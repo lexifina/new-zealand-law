@@ -1,0 +1,17 @@
+# Section 75: Application of proceeds of rating sale or lease
+
+The proceeds of a sale or lease under section 71 or section 72 must be applied in the following order:
+
+- **((a))** the Registrar’s fee:
+
+- **((b))** the judgment, and any interest, costs, and disbursements:
+
+- **((c))** any other unsatisfied judgment for rates for the same rating unit, with any interest, costs, and disbursements:
+
+- **((d))** any other rates due at the date of the sale or lease of the same rating unit, whether or not those rates are still recoverable under section 66 (including, in the case of a lease, the rates (if any) that are or become due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
+
+- **((e))** any encumbrance on the rating unit:
+
+- **((f))** any other unsatisfied judgment for rates on other rating units in the district (if the person against whom the judgment is entered is the ratepayer of other rating units), with any interest, costs, and disbursements:
+
+- **((g))** any other rates due at the date of the sale or lease for other rating units owned by that person, whether or not the other rates are outside the period of limitation specified in section 66.
