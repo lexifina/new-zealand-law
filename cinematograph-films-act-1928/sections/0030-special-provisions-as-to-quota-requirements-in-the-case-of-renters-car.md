@@ -1,0 +1,3 @@
+# Section 30: Special provisions as to quota requirements in the case of renters carrying on small business.
+
+Any number of renters, none of whom or of whom not more than one during any of the years specified in the First Schedule hereto acquires for the purposes of his business more than six quota films, may with the consent of the Minister combine for the purpose of satisfying the quota requirements of this Part of this Act for that year, and in any such case all the renters who have so combined shall for the said purpose be regarded as one renter only, and shall accordingly be deemed to have complied with the aforesaid requirements to the same extent as one renter in such circumstances would have complied with those requirements.

@@ -1,0 +1,5 @@
+# Section 26: Inspectors appointed under Explosive and Dangerous Goods Act to have powers of inspection for purposes of this Part.
+
+- **((1))** Every officer of the Public Service for the time being holding office as an Inspector under the Explosive and Dangerous Goods Amendment Act, 1920, shall for the purposes of this Part of this Act have the like powers with respect to cinematograph-film and the premises on which such film may be stored or exhibited and with respect to any matters incidental thereto as he has under the said Act with respect to dangerous goods.
+
+- **((2))** Every person who obstructs an Inspector in the exercise of his powers under this Part of this Act, or who fails to comply with any requisition in writing made by an Inspector in the performance of his duties under this Part, or who fails to give to an Inspector any information that the Inspector may reasonably require of him for the purposes of this Part of this Act, commits an offence and is liable to a fine of twenty pounds.

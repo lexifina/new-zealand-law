@@ -1,0 +1,3 @@
+# Section 18: Provisions as to alterations in length of film.
+
+If after the registration of any film its length is altered to the extent of more than five per centum thereof, it shall be the duty of the renter for the time being entitled to receive the proceeds derivable from the renting thereof to send to the Registrar written notice of the alteration, and if he fails to do so he shall be guilty of an offence and liable to a fine of twenty pounds in respect thereof for every day on which such film as altered is exhibited before such notice is given and after the expiration of one month from the making of such alteration.
