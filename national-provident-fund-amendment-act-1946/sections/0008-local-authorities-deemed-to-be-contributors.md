@@ -1,0 +1,3 @@
+# Section 8: Local authorities deemed to be contributors.
+
+Every local authority to which section four hereof relates shall be deemed to be a contributor to the Fund, as from a date to be fixed in that behalf by the Board, being not earlier than the date of the passing of this Act or, in the case of a local authority that is constituted after the passing of this Act, not earlier than the date of its constitution, on behalf of those of the permanent employees who have elected, in accordance with section seven hereof, to become contributing employees and as from that date the Board and the local authority shall be deemed to be bound by the superannuation scheme notified to the local authority under section five hereof.
