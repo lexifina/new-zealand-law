@@ -1,5 +1,7 @@
 # Section 14: Cross-border arrangement between associated persons
 
-- **((1))** In section GD 13(4)﻿(a), after liability, for any income year is inserted.
+*[repealed]*
 
-- **((2))** Subsection (1) is deemed to apply to the tax on income derived in the 1996–97 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

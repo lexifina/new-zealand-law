@@ -1,5 +1,7 @@
 # Section 4: Exemption income—dividends
 
-- **((1))** In section CB 10(3)﻿(b), section BB 9 is replaced by section BG 1.
+*[repealed]*
 
-- **((2))** Subsection (1) is deemed to apply to the tax on income derived in the 1995–96 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

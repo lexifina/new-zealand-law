@@ -1,7 +1,7 @@
 # Section 9: Matching regime for cost of revenue account property
 
-- **((1))** After section EF 2(1), the following is inserted:
+*[repealed]*
 
-  - **(“(1a))** In allocating an allowable deduction in respect of the cost of revenue account property that is an excepted financial arrangement, a taxpayer must use one of the cost-flow methods permitted in section EE 6.”
+## History
 
-- **((2))** Subsection (1) applies to the 1998–99 and subsequent income years.
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

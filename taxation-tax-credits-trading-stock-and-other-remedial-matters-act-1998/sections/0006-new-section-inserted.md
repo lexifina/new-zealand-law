@@ -1,13 +1,7 @@
 # Section 6: New section inserted
 
-- **((1))** After section DJ 17, the following is inserted:
+*[repealed]*
 
-## “DJ 18: Expenditure incurred in restitution
+## History
 
-- **(“(1))** This section applies to a person who is deemed to have gross income under section CD 6.
-
-- **(“(2))** In an income year in which the person makes restitution respecting property referred to in section CD 6(1), the person is allowed as a deduction an amount equal to the amount of restitution made to a person beneficially entitled to the property referred to in that subsection.
-
-- **(“(3))** A restitution in subsection (2) includes restitution made to a person claiming through the person beneficially entitled to the property.”
-
-- **((2))** Subsection (1) is deemed to have applied in the 1995–96 and subsequent income years.
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

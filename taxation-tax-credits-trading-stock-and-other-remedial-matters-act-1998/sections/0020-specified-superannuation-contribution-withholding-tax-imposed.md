@@ -1,7 +1,7 @@
 # Section 20: Specified superannuation contribution withholding tax imposed
 
-- **((1))** Section NE 2(1) is replaced by:
+*[repealed]*
 
-  - **(“(1))** A specified superannuation contribution made to a superannuation fund is subject to specified superannuation contribution withholding tax at the rate specified in Schedule 1, Part A, clause 10, unless section NE 2a(2) applies.”
+## History
 
-- **((2))** Subsection (1) comes into force on the day this Act receives the Royal assent.
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,5 +1,7 @@
 # Section 13: Acquisition of property by amalgamated company on qualifying amalgamation
 
-- **((1))** In section FE 6(2), , at the option or the amalgamated company, the cost price, market selling value, or replacement cost of the trading stock at the time of the amalgamation is replaced by the value of the trading stock under Part EE to the amalgamating company, at the time of the amalgamation.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1998–99 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

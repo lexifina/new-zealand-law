@@ -1,7 +1,7 @@
 # Section 17: Credit of tax for imputation credit
 
-- **((1))** In section LB 2(3), paragraph (iv) of item b is replaced by:
+*[repealed]*
 
-  - **(“(iv))** In any other case, 21%.”
+## History
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

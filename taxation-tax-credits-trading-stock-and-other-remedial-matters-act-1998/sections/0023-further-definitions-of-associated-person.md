@@ -1,9 +1,7 @@
 # Section 23: Further definitions of associated person
 
-- **((1))** In section OD 8(3)—
+*[repealed]*
 
-  - **((a))** In the portion before paragraph (a), paragraph (iv) of the item bv (base value) in the definition of ‘adjusted tax value’, and is inserted before the international tax rules; and
+## History
 
-  - **((b))** In the proviso to paragraph (a), paragraph (iv) of the item bv (base value) in the definition of ‘adjusted tax value’, is inserted before Parts EG, FG, and LF.
-
-- **((2))** Subsection (1) is deemed to have come into force on 1 July 1997.
+- Part 1 (comprising sections 2 to 23): repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
