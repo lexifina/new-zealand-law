@@ -1,0 +1,3 @@
+# Section 12: Joint respondent to petition.
+
+Two or more candidates may be made respondents to the same petition, and their cases may for the sake of convenience be tried at the same time, but for all the purposes of this Act such petition shall be deemed to be a separate petition against each respondent.

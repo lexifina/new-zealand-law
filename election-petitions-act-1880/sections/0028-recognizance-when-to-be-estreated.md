@@ -1,0 +1,3 @@
+# Section 28: Recognizance, when to be estreated.
+
+If a petitioner in an election petition presented under this Act neglect or refuse for the space of six months, after demand, to pay any person summoned as a witness on his behalf, or to the respondent, any sum certified to be due to him for his costs, charges, and expenses, and if such neglect or refusal be within one year after such demand proved to the satisfaction of a Judge of the Supreme Court, in any such case every person who has entered into a recognizance relating to such petition under this Act shall be held to have made default in his said recognizance, and the same shall be dealt with as provided by The Crown Debts Act, 1866, in respect of recognizances taken in the Supreme Court.
