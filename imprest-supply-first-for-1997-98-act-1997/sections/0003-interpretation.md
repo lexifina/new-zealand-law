@@ -1,0 +1,7 @@
+# Section 3: Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+- **((a))** The term 1997/98 year means the financial year ending with 30 June 1998:
+
+- **((b))** The terms expenses, financial year, liability, public money, and Vote have the meanings given to them by section 2(1) of the Public Finance Act 1989.
