@@ -1,0 +1,7 @@
+# Section 3: Register in respect of land transferred to another district.
+
+Section forty-four of the principal Act is hereby amended by repealing subsection one, and substituting the following subsections:—
+
+- **(“(1))** Where by an alteration of the boundaries of any districts or by the constitution of a new district, whether before or after the commencement of this subsection, any land formerly comprised in any district has become included in any other district, the Registrar of the district in which the land was formerly comprised shall deposit with the Registrar of the other district either the duplicates or copies of the duplicates of grants and certificates and documents of title in respect of that land, which shall thereupon be bound by the Registrar of the other district in the Register kept by him under section thirty-three of this Act, or, in the case of land comprised in any Provisional Register, under section forty-six of this Act, under such volume and folio numbers as he may assign thereto, and the Register of the district in which the land was formerly comprised shall be amended accordingly.
+
+- **(“(1A))** All such copies of the Registers of the district in which any such land was formerly comprised as have been deposited with the Registrar of the said other district, whether before or after the commencement of this subsection, shall, for all the purposes of the Land Transfer Acts, have and be deemed to have had the force and effect of the original Registers.”
