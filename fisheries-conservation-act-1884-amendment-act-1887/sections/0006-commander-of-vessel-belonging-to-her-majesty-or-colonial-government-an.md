@@ -1,0 +1,3 @@
+# Section 6: Commander of vessel belonging to Her Majesty or Colonial Government and Customs officers may seize vessel or boat liable to be forfeited.
+
+The officer in command of any vessel in Her Majesty’s Navy, or any officer of Customs, or the master or other person in command of any vessel belonging to Her Majesty in the colony, or which may be in the employ of the Government of the colony, may, either with or without sailors, marines, or police officers, or such other person or persons as he may think fit to employ, enter upon, take, and seize any vessel so liable to be forfeited as aforesaid, if found within the jurisdiction of the Government of the Colony of New Zealand.
