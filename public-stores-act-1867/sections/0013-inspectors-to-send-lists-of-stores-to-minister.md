@@ -1,0 +1,3 @@
+# Section 13: Inspectors to send lists of stores to Minister.
+
+It shall be the duty of every such Inspector to prepare a complete and detailed list of all the stores inspected by him in the custody of each Storekeeper and Sub-storekeeper and to make and sign in the presence of a competent witness a declaration to the effect that the said list contains a full and true statement of all the stores in the custody of such Storekeeper or Sub-storekeeper And every such Inspector shall forthwith transmit such list with the declaration relating thereto to the Minister who shall transmit the same to the Auditor.

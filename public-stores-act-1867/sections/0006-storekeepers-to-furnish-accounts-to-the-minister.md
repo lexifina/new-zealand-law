@@ -1,0 +1,3 @@
+# Section 6: Storekeepers to furnish accounts to the Minister.
+
+Every Storekeeper shall at such times and in such form as shall be directed by the Regulations aforesaid transmit to the Minister an account showing in detail all the stores belonging to his department whether in his own custody or in the custody of any Sub-storekeeper specifying the stores in such custody at the commencement of the period to which such account shall relate the stores received and issued during such period and the stores remaining in such custody at the conclusion thereof and shall accompany such account with supply notes of stores received and vouchers for stores issued duly signed by the person to whom such stores shall have been issued.
