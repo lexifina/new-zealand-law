@@ -1,0 +1,3 @@
+# Section 8: Declaratory provision as to matters included in meat-export business.
+
+For the purposes of section four and of section seven of the Slaughtering and Inspection Amendment Act, 1918, the buying of stock to be slaughtered for export shall be deemed to be part of the business carried on under a meat-export license, or of the business of a meat-export slaughterhouse, as the case may be, and the buying of such stock in a manner contrary to the public interest shall accordingly be a ground for the revocation of a meat-export license or for the Minister’s refusal to consent to the grant, renewal, or transfer of a license in respect of a meat-export slaughterhouse, as the case may be.

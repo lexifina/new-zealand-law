@@ -1,0 +1,5 @@
+# Section 4: Provisions as to new premises erected for purposes of meat-export slaughterhouse.
+
+- **((1))** Where, after the commencement of this Act, any person proposes to erect or construct any premises, with intention that they shall be used as a meat-export slaughterhouse, he shall, before the work is commenced, submit the plans and specifications to the Minister, and the Minister, after taking into consideration the several matters mentioned in subsection four of the last preceding section, may, if he is satisfied with the plans and specifications, undertake to give his consent to the grant of a meat-export slaughterhouse license in respect of the premises if the premises are completed and a license therefor is duly applied for within twelve months after the date of the Minister’s undertaking to grant such license, or within such extended time as the Minister may allow.
+
+- **((2))** The discretionary powers conferred on the Minister by section seven of the Slaughtering and Inspection Amendment Act, 1918, shall be read subject to the provisions of this section.

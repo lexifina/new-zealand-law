@@ -1,0 +1,3 @@
+# Section 7: As to powers of Minister under section 7 of Amendment Act, 1918.
+
+Without in any manner restricting the discretionary powers conferred on the Minister by the principal Act, or by section seven of the Slaughtering and Inspection Amendment Act, 1918, the Minister may refuse his consent to the grant, renewal, or transfer of a license in respect of a meat-export slaughterhouse if the licensee has been convicted of any offence under this Act, whether in respect of the same or any other slaughterhouse, or has failed, in respect of the same or any other slaughterhouse, to comply with any of the conditions approved by the Minister in accordance with subsection two of section five hereof.
