@@ -2,8 +2,8 @@
 
 Nothing in this Act affects the appointment of any person under the War Pensions Act 1954 as a member of—
 
-- **((a))** A War Pensions Appeal Board; or
+- **(a)** a War Pensions Appeal Board; or
 
-- **((b))** The War Pensions Advisory Board; or
+- **(b)** the War Pensions Advisory Board; or
 
-- **((c))** A War Pensions Claims Panel.
+- **(c)** a War Pensions Claims Panel.

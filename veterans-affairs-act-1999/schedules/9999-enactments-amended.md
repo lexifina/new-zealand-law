@@ -1,22 +1,19 @@
-# Schedule : Enactments Amended
+# Schedule : Enactments amended
 
-*Made under Section 8*
+*Made under s 8*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1954, No. 54—The War Pensions Act 1954 (R.S. Vol. 15, p. 725) | By repealing the definition of the term claims panel in section 2(1), and substituting the following definition:“‘Claims panel’ means a war pensions claims panel maintained by the Secretary under section 15(1):”. |
-| By repealing the definition of the term Department in section 2(1), and substituting the following definition:“‘Department’ means, subject to any enactment, the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990):”. |  |
-| By repealing the definition of the term Minister in section 2(1), and substituting the following definitions:“‘Minister’ means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:“‘Official or employee of the Department’ includes a member of the New Zealand Defence Force:”. |  |
-| By repealing subsection (1) of section 4, and substituting the following subsection:“(1)For the purposes of this Act, a person must be appointed under section 61a of the Defence Act 1990 as the Secretary for War Pensions.” |  |
-| By omitting from section 4a(1)﻿(a) the expression 66a,. |  |
-| By inserting in section 4a, after subsection (1), the following subsection:“(1a)The Secretary may from time to time, either generally or particularly, delegate in writing to the chief executive of any department of the Public Service listed in the First Schedule of the State Sector Act 1988 such of the Secretary’s powers, functions, and discretions under this Act as the Secretary determines, including the power of delegation conferred by this subsection.” |  |
-| By repealing subsection (1) of section 5, and substituting the following subsection:“(1)A Deputy Secretary for War Pensions may from time to time be appointed under section 61a of the Defence Act 1990 and, subject to the control of the Secretary, the Deputy Secretary has and may exercise all the powers, duties, and functions of the Secretary.” |  |
-| By omitting from section 5a(3)﻿(b) and section 5e(2) the word Dominion wherever it appears, and substituting in each case the word National. |  |
-| By repealing subsections (1) and (2) of section 15, and substituting the following subsections:“(1)The Secretary must maintain a sufficient number of war pensions claims panels.“(1a)Despite subsection (1), the Secretary may not alter the number of claims panels unless the Secretary has consulted with the National Executive Committee of the New Zealand Returned Services’ Association (Incorporated).“(2)Each claims panel consists of—“(a)A person who—“(i)Is an official or employee of the Department and is appointed from time to time by the Secretary; or“(ii)Is an official or employee of a department of the public service listed in the First Schedule of the State Sector Act 1988 and is appointed from time to time by the chief executive of that department after consultation with the Secretary; and“(b)A person appointed from time to time by the Secretary on the nomination of the National Executive Committee of the New Zealand Returned Services’ Association (Incorporated).“(2a)A claims panel may, on or after 1 October 1999, allow a person nominated by a claimant to participate as the claimant’s advocate in the consideration of the claim by the panel, if the members of the panel consider that the person nominated is sufficiently qualified, by reason of his or her training and experience, to participate in the consideration of the claim.“(2b)A person who is allowed under subsection (2a) to participate as the claimant’s advocate in the consideration of a claim is not a member of the claims panel, and is not part of the panel for the purposes of section 15b(2) to (4).” |  |
-| By repealing section 16a(1)﻿(a). |  |
-| By omitting from section 16a(1)﻿(b) the expression 66b, 66d to 66k, 68 to 78c, 81 to 83, and substituting the expression 76 to 78a, 81, 83. |  |
-| By repealing section 38. |  |
-| 1990, No. 26—The Social Welfare (Transitional Provisions) Act 1990 (R.S. Vol. 32, p. 883) | By inserting, after section 2, the following sections:“2aAdministration of veterans’ pensions“(1)Sections 8 to 13 are administered in the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990).“(2)In sections 8 to 13, and in the application of any other provision of this Act or the Social Security Act 1964 relating to veterans’ pensions or the payment of veterans’ pensions, references to the ‘chief executive’ and ‘department’ are to be read, respectively, as references to the Secretary and the New Zealand Defence Force.“(3)Nothing in subsection (2) requires the Secretary to issue a separate code of conduct under section 11B of the Social Security Act 1964 for the purposes of the administration of sections 8 to 13.“(4)In relation to the making of any requirement under section 11 of the Social Security Act 1964 relating to a veteran’s pension, the code of conduct issued under section 11B of that Act by the chief executive of the department for the time being responsible for administration of that Act applies—“(a)To the Secretary as if the Secretary were the chief executive of the department; and“(b)To every officer or employee of the New Zealand Defence Force engaged in the administration of veterans’ pensions as if they were officials or employees of the department.“2bDelegation of Secretary’s powers“(1)The Secretary may from time to time, either generally or particularly, delegate to the chief executive of the department for the time being responsible for the administration of this Act any of the Secretary’s powers, functions, and discretions under—“(a)Sections 8 to 13; and“(b)Any other provision of this Act or the Social Security Act 1964 that relates to the payment of veterans’ pensions.“(2)The provisions of sections 41 and 42 of the State Sector Act 1988 apply to every delegation made under subsection (1) as if the delegation were made under section 41 of that Act.” |
-| 1990, No. 28—The Defence Act 1990 | By adding to section 25(1)﻿(b)﻿(iii) the expression ; and. |
-| By adding to section 25(1) the following paragraph:“(c)Be responsible to the appropriate Minister for—“(i)The carrying out of those functions and duties of the Defence Force (including those imposed by any enactment or by the policies of the Government) that relate to that Minister’s portfolio; and“(ii)The tendering of advice to that Minister on any matter relating to that Minister’s portfolio.” |  |
-| 1991, No. 80—The Rehabilitation Act Repeal Act 1991 | By omitting from section 3 the words Director-General of Social Welfare, and substituting the words Secretary for War Pensions. |
+### Defence Act 1990 (1990 No 28)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Rehabilitation Act Repeal Act 1991 (1991 No 80)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) (RS Vol 32, p 883)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### War Pensions Act 1954 (1954 No 54) (RS Vol 15, p 725)
+
+*Amendment(s) incorporated in the Act(s).*
