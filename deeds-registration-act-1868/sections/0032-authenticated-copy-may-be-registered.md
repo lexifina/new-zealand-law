@@ -1,0 +1,3 @@
+# Section 32: Authenticated copy may be registered.
+
+Whenever it shall be made to appear to the satisfaction of a Judge of the Supreme Court upon a summary application that any will or other instrument affecting land cannot be produced for the purpose of being registered it shall be lawful for such Judge on the production of a copy authenticated to his satisfaction to authorize by writing under his hand to be endorsed on such copy that the same may be registered instead of the original will or other instrument in the same manner as the original will or other instrument might be registered and the registration of such copy shall thereupon have the same force and effect as if the original will or other instrument had then been registered.

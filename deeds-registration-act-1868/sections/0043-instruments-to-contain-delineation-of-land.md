@@ -1,0 +1,3 @@
+# Section 43: Instruments to contain delineation of land.
+
+Except where otherwise provided by this Act or by the regulations hereinafter referred to every instrument presented for registration shall for the purpose of more easily identifying the land to which it shall relate contain or have endorsed or delineated thereon or annexed thereto a plan of the land to which the same shall relate showing the extent boundaries and relative position thereof and indicating also the sectional number assigned thereto Provided nevertheless that such plans shall not be required in the case of powers of attorney or of memoranda under The Crown Debts Act 1866.

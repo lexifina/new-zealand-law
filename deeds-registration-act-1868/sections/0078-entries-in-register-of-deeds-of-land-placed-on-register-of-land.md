@@ -1,0 +1,3 @@
+# Section 78: Entries in Register of Deeds of land placed on Register of Land.
+
+Every Registrar of Deeds shall from time to time cause such entries to be made in his register books of certificates of proprietorship issued under The Land Registry Act 1860 and such other notes or entries of Acts registration and other proceedings as the Registrar-General of Land shall from time to time by any order to be made in that behalf prescribe and shall make such changes consequent thereupon in the form and mode of indexing registered instruments as such Registrar-General shall from time to time by any such regulation as aforesaid prescribe.

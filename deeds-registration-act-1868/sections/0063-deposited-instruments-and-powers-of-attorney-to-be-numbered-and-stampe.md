@@ -1,0 +1,3 @@
+# Section 63: Deposited instruments and powers of attorney to be numbered and stamped.
+
+Upon any instrument being deposited as aforesaid the Registrar shall number the same and make a note thereon of the day and hour of the receipt thereof and shall stamp the same at the end of such note with the seal of the Register Office All instruments deposited as aforesaid including such as may have been already deposited shall be numbered consecutively from one upwards Provided that the Registrar shall not receive for deposit any instrument which shall not have been duly stamped in accordance with the provisions of any law for the time being in force for imposing stamp duties.

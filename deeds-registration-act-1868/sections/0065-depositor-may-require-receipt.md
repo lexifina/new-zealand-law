@@ -1,0 +1,3 @@
+# Section 65: Depositor may require receipt.
+
+Every person by whom any instrument shall be deposited under the provisions of this Act may require a receipt for the same which receipt shall be stamped with the seal of the Register Office and shall specify the Registrar’s number endorsed on such instrument the date of such receipt the date of the instrument deposited and the names of the parties thereto Every such receipt and also a copy of any such instrument certified under the seal of the Register Office shall be admissible as evidence that the instrument to which the same has reference has been deposited in the Register Office in pursuance of the provisions of this Act.

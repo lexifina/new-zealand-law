@@ -1,0 +1,3 @@
+# Section 3: Interpretation.
+
+In the construction of this Act the word land shall extend to any estate or interest whatever in real property over which the Native title is extinguished and the word instrument shall extend to any Crown grant deed contract will codicil exemplification or certified copy of will probate testamentary order certificate power of attorney copy of Order in Council affidavit memorandum notice memorial or other document either written or printed or partly written and partly printed affecting any land within the Colony authorized to be registered by this Act or by any law which now is or hereafter may be in force relating to registration of documents affecting real property.

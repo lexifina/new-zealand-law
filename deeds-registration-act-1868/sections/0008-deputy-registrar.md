@@ -1,0 +1,3 @@
+# Section 8: Deputy Registrar.
+
+The Governor may from time to time appoint for each Deeds Register Office a fit person to be Deputy Registrar of Deeds who shall have all the powers which are or hereafter shall be conferred on the Registrar of Deeds Provided that the Deputy Registrar shall not exercise such powers unless the Registrar be absent Provided also that every act done by the Deputy Registrar shall be as valid as if done by the Registrar And it shall not be necessary in any case to prove that any act of the Deputy Registrar was done in the absence of the Registrar And the Governor may from time to time at pleasure remove such Deputy Registrar.
