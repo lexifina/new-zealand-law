@@ -1,0 +1,141 @@
+# Trustee Act 1908
+
+- Act 1908 No 200
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+
+*Powers of the Supreme Court*
+
+- [Section 3: Court may make order vesting estates held by lunatic trustees or mortgagees.](sections/0003-court-may-make-order-vesting-estates-held-by-lunatic-trustees-or-mortg.md)
+- [Section 4: May release or dispose of contingent rights in lands held by lunatic trustees or mortgagees.](sections/0004-may-release-or-dispose-of-contingent-rights-in-lands-held-by-lunatic-t.md)
+- [Section 5: May transfer stock, &c., held solely by such trustees or mortgagees.](sections/0005-may-transfer-stock-c-held-solely-by-such-trustees-or-mortgagees.md)
+- [Section 6: When stock, &c., held jointly with such trustees or mortgagees.](sections/0006-when-stock-c-held-jointly-with-such-trustees-or-mortgagees.md)
+- [Section 7: Power to transfer stock, &c., of deceased person whose personal representative is lunatic.](sections/0007-power-to-transfer-stock-c-of-deceased-person-whose-personal-representa.md)
+- [Section 8: Court may make order respecting lands held by infant trustee or mortgagee.](sections/0008-court-may-make-order-respecting-lands-held-by-infant-trustee-or-mortga.md)
+- [Section 9: Or as to contingent right in lands held by infant trustee or mortgagee.](sections/0009-or-as-to-contingent-right-in-lands-held-by-infant-trustee-or-mortgagee.md)
+- [Section 10: Or as to stock held by infant trustee or mortgagee.](sections/0010-or-as-to-stock-held-by-infant-trustee-or-mortgagee.md)
+- [Section 11: Power of Court where trustee out of jurisdiction.](sections/0011-power-of-court-where-trustee-out-of-jurisdiction.md)
+- [Section 12: Where lands held jointly with person out of jurisdiction.](sections/0012-where-lands-held-jointly-with-person-out-of-jurisdiction.md)
+- [Section 13: Where person solely entitled to contingent right in lands is out of jurisdiction.](sections/0013-where-person-solely-entitled-to-contingent-right-in-lands-is-out-of-ju.md)
+- [Section 14: Where persons jointly entitled, &c.](sections/0014-where-persons-jointly-entitled-c.md)
+- [Section 15: Where it is uncertain which of several trustees was survivor.](sections/0015-where-it-is-uncertain-which-of-several-trustees-was-survivor.md)
+- [Section 16: Where it is uncertain whether last trustee is living or dead.](sections/0016-where-it-is-uncertain-whether-last-trustee-is-living-or-dead.md)
+- [Section 17: Where trustee dies without an heir.](sections/0017-where-trustee-dies-without-an-heir.md)
+- [Section 18: Contingent right of unborn persons.](sections/0018-contingent-right-of-unborn-persons.md)
+- [Section 19: Where trustee refuses or neglects to convey, &c.](sections/0019-where-trustee-refuses-or-neglects-to-convey-c.md)
+- [Section 20: Power to appoint new trustee in lieu of person convicted of crime.](sections/0020-power-to-appoint-new-trustee-in-lieu-of-person-convicted-of-crime.md)
+- [Section 21: Power to order reconveyance in certain cases.](sections/0021-power-to-order-reconveyance-in-certain-cases.md)
+- [Section 22: Effect of orders made under preceding provisions.](sections/0022-effect-of-orders-made-under-preceding-provisions.md)
+- [Section 23: Power to appoint a person to convey in certain cases.](sections/0023-power-to-appoint-a-person-to-convey-in-certain-cases.md)
+- [Section 24: Power to order a bank, &c., to transfer stock.](sections/0024-power-to-order-a-bank-c-to-transfer-stock.md)
+- [Section 25: Indemnity to banks, &c.](sections/0025-indemnity-to-banks-c.md)
+- [Section 26: Where person jointly entitled to stock, &c., is out of the jurisdiction.](sections/0026-where-person-jointly-entitled-to-stock-c-is-out-of-the-jurisdiction.md)
+- [Section 27: Where trustee of stock, &c., is out of the jurisdiction.](sections/0027-where-trustee-of-stock-c-is-out-of-the-jurisdiction.md)
+- [Section 28: Where trustee of stock refuses to transfer, &c.](sections/0028-where-trustee-of-stock-refuses-to-transfer-c.md)
+- [Section 29: Where one of several trustees of stock refuses to transfer or pay over dividends, &c.](sections/0029-where-one-of-several-trustees-of-stock-refuses-to-transfer-or-pay-over.md)
+- [Section 30: On neglect to transfer stock, &c., order may be made by Court.](sections/0030-on-neglect-to-transfer-stock-c-order-may-be-made-by-court.md)
+- [Section 31: On neglect of personal representative to transfer stock, &c., Court may make order.](sections/0031-on-neglect-of-personal-representative-to-transfer-stock-c-court-may-ma.md)
+- [Section 32: Where stock is in name of deceased person.](sections/0032-where-stock-is-in-name-of-deceased-person.md)
+- [Section 33: Effect of orders vesting right to stock.](sections/0033-effect-of-orders-vesting-right-to-stock.md)
+- [Section 34: Banks, &c., to comply with orders.](sections/0034-banks-c-to-comply-with-orders.md)
+- [Section 35: Indemnity to banks and companies so obeying.](sections/0035-indemnity-to-banks-and-companies-so-obeying.md)
+- [Section 36: Effect of order vesting legal right in chose in action.](sections/0036-effect-of-order-vesting-legal-right-in-chose-in-action.md)
+- [Section 37: Effect of a decree for sale of real estate for payment of debts.](sections/0037-effect-of-a-decree-for-sale-of-real-estate-for-payment-of-debts.md)
+- [Section 38: Persons bound by decree or order to be deemed trustees.](sections/0038-persons-bound-by-decree-or-order-to-be-deemed-trustees.md)
+- [Section 39: Court to declare what parties are trustees of lands comprised in any suit;](sections/0039-court-to-declare-what-parties-are-trustees-of-lands-comprised-in-any-s.md)
+- [Section 40: Power to give directions how right to stock, &c., shall be exercised.](sections/0040-power-to-give-directions-how-right-to-stock-c-shall-be-exercised.md)
+- [Section 41: Power to Court to appoint new trustees in certain cases.](sections/0041-power-to-court-to-appoint-new-trustees-in-certain-cases.md)
+- [Section 42: Powers of new trustees.](sections/0042-powers-of-new-trustees.md)
+- [Section 43: Power to Court to vest lands in new trustees.](sections/0043-power-to-court-to-vest-lands-in-new-trustees.md)
+- [Section 44: Power to vest right to sue in new trustees.](sections/0044-power-to-vest-right-to-sue-in-new-trustees.md)
+- [Section 45: Old trustees not to be discharged from liability.](sections/0045-old-trustees-not-to-be-discharged-from-liability.md)
+- [Section 46: Who may apply for order.](sections/0046-who-may-apply-for-order.md)
+- [Section 47: Order may be made on application of person beneficially interested.](sections/0047-order-may-be-made-on-application-of-person-beneficially-interested.md)
+- [Section 48: Power to go before Registrar in first instance and obtain certificate.](sections/0048-power-to-go-before-registrar-in-first-instance-and-obtain-certificate.md)
+- [Section 49: May apply to Court upon certificate.](sections/0049-may-apply-to-court-upon-certificate.md)
+- [Section 50: Power to present petition in first instance.](sections/0050-power-to-present-petition-in-first-instance.md)
+- [Section 51: What may be done on motion or petition.](sections/0051-what-may-be-done-on-motion-or-petition.md)
+- [Section 52: Court may dismiss motion or petition.](sections/0052-court-may-dismiss-motion-or-petition.md)
+- [Section 53: Power to make an order in a cause.](sections/0053-power-to-make-an-order-in-a-cause.md)
+- [Section 54: Orders made in certain cases to be conclusive.](sections/0054-orders-made-in-certain-cases-to-be-conclusive.md)
+- [Section 55: Trustees of charities, &c.](sections/0055-trustees-of-charities-c.md)
+- [Section 56: No escheat of property held upon trust or mortgage.](sections/0056-no-escheat-of-property-held-upon-trust-or-mortgage.md)
+- [Section 57: Money of infants and persons of unsound mind to be paid into Court.](sections/0057-money-of-infants-and-persons-of-unsound-mind-to-be-paid-into-court.md)
+- [Section 58: Court may make decree in the absence of trustee.](sections/0058-court-may-make-decree-in-the-absence-of-trustee.md)
+- [Section 59: Powers of the Registrar in certain cases.](sections/0059-powers-of-the-registrar-in-certain-cases.md)
+- [Section 60: Vesting orders.](sections/0060-vesting-orders.md)
+- [Section 61: Court may order costs to be paid out of estate.](sections/0061-court-may-order-costs-to-be-paid-out-of-estate.md)
+- [Section 62: Court may direct an inquisition *de lunatico*.](sections/0062-court-may-direct-an-inquisition-de-lunatico.md)
+- [Section 63: Court may postpone making order till right declared in an action.](sections/0063-court-may-postpone-making-order-till-right-declared-in-an-action.md)
+- [Section 64: Orders liable to stamp duty.](sections/0064-orders-liable-to-stamp-duty.md)
+- [Section 65: Powers of Court to be exercised according to rules of Court.](sections/0065-powers-of-court-to-be-exercised-according-to-rules-of-court.md)
+
+*Relief of Trustees*
+
+- [Section 66: Trustees may pay moneys into Treasury.](sections/0066-trustees-may-pay-moneys-into-treasury.md)
+- [Section 67: Trustees may deposit securities in name of Registrar.](sections/0067-trustees-may-deposit-securities-in-name-of-registrar.md)
+- [Section 68: Certificate of Minister of Finance to discharge trustees.](sections/0068-certificate-of-minister-of-finance-to-discharge-trustees.md)
+- [Section 69: Court may make order as to disposal of such moneys, &c.](sections/0069-court-may-make-order-as-to-disposal-of-such-moneys-c.md)
+- [Section 70: Effect of order.](sections/0070-effect-of-order.md)
+- [Section 71: Court may order payment of money or deposit of securities.](sections/0071-court-may-order-payment-of-money-or-deposit-of-securities.md)
+- [Section 72: Minister of Finance to publish accounts.](sections/0072-minister-of-finance-to-publish-accounts.md)
+- [Section 73: Expenses of management may be paid out of estates.](sections/0073-expenses-of-management-may-be-paid-out-of-estates.md)
+- [Section 74: After publishing notice executors, &c., may distribute estate.](sections/0074-after-publishing-notice-executors-c-may-distribute-estate.md)
+- [Section 75: Trustees, &c., may apply to Court for directions.](sections/0075-trustees-c-may-apply-to-court-for-directions.md)
+- [Section 76: Trustee acting on order of Judge discharged from responsibility.](sections/0076-trustee-acting-on-order-of-judge-discharged-from-responsibility.md)
+- [Section 77: Power of investment by trustees.](sections/0077-power-of-investment-by-trustees.md)
+
+*Appointment of New Trustees*
+
+- [Section 78: Power of appointing new trustees.](sections/0078-power-of-appointing-new-trustees.md)
+- [Section 79: Retirement of trustee.](sections/0079-retirement-of-trustee.md)
+- [Section 80: Vesting of trust property in new or continuing trustees.](sections/0080-vesting-of-trust-property-in-new-or-continuing-trustees.md)
+
+*Miscellaneous Powers, Duties, and Liabilities of Trustees*
+
+- [Section 81: Trustees' receipt.](sections/0081-trustees-receipt.md)
+- [Section 82: Liability of trustees.](sections/0082-liability-of-trustees.md)
+- [Section 83: Costs of trustees.](sections/0083-costs-of-trustees.md)
+- [Section 84: Receipt of money by solicitor as agent.](sections/0084-receipt-of-money-by-solicitor-as-agent.md)
+- [Section 85: Depreciatory conditions on sales by trustees.](sections/0085-depreciatory-conditions-on-sales-by-trustees.md)
+- [Section 86: Loans by trustees.](sections/0086-loans-by-trustees.md)
+- [Section 87: Liability for loss by reason of improper investments.](sections/0087-liability-for-loss-by-reason-of-improper-investments.md)
+- [Section 88: Indemnity for breach of trust.](sections/0088-indemnity-for-breach-of-trust.md)
+- [Section 89: Trustees relieved from personal liability in certain cases.](sections/0089-trustees-relieved-from-personal-liability-in-certain-cases.md)
+- [Section 90: Trustee may insure buildings.](sections/0090-trustee-may-insure-buildings.md)
+- [Section 91: Power to trustees to spend and borrow.](sections/0091-power-to-trustees-to-spend-and-borrow.md)
+- [Section 92: Maintenance of children out of trust estate.](sections/0092-maintenance-of-children-out-of-trust-estate.md)
+- [Section 93: Advancement in life of children out of trust estate.](sections/0093-advancement-in-life-of-children-out-of-trust-estate.md)
+- [Section 94: Statute of limitations may be pleaded by trustees.](sections/0094-statute-of-limitations-may-be-pleaded-by-trustees.md)
+- [Section 95: Investment of trust funds by trustee.](sections/0095-investment-of-trust-funds-by-trustee.md)
+- [Section 96: Power of investment, how to be exercised.](sections/0096-power-of-investment-how-to-be-exercised.md)
+- [Section 97: Power of investing trust funds on certain Crown leaseholds.](sections/0097-power-of-investing-trust-funds-on-certain-crown-leaseholds.md)
+- [Section 98: Trustee may carry on business of the deceased for certain period.](sections/0098-trustee-may-carry-on-business-of-the-deceased-for-certain-period.md)
+- [Section 99: Restriction of liability of executor or administrator in respect of rents, covenants, or agreements in leases in certain cases.](sections/0099-restriction-of-liability-of-executor-or-administrator-in-respect-of-re.md)
+- [Section 100: Companies authorised by law may act as trustees.](sections/0100-companies-authorised-by-law-may-act-as-trustees.md)
+- [Section 101: One or more trustees may operate on bank account.](sections/0101-one-or-more-trustees-may-operate-on-bank-account.md)
+- [Section 102: Trustee may retire from trust.](sections/0102-trustee-may-retire-from-trust.md)
+
+*Delegation of Powers, &c., of Trustees*
+
+- [Section 103: Non-resident trustees may delegate certain powers.](sections/0103-non-resident-trustees-may-delegate-certain-powers.md)
+- [Section 104: Trustees about to leave New Zealand may also delegate.](sections/0104-trustees-about-to-leave-new-zealand-may-also-delegate.md)
+- [Section 105: Deeds and acts done under delegated powers valid.](sections/0105-deeds-and-acts-done-under-delegated-powers-valid.md)
+- [Section 106: Powers of attorney executed by trustees valid.](sections/0106-powers-of-attorney-executed-by-trustees-valid.md)
+
+*General Provisions*
+
+- [Section 107: Application of certain sections.](sections/0107-application-of-certain-sections.md)
+- [Section 108: Application of sections 84 to 107.](sections/0108-application-of-sections-84-to-107.md)
+- [Section 109: Power of trustee to lease lands, &c.](sections/0109-power-of-trustee-to-lease-lands-c.md)
+- [Section 110: Trustees may refer disputes to arbitration.](sections/0110-trustees-may-refer-disputes-to-arbitration.md)
+- [Section 111: Liability of trustees registered as holders of shares.](sections/0111-liability-of-trustees-registered-as-holders-of-shares.md)
+- [Section 112: Powers of two or more trustees may be exercised by survivor.](sections/0112-powers-of-two-or-more-trustees-may-be-exercised-by-survivor.md)
+- [Section 113: Applications by trustees of income of property of infant for maintenance.](sections/0113-applications-by-trustees-of-income-of-property-of-infant-for-maintenan.md)
+
+### Schedules
+
+- [Schedule : Enactments consolidated.](schedules/9999-enactments-consolidated.md)

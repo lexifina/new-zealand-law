@@ -1,0 +1,9 @@
+# Section 99: Restriction of liability of executor or administrator in respect of rents, covenants, or agreements in leases in certain cases.
+
+### 1891, No. 13, sec. 17
+
+- **((1.))** Where an executor or administrator, liable as such to the rents, covenants, or agreements contained in any lease or agreement for a lease granted or assigned to the testator or intestate whose estate is being administered, has satisfied all such liabilities under the said lease or agreement for a lease as have accrued due and been claimed up to the time of the assignment hereafter mentioned, and has set apart a sufficient fund to answer any future claim that may be made in respect of any fixed and ascertained sum covenanted or agreed by the lessee to be laid out on the property demised or agreed to be demised, although the period for laying out the same may not have arrived, and has assigned the lease or agreement for a lease to a purchaser thereof, he shall be at liberty to distribute the residuary personal estate of the deceased to and amongst the parties entitled thereto respectively, without appropriating any part or any further part (as the case may be) of the personal estate of the deceased to meet any future liability under the lease or agreement for a lease.
+
+- **((2.))** The executor or administrator so distributing the residuary estate shall not, after having assigned the said lease or agreement for a lease, and having, when necessary, set apart such sufficient fund as aforesaid, be personally liable in respect of any subsequent claim under the lease or agreement for a lease.
+
+- **((3.))** But nothing herein shall prejudice the right of the lessor or those claiming under him to follow the assets of the deceased into the hands of the persons to or amongst whom the said assets may have been distributed.
