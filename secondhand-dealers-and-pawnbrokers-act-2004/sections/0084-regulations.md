@@ -1,0 +1,55 @@
+# Section 84: Regulations
+
+The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- **((a))** amending Schedule 1 by removing items that are articles for the purpose of this Act:
+
+- **((b))** amending Schedule 2 by—
+
+  - **((i))** adding or removing forms of identification that are authorised forms for the purposes of this Act; or
+
+  - **((ii))** replacing the list of authorised identification in order to consolidate, reorganise, or correct it:
+
+- **((c))** authorising ways of verifying identity, or providing for exemptions from the requirement to verify identity, that are additional to those provided for in sections 43, 52, and 68(3):
+
+- **((d))** prescribing the procedure for, and making other provisions relating to, the conduct of public auctions for the purposes of this Act:
+
+- **((e))** prescribing a class or classes of secondhand dealers who are not engaged in business as secondhand dealers for the purposes of this Act:
+
+- **((f))** prescribing fees for the purposes of this Act:
+
+- **((g))** prescribing the size or form of photographs that are required to accompany applications, and prescribing the manner in which they are to be authenticated:
+
+- **((h))** prescribing alternative places in which, or arrangements under which, employee records, dealers records, pawnbrokers records, promoters records, and internet auction providers records may be kept:
+
+- **((i))** prescribing, with respect to dealers records, pawnbrokers records, promoters records, and internet auction providers records (or any of those records), any or all of the following:
+
+  - **((i))** the form in which the records must be kept:
+
+  - **((ii))** the classes of person to which, or circumstances in which, the requirements of this Act or regulations made under this paragraph do not apply:
+
+  - **((iii))** additional information that must be recorded in any record:
+
+- **((j))** prescribing matters that must be noted on a dealers record where articles are not retained for 14 days:
+
+- **((k))** prescribing the form of labels to be affixed to articles and pawned goods; and the regulations may provide—
+
+  - **((i))** for different labels for different kinds of articles or goods; and
+
+  - **((ii))** for the manner in which any prescribed label must or may be affixed:
+
+- **((l))** adjusting the amount referred to in section 49(2)﻿(a):
+
+- **((m))** prescribing the circumstances in which labels need not be affixed to articles, scrap metal, or pawned goods of a specified type or types, or prescribing articles, scrap metal, and pawned goods to which labels need never be affixed:
+
+- **((n))** prescribing the form of pledge ticket:
+
+- **((o))** prescribing the requirements that must be satisfied by an internet auction website if—
+
+  - **((i))** under section 43(3)﻿(b), the requirement to verify the identity of sellers is not to apply when goods are purchased through that internet auction web-site; and
+
+  - **((ii))** pawnbrokers are to be permitted under section 63(2)﻿(b) to dispose of goods through that internet auction website:
+
+- **((p))** prescribing the matters to be included in the annual report of the Licensing Authority:
+
+- **((q))** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
