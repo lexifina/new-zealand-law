@@ -1,0 +1,3 @@
+# Section 2: Sums raised for paying Provincial Debts to be charged against Revenues of Province.
+
+All such sums raised under the authority of The Public Debts Act 1867 and The Consolidated Loan Act 1867 as shall have been applied towards the conversion redemption or payment of any Loan or any other Debts of any Provincial Government of New Zealand specified in the said Public Debts Act and the Schedules thereto together with the amount of all the charges and discount paid in the raising of such sums and in the conversion redemption or payment of such Loans or Debts shall be made a charge against the Revenues of such Province within the meaning of the forty-fourth clause of The Public Revenues Act 1867.
