@@ -1,0 +1,3 @@
+# Section XXXIX: Costs, &c., of management of Gold Fields when to be regulated by Acts or Ordinances of Provincial Councils.
+
+Provided always that whenever the Governor shall have delegated to the Superintendent of any Province, as hereinafter provided, all or any the powers vested in the Governor, or in the Governor in Council, by this Act, it shall be lawful for the Governor, by order in Council, to appoint and declare that all the costs, charges, and expenses incident to the management and administration of the Gold Fields within such Province shall be regulated by Acts or Ordinances to be passed by the Superintendent and Provincial Council of such Province.

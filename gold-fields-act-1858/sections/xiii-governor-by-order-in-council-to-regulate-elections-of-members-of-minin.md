@@ -1,0 +1,3 @@
+# Section XIII: Governor, by order in Council, to regulate Elections of Members of Mining Boards.
+
+The Governor, by order in Council, shall from time to time prescribe what shall be the number of Members of each such Mining Board; what qualification shall be required to render them eligible; who shall act as Returning Officer; when, where, and in what manner the elections of such Members shall be conducted; in what manner erroneous returns shall be corrected; for what period such members shall be elected; when and in what manner vacancies in any Mining Board shall be created, and how the same shall be filled up; and generally shall make provision for ensuring the orderly, effective, and impartial conduct of the Elections of Members of such Mining Board.

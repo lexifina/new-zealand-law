@@ -1,0 +1,3 @@
+# Section XVI: General powers of Courts.
+
+It shall be lawful for every such Court, subject to the provisions of this Act, to hear and determine all complaints respecting boundaries of claims, or respecting any encroachments upon he same, to enquire into and decide upon breaches of Rules and Regulations of Mining Boards, or of any Laws Rules or Regulations relating to the Gold Fields in force for the time being, and to inflict the Penalties imposed by the same, to entertain Partnership questions, and generally to hear and determine all disputes between Miners relating to Gold mining, and to ascertain damages, and award compensation, as hereinafter more particularly provided.

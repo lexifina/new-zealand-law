@@ -1,0 +1,3 @@
+# Section XXXIII: Penalty for non-attendance, refusal to be sworn or serve, &c.
+
+If any person summoned to attend the hearing of any suit or matter to be heard or determined under the provisions of this Act, whether as Juryman, Assessor, Witness, or party to the suit having been duly summoned, shall neglect or refuse to attend at such time and place as shall be named in the Summons, or if he shall refuse to be sworn as Witness, or to be sworn or serve as a Juryman or Assessor, it shall be lawful for the Judge of any such Court in any such case, unless some reasonable cause for such non-attendance or refusal, be made to appear to such Judge, to fine such person any sum not exceeding Five pounds as to the Judge shall seem fit.

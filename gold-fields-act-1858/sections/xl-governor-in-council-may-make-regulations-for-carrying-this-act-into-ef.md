@@ -1,0 +1,3 @@
+# Section XL: Governor in Council may make regulations for carrying this Act into effect.
+
+In all cases where no provision, or no sufficient provision is made by this Act, it shall be lawful for the Governor in Council, from time to time, for the purpose of facilitating or more effectually carrying into execution any of the objects thereof, to make and prescribe all such rules and regulations touching any of the matters intended to be hereby provided for, and touching all matters having reference to the provisions of this Act, as to the said Governor in Council may seem expedient, and such rules and regulations from time to time to alter and revoke, as to the Governor in Council may appear requisite.

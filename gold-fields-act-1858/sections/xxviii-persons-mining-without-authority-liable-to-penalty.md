@@ -1,0 +1,3 @@
+# Section XXVIII: Persons mining without authority liable to penalty.
+
+Any person not being the holder of a Mins Right or of a Lease under this Act, who shall mine for gold upon any proclaimed gold-field, and any person who shall employ any such unauthorised person so to mine, and any person not being the holder of a Miner’s Right, License, or Lease, duly empowering him in that behalf, and not being an authorised person within the meaning of this Act, who shall occupy any Waste Lands in or become resident upon or at any proclaimed Gold-Field, shall be liable to the penalties following, that is to say:—For the first offence a sum not exceeding Five pounds, for the second, or any subsequent offence a sum not exceeding Ten pounds, nor less than Five pounds.

@@ -1,0 +1,3 @@
+# Section XXVII: Governor may make rules of procedure and Court regulations for orderly conduct of business.
+
+It shall be lawful for the Governor in Council, from time to time, to make, alter, and revoke rules regulating the procedure and practice in the Courts to be established under this Act, and in cases of Appeal therefrom; and also to fix the fees to be taken in respect of proceedings therein, and it shall be lawful for the Wardens or Judges of the said Courts to prescribe such regulations as may from time to time be necessary for the orderly transaction of the business of the said Courts respectively.

@@ -1,0 +1,4 @@
+# Section XXXIV: Penalty for resisting Judge, &c., or encroaching.
+
+If any person shall assault or resist any Judge of any Court constituted under this Act, or any Resident Magistrate, or any other person whilst in the execution of the duties provided to be performed by him under this Act, or if any person having had the boundaries of his claim pointed out by any such Court, shall encroach or trespass upon the claim of any other person, every such person so assaulting, resisting, or encroaching, shall be fined any sum not exceeding Fifty pounds, with imprisonment till payment, in some Gaol or House of Correction, there to remain for any time not exceeding One calendar month for every Five pounds or fractional part of Five pounds so to be paid:
+Provided that the time of imprisonment shall in no case exceed Six calendar months, and shall cease upon payment of the penalty ordered to be paid together with costs.
