@@ -1,0 +1,7 @@
+# Section 26: Special powers of Minister.
+
+- **((1))** In the interests of proper maintenance and public safety and the safety of all persons employed in connection with the working of the railways, the Minister may from time to time cause inspections to be made by such persons as he appoints in that behalf of any railway or part thereof and of any locomotives and other rolling-stock used thereon, and of any appliances and plant used in connection therewith, and of all workshops or other places where machinery of any kind is installed.
+
+- **((2))** In connection with any such inspection the Board shall furnish or cause to be furnished to every person so appointed such information and produce or cause to be produced all such books, papers, and documents as he may require, and afford him access to all such locomotives, rolling-stock, appliances, and plant, and workshops, places, and machinery, and furnish all such assistance as may be necessary to enable him to make such running or working tests as he deems necessary.
+
+- **((3))** Every person who obstructs or hinders any person appointed as aforesaid in the performance of his duties under this section, or refuses or fails to furnish any such assistance as aforesaid, or who, having the custody of any books, papers, or documents, refuses or fails to produce the same for the purposes of such inspection, commits an offence and is liable for each such offence to a fine of ten pounds.

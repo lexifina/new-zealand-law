@@ -1,0 +1,7 @@
+# Section 14: Functions of the Board.
+
+- **((1))** It is hereby expressly declared that the general functions of the Board shall be to carry on, control, manage, and maintain the Government railways to the end that the railways, while being maintained as a public service in the interests of the people of New Zealand and as an essential factor in the development of trade and industry, shall be so carried on, controlled, managed, and maintained on the most economical basis, having regard to the economic and financial conditions from time to time affecting the public revenues and trade and industry in New Zealand, with a view to obtaining a maximum of efficiency and maintaining a proper standard of safety and a reasonable standard of comfort and convenience for persons using the railways and any other services carried on in connection therewith.
+
+- **((2))** The Board shall, having regard to all such matters as aforesaid, provide reasonable remuneration and grant reasonable conditions of employment to all persons permanently or temporarily employed in the service of the Department.
+
+- **((3))** It shall be the duty of the Board from time to time to consult with and obtain from the Minister of Finance all such information respecting the state of the public revenues as will enable it to carry out its functions as aforesaid in the best interests of New Zealand, and the Board shall have due regard to any such information as aforesaid that may from time to time be furnished to it by the Minister of Finance.
