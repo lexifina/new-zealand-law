@@ -1,0 +1,3 @@
+# Section 2: Certain powers of said Act may be exercised between filing of petition and adjudication.
+
+The powers given to the Court by the one hundred and sixtieth section of the said Act may be exercised by the Court between the date of the filing of a petition for adjudication and the date of any adjudication thereunder, at the instance of the petitioning creditor or creditors, and, in cases of deeds of arrangement made under the one hundred and twenty-eighth section of the said Act, at the instance of any trustee or inspector under such deed of arrangement, after such deed has been filed in the Court.
