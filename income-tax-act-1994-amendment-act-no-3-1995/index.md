@@ -1,0 +1,37 @@
+# Income Tax Act 1994 Amendment Act (No 3) 1995
+
+- Act 1995 No 71
+
+## Contents
+
+- [Section 1: Short Title and application](sections/0001-short-title-and-application.md)
+- [Section 2: Meaning of term dividends](sections/0002-meaning-of-term-dividends.md)
+- [Section 3: Amount of dividends includes credits](sections/0003-amount-of-dividends-includes-credits.md)
+- [Section 4: Branch equivalent income calculation](sections/0004-branch-equivalent-income-calculation.md)
+- [Section 5: Insurance with persons not carrying on business in New Zealand](sections/0005-insurance-with-persons-not-carrying-on-business-in-new-zealand.md)
+- [Section 6: Partial exemption of certain life insurance companies in respect of interest derived from certain debentures](sections/0006-partial-exemption-of-certain-life-insurance-companies-in-respect-of-in.md)
+- [Section 7: Non-resident mining operators](sections/0007-non-resident-mining-operators.md)
+- [Section 8: Apportionment of income derived partly in New Zealand and partly elsewhere](sections/0008-apportionment-of-income-derived-partly-in-new-zealand-and-partly-elsew.md)
+- [Section 9: New Subpart inserted](sections/0009-new-subpart-inserted.md)
+- [Section 10: Arrangement to defeat application of cross-border arrangement provision](sections/0010-arrangement-to-defeat-application-of-cross-border-arrangement-provisio.md)
+- [Section 11: Arrangement to defeat application of non-resident portfolio investor provisions](sections/0011-arrangement-to-defeat-application-of-non-resident-portfolio-investor-p.md)
+- [Section 12: Cross-border arrangements between associated persons](sections/0012-cross-border-arrangements-between-associated-persons.md)
+- [Section 13: Removal of rebates for non-resident companies](sections/0013-removal-of-rebates-for-non-resident-companies.md)
+- [Section 14: Continuation of rebates in respect of certain specified development projects](sections/0014-continuation-of-rebates-in-respect-of-certain-specified-development-pr.md)
+- [Section 15: Resident withholding tax deductions to be credited against income tax assessed](sections/0015-resident-withholding-tax-deductions-to-be-credited-against-income-tax.md)
+- [Section 16: Determination of amount of credit in certain cases](sections/0016-determination-of-amount-of-credit-in-certain-cases.md)
+- [Section 17: Credits in respect of dividends to non-resident portfolio investors](sections/0017-credits-in-respect-of-dividends-to-non-resident-portfolio-investors.md)
+- [Section 18: Credits arising to imputation credit account](sections/0018-credits-arising-to-imputation-credit-account.md)
+- [Section 19: Debits arising to imputation credit account](sections/0019-debits-arising-to-imputation-credit-account.md)
+- [Section 20: Company may attach imputation credit to dividend](sections/0020-company-may-attach-imputation-credit-to-dividend.md)
+- [Section 21: Application of RWT rules](sections/0021-application-of-rwt-rules.md)
+- [Section 22: Application of NRWT rules](sections/0022-application-of-nrwt-rules.md)
+- [Section 23: Non-resident withholding tax imposed](sections/0023-non-resident-withholding-tax-imposed.md)
+- [Section 24: Non-resident withholding tax to be final tax in certain cases](sections/0024-non-resident-withholding-tax-to-be-final-tax-in-certain-cases.md)
+- [Section 25: Definitions](sections/0025-definitions.md)
+- [Section 26: Meaning of non-resident investment company](sections/0026-meaning-of-non-resident-investment-company.md)
+- [Section 27: Meaning of income tax](sections/0027-meaning-of-income-tax.md)
+- [Section 28: Further definitions of associated persons](sections/0028-further-definitions-of-associated-persons.md)
+- [Section 29: References to income years in particular provisions](sections/0029-references-to-income-years-in-particular-provisions.md)
+- [Section 30: Schedule 1 amended](sections/0030-schedule-1-amended.md)
+- [Section 31: Amendment to Student Loan Scheme Act 1992](sections/0031-amendment-to-student-loan-scheme-act-1992.md)
