@@ -1,0 +1,7 @@
+# Section 9: Provisions as to delivery of liquor in areas proclaimed under section 272 of principal Act.
+
+- **((1.))** With respect to any area proclaimed by the Governor under section two hundred and seventy-two of the principal Act or the corresponding provisions of any former Licensing Act, no liquor shall be consigned or offered for consignment or conveyance upon any of the New Zealand railways, or left at any post-office or delivered to any Post Office official to be sent through the post to any place within any such area, or taken by any person into any such area, unless a statement in writing of the nature and quantity of the liquor and of the name and address of the person to whom it is being sent is securely attached to the outside of the package containing the liquor.
+
+- **((2.))** Any person who commits a breach of this section is liable to the penalties provided by section one hundred and ninety-five of the principal Act as if he had committed the offence of selling liquor without being duly licensed to sell the same.
+
+- **((3.))** Nothing in this section shall be interpreted as imposing any liability upon any official of the Post Office or of the Government Railways Department, but, nevertheless, every such official is hereby empowered to detain, or refuse to receive or to deliver, any liquor in respect of which it appears that any condition or requirement of this section or of the principal Act has not been complied with.
