@@ -1,0 +1,3 @@
+# Section III: Period at which Registration shall become of force.
+
+No Registration of Title under the Land Registry Act 1860 shall in any way bar or affect the Estate Right Title Interest Claim or demand whatsoever at law or in equity of any person or persons in to or out of any land registered under the said Act until after the expiration of two years after such Registration of Title Provided such person or persons shall not have been resident in the Colony at the time of the application to register such Title And Provided that express notice of the intention to register such Title shall not have been given to such person or persons six calendar months at least previous to such application.
