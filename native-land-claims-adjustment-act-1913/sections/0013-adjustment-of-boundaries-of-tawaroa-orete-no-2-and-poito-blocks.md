@@ -1,0 +1,7 @@
+# Section 13: Adjustment of boundaries of Tawaroa, Orete No. 2, and Poito Blocks.
+
+- **((1.))** The Chief Judge of the Native Land Court may, with or without further inquiry, make an order vesting in the owners of Orete No. 2 Block that part of Tawaroa Block which should have formed part of the said Orete No. 2 Block, but was by mistake included in the boundaries of Tawaroa Block, and may similarly make an order vesting in the owners of Poito Block that part of Tawaroa Block which should have formed part of the said Poito Block, but was by mistake included in the boundaries of Tawaroa Block, and may determine the relative interests of the owners in the land affected by such vesting-orders.
+
+- **((2.))** The District Land Registrar shall, on the application of the Chief Judge, register such vesting-orders, and issue certificates of title in accordance therewith, and make consequential amendments in the title of Tawaroa Block; but all such certificates of title and amendments shall be subject to all dealings registered against the title of the said Tawaroa Block before the passing of this Act, and this section shall not prejudicially affect such dealings.
+
+- **((3.))** The Chief Judge may by such vesting-orders, or by other orders, apportion among the owners of the various portions of the said Tawaroa Block as adjusted by this section the rent or other profits and liabilities under the dealings mentioned in the last preceding subsection hereof.

@@ -1,0 +1,7 @@
+# Section 11: Interest of Europeanized Native in land to cease to be subject to provisions of any statute under which it is being administered.
+
+- **((1.))** After the passing of this Act all land and every share and interest in land to which any Native who has been or shall be declared a European under the provisions of section seventeen of the Native Land Amendment Act, 1912, is beneficially entitled shall cease to be subject to the provisions of any statute under which such lands are being administered for his benefit, and shall be absolutely vested in any such Native at law and in equity, subject to any existing lease of the same, and to all rights of any lessees whether under such lease or otherwise, and to all beneficial rights (if any) of any other person; and if or when the interest of such Native is held by him in severalty, the same shall be held by him with the same rights and subject to the same limitations as to acquisition as if the land had been declared European land under section two hundred and six of the principal Act.
+
+- **((2.))** Any person entitled as aforesaid to a share or interest not held in severalty shall have a right to have his interests allocated on partition, and may apply to the Native Land Court accordingly.
+
+- **((3.))** Any moneys held by the Public Trustee or by a Maori Land Board on behalf of any such Native shall be paid to such Native only in pursuance of an order of the Native Land Court.

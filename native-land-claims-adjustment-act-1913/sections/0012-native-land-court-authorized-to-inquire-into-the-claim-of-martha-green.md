@@ -1,0 +1,5 @@
+# Section 12: Native Land Court authorized to inquire into the claim of Martha Greening, on behalf of her children by William Greening, deceased, to Moutere No. 2, Subdivision 2.
+
+- **((1.))** The Native Land Court is hereby authorized and directed to inquire into the claim of Martha Greening, on behalf of her children by William Greening, deceased, to Subdivision 2 of Moutere No. 2 Block or part thereof, on the ground that the said William Greening paid a sum of money for the survey of the Moutere blocks, and that certain owners of those blocks agreed to convey an area of land to the said Martha Greening in trust for the said children in consideration of such payment, and to make such amendments in the instruments of title of the said Subdivision 2 of Moutere No. 2 Block, and to make such vesting or other orders as the Court may deem necessary.
+
+- **((2.))** No appeals shall lie from any order made under this section, nor shall this section prejudicially affect any valid alienation made before the passing of this Act.

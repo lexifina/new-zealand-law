@@ -1,0 +1,3 @@
+# Section 15: Order of Native Appellate Court in Matamata North Block to be deemed freehold order.
+
+The order of the Native Appellate Court, sitting at Cambridge on the twenty-second day of April, nineteen hundred and seven, and following days, ascertaining the Natives who are beneficially entitled to the land described in the Third Schedule hereto, and defining their shares, which order was made on the ninth day of May, nineteen hundred and seven, in pursuance of the jurisdiction conferred upon the Native Land Court by Order in Council dated the fourth day of December, nineteen hundred and one, shall be deemed to be a freehold order under the Native Land Act, 1909, and shall be capable of registration as such.
