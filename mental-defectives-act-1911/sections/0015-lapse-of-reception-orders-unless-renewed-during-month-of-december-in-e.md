@@ -1,0 +1,9 @@
+# Section 15: Lapse of reception orders unless renewed during month of December in each year.
+
+- **((1.))** Every reception-order shall cease to be in force at the end of the thirty-first day of December in any year after that in which it was made, unless on that date the Inspector-General is in receipt of a certificate by the Medical Officer of the institution in which the patient is detained, or the medical practitioner appointed to attend a single patient, signed by the said Medical Officer or medical practitioner during such month of December, to the effect that he has considered the case of the patient to whom the order refers and is of opinion that his further detention is for his own good or in the public interest.
+
+- **((2.))** If, by reason of the absence of any patient from the institution or house in which he has been received, whether because of his escape therefrom or because permitted to be absent on leave, no such certificate has been given, the reception-order shall, notwithstanding the last preceding subsection, continue in force; but in such case the reception-order shall cease to be in force upon the expiry of one month after the day on which the patient returns, unless within that period the said Medical Officer or medical practitioner, as the case may be, certifies in manner aforesaid that he has within that time considered the case of the patient and is of opinion that his further detention is for his own good or in the public interest.
+
+- **((3.))** For the purposes of this section a certificate shall be deemed to have been received by the Inspector-General on the date aforesaid if it is posted to him in time to reach him in the ordinary course not later than that date.
+
+- **((4.))** All reception-orders in force at the commencement of this Act shall for the purposes of this section be deemed to have been made in the year immediately before such commencement.

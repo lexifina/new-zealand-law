@@ -1,0 +1,3 @@
+# Section 107: Certificate by Public Trustee of his appointment as committee, &c., to be received in evidence.
+
+A certificate under the hand of the Public Trustee, and sealed with his corporate seal, certifying that he has been appointed under this Act as the committee of the estate of any person, or that he is authorized under this Act to administer the estate of any person, and stating the date at which he was so appointed or became so authorized, and that such appointment or authority is still in force, shall, until the contrary is proved, be accepted by all Courts, officers, and other persons as sufficient evidence of the facts so certified and stated.

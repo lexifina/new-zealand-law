@@ -1,0 +1,17 @@
+# Section 38: Transfer of mentally defective persons from prison or reformatory institution to institution under this Act.
+
+- **((1.))** This section applies to any person imprisoned or detained in any prison, reformatory institution, industrial school, or other place of confinement under any sentence, conviction, warrant, or order, but does not apply to any person to whom the preceding provisions of this Part of this Act apply.
+
+- **((2.))** The Minister of Justice, if it is made to appear to him by any means that there is reasonable ground to believe that any person so in confinement is mentally defective, and that removal to an institution is desirable, may direct a Magistrate to examine that person and to make inquiry into his state of mind.
+
+- **((3.))** The said Magistrate shall thereupon examine that person, and shall make inquiry into his state of mind in the same manner, subject to all necessary modifications, as if an application for a reception-order had been made to that Magistrate.
+
+- **((4.))** If the said Magistrate after such inquiry certifies in writing to the Minister of Justice that he has held such inquiry, and is of opinion that such person is mentally defective, and that his removal to an institution is desirable, the Minister of Justice may, if he thinks fit, by warrant under his hand, direct that such person shall be removed to such institution as the said Minister thinks fit; and the Minister having the administration of this Act may from time to time, by warrant under his hand, direct the transfer of that person to any other institution.
+
+- **((5.))** The Minister having the administration of this Act may at any time, if he thinks fit, by warrant under his hand, direct that any person who has been so removed to an institution under the authority of this section shall be returned to the prison, reformatory institution, industrial school, or other place of confinement from which he was so removed, to undergo his sentence or otherwise to be dealt with according to law as if no such warrant for his removal to an institution had been issued:
+
+  Provided that a warrant shall not be issued under this subsection for the return of any person as aforesaid unless two medical practitioners appointed by the Minister certify in writing that he no longer requires to be detained in an institution under this Act.
+
+- **((6.))** If at the time when the period of imprisonment or custody of any such person expires in accordance with the sentence, conviction, warrant, or order under which he was imprisoned or confined, that person is detained in any institution under a warrant issued in accordance with this section, he shall thereupon be deemed for all purposes to be a patient detained under a reception-order made at the time when the period of his imprisonment or custody so expired, and to be no longer detained under this Part of this Act.
+
+(7.) In respect of any person confined in an industrial school, any Magistrate may, without the direction of the Minister of Justice, make such examination and hold such inquiry as is mentioned in this section: and, if he is of opinion that the person so confined is mentally defective and that his removal to an institution is desirable, the said Magistrate may, by warrant under his hand, direct that person to be removed to such institution as the Magistrate thinks fit, and all the provisions of this section shall thereupon apply to that person accordingly as if he had been so removed under the warrant of the Minister of Justice.

@@ -1,0 +1,3 @@
+# Section 137: Governor in Council, with concurrence of Judges, to make rules as to fees in proceedings under Part VIII.
+
+The Governor in Council, with the concurrence of the Judges of the Supreme Court, or any two of them, may from time to time make rules determining the fees to be charged and paid in any proceedings under Part VIII of this Act, and regulating the form and mode of proceeding in all matters under the said Part of this Act, and for carrying into effect the several objects of this Act, so far as the same relate to the judicial powers or duties of the Supreme Court or of any Magistrate acting in pursuance of Part VIII of this Act.

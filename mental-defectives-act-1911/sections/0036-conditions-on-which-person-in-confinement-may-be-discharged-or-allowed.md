@@ -1,0 +1,9 @@
+# Section 36: Conditions on which person in confinement may be discharged or allowed to be absent on probation.
+
+- **((1.))** When any person is in confinement by order of the Minister of Justice after acquittal on a charge of an indictable offence on the ground of insanity, if the offence charged is not punishable by death or imprisonment for life, then the said Minister may, if, after such inquiry as he thinks fit, he is satisfied that such person is of sound mind, or that he is harmless and may be discharged without danger to himself or others, discharge him by warrant in writing.
+
+- **((2.))** The said Minister may, after such inquiry as he thinks fit, allow any such person to be absent on probation on such conditions as the Minister thinks fit; and may, if any of the conditions of such probation appear to the Minister to be broken, or for any other reason, by warrant direct the person so permitted to be absent to be taken and conveyed to some institution, prison, or place of confinement named in the warrant, and such person may thereupon be taken in the like manner as if he had escaped from such institution; and if such institution is not the one in which he was last detained, he shall be received and detained therein as if he had been transferred thereto in pursuance of this Act.
+
+- **((3.))** If the offence with which such person is charged is punishable by death or imprisonment for life, then the power to discharge such person or to allow him to be absent on probation conferred by this section on the Minister of Justice shall be exercised by the Governor in Council, and not by the Minister.
+
+- **((4.))** No person shall be discharged or allowed to be absent on probation pursuant to this section unless two medical practitioners appointed by the Minister certify that he is a fit person to be so discharged or allowed to be so absent on probation.

@@ -1,0 +1,4 @@
+# Section 25: Discharge of person under twenty-one years on application of parent or guardian.
+
+Any person under the age of twenty-one years who is detained in an institution under the provisions of section twenty-four hereof shall, on the application in writing to the Inspector-General of any parent or guardian who would for the time being be entitled in accordance with that section to make application for his detention, be discharged, unless, within seven days after the receipt of the application, the Superintendent forwards to a Magistrate a certificate under the hand of the Medical Officer that in his opinion the further detention of the said person is desirable for his own good or in the public interest.
+Such certificate shall be deemed to be an application within the meaning of section four hereof, and shall be dealt with accordingly; and the said person may be lawfully detained until the application is so dealt with and determined.

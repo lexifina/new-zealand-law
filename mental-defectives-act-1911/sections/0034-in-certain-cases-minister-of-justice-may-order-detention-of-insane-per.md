@@ -1,0 +1,3 @@
+# Section 34: In certain cases Minister of Justice may order detention of insane persons.
+
+If any person is ordered to be kept in custody until the pleasure of the Minister of Justice is known, under the provisions of section thirty-one or of section thirty-two hereof, it shall be lawful for the said Minister, by warrant under his hand, to give such order for the detention of that person during the pleasure of the said Minister in such institution, prison, or place of confinement, and in such manner, as the said Minister thinks fit, and from time to time as he thinks fit to direct, by warrant under his hand, the transfer of that person to any other institution, prison, or place of confinement.

@@ -1,0 +1,7 @@
+# Section 113: Public Trustee may obtain information on oath.
+
+- **((1.))** The Public Trustee shall have power, in the execution of his powers and duties under this Act, to summon persons before him, or before some person appointed in writing by him in that behalf, and the Public Trustee or the person so appointed shall have power to administer oaths and take evidence as to any matters relating to the estate and affairs of the person of whose estate the Public Trustee is committee or whose estate he is administering, and to require the production of books and documents relating to those matters.
+
+- **((2.))** Every person on whom any such summons is served by delivering it to him or by leaving it at his usual place of business or abode, who without reasonable justification or excuse fails to appear according to the exigency of the summons, or, being present, refuses to be sworn or to give evidence or to answer such questions as are put to him by the Public Trustee or the person so appointed as aforesaid, or to produce any books or documents required by the summons to be produced, is liable to a fine not exceeding fifty pounds:
+
+  Provided that no person so summoned shall be bound to appear according to the exigency of the summons if, in order to appear, he would have to travel more than two hundred miles by the usual way from his usual place of abode to the place where he is summoned to appear.

@@ -1,0 +1,3 @@
+# Section 29: Superintendent to estimate age of persons detained under this Part if age not otherwise known.
+
+In the absence of evidence of the actual age of any person detained under this Part of this Act, his age shall, for the purposes of this Act, be deemed to be that stated in the application for his reception and detention, or if his age is not so stated or is not otherwise known, then to be that estimated by the Superintendent on his admission into the institution and entered in the prescribed register, and in such case he shall be deemed to attain the age of twenty-one years on the thirty-first day of December in the year in which, according to the estimate so made, he attains the age of twenty-one years.

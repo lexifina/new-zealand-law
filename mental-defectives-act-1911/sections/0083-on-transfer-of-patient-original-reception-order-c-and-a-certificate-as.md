@@ -1,0 +1,5 @@
+# Section 83: On transfer of patient, original reception-order, &c., and a certificate as to condition of patient, to be forwarded to Superintendent.
+
+- **((1.))** A copy (certified by the Superintendent or householder to be a true copy) of the reception-order and of the application and certificates which accompanied the reception-order, or of any other authority under which the patient was detained, shall be delivered to the Superintendent of the institution or the householder of the house to which the patient is transferred, together with a certificate under the hand of the Medical Officer of the institution from which he is so transferred, or of the medical practitioner attending a single patient, as the case may be, as to the mental and bodily condition of the patient immediately before his transfer, and as to all other material facts regarding that patient.
+
+- **((2.))** Such reception-order or other authority shall remain in force in the same manner as if the patient had been ordered to be received in the institution or house to which he is so transferred.

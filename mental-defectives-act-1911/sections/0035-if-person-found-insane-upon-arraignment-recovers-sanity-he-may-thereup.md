@@ -1,0 +1,3 @@
+# Section 35: If person found insane upon arraignment recovers sanity, he may thereupon be tried upon indictment.
+
+If it is made to appear to the Minister of Justice by the certificate of two medical practitioners or of the Medical Officer of a public institution that any person found to be insane upon arraignment under section thirty-two hereof, and detained by order of the said Minister, has become of sound mind so as to be able to plead to the indictment found against him, the said Minister may, by warrant under his hand, direct such person to be brought up at the next sitting of the Court in which the indictment was found, to be arraigned upon the same.

@@ -1,0 +1,5 @@
+# Section 33: Plea of Not guilty to be substituted for plea of Guilty in certain cases.
+
+- **((1.))** If any person indicted for any offence pleads Guilty upon his arraignment, or if any person is committed to the Supreme Court for sentence on a plea of Guilty, and it appears to the Court from the depositions or otherwise that there is evidence that he was insane at the time of the alleged offence, the Court may, if it thinks fit, direct that a plea of Not guilty shall be recorded, instead of a plea of Guilty, and thereupon the trial shall proceed in like manner as if he had pleaded Not guilty in due course of law.
+
+- **((2.))** If, on the hearing of any information before a Magistrate or Justices in respect of an indictable offence, the defendant pleads Guilty under the provisions of section one hundred and seventy-six of the Justices of the Peace Act, 1908, and the Magistrate or Justices have reason to believe that the defendant was insane at the time of the committing of the alleged offence, the Magistrate or Justices may refuse to accept the plea of Guilty, and may commit the defendant for trial as if no such plea had been made.

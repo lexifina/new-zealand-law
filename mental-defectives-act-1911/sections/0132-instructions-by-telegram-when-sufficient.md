@@ -1,0 +1,3 @@
+# Section 132: Instructions by telegram, when sufficient.
+
+The receipt of a telegram from the Minister, or Inspector-General, or his Deputy, or from any Superintendent or Medical Officer, or from any Magistrate, stating that such telegram was despatched at the same time as or after the posting of any written instruction, notice, order, or other document under this Act, in terms sufficient for the proper identification of the same, shall upon the date of its receipt and within the seven days immediately following confer upon the person to whom the telegram is addressed the same authority as the receipt of such written instruction, notice, order, or other document in proper form.
