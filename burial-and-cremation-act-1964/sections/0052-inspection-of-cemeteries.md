@@ -1,0 +1,7 @@
+# Section 52: Inspection of cemeteries
+
+- **((1))** The Minister may from time to time appoint and authorise any officer of the Public Service to inspect any cemetery, or any portion thereof exclusively set apart for any denomination and ascertain the state and condition thereof, and to examine the accounts of receipts and expenditure in relation thereto, and, where regulations or bylaws in relation thereto have been made under this Act, to ascertain whether such regulations or bylaws are being observed and complied with.
+
+- **((2))** If any person authorised to inspect a cemetery under subsection (1) of this section finds such cemetery or any part thereof or the fences thereof in a condition of neglect or want of repair, he shall serve a notice in writing on the local authority specifying the particulars of such condition and requiring the same to be remedied, and, if the local authority fails, for the period of one month from the receipt of such notice, to comply with any such requirements, he may cause all necessary repairs to be done forthwith and may recover the costs and expenses thereof from the local authority.
+
+- **((3))** Without prejudice to the powers conferred by subsection (2) of this section the person so authorised shall report any such case of neglect or want of repair to the Minister who shall thereupon consider whether such cemetery ought to be closed by the Governor-General under section 41 of this Act and take such other lawful steps as he thinks necessary to prevent desecration.
