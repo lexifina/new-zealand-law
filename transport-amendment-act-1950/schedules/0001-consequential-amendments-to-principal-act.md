@@ -1,0 +1,21 @@
+# FIRST SCHEDULE: Consequential Amendments to Principal Act
+
+*Made under Section 8*
+
+| Section of Principal Act Affected. | Nature of Amendment. |
+| --- | --- |
+| Section 2 | By repealing the definition of the term Committee in subsection (1). |
+| Section 127 | By omitting from subsection (2) the words by the Committee, or, in the event of an appeal from the decision of the Committee, and substituting the words where the promoters are a public body, by that body, and in every other case by the Commissioner, or, in the event of an appeal from the decision of the public body or of the Commissioner, as the case may be,. |
+| Section 128 | By omitting from subsection (1) the words by the Committee, or, in the event of an appeal from the decision of the Committee, and substituting the words where the owner of that service is a public body, by that body, and in every other case by the Commissioner, or, in the event of an appeal from the decision of the public body or of the Commissioner, as the case may be,. |
+| Section 129 | By omitting the words the Committee, and substituting the words the public body or the Commissioner. |
+| Section 130 | By omitting the words the Committee, and substituting the words the Commissioner. |
+| Section 131 | By omitting from subsection (1) the words the Committee, and substituting the words a public body or of the Commissioner; by omitting from subsection (2) the words the Committee, and substituting the words a public body or by the Commissioner. |
+| Section 134 | By omitting the words the Committee, and substituting the words the Commissioner. |
+| Section 140 | By omitting from subsection (1) the words the Committee, and substituting the words a public body or of the Commissioner under this Part of this Act; by omitting from subsection (2) the words the Committee, and substituting the words the appropriate public body or the Commissioner, as the case may require,. |
+| Section 145 | By omitting the words the Committee, where they first occur, and substituting the words a public body or of the Commissioner under this Part of this Act; by omitting the words the Committee, where they subsequently occur, and substituting in each case the words the public body or of the Commissioner; by omitting the words subsection three, and substituting the words subsection four. |
+| Section 146 | By omitting from subsection (3) the words the Committee wherever they occur, and substituting in each case the words the public body or the Commissioner. |
+| Section 148 | By omitting from subsection (4) the words the Committee, and substituting the words the public body or the Commissioner, as the case may be. |
+| Section 149 | By omitting from subsection (1) and also from subsection (2) the words the Committee wherever they occur, and substituting in each case the words the public body or the Commissioner; by repealing subsection (5), and substituting the following subsection:—“(5)Whenever the Licensing Appeal Authority or the Charges Appeal Authority directs a Licensing Authority or a public body or the Commissioner to reconsider a matter, the Licensing Appeal Authority or the Charges Appeal Authority, as the case may be, shall advise the Licensing Authority or the public body or the Commissioner, as the case may be, of his reasons for so doing, and the Licensing Authority or the public body or the Commissioner, as the case may be, in reconsidering the matter shall have regard to those reasons.” |
+| Section 153 | By omitting the words the Committee, and substituting the words the public body, or the Commissioner,. |
+| Section 157 | By omitting from paragraph (*d*) the words or of the Transport Charges Committee. |
+| Section 159 | By inserting after the words section eighty-five of this Act, the words or in the next succeeding subsection; by adding the following new subsection as subsection (2) thereof:—“(2)All fees in respect of an application to a public body to fix, review, or alter any charges payable in respect of a transport service shall be paid to that body and form part of its general fund or account. All expenses incurred by any public body in carrying out the provisions of this Part of this Act relating to transport charges shall be paid out of its general fund or account.” |

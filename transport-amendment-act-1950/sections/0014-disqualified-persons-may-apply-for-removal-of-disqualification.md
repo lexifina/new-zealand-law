@@ -1,0 +1,14 @@
+# Section 14: Disqualified persons may apply for removal of disqualification.
+
+Section thirty-one of the principal Act is hereby amended by adding the following subsections:—
+
+- **(“(7))** Any person who by an order under this section is disqualified from obtaining a motor driver’s licence or any class of licence, or whose licence is suspended by any such order, may, from time to time, after the expiration of six months from the date of the order, apply to the Court by which the order was made to remove the disqualification or suspension, and on any such application the Court may, as it thinks proper, having regard to the character of the applicant and his conduct subsequent to the order, the nature of the offence, and any other circumstances of the case, either by order remove the disqualification as from such date as may be specified in the order and subject to such conditions (if any) as the Court thinks fit to impose, or refuse the application:
+
+  “Provided that where an application under this subsection is refused or an order is made removing any such disqualification or suspension subject to any condition, a further application for removal of the disqualification or suspension or for the modification or removal of the condition, as the case may be, shall not be entertained if made within three months after the date of the refusal or of the order, as the case may be:
+
+  “Provided also that where the disqualification or suspension was ordered by a Magistrate’s Court every application under this subsection shall be made to a Magistrate exercising jurisdiction in the Court where the conviction was entered.
+
+- **(“(8))** If the Court orders a disqualification or suspension to be removed under the last preceding subsection, the Court shall cause particulars of the order and of every condition imposed by the Court to be endorsed on the licence (if any) previously held by the applicant and may cause those particulars to be endorsed on any motor driver’s licence that may thereafter be issued to him within the next succeeding period of three years, and may cause a copy of those particulars to be sent to the Commissioner, where the applicant at the date of the conviction did not hold a licence, or, as the case may be, to the local authority which granted the licence held by the applicant at the date of the conviction.
+
+- **(“(9))** Every person commits an offence against this Act who, being the holder of a motor driver’s licence which is subject to any condition imposed under an order made pursuant to subsection seven of this section, commits a breach of any such condition.
+  The provisions of this section relating to the disqualification of convicted persons and to the suspension and endorsement of licences shall apply with respect to every offence committed under this subsection.”
