@@ -1,0 +1,3 @@
+# Section 5: More restrictive conditions of laws to be complied with.
+
+A person shall not be qualified to receive an age-benefit or an invalid’s benefit by virtue of the provisions of this Act unless that person complies with the more restrictive conditions of the laws, whether as to residence or otherwise, of New Zealand and of the Commonwealth of Australia in respect of the grant of that benefit and of the corresponding pension in Australia, and the rate of benefit shall not exceed the maximum rate of benefit or pension payable under the law of the country which provides the lower maximum rate.
