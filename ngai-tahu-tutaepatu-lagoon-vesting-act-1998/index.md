@@ -20,11 +20,11 @@
 - [Section 8: Tūtaepatu Lagoon subject to walkway](sections/0008-tutaepatu-lagoon-subject-to-walkway.md)
 - [Section 9: Issue of certificate of title for Tūtaepatu Lagoon](sections/0009-issue-of-certificate-of-title-for-tutaepatu-lagoon.md)
 
-*Establishment of Trust*
+*Establishment of trust*
 
 - [Section 10: Establishment of trust](sections/0010-establishment-of-trust.md)
 
-*New Reserve*
+*New reserve*
 
 - [Section 11: Declaration of recreation reserve](sections/0011-declaration-of-recreation-reserve.md)
 - [Section 12: Management plan](sections/0012-management-plan.md)
@@ -38,5 +38,5 @@
 ### Schedules
 
 - [Schedule 1: Description of Tūtaepatu Lagoon](schedules/0001-description-of-tutaepatu-lagoon.md)
-- [Schedule 2: Description of New Reserve](schedules/0002-description-of-new-reserve.md)
-- [Schedule 3: Appendix 3 of the Deed of ‘On Account’ Settlement](schedules/0003-appendix-3-of-the-deed-of-on-account-settlement.md)
+- [Schedule 2: Description of new reserve](schedules/0002-description-of-new-reserve.md)
+- [Schedule 3: Appendix 3 of the Deed of On Account Settlement](schedules/0003-appendix-3-of-the-deed-of-on-account-settlement.md)
