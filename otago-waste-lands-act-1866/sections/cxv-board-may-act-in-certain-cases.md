@@ -1,0 +1,3 @@
+# Section CXV: Board may act in certain cases.
+
+Every Act hereinbefore authorized to be done by the wardens of any hundred may in any case where no wardens shall be elected or where the persons elected as wardens or the majority of them shall refuse or decline or neglect to act be done executed or performed by the Board And when any person shall feel aggrieved with any act or decision of the wardens or of any general meeting as provided in section one hundred and three it shall be lawful for him to appeal to the Board and the Board shall hear and determine such appeal in such manner as the Board shall think fit and their decision shall be final.

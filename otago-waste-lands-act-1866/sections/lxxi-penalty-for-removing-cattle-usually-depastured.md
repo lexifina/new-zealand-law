@@ -1,0 +1,3 @@
+# Section LXXI: Penalty for removing cattle usually depastured.
+
+Every such lessee who shall for the purpose or with the intent of showing in his return a smaller number of great or small cattle than that usually depastured on the lands so held by him remove or cause to be removed from off such lands any great or small cattle owned by him or under his charge and which are usually depastured on such lands shall forfeit and pay for every head of great cattle or small cattle so removed the sum of one pound to be recovered by action at the suit of the Board in any Court of competent jurisdiction in the Province.

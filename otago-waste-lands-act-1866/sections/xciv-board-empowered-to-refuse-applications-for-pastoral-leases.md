@@ -1,0 +1,3 @@
+# Section XCIV: Board empowered to refuse applications for pastoral leases.
+
+Notwithstanding an application may have been made under the provisions hereinbefore contained for a lease of any such last-mentioned waste lands and no objection has been made to the grant thereof it shall be lawful for the Board to refuse the application if it shall appear to the Board expedient to do so and either decline to lease the lands applied for or to put up for sale at public auction open to all bidders a lease of the lands applied for and every such lease so put up for sale shall be for the term and subject to the conditions contained in the seventy-eighth and seventy-ninth sections of this Act.

@@ -1,0 +1,3 @@
+# Section XVI: Board empowered to charge a fee for settling disputed questions.
+
+It shall be lawful for the Board at its discretion to charge and receive for the decision of any disputed question which it is authorized to determine by the provisions of this Act a fee not exceeding five pounds to be paid by the party against whom its decision shall be made to be recovered in a summary way and the Board may require such fee to be deposited by each party before entering on the question and the fee deposited by the party in whose favour the, decision shall he shall after the decision be returned to him.

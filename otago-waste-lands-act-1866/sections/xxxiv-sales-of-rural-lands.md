@@ -1,0 +1,3 @@
+# Section XXXIV: Sales of rural lands.
+
+All rural lands shall hereafter be open for sale or disposal except such as at the time application is made for the purchase of the same are leased or reserved for leasing or included or comprised within any license to depasture stock or reserved from sale by virtue of any power or authority in that behalf given by any Act Ordinance or Regulations for the time being in force but it shall be lawful for the Board with the consent of the Superintendent to reserve or withdraw from sale any land the sale or disposal of which may appear to them to be or likely to be prejudicial to the public interests.

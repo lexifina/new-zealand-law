@@ -1,0 +1,3 @@
+# Section LXXXVII: Fees to be paid for lease and notice of transfer.
+
+All leases of pastoral lands granted under the provisions of this Act shall be in the form or to the effect of that contained in the fifth Schedule to this Act and shall be executed on behalf of Her Majesty by the Chief Commissioner of the Board and for every such lease there shall be paid upon the delivery thereof a fee of ten pounds and a fee of ten pounds on any notice of transfer of any lease being given to the Board failing which such notice of transfer shall not be received by the Board or recorded No such lease shall be held to preclude miners from prospecting for gold over any of the land comprised therein although the same may not be within the limits of a proclaimed gold field.

@@ -1,0 +1,3 @@
+# Section LXXVIII: Lapsed licenses or leases to bo sold at auction.
+
+Should any license or lease for depasturing purposes lapse or be forfeited the Board shall with the approval of the Superintendent cause a lease or leases of such lands or such part thereof as the Board shall determine to be offered for sale by public auction subject to such conditions for payment of deposit and purchase money and otherwise for such term not exceeding ten years and at such annual rental or rentals as the Board shall determine and such lease shall be sold to the highest bidder Provided always that the assessment of seven pence a head for small cattle and three and sixpence a head for great cattle be paid on all stock depastured on such run in terms of clause seventy-two.

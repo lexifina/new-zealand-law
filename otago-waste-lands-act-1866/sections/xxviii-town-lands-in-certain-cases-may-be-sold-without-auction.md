@@ -1,0 +1,3 @@
+# Section XXVIII: Town Lands in certain cases may be sold without auction.
+
+In special cases wherein any person or persons being in duly authorized temporary occupation of such lands shall apply by petition to the Board setting forth the circumstances of his or their case it shall be lawful for the Board with the approval of the Superintendent and Provincial Council first obtained to sell town land except land within the limits of the Towns of Dunedin and Port Chalmers without exposing the same to auction at such price as shall be fixed by the Board and approved of as aforesaid such price not being less than the upset price if such land had been exposed to sale by auction.

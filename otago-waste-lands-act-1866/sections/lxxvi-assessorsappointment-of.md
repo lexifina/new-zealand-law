@@ -1,0 +1,3 @@
+# Section LXXVI: Assessors—appointment of.
+
+The Superintendent shall at any time and from time to time appoint such and so many properly qualified persons to be assessors of pastoral lands as he shall think fit and shall fix and determine the salaries or remuneration to be paid to such persons and it shall be lawful for the Superintendent at any time to remove such persons and appoint others in their place and such persons shall hold their office during the pleasure of the Superintendent provided that no appointment of an assessor made by the Superintendent and no act by the Superintendent done under the powers conferred by this section shall have any force or validity until confirmed by the Provincial Council.

@@ -1,0 +1,3 @@
+# Section CXXX: Cattle found trespassing may be impounded &c.
+
+If any cattle shall be found unlawfully trespassing upon any Crown Lands whether the same shall be fenced or not it shall be lawful for the Commissioner of Crown Lands or for any person by him authorized in that behalf either generally or in the particular case to impound the cattle so trespassing in any public pound to be dealt with according to law provided that the Commissioner of Crown Lands shall not nor shall any person acting under his authority be authorized or required to impound cattle trespassing upon lands forming any part of any defined run unless such cattle shall be found trespassing in defiance of an adjudication made by the Board with respect to such land.

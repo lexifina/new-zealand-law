@@ -1,0 +1,3 @@
+# Section CXXVI: Penalty for unlawfully occupying.
+
+If any person shall occupy any waste lands either by residing or erecting any hut or building thereon or by clearing enclosing or cultivating any part thereof or shall fell remove or sell the timber growing or being on any such land or otherwise unlawfully occupy the same without having a lease or license for such purpose respectively every such person shall on conviction of any of the acts hereinbefore mentioned forfeit and pay any sum not exceeding fifty pounds to be recovered in a summary way Provided that no person shall be convicted of any of the offences aforesaid except on the information or complaint of the Commissioner of Crown Lands or of some person by him duly authorized in that behalf.

@@ -1,0 +1,3 @@
+# Section LXVII: Grants to be issued without improvements made on lands.
+
+As to all rural lands sold under the Land Regulations 1856 before the coming into operation of The Otago Waste Lands Act (No. 2) 1863 the holder of any certificate of occupation of any such lands granted under the said regulations shall as soon as conveniently may be after the coming into operation of this Act receive a grant from the Crown in fee simple thereof whether the improvements entitling to a Crown Grant shall have been effected or not And in ease such improvements shall not have been effected neither the original purchaser nor any other person whomsoever shall be bound to make any such improvements anything in the said Land Regulations to the contrary notwithstanding.

@@ -1,0 +1,3 @@
+# Section XVIII: Appeal to a Judge of the Supreme Court.
+
+Any person considering himself aggrieved by any decision of the Board may within one calendar month after such decision and upon giving security for the costs of the appeal either by deposit or otherwise to the satisfaction of the Registrar of the Supreme Court appeal to a Judge of the Supreme Court upon a case in writing to be stated or settled by the Board a copy of which case may be taken by the appellant upon which case and after hearing the parties the Judge or Judges shall certify his or their opinion in writing to the Board and the Board shall be bound to follow such and shall reverse alter modify or confirm their decision in accordance therewith.

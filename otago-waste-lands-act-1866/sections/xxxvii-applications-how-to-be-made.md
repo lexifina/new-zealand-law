@@ -1,0 +1,5 @@
+# Section XXXVII: Applications how to be made.
+
+### When more than one application on the same day land to be put up to public auction.
+
+Any person desirous of purchasing rural land shall make an application in writing for the purchase thereof at the Land Office of the district in which the land applied for is situate and in a form to be by the Board prescribed and every such application shall be forth with forwarded to the Land Office in Dunedin and the decision of the Board on such application shall if such land shall have been previously surveyed be given within four days after such application has been received at the Land Office in Dunedin if there be no more than one applicant for the same land on the same day And if such land shall not have been previously surveyed then such decision shall be given on such day as the Board shall appoint not being more than six months from the receipt of the application In the event of two or more persons having made application for the same land on the same day such land shall be put up for sale by public auction open to all bidders in the manner hereafter mentioned.

@@ -1,0 +1,3 @@
+# Section XLIII: Deposit of one-tenth of price of land to be made.
+
+There shall also be deposited with the Board by the applicant at the time of lodging the application a sum equal to one-tenth part of the price of the land applied for such price for the purposes of such deposit only to be calculated at twenty shillings per acre unless the price at which the waste lands may be offered for sale shall at the time of such application have been augmented by the Governor in accordance with the power for that purpose contained in the thirty-sixth section of this Act and in that case the price for the purposes of such deposit shall be calculated at the augmented price.
