@@ -1,0 +1,3 @@
+# Section 18: Extension of application of Discharged Soldiers Settlement Act.
+
+In addition to the persons referred to in section two of the Discharged Soldiers Settlement Act, 1915, the following persons shall be deemed to be discharged soldiers within the meaning and for the purposes of sections two and three of the Discharged Soldiers Settlement Amendment Act, 1917—namely, all discharged members of an Expeditionary Force who, having been classed as medically fit (whether absolutely or contingently) for service beyond the seas, have served as members of that Force in a camp of military training and remained attached to that camp on the twelfth day of November, nineteen hundred and eighteen, being the date of the cessation of hostilities with Germany.
