@@ -1,0 +1,3 @@
+# Section 110: Collector may distrain goods of person refusing to pay toll.
+
+If any person refuse to pay a toll for which he is liable, the collector may seize and distrain any animal or vehicle on account of which such toll is payable, or any goods or chattels earned in such vehicle or on such animal, and, unless the toll, with reasonable charges for the seizure and distress, and for the maintenance of such animal, be paid within four days, may sell such animal, vehicle, goods, or chattels by public auction, and may apply the proceeds of such sale in the payment of such toll and charges, and shall pay the residue, if any, to the owner on demand.

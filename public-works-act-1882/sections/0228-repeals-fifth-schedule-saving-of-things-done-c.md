@@ -1,0 +1,3 @@
+# Section 228: Repeals. Fifth Schedule. Saving of things done, &c.
+
+The several Acts and part of an Act specified in the Fifth Schedule, saving the exceptions therein mentioned, are hereby repealed, subject as follows, that is to say, they shall notwithstanding remain in full force so far as relates to anything done, or any contract, agreement, deed, proclamation, or instrument made or issued, right or privilege accrued, work authorized, security taken or agreed to be taken, offence committed, forfeiture, penalty, or liability incurred, action, prosecution, or proceeding commenced, under the authority of or against the provisions of any such Act before the passing of this Act.

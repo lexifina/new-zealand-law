@@ -1,0 +1,7 @@
+# Section 35: Respondent may make an offer; if refused, the claimant may require claim to be settled in Compensation Court and appoint Assessor. Third Schedule.
+
+If the respondent does not admit the claim, he may, within the said sixty days, by notice in writing, make the claimant an offer of the sum which he is willing to pay in lieu of the amount claimed, and may file a copy of such notice in the Supreme Court.
+
+If the respondent makes no such offer, or if the claimant does not accept the offer so made, the claimant may file a copy of his claim in the Supreme Court, together with a notice in the form in the Third Schedule that he requires such claim to be heard by a Compensation Court; and he shall, in such notice, state the name and address of some person whom he thereby appoints to act as Assessor in such Court, and shall give notice in writing to the respondent of the appointment of such Assessor.
+
+If the claimant does not file such notice as aforesaid within thirty days after the time limited for the respondent to make an offer as hereinbefore provided, the claimant shall be deemed to have abandoned the proceedings in respect of his claim, and shall hot he entitled to prosecute the same further, except with the leave of the Supreme Court, to be granted upon such terms and conditions as to the time and mode of procedure, and as to costs of the application for such leave, as the Court thinks fit.
