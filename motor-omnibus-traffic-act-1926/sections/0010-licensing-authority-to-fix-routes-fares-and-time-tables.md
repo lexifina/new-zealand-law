@@ -1,0 +1,7 @@
+# Section 10: Licensing authority to fix routes, fares, and time-tables.
+
+- **((1.))** With respect to every motor-omnibus service authorized to be carried on pursuant to this Act the licensing authority shall prescribe the routes to be traversed, the time-tables to be observed, the fares to be charged, and such other conditions and matters as may be prescribed by regulations under this Act, or as the licensing authority thinks proper.
+
+- **((2.))** For the purpose of fixing the fares as aforesaid in respect of any route the licensing authority may divide the route into two or more sections, and in any case where a motor-omnibus service is provided for an area that may conveniently be served in whole or in part by an existing tramway or motor-omnibus service, carried on by any local or public authority, it shall be the duty of the licensing authority so to fix the fares that the fares charged in respect of the carriage of an adult passenger by the motor-omnibus over any route or section thereof (however such fares may be computed) shall be at least twopence more than the corresponding fare charged in respect of the existing service.
+
+- **((3.))** The obligation to fix an additional charge under this section shall not apply in respect of the fare to be fixed for passengers whose journey begins or ends at a point not less than a quarter of a mile beyond the terminus of any existing tramway or other service, or in respect of a motor-omnibus service carried on by any local or public authority.

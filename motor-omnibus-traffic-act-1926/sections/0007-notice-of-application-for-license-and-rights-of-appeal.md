@@ -1,0 +1,3 @@
+# Section 7: Notice of application for license, and rights of appeal.
+
+Before disposing of any application under the last preceding section the licensing authority shall give public notice thereof in one or more newspapers, and shall give to every other local authority in the motor-omnibus district and to every public authority or person engaged in carrying on a tramway or motor-omnibus service in that district an opportunity to be heard; and every such local or public authority or person shall have a right of appeal under section sixteen hereof from the determination of the licensing authority.
