@@ -1,5 +1,5 @@
-# Section 1: Short Title and commencement.
+# Section 1: Short Title and commencement
 
-- **((1))** This Act may be cited as the Impounding Act 1955.
+- **(1)** This Act may be cited as the Impounding Act 1955.
 
-- **((2))** This Act shall come into force on the first day of January, nineteen hundred and fifty-six.
+- **(2)** This Act shall come into force on 1 January 1956.

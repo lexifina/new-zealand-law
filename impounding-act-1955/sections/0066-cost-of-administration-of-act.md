@@ -1,5 +1,7 @@
-# Section 66: Cost of administration of Act.
+# Section 66: Cost of administration of Act
 
-### 1908, No. 79, s. 53
+*[repealed]*
 
-All expenses and costs incurred by a local authority in the administration of this Act shall be defrayed out of the ordinary general fund of the local authority.
+## History
+
+- Section 66: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

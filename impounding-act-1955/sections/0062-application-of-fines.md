@@ -1,5 +1,7 @@
-# Section 62: Application of fines.
+# Section 62: Application of fines
 
-### 1908, No. 79, s. 51 1953, No. 73
+*[repealed]*
 
-Subject to subsection two of section one hundred and nine of the Public Revenues Act 1953, all fines recovered under this Act shall, in the case of fines recovered on the information of an officer of the local authority, be paid into and form part of the ordinary general fund of the local authority.
+## History
+
+- Section 62: repealed, on 2 October 1958, by section 3(2) of the Public Revenues Amendment Act 1958 (1958 No 88).

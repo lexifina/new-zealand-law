@@ -1,42 +1,27 @@
-# FOURTH SCHEDULE: Enactments Repealed
+# Schedule 4: Enactments repealed
 
-*Made under Section 68(1)*
+*Made under s 68(1)*
 
-1908, No. 79—
+### Impounding Act 1908 (1908 No 79) (Reprint of Statutes, Vol I, p 213)
 
-The Impounding Act 1908.
-(Reprint of Statutes, Vol.
-I, p. 213.)
+### Impounding Amendment Act 1908 (1908 No 223) (Reprint of Statutes, Vol I, p 234)
 
-1908, No. 223—
+### Municipal Corporations Act 1954 (1954 No 76)
 
-The Impounding Amendment Act 1908.
-(Reprint of Statutes, Vol.
-I, p. 234.)
+*Amendment(s) incorporated in the Act(s).*
 
-1928, No. 21—
+### Public Works Act 1928 (1928 No 21) (Reprint of Statutes, Vol VII, pp 715, 716)
 
-The Public Works Act 1928:
-Paragraphs (*c*) and (*o*) of section 176 and section 178.
-(Reprint of Statutes, Vol.
-VII, pp. 715, 716.)
+*Amendment(s) incorporated in the Act(s).*
 
-1939, No. 39—
+### Statutes Amendment Act 1939 (1939 No 39)
 
-The Statutes Amendment Act 1939:
-Section 32.
+*Amendment(s) incorporated in the Act(s).*
 
-1941, No. 26—
+### Statutes Amendment Act 1941 (1941 No 26)
 
-The Statutes Amendment Act 1941:
-Section 33.
+*Amendment(s) incorporated in the Act(s).*
 
-1943, No. 20—
+### Statutes Amendment Act 1943 (1943 No 20)
 
-The Statutes Amendment Act 1943:
-Section 16.
-
-1954, No. 76—
-
-The Municipal Corporations Act 1954:
-Section 205.
+*Amendment(s) incorporated in the Act(s).*

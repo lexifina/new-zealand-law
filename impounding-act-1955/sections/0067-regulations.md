@@ -1,5 +1,9 @@
-# Section 67: Regulations.
+# Section 67: Regulations
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving effect to the provisions of this Act and for the due administration thereof.
+- **(1)** The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving effect to the provisions of this Act and for the due administration thereof.
 
-- **((2))** All regulations made under this Act shall be laid before Parliament within twenty-eight days after the date of the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the date of the commencement of the next ensuing session.
+- **(2)**
+
+## History
+
+- Section 67(2): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
