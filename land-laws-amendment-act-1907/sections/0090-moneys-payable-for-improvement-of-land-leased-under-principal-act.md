@@ -1,0 +1,3 @@
+# Section 90: Moneys payable for improvement of land leased under principal Act.
+
+In addition to any sums expended in pursuance of section sixty-five of the principal Act, and taken into account in estimating the capital value of land acquired under that Act, it shall be lawful for the Minister to expend out of the Land for Settlements Account all sums which he may deem necessary for the improvement, roading, drainage, or otherwise for the benefit or protection of any land leased under the principal Act; but no money shall be so expended under this section except such amount as is from time to time appropriated by Parliament for the purposes of this section.

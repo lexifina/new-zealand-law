@@ -1,0 +1,3 @@
+# Section 42: Payment of rates by Crown tenants.
+
+Section one hundred and twenty-four of the principal Act is hereby amended by omitting all the words after the word forfeited to the end of the third paragraph thereof, and substituting therefor the following words: and the Board may in any case declare that any rates (not exceeding two years’ arrears) due by an outgoing lessee or licensee are a charge upon any moneys received or receivable by the Board from an incoming lessee or licensee for improvements on the land, and may pay to any local authority out of such moneys the amount of the rates so charged thereon.
