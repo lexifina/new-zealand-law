@@ -1,0 +1,3 @@
+# Section 10: Rights of claimholder.
+
+When a claim is so marked out the owner thereof shall except as against any person who may then be in lawful occupation of the same he entitled to keep possession thereof for gold mining purposes for so long not exceeding twenty-one years as he shall continue to employ thereon for such purposes at least one man for every fifteen thousand square feet of land comprised in the claim Provided that such owner shall not be required to employ any men on his claim until the expiration of ten days after the claim has been marked off and if during such ten days he shall make application for a license as next herein provided he shall not be required to employ any men thereon until such application has been disposed of by the Warden.

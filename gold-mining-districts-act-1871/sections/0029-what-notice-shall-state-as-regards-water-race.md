@@ -1,0 +1,3 @@
+# Section 29: What notice shall state as regards water race.
+
+As regards a water race such notice shall state the mean breadth and depth of the proposed race and the quantity of water it is capable of carrying and copies of such notice shall be posted and maintained for fourteen days at the source whence it is proposed to obtain the water and at the proposed termination of the race and the intended course shall be included by pegs not less than two inches square or two inches in diameter or by large stones marked with a broad arrow and such pegs or stones shall be placed not more than two hundred yards apart.

@@ -1,0 +1,3 @@
+# Section 101: Rules made by Order in Council of 7th March 1868 to be first rules for Wardens’ Courts under this Act.
+
+The rules regulating the procedure and practice in Wardens’ Courts and the fees to be taken therein made by Order in Council dated the seventh day of March one thousand eight hundred and sixty-eight and published in the *New Zealand Gazette* of the ninth day of March one thousand eight hundred and sixty-eight shall be the first rules for regulating the practice and procedure in Wardens’ Courts under this Act and the fees payable in respect of the same subject however to alteration amendment and revocation in like manner as though the said rules had been made and fees fixed by the Governor in pursuance of the powers hereinbefore contained.

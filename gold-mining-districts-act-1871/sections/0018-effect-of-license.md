@@ -1,0 +1,3 @@
+# Section 18: Effect of license.
+
+Subject to the provisions of clause one hundred and eleven of this Act such license shall give to the licensee for so long a time not exceeding twenty-one years as he shall continue to fulfil the conditions of the license an indefeasible right to all gold within the boundaries of the land therein comprised and an indefeasible and exclusive right to dig and mine for gold therein and thereon and dispose of the same to erect machinery on such land and to construct works connected therewith and to do all lawful acts incident or conducive to the carrying out of those objects.

@@ -1,0 +1,3 @@
+# Section 62: When to be paid and how dealt with.
+
+Such sums shall be payable annually in advance and the amount of the first payment shall be deposited with the Warden at the time the application is made to be retained as the first annual payment if the application is granted and to be returned to the applicant less one pound or in case of a residence site ten shillings to he retained for the cost of the inquiry by the Warden if the application is not granted Subsequent annual payments shall be due and payable to the Warden on the same day in every year as that on which the application is granted.

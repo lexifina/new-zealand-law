@@ -1,0 +1,3 @@
+# Section 118: Titles under Gold Fields Acts may be exchanged for titles under this Act.
+
+Provided that in any district in which this Act is in operation it shall be lawful for the owner of any claim or license or any water race dam or reservoir or any machine business or residence site held occupied or enjoyed in such district under any Gold Fields Act or any regulation issued thereunder to surrender and yield up the same and in such case such owner shall be entitled to obtain a title to the land comprised in such claim or license or to such water race dam or reservoir or to such machine business or residence site under this Act which title shall have the same force and effect as though it had been originally granted under this Act.
