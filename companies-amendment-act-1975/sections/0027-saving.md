@@ -1,0 +1,3 @@
+# Section 27: Saving
+
+Notwithstanding any other provision of this Act, where pursuant to a section of the principal Act (other than sections 8, 130 to 132, 135, and 152) which has been amended or repealed by this Act or to section 7 of the Companies Amendment Act 1963, a document is required to be delivered to the Registrar or any other act is required to be performed within a certain period of time commencing before the 1st day of January 1976, that document shall be delivered and that act shall be performed in accordance with that section as if the provision of this Act that amends or repeals that section had not been passed.
