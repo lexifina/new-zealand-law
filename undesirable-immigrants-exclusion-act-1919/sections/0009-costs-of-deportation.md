@@ -1,0 +1,3 @@
+# Section 9: Costs of deportation.
+
+Such sum as the Attorney-General considers reasonable may be paid out of the Consolidated Fund, without further appropriation than this Act, to the owner, charterer, or master of any vessel on account of the carriage from New Zealand of any person so ordered to leave New Zealand and placed on board that vessel under arrest; and if after payment or offer of that sum the owner, charterer, or master of that vessel refuses to receive or retain on board the person so arrested or the officer in whose custody he is, or connives at or is privy to the escape from the ship of any person so ordered to leave New Zealand, he commits an offence against this Act and shall be liable accordingly.
