@@ -1,0 +1,3 @@
+# Section 9: Regulations as to hours of work of drivers of trackless-trolley omnibuses
+
+Section one hundred and sixty of the principal Act is hereby amended by adding to paragraph (t) the words Regulations under this paragraph regulating the hours of work of persons so employed may provide that the hours so prescribed in relation to any service by trackless-trolley omnibus may, in the manner and in accordance with the procedure prescribed in the regulations, be varied by a Licensing Authority with right of appeal to the Licensing Appeal Authority, notwithstanding that the service may not be a licensed service.
