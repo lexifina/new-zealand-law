@@ -1,0 +1,10 @@
+# Section 2: Constitution of the Wellington Harbour Board
+
+- **((1))** The First Schedule to the principal Act (as substituted by section 20(1) of the Harbours Amendment Act 1959) is hereby amended by repealing so much thereof as relates to the Wellington Harbour Board, and substituting, in the appropriate columns thereof, the following words:
+
+| “Wellington Harbour Board. Sixteen members | Five by the electors of the City of Wellington; 2 by the electors of the City of Lower Hutt; 1 by the electors of the Boroughs of Eastbourne and Petone; 1 by the electors of the City of Upper Hutt;1 by the electors of the City of Porirua and the Borough of Tawa; 1 by the electors of the County of Hutt; 2 by the electors of the Counties of Wairarapa South, Masterton, Pahiatua, Akitio, Eke-tahuna, and Featherston, and of the Boroughs of Martinborough, Greytown, Carterton, Masterton, Eketahuna, Featherston, and Pahiatua; 1 by the electors of the City of Palmerston North; 1 by the electors of the County of Horowhenua and of the Boroughs of Foxton, Otaki, and Levin; and 1 by the electors of the Counties of Manawatu, Oroua, Pohangina, Kairanga, and Kiwitea, and of the Borough of Feilding.” |
+| --- | --- |
+
+- **((2))** The public notice given on the 27th day of August 1971 by the Returning Officer for the City of Wellington in accordance with section 12 of the Local Elections and Polls Act 1966, calling for nominations for the election of 4 members of the Wellington Harbour Board at the elections of that Board to be held on the 9th day of October 1971, shall be deemed to have called for nominations for the election of 5 members of the Board at the said elections.
+
+- **((3))** Subject to sections 30 and 31 of the Harbours Act 1950, the representatives of constituent districts or combined districts holding office at the commencement of this Act as members of the Wellington Harbour Board shall, unless they cease to hold office pursuant to any other enactment, continue to hold office until their successors elected at the next triennial election of members of that Board come into office.
