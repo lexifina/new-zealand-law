@@ -1,0 +1,3 @@
+# Section 11: Superannuation allowances.
+
+Whenever any officer now in the Civil Service who has an absolute or contingent right to a superannuation allowance shall in any manner authorised by law retire from such service during the present financial year, or at some future period, and whether by reason of retrenchment in such service or otherwise, he shall be entitled to have such superannuation allowance calculated on the basis of the annual salary payable to him at the date of the passing of this Act, or any increased annual salary as the case may be, and although he may not in either case have enjoyed such salary for the period prescribed as a basis of such calculation under any Act relating to the Civil Service.
