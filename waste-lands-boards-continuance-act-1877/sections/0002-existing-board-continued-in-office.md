@@ -1,0 +1,5 @@
+# Section 2: Existing Board· continued in office.
+
+The several persons who, on the last day of the month of November, one thousand eight hundred and seventy-seven, constituted the Waste Lands Boards of the several land districts of Auckland, Taranaki, Hawke’s Bay, Wellington, Nelson, Marlborough, Canterbury, Otago, Southland, and Westland, as the said districts are defined in the fourth section of The Waste Lands Administration Act, 1876, shall continue to be, and shall be deemed to have continued from the herein first-mentioned day to be, the Waste Lands Boards under the aforesaid Act of such land districts respectively, and shall remain and be deemed to have remained in office from the aforesaid day until new Boards to be constituted under any Act of the General Assembly·, to be hereafter passed, shall take office in their places respectively.
+
+The Governor, by warrant under his hand, may remove any Commissioner of the Boards hereby continued in office, and all vacancies occurring in any of the said Boards shall be supplied by new appointments by the Governor.
