@@ -1,0 +1,3 @@
+# Section 15: Candidate may retire. Third Schedule.
+
+If a candidate at any election sign and deliver to the Returning Officer, not later than two clear days before the polling day, a paper, in the form in the Third Schedule, stating that such candidate retires from the election, the Returning Officer shall give public notice of such paper; and if by such retirement the number of candidates is reduced to the number of vacancies to be filled, the Returning Officer shall publicly declare the remaining candidates to be duly elected; but if the said number of candidates is not so reduced, the poll shall proceed, but the person so retiring shall not be capable of being elected.

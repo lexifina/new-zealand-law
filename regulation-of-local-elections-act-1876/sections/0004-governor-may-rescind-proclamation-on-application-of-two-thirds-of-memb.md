@@ -1,0 +1,4 @@
+# Section 4: Governor may rescind Proclamation on application of two-thirds of members.
+
+If at any time the local body of any district in which this Act shall have been brought into force by such Proclamation as aforesaid shall, by written application of two-thirds of its members, request the Governor to rescind such Proclamation, such Proclamation may be rescinded accordingly, and thenceforward the elections or disputed elections in such district shall be regulated by any Act of the General Assembly or any Act or Ordinance of any Provincial Legislature by which they were so regulated before the issue of such Proclamation as aforesaid:
+Provided Sways that such written application shall not be made until it shall have been considered and agreed to at a public meeting of the ratepayers of the district, duly convened for that purpose.
