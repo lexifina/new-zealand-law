@@ -1,0 +1,3 @@
+# Section 2: Commencement of Act and application.
+
+This Act shall come into operation on the first day of January one thousand eight hundred and seventy-two and shall apply to the district comprised within the City of Christchurch as described in the First Schedule to The Municipal Corporations Act 1867 and to such other portion or portions of New Zealand as His Excellency the Governor of New Zealand may from time to time by Proclamation annex to the said city pursuant to the provisions of the said Act or as may from time to time become part of the said city as a Municipal Corporation in conformity with the laws for the time being in force in that behalf in New Zealand.
