@@ -1,0 +1,3 @@
+# Section 10: Forfeiture of licenses in certain cases where business carried on in licensees’ absence.
+
+The holder of a second-hand dealer’s license issued under section four hereof who permits any person to manage, superintend, or conduct his business as a secondhand dealer under such license during his absence for a longer period than fourteen days without the previous approval, endorsed on such license, of a Stipendiary Magistrate exercising jurisdiction in the Court at which the license was issued, shall be deemed to have forfeited such license at the close of such fourteen days and shall be liable to a fine of five pounds for every day on which such business is carried on after such forfeiture.
