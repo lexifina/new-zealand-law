@@ -1,0 +1,4 @@
+# Section 11: Provision for laying out lines of road over rural lands. Proviso.
+
+When lands are sold in districts in which all future lines of roads have not been determined and laid out, a right to construct a road shall be reserved in the grant, and an allowance made to the purchaser for such reserve of five acres per cent to purchasers of not more than two hundred acres, and three acres per cent to purchasers of more than that quantity:
+Provided always, that if the right thus reserved shall not be exercised within three years from the delivery to the Commissioner of a request in writing, from the owner or occupier of any land over which such right is reserved, that the said right be exercised, such owner or occupier shall be entitled to compensation from the Government for the damage done by the construction of such road to any improvements effected on the said land subsequently to the expiration of the said period.
