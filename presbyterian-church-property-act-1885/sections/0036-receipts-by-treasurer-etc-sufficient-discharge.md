@@ -1,0 +1,3 @@
+# Section 36: Receipts by treasurer, etc, sufficient discharge
+
+The receipt in writing of any treasurer, secretary, or agent of the trustees, duly authorised in that behalf, shall be a good and effectual discharge for all money paid to him or her on their behalf under or by virtue of any trust reposed in them, and shall exonerate the person or persons paying such money from seeing to the application thereof; and it shall not be necessary for any purchaser or any person to or with whom any sale, exchange, or lease shall be made, or other transaction entered into under the powers conferred by this Act, to inquire into the necessity therefor or the propriety thereof.

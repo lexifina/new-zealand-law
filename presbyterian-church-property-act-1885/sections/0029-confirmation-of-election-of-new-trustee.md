@@ -1,3 +1,3 @@
-# Section 29: Confirmation of election of new trustee.
+# Section 29: Confirmation of election of new trustee
 
 Every such nomination shall be as effectual for all purposes as if the persons nominated had been elected at a meeting of the General Assembly, and the Moderator shall do all things necessary to perfect the status of such nominated trustees accordingly as hereinbefore prescribed, and every declaration made by the Moderator in respect of such nominated trustees shall be filed in the same manner as the declaration of original trustees is filed; but the person or persons so nominated shall only hold office till the next meeting of the General Assembly, when such nomination may be confirmed by the said Assembly or a new election held in the manner hereinbefore provided.

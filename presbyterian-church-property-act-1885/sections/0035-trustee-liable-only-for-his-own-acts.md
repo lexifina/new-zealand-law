@@ -1,3 +1,0 @@
-# Section 35: Trustee liable only for his own acts.
-
-Every trustee shall be chargeable only for such money as he shall actually have received, although he may have joined in any receipt for money received by any other of them, and shall not be answerable for the acts of any other trustee, nor for any loss which may arise by reason of any trust funds being deposited in the hands of any banker, society, or agent, or for the sufficiency or insufficiency or deficiency of any security upon which any trust money, or any part thereof, may be invested, or for any loss in the execution of any trust, unless the same shall happen through his own wilful neglect or default.

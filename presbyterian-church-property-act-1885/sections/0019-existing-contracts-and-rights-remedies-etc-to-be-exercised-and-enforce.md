@@ -1,3 +1,3 @@
-# Section 19: Existing contracts, and rights, remedies, &c., to be exercised and enforced by trustees.
+# Section 19: Existing contracts, and rights, remedies, etc, to be exercised and enforced by trustees
 
 All contracts of every kind in existence at the date of the incorporation of the trustees under this Act, and which could be enforced by or against the trustees of any property affected by the operation of this Act, or any committee or other persons or body in whom any such property may have been vested at the date aforesaid, and all rights, remedies, and powers in existence or which may afterwards exist or arise upon or in respect of any such contract or in relation thereto, shall be exercised and enforced only by and against the trustees incorporated under this Act.

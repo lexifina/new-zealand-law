@@ -1,4 +1,4 @@
-# Section 40: Transfer of property.
+# Section 40: Transfer of property
 
 The Moderator for the time being of the Presbytery, by a deed-poll setting forth such resolution or the effect thereof, and attested by the clerk for the time being of such Presbytery, shall assure, convey, assign, or otherwise deal with the said property and the income or proceeds thereof as the said Presbytery may by any such resolution have directed.
 

@@ -1,3 +1,3 @@
-# Section 32: Minutes and accounts to be kept.
+# Section 32: Minutes and accounts to be kept
 
 The trustees shall keep proper minutes of all their proceedings, and also full and sufficient separate accounts of every trust property vested in them under or by virtue of this Act, and of the several purposes for which all moneys have been received or paid in respect of every such property; and such accounts shall be kept in such form and shall be rendered to such bodies or persons as the General Assembly may from time to time determine; and, in case the General Assembly shall not so determine, then any congregation or its managers may from time to time require copies of all such accounts so far as the same relate to any property in which such congregation shall have any interest or right.

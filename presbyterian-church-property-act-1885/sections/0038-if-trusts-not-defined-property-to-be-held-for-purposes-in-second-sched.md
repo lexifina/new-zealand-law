@@ -1,4 +1,0 @@
-# Section 38: If trusts not defined property to be held for purposes in Second Schedule.
-
-If any property shall be so given, devised, or bequeathed, or if any property shall be purchased or acquired by the trustees or any other person or persons for all or any such purposes or objects as aforesaid, without defining or declaring the trusts thereof, then such property shall be held, managed, and dealt with upon and for the purposes mentioned and set forth in the Second Schedule hereto, or such of them as the trustees shall deem to be applicable.
-And a statement or declaration in any instrument that such property is, or is to be, held for the purposes of a Presbyterian church (and naming such church) shall be sufficient authority to the trustees to exercise the powers conferred by this Act in respect of such property or any part thereof,

@@ -1,3 +1,3 @@
-# Section 5: Repeal.
+# Section 5: Repeal
 
-The New Zealand Presbyterian Church Act, 1875, and The New Zealand Presbyterian Church Act, 1875 (No. 2), are hereby repealed.
+The New Zealand Presbyterian Church Act 1875, and the New Zealand Presbyterian Church (No 2) Act 1875, are hereby repealed.

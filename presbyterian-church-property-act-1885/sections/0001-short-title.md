@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-The Short Title of this Act is The Presbyterian Church Property Act, 1885.
+The Short Title of this Act is the Presbyterian Church Property Act 1885.
