@@ -1,0 +1,3 @@
+# Section VIII: Provision for Maori Juries in Criminal cases.
+
+Upon any Trial in a Criminal Case in which an Indictment shall be found or information filed against a Maori for an offence committed against a Maori such Maori may at the time of his commitment or within two days thereafter or at any other time not less than seven days before the Trial give notice to the Committing Magistrate Registrar or Clerk of the Court that he claims to be tried by a Maori Jury and the case shall be tried by a Maori Jury accordingly and in case he shall give such notice at the time of his commitment it shall be the duty of the Committing Magistrate to transmit such notice to such Registrar or Clerk.
