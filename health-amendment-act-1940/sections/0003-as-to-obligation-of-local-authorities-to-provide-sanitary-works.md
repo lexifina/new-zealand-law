@@ -1,0 +1,3 @@
+# Section 3: As to obligation of local authorities to provide sanitary works.
+
+The obligation of a local authority to comply with any requisition issued by the Board of Health in accordance with section twenty-two of the principal Act, with respect to sanitary works, shall not be limited by the fact that the local authority may not be empowered by any Act other than the principal Act to undertake works of the kind referred to in such requisition, and every local authority shall have power and be deemed at all times heretofore to have had power to carry out such works in accordance with the requisition.
