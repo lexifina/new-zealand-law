@@ -1,0 +1,3 @@
+# Section 8: Inquest where body destroyed or irrecoverable. 1930, No. 11, s﻿.﻿3.
+
+Where a Coroner has reason to believe that a death has occurred in such circumstances that an inquest ought to be held and, because the body has been destroyed or cannot be recovered, an inquest cannot be held except by virtue of the provisions of this section, he may report the facts to the Attorney-General, and the Attorney-General may, if he considers it desirable so to do, direct an inquest to be held in respect of the death, and an inquest shall be held accordingly by the Coroner making the report or such other Coroner as the Attorney-General may direct, and the provisions of this Act shall, with the necessary modifications, apply to any such inquest.

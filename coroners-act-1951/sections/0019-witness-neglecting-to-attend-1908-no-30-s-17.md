@@ -1,0 +1,3 @@
+# Section 19: Witness neglecting to attend. 1908, No. 30, s. 17.
+
+Every witness on whom any summons is served, either personally or by leaving the same at his residence with an inmate appearing to be above the age of fourteen years, in sufficient time for the witness to obey the same, who fails without good and sufficient excuse to obey any such summons, and every medical practitioner who is directed by a Coroner to attend a *post mortem* examination or to furnish a report in accordance with this Act, and who neglects or refuses to obey any such summons, direction, or order, commits an offence and shall be liable on summary conviction to a fine not exceeding twenty pounds.
