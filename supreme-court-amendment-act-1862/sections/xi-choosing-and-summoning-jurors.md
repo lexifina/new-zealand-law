@@ -1,0 +1,5 @@
+# Section XI: Choosing and summoning Jurors.
+
+### Number of Jury.
+
+When Public Notice has been given by a Judge of the Supreme Court of the time and place at which a Minor Jury Sittings of such Court is to be held the Registrar of such Court shall forthwith give notice thereof to the Sheriff of the District within which such place shall be situate and such Sheriff shall thereupon choose twelve persons by ballot out of the Jurors on the Jury List whose places of residence respectively are not more than three miles from the place at which such sitting is to be held Provided that the name of no person shall be again placed in the ballot box for the purpose of choosing such Jurors until all the persons liable to serve as Jurors at such Minor Jury Sittings shall have been summoned and provided that no person who shall have been summoned as a Juror to any such Minor Jury Sittings shall be summoned as a Juror to any Circuit Court till all the other persons on the list have been summoned The Jury at such Sittings shall consist of six Jurors chosen by ballot out of the twelve returned.
