@@ -1,0 +1,3 @@
+# Section 13: Fines and penalties to be paid to Reward Fund.
+
+All fines and penalties which may be recovered by virtue of this Act shall be paid into the Public Trust Office, to be placed to a separate fund to be called The Police Reward Fund, which shall be appropriated for the benefit of the officers and men belonging to the said force at such times, and in such proportions, and according to such regulations as the Governor shall direct and determine; and, in default of any such regulations and directions, the same shall be paid to the person entitled thereto immediately upon the recovery thereof.
