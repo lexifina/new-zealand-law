@@ -1,0 +1,6 @@
+# Section 17: Costs of deportation.
+
+- **((1))** Such sum as the Minister of Finance considers reasonable may be paid out of the Consolidated Fund, without further appropriation than this Act, to the owner, charterer, or master of any ship or aircraft on account of the carriage from New Zealand of any alien so ordered to leave New Zealand and placed on board that ship or aircraft under arrest; and if after payment or offer of that sum the owner, charterer, or master of that ship or aircraft refuses to receive or retain on board the alien so arrested or the officer in whose custody he is, or connives at or is privy to the escape from the ship or aircraft of any alien so ordered to leave New Zealand, he commits an offence against this Part of this Act and shall be liable accordingly.
+
+- **((2))** Where any alien has been ordered to leave New Zealand under this Part of this Act, the Minister of Finance may, if he thinks fit, require the alien to pay the whole or any part of the expenses of or incidental to the voyage from New Zealand and the maintenance until departure of the alien and of any dependants of the alien who may also be so ordered to leave New Zealand.
+  The Minister of Finance may recover any such expenses as a debt due to the Crown by the alien, or may apply any money or property of the alien in payment of any such expenses.
