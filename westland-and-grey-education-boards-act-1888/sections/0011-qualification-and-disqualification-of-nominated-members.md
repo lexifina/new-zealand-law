@@ -1,0 +1,3 @@
+# Section 11: Qualification and disqualification of nominated members.
+
+Sections twenty to twenty-three, both inclusive, of the said Act shall apply in. respect of every person nominated or proposed to be nominated as a member of each such Board in the same manner as the said sections apply to persons elected or proposed to be elected as members thereof respectively; and the said sections shall be accordingly read, *mutatis mutandis*, for the purpose of giving effect to the provisions of this section, saving always that any nominated member may resign his seat by letter to the Governor instead of by writing under his hand to the Chairman of the Board, as provided in section twenty-one of the said Act.
