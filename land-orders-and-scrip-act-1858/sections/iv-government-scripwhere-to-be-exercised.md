@@ -1,0 +1,4 @@
+# Section IV: Government Scrip–where to be exercised.
+
+All such Scrip as aforesaid issued by the Government of New Zealand remaining unexercised at the date of the passing of this Act may be exercised within the Province within which the Settlement is situated in respect of which such Scrip was issued, and not elsewhere, but, except as hereinafter is provided with respect to the Province of New Plymouth, no such Scrip shall be exercised over any lands to which the title of the Natives shall not have been extinguished at the date of the passing hereof:
+Provided always that in the purchase of Rural or Country Land such Scrip shall be taken at such a value as that one pound in Scrip shall represent the upset price or fixed price, as the case may be, of one acre of Rural or Country Land, at the date when the Scrip may be tendered in payment.
