@@ -1,0 +1,5 @@
+# Section 24: Information to show repayment deductions made
+
+- **((1))** Every employer who makes a repayment deduction under this Part of this Act from the salary or wages of an employee for any period shall supply the Commissioner with such information, and in such manner, as the Commissioner may reasonably require in order to establish the amount of that repayment deduction.
+
+- **((2))** The information required pursuant to subsection (1) of this section shall be given in such manner as the Commissioner may reasonably require.
