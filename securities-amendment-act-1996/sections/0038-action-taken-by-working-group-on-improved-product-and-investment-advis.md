@@ -1,0 +1,3 @@
+# Section 38: Action taken by Working Group on Improved Product and Investment Adviser Disclosure
+
+Any action taken by or on behalf of the body of persons known as the Working Group on Improved Product and Investment Adviser Disclosure before the commencement of this Act in consulting with persons or organisations on proposed amendments to the Securities Regulations 1988 shall be deemed to have been taken by the Commission under, and for the purposes of, section 70(3)﻿(a) of the principal Act before recommending, in connection with the commencement of this Act, the making of regulations under subsection (1) of that section (as amended by section 37 of this Act).
