@@ -1,0 +1,3 @@
+# Section 15: County Council, on the first election of a Superintendent. The same sections, so far as they relate to Road Districts and District Boards, to continue till repealed by Provincial Council. Transfer of powers to Superintendent.
+
+Immediately upon the first election of a Superintendent of the Province constituted hereby the County of Westland Account, kept in accordance with The County of Westland Act, 1868, and the Acts amending the same, shall be closed, and all moneys at the credit of the said account shall be transferred to the Provincial Account of the Province of Westland, kept in accordance with the provisions of The Provincial Audit Act, 1866.

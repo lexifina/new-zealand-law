@@ -1,0 +1,15 @@
+# Section 13: Repeal of certain sections of The County of Westland Act, 1868, on the first election of a Superintendent.
+
+The sections of The County of Westland Act, 1868, numbered from four to eight both inclusive, nineteen, twenty-three, twenty-six, thirty-three, from seventy-eight to eighty-four, both inclusive, ninety-three and one hundred and thirty-six, shall be repealed upon the first election of a Superintendent of the Province constituted hereby.
+
+### Repeal of certain sections of the said Act, so far as they relate to County Council, on the first election of a Superintendent.
+
+The sections of the said last-mentioned Act numbered twelve, from fifteen to eighteen both inclusive, twenty-one, twenty-two, from twenty-eight to thirty-two both inclusive, from thirty-six to seventy-six both inclusive, and one hundred and forty-one, shall, so far as the provisions of the said sections relate to the County Council of Westland, and the Members concerns and proceedings thereof, be repealed upon the first election of a Superintendent of the Province constituted hereby.
+
+### The same sections, so far as they relate to Road Districts and District Boards, to continue till repealed by Provincial Council.
+
+The sections of the said last-mentioned Act numbered twelve, from fifteen to eighteen both inclusive, twenty-one, twenty-two, from twenty-eight to thirty-two both inclusive, from thirty-six to seventy-six both inclusive, and one hundred and forty-one, so far as the provisions of the said sections relate to Road Districts and District Boards, and the sections of the said last-mentioned Act numbered nine, ten, eleven, thirteen, twenty, twenty-four, twenty-five, twenty-seven, thirty-four, thirty-five, seventy-seven, from eighty-five to one hundred and fifteen both inclusive, and all other provisions of the said Act not hereinbefore repealed, and the provisions of The County of Westland Act Amendment Act, 1870, so far as the provisions of the said last-named Act relate to Road Districts and District Boards shall continue in operation until repealed by Ordinance of the Legislature of the Province hereby constituted; and the said Legislature is hereby authorized to repeal the provision hereby continued in operation till repealed by such Ordinance as aforesaid, and to make such other provision in lieu thereof, and relating to the matters thereby dealt with and provided for, as such Provincial Legislature could have made if such provisions had not been contained in an Act of the General Assembly.
+
+### Transfer of powers to Superintendent.
+
+On and after the first election of a Superintendent of the Province constituted hereby, the powers duties and functions which by such of the provisions of the said last-mentioned Act as the Legislature of the said Province is hereby authorized to repeal are conferred on or to be exercised or performed by the County Council of Westland, or the Chairman thereof, shall, until such provisions are repealed, be conferred on or exercised or performed by, as the case may be, the Superintendent for the time being of the Province constituted hereby.

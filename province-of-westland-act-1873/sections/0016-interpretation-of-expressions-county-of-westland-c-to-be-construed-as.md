@@ -1,0 +1,3 @@
+# Section 16: Interpretation of expressions County of Westland, &c., to be construed as referring to the Province of Westland.
+
+After the first election of a Superintendent of the Province of Westland, whenever in any Act for the time being in force mention or reference is made to the County of Westland or the Account of the County of Westland, such Act shall be construed and read as if in such Act the Province of Westland and the Provincial Account of the Province of Westland were respectively mentioned or referred to, instead of the County of Westland and the Account of the County of Westland.
