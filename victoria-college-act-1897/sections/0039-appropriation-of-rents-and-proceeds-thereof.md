@@ -1,0 +1,5 @@
+# Section 39: Appropriation of rents and proceeds thereof.
+
+- **((1.))** The said parcel of land shall be held and administered as Crown lands under such of the leasing provisions of The Land Act, 1892, as the Minister of Lands from time to time thinks fit; and the net rents and other proceeds derived therefrom and remaining after payment thereout of all necessary expenses attendant on the management and administration of the said land (including the expenses of survey and roading), shall, without further authority or appropriation than this Act, be paid over from time to time to the Council for the purposes of the College,
+
+- **((2.))** All proceeds heretofore derived by way of rent, investment, or otherwise from the said parcel of land, and now applicable under section thirty of The New Zealand University Act, 1874, or any other Act, for the purpose of promoting higher education in the Provincial District of Wellington, shall, without further authority or appropriation than this Act, be paid over to the Council for the purposes of the College.
