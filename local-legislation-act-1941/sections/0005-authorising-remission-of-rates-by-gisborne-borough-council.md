@@ -1,0 +1,9 @@
+# Section 5: Authorising remission of rates by Gisborne Borough Council
+
+Whereas the Gisborne Borough Council (hereinafter called the *Council*) is desirous of obtaining authority to remit arrears of rates amounting to 45 pounds 1 shilling and 4 pence, being the rates for the year ended on 31 March 1941 (hereinafter referred to as the *said rates*), the said rates being levied by the Council and being due and payable by the Gisborne and East Coast Young Men's Christian Association (Incorporated) in respect of that piece of land situated in the Borough of Gisborne, containing 1 rood 36 perches, being Lot 1, Deposited Plan 3003, of 6A Fitzherbert Street, situated in Fitzherbert Street, in the Borough of Gisborne, and Numbered 3228 on the district valuation roll for that borough:
+
+And whereas the Council has no legal authority to make such remission:
+
+Be it therefore enacted as follows:
+
+The Council is hereby authorised to remit the sum of 45 pounds 1 shilling and 4 pence, being the amount of the said rates, and to absolve the said association and the said lands from liability in respect thereof.
