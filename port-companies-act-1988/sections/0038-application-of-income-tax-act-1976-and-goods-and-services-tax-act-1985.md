@@ -1,0 +1,7 @@
+# Section 38: Application of Income Tax Act 1976 and Goods and Services Tax Act 1985
+
+- **((1))** Nothing in section 67, section 117, or section 129 of the Income Tax Act 1976 shall apply in respect of any land or asset disposed of by a Harbour Board to a port company pursuant to a port company plan before the 1st day of October 1989, or such later date in any particular case as the Minister, after consultation with the Minister of Finance, may allow.
+
+- **((2))** For the purposes of the application of the Income Tax Act 1976 in relation to any property transferred to a port company pursuant to a port company plan before the 1st day of October 1989, or such later date in any particular case as the Minister, after consultation with the Minister of Finance, may allow, the property shall be deemed to have been acquired by the port company at the price attributed to that property in the port company plan, and nothing in section 111 of the Income Tax Act 1976 shall apply in respect of any such property.
+
+- **((3))** For the purposes of the Goods and Services Tax Act 1985, every transfer of an undertaking from a Harbour Board to a port company pursuant to a port company plan before the 1st day of October 1989, or such later date in any particular case as the Minister, after consultation with the Minister of Finance, may allow, shall be deemed to be the transfer of a part of a taxable activity as a going concern that is capable of separate operation.
