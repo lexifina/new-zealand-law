@@ -1,0 +1,3 @@
+# Section 5: Lessees, &c., protected.
+
+All persons who now are in possession of or now are the lessees or tenants under confirmed leases or awards of any land affected by the said Acts may remain and continue in such possession or as such tenants or lessees until three months after the termination of the next session of the General Assembly, notwithstanding that the right to possession, tenancy, or lease shall have expired by effluxion of time before the passing of this Act, or shall determine by effluxion of time before such period of three months shall have expired, at the rent and upon the terms and conditions as are contained in the said confirmed leases.
