@@ -1,0 +1,3 @@
+# Section 8: Act to be read subject to other enactments affecting carriers.
+
+Except as otherwise provided in this Act, the provisions of this Act shall be read subject to the provisions of any enactment for the time being in force relating to the licensing or control of services for the carriage of passengers or goods, or affecting or relating to the liabilities, obligations, rights, or protection of carriers, or any class of carriers, or persons declared by any such enactment *to have* any of the liabilities, obligations, rights, or protection of carriers.
