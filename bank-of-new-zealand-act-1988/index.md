@@ -10,7 +10,7 @@
 - [Section 4: Incorporation of Bank as a company under the Companies Act 1955](sections/0004-incorporation-of-bank-as-a-company-under-the-companies-act-1955.md)
 - [Section 5: Effect of registration under the Act](sections/0005-effect-of-registration-under-the-act.md)
 - [Section 6: Supplementary provisions relating to share capital and other matters](sections/0006-supplementary-provisions-relating-to-share-capital-and-other-matters.md)
-- [Section 7: Provisions relating to Crown shareholding](sections/0007-provisions-relating-to-crown-shareholding.md)
+- [Section 7: Crown shareholding](sections/0007-crown-shareholding.md)
 - [Section 8: Crown not liable for debts of Bank](sections/0008-crown-not-liable-for-debts-of-bank.md)
 - [Section 9: Annual report](sections/0009-annual-report.md)
 - [Section 10: Auditors](sections/0010-auditors.md)
