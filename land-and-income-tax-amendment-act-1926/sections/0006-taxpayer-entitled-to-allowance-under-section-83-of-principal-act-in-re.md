@@ -1,0 +1,3 @@
+# Section 6: Taxpayer entitled to allowance under section 83 of principal Act in respect of improvements in use during income year, notwithstanding that improvements may not then have been valued.
+
+When a new valuation of any land is made by the Valuer-General pursuant to section fifty of the Valuation of Land Act, 1925, on the ground that improvements have been added to the land, the amended value shall, for the purposes of section eighty-three of the principal Act, relate back to the beginning of the income year or to the date when the improvements were made available for use, whichever date is the later, notwithstanding that the new valuation may not then have been actually made.
