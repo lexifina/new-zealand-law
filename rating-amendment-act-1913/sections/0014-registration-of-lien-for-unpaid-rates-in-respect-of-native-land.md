@@ -1,0 +1,7 @@
+# Section 14: Registration of lien for unpaid rates in respect of Native land.
+
+- **((1.))** If rates levied in respect of any area of Native land remain in arrear and unpaid for a period exceeding nine months after the date when the same first became payable, the local authority to which such rates are due may cause to be registered against the land at the office of the Registrar of Deeds or of the District Land Registrar, as the case may be, a lien in the prescribed form.
+
+- **((2.))** On payment of any rates in respect of which a lien or charge has been registered any person authorized by the local authority to receive payment of such rates shall, if requested so to do by the person paying such rates, execute an assignment of such lien or charge; and such assignment shall, upon registration thereof, operate to vest in the person named therein as the assignee all the rights conferred on the original holder of such lien or charge by the Rating Amendment Act, 1910, and this Act; and such assignment if duly attested shall be registrable under the Land Transfer Act, 1908, or the Deeds Registration Act, 1908, as the case may be.
+
+- **((3.))** Whenever any lien shall be registered under this section the local authority shall, as soon as practicable, cause notice of such registration to be published in the *Kahiti*, and a copy of such notice to be posted addressed to the nominated owners.
