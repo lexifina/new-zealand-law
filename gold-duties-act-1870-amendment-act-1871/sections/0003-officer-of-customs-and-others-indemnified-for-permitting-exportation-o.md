@@ -1,0 +1,3 @@
+# Section 3: Officer of Customs and others indemnified for permitting exportation of or exporting gold after issue of Proclamation.
+
+The Commissioner of Customs and all Customs officers and all other persons who by the authority and with the permission of the Commissioner of Customs or any officer of Customs shall have exported or been concerned in exporting or who shall have permitted or allowed the exportation of gold after the publication of the said Proclamation shall be and they are hereby freed and indemnified of and from all prosecutions suits actions proceedings and liabilities whatsoever for or by reason of any such act matter or thing so done by them.
