@@ -1,0 +1,3 @@
+# Section I: Governor may define and designate districts.
+
+It shall be lawful for the Governor from time to time, by Proclamation in the New Zealand Gazette, to divide the Colony into Counties, Hundreds, Parishes, or such other divisions as he may deem expedient which shall have such limits, and shall bear and be known by such names or designations as in and by the Proclamation constituting the same shall be prescribed, and also in like manner from time to time to alter and annul any such division, or the name or designation thereof, whether made or given under the authority of this Act or prior to the passing thereof.
