@@ -1,0 +1,3 @@
+# Section 121: Provisions applicable in cases where person in receipt of retiring-allowance permanently reappointed to service.
+
+If any contributor who has retired from the service of the Department on a retiring-allowance pursuant to section one hundred and eleven hereof is permanently reappointed to the service, his retiring-allowance shall thereupon cease to be payable, and he shall again become a contributor to the Fund, at such rate of contribution as the Board determines; and if he subsequently retires from the service his retiring-allowance shall be calculated separately in respect of his two successive periods of service and of the salary received by him in each of such periods.
