@@ -1,0 +1,4 @@
+# Section 2: Time for making selection under the said Acts extended.
+
+So much of the second section of the said Amendment Act as provides that the selection thereby authorized to be made shall be made within six months from the passing thereof is hereby repealed, and in lieu thereof it is enacted as follows:—It shall be lawful for the said person or persons appointed as in the third section of the said Act is provided to make the selection by the said Act and the said Amendment Act authorized within six months from the passing of this Act, but subject to the provisions of the said Act and the said Amendment Act:
+Provided that the selection authorized by this Act and the said Amendment Act shall not be made in any town or township that now is or hereafter may be laid out within the boundaries of the land described in the Schedule to the said Amendment Act.
