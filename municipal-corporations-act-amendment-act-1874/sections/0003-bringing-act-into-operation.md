@@ -1,0 +1,4 @@
+# Section 3: Bringing Act into operation.
+
+This Act may be brought into operation for any city or borough within any province by an Act or Ordinance of the Superintendent and Provincial Council of such province, and shall take effect in and for such city or borough on and from any day which by such Act or Ordinance shall be either fixed or directed to be appointed, and except as aforesaid this Act shall have no effect or operation:
+Provided that in any case in which the said Act hereby repealed shall have been brought into operation in and for any city or borough by any Act or Ordinance of any Provincial Council in that behalf, this Act shall, as regards such city or borough, come into operation immediately on the passing hereof; and all by-laws legally and duly made under the said Act before the passing of this Act shall continue in force as if made, and shall be deemed to have been made, under this Act.
