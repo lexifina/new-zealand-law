@@ -1,0 +1,3 @@
+# Section 11: Retention of right of priority
+
+Every holder of a current mining privilege who holds a right that was conferred by the Mining Act 1926 or any former Mining Act, and was in force at the commencement of this Part of this Act entitling him to exercise the privilege with priority over any other user of water shall retain that right of priority during the currency of the privilege and of any right granted to him under the principal Act in substitution for the privilege on its expiry, until he agrees in writing to a lower order of priority in respect of the privilege and the agreement is notified in writing to the Board.
