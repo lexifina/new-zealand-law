@@ -1,0 +1,3 @@
+# Section 38: Public Trustee to give notice to persons interested.
+
+Upon the receipt of such certificate the Public Trustee shall immediately give notice to all persons whom he believes to have any interest in the property in respect of which the rates for which judgment has been obtained are payable, in the form given in the Seventh Schedule hereto, that such property will be sold or leased after six months from the date of such notice, unless the amount of such judgment and costs, including a fee of twenty shillings to the Public Trustee, to be credited to the Public Trust Office Expenses Account, are paid in the meanwhile.

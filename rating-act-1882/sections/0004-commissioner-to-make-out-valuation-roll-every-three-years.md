@@ -1,0 +1,5 @@
+# Section 4: Commissioner to make out valuation roll every three years.
+
+On some day during the month of March, in every third year, commencing in the year one thousand eight hundred and eighty-three, the Commissioner shall make out and forward through the post to the Clerk of each local body in the colony a valuation roll, signed by himself, and in the form or to the effect set forth in the First Schedule hereto, of all the rateable property in the district of such local body, compiled from the assessment rolls under the said Acts, giving for each rateable property belonging to each separate owner, or occupied by each separate occupier, the rateable value of the same, with the names, occupations, and addresses of the owners or occupiers, but, when the owner is unknown, he may be mentioned in the valuation roll as the owner simply.
+
+If the district of such local body be divided into wards or other subdivisions, the valuation roll shall be divided into as many parts as there are wards or other subdivisions, and each part shall contain the rateable value of all the rateable property in the ward or subdivision to which such part relates.

@@ -1,0 +1,3 @@
+# Section 47: Creditor of local body secured on rate may apply to Supreme Court for appointment of Receiver.
+
+When and so often as any local body fails to pay at the proper time and place for so paying any sum either of principal or interest which it ought to pay, and the payment of which is secured upon any rate levied by it, then immediately or at any time thereafter any person to whom such sum is owing may apply *ex parte* by petition in a summary way to a Judge of the Supreme Court for relief under this Act, and the Judge may, if satisfied of the truth of the matters alleged in such petition, appoint, upon such terms as to security and remuneration as he shall think fit, a Receiver of the rate liable for the payment of such sum.

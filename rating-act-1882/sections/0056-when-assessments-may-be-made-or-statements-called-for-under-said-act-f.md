@@ -1,0 +1,3 @@
+# Section 56: When assessments may be made or statements called for under said Act for year 1883.
+
+Notwithstanding the provisions of section thirty-seven of The Property Assessment Act, 1879, and of section nine of The Property Assessment Act Amendment Act, 1881, the triennial assessment under the said Act for the year one thousand eight hundred and eighty-three may he made, and the statements required from persons or companies under the said Acts for the year one thousand eight hundred and eighty-three may respectively he made or required to be furnished at any time after the first day of October, one thousand eight hundred and eighty-two.

@@ -1,0 +1,3 @@
+# Section 40: After six months Public Trustee may sell or lease property.
+
+After the said six months the Public Trustee may cause the said rateable property, or such part thereof as may be necessary, to be sold or leased by public auction, unless the amount of such judgment and costs, and all expenses incurred in recovering the same, including the cost of a notification as provided by the preceding section, together with interest at the rate of ten pounds per centum per annum upon the amount of such rate from the day on which judgment was obtained for the same, and all rates due in respect of the said property up to the date of payment, and any charges which the Public Trustee is entitled to make upon the sale or leasing of property, are paid prior to such sale.
