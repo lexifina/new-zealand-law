@@ -1,0 +1,11 @@
+# Section 9: Consequential provisions on vesting of undertaking
+
+Without limiting the generality of section 8 of this Act, the following provisions shall have effect on and from the appointed day:
+
+- **((a))** A reference (express or implied) to the Corporation in any other Act, or in any regulation, order, or notice made or given under any enactment, or in any instrument, register, record, notice, security, document, or communication, made, given, passed, or executed before or after the appointed day, shall be read and construed as a reference to the company:
+
+- **((b))** All contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether or not in writing) entered into by, made with, given to or by, or addressed to the Corporation (whether alone or with any other person) before the appointed day and subsisting immediately before the appointed day shall, to the extent that they were previously binding on and enforceable by, against, or in favour of the Corporation, be binding on and enforceable by, against, or in favour of the company as fully and effectually in every respect as if, instead of the Corporation, the company had been the person by whom they were entered into, with whom they were made or to or by whom they were given or addressed, as the case may be:
+
+- **((c))** Any action, arbitration or proceedings or cause of action that, immediately before the appointed day, is pending or existing by, against, or in favour of the Corporation or to which the Corporation is a party may be prosecuted, and without amendment or any writ, pleading or other document, continued and enforced by, against, or in favour of the company:
+
+- **((d))** The control of any hotel vested in the Corporation pursuant to any enactment or any Order in Council made under any enactment before the appointed day that continues to vest in the corporation immediately before the appointed day and any property granted, transferred, or assigned to the Corporation pursuant to any enactment before the appointed day and that vests in or belongs to the Corporation immediately before the appointed day shall, on and after the appointed day, vest in or belong to the company, as the case may be.

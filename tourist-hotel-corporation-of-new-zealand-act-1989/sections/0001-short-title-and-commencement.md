@@ -1,0 +1,11 @@
+# Section 1: Short Title and commencement
+
+- **((1))** This Act may be cited as the Tourist Hotel Corporation of New Zealand Act 1989.
+
+- **((2))** Except as provided in subsections (2) to (4) of this section, this Act shall come into force on the date on which this Act receives the Royal assent.
+
+- **((3))** Sections 14 to 19 and section 21 of this Act shall come into force on a date to be appointed for the commencement of those sections by the Governor-General by Order in Council; and one or more Orders in Council may be made bringing different sections into force on different dates.
+
+- **((4))** In the case of section 15 and section 19 of this Act, a date may be appointed only where the Governor-General in Council is satisfied that on the date appointed for the coming into force of those sections, not all the ordinary shares in the capital of Tourist Hotel Corporation of New Zealand Limited will be held on behalf of Her Majesty the Queen.
+
+- **((5))** In the case of section 17 of this Act, a date may be appointed only where the Governor-General in Council is satisfied that on the date appointed for the coming into force of the section, at least 50 percent of the ordinary shares in the capital of Tourist Hotel Corporation of New Zealand Limited will no longer be held on behalf of Her Majesty the Queen.
