@@ -1,0 +1,5 @@
+# Section 16: Commission to make good war damage to insured property.
+
+- **((1))** Subject to the provisions of this Act and of any regulations made thereunder and of the contract of war damage insurance (if any), if, during the period for which any property is insured under or by virtue of this Act against war damage, the property or any part thereof is destroyed or damaged by war damage the Commission shall be liable to make good (by payment or reinstatement or repair, at the option of the Commission) all such loss or damage to an amount not exceeding in respect of the property or any part thereof the amount to which the property or that part thereof is respectively so insured.
+
+- **((2))** Subject to the provisions of any regulations made under this Act, any payments or expenditure for which the Commission may be liable under this section shall be made at such time or times as the Commission in any case thinks fit, being not later than one year after the termination of the present war.
