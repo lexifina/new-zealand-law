@@ -1,0 +1,3 @@
+# Section 8: In cases for damages not necessary to prove defendant’s knowledge of dog’s propensity to injure.
+
+Be it enacted, That in all cases tried before the Resident Magistrate or any two Justices of the Peace, where damages for injury done by a dog are sought to be recovered from the owner, it shall not be necessary for the plaintiff to prove that the owner knew of the dog’s propensity to commit the injury complained of, but the defendant may bring evidence to show that he had no reason to believe that his dog was likely to commit such injury, and this evidence shall go in mitigation of damages.
