@@ -1,0 +1,4 @@
+# Section 5: Indemnity as to unauthorised expenditure of £4,259,208 9s. 2d.
+
+Whereas the Minister of Finance has, under the authority of sections fifty-one and seventy-six of the Public Revenues Act 1953, issued during the year that ended with the thirty-first day of March, nineteen hundred and fifty-seven, in excess of or without the appropriation of Parliament, the respective sums mentioned in the Fourth Schedule to this Act, out of the Consolidated Fund and the other accounts mentioned in the said Schedule, amounting in the whole to the sum of four million two hundred and fifty-nine thousand two hundred and eight pounds nine shillings and twopence, and has caused those sums to be applied to the several services mentioned in the said Fourth Schedule:
+Be it therefore enacted that the application of the said sums is hereby sanctioned.
