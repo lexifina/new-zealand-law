@@ -1,0 +1,3 @@
+# Section 7: In default of appointment by local authority or persons authorized to appoint members of the Board, Governor-General may make appointments.
+
+If any of the persons or local authorities authorized to make appointments under this Act fails to make a first or any subsequent appointment within the time limited in that behalf by this Act, the Governor-General may, by Warrant under his hand, appoint such qualified person or persons as he thinks fit in lieu of the person or persons who ought to have been so appointed, and the person or persons so appointed shall hold office in all respects as if duly appointed in conformity with section three hereof.
