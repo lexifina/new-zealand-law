@@ -23,7 +23,7 @@
 - [Section 11: Authorising Invercargill City Council to make *ex gratia* payment in respect of contract](sections/0011-authorising-invercargill-city-council-to-make-ex-gratia-payment-in-res.md)
 - [Section 12: Validating refund to District Fund Account from loan money by Waihi Borough Council](sections/0012-validating-refund-to-district-fund-account-from-loan-money-by-waihi-bo.md)
 - [Section 13: Authorising Masterton Borough Council to make certain payments to David Peter Donald](sections/0013-authorising-masterton-borough-council-to-make-certain-payments-to-davi.md)
-- [Section 14: Amending First Schedule to Northcote Borough Empowering Act 1956](sections/0014-amending-first-schedule-to-northcote-borough-empowering-act-1956.md)
+- [Section 14: Amending Schedule 1 of Northcote Borough Empowering Act 1956](sections/0014-amending-schedule-1-of-northcote-borough-empowering-act-1956.md)
 - [Section 15: Provision with respect to agreement made by Picton Borough Council as to water supply](sections/0015-provision-with-respect-to-agreement-made-by-picton-borough-council-as.md)
 - [Section 16: Validating refund to District Fund Account from loan money by Alexandra Borough Council](sections/0016-validating-refund-to-district-fund-account-from-loan-money-by-alexandr.md)
 - [Section 17: Validating certain *ex gratia* payments made by Kaitaia Borough Council in respect of contracts](sections/0017-validating-certain-ex-gratia-payments-made-by-kaitaia-borough-council.md)
@@ -33,7 +33,7 @@
 - [Section 18: Validating certain expenditure incurred by Lyttelton Harbour Board](sections/0018-validating-certain-expenditure-incurred-by-lyttelton-harbour-board.md)
 - [Section 19: Provision with respect to refund to Harbour Fund Account from loan money by Wellington Harbour Board](sections/0019-provision-with-respect-to-refund-to-harbour-fund-account-from-loan-mon.md)
 
-*Affecting Two or More Classes of Public Bodies*
+*Affecting 2 or more classes of public bodies*
 
 - [Section 20: Authorising Nelson Harbour Board to transfer certain land to Waimea County Council](sections/0020-authorising-nelson-harbour-board-to-transfer-certain-land-to-waimea-co.md)
 - [Section 21: Provision with respect to sale of certain land by Auckland Hospital Board to Northcote Borough Council](sections/0021-provision-with-respect-to-sale-of-certain-land-by-auckland-hospital-bo.md)
@@ -42,6 +42,6 @@
 
 - [Section 22: Validating certain *ex gratia* payments made by Hutt Valley Drainage Board in respect of contracts](sections/0022-validating-certain-ex-gratia-payments-made-by-hutt-valley-drainage-boa.md)
 - [Section 23: Validating certain debentures and interest coupons issued by the Dunedin Drainage and Sewerage Board](sections/0023-validating-certain-debentures-and-interest-coupons-issued-by-the-duned.md)
-- [Section 24: Provision with respect to transfer of administration of Poukawa Drainage Area to Hawke’s Bay Catchment Board](sections/0024-provision-with-respect-to-transfer-of-administration-of-poukawa-draina.md)
+- [Section 24: Provision with respect to transfer of administration of Poukawa Drainage Area to Hawke's Bay Catchment Board](sections/0024-provision-with-respect-to-transfer-of-administration-of-poukawa-draina.md)
 - [Section 25: Authorising North Canterbury Catchment Board to make compensation payment](sections/0025-authorising-north-canterbury-catchment-board-to-make-compensation-paym.md)
 - [Section 26: Extending period during which classification for rating purposes of certain lands in Otago Catchment District shall continue in force](sections/0026-extending-period-during-which-classification-for-rating-purposes-of-ce.md)

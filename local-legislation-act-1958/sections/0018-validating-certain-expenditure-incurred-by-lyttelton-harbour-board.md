@@ -1,3 +1,3 @@
 # Section 18: Validating certain expenditure incurred by Lyttelton Harbour Board
 
-The expenditure by the Lyttelton Harbour Board during the financial year ending on the thirtieth day of September, nineteen hundred and fifty-eight, of the sum of nine hundred and sixty pounds eight shillings and tenpence, in connection with the holding of the Twenty-fifth Conference of the Harbours Association of New Zealand in Christchurch, and the entertainment of delegates thereto, is hereby validated and declared to have been lawfully incurred.
+The expenditure by the Lyttelton Harbour Board during the financial year ending on 30 September 1958, of the sum of 960 pounds 8 shillings and 10 pence, in connection with the holding of the 25th Conference of the Harbours Association of New Zealand in Christchurch, and the entertainment of delegates thereto, is hereby validated and declared to have been lawfully incurred.

@@ -1,9 +1,13 @@
 # Section 12: Validating refund to District Fund Account from loan money by Waihi Borough Council
 
-Whereas, before authority was obtained to the raising of a loan of one thousand five hundred pounds, known as the Consols Street Bridge Replacement Loan 1955 (in this section referred to as the loan), the Waihi Borough Council (in this section referred to as the Council) expended out of its District Fund Account, for certain purposes for which the loan was to be raised, money amounting in the aggregate to the sum of eight hundred and twenty-eight pounds nineteen shillings and sixpence:
+Whereas, before authority was obtained to the raising of a loan of 1,500 pounds, known as the Consols Street Bridge Replacement Loan 1955 (in this section referred to as the **loan**), the Waihi Borough Council (in this section referred to as the **Council**) expended out of its District Fund Account, for certain purposes for which the loan was to be raised, money amounting in the aggregate to the sum of 828 pounds 19 shillings and 6 pence:
+
 And whereas authority has since been obtained to the raising of the loan:
-And whereas the Council has refunded to its District Fund Account out of the proceeds of the loan the sum of eight hundred and twenty-eight pounds nineteen shillings and sixpence:
+
+And whereas the Council has refunded to its District Fund Account out of the proceeds of the loan the sum of 828 pounds 19 shillings and 6 pence:
+
 And whereas the Council had no authority to make such a refund and it is desirable to validate the same:
+
 Be it therefore enacted as follows:
 
-The action of the Council in refunding the sum of eight hundred and twenty-eight pounds nineteen shillings and sixpence to its District Fund Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
+The action of the Council in refunding the sum of 828 pounds 19 shillings and 6 pence to its District Fund Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
