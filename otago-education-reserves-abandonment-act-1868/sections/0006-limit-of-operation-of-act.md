@@ -1,0 +1,3 @@
+# Section 6: Limit of operation of Act.
+
+Provided always that this Act shall not come into operation until reserves proved to the satisfaction of the Governor in Council to be of at least equal value in the aggregate to the reserves hereby authorized to be relinquished shall have been granted to Trustees appointed under the Ordinances aforesaid or any other Ordinance of the Superintendent and Provincial Council of Otago Provided also that the lands to be reserved under this Act shall be granted to the Trustees aforesaid as soon as practicable after notification of their appointment shall have appeared in the *New Zealand Gazette*.

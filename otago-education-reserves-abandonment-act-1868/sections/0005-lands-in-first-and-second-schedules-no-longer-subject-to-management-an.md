@@ -1,0 +1,3 @@
+# Section 5: Lands in first and second Schedules no longer subject to Management and Leasing Ordinances.
+
+The lands specified in the first Schedule hereto shall be no longer subject to the provisions of The Otago Education Reserves Management and Leasing Ordinance 1864 and the lands specified in the said second Schedule hereto shall be no longer subject to the provisions of The Education Reserves Management and Leasing Ordinance 1865 and in so far but so far only as the said Ordinances respectively relate to or affect the said lands specified in the said first and second Schedules hereto the same shall be and are hereby repealed.
