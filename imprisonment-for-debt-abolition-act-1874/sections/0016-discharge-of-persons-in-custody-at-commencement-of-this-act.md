@@ -1,0 +1,3 @@
+# Section 16: Discharge of persons in custody at commencement of this Act.
+
+Where any person is, at the commencement of this Act, in custody in pursuance of a writ judgment attachment or other process in any case in which he would not be liable to be arrested or imprisoned after the commencement of this Act, such person shall, at the commencement of this Act, be discharged from such custody without payment of any fees, but his arrest imprisonment or discharge shall not affect the creditor’s rights or remedies for enforcing the payment of any money due to him, or deprive the creditor of the benefit of any charge or security on any property of the debtor.
