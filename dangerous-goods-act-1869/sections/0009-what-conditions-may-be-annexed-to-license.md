@@ -1,0 +1,3 @@
+# Section 9: What conditions may be annexed to license.
+
+There may be annexed to any such license such conditions as to the mode of storage as to the nature of the goods with which dangerous or specially dangerous goods may be stored and generally as to the safe keeping of dangerous and specially dangerous goods as may seem expedient to the local authority Any such license may be for dangerous goods alone or for specially dangerous goods alone or for both and the conditions aforesaid may be made applicable to any specified articles being dangerous or specially dangerous goods or to all such goods generally.
