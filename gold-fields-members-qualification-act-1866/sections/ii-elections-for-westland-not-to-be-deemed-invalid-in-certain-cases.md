@@ -1,0 +1,3 @@
+# Section II: Elections for Westland not to be deemed invalid in certain cases.
+
+No election which has already taken place or which may take place before the end of the next session of the General Assembly of any Gold Fields Member of the House of Representatives or of any Member of the House of Representatives for the District of Westland or of any Member of a Provincial Council for any Provincial Electoral District comprised within the said District of Westland shall be deemed to have been or to be invalid by reason of the person so elected not having possessed or not possessing any other qualification than those provided in the above-recited Acts or any of them.
