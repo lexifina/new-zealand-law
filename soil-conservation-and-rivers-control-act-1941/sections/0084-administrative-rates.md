@@ -1,0 +1,3 @@
+# Section 84: Administrative rates.
+
+Notwithstanding anything to the contrary in section one hundred and one or one hundred and two of this Act, any Board may from time to time, as it thinks fit, make and levy on a uniform scale on all property in its district which is rateable property within the meaning of the Rating Act, 1925, an administrative rate, to provide for the payment of the general expenses of administration and of the cost of making surveys, not exceeding in any one year one-eighth of a penny in the pound on the capital value of the rateable property or its equivalent on the unimproved value or annual value.

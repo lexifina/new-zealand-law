@@ -1,0 +1,3 @@
+# Section 15: Offences against regulations.
+
+Every person who without lawful excuse acts in contravention of or fails to comply in any respect with any regulations made under the last preceding section or any direction, requirement, prohibition, condition, limitation, or restriction given or imposed under any such regulations commits an offence and shall be liable to such punishment as is prescribed in that behalf by the regulations or, where no punishment is so prescribed, shall be liable to a fine of one hundred pounds, and, in the case of a continuing offence, to a further fine of five pounds for every day during which the offence is committed.

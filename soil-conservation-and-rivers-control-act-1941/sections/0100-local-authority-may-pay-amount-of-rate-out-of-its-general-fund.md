@@ -1,0 +1,5 @@
+# Section 100: Local authority may pay amount of rate out of its general fund.
+
+- **((1))** Where any Board pursuant to the foregoing provisions of this Act directs that any rate be made and levied, any local authority, in lieu of proceeding to make, levy, and collect the rate as required by section ninety-six hereof, may, if it so thinks fit, pay to the Board out of the general account of the local authority or, in the ease of a county, out of the general account or the appropriate riding account or riding accounts the total amount which would have been produced by the making and levying of the rate.
+
+- **((2))** For the purpose of computing the amount of any subsidy in respect of general rates payable to any local authority under section nine of the Appropriation Act, 1916, or section seventy-one of the Municipal Corporations Act, 1933, or any other enactment, there shall be deducted from the amount of the general rates levied for any year all amounts paid by the local authority out of its general fund or out of any riding account in that year pursuant to this section.

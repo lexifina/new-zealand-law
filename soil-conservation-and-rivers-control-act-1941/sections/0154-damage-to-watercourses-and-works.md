@@ -1,0 +1,5 @@
+# Section 154: Damage to watercourses and works.
+
+- **((1))** Every person who wilfully destroys or damages any watercourse, defence against water, plantation, or other work under the control of the Council or of any Board or constructed, established, or maintained under this Act by the Council or by any Board commits an indictable offence and is liable on conviction to imprisonment for a term of three years or to a fine of five hundred pounds.
+
+- **((2))** Every person who destroys or causes damage to any watercourse, defence against water, plantation, or other work under the control of the Council or of any Board or constructed, established, or maintained under this Act by the Council or by any Board, whether or not he has been guilty of an offence against this section, shall be liable to pay to the Council or to the Board, as the case may be, the whole cost of restoring or repairing the damage or injury and the amount thereof shall be recoverable as a debt due to the Council or to the Board, as the case may be.
