@@ -1,0 +1,7 @@
+# Section 25: Jurisdiction of Industrial Court as to offences
+
+Section144 of the principal Act is hereby amended by inserting, after subsection (4), the following subsections:
+
+- **(“(4a))** Notwithstanding anything in subsection (4) of this section, if any fine adjudged or ordered to be paid pursuant to this Act by any union or by any society to which Part X of this Act applies is not paid in full within 1 month after the date when it was imposed or within such further time as may be allowed or fixed for the payment thereof, all persons who were members of that union or society at the time when the offence in respect of which the fine was imposed was committed shall be jointly and severally liable to pay the fine as if it had been adjudged to be payable by them personally (except that no person shall be liable under this subsection for a larger sum than $50 on account of any such fine).
+
+- **(“(4b))** For the purposes of subsection (4a) of this section, a certificate under the hand of the Registrar of the Industrial Court or of any Magistrate’s Court stating the amount of any fine remaining unpaid by any union or society and the names of any persons who are jointly and severally liable to pay that amount by virtue of subsection (4a) of this section may be filed in the office of a Magistrate’s Court and every such certificate shall, unless the Industrial Court or a Magistrate, as the case may require, otherwise directs, be conclusive evidence of the liability of the persons so named as being jointly and severally liable.”
