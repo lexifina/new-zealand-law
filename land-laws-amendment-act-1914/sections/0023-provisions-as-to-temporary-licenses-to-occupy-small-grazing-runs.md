@@ -1,0 +1,3 @@
+# Section 23: Provisions as to temporary licenses to occupy small grazing-runs.
+
+Where before the commencement of this Act the lessee of a small grazing-run under the Land Act, 1885, was not offered a new lease on the determination of his original lease, as provided by section two hundred and nine of that Act, but was granted a license of the land comprised in his lease under section one hundred and thirty of the Land Act, 1908, and is the holder of the said license or of a renewal thereof on the commencement of this Act, he shall be deemed for the purposes of section thirty-one of the Land Laws Amendment Act, 1913, to be the holder of the original lease as if the term of the original lease had not expired before the commencement of this Act.

@@ -1,0 +1,13 @@
+# Section 24: Provisions to apply where fee-simple of land comprised in lease or license is acquired on deferred payments.
+
+- **((1.))** If any lessee or licensee who is entitled to acquire the fee-simple of the land comprised in his lease or license pursuant to Part II or Part IV of the Land Laws Amendment Act, 1912, or pursuant to section twenty-eight or thirty-one or Part IV of the Land Laws Amendment Act, 1913, and who elects to purchase the said land upon deferred payments, fails to pay the prescribed deposit within the time limited in that behalf, the Board may, in its discretion, cancel and determine the contract of purchase, and the lessee or licensee shall continue to hold the land under his lease or license; but in such case the lessee or licensee shall not be entitled to again give a notice of intention to purchase until the expiration of three years from the date of the delivery of his original notice in the case of applications under Part IV of the Land Laws Amendment Act, 1913, and of five years from such date in all other cases.
+
+- **((2.))** In the case of any person entitled to acquire the fee-simple of the land comprised in his lease or license as aforesaid who hereafter elects to purchase upon deferred payments the following provisions shall apply:—
+
+  - **((a.))** The first annual instalment of the price of the said land shall be payable on the first day of January or the first day of July (as the case may be) after the expiration of twelve months from the date of the delivery of the notice of intention to purchase, and the succeeding instalments shall be payable on the same day in each year thereafter.
+
+  - **((b.))** The first payment of interest shall be payable on the first day of January or July (as the case may be) after the expiration of six months from the date of the delivery of the notice, and the succeeding half-yearly payments shall be payable on each first day of January and July thereafter.
+
+- **((3.))** Where any lessee or licensee has exercised his right of purchase as aforesaid before the commencement of this Act all instalments in respect of the purchase-money shall hereafter be payable on the first day of January or the first day of July in each year, as may be decided by the Board, and all payments in respect of interest shall hereafter be payable on the first day of January and the first day of July in each year.
+
+- **((4.))** The last preceding subsection shall not be so construed as to cause any instalment in respect of purchase-money to be payable before the expiration of six months from the date of the last payment made before the commencement of this Act.
