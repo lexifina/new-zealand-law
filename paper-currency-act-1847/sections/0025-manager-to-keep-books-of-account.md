@@ -1,0 +1,3 @@
+# Section 25: Manager to keep books of account.
+
+Every such Manager shall keep or cause to be kept, in books to be kept for that purpose at the office of which he shall conduct the business, accurate accounts in writing of every transaction of or relating to the notes issued or reissued therefrom, of or relating to the amount of such notes in circulation from time to time, and of or relating to the gold or silver coin held by such Manager, and generally all such minutes or entries the sight or inspection whereof may tend to secure the rendering of true accounts, and such as may prove that the business of such office is conducted in manner by law required.

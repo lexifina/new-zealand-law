@@ -1,0 +1,3 @@
+# Section 40: And to keep an account thereof.
+
+The Manager of the said Union Bank of Australia shall cause an accurate account to be kept in writing of the notes of such Bank for the time being in circulation, and such accounts shall be subject to inspection in the same manner as the books of the said Colonial Bank of Issue; and if any such Manager shall refuse to produce the accounts so to be kept as aforesaid, or shall refuse to permit the inspection of the same, he shall be liable to the same penalties as are hereinbefore provided in case of any such refusal by the Manager of the said Colonial Bank of Issue.

@@ -1,0 +1,3 @@
+# Section 23: manager to transfer cash from his own custody under warrant of Governor only.
+
+No Manager conducting the business of any such office shall part with the custody of or pay or transfer the cash applicable for investment as aforesaid, or any part thereof, except under the authority of a written warrant bearing the signature of the Governor for the time being, stating the sum to be paid, the name of the person to whom the sum is to be paid, the name and place of abode of the person to whom the sum is to be lent, the nature of the security, and the rate of interest to be received for the same.

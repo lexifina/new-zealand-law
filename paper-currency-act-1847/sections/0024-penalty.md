@@ -1,0 +1,3 @@
+# Section 24: Penalty.
+
+Every such Manager who shall issue any of the notes of the said Bank otherwise than in exchange for cash as aforesaid, or who shall pay any of the cash received in exchange for such notes otherwise than in payment of the notes of the said Bank or under the authority of such warrant as aforesaid, and every other person whatsoever aiding abetting or soliciting such Manager so to do, shall forfeit and pay for every such offence the sum of five hundred pounds, and shall moreover, respectively and personally, to all intents and purposes, be deemed and taken to be debtors to the Crown in a sum equal to the amount so misapplied as aforesaid.

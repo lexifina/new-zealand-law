@@ -1,0 +1,5 @@
+# Section 20: Cash received for notes how to be disposed of.
+
+The cash to be from time to time received at any such office in exchange for notes shall be applied and disposed of in manner following, and not otherwise, that is to say,—So much of the said cash as shall be equal in amount to one-fourth part at the least of the amount of such notes for the time being in circulation shall always be kept to meet the current demands of the public by the Manager conducting the business of such office under his own control and custody, subject nevertheless to inspection and account as hereinafter mentioned.
+The residue of such cash, or so much thereof as the Governor may deem expedient, shall from time to time be invested or placed out at interest on good and sufficient security by or under the direction of the Governor for the time being:
+Provided that the moneys so invested be made repayable, after not more than three months’ notice to the Manager of the office from which the same may have been borrowed.

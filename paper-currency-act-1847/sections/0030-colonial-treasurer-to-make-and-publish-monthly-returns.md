@@ -1,0 +1,3 @@
+# Section 30: Colonial Treasurer to make and publish monthly returns.
+
+From the returns so to be made as aforesaid the said Colonial Treasurer shall at the end of the first period of four weeks, and so at the end of each successive period of four weeks, make out a general return (distinguishing the several offices), in the form to this Ordinance marked B, of the amount of notes in circulation at the close of such preceding four weeks, and of the amount of all the gold and silver coin held by each Manager at the same period, and shall cause such general return, verified by his signature, to be published in the next succeeding Government *Gazette* in which the same can be conveniently inserted.
