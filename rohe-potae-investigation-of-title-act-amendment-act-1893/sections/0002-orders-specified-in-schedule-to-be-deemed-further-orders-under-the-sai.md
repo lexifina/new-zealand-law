@@ -1,0 +1,4 @@
+# Section 2: Orders specified in Schedule to be deemed further orders under the said Act.
+
+The several orders of the Native Land Court, made at a sitting of the Court at Otorohanga between the date of the passing of The Rohe Potae Investigation of Title Act, 1892, and the twenty-third day of November, one thousand eight hundred and ninety-two, as the same are particularly specified in the Schedule hereto, shall be deemed to have been further orders within the meaning of the said Act, and shall be as valid and effectual for all intents and purposes as if such orders had been made and dated prior to the coming into operation of the said Act:
+Provided that any person who shall consider himself aggrieved by the making of any such order may, at any time within three months from the passing of this Act, apply for a rehearing as if such order had been made and dated on the day of the passing of this Act.
