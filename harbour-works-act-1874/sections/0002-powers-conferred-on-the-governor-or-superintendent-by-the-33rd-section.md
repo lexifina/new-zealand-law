@@ -1,0 +1,4 @@
+# Section 2: Powers conferred on the Governor or Superintendent by the 33rd section of Marine Act, 1867, hereafter to be exercised by Governor in Council only.
+
+Hereafter the powers conferred by the said section on the Governor or the Superintendent of a province shall, as to such wharf quay dock or other harbour work to be constructed in any port or carried on by any Board body or person other than the Superintendent of a province, be exercisable only by the Governor in Council:
+Provided, however, that neither the said repeal, nor anything herein contained, shall affect or apply to any works the plans and specifications whereof have heretofore been approved of by the Governor or any Superintendent of a province, and the construction whereof has been completed or commenced before the passing of this Act.
