@@ -1,0 +1,3 @@
+# Section 7: Provisions of sections 66 and 67 extended to certain cases.
+
+The provisions of the sixty-sixth and sixty-seventh sections of the said Act shall extend to cases where Councillors have been elected without a poll, or where the number of Councillors does not differ from the number required by the said Act, and in any such case the question which of such Councillors is to go out of office in each of the two years following the first annual election under the said Act shall be decided by the Council by lot, in such manner as it may agree; and if it shall not so agree, then the Mayor shall decide by lot in the presence of the Council.

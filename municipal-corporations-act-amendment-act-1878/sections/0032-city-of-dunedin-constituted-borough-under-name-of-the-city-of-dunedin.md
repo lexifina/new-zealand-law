@@ -1,0 +1,3 @@
+# Section 32: City of Dunedin constituted borough under name of The City of Dunedin.
+
+The City of Dunedin is hereby declared to be and to have been from the twenty-first day of December, one thousand eight hundred and seventy-seven, a borough constituted under The Municipal Corporations Act, 1876, under the name of The City of Dunedin; and all acts and proceedings of the Council of the said city, or of the Mayor, Councillors, and Citizens of the said city, lawfully done by them or any of them under the name of the Councils of the City of Dunedin, or of the Mayors, Councillors, and Citizens of the City of Dunedin, respectively, shall be good, valid, and effectual in all respects, notwithstanding any error of description therein.
