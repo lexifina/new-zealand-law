@@ -1,0 +1,3 @@
+# Section 45: Entries may be expunged.
+
+If any person shall deem himself aggrieved by any entry made under colour of this Act in any such register, such person may apply by motion to the Supreme Court, or by summons to a Judge of such Court, for an order that such entry may be expunged, vacated, or varied; and, upon any such application, such Court or Judge may make such order for expunging, vacating, or varying such entry, and as to the costs of such application, as to such Court or Judge may seem fit; and the Patent Officer, on the production to him of any such order, shall expunge, vacate, or vary the said entry according to such order.
