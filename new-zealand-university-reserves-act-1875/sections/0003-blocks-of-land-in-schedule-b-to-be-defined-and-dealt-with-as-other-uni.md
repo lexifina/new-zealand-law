@@ -1,0 +1,3 @@
+# Section 3: Blocks of land in Schedule B to be defined and dealt with as other University Reserves.
+
+The blocks of land in the Provinces of Auckland, Wellington, and Canterbury, referred to in Schedule B to this Act, shall be defined by Proclamation by the Governor within six months after the passing of this Act, and shall from the third day of June, one thousand eight hundred and seventy-one, be deemed to have been reserved under The University Endowment Act, 1868, and shall be dealt with in the same manner as the lands described in Schedule A to this Act are by this Act required to be dealt with.
