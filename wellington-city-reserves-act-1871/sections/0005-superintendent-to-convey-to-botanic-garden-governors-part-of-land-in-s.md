@@ -1,0 +1,3 @@
+# Section 5: Superintendent to convey to Botanic Garden Governors part of land in Second Schedule.
+
+The Superintendent for the time being of the said Province of Wellington may with the advice and consent of his Executive Council convey to the Governors of the Botanic Gardens created under the provisions of The Botanic Gardens Act 1869 all or any part of the land described in the Second Schedule hereunto annexed to hold the same unto the said Board of Governors upon trust for such purposes of public utility to the City of Wellington and its inhabitants and with such powers as shall in and by the deed or deeds of conveyance thereof be expressed and declared.
