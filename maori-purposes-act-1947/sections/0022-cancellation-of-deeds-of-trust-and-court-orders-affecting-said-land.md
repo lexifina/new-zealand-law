@@ -1,0 +1,5 @@
+# Section 22: Cancellation of deeds of trust and Court orders affecting said land.
+
+### 1897, No. 25 1894, No. 43
+
+The deed of trust dated the eighteenth day of May, eighteen hundred and ninety-nine, affecting the Mangatu No. 1 Block, the deed of trust dated the eighteenth day of December, nineteen hundred, affecting the Mangatu No. 3 Block, the deed of trust dated the eighteenth day of December, nineteen hundred, affecting the Mangatu No. 4 Block, whereby, in each case, the land affected was, pursuant to the provisions of section three of the Native Land Laws Amendment Act, 1897, vested in the Commissioner of Crown Lands for the District of Hawke’s Bay, Henry Cheetham Jackson, and Wiremu Pere as trustees for the owners of the land affected, and the respective orders of the Court made pursuant to the provisions of section one hundred and twenty-two of the Native Land Court Act, 1894, under which the owners of Mangatu No. 3 Block and the owners of Mangatu No. 4 Block were constituted bodies corporate, are hereby respectively cancelled, revoked, and declared to be of no further force or effect.
