@@ -1,0 +1,3 @@
+# Section 137: Mechanical combinations.
+
+When any dutiable article is imported in mechanical combination or connection with an article chargeable with a lower rate of duty or with an article free of duty the composite article shall be chargeable with the highest rate of duty chargeable on any of the mechanically combined or connected articles taken separately, unless the Minister, in his discretion, allows the composite article to be admitted on payment of the aggregate duty which would be payable on each of the constituent articles taken separately, or of such other duty as he thinks just, being intermediate between the said aggregate duty and the duty which would otherwise be payable under this section.

@@ -1,0 +1,3 @@
+# Section 125: Medicinal and toilet preparations.
+
+In the case of any medicinal or toilet preparation imported for the purpose of sale under any proprietary or trade name the fair market value thereof for the purpose of *ad valorem* duty shall be deemed to be the fair market value as hereinbefore defined of such preparation when completely manufactured, put up, labelled, and sold under such proprietary or trade name in the country of export, notwithstanding the fact that at the time of exportation or importation the preparation may not have been completely manufactured, put up, and labelled as aforesaid, but deducting the estimated cost of labour and material used or expended in New Zealand in completing the manufacture thereof or in putting up or labelling the same.

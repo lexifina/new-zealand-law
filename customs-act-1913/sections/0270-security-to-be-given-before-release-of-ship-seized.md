@@ -1,0 +1,3 @@
+# Section 270: Security to be given before release of ship seized.
+
+Every ship so seized may be detained by the Customs until security is given to the satisfaction of the Collector or Comptroller in such sum as he thinks sufficient by or on behalf of the owner or master of the ship or some person claiming an interest therein, for the payment of any penalties and costs which may theretofore have been imposed or may thereafter be imposed upon the owner or master of the ship in respect of the offence by which the liability of the ship to detention accrued, or in respect of the offence of coming into New Zealand after any such offence committed in waters out of New Zealand.

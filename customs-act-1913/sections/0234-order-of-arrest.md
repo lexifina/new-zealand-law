@@ -1,0 +1,3 @@
+# Section 234: Order of arrest.
+
+In any action at the suit of His Majesty in the Supreme Court for the recovery of any penalty under this Act an order for the arrest of the defendant may be made under section fifty-five of the Judicature Act, 1908, on application made *ex parte* on behalf of His Majesty at any time after the issue of the writ of summons, in the same manner and to the same effect as if the defendant was about to quit New Zealand, and the security required under any such order shall be security that any sum recovered against the defendant in the action shall be paid or that the defendant shall be rendered to prison.

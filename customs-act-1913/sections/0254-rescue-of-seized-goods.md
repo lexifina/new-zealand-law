@@ -1,0 +1,3 @@
+# Section 254: Rescue of seized goods.
+
+Every person who, without the permission of the Collector or other proper officer of Customs, whether pretending to be the owner or not, either secretly or openly, and whether with or without force or violence, takes or carries away, or otherwise converts to his own use any goods which have been seized as forfeited, at any time before the same have been declared by competent authority to have been seized without due cause, shall be deemed to have stolen such goods being the property of His Majesty, and shall be guilty of theft accordingly, and liable on indictment to imprisonment with hard labour for a term not exceeding five years.

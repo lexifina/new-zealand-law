@@ -1,0 +1,5 @@
+# Section 219: Goods entered for one purpose and used for another.
+
+- **((1.))** When under the tariff any goods are, if entered for a particular purpose, exempt from duty or liable to a lower rate of duty than if entered for other purposes, and they have been entered for that particular purpose accordingly, any person who at any time thereafter knowingly uses those goods for any purpose other than that for which they have been so entered shall be liable to a penalty of three times the amount of the duty or additional duty which would have been payable thereon if the goods had been entered otherwise than for the particular purpose aforesaid, or to a penalty of one hundred pounds, whichever sum is the greater, and the goods shall be forfeited.
+
+- **((2.))** The Comptroller may at any time, if he thinks fit, accept from the owner of any goods so entered for a particular purpose the amount of duty or additional duty which would have been payable thereon if the goods had been entered otherwise than for that purpose, and thereafter this section shall cease to apply to any subsequent use of those goods.

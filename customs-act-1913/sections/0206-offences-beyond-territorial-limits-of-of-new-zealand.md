@@ -1,0 +1,3 @@
+# Section 206: Offences beyond territorial limits of of New Zealand.
+
+When this Act imposes or purports to impose any penalty on the master of a ship or on any other person in respect of any act or event committed or happening in waters not comprised within the territorial limits of New Zealand, the person on whom such penalty is or purports to be imposed shall be guilty of an offence punishable by the like penalty if he comes into New Zealand at any time within one year after the act or event aforesaid, but no such person shall be punished both for the act or event aforesaid and also for the act of thereafter coming into New Zealand.

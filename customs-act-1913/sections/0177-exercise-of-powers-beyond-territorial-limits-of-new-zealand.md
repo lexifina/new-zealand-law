@@ -1,0 +1,3 @@
+# Section 177: Exercise of powers beyond territorial limits of New Zealand.
+
+When this Act authorizes or purports to authorize any officer of Customs or other person to exercise any power or authority or to do any other act on or in respect of any ship or boat being in waters not comprised within the territorial limits of New Zealand, the exercise of any such power or authority, or the doing of any such act in accordance with the provisions of this Act, shall by all Courts and in all proceedings whatever, whether civil or criminal, be deemed taken and allowed as lawful and valid, notwithstanding that such power or authority was exercised or such act was done beyond the territorial limits aforesaid.

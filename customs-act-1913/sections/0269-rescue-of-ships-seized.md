@@ -1,0 +1,5 @@
+# Section 269: Rescue of ships seized.
+
+- **((1.))** Every person who, without the permission of the Collector or other proper officer of Customs, whether under any claim or right or not, and either secretly or openly, and whether with or without force or violence, takes away any ship so seized as being liable to detention, at any time before it has been declared by competent authority to have been seized without due cause, shall be deemed to have stolen such ship being the property of His Majesty, and shall be guilty of theft accordingly and liable on indictment to imprisonment with hard labour for a term not exceeding seven years.
+
+- **((2.))** For the purposes of this section the seizure of a ship shall be deemed to be complete so soon as any officer of Customs has boarded the ship and notified to the master or any other officer of the ship that it is seized by the Customs, or so soon as any such officer has been resisted or obstructed in his endeavour to board the ship for that purpose.

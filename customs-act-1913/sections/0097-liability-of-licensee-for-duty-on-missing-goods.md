@@ -1,0 +1,5 @@
+# Section 97: Liability of licensee for duty on missing goods.
+
+- **((1.))** If any dutiable goods are removed from a warehouse by any person without the authority of the proper officer of Customs, or, if any dutiable goods, after being warehoused, are not produced by the licensee to the Collector or other proper officer on demand made at the warehouse, and are not accounted for as having been lawfully delivered from the warehouse, duty shall thereupon become due and payable on those goods as if entered for home consumption, and the duty shall constitute a debt due to the Crown by the licensee and the importer, who shall be jointly and severally liable therefor, subject, however, to the provisions of this Act as to refunds and remissions of duty.
+
+- **((2.))** In this section the term licensee includes any person who was the licensee of the warehouse at any time between the warehousing of the goods and the payment of the duties thereon, and all such persons shall be jointly and severally liable accordingly.
