@@ -1,0 +1,11 @@
+# Section 8: Valuation declaration and other documentary evidence of value
+
+Section 137 of the principal Act (as substituted by section 6 of the Customs Amendment Act 1981) is hereby amended by adding the following subsections:
+
+- **(“(4))** Unless the Comptroller otherwise directs in relation to any class or classes of goods or transactions, every importer, or such other person as may be prescribed, who is required pursuant to this Act to make entry of any goods, shall keep all documents, or legible copies thereof, which evidence the particulars of the goods and the price paid or payable for those goods between the seller of the goods and the buyer of the goods for a period of not less than 12 months from the date on which such entry was required to be made under this Act.
+
+- **(“(5))** Subject to any conditions that the Collector may impose, any importer, or such other person as may be prescribed, who is required pursuant to subsection (4) of this section to keep documents or legible copies thereof as aforesaid, may, in lieu thereof, transfer the information contained therein on to or into any mechanical or electronic device and shall keep that information for a period of not less than 12 months from the date on which the entry was required to be made under this Act.
+
+- **(“(6))** The Collector or other proper officer may enter the business premises of the importer or such other person as may be prescribed to examine any document or legible copy thereof required to be kept pursuant to subsection (4) of this section, or information required to be kept pursuant to subsection (5) of this section, and require him to truly answer all questions put to him by the Collector or other proper officer relating to such document or legible copy thereof, or information as aforesaid, and in the case of any information transferred on to or into any mechanical or electronic device pursuant to subsection (5) of this section, require him to operate the mechanical or electronic device at his own expense so as to allow the Collector or other proper officer to readily ascertain the information contained therein.
+
+- **(“(7))** Every person who fails to comply with this section commits an offence and shall be liable to a fine not exceeding $400.”

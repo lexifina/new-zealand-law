@@ -1,0 +1,11 @@
+# FIRST SCHEDULE: Customs Act 1966
+
+*Made under Section 24*
+
+### *Increase in Penalties for Offences*
+
+| Provision of Customs Act 1966 | Amendment |
+| --- | --- |
+| Section 48 (as amended by section 7 of the Customs Amendment Act 1968 and section 23(2) of the Commerce Amendment Act 1976) | By repealing subsection (10), and substituting the following subsection:“(10)Every person who commits an offence against this section is liable to a fine not exceeding,—“(a)In the case of an individual, $5,000, and in the case of a body corporate, $25,000; or“(b)In either case, an amount equal to 3 times the value of the goods to which the offence relates—whichever is the greater.” |
+| Section 242 (as amended by section 17 of the Customs Acts Amendment Act (No. 2) 1982) | By repealing the section, and substituting the following section:“242“(1)If any person smuggles any goods he commits an offence and the goods shall be forfeited.“(2)Every person who commits an offence against this section is liable to a fine not exceeding,—“(a)In the case of an individual, $5,000, and in the case of a body corporate, $25,000; or“(b)In either case, an amount equal to 3 times the value of the goods to which the offence relates,—whichever is the greater.” |
+| Section 243 (as amended by section 17 of the Customs Acts Amendment Act (No. 2) 1982) | By repealing the section, and substituting the following section:“243“(1)If any person contravenes any provision of this Act, or does any other act, with intent to defraud the revenue of Customs—“(a)By evading or enabling any other person to evade payment of duty or full duty on any goods; or“(b)By obtaining or enabling any other person to obtain any money by way of drawback or refund of duty on any goods; or“(c)In any other manner whatever in relation to any goods—or conspires with any other person (whether that other person is in New Zealand or not) so to defraud the revenue of Customs in relation to any goods, he commits an offence and the goods shall be forfeited.“(2)Every person who commits an offence against this section is liable to a fine not exceeding,—“(a)In the case of an individual, $5,000, and in the case of a body corporate, $25,000; or“(b)In either case, an amount equal to 3 times the value of the goods to which the offence relates—whichever is the greater.” |
