@@ -1,0 +1,3 @@
+# Section 99: Costs of Commissioner in proceedings before Court.
+
+In all proceedings before the Court under this Act the costs of the Commissioner shall be in the discretion of the Court.
