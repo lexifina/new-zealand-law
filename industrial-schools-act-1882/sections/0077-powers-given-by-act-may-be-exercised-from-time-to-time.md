@@ -1,0 +1,3 @@
+# Section 77: Powers given by Act may be exercised from time to time.
+
+Where power is by this Act given to do anything, it shall imply, unless the context shows that it was not so intended, that such power is capable of being exercised from time to time as occasion shall require; and in the case of appointments it shall include the power of suspending or removing persons from the office to which they were appointed, as often as occasion may require, and of making *ex officio* appointments, and, in the case of authorizing any person, shall include the power of withdrawing the authority and of conferring it *ex officio*.

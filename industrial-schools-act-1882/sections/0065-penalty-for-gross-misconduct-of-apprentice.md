@@ -1,0 +1,3 @@
+# Section 65: Penalty for gross misconduct of apprentice.
+
+In case any apprenticed inmate is guilty of any gross misconduct in the service to which such apprenticed inmate is bound, then, upon complaint being made to any Resident Magistrate, and upon notice to the manager who is the guardian for the time being of such apprenticed inmate, such Resident Magistrate may, by certificate under his hand, discharge such apprenticed inmate from such service, and such apprenticed inmate may, either in addition to being discharged or without being discharged as aforesaid, be, on the order of such Resident Magistrate, imprisoned with or without hard labour in any gaol for any term not exceeding one month.

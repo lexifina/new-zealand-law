@@ -1,0 +1,3 @@
+# Section 29: When school abolished Minister may appoint another manager as guardian.
+
+On any school being abolished as hereinbefore provided, or upon any local or private school mentioned in the Schedule hereto being declared to cease to be such, or when the approval of the Minister is withdrawn from any local or private school, as before mentioned, the Minister may appoint the manager for the time being of some other school to exercise all the powers as a guardian which are then vested in the manager of the school so abolished, or as aforesaid declared to cease to be a local or private school, or from which approval has been so withdrawn, and thereupon such manager so appointed shall have and may exercise the said powers.

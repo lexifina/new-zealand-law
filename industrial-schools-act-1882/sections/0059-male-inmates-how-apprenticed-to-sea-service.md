@@ -1,0 +1,3 @@
+# Section 59: Male inmates, how apprenticed to sea-service.
+
+Whenever any male inmate being of the age of fourteen years at least shall be desirous of or be thought suited for being apprenticed to the sea service, the manager of the school in which he is detained may, with the consent of the Minister, apprentice such inmate to the master or owner of any British ship trading with or registered at any port in the colony, and such apprenticeship shall be for such period of years as may be agreed upon, but so that no such apprenticeship shall be made to last beyond the time when such inmate will attain the age of twenty-one years.

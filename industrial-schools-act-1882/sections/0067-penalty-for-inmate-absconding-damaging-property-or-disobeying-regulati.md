@@ -1,0 +1,5 @@
+# Section 67: Penalty for inmate absconding, damaging property, or disobeying regulations.
+
+If any inmate shall abscond from any school, or wilfully destroy or damage any real or personal property belonging to any such school, or wilfully neglect or refuse to obey or conform to any regulations made hereunder, such inmate shall, on conviction thereof in a summary manner before a Resident Magistrate, be ordered by the said Resident Magistrate to he sent back to the school in which he was detained, or to which he neglected or refused to return as mentioned in the fifty-eighth section hereof, there to be punished as shall be prescribed; and such inmate, if a male, shall, in addition to such punishment, be liable, at the discretion of such Resident Magistrate, to be privately whipped in such manner as the Resident Magistrate shall direct:
+
+Provided that nothing herein contained shall prevent regulations being made hereunder, prescribing punishment by managers, without conviction before a Resident Magistrate, for inmates committing ordinary breaches of school discipline.

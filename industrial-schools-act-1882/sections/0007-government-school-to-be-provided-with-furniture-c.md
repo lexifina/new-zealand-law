@@ -1,0 +1,3 @@
+# Section 7: Government school to be provided with furniture, &c.
+
+Every Government school shall be provided, out of moneys to be appropriated for that purpose by the General Assembly, with such furniture, utensils, tools of trade, appliances, or fittings, as the Minister shall think necessary to carry on the proper and efficient teaching of the inmates thereof; and any vessel acquired as before mentioned may, out of moneys appropriated as aforesaid, be rigged, fitted up, and provided with such nautical appliances, rigging, and tackle as may be expedient for the proper and efficient instruction of the inmates thereof in seamanship and navigation.
