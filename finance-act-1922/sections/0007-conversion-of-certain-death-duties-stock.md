@@ -1,0 +1,3 @@
+# Section 7: Conversion of certain death duties stock.
+
+Notwithstanding anything to the contrary in section five of the War Purposes Loan Act, 1917, as amended by section seventy-six of the Finance Act, 1917, or in section fifteen of the Finance Act, 1918, or in section five of the Discharged Soldiers Settlement Loans Act, 1920, the holder of any inscribed stock issued under any of those sections may, at the option of the Minister of Finance, surrender such stock and accept in lieu thereof inscribed stock bearing interest at a rate not exceeding five and a quarter per centum per annum, subject to income-tax, but otherwise subject to the said sections respectively.

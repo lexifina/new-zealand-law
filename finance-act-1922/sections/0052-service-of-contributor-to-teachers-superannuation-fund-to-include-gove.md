@@ -1,0 +1,3 @@
+# Section 52: Service of contributor to Teachers’ Superannuation Fund to include Government service.
+
+For the purposes of section twenty-six of the Public Service Classification and Superannuation Amendment Act, 1908, the service of a contributor to the Teachers’ Superannuation Fund shall include, and shall be deemed at all times since the passing of that Act to have included, any period of employment in the Government service subsequent to the first day of January, eighteen hundred and seventy-eight, which, if the period of Education service had been Government service, would have been included in like circumstances in the length of service of an original contributor to the Public Service Superannuation Fund.

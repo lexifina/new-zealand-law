@@ -1,0 +1,3 @@
+# Section 2: Moneys available for redemption of public securities.
+
+Any securities issued by the Minister of Finance and accepted by the Commissioner of Stamp Duties in satisfaction, in whole or in part, of any death duties, and any securities referred to in section twenty-four of the Finance Act, 1921–22, may be redeemed out of moneys in the Ordinary Revenue Account of the Consolidated Fund, or out of moneys in the account into which the proceeds of the issue of the securities were paid, or out of moneys in any sinking fund or other fund available by law for the redemption of such securities, but not otherwise.

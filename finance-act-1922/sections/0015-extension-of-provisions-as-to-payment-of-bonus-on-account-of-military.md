@@ -1,0 +1,3 @@
+# Section 15: Extension of provisions as to payment of bonus on account of military service.
+
+The authority conferred on the Minister of Defence by section seven of the Expeditionary Forces Amendment Act, 1918, to pay a bonus to members of the New Zealand Expeditionary Force after service therein beyond the seas, is hereby extended to authorize the payment of such bonus to or on account of any persons who, though domiciled out of New Zealand, have served for not less than six months continuously as members of the Voluntary Aid Detachment or as General Service workers and were paid for such service by the New Zealand Government.

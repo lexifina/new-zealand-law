@@ -1,0 +1,3 @@
+# Section 34: Extension of authority of Hospital Boards to pay pensions to retired officers and servants.
+
+The authority conferred on Hospital Boards by paragraph (*b*) of section eleven of the Hospitals and Charitable Institutions Amendment Act, 1920 (No. 2), to make provision for the payment of pensions to officers and servants of the Board on retirement is hereby extended to authorize the payment of a pension under that section to any such officer or servant who had retired, by reason of infirmity arising from old age or illness, from the service of the Board at any time not earlier than six years before the passing of the said Act.

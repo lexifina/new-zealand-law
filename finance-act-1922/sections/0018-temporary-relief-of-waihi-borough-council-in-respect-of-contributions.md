@@ -1,0 +1,5 @@
+# Section 18: Temporary relief of Waihi Borough Council in respect of contributions to Waihou and Ohinemuri Rivers Improvement Account.
+
+- **((1.))** Notwithstanding anything to the contrary in section eighteen of the Waihou and Ohinemuri Rivers Improvement Act, 1910, as amended by section two of the Waihou and Ohinemuri Rivers Improvement Amendment Act, 1912, the Minister of Finance may in any year fail to make any deduction, as required by the said section eighteen, from the gold duty that would otherwise be payable to the Waihi Borough Council, or may in any year make a less deduction than that required by the said section, and in any such case the amount of duty paid to the said Council in excess shall be deemed to be a debt due to the Crown on demand made by the said Minister, and shall be recoverable accordingly.
+
+- **((2.))** Any moneys heretofore paid to the said Council as gold duty in excess of the amount properly so payable shall be deemed to have been paid under the authority of this section.

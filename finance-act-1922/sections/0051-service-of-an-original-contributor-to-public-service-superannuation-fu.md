@@ -1,0 +1,3 @@
+# Section 51: Service of an original contributor to Public Service Superannuation Fund to include Education service.
+
+For the purposes of section thirty-five of the Public Service Classification and Superannuation Act, 1908, the service of an original contributor to the Public Service Superannuation Fund shall include, and shall be deemed at all times since the passing of that Act to have included, any period of employment in the Education service which, if the period of Government service had been Education service, would have been included in like circumstances in the length of service of an original member and contributor to the Teachers’ Superannuation Fund in accordance with the provisions of the Teachers’ Superannuation Act, 1905.

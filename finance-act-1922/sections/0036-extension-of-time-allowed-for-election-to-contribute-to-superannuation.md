@@ -1,0 +1,3 @@
+# Section 36: Extension of time allowed for election to contribute to Superannuation Fund on basis of salary as on 31st December, 1921.
+
+The time allowed by section eleven of the Public Expenditure Adjustment Act, 1921–22, within which contributors to the Public Service Superannuation Fund, the Teachers’ Superannuation Fund, or the Government Railways Superannuation Fund, as the case may be, may elect to continue to contribute to any such fund as if their salaries or wages had not been reduced by the operation of that Act is hereby extended from the thirtieth day of June, nineteen hundred and twenty-two, to the thirty-first day of January, nineteen hundred and twenty-three.

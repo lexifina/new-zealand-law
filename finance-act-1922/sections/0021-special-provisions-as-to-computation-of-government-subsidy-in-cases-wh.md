@@ -1,0 +1,3 @@
+# Section 21: Special provisions as to computation of Government subsidy in cases where general rates include Hospital Boards’ levies.
+
+In computing the amount of general rates collected by any local authority for the purpose of ascertaining the amount of subsidy payable to that local authority out of the Consolidated Fund pursuant to section nine of the Appropriation Act, 1916, or section seventy-two of the Municipal Corporations Act, 1920, no account shall be taken of any amount collected by the local authority for the purposes of any levy or charge made by any Hospital Board or other local authority or public body, or otherwise for the purposes of any such last-mentioned local authority or public body.
