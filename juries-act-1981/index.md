@@ -1,0 +1,65 @@
+# Juries Act 1981
+
+- Act 1981 No 23
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Act binds Crown](sections/0003-act-binds-crown.md)
+- [Section 4: Application](sections/0004-application.md)
+- [Section 5: Jury districts](sections/0005-jury-districts.md)
+
+*Jury Service*
+
+- [Section 6: Qualification and liability](sections/0006-qualification-and-liability.md)
+- [Section 7: Disqualification](sections/0007-disqualification.md)
+- [Section 8: Certain persons not to serve](sections/0008-certain-persons-not-to-serve.md)
+
+*Jury Lists and Panels*
+
+- [Section 9: Preparation of jury lists](sections/0009-preparation-of-jury-lists.md)
+- [Section 10: Commencement and currency of jury lists](sections/0010-commencement-and-currency-of-jury-lists.md)
+- [Section 11: Compilation of lists where new district constituted](sections/0011-compilation-of-lists-where-new-district-constituted.md)
+- [Section 12: Registrar may amend jury list](sections/0012-registrar-may-amend-jury-list.md)
+- [Section 13: Summoning of jurors](sections/0013-summoning-of-jurors.md)
+- [Section 14: Inspection of jury panel](sections/0014-inspection-of-jury-panel.md)
+- [Section 15: Registrar may excuse from jury service](sections/0015-registrar-may-excuse-from-jury-service.md)
+- [Section 16: Judge may excuse from jury service](sections/0016-judge-may-excuse-from-jury-service.md)
+
+*Constitution of Jury*
+
+- [Section 17: Jury to comprise 12 jurors](sections/0017-jury-to-comprise-12-jurors.md)
+- [Section 18: Selection of jurors](sections/0018-selection-of-jurors.md)
+- [Section 19: Constitution of jury](sections/0019-constitution-of-jury.md)
+- [Section 20: Swearing of jurors](sections/0020-swearing-of-jurors.md)
+- [Section 21: Foreman](sections/0021-foreman.md)
+- [Section 22: Judge may discharge juror who is not disinterested](sections/0022-judge-may-discharge-juror-who-is-not-disinterested.md)
+
+*Challenges*
+
+- [Section 23: Challenge of juror for want of qualification](sections/0023-challenge-of-juror-for-want-of-qualification.md)
+- [Section 24: Challenges without cause](sections/0024-challenges-without-cause.md)
+- [Section 25: Challenges for cause](sections/0025-challenges-for-cause.md)
+- [Section 26: Time for challenging](sections/0026-time-for-challenging.md)
+- [Section 27: Directions to stand by](sections/0027-directions-to-stand-by.md)
+
+*Views*
+
+- [Section 28: Court may order view](sections/0028-court-may-order-view.md)
+- [Section 29: Costs of view](sections/0029-costs-of-view.md)
+
+*Miscellaneous Provisions*
+
+- [Section 30: Payment of jurors](sections/0030-payment-of-jurors.md)
+- [Section 31: Payment of fee for jury in civil cases](sections/0031-payment-of-fee-for-jury-in-civil-cases.md)
+- [Section 32: Failure to attend](sections/0032-failure-to-attend.md)
+- [Section 33: Verdicts not affected by informalities](sections/0033-verdicts-not-affected-by-informalities.md)
+- [Section 34: District from which jury to be summoned for Court of Appeal](sections/0034-district-from-which-jury-to-be-summoned-for-court-of-appeal.md)
+- [Section 35: Jury rules](sections/0035-jury-rules.md)
+- [Section 36: Transitional](sections/0036-transitional.md)
+- [Section 37: Repeals and savings](sections/0037-repeals-and-savings.md)
+
+### Schedules
+
+- [Schedule : Enactments Repealed](schedules/9999-enactments-repealed.md)
