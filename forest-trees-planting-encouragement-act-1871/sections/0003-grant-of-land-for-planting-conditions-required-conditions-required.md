@@ -1,0 +1,3 @@
+# Section 3: Grant of land for planting. Conditions required. Conditions required.
+
+If any person shall plant any land not being less than one acre in extent with forest trees he shall be entitled to receive in respect of every acre of land so planted a free grant of two acres of rural land of the Waste Lands of the Crown which may be open for sale within the Province in which the trees are planted Provided that no Crown grant shall be issued until it be satisfactorily shown that the land has been devoted to purposes of planting only for at least two years that the trees are in a vigorous and healthy state and that the land is securely fenced against both sheep and cattle.
