@@ -1,0 +1,3 @@
+# Section 4: Men absent from New Zealand with Expeditionary Forces deemed to be included in population of New Zealand.
+
+In computing the population of New Zealand for the purposes of sections sixteen to twenty-three of the Legislature Act, 1908 (relating to the functions of the Representation Commissions), there shall be added to the population as ascertained as the result of the census taken on the date aforesaid a number equal to the number of men (exclusive of Maoris) certified by the Minister to have been on that date absent from New Zealand with the Expeditionary Forces, and the total shall, for the purposes of the said sections, be deemed to be the population of New Zealand.

@@ -1,0 +1,3 @@
+# Section 5: Members of Expeditionary Forces to be allocated to several electoral districts.
+
+For the purpose of fixing the boundaries of the several electoral districts the number of men (exclusive of Maoris) certified as absent from New Zealand as aforesaid shall be added by the Representation Commissions to the number of men (exclusive of Maoris) certified as being in camps of military training in New Zealand, and the total number so ascertained shall be allocated proportionately by the Representation Commissions, in such manner as they think fit, to the rural population and urban population of the North Island and South Island respectively, and to the several electoral districts therein.
