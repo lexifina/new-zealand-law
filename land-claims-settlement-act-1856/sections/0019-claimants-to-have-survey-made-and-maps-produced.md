@@ -1,0 +1,3 @@
+# Section 19: Claimants to have survey made and maps produced.
+
+If upon the production of such grant it shall appear that the same is not void or voidable in law, but that no accurate map of the lands granted is delineated or indorsed thereon, the Commissioners may make an order requiring the person or persons producing such grant to deliver to the Commissioners, at some specified place and time, such an accurate map as aforesaid, certified by some competent Surveyor to be approved of by the Commissioners, and in default thereof the Commissioners may adjudge and determine such grant to be null and void, and such adjudication shall have such force and effect as aforesaid.

@@ -1,0 +1,4 @@
+# Section 29: One-fourth of value to be paid for land to be granted under Proclamation of 10th October, 1844.
+
+For all lands to be granted under direction of the Commissioners in satisfaction of claims arising under the said Proclamation of the tenth of October, one thousand eight hundred and forty-four, and in respect of which claims no grants or compensation shall have been received by the claimant, there shall be paid by the claimant for every acre of land so to be granted a sum not exceeding five shillings:
+Provided that the Commissioners may reduce the sum to be paid by any claimant to any sum not less than one shilling per acre, and in fixing the payment to be made by any claimant they shall, as nearly as may be, fix the amount to be paid at one-fourth the estimated value of the land.

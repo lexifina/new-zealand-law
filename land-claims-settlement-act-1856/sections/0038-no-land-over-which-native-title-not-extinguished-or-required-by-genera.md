@@ -1,0 +1,3 @@
+# Section 38: No land over which Native title not extinguished or required by General or Provincial Governments for public purposes to be granted.
+
+No lands shall be included in any grant under the provisions of this Act over which it shall not be proved to the satisfaction of the Commissioners that the Native title is extinguished, or which shall be required for any purposes of public utility or convenience; and before any grant shall be recommended, it shall be the duty of the Commissioners to ascertain from the General Government and from the Government of the Province wherein such lands are situated whether the lands proposed to be granted or any part thereof are required for any such purpose.

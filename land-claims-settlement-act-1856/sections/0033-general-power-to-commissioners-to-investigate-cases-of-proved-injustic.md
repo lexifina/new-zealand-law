@@ -1,0 +1,3 @@
+# Section 33: General power to Commissioners to investigate cases of proved injustice and award compensation.
+
+Provided always, and notwithstanding anything in this Act contained, in any case not hereinbefore provided for in which under special circumstances, in the judgment of the Commissioners, manifest hardship or injustice shall have been done or suffered, they may recommend to the Governor that such case be specially considered, and the Governor, if he shall think fit, may order the Commissioners to hear such claim, and the Commissioners shall hear it accordingly, and decide the same according to equity and good conscience, and may direct a grant of land or compensation in land as they may think equitable according to the circumstances.

@@ -1,0 +1,3 @@
+# Section 13: Appeal in cases of parties aggrieved.
+
+Where any claimant grantee or other person interested in any claim or grant which shall be examined by the Commissioners shall consider himself aggrieved by any decision of the Commissioners, he may within one calendar month after such decision appeal to any Judge of the Supreme Court upon a case, in writing, to be stated or settled by the Commissioners, a copy of which case may be taken by the appellant, upon which case the Judge shall certify his opinion in writing to the Commissioners, and the Commissioners shall be bound to follow such opinion, and agreeably to such opinion shall reverse alter or confirm their decision.

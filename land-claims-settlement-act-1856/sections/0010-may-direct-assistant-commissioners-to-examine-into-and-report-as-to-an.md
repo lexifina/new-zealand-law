@@ -1,0 +1,3 @@
+# Section 10: May direct Assistant Commissioners to examine into and report as to any grant or claim.
+
+The Commissioners may direct any Assistant Commissioner to examine into and report as to the circumstances relating to any claim to be investigated under this Act, or as to the practicability of giving possession of any land to be given in right of any grant, and as to any other matter or thing to be inquired of under this Act, and every such Assistant Commissioner may examine and report accordingly; and in making such examination and report the Assistant Commissioners shall proceed according to such directions as shall be laid down in that behalf by the Commissioners in accordance with the provisions of this Act.

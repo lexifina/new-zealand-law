@@ -1,0 +1,4 @@
+# Section 46: Compensation to be awarded out of lands claimed, else out of lands specially reserved for the purpose.
+
+All compensation land shall be awarded out of the lands in respect of which the claim arises, if available, but if not, then (except in cases under sections twenty-nine, thirty, and thirty-one of this Act) out of any lands which may be specially set apart by the Superintendent of the Province, with the assent of the Governor, for the purpose of satisfying such compensation claims; and if no such lands shall be so specially set apart, then generally out of the waste lands of the Province in which the claim arises:
+Provided always, if the land available in respect of which the claim arises be of such character as not to afford reasonable compensation to the party entitled thereto, the Commissioners may in their discretion award an additional number of acres not exceeding one acre for every acre of compensation land.
