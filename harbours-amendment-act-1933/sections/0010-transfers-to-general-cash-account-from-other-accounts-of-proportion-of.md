@@ -1,0 +1,3 @@
+# Section 10: Transfers to General Cash Account from other accounts of proportion of expenses of special rates.
+
+Notwithstanding anything to the contrary in subsection two of section ninety-four of the principal Act, a Board may annually transfer to its General Cash Account from any other account kept by it in respect of the proceeds of any special rates such sum as in the opinion of the Audit Office represents the proportionate part attributable to such other account of the office, clerical, legal, and other expenses of the Board of any nature whatsoever in respect of the levying, collecting, and recovery of such special rates.

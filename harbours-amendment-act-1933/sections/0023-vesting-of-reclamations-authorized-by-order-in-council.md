@@ -1,0 +1,3 @@
+# Section 23: Vesting of reclamations authorized by Order in Council.
+
+In any case where the Governor-General has (whether before or after the commencement of this Act) by Order in Council under section one hundred and sixty-eight of the principal Act, or the corresponding provisions of any former Act, authorized any local authority or Harbour Board to reclaim any area not exceeding five acres in extent, the Governor-General may, by the same or any subsequent Order in Council, vest such area in the corporation of such local authority or in the Board, as from a date to be specified in the Order.
