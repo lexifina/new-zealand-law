@@ -1,0 +1,36 @@
+# Local Government Amendment Act 1989
+
+- Act 1989 No 1
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Transitional committees](sections/0003-transitional-committees.md)
+- [Section 4: Power to appoint transitional committee](sections/0004-power-to-appoint-transitional-committee.md)
+- [Section 5: Chairperson and deputy chairperson](sections/0005-chairperson-and-deputy-chairperson.md)
+- [Section 6: Membership](sections/0006-membership.md)
+- [Section 7: Change in composition of transitional committee](sections/0007-change-in-composition-of-transitional-committee.md)
+- [Section 8: Extraordinary vacancies](sections/0008-extraordinary-vacancies.md)
+- [Section 9: Powers of transitional committee](sections/0009-powers-of-transitional-committee.md)
+- [Section 10: Powers and duties of councils in relation to transitional committee](sections/0010-powers-and-duties-of-councils-in-relation-to-transitional-committee.md)
+- [Section 11: Execution of contracts and other documents](sections/0011-execution-of-contracts-and-other-documents.md)
+- [Section 12: Application of other enactments](sections/0012-application-of-other-enactments.md)
+- [Section 13: Right to object to Local Government Commission against decision of transitional committee](sections/0013-right-to-object-to-local-government-commission-against-decision-of-tra.md)
+- [Section 14: Power of local authority to reject or vary decision of transitional committee](sections/0014-power-of-local-authority-to-reject-or-vary-decision-of-transitional-co.md)
+- [Section 15: Obligation to act in interests of local authority to be formed](sections/0015-obligation-to-act-in-interests-of-local-authority-to-be-formed.md)
+- [Section 16: Administration and costs of transitional committees](sections/0016-administration-and-costs-of-transitional-committees.md)
+- [Section 17: Funding of transitional committees](sections/0017-funding-of-transitional-committees.md)
+- [Section 18: Remuneration of members of transitional committees](sections/0018-remuneration-of-members-of-transitional-committees.md)
+- [Section 19: Provisions relating to constitution and procedure of transitional committees](sections/0019-provisions-relating-to-constitution-and-procedure-of-transitional-comm.md)
+- [Section 20: Deputies of members](sections/0020-deputies-of-members.md)
+- [Section 21: Subcommittees](sections/0021-subcommittees.md)
+- [Section 22: Delegation of functions or powers](sections/0022-delegation-of-functions-or-powers.md)
+- [Section 23: Revocation of delegations](sections/0023-revocation-of-delegations.md)
+- [Section 24: Discharge of transitional committees](sections/0024-discharge-of-transitional-committees.md)
+- [Section 25: Special provision in respect of appointment by transitional committee of senior executives of local authority to be formed](sections/0025-special-provision-in-respect-of-appointment-by-transitional-committee.md)
+- [Section 26: Continuous service](sections/0026-continuous-service.md)
+- [Section 27: Employment contracts of local authorities](sections/0027-employment-contracts-of-local-authorities.md)
+- [Section 28: Obligation of local authorities to make and levy rates and assessments for full year to 81 March 1990](sections/0028-obligation-of-local-authorities-to-make-and-levy-rates-and-assessments.md)
+- [Section 29: Closing off of accounts](sections/0029-closing-off-of-accounts.md)
+- [Section 30: Protection for persons acting in relation to transitional matters](sections/0030-protection-for-persons-acting-in-relation-to-transitional-matters.md)
