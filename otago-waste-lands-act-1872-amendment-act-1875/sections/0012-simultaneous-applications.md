@@ -1,0 +1,3 @@
+# Section 12: Simultaneous applications.
+
+If the District Officer shall find that more than one application has been made for a license to occupy the same land on the same day, and shall find that no objection has been made or sustained to the issuing of a license of such land or some portion thereof, and that the land is not, in the whole or in part, auriferous, and is not likely to be required for any public purpose, the right to the license of such land, or such part thereof as may be granted, shall, as between the applicants, be determined by public auction, to be held on such day, at such place and time as the Board may appoint, and of which due notice in writing shall be given to each such applicant.

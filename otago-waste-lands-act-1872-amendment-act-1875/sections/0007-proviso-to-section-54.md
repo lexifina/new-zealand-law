@@ -1,0 +1,3 @@
+# Section 7: Proviso to section 54.
+
+There shall be added to subsection five of section fifty-four of the said Act the following proviso:— Provided always that no assignment or underlease, or transfer of any license or lease, or of the lands or any part thereof included in such license or lease granted under the provisions of the said Act referring to alienation of lands by license or lease, or of the right title or interest of the licensee or lessee therein, or of the lands therein described, whether by operation of any law now or hereafter to be in force or by act of the licensee or lessee, shall take effect or have any force or validity either at law or in equity.
