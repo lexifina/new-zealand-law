@@ -11,7 +11,7 @@
 - [Section 2: Changing purpose of, and authorising sale or lease of, certain land vested in Corporation of Borough of Otahuhu](sections/0002-changing-purpose-of-and-authorising-sale-or-lease-of-certain-land-vest.md)
 - [Section 3: Validating refund by Waiuku Borough Council to District Fund Account from loan money](sections/0003-validating-refund-by-waiuku-borough-council-to-district-fund-account-f.md)
 - [Section 4: Validating and authorising loan of certain funds by Dargaville Borough Council to Dargaville Milk Treatment Corporation Limited](sections/0004-validating-and-authorising-loan-of-certain-funds-by-dargaville-borough.md)
-- [Section 5: Validating agreement between the Grey town Borough Council and Frederick Atkinson Hobson](sections/0005-validating-agreement-between-the-grey-town-borough-council-and-frederi.md)
+- [Section 5: Validating agreement between the Greytown Borough Council and Frederick Atkinson Hobson](sections/0005-validating-agreement-between-the-greytown-borough-council-and-frederic.md)
 - [Section 6: Authorising expenditure of certain money by Cromwell Borough Council for purposes of a new civic chamber](sections/0006-authorising-expenditure-of-certain-money-by-cromwell-borough-council-f.md)
 - [Section 7: Declaring an area of land in the City of New Plymouth to be street](sections/0007-declaring-an-area-of-land-in-the-city-of-new-plymouth-to-be-street.md)
 - [Section 8: Validating refund by Otorohanga Borough Council to District Fund Account from loan money](sections/0008-validating-refund-by-otorohanga-borough-council-to-district-fund-accou.md)
@@ -26,13 +26,13 @@
 
 - [Section 12: Amending Nelson Harbour Board and Nelson City Empowering Act 1961](sections/0012-amending-nelson-harbour-board-and-nelson-city-empowering-act-1961.md)
 - [Section 13: Validating certain expenditure incurred by the Marlborough Harbour Board](sections/0013-validating-certain-expenditure-incurred-by-the-marlborough-harbour-boa.md)
-- [Section 14: Amending Otago Harbour Board Empowering Act 1965 and validating refund by Otago Harbour Board to its Harbour Fund Account from loan money](sections/0014-amending-otago-harbour-board-empowering-act-1965-and-validating-refund.md)
+- [Section 14: Amending Otago Harbour Board Empowering Act 1965 and validating refund by Otago Harbour Board to its Harbour Fund Account from loan money](sections/0014-amending-otago-harbour-board-empowering-act-1965-and-validating-refund.md) *(repealed)*
 - [Section 15: Authorising refund by Lyttelton Harbour Board to Harbour Fund Account from loan money](sections/0015-authorising-refund-by-lyttelton-harbour-board-to-harbour-fund-account.md)
 - [Section 16: Authorising refund by Wellington Harbour Board to Harbour Fund Account from loan money](sections/0016-authorising-refund-by-wellington-harbour-board-to-harbour-fund-account.md)
 - [Section 17: Amending Wellington Harbour Board Loan and Empowering Act 1967](sections/0017-amending-wellington-harbour-board-loan-and-empowering-act-1967.md)
 - [Section 18: Extending area of reclamation in respect of which Wellington Harbour Board may borrow and expend money](sections/0018-extending-area-of-reclamation-in-respect-of-which-wellington-harbour-b.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 19: Validating and authorising the making and levying of general rate by Saddle Hill Pest Destruction Board and making provision with respect to representation on the Board](sections/0019-validating-and-authorising-the-making-and-levying-of-general-rate-by-s.md)
 - [Section 20: Authorising South Canterbury Catchment Board to raise a special loan](sections/0020-authorising-south-canterbury-catchment-board-to-raise-a-special-loan.md)
