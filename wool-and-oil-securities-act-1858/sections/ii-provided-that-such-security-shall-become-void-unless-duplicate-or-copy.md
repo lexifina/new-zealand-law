@@ -1,0 +1,3 @@
+# Section II: Provided that such security shall become void unless duplicate or copy filed.
+
+Provided always that every such security shall become and be null and void, unless a Duplicate or Copy thereof, and of every attestation thereto, together with an affidavit verifying the accuracy of such Duplicate or Copy, and stating the time of such security being given, with a description of the residence and occupation of the person giving the same, shall be filed within sixty-one days after the execution of such security in the Office of the Registrar or Deputy Registrar of the Supreme Court for the Province within which respectively such Sheep are depasturing at the time of the security being given, or such Whaling Station is situate.
