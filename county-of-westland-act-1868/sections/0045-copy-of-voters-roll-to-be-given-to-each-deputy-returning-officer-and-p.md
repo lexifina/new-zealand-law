@@ -1,0 +1,3 @@
+# Section 45: Copy of voters’ roll to be given to each Deputy Returning Officer and Poll Clerk.
+
+At all elections of members of the Council or of any Road Board the Returning Officer shall supply every Deputy Returning Officer and every Poll Clerk with a written or printed copy of the voters’ roll of the electoral or road district as the case may be authenticated by the signature of the Chairman and every such copy shall be deemed sufficient to determine all questions and disputes which may arise before such Deputy Returning Officer or Poll Clerk in reference to anything contained in the voters’ roll.

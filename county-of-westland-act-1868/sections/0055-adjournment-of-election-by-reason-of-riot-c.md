@@ -1,0 +1,3 @@
+# Section 55: Adjournment of election by reason of riot &c.
+
+When the proceedings at any election under this Act shall be interrupted or obstructed at any polling place by any riot or open violence the Returning Officer or Deputy as the case may he shall not finally close the poll but shall adjourn the taking of the poll at the polling place at which such interruption or obstruction shall have happened to the day following and if necessary such Returning Officer or Deputy shall further adjourn such poll until such interruption or obstruction shall have ceased when such Returning Officer or Deputy shall again proceed with the taking of the poll at the place at which the same may have been so interrupted or obstructed.

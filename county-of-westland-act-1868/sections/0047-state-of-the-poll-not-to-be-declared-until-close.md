@@ -1,0 +1,3 @@
+# Section 47: State of the poll not to be declared until close.
+
+The number of votes which may be given for any candidate at any such polling booth shall not be published or made known until after the close of the poll and every Returning Officer Deputy Returning Officer Poll Clerk Agent or Constable who shall directly or indirectly by any means whatsoever publish or make known before the close of the poll the number of votes which may have been given for any candidate shall forfeit and pay for every such offence any sum not exceeding fifty pounds to be recovered in a summary way before any two Justices of the Peace.

@@ -1,0 +1,5 @@
+# Section 41: Candidate may retire within certain time.
+
+### Fifth Schedule.
+
+If after a poll shall stand appointed as aforesaid at any election any person who shall duly have become a candidate for such election shall be desirous that he withdraw from such candidature such candidate not later than two clear days before the day of polling may sign and deliver to the Returning Officer a notice in the form in the fifth Schedule hereto or to the like effect stating that such candidate so retires and the Returning Officer shall publish a copy of such notice in such manner as he shall deem best calculated for giving full publicity to the same and the Returning Officer on such receipt of such notice and after such publication as aforesaid if the number of candidates shall by such withdrawal be reduced to the number of members to be elected at such election shall on the day appointed for the election at twelve of the clock at noon at the principal polling place declare the remaining candidates to be duly elected.

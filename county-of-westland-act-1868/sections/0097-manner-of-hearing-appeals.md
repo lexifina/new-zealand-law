@@ -1,0 +1,3 @@
+# Section 97: Manner of hearing appeals.
+
+Appeals against assessment shall be brought before the Board and may be heard and determined by the Board at a meeting to be held for that purpose at the place and time mentioned in the notice by section number ninety-one (*d*.) required to be given as aforesaid or at any adjournment of such meeting and the order in which such appeals shall be heard shall be the order in which the notices of such appeals shall have been given to the Clerk of the Board And upon the decision of the Board in regard to any such appeal the assessment shall be altered or amended as may be required in accordance with such decision.

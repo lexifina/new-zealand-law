@@ -1,0 +1,3 @@
+# Section 27: Clerk of Board to form voters’ roll for road district.
+
+The Clerk of the Road Board of each District shall within twenty-one days after the commencement of this Act and yearly thereafter as soon as the electoral rolls have been completed under The Registration of Electors Act 1866 and before the tenth day of September in each year prepare from the electoral rolls for the time being in force under The Registration of Electors Act 1866 and in the form as nearly as may be provided by that Act an electoral roll for each road district and he shall place on such roll every elector registered in respect of any tenement or hereditament situate within the road district.

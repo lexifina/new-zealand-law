@@ -1,0 +1,3 @@
+# Section 39: Polling places in districts.
+
+In and for each electoral district described in the fourth Schedule hereto and in and for each road district within fifteen days after the commencement of this Act the Governor shall and at any time afterwards when occasion shall require the Governor from time to time if it shall seem fit on the application of the Council or Road Board as the case may he may appoint a sufficient number of polling places for such electoral district or road district as the case may be at which the poll shall be taken at all elections held for the same and may from time to time on the like application alter and vary the same.

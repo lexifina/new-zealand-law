@@ -1,0 +1,3 @@
+# Section 81: Moneys paid to Council to what purposes applicable.
+
+All the moneys paid to the County Treasurer for the Council under the provisions of this Act or of any Act of the General Assembly shall be at the disposal of the Council for the purpose of maintaining an efficient Police or Constabulary Force and establishing and maintaining all necessary public gaols and harbour works and constructing main roads bridges ferries and other public works and for the support of hospitals and the promotion of education within the County and for other purposes of public utility within the County and for distribution to the several Corporations of Boroughs and Road Boards in such proportions as to the said Council shall seem fit.

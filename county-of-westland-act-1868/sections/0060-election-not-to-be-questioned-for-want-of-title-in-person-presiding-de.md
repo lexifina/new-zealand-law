@@ -1,0 +1,3 @@
+# Section 60: Election not to be questioned for want of title in person presiding *de facto*.
+
+No election of members of the Council or of any Road Board shall be liable to be questioned by reason only of any defect in the title or any want of title of the person by or before whom such election or any polling for the same shall have been held or of any want of qualification in any person nominating or seconding any candidate Provided that such first-mentioned person have been actually appointed to preside or take the poll or have been acting in the office giving the right to preside or take the poll at such election.

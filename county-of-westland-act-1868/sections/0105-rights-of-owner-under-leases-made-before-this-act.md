@@ -1,0 +1,3 @@
+# Section 105: Rights of owner under leases made before this Act.
+
+When any owner is rated in respect of any rateable property in the occupation of any tenant under a lease or agreement made prior to the commencement of this Act such tenant shall repay to the owner all sums paid by him during the continuance of such lease on account of any rates under this Act payable by the occupier unless it shall have been agreed that the owner shall pay all rates in respect of such property and every sum so payable by the tenant to the owner may be recovered if not paid upon demand as arrears of rent could be recovered from the occupier by the said owner.

@@ -1,0 +1,7 @@
+# Section 23: Qualification of voters for members of Council.
+
+Persons qualified to vote for members of the County Council shall be as follows—
+
+- **((1.))** Every man who at the time when a roll for any electoral district described in the fourth Schedule hereto is to be formed as hereinafter provided in any year shall be an elector enrolled on some electoral roll which under the provisions of The Registration of Electors Act 1866 shall for the time being be in force and whose qualification is in respect of lands or tenements situate within such electoral district shall be entitled to be enrolled in any year according to the provisions hereinafter contained upon the voters’ roll of such electoral district and being so enrolled to vote in all elections of members of the Council for such electoral district occurring while such roll shall be in force.
+
+- **((2.))** Every man of the full age of twenty-one years and being the lawful holder of a miner’s right or a business license or renewed right or license under any Gold Fields Act who shall have held such right or license respectively for not less than two months consecutively and immediately preceding the day of nomination of candidates for the election at which he shall desire to vote shall be entitled to vote in all elections of members of the Council for such one of the electoral districts described in the fourth Schedule hereto in which he shall have been resident continuously during two months immediately preceding the day of nomination of candidates for such election.

@@ -1,0 +1,3 @@
+# Section 118: Roads &c. not managed by Council to be under control of District Road Boards.
+
+All roads within any road district not being main roads and all bridges and ferries on such roads or connecting any parts thereof and all drains ditches and watercourses within the district not being such as the Council shall have declared to be connected with works of general utility to the County and not being private property shall be deemed at law to be under the control and management of the Road Board of the District and the Board shall have full power out of any money in its hands available for such purposes to make establish maintain form and cleanse such roads bridges ferries drains watercourses streams and ditches.

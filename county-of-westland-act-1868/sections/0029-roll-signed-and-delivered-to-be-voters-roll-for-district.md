@@ -1,0 +1,3 @@
+# Section 29: Roll signed and delivered to be voters’ roll for district.
+
+The roll so signed as aforesaid and delivered to the Chairman of the Council or Board as the case may he shall be the voters’ roll for the electoral district or road district as the case may be and shall continue in force until a new roll shall have been made for the electoral district or road district for which it shall have been formed under the provisions of this Act whether the same shall have been duly made at the time hereby appointed or afterwards and the fact that the name of any person appears upon the said roll shall be conclusive as to his right to vote.

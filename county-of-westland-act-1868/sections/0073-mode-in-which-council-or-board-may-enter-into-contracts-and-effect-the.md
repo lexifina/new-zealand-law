@@ -1,0 +1,11 @@
+# Section 73: Mode in which Council or Board may enter into contracts and effect thereof.
+
+The Council and every Road Board may respectively enter into contracts with any persons for the execution of any works directed or authorized by this Act to be done by the Council or Board or for furnishing materials or for any other things necessary for the purposes of this Act and the power hereby granted to the Council and to such Boards respectively to enter into contracts may lawfully be exercised as follows that is to say—
+
+Any contract which if made between private persons would be by law required to be by deed the Council and Board may respectively make in writing and under the common sealof the body corporate and in the same manner may vary or discharge the same
+
+Any contract which if made between private persons would be by law required to be in writing signed by the parties to be charged therewith and not required to be by deed the Council and Board may respectively make in writing signed by the members thereof or any two of their number acting by the direction and on behalf of the Council or Board as the case may be and in the same manner may vary or discharge the same
+
+Any contract which if made between private persons would be by law valid although made by parol only and not reduced into writing the members of the Council and Road Board respectively or any two of them acting by the direction and on behalf of the Council or Road Board as the case may he may make by parol only without writing and in the same manner may vary or discharge the same
+
+And all contracts made according to the provisions herein contained being duly executed by the persons contracting to perform the works therein comprised respectively shall be effectual in law and shall be binding on the body corporate and all other parties thereto their successors heirs executors or administrators as the case may be and in case of default in the execution of any such contract either by the Council or Road Board or by any other party thereto such actions or suits may be maintained thereon and damages and costs recovered by or against the body corporate or the other parties failing in the execution thereof as might have been maintained and recovered had the same contracts been made between private persons only.

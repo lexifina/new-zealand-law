@@ -1,0 +1,3 @@
+# Section 120: Entry on land to construct drains.
+
+It shall be lawful for the Council by their Surveyor or any other person authorized by them after giving the owners or occupiers of the land not less than three or more than fourteen days’ notice of the intention so to do to enter upon any land adjoining any road not being such land as is excepted in the last preceding section whereof the owner or occupier does not consent as therein mentioned for the purpose of constructing altering or repairing any drains sewers culverts causeways or bridges of or on such road or of repairing such road and the Council shall make reasonable compensation to such owner or occupier for any damage sustained by him in consequence of such entry.

@@ -1,0 +1,3 @@
+# Section 35: Deficiency (if any) of members in proclaimed district to be supplied at first annual election.
+
+In each road district at the first election of members of the Road Board the persons entitled to vote at such election shall in addition to the members to be elected as hereinbefore provided also elect so many persons capable of being such members as shall be equal to the number (if any) by which the members in office in such district at the commencement of this Act and at the time of such election shall fall short of the number hereby assigned as the ordinary number of members for such district.

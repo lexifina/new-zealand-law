@@ -1,0 +1,3 @@
+# Section 33: First and annual elections of members of County Council.
+
+In every electoral district described in the fourth Schedule hereto on the second Thursday of December one thousand eight hundred and sixty-eight and thereafter on the second Thursday of December in each second year in every electoral district the voters enrolled upon the voters’ roll for the time being in force for the electoral district and the holders of miners’ rights and business licenses qualified under this Act to vote at such elections shall in the manner hereinafter mentioned elect from the persons capable of being such members the whole number of members by this Act assigned to such electoral district.

@@ -1,0 +1,3 @@
+# Section 34: Annual ordinary elections of members of Road Board.
+
+In every road district the voters enrolled upon the voters’ roll for the time being in force for the road district and the holders of miners’ rights and business licenses qualified to vote in the election of members of the Road Board of such Road District shall on the second Thursday of December one thousand eight hundred and sixty-eight and thereafter on the second Thursday of December in each year and in the manner hereinafter mentioned elect from the persons capable of being members of the Road Board one-half of the whole number hereby assigned to the road district in the room of those who shall under the provisions herein contained go out of office by rotation in that year.

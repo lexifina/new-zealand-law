@@ -1,0 +1,3 @@
+# Section 80: Interpretation of the word Province in The Public Revenues Act 1867 fourth division.
+
+In the interpretation of the fourth division of The Public Revenues Act 1867 and any Act or Acts amending the same respecting the revenues payable to Provinces the word Province shall include County of Westland and all moneys which under The Public Revenues Act 1867 would be payable except as hereinbefore specially provided with regard to Land Revenue to a Provincial Account if such County were a Province shall be paid to the Treasurer of the said County and all revenues arising within the said County under The Gold Duties Act 1858 or The Gold Fields Act 1866 or under any Acts amending the same shall be paid to the County Treasurer.

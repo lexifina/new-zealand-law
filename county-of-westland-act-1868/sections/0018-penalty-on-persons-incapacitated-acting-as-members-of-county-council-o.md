@@ -1,0 +1,5 @@
+# Section 18: Penalty on persons incapacitated acting as members of County Council or Road Boards.
+
+### Acts nevertheless to be valid.
+
+Every person who acts as a member of the Council or of any Road Board incapacitated under the provisions hereof to be and continue such shall save in cases of incapacity proceeding from unsoundness of mind be liable for every such offence to a penalty of fifty pounds and such penalty may be recovered by any person with full costs of suit in any Court of competent jurisdiction and in every such action the person sued shall prove that at the time of so acting he was qualified under the provisions of this Act to be a member of such Council or Board or he shall pay the said penalty and costs without any other evidence being required from the plaintiff than that such person had acted as a member of such Council or Board in the execution of this Act Nevertheless all acts as a member of any person incapacitated as aforesaid done previously to the recovery of the penalty shall be as valid as if such person had been capable and had made and subscribed such declaration.

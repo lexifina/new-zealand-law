@@ -1,0 +1,3 @@
+# Section 59: Extraordinary vacancies how filled.
+
+Whenever any extraordinary vacancy in the office of member of the Council or of any Road Board shall occur the persons by whom the vacancy is to be filled up as aforesaid shall on the twenty-first day after the occurrence of such vacancy elect from the persons capable of being such members another person to fill such vacancy and such elections respectively shall be held in the same manner and the proceedings shall be the like as are hereinbefore provided for with respect to the annual ordinary elections of members and all the provisions of this Act shall apply in the case of such elections in like manner as in cases of ordinary annual elections of councillors or members of Road Boards as the case may be.

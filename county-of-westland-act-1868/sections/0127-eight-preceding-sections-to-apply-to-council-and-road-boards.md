@@ -1,0 +1,3 @@
+# Section 127: Eight preceding sections to apply to Council and Road Boards.
+
+The eight preceding sections shall apply to the Council and to all roads bridges ferries and other works matters and things under its management and control and shall also apply to the Road Board of each Road District and the roads bridges ferries and other works matters and things under its management and control and for such purpose last aforesaid in construing the said sections the word Council shall be read Road Board of any District and the word County shall be read any Road District or the Road District as the case may require.
