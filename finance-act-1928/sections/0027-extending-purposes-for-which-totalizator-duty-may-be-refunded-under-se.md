@@ -1,0 +1,3 @@
+# Section 27: Extending purposes for which totalizator duty may be refunded under section 8 of Finance Act, 1925.
+
+The purposes for which the Minister of Finance may make refunds of totalizator duty pursuant to section eight of the Finance Act, 1925, are hereby extended to allow a refund to be made in any case if the Minister is satisfied that the refund is required by the racing club for expenditure during the year in which such refund is made for the erection of, or permanent improvements to, stables on land not forming part of its racecourse, or the discharge of any liabilities incurred by it for such work.

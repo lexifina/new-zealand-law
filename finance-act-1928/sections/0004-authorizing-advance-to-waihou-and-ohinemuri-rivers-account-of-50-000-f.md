@@ -1,0 +1,3 @@
+# Section 4: Authorizing advance to Waihou and Ohinemuri Rivers Account of £50,000 from Consolidated Fund.
+
+The Minister of Finance may, without further appropriation than this section and on such terms and conditions as he thinks fit, advance out of the Ordinary Revenue Account of the Consolidated Fund to the Waihou and Obinemuri Rivers Improvement Account established under the Waihou and Ohinemuri Rivers Improvement Act, 1910, to be available for the purposes of the last-mentioned account, such amounts as he from time to time determines, not exceeding in the aggregate the sum of fifty thousand pounds.

@@ -1,0 +1,3 @@
+# Section 28: Section 24 of Finance Act, 1927 (No. 2), amended.
+
+Subsection one of section twenty-four of the Finance Act, 1927 (No. 2), is hereby amended as from the passing of that Act by omitting the words all moneys which by any Act or other authority are made payable to the Main Highways Revenue Fund (other than moneys referred to in paragraph (*d*) of section fourteen of the Main Highways Act, 1922), and substituting the words all moneys which by virtue of paragraphs (*b*) and (*c*) of section fourteen of the Main Highways Act, 1922, or section twenty-four of the Motor-vehicles Act, 1924, are made payable to the Main Highways Revenue Fund.

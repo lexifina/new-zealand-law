@@ -1,0 +1,3 @@
+# Section 9: Authorizing costs, charges, and expenses of paying off or renewing securities to be charged to and paid out of Ordinary Revenue Account of Consolidated Fund.
+
+The costs, charges, and expenses incurred in paying off or renewing any securities at or before maturity may, at the discretion of the Minister of Finance and without further appropriation than this section, be charged to and paid out of the Ordinary Revenue Account of the Consolidated Fund, and in every such case that account shall be deemed to be the appropriate account for the purposes of sections seven and seventeen of the New Zealand Loans Act, 1908, and all such charges and payments heretofore made are hereby validated.
