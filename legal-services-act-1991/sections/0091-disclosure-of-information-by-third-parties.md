@@ -1,0 +1,7 @@
+# Section 91: Disclosure of information by third parties
+
+- **((1))** Subject to this section, every person shall have, in relation to any application for civil legal aid, or for the payment of costs under section 87 of this Act, the same privileges in relation to the giving of information, the answering of questions, and the production of documents and papers and things as witnesses have in any Court.
+
+- **((2))** Subject to subsection (3) of this section, no person who is bound or privileged by the provisions of any enactment, or by any rule of law, to maintain secrecy in relation to, or not to disclose, any matter shall be required to supply any information or to answer any question put by a Committee, a District Subcommittee, or the Authority in relation to that matter, or to produce to any of those bodies any document or paper or thing relating to it, if compliance with that requirement would be in breach of the obligation or privilege of secrecy or non-disclosure.
+
+- **((3))** With the previous consent in writing of any applicant for civil legal aid, or for the payment of costs under section 87 of this Act, any person to whom subsection (2) of this section applies may be required by the Committee or District Subcommittee that is considering the application or by the Authority to supply information or answer any question or produce any document or paper or thing relating only to the applicant, and it shall be the duty of the person to comply with that requirement.

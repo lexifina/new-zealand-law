@@ -1,0 +1,3 @@
+# Section 68: Order for costs against next friend or guardian *ad litem*
+
+Where an order for costs is made against a next friend or guardian *ad litem* of an aided person who is not of full age or who is mentally disordered, that next friend or guardian *ad litem* shall have the benefit of section 86 of this Act in the same manner as it applies to an aided person, and the means of the next friend or guardian *ad litem* shall be taken as being the means of the person who is not of full age as determined under section 67 of this Act or of the person who is mentally disordered, as the case may be.

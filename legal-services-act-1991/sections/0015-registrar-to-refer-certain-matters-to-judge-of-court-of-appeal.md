@@ -1,0 +1,5 @@
+# Section 15: Registrar to refer certain matters to Judge of Court of Appeal
+
+- **((1))** Where an application for criminal legal aid is made to the Court of Appeal, the Registrar who deals with that application shall, for the purposes of determining whether or not it is desirable in the interests of justice that the applicant be granted criminal legal aid, consult with a Judge of that Court, and shall take the views of that Judge on that matter into account in making that determination.
+
+- **((2))** Where, pursuant to section 14(1) of this Act, any Registrar proposes to modify or cancel any grant of criminal legal aid to any person in respect of any proceedings in the Court of Appeal on the grounds that it is no longer desirable in the interests of justice that criminal legal aid be afforded to that person, that Registrar shall consult with a Judge of that Court on that matter, and shall take the views of that Judge on that matter into account in deciding whether or not to cancel or modify that grant of aid on those grounds.

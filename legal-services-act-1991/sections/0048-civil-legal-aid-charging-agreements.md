@@ -1,0 +1,3 @@
+# Section 48: Civil legal aid charging agreements
+
+Notwithstanding anything in section 40 of this Act, where any property is subject to a charge for the benefit of the Board under that section, the District Subcommittee may, if it considers that it would be unjust or unreasonable to require immediate payment of the amount charged, enter into an agreement, on behalf of the Board, providing for the repayment by the aided person of the amount charged over such term, by such instalments, and on such terms and conditions (whether as to the payment of interest or otherwise), as the District Subcommittee may determine in accordance with regulations made under this Act.
