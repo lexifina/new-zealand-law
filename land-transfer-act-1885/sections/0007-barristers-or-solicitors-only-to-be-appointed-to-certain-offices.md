@@ -1,0 +1,3 @@
+# Section 7: Barristers or solicitors only to be appointed to certain offices.
+
+Subject as aforesaid, no person shall be appointed to the office of Registrar-General of Land, District Land Registrar, or Examiner of Titles unless such person shall have been admitted as a barrister or solicitor of the Supreme Court of New Zealand, or shall have passed such special examination as shall be prescribed by regulations under this Act, and no person so appointed shall, during tenure of office, practise either directly or indirectly as a barrister, solicitor, or land broker, or be in partnership with any person so practising.

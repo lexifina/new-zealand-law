@@ -1,0 +1,3 @@
+# Section 145: Lapse of caveat against bringing land under Act.
+
+After the expiration of three months from the receipt thereof every caveat in the Form K shall be deemed to have lapsed, unless the person by whom or on whose behalf the same was lodged shall within that time have taken proceedings in any Court of competent jurisdiction to establish his title to the estate, interest, lien, or charge therein specified, and thereof shall have given written notice to the Registrar, or shall have obtained from the Supreme Court an order or injunction restraining the Registrar from bringing the land therein referred to under this Act.

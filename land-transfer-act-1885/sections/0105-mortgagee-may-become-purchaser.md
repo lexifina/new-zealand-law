@@ -1,0 +1,3 @@
+# Section 105: Mortgagee may become purchaser.
+
+At any such sale the mortgagee may be a bidder, and may become the purchaser of the land or any part thereof, and, in the event of the mortgagee being declared the purchaser, the Registrar or Deputy Registrar of the Supreme Court who shall have conducted such sale, or his successor in office, shall, on being required so to do, execute a transfer of the land sold to such mortgagee or to such person as he shall direct, and such transfer shall be expressed to be made in exercise of such power of sale, and shall be signed by such Registrar or Deputy Registrar of the Supreme Court, or his successor in office, in his own proper name, with the addition of his official description.

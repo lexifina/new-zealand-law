@@ -1,0 +1,3 @@
+# Section 120: Transmission to lessor in default of mortgagee applying.
+
+If such mortgagee shall neglect or decline to make such application as aforesaid, the Registrar, upon application by the lessor and proof of such neglect or refusal and of the matters aforesaid, shall enter in the Register notice of the refusal of the official assignee to accept such lease, and such entry shall operate as a surrender of such lease.

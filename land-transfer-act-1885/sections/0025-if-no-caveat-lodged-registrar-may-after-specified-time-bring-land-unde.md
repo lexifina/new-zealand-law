@@ -1,0 +1,3 @@
+# Section 25: If no caveat lodged, Registrar may, after specified time, bring land under Act.
+
+If, at the expiration of the time limited in respect of any application as aforesaid, it shall appear to the Registrar and Examiner that all necessary notices have been given, and that no caveat has been lodged, and if no sufficient cause to the contrary shall otherwise appear, the Registrar shall proceed to bring the land described in such application under this Act, by issuing to the applicant, or to such person as he shall by writing under his hand direct, a certificate of title in the Form B aforesaid.

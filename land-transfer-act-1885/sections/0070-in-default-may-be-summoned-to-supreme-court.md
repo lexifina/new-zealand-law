@@ -1,0 +1,3 @@
+# Section 70: In default, may be summoned to Supreme Court.
+
+In case such person shall refuse or neglect to comply with such request, or cannot be found, the Registrar may apply to a Judge of the Supreme Court to issue a summons for such person to appear before such Court or Judge and show cause why such grant, certificate, or other instrument should not be delivered up as aforesaid; and, if such person when served with such summons shall neglect or refuse to attend before such Judge or Court at the time therein appointed, such Judge may issue a warrant authorizing and directing the person so summoned to be apprehended and brought before a Judge of the Supreme Court for examination.

@@ -1,0 +1,3 @@
+# Section 76: Transfer by registered proprietor, how effected.
+
+When land under this Act, or any estate or interest therein, is intended to be transferred, or any right-of-way or other easement is intended to be created, the registered proprietor may execute for the purpose of registration a memorandum of transfer in the Form C in the Second Schedule, which memorandum shall, for description of the land intended to be dealt with, refer to the proper folium of the Register, with such further description as may be necessary, and shall contain a precise statement of the estate or interest intended to be transferred or created.

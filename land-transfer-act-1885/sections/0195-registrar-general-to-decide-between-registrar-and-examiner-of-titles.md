@@ -1,0 +1,3 @@
+# Section 195: Registrar-General to decide between Registrar and Examiner of Titles.
+
+Whenever any question shall arise between the Registrar and Examiner with regard to the performance of any of the duties or the exercise of any of the functions by this Act conferred or imposed upon any Registrar, which he is authorized or empowered to exercise or perform in conjunction or together with, or with the consent of, the Examiner, the Registrar shall state a case for the opinion of the Registrar-General; and thereupon the Registrar-General shall decide upon the matter, and such decision shall be binding upon such Registrar and Examiner.
