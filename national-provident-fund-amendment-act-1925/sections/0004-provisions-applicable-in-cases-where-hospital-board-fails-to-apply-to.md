@@ -1,0 +1,5 @@
+# Section 4: Provisions applicable in cases where Hospital Board fails to apply to be accepted as contributor to fund.
+
+- **((1.))** If any Hospital Board fails for three months after the passing of this Act to make application as provided in section three of the Amendment Act, 1914, with respect to the members of its permanent staff, the Superintendent may require the Secretary of the Hospital Board to furnish the particulars required to be contained in applications under that section, and if the requisition of the Superintendent is not complied with, within such time as may be limited in that behalf by the requisition, the Secretary shall be guilty of an offence, and shall be liable on summary conviction to a fine of fifty pounds.
+
+- **((2.))** The receipt of the particulars required as aforesaid shall be deemed for the purposes of the Amendment Act, 1914, to be the receipt of an application from the Hospital Board to become a contributor to the fund in respect of the persons to whom the particulars relate.

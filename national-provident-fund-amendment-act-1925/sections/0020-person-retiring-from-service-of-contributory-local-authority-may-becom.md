@@ -1,0 +1,3 @@
+# Section 20: Person retiring from service of contributory local authority may become a contributor on his own behalf notwithstanding limitations of principal Act as to age or income.
+
+The power conferred on the Board by the proviso to subsection one of section nine of the Amendment Act, 1914, to accept as a contributor to the fund any person on his ceasing to be in the service of a local authority that had been a contributor on his behalf may be exercised in respect of any such person notwithstanding that by reason of limitations as to age or income or otherwise he would not be qualified to become a contributor in accordance with the provisions of the principal Act.
