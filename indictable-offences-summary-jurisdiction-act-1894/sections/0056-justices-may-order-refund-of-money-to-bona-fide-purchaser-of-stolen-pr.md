@@ -1,0 +1,3 @@
+# Section 56: Justices may order refund of money to *bonâ fide* purchaser of stolen property.
+
+If a person is summarily convicted of an offence which includes the stealing of any property, and it appears to the Justices by evidence that the prisoner has sold the stolen property to any person, and that such person has had no knowledge that the same was stolen, then, in case any moneys have been taken from the prisoner on his apprehension, the Justices, upon the application of the purchaser, and on the restitution of the stolen property to the prosecutor, may order that, out of such moneys, a sum not exceeding the amount of the proceeds of the said sale be delivered to the said purchaser.

@@ -1,0 +1,3 @@
+# Section 70: Imprisonment in default of payment of penalty.
+
+In default of payment of any fine, forfeiture, or penalty under this Act, either immediately after the conviction or within such period as the Justices shall at the time of the conviction appoint, they shall forthwith commit the offender to imprisonment, with or without hard labour, in addition to any other imprisonment to which ho may be sentenced, for any period not exceeding two months if the amount together with costs remaining unpaid does not exceed five pounds; four months, when the amount and costs does not exceed ten pounds; and not exceeding six months in any other case, unless the said amount and costs are sooner paid.
