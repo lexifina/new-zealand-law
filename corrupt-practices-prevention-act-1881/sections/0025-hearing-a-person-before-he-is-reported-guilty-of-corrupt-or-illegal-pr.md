@@ -1,0 +1,9 @@
+# Section 25: Hearing a person before he is reported guilty of corrupt or illegal practice, and incapacity of person reported guilty.
+
+- **((1.))** Before a person is reported by any Election Court to have been guilty of any corrupt or illegal practice at an election, the Court, as the case may be, shall cause notice to be given to such person, and, if he appears in pursuance of the notice, shall give him an opportunity of making a statement to show cause why be should not be so reported.
+
+- **((2.))** Every person who is reported by any Election Court to have been guilty of any corrupt or illegal practice shall, whether be obtained a certificate of indemnity or not, be subject to the same incapacity of being registered as an elector, and of voting and of holding office, as he would under this Act be subject to if he had at the date of the report been convicted of the corrupt or illegal practice of which he is reported to have been guilty.
+
+- **((3.))** Where a Justice of the Peace appears from the evidence given before any Election Court to have been guilty of or privy to any misconduct in reference to an election, it shall be the duty of the Minister of Justice to report the case to the Governor, with such evidence as may have been given of such misconduct.
+
+- **((4.))** Where a person who is a barrister or solicitor, or who belongs to any profession the admission to which is regulated by law, appears from the evidence given before an Election Court to have been guilty of or privy to any misconduct in reference to an election, it shall be the duty of the Attorney-General to bring the matter before the tribunal having power to take cognizance of any misconduct of such person in his profession, and such tribunal may deal with such person in like manner as in any case of misconduct by such person in his profession.

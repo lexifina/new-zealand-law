@@ -1,0 +1,3 @@
+# Section 9: Punishment of candidate guilty by agents of corrupt practices.
+
+Upon the trial of an election petition, the Election Court shall report in writing to the Speaker whether a candidate at such election has been guilty by his agents of any corrupt practice in reference to such election; and, if the report is that a candidate at such election has been guilty by his agents of any corrupt practice in reference to such election, that candidate shall not be capable of sitting in the House of Representatives for any such electoral district for the three years next ensuing after his election, and if he has been elected his election shall be void.
