@@ -1,0 +1,3 @@
+# Section 23: If ship overcrowded, passengers may recover refund of passage-money.
+
+If any steamship has on board thereof any number of passengers greater than the number of passengers allowed by the certificate, then and in every such case, besides the penalty to which the owner or master, or other person in charge of such ship, is liable under section one hundred and ninety-six of the principal Act, every passenger in excess as aforesaid, may, within one month, if not provided with a berth, sue for and recover the full amount of passage-money paid by him from the owner or charterer of such ship.

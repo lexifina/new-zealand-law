@@ -1,0 +1,7 @@
+# Section 5: Before discharging seaman, incapacitated by illness or accident, deposit to be mode for maintenance, &c.
+
+The Collector of Customs shall require the master or agent of any vessel registered or owned outside the colony, before discharging any seaman who by reason of illness or accident is incapacitated from performing his duties, to deposit with him any sum not exceeding fifty pounds sterling, for the purpose of defraying any expenses which may lawfully be incurred by the Collector of Customs for the maintenance, medical attendance, payment of his passage back to the place where such seaman was engaged, or his burial in case of his death in the colony, in addition to any wages due to such seaman at the date of such discharge; and no clearance shall be granted to any such ship before this section has been complied with:
+Provided that any portion of such fifty pounds not expended as above specified shall be refunded to such master or agent:
+Provided also that any seaman so discharged shall, within seven days from the date of his medical attendant certifying be is convalescent, make application to the Collector of Customs to be provided with his passage back to the port of engagement.
+
+For the purposes of this section all the powers of recovery conferred upon the Minister of Marine by section ninety-six of the principal Act shall be conferred on all Collectors of Customs in the Colony of New Zealand.
