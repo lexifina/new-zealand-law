@@ -1,0 +1,3 @@
+# Section 41: Authorizing State Advances Superintendent to lend moneys to Buller Hospital Board to make additions to certain buildings.
+
+The authority conferred on the State Advances Superintendent by section seventeen of the Finance Act, 1921, and by section fifty-two of the Finance Act, 1924, to lend to the Buller Hospital Board, for the purposes mentioned in those sections, an amount or amounts not exceeding in the aggregate the sum of eleven thousand pounds is hereby extended to empower the said Superintendent to lend to the said Board a further sum of two thousand pounds for the purpose of making further additions to the buildings under the control of the said Board.

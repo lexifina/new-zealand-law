@@ -1,0 +1,7 @@
+# Section 37: Validation of payment of subsidies out of Consolidated Fund in respect of certain moneys received by Auckland Hospital Board.
+
+Whereas subsidies as provided for in paragraph (*b*) of subsection two of section thirty-eight of the Hospitals and Charitable Institutions Act, 1909, have heretofore been paid out of the Consolidated Fund to the Auckland Hospital Board in respect of certain moneys received by that Board from the Auckland Ladies’ Benevolent Society and the Onehunga Ladies’ Benevolent Society respectively:
+And whereas, by reason of conditions attached by the said societies to the payment of such moneys to the Auckland Hospital Board, subsidy was not legally payable thereon, and it is necessary accordingly that payments so made by way of subsidy should be validated:
+Be it therefore enacted as follows:—
+
+All moneys paid prior to the thirty-first day of March, nineteen hundred and twenty-five, by the Minister of Finance out of the Consolidated Fund to the Auckland Hospital Board by way of subsidy on moneys theretofore received by that Board from the Auckland Ladies’ Benevolent Society and the Onehunga Ladies’ Benevolent Society respectively shall be deemed to have been lawfully so paid as if the moneys so received by the said Hospital Board from the societies herein referred to were voluntary contributions or gifts of money made to that Board within the meaning of section thirty-eight of the Hospitals and Charitable Institutions Act, 1909.
