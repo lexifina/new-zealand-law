@@ -1,0 +1,3 @@
+# Section 55: Amending or revoking documents
+
+If any Proclamation, Order in Council, notice, declaration, or other document executed under this Act is found to contain any error in form or substance, or if any error in form or substance exists in or in relation to its making or gazetting, the Governor-General, Governor-General in Council, Minister, or other authorised person, as the case may require, may in a subsequent document of the same type amend or revoke the first-mentioned document to correct the error, and the subsequent document shall be deemed to have taken effect on the same date that the first-mentioned document took effect.

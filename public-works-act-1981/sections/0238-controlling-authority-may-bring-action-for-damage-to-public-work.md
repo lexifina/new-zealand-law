@@ -1,0 +1,3 @@
+# Section 238: Controlling authority may bring action for damage to public work
+
+In any case where any authority (including the Crown or any Minister of the Crown or any public or local authority) has control of any public work but the ownership of that work is not vested in that authority, proceedings for the recovery of damages in respect of the removal or destruction of the work, or in respect of any injury or damage to it, may be taken by that authority as if it were the owner of the work; but damages in respect of the removal or destruction of the work, or of any injury or damage to it, shall not be recovered by both that authority and the owner of the work.
