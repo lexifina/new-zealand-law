@@ -1,0 +1,5 @@
+# Section 3: As to construction of wills directing payment of debts out of personalty.
+
+### 30 and 31 Vict c. 69, s. 1.
+
+In the construction of the will of any person who may die after the thirty-first day of December, one thousand eight hundred and seventy, a general direction that the debts or that all the debts of the testator shall be paid out of his personal estate shall not be deemed to be a declaration of an intention contrary to or other than the rule established by the Act of the Imperial Parliament passed in the seventeenth and eighteenth year of Her present Majesty, intituled An Act to amend the Law relating to the Administration of Deceased Persons, and extended and made applicable to New Zealand, in the administration of justice therein, by the Act of the General Assembly passed in the nineteenth year of Her present Majesty, the Short Title whereof is The English Acts Act, 1855, unless such contrary or other intention shall be further declared by words expressly or by necessary implication referring to all or some of the testator’s debts, or debt charged by way of mortgage on any part of his real estate.
