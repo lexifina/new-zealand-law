@@ -1,0 +1,5 @@
+# Section 31: Right to acquire fee-simple extended.
+
+The holders of perpetual leases issued under section one hundred and sixty-one, section one hundred and sixty-three, or section one hundred and sixty-seven of the Land Act, 1885, and the holders of leases of small grazing-runs of Crown land or of settlement land, may acquire the fee-simple of the land comprised in their leases respectively, and the provisions of subsection two of section twenty-eight hereof shall, *mutatis mutandis*, extend and apply to the acquisition of the fee-simple pursuant to this section:
+
+Provided that this section shall not be deemed to authorize the acquisition of the fee-simple of any national endowment land, or the acquisition of any small grazing-run, in excess of the area specified in section ninety-seven of the Land Act, 1908, or in section sixty of the Land Laws Amendment Act, 1912; or the acquisition of any village-settlement allotment in excess of the maximum area prescribed in section two hundred and three of the Land Act, 1908.
