@@ -1,0 +1,53 @@
+# Misuse of Drugs Act 1975
+
+- Act 1975 No 116
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 4: Amendment of First, Second, and Third Schedules](sections/0004-amendment-of-first-second-and-third-schedules.md)
+- [Section 5: Advisory and technical committees](sections/0005-advisory-and-technical-committees.md)
+- [Section 6: Dealing with controlled drugs](sections/0006-dealing-with-controlled-drugs.md)
+- [Section 7: Possession and use of controlled drugs](sections/0007-possession-and-use-of-controlled-drugs.md)
+- [Section 8: Exemptions from sections 6 and 7](sections/0008-exemptions-from-sections-6-and-7.md)
+- [Section 9: Cultivation of prohibited plants](sections/0009-cultivation-of-prohibited-plants.md)
+- [Section 10: Aiding offences against corresponding law of another country](sections/0010-aiding-offences-against-corresponding-law-of-another-country.md)
+- [Section 11: Theft, etc., of controlled drugs](sections/0011-theft-etc-of-controlled-drugs.md)
+- [Section 12: Use of premises or vehicle](sections/0012-use-of-premises-or-vehicle.md)
+- [Section 13: Miscellaneous offences](sections/0013-miscellaneous-offences.md)
+- [Section 14: Licences](sections/0014-licences.md)
+- [Section 15: False statements](sections/0015-false-statements.md)
+- [Section 16: Obstruction of officers](sections/0016-obstruction-of-officers.md)
+- [Section 17: Liability of principal for acts of agent, etc.](sections/0017-liability-of-principal-for-acts-of-agent-etc.md)
+- [Section 18: Search and seizure](sections/0018-search-and-seizure.md)
+- [Section 19: Power to demand production of records and to inspect stocks of controlled drugs](sections/0019-power-to-demand-production-of-records-and-to-inspect-stocks-of-control.md)
+- [Section 20: Statements regarding drug dependent persons](sections/0020-statements-regarding-drug-dependent-persons.md)
+- [Section 21: Power of Court to restrict publication of name of controlled drug](sections/0021-power-of-court-to-restrict-publication-of-name-of-controlled-drug.md)
+- [Section 22: Powers of Minister to prohibit import, etc., of controlled drugs](sections/0022-powers-of-minister-to-prohibit-import-etc-of-controlled-drugs.md)
+- [Section 23: Powers of Minister to prohibit prescribing, etc.](sections/0023-powers-of-minister-to-prohibit-prescribing-etc.md)
+- [Section 24: Treatment of persons dependent on controlled drugs](sections/0024-treatment-of-persons-dependent-on-controlled-drugs.md)
+- [Section 25: Restrictions on supply to particular persons](sections/0025-restrictions-on-supply-to-particular-persons.md)
+- [Section 26: Arrest by Customs Officers](sections/0026-arrest-by-customs-officers.md)
+- [Section 27: General penalty](sections/0027-general-penalty.md)
+- [Section 28: Legal proceedings](sections/0028-legal-proceedings.md)
+- [Section 29: Mistake as to nature of controlled drug](sections/0029-mistake-as-to-nature-of-controlled-drug.md)
+- [Section 30: Burden of proof](sections/0030-burden-of-proof.md)
+- [Section 31: Evidence of analysis](sections/0031-evidence-of-analysis.md)
+- [Section 32: Forfeiture](sections/0032-forfeiture.md)
+- [Section 33: Notification of conviction of medical practitioners, etc.](sections/0033-notification-of-conviction-of-medical-practitioners-etc.md)
+- [Section 34: Protection of persons acting under authority of Act](sections/0034-protection-of-persons-acting-under-authority-of-act.md)
+- [Section 35: Crimes deemed to be included in extradition treaties](sections/0035-crimes-deemed-to-be-included-in-extradition-treaties.md)
+- [Section 36: Application of Customs Act 1966](sections/0036-application-of-customs-act-1966.md)
+- [Section 37: Regulations](sections/0037-regulations.md)
+- [Section 38: Effect on Poisons Act 1960](sections/0038-effect-on-poisons-act-1960.md)
+- [Section 39: Repeals](sections/0039-repeals.md)
+- [Section 40: Revocations](sections/0040-revocations.md)
+- [Section 41: Application to Niue](sections/0041-application-to-niue.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: Class A Controlled Drugs](schedules/0001-class-a-controlled-drugs/index.md)
+- [SECOND SCHEDULE: Class B Controlled Drugs](schedules/0002-class-b-controlled-drugs/index.md)
+- [THIRD SCHEDULE: Class C Controlled Drugs](schedules/0003-class-c-controlled-drugs/index.md)
