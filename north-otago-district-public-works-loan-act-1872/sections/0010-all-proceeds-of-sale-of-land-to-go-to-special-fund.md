@@ -1,0 +1,6 @@
+# Section 10: All proceeds of sale of land to go to Special Fund.
+
+The proceeds of the sale or leasing of all Waste Lands of the Crown situate within the district defined in the Second Schedule hereto, shall be paid by the Receiver of Land Revenue into the Public Account, to the credit of the Special Fund, and be there kept as a separate account; and all moneys so paid shall from time to time be applied in or towards payment of the interest falling due on the moneys raised under this Act, and to a repayment of one-tenth in each year of the principal of such moneys, and the charges incurred in the raising thereof:
+Provided that nothing herein contained shall interfere with the provisions of The Otago Roads Endowment Act, 1868.
+
+When the whole of the moneys raised under this Act and applied to the purposes specified in the said First Schedule, and all interest on such moneys, and the charges incurred in the raising thereof, shall have been paid out of the proceeds of the said lands, or by charging the same against the Province of Otago, the Colonial Treasurer shall notify the same to the said Receiver of Land Revenue, and thereupon he shall deal with the proceeds of the said land in the same manner as if this Act had not been passed.

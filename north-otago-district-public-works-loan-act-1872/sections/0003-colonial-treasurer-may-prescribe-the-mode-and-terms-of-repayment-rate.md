@@ -1,0 +1,4 @@
+# Section 3: Colonial Treasurer may prescribe the mode and terms of repayment. Rate of interest.
+
+The Colonial Treasurer shall have full power and authority to prescribe the mode and conditions of repayment of such Loan, and the time or times of repayment, and the rate of interest thereon, and the time and place or places when and where such principal and interest shall be made payable, and the form of security to be given:
+Provided always that such interest shall not exceed the sum of five pounds ten shillings for every one hundred pounds expressed to be borrowed, nor shall the debentures issued under this Act have a longer currency than ten years from the date of issue, and a sum equal to ten per cent. annually on the amount raised shall be provided for, for the purpose of repaying the amount so raised.
