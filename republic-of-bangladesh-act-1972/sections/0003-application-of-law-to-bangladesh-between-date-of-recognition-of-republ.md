@@ -1,0 +1,3 @@
+# Section 3: Application of law to Bangladesh between date of recognition of Republic and commencement of this Act
+
+During the period that commenced on the 31st day of January 1972 and ended with the commencement of this Act, all law—that is to say, all law which, whether it was a rule of law or a provision of an Act of any Parliament or a provision of any other enactment or instrument whatsoever, was during that period in force—shall be deemed to have had the same operation in relation to Bangladesh, and to persons and things in any way belonging to or connected with Bangladesh, as it would have had if Bangladesh had not been a Republic and had been a member of the Commonwealth.
