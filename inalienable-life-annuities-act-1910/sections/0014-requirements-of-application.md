@@ -1,0 +1,3 @@
+# Section 14: Requirements of application.
+
+There shall be contained in or annexed to every application for an inalienable life annuity a statutory declaration by the applicant giving the true name of the proposed annuitant, and setting forth the inalienable life annuities already held by the proposed annuitant, and the names of the companies which have issued the same, to the best of the knowledge, information, and belief of the applicant, or declaring that to the best of his knowledge, information, and belief the proposed annuitant holds none; and in such statutory declaration the applicant shall state whether the information therein contained is derived in whole or in part from the proposed annuitant.

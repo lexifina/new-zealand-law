@@ -1,0 +1,3 @@
+# Section 18: Public Trustee to act.
+
+It shall be the duty of the Public Trustee, when he shall have reason to suspect that an inalienable life policy has become liable to be vested in him or placed under his supervision, and shall have reason to think that neither the annuitant nor any relation of the classes mentioned is prepared to make such an application, to inquire into the circumstances, and if he thinks fit he may make such application; and in any case under this or the two foregoing sections his costs shall be ascertained by the order and paid out of the annuity in such manner as the Supreme Court shall direct.

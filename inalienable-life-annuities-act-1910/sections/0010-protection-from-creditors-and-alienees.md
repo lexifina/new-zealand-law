@@ -1,0 +1,3 @@
+# Section 10: Protection from creditors and alienees.
+
+An inalienable life annuity is a personal provision for the annuitant, in which no other person can acquire an interest; and no such policy shall be seized, attached, or otherwise charged or alienated in whole or in part by any judgment creditor, assignee in bankruptcy, or other assignee; and no mortgage or assignment thereof or charge thereon, or on any part or instalment thereof, whether purporting to be made voluntarily or claimed in respect of any statutory charge or assignment, or any judgment or other means of alienation, shall have any validity.
