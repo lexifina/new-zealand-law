@@ -1,0 +1,5 @@
+# Section 27: Enabling Chief Judge to exercise jurisdiction respecting Katere Pa.
+
+- **((1))** In order to give effect to a recommendation of the Native Affairs Committee of the House of Representatives on petition Number 121 of nineteen hundred and twenty-eight by Mere Renata, and notwithstanding the provisions of subsection ten of section seven of the Native Land Amendment and Native Land Claims Adjustment Act, 1922, the said section seven shall apply to a partition order dated the thirteenth day of August, nineteen hundred and fifteen, made in respect of the Katere Subdivision 1 Block, situate in the Aotea Native Land Court District.
+
+- **((2))** It shall not be necessary for the Chief Judge to obtain the consent of the Governor-General in Council before exercising jurisdiction or making an order under the said section seven in respect of the said order of the thirteenth day of August, nineteen hundred and fifteen, nor shall the fact that an application under the said section has been dismissed for want of jurisdiction prevent a further application being made by the same or any other applicant.
