@@ -1,0 +1,3 @@
+# Section 2: Grant to Heni Tareha validated.Indemnification of officers.
+
+The hereinbefore mentioned grant from Her Majesty the Queen to the said Heni Tareha Matangi, of the parcel of land described in the Schedule hereto, shall be and the same is hereby declared to have been valid and effectual to all intents and purposes from the day of the date thereof, any Law or Ordinance to the contrary notwithstanding; and every officer and person who was concerned in the preparation or issue of the said grant is hereby indemnified against all liability to Her said Majesty, Her Heirs and Successors, and to every other person, in respect of the preparation and issue thereof.
