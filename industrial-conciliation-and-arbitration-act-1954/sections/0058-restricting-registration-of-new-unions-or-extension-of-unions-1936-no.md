@@ -1,0 +1,5 @@
+# Section 58: Restricting registration of new unions, or extension of unions. 1936, No. 6, s. 4 1951, No. 61, s. 5
+
+- **((1))** Where application is made for the registration of any society as an industrial union of employers or as an industrial union of workers, and there is in the same industrial district an existing union of employers or workers, as the case may be, registered in respect of the same industry (whether or not the maximum number of members of that union is limited by its rules or otherwise), the Registrar shall not register the applicant society as an industrial union except with the concurrence of the Minister.
+
+- **((2))** Except with the concurrence of the Minister, it shall not be lawful for the rules of any union of employers or union of workers to be amended or altered for the purpose of extending the membership of the union so as to include employers or workers engaged in any industry if there is in the same industrial district an existing union of employers or workers, as the case may be, registered in respect of that industry (whether or not the maximum number of members of that union is limited by its rules or otherwise).

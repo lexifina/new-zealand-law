@@ -1,0 +1,6 @@
+# Section 63: Effect of registration of New Zealand union. 1936, No. 6, s. 8
+
+- **((1))** On the registration of a New Zealand union of employers or of workers the registration of all existing unions of employers or workers, as the case may be, connected with the same industry or industries shall be deemed to be cancelled unless the Minister, by direction in writing given before the registration of the New Zealand union, otherwise determines in respect of any such existing union or unions.
+  No such direction shall be given by the Minister in respect of any existing union unless he is satisfied that a majority of the members of that union desire that its registration should not be cancelled.
+
+- **((2))** The registration of a New Zealand union or the cancellation of the registration of any union in accordance with this section shall not affect the operation of any industrial agreement or award in force at the date of registration, but all such agreements and awards shall continue in force until superseded or otherwise terminated in accordance with the provisions of this Act, and while so in force shall be binding on all employers and workers who would be bound thereby if the New Zealand union had not been registered or the registration of any other union had not been cancelled.
