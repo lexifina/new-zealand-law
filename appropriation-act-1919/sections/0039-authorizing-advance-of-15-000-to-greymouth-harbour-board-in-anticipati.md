@@ -1,0 +1,7 @@
+# Section 39: Authorizing advance of £15,000 to Greymouth Harbour Board in anticipation of revenues payable to it pursuant to section 7 of the Greymouth Harbour Board Act, 1884.
+
+- **((1.))** The Minister of Finance is hereby empowered, without further appropriation than this section, to pay to the Greymouth Harbour Board out of the Consolidated Fund, in anticipation of the revenues payable to that Board pursuant to section seven of the Greymouth Harbour Board Act, 1884, such sum or sums as he thinks fit, not exceeding in the aggregate the sum of fifteen thousand pounds.
+
+- **((2.))** All moneys advanced to the Greymouth Harbour Board under this section, with interest thereon at such rate as the Minister of Finance may prescribe, shall be deductible from the revenues aforesaid as the same become due and payable, in such manner and subject to such conditions as may be agreed on between the said Minister and the Board.
+
+- **((3.))** Notwithstanding anything to the contrary in section seven of the Greymouth Harbour Board Act, 1884, the Greymouth Harbour Board may, with the approval of and subject to such conditions as may be imposed by the Governor-General in Council and subject to the provisions of the Harbours Act, 1908, fix scales of dues, tolls, and charges to be paid for the use of the wharf referred to in the said section and to be paid in respect of goods passing over the said wharf, and may recover the same in manner provided by the Harbours Act, 1908.

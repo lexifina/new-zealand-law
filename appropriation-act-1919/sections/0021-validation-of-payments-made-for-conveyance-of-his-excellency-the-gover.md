@@ -1,0 +1,3 @@
+# Section 21: Validation of payments made for conveyance of His Excellency the Governor-General, his family and staff, on visits within New Zealand and also to the Cook Islands.
+
+Notwithstanding anything to the contrary in the Civil List Act, 1908, there may be paid out of moneys appropriated by Parliament for the purpose the cost of the conveyance of His Excellency the Governor-General on visits to Christchurch and to the Cook Islands in the current financial year or in the last preceding financial year, and also the cost of the conveyance and removal of his household and effects on the occasion of such visits, and all payments heretofore made in respect of the expenses aforesaid are hereby validated.

@@ -1,0 +1,3 @@
+# Section 34: Validation of payments made by members of Waitara Borough Council during period when a quorum of members was not in office.
+
+All payments authorized and made out of the District Fund of the Waitara Borough during the period from the fifteenth day of May, nineteen hundred and nineteen, to the thirty-first day of the same month by way of salaries, wages, and railway freights, and for sinking-fund purposes, amounting in all to the sum of one hundred and twenty-five pounds fourteen shillings and elevenpence, are hereby validated and declared to have been lawfully authorized and made, notwithstanding that during that period a quorum of members of that Council may not have been in office.
