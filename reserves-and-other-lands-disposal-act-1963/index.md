@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Vesting certain land in the Dunedin Ocean Beach Domain Board](sections/0002-vesting-certain-land-in-the-dunedin-ocean-beach-domain-board.md)
+- [Section 2: Vesting certain land in the Dunedin Ocean Beach Domain Board](sections/0002-vesting-certain-land-in-the-dunedin-ocean-beach-domain-board.md) *(repealed)*
 - [Section 3: Vesting State forest land in the Corporation of the City of Wellington for water-supply and other purposes](sections/0003-vesting-state-forest-land-in-the-corporation-of-the-city-of-wellington.md)
 - [Section 4: Authorising the Balclutha Borough Council to grant a lease over certain land](sections/0004-authorising-the-balclutha-borough-council-to-grant-a-lease-over-certai.md)
 - [Section 5: Vesting certain land in the Chairman, Councillors, and Inhabitants of the County of Waikohu](sections/0005-vesting-certain-land-in-the-chairman-councillors-and-inhabitants-of-th.md)
@@ -23,7 +23,7 @@
 - [Section 17: Declaring certain land at Lake Pukaki to be Crown land subject to the Land Act 1948](sections/0017-declaring-certain-land-at-lake-pukaki-to-be-crown-land-subject-to-the.md)
 - [Section 18: Declaring land subject to the Forests Act 1949 to be Crown land subject to the Land Act 1948](sections/0018-declaring-land-subject-to-the-forests-act-1949-to-be-crown-land-subjec.md)
 - [Section 19: Declaring certain land held by the Corporation of the Borough of Patea to be endowment land and authorising the Minister of Lands to declare certain other land held by the said Corporation to be endowment land](sections/0019-declaring-certain-land-held-by-the-corporation-of-the-borough-of-patea.md)
-- [Section 20: Removing certain land from the provisions of subsection (3) of section 5 of the Paritutu Centennial Park Act 1938](sections/0020-removing-certain-land-from-the-provisions-of-subsection-3-of-section-5.md)
+- [Section 20: Removing certain land from the provisions of subsection (3) of section 5 of the Paritutu Centennial Park Act 1938](sections/0020-removing-certain-land-from-the-provisions-of-subsection-3-of-section-5.md) *(repealed)*
 - [Section 21: Vesting certain land in the University of Otago and declaring certain land to be public street](sections/0021-vesting-certain-land-in-the-university-of-otago-and-declaring-certain.md)
 - [Section 22: Adding portions of a sanatorium reserve in Rotorua to the Rotorua Domain](sections/0022-adding-portions-of-a-sanatorium-reserve-in-rotorua-to-the-rotorua-doma.md)
 - [Section 23: Authorising the taking for the purposes of a motorway of parts of the Auckland (Symonds Street) Cemeteries](sections/0023-authorising-the-taking-for-the-purposes-of-a-motorway-of-parts-of-the.md)
