@@ -1,0 +1,5 @@
+# Section 12: Rate of payment.
+
+- **((1.))** In fixing the rate of payment for maintenance and treatment to be made by the inebriate, the Judge of the Supreme or District Courts or Stipendiary Magistrate (as the case may be) making the order shall fix the scale of fees for maintenance and treatment to be paid by the inebriate in accordance with the scales fixed by the regulations made by the Governor in Council under this Act; and in the case of any inebriate desiring to receive and being willing to pay for the higher scale of accommodation, if such be provided for in the regulations, if the Judge of the Supreme or District Courts or Stipendiary Magistrate making the order be satisfied of the ability of the inebriate to pay for the same, the order for payment for maintenance and treatment shall be upon the higher scale, and in all other cases upon the lower.
+
+- **((2.))** All fees payable pursuant to any such order shall be deemed to be money owing to Her Majesty, and may be recovered accordingly.

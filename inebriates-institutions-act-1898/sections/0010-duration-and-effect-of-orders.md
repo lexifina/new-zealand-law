@@ -1,0 +1,3 @@
+# Section 10: Duration and effect of orders.
+
+Every order made in pursuance of this Act, until and unless the same be rescinded by a Judge of the Supreme Court, or any Judge of District Courts, or any Stipendiary Magistrate, upon application made to him in chambers for that purpose, shall be a sufficient authority to all persons acting under and in conformity to such order; and any Judge of the Supreme Court or District Court, or Stipendiary Magistrate, as aforesaid, is hereby authorised, upon application in chambers by or on behalf of the person named in such order, to rescind the same order if he see fit to do so, and the Judge or Stipendiary Magistrate as aforesaid, upon such application, shall make such order as to costs as in each case be thinks fit.

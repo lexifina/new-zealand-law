@@ -1,0 +1,3 @@
+# Section 7: Inebriates may be summoned to appear before Judge of Supreme or District Courts or Stipendiary Magistrate.Second Schedule.Third Schedule.
+
+Upon the application in the form or to the effect in the Second Schedule hereto of the husband or wife, or any relation or friend, of any person addicted to the habitual use in excess of intoxicating drinks or drugs, any Judge of the Supreme or District Courts, or any Stipendiary Magistrate, may, upon proof to him of the reasonableness of the application, summon such person to appear before him on a day named at his chambers, to show cause why such person should not be committed to an institution for inebriates, and such summons may be in the form or to the effect in the Third Schedule.
