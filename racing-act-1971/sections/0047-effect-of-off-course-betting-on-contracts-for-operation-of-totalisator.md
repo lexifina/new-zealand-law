@@ -1,0 +1,9 @@
+# Section 47: Effect of off-course betting on contracts for operation of totalisator
+
+- **((1))** Where any person has contracted with any totalisator club to operate the totalisator at race meetings to be conducted by the club, and any remuneration payable to that person under the contract is to be calculated as a part or percentage of the money received from bets registered on the totalisator or of any amount to be deducted or retained by the club from that money pursuant to this Act, or is otherwise to be ascertained by reference to that money or to that amount, no bets received at any totalisator agency shall be taken into account for the purpose of calculating or ascertaining the amount of that remuneration, unless it is expressly provided in the contract that bets so received are to be taken into account for that purpose.
+
+- **((2))** Except with the mutual consent of the parties thereto, no such contract shall be deemed to be varied or terminated by reason only of the registration on the totalisator of bets received at any totalisator agency.
+
+- **((3))** Where any person has contracted or hereafter contracts with any totalisator club to operate the totalisator at race meetings to be conducted by the club, and the club pays or agrees to pay to that person any sum or sums of money for the purpose of meeting any additional expenses incurred by that person by reason of the registration on the totalisator of bets received at totalisator agencies, the Board may contract with the club, on such terms and conditions as it thinks fit, to pay to the club, by way of contribution, the whole or any part of the sum or sums so paid or agreed to be paid by the dub.
+
+- **((4))** Subsections (1) and (2) of this section shall apply only to existing contracts which were in force on the 26th day of October 1950, being the date on which the Gaming Amendment Act 1950 was passed.
