@@ -1,0 +1,3 @@
+# Section 8: Duties of Registrars of Native Land Courts, &c.
+
+It shall be the duty of the Registrar of the Native Lands Court, and of the Registrar of Deeds and District Land Registrar, to keep the Judge of the Validation Court informed of all rights, titles, and interests registered in their respective offices affecting the lands in dispute before the Court, or any part of them, and to furnish the original deeds, agreements, and documents filed or lodged in their respective offices, or certified copies of the same, as may be required, to said Judge, and such copies may be used in evidence before the Court if the said Judge shall deem them sufficient.

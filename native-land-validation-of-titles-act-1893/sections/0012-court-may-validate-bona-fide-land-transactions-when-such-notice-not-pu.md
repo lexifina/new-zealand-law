@@ -1,0 +1,3 @@
+# Section 12: Court may validate *bonâ fide* land transactions when such notice not published.
+
+When, however, negotiations have heretofore been entered upon by any person, corporation, or company, for the purchase or lease of any Native land, before any notification as mentioned in the last-preceding section was issued, and such negotiations were thereafter continued and completed, the Court may, with the consent of the Governor, but not otherwise, exercise its powers and validate all or any such transactions as shall seem to it to be fair and equitable; but shall not validate any transaction which it shall deem fraudulent in any degree, or unjust to the Natives, or which infringes any rights claimed to have been acquired by or on behalf of Her Majesty.

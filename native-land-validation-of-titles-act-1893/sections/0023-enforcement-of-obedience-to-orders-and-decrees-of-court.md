@@ -1,0 +1,3 @@
+# Section 23: Enforcement of obedience to orders and decrees of Court.
+
+The Judge of the Validation Court shall have all the powers of a Judge of the Supreme Court of punishing for contempt of his Court, or of the processes of his Court, or of the orders and decrees of his Court, any person deemed by him to be guilty of the same; and any person who shall wilfully and without just excuse allowed by the Court disobey any subpœna or process of the Court shall be guilty of contempt, and may be brought before the Court and punished in the same manner as such person could be punished by a Judge of the Supreme Court for a like disobedience.

@@ -1,0 +1,3 @@
+# Section 24: Validation Court may order partition by Native Land Court.
+
+It shall be lawful for the Judge of the Validation Court, whenever any person or persons shall have been declared entitled to any undivided share or shares, or interest in land, to direct that the land to be apportioned for the said shares or interests shall be ascertained in the Native Land Court; and thereupon the Chief Judge of the Native Land Court shall take such steps to cause the making of a partition between the person or persons so declared entitled, and the remaining owners of the block of land, as shall be just, and in accordance with the course and practice of the said Native Land Court.

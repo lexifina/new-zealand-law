@@ -1,0 +1,3 @@
+# Section 19: Voluntary arrangement.
+
+It shall be lawful for the Court, in any proceeding under this Act, to give effect to any arrangement voluntarily come to by the Natives, either amongst themselves or with the Europeans before the Court; and if such arrangement is deemed by the Court a fair and reasonable settlement of the matters, or any of the matters, in dispute, and not injurious to the interests of other suitors in the cause, the Court shall base its decision as regards the interests of such persons upon the arrangements they have made, and such decision shall be as effectual and binding upon the parties who have so arranged between themselves as if arrived at on evidence taken.

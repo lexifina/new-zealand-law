@@ -1,0 +1,3 @@
+# Section 11: Court may not validate private purchases of land after notice published of prior rights of the Crown.
+
+The Court shall not have power to call in question the title of Her Majesty to any land claimed by the Crown, nor to validate any transactions for the purchase or lease of any Native land entered into by any person, corporation, or company after the publication of and during the subsistence of a notification by the Governor in the *Gazette* or *Kahiti*, in terms of any Act heretofore or hereafter to be in force, giving notice that he proposed to enter upon negotiations for the acquisition of the said land for Her Majesty.
