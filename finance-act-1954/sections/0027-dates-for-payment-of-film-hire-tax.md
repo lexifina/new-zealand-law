@@ -1,9 +1,7 @@
-# Section 27: Dates for payment of film hire tax.
+# Section 27: Dates for payment of film hire tax
 
-The Finance Act 1930 is hereby amended by repealing section forty-eight, and substituting the following section:
+*[repealed]*
 
-## “48
+## History
 
-- **(“(1))** The tax payable in accordance with this Part of this Act for each quarter shall be due and payable on the day after the end of that quarter.
-
-- **(“(2))** The tax for each quarter shall be paid when the return for that quarter is forwarded to the Commissioner, but in no case later than the last day prescribed by section forty-seven of this Act for furnishing that return; and it shall not be necessary for the Commissioner to issue any demand for the payment of the tax.”
+- Section 27: repealed, on 1 October 1986, by section 4(1) of the Taxation Acts Repeal Act 1986 (1986 No 48).
