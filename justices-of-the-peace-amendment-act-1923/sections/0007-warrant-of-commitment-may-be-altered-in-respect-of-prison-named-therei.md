@@ -1,0 +1,3 @@
+# Section 7: Warrant of commitment may be altered in respect of prison named therein.
+
+Where any warrant of commitment has been issued by a Justice for the apprehension of any person and for his conveyance to and detention in a prison named in such warrant, any Magistrate may, if it appears to him to be more convenient that such person should be conveyed to and detained in a prison other than that named in the warrant, endorse the warrant accordingly, and the warrant shall thereupon have effect as if the name of the prison mentioned in the endorsement had been originally inserted in the warrant.
