@@ -1,0 +1,3 @@
+# Section 11: Postmaster may send back to Foreign Country letters arriving in New Zealand by such packets for delivery in any such Colony.
+
+Whenever any vessel plying and subsidized as aforesaid shall arrive from any British Possession or Foreign Country with any mail bags or letters on board except as aforesaid addressed to any person in any Colony as to which any such order as aforesaid shall have been issued or intended to be carried to or delivered at any port or place in such Colony the Postmaster-General may if he thinks fit instead of permitting the transmission of such mail bags or letters to such Colony send back the same by the first convenient opportunity to the Post Office of the country from which they were brought.

@@ -1,0 +1,3 @@
+# Section 12: And may send back to Colony letters brought from there for delivery in any Foreign Country by any such packet.
+
+Whenever any vessel plying and subsidized as aforesaid shall arrive from any Colony as to which any such order shall have been issued with any mail bags or letters on board except as aforesaid addressed to any person in any country other than New Zealand or intended to be carried to or delivered at any port or place in any such country the Postmaster-General may if he thinks fit instead of permitting the transmission of such mail bags or letters to such country send back the same by the first convenient opportunity to the Post Office of the Colony from which they were brought.

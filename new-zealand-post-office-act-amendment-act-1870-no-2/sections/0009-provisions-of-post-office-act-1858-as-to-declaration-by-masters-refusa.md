@@ -1,0 +1,3 @@
+# Section 9: Provisions of Post Office Act 1858 as to declaration by masters refusal of clearance &c. to apply to all letters on board such packets whether addressed to persons in New Zealand or not.
+
+If the Postmaster-General issues any such order as aforesaid the provisions contained in the thirtieth and thirty-first sections of The Post Office Act 1858 shall thenceforth with respect to any packet plying and subsidized as aforesaid apply to all mail bags and letters except as aforesaid on board such packet on its arrival in any port in New Zealand whether they be directed to any person in New Zealand or not.

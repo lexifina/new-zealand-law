@@ -1,0 +1,3 @@
+# Section 10: Principal officer of Customs may search for and seize letters &c. on board contrary to this Act.
+
+The principal officer of Customs at every port in New Zealand may search any such packet plying and subsidized as aforesaid for mail bags and letters which may be on board such vessel contrary to the provisions of this Act and may seize all such mail bags and letters and forward them to the nearest Post Office and the officer who shall so seize and send them shall be entitled to such part of any penalty which may be recovered for any such offence as the Postmaster-General shall in each case determine.
