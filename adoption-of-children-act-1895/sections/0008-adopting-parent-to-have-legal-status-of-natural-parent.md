@@ -1,0 +1,3 @@
+# Section 8: Adopting parent to have legal status of natural parent.
+
+When an order of adoption has been made, the adopting parent shall for all purposes, civil, criminal, or otherwise howsoever, be deemed in law to be the parent of such adopted child, and be subject to all liabilities affecting such child as if such child had been born to such adopting parent in lawful wedlock; and such order of adoption shall thereby terminate all the rights and legal responsibilities and incidents existing between the child and his or her natural parents, except the right of the child to take property as heir or next of kin of his natural parents directly or by right of representation.
