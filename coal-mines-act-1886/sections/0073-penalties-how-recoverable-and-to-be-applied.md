@@ -1,0 +1,5 @@
+# Section 73: Penalties how recoverable, and to be applied.
+
+All penalties imposed by this Act may be recovered summarily before two or more Justices of the Peace under The Justices of the Peace Act, 1882, at the suit of the Inspector or other officer authorized in that behalf by the Minister.
+
+All penalties imposed by this Act shall, when recovered, be paid to the Public Account, and shall except as mentioned in the next succeeding section be carried to and form part of the Consolidated Fund.

@@ -1,0 +1,3 @@
+# Section 34: False statement by owner, agent, or manager as to posting up rules, deemed an offence.
+
+If the owner, agent, or manager of any mine makes any false statement with respect to the posting up of the rules, he shall be guilty of an offence against this Act; and if special rules for any mine are not transmitted within the time limited by this Act to the local Inspector, for the approval of the Governor, the owner, agent, and manager of such mine shall each be guilty of an offence against this Act, unless he prove that he had taken all reasonable means, by enforcing to the best of his power the provisions of this section, to secure the transmission of such rules.

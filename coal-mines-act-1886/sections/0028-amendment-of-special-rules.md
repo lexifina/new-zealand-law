@@ -1,0 +1,7 @@
+# Section 28: Amendment of special rules.
+
+If the Minister do not approve of any proposed special rules he shall within thirty days after the receipt of them propose and transmit to the owner or agent by whom they were framed, and to some person on behalf of the miners employed in the mine to which they refer, any alteration in or addition to the same, or the substitution of other rules therefor, or for any of them.
+
+- **((1.))** If the owner or agent object to any such alteration or addition or substituted rules, he may within fourteen days after receipt of the same give notice thereof to the Minister.
+
+- **((2.))** If the miners object to the special rules they shall give notice of such objection to the Inspector and also to the owner or agent within one month after such rules shall be hung up as aforesaid, or, if they object to the alterations proposed by the Minister, they shall give him notice of such objection within fourteen days after the receipt thereof, and thereupon the parties interested may concur in the appointment of a single arbitrator, or, failing such concurrence, each party on the request of the other shall appoint an arbitrator, who shall not be interested or employed in such mine (and if there be only two arbitrators they shall, before entering upon the reference, appoint by writing under their hand an umpire), to determine the matter in difference and to decide what special rules shall be established in the mine.
