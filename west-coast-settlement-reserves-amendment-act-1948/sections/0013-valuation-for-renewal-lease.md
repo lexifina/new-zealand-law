@@ -1,0 +1,10 @@
+# Section 13: Valuation for renewal lease.
+
+- **((1))** Not earlier than one year and not later than six months before the expiry by effluxion of time of the term of any substituted lease or new lease or of any lease mentioned in the First Schedule to this Act, or of the term of any renewal of any such lease, the Maori Trustee shall notify the Valuer-General that he requires a special valuation to be made in respect of the land; and the Valuer-General shall as soon as practicable cause a special valuation thereof to be made as at the date of expiry of the term.
+  The valuation shall be made in all respects as if it were a valuation for the purposes of a substituted lease under this Act, and all the provisions of section six of this Act shall, so far as applicable and with the necessary modifications, apply accordingly.
+
+- **((2))** Nothing contained in the last preceding subsection shall invalidate any special valuation made for the purposes of the first renewal after the passing of this Act of any lease mentioned in the First Schedule to this Act, notwithstanding that the notice to the Valuer-General is not given within the time limited in that behalf, or that any such lease has expired before the passing of this Act or before the special valuation is made.
+
+- **((3))** On the making of a special valuation under subsection one of this section all such steps shall thereupon be taken as if the right of the lessee to a renewal lease were a right to a substituted lease and all the provisions of the last six preceding sections shall, so far as applicable and with the necessary modifications, apply accordingly to the renewal lease and to the rights of the Maori Trustee and the lessee in relation thereto.
+
+- **((4))** The right of the lessee under any lease mentioned in the First Schedule to this Act to a renewal of his lease shall not be affected by reason of the fact that the term thereof has expired before the passing of this Act or has expired before the offer of a renewal lease is made to him under the provisions of the last preceding subsection.

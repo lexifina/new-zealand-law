@@ -1,0 +1,6 @@
+# Section 5: Subsisting leases deemed to be cancelled.
+
+- **((1))** Every renewable lease (other than a lease of any of the lands described in the First Schedule to this Act) granted under the principal Act and subsisting on the first day of January, nineteen hundred and forty-eight, or of which a renewed term commenced to run on that date, shall be deemed to have been cancelled on that date, and the lessee shall be entitled to elect to take a substituted lease of the land comprised in the cancelled lease in accordance with the provisions of this Act.
+
+- **((2))** Subject to the provisions of this Act, and notwithstanding the cancellation of his lease under the last preceding subsection, the lessee shall, so long as he continues to occupy the land, continue to be the lessee of the land for the purposes of this Act and to be liable to pay the rent reserved by the cancelled lease and to perform and observe all the covenants and conditions contained or implied therein; and during that occupation he shall be deemed to be the occupier of the land for the purposes of the Rating Act, 1925.
+  On the execution of a substituted lease all appropriate adjustments in rent to the date of commencement of the substituted lease shall be made by the Maori Trustee.
