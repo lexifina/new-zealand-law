@@ -1,0 +1,3 @@
+# Section 4: Restriction under survey liens
+
+In all cases in which a lien or charge by way of mortgage exists to secure the payment of the cost of survey of Native land, or land owned or held by Natives, and enforceable by sale or other alienation of the land affected, such sale or alienation shall not take place unless the Governor, by Order in Council, shall have first approved of such sale or alienation; but in all cases where the Surveyor-General shall have certified that the charges and costs of such surveys are reasonable and just, and an Order in Council is refused, such lien or charge by way of mortgage shall, as provided by law, be taken over by the Crown.

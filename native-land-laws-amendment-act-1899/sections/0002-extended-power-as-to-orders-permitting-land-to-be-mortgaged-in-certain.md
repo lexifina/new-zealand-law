@@ -1,0 +1,3 @@
+# Section 2: Extended power as to orders permitting land to be mortgaged in certain cases.
+
+Subject to the provisions contained in section four of The Native Land Laws Amendment Act. 1895, the Governor in Council, when making an order under the said section four for the purpose of permitting land to be mortgaged by the Native owner thereof, may except the said land from the operation of sections five and six of the said Act, or of any other enactment in force in New Zealand relating to Native lands or lands owned by Natives, so that the owner thereof may mortgage the same as fully and effectually and confer the same power of sale as if the land comprised in the mortgage were lawfully owned by a European.
