@@ -1,0 +1,3 @@
+# Section III: New Tariff of Duties.
+
+From and after the twenty-eighth day of September one thousand eight hundred and sixty-six in lieu and instead of all other duties of Customs there shall be raised levied collected and paid unto Her Majesty Her heirs and successors upon all goods wares and merchandise imported into any part of the Colony of New Zealand or cleared from any warehouse for home consumption the several duties of Customs inserted described and set forth in Schedule A. of this Act and all the articles goods wares or merchandise described as free in Schedule B. to this Act shall be exempt from the payment of any Customs duties on the importation thereof into this Colony.

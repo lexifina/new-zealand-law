@@ -1,0 +1,3 @@
+# Section II: Repeal of certain Acts
+
+The New Customs Duties Act 1864 and The Military Supplies Customs Act 1862 are hereby repealed except as to anything done before the commencement of this Act and except as far as relates to any arrears of duty or to any drawback which shall have become due or payable and except as far as may be necessary for the purpose of supporting or confirming any proceeding heretofore taken or to be taken after the commencement of this Act and except as to the recovery of any penalty for any offence which shall have been committed or any forfeiture which shall have been incurred before the commencement of this Act.
