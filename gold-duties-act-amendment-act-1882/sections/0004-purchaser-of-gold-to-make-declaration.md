@@ -1,0 +1,3 @@
+# Section 4: Purchaser of gold to make declaration.
+
+On and after the date when this Act shall come into operation every person purchasing gold in the Colony of New Zealand shall once in every month make and sign a declaration, under the provisions of The Justices of the Peace Act, 1882, or any other Act for the time being in force in New Zealand relating to declarations in lieu of oaths, stating the quantity of gold purchased by him during the preceding month, and the name of the county or counties or borough or boroughs of which such gold shall have been stated to be the produce by the seller thereof.

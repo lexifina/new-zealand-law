@@ -1,0 +1,3 @@
+# Section 6: Declaration to be forwarded to Council. Penalty.
+
+Immediately upon the making of any such declaration as aforesaid, the person making the same shall forward a copy of such declaration to the Clerk of the Council of the county or of the borough in which such person shall for the time being reside; and any person refusing or neglecting to forward such, copy of declaration, in manner herein provided, shall he liable to a penalty not exceeding ten pounds; and any person who shall knowingly make and subscribe any false declaration, knowing the same to be untrue in any particular, shall, in addition to any other penalty or punishment he may incur, be liable to a penalty not exceeding fifty pounds.
