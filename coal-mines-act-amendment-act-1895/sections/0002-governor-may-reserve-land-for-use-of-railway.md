@@ -1,0 +1,3 @@
+# Section 2: Governor may reserve land for use of railway.
+
+The Governor may from time to time by notice in the *Gazette* reserve all such Crown lands, whether the same now are or at any time hereafter may be comprised in a coal-mining lease, as he considers necessary for the use of any railway, or for railway-stations, or for any railways, tramways, bridges, inclines, and staiths, or other means of transit between any coal-mine and any railway or tramway at any time constructed by the Minister for Public Works, or by the lessee of any coal-mining lease; and thereafter the same shall be reserved and held for the purposes specified in such *Gazette* notice and no other.
