@@ -1,0 +1,3 @@
+# Section 13: Power of Council to let meters.
+
+The Council may let for hire any meter for ascertaining the quantity of gas consumed or supplied, and any fittings for the gas, for such remuneration in money as shall be agreed upon between the Council and any person to whom the same may be so let, and such remuneration shall be recoverabe in the same manner as the rents or sums due to the Council for gas, and such meters and fittings shall not be subject to distraint for rent of the premises where the same may be used, nor to be taken in execution under any process or proceeding of a Court of law or equity, or in bankruptcy, against the person in whose possession the same may be.

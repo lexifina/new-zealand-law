@@ -1,0 +1,3 @@
+# Section 11: Not to enter on private lands without consent.
+
+Provided always that nothing herein shall authorize or empower the Council to lay down or place any pipe or other works in to through or against any buildings, or in any land not dedicated to public use, without the consent of the owners and occupiers thereof, except that the Council may at any time enter upon and lay or place any new pipe in the place of an existing pipe in any land wherein any pipe hath been already lawfully laid down or placed by the Council in pursuance of this Act, or of any other Act of the General Assembly of New Zealand, or any Act of the Imperial Parliament, and may repair or alter any pipe so laid down.

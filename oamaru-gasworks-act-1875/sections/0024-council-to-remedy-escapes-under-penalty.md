@@ -1,0 +1,3 @@
+# Section 24: Council to remedy escapes under penalty.
+
+Whenever any gas shall escape from any pipe laid down or set up by or belonging to the Council, they shall, immediately after receiving notice thereof in writing, prevent such gas from escaping, and in case the Council shall not, within forty-eight hours next after service of such notice, effectually prevent the gas from escaping, and wholly remove the cause of complaint, they shall for every such offence forfeit to Her Majesty, her heirs and successors, the sum of five pounds for each day during which the gas shall be suffered to escape after the expiration of forty-eight hours from the service of such notice, unless reasonable cause for such delay be shown to two Justices of the Peace.
