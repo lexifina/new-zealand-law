@@ -1,0 +1,4 @@
+# Section III: Children of mixed blood born before wedlock of parents subsequently marrying legitimatized.
+
+In all cases in which children have been born out of wedlock of parents, whereof one is of the European Race and the other of the Maori Race, and in which such parents have subsequently intermarried according to any law for the time being in force for regulating marriages or shall within twelve months from the passing of this Act so intermarry, such children shall be deemed to be the lawful issue of such parents and shall be capable of inheriting property, and shall have to all intents and purposes such and the same rights as they would have had if such parents had been legally intermarried before the birth of such children:
+Provided always that this Act shall not affect the inheritance of any hereditaments which before the passing of this Act may have descended to any person to the exclusion of any child or children legitimatized by this Act.
