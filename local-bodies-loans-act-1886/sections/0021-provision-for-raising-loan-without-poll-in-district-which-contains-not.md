@@ -1,0 +1,3 @@
+# Section 21: Provision for raising loan without poll in district which contains not more than 100 ratepayers.
+
+Where the ratepayers of any district do not exceed one hundred in number, the local authority may raise and levy a special rate under this Act without giving any notice or taking any poll, as hereinafter provided, if the consent of at least three-fourths of such ratepayers the rateable values of whose properties as appearing on the valuation-rolls of such district are collectively greater than such rateable values of those ratepayers who do not so consent to the levying of such special rate, be testified by their signatures in writing, in such manner as the Governor in Council shall direct.

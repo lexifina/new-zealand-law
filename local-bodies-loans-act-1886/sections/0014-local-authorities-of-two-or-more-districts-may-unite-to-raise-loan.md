@@ -1,0 +1,3 @@
+# Section 14: Local authorities of two or more districts may unite to raise loan.
+
+The local authorities of any two or more districts may unite to raise one joint loan in order to provide the sums required to defray the cost of any public work benefitting the districts under their several jurisdictions and jointly undertaken by such local authorities; but the proposal to raise such loan must be carried by a poll, in the manner herein provided, by the ratepayers of each such district severally, and the local funds of each district pledged as a security for such loan shall be jointly and severally liable for the whole loan.

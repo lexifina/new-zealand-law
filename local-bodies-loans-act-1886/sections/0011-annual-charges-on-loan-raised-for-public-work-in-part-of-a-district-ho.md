@@ -1,0 +1,3 @@
+# Section 11: Annual charges on loan raised for public work in part of a district, how defrayed.
+
+Where any public work or undertaking is constructed or undertaken for the benefit of part of a district (whether called by any distinctive name or not), and the votes to be taken as hereinafter provided authorize the levying of a special rate for all or any of such purposes within such part of the district, then the annual or other charges shall be paid out of the revenues received or derived from such work, and so much of the special rate so authorized to be levied as may be necessary for that purpose.

@@ -1,0 +1,3 @@
+# Section 65: If debenture or coupon not paid when due, Receiver may be appointed.
+
+If the sum secured by any debenture or any coupon issued under this Act is not paid, upon presentation of such debenture or coupon respectively at the place where and the time when the same is payable, or at such place and at any time thereafter, the holder thereof may apply to a Judge of the Supreme Court, by petition in a summary way, for relief under this Act; and the Judge may, if satisfied of the truth of the matters alleged in such petition, appoint a Receiver of such part of the local fund as is liable under the provisions of this Act for the payment of such debenture or coupon.
