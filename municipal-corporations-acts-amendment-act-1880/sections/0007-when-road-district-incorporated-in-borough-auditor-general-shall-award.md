@@ -1,0 +1,5 @@
+# Section 7: When road district incorporated in borough, Auditor-General shall award amount of debts payable by Corporation.
+
+In any case in which a road district shall have been or shall be incorporated in one or more boroughs, it shall be lawful for all persons to whom the district Board and ratepayers of such road district are or shall be indebted to lodge particulars of their debts with the Controller and Auditor-General, who shall hold an inquiry, and shall make an award as to the amount of such debts payable by the corporations of such boroughs respectively, and which award shall be final, and shall have the effect of an award under section thirty-three of the said Act.
+
+In case any such corporation shall neglect or fail, within three months after notification to it of the sum payable by it under such award, to satisfy the said sum, it shall be lawful for the Supreme Court of New Zealand, at the instance of any or either of the said creditors, to make an order that such corporation shall levy a special rate for the purpose of paying such sum as aforesaid.

@@ -1,0 +1,3 @@
+# Section 17: Council may recover cost if owner unknown.
+
+Whenever the Council, acting under the last foregoing section of this Act, or under sections two hundred and thirty-six and two hundred and thirty-seven of the said Act, shall have incurred any cost in abating a nuisance upon unoccupied land within the borough, the owner of which shall be unknown or not known to be within the colony, such cost may be recovered by the Council in the same way in all respects, both as to procedure for obtaining judgment and in selling and conveying the land or otherwise, as unpaid rates may be recovered under The Rating Act, 1876, or any Act amending or in substitution for the same.

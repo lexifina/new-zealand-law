@@ -1,0 +1,3 @@
+# Section 3: Notice of petition to be given to adjacent local bodies.
+
+Within fourteen days after the presentation of any petition or counter petition under any of the sections of the said Act numbered from seventeen to twenty-six, both inclusive, it shall be the duty of the petitioners to give notice in writing of such petition and the object thereof, with the names and addresses of the persons signing, with the amount their properties are valued on the valuation roll in force within the district, to the Council, Board, Trustees, or other governing body, by whatever name they may be known, of any borough, county, road or highway district, or other district directly affected by such petition.

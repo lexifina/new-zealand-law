@@ -1,0 +1,5 @@
+# Section 18: Serving of notice upon owner or occupier.
+
+Where, under the said Act, or any amendment thereof, any notice is required to be given to the owner or occupier of any building or land, such notice, addressed to the owner or occupier thereof, as the case may require, may be served on the occupier of such building or land, or left with some inmate of his abode; or, if there be no occupier, may be put up on some conspicuous part of such building or land.
+And it shall not be necessary in any such notice to name the occupier or owner of such building or land;
+Provided always that, when the owner of any such building or land and his residence are known to the Council, it shall be the duty of the Council, if such owner be residing within the limits of the city or borough, to cause every notice required to be given to the owner to be served on such owner, or left with some inmate of his abode; and, if such owner be not resident within such city or borough, the Council shall send every such notice by the post addressed to the residence of such owner.
