@@ -1,0 +1,3 @@
+# Section XII: Coroner in certain cases to transmit copy of evidence to nearest resident Magistrate.
+
+Whenever upon the termination of any Inquest held under this Act, a verdict of wilful murder shall have been returned, and in all other cases when it shall appear to the Coroner or Justice of the Peace holding the Inquest that it would be proper that a further investigation into the circumstances attending the matter giving occasion for such Inquest should take place, it shall be the duty of such Coroner or Justice of the Peace to cause a copy of the evidence taken on such Inquest to be forwarded forthwith to the nearest Resident Magistrate, who shall thereupon cause such an investigation as may appear to him to be proper or necessary to be forthwith made.
