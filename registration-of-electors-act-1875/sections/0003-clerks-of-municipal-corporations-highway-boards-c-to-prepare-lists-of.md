@@ -1,0 +1,3 @@
+# Section 3: Clerks of Municipal Corporations, Highway Boards, &c., to prepare lists of ratepayers.
+
+On the thirty-first day in the month of March in every year, or if that day fall on a Sunday then on the thirtieth day of the said month, the Clerk of every governing body shall compile an alphabetical list of all those persons, being males of twenty-one years or upwards, who shall have been assessed to and shall have made payment of any rate struck by such governing body in respect of rateable property situate in an electoral district within the year ending on the thirtieth day of March then instant.
