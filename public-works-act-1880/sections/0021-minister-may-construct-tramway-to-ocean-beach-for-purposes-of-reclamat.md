@@ -1,0 +1,4 @@
+# Section 21: Minister may construct tramway to Ocean Beach for purposes of reclamation of Dunedin Harbour.
+
+For the purpose of completing the reclamation of a portion of Dunedin Harbour for a railway station at Dunedin, now in progress, it shall be lawful for the Minister to construct a temporary line of tramway from the said station to the sand-hills at the Ocean Beach, along and across the intervening public roads and streets, and to use the said tramway so long as may be necessary for the purposes of the said reclamation without being subject to the payment of compensation for the occupation or use of such roads and streets:
+Provided that any damage occasioned by the construction of such tramway to any public road or street be made good by the Government on the removal of such tramway.
