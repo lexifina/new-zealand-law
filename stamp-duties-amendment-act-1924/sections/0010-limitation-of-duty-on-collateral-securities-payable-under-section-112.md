@@ -1,0 +1,3 @@
+# Section 10: Limitation of duty on collateral securities payable under section 112 of principal Act.
+
+In any case where duty at the special rate fixed by section one hundred and twelve of the principal Act has been paid on any mortgage of land (being, in relation to another mortgage on which mortgage duty has been duly paid, a collateral, auxiliary, additional, or substituted mortgage or a mortgage by way of further assurance), such first-mentioned mortgage shall not become liable to any further stamp duty under the principal Act if and because it thereafter becomes collateral security for moneys subsequently advanced, or if and because the principal mortgage is thereafter discharged.

@@ -1,0 +1,3 @@
+# Section 6: Refund of mortgage duty in certain cases where an agreement to mortgage is contained in an agreement of sale.
+
+Mortgage duty paid in respect of any agreement to mortgage that may be contained in an agreement of sale, for the purpose of securing any balance of purchase-money payable by the purchaser to the seller, shall be refunded if and so far as the Commissioner is satisfied that the agreement to mortgage has been rescinded, and that application for a refund has been made by the person entitled thereto within twelve months after the execution of the instrument or earliest instrument of agreement of sale.
