@@ -1,5 +1,7 @@
 # Section 20: Amendments to War Pensions Act 1954
 
-Section 2 of the War Pensions Act 1954 is hereby amended by repealing the definition of the term Department in subsection (1), and substituting the following definition:
+*[repealed]*
 
-“‘Department’ means the Department of Social Welfare established by the Department of Social Welfare Act 1971:”.
+## History
+
+- Section 20: repealed, on 1 October 1998, by section 12(a) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

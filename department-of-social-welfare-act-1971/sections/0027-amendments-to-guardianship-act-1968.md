@@ -1,15 +1,17 @@
 # Section 27: Amendments to Guardianship Act 1968
 
-- **((1))** Section 2 of the Guardianship Act 1968 is hereby amended by repealing the definition of the term Child Welfare Officer, and by inserting, after the definition of the term prescribed, the following definition:
+- **(1)**
 
-  “‘Social Worker’ means a Social Worker under the Department of Social Welfare Act 1971:”.
+- **(2)**
 
-- **((2))** The said section 2 is hereby further amended by repealing the definition of the term Superintendent of Child Welfare, and by inserting, after the definition of the term Court, the following definition:
+- **(3)** Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Guardianship Act—
 
-  “‘Director-General’ means the Director-General of Social Welfare under the Department of Social Welfare Act 1971:”.
+  - **(a)**
 
-- **((3))** Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Guardianship Act—
+  - **(b)** to a Child Welfare Officer shall hereafter be read as a reference to a social worker.
 
-  - **((a))** To the Superintendent of Child Welfare shall hereafter be read as a reference to the Director-General:
+## History
 
-  - **((b))** To a Child Welfare Officer shall hereafter be read as a reference to a Social Worker.
+- Section 27(1): repealed, on 1 January 1980, by section 3(2) of the Guardianship Amendment Act 1979 (1979 No 52).
+- Section 27(2): repealed, on 1 January 1980, by section 3(2) of the Guardianship Amendment Act 1979 (1979 No 52).
+- Section 27(3)(a): repealed, on 1 October 1999, by section 14(a) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

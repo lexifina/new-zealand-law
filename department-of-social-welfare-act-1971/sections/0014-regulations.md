@@ -1,7 +1,7 @@
 # Section 14: Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+*[repealed]*
 
-- **((a))** Providing for the procedures to be followed by any committees appointed by the Minister under section 13 of this Act:
+## History
 
-- **((b))** Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- Section 14: repealed, on 1 April 1990, by section 33(1) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

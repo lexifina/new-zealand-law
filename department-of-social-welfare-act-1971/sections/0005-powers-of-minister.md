@@ -1,3 +1,7 @@
 # Section 5: Powers of Minister
 
-The Minister may, for the purpose of enabling the Department to carry out any of its functions in respect of which it is under his control, give to the Director-General such directions as he thinks fit.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 1 April 1990, by section 33(1) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

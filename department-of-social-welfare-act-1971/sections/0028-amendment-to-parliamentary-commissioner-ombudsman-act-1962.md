@@ -1,5 +1,7 @@
 # Section 28: Amendment to Parliamentary Commissioner (Ombudsman) Act 1962
 
-The Parliamentary Commissioner (Ombudsman) Act 1962 is hereby amended by repealing the item The Social Security Department in Part I of the Schedule, and by inserting, after the item The Department of Scientific and Industrial Research in that Part, the following item:
+*[repealed]*
 
-“The Department of Social Welfare”.
+## History
+
+- Section 28: repealed, on 26 June 1975, by section 33(1) of the Ombudsmen Act 1975 (1975 No 9).

@@ -1,5 +1,7 @@
 # Section 17: Acting Commissioners
 
-- **((1))** Section 7 of the Social Security Act 1964 is hereby amended by inserting in subsection (1), after the word appointed, the words under the State Services Act 1962
+*[repealed]*
 
-- **((2))** Section 8 of the Social Security Act 1964 is hereby repealed.
+## History
+
+- Section 17: repealed, on 23 June 1987, by section 2(5) of the Social Security Amendment Act 1987 (1987 No 106).
