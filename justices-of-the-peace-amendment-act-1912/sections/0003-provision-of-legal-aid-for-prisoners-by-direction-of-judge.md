@@ -1,0 +1,3 @@
+# Section 3: Provision of legal aid for prisoners by direction of Judge.
+
+At any time before or during the trial of a person accused of an indictable offence the Judge of the Supreme Court before whom such trial is to be or is being held may, if he is satisfied that the means of the accused are insufficient to enable him to obtain legal aid in the preparation and conduct of his defence and that it is desirable in the interests of justice that he should have such aid, direct that counsel be provided to assist the accused in the preparation and conduct of his defence, in which case the Minister shall take steps accordingly.
