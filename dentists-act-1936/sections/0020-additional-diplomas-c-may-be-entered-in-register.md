@@ -1,0 +1,3 @@
+# Section 20: Additional diplomas, &c., may be entered in register.
+
+Every dentist who obtains any approved dental diploma, other than that by virtue whereof he is registered, may apply to the Council to amend the register so far as it relates to the qualifications of that dentist; and on such application the Council, if satisfied that the applicant is entitled to the diploma in respect of which the application is made and that the diploma is one of a kind approved by the Council for the purposes of this section, shall direct the Director-General to amend the register accordingly, and the Director-General shall thereupon insert in the register particulars as to that diploma.

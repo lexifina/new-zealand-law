@@ -1,0 +1,3 @@
+# Section 29: Legal representative of deceased dentist may carry on business for limited period.
+
+On the death of any dentist actually carrying on the business of dentistry at the time of his death, it shall be lawful for his legal representative (with a view to the disposal of the goodwill) to continue such business under the management of a dentist for not more than ten years from the date of death; or if it is shown to the satisfaction of the Council that it is or may be impracticable satisfactorily to dispose of such business within such period, then for such further period or periods as may be allowed by the Council.

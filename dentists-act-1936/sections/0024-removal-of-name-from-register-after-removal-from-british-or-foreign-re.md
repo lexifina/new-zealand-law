@@ -1,0 +1,7 @@
+# Section 24: Removal of name from register after removal from British or foreign register.
+
+- **((1))** If the Council is satisfied that any person registered in New Zealand, on the grounds mentioned in paragraph (*a*) of subsection one of section nine of this Act, has since been removed for misconduct from any register of dentists in the United Kingdom or elsewhere in His Majesty’s dominions, or that any person registered in New Zealand on the grounds mentioned in paragraph (*c*) or paragraph (d) of subsection one of the said section nine has since been removed for misconduct from any register of dentists or dental practitioners, it may, with the consent in writing of the Attorney-General, by writing under the hand of the Chairman, direct the removal of his name from the register; and the name shall be removed accordingly.
+
+- **((2))** Notice of its intention to direct the removal of any name from the register pursuant to this section shall be given by the Council to the person affected, either personally or, if his whereabouts are unknown, by advertisement in such manner as the Council thinks sufficient, and his name shall not be removed from the register before the expiration of one month from the date of such notice.
+
+- **((3))** Any person whose name has been removed from the register by direction of the Council acting or purporting to act under the authority of this section may appeal to the Supreme Court, which may make such order in the matter as it thinks just, having regard to the merits of the case and to the public welfare.
