@@ -1,0 +1,8 @@
+# Family Proceedings Amendment Act 1988
+
+- Act 1988 No 185
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Protected earnings](sections/0002-protected-earnings.md)
