@@ -1,0 +1,46 @@
+# Community Trusts Act 1999
+
+- Act 1999 No 54
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Purpose of this Act](sections/0002-purpose-of-this-act.md)
+- [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+
+*Trustees of Community Trusts*
+
+- [Section 5: Appointment of trustees](sections/0005-appointment-of-trustees.md)
+- [Section 6: Resignation and removal of trustees](sections/0006-resignation-and-removal-of-trustees.md)
+- [Section 7: Disqualification of trustees](sections/0007-disqualification-of-trustees.md)
+- [Section 8: Liability insurance for trustees](sections/0008-liability-insurance-for-trustees.md)
+- [Section 9: Indemnities of trustees void](sections/0009-indemnities-of-trustees-void.md)
+- [Section 10: Trustees not to be employed by successor companies](sections/0010-trustees-not-to-be-employed-by-successor-companies.md)
+
+*Regional Identity and Purposes of Community Trusts*
+
+- [Section 11: Regional identity of community trusts](sections/0011-regional-identity-of-community-trusts.md)
+- [Section 12: Purposes of community trusts](sections/0012-purposes-of-community-trusts.md)
+
+*Operational Requirements Relating to Community Trusts*
+
+- [Section 13: Community trusts must comply with Financial Reporting Act 1998](sections/0013-community-trusts-must-comply-with-financial-reporting-act-1998.md)
+- [Section 14: Trustees must hold public meeting](sections/0014-trustees-must-hold-public-meeting.md)
+
+*Contents of Trust Deeds*
+
+- [Section 15: Provisions required in trust deed](sections/0015-provisions-required-in-trust-deed.md)
+- [Section 16: Trust deed and amendments not to be inconsistent with this Act](sections/0016-trust-deed-and-amendments-not-to-be-inconsistent-with-this-act.md)
+
+*Restructuring of Community Trusts*
+
+- [Section 17: Merger of community trusts](sections/0017-merger-of-community-trusts.md)
+- [Section 18: Formation of separate community trusts in place of existing community trust](sections/0018-formation-of-separate-community-trusts-in-place-of-existing-community.md)
+
+*Other Matters*
+
+- [Section 19: Sale of shares in trustee bank’s successor company](sections/0019-sale-of-shares-in-trustee-banks-successor-company.md)
+- [Section 20: Section 64 of Reserve Bank of New Zealand Act 1989 not to apply to community trusts](sections/0020-section-64-of-reserve-bank-of-new-zealand-act-1989-not-to-apply-to-com.md)
+- [Section 21: Application of Trustee Act 1956 not affected](sections/0021-application-of-trustee-act-1956-not-affected.md)
+- [Section 22: Fees](sections/0022-fees.md)
