@@ -1,0 +1,3 @@
+# Section 3: Copies of register to be evidence in certain cases.
+
+All copies of registers heretofore deposited with and used or accepted by any Registrar of Deeds or District Land Registrar for the purpose aforesaid, and all such copies as are, with the assent of such Registrar, at any time hereafter so deposited, whether in respect of alterations heretofore made or which may hereafter be made in the boundaries of any Land or Deeds Registration District, shall for all purposes of the said Acts have the force and effect of the original registers, and shall, as regards the lands affected by such alterations, be deemed to be the original registers, and be admissible in evidence as such.
