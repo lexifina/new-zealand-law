@@ -1,0 +1,3 @@
+# Section 13: Recovery of unemployment-relief tax in Magistrate’s Court. Cf. 1923, No. 21, p. 139
+
+In any action in a Magistrate’s Court for the recovery of unemployment-relief tax, if the summons is served on the defendant at least thirty days before the day appointed for hearing, then, unless within the time limited by law for filing a notice of intention to defend an action in that Court notice of that intention is duly filed by or on behalf of the defendant, judgment shall be given for the amount claimed and costs without allowing any defence, and without it being necessary for any person to appear in Court on behalf of the Crown or to prove the liability of the defendant.
