@@ -1,0 +1,3 @@
+# Section 2: Sanctioning of Order in Council directing transfer of resources between classes of outputs
+
+The Public Finance (Transfers Between Outputs) Order 1997 is sanctioned.
