@@ -1,0 +1,3 @@
+# Section 26: Replacement certificates
+
+Where a certificate of registry or provisional certificate of registry or certificate of registration or provisional certificate of registration is mislaid or lost or destroyed, the Registrar shall, upon application made in writing by the owner or the master of the ship and accompanied by such documents and information as the Registrar may require, grant a new certificate in place of that certificate.

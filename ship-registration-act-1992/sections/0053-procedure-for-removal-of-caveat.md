@@ -1,0 +1,7 @@
+# Section 53: Procedure for removal of caveat
+
+- **((1))** Any person notified or required to be notified under section 52 of this Act of the entry in the Register of a caveat may apply to the High Court for an order that the caveat be removed.
+
+- **((2))** On an application for the removal of a caveat, the caveator has the onus of establishing why the caveat should not be removed.
+
+- **((3))** The Court may, upon proof that notice of the application has been served on the caveator or the caveator’s solicitor or agent, make such order, either *ex parte* or otherwise, as the Court thinks fit.

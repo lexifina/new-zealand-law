@@ -1,0 +1,3 @@
+# Section 54: When caveat to lapse
+
+A caveat entered in the Register in respect of a ship or a share in a ship shall, unless an order to the contrary is made by the High Court and served on the Registrar, be deemed to have lapsed upon the expiration of 28 days after notice is given by the Registrar by registered post to the caveator that the person or each person entered in the Register as an owner or part-owner of the ship or share or a person having a right to register a dealing with the ship or share, as the case may be, has applied for the registration of any dealing with the ship or share.

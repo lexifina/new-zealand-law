@@ -1,0 +1,3 @@
+# Section 85: Power to appoint or recognise persons as proper officers
+
+For the purposes of this Act, the Minister may from time to time, by notice in the *Gazette*, appoint or recognise any person as a proper officer in relation to a port in a foreign country.
