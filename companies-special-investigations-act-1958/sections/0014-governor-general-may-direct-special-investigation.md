@@ -1,0 +1,5 @@
+# Section 14: Governor-General may direct special investigation
+
+- **((1))** In any case where, under any Order in Council, the provisions of this Act apply to any company but neither the company nor any of its assets is subject to receivership under this Act, the Governor-General in Council may at any time and from time to time appoint one or more competent inspectors to investigate the affairs of that company or any other such company to which this Act applies, and to report thereon to the Court and in such other manner (if any) as he may direct.
+
+- **((2))** A copy of every Order in Council under this Act relating to the company shall be filed in such office of the Court as the Order in Council appointing the inspector or inspectors may specify, and thereupon the last-mentioned Order in Council shall in all respects be equivalent to and shall have the same effect and consequences as an order made by the Court under the authority of section one hundred and sixty-eight of the Companies Act 1955.

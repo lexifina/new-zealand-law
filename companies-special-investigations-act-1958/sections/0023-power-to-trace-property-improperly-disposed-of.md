@@ -1,0 +1,7 @@
+# Section 23: Power to trace property improperly disposed of
+
+- **((1))** In any case where, whether before or after the passing of this Act, any property has been acquired by any person in circumstances which cause it to be just and equitable that he should hold the property upon trust for any company or companies to which this Act applies, or any property so acquired has been improperly disposed of, or any property of any company or companies incorporated in New Zealand to which this Act applies, or any property in New Zealand of any company or companies not incorporated in New Zealand to which this Act applies has been improperly disposed of, whether or not the property has become subject to a trust, the Court, if it thinks fit, may order that the property be transferred or delivered to the receiver or liquidator of that company, or of those companies or any of those companies, or may order that any person who acquired or received the property or his administrator shall pay to the receiver or liquidator of that company, or of those companies or any of those companies, a sum not exceeding the value of the property; and for the purpose of giving effect to any such order the Court may make such further order as it thinks fit:
+
+  Provided that no such order shall deprive any other person of any estate or interest in the property if the estate or interest was acquired in good faith and for valuable consideration.
+
+- **((2))** Nothing in this section shall restrict the operation of section three hundred and nine of the Companies Act 1955.
