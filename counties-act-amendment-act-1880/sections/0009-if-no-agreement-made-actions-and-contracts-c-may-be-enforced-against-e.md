@@ -1,0 +1,3 @@
+# Section 9: If no agreement made, actions and contracts, &c, may be enforced against either of such counties.
+
+If no agreement is made within two months after such merger is effected, then any action pending at the time of such merger against the Road Board, or any contract, liability, or engagements of such Board then remaining unperformed or outstanding, may respectively be continued and enforced against either of the corporations of the counties into which such road district has been merged, at the option of any person having the legal right to continue such action or carry on or enforce any such contract, liability, or engagement.
