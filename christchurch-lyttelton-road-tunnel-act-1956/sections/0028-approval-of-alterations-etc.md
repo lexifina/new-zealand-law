@@ -1,0 +1,5 @@
+# Section 28: Approval of alterations, etc.
+
+- **((1))** When the Authority, whether pursuant to a direction of the Minister or otherwise, makes any alteration or variation in any plans, specifications, or conditions of contract approved under section twenty-seven of this Act, it shall cause the amended plans, specifications, or conditions of contract to be submitted to the local authorities by which they were approved, and to the Minister, and the provisions of sections twenty-five to twenty-seven of this Act shall, with the necessary modifications, apply thereto.
+
+- **((2))** Where the Authority makes any alteration or variation to any plans, specifications, or conditions of contract during the course of the construction of any part of the tunnel to which the alteration or variation relates, no further work in connection with the construction of that part shall, without the consent of the Minister, take place until the alteration or variation has been finally approved in accordance with this section.
