@@ -1,5 +1,7 @@
-# Section 2: Section 26 of Reserves and other Lands Disposal Act, 1941 (as to revaluations of Crown and settlement land), amended.
+# Section 2: Section 26 of Reserves and other Lands Disposal Act 1941 (as to revaluations of Crown and settlement land), amended
 
-### 1941, No. 21.
+*[repealed]*
 
-Section twenty-six of the Reserves and other Lands Disposal Act, 1941, is hereby amended by omitting from subsection one the words nineteen hundred and forty-three, and substituting the words nineteen hundred and forty-five.
+## History
+
+- Section 2: repealed, on 1 April 1949, by section 185(1) of the Land Act 1948 (1948 No 64).

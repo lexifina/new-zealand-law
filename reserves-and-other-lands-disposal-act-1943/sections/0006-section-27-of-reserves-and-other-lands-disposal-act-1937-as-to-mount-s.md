@@ -1,10 +1,7 @@
-# Section 6: Section 27 of Reserves and other Lands Disposal Act, 1937 (as to Mount Smart Domain), amended.
+# Section 6: Section 27 of Reserves and other Lands Disposal Act 1937 (as to Mount Smart Domain), amended
 
-### 1937, No. 39
+*[repealed]*
 
-Section twenty-seven of the Reserves and other Lands Disposal Act, 1937, is hereby amended as follows:—
+## History
 
-- **((a))** By omitting from subsection two the words of one penny:
-
-- **((b))** By adding to the said subsection two the following words:
-  The royalty shall be one penny for each cubic yard quarried or extracted before the first day of June, nineteen hundred and forty-three, and threepence for each cubic yard quarried or extracted on or after that date.
+- Section 6: repealed, on 3 April 1985, by section 5(b) of the Auckland Regional Authority (Mount Smart) Expenditure Act 1985 (1985 No 1 (L)).
