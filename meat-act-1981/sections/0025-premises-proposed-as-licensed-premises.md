@@ -1,0 +1,5 @@
+# Section 25: Premises proposed as licensed premises
+
+- **((1))** Subject to any regulations made under this Act, where any person proposes to erect any premises, or to reconstruct or adapt any existing premises, with the intention that they be used as premises for which a licence is required under this Act, he shall, before the work is commenced, submit to the Director-General, in a form approved by him, the plans (including a site plan) and specifications thereof and its equipment for his approval, and shall at the same time give to the local authority of the district in which the premises are situated or are intended to be situated, written notice that the plans and specifications have been submitted to the Director-General in accordance with this section.
+
+- **((2))** The Director-General shall undertake to grant a licence in respect of the premises if the plans and specifications submitted to him are approved by him and the premises are completed to his satisfaction, the provisions of this Act have been complied with, and the licence is duly applied for within 12 months after the date of undertaking, or within such extended time as he may allow.

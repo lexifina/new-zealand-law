@@ -1,0 +1,7 @@
+# Section 44: Disposition of inspection fees
+
+- **((1))** Such proportion of any prescribed fees payable in respect of the inspection of pigs or of meat derived from pigs as the Minister of Finance may from time to time approve shall, pursuant to section 52 of the Public Finance Act 1977, be paid to the Pork Industry Council, and shall be applied by that Council for such purposes in the furtherance of the interests of pig producers in New Zealand as it thinks fit.
+
+- **((2))** In addition to the power conferred by subsection (1) of this section, such proportion of any prescribed fees payable in respect of the inspection of stock or of meat derived from stock as the Minister may from time to time approve shall, pursuant to section 52 of the Public Finance Act 1977, be paid to Federated Farmers of New Zealand Incorporated for the purpose of assisting that body to defray expenses incurred or to be incurred in carrying on such of the activities of its head office as the Minister from time to time specifies.
+
+- **((3))** In addition to the powers conferred by subsection (1) and subsection (2) of this section, such proportion of any prescribed fees payable in respect of the inspection of cattle (excluding bobby calves) or meat derived from cattle (excluding bobby calves) as the Minister may from time to time approve shall, pursuant to section 52 of the Public Finance Act 1977, be contributed to such scheme approved by the Minister as may be implemented to assist in disease eradication from cattle.
