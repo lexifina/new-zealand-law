@@ -1,0 +1,3 @@
+# Section 6: Residence-site may be extended and leased.
+
+Where any licensee has taken up land under the authority of section ten of the principal Act, and has resided thereon for not less than one year, and has otherwise fulfilled the conditions prescribed by regulations with respect thereto, he may apply to the Commissioner to extend the area that he may occupy to not exceeding ten acres, and to grant him a lease of such extended area; and the Commissioner may grant such lease for such term, at such rent, and on such conditions as to the effecting of improvements and otherwise as are prescribed by regulations.
