@@ -1,0 +1,5 @@
+# Section 8: If lands so set aside.
+
+If such land be so reserved and set apart, the provisions of the sixty-third and sixty-fourth sections of The Immigration and Public Works Act Amendment Act, 1871, shall nevertheless not apply to such land, but the proceeds of the sale or other disposition of such land, and of all promissory notes or other securities given by the said Corporation under the said contract, and all interest paid on such notes or securities, shall be paid from time to time as received in cash by the Colonial Treasurer into the special fund under the said Act, and be dealt with as provided by the fourteenth section of the said Act; and whenever all the moneys raised under the said Act, and interest thereon and charges incurred in raising the same, shall have been paid out of such proceeds of the said land or by charging the same against the Province, the Colonial Treasurer shall pay such proceeds into the Land Fund of such Province.
+
+The securities given under the contract hereinbefore mentioned shall not be deemed proceeds of such land for the purposes of this section until the same have been discharged by the said Corporation.

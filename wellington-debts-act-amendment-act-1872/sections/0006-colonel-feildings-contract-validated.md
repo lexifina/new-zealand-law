@@ -1,0 +1,6 @@
+# Section 6: Colonel Feilding’s contract validated.
+
+Whereas by deed dated the twenty-sixth day of December, one thousand eight hundred and seventy-one, a contract was entered into between the Governor in the name of Her Majesty of the one part, and the Emigrant and Colonist’s Aid Corporation (Limited), of London, in England, of the other part, for the sole occupation of the lands described in the Schedule hereto (a copy of which deed has been laid before both Houses of the General Assembly in this Session of Parliament):
+And whereas by the said contract it is amongst other things provided that the Governor shall make regulations for the sale occupation and disposal of the said lands on certain terms in the said contract mentioned:
+And whereas doubts are entertained whether the Governor was empowered to enter into such contracts or to make such regulations, and it is expedient to remove such doubts:
+Be it therefore enacted that the Governor shall be deemed at the time of the making of the said contract to have had full power and authority to enter into the said contract and to carry out the same, and to have had and now to have power to make regulations for carrying out the terms of such contract, and generally such regulations and proclamations as in the said contract mentioned or referred to.
