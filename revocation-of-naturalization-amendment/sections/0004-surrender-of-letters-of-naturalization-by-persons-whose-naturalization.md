@@ -1,0 +1,3 @@
+# Section 4: Surrender of letters of naturalization by persons whose naturalization has been revoked before passing of this Act.
+
+All the provisions of this Act shall apply to persons whose naturalization has been revoked before the passing of this Act, except only that in the case of such persons the words within one month after the commencement of this Act shall be substituted in section three hereof for the words within one month after the publication in the *Gazette* of an Order in Council revoking the naturalization of the person to whom such certificate or letters of naturalization relate.
