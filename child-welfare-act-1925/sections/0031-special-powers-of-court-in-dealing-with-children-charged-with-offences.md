@@ -1,0 +1,3 @@
+# Section 31: Special powers of Court in dealing with children charged with offences.
+
+When a child is brought before a Children’s Court charged with any offence, it shall not be necessary for the Court to hear and determine the charge, but the Court may, in its discretion, after taking into consideration the parentage of the child, its environment, history, education, mentality, disposition, and any other relevant matters, make an order committing the child to the care of the Superintendent, or make any other order in relation to the child that the Court would have power to make if a complaint in respect of the child had been made under section thirteen hereof.

@@ -1,0 +1,8 @@
+# Section 20: Children to whom this Act relates to be placed in suitable homes or situations subject to approved conditions.
+
+- **((1.))** The Superintendent or any officer of the Child Welfare Branch authorized by the Superintendent in that behalf may, subject to such conditions as may be prescribed by regulations under this Act, arrange for any suitable person to take charge of any child committed to the care of the Superintendent or in respect of whom the Superintendent has assumed control, on such terms as to the maintenance, education, training, and employment of the child, and of the payment (if any) to be made by the Superintendent in respect of its maintenance, and, in the case of children whose services are to be paid for, the payment of wages, as may be agreed on between the parties, with the approval of the Minister.
+  The approval of the Minister given pursuant to this subsection may be general in its application, or may apply to any particular child or children or classes of children.
+
+- **((2.))** The Superintendent, or any officer of the Child Welfare Branch acting with the authority of the Superintendent, may at any time, in his absolute discretion, cancel any arrangement or agreement made under this section, and may thereupon take possession of the child, by force if necessary, and may place it in an institution under this Act, or may arrange for its being taken charge of by any other suitable person.
+
+- **((3.))** Where the person in whose charge any child is placed pursuant to this section is the parent of the child no payment in respect of its maintenance shall be made under this section, save with the express approval of the Minister.

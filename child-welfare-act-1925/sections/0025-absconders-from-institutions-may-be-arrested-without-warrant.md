@@ -1,0 +1,3 @@
+# Section 25: Absconders from institutions may be arrested without warrant.
+
+Every inmate of an institution who escapes or is removed therefrom, or from other lawful custody as such inmate, or who refuses or neglects to return to an institution or to other lawful custody when directed so to do by the Superintendent or a Child Welfare Officer, or by a person acting with the authority of the Superintendent, may be arrested without warrant by any constable or by any Child Welfare Officer to be dealt with in such manner as the Superintendent may direct in accordance with the provisions of this Act.

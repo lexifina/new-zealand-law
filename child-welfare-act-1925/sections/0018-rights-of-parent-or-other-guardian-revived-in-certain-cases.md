@@ -1,0 +1,3 @@
+# Section 18: Rights of parent or other guardian revived in certain cases.
+
+If any person so committed to the care of the Superintendent ceases to be an inmate of an institution under this Act before attaining the age of twenty-one years, then, unless some other person becomes entitled to the powers and rights of guardianship by virtue of the adoption of the child, or by appointment of the Supreme Court or otherwise, the child shall, on ceasing to be an inmate of an institution as aforesaid, be deemed to be under the guardianship of the person (if any) who would then have been his guardian if he had never been committed to the care of the Superintendent.

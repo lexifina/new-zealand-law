@@ -1,0 +1,9 @@
+# Section 41: Notification of birth of illegitimate child to be given to approved Child Welfare Officer.
+
+- **((1.))** Forthwith after the notification of the fact of the birth of an illegitimate child, given pursuant to section sixteen of the Births and Deaths Registration Act, 1924, it shall be the duty of the Registrar to notify a Child Welfare Officer, nominated by the Superintendent for the purpose, of the fact of such birth, and of the name and address of the mother.
+  On receipt of a notice under this section it shall be the duty of the Child Welfare Officer to make such inquiries as may be necessary to ascertain the condition of the child and its mother, and if satisfied that the case is one in which the welfare of the child requires that it should be cared for as provided by this Act he shall report such case to the Superintendent, who shall direct that such steps, if any, as in the circumstances he considers necessary be taken under this Act.
+
+- **((2.))** If the notification of any such birth has not disclosed the fact of the illegitimacy of the child the notice required by the last preceding subsection shall be given by the Registrar forthwith after the registration of the birth of the child pursuant to section seventeen of the said Act.
+
+- **((3.))** Every Child Welfare Officer who receives a notification under this section shall maintain, and aid in maintaining, the secrecy of all particulars contained in such notification, and shall not communicate any such particulars to any other person save so far as may be necessary for the proper performance of his duties under this Act.
+  Every Child Welfare Officer who fails to observe the obligation of secrecy imposed by this section may, if such failure is established to the satisfaction of the Public Service Commissioner, be dismissed from office without notice.
