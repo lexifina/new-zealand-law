@@ -1,0 +1,3 @@
+# Section II: Extension of civil jurisdiction.
+
+Every case of a civil nature such as may at present be lawfully tried in a District Court when the claim or demand shall exceed twenty pounds and not exceed one hundred pounds may be tried in any District Court with respect to which this section of this Act shall be in operation when the claim or demand shall exceed twenty pounds and not exceed two hundred pounds provided that in every such case where the claim or demand exceeds one hundred pounds it shall be at the election of the party suing or proceeding whether he will sue or proceed in a District Court or in the Supreme Court of New Zealand.
