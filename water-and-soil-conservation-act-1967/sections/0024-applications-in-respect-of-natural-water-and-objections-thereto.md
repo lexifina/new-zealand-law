@@ -1,0 +1,27 @@
+# Section 24: Applications in respect of natural water, and objections thereto
+
+- **((1))** Any Council, the Regional Water Board of the same or any other region, any public authority, or any officer or employee at the direction (whether general or special) of any of them, or any person whatsoever, may apply in writing in the prescribed form to the Regional Water Board for the region in which the natural water or soil affected by the application exists for any right under subsection (3) of section 21 of this Act.
+
+- **((2))** The reasonable expenses and costs of the Board and of the applicant and other parties to the application, shall be borne as the Board may direct or left where they fall:
+
+  Provided that the Board may, if it thinks fit, require payment of a deposit against expenses and costs before dealing with any application, and may reserve its decision in respect of final allocation of expenses and costs for separate consideration and decision when ascertained.
+
+- **((3))** Subject to the provisions of this Act and of any regulations made thereunder, the Board shall publicly notify the receipt and nature of every application made to it under this section or under section 21 of this Act, including the natural water resource affected or proposed to be affected, and state in the notice the time and last day when and the place where written objections or submissions concerning the matter, supported in appropriate cases by statutory declaration, will be received.
+
+- **((4))** Any Council, Board, public authority, or person may, at any time within twenty-eight days after the date of the public notification of any such application, lodge with the Board an objection to the application on the ground that the grant of the application would prejudice its or his interests or the interests of the public generally.
+
+- **((5))** Every application and every objection thereto made under this section or under section 21 of this Act, and every other matter brought before the Board or any Tribunal under this section or under section 21 of this Act, shall be in writing setting out the grounds upon which the applicant or objector relies, and, unless dispensed with by the Board, shall be supported by a statutory declaration verifying the contents thereof.
+
+- **((6))** Every applicant and every objector to an application shall have the right to be heard in person or by counsel in respect of the application if his application or objection claims that right and his application or objection complies in every other respect with the requirements of this Act and of any regulations made thereunder; and, whether the application or objection so claims or not, the Board or Tribunal to which any hearing is delegated under this Act shall have the right to require the attendance of the applicant and of any objector or other person whose evidence might assist the Board or Tribunal; but, unless the applicant or objector asks in the application or objection to be heard, or the Board or Tribunal requires the attendance of any person, the Board or Tribunal may determine the matter after taking into account any statements in or filed in connection with the application or objection and the local and technical knowledge of its members.
+
+- **((7))** Upon or after the expiration of the period for receiving objections in respect of any matter, the Board shall decide whether it will itself adjudicate upon the matter, with or without formal hearing, or will refer the matter to a Tribunal for report and recommendation with or without formal hearing, and (if it decides to refer the matter to a Tribunal) shall appoint the Tribunal.
+
+- **((8))** A Tribunal under this section may consist of not more than five members, whether or not members of the Board, chosen for their knowledge and experience in matters of the nature under examination, and one of them shall be appointed by the Board as Chairman of the Tribunal.
+  A Tribunal may be a standing Tribunal to which matters of predetermined natures or of minor importance may be referred by the Chairman of the Board without awaiting preliminary consideration by the Board, or it may be a special Tribunal constituted for one or more specific references.
+  Appointment of any person to a standing or special Tribunal shall be no bar to his appointment to any other such Tribunal, and appointment to a Tribunal by one Board shall be no bar to appointment to any Tribunal by any other Board or Boards.
+
+- **((9))** Except as provided in this Act or by regulations made under this Act, the Board may regulate its own procedure and the procedure of its Tribunals in such a manner as it thinks fit, and, subject thereto, every Tribunal may regulate its own procedure as it thinks fit.
+
+- **((10))** The Board, after considering the matter, and the recommendations of the Tribunal where the matter has been referred to a Tribunal, shall issue its decision, and shall cause its decision to be publicly notified and notified to the applicant by notice in writing addressed to him at the address shown in his application.
+  In any case where an application is rejected, the substance of the reason for rejection shall be stated in the written notice to the applicant.
+  The Board shall forthwith notify every objector of its decision by notice in writing addressed to him at the address shown in his objection, and, where the objection is disallowed, the substance of the reason for the disallowance shall be stated in the written notice to the objector.

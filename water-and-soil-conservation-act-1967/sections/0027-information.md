@@ -1,0 +1,5 @@
+# Section 27: Information
+
+- **((1))** Every Council, Board, and other public authority concerned with natural water, shall, whenever so required by the Authority or any other Council, supply it with information concerning any matter within the jurisdiction of that Council, Board, or public authority, being information which the Authority or Council requiring the information considers necessary for the discharge of its duties.
+
+- **((2))** Every public authority concerned with natural water within any region, and every person who draws directly from or discharges waste or water into, or pollutes any natural water within any region, or conserves, dams, diverts, takes, uses, discharges, or otherwise directly affects any natural water within any region, shall, whenever so required by the Board of the region, supply it with information concerning the nature and extent of its activities in respect of that natural water, and the effects of those activities upon the natural water resources within the region.
