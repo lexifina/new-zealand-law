@@ -14,7 +14,7 @@
 - [Section 5: Savings relating to references and proceedings](sections/0005-savings-relating-to-references-and-proceedings.md)
 - [Section 6: Savings relating to brands, stamps, marks, etc](sections/0006-savings-relating-to-brands-stamps-marks-etc.md)
 
-*Transfer of Employees from Ministries of Agriculture and Forestry to New Ministry, Etc*
+*Transfer of employees from Ministries of Agriculture and Forestry to new Ministry, etc*
 
 - [Section 7: Transfer of employees](sections/0007-transfer-of-employees.md)
 - [Section 8: Protection of conditions of employment on transfer](sections/0008-protection-of-conditions-of-employment-on-transfer.md)
@@ -23,7 +23,7 @@
 - [Section 11: Powers of certain inspectors, etc, under Customs Orders](sections/0011-powers-of-certain-inspectors-etc-under-customs-orders.md)
 - [Section 12: Employees, etc, to act under direction of chief executive](sections/0012-employees-etc-to-act-under-direction-of-chief-executive.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 13: Delegation of all chief executive’s functions and powers under any enactment](sections/0013-delegation-of-all-chief-executives-functions-and-powers-under-any-enac.md)
 - [Section 14: Penalty for failure to pay statutory fees, etc](sections/0014-penalty-for-failure-to-pay-statutory-fees-etc.md)
@@ -34,4 +34,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Amended](schedules/9999-enactments-amended.md)
+- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)

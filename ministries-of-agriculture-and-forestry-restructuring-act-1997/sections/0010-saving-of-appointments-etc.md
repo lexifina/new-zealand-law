@@ -2,8 +2,8 @@
 
 The appointment of every statutory officer who is deemed by section 7 to have transferred to the new Ministry continues until the earliest of the following occurs:
 
-- **((a))** The term of appointment expires:
+- **(a)** the term of appointment expires:
 
-- **((b))** The person ceases employment in the new Ministry:
+- **(b)** the person ceases employment in the new Ministry:
 
-- **((c))** The appointment is revoked.
+- **(c)** the appointment is revoked.
