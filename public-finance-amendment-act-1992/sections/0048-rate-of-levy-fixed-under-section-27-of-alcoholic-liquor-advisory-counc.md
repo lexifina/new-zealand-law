@@ -1,0 +1,3 @@
+# Section 48: Rate of levy fixed under section 27 of Alcoholic Liquor Advisory Council Act 1976
+
+The rate at which the levy imposed by section 28 of the Alcoholic Liquor Advisory Council Act 1976 is to be payable on each basic unit of liquor of each of the classes of liquor referred to in section 26 of that Act shall, in respect of the period of 15 months commencing on the 1st day of April 1992 and ending with the close of the 30th day of June 1993, be the rate fixed by the Minister of Health under section 27 of that Act in respect of the financial year commencing on the 1st day of April 1992.
