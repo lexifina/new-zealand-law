@@ -1,0 +1,3 @@
+# Section 10: Special conditions (as to insurance, &c.) precedent to grant of permit.
+
+The Minister may, before granting any permit or temporary authority, call upon the applicant (whether or not at the time of making the application he was carrying on the service to which it relates) to furnish to the satisfaction of the Minister proof that any liability that may be incurred by him when operating the proposed service in respect of the death of or bodily injury to any person and in respect of loss of or damage to any property is covered by insurance or otherwise to such extent as the Minister deems reasonable, having regard to the nature and extent of the proposed service.
