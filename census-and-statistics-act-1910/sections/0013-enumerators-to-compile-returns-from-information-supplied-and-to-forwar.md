@@ -1,0 +1,3 @@
+# Section 13: Enumerators to compile returns from information supplied, and to forward same to Statistician.
+
+Every Enumerator shall, within twenty-one days after receipt from the Sub-Enumerators of all such forms, make out therefrom returns containing such particulars as are required of him by the Statistician, and shall sign and transmit the same to the Statistician, together with all the forms and declarations aforesaid as received from the several Sub-Enumerators, and together also with a declaration in the form numbered (2) in the Second Schedule hereto, or to the effect thereof, made and subscribed by himself before some Justice, who is hereby authorized and required to take the same.

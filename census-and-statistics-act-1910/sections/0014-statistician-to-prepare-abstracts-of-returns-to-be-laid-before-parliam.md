@@ -1,0 +1,3 @@
+# Section 14: Statistician to prepare abstracts of returns to be laid before Parliament.
+
+On receipt from the Enumerators of all returns and of all forms required to be filled up as before provided, the Statistician shall examine the same, and cause any defect or inaccuracy therein to be supplied or corrected as far as possible, and shall, with all convenient speed, prepare abstracts therefrom, and such abstracts shall be printed and laid before Parliament,
