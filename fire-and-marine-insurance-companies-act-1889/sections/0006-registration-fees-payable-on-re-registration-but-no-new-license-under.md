@@ -1,0 +1,3 @@
+# Section 6: Registration fees payable on re-registration, but no new license under Stamp Act, 1882, necessary.
+
+On the re-registration of a company under the preceding provisions of this Act, such company shall be liable to pay all fees which may be chargeable under The Companies Act, 1882, in respect thereof, but shall not be liable for and during the year in which such re-registration has been effected to obtain any fresh license or to pay any duty under sections one hundred and one and one hundred and two of The Stamp Act, 1882, and the annual license already issued in respect of such company shall continue in force, and be available for such re-registered company for the remaining part of such year only.
