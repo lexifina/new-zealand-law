@@ -1,0 +1,5 @@
+# Section 6: Members not to hold office of emolument under Government.
+
+No Member elected under the provisions of this Act to serve in the House of Representatives, and no Maori Member who shall be summoned to the Legislative Council, shall be capable of being appointed to any office of emolument under the General Government of the Colony so long as he may be a Member of the General Assembly.
+And if any such Member of either branch of the Legislature shall at the time of his being summoned or elected hold any such office of emolument as aforesaid, the salary or emolument of such office shall neither be increased nor diminished during such time as he may be a Member of the General Assembly:
+Provided that the provisions of this clause shall not apply to the holding a seat in the Executive Council, or holding an appointment as adviser or assessor of or in connection with the Executive Council, and receiving salary only in respect of such seat or such appointment—such seat or appointment being held on the ordinary tenure of responsible government.

@@ -1,0 +1,3 @@
+# Section 4: Members for districts to remain such Members although districts altered.
+
+The person who at the time of the making and publication of any Proclamation altering the boundaries of any Maori Electoral District is the Member of the House of Representatives for such district, shall (if in all other respects duly qualified) be and be deemed to be the Member for such one of the Maori Electoral Districts affected by such alteration as the Governor shall in and by any such Proclamation appoint, as if such Member had been originally elected for such Electoral District so altered as aforesaid.
