@@ -1,0 +1,3 @@
+# Section IV: District Registrar may cause a corrected Map to be made.
+
+In any of the before mentioned cases the District Registrar may cause the Map of the allotment or parcel on the Crown Grant to be corrected in conformity with the occupation or holding of the Land and for that purpose may cause a true and correct Map to be made of such allotment or parcel in conformity with such occupation or holding by some qualified Surveyor to be nominated by him in that behalf and such Map shall be made within a time to be limited in that behalf by the District Registrar and according to the instructions of the District Registrar Provided that no lands shall be included in any such corrected map over which the Title of the Aboriginal Inhabitants shall not have been extinguished.

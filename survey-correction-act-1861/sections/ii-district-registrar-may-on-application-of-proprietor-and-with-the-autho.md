@@ -1,0 +1,3 @@
+# Section II: District Registrar may on application of Proprietor and with the authority of the Registrar-General take proceedings.
+
+When upon the examination of Title to any Land under The Land Registry Act 1860 it shall appear to any District Registrar that in the cases hereinafter mentioned a question of Title to Land has arisen the District Registrar may upon the application of the person claiming to be Proprietor of the Land about which such question shall have arisen apply to the Registrar-General for authority to take such proceedings and such proceedings may be taken as are hereinafter mentioned.
