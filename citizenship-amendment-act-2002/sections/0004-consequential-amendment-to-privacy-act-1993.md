@@ -1,0 +1,6 @@
+# Section 4: Consequential amendment to Privacy Act 1993
+
+The Third Schedule of the Privacy Act 1993 (1993 No 28) is amended by inserting, after the item relating to the Social Security Act 1964, the following item:
+
+| Citizenship Act 1977 | Section 26A |
+| --- | --- |
