@@ -1,0 +1,3 @@
+# Section 6: Application of sections 30 and 31 of said Act.
+
+Every officer and person now in the Civil Service who has entered such service prior to the passing of the Amendment Act, and who would be entitled to claim a retiring allowance under The Civil Service Act, 1866, shall be entitled to reckon in the computation of his retiring allowance the time during which he was in the employment of the New Zealand Company or in the service of any Provincial Government; and the provisions of sections thirty and thirty-one of the said Act shall extend and apply to all such officers and persons accordingly.
