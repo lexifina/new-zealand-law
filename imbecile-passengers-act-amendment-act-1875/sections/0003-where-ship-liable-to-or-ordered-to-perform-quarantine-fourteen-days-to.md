@@ -1,0 +1,3 @@
+# Section 3: Where ship liable to or ordered to perform quarantine, fourteen days to count from certificate of performance.
+
+In every case where any ship shall have performed quarantine, in accordance with The Public Health Act, 1872, the period of fourteen days after her arrival, mentioned in the third section of The Imbecile Passengers Act, 1873, as amended by this Act, shall be deemed to have commenced from the day of the date on which a certificate that such ship has duly performed quarantine shall have been approved and allowed, in accordance with the seventy-seventh section of The Public Health Act, 1872.
