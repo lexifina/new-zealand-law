@@ -1,0 +1,9 @@
+# Section 46: Safe custody of voting papers
+
+- **((1))** Every Deputy Returning Officer shall give to the Returning Officer a receipt specifying the total number of voting papers received by him, and shall be personally responsible for the safe custody of all such voting papers from the time they are received by him until they are issued or otherwise disposed of by him in accordance with this Act.
+
+- **((2))** Every Deputy Returning Officer shall be personally responsible for the safe custody of all voting papers used at the polling booth at which he presides from the time each voting paper was placed in the ballot box by the voter until the parcel of used voting papers has been delivered to the Returning Officer as provided in this Act and the Deputy Returning Officer has obtained from the Returning Officer a receipt in writing for the parcel, which receipt the Returning Officer is in all cases required to give on that delivery.
+
+- **((3))** In like manner the Returning Officer shall be personally responsible for the safe custody of all voting papers used at the polling booth at which he presides until they have been sent to the Registrar of the nearest Magistrate’s Court as required by section 45(1) of this Act, and also for the safe custody of all parcels of used voting papers for which he has given a receipt to a Deputy Returning Officer, until they have been sent by him to the Registrar of the nearest Magistrate’s Court as aforesaid.
+
+- **((4))** Every Returning Officer or Deputy Returning Officer who fails to take reasonable steps to secure the safe custody of all voting papers for which he is responsible, with the result that any such voting paper is removed from his custody, commits an offence, and is liable to imprisonment for a term not exceeding 1 year or a fine not exceeding $ 200, or to both.

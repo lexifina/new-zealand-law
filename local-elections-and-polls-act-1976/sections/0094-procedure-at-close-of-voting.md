@@ -1,0 +1,5 @@
+# Section 94: Procedure at close of voting
+
+- **((1))** As soon as practicable after the close of voting or, in the case of an election conducted pursuant to Part IV of this Act, the close of voting on the last day of the polling period, the Deputy Returning Officer in charge of a mobile polling place shall, if so directed by the Returning Officer, transfer unopened every ballot box, together with all voting papers, rolls, and other papers and equipment used or issued for use in the mobile polling place in connection with the election, to another polling place used for the election, and shall there undertake, in the presence of such scrutineers as are appointed to the mobile polling place as are present and such poll clerks as are likewise appointed, the duties imposed upon him by section 39 of this Act.
+
+- **((2))** For the purposes of the election, section 39(2) of this Act shall have effect as if the words the name and number of the polling booth were omitted in respect of parcels made up by the Deputy Returning Officer at a mobile polling place.

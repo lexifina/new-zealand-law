@@ -1,0 +1,3 @@
+# Section 93: Stationing of mobile polling place adjacent to ordinary polling place
+
+The Returning Officer may, if he thinks fit, station any mobile polling place at or adjacent to any other polling place at such times as he may determine between the hours of 9 a.m. and 7 p.m. on polling day, or, in the case of an election conducted pursuant to Part IV of this Act, at any time within the hours specified in or fixed pursuant to section 82 of this Act, not being times of which public notice has been given pursuant to section 92 of this Act; and, for the purposes of this Act, the mobile polling place shall be deemed to be a polling place at that other polling place while so stationed there.

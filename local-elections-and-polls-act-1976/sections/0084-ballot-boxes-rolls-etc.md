@@ -1,0 +1,3 @@
+# Section 84: Ballot boxes, rolls, etc.
+
+Ballot boxes containing votes exercised, and all rolls, unused voting papers, counterfoils, and other material used in connection with the election, shall immediately on the close of the voting on each day of the polling period, except the last day of the polling period, be placed in a locked and fireproof room or in one or more fireproof containers in a locked room by the Returning Officer, or by the Deputy Returning Officer in charge of any polling place in accordance with the directions given him by the Returning Officer, and shall not be removed from that room until they are required for the conduct of the election on the following day.

@@ -1,0 +1,3 @@
+# Section 101: Who may be respondent
+
+Any candidate in the case of an election or any 6 electors in the case of a poll, and, if the petition complains of the conduct of the election or poll by the Returning Officer or a Deputy Returning Officer, the Returning Officer or that Deputy Returning Officer, may, at any time before the commencement of the inquiry, file in the Court in which the petition is filed a notice in writing of his or their intention to oppose the petition, and thereupon the candidate or electors or the Returning Officer or Deputy Returning Officer giving the notice shall be deemed to be the respondent or respondents to the petition.
