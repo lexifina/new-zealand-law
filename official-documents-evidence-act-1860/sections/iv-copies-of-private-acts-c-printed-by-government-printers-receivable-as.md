@@ -1,0 +1,3 @@
+# Section IV: Copies of Private Acts &c., printed by Government Printers receivable as evidence.
+
+All copies of Private, and Local and Personal Acts of the General Assembly, not Public Acts, if purporting to be printed under the authority of the New Zealand Government by the Government Printers for the time being, and all copies of the Journals of either House of the General Assembly, and of Proclamations of the Governor, purporting to be printed by such Printers, shall be admitted as evidence thereof respectively by all Courts, Judges, Justices, Commissioners, and other Officers and persons judicially acting without any proof being given that such copies were so printed.

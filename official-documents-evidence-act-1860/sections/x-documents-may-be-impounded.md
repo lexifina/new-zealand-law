@@ -1,0 +1,3 @@
+# Section X: Documents may be impounded.
+
+Whenever any such Document as before mentioned shall have been received in evidence by virtue of this Act, the Court, Judge, Justice, Commissioner, or other Officer or person judicially acting, who shall have admitted the same, shall, on the request of any party against whom the same is so received, be authorised, at its or his own discretion, to direct that the same shall be impounded and kept in the custody of some Officer of the Court, or other proper person, until further order touching the same shall be given, by such Judge, Justice, Commissioner, Officer, or person Judicially acting who shall have ordered the same to be impounded, or by some one of the Judges of the Supreme Court on application being made for that purpose.
