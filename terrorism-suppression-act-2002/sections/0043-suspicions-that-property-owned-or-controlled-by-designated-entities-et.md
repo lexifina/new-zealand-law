@@ -1,0 +1,15 @@
+# Section 43: Suspicions that property owned or controlled by designated entities, etc, to be reported
+
+- **((1))** This section applies to—
+
+  - **((a))** property owned or controlled, directly or indirectly, by an entity designated under this Act as a terrorist or associated entity; and
+
+  - **((b))** property derived or generated from any property of the kind specified in paragraph (a).
+
+- **((2))** A financial institution or other person in possession or immediate control of property that the financial institution or other person suspects on reasonable grounds is or may be property to which this section applies must, as soon as practicable after forming that suspicion, report it to the Commissioner of Police, in accordance with section 44.
+
+- **((3))** Nothing in subsection (2) requires any lawyer to disclose any privileged communication (as defined in section 45).
+
+- **((4))** Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year.
+
+- **((5))** In this section, *financial institution* has the meaning referred to in section 44(5).

@@ -1,0 +1,19 @@
+# Section 46: Protection of persons
+
+- **((1))** A person has immunity from civil, criminal, or disciplinary proceedings under subsection (2) if the person—
+
+  - **((a))** acts in purported compliance with the requirements of section 9 or section 10 or both; or
+
+  - **((b))** reports a suspicion to the Commissioner of Police under section 43; or
+
+  - **((c))** otherwise discloses information to the Commissioner of Police in connection with a report of that kind.
+
+- **((2))** No civil, criminal, or disciplinary proceedings lie against a person to whom subsection (1) applies—
+
+  - **((a))** in respect of the acts of the person in good faith and with reasonable care in purported compliance with the requirements of section 9 or section 10 or both; or
+
+  - **((b))** in respect of the report or disclosure, or the manner of the report or disclosure, by that person, of the information referred to in subsection (1)﻿(b) and (c); or
+
+  - **((c))** for any consequences that follow from the report or disclosure of that information.
+
+- **((3))** However, subsection (2)﻿(b) and (c) do not apply if the information was reported or disclosed in bad faith, or without reasonable care having been taken in determining, before the report or disclosure, that the property is or may be property to which section 43 applies.

@@ -1,0 +1,191 @@
+# Terrorism Suppression Act 2002
+
+- Act 2002 No 34
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Terrorist act defined](sections/0005-terrorist-act-defined.md)
+- [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+
+### Part 2: Suppression of terrorism
+
+
+*Terrorist bombing*
+
+- [Section 7: Terrorist bombing](sections/0007-terrorist-bombing.md)
+
+*Financing of terrorism*
+
+- [Section 8: Financing of terrorism](sections/0008-financing-of-terrorism.md)
+
+*Dealing with property*
+
+- [Section 9: Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities](sections/0009-prohibition-on-dealing-with-property-of-or-derived-or-generated-from-p.md)
+
+*Making property, or financial or related services, available*
+
+- [Section 10: Prohibition on making property, or financial or related services, available to terrorist and associated entities](sections/0010-prohibition-on-making-property-or-financial-or-related-services-availa.md)
+
+*Authorisations to deal with property, or to make property, or financial or related services, available*
+
+- [Section 11: Authorisations by Prime Minister](sections/0011-authorisations-by-prime-minister.md)
+
+*Recruitment of members of terrorist groups*
+
+- [Section 12: Recruiting members of terrorist groups](sections/0012-recruiting-members-of-terrorist-groups.md)
+
+*Participation in terrorist groups*
+
+- [Section 13: Participating in terrorist groups](sections/0013-participating-in-terrorist-groups.md)
+
+*Extraterritorial jurisdiction*
+
+- [Section 14: Offences also apply in certain cases outside New Zealand](sections/0014-offences-also-apply-in-certain-cases-outside-new-zealand.md)
+- [Section 15: Offences apply to acts outside New Zealand by New Zealand citizens or on New Zealand aircraft and ships](sections/0015-offences-apply-to-acts-outside-new-zealand-by-new-zealand-citizens-or.md)
+- [Section 16: Further acts outside New Zealand to which terrorist bombing applies](sections/0016-further-acts-outside-new-zealand-to-which-terrorist-bombing-applies.md)
+- [Section 17: Further acts outside New Zealand to which financing of terrorism applies](sections/0017-further-acts-outside-new-zealand-to-which-financing-of-terrorism-appli.md)
+- [Section 18: Offences also apply to acts outside New Zealand if alleged offender is in New Zealand and is not extradited](sections/0018-offences-also-apply-to-acts-outside-new-zealand-if-alleged-offender-is.md)
+- [Section 19: Application of Crimes Act 1961](sections/0019-application-of-crimes-act-1961.md)
+
+*Interim designation*
+
+- [Section 20: Interim designation as terrorist or associated entity](sections/0020-interim-designation-as-terrorist-or-associated-entity.md)
+- [Section 21: Further provisions relating to interim designation](sections/0021-further-provisions-relating-to-interim-designation.md)
+
+*Final designation*
+
+- [Section 22: Final designation as terrorist or associated entity](sections/0022-final-designation-as-terrorist-or-associated-entity.md)
+- [Section 23: Further provisions relating to final designation](sections/0023-further-provisions-relating-to-final-designation.md)
+
+*Further provisions relating to interim and final designations*
+
+- [Section 24: Entity or property need not be in New Zealand](sections/0024-entity-or-property-need-not-be-in-new-zealand.md)
+- [Section 25: Carrying out and facilitating terrorist acts](sections/0025-carrying-out-and-facilitating-terrorist-acts.md)
+- [Section 26: Content of notice to designated entity](sections/0026-content-of-notice-to-designated-entity.md)
+- [Section 27: Content of notice to public and others](sections/0027-content-of-notice-to-public-and-others.md)
+- [Section 28: Further notification of making of designation](sections/0028-further-notification-of-making-of-designation.md)
+- [Section 29: Designations not invalid for certain reasons](sections/0029-designations-not-invalid-for-certain-reasons.md)
+
+*Material on which designations may be based*
+
+- [Section 30: Information available to Prime Minister](sections/0030-information-available-to-prime-minister.md)
+- [Section 31: United Nations Security Council information](sections/0031-united-nations-security-council-information.md)
+- [Section 32: Classified security information defined](sections/0032-classified-security-information-defined.md)
+
+*Review, revocation, and expiry of designations*
+
+- [Section 33: Judicial review of designations](sections/0033-judicial-review-of-designations.md)
+- [Section 34: Revocation of designations](sections/0034-revocation-of-designations.md)
+- [Section 35: Designations under section 22 to expire after 3 years unless extended by order of High Court](sections/0035-designations-under-section-22-to-expire-after-3-years-unless-extended.md)
+- [Section 36: Applications under section 35 and related proceedings](sections/0036-applications-under-section-35-and-related-proceedings.md)
+- [Section 37: Grounds for orders under section 35(2)](sections/0037-grounds-for-orders-under-section-35-2.md)
+- [Section 38: Procedure on applications (and on appeals from decisions) under section 35 or section 55](sections/0038-procedure-on-applications-and-on-appeals-from-decisions-under-section.md)
+- [Section 39: Procedure in other cases involving classified security information](sections/0039-procedure-in-other-cases-involving-classified-security-information.md)
+- [Section 40: Ancillary general practices and procedures to protect classified security information](sections/0040-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
+- [Section 41: Appeal against decision on application under section 35](sections/0041-appeal-against-decision-on-application-under-section-35.md)
+- [Section 42: Notification of revocation, expiry, or invalidity of designations](sections/0042-notification-of-revocation-expiry-or-invalidity-of-designations.md)
+
+*Duty to report suspicions relating to property*
+
+- [Section 43: Suspicions that property owned or controlled by designated entities, etc, to be reported](sections/0043-suspicions-that-property-owned-or-controlled-by-designated-entities-et.md)
+- [Section 44: Nature of suspicious property report](sections/0044-nature-of-suspicious-property-report.md)
+- [Section 45: Privileged communication defined](sections/0045-privileged-communication-defined.md)
+- [Section 46: Protection of persons](sections/0046-protection-of-persons.md)
+- [Section 47: Protection of identity of persons making reports](sections/0047-protection-of-identity-of-persons-making-reports.md)
+
+*Management of property subject to section 9*
+
+- [Section 48: Direction that Official Assignee take control of property](sections/0048-direction-that-official-assignee-take-control-of-property.md)
+- [Section 49: Notice of direction](sections/0049-notice-of-direction.md)
+- [Section 50: Variation, revocation, or expiry of direction](sections/0050-variation-revocation-or-expiry-of-direction.md)
+- [Section 51: Further provisions on management of property subject to section 9](sections/0051-further-provisions-on-management-of-property-subject-to-section-9.md)
+
+*Relief for third parties if property is subject to section 9 or application for forfeiture, or is forfeited*
+
+- [Section 52: Third parties may apply for relief](sections/0052-third-parties-may-apply-for-relief.md)
+- [Section 53: Limits on applications under section 52(3)](sections/0053-limits-on-applications-under-section-52-3.md)
+- [Section 54: Court may grant relief to third party](sections/0054-court-may-grant-relief-to-third-party.md)
+
+*Forfeiture*
+
+- [Section 55: Forfeiture of property by order of High Court](sections/0055-forfeiture-of-property-by-order-of-high-court.md)
+- [Section 56: Notice of application under section 55](sections/0056-notice-of-application-under-section-55.md)
+- [Section 57: Further provisions relating to orders under section 55](sections/0057-further-provisions-relating-to-orders-under-section-55.md)
+- [Section 58: Appeal against decision on application under section 55](sections/0058-appeal-against-decision-on-application-under-section-55.md)
+- [Section 59: Discharge of order under section 55 on appeal or by quashing of related order under section 35(2)](sections/0059-discharge-of-order-under-section-55-on-appeal-or-by-quashing-of-relate.md)
+- [Section 60: Attorney-General may apply for directions](sections/0060-attorney-general-may-apply-for-directions.md)
+- [Section 61: Double benefit not permitted](sections/0061-double-benefit-not-permitted.md)
+
+### Part 3: Miscellaneous provisions
+
+
+*Evidence that States are, or are not, Parties to Conventions*
+
+- [Section 62: Certificates as to States Parties under Conventions](sections/0062-certificates-as-to-states-parties-under-conventions.md)
+
+*Investigation and prosecution of offences against Act or referred to in Conventions*
+
+- [Section 63: Application of sections 64 and 65](sections/0063-application-of-sections-64-and-65.md)
+- [Section 64: Attorney-General to indicate to relevant States Parties whether New Zealand to exercise jurisdiction](sections/0064-attorney-general-to-indicate-to-relevant-states-parties-whether-new-ze.md)
+- [Section 65: Attorney-General to notify relevant States Parties if person taken into custody](sections/0065-attorney-general-to-notify-relevant-states-parties-if-person-taken-int.md)
+- [Section 66: Rights of certain persons taken into custody to communicate with consular representative, etc](sections/0066-rights-of-certain-persons-taken-into-custody-to-communicate-with-consu.md)
+- [Section 67: Attorney-General’s consent to prosecutions required](sections/0067-attorney-generals-consent-to-prosecutions-required.md)
+- [Section 68: Attorney-General to communicate outcome of prosecution](sections/0068-attorney-general-to-communicate-outcome-of-prosecution.md)
+
+*Extradition*
+
+- [Section 69: Offences deemed to be included in extradition treaties](sections/0069-offences-deemed-to-be-included-in-extradition-treaties.md)
+
+*Review of provisions to implement Anti-terrorism Resolution*
+
+- [Section 70: Review of operation of certain provisions of this Act](sections/0070-review-of-operation-of-certain-provisions-of-this-act.md)
+
+*Relationship with other enactments*
+
+- [Section 71: Proceeds of Crime Act 1991 not affected](sections/0071-proceeds-of-crime-act-1991-not-affected.md)
+- [Section 72: United Nations Act 1946 not affected](sections/0072-united-nations-act-1946-not-affected.md)
+
+*Regulations*
+
+- [Section 73: Regulations](sections/0073-regulations.md)
+
+*Revocations and saving and transitional provision*
+
+- [Section 74: Revocations](sections/0074-revocations.md)
+- [Section 75: Saving and transitional provision relating to specified entities](sections/0075-saving-and-transitional-provision-relating-to-specified-entities.md)
+
+*Amendment to Extradition Act 1999*
+
+- [Section 76: Amendment to Extradition Act 1999](sections/0076-amendment-to-extradition-act-1999.md)
+
+*Amendment to Financial Transactions Reporting Act 1996*
+
+- [Section 77: Amendment to Financial Transactions Reporting Act 1996](sections/0077-amendment-to-financial-transactions-reporting-act-1996.md)
+
+*Amendment to Immigration Act 1987*
+
+- [Section 78: Amendment to Immigration Act 1987](sections/0078-amendment-to-immigration-act-1987.md)
+
+*Amendments to Mutual Assistance in Criminal Matters Act 1992*
+
+- [Section 79: Schedule amended to refer to Bombings Convention](sections/0079-schedule-amended-to-refer-to-bombings-convention.md)
+- [Section 80: Schedule amended to refer to Financing Convention](sections/0080-schedule-amended-to-refer-to-financing-convention.md)
+
+*Amendment to Proceeds of Crime Act 1991*
+
+- [Section 81: Amendment to Proceeds of Crime Act 1991](sections/0081-amendment-to-proceeds-of-crime-act-1991.md)
+
+### Schedules
+
+- [Schedule 1: International Convention for the Suppression of Terrorist Bombings](schedules/0001-international-convention-for-the-suppression-of-terrorist-bombings.md)
+- [Schedule 2: International Convention for the Suppression of the Financing of Terrorism](schedules/0002-international-convention-for-the-suppression-of-the-financing-of-terro.md)
+- [Schedule 3: Specified terrorism conventions](schedules/0003-specified-terrorism-conventions.md)
+- [Schedule 4: United Nations Security Council Resolution 1373 (2001)](schedules/0004-united-nations-security-council-resolution-1373-2001.md)
+- [Schedule 5: Details to be included in suspicious property reports](schedules/0005-details-to-be-included-in-suspicious-property-reports.md)
