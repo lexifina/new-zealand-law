@@ -1,0 +1,3 @@
+# Section 5: Receivers may sue in petty cases.
+
+Within any mining district the Receiver of Gold Revenue for such district, or the Receiver of Land Revenue for the provincial district, shall respectively have within their respective districts full power in their own names to sue for and recover all rents in arrear, or moneys due to the Crown and unpaid, where the amount comes within the limits of the jurisdiction of any Resident Magistrate of the district, and also to institute and prosecute any proceedings for the recovery of any lands so leased as aforesaid, where the rent payable in respect thereof shall not exceed fifty pounds by the year.
