@@ -1,0 +1,3 @@
+# Section 7: Imprisonment may be awarded if penalty not paid.
+
+When any person shall be convicted of any breach of the rules and regulations made hereunder, the conviction may order that upon non-payment of the amount of penalty imposed by such conviction, such person shall be imprisoned, with or without hard labour, for any period not exceeding two calendar months when the amount of penalty does not exceed one hundred pounds, or for any period not exceeding four calendar months when the amount of penalty does not exceed two hundred pounds, or for any period not exceeding six calendar months when the amount of penalty exceeds two hundred pounds.
