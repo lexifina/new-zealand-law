@@ -1,0 +1,7 @@
+# Section 91: Effect of lodgment of coal mining right with District Land Registrar
+
+- **((1))** Instruments of transfer and other documents lodged with the District Land Registrar under section 90 of this Act in respect of or affecting the same right, title, or interest shall, notwithstanding any express, implied, or constructive notice, be entitled in priority the one over the other according to the time and date of acceptance by the District Land Registrar, and not according to the date of each instrument or document itself.
+
+- **((2))** Notwithstanding the existence in any other person of any right, title, or interest which but for this Act might be held to be paramount or to have priority, the holder of any right, title, or interest to or in a coal mining right (other than a coal prospecting licence) shall, if the existence of his right, title, or interest appears on or has been noted on the coal mining right under this Act and it was not obtained by fraud, hold the same subject to such other rights, titles, or interests as may be so noted on the coal mining right, but absolutely free from all other rights, titles, or interests whatsoever.
+
+- **((3))** If any person has in good faith and for valuable consideration had a coal mining right transferred to him and the instrument of transfer has been accepted by the District Land Registrar under section 90 of this Act, the coal mining right shall not be declared to be forfeited under section 76 or section 78 of this Act on any grounds existing before the date of such acceptance.

@@ -1,0 +1,13 @@
+# Section 249: Imposition of levy
+
+- **((1))** Notwithstanding anything in any coal mining right or in any agreement or elsewhere, the owner of every coal mine, whether situated on private land or on Crown land, including every State coal mine worked under Part IV of this Act, shall pay in the manner hereinafter set out a sum equivalent to 10 cents (or such other amount as the Governor-General may from time to time by Order in Council declare) per tonne or part of a tonne on all marketable coal (other than peat mined for horticultural purposes) raised from the coal mine.
+
+- **((2))** In the months of January, April, July, and October in each year, every owner of a coal mine shall pay the sum due under subsection (1) of this section on all marketable coal raised from the coal mine during the preceding 3 months respectively ending on the last day of the previous months of December, March, June, and September to the Secretary who shall pay this money to the credit of the Association.
+
+- **((3))** Any sum payable under this section shall be recoverable at the suit of an Inspector or other person authorised by the Secretary as if it were a debt due to the Crown, and when so recovered shall be paid to the credit of the Association.
+
+- **((4))** Any Inspector or other person authorised by the Secretary is hereby empowered, at any reasonable time, to examine from time to time the books of any owner of a coal mine for the purpose of ascertaining the quantity of coal raised and sold from the coal mine during any period or periods.
+
+- **((5))** Every owner or agent of a coal mine who refuses, obstructs, or prevents, or causes the refusal, obstruction, or prevention of, the production of the books of the coal mine, and the free examination of those books for the aforesaid purposes by the Inspector or other authorised person on his request for any such production, commits an offence and shall be liable on summary conviction to a fine not exceeding $100 for every day or part of a day during which any such refusal, obstruction, or prevention continues.
+
+- **((6))** If any owner or agent of a coal mine evades, or attempts to evade, or does any act or makes default in the performance of any duty with intent to evade, the payment of any sum due under this section, he shall be chargeable by way of penalty with an additional sum equal to twice the amount of the payment which he evaded or attempted to evade, and that penal charge shall be recoverable at the suit of an Inspector or other person authorised by the Secretary as if it were a debt due to the Crown, and when so recovered shall be paid to the credit of the Association.
