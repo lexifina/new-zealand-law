@@ -1,0 +1,4 @@
+# Section 2: Certain selections of waste lands authorized.
+
+Within one month after the passing of this Act, it shall be lawful for The New Zealand Titanic Steel and Iron Company, Limited, (hereinafter called the Company,) to select out of the block of waste land in the Province of Taranaki known as the Moa Block, a parcel of land not exceeding in the case of the Company an area of three thousand acres, and such block shall be selected in one parcel and not in several parcels, and shall be of such shape and with such frontages as shall be approved of by the Superintendent of the said province.
+The said area of three thousand acres to be selected by the Company shall be in addition to the area of two thousand acres already selected by them in the Tarurutangi Block; and such last-mentioned land shall for all purposes be deemed to have been selected under this Act, and subject to the provisions thereof.

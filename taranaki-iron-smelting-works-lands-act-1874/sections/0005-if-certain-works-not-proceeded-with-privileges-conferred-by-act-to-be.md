@@ -1,0 +1,3 @@
+# Section 5: If certain works not proceeded with, privileges conferred by Act to be forfeited.
+
+If the Company do not erect and complete a blast furnace or furnaces for the purposes of smelting iron ore as aforesaid, with all such fittings and appliances as may be necessary for the purpose of carrying on the smelting of such iron ore, on or before the thirty-first day of December, one thousand eight hundred and seventy-five, or if the said Company do not within the period by this Act limited for that purpose make the selection hereby authorized to be made, the Company shall forfeit all rights and privileges which are hereby conferred on them.
