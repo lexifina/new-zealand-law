@@ -1,0 +1,3 @@
+# Section 56: Affidavits by whom sworn in certain eases.
+
+In cases where it shall be necessary to obtain affidavits declarations or affirmations from persons residing in foreign parts out of Her Majesty’s dominions the same may be sworn declared or affirmed before any British ambassador envoy minister charge d’affaires or secretary of embassy or legation exercising his functions in any foreign country or before any British consul-general consul vice-consul acting consul pro-consul or consular agent Provided that in places where there are no such persons as are last mentioned such affidavits declarations or affirmations may be made declared and affirmed before any foreign local magistrate or other person having authority to administer an oath there.

@@ -1,0 +1,3 @@
+# Section 26: Cases in which Court may refuse to decree dissolution.
+
+The court shall not be bound to pronounce such decree of dissolution if it find that the petitioner has during the marriage been guilty of adultery or if the petitioner in the opinion of the court have been guilty of unreasonable delay in presenting or prosecuting such petition or of cruelty to the other party to the marriage or of having deserted or wilfully separated himself or herself from the other party before the adultery complained of and without reasonable excuse or of such wilful neglect or misconduct as has conduced to the adultery.

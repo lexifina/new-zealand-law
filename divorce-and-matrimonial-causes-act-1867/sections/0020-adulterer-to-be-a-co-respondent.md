@@ -1,0 +1,3 @@
+# Section 20: Adulterer to be a co-respondent.
+
+Upon any such petition presented by a husband the petitioner shall make the alleged adulterer a co-respondent to the said petition unless on special grounds to be stated in such petition and allowed by the court he shall be excused from so doing And on every petition presented by a wife for dissolution of marriage the court if it see fit may direct that the person with whom the husband is alleged to have committed adultery be made a respondent And the parties or either of them may insist on having the contested matters of fact tried by a jury as hereinafter mentioned.

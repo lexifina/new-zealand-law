@@ -1,0 +1,3 @@
+# Section 46: Mode of taking evidence.
+
+The witnesses in all proceedings before the court where their attendance can be had shall be sworn and examined orally in open court and such attendance and the production of documents by them shall be compelled in the same manner as in an action at law but the parties shall be at liberty to verify their respective cases in whole or in part by his or her own affidavit but so that the deponent in every such affidavit shall on the application of the opposite party or by direction of the court be subject to be cross-examined by or on behalf of the opposite party orally in open court and after such cross- examination may be re-examined orally in open court as aforesaid on his or her own behalf.

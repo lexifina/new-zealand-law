@@ -1,0 +1,3 @@
+# Section 5: Power to make rules &c. for procedure and to alter them from time to time.
+
+The judges of the Supreme Court or any three of them shall have power to make rules and regulations concerning the practice pleading and procedure under this Act and from time to time to revoke or alter such rules and regulations as they may from time to time consider expedient and each judge of the court may in his own judicial district make such rules as he may think fit respecting the sittings of the court under this Act the sittings at chambers and the order of disposing of business and respecting hours for the service and delivery of process and pleadings and other such matters under this Act.
