@@ -1,0 +1,7 @@
+# SECOND SCHEDULE: Land to be set aside
+
+All that area of Crown land in the Taranaki Land District, containing by admeasurement 1,281 acres, more or less, being Sections Nos. 6 and 7, Block XIV, Upper Waitara Survey District: bounded on the north and north-east generally by Native Reserve No. 10, Block XIV, Upper Waitara Survey District, the Waitara Valley Road, and the Matau Road, to the north-east corner of Section No. 14; thence by the northern boundary of the said Section No. 14 and also by Section No. 15 to the north-west corner of the said Section No. 15; towards the west and north-west generally by part of the eastern and northern boundary of Section No. 5 to the Waitara Valley Road; thence by the said Waitara Valley Road and a river-bank reserve along the eastern side of the Waitara River to the point of commencement:
+
+And also all that area of Crown land in the Taranaki Land District, containing by admeasurement 300 acres, more or less, being Section No. 33, Block II, Ngatimaru Survey District: bounded towards the north by the Whetu Road and Section No. 34, Block II, Ngatimaru Survey District; towards the east by the said Section No. 34; and towards the south and west generally by a road reserve, 100 links in width, along the east bank of the Waitara River to the starting-point:
+
+As the above areas are delineated on the plan marked 29342/56, deposited in the Head Office of the Department of Lands and Survey, at Wellington, and thereon edged red.
