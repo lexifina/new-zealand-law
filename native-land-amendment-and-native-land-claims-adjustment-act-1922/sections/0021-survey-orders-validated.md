@@ -1,0 +1,8 @@
+# Section 21: Survey orders validated.
+
+- **((1.))** Where the Court has made an order vesting a defined portion of or any interest in Native land in any person entitled in satisfaction and discharge of the costs of any survey, or any charge or mortgage therefor, or any costs or expenses incidental thereto, either with the approval of the Native Minister under section sixty-five of the Native Land Court Act, 1894, or under the provisions of sections thirty-four and thirty-five of the Maori Land Laws Amendment Act, 1903, such order shall be deemed to be valid and effective notwithstanding the provisions of section two of the Native and Maori Land Laws Amendment Act, 1902, and may be transmitted to the District Land Registrar and registered accordingly.
+
+- **((2.))** If when the vesting-order mentioned in the last preceding subsection is received by the District Land Registrar the title to the land affected has not already been registered, the order shall be embodied in the provisional register, and shall form a separate folium thereof, and shall be numbered accordingly, and when so numbered shall be deemed to be duly registered.
+  If subsequently a title shall be presented for registration which includes the land defined by the vesting-order, the District Land Registrar may accept and register such title, but shall immediately cancel so much of it as is affected by the vesting-order already registered.
+
+- **((3.))** This section shall not apply to any order declared invalid by the Supreme Court, nor to any order cancelled by the Court or Native Appellate Court, nor to any case where the amount due for the survey in respect of which it was made has since been paid to the person entitled to such order or any person claiming under or through him.

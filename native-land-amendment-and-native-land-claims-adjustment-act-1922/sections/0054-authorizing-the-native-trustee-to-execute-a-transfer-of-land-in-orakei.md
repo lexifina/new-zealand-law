@@ -1,0 +1,8 @@
+# Section 54: Authorizing the Native Trustee to execute a transfer of land in Orakei 4a 2 Block.
+
+Whereas in the year nineteen hundred and ten, at the ceremonial opening of the Ohinemutu Maori Church of England at Rotorua, one Otene Kawharu or Paora, a well-known chief of the Ngatiwhatua Tribe, publicly offered to donate one acre of land as a contribution towards the funds of the said Church:
+And whereas on the twenty-first day of January, nineteen hundred and twenty, he attempted to transfer an undefined acre of his interest in the Orakei 4a 2 Block to carry out his promised gift, but such transfer was void, inasmuch as all alienations of that land, other than alienations to the Crown, were expressly prohibited by Order in Council issued pursuant to section three hundred and sixty-three of the Native Land Act, 1909:
+And whereas the Crown is desirous of acquiring the area so agreed to be given, and the Church authorities prefer to receive the cash value of the same:
+And whereas the said Otene Kawharu or Paora is now a person under disability:
+Be it therefore enacted that the Native Trustee is hereby authorized and empowered to execute in the name and on behalf of the said Otene Kawharu or Paora a transfer to His Majesty the King of one acre of the said Otene Kawharu or Paora’s interest in the said Orakei 4a 2 Block, at a price to be agreed upon between the Crown and the Reverend Piri Munro.
+The Native Trustee shall hold the purchase-money in trust to pay it, subject to any charges for administration, to Taiporutu te Mapu and Piri Munro on behalf of the body or the persons known as the Ohinemutu Maori Church of England Committee for church purposes.

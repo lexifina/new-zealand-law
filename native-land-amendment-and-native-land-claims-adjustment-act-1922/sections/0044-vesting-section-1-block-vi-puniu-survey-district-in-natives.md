@@ -1,0 +1,6 @@
+# Section 44: Vesting Section 1, Block VI, Puniu Survey District, in Natives.
+
+Whereas the land known as Section 1, Block VI, Puniu Survey District, containing three roods six perches, is a portion of the land formerly known as Pokuru 3a, which, for the purpose of conserving a Maori burial-ground and to settle disputes concerning it, was expressly included as a separate area in the award to the Crown upon the purchase from the Native owners of the Pokuru 3 Block:
+And whereas it was decided that there should be a reservation of the said land, but, instead of being reserved for the use of aboriginal Natives, it was permanently reserved for a public cemetery by Warrant dated the thirteenth day of May, nineteen hundred and three:
+And whereas the land is not required for or likely to be used as a public cemetery, and the Native Land Court has reported that Rihi Huanga and Henare Tikitini are the Natives entitled to the control of such Maori burial-ground:
+Now, therefore, be it enacted that the reservation of the said land as a public cemetery is hereby annulled, and the said land, known as Section 1, Block VI, Puniu Survey District, is hereby vested in the said Rihi Huanga and Henare Tikitini for an estate in fee-simple as tenants in common in equal shares.

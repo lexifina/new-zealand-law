@@ -1,0 +1,3 @@
+# Section 46: Fixing adequate consideration for the Kahaka Block.
+
+For the purpose of giving effect to a recommendation by the Native Affairs Committee of the House of Representatives it is hereby enacted that in respect of an application to the Tokerau District Maori Land Board to confirm an instrument of alienation by way of transfer dated the twenty-second day of August, 1919, from Peti Nopera Kiriona to Henry Blencoe Matthews, of the Kahaka Block, the sum of eighty-five pounds, the Government valuation of the said land at the date of the execution of the alienation, shall be deemed to be a consideration which is adequate within the meaning of paragraph (*c*) of subsection one of section two hundred and twenty of the Native Land Act, 1909.
