@@ -1,0 +1,9 @@
+# Section 2: Increasing borrowing-powers in respect of war expenses.
+
+### 1939, No. 29 1943, No. 9
+
+- **((1))** Section three of the War Expenses Act, 1939, as amended by section two of the Finance Act (No. 2), 1943, is hereby further amended by omitting from subsection one the words three hundred million pounds, and substituting the words three hundred and fifty million pounds.
+
+### Repeal.
+
+- **((2))** Section two of the Finance Act (No. 2), 1943, is hereby repealed.
