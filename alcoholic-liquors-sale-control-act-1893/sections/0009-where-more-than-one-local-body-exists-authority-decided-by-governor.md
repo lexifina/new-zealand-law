@@ -1,0 +1,3 @@
+# Section 9: Where more than one local body exists, authority decided by Governor.
+
+Within licensing districts where more local authorities than one have jurisdiction throughout or within the district, the Governor shall appoint which of such local authorities shall, for the purposes of the Licensing Acts, be deemed to have authority throughout the licensing district, and which shall make all necessary appointments and do all things required for the conduct of elections, or the taking of a poll of electors, and for the general administration of the Licensing Acts within the licensing district.
