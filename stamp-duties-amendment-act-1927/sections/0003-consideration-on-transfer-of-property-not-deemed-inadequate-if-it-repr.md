@@ -1,0 +1,3 @@
+# Section 3: Consideration on transfer of property not deemed inadequate if it represents fair market value of property.
+
+For the purposes of section seventy-eight of the principal Act, and notwithstanding anything to the contrary in section seventy-four thereof, a conveyance of land shall not be deemed to be made for an inadequate consideration merely because the amount of the consideration may be less than the value of such land as appearing in the district valuation roll or in a special valuation made by the Valuer-General pursuant to the said section seventy-four, if in any such case the Commissioner is satisfied that the actual consideration is not less than the fair market value of the property transferred.
