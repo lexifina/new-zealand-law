@@ -1,0 +1,73 @@
+# Section 78: Minister may extend application of Act
+
+- **((1))** If the Designated Authority has reasonable cause to believe that a security risk exists that may warrant the extension of this Act to a ship or port facility to enhance ship or port security or to prevent terrorism, the Designated Authority may—
+
+  - **((a))** conduct a security assessment of that ship or port facility; or
+
+  - **((b))** require a security assessment of that ship or port facility to be carried out.
+
+- **((2))** For the purposes of subsection (1), reasonable cause to believe that a security risk exists may be based on—
+
+  - **((a))** the receipt of threat or security information; or
+
+  - **((b))** the results of a security assessment of a ship under this Act.
+
+- **((3))** If, following a security assessment under subsection (1), the Designated Authority considers that the Act should be extended to a ship or class of ship or a port facility, the Designated Authority must make a recommendation to that effect to the Minister.
+
+- **((4))** Following a recommendation by the Designated Authority under subsection (3),—
+
+  - **((a))** in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice in the *Gazette*; and
+
+  - **((b))** in any other case, the Governor-General, on the recommendation of the Minister, may extend the application of this Act to a ship or port facility by Order in Council.
+
+- **((5))** For the purposes of subsection (4)﻿(b), the Minister must consult with the affected ship (if any) and the affected port facility (if any).
+
+- **((6))** A *Gazette* notice or Order in Council under subsection (4)—
+
+  - **((a))** must—
+
+    - **((i))** clearly identify the ship or port facility concerned; and
+
+    - **((ii))** state which sections of this Act apply to that ship or port facility; and
+
+    - **((iii))** state the time period for the extension of this Act; and
+
+  - **((b))** may cover—
+
+    - **((i))** more than 1 ship or port facility; and
+
+    - **((ii))** any combination of ships and port facilities.
+
+- **((7))** A *Gazette* notice issued under subsection (4)﻿(a)—
+
+  - **((a))** is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989;and
+
+  - **((b))** expires 90 days after the day on which it is published in the *Gazette*.
+
+- **((8))** An Order in Council made under subsection (4)﻿(b),—
+
+  - **((a))** if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+
+  - **((b))** if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+
+- **((9))** A *Gazette* notice issued under subsection (4)﻿(a) may be replaced by an Order in Council made under subsection 4(b).
+
+- **((10))** For the purposes of subsections (1) to (6),—
+
+  **port facility** means a port facility that is not included in section 4(1)﻿(b)
+
+  **ship** means a ship that is not included in section 4(1)﻿(a).
+
+- **((11))** To avoid doubt, the Minister may not extend the application of this Act to—
+
+  - **((a))** warships; or
+
+  - **((b))** naval auxiliaries; or
+
+  - **((c))** other ships that are—
+
+    - **((i))** owned or operated by the Crown; and
+
+    - **((ii))** used on government non-commercial service; or
+
+  - **((d))** pleasure craft (as defined in section 2(1) of the Maritime Transport Act 1994).
