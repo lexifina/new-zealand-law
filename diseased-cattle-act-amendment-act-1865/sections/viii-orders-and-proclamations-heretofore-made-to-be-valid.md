@@ -1,0 +1,3 @@
+# Section VIII: Orders and Proclamations heretofore made to be valid.
+
+All Orders in Council and Proclamations heretofore made or issued by the Governor or the Superintendent of any Province purporting to annul make void alter vary or make anew any regulations appointments or prohibitory or other declarations under The Diseased Cattle Act 1861 shall be deemed to have been valid and effectual in law and that as fully as if the same had been made and issued under authority of this Act And all persons who may have done or omitted to do any act or thing in pursuance or by reason of any such Order or Proclamation shall be and they are freed and indemnified of from and against all actions suits prosecutions claims and demands on account of such act or omission.
