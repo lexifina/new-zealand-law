@@ -1,0 +1,9 @@
+# Section 8: Court may delegate functions to District Court Judge
+
+- **((1))** For the purpose of enabling any matter before the Court under any of sections 21 to 24 of this Act to be disposed of expeditiously, the Court may, by order under its seal or in such other manner as it thinks fit, delegate to any specified District Court Judge all its powers and functions under this Act to deal with and dispose of that matter; and in that case that District Court Judge may deal with and dispose of that matter, and this Act shall apply to the dealing with and disposal of that matter, as if every reference in sections 4, 5, and 21 to 24 of this Act to the Court were a reference to that District Court Judge.
+
+- **((2))** Any delegation under subsection (1) of this section may at any time be varied or revoked by the Court, in the same manner as it was itself made, if, and only if, the matter delegated has not been finally disposed of by the District Court Judge concerned.
+
+- **((3))** Where any judgment, order, or other instrument is made by a District Court Judge in respect of a matter delegated under subsection (1) of this section, it shall be signed by that District Court Judge with the addition of the words Acting as a duly appointed delegate of the Arbitration Court or words to that effect, and shall be filed with the Registrar of the Court; and notice of its making shall forthwith be given to the parties and to all such other persons, and in such manner, as that District Court Judge directs.
+
+- **((4))** Every decision of a District Court Judge in respect of a matter delegated to that District Court Judge under subsection (1) of this section shall be as final and binding as if it had been made by the Court, which, subject to subsection (2) of this section, shall have no power to vary or reverse it.
