@@ -1,0 +1,5 @@
+# Section 22: Deductions by way of depreciation from stock-in-trade.
+
+- **((1.))** In computing the assessable income of a taxpayer for the purposes of this Part of this Act no deduction shall be allowed for depreciation from the stock-in-trade held on the thirty-first day of March, nineteen hundred and sixteen, in excess of the average of the deductions (if any) made by the taxpayer for depreciation from the stock-in-trade held on the thirty-first day of March of each of the years nineteen hundred and twelve, nineteen hundred and thirteen, and nineteen hundred and fourteen respectively; and in any other case no deduction shall be allowed for depreciation of stock-in-trade in excess of such amount as the Commissioner thinks reasonable.
+
+- **((2.))** The Commissioner may, in his discretion, allow to a taxpayer in respect of his assessable income derived from any wasting asset a deduction for depreciation not exceeding two and a half per centum of the value of that asset as at the commencement of the income year.

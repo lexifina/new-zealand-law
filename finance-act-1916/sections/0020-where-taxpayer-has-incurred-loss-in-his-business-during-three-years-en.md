@@ -1,0 +1,3 @@
+# Section 20: Where taxpayer has incurred loss in his business during three years ended 31st March, 1915, such loss to be allowed for in assessing excess-profits duty.
+
+In any case in which the Commissioner is satisfied that during the aggregate period of three years ended on the thirty-first day of March, nineteen hundred and fifteen, any business carried on by a taxpayer (the profits, if any, of which would have been assessable for income-tax if the Land and Income Tax Act, 1916, had been then in force) has resulted in a loss to the taxpayer, the Commissioner shall in an assessment of excess-profits duty under this Part of this Act reduce the amount of the excess profits by such an amount as is sufficient to make good that loss.

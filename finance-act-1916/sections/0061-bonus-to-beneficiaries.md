@@ -1,0 +1,3 @@
+# Section 61: Bonus to beneficiaries.
+
+Notwithstanding anything in the Public Trust Office Act, 1908, it is hereby declared that where the net profits of the Public Trust Office in any financial year subsequent to the thirty-first day of March, nineteen hundred and fifteen, exceed the sum of twenty thousand pounds, then the Governor in Council may direct that the surplus profits or such part thereof as he names shall, without further appropriation than this section, be credited *pro rata* as a bonus to each estate or account (other than investment agencies) in the Public Trust Office that received interest from the common fund during that year and have not been finally closed and distributed before the end of that year.

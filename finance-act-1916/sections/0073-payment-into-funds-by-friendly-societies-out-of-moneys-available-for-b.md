@@ -1,0 +1,3 @@
+# Section 73: Payment into funds by friendly societies out of moneys available for benefit during sickness.
+
+So soon as any member of an approved friendly society becomes entitled to a pension under this Part of this Act the society shall, out of its moneys available for the payment of allowances in cases of sickness, pay into the fund in respect of such member an amount to be ascertained by actuarial computation made pursuant to regulations under this Act, and thereupon the society shall to such extent as may be determined pursuant to regulations be relieved from liability to make payments in respect of any sickness of that member that may occur after the date when he became entitled to a pension as aforesaid.

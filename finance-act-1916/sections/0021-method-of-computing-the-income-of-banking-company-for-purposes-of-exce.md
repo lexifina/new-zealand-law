@@ -1,0 +1,3 @@
+# Section 21: Method of computing the income of banking company for purposes of excess-profits duty.
+
+For the purposes of this Part of this Act the assessable income of a banking company for any year shall be deemed to be or to have been an amount bearing the same proportion to its total income (whether derived from New Zealand or elsewhere, and whether assessable in New Zealand or not) as the average of its New Zealand assets and liabilities for the four quarters of that year, according to the sworn statements published in the *Gazette*, bears to its total assets and liabilities according to its balance-sheet for that year.

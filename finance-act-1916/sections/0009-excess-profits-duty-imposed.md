@@ -1,0 +1,3 @@
+# Section 9: Excess-profits duty imposed.
+
+Subject to the provisions of this Part of this Act, there shall be levied and paid for the use of His Majesty for the year of assessment commencing on the first day of April, nineteen hundred and sixteen, a duty by way of income-tax (hereinafter in this Part of this Act referred to as an excess-profits duty) of an amount equal to forty-five per centum of the excess profits (as hereinafter defined) which are included in the assessable income derived by the taxpayer during the income year ended on the thirty-first day of March, nineteen hundred and sixteen.

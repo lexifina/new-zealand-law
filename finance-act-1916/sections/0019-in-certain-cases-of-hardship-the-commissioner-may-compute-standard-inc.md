@@ -1,0 +1,3 @@
+# Section 19: In certain cases of hardship the Commissioner may compute standard income otherwise than under section 11.
+
+In any case where the Commissioner is satisfied that the computation of the standard income in the manner prescribed by section eleven hereof would entail serious hardship on any taxpayer by reason of the recent commencement of the business of such taxpayer, or by reason of the fact that the amount of capital actually employed by the taxpayer in his business is, owing to the nature of that business, small compared with the capital necessarily at stake for that business, the Commissioner may compute the standard income in such manner as, having regard to all the circumstances of the case, he deems just and reasonable.
