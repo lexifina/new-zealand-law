@@ -1,0 +1,3 @@
+# Section 50: Certificate of secretary to be evidence of registration, etc
+
+A certificate under the hand of the secretary to the effect that any person is or is not registered, or is or is not the holder of an annual practising certificate or of a provisional certificate or of a certificate of temporary registration, at a particular time or during any period specified in the certificate, or as to any entry in a register, or as to any act or proceeding of the Board or any committee of the Board, shall for all purposes be sufficient evidence of the matters specified in it, in the absence of proof to the contrary.

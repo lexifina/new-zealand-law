@@ -1,0 +1,9 @@
+# Section 42: Continuation of practice of deceased optician
+
+- **((1))** For the purposes of this section, the term registered optician includes an unregistered person who has died or dies before the 1st day of April 1978, and who, in the opinion of the Board, would have been entitled, at the date of his death, to be registered as a dispensing optician if this Act had then been in force and he had duly applied to be registered as a dispensing optician under it.
+
+- **((2))** If a registered optician has died before the date of the commencement of this Act or dies after that date and, at the date of his death, he was practising optometry or optical dispensing, his personal representative may (with a view to the disposal of the goodwill of the practice) continue the practice under the management of a registered optometrist or registered dispensing optician, as the case may require, for not more than 5 years calculated, in the case of a registered optician who has died before the date of the commencement of this Act, from that date, and, in the case of a registered optician who dies after that date, from the date of his death; and if it is shown to the satisfaction of the Board that it is or may be impracticable satisfactorily to dispose of the practice within that period, it may authorise the personal representative to continue the practice under this section for such further period or periods, not exceeding 2 years in the aggregate, as the Board thinks fit.
+
+- **((3))** The personal representative shall keep the secretary informed of the name of the registered optician who is from time to time managing the practice.
+
+- **((4))** The secretary shall, under the direction of the Board, maintain a register of the practices of deceased opticians in which shall be recorded the names of the managers of those practices.

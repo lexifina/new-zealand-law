@@ -1,0 +1,5 @@
+# Section 25: Removal of name from register after removal from overseas register
+
+- **((1))** If the Board is satisfied that the name of a registered optician has, since the date of his registration, been removed from any register of opticians in the country in which his foreign degree, diploma, licence, certificate, or qualification was granted, it may, by writing under the hand of the Chairman, after giving the optician a reasonable opportunity to be heard, direct the secretary to remove the optician’s name from the appropriate register; and the secretary shall remove that name accordingly.
+
+- **((2))** Notice of its intention to direct any name to be removed from the register under this section shall be given by the Board to the optician concerned, either personally, or, if his address is unknown, by advertisement in such manner as the Board thinks sufficient; and his name shall not be removed from the register before the expiration of 1 month after the date of the notice or before the expiration of such further period as may be necessary to give that person a reasonable opportunity to be heard.
