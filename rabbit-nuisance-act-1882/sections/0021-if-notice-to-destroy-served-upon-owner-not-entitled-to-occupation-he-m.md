@@ -1,0 +1,3 @@
+# Section 21: If notice to destroy served upon owner not entitled to occupation, he may enter and destroy.
+
+If a notice under the eighth section hereof has been served upon any owner who is not entitled to the occupation for the time being of the lands comprised in such notice, then, unless the person in actual occupation or entitled to actual occupation of such land shall, within fourteen days from the service of such notice, arrange with such owner and to his satisfaction for the destruction of the rabbits on the said land, the said owner shall be deemed as regards such land to have all the powers of an Inspector under section eleven hereof.

@@ -1,0 +1,3 @@
+# Section 29: Penalty for billing, &c., any such animal.
+
+Any person capturing or selling, or disposing of, or killing any animal so declared to be a natural enemy of the rabbit, without a permit signed by an Inspector so to do, or in whose possession or on whose premises any such animal shall be found by any Inspector or by any constable, unless such person shall prove that the animal so killed, sold, or in his possession was lawfully in his possession, or that the same was on his premises without his knowledge or consent, shall be liable to a penalty of not less than five nor more than twenty pounds.

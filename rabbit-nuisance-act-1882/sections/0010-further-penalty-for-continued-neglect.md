@@ -1,0 +1,3 @@
+# Section 10: Further penalty for continued neglect.
+
+After the expiration of one month from the date of a conviction under the last preceding section, if there shall still, in the opinion of the Inspector, be rabbits on the land mentioned in such notice, each or any one or more of the owners upon whom the notice referred to in the preceding, section has been served shall be liable to a further penalty of not less than five pounds nor more than twenty pounds, and so on for each succeeding period of one month during which there shall still, in the opinion of the Inspector, be rabbits on such land.

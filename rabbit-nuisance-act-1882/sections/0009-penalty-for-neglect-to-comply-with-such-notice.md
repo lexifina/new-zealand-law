@@ -1,0 +1,3 @@
+# Section 9: Penalty for neglect to comply with such notice.
+
+If, immediately upon the service of such notice, such one or more of the owners upon whom the same is served do not commence to do all such acts, deeds, matters, and things as in the opinion of the Inspector may be necessary to destroy the rabbits on the land mentioned in such notice in the shortest time possible, and having so commenced do not continue such action until such rabbits are destroyed, each of the owners upon whom such notice has been served shall be liable to a penalty of not less than one pound nor more than twenty pounds.

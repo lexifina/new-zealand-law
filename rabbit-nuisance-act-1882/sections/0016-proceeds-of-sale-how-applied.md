@@ -1,0 +1,3 @@
+# Section 16: Proceeds of sale, how applied.
+
+The proceeds of such sale shall be appropriated, first, to the payment of such judgment, interest, costs, and expenses; next, to the payment of any incumbrance on the said property; and the balance, if any, shall be paid into the Public Trust Office, and shall be paid, together with interest thereon, not exceeding four pounds per centum per annum, by the Public Trustee, upon the order of a Judge of the Supreme Court, which order may be made upon a summons in Chambers to such persons as may become entitled thereto, in the proportions in such order specified.

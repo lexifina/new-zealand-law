@@ -1,0 +1,3 @@
+# Section 37: Trustees of Rabbit Trusts under Act of 1880 to pay moneys belonging to them as such into Public Account.
+
+The persons who were Trustees of any Rabbit Trust constituted under The Rabbit Nuisance Act, 1880, on the repeal of such Act, shall, immediately on the passing of this Act, pay into the Public Account, to form part of the Consolidated Fund, all moneys in their possession or under their control as such Trustees; and, failing their making such payment, such moneys may be forthwith recovered from them, or any of them, jointly or severally, as a debt due to the Crown under the provisions of The Crown Suits Act, 1881.
