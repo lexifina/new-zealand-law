@@ -1,0 +1,5 @@
+# Section 55: Recovery of excess payments.
+
+- **((1))** If any amount in respect of pay or allowances or otherwise is paid to any officer or rating in excess of the amount to which he is entitled under any regulations made under this Act, the amount so paid in excess may be recovered from any payments payable or becoming payable to him, or may be recovered as a debt due to the Crown at the suit of the appropriate paying authority.
+
+- **((2))** If any amount in respect of pay or allowances or otherwise is paid to a dependant of any officer or rating or to any other person for the time being entitled to receive the same in excess of the amount to which that dependant or other person is entitled under this Act, the amount so paid in excess or any part thereof may be recovered from the dependant or other person or, if the Minister so directs, from the officer or rating out of any payments payable or becoming payable, or may be recovered as a debt due to the Crown at the suit of the appropriate paying authority.
