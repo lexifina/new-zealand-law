@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Changing the purpose of certain land vested in the Corporation of the City of Invercargill](sections/0002-changing-the-purpose-of-certain-land-vested-in-the-corporation-of-the.md)
-- [Section 3: Authorising the Lawrence Athenaeum and Mining Institute to lease certain land under the Public Bodies’ Leases Act 1908](sections/0003-authorising-the-lawrence-athenaeum-and-mining-institute-to-lease-certa.md)
+- [Section 3: Authorising the Lawrence Athenaeum and Mining Institute to lease certain land under the Public Bodies' Leases Act 1908](sections/0003-authorising-the-lawrence-athenaeum-and-mining-institute-to-lease-certa.md)
 - [Section 4: Vesting certain land in the Southland Harbour Board as an addition to an endowment and vesting certain land in Guy Peter Chewings in fee simple](sections/0004-vesting-certain-land-in-the-southland-harbour-board-as-an-addition-to.md)
 - [Section 5: Declaring land subject to the Forests Act 1949 to be Crown land subject to the Land Act 1948](sections/0005-declaring-land-subject-to-the-forests-act-1949-to-be-crown-land-subjec.md)
 - [Section 6: Authorising the burial of Bishop Michael Verdon in land of the Holy Cross College, Mosgiel](sections/0006-authorising-the-burial-of-bishop-michael-verdon-in-land-of-the-holy-cr.md)
