@@ -1,0 +1,3 @@
+# Section 9: Limitation of punishment to be inflicted on inmate. Penalty.
+
+It shall not be lawful for the manager of, or any person in authority or employed in, any industrial school, to confine any inmate in any dark room for any offence whatsoever; and no inmate of any such institution shall, as a punishment for insubordination or other misconduct, or for any breach of the rules, be placed on a bread-and-water diet for a longer period than twenty-four hours; and any manager or other person who shall be guilty of a breach of this provision shall, on conviction thereof, be liable to a penalty of not less than five pounds and not exceeding fifty pounds.
