@@ -1,0 +1,5 @@
+# Section 54: Offences with respect to claims.
+
+- **((1.))** Every person who in respect of any claim to compensation under this Act (whether made or to be made by himself or by any other person) wilfully deceives or attempts to deceive, or does any act with intent to deceive, a Court of Compensation or any member or officer of any such Court, or corruptly gives or offers or does any act with intent to give or offer any bribe or other inducement or reward to any member or officer of any such Court or to any other person, and every person who corruptly accepts or offers or agrees to accept or does any act with intent to obtain any such bribe, inducement, or reward, shall be guilty of an indictable offence, and shall be liable to imprisonment with hard labour for any term not exceeding five years, or to a fine not exceeding one thousand pounds, or to both such imprisonment and such fine.
+
+- **((2.))** Nothing in this section shall be so construed or shall so operate as to bar a prosecution for any offence committed under any other Act, save that no person shall be twice punished for the same offence.

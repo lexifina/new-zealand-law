@@ -1,0 +1,18 @@
+# Section 32: Rules for determination of claims by hotel licensees in respect of termination of trade.
+
+A Court hearing a claim by a hotel licensee for compensation in respect of termination of trade shall determine the same according to the following rules:—
+
+- **((a.))** The Court shall require the Commissioner of Taxes to produce returns made by the hotel licensee, and by any previous hotel licensees of the same hotel premises, as required by the Acts in force for the time being relating to income-tax so far as such returns show the net income derived from the trade or business of hotel licensee carried on upon the hotel premises of which the claimant is licensee.
+
+- **((b.))** The returns so to be required and produced shall be the returns for each of the five years referred to in paragraph (*b*) of the last preceding section.
+
+- **((c.))** Where no returns have been made showing separately the net income derived from the trade or business of hotel licensee carried on upon any particular hotel premises it shall be the duty of the Commissioner of Taxes to ascertain, in such manner as he shall think fit, and to report to the Court what in his opinion was the net income derived from such trade or business in each year during which no separate return was made, and the amount so reported by the Commissioner of Taxes shall for the purposes of this Act be deemed to be the actual net income derived from such trade or business during such year.
+
+- **((d.))** The Court shall proceed to ascertain and award compensation to the hotel licensee in respect of termination of trade in the same manner and to the same extent as is provided in the case of brewers by paragraphs (*c*) and (*d*) of the last preceding section.
+
+- **((e.))** In any case where the hotel premises have not been licensed during the whole of the said period of five years, or shall have been completely or substantially rebuilt during the said period of five years, the Court shall require production of income-tax returns for that part of such period (if any) during which the premises or the rebuilt premises, as the case may be, were so licensed, and shall proceed to assess and award compensation for termination of trade in such manner as it shall deem just and equitable, having full regard to the limit of compensation which could not have been exceeded had the hotel premises or the rebuilt premises, as the case may be, been licensed during the whole of the said period of five years.
+
+- **((f.))** No hotel licensee shall be entitled to claim or be allowed compensation for termination of trade unless a publican’s or an accommodation license in respect of the hotel premises was in force prior to the first day of January, nineteen hundred and eighteen.
+
+- **((g.))** In any case where the hotel licensee is carrying on the business as manager, servant, or agent for some other person, or is a weekly or monthly tenant, or is the lessee under a lease the term of which expires within the period of one year from the coming into force of the determination in favour of national prohibition with compensation, it shall not be obligatory upon the Court to award the whole compensation ascertained to the hotel licensee.
+  The Court shall determine, in such manner as it deems just and equitable, what part of the sums awarded and allowed for termination of trade should be paid to others than the hotel licensee, and for that purpose the Court may add other persons as claimants with the hotel licensee, and may distribute by its award the total amount awarded among the several claimants in such manner as it deems just and equitable.

@@ -1,0 +1,3 @@
+# Section 16: Disposal of voting- papers.
+
+As soon as practicable after the special licensing poll has been taken the Returning Officer shall make up into parcels all the voting-papers, marked copies of the roll, and other documents used in connection with the poll, and, having sealed those parcels and endorsed them with a description of their contents, shall transmit them to the Clerk of the Magistrate’s Court nearest to the principal polling-place, who shall deal with them in the same manner in all respects as if they were parcels of voting-papers and other documents used at a licensing poll under the principal Act.

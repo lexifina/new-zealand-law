@@ -1,0 +1,6 @@
+# Section 37: Determination of claims by servants of brewers hotel licensees, and maltsters.
+
+A Court hearing a claim by a brewer’s servant, hotel servant, or maltster’s servant for compensation for loss of opportunity of occupation shall ascertain and determine, by such means as it thinks fit, to what extent the claimant may be unable in the immediate future to obtain other employment at equivalent remuneration to that which he received as a brewer’s servant, a hotel servant, or a maltster’s servant.
+The Court in any such case may allow and award to the claimant as compensation such sum as it deems just, but not exceeding in any case a sum equal to one-half of the annual salary or wage of which such brewer’s servant, hotel servant, or maltster’s servant was in receipt as such brewer’s servant, hotel servant, or maltster’s servant on the first day of October, nineteen hundred and eighteen, or at any time during the year ending on the first day of October, nineteen hundred and eighteen:
+
+Provided that if such brewer’s servant, hotel servant, or maltster’s servant on the first day of October, nineteen hundred and eighteen had board and lodging from his employer in addition to salary or wage the limit of compensation shall be a sum not exceeding the whole year’s salary or wage at the rate actually received in money.

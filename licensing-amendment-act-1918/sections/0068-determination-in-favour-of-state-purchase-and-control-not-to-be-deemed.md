@@ -1,0 +1,3 @@
+# Section 68: Determination in favour of State purchase and control not to be deemed to authorize sale of liquor in no-license district.
+
+Nothing in this Act relative to State purchase and control shall authorize the sale of or trade in alcoholic liquor within a district which is a no-license district at the commencement of this Act until local restoration has been carried in such district in the manner provided by sections eight and nine of the Licensing Amendment Act, 1909, or at any time within a proclaimed area in contravention of sections two hundred and seventy-two and two hundred and seventy-three of the Licensing Act, 1908.
