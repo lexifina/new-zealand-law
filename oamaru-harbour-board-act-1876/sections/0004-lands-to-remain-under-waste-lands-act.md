@@ -1,0 +1,4 @@
+# Section 4: Lands to remain under Waste Lands Act.
+
+It shall be lawful for the Governor, by Proclamation, to declare that any such lands set aside under this Act as endowments as aforesaid shall be open for sale or lease under any provisions of The Otago Waste Lands Act, 1872, and any Acts amending the same, or under The Gold Fields Act, 1866, and any other Acts amending the same; and from and after the time fixed for the purpose in such Proclamation, such lands may be leased or sold accordingly:
+Provided always that all moneys received from the sale of any such lands shall be paid and accounted for as by section six is provided, and all moneys received from the lease thereof shall be paid and accounted for by the Receiver of Land Revenue to the said Board until the Receiver is appointed, as provided for by section forty-eight of the said Ordinance, and thereafter shall be paid to the Receiver, to be applied by him as hereinafter directed.

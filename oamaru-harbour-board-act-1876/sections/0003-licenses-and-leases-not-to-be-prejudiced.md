@@ -1,0 +1,3 @@
+# Section 3: Licenses and leases not to be prejudiced.
+
+If any lands reserved under this Act are subject to any license or lease for pastoral or other purposes, such lands shall be dealt with under The Otago Waste Lands Act, 1872, and any Act amending the same, subject to such license or lease; and such license or lease shall not be affected thereby, but the rents license fees or other moneys payable under or in respect of such license or lease shall be paid to the said Board for the purposes thereof until a Receiver is appointed as by section forty-eight of the said Ordinance provided, and after such appointment shall have been made shall be paid to such Receiver, to be applied by him as hereinafter mentioned.
