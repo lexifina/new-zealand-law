@@ -1,0 +1,5 @@
+# Section 21: Second offence of uttering counterfeit foreign coin. Ib. s. 21.
+
+### Third offence.
+
+Whosoever having been so convicted as in the last preceding section mentioned shall afterwards commit the like offence of tendering uttering or putting off any such false or counterfeit coin as aforesaid knowing the same to be false or counterfeit shall be guilty of a misdemeanor and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement and whosoever having been so convicted of a second offence shall afterwards commit the like offence of tendering uttering or putting off any such false or counterfeit coin as aforesaid knowing the same to be false or counterfeit shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for life or for any term not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 5: Unlawful possession of filings or clippings of gold or silver coin. Ib. s. 5.
+
+Whosoever shall unlawfully have in his custody or possession any filings or clippings or any gold or silver bullion or any gold or silver in dust solution or otherwise which shall have been produced or obtained by impairing diminishing or lightening any of the Queen’s current gold or silver coin knowing the same to have been so produced or obtained shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding seven years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 17: Tender of coin so defaced not to be a legal tender and penalty for uttering the same. Ib. s. 17.
+
+No tender of payment in money made in any gold silver or copper coin so defaced by stamping as in the last preceding section mentioned shall be allowed to be a legal tender and whosoever shall tender utter or put off any coin so defaced shall on conviction thereof before two Justices be liable to forfeit and pay any sum not exceeding forty shillings Provided that it shall not be lawful for any person to proceed for any such last-mentioned penalty without the consent of Her Majesty’s Attorney-General for New Zealand.

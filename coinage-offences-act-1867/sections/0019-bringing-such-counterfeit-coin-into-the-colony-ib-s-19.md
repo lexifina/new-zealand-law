@@ -1,0 +1,3 @@
+# Section 19: Bringing such counterfeit coin into the Colony. Ib. s. 19.
+
+Whosoever without lawful authority or excuse (the proof whereof shall lie on the party accused) shall bring or receive into the Colony any such false or counterfeit coin resembling or apparently intended to resemble or pass for any gold or silver coin of any foreign prince state or country knowing the same to be false or counterfeit shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding seven years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

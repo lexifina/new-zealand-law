@@ -1,0 +1,3 @@
+# Section 8: Exporting counterfeit coin. Ib. s. 8.
+
+Whosoever without lawful authority or excuse (the proof whereof shall lie on the party accused) shall export or put on board any ship vessel or boat for the purpose of being exported from the Colony any false or counterfeit coin resembling or apparently intended to resemble or pass for any of the Queen’s current coin knowing the same to be false or counterfeit shall be guilty of a misdemeanor and being convicted thereof shall be liable at the discretion of the Court to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

@@ -1,0 +1,3 @@
+# Section 4: Impairing the gold or silver coin with intent &c. Ib. s. 4.
+
+Whosoever shall impair diminish or lighten any of the Queen’s current gold or silver coin with intent that the coin so impaired diminished or lightened may pass for the Queen’s current gold or silver coin shall be guilty of felony and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for any term not exceeding fourteen years and not less than three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.

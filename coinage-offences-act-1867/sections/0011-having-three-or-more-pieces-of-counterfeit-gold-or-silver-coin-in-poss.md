@@ -1,0 +1,3 @@
+# Section 11: Having three or more pieces of counterfeit gold or silver coin in possession &c. with intent &c. Ib. s. 11.
+
+Whosoever shall have in his custody or possession three or more pieces of false or counterfeit coin resembling or apparently intended to resemble or pass for any of the Queen’s current gold or silver coin knowing the same to be false or counterfeit and with intent to utter or put off the same or any of them shall be guilty of a misdemeanor and being convicted thereof shall be liable at the discretion of the Court to be kept in penal servitude for the term of three years or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement.
