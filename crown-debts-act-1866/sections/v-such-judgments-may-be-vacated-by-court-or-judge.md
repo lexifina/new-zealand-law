@@ -1,0 +1,3 @@
+# Section V: Such judgments may be vacated by Court or Judge.
+
+When any final judgment shall have been signed under the provisions hereinbefore contained it shall be lawful for the Supreme Court or any Judge thereof whether execution shall have been issued upon such judgment or not to order satisfaction to be entered upon such judgment Provided always that no such order shall be so made except upon a rule *nisi* or summons calling upon the Attorney-General to show cause nor unless it shall be proved by affidavit to the satisfaction of such Court or Judge either that the said judgment has been satisfied or that according to equity and good conscience and the real merits and justice of the case the defendant ought not to be required to satisfy the same.

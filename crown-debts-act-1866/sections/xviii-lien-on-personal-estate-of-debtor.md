@@ -1,0 +1,3 @@
+# Section XVIII: Lien on personal estate of debtor.
+
+A memorandum of the commencement of any proceedings under this Act in the form contained in the tenth Schedule to this Act under the hand of the Attorney-General may be filed in the office of the Registrar of the Supreme Court in any one or more judicial district or districts of the Colony and every memorandum so filed shall create a lien upon and have precedence over all other debts against the personal estate of the defendant within the judicial district in the office of whose registrar such memorandum shall be filed for the sum which shall be recovered and the costs of such proceedings.

@@ -1,0 +1,3 @@
+# Section VII: Bail bonds in Crown suits assignable.
+
+If any person shall be arrested under or by virtue of any such writ as last aforesaid and the sheriff or other officer or person to whom the same may be directed shall take bail from such person such sheriff or other officer or person at the request of the Attorney-General shall assign to Her Majesty the bail bond taken from such person by indorsing and attesting the same under his hand and seal in the presence of two or more credible witnesses and if such bail bond be forfeited such process shall thereupon issue as on bonds originally made to Her Majesty.
