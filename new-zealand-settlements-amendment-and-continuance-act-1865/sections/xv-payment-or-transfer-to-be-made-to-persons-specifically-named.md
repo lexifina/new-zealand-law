@@ -1,0 +1,3 @@
+# Section XV: Payment or transfer to be made to persons specifically named.
+
+Compensation in money shall be paid and in land shall be granted to some person or persons to be specifically named in the order or award and such payment or transfer shall be an effectual discharge to the Crown in respect of all claims in respect of which such compensation shall be made or granted Provided that the Governor may direct that money or land awarded as compensation shall be invested for the benefit of the parties entitled upon such trusts and in such manner and subject to such conditions as he shall think fit.
