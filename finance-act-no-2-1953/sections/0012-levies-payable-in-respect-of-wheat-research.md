@@ -1,9 +1,7 @@
-# Section 12: Levies payable in respect of wheat research.
+# Section 12: Levies payable in respect of wheat research
 
-### 1952, No. 12
+*[repealed]*
 
-Section seventeen of the Scientific and Industrial Research Act 1952 is hereby amended as follows:
+## History
 
-- **((a))** By omitting from paragraph (*a*) of subsection four, and also from paragraph (*b*) and paragraph (*c*) of the same subsection, the words twopence halfpenny, and substituting in each case the word fourpence:
-
-- **((b))** By omitting from subsection eight the words nineteen hundred and fifty-three, and substituting the words nineteen hundred and fifty-eight.
+- Section 12: repealed, on 1 December 1961, by section 2(2) of the Scientific and Industrial Research Amendment Act 1961 (1961 No 99).

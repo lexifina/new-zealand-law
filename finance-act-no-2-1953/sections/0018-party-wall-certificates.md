@@ -1,27 +1,7 @@
-# Section 18: Party wall certificates.
+# Section 18: Party wall certificates
 
-- **((1))** The Corporation may at any time issue a party wall certificate in respect of a party wall in any building if—
+*[repealed]*
 
-  - **((a))** The building was erected under or required for the purposes of Part I of the principal Act; and
+## History
 
-  - **((b))** The party wall separates two or more separate dwellings within the building; and
-
-  - **((c))** One or more of the separate dwellings has been disposed of by way of sale under Part I of the principal Act (whether before or after the commencement of this Act).
-
-- **((2))** Every such party wall certificate shall—
-
-  - **((a))** Be executed by the Corporation:
-
-  - **((b))** Specify the party wall to which the certificate relates, the land which is the site of the wall, the separate dwellings of which the party wall forms part, and the land appurtenant to those dwellings:
-
-  - **((c))** Specify the dwelling or dwellings which have been disposed of by way of sale under Part I of the principal Act and the date of sale in each case:
-
-  - **((d))** Have endorsed thereon or refer to a diagram showing the party wall, dwellings, and land specified in the certificate.
-
-- **((3))** While any party wall certificate remains registered in accordance with section nineteen of this Act against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
-
-  - **((a))** The owner for the time being of any land on which any part of the party wall forming part of his dwelling is situated shall have the full, free, and uninterrupted right to the use and enjoyment for the purposes of a party wall of any other land shown in the certificate as part of the site of the party wall, and of the portion of the party wall erected on that land:
-
-  - **((b))** The maintenance, repair, and reinstatement of the part of any party wall which separates any two dwellings shall be borne and done at the joint expense of the owners of the land on which those dwellings are situated, unless any such work has been rendered necessary by the act or default of either of those owners alone, in which event the owner responsible or in default shall bear the whole cost thereof:
-
-  - **((c))** No owner of any land on which part of any party wall is situated shall, without the consent of the owner of every piece of land on which any other part of the party wall is situated, make any addition to the party wall or impose any additional weight upon it or otherwise expose it to risk of damage.
+- Section 18: repealed, on 21 October 1955, by section 42(1) of the Housing Act 1955 (1955 No 51).

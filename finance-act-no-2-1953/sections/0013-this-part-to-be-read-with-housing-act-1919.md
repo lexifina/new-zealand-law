@@ -1,3 +1,7 @@
-# Section 13: This Part to be read with Housing Act 1919.
+# Section 13: This Part to be read with Housing Act 1919
 
-This Part of this Act shall be read together with and deemed part of Part I of the Housing Act 1919 (in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 13: repealed, on 21 October 1955, by section 42(1) of the Housing Act 1955 (1955 No 51).

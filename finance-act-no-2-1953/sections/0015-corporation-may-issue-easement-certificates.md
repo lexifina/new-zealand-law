@@ -1,9 +1,7 @@
-# Section 15: Corporation may issue easement certificates.
+# Section 15: Corporation may issue easement certificates
 
-Subject to the provisions of this Part of this Act, the Corporation may issue the following classes of easement certificates:
+*[repealed]*
 
-- **((a))** Pipe line certificates:
+## History
 
-- **((b))** Right of way certificates:
-
-- **((c))** Party wall certificates.
+- Section 15: repealed, on 21 October 1955, by section 42(1) of the Housing Act 1955 (1955 No 51).

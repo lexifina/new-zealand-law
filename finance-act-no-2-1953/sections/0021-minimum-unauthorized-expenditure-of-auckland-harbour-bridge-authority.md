@@ -1,9 +1,7 @@
-# Section 21: Minimum unauthorized expenditure of Auckland Harbour Bridge Authority.
+# Section 21: Minimum unauthorized expenditure of Auckland Harbour Bridge Authority
 
-### 1950, No. 101
+*[repealed]*
 
-- **((1))** Section seventy-four of the Auckland Harbour Bridge Act 1950 is hereby amended by adding the following proviso:
+## History
 
-  “Provided that if the amount authorized by the foregoing provisions of this section is less than two hundred and fifty pounds for any year, the Authority may in that year expend as aforesaid a sum or sums not amounting in the whole to more than two hundred and fifty pounds.”
-
-- **((2))** This section shall be deemed to have come into force on the first day of April, nineteen hundred and fifty-two.
+- Section 21: repealed (with effect on 1 April 1957), on 23 September 1958, by section 6(2) of the Auckland Harbour Bridge Amendment Act 1958 (1958 No 29).
