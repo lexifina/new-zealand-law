@@ -1,0 +1,4 @@
+# Section 3: Natives may convey land to certain trustees.
+
+Any Native or Natives, whether incorporated or otherwise, owning land under title of any description may convey the same, or any defined part thereof, by way of trust to the Surveyor-General or the Commissioner of Crown Lands for the district in which such land is situate, or to some other fit person appointed by the Governor in Council, upon such terms as to sale, leasing, managing, improving, and raising money upon the same as may be agreed upon between the parties or as may be declared by the Governor in Council; and the Surveyor-General, or Commissioner of Crown Lands, or other person as aforesaid (hereinafter called the trustee), is hereby authorised and empowered to accept such trust:
+Provided that where there is more than one owner all the owners must execute the necessary deed of conveyance, and the whole block so owned, or a defined part thereof, must pass thereby.

@@ -1,0 +1,3 @@
+# Section 8: Validation of deeds made by incorporated bodies of Natives.
+
+All deeds already made by incorporated bodies of Natives to Natives disposing of portions of the estate belonging to such corporation by their committee properly appointed under Part II. of The Native Land Court Act, 1894, shall be valid and effectual for all purposes whatsoever when assented to in writing by the Commissioner of Crown Lands for the district in which such land is situate, and the Commissioner may give such assent in any case where, after inquiry, be is of opinion that the disposition is equitable and should be given effect to.
