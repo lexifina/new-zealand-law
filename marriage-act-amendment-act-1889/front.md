@@ -1,0 +1,11 @@
+# Marriage Act Amendment Act 1889: long title
+
+An Act to amend The Marriage Act, 1880.
+
+Preamble.WHEREAS in the years one thousand eight hundred and seventy-one and one thousand eight hundred and seventy-two the Reverend Richard Hampson Gaskin, an officiating minister of the United Church of England and Ireland under The Marriage Act, 1854, residing at Collingwood, within the Registrar’s district of Aorere, duly constituted under the said Act, solemnised sundry marriages at the private residences of various people residing within the said district, after due delivery to him in each case of the Registrar’s certificate authorising such marriage, and be gave to the parties to the said marriages original certificates of such marriages signed by himself:
+And whereas the said Reverend Richard Hampson Gaskin was drowned on the twenty-fourth day of September, one thousand eight hundred and seventy-two, and since his death no marriage-register book has, after diligent search, been found in which entries of the said marriages have been made; and no trace of any record of the solemnisation of the said marriages is to be found among the official records of the Registrar-General for the colony:
+And whereas cases have occurred, on the death of officiating ministers or on their leaving the colony, that the register-books of marriages have been taken away, or been dispersed with their property, or otherwise been lost:
+And whereas cases have also occurred, and may occur, when the register-books in the custody of an officiating minister or Registrar have or may be accidentally destroyed, and entries of the solemnisation of marriages have been made in the said books of which no copy exists among the official records aforesaid:
+And whereas it is desirable to supplement the deficiency in the records of the Registrar-General aforesaid with the best evidence available of any marriage duly solemnised by any officiating minister or Registrar, and either not entered in any marriage-register book or duly entered in such a book which has been lost or destroyed:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
