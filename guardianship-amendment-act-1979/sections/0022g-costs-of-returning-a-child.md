@@ -1,0 +1,3 @@
+# Section “22g: Costs of returning a child
+
+Where a Court, for the purpose of enforcing a right of custody conferred by an overseas custody order that is registered in New Zealand, issues or has issued in relation to any child, a warrant under section 19(1) of this Act, the Court may, if it thinks just, make, against any person who has knowingly abducted the child, or is deliberately holding the child, in contravention of the overseas custody order, an order for the payment of the whole or part of the cost of returning the child to the person entitled to custody under the overseas custody order, which cost may include the cost and travelling expenses of any necessary escort.
