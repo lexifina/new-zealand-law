@@ -1,0 +1,3 @@
+# Section 12: If within sixty days ratepayers in district consent to railway, Governor to declare his approval of construction.
+
+Within sixty days from the deposit of the plan and book of reference the votes of the ratepayers and owners of property within the proposed district shall be taken, as hereinafter provided, and if a majority of the whole body of ratepayers and owners of property representing more than one-half of the value of the rateable property shall consent to the construction of the proposed railway, then the Governor may, if he shall think fit, declare his approval of the construction of such railway.

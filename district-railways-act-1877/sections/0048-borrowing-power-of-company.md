@@ -1,0 +1,5 @@
+# Section 48: Borrowing power of company.
+
+Any company may, in the manner prescribed by its articles of association, borrow and take up at interest such sum or sums of money as may thereby or in any other manner be lawfully authorized, and for the purpose of securing repayment thereof, with interest in the meantime, may convey, assign, or otherwise charge the railway, and the works thereof, and all plant, rolling-stock, material, and property of the company, or such part thereof as may be agreed upon, by way of mortgage, with all usual and necessary powers and remedies to the mortgagee, including a power of sale in case of default in payment of such principal or interest, or any part thereof:
+
+But every such mortgage shall be made subject to the power of purchase hereinafter reserved to the Governor, and shall contain a provision to the effect that if such power shall be exercised by the Governor, the compensation payable to the company, or such part thereof as may be necessary, shall be applied in payment of such mortgage debt, and the interest then due thereon, or so much of such debt and interest as may then be payable under the security.
