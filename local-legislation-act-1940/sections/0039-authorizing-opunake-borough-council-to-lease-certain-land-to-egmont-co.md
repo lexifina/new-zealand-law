@@ -1,7 +1,0 @@
-# Section 39: Authorizing Opunake Borough Council to lease certain land to Egmont County Council.
-
-- **((1))** Notwithstanding anything to the contrary in any Act, the Mayor, Councillors, and Burgesses of the Borough of Opunake may lease for a term of twenty-one years from the first day of March, nineteen hundred and forty, to the Chairman, Councillors, and Inhabitants of the County of Egmont for the purpose of a depot-site or other use by the Council of the County in the exercise of its public functions the land vested in the Corporation of the Borough, being all that parcel of land situate in the Provincial District of Taranaki, containing by admeasurement six acres, be the same a little more or less, being Section 31, Block IX, Town of Opunake, and part of the land comprised and described in certificate of title, Volume 81, folio 200 (Taranaki Registry), and may grant to the Corporation of the County such rights, easements, or privileges as they think fit affecting the land hereinbefore described, or any portion of the said land.
-
-- **((2))** The Corporation of the Borough of Opunake may accept a surrender of memorandum of lease, registered under number 12189, affecting the said land.
-
-- **((3))** Any lease granted under this section may contain such provisions for right of renewal for further terms, not exceeding twenty-one years at any one time, as shall be agreed upon between the parties hereto, and shall be at such rental (whether nominal or otherwise) and upon such terms and conditions as shall be agreed upon between the parties.

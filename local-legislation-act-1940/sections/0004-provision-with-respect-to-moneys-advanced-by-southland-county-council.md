@@ -1,23 +1,7 @@
-# Section 4: Provision with respect to moneys advanced by Southland County Council for certain works in the Waimumu Stream Drainage District.
+# Section 4: Provision with respect to moneys advanced by Southland County Council for certain works in the Waimumu Stream Drainage District
 
-Whereas by section sixty-four of the Reserves and other Lands Disposal and Public Bodies Empowering Act, 1912, the area of land described in that section was constituted a district within the meaning of the Land Drainage Act, 1908, under the name of the Waimumu Stream Drainage District, and the Southland County Council (hereinafter called the Council) was created the Drainage Board of that district:
-And whereas the Council, as such Drainage Board, being desirous of carrying out works of straightening, widening, and deepening the Waimumu Stream within such district has, in respect of each of the financial years within the period which commenced on the first day of April, nineteen hundred and thirty-seven, and ended on the thirty-first day of March, nineteen hundred and forty, levied rates on lands in the said district for the purpose of providing a fund for the payment of the cost of such works, and has now in hand from such rates and available for such works the sum of six hundred and fifty pounds:
-And whereas it is estimated that the cost of such works will be two thousand three hundred pounds, of which sum one-half will need to be provided by the Council as such Drainage Board:
-And whereas it is desirable that such works should be carried out without delay:
-And whereas the Council is willing to advance from the County Fund of the Southland County a further sum not exceeding six hundred pounds required to enable such works to be carried out, provided the Council is granted the powers necessary to enable it, as such Drainage Board, to levy annually for three years a rate sufficient to refund such sum to the County Fund, or to any riding account to which the sum may have been charged:
-And whereas doubts have arisen as to the validity of the said rates levied on lands in the said district in the financial years aforesaid, and it is desirable that such doubts should be removed:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1))** The Council is hereby authorized and empowered to advance free of interest from its County Fund to the fund held by the Council as the Drainage Board of the Waimumu Stream Drainage District a sum not exceeding six hundred pounds by paying such sum into the separate bank account kept by the Council with the Bank of New Zealand at Invercargill and known as The Waimumu Stream Drainage Board Account.
+## History
 
-- **((2))** Upon payment by the Council of any sum of money as provided in the last preceding subsection, the Council may charge that sum to the separate account of the riding within which such part of the lands in the said district as are within the County of Southland are situated.
-
-- **((3))** The Council may, as the Drainage Board of the Waimumu Stream Drainage District, in respect of each of the financial years within the period commencing on the first day of April, nineteen hundred and forty, and ending on the thirty-first day of March, nineteen hundred and forty-three, make and levy on all rateable property in the said district, in manner prescribed by the Land Drainage Act, 1908, and the Rating Act, 1925, a separate rate calculated to produce one-third of the total amount advanced or intended to be advanced by the Council under the provisions of this section.
-
-- **((4))** The separate rates mentioned in the last preceding subsection may be levied by the Council in addition to any general rates levied by it as the Drainage Board of the district during the financial years mentioned in that subsection.
-
-- **((5))** The Council shall out of the proceeds of such separate rates, as and when they are received, and out of any other moneys in the Waimumu Stream Drainage Board Account, repay to the County Fund or to the said riding account, as the case may require, such amounts as shall from time to time be available for the purpose of repaying the amount paid into the Waimumu Stream Drainage Board Account under the authority of this section until the whole of that amount shall have been repaid.
-
-- **((6))** The rates made and levied during the financial years within the period which commenced on the first day of April, nineteen hundred and thirty-seven, and ended on the thirty-first day of March, nineteen hundred and forty, by the Council, as the Land Drainage Board of the Waimumu Stream Drainage District, on lands in such district are hereby declared to have been lawfully made and levied.
-
-- **((7))** All moneys advanced by the Council under the powers conferred upon it by this section shall be expended on works of straightening, widening, and deepening the Waimumu Stream within the Waimumu Stream Drainage District.
+- Section 4: repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
