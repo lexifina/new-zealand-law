@@ -1,0 +1,3 @@
+# Section 87: Provision where no regulations as to meetings.
+
+In default of any regulations as to voting, every member shall have one Vote; and in default of any regulations as to summoning general meetings, a meeting shall be held to be duly summoned of which seven days’ notice in writing has been served on every member, in manner in which notices are required to be served by the Table marked A in the First Schedule hereto; and in default of any regulations as to the persons to summon meetings, five members shall be competent to summon the same; and in default of any regulations as to who is to be chairman of such meeting, it shall be competent for any person elected by the members present to preside.

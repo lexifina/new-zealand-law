@@ -1,0 +1,3 @@
+# Section 276: British companies may appoint attorneys within the colony.
+
+Any company incorporated in Great Britain either by Royal charter or by any special Act of the Imperial Parliament, or under the provisions of any Act of the Imperial Parliament relating to public companies (hereinafter called British companies) may from time to time by any instrument or instruments in writing under their common seal, empower any person or persons, either generally or in respect of any specified matters, as their attorney or attorneys, and either jointly or severally, to do all acts and to execute deeds and instruments on their behalf within the Colony of New Zealand.

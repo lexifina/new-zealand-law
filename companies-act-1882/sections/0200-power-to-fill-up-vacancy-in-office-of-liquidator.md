@@ -1,0 +1,3 @@
+# Section 200: Power to fill up vacancy in office of liquidator.
+
+If any vacancy occurs in the office of liquidators appointed by the company by death, resignation, or otherwise, the company in general meeting may, subject to any arrangement they may have entered into with their creditors, fill up such vacancy; and a general meeting for the purpose of filling up such vacancy may be convened by the continuing liquidators, if any, or by any contributory of the company, and shall be deemed to have been duly held if held in manner prescribed by the regulations of the company, or in such other manner as may on application by the continuing liquidator, if any, or by any contributory of the company, be determined by the Court.

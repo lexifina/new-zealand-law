@@ -1,0 +1,3 @@
+# Section 227: Penalty on destruction or falsification of books.
+
+If any director, officer, or contributory of any company wound up under this Act destroys, mutilates, alters, or falsifies any books, papers, writings, or securities, or makes or is privy to the making of any false or fraudulent entry in any register, book of account, or other document belonging to the company, with intent to defraud or deceive any person, every person so offending shall be deemed to be guilty of a misdemeanour, and upon being convicted shall be liable to imprisonment for any term not exceeding two years, with or without hard labour.

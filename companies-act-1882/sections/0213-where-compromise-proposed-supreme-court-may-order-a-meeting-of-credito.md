@@ -1,0 +1,5 @@
+# Section 213: Where compromise proposed, Supreme Court may order a meeting of creditors, &c., to decide as to such compromise.
+
+Where any compromise or arrangement shall be proposed between a company which is, at the time of the coming into operation of this Act or afterwards, in the course of being wound up either voluntarily or by ro under the supervision of the Court under this Act, and the creditors of such company or any class of such creditors, it shall be lawful for the Court, in addition to any other of its powers, on the application in a summary way of any creditor or the liquidator, to order that a meeting of such creditors or class of creditors shall be summoned in such manner as the Court shall direct.
+
+And if a majority in number, representing three-fourths in value of such creditors or class of creditors, present either in person or by proxy at such meeting shall agree to any arrangement or compromise, such arrangement or compromise shall, if sanctioned by an order of the Court, be binding on all such creditors or class of creditors, as the case may be, and also on the liquidator and contributories of the said company.

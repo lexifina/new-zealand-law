@@ -1,0 +1,3 @@
+# Section 69: Penalties on persons falsely personating owners of shares.
+
+Whosoever falsely and deceitfully personates any owner of any share or interest of or in any company, or of any share warrant or coupon issued in pursuance of this Act, and thereby obtains, or endeavours to obtain, any such share or interest, or share warrant or coupon, or receives or endeavours to receive any money due to any such owner, as if such offender were the true and lawful owner, shall be guilty of felony; and being convicted thereof shall be liable, at the discretion of the Court, to be kept in penal servitude for life, or for any term not less than five years, or to be imprisoned for any term not exceeding two years with or without hard labour, and with or without solitary confinement.

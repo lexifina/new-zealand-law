@@ -1,0 +1,3 @@
+# Section 60: Warrants for fully-paid-up shares or stock may be issued in name of bearer.
+
+In the case of a company limited by shares, the company, if authorized so to do by its regulations as originally framed or as altered by special resolution, and subject to the provisions of such regulations, may with respect to any share which is fully paid up, or with respect to stock, issue under their common seal a warrant stating that the bearer of the warrant is entitled to the share or shares or stock therein specified, and may provide by coupons or otherwise for the payment of the future dividends on the share or shares or stock included in such warrant, hereinafter referred to as a share warrant.

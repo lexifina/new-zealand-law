@@ -1,0 +1,3 @@
+# Section 228: Prosecution of delinquent directors in the case of winding up by Court, or under supervision.
+
+Where any order is made for winding up a company by the Court, or subject to the supervision of the Court, if it appear in the course of such winding-up that any past or present director, manager, officer, or member of such company has been guilty of any offence in relation to the company for which he is criminally responsible, the Court may, on the application of any person interested in such winding-up or of its own motion, direct the Official Liquidators or the liquidators (as the case may be) to institute and conduct a prosecution or prosecutions for such offence, and may order the costs and expenses to be paid out of the assets of the company.

@@ -1,0 +1,5 @@
+# Section 144: Application for winding-up to be made by petition.
+
+Any application to the Court for the winding-up of a company under this Act shall be by petition.
+
+It may be presented by the company, or by any one or more creditor or creditors, contributory or contributories of the company, or by all or any of the above parties, together or separately; and every order which may be made on any such petition shall operate in favour of all the creditors and all the contributories of the company in the same manner as if it had been made upon the joint petition of a creditor and a contributory.

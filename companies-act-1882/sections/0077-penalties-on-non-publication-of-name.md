@@ -1,0 +1,7 @@
+# Section 77: Penalties on non-publication of name.
+
+If any limited company under this Act does not paint or affix, and keep painted or affixed, its name in manner aforesaid, it shall be liable to a penalty not exceeding five pounds for not so painting or affixing its name, and to a further penalty not exceeding five pounds for every day during which such name is not so kept painted or affixed.
+
+And every director and manager of the company who shall knowingly and wilfully authorize or permit such default shall be liable to the like penalty.
+
+If any director, manager, or officer of such company, or any person on its behalf, uses or authorizes the use of any seal, purporting to be a seal of the company, whereon its name is not so engraven as aforesaid, or issues or authorizes the issue of any notice, advertisement or other official publication of such company, or signs or authorizes to be signed on behalf of such company any bill of exchange, promissory note, indorsement, cheque, order for money or goods, or issues or authorizes to be issued any bill of parcels, invoice, receipt, or letter of credit of the company wherein its name is not mentioned in manner aforesaid, he shall be liable to a penalty not exceeding fifty pounds, and shall further be personally liable to the holder of any such bill of exchange, promissory note, cheque, or order for money or goods for the amount thereof, unless the same is duly paid by the company.

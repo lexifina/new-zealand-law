@@ -1,0 +1,3 @@
+# Section 169: Order conclusive evidence.
+
+Any order made by the Court in pursuance of this Act upon any contributory shall, subject to the provisions herein contained for appealing against such order, be conclusive evidence that the moneys (if any) thereby appearing to be due or ordered to be paid are due, and all other pertinent matters stated in such order are to be taken to be truly stated as against all persons and in all proceedings whatsoever, with the exception of proceedings taken against the real estate of any deceased contributory, in which case such order shall only be *primâ facie* evidence for the purpose of charging his real estate unless his heirs or devisees were on the list of contributories at the time of the order being made.

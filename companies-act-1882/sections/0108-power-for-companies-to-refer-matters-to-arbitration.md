@@ -1,0 +1,3 @@
+# Section 108: Power for companies to refer matters to arbitration.
+
+Any company may from time to time agree to refer and may refer to arbitration, in manner hereinafter provided, any existing or future difference, question, or other matters whatsoever in dispute between itself and any other company or person, and the companies parties to the arbitration may delegate to the person of persons to whom the reference is made any power to settle any terms, or to determine any matter capable of being lawfully settled or determined by the companies themselves, or by the directors or other managing body of such companies.

@@ -1,0 +1,3 @@
+# Section 234: Notice of objection.
+
+If notice of objection in writing, in the form C, in the Third Schedule hereto, accompanied by a statutory declaration by the objector of the matter set forth or relied upon in such notice of objection, shall be lodged with such Registrar as aforesaid by any person declaring himself to be a shareholder or creditor of such company within sixty days of the first publication of the affidavit as directed in the last preceding section, such Registrar shall notify the same in such *Gazette* as aforesaid, and in some newspaper published and generally circulated as aforesaid, in the form D in the Third Schedule hereto, and in such case he shall not declare the dissolution of such company.

@@ -1,0 +1,3 @@
+# Section 252: Requisitions for registration by existing companies, not being joint-stock companies.
+
+Previously to the registration in pursuance of this Part of this Act of any company not being a joint-stock company, there shall be delivered to the Registrar a list showing the names, addresses, and occupations of the directors or other managers (if any) of the company; also, a copy of any Act of the Imperial Parliament or of the General Assembly, Royal charter, letters patent, deed of settlement, or other instrument constituting or regulating the company, with the addition, in the case of a company intended to be registered as a company limited by a guarantee, of the resolution declaring the amount of guarantee.

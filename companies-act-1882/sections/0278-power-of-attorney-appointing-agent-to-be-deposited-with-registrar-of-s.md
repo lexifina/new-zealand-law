@@ -1,0 +1,3 @@
+# Section 278: Power of attorney appointing agent to be deposited with Registrar of Supreme Court.
+
+Before any such British company shall commence business in New Zealand, the agent representing such company in New Zealand shall deposit in the office of the Registrar of the Supreme Court, nearest to the place where such company purposes commencing business, a certified copy of the original power of attorney or authority under which he claims to represent such company; and it shall be the duty of the Registrar of the said Supreme Court to ascertain that such copy so deposited is a true copy of the original instrument, and such copy so deposited shall be open to the inspection of the public on a payment of a fee of one shilling.

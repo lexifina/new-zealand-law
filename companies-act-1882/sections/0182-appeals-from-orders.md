@@ -1,0 +1,3 @@
+# Section 182: Appeals from orders.
+
+Rehearings of and appeals from any order or decision made or given in the matter of the winding-up of a company by the Supreme Court may be had in the same manner and subject to the same conditions in and subject to which appeals may be had from any order or decision of the said Court in cases within its ordinary jurisdiction, subject to this restriction, that no such rehearing or appeal shall be heard unless notice of the same is given within three weeks after any order complained of has been made in manner in which notices of appeal are ordinarily given according to the practice of the Court appealed from, unless such time is extended by the Court.

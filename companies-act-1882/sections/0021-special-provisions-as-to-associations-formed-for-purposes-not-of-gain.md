@@ -1,0 +1,7 @@
+# Section 21: Special provisions as to associations formed for purposes not of gain.
+
+Where any association is about to be formed under this Act as a limited company, if it proves to the Governor in Council that it is formed for the purpose of promoting art, science, religion, charity, or any other useful object, and that it is the intention of such association to apply the profits, if any, or other income of the association in promoting its objects, and to prohibit the payment of any dividend or bonus to the members of the association, the Governor may, by Order in Council, direct such association to be registered with limited liability without the addition of the word limited to its name.
+
+Such association may be registered accordingly, and upon registration shall enjoy all the privileges and be subject to the obligations by this Act imposed on limited companies, with the exceptions that none of the provisions of this Act that require a limited company to use the word limited as any part of its name, or to publish its name, or to send a list of its members, directors, or managers to the Registrar, shall apply to an association so registered.
+
+Any Order in Council to be made under this provision may be granted upon such conditions, and subject to such regulations as shall be prescribed therein; and such conditions and regulations shall be binding on the association, and may, at the option of the Governor in Council, be inserted in the memorandum of association and articles of association, or in one of such documents.

@@ -1,0 +1,5 @@
+# Section 183: Special commissioners for receiving evidence.
+
+The Judges of the District Courts and the Resident Magistrates shall be Commissioners for the purpose of taking evidence under this Act in cases where any company is wound up by the Court, and it shall be lawful for the Court to refer the whole or any part of the examination of any witnesses under this Act to any such Commissioner.
+
+And any such Commissioner, in addition to any power of summoning and examining witnesses, and requiring the production or delivery of documents, and certifying or punishing defaults by witnesses, which he might lawfully exercise as a Judge of a District Court or Resident Magistrate in a matter within his jurisdiction, shall also have in the matter so referred to him all the powers of summoning and examining and requiring the production or delivery of documents, and punishing defaults by witnesses, and allowing costs and charges and expenses to witnesses, as the Supreme Court has, and the examination so taken shall be returned or reported to the Supreme Court in such manner as it directs.

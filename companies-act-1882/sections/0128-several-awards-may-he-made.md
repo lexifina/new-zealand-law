@@ -1,0 +1,3 @@
+# Section 128: Several awards may he made.
+
+The arbitrator and the arbitrators and the umpire respectively may, if he and they respectively think fit, make several awards each on part of the matters referred, instead of one award on all the matters referred; and every such award on part of the matters shall, for such time as shall be stated in the award, the same being such as shall have been specified in the agreement for arbitration, or, in the event of no time having been so specified, for any time which the arbitrator may be legally entitled to fix, be binding as to all the matters to which it extends, and as if the matters awarded on were all the matters referred, and that notwithstanding the other matters or any of them be not then or thereafter awarded on.

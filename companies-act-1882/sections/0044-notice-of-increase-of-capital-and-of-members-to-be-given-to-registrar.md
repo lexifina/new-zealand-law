@@ -1,0 +1,5 @@
+# Section 44: Notice of increase of capital and of members to be given to Registrar.
+
+Where a company has a capital divided into shares, whether such shares may or may not have been converted into stock, notice of any increase in such capital beyond the registered capital, and, where a company has not a capital divided into shares, notice of any increase in the number of members beyond the registered number, shall be handed to the Registrar in the case of an increase of capital within fifteen days from the date of the passing of the resolution by which such increase has been authorized, and in the case of an increase of members within fifteen days from the time at which such increase of members has been resolved on or has taken place, and the Registrar shall forthwith record the amount of such increase of capital or members.
+
+If such notice is not given within the period aforesaid, the company in default shall incur a penalty not exceeding five pounds for every day during which such neglect to give notice continues, and every director and manager of the company who shall knowingly and wilfully authorize or permit such default shall incur the like penalty.

@@ -1,0 +1,3 @@
+# Section 258: Certificate of registration and incorporation of existing companies.
+
+Upon compliance with the requisitions in this Part of this Act contained with respect to registration, and on payment of such fees (if any) as are payable under the tables marked C and D in the First Schedule hereto, the Registrar shall certify under his hand that the company so applying for registration is incorporated as a company under this Act, and in the case of a limited company that it is limited, and thereupon such company shall be incorporated, and shall have perpetual succession and a common seal, with power to hold lands.

@@ -1,0 +1,3 @@
+# Section 139: Contributories in case of bankruptcy.
+
+If any contributory becomes bankrupt or insolvent, either before or after he is placed on the list of contributories, the trustee of his estate shall be deemed to represent such bankrupt or insolvent for all the purposes of the winding-up, and shall be deemed to be a contributory accordingly, and may be called upon to admit to proof against the estate of such bankrupt or insolvent, or otherwise to allow to be paid out of his assets in due course of law any moneys due from such bankrupt or insolvent in respect of his liability to contribute to the assets of the company being wound up.

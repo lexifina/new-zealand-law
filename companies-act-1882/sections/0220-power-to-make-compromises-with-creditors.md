@@ -1,0 +1,3 @@
+# Section 220: Power to make compromises with creditors.
+
+The liquidators may, with the sanction of the Court where the company is being wound up by the Court or subject to the supervision of the Court, and with the sanction of an extraordinary resolution of the company where the company is being wound up altogether voluntarily, pay any classes of creditors in full, or make such compromise or other arrangement as the liquidators may deem expedient with the creditors or persons claiming to be creditors, or persons having or alleging themselves to have any claim, present or future, certain or contingent, ascertained or sounding only in damages against the company, or whereby the company may be rendered liable.

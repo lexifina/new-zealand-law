@@ -1,0 +1,3 @@
+# Section 81: Penalty on company not keeping or sending register of directors.
+
+If any company under this Act, and not having a capital divided into shares, makes default in keeping a register of its directors or managers, or in sending a copy of such register to the Registrar in compliance with the foregoing section, or in notifying to the Registrar any change that takes place in such directors or managers, such delinquent company shall incur a penalty not exceeding five pounds for every day during which such default continues, and every director and manager of the company who shall knowingly and wilfully authorize or permit such default shall incur the like penalty.

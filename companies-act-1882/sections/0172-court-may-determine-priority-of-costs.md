@@ -1,0 +1,3 @@
+# Section 172: Court may determine priority of costs.
+
+The Court may, in the event of the assets being insufficient to satisfy the liabilities, make an order as to the payment out of the estate of the company of the costs, charges, and expenses incurred in winding up any company in such order of priority as the Court thinks just.

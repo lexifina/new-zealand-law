@@ -1,0 +1,3 @@
+# Section 117: Appointment of arbitrators by Governor in Council to supply vacancies.
+
+Where the party by which an arbitrator ought to be appointed in the place of the arbitrator so deceased, incapable, unfit, or failing to act, fail to make the appointment within fourteen days after being thereunto requested in writing by the other party, or by the other parties or any of them, then, on the application of the parties or any of them, the Governor in Council may appoint an arbitrator, and the arbitrator so appointed by the Governor in Council shall, for the purposes of this Act, be deemed to be appointed by the party so failing.

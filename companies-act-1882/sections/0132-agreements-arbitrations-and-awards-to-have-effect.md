@@ -1,0 +1,3 @@
+# Section 132: Agreements, arbitrations, and awards to have effect.
+
+Full effect shall be given by all Courts in the colony, according to their respective jurisdiction, and by the parties respectively, and otherwise, to all agreements, references, arbitrations, and awards in accordance with this Act; and the performance or observance thereof may, where the Courts may think fit, be compelled by distress infinite on the property of the companies respectively, or by any other process against the parties respectively or their respective properties that the Court or any Judge thereof shall direct, and where requisite frame for the purpose.
