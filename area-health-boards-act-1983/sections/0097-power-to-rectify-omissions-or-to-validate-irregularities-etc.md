@@ -1,0 +1,3 @@
+# Section 97: Power to rectify omissions or to validate irregularities, etc
+
+Where anything is omitted to be done or cannot be done at the time required by or under this Act, or is done after that time, or is otherwise irregularly done in matter of form, or sufficient provision is not made by or under this Act, the Governor-General may, by Order in Council, at any time before or after the time within which that thing is required to be done, extend the time, or validate anything so done after the time required or so irregularly done in matter of form, or make other provisions for the case as he thinks fit.
