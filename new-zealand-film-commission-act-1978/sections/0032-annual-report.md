@@ -1,3 +1,7 @@
 # Section 32: Annual report
 
-The Commission shall, as soon as practicable after the end of each financial year, furnish to the Minister a report of the proceedings and operations of the Commission for that financial year, together with a copy of its audited accounts for that financial year and the report of the Audit Office on those accounts.
+*[repealed]*
+
+## History
+
+- Section 32: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 22: Annual grants to Commission
 
-For the purposes of providing funds for the Commission, the Minister may in each financial year pay to the Commission, out of money appropriated by Parliament for the purpose, such sum or sums as he may determine.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 12: Limitation of personal liability of members
 
-No member of the Commission or of a committee of the Commission shall be personally liable for any act done in good faith by him, or omission made in good faith by him, in the course of the operations of the Commission or of the committee.
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

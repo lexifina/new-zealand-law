@@ -1,3 +1,3 @@
 # Section 35: Application of other enactments
 
-The enactments specified in the Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in the Schedule are hereby amended in the manner indicated in that schedule.

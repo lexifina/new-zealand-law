@@ -1,17 +1,27 @@
 # Section 13: Staff
 
-- **((1))** The Commission shall from time to time appoint a chief executive officer of the Commission.
+- **(1)** The Commission shall from time to time appoint a chief executive officer of the Commission.
 
-- **((2))** The Commission may from time to time appoint any additional officers and other employees (not exceeding such numbers as are for the time being approved by the Minister) and any agents that it thinks fit for the effective and efficient conduct of the affairs of the Commission.
+- **(2)** Section 117 of the Crown Entities Act 2004 applies.
 
-- **((3))** Subject to the terms of any agreement, the Commission may from time to time terminate the employment of any of its employees and the engagement of any of its agents.
+- **(3)**
 
-- **((4))** The chief executive officer shall be paid such salary and allowances as are from time to time determined by the Higher Salaries Commission.
+- **(4)**
 
-- **((5))** Subject to the Higher Salaries Commission Act 1977, the other employees of the New Zealand Film Commission shall be paid such salaries and allowances as it from time to time determines after consultation with the State Services Commission.
+- **(5)**
 
-- **((6))** The Commission may pay to any of its agents such fees as may be agreed between it and the agent.
+- **(6)**
 
-- **((7))** All salaries, fees, and allowances that are payable under this section shall be paid out of the funds of the Commission.
+- **(7)**
 
-- **((8))** The Commission may, for the purpose of providing a superannuation fund or retiring allowance for any of its employees, subsidise out of its funds any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or any other employer-subsidised scheme approved by the Minister of Finance.
+- **(8)**
+
+## History
+
+- Section 13(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(7): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,39 +1,51 @@
 # Section 19: General powers of Commission
 
-- **((1))** For the purposes of carrying out its functions, the Commission may from time to time do all or any of the following things:
+- **(1)** For the purposes of carrying out its functions, the Commission may from time to time do all or any of the following things:
 
-  - **((a))** Make advances, grants, or awards of money to any person in connection with the making, promotion, distribution, or exhibition of any film:
+  - **(a)** make advances, grants, or awards of money to any person in connection with the making, promotion, distribution, or exhibition of any film:
 
-  - **((b))** Subscribe for, purchase, or otherwise acquire any shares, stocks, or interest, or otherwise participate in any body corporate, firm, or joint venture that is or is to be involved in any specific project or series of projects relating to films:
+  - **(b)** subscribe for, purchase, or otherwise acquire any shares, stocks, or interest, or otherwise participate in any body corporate, firm, or joint venture that is or is to be involved in any specific project or series of projects relating to films:
 
-  - **((c))** Organise, participate in, or act as an agent for any consortium for the purposes of assisting the film industry:
+  - **(c)** organise, participate in, or act as an agent for any consortium for the purposes of assisting the film industry:
 
-  - **((d))** Give or receive guarantees or indemnities in respect of the making, promotion, distribution, or exhibition of films (subject, in the case of the giving of a guarantee or indemnity by the Commission, to ensuring that sufficient funds will be available to meet the liability of the Commission under any such guarantee or indemnity as that liability arises):
+  - **(d)** give or receive guarantees or indemnities in respect of the making, promotion, distribution, or exhibition of films (subject, in the case of the giving of a guarantee or indemnity by the Commission, to ensuring that sufficient funds will be available to meet the liability of the Commission under any such guarantee or indemnity as that liability arises):
 
-  - **((e))** Participate in the management of enterprises to whose finances it has contributed:
+  - **(e)** participate in the management of enterprises to whose finances it has contributed:
 
-  - **((f))** Acquire any copyright or other rights in respect of any film:
+  - **(f)** acquire any copyright or other rights in respect of any film:
 
-  - **((g))** Engage and pay fees to professional or technical consultants to advise or assist the Commission in carrying out any of its functions:
+  - **(g)**
 
-  - **((h))** Execute, make, draw, accept, endorse, discount, issue, or negotiate cheques, promissory notes, bills of exchange, drafts, and other negotiable or transferable instruments, or buy, sell, or otherwise deal in them, and accept deposits of money at interest or otherwise:
+  - **(h)**
 
-  - **((i))** Purchase, exchange, lease, hire, or otherwise acquire any land, buildings, plant, machinery, equipment, or other real or personal property:
+  - **(i)**
 
-  - **((j))** Sell, exchange, lease, hire out, or otherwise dispose of or make charges for the use of any of its property (including rights in respect of any film):
+  - **(j)**
 
-  - **((k))** Make charges for the provision of any of its services or the use of any of its facilities:
+  - **(k)** make charges for the provision of any of its services or the use of any of its facilities.
 
-  - **((l))** Exercise any other powers that are reasonably necessary or expedient to enable it to carry out its functions.
+  - **(l)**
 
-- **((2))** In the exercise of its powers under subsection (1) of this section, the Commission may—
+- **(2)** In the exercise of its powers under subsection (1), the Commission may—
 
-  - **((a))** Make advances with or without security, and at such rates of interest as it determines or free of interest; and
+  - **(a)** make advances with or without security, and at such rates of interest as it determines or free of interest; and
 
-  - **((b))** Guarantee, with or without security and with or without making any charge, advances made by any person to any other person; and
+  - **(b)** guarantee, with or without security and with or without making any charge, advances made by any person to any other person; and
 
-  - **((c))** With the consent of the Minister of Finance, establish endowments or create trusts, on such terms and conditions and for such objects within the purposes of this Act as the Commission thinks fit, and appoint trustees in respect of any such trusts.
+  - **(c)** with the consent of the Minister of Finance, establish endowments or create trusts, on such terms and conditions and for such objects within the purposes of this Act as the Commission thinks fit, and appoint trustees in respect of any such trusts.
 
-- **((3))** Notwithstanding subsection (1) or subsection (2) of this section, in giving a guarantee or indemnity the Commission shall not undertake any liability that, by itself or in the aggregate with its liability under all other guarantees and indemnities for the time being given by it, exceeds an amount that is for the time being approved by the Minister of Finance.
+- **(3)** Notwithstanding subsection (1) or subsection (2), in giving a guarantee or indemnity the Commission shall not undertake any liability that, by itself or in the aggregate with its liability under all other guarantees and indemnities for the time being given by it, exceeds an amount that is for the time being approved by the Minister of Finance.
 
-- **((4))** Any trustees appointed in respect of a trust established under subsection (1) of this section shall keep the accounts of the trust in such manner as may be directed by the Commission and approved by the Audit Office.
+- **(4)** Any trustees appointed in respect of a trust established under subsection (1) shall keep the accounts of the trust in such manner as may be directed by the Commission and approved by the Auditor-General.
+
+- **(5)** This section does not limit sections 16 and 17 of the Crown Entities Act 2004.
+
+## History
+
+- Section 19(1)(g): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(1)(h): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(1)(i): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(1)(j): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(1)(l): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(4): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 19(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,15 +1,18 @@
 # Section 3: New Zealand Film Commission
 
-- **((1))** There is hereby established a Commission to be called the New Zealand Film Commission.
+- **(1)** There is hereby established a Commission to be called the New Zealand Film Commission.
 
-- **((2))** The Commission shall consist of the following members:
+- **(2)** The Commission is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
 
-  - **((a))** One person to be appointed as the chairman by the Minister:
+- **(3)** The Crown Entities Act 2004 applies to the Commission except to the extent that this Act expressly provides otherwise.
 
-  - **((b))** Not fewer than 3 nor more than 5 other persons to be appointed by the Minister:
+- **(4)** The Commission consists of not less than 6 or more than 9 persons.
 
-  - **((c))** The Secretary for Internal Affairs.
+- **(5)** Members of the Commission are the board for the purposes of the Crown Entities Act 2004.
 
-- **((3))** The Commission is a body corporate with perpetual succession and a common seal, and may acquire, hold, and dispose of real and personal property, and sue and be sued, and do and suffer all other things that bodies corporate may lawfully do and suffer.
+## History
 
-- **((4))** The powers of the Commission shall not be affected by any vacancy in its membership.
+- Section 3(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
