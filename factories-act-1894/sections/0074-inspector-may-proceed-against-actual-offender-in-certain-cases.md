@@ -1,0 +1,3 @@
+# Section 74: Inspector may proceed against actual offender in certain cases.
+
+After the discovery of an offence against this Act, when it is made to appear to the satisfaction of the Inspector that the occupier of the factory or work-room had used all due diligence to enforce the execution of this Act, and also by what person such offence had been committed, and also that it had been committed without the knowledge, consent, or connivance of the occupier, and in contravention of his orders, then the Inspector shall proceed against the person whom be believes to be the actual offender in the first instance, without first proceeding against the occupier of the factory or workroom.

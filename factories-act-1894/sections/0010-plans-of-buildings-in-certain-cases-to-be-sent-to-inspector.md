@@ -1,0 +1,5 @@
+# Section 10: Plans of buildings in certain cases to be sent to Inspector.
+
+Every person who is in occupation of any building or place which is about to become for the first time, or after a period of disuse is about to again become, a factory or work-room, shall, before the same is used as such, forward to the office of the Inspector, together with his application for registration, and the particulars mentioned in the last-preceding section, a complete plan of such building or place to the satisfaction of such Inspector, with particulars of the same, and an estimate of the number of persons of each sex to be employed therein; and such building or place shall not be registered as a factory or work-room until such Inspector has in writing approved of such building or place as suitable for a factory or work-room, or has within ten days after the receipt of such plan and particulars omitted to notify to such person any objection thereto.
+
+In default of compliance with this section every such person shall be liable to a penalty not exceeding ten pounds.

@@ -1,0 +1,3 @@
+# Section 66: Court may order defects to be remedied by occupier.
+
+The Court before which any penalty is sought to be recovered under this Act, in addition to or instead of inflicting any penalty, may order certain means to be adopted by the occupier within the time named in the order, for the purpose of bringing his factory or work-room into conformity with this Act, and may, upon application, enlarge the time so named; but if after the expiration of the time as originally named, or enlarged by subsequent order, the order of the Court is not complied with, the occupier shall be liable to a penalty not exceeding one pound for every day that such non-compliance continues.
