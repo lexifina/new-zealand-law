@@ -1,83 +1,83 @@
-# Schedule : Enactments Repealed
+# Schedule : Enactments repealed
 
-*Made under Section 9*
+*Made under s 9*
 
-1879, No. 1(L)—The City of Auckland Loans Consolidation Act 1879.
+### Akaroa County Council Empowering Act 1962 (1962 No 18 (L))
 
-1885, No. 20(L)—The Borough of Invercargill Loans Consolidation Act 1885.
+### Bay of Plenty Licensing Committee Enabling Act 1933 (1933 No 5 (L))
 
-1903, No. 9(L)—The City of Christchurch Special Loans Enabling Act 1903.
+### Borough of Invercargill Loans Consolidation Act 1885 (1885 No 20 (L))
 
-1911, No. 6(L)—The Papakaio Water-race District Validation Act 1911.
+### Carterton Borough Empowering Act 1944 (1944 No 11 (L))
 
-1912, No. 1(L)—The Tatum Trust Revocation Act 1912.
+### City of Auckland Loans Consolidation Act 1879 (1879 No 1 (L))
 
-1921, No. 3(L)—The Invercargill Borough Council Special Rate Empowering Amendment Act 1921.
+### City of Christchurch Special Loans Enabling Act 1903 (1903 No 9 (L))
 
-1922, No. 26(L)—The Horouta District Licensing Poll Act 1922.
+### Clutha County Council Empowering (Community Centres) Amendment Act 1969 (1969 No 6 (L))
 
-1924, No. 5(L)—The Wanganui City Council Special Rate Empowering and Enabling Act 1924.
+### Clutha County Empowering (Community Centres) Act 1962 (1962 No 2 (L))
 
-1925, No. 12(L)—The Whangarei Harbour Board Empowering Act 1925.
+### Dargaville Borough Empowering Act 1954 (1954 No 7 (L))
 
-1930, No. 2(L)—The Rotorua Borough Empowering Act 1930.
+### Greymouth Borough Relief of Unemployment Loan Validation Act 1933 (1933 No 4 (L))
 
-1933, No. 4(L)—The Greymouth Borough Relief of Unemployment Loan Validation Act 1933.
+### Greymouth United Borough Rating Empowering Act 1934 (1934 No 7 (L))
 
-1933, No. 5(L)—The Bay of Plenty Licensing Committee Enabling Act 1933.
+### Horouta District Licensing Poll Act 1922 (1922 No 26 (L))
 
-1934, No. 7(L)—The Greymouth United Borough Rating Empowering Act 1934.
+### Huntly Borough Empowering Act 1950 (1950 No 6 (L))
 
-1934, No. 11(L)—The Woodlands Drainage Board (Rating) Validation Act 1934.
+### Invercargill Borough Council Special Rate Empowering Amendment Act 1921 (1921 No 3 (L))
 
-1941, No. 3(L)—The Lower Hutt City Empowering and Rates Consolidation Act 1941.
+### Kaitaia Borough Empowering Act 1954 (1954 No 12 (L))
 
-1944, No. 11(L)—The Carterton Borough Empowering Act 1944.
+### Kamo Town Board Empowering Act 1953 (1953 No 11 (L))
 
-1950, No. 6(L)—The Huntly Borough Empowering Act 1950.
+### Lower Hutt City Empowering and Rates Consolidation Act 1941 (1941 No 3 (L))
 
-1951, No. 14(L)—The Oamaru Harbour Board Rating Act 1951.
+### Manawatu Catchment Board Empowering Act 1952 (1952 No 1 (L))
 
-1952, No. 1(L)—The Manawatu Catchment Board Empowering Act 1952.
+### New Lynn Borough Empowering and Rates Consolidation Act 1952 (1952 No 9 (L))
 
-1952, No. 20(L)—The Tauranga County Council Empowering Act 1952.
+### Oamaru Harbour Board Rating Act 1951 (1951 No 14 (L))
 
-1952, No. 9(L)—The New Lynn Borough Empowering and Rates Consolidation Act 1952.
+### Onerahi Town Board Empowering Act 1954 (1954 No 5 (L))
 
-1952, No. 15(L)—The Western Waiheke Road Board Empowering Act 1952.
+### Otamatea County Empowering (Community Centres) Act 1961 (1961 No 7 (L))
 
-1952, No. 16(L)—The Timaru City Rates Consolidation Act 1952.
+### Papakaio Water-race District Validation Act 1911 (1911 No 6 (L))
 
-1953, No. 7(L)—The Southland Catchment Board Empowering Act 1953.
+### Putaruru Borough Empowering Act 1958 (1958 No 5 (L))
 
-1953, No. 11(L)—The Kamo Town Board Empowering Act 1953.
+### Rangiora Borough Empowering Act 1957 (1957 No 7 (L))
 
-1954, No. 5(L)—The Onerahi Town Board Empowering Act 1954.
+### Rawene Town Council Empowering Act 1955 (1955 No 3 (L))
 
-1954, No. 7(L)—The Dargaville Borough Empowering Act 1954.
+### Rotorua Borough Empowering Act 1930 (1930 No 2 (L))
 
-1954, No. 12(L)—The Kaitaia Borough Empowering Act 1954.
+### Southland Catchment Board Empowering Act 1953 (1953 No 7 (L))
 
-1955, No. 3(L)—The Rawene Town Council Empowering Act 1955.
+### Tatum Trust Revocation Act 1912 (1912 No 1 (L))
 
-1957, No. 7(L)—The Rangiora Borough Empowering Act 1957.
+### Tauranga County Council Empowering Act 1952 (1952 No 20 (L))
 
-1958, No. 2(L)—The Warkworth Town Council Empowering Act 1958.
+### Te Kauwhata Town Council Empowering Act 1960 (1960 No 1 (L))
 
-1958, No. 5(L)—The Putaruru Borough Empowering Act 1958.
+### Timaru City Rates Consolidation Act 1952 (1952 No 16 (L))
 
-1960, No. 1(L)—The Te Kauwhata Town Council Empowering Act 1960.
+### Tuakau Borough (Rates Validation) Act 1978 (1978 No 3 (L))
 
-1961, No. 7(L)—The Otamatea County Empowering (Community Centres) Act 1961.
+### Waikohu County Council Empowering Act 1965 (1965 No 14 (L))
 
-1962, No. 18(L)—The Akaroa County Council Empowering Act 1962.
+### Wanganui Bridge Act 1968 (1968 No 16 (L))
 
-1962, No. 2(L)—The Clutha County Empowering (Community Centres) Act 1962.
+### Wanganui City Council Special Rate Empowering and Enabling Act 1924 (1924 No 5 (L))
 
-1965, No. 14(L)—The Waikohu County Council Empowering Act 1965.
+### Warkworth Town Council Empowering Act 1958 (1958 No 2 (L))
 
-1968, No. 16(L)—The Wanganui Bridge Act 1968.
+### Western Waiheke Road Board Empowering Act 1952 (1952 No 15 (L))
 
-1969, No. 6(L)—The Clutha County Council Empowering (Community Centres) Amendment Act 1969.
+### Whangarei Harbour Board Empowering Act 1925 (1925 No 12 (L))
 
-1978, No. 3(L)—The Tuakau Borough (Rates Validation) Act 1978.
+### Woodlands Drainage Board (Rating) Validation Act 1934 (1934 No 11 (L))
