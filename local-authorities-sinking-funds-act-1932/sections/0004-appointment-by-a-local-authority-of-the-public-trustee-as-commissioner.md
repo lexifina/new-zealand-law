@@ -1,0 +1,3 @@
+# Section 4: Appointment by a local authority of the Public Trustee as Commissioner of any sinking fund may be made irrevocable.
+
+Where any local authority has heretofore appointed or hereafter appoints the Public Trustee as the Commissioner of any sinking fund, and such appointment has by resolution passed or deed executed by such local authority been expressed to be irrevocable, or to be revocable only on certain specified conditions, such appointment shall be irrevocable or, as the case may be, shall be revocable only on the conditions specified in the resolution or deed, anything to the contrary in any Act or in any rule of law notwithstanding.
