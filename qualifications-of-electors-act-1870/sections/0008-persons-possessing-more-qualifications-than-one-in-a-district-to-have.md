@@ -1,0 +1,3 @@
+# Section 8: Persons possessing more qualifications than one in a district to have only such number of votes as if possessing only one qualification.
+
+It is hereby expressly declared that no person possessing more than one qualification in the same Electoral District whether the holder of a miner’s right or rights or business license or licenses or of other qualification shall possess or exercise any greater or other number of votes within such Electoral District than he would if he had possessed only one qualification Except as in the two sections preceding specially provided nothing herein contained shall alter or affect The Miners’ Representation Act 1862 or the Acts amending the same.
