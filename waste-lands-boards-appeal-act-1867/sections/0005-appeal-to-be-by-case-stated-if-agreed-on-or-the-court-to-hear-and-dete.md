@@ -1,0 +1,3 @@
+# Section 5: Appeal to be by case stated if agreed on or the Court to hear and determine.
+
+Such appeal shall be in the form of a case agreed on by such Board and the Appellant and if they cannot agree upon the case to to be stated then such appeal shall not be in the form of a case but the Supreme Court shall hear such appeal and may receive evidence either orally or by affidavit and it shall be lawful for the Supreme Court if to the Court it shall seem fit instead of deciding any matter of fact in dispute upon affidavits or personal examination by it of witnesses to order any such question of fact to be found and determined by a jury and to settle an issue or issues for that purpose.

@@ -1,0 +1,3 @@
+# Section 9: Pastoral license or lease.
+
+Where under any Waste Land law in force in any Province it is provided that any pastoral license or lease shall be forfeited or shall cease and determine upon any rent payable for under or in respect thereof not being paid at the time when such rent is payable it is hereby expressly provided that such forfeiture shall not accrue and such license or lease shall not cease and determine if within three months after the day on which such rent becomes payable the licensee or lessee shall pay the rent accrued due together with a sum of one shilling for every pound of rent due for each month or fraction of a month during which such rent shall be in arrear.

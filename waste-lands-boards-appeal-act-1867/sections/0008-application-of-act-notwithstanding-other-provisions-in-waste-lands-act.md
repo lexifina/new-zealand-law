@@ -1,0 +1,3 @@
+# Section 8: Application of Act notwithstanding other provisions in Waste Lands Act of any Province.
+
+This Act shall apply to any Waste Lands Board of or in any Province and to the decisions of such Board notwithstanding that in the Act Ordinance or regulations regulating the sale occupation or other disposal of the Waste Lands of the Crown therein special provision may be made for appeals from the decisions of such Board and any such provision so far as the same is inconsistent with or repugnant to the provisions of this Act or would prevent the operation of this Act with regard to any Waste Lands Board of or in such Province or the decisions of any such Board shall be deemed to be repealed.
