@@ -1,0 +1,3 @@
+# Section XVIII: Governor may issue Grants in exchange for Certificates.
+
+The Governor upon the application of the person or persons named in any Certificate or of the person in whose favor any such instrument of sale shall have been made under such Certificate may issue in exchange for such certificate or instrument Grants under the Public Seal of the Colony in like manner as he is by law empowered to do as regards Waste or Demesne Lands of the Crown as effectually as if such land had been ceded by the Native proprietors to her Majesty Provided that in every such case the Certificate shall be delivered up and cancelled before the issue of the Grant.

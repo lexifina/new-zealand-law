@@ -1,0 +1,3 @@
+# Section XV: Governor may sign Certificates and affix Public Seal.
+
+In the case of any Certificate issued in favour of any individual person or number of persons not being more in number than twenty the Governor may endorse his signature upon the Certificate and may cause the Public Seal of the Colony to be affixed thereto and every Certificate so endorsed and sealed shall have the same force and effect as if the same were a Grant from the Crown in fee simple under the Public Seal of the Colony of the land described in such Certificate to the person or persons in whose favour the Certificate shall be issued.

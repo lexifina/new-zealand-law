@@ -1,0 +1,3 @@
+# Section VII: Courts to ascertain and define Native ownership.
+
+Upon the application of any Tribe Community or Individuals of the Native Race it shall be lawful for the Court to ascertain by such evidence as they shall think fit the right title estate or interest of the applicants or of any other claimants to or in any land within the jurisdiction of the Court and upon the Court being satisfied that such Tribe Community or Individuals are according to Native Custom possessed of or entitled to any estate in any Native lands it shall be lawful for the Court to define such right title estate or interest and register the same in such manner as may be appointed in that behalf and the Court shall thereupon certify their proceedings for the Governor’s confirmation.

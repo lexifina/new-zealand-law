@@ -1,0 +1,3 @@
+# Section XXIII: In such Regulations Reserves may be mad for Public purposes.
+
+In any such Regulations or Plan lands may be reserved or set apart for Public Roads and Highways or for Schools Hospitals Churches Chapels or other eleemosynary institutions and for the endowment of such institutions and for any other purposes of public or common utility to the Native Proprietors or any of them and such reserved lands may be vested in any persons or bodies corporate to be nominated by the Governor on the recommendation of the Court as Trastees for the proposed objects with such powers of management and disposition as the Governor on such recommendation shall deem right and as may be contained or specified in such Regulations or Plan.
