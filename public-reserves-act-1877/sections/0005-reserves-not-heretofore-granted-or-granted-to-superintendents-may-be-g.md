@@ -1,0 +1,3 @@
+# Section 5: Reserves not heretofore granted, or granted to Superintendents, may be granted.
+
+All public reserves heretofore lawfully made which have not been granted to or vested in any governing body, trustees, or other persons, and all public reserves heretofore granted to any Superintendent, and which have become vested in Her Majesty under the provisions of The Abolition of Provinces Act, 1875, and all public reserves hereafter to be lawfully made, may be granted to or vested in any governing body, trustees, or other persons respectively for the specific purpose for which such reserve was made.
