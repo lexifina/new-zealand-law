@@ -1,9 +1,14 @@
 # Section 14: Repeals and amendments
 
-- **((1))** As from the commencement of this Act, the Acts of the Parliament of England or of the United Kingdom specified in the Schedule to this Act shall cease to have effect as part of the law of New Zealand.
+- **(1)** As from the commencement of this Act, the Acts of the Parliament of England or of the United Kingdom specified in the Schedule shall cease to have effect as part of the law of New Zealand.
 
-- **((2))** The provisions of sections 20 and 21 of the Acts Interpretation Act 1924 shall apply with respect to the Acts specified in the Schedule to this Act as if they were Acts of the General Assembly of New Zealand that had been repealed by this Act.
+- **(2)** The provisions of sections 20 and 21 of the Acts Interpretation Act 1924 shall apply with respect to the Acts specified in the Schedule as if they were Acts of the Parliament of New Zealand that had been repealed by this Act.
 
-- **((3))** Subsection (2) of section 359 and section 486 of the Shipping and Seamen Act 1952 are hereby repealed.
+- **(3)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((4))** Section 257 of the Legislature Act 1908 is hereby amended by omitting from the definition of the expression Court of record in subsection (1) the words the Supreme Court, the Colonial Court of Admiralty, and substituting the words and the Supreme Court sitting in admiralty.
+- **(4)**
+
+## History
+
+- Section 14(2): amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
+- Section 14(4): repealed, on 11 June 1985, by section 2(2) of the Legislature Amendment Act 1985 (1985 No 91).
