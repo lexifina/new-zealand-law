@@ -1,0 +1,3 @@
+# Section 2: Superintendent may contract to grant or lease railway.
+
+In making any contract under the authority of the said Act for the construction of the railway from the Port of Nelson to Cobden and Westport it shall be lawful for the Superintendent to agree that when such railway shall be completed a grant of the same shall be made to the person contracting to construct the same or a lease of the same shall be executed to such person at a peppercorn or other rent and upon such terms and conditions as shall be agreed upon in pursuance of an Act to be passed by the Superintendent and Provincial Council of the Province of Nelson authorizing such contract.
