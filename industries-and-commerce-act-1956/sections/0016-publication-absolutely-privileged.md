@@ -1,0 +1,3 @@
+# Section 16: Publication absolutely privileged
+
+The publication of any such matter by the Minister and the republication by any person of any matter published by the Minister under this Act or of any part of any such matter shall, if published or republished in accordance with any conditions imposed by the Minister, be absolutely privileged, and any matter so published or republished shall be a lawful subject of comment within the meaning of the law of defamation, and no action shall be brought by any person for the publication or republication of any such matter, whether on the ground of defamation or otherwise.
