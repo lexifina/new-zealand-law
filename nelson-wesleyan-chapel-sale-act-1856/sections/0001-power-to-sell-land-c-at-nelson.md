@@ -1,0 +1,3 @@
+# Section 1: Power to sell land &c at Nelson.
+
+It shall be lawful for the Trustees or Trustee for the time being of the said piece or parcel of land buildings and premises so appropriated and used as and for a chapel and school-house for the use of the people called Methodists, in the connexion established by the late Reverend John Wesley, and situated within the said Town of Nelson as aforesaid, at any time after the passing of this Act, absolutely to make sale and dispose of the said trust premises, either by public auction or by private contract, and in such manner as the said Trustees or Trustee for the time being shall think fit, and to convey the same trust premises when sold to the person or persons who shall agree to become the purchaser or purchasers thereof.
