@@ -1,0 +1,4 @@
+# Section 14: Mortgages may be transferred to new leases.
+
+Where at the time of the passing of the West Coast Settlement Reserves Amendment Act, 1913, any lease affected by the provisions of that Act was subject to a valid mortgage, any new lease of the same land granted or to be granted under the provisions of the said Act in extension or renewal of the lease so subject to mortgage as aforesaid shall be deemed to be charged with the payment of all principal, interest, and other moneys secured by and due under any such mortgage, and such charge shall have the same effect and confer upon the mortgagee the same rights and remedies as if such renewed or extended lease had been expressly charged or mortgaged by the said mortgage.
+The District Land Registrar shall make such entries on the title of any land affected and on any such new lease as shall be necessary to give effect to the provisions of this section.

@@ -1,0 +1,3 @@
+# Section 2: Native Land Court may amend or cancel and make new succession order to correct error or omission.
+
+In the course of any proceeding before the Native Land Court affecting any land granted under the West Coast Settlement (North Island) Act, 1880, and the West Coast Settlement Reserves Act, 1881, the Court, with the written consent of any party entitled under a succession order as to any interest in such land, may inquire into any error or omission admitted to have been made in the making of such order, and, after notice to any parties whom the Court may consider ought to be represented before it, may, by order, amend or cancel any such succession order, and make any other order in lieu thereof as in the circumstances to it seems just.

@@ -1,0 +1,3 @@
+# Section 4: Court may declare tribal burial-place or fish landing-place to be tribal land.
+
+In cases where a Crown grant has issued under the West Coast Settlement (North Island) Act, 1880, to an individual or individuals without any trust expressed in respect of any areas of land not exceeding thirty acres formerly used as a tribal burial-place or fish landing-place, the Court is hereby empowered, after notice to any persons interested and after due inquiry, by order, to declare that any such small area is tribal land, and to award the same to the true owners thereof according to Maori custom.
