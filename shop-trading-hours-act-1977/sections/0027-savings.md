@@ -1,0 +1,7 @@
+# Section 27: Savings
+
+- **((1))** Notwithstanding section 28 of this Act, every order or exemption under the Shops and Offices Act 1955 or under any enactment repealed by that Act, being an order exempting any shop from the provisions of any Act or award relating to the times when it is required to be closed, that was in force immediately before the commencement of this Act shall enure and continue in force as if it were an order under section 20 of this Act, and may be amended or revoked accordingly.
+
+- **((2))** Notwithstanding section 28 of this Act, every exemption from any provision of the Shops and Offices Act 1955 or of any award requiring a shop to be closed at any time, given by the Minister pursuant to section 7(2) or section 11(1) of that Act, that was in force immediately before the commencement of this Act shall enure and continue in force for the purposes of this Act as if it were an authority issued by the Secretary under section 13(2) or, as the case may be, section 15 of this Act, and may be amended or revoked accordingly.
+
+- **((3))** Notwithstanding section 28 of this Act, every application made to the Shops and Offices Exemption Tribunal under section 10a of the Shops and Offices Act 1955 that was not finally disposed of immediately before the commencement of this Act may be dealt with by the Commission in all respects as if it had originally been made to the Commission.
