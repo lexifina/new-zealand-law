@@ -1,0 +1,3 @@
+# Section LXV: Her Majesty’s Forces Act not to apply to Arms, &c. belonging to Her Majesty, &c. and lawfully borne or possessed.
+
+Nothing herein contained shall be deemed to apply to any Arms, Gunpowder, or warlike stores, the property of Her Majesty or of the General or any Provincial Government of the Colony, and lawfully borne or possessed by or on account of Her Majesty’s Land or Sea Forces, or by or on account of the New Zealand Police Force, or by or on account of any person acting under or by virtue of any law for the time being in force for the Regulation of Militia or Volunteers within the Colony or to any person importing, having, bearing, removing, making, repairing, or dealing with or disposing of the same or any of them under proper authority.

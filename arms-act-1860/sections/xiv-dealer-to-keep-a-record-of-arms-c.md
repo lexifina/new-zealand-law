@@ -1,0 +1,3 @@
+# Section XIV: Dealer to keep a record of Arms, &c.
+
+Every such dealer shall keep a book, in the form C in the said schedule, and shall on the day to be named for the registration of arms, gunpowder and warlike stores as aforesaid, enter therein a statement of all arms, gunpowder, and warlike stores then in his possession, and shall always thereafter truly and punctually enter therein a statement of all arms, gunpowder, and warlike stores received by him or coming into his possession, and of all arms, gunpowder, and other warlike stores sold and delivered or in any way disposed of by him or in any way going out of his possession.

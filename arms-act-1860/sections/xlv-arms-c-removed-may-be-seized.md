@@ -1,0 +1,3 @@
+# Section XLV: Arms, &c. removed may be seized.
+
+It shall be lawful for any Justice of the Peace upon information on Oath to grant a warrant to any person to search for and seize, and for any Officer of the Army or Navy on full pay, Harbor Master, Officer of Customs, Police Officer, Constable, or Peace Officer, or for any other person acting in his or their aid or assistance, to search for, and seize, all Arms, Gunpowder, and warlike stores which shall be in progress of removal, without such License as aforesaid, or without such License being produced on demand of any such person as aforesaid.

@@ -1,0 +1,3 @@
+# Section XXXIX: Ship found with less quantity of arms, &c., master to forfeit £500.
+
+If any ship shall be found within the limits of the jurisdiction of the Government of the Colony with a smaller or a different quantity or description of arms, gunpowder, or warlike stores on board, than may be proved by any such statement or otherwise to have been on board such ship at any time previously within the said limits, and the master shall be unable to give an account of the disposal, according to law, of such deficient or different arms, gunpowder, and warlike stores, such master shall be liable to a penalty not exceeding five hundred pounds.

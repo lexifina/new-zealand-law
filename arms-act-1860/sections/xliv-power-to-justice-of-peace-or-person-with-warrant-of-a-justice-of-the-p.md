@@ -1,0 +1,3 @@
+# Section XLIV: Power to Justice of Peace or person with warrant of a Justice of the Peace to enter and search houses.
+
+It shall be lawful for any Justice of the Peace upon information on Oath to enter and search, or to grant a warrant to any person to enter and search, any ship, house, or place where such Justice shall have reasonable grounds to suspect any Arms, Gunpowder, or warlike stores to be deposited for any purpose contrary to this Act, and to seize and detain any such Arms, Gunpowder, or warlike stores, until a Resident Magistrate or two Justices of the Peace shall have decided whether the same are the subject of any offence under this Act.
