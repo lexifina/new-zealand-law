@@ -1,0 +1,3 @@
+# Section 58: Statutory powers and duties of officers confirmed in certain cases.
+
+Where, on the date of the passing of this Act, any Act or the regulations under any Act other than the Civil Service Act, 1908, specifically imposed or conferred upon any officer in the Public Service any duty, power, or authority to be exercised in connection with any Department of the Service, such duty, power, or authority, and any obligation or right to exercise the same, shall remain unaffected by this Act, except in so far as such duty, power, or authority relates to the classification, salary, and allowances of officers or persons employed in the Public Service.

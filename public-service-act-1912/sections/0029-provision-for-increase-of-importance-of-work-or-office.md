@@ -1,0 +1,5 @@
+# Section 29: Provision for increase of importance of work or office.
+
+- **((1.))** If at any time any office or any particular work or division of work has become of greater importance, or the duties incident thereto more onerous or extensive, than at the date of the last general grading, the permanent head of the Department shall draw the attention of the Commissioner thereto; and the Commissioner may thereupon, if he thinks fit, alter the grading of such office or work, and determine the salary appropriate thereto, and may assign such office or work either to the officer previously employed therein, with the necessary change of grade, or may treat such office or work as vacant or new, and appoint or promote thereto, under and subject to the provisions of this Act, such officer as the Commissioner thinks most fit and qualified therefor.
+
+- **((2.))** Anything done by the Commissioner in exercise of the powers conferred on him by this section shall be specially referred to and explained in the report furnished to the Governor pursuant to section fifteen hereof.

@@ -1,0 +1,5 @@
+# Section 31: Right of appeal.
+
+- **((1.))** Any officer dissatisfied with any decision of the Commissioner, or of any person or persons to whom the Commissioner has delegated his powers or functions, in regard to grade affecting such officer, or in regard to the classification of the work performed by him or assigned to him, or in regard to salary or promotion, may forward to the Commissioner, within thirty days after such decision has been notified to him, a notice of appeal setting forth the grounds of his dissatisfaction; and a Board of Appeal, constituted in the manner hereinafter set forth, shall thereupon consider such appeal and the grounds thereof, and any further evidence in relation thereto which the Board may deem necessary for the proper determination of the appeal, and may allow or disallow the appeal; and the decision of the Board of Appeal thereon shall be final.
+
+- **((2.))** If in the opinion of the Board any appeal is frivolous or vexatious, the Board may order the appellant to pay the cost of the appeal, and the sum so ordered to be paid shall be recoverable in the manner prescribed for the recovery of fines for breaches of regulations.

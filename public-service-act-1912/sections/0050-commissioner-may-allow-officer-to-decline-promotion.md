@@ -1,0 +1,3 @@
+# Section 50: Commissioner may allow officer to decline promotion.
+
+The Commissioner may in any case allow any officer to decline any offered promotion or appointment without prejudice to his right to any future promotion or appointment to which his grade and order of seniority and merit would, under the provisions of this Act, entitle him; but no officer shall be allowed to refuse compliance with any order of the Commissioner directing his removal from one position to another, or from one division or Department to another; and disregard of, or disobedience to, any such order shall be followed by dismissal, unless the officer concerned justifies such refusal, in the judgment of the Commissioner, by adducing some valid and sufficient reason therefor.

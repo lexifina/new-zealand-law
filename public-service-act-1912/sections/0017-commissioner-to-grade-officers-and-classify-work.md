@@ -1,0 +1,3 @@
+# Section 17: Commissioner to grade officers and classify work.
+
+The Commissioner shall forthwith proceed to grade the officers employed in all Departments of the Public Service to whom this Act applies, such grading to be within the four principal Divisions specified in the last preceding section, and to be respectively according to fitness and to the character and importance of the work performed by or to be assigned to each officer and grade; and the Commissioner shall regrade such officers at intervals of not more than five years, commencing from the first grading made after the passing of this Act.
