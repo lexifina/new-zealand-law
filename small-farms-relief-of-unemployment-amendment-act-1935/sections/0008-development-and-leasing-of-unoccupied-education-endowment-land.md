@@ -1,0 +1,6 @@
+# Section 8: Development and leasing of unoccupied education-endowment land.
+
+- **((1))** For the purpose of making any unoccupied land that is administered by a Land Board under the Education Reserves Act, 1928, available for occupation the Board may, with the consent of the Minister of Education, cause to be undertaken and carried out in connection therewith such works as it thinks fit, or cause the land to be subdivided or prepared for occupation, and thereafter the Land Board, in pursuance of its powers in that behalf as modified by this section, may, at the request of the Board, grant leases of the land or of any part thereof, without competition, to persons, to be selected by the Board, who are for the time being qualified to receive leases under section eight of the principal Act.
+
+- **((2))** Before a lease of any land is granted pursuant to this section the Board shall determine the amount of the expenditure incurred by it in respect of that land.
+  The amount so determined shall be notified to the intending lessee, and, upon the granting of the lease, shall be deemed to have been advanced to the lessee by the Board under section six of the Small Farms (Relief of Unemployment) Amendment Act, 1933, as extended by the last preceding section, and shall be secured and repayable accordingly.
