@@ -1,0 +1,3 @@
+# Section XLVIII: Amendments.
+
+It shall be lawful for the Supreme Court and every Judge thereof and any Judge sitting at a Circuit Court or holding a sitting for trial of civil cases at all times to amend all defects and errors in any proceedings under the provisions of this Act whether there is anything in writing to amend by or not and whether the defect or error be that of the party applying to amend or not and all such amendments may be made with or without costs and upon such terms as to the Court or Judge may seem fit and all such amendments as may be necessary for the purpose of determining in the existing suit the real question in controversy between the parties shall be so made if duly applied for.

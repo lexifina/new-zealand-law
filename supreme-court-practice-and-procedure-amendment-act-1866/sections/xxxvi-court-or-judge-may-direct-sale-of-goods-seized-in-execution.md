@@ -1,0 +1,3 @@
+# Section XXXVI: Court or Judge may direct sale of goods seized in execution.
+
+When goods or chattels have been seized in execution by a Sheriff or other officer under process of the Supreme Court and some third person claims to be entitled under a bill of sale or otherwise to such goods or chattels by way of security for a debt the Court or a Judge may order a sale of the whole or part thereof upon such terms as to payment of the whole or part of the secured debt or otherwise as they or he shall think fit and may direct the application of the proceeds of such sale in such manner and upon such terms as to such Court or Judge may seem just.

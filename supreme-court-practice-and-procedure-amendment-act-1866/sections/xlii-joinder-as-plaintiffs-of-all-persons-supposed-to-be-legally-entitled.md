@@ -1,0 +1,3 @@
+# Section XLII: Joinder as plaintiffs of all persons supposed to be legally entitled.
+
+The joinder of too many plaintiffs shall not be fatal but every action may be brought in the name of all the persons in whom the legal right may be supposed to exist and judgment may be given in favour of the plaintiffs by whom the action is brought or of one or more of them or in case of any question of misjoinder being raised then in favour of such one or more of them as shall be adjudged by the Court to be entitled to recover Provided always that the defendant though unsuccessful shall be entitled to his costs occasioned by joining any person or persons in whose favour judgment is not given unless otherwise ordered by the Court or a Judge.

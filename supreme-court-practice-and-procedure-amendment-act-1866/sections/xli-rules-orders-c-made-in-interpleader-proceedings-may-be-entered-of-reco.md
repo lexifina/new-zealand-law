@@ -1,0 +1,3 @@
+# Section XLI: Rules orders &c. made in interpleader proceedings may be entered of record and made evidence.
+
+All rules orders matters and decisions to be made and done in interpleader proceedings under this Act (excepting only any affidavits) may together with the declaration in the cause if any be entered of record with a note in the margin expressing the true date of such entry to the end that the same may be evidence in future times if required and to secure and enforce the payment of costs directed by any such rule or order and every such rule or order so entered shall have the force and effect of a judgment in the Supreme Court.

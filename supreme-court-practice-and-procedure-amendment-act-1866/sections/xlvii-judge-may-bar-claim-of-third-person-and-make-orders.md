@@ -1,0 +1,3 @@
+# Section XLVII: Judge may bar claim of third person and make orders.
+
+After hearing the allegations of such third person under such order and of any other person whom by the same or any subsequent order the Judge may think fit to call before him or in case of such third person not appearing before him upon such summons the Judge may order execution to issue to levy the amount due from such garnishee or the judgment creditor to proceed against the garnishee according to the provisions of The Law Amendment Act 1856 and he may bar the claim of such third person or make such other order as he shall think fit upon such terms in all cases with respect to the lien or charge (if any) of such third person and to costs as he shall think just and reasonable.

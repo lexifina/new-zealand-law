@@ -1,0 +1,3 @@
+# Section XXIII: Depositions upon such examinations to be returned to Registrar’s office.
+
+Whenever by virtue of this Act an examination of any witness or witnesses has been taken before a Judge of the Supreme Court or before a Registrar the depositions taken down by such examiner shall be returned to and kept in the Registrar’s office and office copies of such depositions may be given out and the depositions may be otherwise used in the same manner as in the case of depositions taken under the hereinbefore-mentioned Act passed in the first year of the reign of His late Majesty King William the Fourth.

@@ -1,0 +1,3 @@
+# Section V: Special case may be stated and question of fact tried.
+
+If it shall appear to the Court or a Judge that the allowance or disallowance of any particular item or items in such account depends upon a question of law fit to be decided by the Court or upon a question of fact fit to be decided by a jury or by a Judge upon the consent of both parties as provided by the twenty-second and twenty-third sections of The Supreme Court Act 1860 it shall be lawful for such Court or Judge to direct a case to be stated or an issue or issues to be tried and the decision of the Court upon such case and the finding of the jury or Judge upon such issue or issues shall be taken and acted upon by the arbitrator as conclusive.

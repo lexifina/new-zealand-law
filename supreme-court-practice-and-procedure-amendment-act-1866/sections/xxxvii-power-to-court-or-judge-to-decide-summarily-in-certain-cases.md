@@ -1,0 +1,3 @@
+# Section XXXVII: Power to Court or Judge to decide summarily in certain cases.
+
+Upon the hearing of any rule or order calling upon persons to appear and state the nature and particulars of their claims it shall be lawful for the Court or Judge wherever from the smallness of the amount in dispute or of the value of the goods seized it shall appear to them or him desirable and right so to do at the request of either party to dispose of the merits of the respective claims of such parties and to determine the same in a summary manner upon such terms as they or he shall think fit to impose and to make such other rules and orders therein as to costs and all other matters as may be just.
