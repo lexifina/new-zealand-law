@@ -1,0 +1,3 @@
+# Section 19: Appeal from judgment of Supreme Court on conviction.
+
+Any party aggrieved by the judgment of the Supreme Court on any conviction or order removed into such Court or on appeal against any such order may appeal to the Court of Appeal, and the same proceedings shall be taken for the transmission of the documents into such last-mentioned Court, and for the hearing and determining of such appeal, as in civil cases, and the said Court of Appeal shall have power to give such judgment upon such appeal as the said Supreme Court might have done, besides judgment for the costs of the appeal.

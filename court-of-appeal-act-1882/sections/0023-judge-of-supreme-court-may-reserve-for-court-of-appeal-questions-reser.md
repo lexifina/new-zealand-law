@@ -1,0 +1,4 @@
+# Section 23: Judge of Supreme Court may reserve for Court of Appeal questions reserved by inferior Courts.
+
+In case the Judge of any inferior Court shall have reserved any question of law for the opinion of the Supreme Court, the Judge of the Supreme Court before whom such question shall be brought may, if he think fit, reserve the same for the consideration and determination of the Court of Appeal; and the same proceedings, so far as they are applicable, shall thereupon be had as if the question had been reserved by the Judge of the Supreme Court at a sitting of the Circuit Court before him:
+Provided that in every such case the said Court of Appeal, on hearing and determining such question, shall direct the Judge of the inferior Court to give judgment at his next sittings, and he then shall give judgment pursuant to the determination of the Court of Appeal thereon.

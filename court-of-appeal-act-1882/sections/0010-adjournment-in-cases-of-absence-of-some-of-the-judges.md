@@ -1,0 +1,3 @@
+# Section 10: Adjournment in cases of absence of some of the Judges.
+
+Whenever, by reason of the absence of all or any one or more of the Judges of the Court of Appeal at the time appointed for the sitting of the said Court, or any adjournment thereof, it shall be necessary to adjourn the sitting of the said Court to a future day, it shall be lawful for any one or more of the Judges of the said Court at the time appointed for such sitting, or at the time of any adjournment thereof, or for the Registrar of the said Court in case none of the Judges thereof shall be present, to adjourn or further adjourn such sitting to such future day and hour as such Judge or Judges or such Registrar shall think fit.
