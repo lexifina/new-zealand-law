@@ -1,0 +1,3 @@
+# Section 31: Appointment of officers of other branches of State services to Public Service
+
+Any officer of the Post Office, or any person who is employed and has then been employed continuously (whether before or after the commencement of this Act) for an immediately preceding period of not less than two years in any Division of the New Zealand Government Railways Department or in the Legislative Department, may be appointed to any vacancy in the Public Service as if he were an officer thereof, and subsection (1) of section 27 of this Act shall not apply to his appointment; but he shall not have any right of appeal trader section 64 of this Act nor be deemed to be an officer of the Public Service for any other purpose until he has been so appointed.

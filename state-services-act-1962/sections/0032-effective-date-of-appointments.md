@@ -1,0 +1,5 @@
+# Section 32: Effective date of appointments
+
+- **((1))** Notwithstanding anything to the contrary in any enactment other than this section, the power conferred by this Act or by any other enactment to appoint any person to any position in the Public Service shall be deemed to include a power to appoint that person from and including a date to be specified in that behalf in the instrument or minute of appointment, whether or not that date is earlier or later than the date on which the power of appointment is exercised, and salary shall be payable from and including such date (not being earlier than the date so specified in the instrument or minute) as the Commission may determine.
+
+- **((2))** The provisions of subsection (1) of this section shall apply notwithstanding that any other person previously appointed to the position may on the specified date and for any time thereafter continue to hold and receive the salary for that position though (by reason of absence or other circumstance) not actually performing the duties thereof.
