@@ -1,0 +1,4 @@
+# Section 9: Council may make regulations.
+
+It shall be lawful for the Council, subject to the approval of the person or persons who for the time being shall hold the delegation of the Governor’s powers under The Gold Mining Districts Act, 1873, to make alter amend repeal and revoke regulations for the proper and safe management care and control of all tramways and other works to be erected under the provisions of this Act; and such regulations may impose penalties not exceeding twenty pounds for breaches thereof, to be recovered in a summary way by any person or persons authorized by the Council, before any two Justices of the Peace, in manner provided by The Justices of the Peace Act, 1866.
+All regulations made hereunder shall be published in the Provincial Government *Gazette* of the Province of Auckland, and in some newspaper published within the borough.
