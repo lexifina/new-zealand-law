@@ -1,0 +1,3 @@
+# Section 10: Offence not to give information as to person doing any electrical-wiring work.
+
+Every person commits an offence and is liable to a fine of ten pounds who, on demand by an Inspector of electrical wiring or other person duly authorized to inspect electrical wiring, refuses or fails to give to such Inspector or authorized person any information at his disposal that may lead to the identification of the person who did any electrical-wiring work in any premises; and where the occupier of such premises at the time such wiring was done so refuses or fails to give such information he shall be deemed, unless the contrary is proved, to have permitted such work to be done contrary to the provisions of the principal Act.

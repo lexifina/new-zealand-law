@@ -1,0 +1,13 @@
+# Section 2: Certain persons may be registered for certain classes of electrical-wiring work.
+
+- **((1))** If the Board is satisfied that any person though not qualified to be registered as an electrical wireman in accordance with the requirements of section eight of the principal Act is nevertheless competent to carry out a limited class or limited classes of electrical-wiring work (including electrical-wiring work in connection with any specified premises, but not elsewhere), it may at any time authorize his registration as an electrical wireman under the principal Act, but subject to the special provisions of this section:
+
+  Provided that no person shall be registered under this section unless he satisfies the Board that he has been employed or engaged for at least three years prior to the date of his application for registration in the class or classes of work in respect of which he has applied for registration.
+
+- **((2))** Any person whose registration under this section entitles him to do maintenance work only shall carry out any such work only in case of emergency due to breakdown or other accident, and his employer shall within twenty-four hours thereafter cause such work to be inspected and tested by a registered electrical wireman or the holder of a provisional license.
+
+- **((3))** Where the registration of any person as an electrical wireman is authorized pursuant to this section, the Registrar shall enter in a special register such particulars with respect to such person as may be prescribed, including a statement of the limitations subject to which the registration has been authorized, and a like statement shall appear in every certificate of registration issued under the principal Act in respect of the person so registered.
+
+- **((4))** Every person commits an offence under section twenty-five of the principal Act who employs or permits any person registered in accordance with this section to do any electrical-wiring work that he is not authorized to do by virtue of such registration, or who, being a person registered in accordance with this section, does any electrical wiring work that he is not authorized to do.
+
+- **((5))** Where before the passing of this Act the Board has authorized the registration of any person for the purposes of certain classes of electrical-wiring work only, such registration shall be deemed to have been as effective as if this section had been then in force, and the name of such person shall be transferred from the Register of Electrical Wiremen kept pursuant to the principal Act to the special register prescribed by this section.
