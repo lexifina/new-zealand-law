@@ -1,0 +1,3 @@
+# Section 13: Use of postage stamps as duty stamps, under Stamp Act, 1881, validated.
+
+Wherever since the coming into operation of the tenth section of The Stamp Act, 1881, stamps issued as postage labels, or as Law Court stamps, or land and deed stamps, have been used as duty stamps, or stamps for the payment of fees on any document subject to stamp duty or stamp fees under any of the hereby repealed Acts, and permitted to be stamped with adhesive stamps, the use of such stamps shall be and be deemed to have been, for all purposes whatsoever, as valid and effectual as if stamps of the same amount issued under The Stamp Act, 1875, had been used.
