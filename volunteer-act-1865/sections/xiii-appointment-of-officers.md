@@ -1,0 +1,3 @@
+# Section XIII: Appointment of officers.
+
+The Governor may in the name and on behalf of Her Majesty from time to time by commission under the public seal of the Colony appoint officers for the several Volunteer Corps and names for that purpose shall be submitted to him (through the adjutant of the permanent staff) by the corps to which such officers are proposed to be appointed Provided always that no names shall be so submitted unless they have been approved by not less than one-half of the enrolled members (being efficient volunteers) of any such corps Non- commissioned officers in the Volunteer Force shall be appointed and may be reduced in accordance with regulations issued under authority of this Act.

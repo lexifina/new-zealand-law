@@ -1,0 +1,3 @@
+# Section XXXVII: Recovery of penalties.
+
+All penalties incurred under this Act or under any regulations orders or articles of engagement lawfully made or entered into under it shall be recoverable with costs on the evidence of one credible witness on complaint or information before one Justice of the Peace if the amount do not exceed five pounds and before two Justices of the Peace if the amount exceed that sum and to the recovery of such penalties all the provisions of any law then in force relative to summary convictions and orders by Justices of the Peace shall apply in so far as may not be inconsistent with this Act and any officer or volunteer shall be a competent witness in any such case although the penalty is applicable to the purposes of such company.

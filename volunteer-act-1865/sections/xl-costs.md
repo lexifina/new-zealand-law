@@ -1,0 +1,3 @@
+# Section XL: Costs.
+
+If a verdict passes for the defendant in any action referred to in the next preceding section or the plaintiff becomes nonsuited or discontinues the action after issue joined or if on demurrer or otherwise judgment is given against the plaintiff the defendant shall recover his full costs as between attorney and client and shall have the same remedy therefore as any defendant hath in other cases and though a verdict is given for the plaintiff he shall not have costs against the defendant unless the judge before whom the trial has been had certified his approbation of the action and verdict therein.

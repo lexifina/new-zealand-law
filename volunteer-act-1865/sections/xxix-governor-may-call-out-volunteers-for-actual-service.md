@@ -1,0 +1,3 @@
+# Section XXIX: Governor may call out volunteers for actual service.
+
+The Governor may at any time call out for actual service any Volunteer Corps or any part thereof and every officer and volunteer belonging to any corps so called out shall be bound to assemble at such place as the Governor may direct and shall remain on actual service until released by the Governor’s authority Provided always that no member of the Volunteer Force shall except with his own consent or in case of emergency be compelled to march to or serve at any place being distant more than twenty miles from the head quarters of the corps to which he belongs.

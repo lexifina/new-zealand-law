@@ -1,0 +1,3 @@
+# Section XVII: Governor may unite two or more Volunteer Corps into a regiment or battalion and may appoint officers.
+
+The Governor may form two or more Volunteer Corps into a united body for military or other purposes and may appoint an officer to command the same and may appoint such other officers whether for financial or military administration as he may deem expedient and may revoke or cancel any such appointments but so nevertheless that each separate corps shall be severally deemed a Volunteer Corps for all the other purposes of this Act Provided always that in the absence of the officer appointed to command such united corps the officer on duty next senior in rank shall take the command.

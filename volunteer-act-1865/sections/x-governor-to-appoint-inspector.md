@@ -1,0 +1,3 @@
+# Section X: Governor to appoint inspector.
+
+The Governor shall in the name and on behalf of Her Majesty by commission under the public seal of the Colony from time to time appoint officers to inspect the Volunteer Force and may revoke such commissions at pleasure such officers shall once in each year inspect each Volunteer Corps and annually prepare a report of their proceedings and of the efficiency and condition in all respects of each such Volunteer Corps which report shall be presented to each House of the General Assembly within fourteen days from the commencement of each session Provided always that any officer so appointed shall by virtue of such appointment and while holding the same be senior in rank to all officers of the Volunteer Force.
