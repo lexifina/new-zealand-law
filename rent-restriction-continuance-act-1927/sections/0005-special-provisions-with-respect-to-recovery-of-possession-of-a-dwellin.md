@@ -1,0 +1,5 @@
+# Section 5: Special provisions with respect to recovery of possession of a dwellinghouse by a landlord.
+
+- **((1))** Where a landlord has entered into a binding contract for the sale of the freehold of a dwellinghouse (whether alone or together with other lands) he shall be entitled, without notice of determination of the tenancy, to apply to a Stipendiary Magistrate for an order for possession of the dwellinghouse, and if the Magistrate upon the hearing of such application is satisfied that such contract effects a real and genuine sale the landlord shall be entitled to an order for the recovery of possession of the dwellinghouse at such date (being a date not later than three months from the date of the hearing) as the Magistrate under all the circumstances of the case deems it just to appoint.
+
+- **((2))** The right to recover possession of a dwellinghouse conferred by this section shall be in addition to all other such rights conferred by Part I of the War Legislation Amendment Act, 1916, and the several amendments thereof.

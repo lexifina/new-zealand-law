@@ -1,0 +1,7 @@
+# Section 4: Commencement of operation of amendments made by Rent Restriction Act, 1926.
+
+Notwithstanding anything to the contrary in section three of the Rent Restriction Act, 1926, the amendments and repeals made by that section of the several enactments mentioned in the First and Second Schedules to that Act shall be deemed not to have taken effect as from the first day of August, nineteen hundred and twenty-seven, as provided in that section, but they shall take effect as from the first day of May, nineteen hundred and twenty-eight, in accordance with the amendment effected by paragraph (*a*) of the last preceding section:
+
+Provided that every order made by a Stipendiary Magistrate after the said first day of August, nineteen hundred and twenty-seven, and before the passing of this Act, fixing the standard rent of any dwelling-house, or of any room or other part thereof, shall have force and effect according to its tenor:
+
+Provided further that no action or other proceedings shall lie against the landlord of any dwellinghouse for the recovery of or otherwise in respect of any rent charged in excess of the standard rent for any period between the said first day of August, nineteen hundred and twenty-seven, and the date of the passing of this Act unless an order in relation to that dwellinghouse was in force under section four of the Rent Restriction Act, 1926, for the period in respect of which such rent was charged.
