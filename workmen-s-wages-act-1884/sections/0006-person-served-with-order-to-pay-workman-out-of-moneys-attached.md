@@ -1,0 +1,3 @@
+# Section 6: Person served with order to pay workman out of moneys attached.
+
+After service of such order and until a discharge for the workman’s demand, in the Form C in the Schedule hereto, is produced to, and a copy thereof is left with the person served as aforesaid, such person shall satisfy the workman’s demand out of the moneys attached as aforesaid by paying to him, upon his application, the amount of his demand when it becomes payable; but no such payment shall be made to any workman under this section by any person served with any order of payment as aforesaid until the expiration of seven days after the service of such order upon him.
