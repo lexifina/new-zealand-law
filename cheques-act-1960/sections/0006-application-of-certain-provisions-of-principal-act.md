@@ -1,3 +1,3 @@
 # Section 6: Application of certain provisions of principal Act
 
-The provisions of the principal Act relating to crossed cheques shall, so far as applicable, have effect in relation to instruments (other than cheques) to which section 5 of this Act applies as they have effect in relation to cheques.
+The provisions of the principal Act relating to crossed cheques shall, so far as applicable, have effect in relation to instruments (other than cheques) to which section 5 applies as they have effect in relation to cheques.

@@ -1,5 +1,5 @@
 # Section 8: Repeal and saving
 
-- **((1))** Section 82 of the principal Act is hereby repealed.
+- **(1)** Section 82 of the principal Act is hereby repealed.
 
-- **((2))** Where in any enactment a reference is made to section 82 of the principal Act, the reference shall, with the necessary modifications, be deemed to be a reference to this Act.
+- **(2)** Where in any enactment a reference is made to section 82 of the principal Act, the reference shall, with the necessary modifications, be deemed to be a reference to this Act.
