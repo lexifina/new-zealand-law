@@ -1,0 +1,3 @@
+# Section 3: Action to be maintainable when death is caused by wrongful act, neglect, &c.
+
+Whensoever the death of a person shall be caused by wrongful act, neglect, or default, and the act, neglect, or default is such as would (if death had not ensued) have entitled the party injured to maintain an action and recover damages in respect thereof, then, and in every such case, the person who would have been liable if death had not ensued shall be liable to an action for damages, notwithstanding the death of the person injured, and although the death shall have been caused under such circumstances as amount in law to felony.
