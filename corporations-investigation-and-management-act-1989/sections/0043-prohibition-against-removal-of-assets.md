@@ -1,0 +1,11 @@
+# Section 43: Prohibition against removal of assets
+
+- **((1))** Where a corporation is declared to be subject to statutory management, no person shall, except with the consent of the statutory manager, transfer, or remove from New Zealand, any property or assets of the corporation.
+
+- **((2))** Any person who, after a corporation is declared to be subject to statutory management, except with the consent of the statutory manager, transfers, or removes from New Zealand, any property or assets of the corporation, commits an offence and is liable on conviction on indictment,—
+
+  - **((a))** In the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000:
+
+  - **((b))** In the case of a corporation, to a fine not exceeding $250,000.
+
+- **((3))** Nothing in subsection (2) of this section shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
