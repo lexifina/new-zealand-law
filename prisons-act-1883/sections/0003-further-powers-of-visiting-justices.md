@@ -1,0 +1,3 @@
+# Section 3: Further powers of Visiting Justices.
+
+In addition to the powers conferred upon the Visiting Justices by the said Act, the Visiting Justices or any one of them shall be empowered to hear any complaint which may be made to them by any prisoner either privately or otherwise at the discretion of the said Visiting Justices, and also to make inquiry and take evidence on oath or otherwise as to the conduct of any prison officer and the treatment and conduct of the prisoners, and as to any alleged abuses within the prison or in connection therewith, and, so often as they shall think fit, to report in writing to the Minister of Justice upon such complaints, or upon any other matter coming under their notice in respect of the prison visited by them.
