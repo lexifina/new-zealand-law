@@ -1,0 +1,3 @@
+# Section 7: Authority to give effect to Government policy.
+
+In the exercise of its powers and functions under this Act the Authority shall have regard to any representations that may be made by the Minister to give effect to any decision of the Government in relation thereto, conveyed to the Authority in writing by the Minister.
