@@ -1,0 +1,53 @@
+# Social Security Amendment Act 1991
+
+- Act 1991 No 1
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Exercise of powers, etc., by Director-General](sections/0003-exercise-of-powers-etc-by-director-general.md)
+- [Section 4: Interpretation of sections 27j to 27zj](sections/0004-interpretation-of-sections-27j-to-27zj.md)
+- [Section 5: Orphans’ benefits](sections/0005-orphans-benefits.md)
+- [Section 6: Unsupported child’s benefit](sections/0006-unsupported-childs-benefit.md)
+- [Section 7: Abolition of family benefit](sections/0007-abolition-of-family-benefit.md)
+- [Section 8: Handicapped child’s allowance](sections/0008-handicapped-childs-allowance.md)
+- [Section 9: Handicapped child’s allowance not payable with other benefit or pension](sections/0009-handicapped-childs-allowance-not-payable-with-other-benefit-or-pension.md)
+- [Section 10: Person to whom handicapped child’s allowance payable](sections/0010-person-to-whom-handicapped-childs-allowance-payable.md)
+- [Section 11: Subsidy on earnings of blind beneficiaries](sections/0011-subsidy-on-earnings-of-blind-beneficiaries.md)
+- [Section 12: Repealing provisions relating to commencement of sickness benefit](sections/0012-repealing-provisions-relating-to-commencement-of-sickness-benefit.md)
+- [Section 13: Unemployment benefits](sections/0013-unemployment-benefits.md)
+- [Section 14: Rates of unemployment benefits](sections/0014-rates-of-unemployment-benefits.md)
+- [Section 15: Commencement of unemployment benefit, etc.](sections/0015-commencement-of-unemployment-benefit-etc.md)
+- [Section 16: New sections inserted](sections/0016-new-sections-inserted.md)
+- [Section 17: Director-General may grant emergency benefit in cases of hardship](sections/0017-director-general-may-grant-emergency-benefit-in-cases-of-hardship.md)
+- [Section 18: Interpretation](sections/0018-interpretation.md)
+- [Section 19: Payment of lump sum subject to income and means test](sections/0019-payment-of-lump-sum-subject-to-income-and-means-test.md)
+- [Section 20: Payment of unmarried person’s funeral expenses](sections/0020-payment-of-unmarried-persons-funeral-expenses.md)
+- [Section 21: Payment of lump sum on death of child, subject to income and means test](sections/0021-payment-of-lump-sum-on-death-of-child-subject-to-income-and-means-test.md)
+- [Section 22: Accommodation benefit](sections/0022-accommodation-benefit.md)
+- [Section 23: Provisions relating to children who continue education](sections/0023-provisions-relating-to-children-who-continue-education.md)
+- [Section 24: Abolishing telephone-service-rental allowance](sections/0024-abolishing-telephone-service-rental-allowance.md)
+- [Section 25: Special provisions where compensation or damages recoverable by applicant](sections/0025-special-provisions-where-compensation-or-damages-recoverable-by-applic.md)
+- [Section 26: Limitation where applicant receiving another benefit or war pension](sections/0026-limitation-where-applicant-receiving-another-benefit-or-war-pension.md)
+- [Section 27: Limitation where applicant entitled to claim under Family Protection Act 1955 or Maori Affairs Act 1953](sections/0027-limitation-where-applicant-entitled-to-claim-under-family-protection-a.md)
+- [Section 28: Limitation in certain other cases](sections/0028-limitation-in-certain-other-cases.md)
+- [Section 29: Persons unlawfully resident or present in New Zealand](sections/0029-persons-unlawfully-resident-or-present-in-new-zealand.md)
+- [Section 30: Beneficiaries in hospital](sections/0030-beneficiaries-in-hospital.md)
+- [Section 31: Effect of absence of beneficiary from New Zealand](sections/0031-effect-of-absence-of-beneficiary-from-new-zealand.md)
+- [Section 32: Commencement and payment of benefits](sections/0032-commencement-and-payment-of-benefits.md)
+- [Section 33: Duty to advise change of circumstances affecting entitlement to benefit](sections/0033-duty-to-advise-change-of-circumstances-affecting-entitlement-to-benefi.md)
+- [Section 34: Review of benefits](sections/0034-review-of-benefits.md)
+- [Section 35: Benefits to be inalienable](sections/0035-benefits-to-be-inalienable.md)
+- [Section 36: Recovery of payments made in excess of authorised rates](sections/0036-recovery-of-payments-made-in-excess-of-authorised-rates.md)
+- [Section 37: Altering rates of certain benefits on and after 1 April 1991](sections/0037-altering-rates-of-certain-benefits-on-and-after-1-april-1991.md)
+- [Section 38: Sixth Schedule amended](sections/0038-sixth-schedule-amended.md)
+- [Section 39: Eighth Schedule amended](sections/0039-eighth-schedule-amended.md)
+- [Section 40: Ninth Schedule amended](sections/0040-ninth-schedule-amended.md)
+- [Section 41: New Eighteenth Schedule substituted](sections/0041-new-eighteenth-schedule-substituted.md)
+- [Section 42: Twentieth Schedule amended](sections/0042-twentieth-schedule-amended.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: Amendments to Principal Act Altering Rates of Certain Benefits on and After 1 April 1991](schedules/0001-amendments-to-principal-act-altering-rates-of-certain-benefits-on-and.md)
+- [SECOND SCHEDULE: NEW EIGHTEENTH SCHEDULE TO PRINCIPAL ACT](schedules/0002-new-eighteenth-schedule-to-principal-act.md)
