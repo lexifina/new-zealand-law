@@ -1,0 +1,5 @@
+# Section 1: Title
+
+- **((1))** This Act is the Fair Trading Amendment Act 2000.
+
+- **((2))** In this Act, the Fair Trading Act 1986 is called the principal Act.
