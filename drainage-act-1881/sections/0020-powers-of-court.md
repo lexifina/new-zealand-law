@@ -1,0 +1,3 @@
+# Section 20: Powers of Court.
+
+For the purposes of this Act, a Judge of the Supreme Court and the Court constituted by this Act shall severally have the same powers of summoning and compelling the attendance of witnesses, and the production of documents, of administering oaths and swearing affidavits, and of punishing persons duly summoned for non-attendance or for refusing to give evidence, or to produce documents, and of enforcing obedience to orders, and the same means of enforcing the observance of order and of its rules during its sittings, and of punishing contempt, as are possessed by the Supreme Court and a Judge thereof, and by a District Court and a Judge thereof, respectively.
