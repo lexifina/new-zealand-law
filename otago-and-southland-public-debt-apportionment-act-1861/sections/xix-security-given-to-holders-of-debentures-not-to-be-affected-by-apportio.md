@@ -1,0 +1,3 @@
+# Section XIX: Security given to holders of Debentures not to be affected by apportionment.
+
+The apportionment of the debt secondly specified in the said Schedule to this Act between the said Provinces of Otago and Southland shall in no way affect or interfere with the security for the said debt created by the Ordinance of the Superintendent and Provincial Council of Otago intituled The Loan Ordinance 1856 but the said security shall have the same force and effect as regards the holders of Debentures issued under the authority of the said Ordinance as if the Province of Southland had continued to form a portion of the said Province of Otago and the New Provinces Act 1858 and this Act had not been passed.
