@@ -1,0 +1,3 @@
+# Section 111: Liberation of pests prohibited
+
+Every person commits an offence and is liable on summary conviction to a fine not exceeding five hundred dollars or to imprisonment for a term not exceeding six months who lets loose or permits to be let loose in any part of New Zealand any pest of national importance, or any pest of local importance which has been so declared in respect of any district, or who removes any such live pest from any place to another place in New Zealand and then lets it loose or permits it to be let loose there, or who without lawful excuse is found with any such live pest in his possession.

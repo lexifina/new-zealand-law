@@ -1,0 +1,17 @@
+# Section 32: Additional members of Boards in certain cases
+
+- **((1))** Notwithstanding anything in this Act, the Board of any district containing not less than twenty thousand acres may by resolution determine that the number of elective members of the Board shall be increased to such number, not exceeding nine, as may be specified in the resolution.
+
+- **((2))** On the passing of the resolution, the following provisions shall apply:
+
+  - **((a))** The number of elective members of the Board shall, while the resolution continues in force, be deemed to be increased to the number specified in the resolution:
+
+  - **((b))** For the purpose of filling for the first time the additional offices thereby created, those offices shall be deemed to be offices in which extraordinary vacancies have occurred pursuant to section 48 of this Act, and the provisions of this Act and of the Local Elections and Polls Act 1966 shall apply accordingly.
+
+- **((3))** The Board may at any time in like manner rescind any resolution made under subsection (1) of this section, or may from time to time further vary the number of elective members by reducing or further increasing that number, but so that the number shall not in any case be less than the number fixed under section 31 of this Act nor more than nine; and in any such case the following provisions shall apply:
+
+  - **((a))** If the resolution is rescinded, or if the number of elective members is reduced, the rescission or reduction shall not take effect until the next general election of members of the Board, except to such extent as may be necessary for providing for the holding of that election:
+
+  - **((b))** If the number of elective members is further increased the provisions of subsection (2) of this section shall apply.
+
+- **((4))** A copy of every resolution made under this section shall forthwith be forwarded to the Minister, who shall cause it to be published in the *Gazette*.
