@@ -1,0 +1,3 @@
+# Section 22: Public Trustee may open separate accounts for estates administered by him.
+
+Nothing in the Public Revenues Act, 1926, shall operate to prevent the Public Trustee from opening, or keeping open, or operating upon a separate account in connection with any business carried on by him for the benefit of any estate under administration by him, and the said account may be opened with any bank or with any stock-and-station agent, and the receipts of the said business may be deposited in the said account and the outgoings may be paid therefrom, and the Public Trustee shall be entitled to delegate to any manager or other person employed in connection with the said business the power to operate upon the said account.

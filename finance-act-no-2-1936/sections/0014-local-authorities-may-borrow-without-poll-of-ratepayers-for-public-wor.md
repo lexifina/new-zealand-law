@@ -1,0 +1,14 @@
+# Section 14: Local authorities may borrow, without poll of ratepayers, for public works subsidized out of Employment Promotion Fund.
+
+### 1936, No. 3
+
+- **((1))** Any local authority within the meaning of the Local Bodies’ Loans Act, 1926, may (unless a poll of ratepayers is demanded in accordance with the provisions of subsection three hereof), by special order and without taking the steps prescribed by sections nine to thirteen of the Local Bodies’ Loans Act, 1926, borrow such moneys as may be required for any public work undertaken or proposed to be undertaken by that local authority for the relief of unemployment, if in respect of that work a grant out of the Employment Promotion Fund has been authorized pursuant to paragraph (*d*) of section thirty-six of the Employment Promotion Act, 1936, and has been approved by the Minister of Finance pursuant to subsection two of section thirty-four of that Act.
+
+- **((2))** For the purposes of this section the expression special order means such an order made in accordance with the provisions of any Act in force by virtue of which a local authority can make a special order and, where there is no such provision, means a resolution passed by the local authority at a special meeting convened for the purpose and confirmed at a subsequent meeting (either ordinary or special) held not sooner than the twenty-eighth day and not later than the forty-second day after the day on which such special meeting was held.
+  Public notice of the place and date fixed for such subsequent meeting and of such resolution shall be given once in each of the four weeks immediately preceding the day on which such subsequent meeting is to be held.
+
+- **((3))** At any time before the date fixed for the confirmation of a resolution to raise a special loan by special order under the authority of this section, not less than five per centum of the ratepayers whose names are inscribed on the ratepayers’ roll of the district may by writing under their hands, delivered or sent by post to the local authority, demand that a poll be taken on the proposal to raise such special loan.
+
+- **((4))** Every public notice of a resolution to raise any loan under the authority of this section shall, in addition to any other particulars required to be given therein, contain a statement to the effect that a poll of the ratepayers is required to be taken if five per centum of the ratepayers of the district so demand, by writing under their hands delivered or sent by post to the local authority concerned.
+
+- **((5))** Where a local authority proposes to raise a loan by special order under the provisions of this section, the notice required to be given to the Minister of Finance under section ten of the Local Government Loans Board Act, 1926, shall not be given until after the confirmation of the resolution to raise the loan by special order.
