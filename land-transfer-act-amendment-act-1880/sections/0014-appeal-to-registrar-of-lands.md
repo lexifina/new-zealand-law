@@ -1,0 +1,3 @@
+# Section 14: Appeal to Registrar of Lands.
+
+In every case in which an appeal may be had to the Supreme Court or a Judge thereof, under the provisions of the Act, from the decision of any District Land Registrar acting also as Examiner of Titles in any district, it shall be lawful for the person dissatisfied with such decision to refer the same, in the first instance, to the Registrar-General of Land, whose decision shall be binding on the District Land Registrar; and there shall be the like appeal to the Supreme Court from the decision of the Registrar-General as from the decision of a District Land Registrar.
