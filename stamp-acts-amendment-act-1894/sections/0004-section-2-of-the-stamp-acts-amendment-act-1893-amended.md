@@ -1,0 +1,3 @@
+# Section 4: Section 2 of The Stamp Acts Amendment Act, 1893, amended.
+
+The following words are hereby added to the proviso at the end of the first paragraph of subsection two of section two of The Stamp Acts Amendment Act, 1893, after the words or otherwise, namely: but every such lease or license shall be and continue liable to a duty, in addition to any other duties imposed by the Stamp Acts, of seven pounds ten shillings per centum upon the amount or value of any consideration by way of premium in respect of which such lease or license is granted, and also to a duty of seven pounds ten shillings per centum upon the capitalised value of any rent or royalty payable thereunder.
