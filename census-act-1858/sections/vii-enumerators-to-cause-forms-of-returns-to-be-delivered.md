@@ -1,0 +1,3 @@
+# Section VII: Enumerators to cause forms of returns to be delivered.
+
+Every Sub-Enumerator shall, between the first and twenty-fourth days of December, (both inclusive) in the years appointed, leave at every Dwelling-House within his sub-district, one or more of the said Forms of returns to be made by the occupier or person in charge of such Dwelling-House; and every such occupier or person shall fill up and supply in the said Forms to the best of his knowledge and belief, the matters and particulars which may by the said Forms and any instructions accompanying the same be required; and shall sign the said Forms with his name, and deliver or cause to be delivered the said Forms so filled up and signed to the Sub-enumerator authorised to receive the same.

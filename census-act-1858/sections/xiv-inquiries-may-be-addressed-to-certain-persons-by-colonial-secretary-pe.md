@@ -1,0 +1,3 @@
+# Section XIV: Inquiries may be addressed to certain persons by Colonial Secretary. Penalty for refusal or neglect.
+
+For the purpose of obtaining important statistical information not included in the Returns which may be received from the Enumerators, the Colonial Secretary may cause Inquiries, to be approved of by the Governor in Council, to be addressed to the Persons having or reputed to have the superintendence of Establishments or Institutions of the character described in Schedule B to this Act, and all such Persons shall be bound to answer such Inquiries to the best of their knowledge and belief; and every person who shall refuse or neglect to answer any such Inquiry, or wilfully give any false answer thereto, shall forfeit a sum not exceeding twenty pounds,
