@@ -1,0 +1,3 @@
+# Section 7: Course to be adopted with regard to runs generally in default of payment of rental.
+
+If the holder of a depasturing license held under the said Act or this Act shall at any time fail or neglect to pay the rent due in respect thereof the said Waste Lands Board shall declare such license to be forfeited and the run shall then be put up to auction the upset rate of rental of such run being the highest rental payable before the passing of the said Act Provided that nothing in this section shall be construed to affect or repeal the provisions of the ninth section of The Waste Lands Board Appeal Act 1867.

@@ -1,0 +1,3 @@
+# Section 4: Licensee may hold run at rent so determined.
+
+If the holder of a depasturing license not held under the said Act shall on or before the said first day of May one thousand eight hundred and seventy give notice in writing to the Waste Lands Board of the said Province that he is desirous of holding his license at the rent determined as hereinbefore provided and shall on or before the said first day of May pay the first year’s rent together with the cost of the assessment (to be fixed by the said Superintendent) such holder shall be entitled from thenceforth to hold his run as from the said first day of May at the rent so determined.
