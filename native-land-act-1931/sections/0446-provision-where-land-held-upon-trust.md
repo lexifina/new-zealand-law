@@ -1,0 +1,10 @@
+# Section 446: Provision where land held upon trust.
+
+### Ibid., s. 109
+
+- **((1))** Where any land is held upon trust any instrument of disposition or alienation to the Crown of any equitable, beneficial, or statutory right, share, or interest therein shall, when duly executed by the owner or owners thereof, be registrable against the title to the land in respect of which such right, share, or interest is disposed of or alienated; and the legal estate in respect of such right, share, or interest shall pass to the Crown as fully and effectually as if such instrument of disposition or alienation had been duly executed by the trustee in whom the land is vested at law under an adequate power of alienation.
+
+- **((2))** If the trust under which any land acquired by the Crown is held confers no power of sale or lease, or a limited or qualified power of sale or lease, the Crown may pay the purchase - money or rent payable under any alienation or disposition or any part thereof to the trustee of such land; and any purchase - money so paid shall be held by such trustee with such powers of investment as may from time to time be conferred and prescribed by the Governor-General in Council by regulations under this Act, and upon trust to apply the net income from such investment as if the same were the net income from the land so acquired by the Crown.
+  In the case of a lease of lands in excess of the powers of leasing conferred by the trusts under which the land is held, the rents payable thereunder shall be applied as if the powers of leasing conferred by the trusts were unlimited.
+
+- **((3))** The Board for the district in which such land is situated shall, after due inquiry into the circumstances of the Native owner of the land alienated, determine what part (if any) of the proceeds of any alienation of land held upon trust and acquired by the Crown may, in the interest of the Native owner thereof, be paid to such owner, and what part shall be invested as aforesaid, and the purchase-money shall be paid or applied accordingly.

@@ -1,0 +1,7 @@
+# Section 280: Protection of tenant’s improvements.
+
+### Ibid., s. 93 1930, No. 29, s. 5
+
+- **((1))** In the case of an application to confirm any alienation of Native land held by a tenant under an existing lease direct from the Native owner, but containing no provision for compensating the tenant for improvements, the Board may (if such alienation be to a person other than such tenant) refuse confirmation of such alienation if it appears that the tenant holding of the Native owner has made substantial improvements on the said land, and it is of opinion that such alienation is not in good faith so far as regards such tenant, or is against the interest of such tenant, and calculated to deter him from proceeding with the improvement of the land under his lease, provided such tenant shall himself be willing to purchase or lease the land at the same price or rent as the applicant for confirmation has agreed to pay, and is not disqualified from acquiring such land.
+
+- **((2))** This section shall not apply in any case where it is proved to the satisfaction of the Board that the Native owner has offered in writing to sell the land to the tenant at the same price as in the sale proposed to be confirmed, or has offered in writing to agree to renew the lease to the tenant at the same rent as in the lease proposed to be confirmed, and the tenant has refused, or has not within a reasonable time accepted, such offer.

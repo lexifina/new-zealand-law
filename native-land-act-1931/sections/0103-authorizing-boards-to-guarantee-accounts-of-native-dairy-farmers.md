@@ -1,0 +1,12 @@
+# Section 103: Authorizing Boards to guarantee accounts of Native dairy-farmers.
+
+### Ibid., s. 24
+
+- **((1))** For the purpose of assisting and encouraging Natives in their efforts to become dairy-farmers, and to increase their output and extend their operations, a Board may, with the consent of the Native Minister, enter into contracts with any co-operative dairy company as defined by section forty-eight of the Dairy Industry Act, 1908, as amended by section ten of the Dairy Industry Amendment Act, 1922, for the guarantee of the payment to such company of any moneys owing or that may become owing to that company by any Native carrying on or preparing to carry on dairying operations, but not exceeding in any one case the sum of three hundred pounds.
+
+- **((2))** For the purpose of protecting the Board in case of its being called upon to pay any money under any guarantee granted by the Board under this section, the Board may at any time, and from time to time, execute and register a memorandum of charge to secure the payment of the sum guaranteed, notwithstanding that no claim has up to that time been made upon the Board in respect of such guarantee.
+
+- **((3))** Without limiting the right of the Board to take or require any other class of security, all sums of money which the Board may be called upon to pay on behalf of the Native whose indebtedness is guaranteed as aforesaid shall constitute a charge upon the land or interest in land whereon he is carrying on dairying operations, and shall bear interest at such rate as the Board shall from time to time determine.
+  The Board may apply to the Court for an order directing that any other land or interest therein belonging to the same Native in severalty or in common with others, or to the members of his family who are or were receiving any benefit from the dairying operations of such Native, be charged with the amount due under such guarantee, and in such case the moneys expended by the Board in respect of the guarantee shall be a charge upon that other land or interest in land so directed by the Court to be charged, and a memorandum of charge may from time to time be executed by the Board.
+
+- **((4))** There shall be paid to the Board by way of commission in respect of every such guarantee the sum of one pound per centum, but in no case shall the sum to be paid be less than two pounds ten shillings, except with the approval of the Native Minister.
