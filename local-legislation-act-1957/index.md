@@ -11,7 +11,7 @@
 - [Section 2: Provision with respect to constitution of new ridings by Akaroa County Council](sections/0002-provision-with-respect-to-constitution-of-new-ridings-by-akaroa-county.md)
 - [Section 3: Authorising Eketahuna County Council to make *ex gratia* payment in respect of contract](sections/0003-authorising-eketahuna-county-council-to-make-ex-gratia-payment-in-resp.md)
 - [Section 4: Authorising Mount Herbert County Council to make *ex gratia* payment in respect of contract](sections/0004-authorising-mount-herbert-county-council-to-make-ex-gratia-payment-in.md)
-- [Section 5: Provision with respect to letting of doctor’s residence by Cheviot County Council](sections/0005-provision-with-respect-to-letting-of-doctors-residence-by-cheviot-coun.md)
+- [Section 5: Provision with respect to letting of doctor's residence by Cheviot County Council](sections/0005-provision-with-respect-to-letting-of-doctor-s-residence-by-cheviot-cou.md)
 - [Section 6: Provision with respect to purchase of certain land by Southland County Council](sections/0006-provision-with-respect-to-purchase-of-certain-land-by-southland-county.md)
 - [Section 7: Authorising Rodney County Council to raise special loan](sections/0007-authorising-rodney-county-council-to-raise-special-loan.md)
 - [Section 8: Provision with respect to overdraft of Coromandel County Council](sections/0008-provision-with-respect-to-overdraft-of-coromandel-county-council.md)
@@ -48,7 +48,7 @@
 
 *Harbour Board*
 
-- [Section 36: Authorising Auckland Harbour Board to make donation to Auckland Young Men’s Christian Association New Building Campaign Committee](sections/0036-authorising-auckland-harbour-board-to-make-donation-to-auckland-young.md)
+- [Section 36: Authorising Auckland Harbour Board to make donation to Auckland Young Men's Christian Association New Building Campaign Committee](sections/0036-authorising-auckland-harbour-board-to-make-donation-to-auckland-young.md)
 
 *Electric Power Board*
 
@@ -59,10 +59,10 @@
 - [Section 38: Further extending period during which classification for rating purposes of certain lands in Manawatu Catchment District shall continue in force](sections/0038-further-extending-period-during-which-classification-for-rating-purpos.md)
 - [Section 39: Further extending period during which classifications for rating purposes of certain lands in North Canterbury Catchment District shall continue in force](sections/0039-further-extending-period-during-which-classifications-for-rating-purpo.md)
 
-*Affecting Two or More Classes of Public Bodies*
+*Affecting 2 or more classes of public bodies*
 
 - [Section 40: Validating certain agreement between New Plymouth City Council and other local authorities as to establishment of crematorium](sections/0040-validating-certain-agreement-between-new-plymouth-city-council-and-oth.md)
-- [Section 41: Exempting certain land occupied by Auckland Transport Board from liability for rates](sections/0041-exempting-certain-land-occupied-by-auckland-transport-board-from-liabi.md)
+- [Section 41: Exempting certain land occupied by Auckland Transport Board from liability for rates](sections/0041-exempting-certain-land-occupied-by-auckland-transport-board-from-liabi.md) *(repealed)*
 
 *Miscellaneous*
 
