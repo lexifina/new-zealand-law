@@ -1,0 +1,3 @@
+# Section III: And to be held subject to payment of interest and 10s per acre at the end of ten years.
+
+Every such Grant shall be held subject to the payment of the sum of ten shillings per acre at the expiration of ten years from the date thereof with interest after the rate of ten pounds per cent, per annum payable half-yearly and such sum and interest shall be deemed to be a tax on such land and may be recovered by any Commissioner of Crown Lands or other person appointed by the Governor in that behalf as a Rate Assessment or Liability recoverable under the Sale for Nonpayment of Rates Act 1862.
