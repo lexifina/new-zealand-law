@@ -1,0 +1,3 @@
+# Section 5: Governor may, after *Gazette* notice, define purpose of reserves not in Class I.
+
+In the case of any public reserve now vested in Her Majesty or the Governor, whether the same be granted or not, such reserve not being for one of the purposes comprised in Class I., if there shall, in the opinion of the Governor, be any doubt or uncertainty as to the purpose for which such reserve was set apart, the Governor may, by notice gazetted, define such purpose or purposes as to either the whole or any part of such reserve, subject to the action of the General Assembly as hereinafter mentioned.
