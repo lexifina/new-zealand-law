@@ -1,0 +1,3 @@
+# Section 50: Clerk or Treasurer may represent Board in proceedings in bankruptcy cases.
+
+If any person against whom the Board has any claim or demand shall take the benefit of any Act for liquidation of the estates of debtors, or relating to bankruptcy or insolvency, or be brought under the operation of any such Act, the Clerk or Treasurer of the Board, in all proceedings against such person, or against his estate, or against such person in respect of any act, matter, or thing arising under any such Act or in relation thereto, may represent the Board, and act in their behalf in all respects as if such claim or demand had been the claim or demand of such Clerk or Treasurer, and not of the Board.
