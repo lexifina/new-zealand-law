@@ -1,0 +1,3 @@
+# Section 10: Name on premises.
+
+Every person who shall hold a pawnbroker’s license shall and he is hereby required to have his name at length painted in legible characters at least two inches long with the words licensed pawnbroker constantly and permanently remaining and plainly to be seen and read over the door of each shop or other place by him or them respectively kept or made use of for carrying on the trade or business aforesaid and any such licensed person who shall fail or neglect to comply with the regulations hereby imposed or any of them shall for every such offence forfeit and pay on conviction any sum not exceeding fifty pounds.

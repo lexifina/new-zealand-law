@@ -1,0 +1,3 @@
+# Section 13: Production of license.
+
+Every person holding a pawnbroker’s license shall on demand at his licensed house or place wherein or whereat such license shall be exercised produce his license to any justice of the peace or to any constable authorized by any justice by any writing under his hand to demand the production thereof and if any such licensed person shall refuse or neglect to produce his license he shall forfeit and pay on conviction for every such refusal or neglect any sum not exceeding fifty pounds unless some reasonable excuse can be given by such licensed person to the satisfaction of the justice or justices hearing the case for the non-production thereof.

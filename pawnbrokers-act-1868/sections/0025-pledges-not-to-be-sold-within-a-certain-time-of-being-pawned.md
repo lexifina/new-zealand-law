@@ -1,0 +1,3 @@
+# Section 25: Pledges not to be sold within a certain time of being pawned.
+
+No goods or chattels (except wearing apparel) pawned or pledged shall be deemed to be or shall be treated or sold as forfeited until the expiration of six months from the time of the pawning of the same and exclusive of the day on which the said goods or chattels shall have been pawned or pledged and no wearing apparel pawned or pledged shall be deemed to be or shall be treated or sold as forfeited until the expiration of three months from the time of the pawning such wearing apparel and exclusive of the day on which the said wearing apparel shall have been pawned or pledged.

@@ -1,0 +1,3 @@
+# Section 32: Hours of business.
+
+No licensed pawnbroker shall receive or take in or permit or suffer to be received or taken in any goods or chattels by way of pawn pledge or in exchange before eight of the clock in the forenoon or after nine of the clock in the evening excepting only until eleven of the clock on the evenings of Saturday throughout the year and the evenings next preceding Good Friday and Christmas Day and in case any licensed pawnbroker shall offend against the provisions hereof every such pawnbroker shall for every such offence on conviction forfeit and pay any sum not exceeding fifty pounds.

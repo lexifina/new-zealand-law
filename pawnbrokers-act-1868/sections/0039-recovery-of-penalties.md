@@ -1,0 +1,3 @@
+# Section 39: Recovery of penalties.
+
+For any offence against any of the provisions of this Act not hereinbefore provided for the party offending shall upon complaint on oath made before any Resident Magistrate or two or more Justices of the Peace near to the place of business of such party be liable to forfeit and pay any sum not exceeding fifty pounds and one-half of every such forfeiture shall go to the informer and the other half thereof to the Consolidated Fund and all fines penalties and forfeitures pecuniary or otherwise authorized or required to he imposed by this Act shall he recovered or enforced in a summary way before any two or more Justices of the Peace in the manner provided by The Justices of the Peace Act 1866.

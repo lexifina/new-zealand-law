@@ -1,0 +1,3 @@
+# Section 12: Extent of license.
+
+No pawnbroker licensed by authority of this Act shall by virtue of one license keep more than one house shop or other place for taking in articles to pawn but for each and every house shop or other place which any person shall keep for the purpose aforesaid a separate and distinct license shall be taken out and paid for by such pawnbroker Provided that persons in partnership and carrying on the trade or business of a pawnbroker in one house shop or tenement only shall not be obliged to take out more than one license in any one year for the carrying on such trade or business.

@@ -1,0 +1,3 @@
+# Section 29: Inspection of entry.
+
+Every person by or for whom any such article as last aforesaid shall have been pawned shall be permitted to inspect the entry of such sale thereof and if any pawnbroker or person employed by a pawnbroker shall refuse to permit any such person as aforesaid to inspect any such entry (such person producing the duplicate relating to the article respecting which such inspection is required) or shall not produce the book containing such entry or shall in any manner offend against the provisions of the preceding section every person so offending shall for every such offence forfeit and pay on conviction any sum not exceeding fifty pounds.

@@ -1,0 +1,3 @@
+# Section 8: Proof of license.
+
+In any proceeding before any justice or justices against any person alleged to be a licensed pawnbroker and liable as such to any such proceeding the production of the alphabetical record hereinbefore directed to be kept by the clerk of the Resident Magistrate’s Court or Court of Petty Sessions shall be *primâ facie* evidence both of the personal identity of the person therein named and that the said person is a licensed pawnbroker under this Act until the contrary be shown Provided always that any other proof as to the fact of any person holding any such license may be admitted before any such justice or justices as they in their discretion may see fit.
