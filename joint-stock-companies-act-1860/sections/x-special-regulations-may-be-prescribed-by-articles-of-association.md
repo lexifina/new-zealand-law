@@ -1,0 +1,3 @@
+# Section X: Special Regulations may be prescribed by Articles of Association.
+
+The memorandum of association may be accompanied by, or have annexed thereto, or endorsed thereon, articles of association, signed by the subscribers to the memorandum of association, and prescribing regulations for the Company, but if no such regulations are prescribed, or so far as the same do not extend to modify the regulations contained in the table marked B in the Schedule her to, such last-mentioned regulations shall, so far as the same are applicable, be deemed to be the regulations of the Company, and shall bind the Company and the Shareholders therein to the same extent as if they had been inserted in articles of association, and such articles had been registered.

@@ -1,0 +1,3 @@
+# Section CXIII: Prosecution of delinquent directors, &c., in case of voluntary winding-up.
+
+Where a Company is being wound-up voluntarily if it appear to the liquidators conducting such winding-up that any past or existing director, manager, public officer, or member of such Company has been guilty of any offence in relation to the Company for which he is criminally responsible, it shall be lawful for the liquidators, with the previous sanction of the Court, to prosecute such offender, and all expenses properly incurred by them in such prosecution shall be payable out of the assets of the Company in priority to all other liabilities.

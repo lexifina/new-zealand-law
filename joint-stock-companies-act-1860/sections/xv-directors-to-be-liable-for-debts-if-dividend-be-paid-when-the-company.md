@@ -1,0 +1,4 @@
+# Section XV: Directors to be liable for debts if dividend be paid when the Company is known by them to be insolvent.
+
+If the Directors of any such Company shall declare or pay any dividend when the Company is known by them to be insolvent, or any dividend the payment of which would to their knowledge render it insolvent, they shall be jointly and severally liable for all the debts of the Company then existing, and for all that shall be thereafter contracted, so long as they shall respectively continue in office:
+Provided always that the amount for which they shall all be so liable shall not exceed the amount of such dividend; and that if any of the Directors shall be absent at the time of making the dividend or dividends so declared or paid, or shall object thereto, and shall file their objection in writing with the Clerk of the Company, they shall be exempted from the said liability.

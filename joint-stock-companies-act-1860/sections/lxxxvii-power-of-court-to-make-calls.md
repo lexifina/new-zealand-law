@@ -1,0 +1,3 @@
+# Section LXXXVII: Power of Court to make calls.
+
+The Court may, at any time after making an order for winding up a Company, and before it has ascertained the sufficiency of the assets of the Company, or the debts in respect of which the several classes of contributories are liable, make calls on all or any of the contributories, to the extent of their liability, for payment of all or any sums it deems necessary to satisfy the debts of the Company and the costs of winding it up, and it may, in making a call, take into consideration the probability that some of the contributories upon whom the same is made may partly or wholly fail to pay their respective portions of the same.

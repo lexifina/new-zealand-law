@@ -1,0 +1,5 @@
+# Section XXIV: Inspection of Register
+
+The Register of Shareholders commencing from the incorporation of the Company shall be kept at the Registered Office of the Company hereinafter mentioned.
+Except when closed as hereinafter mentioned, the Register shall during business hours, but subject to such reasonable restrictions as the Company may in general meeting impose, so that not less than two hours in each day be appointed for inspection, be open to the inspection of any Shareholder gratis, and to the inspection of any other person on the payment of one shilling, or such less sum as the Company may prescribe for each inspection, and every such Shareholder or other person may require a copy of such Register, or of any part thereof, on payment of sixpence for every one hundred words required to be copied:
+If such inspection or copy is refused the Company shall incur for each refusal, a penalty not exceeding two pounds, and a further penalty not exceeding two pounds for every day during which such refusal continues.

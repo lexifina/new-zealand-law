@@ -1,0 +1,3 @@
+# Section CXV: Petition for continuance of voluntary winding-up subject to supervision.
+
+A Petition to the Court praying wholly or in part that a voluntary winding-up may continue, subject to the supervision of the Court, shall, for the purpose of giving jurisdiction to the Court over Actions, and over the appointment of a Receiver, be deemed to be a Petition for winding-up the Company by the Court; and in determining whether a Company is to be wound-up altogether compulsorily or under the provisions of the one hundred and fourteenth Section of this Act, the Court may have regard to the wishes of the majority in number and value of the creditors as proved to it by any sufficient evidence.

@@ -1,0 +1,3 @@
+# Section CXXIII: Penalty on liquidators not reporting dissolution of Company to Registrar.
+
+If the liquidators make default in reporting to the Registrar in the case of a Company being wound-up by the Court, the order declaring the Company to be dissolved, and, in the case of a Company being wound-up voluntarily, the resolution declaring the Company to have been fairly wound-up, they shall be liable to a penalty not exceeding Five Pounds for every day during which they are so in default; and moreover shall not, while so in default, be entitled to recover any compensation for their services as liquidators.

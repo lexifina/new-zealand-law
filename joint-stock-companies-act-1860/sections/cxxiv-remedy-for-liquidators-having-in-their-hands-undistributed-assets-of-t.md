@@ -1,0 +1,3 @@
+# Section CXXIV: Remedy for liquidators having in their hands undistributed assets of the Company.
+
+If at the expiration of twelve months from the date of the dissolution of any Company that has been wound up there remain in the hands of the liquidators any money, shares, or other property which they have been unable, by reason of the absence or death of any persons entitled thereto, or for any other reason, to distribute amongst the parties so entitled, the liquidators shall be deemed to be Trustees of such moneys, shares, or other property, and shall only pay of transfer such monies, shares, or other property in such manner as the Supreme Court may from time to time direct, upon petition in a summary way, or otherwise as the Court shall think fit.

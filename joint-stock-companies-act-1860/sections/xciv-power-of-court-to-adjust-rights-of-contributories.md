@@ -1,0 +1,3 @@
+# Section XCIV: Power of Court to adjust rights of Contributories.
+
+As soon as the creditors are satisfied, the Court shall proceed to adjust the rights of the contributories amongst themselves, and to distribute any surplus that may remain amongst the parties entitled thereto; and for the purposes of such adjustment it may make calls on the contributories to the extent of their liability for payment of such sums as it deems necessary; and it may in making a call, take into consideration the probability that some of the contributories upon whom the same is made may partly or wholly fail to pay their respective portions of the same.

@@ -1,0 +1,3 @@
+# Section XXIX: Power of limited Company to convert paid up shares into stock.
+
+Any limited Company may, by special resolution, convert into stock any shares which have been fully paid up; and, upon such conversion being made, all the provisions of this Act which require or imply that the capital of the Company is divided into shares of any fixed amount and distinguished by numbers, and all the provisions which require the Company to keep a register of shareholders or to make an annual list of shareholders in the register shall cease as to so much of the capital as has been so converted into stock.

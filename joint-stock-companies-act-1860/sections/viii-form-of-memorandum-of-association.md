@@ -1,0 +1,3 @@
+# Section VIII: Form of Memorandum of Association.
+
+The memorandum of association shall be in the form marked A in the Schedule hereto or as near thereto as circumstances admit, and it shall, when registered, bind the Company and the Shareholders therein to the same extent as if each Shareholder had subscribed his name and affixed his seal thereto, or otherwise duly executed the same, and there were in such memorandum contained, on the part of himself, his heirs, executors, and administrators, a covenant to conform to all the regulations of such memorandum, subject to the provisions of this Act.

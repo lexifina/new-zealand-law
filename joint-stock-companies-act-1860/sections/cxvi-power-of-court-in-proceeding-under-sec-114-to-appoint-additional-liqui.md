@@ -1,0 +1,5 @@
+# Section CXVI: Power of Court in proceeding under sec. 114 to appoint additional liquidators.
+
+Where any order is made by the Court, in pursuance of the said one hundred and fourteenth Section, for the continuance of a voluntary winding-up, the Court may in such order or in any subsequent order appoint any additional liquidator or liquidators; and any liquidator or liquidators so appointed by the Court shall have the same powers, be subject to the same obligations, and in all respects stand in the same position as if he or they had been appointed by the Company:
+The Court may from time to time remove any liquidator or liquidators so appointed by the Court, and fill up any vacancy occasioned by such removal, or by the death or resignation of any such liquidator or liquidators:
+The Court shall in the appointment of a liquidator or liquidators under this Section consult any creditor or classes of creditors it may think expedient to consult for the purpose of ascertaining what appointments are most for the interest of the creditors.

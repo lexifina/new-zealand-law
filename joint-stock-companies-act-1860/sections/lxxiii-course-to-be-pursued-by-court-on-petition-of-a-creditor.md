@@ -1,0 +1,3 @@
+# Section LXXIII: Course to be pursued by Court on Petition of a Creditor.
+
+Upon the hearing of any petition presented by a creditor, the Court may dismiss such petition, with or without costs, to be paid by the petitioner, or it may make an order directing the Company, by a day to be named in the order, to pay or secure payment to the creditor of all monies that may be proved due to him, together with such costs as the Court may direct, or the Court may, if it so thinks fit, on the hearing of such petition, make an order for the winding-up the Company in the first instance, or such other order as it deems just.

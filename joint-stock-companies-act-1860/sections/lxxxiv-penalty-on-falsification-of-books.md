@@ -1,0 +1,3 @@
+# Section LXXXIV: Penalty on falsification of Books.
+
+If any director, officer, or contributory of any Company for the winding-up of which an order or decree has been made under this Act destroys, mutilates, alters, or falsifies any books, papers, writings, or securities, or makes or is privy to the making of any false or fraudulent entry in any register, book of account, or other document belonging to the Company, with intent to defraud the creditors or contributories of such Company, or any of them, every person so offending shall be deemed to be guilty of a misdemeanor, and upon being convicted shall be liable to imprisonment for any term not exceeding two years with or without hard labour.

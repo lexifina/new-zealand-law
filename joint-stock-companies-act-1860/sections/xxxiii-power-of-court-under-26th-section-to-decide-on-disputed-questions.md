@@ -1,0 +1,3 @@
+# Section XXXIII: Power of Court under 26th section to decide on disputed questions.
+
+The Court may, in any proceeding under the twenty-sixth section of this Act, decide on any question relating to the title of any person who is a party to such proceeding, to have his name entered in or erased from the register; whether such question arises between two or more holders or alleged holders of shares or stock or between any holders or alleged holders of shares or stock, and the Company, and generally the Court, may, in any such proceeding, decide any question that it may be necessary or expedient to decide for the rectification of the Register.

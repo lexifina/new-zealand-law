@@ -1,0 +1,3 @@
+# Section CXX: General scheme of liquidation may be sanctioned by the Court.
+
+Where an order has been made for winding-up a Company compulsorily, or where an order has been made, in pursuance of the said one hundred and fourteenth Section, for the continuance of a voluntary winding-up, the liquidators may, with the sanction of the Court, and upon such notice to creditors as to the Court shall seem fit, at any stage of the winding-up pay any classes of creditors in full, or make such other arrangement with creditors as the Court may sanction; and any general or partial scheme of liquidation, if approved of by the Court, shall be binding on all the creditors and contributories of the Company.

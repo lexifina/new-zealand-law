@@ -1,0 +1,3 @@
+# Section XI: Form and effect of Articles of Association.
+
+The articles of association shall be in the form marked C in the Schedule hereto, or as near thereto as circumstances admit; they shall, when registered, bind the Company and the Shareholders therein to the same extent as if each shareholder had subscribed his name and affixed his seal thereto or otherwise duly executed the same, and there were in such articles contained, on the part of himself, his heirs, executors, and administrators, a covenant to conform to all the regulations of such articles subject to the provisions of this Act.

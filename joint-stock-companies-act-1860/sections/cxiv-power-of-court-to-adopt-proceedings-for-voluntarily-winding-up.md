@@ -1,0 +1,4 @@
+# Section CXIV: Power of Court to adopt proceedings for voluntarily winding-up.
+
+Where a Company is in course of being wound-up voluntarily, and proceedings are taken for the purpose of having the same wound-up by the Court, the Court may, if it think fit, notwithstanding that it makes an order directing the Company to be wound up by the Court, provide in such order or in any other order for the adoption of all or any of the proceedings taken in the course of the voluntary winding-up:
+It may also instead of making an order that the Company should be altogether wound up by the Court, direct that the voluntary winding-up should continue, but subject to such supervision of the Court, and with such liberty for creditors, contributories, or others to apply to the Court, and generally upon such terms and subject to such conditions as the Court thinks just.

@@ -1,0 +1,3 @@
+# Section XXX: Company to give notice of conversion of capital into stock.
+
+Any Company that has converted any portion of its capital into stock, shall give notice of such conversion, specifying the shares so converted, to the Registrar of Joint Stock Companies within fifteen days from the date of the last of the meetings at which the resolution was passed by which such conversion was authorized, and the Registrar shall forthwith record the fact of such conversion: if such notice is not given within the period aforesaid, the Company shall incur a penalty not exceeding £5, for every day during which such neglect to give notice continues.

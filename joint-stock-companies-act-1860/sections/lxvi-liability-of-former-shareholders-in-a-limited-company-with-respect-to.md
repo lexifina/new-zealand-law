@@ -1,0 +1,3 @@
+# Section LXVI: Liability of former Shareholders in a limited Company with respect to debts.
+
+In the event of any limited Company being wound up by the Court or voluntarily, any person who has ceased to be a holder of any share or shares within the period of one year prior to the commencement of the winding-up shall be deemed, for the purposes of contribution towards payment of the debts of the Company and the costs, charges, and expenses of winding-up the same, to be an existing holder of such share or shares, and shall have in all respects the same rights and be subject to the same liabilities to creditors as if he had not so ceased to be a shareholder.
