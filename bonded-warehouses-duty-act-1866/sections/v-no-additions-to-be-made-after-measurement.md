@@ -1,0 +1,3 @@
+# Section V: No additions to be made after measurement.
+
+No addition to or alteration of any such warehouse shall be made after measurement and no fresh means of access or egress into or out of such warehouse shall be made without the permission of the Collector and in case of any violation of this provision the occupier of any such warehouse shall forfeit and pay the sum of five hundred pounds to be sued for in the name of the Commissioner or Collector of Customs and recovered and applied in the manner provided by and shall be deemed to be a penalty imposed and recoverable under the said recited Act.
