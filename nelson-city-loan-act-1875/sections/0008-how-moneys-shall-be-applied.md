@@ -1,0 +1,3 @@
+# Section 8: How moneys shall be applied.
+
+All moneys raised under the authority of this Act shall be applied in or towards the construction or extension of gasworks and waterworks within the City of Nelson, or in or towards the extension and repair of those parts of the present works as are without the said city; but the same may be applied to such purposes, or either of them, in such proportion and manner as may be determined by the said Corporation; and all moneys raised under the authority of this Act shall be paid to some bank, to be from time to time appointed by the said Corporation, to a separate account, to be entitled The Gasworks and Waterworks Account.
