@@ -1,0 +1,3 @@
+# Section 3: Certain sections of The Regulation of Elections Act 1870 to apply as modified.
+
+Subject as hereinafter mentioned the provisions of the sixth section and of the several sections numbered consecutively from twenty-six to thirty-six both inclusive and from thirty-eight to sixty and from sixty-two to sixty-five all inclusive of The Regulation of Elections Act 1870 shall from henceforth so far as applicable apply to and be put in force in all elections of Members of the Council of the said County and of Members of every Road Board within the said County as if incorporated in The County of Westland Act 1868 *mutatis mutandis*.
