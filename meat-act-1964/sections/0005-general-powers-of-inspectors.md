@@ -1,0 +1,3 @@
+# Section 5: General powers of Inspectors
+
+In addition to any other powers or functions that may be conferred on Inspectors by or under this Act, every Inspector shall, for the purposes of his duties, have power to enter at any time, on any day of the week, and whether within the hours of his official duties or not, on any land or other premises used for the holding of stock or used or intended for use in connection with the slaughter of stock or the canning or processing of meat or game or the packaging of meat or game for sale, or used, or intended for use for the storage of meat, game, or carcasses or for the carriage of stock, meat, game, or carcasses, and may there inspect any such land or premises and any stock, meat, game, or carcasses found thereon or therein.

@@ -1,0 +1,7 @@
+# Section 32: Discretionary power of Minister in respect of licences
+
+- **((1))** Subject to the provisions of section 28 of this Act, the Minister may, in his absolute discretion, give or withhold his consent to the issue, renewal, or transfer of any export slaughterhouse licence.
+
+- **((2))** Without restricting the discretionary power conferred on the Minister by subsection (1) of this section, he may withhold his consent to the issue, renewal, or transfer of any such licence if he is of the opinion, on any grounds that in his discretion he deems sufficient, that the applicant is not a suitable person to be the holder of the licence or that the business of the export slaughterhouse has been carried on, or is likely to be carried on, in a manner contrary to the public interest, or if the licensee has been convicted of an offence against this Act in respect of the same or any other slaughterhouse, or has failed, in respect of the same or any other slaughterhouse, to comply with any conditions imposed on the licensee in accordance with this Act.
+
+- **((3))** For the purposes of this section the buying of stock to be slaughtered for export shall be deemed to be part of the business of an export slaughterhouse, and the buying of any such stock in a manner contrary to the public interest shall accordingly be a ground on which the Minister may withhold his consent to the issue, renewal, or transfer of a licence in respect of an export slaughterhouse.
