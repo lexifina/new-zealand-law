@@ -1,0 +1,3 @@
+# Section 2: Extension of provisions of section 2 of The Registration of Births and Deaths Act Amendment Act, 1882.
+
+The Registration of Births Extension Act, 1889, is hereby repealed, and in lieu thereof it is hereby declared that the provisions of section two of The Registration of Births and Deaths Act Amendment Act, 1882, shall be extended to include any child born in the colony previous to the period of two years before the passing of this Act; and all other the provisions of the said section, so far as applicable, are hereby re-enacted, and shall extend and apply to this Act accordingly.
