@@ -11,6 +11,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Amended](schedules/0001-enactments-amended.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
-- [THIRD SCHEDULE: Regulations Revoked](schedules/0003-regulations-revoked.md)
+- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 3: Regulations revoked](schedules/0003-regulations-revoked.md)
