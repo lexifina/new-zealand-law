@@ -1,0 +1,21 @@
+# Section 11: Master may deliver alleged offender to appropriate authorities
+
+- **((1))** A master of a New Zealand ship may deliver to the appropriate authorities of a country that is a party to the Rome Convention any person whom the master has reasonable grounds to believe has committed a crime against section 4.
+
+- **((2))** A master who intends to deliver a person under subsection (1) must notify the appropriate authorities of the country of—
+
+  - **((a))** His or her intention to deliver the person to those authorities; and
+
+  - **((b))** His or her reasons for intending to do so.
+
+- **((3))** A notification under subsection (2) must be given,—
+
+  - **((a))** If it is reasonably practicable to do so, before the ship enters the territorial sea of the country; or
+
+  - **((b))** In any other case, as soon as is reasonably practicable.
+
+- **((4))** If a master delivers a person under subsection (1), the master must give to the authorities of the country any evidence relating to the alleged crime that is in the master’s possession.
+
+- **((5))** A master commits an offence who fails, without reasonable excuse, to comply with subsection (2) or subsection (3).
+
+- **((6))** A master who commits an offence against subsection (5) is liable on summary conviction to a fine not exceeding $500.
