@@ -1,0 +1,3 @@
+# Section 4: Extending Assignee’s powers of sale by private contract in respect of bankrupt’s property.
+
+In addition to the powers conferred on the Assignee by section sixty-three of the principal Act to sell by private contract the Assignee may, if authorized so to do by the supervisor or supervisors (if any), or, if no supervisor has been appointed, if authorized so to do by a resolution of the creditors, sell all or any part of the property of the bankrupt (including the goodwill of the business, if any, and the book-debts due or growing due to the bankrupt) by private contract in accordance with the terms of the authority conferred as aforesaid by the supervisor or supervisors, or by the creditors, as the case may be.

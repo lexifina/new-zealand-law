@@ -1,0 +1,19 @@
+# Section 2: Bankruptcy notices. 4 & 5 Geo. V, c. 59, s. 1(1) (*g*)
+
+- **((1))** Section twenty-six of the principal Act is hereby amended by repealing paragraph (*f*), and substituting the following paragraph:—
+
+  - **(“(f))** If a creditor has obtained a final judgment or final order against him for any amount, and, execution thereon not having been stayed, has served on him in New Zealand, or, by leave of the Court, elsewhere, a bankruptcy notice under this Act, and he does not within seven days after service of the notice in case the service is effected in New Zealand, and in case the service is effected elsewhere then within the time limited in that behalf by the order giving leave to effect the service, either comply with the requirements of the notice or satisfy the Court that he has a counterclaim, set-off, or cross-demand which equals or exceeds the amount of the judgment debt or sum ordered to be paid, and which he could not set up in the action in which the judgment was obtained, or the proceedings in which the order was obtained.”
+
+### 4 & 5 Geo. V, c. 59, s. 2
+
+- **((2))** A bankruptcy notice under the principal Act as amended by the last preceding subsection shall be in the prescribed form, and shall require the debtor to pay the judgment debt or sum ordered to be paid in accordance with the terms of the judgment or order, or to secure or compound for it to the satisfaction of the creditor or the Court, and shall state the consequences of non-compliance with the notice, and shall be served in the prescribed manner:
+
+  Provided that a bankruptcy notice—
+
+  - **((a))** May specify an agent to act on behalf of the creditor in respect of any payment or other thing required by the notice to be made to, or done to the satisfaction of, the creditor:
+
+  - **((b))** Shall not be invalidated by reason only that the sum specified in the notice as the amount due exceeds the amount actually due, unless the debtor within the time allowed for payment gives notice to the creditor that he disputes the validity of the notice on the ground of such misstatement; but if the debtor does not give such notice he shall be deemed to have complied with the bankruptcy notice if within the time allowed he takes such steps as would have constituted a compliance with the notice had the actual amount due been correctly specified therein.
+
+- **((3))** Where a final judgment or final order for any amount has been obtained against a married woman, whether or not expressed to be payable out of her separate property, that judgment or order shall be available for bankruptcy proceedings against her by a bankruptcy notice as though she were personally bound to pay the judgment debt or sum ordered to be paid.
+
+- **((4))** For the purposes of this section any person who is for the time being entitled to enforce a final judgment or final order shall be deemed to be a creditor who has obtained a final judgment or final order.
