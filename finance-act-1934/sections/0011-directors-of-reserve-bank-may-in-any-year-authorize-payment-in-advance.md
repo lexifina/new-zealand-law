@@ -1,0 +1,3 @@
+# Section 11: Directors of Reserve Bank may in any year authorize payment in advance to Consolidated Fund in respect of profits for that year.
+
+If in any financial year the Board of Directors of the Reserve Bank is satisfied that there will be a surplus available for distribution at the end of the year, in accordance with the provisions of section thirty-six of the principal Act, it may, at the request of the Minister of Finance, authorize the payment in advance to the Consolidated Fund of the whole or any part of the amount which, in its opinion, will become payable to the Consolidated Fund in respect of that year pursuant to the said section.
