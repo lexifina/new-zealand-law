@@ -1,0 +1,3 @@
+# Section 19: On fulfilment of conditions, Governor may issue one Crown grant for allotment, or a Crown grant for each subdivision, as may be desired by co-selectors.
+
+On the selectors becoming entitled to a Crown grant for the land held by selectors as tenants in common, the Governor may issue a grant to them of such land as tenants in common, or may, on the joint request of the selectors or their assigns, and on the production of an approved subdivisional survey of an allotment or group of allotments, issue a Crown grant for each of the subdivisions in favour of the respective selectors or assigns, as may be agreed on among themselves.
