@@ -1,0 +1,5 @@
+# Dangerous Drugs Amendment Act 1960: long title
+
+An Act to amend the Dangerous Drugs Act 1927
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
