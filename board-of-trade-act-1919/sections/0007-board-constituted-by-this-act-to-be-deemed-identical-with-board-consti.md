@@ -1,0 +1,3 @@
+# Section 7: Board constituted by this Act to be deemed identical with Board constituted by Cost of Living Act, 1915.
+
+The New Zealand Board of Trade as hereby constituted shall be deemed to be identical with the Board of Trade established by the Cost of Living Act, 1915, and the persons now holding office as members of the Board of Trade established by the Cost of Living Act, 1915, shall continue to hold office as members of the New Zealand Board of Trade constituted by this Act for the remainder of their term of office, but subject to the provisions of this Act as to reappointment, removal, and resignation.

@@ -1,0 +1,7 @@
+# Section 14: For purpose of judicial inquiry Board may summon witnesses and hear evidence on oath.
+
+- **((1.))** For the purposes of any such inquiry the Board of Trade may hear evidence on oath, and may summon any person to appear before it and give evidence as to the subject-matter of the inquiry, and may require any witness before the Board to produce to the Board all books or documents in his possession or control relative to the subject-matter of the inquiry or to permit any person nominated by the Board in that behalf to inspect and make copies of or extracts from any such books or documents.
+
+### Wilful failure to comply with summons or to give evidence to be deemed contempt of inferior Court of justice.
+
+- **((2.))** If any person so summoned refuses or wilfully neglects to appear before the Board in pursuance of such summons, or to take an oath as a witness before the Board, or if any person having been sworn as a witness before the Board at any such inquiry refuses or wilfully neglects to answer any question put to him touching the subject-matter of the inquiry, or to produce to the Board any such book or document, or, to permit the inspection in manner aforesaid of any such book or document, or the making of copies or extracts as aforesaid, he shall be deemed to be guilty of contempt of an inferior Court of justice, and the Supreme Court shall have jurisdiction, on the motion of the Board of Trade in its official name for a writ of attachment, to deal with the offender by way of fine or imprisonment accordingly.
