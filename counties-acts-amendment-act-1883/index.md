@@ -1,0 +1,65 @@
+# Counties Acts Amendment Act 1883
+
+- Act 1883 No 36
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Petitions may be rejected if insufficiently signed.](sections/0003-petitions-may-be-rejected-if-insufficiently-signed.md)
+- [Section 4: Powers of corporation to be exercised by Council.](sections/0004-powers-of-corporation-to-be-exercised-by-council.md)
+- [Section 5: Existing counties wherein the whole Act is not in force to be deemed to be counties where Act is suspended.](sections/0005-existing-counties-wherein-the-whole-act-is-not-in-force-to-be-deemed-t.md)
+- [Section 6: Councils of counties united to be dissolved.](sections/0006-councils-of-counties-united-to-be-dissolved.md)
+- [Section 7: County from which part or entire riding is severed to remain the same county.](sections/0007-county-from-which-part-or-entire-riding-is-severed-to-remain-the-same.md)
+- [Section 8: Exercise of franchise on merging of road district or suspension of Act.](sections/0008-exercise-of-franchise-on-merging-of-road-district-or-suspension-of-act.md)
+- [Section 9: Effect of award apportioning assets and liabilities.](sections/0009-effect-of-award-apportioning-assets-and-liabilities.md)
+- [Section 10: How county electors entitled to vote.](sections/0010-how-county-electors-entitled-to-vote.md)
+- [Section 11: New rolls to be made on formation of new ridings.](sections/0011-new-rolls-to-be-made-on-formation-of-new-ridings.md)
+- [Section 12: Rolls to be revised on incorporation of district into county.](sections/0012-rolls-to-be-revised-on-incorporation-of-district-into-county.md)
+- [Section 13: New tolls on constitution of new counties.](sections/0013-new-tolls-on-constitution-of-new-counties.md)
+- [Section 14: Rolls signed by the Clerk to be rolls till new rolls made.](sections/0014-rolls-signed-by-the-clerk-to-be-rolls-till-new-rolls-made.md)
+- [Section 15: Copy of roll to be evidence.](sections/0015-copy-of-roll-to-be-evidence.md)
+- [Section 16: Extraordinary vacancies in Council created on alteration of county or ridings.](sections/0016-extraordinary-vacancies-in-council-created-on-alteration-of-county-or.md)
+- [Section 17: Provisions for elections when Act not in force.](sections/0017-provisions-for-elections-when-act-not-in-force.md)
+- [Section 18: Governor to provide for first elections.](sections/0018-governor-to-provide-for-first-elections.md)
+- [Section 19: Expenses of first elections to be advanced out of Consolidated Fund.](sections/0019-expenses-of-first-elections-to-be-advanced-out-of-consolidated-fund.md)
+- [Section 20: Triennial election not to be held if within two months after a general election.](sections/0020-triennial-election-not-to-be-held-if-within-two-months-after-a-general.md)
+- [Section 21: Disqualification during tenure of office.](sections/0021-disqualification-during-tenure-of-office.md)
+- [Section 22: Revocation of resolutions of Councils.](sections/0022-revocation-of-resolutions-of-councils.md)
+- [Section 23: When resolution for a special loan deemed to be carried.](sections/0023-when-resolution-for-a-special-loan-deemed-to-be-carried.md)
+- [Section 24: County Council may contract with Town Boards for execution of works.](sections/0024-county-council-may-contract-with-town-boards-for-execution-of-works.md)
+- [Section 25: County Council may raise moneys for construction of bridges on security of tolls thereof.](sections/0025-county-council-may-raise-moneys-for-construction-of-bridges-on-securit.md)
+- [Section 26: Counties Act, 1876, amended.](sections/0026-counties-act-1876-amended.md)
+- [Section 27: Amendment Act 1877 amended.](sections/0027-amendment-act-1877-amended.md)
+- [Section 28: Amendment Act 1880 amended.](sections/0028-amendment-act-1880-amended.md)
+- [Section 29: Amendment Act 1882 amended.](sections/0029-amendment-act-1882-amended.md)
+
+*WATER-SUPPLY FOR IRRIGATION*
+
+- [Section 30: Powers of County Councils as to irrigation works.](sections/0030-powers-of-county-councils-as-to-irrigation-works.md)
+- [Section 31: Definition of water-race.](sections/0031-definition-of-water-race.md)
+- [Section 32: Water-races to be proclaimed.](sections/0032-water-races-to-be-proclaimed.md)
+- [Section 33: Power to County Council to make water-races.](sections/0033-power-to-county-council-to-make-water-races.md)
+- [Section 34: Districts to be constituted on petition of ratepayers.](sections/0034-districts-to-be-constituted-on-petition-of-ratepayers.md)
+- [Section 35: Districts may be enlarged, altered, or curtailed.](sections/0035-districts-may-be-enlarged-altered-or-curtailed.md)
+- [Section 36: Special loans may be raised on security of separate rates.](sections/0036-special-loans-may-be-raised-on-security-of-separate-rates.md)
+- [Section 37: Powers of Council as to constructing races and taking lands therefor.](sections/0037-powers-of-council-as-to-constructing-races-and-taking-lands-therefor.md)
+- [Section 38: Exercise of powers outside of county.](sections/0038-exercise-of-powers-outside-of-county.md)
+- [Section 39: Entry upon private land.](sections/0039-entry-upon-private-land.md)
+- [Section 40: Compensation to be paid.](sections/0040-compensation-to-be-paid.md)
+- [Section 41: Destroying water-race, misdemeanour.](sections/0041-destroying-water-race-misdemeanour.md)
+- [Section 42: Penalty for allowing refuse from works to flow into race.](sections/0042-penalty-for-allowing-refuse-from-works-to-flow-into-race.md)
+- [Section 43: Penalty for diverting water from race or stream supplying race.](sections/0043-penalty-for-diverting-water-from-race-or-stream-supplying-race.md)
+- [Section 44: Penalty for damaging pipes, &c., connected with race.](sections/0044-penalty-for-damaging-pipes-c-connected-with-race.md)
+- [Section 45: Right of supply of water.](sections/0045-right-of-supply-of-water.md)
+- [Section 46: Rates and charges for supply of water.](sections/0046-rates-and-charges-for-supply-of-water.md)
+- [Section 47: County Council may make by-laws for protection of water-races.](sections/0047-county-council-may-make-by-laws-for-protection-of-water-races.md)
+- [Section 48: Proceeds from race to go to County Fund.](sections/0048-proceeds-from-race-to-go-to-county-fund.md)
+- [Section 49: Councils of counties may unite to make water-races.](sections/0049-councils-of-counties-may-unite-to-make-water-races.md)
+- [Section 50: Existing water-races may be brought under this Act.](sections/0050-existing-water-races-may-be-brought-under-this-act.md)
+
+*COUNTY RIVER BOARDS*
+
+- [Section 51: Governor may proclaim County Council to be Board of River Conservators.](sections/0051-governor-may-proclaim-county-council-to-be-board-of-river-conservators.md)
+- [Section 52: Effect of Proclamation.](sections/0052-effect-of-proclamation.md)
+- [Section 53: Proclamation may be revoked.](sections/0053-proclamation-may-be-revoked.md)
