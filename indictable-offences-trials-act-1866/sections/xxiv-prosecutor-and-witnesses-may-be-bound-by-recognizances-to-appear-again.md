@@ -1,0 +1,3 @@
+# Section XXIV: Prosecutor and witnesses may be bound by recognizances to appear again at Substituted Court.
+
+Whenever any prosecutor or witnesses in any case where any indictment or inquisition shall have been transmitted or removed to or presented and found at any Substituted Court under the provisions of this Act shall appear before such Substituted Court it shall be lawful for such Substituted Court from time to time and as often as to such Substituted Court shall seem fit to require such prosecutor and witnesses to enter into such recognizance in such sum of money and with such condition as to appearance at such Substituted Court and otherwise as to such Substituted Court shall seem fit.

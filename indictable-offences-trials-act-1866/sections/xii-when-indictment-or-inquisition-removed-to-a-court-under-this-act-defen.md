@@ -1,0 +1,3 @@
+# Section XII: When indictment or inquisition removed to a Court under this Act defendant to be fined as if indictment or inquisition presented at or returned to it originally.
+
+Whenever any indictment or inquisition shall have been transmitted under the provisions of this Act to any Substituted Court any person charged with any offence by such indictment or inquisition shall be arraigned and shall plead to such indictment or inquisition and shall be tried in such Substituted Court in the same manner in all respects as if such offence had been actually committed within the jurisdiction of such Substituted Court and as if such indictment or inquisition had been originally presented at or returned to such Substituted Court.

@@ -1,0 +1,3 @@
+# Section IX: Defendant need not appear in person when application for order made.
+
+Whenever any application shall be made to any Judge of the Supreme Court either before or after any indictment or inquisition shall have been found or taken for an order under the provisions of this Act that any person charged with any offence by such indictment or inquisition or committed or held to bail for any offence shall be tried at a Substituted Court it shall not be necessary for such person to be brought or appear in person before such Judge of the Supreme Court either upon the making or the determination of such application and it shall not be necessary for such person to plead any plea to any such indictment or inquisition in the Court of Committal.

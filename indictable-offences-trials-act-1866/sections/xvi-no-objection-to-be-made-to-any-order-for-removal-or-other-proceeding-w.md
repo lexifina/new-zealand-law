@@ -1,0 +1,3 @@
+# Section XVI: No objection to be made to any order for removal or other proceeding when indictment removed to or presented at Substituted Court.
+
+It shall not be lawful for any person by himself or by his counsel to take any objection either in any Court of Committal or in any Substituted Court or in any Court of Error or Appeal to any order of any Judge of the Supreme Court or to any other proceeding under or by virtue of which any indictment or inquisition shall have been transmitted or removed to or any trial ordered to be had at any Substituted Court under the provisions of this Act any matter or thing set out or appearing on the face of the record save and except only to such indictment or inquisition alone.

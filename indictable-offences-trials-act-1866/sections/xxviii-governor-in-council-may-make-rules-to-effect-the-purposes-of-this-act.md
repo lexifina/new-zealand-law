@@ -1,0 +1,3 @@
+# Section XXVIII: Governor in Council may make rules to effect the purposes of this Act.
+
+The Governor in Council is hereby authorized from time to time to make rules and regulations touching the Public Gaols in this Colony and the government and keeping thereof for the purposes of this Act and touching the duties of Sheriffs and Gaolers under this Act and touching the alteration of any proceeding whatsoever for carrying into effect the purposes of this Act and all such rules and regulations shall be of the like force and effect as if the same had been made by authority of the General Assembly and shall be notified in the *New Zealand Gazette* or in such other manner as the Governor in Council may direct.

@@ -1,0 +1,3 @@
+# Section XIX: Verdicts and Judgments valid.
+
+Every verdict and judgment which shall be given upon any indictment or inquisition transmitted or removed to or upon any indictment presented and found at any Substituted Court under the provisions of this Act shall be of the same force and effect in all respects as if such indictment had been duly found and such inquisition had been duly taken within the jurisdiction of such Substituted Court and as if the offence charged in such indictment or inquisition had been actually committed within the jurisdiction of such Substituted Court and as if the offender had been duly committed or held to bail for trial at such Substituted Court.

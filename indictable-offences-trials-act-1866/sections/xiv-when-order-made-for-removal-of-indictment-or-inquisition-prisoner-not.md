@@ -1,0 +1,3 @@
+# Section XIV: When order made for removal of indictment or inquisition prisoner not to be discharged.
+
+Whenever any order made under this Act for the removal of any indictment or inquisition from a Court of Committal or for the trial of any person at a Substituted Court shall be delivered to the Court of Committal or Judge thereof or to the Clerk of the Court of Committal and any person charged with any offence by such indictment or inquisition or whose trial is ordered to be had at the Substituted Court shall then be in prison such person shall not be discharged by such Court of Committal out of prison but shall remain therein until he shall be removed under the provisions of this Act or otherwise discharged by due course of law.
