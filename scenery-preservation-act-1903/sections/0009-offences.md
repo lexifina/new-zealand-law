@@ -1,0 +1,3 @@
+# Section 9: Offences.
+
+Every person who fells any bush or without the consent of the Governor, or of some person authorised by the Governor to give such consent, or of the authority in whom the control of the reserve is vested (the proof whereof shall rest on such first-mentioned person), lights a fire on any land reserved under this Act, or who, being the owner or occupier of any land adjoining such reserve, lights or permits to be lighted upon his land a fire which spreads into and destroys any bush on or seriously damages such reserve, is liable to a fine not exceeding one hundred pounds, and shall in addition be liable to pay for all damage done.
