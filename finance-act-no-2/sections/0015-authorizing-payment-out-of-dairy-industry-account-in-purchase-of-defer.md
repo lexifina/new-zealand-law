@@ -1,0 +1,3 @@
+# Section 15: Authorizing payment out of Dairy Industry Account in purchase of deferred annuities for former officers of New Zealand Dairy Board.
+
+There may, without further appropriation than this section, be paid out of the Dairy Industry Account a sum or sums, not exceeding in the aggregate the sum of five thousand five hundred pounds, to be expended in the purchase from the Government Insurance Commissioner of deferred annuities for the benefit of those persons who, being formerly members of the staff of the New Zealand Dairy Board have, before the passing of this Act, been appointed as officers of the Primary Products Marketing Department.
