@@ -1,0 +1,3 @@
+# Section LVI: Use of Postmaser General’s name in indictments.
+
+In any Indictment for any felony or misdemeanour under this Act, it shall be sufficient to lay any property in and to state or allege the same to belong to, and to state or allege any act, matter, or thing to have been done or committed, with intent to injure or defraud Her Majesty’s Postmaster General for New Zealand, and in all such indictments it shall be sufficient to name and describe the Postmaster General as Her Majesty’s Postmaster General for New Zealand, without any further or other name, addition, or description whatsoever.

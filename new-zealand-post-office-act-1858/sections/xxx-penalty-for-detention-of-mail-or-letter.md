@@ -1,0 +1,3 @@
+# Section XXX: Penalty for detention of mail or letter.
+
+Any master, passenger, or other person, who shall knowingly or negligently, detain or delay on board such vessel, or keep in his possession any Mail bag or any Letter (liable to postage) after the master shall have sent any of the Letters brought by his vessel to the Post Office, shall forfeit and pay for every such Mail bag and Letter so delayed, detained, or kept, any sum not exceeding £10, and if after such demand made as aforesaid, shall forfeit and pay for every such Mail bag and Letter so delayed, detained, or kept, a penalty not exceeding £100.

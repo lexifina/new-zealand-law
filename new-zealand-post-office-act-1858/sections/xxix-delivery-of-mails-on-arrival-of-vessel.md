@@ -1,0 +1,4 @@
+# Section XXIX: Delivery of Mails on arrival of vessel.
+
+All Mail bags and all loose letters, except such as are described in clause XVII of this Act, which at the time of the arrival of any vessel at any port or place, within the colony, shall be on board such vessel, directed to any person within the colony, shall be delivered on demand to the Postmaster or other Post Officer at such port, or place, who is hereby authorised to give a receipt for the same;
+And any master or other person belonging to any such vessel having charge of any such Mail or letter, who shall refuse or neglect to deliver the same on demand as aforesaid, or shall detain or permit the detention of the same on board such vessel, or shall not use due diligence in the delivery thereof, as well as for the secure and dry custody of the same, while it shall be in his charge, shall forfeit and pay for every such offence, a penalty not exceeding £100.

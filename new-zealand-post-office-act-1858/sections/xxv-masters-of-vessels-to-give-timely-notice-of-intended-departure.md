@@ -1,0 +1,3 @@
+# Section XXV: Masters of vessels to give timely notice of intended departure.
+
+The master of every vessel about to proceed from any port to any other port, shall give at least twenty-four hours notice at the Post Office at such port of his intended departure, and if the vessel does not sail at the time appointed, shall also give timely notice of any alteration as to the period of her departure, so as to enable the Postmaster or other Post Officer to be prepared to dispatch mails on board such vessel, and if any such master shall refuse, fail, or neglect to give such notice, he shall for every such offence forfeit and pay a penalty not exceeding £100.

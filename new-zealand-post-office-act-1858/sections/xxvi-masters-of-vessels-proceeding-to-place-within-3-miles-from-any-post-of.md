@@ -1,0 +1,4 @@
+# Section XXVI: Masters of vessels proceeding to place within 3 miles from any Post office to give notice.
+
+The master of every vessel about to proceed from any place within three miles from any Post Office, to any other place within three miles from any Post Office within the Colony, shall give timely notice at such first mentioned Post Office of his intended departure, so as to enable the Postmaster to forward mails by such vessel, and if any master shall refuse, fail, or neglect to give such notice, he shall for every such offence forfeit and pay a penalty not exceeding £100:
+Provided always that the Governor in Council may from time to time exempt from the operation of this clause, vessels engaged in trading between particular places within the Colony, or any vessels belonging to or owned by aboriginal Natives.

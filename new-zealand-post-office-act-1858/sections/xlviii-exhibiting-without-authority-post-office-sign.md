@@ -1,0 +1,3 @@
+# Section XLVIII: Exhibiting without authority, Post Office sign.
+
+If any person shall without the authority of the PostmasterGeneral of the Colony or of some person deputed by him in that behalf, (the proof of Which authority shall rest on the person claiming to act under the same) place or erect, or permit, or suffer to be placed on ornear to his house or premises any sign placard, writing, or painting bearing the words Post Office, or any other words or mark which may imply or give reasonable cause to believe that such house or premises is or are a Post Office he shall for every such offence forfeit and pay any sum not exceeding fifty pounds.

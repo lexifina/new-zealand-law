@@ -1,0 +1,3 @@
+# Section XVI: Letters not to be carried for hire except by Post.
+
+No Letter shall be carried for hire or reward, otherwise than by Post, and if any such Letter shall be carried or be sent or taken charge of, for the purpose of being so carried or conveyed by any person, (not being a Post Officer) and the person so sending or conveying such Letter or taking charge of the same for such carriage or conveyance, shall for every such Letter forfeit and pay a penalty not exceeding £20; and every such Letter sent or carried or taken charge of to be carried, otherwise than by Post, shall be deemed in any prosecution for this offence to have been for hire or reward, unless the contrary shall be shewn by the defendant.

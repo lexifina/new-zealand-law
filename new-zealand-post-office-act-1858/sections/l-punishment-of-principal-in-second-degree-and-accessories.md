@@ -1,0 +1,3 @@
+# Section L: Punishment of principal in second degree and accessories.
+
+In the case of every felony punishable under this Act, every principal in the second degree, and every accessory before the fact, shall be punishable in the same manner as the principal in the first degree is by this Act punishable; and every accessory after the fact to any felony punishable under this Act, (except only a receiver of any property or thing stolen, taken, embezzled, or secreted,) shall on conviction, be liable to be imprisoned for any term not exceeding two years; and every person who shall aid, abet, conceal, or procure the commission of any misdemeanour punishable under this Act, shall be liable to be indicted and punished as a principal offender.

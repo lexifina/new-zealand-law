@@ -1,0 +1,3 @@
+# Section XXVII: Officer of Customs may refuse clearance unless a certificate that notice has been given to the Post Office be produced.
+
+The Post Officer at the Post Office at which any notice of intended departure shall be given under the 25th section of this Act, shall, on demand, give to the master giving such notice, a certificate in writing of the day and hour when the same was given, and it shall be lawful for the proper Officer of Customs to refuse a clearance of the vessel in respect of which no such certificate shall be produced to him, or when it shall appear to him from such certificate that due notice as required by this Act has not been given at the Post Office.

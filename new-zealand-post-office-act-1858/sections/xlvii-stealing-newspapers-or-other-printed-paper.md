@@ -1,0 +1,3 @@
+# Section XLVII: Stealing newspapers or other printed paper.
+
+Every Post Officer who shall steal or shall for any purpose embezzle, secrete, or destroy or shall wilfully detain or delay in course of conveyance or delivery, thereof by the post, any printed Newspaper or any other printed Paper whatever sent by post without covers or in covers open at the sides, shall be guilty of a misdemeanour and being convicted thereof shall be liable to be punished by fine or imprisonment, or both, and every offence punishable under this clause shall not be punishable under any other of the provisions of this Act.

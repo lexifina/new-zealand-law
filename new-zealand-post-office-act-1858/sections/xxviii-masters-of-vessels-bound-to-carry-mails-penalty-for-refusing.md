@@ -1,0 +1,3 @@
+# Section XXVIII: Masters of vessels bound to carry mails. Penalty for refusing.
+
+Every master or person in charge of any vessel about to sail from any place within the Colony, shall receive on board any mail which shall be tendered to him by any Post Officer, and shall if required give a written receipt for the same, and shall cause a description of such mail to be entered upon the Custom house manifest, and shall carefully deposit such mail in some secure and dry place on board such vessel, and shall convey the same upon the then intended voyage, and every such master or person who shall offend against any of the provisions of this clause, shall for every such offence, be liable to a penalty not exceeding £100.

@@ -1,0 +1,3 @@
+# Section XLVI: Fraudulently secreting or detaining misdelivered mail bag or letter.
+
+Every person who shall fraudulently retain, or shall wilfully secrete, or keep, or detain, or being required to deliver up by a Post Officer, shall neglect or refuse to deliver up a Post Letter which ought to have been delivered to any other person, or a Mail bag, or Post Letter which shall have been sent, whether the same shall have been found by the person secreting, keeping, detaining, or neglecting or refusing to deliver up the same or by any other person shall be guilty of a misdemeanour and being convicted thereof shall be liable to be punished by fine or imprisonment, or both.

@@ -1,0 +1,3 @@
+# Section XXXV: Penalty on mail carriers, &c., for delay,
+
+If the driver of any carriage or vehicle whatsoever used for the conveyance of a Mail, or any person in charge of a Mail, whether conveyed by a carriage or vehicle, or on horseback or on foot, shall loiter on the road or wilfully mis-spend or lose time, so as to retard the arrival of the Mail at its proper destination, or shall not in all possible cases convey such Mail at the speed fixed by the Postmaster General for the conveyance thereof, unless prevented by unavoidable circumstances, then, and in every such case, the driver or the person in charge (as the case may be) so offending, shall forfeit and pay a sum not exceeding £50 for every such offence.
