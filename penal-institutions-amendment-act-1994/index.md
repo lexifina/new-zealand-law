@@ -1,0 +1,37 @@
+# Penal Institutions Amendment Act 1994
+
+- Act 1994 No 120
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: New sections substituted](sections/0002-new-sections-substituted.md)
+- [Section 3: New sections inserted](sections/0003-new-sections-inserted.md)
+- [Section 4: New sections substituted](sections/0004-new-sections-substituted.md)
+- [Section 5: Superintendent to be charged with general administration of institution](sections/0005-superintendent-to-be-charged-with-general-administration-of-institutio.md)
+- [Section 6: Protection of members of Armed Forces](sections/0006-protection-of-members-of-armed-forces.md)
+- [Section 7: Classification committees](sections/0007-classification-committees.md)
+- [Section 8: New sections inserted](sections/0008-new-sections-inserted.md)
+- [Section 9: New sections inserted](sections/0009-new-sections-inserted.md)
+- [Section 10: Restraint of inmates](sections/0010-restraint-of-inmates.md)
+- [Section 11: New sections inserted](sections/0011-new-sections-inserted.md)
+- [Section 12: Work and earnings](sections/0012-work-and-earnings.md)
+- [Section 13: New heading and sections inserted](sections/0013-new-heading-and-sections-inserted.md)
+- [Section 14: Removal of inmate for judicial purposes](sections/0014-removal-of-inmate-for-judicial-purposes.md)
+- [Section 15: Powers of Visiting Justices in relation to offences by inmates](sections/0015-powers-of-visiting-justices-in-relation-to-offences-by-inmates.md)
+- [Section 16: Powers of Superintendent in relation to certain offences by inmates](sections/0016-powers-of-superintendent-in-relation-to-certain-offences-by-inmates.md)
+- [Section 17: Inmate may be required to submit to sputum test or finger swab](sections/0017-inmate-may-be-required-to-submit-to-sputum-test-or-finger-swab.md)
+- [Section 18: Regulations relating to tests for AIDS, HIV infection, or HIV antibodies](sections/0018-regulations-relating-to-tests-for-aids-hiv-infection-or-hiv-antibodies.md)
+- [Section 19: New heading and sections inserted](sections/0019-new-heading-and-sections-inserted.md)
+- [Section 20: Right of members of Parliament to visit institutions](sections/0020-right-of-members-of-parliament-to-visit-institutions.md)
+- [Section 21: Right of Justice to visit institution](sections/0021-right-of-justice-to-visit-institution.md)
+- [Section 22: Compensation for property damage by escapers](sections/0022-compensation-for-property-damage-by-escapers.md)
+- [Section 28: New sections inserted](sections/0028-new-sections-inserted.md)
+- [Section 24: Possession of accommodation on termination of service of officer](sections/0024-possession-of-accommodation-on-termination-of-service-of-officer.md)
+- [Section 25: Offences](sections/0025-offences.md)
+- [Section 26: Regulations](sections/0026-regulations.md)
+- [Section 27: Amendments to Crimes Act 1961](sections/0027-amendments-to-crimes-act-1961.md)
+- [Section 28: Amendment to Summary Offences Act 1981](sections/0028-amendment-to-summary-offences-act-1981.md)
+- [Section 29: Amendments to Criminal Justice Act 1985](sections/0029-amendments-to-criminal-justice-act-1985.md)
+- [Section 30: Amendment to Coroners Act 1988](sections/0030-amendment-to-coroners-act-1988.md)
+- [Section 31: Amendment to Crimes of Torture Act 1989](sections/0031-amendment-to-crimes-of-torture-act-1989.md)
