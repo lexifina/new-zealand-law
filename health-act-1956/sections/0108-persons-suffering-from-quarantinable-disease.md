@@ -1,0 +1,3 @@
+# Section 108: Persons suffering from quarantinable disease
+
+If any person on board any ship, or arriving by any aircraft, is found to be suffering from any quarantinable disease, or is believed or suspected by the Port Health Officer or the Medical Officer of Health, on reasonable grounds, to be suffering from any such disease, or to have been so recently exposed to the infection of any such disease that he may suffer therefrom in consequence, the Port Health Officer or, as the case may require, the Medical Officer of Health, may do all such things and give all such directions in respect of that person as may be prescribed by regulations made under this Act.

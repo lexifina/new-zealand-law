@@ -1,0 +1,7 @@
+# Section 50: Issue of requisition by Medical Officer of Health
+
+- **((1))** Where any local authority fails to issue a requisition to take down and remove any building or part of a building when required to do so by the Board of Health, the Medical Officer of Health, when authorised to do so by the Director-General, may issue a requisition, which shall be served in the same manner and shall have the same effect as if it were a requisition issued by the local authority; and a Magistrate’s Court may, on the application of the Medical Officer of Health, make a demolition order accordingly under section forty-nine of this Act.
+
+- **((2))** Where any local authority, having issued a requisition as aforesaid, fails to apply for a demolition order on non-compliance with the requisition, the Medical Officer of Health, when authorised to do so by the Director-General, may issue a further requisition and, if necessary, apply to a Magistrate’s Court for a demolition order, or may apply for a demolition order without further requisition; and on any such application the Magistrate’s Court may make a demolition order as aforesaid.
+
+- **((3))** All costs incurred by or against the Medical Officer of Health on any application under this section shall be recoverable from the local authority as a debt due to the Crown, or may be deducted from any money payable out of the Public Account to the local authority.
