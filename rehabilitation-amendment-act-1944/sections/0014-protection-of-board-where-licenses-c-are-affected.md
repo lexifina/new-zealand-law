@@ -1,0 +1,9 @@
+# Section 14: Protection of Board where licenses, &c., are affected.
+
+- **((1))** In any case where financial assistance is granted under Part I of the principal Act to any person who is the holder of any license, permit, or certificate from, or is registered with, any authority, governmental or otherwise, in connection with any business or undertaking and all or any of the assets of that business or undertaking are mortgaged or charged to secure any moneys advanced under the said Part I, it shall be lawful for the Board to give written notice of the mortgage or charge to the authority by which the aforesaid license, permit, or certificate has been issued, or with which the person is registered.
+
+- **((2))** In any case where notice of a mortgage or charge has been given to any authority under this section and the authority serves any notice on the holder of the license, permit, certificate, or registration relating to any act or omission on the part of the holder which might affect the same, the authority shall forthwith thereafter serve a copy of the notice on the Board.
+
+- **((3))** In any case where the holder of any license, permit, certificate, or registration by doing or omitting any act has, in the opinion of the Board, rendered the license, permit, certificate, or registration liable to be suspended, revoked, withdrawn, or cancelled or not to be renewed, it shall be lawful for the Board on behalf of the holder to do any act which in the opinion of the Board is necessary or expedient for keeping the license, permit, certificate, or registration subsisting.
+
+- **((4))** Where pursuant to the last preceding subsection the Board has done or caused to be done any act necessary to comply with the provisions of any license, permit, certificate, or registration such compliance shall be deemed to be compliance by the holder thereof.
