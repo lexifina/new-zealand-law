@@ -1,0 +1,4 @@
+# Section 13: Who to be deemed legally qualified medical practitioners.
+
+For the purposes of this Ordinance no person shall be deemed a legally qualified medical practitioner unless such person shall have commission of such offence, and to declare whether such person was acquitted by them on account of such insanity.
+And if they shall find that such person was insane at the time of committing such offence, the Court before whom such trial shall be had shall order such person to be kept in strict custody in such gaol or place of confinement and in such manner as the Court shall seem fit until the Governor’s pleasure shall be known; and it shall thereupon be lawful for the Governor to give such order for the safe custody of such person during his pleasure in such place and in such manner as to the Governor shall seem fit.

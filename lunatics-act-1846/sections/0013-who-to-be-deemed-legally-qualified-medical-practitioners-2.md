@@ -1,0 +1,3 @@
+# Section 13: Who to be deemed legally qualified medical practitioners.
+
+For the purposes of this Ordinance no person shall be deemed a legally qualified medical practitioner unless such person shall have proved to the satisfaction of two Justices of the Peace that he is a Doctor or Bachelor of Medicine of some University, or a Physician or Surgeon, licensed or admitted as such by some College of Physicians or Surgeons in Great Britain or Ireland, or a member of the Company of Apothecaries of London, or who is or has been a Medical Officer, duly appointed and confirmed, of Her Majesty’s sea or land service.
