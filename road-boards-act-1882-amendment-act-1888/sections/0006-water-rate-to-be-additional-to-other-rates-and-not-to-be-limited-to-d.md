@@ -1,0 +1,3 @@
+# Section 6: Water-rate to be additional to other rates, and not to be limited to d. in the pound.
+
+Any such water-rate shall be additional to any general, separate, or special rate levied by the Road Board, and may be made and levied notwithstanding that the other general and separate rates levied by the Road Board may amount to the limit prescribed by sections one hundred and fourteen and one hundred and seventeen of The Rating Act, 1882, and any such water-rate shall be deemed to be revenue derivable from a public work within the first subsection of section eight of The Loans to Local Bodies Act, 1886.

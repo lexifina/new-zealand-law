@@ -1,0 +1,4 @@
+# Section 10: Receiver may be appointed.
+
+The Board may at any time, whether a receiver has already been appointed and shall then be acting or not, apply that one of its own officers may be appointed Receiver under the said Act, and if it shall be made to appear to a Judge of the Supreme Court that such person is a proper person, and that the powers and duties of a Receiver are likely to be performed with greater economy to the Board if such appointment should be made, such Judge may, if in his discretion he shall think fit, upon the Board or its officer finding sufficient security that such powers and duties shall be exercised for the benefit of the creditors, appoint such officer to act in substitution for the Receiver already appointed or otherwise as the case may require.
+It shall be lawful for the Judge to vary any order upon the application of either party upon sufficient cause shown.
