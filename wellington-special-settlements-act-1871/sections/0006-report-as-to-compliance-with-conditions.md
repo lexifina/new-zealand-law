@@ -1,0 +1,3 @@
+# Section 6: Report as to compliance with conditions.
+
+At the end of two years from the day of purchase of any land under this Part of this Act or as soon as conveniently may be thereafter some person appointed by the Superintendent shall report to the Commissioner of Crown Lands whether or not the purchaser thereof has during the said two years fulfilled the conditions of his license to occupy and if upon such report it shall appear to such Commissioner that such purchaser has fulfilled the said conditions the said purchaser shall be entitled to the land with respect to which the report is made on payment of the residue of the purchase money as provided by this Act.
