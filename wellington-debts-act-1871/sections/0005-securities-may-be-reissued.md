@@ -1,0 +1,3 @@
+# Section 5: Securities may be reissued.
+
+Whenever any bonds or debentures issued under the authority of this Act fall due and there are not for the time being sufficient funds at the credit of the Special Fund to pay the same off the Agent or Agents for the time being in office may if the Governor in Council so directs reissue a like amount of bonds or debentures in the place of those falling due but all bonds debentures or other securities issued under the authority of this Act whether the same shall be an original issue or a reissue or renewal shall be made payable at some time not later than the thirty-first day of December one thousand eight hundred and seventy-six.
