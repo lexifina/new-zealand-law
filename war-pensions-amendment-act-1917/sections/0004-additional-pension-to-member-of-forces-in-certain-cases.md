@@ -1,0 +1,5 @@
+# Section 4: Additional pension to member of Forces in certain cases.
+
+If in any case the Board is satisfied that the amount receivable, in the aggregate, by a member of the Forces by way of pension in respect of his total or partial disablement, together with the amount receivable by way of pension in respect of such disablement by his wife and children (if any), or by any other person wholly dependent on him and living with him, and the average amount (if any) which, in the opinion of the Board, the member is capable of earning, is not sufficient to enable the member to maintain himself and his dependants in accordance with the standard of comfort to which they were accustomed before the war, the Board may increase the rate of pension payable to the member by an amount not exceeding one pound a week:
+
+Provided that in any case in which this section is applied the total amount payable by way of pension to all persons in respect of the disablement of the member shall not exceed five pounds a week.

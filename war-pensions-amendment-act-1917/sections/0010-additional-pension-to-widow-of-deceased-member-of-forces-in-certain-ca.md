@@ -1,0 +1,3 @@
+# Section 10: Additional pension to widow of deceased member of Forces in certain cases.
+
+If in any case the Board is satisfied that the total amount receivable by way of pension by the widow of a member of the Forces, and by her children (if any), in respect of the death of that member, is not sufficient to enable the widow to maintain herself and her children in accordance with the standard of comfort to which they were accustomed before the war, the Board may increase the rate of pension payable to the widow by an amount not exceeding fifteen shillings a week, but so that the total amount payable by way of pension to the widow and children in any case to which this section is applied shall not exceed four pounds a week.
