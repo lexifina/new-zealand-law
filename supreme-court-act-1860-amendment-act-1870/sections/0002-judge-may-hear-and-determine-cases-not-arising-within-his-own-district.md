@@ -1,0 +1,3 @@
+# Section 2: Judge may hear and determine cases not arising within his own district.
+
+It shall be lawful for a single Judge of the Supreme Court, on circuit or otherwise, to hear and determine all cases of crimes and misdemeanours, in respect of which any person, either before or after the passing of this Act, shall have been or shall be committed to take his trial to any gaol within the district which shall have been assigned to such Judge pursuant to the provisions of The Supreme Court Act, 1860, and that whether the crime or misdemeanour for which such person shall have been or shall be committed to take his trial was or was not committed within such district.
