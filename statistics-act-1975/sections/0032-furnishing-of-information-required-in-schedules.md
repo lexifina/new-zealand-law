@@ -1,0 +1,3 @@
+# Section 32: Furnishing of information required in schedules
+
+Every person from whom particulars for the purposes of any statistical inquiry may lawfully be required pursuant to this Act shall, to the best of his knowledge, when required so to do by the Statistician, or by any employee of the Department authorised in writing by or on behalf of the Statistician, fill in and supply, in accordance with the instructions contained in or accompanying or having reference to any schedule, the particulars specified in that schedule, and, where the form of the schedule contains any certificate or declaration by the person filling in the schedule, shall complete and sign that certificate or declaration in accordance with those instructions.

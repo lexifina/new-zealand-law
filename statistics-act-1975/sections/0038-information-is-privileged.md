@@ -1,0 +1,3 @@
+# Section 38: Information is privileged
+
+Except in respect of a prosecution under this Act, no return made pursuant to this Act and no copy of a schedule or return in the possession of the respondent shall be disclosed or used as evidence in any proceedings whatever, and no person who has completed a statutory declaration under section 21 of this Act shall be compellable in any proceedings whatever to give oral testimony regarding the return or to produce any return, document, or record with respect to any information obtained in the course of administering this Act, except in the manner provided by this Act.
