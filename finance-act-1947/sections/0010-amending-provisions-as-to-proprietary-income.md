@@ -1,7 +1,7 @@
-# Section 10: Amending provisions as to proprietary income.
+# Section 10: Amending provisions as to proprietary income
 
-### 1939, No. 34
+*[repealed]*
 
-Section twenty-three of the Land and Income Tax Amendment Act, 1939, is hereby amended, as from the passing thereof, by repealing subsection four, and substituting the following subsection:—
+## History
 
-- **(“(4))** The assessment of any shareholder of a proprietary company in accordance with the foregoing provisions of this section shall not affect the assessment or liability for tax of that proprietary company.”
+- Section 10: repealed, on 27 November 1953, by section 18(11)(e) of the Land and Income Tax Amendment Act (No 2) 1953 (1953 No 113).

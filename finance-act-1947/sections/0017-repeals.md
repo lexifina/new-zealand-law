@@ -1,5 +1,7 @@
-# Section 17: Repeals.
+# Section 17: Repeals
 
-### 1938, No. 7
+*[repealed]*
 
-Sections one hundred and thirty-two to one hundred and thirty-four of the Social Security Act, 1938, are hereby repealed.
+## History
+
+- Section 17: repealed, on 24 October 1957, by section 5(3) of the Income Tax Assessment Act 1957 (1957 No 93).

@@ -1,3 +1,7 @@
-# Section 30: Removing restriction as to date from which contributors to superannuation funds may become contributors to Fund.
+# Section 30: Removing restriction as to date from which contributors to superannuation funds may become contributors to Fund
 
-Section sixty-four of the principal Act is hereby amended by omitting from subsection two the words being not earlier than four years from the date of the acceptance of such person as a contributor to the Fund.
+*[repealed]*
+
+## History
+
+- Section 30: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

@@ -1,5 +1,7 @@
-# Section 16: Extending time for applications for refund of excess charge deducted at source.
+# Section 16: Extending time for applications for refund of excess charge deducted at source
 
-### 1943, No. 2
+*[repealed]*
 
-Section two of the Finance Act, 1943, is hereby amended by omitting from subsection four, and also from subsection five, the words three years, and substituting in each case the words four years.
+## History
+
+- Section 16: repealed, on 24 October 1957, by section 5(3) of the Income Tax Assessment Act 1957 (1957 No 93).

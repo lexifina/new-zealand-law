@@ -1,3 +1,7 @@
-# Section 20: This Part to be read with Death Duties Act, 1921.
+# Section 20: This Part to be read with Death Duties Act 1921
 
-This Part of this Act shall be read together with and deemed part of the Death Duties Act, 1921 (in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 20: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).

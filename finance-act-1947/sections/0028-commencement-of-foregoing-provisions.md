@@ -1,3 +1,7 @@
-# Section 28: Commencement of foregoing provisions.
+# Section 28: Commencement of foregoing provisions
 
-The foregoing provisions of this Part of this Act shall be deemed to have come into force on the first day of January, nineteen hundred and forty-seven.
+*[repealed]*
+
+## History
+
+- Section 28: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

@@ -1,3 +1,7 @@
-# Section 24: This Part to be read with National Provident Fund Act, 1926.
+# Section 24: This Part to be read with National Provident Fund Act 1926
 
-This Part of this Act shall be read together with and deemed part of the National Provident Fund Act, 1926 (in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).

@@ -1,5 +1,7 @@
-# Section 22: Succession duty payable by remote successors domiciled out of New Zealand.
+# Section 22: Succession duty payable by remote successors domiciled out of New Zealand
 
-### 1939, No. 3 1940, No. 6
+*[repealed]*
 
-Section twenty-eight of the Finance Act, 1939, shall not apply and shall be deemed never to have applied with respect to any additional succession duty payable under subsection eight of section twenty-seven of the Finance Act, 1940.
+## History
+
+- Section 22: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
