@@ -1,0 +1,19 @@
+# Section 19: Special advisers
+
+- **((1))** The Minister may appoint the persons referred to in subsection (2) as special advisers to assist the board in aligning its strategy and activities with Government policy.
+
+- **((2))** The persons are—
+
+  - **((a))** the Secretary of Foreign Affairs and Trade; and
+
+  - **((b))** the chief executive of the Ministry of Economic Development.
+
+- **((3))** A special adviser is not a member, but may attend meetings of the board.
+
+- **((4))** A special adviser may also attend meetings of any of the committees of the board, but is not to be regarded as a member of the committee.
+
+- **((5))** For the purposes of subsection (3) or subsection (4), each special adviser must be given reasonable notice of the time and place of every meeting of the board or of its committees (as the case may be) and any written material or document that relates to matters to be considered at the meeting by,—
+
+  - **((a))** in the case of meetings of the board, the chairperson, the deputy chairperson, or the member or members calling the meeting; or
+
+  - **((b))** in the case of meetings of a committee, the member or members calling the meeting.
