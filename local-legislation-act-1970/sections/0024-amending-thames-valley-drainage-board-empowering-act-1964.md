@@ -1,3 +1,7 @@
 # Section 24: Amending Thames Valley Drainage Board Empowering Act 1964
 
-Section 5 of the Thames Valley Drainage Board Empowering Act 1964 (as amended by section 7(1) of the Decimal Currency Act 1964) is hereby further amended by omitting the words two hundred dollars, and substituting the expression $400.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 2 November 1979, by section 3(2) of the Thames Valley Drainage Board Empowering Amendment Act 1979 (1979 No 9 (L)).

@@ -1,9 +1,13 @@
 # Section 9: Authorising Waikouaiti County Council to raise a special loan
 
-Whereas by Order in Council made on the 14th day of September 1966, consent was given to the raising by the Waikouaiti County Council (in this section referred to as the Council) of a loan of $30,000 to be known as the Merton Water Supply Loan 1966, for the purpose of providing a water supply system for the Merton Water Supply District:
+Whereas by Order in Council made on 14 September 1966, consent was given to the raising by the Waikouaiti County Council (in this section referred to as the *Council*) of a loan of $30,000 to be known as the Merton Water Supply Loan 1966, for the purpose of providing a water supply system for the Merton Water Supply District:
+
 And whereas after expending the amount of that loan, the Council expended out of its County Fund Account the sum of $5,800 in completing this work:
+
 And whereas the Local Authorities Loans Board has no authority to sanction the raising of a loan to enable the Council to refund the said sum to its County Fund Account:
+
 And whereas it is desirable to authorise the Council to raise a special loan not exceeding $5,800 for the purpose of recouping that sum to its County Fund Account in respect of the sum so expended from that account:
+
 Be it therefore enacted as follows:
 
 The Council is hereby authorised and empowered to borrow by way of special loan under the Local Authorities Loans Act 1956 an amount not exceeding $5,800 for the purpose of refunding to its County Fund Account the sum so expended from that account.
