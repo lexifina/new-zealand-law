@@ -1,0 +1,3 @@
+# Section X: Power to appoint a Nautical Assessor.
+
+In cases where nautical skill and knowledge are required the Governor or such principal Officer of Customs or such other person appointed by the Governor as aforesaid shall have the power either at the request of such Justices or Magistrate or without such request to appoint some person of nautical skill and knowledge to act as Assessor to such Justices or Magistrate and such Assessor shall upon the conclusion of the case either signify his concurrence in their report by signing the same or if he dissent therefrom shall signify such dissent and his reasons therefor to the Governor.
