@@ -1,0 +1,7 @@
+# Section 44: Objections by Police to application for licence
+
+- **((1))** The Police may, within 1 month after a copy of an application for a licence has been served on them under section 43(1) of this Act, file with the Court a notice of objection to the grant of the application.
+
+- **((2))** The notice shall state the grounds of the objection.
+
+- **((3))** The Police shall cause a copy of the notice of objection to be served on the applicant within 7 days after it is filed with the Court.
