@@ -1,0 +1,3 @@
+# Section 249: Charge for water to inhabitants of area added to district in certain cases. 1933, No. 30, s. 254
+
+Where any area to which water is supplied by the Council pursuant to the authority conferred by section two hundred and forty-eight of this Act becomes part of the district at a time when a water rate pursuant to section ninety-five of this Act in respect of the ordinary supply is not charged within the district, the Council may, until it makes and levies such a water rate, continue to supply water to the inhabitants of the area at such rate or charges as were in force immediately before its inclusion in the district.

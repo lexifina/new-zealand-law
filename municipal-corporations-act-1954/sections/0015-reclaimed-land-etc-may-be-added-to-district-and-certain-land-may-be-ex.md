@@ -1,0 +1,3 @@
+# Section 15: Reclaimed land, etc., may be added to district, and certain land may be excluded therefrom, on petition of Council. 1933. No. 30, s. 139
+
+The Governor-General may from time to time by Order in Council, on the petition of the Council, publicly notified at least one month before presentation, alter the boundaries of a district so as to include therein any land reclaimed from the sea adjacent to the district, or to include therein or exclude therefrom any land that in his opinion should be included in or excluded from the district, as the case may be, and in respect of which there are no electors.

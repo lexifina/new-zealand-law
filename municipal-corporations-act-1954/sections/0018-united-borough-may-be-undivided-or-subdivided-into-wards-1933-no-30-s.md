@@ -1,0 +1,3 @@
+# Section 18: United borough may be undivided or subdivided into wards. 1933, No. 30, s. 142
+
+The Governor-General may by Proclamation either declare the united borough to be an undivided borough and assign thereto such number of Councillors as he thinks fit, or divide the united borough into wards, but so that each ward shall contain a population of not less than one thousand, and assign such names and boundaries and the number of Councillors to each ward as he thinks fit, and upon the taking effect of the Proclamation the division into wards theretofore existing of the several boroughs so united shall cease.

@@ -1,0 +1,3 @@
+# Section 263: Application of certain provisions of Fire Services Act 1949. 1933, No. 30, s. 271 1938, No. 3, s. 29(*a*) 1949, No. 18, s. 86 1953, No. 98, s. 2(2)﻿(*b*)
+
+The Mayor or Chairman, as the case may be, shall have and may exercise within the district the powers and authorities conferred on a Chief Fire Officer by the Fire Services Act 1949 or by this Act, and the Mayor or Chairman, as the case may be, and the Corporation shall have the same immunities from liability in regard to the exercise of any such power and authority as a Chief Fire Officer and an Urban Fire Authority respectively have under the provisions of the Fire Services Act 1949.

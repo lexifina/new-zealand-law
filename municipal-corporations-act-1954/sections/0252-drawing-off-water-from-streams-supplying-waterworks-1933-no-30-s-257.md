@@ -1,0 +1,3 @@
+# Section 252: Drawing off water from streams supplying waterworks. 1933, No. 30, s. 257
+
+If any person does any act whereby the waters of any river or stream, being a part of any waterworks under this Act, are drawn off or diminished in quantity, and does not immediately on receiving notice in writing in that behalf from the Council restore the river or stream to the state in which it was in all respects before that act, he is liable to a fine not exceeding one hundred pounds for every day during which the act has continued; and the Council may, if it thinks fit, itself restore the river or stream to the said former state, and may recover from that person all the expenses incurred by so doing.

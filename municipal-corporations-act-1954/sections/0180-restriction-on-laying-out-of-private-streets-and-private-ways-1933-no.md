@@ -1,0 +1,5 @@
+# Section 180: Restriction on laying out of private streets and private ways. 1933, No. 30, s. 184
+
+- **((1))** No person shall lay out or make any private street or private way, or grant or reserve a right of way over any private way in any district, except by permission of the Council; and, subject to the provisions of section one hundred and seventy-nine of this Act, the Council in granting any such permission may impose such conditions as to width, levels, entrances, course, formation of footways, cost of formation, maximum number of buildings to be erected fronting any such private street or private way, minimum distance between any two buildings, position of building line, and otherwise in all respects whatsoever as the Council thinks fit.
+
+- **((2))** The permission to lay out or make any private street or private way as aforesaid shall be deemed to lapse on the expiration of two years after the grant thereof, unless the work has then been completed to the satisfaction of the Council; but may from time to time be extended by the Council for a period or periods not exceeding one year at any one time.

@@ -1,0 +1,3 @@
+# Section 408: Loss or destruction of records, etc. 1933, No. 30, s. 388
+
+Where any rate book, valuation roll or list, district electors roll or list, or any other book or document of any sort belonging to the Corporation or the Council is destroyed or lost and the same is necessary for immediate use, but no copy thereof is extant for that purpose, the Governor-General may do all such acts and things as he thinks best for repairing the loss, and for providing for making a new book, roll, list, or document in place of that which was destroyed or lost as aforesaid; and, by Order in Council gazetted, may validate any book, roll, list, or other document so made, and may define the time during which the same respectively shall remain in force.

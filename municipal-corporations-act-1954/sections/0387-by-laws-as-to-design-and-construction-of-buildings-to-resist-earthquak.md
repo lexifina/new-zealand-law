@@ -1,0 +1,3 @@
+# Section 387: By-laws as to design and construction of buildings to resist earthquake shocks. 1931, No. 5, s. 41(2)
+
+In any case where for the time being there are no by-laws in force in the district made under paragraph (14) of section three hundred and eighty-six of this Act regulating and controlling the design and construction of buildings in relation to their resistance to earthquake shocks, regulations for that purpose may be made under section four hundred and ten of this Act, and those regulations shall for all purposes be deemed to be and shall have the same force and effect as by-laws made by the Council.

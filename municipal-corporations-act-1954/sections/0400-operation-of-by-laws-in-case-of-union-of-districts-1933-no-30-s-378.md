@@ -1,0 +1,3 @@
+# Section 400: Operation of by-laws in case of union of districts. 1933, No. 30, s. 378
+
+All by-laws in force in any of the several districts at the time of the union of any districts which are applicable to the altered circumstances shall become by-laws of the united district, and may be revoked or altered by the Council of the united district, but until so revoked or altered every such by-law shall remain in force in the area only in which it was in force prior to that union; and every by-law which cannot be restricted to any particular area shall be deemed inapplicable, and all by-laws which are inapplicable to the altered circumstances shall be deemed to have been revoked by that union.

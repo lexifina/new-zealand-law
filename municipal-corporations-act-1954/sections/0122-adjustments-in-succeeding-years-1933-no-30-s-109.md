@@ -1,0 +1,3 @@
+# Section 122: Adjustments in succeeding years. 1933, No. 30, s. 109
+
+Where from any cause in any year an allocation as provided in section one hundred and twenty-one of this Act cannot be made among the wards of a divided borough, and any ward receives in that year any more or less than the proportion which it ought to have received, then that ward shall in succeeding allocations receive such a reduced or increased proportion of income as may suffice to reduce or increase the amount to be received by that ward on the whole to that which it ought to receive under section one hundred and twenty-one of this Act.

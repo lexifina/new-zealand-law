@@ -1,0 +1,3 @@
+# Section 97: Council may with consent of Governor-General in Council fix water charges according to quantity used. 1933, No. 30, s. 85
+
+Notwithstanding anything in the foregoing provisions of this Part of this Act, the Council may, with the consent of the Governor-General in Council, make and levy water rates and charges in respect of the ordinary as well as of any extraordinary supply, according to the quantity of water consumed by any person receiving the same as measured by meter, at such rates or charges as may from time to time be fixed by any by-law of the Council in that behalf or as may be agreed on, subject to any such by-law, with any such person.
