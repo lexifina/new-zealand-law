@@ -1,0 +1,5 @@
+# Section 12: Recovery of possession of urban property for landlord’s own occupation.
+
+Section twenty-five of the principal Act is hereby amended by adding to subsection one the following additional proviso:—
+
+“Provided also that this subsection shall not apply to any application for an order in respect of any urban property on the ground specified in paragraph (A) of subsection one of the last preceding section made by a landlord who has after the commencement of this proviso served on the tenant not less than one year’s notice of the landlord’s intention to make the application on that ground, and has been the landlord or one of the landlords of the premises throughout the period of two years immediately preceding the date of service of the notice; but in any such case the Court, in addition to its other powers, shall have power, upon application made by the tenant, to adjourn the proceedings for any period not exceeding six months if the Court considers that in the circumstances of the case it is just and equitable to do so; but nothing in this proviso shall be construed to limit the operation of subsection two of the last preceding section.”
