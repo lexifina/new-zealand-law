@@ -1,0 +1,3 @@
+# Section 17: Public Trustee may file in Supreme Court an election to administer an estate of deceased soldier under an unsigned will.
+
+For the purposes of filing an election under section eighteen of the Public Trust Office Amendment Act, 1913, every will made in writing by a soldier being in actual military service within the meaning of section eleven of the Imperial Act entitled An Act for the Amendment of the Laws with respect to Wills (7 William IV, and 1 Victoria, chapter 26), whether signed or unsigned, or contained in a declaration, shall be deemed to be a document within the meaning of that section, and an election may be filed accordingly.

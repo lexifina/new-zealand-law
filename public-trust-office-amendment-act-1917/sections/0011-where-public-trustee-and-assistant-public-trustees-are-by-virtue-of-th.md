@@ -1,0 +1,3 @@
+# Section 11: Where Public Trustee and Assistant Public Trustees are by virtue of their office members of any statutory Board, only one of them entitled to vote.
+
+Where pursuant to any Act the Public Trustee is by virtue of his office appointed as a member of any Board or authority (howsoever designated) the Assistant Public Trustees shall also be deemed to be members thereof; but if the Public Trustee and one or both of the Assistant Public Trustees, or the two Assistant Public Trustees, are present at any meeting of such Board or authority, only one of them shall be entitled to vote on any matter before the Board or authority.
