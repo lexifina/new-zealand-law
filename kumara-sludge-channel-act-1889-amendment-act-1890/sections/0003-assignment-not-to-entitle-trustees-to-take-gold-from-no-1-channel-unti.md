@@ -1,0 +1,3 @@
+# Section 3: Assignment not to entitle trustees to take gold from No. 1 Channel until after a certain date.
+
+Nothing contained in the assignment validated by this Act shall entitle the trustees mentioned therein to take, win, or extract any gold from the portion of the said No. 1 Sludge-channel described in the Schedule until after the first day of November, one thousand eight hundred and ninety, but such gold shall remain and be the property of Her Majesty the Queen, with full power until the said first day of November to enter on and work in the said sludge-channel for the purpose of taking, removing, and carrying away the said gold.
