@@ -1,0 +1,7 @@
+# Section 15: Offences.Ibid., ss. 38, 40–44
+
+- **((1))** If the employer of any worker, by himself or the agency of any other person, directly or indirectly enters into any contract or makes any payment in contravention of this Part of this Act, or if the employer or his agent otherwise contravenes or fails to comply with any of the provisions of this Part of this Act the employer shall be deemed to be guilty of an offence and, subject to the provisions of this section, shall be liable on summary conviction to a fine of fifty pounds.
+
+- **((2))** Where the offence has in fact been committed by an agent of the employer or by any other person the agent or other person shall be deemed to be guilty of the offence and punishable in the same way as if he were the employer.
+
+- **((3))** Where an employer is charged with an offence under this section he shall be entitled, upon information duly laid by him, to have any other person whom he charges as the actual offender brought before the Court at the time appointed for hearing the charge, and if, after the commission of the offence has been proved, the employer proves to the satisfaction of the Court that he has used due diligence to enforce the execution of this Part of this Act and that the other person committed an offence without his knowledge, consent, or connivance, the other person shall be convicted of the offence, and the employer shall be exempt from liability.

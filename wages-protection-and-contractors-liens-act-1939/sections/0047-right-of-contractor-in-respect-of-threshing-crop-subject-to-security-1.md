@@ -1,0 +1,4 @@
+# Section 47: Right of contractor in respect of threshing crop subject to security.1908, No. 204, s. 95
+
+Where any crop that is subject to a valid security duly registered under the Chattels Transfer Act, 1924, is threshed by a contractor and the contractor gives notice in writing to the grantee of his claim before the realization of the security by the grantee or within ten days after the realization, the amount of the reasonable cost of threshing the crop, or so much thereof as remains unpaid, shall be a charge on the proceeds of the realization of that crop.
+The proceeds of the realization of the security over any crop threshed by a contractor shall be retained by the grantee until the expiration of the time provided by this section for the giving of notice of the contractor’s claim, unless the amount of the claim is sooner paid.
