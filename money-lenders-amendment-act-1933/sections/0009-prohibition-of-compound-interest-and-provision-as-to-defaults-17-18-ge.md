@@ -1,0 +1,5 @@
+# Section 9: Prohibition of compound interest and provision as to defaults. 17 & 18 Geo. V, c. 21, s. 7 (Imp.)
+
+Any contract made after the commencement of this Act for the loan of money by a money-lender shall be illegal in so far as it provides directly or indirectly for the payment of compound interest or for the rate or amount of interest being increased by reason of any default in the payment of sums due under the contract:
+
+Provided that provision may be made by any such contract that if default is made in the payment upon the due date of any sum payable to the money-lender under the contract, whether in respect of principal or interest, the money-lender shall be entitled to charge simple interest on that sum from the date of the default until the sum is paid, at a rate not exceeding the rate payable in respect of the principal apart from any default, and any interest so charged shall not be reckoned for the purposes of this Act as part of the interest charged in respect of the loan.

@@ -1,0 +1,3 @@
+# Section 10: Appropriation between principal and interest in certain cases of moneys payable to money-lender. 17 & 18 Geo. V, c. 21, s. 15(2) (Imp.)
+
+Where by a contract for the loan of money by a money-lender the interest charged on the loan is not expressed in terms of a rate, any amount paid or payable to the money-lender under the contract (other than simple interest charged in accordance with the proviso to section nine hereof) shall be appropriated to principal and interest in the proportion that the principal bears to the total amount of the interest, and the rate per centum per annum represented by the interest charged as calculated in accordance with the provisions of the Schedule to this Act shall be deemed to be the rate of interest charged on the loan.

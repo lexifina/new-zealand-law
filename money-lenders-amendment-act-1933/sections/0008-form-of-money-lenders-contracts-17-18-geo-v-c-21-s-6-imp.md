@@ -1,0 +1,7 @@
+# Section 8: Form of money-lenders’ contracts. 17 & 18 Geo. V, c. 21, s. 6 (Imp.)
+
+- **((1))** No contract for the repayment by a borrower of money lent to him or to any agent on his behalf by a money-lender after the commencement of this Act or for the payment by him of interest on money so lent, and no security given by the borrower or by any such agent as aforesaid in respect of any such contract shall be enforceable, unless a note or memorandum in writing of the contract is signed personally by the borrower, and unless a copy thereof is delivered or sent to the borrower within seven days of the making of the contract, and no such contract or security shall be enforceable if it is proved that the note or memorandum aforesaid was not signed by the borrower before the money was lent or before the security was given, as the case may be.
+
+- **((2))** The note or memorandum aforesaid shall contain all the terms of the contract, and, in particular, shall show the date on which the loan is made the amount of the principal of the loan, and either the interest charged on the loan expressed in terms of a rate per centum per annum or the rate per centum per annum represented by the interest charged as calculated in accordance with the provisions of the Schedule to this Act:
+
+  Provided that where the loan is for a term of less than twelve months it shall not be necessary to state any rate of interest if the total amount charged by way of interest is stated.
