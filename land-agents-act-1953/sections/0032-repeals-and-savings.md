@@ -1,0 +1,11 @@
+# Section 32: Repeals and savings.
+
+- **((1))** The following enactments are hereby repealed, namely:
+
+  - **((a))** The Land Agents Act 1921–22:
+
+### 1952, No. 41
+
+  - **((b))** So much of the First Schedule to the Summary Jurisdiction Act 1952 as relates to the Land Agents Act 1921–22.
+
+- **((2))** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
