@@ -1,0 +1,3 @@
+# Section 4: Validation of Acts of Province of Hawke’s Bay.
+
+The Acts of the Provincial Council of the Province of Hawke’s Bay specified in the Second Schedule hereto shall he deemed from and after the date of the assent of the Governor thereto and until the end of the next Session of the General Assembly to have been and to be valid and to have had and to have such force and effect as if the provisions thereof were contained in an Act of the General Assembly Provided that the said Acts shall be subject to the provisions of the fourth section of The Provincial Acts Validation Continuance Act 1869 as continued by this Act.
