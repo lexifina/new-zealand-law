@@ -1,0 +1,3 @@
+# Section 13: Conservators may order valuation of road district or borough.
+
+The said Conservators may from time to time and as often as they may think fit by their order in writing to be signed as aforesaid direct that the whole or any part of any road district borough town or place within their respective jurisdiction shall be valued and may appoint one or more person or persons to make such valuation and the person or persons so appointed may at all reasonable times and with or without assistants enter upon view examine survey and measure all and any lands houses or other property within such road district borough town or place liable to be assessed towards the rate in order to ascertain the value at which the same ought respectively to be charged.

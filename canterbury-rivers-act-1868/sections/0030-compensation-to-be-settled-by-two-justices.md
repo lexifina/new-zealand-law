@@ -1,0 +1,3 @@
+# Section 30: Compensation to be settled by two Justices.
+
+If no agreement be come to between the Conservators and the owners of or parties by this Act enabled to sell and convey or release any lands or any interest in such lands taken or required for or injuriously affected by the execution of the works authorized by this Act as to the value of such lands or of any interest therein or as to the compensation to be made in respect thereof the same shall be settled by two Justices subject to the provisions hereinafter contained as to cases where the compensation offered or claimed exceeds the sum of fifty pounds.
