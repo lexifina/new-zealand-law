@@ -1,0 +1,3 @@
+# Section 13: Payments out of £50,000 pounds to be placed to special account.
+
+All sums paid under the last preceding section to any Province or the County of Westland as the case may he shall be paid into the Bank at which the Provincial Account or the County of Westland Account as the case may be is for the time being kept and shall there be placed to the credit of a special account to be called the Road District Funds Account of the Province or County and all moneys for the time being standing to the credit of the said account shall be disposed of and accounted for in manner hereinafter provided.

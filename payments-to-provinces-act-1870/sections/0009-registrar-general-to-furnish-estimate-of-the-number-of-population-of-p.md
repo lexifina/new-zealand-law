@@ -1,0 +1,3 @@
+# Section 9: Registrar-General to furnish estimate of the number of population of Province or County.
+
+If on the first day of July in any year the number of the population of any Province or County shall not have been determined for the year commencing on that day by Resolution as hereinbefore provided the Registrar-General appointed under The Registration Act 1858 shall furnish to the Colonial Treasurer an estimate of the number of the population of such Province or County for the year commencing on such first day of July and the number stated in such estimate shall until the passing of a Resolution determining the number be deemed to be the number of the population of such Province or County for such year for the purposes of this Act.

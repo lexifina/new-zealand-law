@@ -1,0 +1,3 @@
+# Section 3: Certain sums to be placed to credit of Provinces monthly.
+
+The Colonial Treasurer shall as soon as possible but not later than thirty days after the expiration of each month expiring after the passing of this Act prepare an account for such month between the General Government and the Government of each Province in the Colony and of the County of Westland severally and shall therein credit each such Province or County with one equal twelfth part of the amounts ascertained as hereinafter mentioned the amounts so payable to each Province or County together with the special allowances hereinafter mentioned shall be called the Capitation Money of such Province.
