@@ -1,0 +1,3 @@
+# Section 56: Sale of Liquor Act not to apply to messes, etc.
+
+Nothing in the Sale of Liquor Act 1962 shall prohibit or restrict the sale, keeping for sale, exposing for sale, offering for sale, supply, possession, control, or consumption of liquor in any canteen or mess where consumption and possession of liquor is authorised by any enactment or by or under the authority of the Defence Council, or in any other place within a naval ship or defence area where consumption and possession of liquor is authorised by any enactment or by or under the authority of the Defence Council or by the officer commanding the ship or area, as the case may be.
