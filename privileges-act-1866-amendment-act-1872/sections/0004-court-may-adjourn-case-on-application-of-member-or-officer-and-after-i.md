@@ -1,0 +1,4 @@
+# Section 4: Court may adjourn case on application of Member or Officer, and after inquiry.
+
+The Court in which such civil proceedings shall be pending shall, in either of the cases provided by the two subsections of the last preceding clause, cause the trial or hearing of such proceedings to be adjourned without cost to such Member or Officer from time to time to some sitting of such Court to be held after the expiration of thirty days after the termination of the Session:
+Provided, however, that in the case provided for by the first subsection of the said last preceding section, the Court may make the same inquiries as the Speaker of either House of Assembly is required to make under the said ninth section of the said Act, and shall not be bound to adjourn or postpone the trial or hearing if it shall be satisfied that irreparable injury would be caused to any party to such proceedings by such adjournment or postponement.
