@@ -1,0 +1,27 @@
+# Section 37: Minister empowered to inspect construction of works.
+
+With respect to every company which has received an advance under this Act the following provisions shall apply, so long as any moneys remain payable to the Colonial Treasurer:—
+
+- **((a.))** The Minister is hereby empowered to appoint some person or persons to inspect and report upon the progress of the works of the company.
+
+### Minister entitled to inspect books and documents, also to demand information.
+
+- **((b.))** The company shall, when so required by the Minister in writing under his hand, allow full inspection of and copies and extracts to be taken from all or any of the books, documents, or records belonging or relating to the business of the company.
+
+- **((c.))** The Minister may also demand in writing any other information relating to the company’s transactions, and he may require the same to be verified on oath by the directors, manager, or other principal officers; and such information shall be supplied to the Minister within fourteen days of the demand therefor.
+
+### Company to keep works fully insured.
+
+- **((d.))** The company shall keep the whole of its properties insured against fire to the full insurable value in the State Fire Insurance Office, or by some insurance company or society approved by the Colonial Treasurer, in the joint names of the Colonial Treasurer and the company; and in default the Colonial Treasurer may effect such insurance himself and recover the amount of the premium from the company.
+
+### Colonial Treasurer’s action in case of default.
+
+- **((e.))** In case of default on the part of the company the Colonial Treasurer shall give notice in the *Gazette*, and in some newspaper circulating in the neighbourhood of the mine, of his intention to enforce compliance with the provisions of this Act, and shall also give a like notice to the company at its registered office.
+
+- **((f.))** If after the expiration of fourteen days from the time such notice has been given in the *Gazette* the default still continues, the Colonial Treasurer may, if he thinks fit, appoint some person on his behalf to enter into full and absolute possession of the mine and all other property of the company, and maintain the efficiency and safety of the machinery and mine, and keep down water if necessary, appoint all necessary managers, officers, and servants, and continue in such possession as long as the default continues.
+
+- **((g.))** During such possession such person shall have and may exercise all or any of the powers possessed by the directors and officers of the company, and the powers of such directors and officers shall be suspended; and if so directed by the Colonial Treasurer such person may cause the mine, machinery, working-plant, and appliances and other property to be sold by public auction or tender or private contract, and the moneys thereby realised shall, after payment of all expenses incurred by the Colonial Treasurer, be applied towards the payment of all moneys payable by the company to the Colonial Treasurer.
+
+### Definition of default
+
+- **((h.))** Any non-compliance by the company or any of its directors, managers, or other principal officers, or by any meeting of the company or its directors, with any of the provisions of this Act, or with any of the covenants, conditions, restrictions, or provisions of any agreement entered into between His Majesty and the company pursuant to this Act, or with any order, demand, prohibition, notice, or requirement of the Colonial Treasurer or any person appointed by him pursuant to this Act, or any obstruction to any such provision, covenant, condition, restriction, proviso, order, demand, prohibition, notice, or requirement, shall constitute a default on the part of the company; and the Colonial Treasurer may on such non-compliance proceed to enforce against the company all or any of the remedies provided by this Act or by such agreement, as the case may be.

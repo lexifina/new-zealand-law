@@ -1,0 +1,3 @@
+# Section 35: Payments to Colonial Treasurer to form first charge on company’s profits.
+
+Notwithstanding anything in any company’s articles of association, the payments to be made to the Colonial Treasurer by any company pursuant to the agreement made under the provisions of this Act shall form a first charge on the profits and assets (except uncalled capital) of the company; and there shall not be divided amongst or paid to members or shareholders of the company any profits, or dividends, or bonuses, or any returns of any kind, until the company has repaid the advance and interest thereon to the Colonial Treasurer.
