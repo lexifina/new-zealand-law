@@ -1,0 +1,3 @@
+# Section 3: Meeting to be postponed or adjourned until balance-sheet received from Auditor.
+
+Where by any Act it is provided that the annual balance-sheet of any local body shall, after being duly audited, be passed at an annual or special meeting to be held on a day or within a period in any such Act specified, and such balance-sheet shall not have been received from the Auditor in time for such meeting, it shall be lawful for the Mayor or Chairman of such Council or Board from time to time to postpone or adjourn such meeting until such balance-sheet shall have been received from the Auditor.
