@@ -1,0 +1,3 @@
+# Section III: Appropriation out of proceeds of land sales.
+
+The Receiver of Land Revenue shall out of the moneys to be from time to time received from the sales of land in the Rangitikei-Manawatu district the boundaries of which are described in Schedule B. retain and pay over to the Colonial Treasurer a sum equal to twenty pounds in the hundred to be carried to an account to be entitled The Rangitikei-Manawatu Loan Account Provided always that the money so to be received by the Receiver of Land Revenue and paid over as aforesaid to the Colonial Treasurer shall not exceed in the aggregate the sum of thirty thousand pounds.
