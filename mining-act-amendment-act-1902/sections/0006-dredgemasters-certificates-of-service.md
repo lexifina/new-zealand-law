@@ -1,0 +1,3 @@
+# Section 6: Dredgemasters’ certificates of service.
+
+In addition to the provisions of section eight of The Mining Act Amendment Act, 1901 (relating to dredgemasters’ certificates), it shall be lawful for the Board to issue a certificate of service as dredgemaster, without examination, to any person of good repute who, prior to the thirty-first day of December, one thousand nine hundred and two, applies for the same in the prescribed manner, and produces a testimonial from his former employer of his having been actually employed as a dredgemaster in charge of a dredge working on a deep or swift-flowing stream for a period of not less than twelve months during the five years immediately preceding the date of his application.
