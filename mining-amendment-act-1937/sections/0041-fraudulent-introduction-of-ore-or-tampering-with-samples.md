@@ -1,0 +1,3 @@
+# Section 41: Fraudulent introduction of ore, or tampering with samples.
+
+Every person who with intent to defraud puts or causes to be put any substance in any place for the purpose of misleading any person as to the nature, quality, or quantity of the minerals naturally occurring at that place, or who with intent to defraud mingles or causes to be mingled with any sample of minerals or ore any substance for the purpose of increasing the value or changing the nature of the sample, commits a crime, and shall be liable on indictment to imprisonment for five years or to a fine of five hundred pounds.
