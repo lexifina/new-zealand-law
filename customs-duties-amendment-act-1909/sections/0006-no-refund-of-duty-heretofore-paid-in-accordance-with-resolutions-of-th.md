@@ -1,0 +1,3 @@
+# Section 6: No refund of duty heretofore paid in accordance with resolutions of the House of Representatives.
+
+No refund shall be made to or recoverable by any person in respect of any duty of Customs or excise paid before the passing of this Act in conformity with the resolution referred to in the last preceding section, or in conformity with the resolution of the House of Representatives relating to surtax and passed on the twenty-third day of November, nineteen hundred and nine, and all such duty shall be deemed to have been lawfully collected and paid in accordance with the Customs Duties Act, 1908, the Customs Law Act, 1908, and the Tobacco Act, 1908.

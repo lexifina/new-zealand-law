@@ -1,0 +1,3 @@
+# Section 2: Surtax payable on dutiable goods.
+
+On all dutiable goods imported into New Zealand or entered for home consumption after the coming into operation of this Act, in addition to all other duties of Customs or excise payable on those goods under the Customs Duties Act, 1908, the Customs Law Act, 1908, or the Tobacco Act, 1908, there shall be payable, at the time when those duties are payable, a further duty of Customs or excise as the case may be (to be called a surtax) of one per centum of the amount of each of those duties respectively in the case of tobacco, cigars, and cigarettes, and of two and a half per centum of the amount of each of those duties respectively in the case of all other dutiable goods.
