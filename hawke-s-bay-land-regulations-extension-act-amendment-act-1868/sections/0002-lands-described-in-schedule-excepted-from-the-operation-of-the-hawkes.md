@@ -1,0 +1,3 @@
+# Section 2: Lands described in Schedule excepted from the operation of The Hawke’s Bay Land Regulations Extension Act 1866.
+
+The lands described in the Schedule to this Act shall be and be deemed to have been excepted from the operation of The Hawke’s Bay Land Regulations Extension Act 1866 from the date of its coming into operation and the Act last aforesaid shall be read and construed as if the lands described in the Schedule were therein expressly excepted from its operation and all sales and leases of any such lands heretofore made or contracted to be made by the Superintendent and Executive Council of the said Province shall be and be deemed from the making of such sales leases and contracts respectively valid.
