@@ -1,0 +1,3 @@
+# Section 147: Compensation
+
+In the exercise of the powers conferred on him under this Part of this Act, the Postmaster-General shall do as little damage as may be; and every person having any estate or interest in land entered upon for the purposes of this Part, or injuriously affected thereby, or suffering any damage from the exercise of any of the said powers, shall be entitled to full compensation, the amount of the compensation to be as agreed upon between the Postmaster-General and the person concerned or, failing agreement, to be determined in the manner provided for by the Public Works Act 1928.

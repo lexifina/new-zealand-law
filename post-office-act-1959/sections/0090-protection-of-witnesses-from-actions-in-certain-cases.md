@@ -1,0 +1,9 @@
+# Section 90: Protection of witnesses from actions in certain cases
+
+- **((1))** On any inquiry before any Committee of Parliament, or before any Commission appointed by the Governor-General in Council or the Governor-General, or before anybody having the power of a Commission of Inquiry under the Commissions of Inquiry Act 1908, touching the divulging of the contents of any telegram or the publication of any telegram improperly divulged, no person shall be excused from answering any question put to him by any such Committee, Commission, or body on the ground of privilege or on the ground that the answer to the question may criminate or tend to criminate him.
+
+- **((2))** Every person who is examined as a witness and gives evidence on the inquiry, and who thereon makes a true discovery to the best of his knowledge touching all things on which he is so examined, shall be free from all actions, forfeitures, punishments, disabilities, and criminal prosecutions to which he may have been or become liable at the suit of Her Majesty or any other person for anything done by the witness with respect to the divulging of any telegram which is the subject of the inquiry or connected therewith:
+
+  Provided that where any such witness is so examined he shall not be indemnified under this section unless he receives from the Chairman of or person presiding over any such Committee, Commission, or body a certificate in writing stating that the witness appears to have made full disclosure touching all things whereon he has been examined.
+
+- **((3))** The production in any Court of any such certificate shall be a full bar to any action or prosecution against the witness for any act with respect to the divulging of any telegram which is the subject of the inquiry revealed by the evidence of the witness; and the Court in which the action or prosecution is brought may award to the witness such costs as he may have been put to by the action or prosecution.

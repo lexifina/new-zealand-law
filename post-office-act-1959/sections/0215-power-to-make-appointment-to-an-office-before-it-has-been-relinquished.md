@@ -1,0 +1,5 @@
+# Section 215: Power to make appointment to an office before it has been relinquished
+
+- **((1))** Notwithstanding anything to the contrary in any other enactment, the power conferred by this Act to appoint any person to any office in the Post Office shall be deemed to include power to appoint that person as from a date to be specified in the instrument of appointment notwithstanding that any other person previously appointed to that position may at the date specified as aforesaid and for any time thereafter continue to hold that office though (by reason of leave of absence duly granted or other lawful circumstances) not actually performing the duties thereof.
+
+- **((2))** Every person shall be entitled to receive the salary attached to any such office as from the date of his appointment thereto, and no person who has been duly appointed to any such office shall cease to be entitled to receive the salary attached thereto by reason only of the appointment of any other person to the office.
