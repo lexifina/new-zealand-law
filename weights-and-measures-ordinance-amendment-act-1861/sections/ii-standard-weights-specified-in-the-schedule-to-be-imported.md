@@ -1,0 +1,3 @@
+# Section II: Standard Weights specified in the Schedule to be imported.
+
+In addition to the Standard Weights and Measures to be kept in the Colony under the provisions of an Ordinance passed in the seventh Session of the Legislative Council of New Zealand intituled An Ordinance establishing Standard Weights and Measures and for the prevention of the use of such as are false and deficient the Governor shall cause to be imported into the Colony the Imperial Weights specified in the Schedule to this Act for the public service of the Colony and the same shall be deposited in some convenient place to be appointed by the Governor to be therein safely kept and shall be and are hereby declared to be Standard Weights of the Colony of New Zealand.
