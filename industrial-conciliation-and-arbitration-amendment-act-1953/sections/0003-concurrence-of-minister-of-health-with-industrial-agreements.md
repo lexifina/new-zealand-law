@@ -1,0 +1,6 @@
+# Section 3: Concurrence of Minister of Health with industrial agreements.
+
+Section thirty of the principal Act is hereby amended by adding the following proviso:
+
+“Provided that where, in the case of an agreement filed after the commencement of this proviso, any workers affected by the agreement are employees of a Hospital Board belonging to a class of such employees whose conditions of employment are at the commencement of this proviso fixed by or under any regulations under the Hospitals Act 1926, the agreement shall be void and of no effect so far as those employees are concerned until the Minister of Health has filed in the office wherein the agreement is filed a notice in the prescribed form signifying his concurrence with the agreement.
+The Minister of Health shall not signify his concurrence with any agreement to which this proviso applies unless he is satisfied that the employees of the class concerned in New Zealand have expressed their desire, by a majority of the valid votes cast at a secret ballot conducted by the Registrar of Industrial Unions or by some person appointed by him for that purpose, to have their wages and conditions of employment fixed by an industrial agreement under this Act.”
