@@ -1,0 +1,3 @@
+# Section 4: Rate of excess retention tax for year commencing 1 April 1961
+
+For the year commencing on the first day of April, nineteen hundred and sixty-one, excess retention tax shall be assessed, levied, and paid pursuant to Part VIA of the Land and Income Tax Act 1954 at the rate specified in clause 4a of Part A of the First Schedule to that Act.
