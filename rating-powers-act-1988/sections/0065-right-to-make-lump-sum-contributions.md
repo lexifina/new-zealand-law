@@ -1,0 +1,3 @@
+# Section 65: Right to make lump sum contributions
+
+Where the local authority has resolved under section 63 of this Act to invite lump sum contributions towards the capital cost of any proposed work, every ratepayer shall be entitled, in respect of each separately rateable property in the area of benefit for which the ratepayer would be liable to pay the separate rate or separate uniform annual charge or annual charge under section 30 of this Act or combination thereof, as the case may require, relating to that work, to elect to pay the share of the capital cost of the work assigned to that property by means of a lump sum contribution calculated in accordance with sections 64(3) and 69(1) of this Act.

@@ -1,0 +1,15 @@
+# Section 96: Rating system in district of regional council or special purpose authority
+
+- **((1))** Except as provided in this section, the rating system in the district of a regional council or a special purpose authority shall be whichever of the systems authorised by section 95 of this Act is for the time being adopted by the regional council or special purpose authority concerned.
+
+- **((2))** Where the rates to be made by any regional council or special purpose authority are to be levied and collected by another local authority in accordance with sections 127 and 128 of this Act, the rating system for the district of the regional council or special purpose authority shall be as follows:
+
+  - **((a))** Where the district comprises the districts or parts of the districts of 2 or more territorial authorities and the same system of rating is in force or comes into force in all those last-mentioned districts, that system of rating shall be in force in the district of the regional council or special purpose authority, whether or not a different system of rating has previously been adopted by the regional council or special purpose authority pursuant to paragraph (b) of this subsection or the corresponding provisions of any former Act:
+
+  - **((b))** Where the district comprises the districts or parts of the districts of 2 or more territorial authorities and the same system of rating is not in force in all those last-mentioned districts, then the system of rating in force in the district of the regional council or special purpose authority shall be such one of those systems as the regional council or special purpose authority, by special order, from time to time decides:
+
+  - **((c))** Where the district of a regional council or special purpose authority is situated wholly within or is coterminous with the boundaries of the district of a territorial authority, the system of rating in the district of the territorial authority shall be in force in the district of the regional council or special purpose authority.
+
+- **((3))** Notwithstanding anything in subsection (1) or subsection (2) of this section, where any regional council or special purpose authority proposes to make and levy a rate in its district or in any separate part of its district differentially, the regional council or special purpose authority may, by special order, decide to make and levy that rate on a system of rating that differs from the system of rating in force in its district, and the rate shall be made and levied on that system accordingly.
+
+- **((4))** Notwithstanding anything in subsection (1) or subsection (2) of this section, where any regional council or special purpose authority proposes to make any rate which is to be collected in terms or an agreement under section 128 of this Act by another authority, and the rating system applying in the district of that other authority is different from that applying in the district of the regional council or special purpose authority, then the regional council or special purpose authority may resolve by special order to make that rate on the system of rating of that other authority.

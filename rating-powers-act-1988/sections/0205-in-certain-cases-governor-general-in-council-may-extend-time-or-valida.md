@@ -1,0 +1,3 @@
+# Section 205: In certain cases Governor-General in Council may extend time or validate proceedings
+
+Where any thing is omitted to be done or cannot be done at the time required by or under this Act, or is done after that time, or is otherwise irregularly done in matter of form, or sufficient provision is not made by or under this Act, the Governor-General may, by Order in Council gazetted, at any time before or after the time within which that thing is required to be done, extend the time, or validate any thing so done after the time required or so irregularly done in matters of form, or make other provisions for the case as the Governor-General thinks fit.

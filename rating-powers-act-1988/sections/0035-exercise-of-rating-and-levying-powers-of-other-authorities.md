@@ -1,0 +1,7 @@
+# Section 35: Exercise of rating and levying powers of other authorities
+
+- **((1))** An Order in Council giving effect to a final scheme under Part II of the Local Government Act 1974, or any other instrument requiring a regional council to undertake the functions and exercise the powers of a local authority, may provide that the regional council shall exercise within the region or any part thereof, and within any out-district or any part thereof, any rating powers or powers to make and levy assessments relating to those functions and powers possessed by that local authority immediately before the transfer of those functions and powers to the council, not being the power to make and levy a general rate.
+
+- **((2))** Any such provision relating to rating powers or powers to make and levy assessments may be for a specified period, and on the expiration of that period, or, if no such provision has been made, the regional council shall, by resolution, determine the rating powers or powers to make and levy assessments to be exercised in respect of those functions and powers.
+
+- **((3))** Notwithstanding anything in subsection (1) or subsection (2) of this section, any regional council which undertakes functions authorised by the Soil Conservation and Rivers Control Act 1941 or the Water and Soil Conservation Act 1967 may, in relation to those functions, exercise the powers conferred on Catchment Boards by sections 38 to 41 of this Act.

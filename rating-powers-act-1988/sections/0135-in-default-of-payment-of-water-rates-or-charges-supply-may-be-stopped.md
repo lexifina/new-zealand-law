@@ -1,0 +1,3 @@
+# Section 135: In default of payment of water rates or charges supply may be stopped
+
+If any person refuses or fails to pay any water rate or water-race rate or other charge in respect of the supply of water for which the person is liable, the territorial authority may, without prejudice to any other remedy for the recovery of the rate or charge, stop, in such manner as the territorial authority thinks fit, the supply of water to the rateable property in respect of which the rate or charge is payable, and may recover from that person the whole expense incurred in stopping and restoring the supply.

@@ -1,0 +1,3 @@
+# Section 159: Rates levied before rates postponement value entered in roll
+
+Where any local authority has levied rates in respect of any property for any year before the rates postponement value of the property has been determined under section 25a of the Valuation of Land Act 1951 and entered in the valuation roll, the local authority shall make and deliver to the occupier an amended assessment for that year in substitution for the original assessment, and, if the occupier has paid rates in accordance with the original assessment, shall refund to the occupier the rates paid in excess of the amount payable pursuant to the amended assessment.

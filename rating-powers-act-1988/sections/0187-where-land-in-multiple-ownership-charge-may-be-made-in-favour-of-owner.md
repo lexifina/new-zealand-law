@@ -1,0 +1,5 @@
+# Section 187: Where land in multiple ownership, charge may be made in favour of owner who has paid rates
+
+- **((1))** Where any owner of any Maori freehold land in multiple ownership, not being a person in actual occupation of the land for the purposes of section 185 of this Act, has paid to the local authority any amount by way of rates, the Maori Land Court on the application of that owner, if it is satisfied that the amount paid exceeds the amount properly apportionable to the interest of that owner, may make an order granting a charge over the land in favour of that owner for the amount paid by him or her in excess of the amount properly apportionable to his or her interest in the land.
+
+- **((2))** This Part of this Act, with the necessary modifications, shall apply with respect to every charging order made under this section as if it were a charging order made under section 186 of this Act, and as if in subsection (7) of that section the reference to the local authority were a reference to the owner in whose favour the charge was granted.

@@ -1,0 +1,3 @@
+# Section 86: Certain changes not to comprise alteration to system of differential rating
+
+Where it is specified in the statement required under section 84(1)﻿(c) of this Act that the system of differential rating has, as a purpose, the object of establishing and preserving as far as practicable a stated relationship between the total proceeds of rates received from any type or group or combination of types or groups of property, and any other type or group or combination of types or groups of property, any change in the rate in the dollar or per hectare made in respect of any type or group of property to preserve that stated relationship shall be deemed not to be an alteration to the system of differential rating for the purposes of section 85 of this Act.

@@ -1,0 +1,5 @@
+# Section 212: Savings provisions relating to differential rating systems
+
+- **((1))** Where any resolution has been made under section 113(1)﻿(a) of the Local Government Act 1974 to introduce, alter, or revoke any differential rating scheme in accordance with section 147a, section 148a, or section 149 of the Local Government Act 1974, but that resolution has not, at the commencement of this Act, been confirmed in accordance with section 113(1)﻿(b) of the Local Government Act 1974, the Council shall proceed with the introduction, alteration, or revocation, as the case may require, in all respects as if the resolution had been made in terms of this Act.
+
+- **((2))** Where, at the date of the commencement of this Act, a Council has adopted a special order introducing, altering, or revoking a differential rating scheme in accordance with section 147a, section 148a, or section 149 of the Local Government Act 1974, but that special order has not yet come into effect, the special order shall apply in all respects as if it had been made in terms of this Act.

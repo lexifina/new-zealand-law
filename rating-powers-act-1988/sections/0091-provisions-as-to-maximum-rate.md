@@ -1,0 +1,3 @@
+# Section 91: Provisions as to maximum rate
+
+Where a rate made by a local authority is made and levied differentially, any maximum rates prescribed by this Act shall be deemed not to be exceeded if the proceeds derivable from the rate levied differentially would not exceed the proceeds derivable from the maximum rate if it was levied uniformly on all the rateable property in the district, or in the defined part of the district, as the case may be, notwithstanding that the rate actually levied on any rateable property, or on any type or group of property, may exceed the prescribed maximum rate.

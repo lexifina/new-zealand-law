@@ -1,0 +1,3 @@
+# Section 22: Uniform annual charges where property only partly within district
+
+Where any property is situated only partly within the district or partly within any part of the district in which any uniform annual general charge or separate uniform annual charge is made and levied under section 19 or section 20 or section 24 of this Act, the territorial authority may on the application of the ratepayer of that property, or on its own motion, reduce or cancel the uniform annual charge in respect of that part of the property that is within the district or part of the district if it considers it reasonable in the circumstances to do so.
