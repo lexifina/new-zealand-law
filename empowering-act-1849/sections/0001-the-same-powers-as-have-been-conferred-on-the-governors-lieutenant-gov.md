@@ -1,0 +1,3 @@
+# Section 1: The same powers as have been conferred on the Governors, Lieutenant-Governor, or Officer Administering the Government of the Colony, conferred on the Lieutenant-Governor of New Munster.
+
+Be it enacted by the Lieutenant-Governor of New Munster, with the advice and consent of the Legislative Council thereof, That all such powers as are conferred by the said Ordinances in the said Schedule enumerated, on the Governors, Lieutenant-Governor, or Officer Administering the Government of the Colony for the time being, are hereby, within the limits of the Province of New Munster, conferred on the Lieutenant-Governor thereof.
