@@ -1,0 +1,3 @@
+# Section III: Majority of Justices of a District may appoint a Clerk.
+
+It shall be lawful for a majority of the Justices of the Peace, resident within any Petty Sessional District from time to time to appoint, and remove from office, a Clerk of the Petty Sessions to be held therein, and also a person to act as Bailiff and Constable, to attend upon the Court; and such Clerk, and such Bailiff and Constable shall do and perform all acts and duties, and shall have the same powers and privileges, as are properly incident to their respective offices in this Colony, and shall be paid such salary or receive such Fees in lieu thereof, as the Governor shall from time to time appoint in that behalf.
