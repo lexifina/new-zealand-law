@@ -1,0 +1,4 @@
+# Section 3: Nelson Land Board, with approval of Minister of Lands, may grant new leases on conditions prescribed by Public Bodies’ Leases Act.
+
+The Land Board, on being satisfied that the rights and interests of the Crown will not be prejudicially affected by the granting of a new lease as provided for herein, may, with the approval of the Minister of Lands, accept the surrender of any existing lease as aforesaid, and may in lieu thereof grant a new lease for the unexpired portion of the term of the surrendered lease in accordance with the provisions of paragraph (*g*) of section five of the Public Bodies’ Leases Act, 1908.
+The new lease so granted shall provide for an annual rental equal to the annual rental payable under the surrendered lease, but otherwise shall be subject to such special conditions, not inconsistent with paragraph (*g*) of the said section five, as the Land Board may impose.
