@@ -1,0 +1,3 @@
+# Section 158: Persons under 16 years imprisoned for summary offence
+
+Where, immediately before the date of the commencement of this Act, an offender was subject to a sentence of imprisonment imposed for any offence other than a purely indictable offence (within the meaning of section 8 of this Act) and, at the time of his or her conviction of that offence, the offender had not attained the age of 16 years, the offender shall continue to be subject to that sentence notwithstanding that he or she had not then attained the age of 16 years; and nothing in section 137(2) of this Act shall apply in respect of that offender.

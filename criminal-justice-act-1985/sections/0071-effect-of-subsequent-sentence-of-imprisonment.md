@@ -1,0 +1,11 @@
+# Section 71: Effect of subsequent sentence of imprisonment
+
+- **((1))** Where an offender who is subject to a sentence of corrective training is convicted of an offence or offences punishable by imprisonment (whether committed before or after the sentence of corrective training was imposed) and a court sentences the offender to a term or terms of imprisonment, the following provisions shall apply:
+
+  - **((a))** If the term or terms of imprisonment will expire on or before the date of the expiry of the sentence of corrective training, the offender shall not serve the sentence or sentences of imprisonment but shall continue to serve the sentence of corrective training, unless a court directs that the offender shall serve the sentence or sentences of imprisonment in substitution for continuing to serve the sentence of corrective training:
+
+  - **((b))** If the term or terms of imprisonment will expire after the date of the expiry of the sentence of corrective training, the offender shall serve the sentence or sentences of imprisonment in substitution for continuing to serve the sentence of corrective training.
+
+- **((2))** Subject to subsection (3) of this section, where an offender is subject to a sentence of corrective training and a term of imprisonment is imposed on the offender (whether by committal, sentence, or order) for non-payment of a sum of money, or for disobedience of a court order, or for contempt of court, the offender shall continue to be detained in a corrective training institution until the date when the offender would have become eligible for remission of sentence had he or she been subject only to the sentence of corrective training; and on that date or as soon as practicable thereafter the offender shall be transferred to a prison.
+
+- **((3))** Where, in any case to which subsection (2) of this section applies, the term of imprisonment imposed on the offender will expire on or before the date of the expiry of the sentence of corrective training, the offender shall not serve the term of imprisonment; and, if the term of imprisonment is imposed for non-payment of a sum of money ordered or adjudged to be paid by a conviction, that sum shall be remitted.
