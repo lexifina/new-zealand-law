@@ -1,0 +1,3 @@
+# Section 4: Board of Directors to exercise powers of corporation.
+
+The corporation of the Association shall be capable of acting by the Board of Directors of the Central Board, and the Board shall exercise all powers vested in the corporation by this Act, or otherwise; and whenever any contract, debt, or other liability has been or is entered into or incurred, or any act or thing has been or is done or suffered, by the Board under this or any other law, such contract, debt, liability, act, or thing shall, for all purposes, be deemed to have been and to be the contract, debt, liability, or act of the corporation of the Association.

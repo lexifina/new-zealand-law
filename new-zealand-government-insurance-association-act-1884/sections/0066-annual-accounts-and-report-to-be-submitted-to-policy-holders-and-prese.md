@@ -1,0 +1,5 @@
+# Section 66: Annual accounts and report to be submitted to policy- holders, and presented to Parliament.
+
+In each year there shall be prepared by the Board, and submitted to the policy-holders at their annual meeting, accounts and a balance-sheet in the forms prescribed in the First, Second, and Third Schedules of this Act, for the year ended on the thirty-first day of December preceding, accompanied by an estimate in detail of the probable expenditure of the Board during the next year.
+
+And such accounts, accompanied with a report from the Board, signed by the Chairman, two directors, and the principal officer on its behalf, and certified by the Controller and Auditor-General in manner specified in section sixty-three of this Act, shall be laid annually before both Houses of the General Assembly, on or before the thirty-first day of July in every year if the General Assembly shall be then sitting, and if the General Assembly shall not be then sitting, then within fourteen days after the commencement of the then next session of Parliament.

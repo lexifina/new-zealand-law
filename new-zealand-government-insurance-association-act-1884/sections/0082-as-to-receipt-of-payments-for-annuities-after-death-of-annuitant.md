@@ -1,0 +1,3 @@
+# Section 82: As to receipt of payments for annuities after death of annuitant.
+
+If any person shall for his own use or for the use of any other person receive any payment, otherwise than as is authorized by law, upon or in respect of any annuity after the death of any annuitant on the continuance of whose life such annuity was payable, or after the death of either annuitant in case of an annuity on joint lives, knowing such annuitant to be dead, then every person so offending shall be liable to a penalty equal to treble the amount of all money so received, which on recovery of the same shall be paid over to the Board.

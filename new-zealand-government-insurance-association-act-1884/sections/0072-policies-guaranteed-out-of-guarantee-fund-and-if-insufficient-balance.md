@@ -1,0 +1,7 @@
+# Section 72: Policies guaranteed out of Guarantee Fund, and if insufficient, balance to be advanced out of Consolidated Fund.
+
+All policies are guaranteed by this Act, and in case of a deficiency arising at any time in the funds of the Association being disclosed as the result of any investigation made under section sixty-seven of this Act, such deficiency shall be made up from the Guarantee Fund, and if that he not sufficient for the purpose, the balance of the deficiency shall be advanced out of the Consolidated Fund; and in such case the Colonial Treasurer shall forthwith report the fact of such deficiency, and the amount thereof, to the Governor, who shall, by warrant under his hand, authorize the Controller and Auditor-General to issue to the Colonial Treasurer, out of the Consolidated Fund, without the necessity of any appropriation by Parliament, such sum as may be required to make up such deficiency.
+
+On receipt of such warrant it shall be the duty of the Controller and Auditor-General to issue the amount specified therein to the Colonial Treasurer, to be transferred by him to the credit of the Government Insurance Account, for the purpose of making up such deficiency.
+
+Any sum so advanced shall be repaid into the Consolidated Fund out of any general net surplus of profits arising in respect of all contracts, and found from time to time to be available for distribution at any subsequent investigation thereafter.

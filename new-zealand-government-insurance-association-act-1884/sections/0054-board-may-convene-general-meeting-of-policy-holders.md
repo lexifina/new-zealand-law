@@ -1,0 +1,3 @@
+# Section 54: Board may convene general meeting of policy-holders.
+
+The Board may at any time call a general meeting of policy-holders, and shall do so whenever required so to do in writing by at least fifty policy-holders, if such writing state the objects for which such meeting is intended to be called, and if such requisitionists deposit at the office of the Board a sum of ten pounds to cover the expenses of the Board in holding such meeting, which money shall be returned to the person depositing it if a resolution to that effect shall be passed at such meeting; otherwise it shall be absolutely forfeited to the Board.

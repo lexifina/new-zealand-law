@@ -1,0 +1,3 @@
+# Section 3: New Zealand Government Lite Insurance Association incorporated.
+
+Such and so many persons as have already become, or at any time or times hereafter shall or may become, the holders of policies under The Government Insurance and Annuities Act,’ 1874, or the Acts repealed thereby, or under this Act, shall be a body corporate by the name of The New Zealand Government Life Insurance Association, and by that name shall have perpetual succession and a common seal, and shall be capable in law, by the Central Board of Directors of the Association, for the purposes and subject to the provisions of this Act, to do and suffer all things which bodies corporate may do and suffer.

@@ -1,0 +1,3 @@
+# Section 29: Appointment of officers, &c., by Board.
+
+The Board may from time to time appoint a General Manager and all such officers, clerks, agents, and medical examiners as it may consider necessary for the transaction of business, with such official titles as the Board shall think fit; and the Board may fix the salaries, commission, or other payment to be made to the same while holding such office or appointment, and may prescribe and define the duties to be performed in respect of such office or appointment either by their instrument of appointment or by regulations of the Board; and may from time to time remove the same, or any one or more of the persons referred to in the next section hereof, and may appoint others in their place.
