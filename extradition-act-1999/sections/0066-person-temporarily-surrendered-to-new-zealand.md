@@ -1,0 +1,13 @@
+# Section 66: Person temporarily surrendered to New Zealand
+
+- **((1))** If a person is temporarily surrendered by a country to New Zealand subject to a condition, or pursuant to an undertaking given by the Minister, that the person will be kept in custody while the person is in New Zealand, then—
+
+  - **((a))** The person must while in New Zealand be kept in such custody as the Minister directs in writing; and
+
+  - **((b))** A direction given under paragraph (a) is sufficient authority for the detention of the person in accordance with the terms of the direction; and
+
+  - **((c))** If a person is directed to be detained in a penal institution, the Penal Institutions Act 1954, so far as applicable and with the necessary modifications, applies with respect to the person as if the person were a person sentenced to imprisonment for an offence against the law of New Zealand and liable to be detained under such a sentence.
+
+- **((2))** If a person is temporarily surrendered by a country to New Zealand subject to a condition, or pursuant to an undertaking given by the Minister, that the person will be returned to the country, the Minister must arrange for the person to be returned at a time in accordance with the condition or undertaking.
+
+- **((3))** If the person is being held in custody for the purpose of subsection (1) or subsection (2), and the country from which the person was surrendered requests the release of the person from custody, the Minister must order that the person be released from custody unless the person is otherwise liable to be held in custody.

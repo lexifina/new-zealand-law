@@ -1,0 +1,13 @@
+# Section 22: Powers of court
+
+- **((1))** In proceedings under this Part, except as expressly provided in this Act or in regulations made under section 102,—
+
+  - **((a))** The court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the proceedings were a preliminary hearing of an information for an indictable offence alleged to have been committed within the jurisdiction of New Zealand; and
+
+  - **((b))** The provisions of Parts V and Va and sections 203, 204, and 206 of the Summary Proceedings Act 1957 and Part VII of the Criminal Justice Act 1985 apply to the proceedings, so far as applicable and with the necessary modifications.
+
+- **((2))** Despite section 5 of the Summary Proceedings Act 1957, a District Court presided over by Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+
+- **((3))** Despite subsections (1) to (3) of section 46 of the Summary Proceedings Act 1957 (as applied by section 153 of that Act), a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
+
+- **((4))** Despite section 46(5) of the Summary Proceedings Act 1957, section 318 of the Crimes Act 1961 does not apply to a decision whether or not to grant bail under this Part.
