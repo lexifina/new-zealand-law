@@ -1,0 +1,3 @@
+# Section 3: Statutory declarations by whom made in certain cases.
+
+The statutory declaration as to the existence of an error in the name of an intended grantee required by section fifteen of the said Act shall in the case of grants made under The Native Lands Act 1865 and The Native Lands Act 1867 or to Natives under The New Zealand Settlements Act 1863 or The New Zealand Settlements Amendment Act 1864 or The New Zealand Settlements Amendment and Continuance Act 1865 or The New Zealand Settlements Acts Amendment Act 1866 or The Confiscated Lands Act 1867 be made by the Secretary for Crown Lands or a Judge of the Native Lands Court or other officer upon whose award or decision the said grantee became entitled to the grant in which such error occurs.
