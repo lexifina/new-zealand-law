@@ -1,0 +1,3 @@
+# Section 8: Mode of determining capital value, and how upset price fixed.
+
+The capital value of land sold or leased under this Act shall be ascertained in such manner as the Minister may appoint, and the upset price thereof shall be fixed at a rate sufficient to cover the cost of the original acquisition of the Cheviot Estate, with four and a half per centum interest from date of purchase, together with a sufficient sum added thereto to cover the cost of survey and subdivision, the cost of roads and other improvements now existing or made, or that may hereafter be made thereon prior to such valuation, the price of so much of the land as shall be absorbed by roads and reserves, and the estimated cost of administration of this Act.
