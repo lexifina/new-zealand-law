@@ -1,0 +1,9 @@
+# Section 163: Registration of order, and consequences thereof.
+
+### 1903, No. 53, sec. 163
+
+- **((1.))** Where a company has altered the provisions of its memorandum of association or deed of settlement relating to the objects of the company, or has altered the form of its constitution by substituting a memorandum and articles of association for a deed of settlement, and such alteration has been confirmed by the Court, an office copy of the order continuing such alteration, together with a printed copy of the memorandum of association or deed of settlement so altered, or together with a printed copy of the substituted memorandum and articles of association, as the case may be, shall be delivered by the company to the Registrar within fifteen days from the date of the order.
+
+- **((2.))** The Registrar shall register such document, and certify under his hand the registration thereof, and his certificate shall be conclusive evidence that all the requirements of this Act with respect to such alteration and the confirmation thereof have been complied with, and thenceforth (but subject to the provisions of this Act) the memorandum or deed of settlement so altered shall be the memorandum of association or deed of settlement of the company; or, as the case may be, such substituted memorandum and articles of association shall apply to the company in the same manner as if the company were a company registered under Part II of this Act with such memorandum and articles of association, and the company's deed of settlement shall cease to apply to the company.
+
+- **((3.))** If a company makes default in delivering to the Registrar any document required by this section to be delivered to him, the company shall be liable to a fine not exceeding ten pounds for every day during which it is in default.

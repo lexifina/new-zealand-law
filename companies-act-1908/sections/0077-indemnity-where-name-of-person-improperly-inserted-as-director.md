@@ -1,0 +1,5 @@
+# Section 77: Indemnity where name of person improperly Inserted as director.
+
+### 1903, No. 53, sec. 77
+
+Where any such prospectus as aforesaid contains the name of any person as a promoter or director of the company, or as having agreed to become a promoter or director thereof, and such person has not consented to become a promoter or director, or has withdrawn his consent before the issue of such prospectus, and has not authorised or consented to the issue thereof, the promoters or directors of the company (except any without whose knowledge or consent the prospectus was issued), and any other person who authorised the issue of such prospectus, shall be liable to indemnify the person named as a promoter or director of the company, or as having agreed to become a promoter or director thereof as aforesaid, against all damages, costs, charges, and expenses to which he becomes liable by reason of his name being inserted in the prospectus, or in defending himself against any action or legal proceedings brought against him in respect thereof.
