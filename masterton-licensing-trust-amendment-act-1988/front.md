@@ -1,0 +1,5 @@
+# Masterton Licensing Trust Amendment Act 1988: long title
+
+An Act to amend the Masterton Licensing Trust Act 1947
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
