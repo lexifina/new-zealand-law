@@ -1,0 +1,3 @@
+# Section 15: Authorizing payments to a member of Legislature for services rendered as member of Confiscated Native Lands Commission.
+
+The provisions of the Legislature Act, 1908, shall not apply to any payments which, under the authority of any appropriation now or hereafter made by Parliament, are received by the Honourable Vernon Herbert Reed, Member of the Legislative Council, by way of remuneration for services rendered by him as a member of a Commission under the Commissions of Inquiry Act, 1908, appointed on the eighteenth day of October, nineteen hundred and twenty-six, by the Governor-General in Council to inquire into and report as to alleged grievances with respect to confiscated Native lands.
