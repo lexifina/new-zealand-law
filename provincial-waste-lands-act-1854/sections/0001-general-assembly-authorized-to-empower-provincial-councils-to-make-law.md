@@ -1,0 +1,3 @@
+# Section 1: General Assembly authorized to empower Provincial Councils to make laws for regulating &c. the waste lands of the Crown.
+
+Subject to the provisions in the said recited Act contained, it shall be lawful for the General Assembly of New Zealand to authorize and empower the Superintendent of any Province, with the advice and consent of the Provincial Council thereof, to make laws for regulating the sale letting disposal and occupation of the waste lands of the Crown in such Province, either absolutely or upon such terms or conditions and subject to such restrictions and limitations as may be prescribed by any Act or Acts to be passed by the said General Assembly in that behalf, anything in the said recited Act to the contrary notwithstanding.
