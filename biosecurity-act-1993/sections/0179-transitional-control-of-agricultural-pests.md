@@ -1,0 +1,5 @@
+# Section 179: Transitional control of agricultural pests
+
+- **((1))** Notwithstanding the repeal by section 167(1) of this Act of sections 3A, 30, 55 to 60, 63, 71 to 77, and 101 to 114, of the Agricultural Pests Destruction Act 1967, and sections 42 to 46 of the Rating Powers Act 1988, those sections shall continue in full effect after the 30th day of June 1993 in relation to any animal that was a pest of local importance under that Act at the close of that day, and in relation to rabbits that were a pest of national importance immediately at the close of that day, as though they were a pest of local importance under that Act, and shall have effect and may be enforced in all respects as if those sections had not been repealed.
+
+- **((2))** When a pest management strategy comes into effect under this Act, the sections continued in force by subsection (1) of this section shall cease to apply in relation to any pest to which the strategy applies in that part of New Zealand to which that strategy applies.
