@@ -1,0 +1,3 @@
+# Section 9: Rules and regulations.
+
+The Trustees of any public cemetery shall have power and authority to make such rules and regulations, and to do and perform and cause to be done and performed all such acts, matters, and things, as may be necessary and proper for any of the purposes mentioned in section twenty-three, and for directing the positions of all graves and vaults to be made in the said cemetery, the depths of the graves, and construction of coffins to be admitted into vaults, and the covering of vaults so as to prevent the escape of any noxious exhalation or evaporation in the said cemetery, and for protecting the buildings, monuments, shrubberies, plantations, and enclosures therein and thereof from destruction or damage.

@@ -1,0 +1,3 @@
+# Section 40: Order in Council to repeal previous Acts.
+
+Every such Order in Council as aforesaid shall appoint a day whereon the provisions of this Act or any of them shall come into force in every case, and from and after the day so appointed the same shall be in force accordingly, and all the provisions of any Act or of any Ordinance of any Provincial Legislature, under the provisions whereof any public or other cemetery, burial-ground, or place of burial has theretofore been managed, shall, to the extent to which the same shall be contradictory of or repugnant to the provisions of this Act adopted by such Order in Council, be repealed in respect of such last-mentioned cemetery, burial-ground, or place of burial.

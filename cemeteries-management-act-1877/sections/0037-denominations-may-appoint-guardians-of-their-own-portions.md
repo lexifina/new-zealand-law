@@ -1,0 +1,3 @@
+# Section 37: Denominations may appoint guardians of their own portions.
+
+Every denomination or sect may appoint and remove, from time to time, fit and proper persons, not being fewer in number than three, to be guardians of the portion of any public cemetery appropriated to the exclusive use of such denomination or sect; and the names of such guardians shall be submitted to the Governor, and, if approved by him, shall be published in the *New Zealand Gazette*, and thereupon the said guardians shall, in respect of the portion of the public cemetery appropriated to the particular denomination or sect, have all the powers of control and management granted by this Act to the Trustees of any public cemetery.

@@ -1,0 +1,3 @@
+# Section 34: Trustees not to interfere with religious ceremonies.
+
+The Trustees of any public cemetery shall not, by any rule or regulation, or any act, matter, or thing, at any time interfere directly or indirectly with the performance of any religious ceremony in the burial of the dead according to the usage of the communion to which the deceased may have belonged, or with the distribution of the lands or hereditaments comprised in any such cemetery at any time made or intended to be made by the deed of grant or other conveyance, or by the Governor, to and amongst separate and distinct religious denominations and communions.

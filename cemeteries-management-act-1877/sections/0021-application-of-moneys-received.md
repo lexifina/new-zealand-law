@@ -1,0 +1,3 @@
+# Section 21: Application of moneys received.
+
+All sums received for the purchase of sites of graves in the portions of any public cemetery appropriated to any denominations or sects as hereinafter provided, and in any portions of any public cemetery not appropriated exclusively to any denomination or sect, and all fees or sums. to be paid upon interments in any such portions of public cemeteries as aforesaid, shall· be received by the respective Trustees or guardians of such cemetery or portions thereof, and be by them applied to the erection and maintenance of the necessary buildings and fences, and to all matters connected with the permanent improvement and good order of such cemeteries or portions thereof, and the interment of poor persons.
