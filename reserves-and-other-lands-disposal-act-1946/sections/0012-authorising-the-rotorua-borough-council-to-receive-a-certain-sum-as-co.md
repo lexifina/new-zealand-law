@@ -1,0 +1,5 @@
+# Section 12: Authorising the Rotorua Borough Council to receive a certain sum as compensation for portion of a reserve taken for a fire station, and to expend such sum on acquisition of other land for recreation purposes
+
+- **(1)** Notwithstanding anything to the contrary in any Act, the Rotorua Borough Council is hereby authorised to receive from the Rotorua Fire Board, and the said Fire Board is hereby authorised to pay to the said Council, the sum of 500 pounds as compensation for portion of a reserve for a site for municipal buildings, being part of the Rotorua Town Belt, which is vested in the Corporation of the said Borough in trust by an Order in Council dated 21 December 1927 and published in the *Gazette* of 12 January 1928, and which is being acquired by the said Fire Board under the provisions of the Public Works Act 1928, for a fire station.
+
+- **(2)** The said Council is hereby authorised to expend the said moneys on the acquisition and development of other land for recreation purposes.
