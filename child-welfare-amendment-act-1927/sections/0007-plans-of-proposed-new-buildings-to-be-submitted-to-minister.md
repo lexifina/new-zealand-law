@@ -1,0 +1,6 @@
+# Section 7: Plans of proposed new buildings to be submitted to Minister.
+
+- **((1))** Where the controlling authority of any registered children’s home proposes to erect any new buildings for the purposes of such home, or to make any substantial structural alterations of existing buildings, it shall be the duty of the controlling authority, before proceeding to carry out such works, to submit plans of the same to the Minister for his approval.
+  For the purposes of this subsection any structural alterations estimated to cost not more than two hundred pounds shall not be deemed to be substantial alterations.
+
+- **((2))** Where any person or persons, society, or body corporate proposes to erect any buildings with intention to establish a children’s home it shall be the duty of such person or persons, society, or body corporate, as the case may be, before proceeding with the erection of any such building, to submit plans of the same to the Minister for his approval, and if such approval is not obtained before any such building is erected the Minister may, with the concurrence of the Governor-General in Council, refuse to register it as a children’s home under this Part of this Act until any defects in the plan of the building have been remedied to his satisfaction.

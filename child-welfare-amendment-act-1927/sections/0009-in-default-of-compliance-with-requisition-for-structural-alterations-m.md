@@ -1,0 +1,3 @@
+# Section 9: In default of compliance with requisition for structural alterations Minister may cancel registration.
+
+If within the time specified in any requisition under the last preceding section, or within such extended time as the Minister may allow, the requisition is not complied with to the satisfaction of the Minister he may, with the concurrence of the Governor-General in Council, after giving to the manager sixty days’ notice in writing of his intention so to do, cancel the registration of the children’s home, and it shall not thereafter be lawful to use the premises as a children’s home.

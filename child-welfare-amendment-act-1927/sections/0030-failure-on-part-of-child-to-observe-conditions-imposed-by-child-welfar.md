@@ -1,0 +1,3 @@
+# Section 30: Failure on part of child to observe conditions imposed by Child Welfare Officer under whose supervision he may be.
+
+If any child who has been placed under the supervision of a Child Welfare Officer fails to observe or comply with any instructions of the said Child Welfare Officer or any conditions imposed on him by the Child Welfare Officer, or if the Child Welfare Officer is not satisfied with the conduct of the child or with the conditions under which he is living, he may, without further authority than this section, cause such child to be brought before a Children’s Court there to be dealt with as if a complaint had been made under section thirteen of the principal Act.

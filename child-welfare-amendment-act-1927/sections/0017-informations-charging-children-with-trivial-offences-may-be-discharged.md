@@ -1,0 +1,3 @@
+# Section 17: Informations charging children with trivial offences may be discharged by Magistrate without being heard in Court.
+
+At any time after an information has been laid charging a child with an offence a Stipendiary Magistrate competent to exercise jurisdiction in the Children’s Court in which such information would in ordinary course be heard may require a Child Welfare Officer to furnish a report on the subject-matter of the information and if after considering such report the Magistrate is of opinion that the matter is trivial he may discharge the information, and thereupon the information shall be deemed never to have been laid.

@@ -1,0 +1,3 @@
+# Section 25: Supreme Court may refer case back to Children’s Court.
+
+Where a child charged with any offence is committed to the Supreme Court for trial or sentence the Judge of the Supreme Court may, in his discretion, refer the case to a Children’s Court to be dealt with in the manner provided by section thirty-one of the principal Act, or the Judge may, in his discretion, at any stage of the proceedings in the Supreme Court make any order in relation to the child that could have been made by the Children’s Court acting under the powers conferred on it by section thirty-one of the principal Act.
