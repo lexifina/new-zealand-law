@@ -1,0 +1,3 @@
+# Section 6: Notice of hearing objections to be given.
+
+The Official Agent shall thereupon post to the address of every person liable to contribute a statement of the amount he is estimated to be liable to contribute together with a notice that on a day therein named not sooner than twenty-one days from the date of such notice objections to the scheme of contribution will be heard before the District Court Judge for the district or if there be no such Judge then before the Resident Magistrate or two Justices of the Peace acting in and for the district in which such Company was carrying on business.
