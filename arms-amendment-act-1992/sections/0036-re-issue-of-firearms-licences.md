@@ -1,0 +1,3 @@
+# Section 36: Re-issue of firearms licences
+
+Where a person who was the holder of a firearms licence on the 1st day of November 1992 and who wishes to continue to be the holder of a firearms licence complies with section 35 of this Act by the close of the date specified in the notice given to that person under section 33(1) of this Act, a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person’s existing firearms licence and, subject to section 24(2) of the principal Act and to compliance by that person with any notice given to that person under section 37(2) of this Act, issue a new firearms licence to that person.

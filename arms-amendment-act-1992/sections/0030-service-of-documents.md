@@ -1,0 +1,35 @@
+# Section 30: Service of documents
+
+The principal Act is hereby amended by inserting, after section 72, the following section:
+
+## “72a
+
+- **(“(1))** Any notice or other document required or authorised by this Act to be served on or given to any person shall be in writing and shall be sufficiently served on or given to that person if it is—
+
+  - **(“(a))** Delivered to that person; or
+
+  - **(“(b))** Left at that person’s usual or last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act; or
+
+  - **(“(c))** Posted in a letter addressed to that person by name at that person’s last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act.
+
+- **(“(2))** Without limiting the provisions of subsection (1) of this section, any notice or other document required or authorised by this Act to be served on or given to any person shall be deemed to have been duly served on or given to that person if it is given—
+
+  - **(“(a))** To any person appearing to have attained the age of 16 years and to be residing at the place of residence of that person; or
+
+  - **(“(b))** To any solicitor or other agent of that person who is duly authorised by that person to receive the same.
+
+- **(“(3))** If the person is deceased, the notice or other document may be served on or given to that person’s personal representatives.
+
+- **(“(4))** If the person is absent from New Zealand and his or her place of abode or business outside New Zealand is not known to the person by whom the notice or other document is to be served or given, the notice or other document shall (unless it can be served on or given to an agent in New Zealand of the person who is absent from New Zealand) be served or given in such manner as may be directed by an order of a District Court.
+
+- **(“(5))** Where any notice or other document is sent by post in accordance with subsection (1)﻿(c) of this section,—
+
+  - **(“(a))** It shall, if sent to an address in New Zealand, be deemed, in the absence of evidence to the contrary, to have been served or given on the 4th working day after the date on which it was posted; and
+
+  - **(“(b))** It shall, if sent to an address outside New Zealand, be deemed in the absence of evidence to the contrary, to have been served or given on the 60th working day after the date on which it was posted; and
+
+  - **(“(c))** In proving service, it shall be sufficient to prove that the letter was properly addressed and posted.
+
+- **(“(6))** Notwithstanding anything in the foregoing provisions of this section, a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
+
+- **(“(7))** This section does not apply to notices or other documents served or given in any proceedings in any Court.”
