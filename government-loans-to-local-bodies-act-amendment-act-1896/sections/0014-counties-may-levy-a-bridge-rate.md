@@ -1,0 +1,5 @@
+# Section 14: Counties may levy a bridge rate.
+
+Notwithstanding anything contained in The Counties Act, 1886, or The Rating Act, 1894, limiting the amount of general and separate rates which may be made in any one year by any local body, it shall be lawful for the Council of any county, if duly authorised in that behalf by a poll of the ratepayers taken in manner prescribed by The Counties Act, 1886, in the case of a proposal to raise a special loan, to make and levy, in addition to the general and separate rates authorised by the said Acts to be raised, a rate, to be called a bridge rate, for the purpose of providing funds for the reconstruction of bridges on roads under the jurisdiction of the Council, but such rate shall not in any one year exceed the amount of one farthing in the pound on the capital value of the rateable property in the county.
+
+Such rate may be levied on the whole county when the bridge proposed to be reconstructed is for the benefit of the county generally, or the Council, if it thinks fit, may levy the rate on one or more ridings which are specially benefited by such bridge.
