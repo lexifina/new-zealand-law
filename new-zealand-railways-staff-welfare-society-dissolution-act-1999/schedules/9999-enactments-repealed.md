@@ -1,12 +1,15 @@
-# Schedule : Enactments Repealed
+# Schedule : Enactments repealed
 
-*Made under Section 11*
+*Made under s 11*
 
-1981, No. 119—The New Zealand Railways Corporation Act 1981:
-Part VIII.
+### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
-1988, No. 119—The Trustee Amendment Act 1988:
-So much of the Second Schedule as relates to the New Zealand Railways Corporation Act 1981.
+*Amendment(s) incorporated in the Act(s).*
 
-1990, No. 105—The New Zealand Railways Corporation Restructuring Act 1990:
-So much of the Second Schedule as relates to sections 103, 104, 106, 107, and 108 of the New Zealand Railways Corporation Act 1981.
+### New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Trustee Amendment Act 1988 (1988 No 119)
+
+*Amendment(s) incorporated in the Act(s).*
