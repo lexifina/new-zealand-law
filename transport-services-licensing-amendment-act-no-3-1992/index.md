@@ -1,0 +1,35 @@
+# Transport Services Licensing Amendment Act (No 3) 1992
+
+- Act 1992 No 109
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Application of Act to rail service operators](sections/0003-application-of-act-to-rail-service-operators.md)
+- [Section 4: Classes of transport service](sections/0004-classes-of-transport-service.md)
+- [Section 5: Transport services to be licensed](sections/0005-transport-services-to-be-licensed.md)
+- [Section 6: New sections inserted](sections/0006-new-sections-inserted.md)
+- [Section 7: Public notice to be given of application for certain licences](sections/0007-public-notice-to-be-given-of-application-for-certain-licences.md)
+- [Section 8: Grant of licence](sections/0008-grant-of-licence.md)
+- [Section 9: Rights of existing rail service operators](sections/0009-rights-of-existing-rail-service-operators.md)
+- [Section 10: Refusal to grant transport service licence](sections/0010-refusal-to-grant-transport-service-licence.md)
+- [Section 11: Certificate of knowledge of law and practice required for transport service operations](sections/0011-certificate-of-knowledge-of-law-and-practice-required-for-transport-se.md)
+- [Section 12: Area knowledge certificate required by taxi drivers](sections/0012-area-knowledge-certificate-required-by-taxi-drivers.md)
+- [Section 13: Drivers of small passenger vehicles and vehicle recovery service vehicles to hold photographic driver identification card](sections/0013-drivers-of-small-passenger-vehicles-and-vehicle-recovery-service-vehic.md)
+- [Section 14: Ambulance drivers](sections/0014-ambulance-drivers.md)
+- [Section 15: Operator of small passenger service vehicle to be member of approved taxi organisation](sections/0015-operator-of-small-passenger-service-vehicle-to-be-member-of-approved-t.md)
+- [Section 16: Approved taxi organisations](sections/0016-approved-taxi-organisations.md)
+- [Section 17: Requirements relating to approved taxi organisations](sections/0017-requirements-relating-to-approved-taxi-organisations.md)
+- [Section 18: Revocation of approval of approved taxi organisation](sections/0018-revocation-of-approval-of-approved-taxi-organisation.md)
+- [Section 19: Licence holder to notify changes to Secretary](sections/0019-licence-holder-to-notify-changes-to-secretary.md)
+- [Section 20: Goods service licence holder to display identification on vehicles](sections/0020-goods-service-licence-holder-to-display-identification-on-vehicles.md)
+- [Section 21: New sections inserted](sections/0021-new-sections-inserted.md)
+- [Section 22: Appeal to District Court](sections/0022-appeal-to-district-court.md)
+- [Section 23: Operation of unregistered service, etc.](sections/0023-operation-of-unregistered-service-etc.md)
+- [Section 24: Evidence and proof](sections/0024-evidence-and-proof.md)
+- [Section 25: Power to inspect records](sections/0025-power-to-inspect-records.md)
+- [Section 26: Regulations](sections/0026-regulations.md)
+- [Section 27: First Schedule amended](sections/0027-first-schedule-amended.md)
+- [Section 28: Second Schedule amended](sections/0028-second-schedule-amended.md)
+- [Section 29: Third Schedule amended](sections/0029-third-schedule-amended.md)
