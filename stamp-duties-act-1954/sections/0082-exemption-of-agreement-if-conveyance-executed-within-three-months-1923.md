@@ -1,0 +1,3 @@
+# Section 82: Exemption of agreement if conveyance executed within three months. 1923, No. 26, s. 92 1953, No. 54, s. 5(2)﻿(b)
+
+When an agreement of sale is carried into effect in whole or in part by the execution of an instrument of conveyance to the purchaser, which is executed and presented for stamping within three months after the execution of the instrument or earliest instrument of agreement of sale, the instrument of conveyance may be stamped with *ad valorem* duty as a conveyance on sale, and the instrument of agreement shall thereupon to the extent to which it has been so carried into effect become exempt from duty.

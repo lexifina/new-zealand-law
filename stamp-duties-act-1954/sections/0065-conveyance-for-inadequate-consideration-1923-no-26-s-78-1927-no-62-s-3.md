@@ -1,0 +1,5 @@
+# Section 65: Conveyance for inadequate consideration. 1923, No. 26, s. 78 1927, No. 62, s. 3 1945, No. 2, s. 12 1952, No. 33, s. 8(3)
+
+- **((1))** When a conveyance of property is made for a consideration which is inadequate having regard to the value of that property, the conveyance shall be deemed to be a conveyance on sale to the extent of that consideration, and also a voluntary conveyance to the extent of the value of the property after deducting the amount or value of the consideration.
+
+- **((2))** For the purposes of this section, and notwithstanding anything to the contrary in section sixty of this Act, a conveyance of land shall not be deemed to be made for an inadequate consideration merely because the amount of the consideration may be less than the value of the land as appearing in the district valuation roll or in a special valuation made by the Valuer-General under the said section sixty, if in any such case the Commissioner or a District Commissioner is satisfied that the actual consideration is not less than the fair market value of the property transferred.

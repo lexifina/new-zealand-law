@@ -1,0 +1,5 @@
+# Section 84: Agreement of sale to vest equitable interest in purchaser. 1923, No. 26, s. 96
+
+- **((1))** Every agreement of sale of any property shall for the purpose of conveyance duty be deemed to vest in the purchaser and in every assignee of the purchaser the equitable ownership of that property, subject to a charge securing the consideration payable to the original seller; and every assignment or contract of assignment of the benefit of an agreement of sale by the purchaser or an assignee of the purchaser shall be deemed accordingly to be an agreement of sale of that equitable interest, subject to such charge as aforesaid, and conveyance duty shall be computed and charged on every such assignment or contract of assignment accordingly.
+
+- **((2))** This section shall not apply to an assignment or contract of assignment of a mere option or right of purchase or acquisition, and every such assignment or contract of assignment shall be charged accordingly with conveyance duty in respect only of the consideration for the option or right of purchase or acquisition.

@@ -1,0 +1,3 @@
+# Section 4: Allowances for stamps destroyed by accident. 1923, No. 26, s. 18 1939, No. 10, s﻿.﻿4(2) 1953, No. 54, ss. 2,3(1)
+
+In pursuance of regulations under this Act the Commissioner or a District Commissioner may make allowances for stamps destroyed, spoiled, or wasted by accident or error or otherwise rendered unsuitable for the purpose for which they were issued (other than stamps used or intended to be used for the purposes of the Post and Telegraph Act 1928), by giving in exchange other stamps of the same value or by paying to the owner the amount thereof, with such deduction in either case as may be prescribed.

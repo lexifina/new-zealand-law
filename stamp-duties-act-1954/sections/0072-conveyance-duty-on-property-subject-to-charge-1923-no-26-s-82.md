@@ -1,0 +1,3 @@
+# Section 72: Conveyance duty on property subject to charge. 1923, No. 26. s. 82
+
+A conveyance whereby property is transferred to any person subject, whether certainly or contingently, to any mortgage, charge, or other security for money owing or to become owing shall, to the extent of the sum secured by the mortgage, charge, or security (together with the further consideration, if any, given for the property), be deemed to be a conveyance on sale; and the said sum shall be deemed to be the whole or part, as the case may be, of the consideration for the sale, and conveyance duty on the instrument of conveyance shall be computed and charged accordingly.

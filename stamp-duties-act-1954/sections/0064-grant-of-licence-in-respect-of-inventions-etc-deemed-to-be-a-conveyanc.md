@@ -1,0 +1,3 @@
+# Section 64: Grant of licence in respect of inventions, etc., deemed to be a conveyance. 1939, No. 38, s. 8
+
+For the purposes of this Part of this Act every instrument whereby any person is granted any right, privilege, or licence in relation to any invention, design, or trade mark, or in relation to any work in respect of which copyright subsists, or in relation to any trade secret or secret process, shall be deemed to be an instrument of conveyance of that right, privilege, or licence from the person by whom it is granted to the person to whom it is granted, and conveyance duty shall be charged and payable accordingly.

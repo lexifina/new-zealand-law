@@ -1,0 +1,3 @@
+# Section 50: Evidence inconsistent with instrument not admissible for purpose of exemption. 1923, No. 26, s. 62
+
+Save as otherwise expressly provided by this Act, no evidence shall be admissible for the purpose of exempting any instrument from any duty which appears to be payable in accordance with the terms of that instrument, or of reducing the amount of any such duty, if that evidence would be inconsistent with the terms of the instrument; and every instrument shall be charged with duty in accordance with the terms thereof, notwithstanding any facts or circumstances of which evidence is thus excluded.
