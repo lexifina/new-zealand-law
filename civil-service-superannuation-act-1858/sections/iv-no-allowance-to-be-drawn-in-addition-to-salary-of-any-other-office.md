@@ -1,0 +1,3 @@
+# Section IV: No allowance to be drawn in addition to salary of any other office.
+
+In case any Person enjoying any Superannuation or Retiring Allowance under this Act, shall be appointed to fill any office in any Public Department, every such Allowance shall cease to be paid for any period subsequent to such appointment, if the annual amount of the profits of the Office to which he shall be appointed, shall be equal to those of the office formerly held by him, and in case they shall not be equal to those of his former Office, then no more of such Superannuation Allowance shall be paid to him than what with his salary of his new appointment shall be equal to that of his former Office.

@@ -1,0 +1,4 @@
+# Section VII: Relief may be given to families of deceased government officers.
+
+Whenever any claim shall be made, within two years after his death, by the Widow, or on behalf of the children if their mother be dead, of any Officer, Clerk, or other Person employed by the General Government if such death shall take place while in the service of the General Government, it shall be lawful for the Colonial Treasurer under the Warrant of the Governor to pay to such Widow or Children, or to such Persons as the Governor may direct in trust on her or their behalf, such sum as the Governor in Council may fix:
+Provided always that the sum so paid to one Family shall not altogether exceed the Salary for one year drawn, to which such Officer, Clerk, or other Person was entitled immediately before his death.
