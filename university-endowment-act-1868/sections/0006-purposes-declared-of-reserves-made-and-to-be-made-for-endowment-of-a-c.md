@@ -1,0 +1,3 @@
+# Section 6: Purposes declared of reserves made and to be made for endowment of a Colonial University.
+
+The several parcels of land described in the Schedule hereto and all lands excepted and reserved from sale under the provisions of this Act hereinbefore contained shall be reserves for the endowment of such university institution or body corporate or collegiate as shall by any Act of the General Assembly of New Zealand be declared to be the Colonial University for the endowment whereof the lands described in the Schedule and other lands reserved under the provisions of this Act shall be deemed to have been made.

@@ -1,0 +1,3 @@
+# Section 9: Rents and profits how applied.
+
+All the net rents issues profits and proceeds arising from such lands and remaining after payment thereout of all necessary expenses attendant on the management and administration of such lands and all dividends and interest on such rents issues profits and proceeds shall be paid from time to time as the same shall arise into the branch of the Public Account called The Special Fund to the credit of an account to be called The Colonial University Account and all sums standing to the credit of the said last-mentioned account may be paid from time to time on the warrant of the Governor to the Trustees of the Colonial University Fund to be appointed as hereinafter mentioned.
