@@ -1,0 +1,3 @@
+# Section 5: Breach of enactment
+
+A contract lawfully entered into shall not become illegal or unenforceable by any party by reason of the fact that its performance is in breach of any enactment, unless the enactment expressly so provides or its object clearly so requires.
