@@ -1,0 +1,3 @@
+# Section 2: Governor may cancel existing grants and execute new grants.
+
+Prom and after a day to be fixed by the Governor in Council, and notified in the *New Zealand Gazette*, the Crown grants described in the First Schedule to this Act shall be cancelled and be of no effect; and it shall be lawful for the Governor on behalf of Her Majesty, in lieu of such grants so cancelled, to make and execute Crown grants of the pieces of land described in the Second Schedule hereto to the persons whose names are given in such Schedule opposite the descriptions of such pieces of land respectively, with under and subject to such restrictions and limitations as the Governor in Council shall think fit.
