@@ -1,0 +1,3 @@
+# Section 7: Governor to appoint Agents to borrow on short dated Debentures.
+
+In order to facilitate the conversion and consolidation of the public loans of the Colony and pending such consolidation to avoid the issue of long dated debentures Be it enacted that for the services and purposes specified in the Schedule B. to this Act it shall be lawful for the Governor of New Zealand to appoint an agent or agents who shall have full power and authority to borrow and raise any sum or sums of money not exceeding the sum of one million one hundred and fourteen thousand pounds and to take up the same sum or sums of money in debentures from time to time by the sale hypothecation or mortgage of such debentures as such agent or agents may deem expedient.
