@@ -1,0 +1,3 @@
+# Section 4: Certain portions declared vested in the Crown.
+
+Such of the said pieces of land so to be defined as are mentioned in the several paragraphs of the said agreement numbered respectively first second third fourth and fifth shall upon the Governor declaring by notice published in the *New Zealand Gazette* that such survey has been completed be deemed to be vested absolutely in Her Majesty and shall be dealt with in the same manner in all respects as other lands taken under the provisions of The New Zealand Settlements Act 1863 as amended by The New Zealand Settlements Act 1864 and The New Zealand Settlements Amendment and Continuance Act 1864 and The New Zealand Settlements Act Amendment Act 1866.

@@ -1,0 +1,3 @@
+# Section 2: Agreement between Government and claimants to land in a certain block taken under The New Zealand Settlement Act declared binding.
+
+The said agreement is hereby declared to be and to have been valid since the thirteenth day of June one thousand eight hundred and seventy and to be binding on the Government of New Zealand and all the persons whose names are stated in the said agreement and in the Schedule thereto and a copy of such agreement with such Schedule authenticated by the Secretary for Crown Lands shall be deposited in the Office of the Colonial Secretary and a copy thereof shall also he laid before Parliament in the next Session.
