@@ -1,0 +1,4 @@
+# Section 14: Owners of diseased cattle to be liable in damages to parties injured.
+
+Over and above any other penalty imposed by this Act and to which any person convicted of infringing the same shall be subjected, he shall also be liable to pay to the owner of any cattle to which any disease has been communicated by his unlawful act or omission such sum or sums of money, if demanded by the owner, as in the judgment of a Resident Magistrate or any two Justices of the Peace may be sufficient to reimburse such owner for any expense, loss, or damage which he may have in consequence incurrred or sustained, so that such sum or each of such sums shall not in any such case exceed the sum of one hundred pounds.
+But nothing in this Act shall be construed to limit or deprive any person suffering any such loss or damage of any remedy which he might have had at law or otherwise for recovering the same if this Act had not been passed.

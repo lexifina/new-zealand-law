@@ -1,0 +1,3 @@
+# Section 8: Diseased cattle not on owner's land or in any public road or place may be destroyed.
+
+If any diseased cattle are found on any land not lawfully in the occupation of the owner of such cattle, or on a public road, or within the limits of a hundred, or in any public yard or auction-yards, or in any slaughterhouse or yards attached thereto, any Inspector, if he shall think it necessary so to do, may cause such cattle or any of them to be destroyed, and such Inspector shall keep a correct account of the number and description of cattle so destroyed, and the expenses incurred by him in destroying them; and the amount of such expenses may be sued for and recovered by such Inspector from the owner of the cattle so destroyed in any Court of competent jurisdiction.

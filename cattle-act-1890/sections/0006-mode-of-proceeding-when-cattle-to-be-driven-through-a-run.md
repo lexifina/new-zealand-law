@@ -1,0 +1,6 @@
+# Section 6: Mode of proceeding when cattle to be driven through a run.
+
+Any person about to drive any herd of cattle through or across any lawfully occupied land or run, or through or across any hundred, shall give to the occupier of the land or run, or to one of the Wardens of the hundred, at least twenty-four hours’ previous notice in writing of the day on which such cattle are so to be driven, either by delivering such notice to him personally, or by leaving the same at the principal house or station on such land or run, indorsed with the words Cattle Notice on the cover or outside of such notice, with an adult inmate of such house or station, or, if no such inmate be found, leaving the same either within the said house or station if open, or below or affixed to the door thereof; and such notice shall set forth the brands on such cattle, as also the name of the owner; and such notice shall be renewed unless the cattle shall be so driven within the time above specified.
+
+Every person offending against the provisions of this enactment shall be liable to a penalty not exceeding fifty pounds, and such penalty shall be incurred and may be levied over and above any penalty incurred in virtue of any other provision herein contained:
+But nothing in this section contained shall apply or extend to working cattle or to milch cows.
