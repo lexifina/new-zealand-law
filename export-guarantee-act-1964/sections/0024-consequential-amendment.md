@@ -1,3 +1,7 @@
 # Section 24: Consequential amendment
 
-Part I of the Schedule to the Parliamentary Commissioner (Ombudsman) Act 1962 is hereby amended by inserting, after the words The Department of Statistics, the words The Export Guarantee Office.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 26 June 1975, by section 33(1) of the Ombudsmen Act 1975 (1975 No 9).

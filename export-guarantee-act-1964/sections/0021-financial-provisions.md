@@ -1,7 +1,10 @@
 # Section 21: Financial provisions
 
-- **((1))** Subject to the provisions of this Act, all money belonging to the Office shall be held in the State Insurance Account established under the State Insurance Act 1963 and the provisions of that Act, as far as they are applicable and with the necessary modifications, shall apply to the collection, disbursement, and investment of any such money and to the audit of the accounts of the Office.
+- **(1)** Subject to this Act, all money belonging to the Office shall be held in an account to be called the Export Guarantee Account with the Reserve Bank or any registered bank.
 
-- **((2))** Subject to such terms and conditions as the Minister of Finance may from time to time approve, the General Manager of the State Insurance Office may, without further authority than this section, from time to time advance from the State Insurance Account such amount as may be required for the conduct of the business of the Office.
+- **(2)** If at any time the money held in the Export Guarantee Account is insufficient to discharge the liabilities of the Office, the Minister of Finance shall, on such terms and conditions as he or she thinks fit and without further appropriation than this section, pay the amount of the deficiency out of a Crown Bank Account.
 
-- **((3))** If at any time the money held in the State Insurance Account on behalf of the Office is insufficient to discharge the liabilities of the Office, the Minister of Finance shall, on such terms and conditions as he thinks fit and without further appropriation than this section, pay the amount of the deficiency out of the Consolidated Revenue Account.
+## History
+
+- Section 21: substituted, on 28 June 1990, by section 5 of the Export Guarantee Amendment Act 1990 (1990 No 37).
+- Section 21(2): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

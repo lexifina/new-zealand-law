@@ -2,12 +2,16 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Committee” means the Export Guarantee Advisory Committee constituted under this Act:
+**financial year** means any period of 12 months ending with 31 December
 
-“Financial year” means any period of twelve months ending with the thirty-first day of December:
+**General Manager** means the General Manager of the Export Guarantee Office
 
-“General Manager” means the General Manager of the Export Guarantee Office appointed under this Act:
+**Minister** means the Minister of Finance
 
-“Minister” means the Minister of the Crown for the time being charged with the administration of the State Insurance Office:
+**the Office** means the Export Guarantee Office established under this Act.
 
-“The Office” means the Export Guarantee Office established under this Act.
+## History
+
+- Section 2 *Committee*: repealed, on 20 November 1989, by section 2(2) of the Export Guarantee Amendment Act 1989 (1989 No 115).
+- Section 2 *General Manager*: substituted, on 28 June 1990, by section 2(1) of the Export Guarantee Amendment Act 1990 (1990 No 37).
+- Section 2 *Minister*: substituted, on 1 August 1990, by section 2 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).

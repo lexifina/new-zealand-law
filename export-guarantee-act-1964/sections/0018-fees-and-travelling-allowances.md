@@ -1,5 +1,7 @@
 # Section 18: Fees and travelling allowances
 
-- **((1))** The Committee is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+*[repealed]*
 
-- **((2))** There shall be paid to the appointed members of the Committee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+## History
+
+- Section 18: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
