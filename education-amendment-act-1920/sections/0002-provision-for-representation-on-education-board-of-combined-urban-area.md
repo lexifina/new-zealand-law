@@ -1,0 +1,4 @@
+# Section 2: Provision for representation on Education Board of combined urban areas.
+
+When by the operation of an Order in Council under paragraph (c) of section two of the Education Amendment Act, 1919 (amending the definition of the term urban area), two or more urban areas are combined to form one such area the members of the Education Board for those urban areas in office on the coming into force of such Order in Council shall continue in office until the next genera] election of members, when so many of those members shall retire as shall be necessary to reduce the number of members for the combined urban area to one-half the number prescribed for that urban area by subsection three of section fifteen of the principal Act.
+If any question arises as to which members shall retire, the same shall be determined in the manner provided by subsection four of section sixteen of the principal Act.
