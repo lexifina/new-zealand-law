@@ -1,0 +1,7 @@
+# Section 52: Validating certain expenditure by Waitomo Electric-power Board.
+
+Whereas in anticipation of raising a special loan of twenty thousand pounds for the purpose of the erection of offices and showrooms in the Borough of Te Kuiti and Town District of Otorohanga, the purchase of static condensers, and reticulation, the Waitomo Electric-power Board borrowed the sum of ten thousand nine hundred and sixteen pounds two shillings and sixpence from its Power Fund, and expended the same for the purposes for which the said special loan was to be raised, and upon obtaining authority for and raising the said loan of twenty thousand pounds repaid out of the proceeds thereof the said sum of ten thousand nine hundred and sixteen pounds two shillings and sixpence previously advanced from its Power Fund as aforesaid:
+And whereas, although such expenditure was made in good faith, the same was in contravention of the provisions of the Local Bodies’ Loans Act, 1926, and it is desirable to validate the same:
+Be it therefore enacted as follows:—
+
+The payment by the Waitomo Electric-power Board out of the said special loan of twenty thousand pounds of the sum of ten thousand nine hundred and sixteen pounds two shillings and sixpence in repayment of moneys of that amount borrowed from the Power Fund of the Board before such special loan was authorized and raised is hereby validated and declared to have been lawfully made.
