@@ -1,0 +1,3 @@
+# Section XIV: Treasury Bills defaced to be exchanged for new ones.
+
+In case any of the Treasury Bills shall by any accident be defaced it shall be lawful for the Colonial Treasurer from time to time to cause a new Bill or new Bills to be made out in lieu of the Bill or Bills which shall be so defaced which Bill or Bills so defaced shall be cancelled and such Bill or Bills so to be made out in lieu thereof shall have a like currency and shall in all respects be subject to the same rules methods and continuance as the Bill or Bills so defaced and shall bear the same numbers dates and principal sums and carry the like interest as was borne and carried by the Bill or Bills so cancelled respectively.

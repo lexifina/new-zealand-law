@@ -1,0 +1,3 @@
+# Section II: How Bills to be made out and signed.
+
+All Treasury Bills which shall hereafter be made out under the authority of any Act or Acts of the General Assembly shall be prepared and made out at the Colonial Treasury in such method and form with or without coupons for the interest becoming due from time to time thereon for any time not less than three months and not exceeding five years and under such regulations as the Colonial Treasurer shall deem most safe and convenient and may contain one common sum or different sums in the principal moneys and every such Treasury Bill shall be signed by the Colonial Treasurer and shall be countersigned by the Comptroller or Deputy-Comptroller in his own name.

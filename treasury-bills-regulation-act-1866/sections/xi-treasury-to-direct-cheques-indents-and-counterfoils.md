@@ -1,0 +1,3 @@
+# Section XI: Treasury to direct cheques indents and counterfoils.
+
+All the said Treasury Bills shall be prepared and made out with such cheques indents or counterfoils as shall be directed by the Colonial Treasurer and the person or persons appointed or who shall be appointed to pay off the said Bills shall from time to time have the use and custody of the cheques indents or counterfoils from which the said Bills shall have been cut to prevent his or their being imposed upon by counterfeit or forged Bills and all the said cheques indents or counterfoils shall be delivered back into the Treasury when the said Bills shall have been paid off cancelled and discharged and the account thereof shall have been audited and allowed.
