@@ -1,0 +1,3 @@
+# Section 12: Power to pay over to local governing bodies.
+
+The moneys appropriated by this Act for the construction of public roads and such other public works as are usually constructed by or are under the control of local governing bodies may be paid over to such local governing body or bodies as the Minister in charge of the department in connection with which such roads or works are constructed determines, upon such terms and conditions as are agreed upon between such Minister and any such local governing body, to be expended by such body upon any of the works or services for which the same are appropriated by this Act; and the Colonial Treasurer shall make all such payments in accordance with any such agreement.
