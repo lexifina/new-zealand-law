@@ -1,0 +1,3 @@
+# Section 36: Town sections how put up to auction.
+
+Town sections may be put up to auction either by order of the Waste Lands Board or upon the application of some person who shall at the time of making such application deposit ten per cent of the upset price with the Receiver of Land Revenue Such deposits shall if no advance on the upset price be made be considered as the deposit upon the sale at such auction Provided that if any town sections put up within a defined block as specified in this section be not sold they may be purchased at any subsequent sitting of the Board at the upset price.

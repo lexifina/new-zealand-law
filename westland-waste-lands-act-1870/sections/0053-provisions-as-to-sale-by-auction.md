@@ -1,0 +1,3 @@
+# Section 53: Provisions as to sale by auction.
+
+The provisions of this Act in respect of the sale of town lands by auction shall apply *mutatis mutandis* to the sale by auction of suburban land except that the amount of deposit to be paid by the person upon whose application any suburban land shall be put up to auction or who shall at the auction be declared to be the highest bidder shall be twenty-five per centum of the upset price or of the purchase money realized at auction respectively and that the purchaser of any suburban land shall after payment of a deposit in respect thereof be allowed one month to pay the remainder of the purchase money.

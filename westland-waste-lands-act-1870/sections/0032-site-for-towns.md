@@ -1,0 +1,3 @@
+# Section 32: Site for towns.
+
+The sites of towns shall from time to time be determined by the Governor upon the recommendation of the County Council and shall be notified by Proclamation in the County of Westland *Gazette* and all sites for towns determined to be such sites before the coming into operation of this Act shall continue to be sites for towns as if determined hereunder Provided always that upon the recommendation of the County Council approved by the Waste Lands Board the Governor may withdraw any such lands as sites for towns or make such alterations in their boundaries as may be recommended as aforesaid.

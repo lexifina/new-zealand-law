@@ -1,0 +1,3 @@
+# Section 31: Ministers &c. may purchase land as sites for churches &c.
+
+Ministers or trustees of religious bodies shall after any land town suburban or rural is open for sale or selection be at liberty to apply to the Board for permission to purchase land not exceeding one acre in any town as sites for churches chapels schools or other buildings devoted to religious purposes and not exceeding ten acres in the case of suburban or rural land for burial-grounds or as sites for churches chapels or schools and upon any such application being approved of by the Board the applicants or other, persons on behalf of the religious body shall be permitted to purchase the land applied for at such rate as shall be fixed by the Board.

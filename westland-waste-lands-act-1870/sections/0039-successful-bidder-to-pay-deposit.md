@@ -1,0 +1,3 @@
+# Section 39: Successful bidder to pay deposit.
+
+The person who shall be declared the highest bidder at such auction shall immediately pay a deposit of ten per cent of the purchase money to the Receiver of Land Revenue and in default thereof the section shall be again immediately put up to auction Provided that if the person so declared to be the highest bidder shall have originally applied to have the land put up to auction and shall at the time of making such application have deposited ten per cent of the upset price with the Receiver of Land Revenue no further deposit shall be paid but such deposit shall be deemed to be the deposit required by this section.

@@ -1,0 +1,3 @@
+# Section 18: Chief Surveyor and assistants.
+
+There shall be a Chief Surveyor for the County who shall be appointed and removable from time to time by the Governor and shall hold his office during pleasure and as many Assistant Surveyors as shall be necessary who shall be appointed and removable by the Chairman of the County Council upon the recommendation of the County Council all of whom shall hold office during pleasure and the person acting as Chief Surveyor for the County immediately before the coming into operation of this section of this Act shall continue to act as Chief Surveyor of the County as if reappointed to such office by the Governor hereunder.

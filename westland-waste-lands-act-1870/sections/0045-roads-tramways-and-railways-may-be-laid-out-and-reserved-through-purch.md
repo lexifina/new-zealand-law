@@ -1,0 +1,3 @@
+# Section 45: Roads tramways and railways may be laid out and reserved through purchased land.
+
+Upon the survey of all lands sold as suburban or rural land there shall be added an amount equal to five per cent of the total average so sold for the purposes of roads tramways and railways and it shall be lawful for the Waste Lands Board at any time within five years from the date at which a Crown Grant shall have been or shall be issued for any land sold as suburban or rural land under this Act or any Act or Regulations repealed hereby to cause to be laid out and reserved through such lands such roads tramways or railways as such Board may think fit.

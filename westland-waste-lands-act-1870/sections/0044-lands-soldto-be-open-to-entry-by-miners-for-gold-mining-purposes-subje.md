@@ -1,0 +1,5 @@
+# Section 44: Lands soldto be open to entry by miners for gold-mining purposes subject to conditions.
+
+### Fourth Schedule.
+
+All suburban or rural lands (but not lands within any proclaimed township) sold under the provisions of this Act shall for the period of fourteen years after sale be open to entry by miners for the purpose of mining for gold subject to the provisions contained in the Regulations set forth in the Fourth Schedule hereto or to such other Regulations either additional to or amending or altering the Regulations in the said Fourth Schedule as may be made by the Governor in Council and the Governor is hereby authorized to make from time to time as he may think fit by Proclamation in the *New Zealand Gazette* Regulations additional to the Regulations set forth in the Fourth Schedule or altering or amending the same and for like purposes and it shall not be necessary in the Crown Grant of any such land to make any reservation or exception of such right of entry or other reference thereto.

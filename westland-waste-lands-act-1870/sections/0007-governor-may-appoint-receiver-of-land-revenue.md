@@ -1,0 +1,3 @@
+# Section 7: Governor may appoint Receiver of Land Revenue.
+
+It shall be lawful for the Governor from time to time to appoint in or for the County a Receiver or Receivers of Land Revenue as fully as if such County were a Province and any such Receiver or Receivers to remove from office at his pleasure and appoint another or others in the place of any Receiver or Receivers so removed and the person acting as Receiver of Land Revenue for the County immediately before the coming into operation of this section of this Act shall continue to act as Receiver of Land Revenue for the County as if reappointed in such office by the Governor hereunder.

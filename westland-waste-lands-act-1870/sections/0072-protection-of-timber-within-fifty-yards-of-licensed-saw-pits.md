@@ -1,0 +1,3 @@
+# Section 72: Protection of timber within fifty yards of licensed saw-pits.
+
+If any person duly licensed shall have established a saw-pit for the purpose of sawing timber no other person shall cut timber within fifty yards from such pit without the consent of the person first occupying such saw-pit Provided that if the person establishing such saw-pit shall not use the same and shall not cut timber within such distance as aforesaid from the pit for twenty-eight consecutive days it shall be lawful for any other holder of a license to enter thereupon and to cut timber as though such pit had not been established.
