@@ -1,0 +1,3 @@
+# Section X: Application of fees and fines.
+
+All fees for licenses fines and penalties arising and which may be received and recovered by virtue of the provisions of this Act shall be applied in the first instance in or towards defraying the salaries and expenses of the Ranger or Rangers to be appointed as aforesaid and subject thereto the balance if any shall be handed to the Treasurer of the Acclimatisation Society if any in the Province in which such fees or fines shall have been paid or recovered for the purposes of such Society and if there shall be no such Society shall be carried to the credit of the revenue of such Province.
