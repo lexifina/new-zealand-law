@@ -1,0 +1,3 @@
+# Section 18: Land may be transferred to corporate name.
+
+Upon production to any District Land Registrar in the Province of Otago appointed under The Land Transfer Act, 1870, or any amendment thereof, of a Crown grant certificate of title or other instrument, and a statutory declaration or transfer by at least three of the persons therein named, or by any three of the persons acting as deacons of any Court incorporated as aforesaid, to the effect that the land mentioned or referred to in any such instrument is held on behalf of such Court, such Registrar shall cause such land to be transferred to or vested in the said Court in the name and style mentioned in the certificate of incorporation.

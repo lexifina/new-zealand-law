@@ -1,0 +1,3 @@
+# Section 15: Property to become vested.
+
+Upon the issue of the certificate of incorporation of the members of any such Deacons’ Court, all property whether real or personal held by such members or any of them, or by any other person or persons on behalf of the congregation the members of the Deacons’ Court of which shall have been so incorporated, shall thereupon vest without any conveyance or other assurance in such members and their successors in office by the name or style mentioned in such certificate, upon and subject to such trusts and with and under the same powers of administration as may exist as regards such property respectively.

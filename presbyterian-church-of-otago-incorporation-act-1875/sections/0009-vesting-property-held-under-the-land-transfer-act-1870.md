@@ -1,0 +1,3 @@
+# Section 9: Vesting property held under The Land Transfer Act, 1870.
+
+Upon production to any District Land Registrar in the Province of Otago, appointed under The Land Transfer Act, 1870, or any amendment thereof, of a Crown grant certificate of title or other instrument, and a transfer or statutory declaration by at least three of the persons therein named, or by any three of the Trustees then acting under the said Act of 1866, to the effect that the land mentioned or referred to in any such instrument is held subject to the trusts or provisions of any of the said Acts or Ordinances, such Registrar shall cause such land to be transferred to or otherwise vested in the said Board.

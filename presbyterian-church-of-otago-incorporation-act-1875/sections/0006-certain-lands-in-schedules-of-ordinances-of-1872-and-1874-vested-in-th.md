@@ -1,0 +1,3 @@
+# Section 6: Certain lands in Schedules of Ordinances of 1872 and 1874 vested in the Board.
+
+The several parcels of land mentioned and described in the First and Second Schedules to The Dunedin Manse Reserve Ordinance, 1872, and in the First Fourth Fifth and Sixth Schedules to The Dunedin Presbyterian Church Lands Ordinance Amendment Ordinance, 1874, shall be and the same are hereby vested in the said Board, and shall be held upon the trusts and with and under the same powers of administration and management respectively as are recited and declared in the said Ordinances and The Dunedin Church Lands Ordinance, 1861, as regards such several parcels of land respectively.
