@@ -1,3 +1,0 @@
-# Clause 68: Restriction on taxation
-
-No taxation shall be imposed except by law.

@@ -1,9 +1,9 @@
 # Section 2: Interpretation and application
 
-- **((1))** In this Act—
+- **(1)** In this Act—
 
-  “The Constitution” means the Constitution of the Cook Islands, as set out in the Schedule to this Act:
+  **the Constitution** means the Constitution of the Cook Islands, as set out in the Schedule
 
-  “The Cook Islands” has the same meaning as in the Constitution.
+  **the Cook Islands** has the same meaning as in the Constitution.
 
-- **((2))** This Act shall be in force in the Cook Islands and, unless the context otherwise requires, shall apply to the Cook Islands only and not to New Zealand.
+- **(2)** This Act shall be in force in the Cook Islands and, unless the context otherwise requires, shall apply to the Cook Islands only and not to New Zealand.

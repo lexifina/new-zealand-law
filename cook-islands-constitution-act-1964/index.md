@@ -13,4 +13,4 @@
 
 ### Schedules
 
-- [Schedule : The Constitution of the Cook Islands](schedules/9999-the-constitution-of-the-cook-islands/index.md)
+- [Schedule: The Constitution of the Cook Islands](schedules/schedule-the-constitution-of-the-cook-islands.md)
