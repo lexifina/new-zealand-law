@@ -1,0 +1,6 @@
+# Section 7: Where land sold, road or street to give access to be dedicated to public use
+
+- **((1))** Section 125 of the principal Act is hereby amended by inserting in subsection (5) (as substituted by section 24 of the Public Works Amendment Act 1948), after the words permanently surface, the words to a reasonable standard.
+
+- **((2))** The said section 125 is hereby further amended by omitting from subsection (5) (as so substituted) the words For the purposes of this subsection a carriageway or footpath shall be deemed to be permanently surfaced if it has received a sealing coat of tar, bitumen, or other suitable material to the satisfaction of the local authority, and substituting the words Any owner aggrieved by the decision of a local authority in respect of any of the provisions of this subsection may appeal against the decision to the Town and Country Planning Appeal Board constituted under the Town and Country Planning Act 1953 within 21 days after the date on which he received notification of the decision.
+  Every such appeal shall be made and determined by the Town and Country Planning Appeal Board in the manner prescribed by the Town and Country Planning Act 1953 and the regulations for the time being in force under that Act, and the decision of the Appeal Board on any such appeal shall be final and conclusive.
