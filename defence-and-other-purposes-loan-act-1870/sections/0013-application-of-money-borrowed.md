@@ -1,0 +1,3 @@
+# Section 13: Application of money borrowed.
+
+All moneys raised under the authority hereinbefore contained shall and may be issued and applied to the purposes mentioned in this Act and in the First and Second Schedules hereto and as to purposes mentioned in the said Schedules such moneys shall be issued and applied in sums not exceeding the amounts in the said Schedules respectively provided In the event of any moneys authorized to be raised under this Act for Colonial Defence not being required for the purposes of Colonial Defence such moneys may be raised and applied for and towards the redemption of any Treasury Bills as in the Schedules mentioned.
