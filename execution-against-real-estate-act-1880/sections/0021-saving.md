@@ -1,0 +1,4 @@
+# Section 21: Saving.
+
+No such certificate shall be granted before the time at which execution could be issued out of the District Court or Resident Magistrate’s Court, as the case may be; and, if any execution against the goods and chattels shall have been issued out of such Court, no such certificate shall be granted until after the return of the warrant of execution; but if any execution against the person shall have been issued out of such Court no such certificate shall be granted at all; and after any such certificate shall have been granted no further proceeding shall be had or taken in such action in the District Court or Resident Magistrate’s Court, as the case may be:
+Provided that any judgment signed under the provisions of this Act may be set aside or amended by a Judge of the Supreme Court, upon such terms as to costs or otherwise as to him may seem just.

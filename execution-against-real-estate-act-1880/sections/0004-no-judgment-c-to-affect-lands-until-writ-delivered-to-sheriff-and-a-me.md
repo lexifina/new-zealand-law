@@ -1,0 +1,9 @@
+# Section 4: No judgment, &c, to affect lands until writ delivered to Sheriff and a memorial registered
+
+No judgment, rule, decree, or order of the Supreme Court already recovered, obtained, or made, or to be recovered, obtained, or made, shall bind or affect, or be deemed to have bound or affected, any lands, until a writ of execution shall be issued thereon; and no writ of execution issued on any such judgment, rule, decree, or order shall affect at law or equity any such lands in any manner whatsoever, unless the same execution be delivered to the Sheriff, or to such other person as is charged with the execution of the process of the Court for execution, and a memorial of such judgment, rule, decree, or order, certified by a Registrar or Deputy Registrar of the Supreme Court, shall have been registered in manner hereinafter mentioned, that is to say,—
+
+- **((a.))** Where the title to the land is under The Land Transfer Act, 1870, or any Act amending the same, such memorial shall be lodged with a District Land Registrar for the district in which such land is situated, and shall be entered as a charge against the land intended to be affected.
+
+- **((b.))** Where the title to the land has been brought under the operation of The Land Registry Act, 1860, such memorial shall be registered, in the form and manner prescribed by the rules in force for the time being regulating the procedure under the said Act, with the District Registrar of Land for the land registry district in which such land shall be situated, as a charge against land intended to be affected.
+
+- **((c.))** Where the title to the land shall not have been brought under The Land Transfer Act, 1870, or any Act amending the same, or The Land Registry Act, 1860, a memorial shall be registered with the Registrar of Deeds for the district in which such land shall be situate, according to the law for the time being in force for the registration of deeds.
