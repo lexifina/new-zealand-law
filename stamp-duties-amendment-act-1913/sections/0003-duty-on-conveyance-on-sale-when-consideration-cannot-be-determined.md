@@ -1,0 +1,3 @@
+# Section 3: Duty on conveyance on sale when consideration cannot be determined.
+
+When the value of the consideration, or of any part of the consideration, for a conveyance on sale is, in the opinion of the Commissioner, incapable of estimation, and there is no express provision in the principal Act applicable to the case, the Commissioner may assess the value of such consideration or of such part thereof at such sum as he thinks fit, but so that the duty or additional duty payable in respect of such a valuation shall in no case exceed five pounds, and the valuation so made by the Commissioner shall be final and conclusive.
