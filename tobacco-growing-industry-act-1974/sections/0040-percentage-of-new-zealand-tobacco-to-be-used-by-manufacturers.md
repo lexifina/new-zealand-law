@@ -1,0 +1,3 @@
+# Section 40: Percentage of New Zealand tobacco to be used by manufacturers
+
+No manufacturer shall manufacture, or cause or permit to be manufactured, any tobacco in any period of 12 months commencing on the 1st day of August in any year unless the whole of the raw tobacco, whether grown in New Zealand or elsewhere, delivered for use by that manufacturer in the manufacture of tobacco and cigarettes to the factory in a tobacco-manufacturing warehouse licensed under Part VI of the Customs Act 1966 during that period contains in the aggregate not less than 30 percent (or such other percentage as the Governor-General, by Order in Council, declares in respect of that period) by weight of tobacco grown in New Zealand.
