@@ -1,0 +1,3 @@
+# Section 8: Provisions in case of death &c of Trustees.
+
+Upon the death resignation or removal of any Trustee or Trustees so appointed as aforesaid it shall be lawful for the Governor to appoint another Trustee or Trustees in the place or stead of the Trustee or Trustees so dying resigning or being removed as aforesaid and every such appointment shall in like manner be notified in the *New Zealand Gazette* and all lands and property vested in any such Trustee or Trustees so dying resigning or being removed as aforesaid shall thenceforth vest in the surviving or continuing Trustee and such new Trustee or in Trustees who may be appointed in his or their place or stead as aforesaid as the case may require.
