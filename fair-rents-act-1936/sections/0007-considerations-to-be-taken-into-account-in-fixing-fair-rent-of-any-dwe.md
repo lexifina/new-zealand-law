@@ -1,0 +1,5 @@
+# Section 7: Considerations to be taken into account in fixing fair rent of any dwellinghouse.
+
+- **((1))** On the hearing of any application to fix the fair rent of any dwellinghouse to which this Act applies, the Magistrate shall have regard to the relative circumstances of the landlord and of the tenant, and, after taking such circumstances and all other relevant matters into consideration shall, subject to any regulations that may be made for the purposes of this Act, fix as the fair rent such rent as in his opinion it would be fair and equitable for the tenant to pay.
+
+- **((2))** Subject to any regulations as aforesaid, the fair rent fixed as aforesaid shall not exceed the basic rent, as defined for the purposes of section five hereof, or the rent (if any) payable as on the twenty-seventh day of November, nineteen hundred and thirty-five (whichever is the less), unless the Magistrate is satisfied, by evidence produced by the landlord, that in the special circumstances of the case it is fair and equitable that the fair rent should exceed such basic or other rent.
