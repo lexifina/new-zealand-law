@@ -1,0 +1,3 @@
+# Section 23: Foreign company to provide for registration of transfers of shares.
+
+From and after the first day of March, one thousand eight hundred and ninety-six, it shall be lawful for and the duty of every foreign company within the meaning of section three hundred and fifty-four of the principal Act, whether or not authorised so to do by its Act or charter of incorporation or by its articles or regulations, to make adequate provision for the registration in the colony of transfers of its shares, and the execution and issue in the colony of scrip certificates or other documents of title in respect of the shares so transferred.

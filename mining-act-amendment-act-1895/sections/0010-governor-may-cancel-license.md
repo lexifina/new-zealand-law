@@ -1,0 +1,3 @@
+# Section 10: Governor may cancel license.
+
+If, on a complaint lodged at any time during the continuance of the license in the Warden’s Court by any Inspector, or holder of a miner’s right, the Warden finds that the holder of an extended prospecting license has failed or neglected to faithfully comply with any of the terms or conditions on his part subject to which it is granted, the Warden shall report thereon to the Governor, who, in his discretion, may cancel the license by notification in the *Gazette*, and thereupon all the rights and privileges of the holder shall cease and be deemed forfeited.

@@ -1,0 +1,3 @@
+# Section 18: Warden may then record forfeiture, or postpone and give notice.
+
+Upon the hearing of any application for the ground which has been forfeited under the provisions of section sixteen hereof, the Warden may hear and determine any objection to such application, or in the case where no objection is made the Warden may, on his own motion, postpone the application for any period not exceeding fourteen days, and direct that in the meantime a notice be advertised in the name of the Warden, but at the cost of the applicant, calling on the alleged defaulting holder of such claim, special claim, or licensed holding to appear at the adjourned-hearing and show cause why the forfeiture should not be recorded.
