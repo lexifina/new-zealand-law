@@ -1,0 +1,3 @@
+# Section 7: Bank to come into existence when capital subscribed.
+
+After the full amount of the capital of the Reserve Bank has been subscribed, the Minister of Finance shall give public notice of the fact of such subscription in the *Gazette* and in such other manner as he thinks fit, and on a date to be specified by the Minister by such notice in the *Gazette* the shareholders of the Reserve Bank shall become a body corporate, with perpetual succession and a common seal, and shall be capable of holding real and personal property, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer.

@@ -1,0 +1,4 @@
+# Section 11: Moneys payable to Bank by Minister may be paid in cash or Government securities.
+
+Any payments required to be made to the Reserve Bank by the Minister of Finance under any of the foregoing provisions of this Act may be made without further authority than this section out of any balances in the Public Account, and shall be regarded as investments, without interest, of such balances made under section thirty-nine of the Public Revenues Act, 1926, or the Minister may, in his discretion, meet such payments wholly or in part by delivery to the Bank of Government securities of a face value equivalent to the amount of such payments and bearing interest at the then current nominal rate offered for new issues in New Zealand of Government securities.
+The Minister is hereby empowered to create and issue Government securities, for the purposes contemplated by this section, under and subject to the provisions of the New Zealand Loans Act, 1932.
