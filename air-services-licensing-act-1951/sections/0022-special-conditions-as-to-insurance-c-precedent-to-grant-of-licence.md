@@ -1,0 +1,3 @@
+# Section 22: Special conditions (as to insurance, &c.) precedent to grant of licence.
+
+The Licensing Authority may, before granting any licence, or the renewal of any licence, call upon the applicant for the licence or renewal (whether or not at the time of making the application he was actually carrying on the service to which it relates) to furnish to the satisfaction of the Licensing Authority proof that his liability which may arise out of or in connection with the operation of the service in respect of the death of or bodily injury to any person and in respect of loss of or damage to any property is covered by insurance or otherwise to such extent as the Licensing Authority deems reasonable, having regard to the nature and extent of the service.
