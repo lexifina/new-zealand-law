@@ -1,0 +1,5 @@
+# Section 20: Employment may be deemed continuous if worker dismissed and re-employed within one month
+
+- **((1))** If the employment of any worker is terminated and the worker is again employed by the same employer at any time within one month after the date of the termination of the employment, the employment of the worker shall for the purposes of section 11 of this Act and for calculating holiday pay be deemed to have continued as if the termination had not occurred, unless an Inspector of Factories certifies in writing that he is satisfied that in terminating the employment the employer acted in good faith and not for the purpose of evading or attempting to evade any obligation imposed by this Act or any payment required to be made under it.
+
+- **((2))** Any employer or worker affected by any determination of an Inspector of Factories under this section may, at any time within 14 days after the communication to him of the Inspector’s determination, appeal in the prescribed manner to the Arbitration Court, and the decision of the Court shall be final and binding on all parties.
