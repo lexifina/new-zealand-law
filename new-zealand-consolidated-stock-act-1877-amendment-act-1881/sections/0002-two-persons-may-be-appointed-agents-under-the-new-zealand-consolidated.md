@@ -1,0 +1,3 @@
+# Section 2: Two persons may be appointed Agents under The New Zealand Consolidated Stock Act, 1877.
+
+Notwithstanding anything in The New Zealand Consolidated Stock Act, 1877, contained, the Governor in Council may appoint only two persons to be the Agents for the purposes of such Act, who shall have, exercise, and perform all the powers, authorities, or duties by such Act given to, vested in, or imposed upon the Agents appointed under the ninth section of such Act; and, throughout such Act, the words the Agents shall be deemed to refer to and include the two persons hereby authorized to be appointed to be the Agents for the purposes of such Act.
