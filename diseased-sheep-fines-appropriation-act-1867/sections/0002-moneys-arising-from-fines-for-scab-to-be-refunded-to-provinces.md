@@ -1,0 +1,3 @@
+# Section 2: Moneys arising from fines for scab to be refunded to Provinces.
+
+All moneys which shall from and after the passing of this Act arise from fines and penalties inflicted upon owners of sheep or any other persons whatsoever under or by virtue of any Act or Ordinance of any Provincial Legislature providing for the prevention of the introduction or the spread of disease in sheep and for the cure and remedy thereof or any like purposes shall be taken and deemed to be Provincial Revenue of the Province in which the same shall have arisen and shall be paid over to the Provincial Account of such Province.
