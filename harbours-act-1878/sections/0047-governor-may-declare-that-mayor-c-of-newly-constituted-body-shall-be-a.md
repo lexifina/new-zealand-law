@@ -1,0 +1,3 @@
+# Section 47: Governor may declare that Mayor &c., of newly-constituted body shall be a member of Board.
+
+When any local governing body or association shall become incorporated with some other body or association, or shall cease to exist, the Governor in Council may in like manner declare that any Mayor, Chairman, or other chief presiding officer of such newly-constituted body or association shall take the place of any Mayor, Chairman, or other officer of the body or association becoming incorporated or ceasing to exist, and who by virtue of his office was entitled to be a member of the Board.

@@ -1,0 +1,6 @@
+# Section 150: Land reclaimed to be under control of local governing body.Power to take streets through same and lay down drains.
+
+Whenever any land, adjacent to any land under the jurisdiction or control of a local governing body, has been reclaimed from the sea, so much thereof as has been reclaimed shall be and become subject to the jurisdiction of such body, who shall, if the land has been reclaimed for building purposes, have power at all times, and from time to time, to take and lay out roads, streets, and drains on and through any part of the land so reclaimed, without making any compensation to the Board in respect thereof:
+Provided always that the position of the roads, streets, and drains shall only be fixed with the consent of the Harbour Board, and, in the event of the local governing body and Harbour Board disagreeing, then by the Minister:
+Provided further that streets or roads shall not, without the consent of the Harbour Board, be more than ninety-nine feet nor less than sixty-six feet in width:
+And provided further that no drainage works shall be allowed that will interfere with any works carried on by any Harbour Board and sanctioned by a Minister, without the consent of the Harbour Board or the Minister.

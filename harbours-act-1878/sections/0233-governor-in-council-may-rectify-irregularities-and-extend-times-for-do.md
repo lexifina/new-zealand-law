@@ -1,0 +1,3 @@
+# Section 233: Governor in Council may rectify irregularities, and extend times for doing acts, &c.
+
+In any case in which, by any misadventure or accident, anything is at any time done after the time required by this Act, or is otherwise irregularly done in matter of form, the Governor may, by Order in Council duly gazetted, from time to time make provision for any such case, or may extend the time within which anything is required to be done, or may validate anything so done after the time required or so irregularly done in matter of form, so that the true intent and purpose of this Act may have effect.

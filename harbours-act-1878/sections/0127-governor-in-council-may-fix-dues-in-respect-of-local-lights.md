@@ -1,0 +1,3 @@
+# Section 127: Governor in Council may fix dues in respect of local lights.
+
+In respect of any harbour light, signals, buoy, or beacon, heretofore maintained by the Government of any province or of the colony, or by any Harbour Board, or which may hereafter, with the sanction of the Minister, be maintained, erected, or placed in any harbour by any Harbour Board, the Governor in Council may fix such dues to be paid by every ship which enters the harbour wherein such harbour light, or signals, or buoy, or beacon is situate, and which passes the said light, or signals, or buoy, or beacon, and derives benefit therefrom, as he may deem reasonable.

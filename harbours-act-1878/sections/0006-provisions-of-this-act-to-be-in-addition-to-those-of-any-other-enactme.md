@@ -1,0 +1,3 @@
+# Section 6: Provisions of this Act to be in addition to those of any other enactment for like purposes.
+
+The provisions of this Act respecting anything in the last preceding section mentioned shall be deemed to be in addition to, and not in substitution for or in restraint of, any other enactment, regulation, jurisdiction, right, power, or remedy for the like object; and all enactments, regulations, jurisdictions, rights, and remedies in this section mentioned or referred to shall remain operative, and be, as far as may be, as if this Act had not been passed, but so, nevertheless, that nothing herein shall be deemed to authorize that any person be sued or prosecuted twice in respect of the same matter.

@@ -1,0 +1,5 @@
+# Section 124: Settlement of dispute concerning dues or charges occasioned by distress.
+
+Where a difference arises concerning the amount of any dues payable, or of the charges occasioned by any distress, the person distraining may detain the ship, tackle, or goods distrained until such amount is ascertained by a Resident Magistrate’s Court, or until he is satisfied that sufficient security has been given for the payment of such amount when ascertained, and of the expenses arising from non-payment thereof.
+
+Such Court shall, upon application made for that purpose, determine such amount, and award such costs to be paid by either party to the other as the Court thinks reasonable.

@@ -1,0 +1,3 @@
+# Section 89: Penalty on pilot obtaining charge of a ship by misrepresentation.
+
+If any person, by any misrepresentation of circumstances upon which the safety of a ship may depend, or by using a license to which he is not entitled, becomes employed or endeavours to become employed to pilot such ship, or enables or endeavours to enable any other person to be so employed, or obtains or endeavours to obtain for himself or any other person the charge of such ship, be shall, in addition to any liability for damages, incur a penalty not exceeding one hundred pounds, and shall also be liable to suspension or dismissal by the authority by whom be is licensed or appointed.

@@ -1,0 +1,3 @@
+# Section 23: Retirement and reappointment of members appointed by Governor.
+
+All members of such Boards who may have been appointed by the Governor in Council, or by the Governor, or by a Superintendent of any province formerly existing, shall, on such second Monday in February, one thousand eight hundred and seventy-nine, go out of office; and the Governor shall make fresh appointments of the same or such other persons as he thinks fit and as the case may require; and the persons so appointed shall hold office for the period of three years from the first day of July, one thousand eight hundred and seventy-eight, in the manner hereinbefore prescribed.

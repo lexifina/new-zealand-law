@@ -1,0 +1,3 @@
+# Section 158: Provisions for preventing deviation of works along sea or tidal river without consent of Governor in Council.
+
+Where a work which has been or may hereafter be made or constructed by a Harbour Board skirts a public navigable tidal water, the work shall not deviate from the continuous lines thereof marked on the plan deposited at the office of the Marine Department, even within the limits of deviation, if any, shown on that plan, in such manner as to diminish the navigable space, without the previous consent of the Governor in Council, otherwise than in such manner as may be expressly authorized by the Governor in Council.

@@ -1,0 +1,3 @@
+# Section 135: Power to grant public reserves or other lands under any Act or Ordinance still to subsist.
+
+Where authority has been given under any Act or Ordinance to the Governor or to the Superintendent of a province to grant or convey to a Harbour Board constituted under any such Act or Ordinance any public reserves or other lands, either absolutely or upon any terms or conditions, the power to make such grant or conveyance shall, notwithstanding the repeal of any such Act or Ordinance, vest in and may be exercised by the Governor in respect of the Harbour Board constituted under this Act in the place of such first-mentioned Board.

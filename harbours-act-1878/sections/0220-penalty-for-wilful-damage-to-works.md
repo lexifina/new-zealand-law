@@ -1,0 +1,3 @@
+# Section 220: Penalty for wilful damage to works.
+
+If any person wilfully breaks, throws down, destroys, or in any wise damages or injures any wharf, shed, roadway, building, or other harbour work whatsoever, or any part thereof, constructed or in course of construction by or under the authority of Her Majesty or of the Government of the colony, or any Harbour Board, every person so offending for every such offence shall be guilty of a misdemeanour, and this provision shall not interfere with any other Statute or law applicable to any such offence, so as any person offending be not punished twice for the same offence.

@@ -1,0 +1,3 @@
+# Section 43: Disqualification of members.
+
+If any member shall become interested, either solely or jointly with any other person, in any contract with the Board otherwise than as a member of any incorporated or registered company or of any body corporate, or be adjudicated a bankrupt or insolvent, or take the benefit of or be brought under the operation of any Act relating to bankrupt or insolvent debtors, or become in any manner disqualified under this Act to be a member of the Board, or be absent without leave of the Board from four consecutive meetings thereof, or be convicted of treason, felony, perjury, or any infamous crime, he shall immediately cease to be a member of the Board.

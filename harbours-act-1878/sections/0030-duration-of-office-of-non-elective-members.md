@@ -1,0 +1,3 @@
+# Section 30: Duration of office of non-elective members.
+
+All persons who may be nominated or appointed by the Governor in Council or by the Governor to be members of a Board shall hold office for a period of two years, to be computed from the first day of July in the year in which the Board shall be constituted; and, in case any of such members shall cease to hold office under the provisions of this Act, the person nominated or appointed in lieu of the member so ceasing to hold office shall hold office so long as the vacating member would have held the same if he had not ceased to be a member.

@@ -1,0 +1,4 @@
+# Section 78: Master or mate may be examined and passed for the purpose of receiving a pilotage certificate.
+
+The master or mate of any colonial trading vessel may, upon giving due notice, apply to any Harbour Board to be examined as to his capacity to pilot the ship of which he is master or mate, or any other ship or ships, within any part of the district over which such Harbour Board has jurisdiction, and such master or mate shall, if such Harbour Board thinks fit, thereupon be examined by the Harbourmaster or by such other competent person or persons as may be appointed for this purpose by the Harbour Board.
+If such person is found competent, such Harbourmaster shall report to the Harbour Board that the said master or mate has passed such examination, or that he is competent to pilot the ship of which he is master or mate, and the ship or ships specified in such report, within the limits described therein, such limits to be within such jurisdiction as aforesaid.

@@ -1,0 +1,3 @@
+# Section 120: Liability for dues payable for goods.
+
+The following persons shall be liable to pay the dues payable in respect of any goods carried in any ship—that is to say, the owner of such goods, and also any consignor, consignee, shipper, or agent for the sale or custody of such goods, and also any person entitled either as owner or agent for the owner to the possession of such goods.

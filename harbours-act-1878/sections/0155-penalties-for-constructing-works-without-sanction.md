@@ -1,0 +1,3 @@
+# Section 155: Penalties for constructing works without sanction.
+
+If any such Board, body, or person, or any person by the authority or request of any such Board, body, or person, shall construct, erect, or attempt to construct or erect any such work, pile, or structure as aforesaid, without having obtained the sanction of the Governor in Council as hereinafter provided, the Board, body, or person so offending shall be liable to a penalty not exceeding one hundred pounds, and, for every day that any such work or structure shall be allowed to remain after notice to remove the same has been given by or on behalf of the Minister, a further penalty not exceeding ten pounds.
