@@ -1,0 +1,3 @@
+# Section 1: Persons named in Schedule to be naturalized.
+
+Be it enacted that all and singular the persons who are particularly described in the Schedule hereunto annexed, and who have from time to time been declared, by virtue of the above-mentioned Ordinance, to come within the operation of the same, shall be to all intents and purposes whatsoever, within the Islands of New Zealand, deemed and taken to be and to have been, from the dates set opposite to their names respectively, and in the absence of such dates from the date of the passing of this Ordinance, natural born subjects of Her Majesty, as if they had been respectively born within the realm of England.

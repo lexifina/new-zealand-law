@@ -1,0 +1,4 @@
+# Section 2: Persons declared to come within operation of this Ordinance by Proclamation, to be deemed, until next Session of General Legislature, natural born subjects.
+
+And whereas there are certain other persons resident in New Zealand whom it is expedient to relieve from the disabilities to which aliens are by law subject, but whose names and description have not been accurately ascertained:
+Be it enacted that all and singular the persons who shall be declared to come within the operation of this Ordinance by any Proclamation to be issued in that behalf by His Excellency the Governor-in-Chief, shall be deemed and taken, until the next Session of the General Legislature, within the Islands of New Zealand, to be natural born subjects of Her Majesty, as fully to all intents and purposes as if their names had respectively been inserted in the Schedule hereunto annexed.
