@@ -1,0 +1,3 @@
+# Section 93: Default in payment of sinking fund contributions
+
+Without limiting the powers conferred on the Public Trustee by section twenty-three of the Public Trust Office Amendment Act 1913, where the local authority makes default for twenty-eight days in the full and punctual payment of any instalment of sinking fund, the Commissioners may recover the amount of that instalment as a debt due to them by the local authority, or the Supreme Court, on application by the Commissioners, may appoint a Receiver who, for the purpose of recovering the amount of that instalment, may exercise all the powers of a Receiver as if he had been duly appointed a Receiver under section ninety-four of this Act.

@@ -1,0 +1,3 @@
+# Section 94: Appointment of Receiver
+
+Without limiting any other remedies that are available to the holder, if the sum secured by any debenture or any coupon or any stock is not paid at the place where and the time when the same is payable, or at that place at any time thereafter, the holder of the debenture or coupon or, as the case may be, the registered holder of the stock may apply to the Supreme Court for relief under this Act; and the Court may, if satisfied of the truth of the matters alleged, appoint a Receiver of such part of the local fund or other property of the local authority as is liable under the provisions of this Act for the payment of the debenture or coupon or stock.

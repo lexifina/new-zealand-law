@@ -1,0 +1,7 @@
+# Section 121: Local authority may convert securities for which it has assumed liability
+
+- **((1))** Where the liability of any local authority in respect of any existing securities issued by it has, whether before or after the commencement of this Act, been transferred to or assumed by any other local authority, the last-mentioned local authority may convert those securities in accordance with the provisions of this Part of this Act as if it had issued them.
+
+- **((2))** Where any local authority that has issued any existing securities as aforesaid has, whether before or after the commencement of this Act, been indemnified by any other local authority against its liability in respect of those securities, the indemnifying local authority may convert the securities in accordance with the provisions of this Part of this Act as if it had issued them.
+
+- **((3))** Where pursuant to this section a local authority converts any securities issued by another local authority in respect of any loan, then, as from the date from which the conversion takes effect, the first-mentioned local authority shall be solely liable to the holder in respect of all the securities issued in respect of the same loan (whether the securities are converted in accordance with the foregoing provisions of this section or not), and the liability of the issuing local authority in respect of the securities, if not theretofore determined, shall thereupon be determined.

@@ -1,0 +1,5 @@
+# Section 119: Application to new securities of trusts, powers, etc., affecting existing securities
+
+- **((1))** Where any existing securities are converted into new securities, the new securities and the interest thereon shall, subject to the provisions of this Part of this Act, be subject to the same trusts, powers, rights, testamentary and other dispositions, provisions, and encumbrances as affect the securities so converted and the interest thereon respectively.
+
+- **((2))** In any Act or instrument passed or executed before the conversion of any existing securities into new securities, references to any securities that are existing securities so converted shall, unless the circumstances otherwise require, be construed as references to the new securities, and in the case of a testamentary instrument executed before the conversion of any existing securities into new securities, any disposition which but for the conversion would have operated as a specific bequest of any existing securities or of any interest therein shall be operative with respect to the new securities issued on the conversion as if they were the existing securities.

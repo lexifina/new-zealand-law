@@ -1,0 +1,3 @@
+# Section 92: Overdue interest, etc., to be recoverable with interest thereon
+
+In any case where default is made by a local authority in the full and punctual payment of any principal or interest or of any instalment of principal and interest of any special loan raised under this Part of this Act (including a loan to which Part IV or Part V of this Act applies) or under the corresponding provisions of any former Act, the amount in respect of which default has been so made, together with an additional charge computed at the rate of five per cent per annum of that amount, shall be recoverable from the defaulting local authority as a debt due to the debenture holder or, as the case may be, the registered holder of the stock.

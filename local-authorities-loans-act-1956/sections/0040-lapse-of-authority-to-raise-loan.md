@@ -1,0 +1,7 @@
+# Section 40: Lapse of authority to raise loan
+
+- **((1))** Where a local authority has received the sanction of the Local Authorities Loans Board to raise a special loan and no part of the loan is raised within three years after the date of the giving of that sanction, the authority shall lapse at the expiration of that period, and no proceedings shall thereafter be taken for raising the loan except after the local authority has again complied with the provisions of this Act for the raising of a special loan.
+
+- **((2))** Where a local authority has received the sanction of the Local Authorities Loans Board to raise a special loan and part only of the loan is raised within the period of three years after the giving of that sanction, the authority to raise the balance of the loan shall lapse at the expiration of ten years after the date of the giving of that sanction, and no proceedings shall thereafter be taken for raising the balance of the loan except after the local authority has again complied with the provisions of this Act for the raising of a special loan.
+
+- **((3))** The provisions of subsection two of this section shall apply with respect to every sanction to the raising of a special loan given by the Local Government Loans Board before the commencement of this Act as if that sanction had been given by the Local Authorities Loans Board on the date of the commencement of this Act.

@@ -1,0 +1,3 @@
+# Section 132: Validity of rates not to be questioned
+
+No objection shall be allowed in any Court to any rate purporting to have been made or levied by a local authority to secure the repayment of the principal and payment of the annual charges of any special loan raised under this Act or the corresponding provisions of any former Act; and no defence shall be heard by any Court on any claim for rates made or levied for such purposes if the defence alleges any irregularity in the proceedings for the pledging, making, or levying of the rates; nor shall any action or other proceeding be allowed by any Court for questioning the validity of any such rate, or for restraining the recovery thereof.
