@@ -1,0 +1,3 @@
+# Section 59: Treasury to keep cash-book and send copies to Audit Office.
+
+The Treasury shall keep a cash-book, and shall enter therein all the receipts and payments of public money as and when the Treasury receives the necessary accounts, vouchers, and other documents, and shall day by day send to the Audit Office a copy (to be called the cash sheet) of all entries in that cash-book of which a copy has not previously been sent by the Treasury to the Audit Office, together with all the said accounts, vouchers, and other documents relating thereto, including the daily statement prepared by the Receiver-General of all receipts, and the daily requisition prepared by the Paymaster-General of all payments and of transfers from one account to another.
