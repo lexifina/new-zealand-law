@@ -1,0 +1,3 @@
+# Section 6: Commissions to fix number of districts jointly, then to act separately.
+
+The Commissions shall sit together as a joint Commission for the purpose of fixing, in the manner and according to the basis prescribed by The Representation Act, 1887, the number of the districts for the North Island and for the Middle Island (including Stewart Island) respectively; but shall thereafter act separately and independently of one another, the duties and functions of the Commission for the North Island being confined to that Island, and those of the Commission for the Middle Island being confined to the Middle Island (including Stewart Island); and the provisions of The Representation Act, 1887, shall be construed accordingly.
