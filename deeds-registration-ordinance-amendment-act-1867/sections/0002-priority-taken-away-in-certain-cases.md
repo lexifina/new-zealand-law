@@ -1,0 +1,3 @@
+# Section 2: Priority taken away in certain cases.
+
+The priority given by the provision contained in the seventeenth section of the said Ordinance to any person claiming for valuable consideration shall be taken away both at law and in equity in case the person claiming such priority or his solicitor in the transaction giving rise to the deed or deeds under which such priority shall be claimed shall previous to the execution of such deed or deeds have been affected with actual notice of any prior deed or contract whether the same may or may not have been registered pursuant to the provisions of the said Ordinance or of any other Ordinance or Act for the time being in force in the Colony of New Zealand relating to the registration of deeds.
