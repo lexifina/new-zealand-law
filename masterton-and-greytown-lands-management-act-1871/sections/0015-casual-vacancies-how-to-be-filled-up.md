@@ -1,0 +1,3 @@
+# Section 15: Casual vacancies how to be filled up.
+
+If any of the Greytown Trustees shall die or by writing under his hand delivered to the Greytown Trustees at a meeting resign his office or cease for six calendar months to reside in the township of Greytown or become bankrupt or execute a deed of composition with his creditors or cease to be a Trustee from any other cause than that of going out of office by rotation the remaining Trustees shall within one month from the happening of such vacancy elect another Trustee in his place and every Trustee so elected shall continue in office so long as the person in whose place he is elected would have been entitled to continue in office.

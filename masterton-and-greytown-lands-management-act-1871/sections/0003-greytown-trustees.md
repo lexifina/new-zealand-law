@@ -1,0 +1,3 @@
+# Section 3: Greytown Trustees.
+
+With respect to the lands and hereditaments mentioned in the First Schedule all the estate and interest therein which was by The Wairarapa Town Lands Management Act 1870 vested in the persons mentioned in the second section of the said Act and all the estate and interest therein now vested in Charles Rooking Carter shall cease to be vested in those persons and the said Charles Rooking Carter respectively and shall on the passing of this Act vest without conveyance in Henry Humphrey Jackson Samuel Moles and Moritz Hirschberg all of Greytown as joint tenants in fee-simple all of whom as well as any future Trustees of the said lands and hereditaments under the provisions of this Act are in this Act called the Greytown Trustees.

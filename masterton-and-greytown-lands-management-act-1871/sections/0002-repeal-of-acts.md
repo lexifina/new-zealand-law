@@ -1,0 +1,3 @@
+# Section 2: Repeal of Acts.
+
+The Wairarapa Town Lands Management Act 1870 and two Acts of the Superintendent and Provincial Council of the Province of Wellington passed in the twenty-first Session of the said Council intituled respectively An Act to declare the Trusts of certain Lands in the Township of Masterton in the Wairarapa District and to provide for the appointment of Trustees therein and An Act to declare the Trusts of certain Lands in the Township of Greytown in the Wairarapa District and to provide for the appointment of Trustees therein are hereby respectively repealed Provided that all acts done under any of the Acts hereby repealed before the passing of this Act shall be as valid as if this Act had not been passed.

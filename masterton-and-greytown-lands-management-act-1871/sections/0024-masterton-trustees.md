@@ -1,0 +1,3 @@
+# Section 24: Masterton Trustees.
+
+With respect to the lands and hereditaments mentioned in the Second Schedule hereto all the estate and interest therein which was by The Wairarapa Town Lands Management Act 1870 vested in the persons mentioned in the second section of the said Act shall cease to be vested in those persons and shall on the passing of this Act vest without conveyance in Alfred William Renall Joseph Masters and Robert Hare all of Masterton as joint tenants in fee-simple all of whom as well as any future Trustees of the said lands and hereditaments under the provisions of this Act are in this Act called the Masterton Trustees.

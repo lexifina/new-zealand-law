@@ -1,0 +1,3 @@
+# Section 9: Minutes of meetings to be kept.
+
+Entries of all proceedings of the Greytown Trustees with the names of the members who attend each meeting shall be made in books to be provided and kept for that purpose under the direction of the Greytown Trustees and shall be signed by the members present or any three of them and all entries purporting to be so signed shall be received as evidence without proof of any meeting having been duly summoned or held or of the presence at any such meeting of the persons named in such entry as being present thereat or of the signature of any person by whom such entry purporting to be signed all which matters shall be presumed until the contrary be proved.
