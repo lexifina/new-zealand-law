@@ -1,0 +1,3 @@
+# Section 4: Application of former Acts.
+
+The Council of any borough may at any time by special order passed in manner provided by The Municipal Corporations Act, 1886, resolve that sections twenty-two to fifty-one, both inclusive, of The Rating Act, 1882, as amended by The Rating Act 1882 Amendment Act 1883, and The Rating Act 1882 Amendment Act, 1885, shall apply to the recovery of all rates then due or thereafter to be made for the purposes of such borough, and from and after the making of such special order the said sections as amended shall so apply, and the provisions of The Rating Act, 1876, The Rating Act Amendment Act, 1878, and The Rating Act 1876 Amendment Act, 1879, with respect to the recovery of rates shall thenceforth cease to apply to such borough.
