@@ -1,9 +1,9 @@
-# Schedule : Enactments amended consequent upon renaming of Board
+# Schedule : Enactments Amended Consequent Upon Renaming of Board
 
-*[repealed]*
+*Made under Section 4*
 
-*Made under s 4*
-
-## History
-
-- This schedule was repealed by section 11(4)(a) Maori Affairs Restructuring Act 1989 (1989 No 68).
+| Enactment | Amendment |
+| --- | --- |
+| 1935, No. 34—The Maori Housing Act 1935 (R.S. Vol. 8, P. 413) | By repealing the definition of the term Board in section 2, and substituting the following definition:“‘Board’ means the Board of Maori Affairs established by section 5 of the Maori Affairs Act 1953:”. |
+| 1953, No. 94—The Maori Affairs Act 1953 (R.S. Vol. 8, p. 13) | By omitting the words Maori Land Board wherever they occur, and substituting in each case the words Board of Maori Affairs, in each of the following provisions: subsection (4) of section 132a (as inserted by section 7 of the Maori Purposes Act 1960), subsection (3) of section 150 (as added by section 123 of the Maori Affairs Amendment Act 1967), subsection (1) of section 152 (as substituted by section 125(1) of the Maori Affairs Amendment Act 1967), subsection (3)﻿(a) of section 252 (as substituted by section 5(1) of the Maori Purposes Act (No. 2) 1973), subsection (1) of section 326, subsection (1) of section 380 (as substituted by section 11 of the Maori Purposes Act 1960), the proviso to subsection (5) of section 454 (as added by section 28 of the Maori Purposes Act 1959), subsection (10) of section 454 (as added by section 145 of the Maori Affairs Amendment Act 1967), subsection (1) of section 460a (as inserted by section 4 of the Maori Purposes Act 1980), and subsections (2) and (5) of section 464a (as inserted by section 5 of the Maori Purposes Act 1980). |
+| 1953, No. 95—The Maori Trustee Act 1959 (R.S. Vol. 3, p. 393) | By omitting the words Maori Land Board wherever they occur, and substituting in each case the words Board of Maori Affairs, in each of the following provisions: section 29, section 31, subsections (1) and (2) of section 32, subsections (1), (2), and (4) (as substituted by section 4 of the Maori Trustee Amendment Act 1962) of section 37, subsection (1) of section 38, subsection (1) of section 39, and subsections (1) and (4) of section 40. |

@@ -1,7 +1,3 @@
 # Section 8: Court may consider proposals for Maori reservations
 
-*[repealed]*
-
-## History
-
-- Section 8 was repealed, as from 1 July 1993, by section 362(2) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+Section 439a of the principal Act (as inserted by section 60 of the Maori Affairs Amendment Act 1974) is hereby amended by omitting from subsection (1) the word Minister where it secondly occurs, and substituting the word Secretary.

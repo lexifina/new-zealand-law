@@ -1,7 +1,5 @@
 # Section 7: Proceeds of alienation to be paid to Maori Trustee
 
-*[repealed]*
+Section 231 of the principal Act (as substituted by section 104 of the Maori Affairs Amendment Act 1967) is hereby amended by adding to subsection (2)﻿(c) the word ; or, and then adding the following paragraph:
 
-## History
-
-- Section 7 was repealed, as from 1 July 1993, by section 362(2) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+- **(“(d))** Is effected by a Maori incorporation.”

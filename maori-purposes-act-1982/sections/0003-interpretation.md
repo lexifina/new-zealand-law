@@ -1,7 +1,3 @@
 # Section 3: Interpretation
 
-*[repealed]*
-
-## History
-
-- Section 3 was repealed, as from 1 July 1993, by section 362(2) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+Section 2(2) of the principal Act is hereby amended by inserting in paragraph (e) (as added by section 3 of the Maori Purposes Act 1960), and also in paragraph (f) (as so added), after the words by an order of the Court in each case, the words or of a Registrar.

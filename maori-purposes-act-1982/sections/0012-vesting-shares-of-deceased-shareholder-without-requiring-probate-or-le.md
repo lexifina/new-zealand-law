@@ -1,7 +1,3 @@
 # Section 12: Vesting shares of deceased shareholder without requiring probate or letters of administration
 
-*[repealed]*
-
-## History
-
-- Section 12 was repealed, as from 1 July 1993, by section 362(2) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+Section 39(1) of the Maori Affairs Amendment Act 1967 is hereby amended by omitting the expression $1,000 in both places where it occurs, and substituting in each case the expression $10,000.

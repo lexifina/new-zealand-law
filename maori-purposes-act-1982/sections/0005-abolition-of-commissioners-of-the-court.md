@@ -1,7 +1,21 @@
 # Section 5: Abolition of Commissioners of the Court
 
-*[repealed]*
+- **((1))** Section 18 of the principal Act is hereby repealed.
 
-## History
+- **((2))** Section 19 of the principal Act is hereby amended—
 
-- Section 5 was repealed, as from 1 July 1993, by section 362(2) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
+  - **((a))** By omitting the words and Commissioners:
+
+  - **((b))** By omitting from the proviso the words or Commissioner.
+
+- **((3))** Section 21(6) of the principal Act (as substituted by section 2(1) of the Maori Purposes Act 1978) is hereby repealed.
+
+- **((4))** Section 55(1) of the principal Act is hereby amended by omitting the word , Commissioner,.
+
+- **((5))** Sections 69(1) and 70 of the principal Act are hereby amended by omitting the word Commissioner,.
+
+- **((6))** The Oaths and Declarations Act 1957 is hereby amended—
+
+  - **((a))** By omitting from section 22(2)﻿(b) the words or a Commissioner.
+
+  - **((b))** By omitting from the Second Schedule the words Commissioners of the Maori Land Court.
