@@ -1,0 +1,7 @@
+# Section 63: Chief Judge may refer matters in Schedule for report.
+
+- **((1))** The Chief Judge is hereby authorized to refer to the Native Land Court, or to a Judge or Commissioner thereof, for inquiry and report, the claims and allegations made by the petitioners in the petitions mentioned in the Schedule hereto.
+
+- **((2))** The Chief Judge may, upon such inquiry and report, make to the Native Minister such recommendation in any case as appears to accord with the equities of the case.
+
+- **((3))** The report and recommendation under this section shall be laid before Parliament on as early a date as possible, and shall stand referred to the Native Affairs Committee of the House of Representatives.

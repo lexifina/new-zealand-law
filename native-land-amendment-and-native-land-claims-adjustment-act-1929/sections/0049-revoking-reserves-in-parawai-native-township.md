@@ -1,0 +1,4 @@
+# Section 49: Revoking reserves in Parawai Native Township.
+
+The reservation of Section 27, Block I, Sections 5, 6, and 7, of Block II, and Sections 1, 2, 3, 19, 20, and 21, Block III, all situate in the Parawai Native Township, as public reserves under the provisions contained in the Native Townships Act, 1895, or any other statute in that behalf, is hereby revoked and cancelled, and the land comprised therein is hereby vested in the Maori Land Board of the district wherein such land is situate, and shall be deemed to be Native freehold land.
+The said land may be alienated by the said Board if it thinks it expedient so to do in the manner set out in section twenty-six of the Native Land Amendment and Native Land Claims Adjustment Act, 1923, and the Board may act upon any resolution of the assembled owners heretofore passed under the provisions of the said section twenty-six as if it had included and applied to the land mentioned in this section.

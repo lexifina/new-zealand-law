@@ -1,0 +1,3 @@
+# Section 27: Vested lands may be awarded to Crown on consolidation proceedings.
+
+The power to vest in the Crown any Native land or land owned by Natives for the purpose of carrying into effect any consolidation scheme within the meaning of section six or section seven of the Native Land Amendment and Native Land Claims Adjustment Act, 1923, or for any matter arising out of any such consolidation scheme, or for any of the purposes of section twenty-five of the Native Land Amendment and Native Land Claims Adjustment Act, 1927, may be exercised notwithstanding that the land is vested in a Maori Land Board under Part XIV or Part XV of the principal Act, or is vested in a corporate body under Part XVII of that Act.

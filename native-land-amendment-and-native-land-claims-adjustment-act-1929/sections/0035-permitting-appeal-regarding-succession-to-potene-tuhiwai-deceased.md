@@ -1,0 +1,4 @@
+# Section 35: Permitting appeal regarding succession to Potene Tuhiwai (deceased).
+
+Notwithstanding the time has expired for appealing against an order of the Court dated the eighteenth day of April, nineteen hundred and twenty-nine, respecting the will of Potene Tuhiwai (deceased), and orders of the Court dated the twenty-fourth day of April, nineteen hundred and twenty-nine, granting succession in respect of the interest of the said Potene Tuhiwai (deceased) in various lands, the Native Appellate Court shall have jurisdiction to hear and determine appeals from the said orders or any of them if commenced by notice of appeal given in the prescribed manner within three months after the date of the passing of this Act.
+Every such appeal shall be subject in all respects to the Rules of Court.

@@ -1,0 +1,3 @@
+# Section 43: Permitting re-partition of Paeroa 2g Block.
+
+Notwithstanding anything contained in Part VI of the principal Act, the Court may, if it thinks it expedient so to do, cancel either wholly or in part the equitable partition orders made by the Court on the second day of December, nineteen hundred and thirteen, in respect of land situated in the Tairawhiti Native Land Court District and known as Paeroa No. 2g Block and may make another or other partition orders in lieu thereof, and may readjust the relative interests of the beneficial owners so far as may seem necessary and expedient or the circumstances of the case may require.
