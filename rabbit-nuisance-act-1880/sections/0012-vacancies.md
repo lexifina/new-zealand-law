@@ -1,0 +1,3 @@
+# Section 12: Vacancies.
+
+If any Trustee shall die, or by writing addressed to the Chairman shall resign his office as such Trustee, or shall cease to reside permanently in the colony, or shall absent himself from four consecutive meetings of such Trustees without leave being granted, or shall otherwise become incapable to act as such Trustee, the Governor may appoint a person in lieu of the Trustee so dying, resigning, ceasing to reside, absenting himself, or otherwise becoming incapable to act as aforesaid; and the person so appointed shall hold office as Trustee for the period or residue of the period his predecessor in such office would have held the same had be remained a member.

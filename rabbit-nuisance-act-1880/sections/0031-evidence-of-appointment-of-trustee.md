@@ -1,0 +1,3 @@
+# Section 31: Evidence of appointment of Trustee.
+
+Whenever under the provisions of this Act the Trustees, by themselves or their duly-authorized agents, shall have entered upon lands for the destruction of rabbits, which destruction has been neglected by the persons in possession of the same, the landowners having so neglected shall be liable to the Trustees for the net cost incurred from time to time in the process; the amount so due may be recovered in any Court of competent jurisdiction in the manner provided by The Rating Act, 1876, for which purpose Boards of Trustees shall be local bodies.

@@ -1,0 +1,5 @@
+# Section 15: Trustees to hear and determine objections.
+
+The Trustees, or a majority of them, on the day fixed for hearing objections, shall hear and determine all objections, and may alter the list in respect of anything objected to, by correcting anything therein, or by inserting any matter therein, or erasing any matter therefrom, which it is proved to their satisfaction ought to be altered, inserted, or erased, as the case may be.
+The decision of the Trustees shall be final and without appeal.
+The list, when so corrected, shall be signed by the Trustees hearing such objections, or the majority of them, and when so signed shall, for the purpose of this Act, be conclusive evidence that the persons named therein are landowners, and of the quantity of land held, occupied, or owned by such landowners, and such list shall come into force immediately after the same is so signed, and shall be the landowners’ list for the district until a new landowners’ list comes into force in like manner.

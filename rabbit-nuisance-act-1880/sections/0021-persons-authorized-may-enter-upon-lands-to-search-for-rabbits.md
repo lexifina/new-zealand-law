@@ -1,0 +1,4 @@
+# Section 21: Persons authorized may enter upon lands to search for rabbits.
+
+It shall be lawful for any person authorized in writing in that behalf by the Trustees, after having given notice, to enter upon any lands within such district at any reasonable hour in the daytime, whether enclosed or not, for the purpose of ascertaining if any rabbits are thereupon, and no such person shall be deemed a trespasser by reason of such entry, or be liable for any damage thereby occasioned unless the same was occasioned by such person wilfully and without necessity:
+Provided that any person so authorized shall, upon demand from the owner or his agent, exhibit such written authority if required to do so; and if, being required, he shall fail to exhibit such authority, then he shall be liable to be deemed and to be dealt with as a trespasser.
