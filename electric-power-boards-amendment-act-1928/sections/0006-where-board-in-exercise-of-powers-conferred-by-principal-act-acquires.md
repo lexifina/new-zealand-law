@@ -1,0 +1,4 @@
+# Section 6: Where Board in exercise of powers conferred by principal Act acquires electric works from a local authority it may undertake the loan or other liabilities of that local authority in respect of such works.
+
+Where any Board has, whether before or after the passing of this Act, been empowered by the Governor-General, acting under section seventy-six of the principal Act, to acquire any electric works the property of a local authority, the Board may, with the consent of and subject to conditions approved by the Local Government Loans Board, and without further authority, assume the whole or any part of the outstanding liability of that local authority in respect of loans or otherwise in relation to such electric works.
+The power conferred by this section may be exercised notwithstanding that the powers of the Board to borrow money by way of bank overdraft may thereby be exceeded.
