@@ -1,0 +1,49 @@
+# Section 17: New heading and section 30A inserted
+
+The principal Act is amended by inserting, after section 30, the following heading and section:
+
+### “Prohibition on import of certain dogs
+
+## “30A: Prohibition on import of dogs listed in Schedule 4
+
+- **(“(1))** No person may import into New Zealand any dog that belongs wholly or predominantly to 1 or more breed or type of dog listed in Schedule 4.
+
+- **(“(2))** No person may import a dog into New Zealand unless the dog is accompanied by—
+
+  - **(“(a))** evidence of registration in New Zealand; or
+
+  - **(“(b))** an exempting statutory declaration.
+
+- **(“(3))** The exempting statutory declaration required by subsection (2)﻿(b) must also be accompanied by a veterinarian’s certificate in relation to the dog that—
+
+  - **(“(a))** is issued—
+
+    - **(“(i))** in the country from which the dog is imported or is to be imported; and
+
+    - **(“(ii))** by a veterinarian registered in that country; and
+
+    - **(“(iii))** before the arrival of the dog in New Zealand; and
+
+  - **(“(b))** is to the effect that to the best of the veterinarian’s knowledge and belief, the dog is not a dog listed in Schedule 4.
+
+- **(“(4))** Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+
+- **(“(5))** Subsection (1) does not apply in respect of—
+
+  - **(“(a))** any guide dog, hearing ear dog, or companion dog accompanying a blind or partially sighted person, a deaf or hearing impaired person, a person with any other disability, or a person genuinely engaged in training the guide dog, hearing ear dog, or companion dog; or
+
+  - **(“(b))** any dog—
+
+    - **(“(i))** that is kept, used, or certified for use by a specified agency; and
+
+    - **(“(ii))** is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency.
+
+- **(“(6))** In this section,—
+
+  “**dog** includes the embryo, ova, or semen of a dog that belongs wholly or predominantly to 1 or more breed or type of dog listed in Schedule 4
+
+  “**exempting statutory declaration**, in relation to any dog, means a statutory declaration—
+
+  - **(“(a))** that is made in New Zealand by or on behalf of the importer of the dog; and
+
+  - **(“(b))** that is to the effect that, to the best of the knowledge and belief of the importer of the dog or of the importer’s agent, the dog does not belong wholly or predominantly to 1 or more breed or type of dog listed in Schedule 4.”
