@@ -1,0 +1,3 @@
+# Section 3: Existing members of Senate.
+
+The persons who are the Fellows of the University on the first day of May, one thousand nine hundred and three (until which date vacancies may be filled by election under the principal Act in like manner in all respects as if this Act had not been passed), shall on the thirtieth day of June, one thousand nine hundred and three, cease to be Fellows or members of the Senate, but shall in the meantime and afterwards be eligible for appointment as members of the Senate; and the Chancellor and Vice-Chancellor then in office shall hold their respective offices until their successors are appointed as hereinafter provided.
