@@ -1,0 +1,6 @@
+# Section XXVI: Returning Officer to fix time and place for declaring Poll.
+
+The Returning Officer for each Electoral District, as soon as may be practicable after he shall have received the state of the Poll at all the Polling Places within the District, shall proceed to ascertain the numbers Polled for each Candidate at such Places collectively, and shall at the principal Polling Place of the District, and at a time to be fixed, of which at least forty-eight hours’ notice shall have been given in such manner as he may deem best calculated to give publicity to the same, publicly declare the persons found to have the greatest number of Votes, to be duly elected:
+Provided always that if the number of Votes for any two or more Candidates be equal, the Returning Officer shall then and there decide by his Casting Vote which of the Candidates shall be elected:
+Provided also, that no Returning Officer shall vote at any Election for the Electoral District of which he is Returning Officer except as aforesaid:
+Provided also, that it shall be lawful for any Deputy Returning Officer notwithstanding his acting as such, to vote as an Elector for any Electoral District for which he may be duly registered.

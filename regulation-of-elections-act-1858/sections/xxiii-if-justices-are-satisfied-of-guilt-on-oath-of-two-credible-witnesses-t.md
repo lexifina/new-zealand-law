@@ -1,0 +1,3 @@
+# Section XXIII: If Justices are satisfied of guilt on Oath of two credible witnesses, they are to commit for trial.
+
+If on the hearing of the said charge, the said two Justices shall be satisfied upon the evidence on Oath of not less than two credible witnesses, that the said person so brought before them has knowingly personated and falsely assumed to vote in the name of some other person within the meaning of this Act, and is not in fact the person in whose name he voted, or has offered to vote, then it shall be lawful for the said two Justices to commit the said offender to any gaol, to take his trial according to law, and to bind over the witnesses in their respective recognizances to appear and give evidence on such trial as in the case of other Misdemeanours.

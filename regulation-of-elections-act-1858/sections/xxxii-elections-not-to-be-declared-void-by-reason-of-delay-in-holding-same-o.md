@@ -1,0 +1,5 @@
+# Section XXXII: Elections not to be declared void by reason of delay in holding same or any formal impediment.
+
+And whereas divers of the Electoral Districts under this Act are far distant from the Seat of Government, and of great extent, and unforeseen difficulties or delays may arise in carrying into effect the several provisions herein contained with regard to Elections for the said Districts:
+Be it therefore enacted that within the period of forty days, before or after the day appointed for the holding of any Election, it shall be lawful for the Governor in Council, to extend the time allowed for the holding of such Election, or for the return of the Writ issued for the same notwithstanding the day may have passed on which such Writ shall be returnable, and to adopt, or cause to be adopted, such measures as may be necessary to remove any obstacle of a technical or formal nature by which the due course of any such Election may be impeded, and to supply any deficiency that may otherwise affect the same:
+Provided always, that any such measure so adopted by the Governor in Council, shall be duly notified in the *New Zealand Gazette*.

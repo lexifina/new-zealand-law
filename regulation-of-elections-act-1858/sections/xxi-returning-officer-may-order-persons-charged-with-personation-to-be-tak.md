@@ -1,0 +1,4 @@
+# Section XXI: Returning Officer may order persons charged with Personation to be taken in custody.
+
+If during the time any person shall be in any Polling Booth, any agent appointed in writing as aforesaid, by or on behalf of any Candidate, shall declare in writing to the Returning Officer or his Deputy that he verily believes and undertakes to prove that the said person is not in fact the person in whose name he assumes to vote, or to the like effect, then, and in such case, it shall be lawful for the said Returning Officer or his Deputy, and he is required, by word of mouth, to order any Constable (if any such be present) to take the person so assuming to vote into custody, which order shall be a sufficient warrant and authority to the said Constable for so doing:
+Provided always that if such Person shall insist on voting notwithstanding such charge of Personation is made against him, he shall be permitted to vote before he is removed.

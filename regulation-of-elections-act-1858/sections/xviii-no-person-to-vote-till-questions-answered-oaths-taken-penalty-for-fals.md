@@ -1,0 +1,3 @@
+# Section XVIII: No person to vote till questions answered & Oaths taken. Penalty for false answers or Oath.
+
+No person so required to answer any such Question or take any Oath as aforesaid shall be permitted to vote until he shall have answered such Question or taken such Oath; and if any person shall wilfully make a false answer to any such Question, or shall upon any such Oath wilfully swear falsely, such person shall be deemed guilty of a Misdemeanour, and on conviction of making such false answer shall be punished by fine and imprisonment with or without hard labour, for a term not exceeding two years, and on conviction of wilfully swearing falsely shall suffer the like penalties as persons convicted of wilful and corrupt perjury.
