@@ -1,0 +1,5 @@
+# Section 47: Execution of erroneous sentence or process.
+
+### 1893, No. 56, sec. 29
+
+If a sentence is passed or process issued by a Court having jurisdiction under any circumstances to pass such a sentence or issue such process, or if a warrant is issued by a Court or person having jurisdiction under any circumstances to issue such a warrant, the sentence passed or process or warrant issued shall be sufficient to justify the officer or person authorised to execute such warrant, and every gaoler and person lawfully assisting in executing or carrying out such sentence, process, or warrant, although the Court passing the sentence or issuing the process had not in the particular case authority to pass the sentence or to issue the process, or although the Court, Justice, or other person in the particular case had no jurisdiction to issue or exceeded its or his jurisdiction in issuing the warrant, or was at the time when such sentence was passed or process or warrant issued out of the district in or for which such Court, Justice, or person was entitled to act.

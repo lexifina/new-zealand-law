@@ -1,0 +1,5 @@
+# Section 48: Sentence or process without jurisdiction.
+
+### Ibid, sec. 30
+
+Every officer, gaoler, or person executing any sentence, process, or warrant, and every person lawfully assisting such officer, gaoler, or person, shall be protected from criminal responsibility if he acts in good faith, under the belief that the sentence or process was that of a Court having jurisdiction, or that the warrant was that of a Court, Justice, or other person having authority to issue warrants, and if it be proved that the person passing the sentence or issuing the process acted as such a Court under colour of having some appointment or commission lawfully authorising him to act as such a Court, or that the person issuing the warrant acted as a Justice or other person having such authority, although in fact such appointment or commission did not exist or had expired, or although in fact the Court or the person passing the sentence or issuing the process was not the Court or the person authorised by the commission to act, or the person issuing the warrant was not duly authorised so to act.
