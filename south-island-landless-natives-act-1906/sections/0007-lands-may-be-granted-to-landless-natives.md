@@ -1,0 +1,3 @@
+# Section 7: Lands may be granted to landless Natives.
+
+For the purpose of carrying out the intention of this Act, or in fulfilment of any contract, promise, agreement, or understanding in connection with the setting-apart of lands for landless Natives in the South Island, the Governor may from time to time execute warrants for the issue of Land Transfer certificates to all or any parts of the land heretofore selected and allocated in favour of any such landless Natives, or which may be subsequently selected for such purpose, to any person or persons whose names have been ascertained either in severalty or as tenants in common, and may fix the terms and conditions and the dates on which the legal estate therein shall respectively vest.

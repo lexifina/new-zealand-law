@@ -1,0 +1,3 @@
+# Section 11: Land may be leased by Governor.
+
+The Governor is authorised, after consultation with the Natives entitled to any of the sections or parcels of land allotted as aforesaid or which may be allotted hereafter, to lease any such lands on behalf of the Natives concerned to Europeans for any period not exceeding twenty-one years in possession and not in reversion, at the best improved rent obtainable at the time, subject to the payment of the value of any timber standing or growing thereon, the proceeds and rents to be paid and divided amongst the persons to whom such lands have been specially allotted in proportion to their respective acreage.
