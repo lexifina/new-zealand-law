@@ -1,0 +1,4 @@
+# Section 46: Marriage heretofore celebrated valid.
+
+Every marriage heretofore and prior to the sixteenth day of September, one thousand eight hundred and forty-seven, *bonâ fide* celebrated in New Zealand by any clergyman, minister, or other person, whether the same was so celebrated in any church chapel or building set apart for public worship, or other building or place, and every marriage heretofore since the sixteenth September, one thousand eight hundred and forty-seven, *bonâ fide* celebrated by any clergyman, minister, or other person, in accordance with the formalities prescribed by the said recited Ordinance No. VII. of Session VIII., shall be deemed as valid as if such marriage had been performed under the provisions of this Act:
+Provided always that nothing contained in this Act shall extend or be construed to extend to render valid any marriage in respect to which a lawful impediment may have existed at the time of such marriage.

@@ -1,0 +1,3 @@
+# Section 27: Marriages to be celebrated by ministers.
+
+Every Officiating Minister, and every Registrar, immediately after a marriage solemnized by him, or which may have taken place in his presence, shall register in a book to be kept for that purpose the several particulars relating to such marriage, according to the form in Schedule C to this Act annexed, and every such entry shall be signed by such Officiating Minister or Registrar, as the case may be, present at such marriage, and by the persons married, and by two witnesses, and shall be made in order from the beginning to the end of such book.

@@ -1,0 +1,3 @@
+# Section 21: The Registrar’s certificate to be delivered to the Officiating Minister.
+
+The Registrar’s certificate or certificates, as the case may be, shall, immediately before the solemnization of any marriage, be delivered by one of the persons about to be married to the Officiating Minister, or to the Registering Officer of the Society of Friends (commonly called Quakers) for the place where the marriage is solemnized according to the usage of the said Society, or to the officer of a Synagogue by whom the marriage is registered if the same shall be solemnized according to the usages of the people professing the Jewish religion; and in all other cases shall be delivered to the Registrar present at such marriage, as is hereinafter provided.
