@@ -1,0 +1,3 @@
+# Section VIII: Member and Officers bound by recognizance may apply for exemption.
+
+When any such Member or Officer as aforesaid being in attendance on Parliament shall have been bound by recognizance to prosecute or to give evidence at any Sitting of a Circuit Court or of any District Court to be holden during any Session of the General Assembly or within ten days before the commencement thereof or ten days after the termination thereof in any case of felony or misdemeanour such Member or Officer of the Legislative Council may apply to the Speaker thereof or being a Member or Officer of the House of Representatives may apply to the Speaker thereof to be exempted from such attendance on such Court.

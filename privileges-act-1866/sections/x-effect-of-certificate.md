@@ -1,0 +1,3 @@
+# Section X: Effect of certificate.
+
+On such certificate being presented to the Court in which the attendance of such Member or Officer is required he shall be thereby exempted from attending therein until ten days after the termination of the Session then being held and no proceedings civil or criminal shall be taken against such Member or Officer in respect of his non-attendance in obedience to such process or in pursuance of such recognizance, and the Court shall direct such postponement of trial or other proceedings and make such order as it shall seem convenient and just regard being had to such exemption as aforesaid.

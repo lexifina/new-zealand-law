@@ -1,0 +1,3 @@
+# Section XI: Service of process of Courts not of record to be void.
+
+If any person shall serve or cause to be served any summons or process issued out of any Court not of Record other than a summons or warrant on a charge of felony or misdemeanour upon any such Member or Officer as aforesaid or for such Member or Officer by sending leaving or delivering the same in any way which would otherwise be good service by law during any Session of the General Assembly or within ten days before the commencement or ten days after the termination of such Session such service shall be invalid and of none effect.

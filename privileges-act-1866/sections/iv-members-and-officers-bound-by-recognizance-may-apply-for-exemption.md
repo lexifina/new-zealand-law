@@ -1,0 +1,3 @@
+# Section IV: Members and Officers bound by recognizance may apply for exemption.
+
+When any such Member or Officer as aforesaid shall have been bound by recognizance to prosecute or to give evidence at any Sitting of a Circuit Court of the Supreme Court or of any District Court to be holden during any Session of the General Assembly or within ten days before the commencement thereof or ten days after the termination thereof in any case of felony or misdemeanour such Member or Officer may apply for exemption from attendance at such Court to a Judge of the Supreme Court or a Judge of the District Court as the case may be.

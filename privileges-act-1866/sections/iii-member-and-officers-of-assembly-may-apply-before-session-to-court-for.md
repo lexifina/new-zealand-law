@@ -1,0 +1,3 @@
+# Section III: Member and Officers of Assembly may apply before Session to Court for exemption from attendance therein.
+
+Whenever any Member of the Legislative Council or any Member of the House of Representatives or any of the Officers specified in the Schedule to this Act not being in attendance on Parliament shall be required by the process of any Court of Record to attend thereat personally either during any Session of the General Assembly or within ten days before the commencement thereof either as a party or a witness in any civil proceeding or as a witness in any criminal proceeding it shall be lawful for such Member or Officer to apply to the Court from which such process issued to be exempted from attendance on such Court.

@@ -1,0 +1,3 @@
+# Section IX: Speaker to make inquiry and grant certificate.
+
+On any such application to a Speaker as aforesaid unless it shall appear to his satisfaction on such inquiry as he may think fit to make into the circumstances of the case that the ends of public justice would be defeated or injuriously delayed or that irreparable injury would be caused to any party to proceedings in such Court of Record by the non-attendance of such Member or Officer in obedience to such process or in pursuance of such recognizance such Speaker shall grant a certificate under his hand to the effect that the attendance in the General Assembly of the Member or Officer therein named is required during the Session

@@ -1,0 +1,3 @@
+# Section VII: Member of Assembly may apply during Session to Speaker for exemption from attendance in civil Courts.
+
+Whenever any Member of the Legislative Council or any Member of the House of Representatives other than the Speakers thereof respectively or any such Officer as aforesaid being in attendance on Parliament shall be required by the process of any Court to attend thereat personally either as a party or a witness in any civil proceeding or as a witness in any criminal proceeding it shall be lawful for such Member or Officer being a Member or Officer of the Legislative Council to apply to the Speaker thereof or being a Member or Officer of the House of Representatives to apply to the Speaker thereof to be exempted from such attendance on such Court.

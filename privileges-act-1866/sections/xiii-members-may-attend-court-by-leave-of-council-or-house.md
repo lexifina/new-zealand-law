@@ -1,0 +1,3 @@
+# Section XIII: Members may attend Court by leave of Council or House.
+
+Nothing in this Act contained shall be construed to limit or abridge in any respect the power of the Legislative Council or of the House of Representatives to give leave to any of the Members or Officers of either House respectively to attend any Court in respect of which it may appear desirable to the Council or House as the case may be that such leave should be granted Provided always that any Member of either House having obtained leave of absence without any reference to the process of any Court shall so far as regards any Court not being a Court of Record but not as regards a Court of Record be considered as in attendance upon his duties in Parliament.
