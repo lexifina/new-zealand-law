@@ -1,0 +1,3 @@
+# Section 85: Receiver to give notice of intention to sell property charged by debenture.
+
+No receiver shall sell or make application to a Judge of the Supreme Court for an order to sell any portion of the Board’s property charged by any debenture unless and until he has first given notice in writing to the Governor of his intention to sell or to apply for such an order, and unless the Governor within three months next after the receipt of such notice either fails to give to such receiver notice of his intention to purchase or gives to such receiver notice in writing that it is his intention not to purchase.

@@ -1,0 +1,3 @@
+# Section 92: If Board fails to refund expenses incurred by Crown, property may be permanently retained.
+
+If the Board for the space of one year after the Governor has taken possession as aforesaid fails to repay all sums of public money which have been expended in or towards completing the railway and the equipment thereof, and all sums of public money which have been expended on the repair or management of the railway or in connection therewith in excess of the receipts therefrom, it shall be lawful for the Governor, at any time after the expiration of the one year, to give three months’ notice to the Board that he intends to permanently retain the railway as Government property.

@@ -1,0 +1,5 @@
+# Section 57: Powers of Board for purposes of construction of railway.
+
+- **((1.))** Subject to the provisions of this Act, the Board may exercise all or any of the powers hereby conferred by this Act for the construction of the railway, and may enter upon or cause to be entered upon all lands which it is authorized to use or acquire under this Act for the purpose of making such surveys as may be necessary, and, subject as aforesaid, may take and hold all the lands specified in the plan and book of reference and required for the railway along the line to be set forth and described as aforesaid, or within the limits of deviation, and may temporarily occupy and use such lands as may be necessary on either side of the railway during the construction thereof.
+
+- **((2.))** The Board shall be a local authority for all the purposes of the Public Works Act, 1908, and the railway and all works which the Board is authorized by this Act to undertake shall be deemed to be public works within the meaning of that Act.
