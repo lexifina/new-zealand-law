@@ -1,0 +1,4 @@
+# Section 5: Grants to be registered. Estate of grantees to be subject to instruments previously registered in Deeds Registry.
+
+All grants of such land shall be registered under the Act as soon as conveniently may be after the issue thereof in the Land Registry of the district in which the land granted is situate.
+Upon the registration of the grant and until the registration under the Act of some further dealing, the estate of the grantees under any grant already registered or to be registered shall be subject only to such estates and interests as may have been or may be created by any instruments executed subsequently to the ante-vesting date mentioned in such grant, and registered in the Deeds Registry against the land included in such grant prior to the registration of the grant under the Act.
