@@ -1,0 +1,3 @@
+# Section 8: Survey expenses of deviation may be charged to Part II.
+
+Notwithstanding anything contained in The North Island Main Trunk Railway Loan Application Act, 1886 (hereinafter referred to as the said Act), the cost and expenses of exploring for and surveying a line of railway from any point on the Foxton-New Plymouth Railway between Eltham and Waitara to any point on the route for the North Island Main Trunk Railway, as defined in the said Act, between Te Kuiti and Taumaranui, also of any survey of the necessary deviations to improve the gradients on the said Foxton-New Plymouth Railway between Marton and Eltham, may be charged against the votes appropriated for services payable out of moneys standing to the credit of Part II. of the Public Works Fund.
