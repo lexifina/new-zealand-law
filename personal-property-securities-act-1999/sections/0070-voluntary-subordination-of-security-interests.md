@@ -1,0 +1,11 @@
+# Section 70: Voluntary subordination of security interests
+
+- **((1))** A secured party may, in a security agreement or otherwise, subordinate the secured party’s security interest to any other interest.
+
+- **((2))** An agreement to subordinate a security interest is effective according to its terms between the parties and may be enforced by a third party if the third party is the person, or 1 of a class of persons, for whose benefit the agreement is intended.
+
+- **((3))** A security interest is not created only by an agreement or undertaking to postpone or subordinate the following:
+
+  - **((a))** The right of a person to performance of all or any part of an obligation to the right of another person to the performance of all or any part of another obligation of the same debtor:
+
+  - **((b))** All or any part of the rights of a secured party under a security agreement to all or any part of the rights of another secured party under another security agreement with the same debtor.

@@ -1,0 +1,3 @@
+# Section 72: Priority of security interest applies to all advances
+
+A security interest has the same priority in respect of all advances, including future advances.
