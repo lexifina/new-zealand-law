@@ -1,3 +1,7 @@
-# Section 3: Transfer of surplus in Consolidated Fund to National Development Loans Account.
+# Section 3: Transfer of surplus in Consolidated Fund to National Development Loans Account
 
-If the Minister of Finance is satisfied at any time that there are available in the Consolidated Fund moneys in excess of the amounts reasonably required for the purposes of that Fund, he may direct that the whole or any part of the excess be transferred from that Fund to the National Development Loans Account.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
