@@ -1,0 +1,3 @@
+# Section 9: Exemptions from the foregoing provisions.
+
+Nothing herein contained shall extend to the impression of any engraving or to the printing by letterpress of the name or the name and address or business or profession of any person and of the articles in which he deals or to any papers for the sale of estates or goods by auction or otherwise or to any bank note bill of exchange or promissory note or to any bond or other security for the payment of money or to any bill of lading policy of insurance letter of attorney deed or agreement or to any receipt for money or goods or to any warrant or proceeding in the Supreme Court or in any inferior Court or to any papers printed by the authority of any department of the Government of the Colony.
