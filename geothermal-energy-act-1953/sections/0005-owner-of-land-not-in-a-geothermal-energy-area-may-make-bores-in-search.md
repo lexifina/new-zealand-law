@@ -1,0 +1,6 @@
+# Section 5: Owner of land not in a geothermal energy area may make bores in search for geothermal energy.
+
+- **((1))** Subject to the provisions of this Act, the owner of any land which is not in a geothermal energy area, or any person allowed to do so by the owner of any such land, may make surveys, investigations, tests, and measurements in respect of geothermal energy on or below the surface of the land, and in connection therewith may sink bores on the land.
+  The authority conferred by this subsection to sink bores shall be subject to the condition that every bore so sunk is kept under close supervision and is at all times maintained in a safe condition while it is being sunk and is finally left in a condition of lasting safety and stability.
+
+- **((2))** For protecting the public interest or for ensuring that all necessary safety precautions are observed, the Minister may at any time, by notice to the owner for the time being of the land on which any bore has been or is being or is proposed to be sunk or to any other person allowed under this section to sink any bore on the land, require that owner or person to comply with such conditions in respect of the bore as may be specified in the notice.
