@@ -1,0 +1,11 @@
+# Section : Land-tax
+
+- **((1.))** In respect of land and mortgages:—
+
+| (a.) For every pound sterling of the assessed value of land and mortgages of land chargeable by law, a duty for the year by way of ordinary land-tax of | One penny. |
+| --- | --- |
+| (b.) For every pound sterling of the assessed value of land chargeable by law, a duty for the year (in addition to the ordinary land-tax payable as aforesaid) by way of further graduated land-tax at |  |
+| The rate of graduated tax set forth in the First Schedule of The Land and Income Assessment Act, 1900. |  |
+| (2.)(a.)In respect of income of companies (including companies and all non-resident taxpayers assessable under section sixty-four of The Land and Income Assessment Act, 1900, and also agents under sections forty-nine and fifty of that Act):—For every pound sterling of the income chargeable by law derived or received for the year ending on the thirty-first day of March, one thousand nine hundred and one, a duty by way of income-tax of | One shilling. |
+| (b.) In respect of income of all taxpayers other than those enumerated in subsection (2), (a), hereof:— For every pound sterling of the income chargeable by law derived or received from business, employment, or emolument for the year ending on the thirty-first day of March, one thousand nine hundred and one, a duty by way of income-tax as follows:— Up to and including one thousand pounds.. | Sixpence. |
+| Exceeding one thousand pounds, on the amount in excess of one thousand pounds | One shilling. |
