@@ -1,0 +1,3 @@
+# Section IV: May contract for lines across Cook’s Straits and Foveaux Straits.
+
+It shall be lawful for the Governor to enter into any contract or contracts with any person or persons for the construction placing laying down fixing and keeping or maintaining in repair and working order an electric telegraph line or mode of communication across or under Cook’s Straits to connect lines of electric telegraph in the North and Middle Islands of the Colony and also an electric telegraph line or mode of communication across or under Foveaux Straits to connect lines of electric telegraph in the Middle Island of the Colony and in Stewart’s Island.
