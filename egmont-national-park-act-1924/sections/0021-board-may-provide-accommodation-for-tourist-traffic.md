@@ -1,0 +1,3 @@
+# Section 21: Board may provide accommodation for tourist traffic.
+
+The Board may establish or provide or assist in the establishment or provision by persons or companies of huts, hostels, accommodation-houses, and other buildings and conveniences, and of electric-power works, roads, ways, and tracks, in the park, and may let or lease any such buildings or works on such terms and conditions as the Board, with the approval of the Minister, thinks fit; or the Board may itself control, carry on, or conduct any such buildings or works, and make such charges for the use thereof or in connection therewith as the Board, with the approval of the Minister, from time to time determines.

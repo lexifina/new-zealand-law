@@ -1,0 +1,3 @@
+# Section 22: Board may grant easements.
+
+The Board may, with the consent of the Minister, and subject to such conditions as the Minister may approve, grant rights of way or other easements over any tracks or roads or other parts of the park for the purposes of access to any area included in any lease granted under the powers conferred by this Act, or for the utilization of water-power for the generation and transmission of electric current for heating, lighting, or power purposes, or for the provision of high-pressure water-systems, or otherwise for the development or use of the park or any part of the same as a tourist resort.
