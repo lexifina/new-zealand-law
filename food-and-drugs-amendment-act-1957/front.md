@@ -1,0 +1,5 @@
+# Food and Drugs Amendment Act 1957: long title
+
+An Act to amend the Food and Drugs Act 1947
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
