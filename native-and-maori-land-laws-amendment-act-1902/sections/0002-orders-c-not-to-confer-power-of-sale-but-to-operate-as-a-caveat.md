@@ -1,0 +1,5 @@
+# Section 2: Orders, &c., not to confer power of sale, but to operate as a caveat.
+
+No order, certificate, or judgment of the Native Land Court having the effect of a mortgage on any land owned by Natives and derived through any survey authorised after the passing of this Act shall until after the expiry of a period of five years from the date of registration thereof confer any power of sale or entitle the mortgagee to foreclose on the equity of redemption, but shall when duly registered operate as a caveat against the registration of any dealings with the land unless with the consent of the mortgagee or until the amount protected or secured by any such order, certificate, or judgment has been paid into the office of the Public Trustee as provided by section sixty-eight of The Native Land Court Act, 1894:
+
+Provided always that the mortgagee may in any case where the land is leased apply to the Court for an order declaring the amount of the mortgage to be a first charge upon the rents or other income derived from the land, and such order shall be sufficient authority to the lessee or other persons concerned for making the payment thereby directed.
