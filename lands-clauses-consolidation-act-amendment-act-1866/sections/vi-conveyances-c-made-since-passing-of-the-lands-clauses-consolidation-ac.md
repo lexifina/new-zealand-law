@@ -1,0 +1,3 @@
+# Section VI: Conveyances &c. made since passing of The Lands Clauses Consolidation Act 1863 which would have been valid if this Act had been in force declared valid.
+
+All conveyances contracts and transactions in land made entered into or effected since the passing of the said Act which would have been legal and valid if the provisions of this Act had been in force and had been incorporated in the said Act at the time of the making entering into or effecting such conveyances contracts and transactions shall be deemed to have been valid as from the time of the making entering into or effecting the same.
