@@ -1,0 +1,5 @@
+# Section 3: Future purchasers of land on watercourses in mining districts to acquire no riparian rights.
+
+No person who, after the date of the passing of this Act, shall purchase, lease, occupy, or otherwise acquire any Crown lands within a mining district under any law for the time being in force regulating the sale or acquisition of such lands shall be deemed to have any right or title to any watercourse or the water flowing therefrom, running through, in, or upon such lands which would interfere with or prejudice the right of any holder of a miner’s right or mining lease or licensed holding to discharge into such watercourse any tailings, mining *débris*, or waste water produced or used in or upon any claim within a mining district.
+
+Sections one hundred and fifty-five and one hundred and fifty-six of the said Act are hereby repealed in respect of all persons purchasing, leasing, occupying, or otherwise acquiring any Crown lands within a mining district after the date of the passing of this Act.

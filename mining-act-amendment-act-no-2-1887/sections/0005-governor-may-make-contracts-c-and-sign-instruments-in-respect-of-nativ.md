@@ -1,0 +1,3 @@
+# Section 5: Governor may make contracts, &c., and sign instruments in respect of Native lands ceded for mining purposes.
+
+In any case where lands have been ceded or are proposed to be ceded to Her Majesty by the Native owners thereof for mining purposes under the provisions of section one hundred and thirty-seven of The Mining Act, 1886, the Governor may from time to time, in the name and on behalf of Her Majesty the Queen, make, vary, or rescind any contract, agreement, or arrangement, and do, make, and perform any act, deed, matter, or thing which may be necessary or expedient to be done, made, performed, or suffered for the purpose of giving effect to or carrying out any of the provisions aforesaid.

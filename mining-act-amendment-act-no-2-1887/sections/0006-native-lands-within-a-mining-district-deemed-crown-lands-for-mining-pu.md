@@ -1,0 +1,3 @@
+# Section 6: Native lands within a mining district deemed Crown lands for mining purposes only.
+
+All Native land within a mining district which has at any time heretofore or hereafter may be ceded by the Native owners thereof to the Governor for mining purposes shall for the said purposes, but no further or otherwise, be deemed to be Crown lands open for mining under the provisions of The Mining Act, 1886, subject in every case, however, to the terms and conditions of the particular agreement under which such land was ceded as aforesaid; and the Warden may deal with any such land accordingly, as if the same had ceased to be private land, during the subsistence of the agreement last aforesaid.
