@@ -1,0 +1,3 @@
+# Section 6: Accountant.
+
+It shall be lawful for the Vice-President and the majority of the Trustees of any such Savings Bank, subject to the approval of the Governor, to appoint fit persons to be Accountants of any such Bank and of any branch thereof, and from time to time to remove from office any such Accountant and to reappoint him or to appoint another in his place in case of any such removal or of any vacancy as such Vice- President and Trustees shall think fit; and any such appointment reappointment or fresh appointment of any such Accountant shall he signified by the publication of a notice to that effect in the Government *Gazette*.

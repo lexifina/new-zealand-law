@@ -1,0 +1,3 @@
+# Section 46: Vice-President and Accountant not prevented giving evidence.
+
+Provided always that the said Vice-President or Accountant being the plaintiff complainant petitioner or defendant in any action suit petition or other proceedings as aforesaid on behalf of any such Bank, shall not prevent or affect the competency of any such Vice- President or Accountant so as to prevent him from being a witness in any such action suit petition or other proceeding, in the same manner as he might have done if his name had not been made use of as such plaintiff complainant petitioner or defendant in any such action suit petition or other proceeding.

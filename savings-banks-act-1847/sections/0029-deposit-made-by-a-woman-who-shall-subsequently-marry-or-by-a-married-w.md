@@ -1,0 +1,3 @@
+# Section 29: Deposit made by a woman who shall subsequently marry, or by a married woman, may be paid upon the receipt of such woman unless notice given.
+
+In case any deposit shall have been made in any such Bank by any married woman without notice of her marriage, or in case any deposit shall have been made by any woman who shall marry subsequently to making such deposit, it shall be lawful for the Trustees of such Bank to pay any sum of money in respect of any such deposit to any such woman unless the husband of such woman or his representatives shall give to such Trustees notice in writing of such marriage and shall require payment to be made to him or them.

@@ -1,0 +1,3 @@
+# Section 10: Their salary.
+
+It shall also be lawful for such Vice-President and Trustees, out of the interest received by them on moneys lent out as hereinafter directed, to pay the salary so appointed to be paid to the Accountant of any such Banks as hereinbefore provided, and such other salaries to the Clerks and subordinate officers as the said Vice-President and the Trustees with the consent and approbation of the Governor shall think fit and allow, and also such incidental charges and expenses as shall he necessarily incurred in conducting the business and keeping the accounts of any such Savings Bank, and which shall be allowed and approved by the Governor.

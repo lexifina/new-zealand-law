@@ -1,0 +1,3 @@
+# Section 43: Actions &c. to be carried on in name of Accountant.
+
+Every such action suit prosecution and proceedings shall be commenced or instituted and carried on in the name of the Accountant of such Bank for the time being as the nominal plaintiff complainer or petitioner for and on behalf of the said Bank, and all actions suits and proceedings as aforesaid to be commenced instituted or prosecuted against any such Bank shall be defended by the said Vice-President, but the same shall be commenced instituted and prosecuted against the said Accountant for the time being of such Bank as the nominal defendant for and on behalf of the said Bank.

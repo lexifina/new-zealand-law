@@ -1,0 +1,3 @@
+# Section 40: Legal estate &c. to vest in name of Vice-President without conveyance.
+
+The legal estate in all lands and tenements belonging or mortgaged to any such Bank shall become vested in such new Vice- President as aforesaid to all intents and purposes immediately upon the recording of the memorial of the name of such new Vice-President in the Supreme Court as herein directed, and so on *toties quoties* whenever any new appointment of Vice-President for the time being of any such Bank shall take place, and such new memorial shall be enrolled and recorded in the Supreme Court as herein directed.

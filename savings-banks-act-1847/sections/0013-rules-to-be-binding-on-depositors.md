@@ -1,0 +1,3 @@
+# Section 13: Rules to be binding on depositors.
+
+The rules and regulations so deposited shall be binding on the several members and officers of such Bank and upon all depositors therein and their representatives, all of whom shall be deemed to have full notice thereof; and the transcript thereof so deposited as aforesaid, or a true copy thereof examined with the original and proved to be a true copy, shall be received as evidence of such rules and regulations respectively as aforesaid; and every copy of such transcript so deposited as aforesaid shall be made without fee or reward except the actual expense of such copy.

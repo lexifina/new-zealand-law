@@ -1,0 +1,3 @@
+# Section 20: Deposits how to be first disposed of.
+
+The amount of such deposits and all other sums of money received into any such Bank shall with all convenient speed be deposited in such place as shall be approved of by the Vice-President and a majority of the Trustees, and the same shall be there placed to the credit of such Bank in an account to be intituled the account of the Vice-President and Trustees of the Savings Bank, and no money so paid into such account shall be withdrawn without the written order of two or more Trustees, countersigned by the Accountant or the person (for the time being) acting in that capacity, being first had and obtained.

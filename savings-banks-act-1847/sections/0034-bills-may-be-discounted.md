@@ -1,0 +1,3 @@
+# Section 34: Bills may be discounted.
+
+At any meeting or meetings to be for that purpose appointed by the Trustees of any such Bank, it shall be lawful for the Trustees attending thereat, not being less than four, to discount at a rate of interest not less than eight pounds per cent per annum any bill of exchange or promissory note for any amount not exceeding one hundred pounds, provided the same shall bear the names of not less than two persons not being Trustees of the said Bank, to be approved by such Trustees so attending as aforesaid or the major part of them, and be payable at a period not exceeding three calendar months from the time when the same shall be discounted.

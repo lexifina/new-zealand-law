@@ -1,0 +1,3 @@
+# Section 38: Bonds &c. may be put in suit in name of Vice-President.
+
+All bonds mortgages warrants of attorney and other securities which shall be taken in the name of any person as Vice-President of any such Bank for and on account of the same, shall and may be put in suit and be sued and prosecuted at law or in equity in the name of the Vice-President for the time being in whose name the same may have been taken, or in the name of any person who shall have succeeded to that office at the time such proceedings be instituted, notwithstanding that the name of any such succeeding Vice-President be not inserted in such bond mortgage warrant of attorney or other such security as an obligee, mortgagee, assignee, or payee.
