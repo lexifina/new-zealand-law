@@ -1,0 +1,4 @@
+# Section 32: Power to apply money towards cost of management.
+
+And whereas it is expedient that provision should be made for or towards defraying the cost of the management and administration of the Native reserves within each district created under the provisions of this Act:
+Be it further enacted that it shall be lawful for the Governor in Council from time to time, by general regulations to be made as aforesaid, to direct and provide that out of all moneys received by any Native Reserves Commissioner in respect of any Native reserve administered or managed by him, there shall be annually set apart such a proportion of such moneys as to the Governor shall seem fit, and the amount so set apart shall be paid to the account of such special fund as shall be mentioned in such general regulations, and shall be applied for or towards the cost of the management and administration of such Native reserve.

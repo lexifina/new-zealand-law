@@ -1,0 +1,3 @@
+# Section 54: Validation of past transactions.
+
+Every transaction in respect of any of the lands enumerated in the said Schedule D hereto, whether by way of sale exchange or lease, heretofore made and completed by any Commissioners of Native Reserves, or by the Governor or his delegate, under the provisions of any of the Acts hereby repealed, shall be deemed and taken to have been, and shall be valid and of full force and effect, in the same manner as if such lands had vested as trust lands for the benefit of the Aboriginal Natives in such Commissioners, Governor, or delegate respectively, at the date of the completion of any such transaction.

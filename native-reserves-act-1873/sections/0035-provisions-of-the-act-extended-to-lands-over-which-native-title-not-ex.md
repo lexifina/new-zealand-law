@@ -1,0 +1,3 @@
+# Section 35: Provisions of the Act extended to lands over which Native title not extinguished, with the assent of the Aboriginal Natives.
+
+Where any lands shall have been set apart or reserved for the special benefit of the Aboriginal Natives or any of them, or where upon any sale of lands by Natives a certain portion of the district sold shall have been or shall be specially excepted out of such sale, but over which lands so reserved set apart or excepted the Native title shall not have been extinguished, it shall be lawful for the Governor in Council, with the assent of such Aboriginal Natives, to be ascertained in manner provided by this Act, to declare such lands to be Native Reserves within the meaning of this Act, and to be subject to the provisions of this Act.

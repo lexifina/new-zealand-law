@@ -1,0 +1,7 @@
+# Section 48: Declaration of trusts in certain cases.
+
+And whereas lands have in certain cases been granted under the Native Lands Acts to particular Natives and their heirs, intended to be in trust for the benefit of large sections of Natives, but no such trust has been declared in the grant, and it is fitting that such intended trusts should be particularly defined:
+
+And whereas it is expedient that the Governor in Council should be empowered to make a fresh settlement of the land in every such case, and for that purpose that he should be enabled to accept the surrender of any Crown grant of any such lands, and either to issue other Crown grants in lieu of the same, or to hold the lands comprised in such grants as vested in the Crown in trust for the benefit of the Natives:
+
+Be it further enacted, that where all the grantees named in any Crown grant whereby any land has been granted to them for the benefit of themselves, or for the benefit of themselves and other persons, but no trust has been expressed in the grant, shall agree to surrender the same, it shall be lawful for the Governor in Council, on the surrender of any such Crown grant, to cancel the same, and to grant the land comprised in such surrendered grant either to the Native Reserves Commissioner of the district wherein such land is situate, or to any other person or persons of the European race, upon such trusts and for such purposes beneficial to the original Native owners of the lands as the Governor by Order in Council may in each case declare and appoint.

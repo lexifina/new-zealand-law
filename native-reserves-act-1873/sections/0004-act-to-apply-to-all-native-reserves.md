@@ -1,0 +1,3 @@
+# Section 4: Act to apply to all Native reserves.
+
+This Act shall apply to all Native reserves heretofore made or hereafter to be made for the use or benefit of Aboriginal Natives; and the term Native reserve shall for the purposes of this Act include all lands and all moneys issuing out of land which may have been or which may hereafter be reserved set apart or appropriated upon trust for the benefit of Aboriginal Natives under the provisions of this Act, or of any law heretofore in force or hereafter to be in force in the Colony, or under the provisions of any contract promise or engagement heretofore lawfully made or entered into, or hereafter lawfully to be made or entered into with Aboriginal Natives.

@@ -1,0 +1,3 @@
+# Section 8: Power to sue and be sued.
+
+Every Native Reserves Commissioner shall, for the purposes of this Act, be deemed to be a Trustee of the lands vested in him, and of all moneys received by him as such Commissioner, and is hereby authorized in his corporate name to bring and defend, or cause to be brought and defended, any action suit prosecution or other proceeding, criminal as well as civil, in law or equity, touching or concerning any Native reserve within his district or touching or concerning any moneys goods chattels property or effects whatsoever lawfully vested in him as such Native Reserves Commissioner.

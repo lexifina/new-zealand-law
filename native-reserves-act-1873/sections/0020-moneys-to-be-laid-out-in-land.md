@@ -1,0 +1,3 @@
+# Section 20: Moneys to be laid out in land.
+
+All money received by any Native Reserves Commissioner upon the sale of any land, or for equality of exchange upon the exchange of any land, respectively, forming part of any Native reserve within his district, shall with all convenient speed be invested on mortgage of freehold property, or be laid out in the purchase of New Zealand Government securities or in the purchase of other lands, and the lands so purchased shall be vested in the Native Reserves Commissioner upon and for the same trusts and purposes as the lands sold or given in exchange had been vested in him immediately before the sale or exchange thereof, and shall from thenceforth be deemed to be a Native reserve within the provisions of this Act.
