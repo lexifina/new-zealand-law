@@ -1,6 +1,6 @@
-# FIRST SCHEDULE: The Vienna Convention on Diplomatic Relations
+# Schedule 1: The Vienna Convention on Diplomatic Relations
 
-*Made under Section 3*
+*Made under s 3*
 
 The States Parties to the present Convention,
 
@@ -20,23 +20,23 @@ Have agreed as follows:
 
 For the purpose of the present Convention, the following expressions shall have the meanings hereunder assigned to them:
 
-- **((a))** the head of the mission is the person charged by the sending State with the duty of acting in that capacity;
+- **(a)** the head of the mission is the person charged by the sending State with the duty of acting in that capacity;
 
-- **((b))** the members of the mission are the head of the mission and the members of the staff of the mission;
+- **(b)** the members of the mission are the head of the mission and the members of the staff of the mission;
 
-- **((c))** the members of the staff of the mission are the members of the diplomatic staff, of the administrative and technical staff and of the service staff of the mission;
+- **(c)** the members of the staff of the mission are the members of the diplomatic staff, of the administrative and technical staff and of the service staff of the mission;
 
-- **((d))** the members of the diplomatic staff are the members of the staff of the mission having diplomatic rank;
+- **(d)** the members of the diplomatic staff are the members of the staff of the mission having diplomatic rank;
 
-- **((e))** a diplomatic agent is the head of the mission or a member of the diplomatic staff of the mission;
+- **(e)** a diplomatic agent is the head of the mission or a member of the diplomatic staff of the mission;
 
-- **((f))** the members of the administrative and technical staff are the members of the staff of the mission employed in the administrative and technical service of the mission;
+- **(f)** the members of the administrative and technical staff are the members of the staff of the mission employed in the administrative and technical service of the mission;
 
-- **((g))** the members of the service staff are the members of the staff of the mission in the domestic service of the mission;
+- **(g)** the members of the service staff are the members of the staff of the mission in the domestic service of the mission;
 
-- **((h))** a private servant is a person who is in the domestic service of a member of the mission and who is not an employee of the sending State;
+- **(h)** a private servant is a person who is in the domestic service of a member of the mission and who is not an employee of the sending State;
 
-- **((i))** the premises of the mission are the buildings or parts of buildings and the land ancillary thereto, irrespective of ownership, used for the purposes of the mission including the residence of the head of the mission.
+- **(i)** the premises of the mission are the buildings or parts of buildings and the land ancillary thereto, irrespective of ownership, used for the purposes of the mission including the residence of the head of the mission.
 
 ### Article 2
 
@@ -46,15 +46,15 @@ The establishment of diplomatic relations between States, and of permanent diplo
 
 - **(1.)** The functions of a diplomatic mission consist *inter alia* in:
 
-  - **((a))** representing the sending State in the receiving State;
+  - **(a)** representing the sending State in the receiving State;
 
-  - **((b))** protecting in the receiving State the interests of the sending State and of its nationals, within the limits permitted by international law;
+  - **(b)** protecting in the receiving State the interests of the sending State and of its nationals, within the limits permitted by international law;
 
-  - **((c))** negotiating with the Government of the receiving State;
+  - **(c)** negotiating with the Government of the receiving State;
 
-  - **((d))** ascertaining by all lawful means conditions and developments in the receiving State, and reporting thereon to the Government of the sending State;
+  - **(d)** ascertaining by all lawful means conditions and developments in the receiving State, and reporting thereon to the Government of the sending State;
 
-  - **((e))** promoting friendly relations between the sending State and the the receiving State, and developing their economic, cultural and scientific relations.
+  - **(e)** promoting friendly relations between the sending State and the receiving State, and developing their economic, cultural and scientific relations.
 
 - **(2.)** Nothing in the present Convention shall be construed as preventing the performance of consular functions by a diplomatic mission.
 
@@ -68,7 +68,7 @@ The establishment of diplomatic relations between States, and of permanent diplo
 
 - **(1.)** The sending State may, after it has given due notification to the receiving States concerned, accredit a head of mission or assign any member of the diplomatic staff, as the case may be, to more than one State, unless there is express objection by any of the receiving States.
 
-- **(2.)** If the sending State accredits a head of mission to one or more other States it may establish a diplomatic mission headed by a *chargé d’affaires ad interim* in each State where the head of mission has not his permanent seat.
+- **(2.)** If the sending State accredits a head of mission to one or more other States it may establish a diplomatic mission headed by a *chargé d'affaires ad interim* in each State where the head of mission has not his permanent seat.
 
 - **(3.)** A head of mission or any member of the diplomatic staff of the mission may act as representative of the sending State to any international organization.
 
@@ -101,13 +101,13 @@ In the case of military, naval or air attachés, the receiving State may require
 
 - **(1.)** The Ministry for Foreign Affairs of the receiving State, or such other ministry as may be agreed, shall be notified of:
 
-  - **((a))** the appointment of members of the mission, their arrival and their final departure or the termination of their functions with the mission;
+  - **(a)** the appointment of members of the mission, their arrival and their final departure or the termination of their functions with the mission;
 
-  - **((b))** the arrival and final departure of a person belonging to the family of a member of the mission and, where appropriate, the fact that a person becomes or ceases to be a member of the family of a member of the mission;
+  - **(b)** the arrival and final departure of a person belonging to the family of a member of the mission and, where appropriate, the fact that a person becomes or ceases to be a member of the family of a member of the mission;
 
-  - **((c))** the arrival and final departure of private servants in the employ of persons referred to in sub-paragraph (a) of this paragraph and, where appropriate, the fact that they are leaving the employ of such persons;
+  - **(c)** the arrival and final departure of private servants in the employ of persons referred to in sub-paragraph (a) of this paragraph and, where appropriate, the fact that they are leaving the employ of such persons;
 
-  - **((d))** the engagement and discharge of persons resident in the receiving State as members of the mission or private servants entitled to privileges and immunities.
+  - **(d)** the engagement and discharge of persons resident in the receiving State as members of the mission or private servants entitled to privileges and immunities.
 
 - **(2.)** Where possible, prior notification of arrival and final departure shall also be given.
 
@@ -131,11 +131,11 @@ The sending State may not, without the prior express consent of the receiving St
 
 - **(1.)** Heads of mission are divided into three classes, namely:
 
-  - **((a))** that of ambassadors or nuncios accredited to Heads of State, and other heads of mission of equivalent rank;
+  - **(a)** that of ambassadors or nuncios accredited to Heads of State, and other heads of mission of equivalent rank;
 
-  - **((b))** that of envoys, ministers and internuncios accredited to Heads of State;
+  - **(b)** that of envoys, ministers and internuncios accredited to Heads of State;
 
-  - **((c))** that of *chargés d’affaires* accredited to Ministers for Foreign Affairs.
+  - **(c)** that of *chargés d'affaires* accredited to Ministers for Foreign Affairs.
 
 - **(2.)** Except as concerns precedence and etiquette, there shall be no differentiation between heads of mission by reason of their class.
 
@@ -161,8 +161,8 @@ The procedure to be observed in each State for the reception of heads of mission
 
 ### Article 19
 
-- **(1.)** If the post of head of the mission is vacant, or if the head of the mission is unable to perform his functions, a *chargé d’affaires ad interim* shall act provisionally as head of the mission.
-  The name of the *chargé d’affaires ad interim* shall be notified, either by the head of the mission or, in case he is unable to do so, by the Ministry for Foreign Affairs of the sending State to the Ministry for Foreign Affairs of the receiving State or such other ministry as may be agreed.
+- **(1.)** If the post of head of the mission is vacant, or if the head of the mission is unable to perform his functions, a *chargé d'affaires ad interim* shall act provisionally as head of the mission.
+  The name of the *chargé d'affaires ad interim* shall be notified, either by the head of the mission or, in case he is unable to do so, by the Ministry for Foreign Affairs of the sending State to the Ministry for Foreign Affairs of the receiving State or such other ministry as may be agreed.
 
 - **(2.)** In cases where no member of the diplomatic staff of the mission is present in the receiving State, a member of the administrative and technical staff may, with the consent of the receiving State, be designated by the sending State to be in charge of the current administrative affairs of the mission.
 
@@ -247,11 +247,11 @@ The receiving State shall treat him with due respect and shall take all appropri
 - **(1.)** A diplomatic agent shall enjoy immunity from the criminal jurisdiction of the receiving State.
   He shall also enjoy immunity from its civil and administrative jurisdiction, except in the case of:
 
-  - **((a))** a real action relating to private immovable property situated in the territory of the receiving State, unless he holds it on behalf of the sending State for the purposes of the mission;
+  - **(a)** a real action relating to private immovable property situated in the territory of the receiving State, unless he holds it on behalf of the sending State for the purposes of the mission;
 
-  - **((b))** an action relating to succession in which the diplomatic agent is involved as executor, administrator, heir or legatee as a private person and not on behalf of the sending State;
+  - **(b)** an action relating to succession in which the diplomatic agent is involved as executor, administrator, heir or legatee as a private person and not on behalf of the sending State;
 
-  - **((c))** an action relating to any professional or commercial activity exercised by the diplomatic agent in the receiving State outside his official functions.
+  - **(c)** an action relating to any professional or commercial activity exercised by the diplomatic agent in the receiving State outside his official functions.
 
 - **(2.)** A diplomatic agent is not obliged to give evidence as a witness.
 
@@ -275,9 +275,9 @@ The receiving State shall treat him with due respect and shall take all appropri
 
 - **(2.)** The exemption provided for in paragraph 1 of this Article shall also apply to private servants who are in the sole employ of a diplomatic agent, on condition:
 
-  - **((a))** that they are not nationals of or permanently resident in the receiving State; and
+  - **(a)** that they are not nationals of or permanently resident in the receiving State; and
 
-  - **((b))** that they are covered by the social security provisions which may be in force in the sending State or a third State.
+  - **(b)** that they are covered by the social security provisions which may be in force in the sending State or a third State.
 
 - **(3.)** A diplomatic agent who employs persons to whom the exemption provided for in paragraph 2 of this Article does not apply shall observe the obligations which the social security provisions of the receiving State impose upon employers.
 
@@ -289,17 +289,17 @@ The receiving State shall treat him with due respect and shall take all appropri
 
 A diplomatic agent shall be exempt from all dues and taxes, personal or real, national, regional or municipal, except:
 
-- **((a))** indirect taxes of a kind which are normally incorporated in the price of goods or services;
+- **(a)** indirect taxes of a kind which are normally incorporated in the price of goods or services;
 
-- **((b))** dues and taxes on private immovable property situated in the territory of the receiving State, unless he holds it on behalf of the sending State for the purposes of the mission;
+- **(b)** dues and taxes on private immovable property situated in the territory of the receiving State, unless he holds it on behalf of the sending State for the purposes of the mission;
 
-- **((c))** estate, succession or inheritance duties levied by the receiving State, subject to the provisions of paragraph 4 of Article 39;
+- **(c)** estate, succession or inheritance duties levied by the receiving State, subject to the provisions of paragraph 4 of the Article 39;
 
-- **((d))** dues and taxes on private income having its source in the receiving State and capital taxes on investments made in commercial undertakings in the receiving State;
+- **(d)** dues and taxes on private income having its source in the receiving State and capital taxes on investments made in commercial undertakings in the receiving State;
 
-- **((e))** charges levied for specific services rendered;
+- **(e)** charges levied for specific services rendered;
 
-- **((f))** registration, court or record fees, mortgage dues and stamp duty, with respect to immovable property, subject to the provisions of Article 23.
+- **(f)** registration, court or record fees, mortgage dues and stamp duty, with respect to immovable property, subject to the provisions of Article 23.
 
 ### Article 35
 
@@ -309,9 +309,9 @@ The receiving State shall exempt diplomatic agents from all personal services, f
 
 - **(1.)** The receiving State shall, in accordance with such laws and regulations as it may adopt, permit entry of and grant exemption from all customs duties, taxes, and related charges other than charges for storage, cartage and similar services, on:
 
-  - **((a))** articles for the official use of the mission;
+  - **(a)** articles for the official use of the mission;
 
-  - **((b))** articles for the personal use of a diplomatic agent or members of his family forming part of his household, including articles intended for his establishment.
+  - **(b)** articles for the personal use of a diplomatic agent or members of his family forming part of his household, including articles intended for his establishment.
 
 - **(2.)** The personal baggage of a diplomatic agent shall be exempt from inspection, unless there are serious grounds for presuming that it contains articles not covered by the exemptions mentioned in paragraph 1 of this Article, or articles the import or export of which is prohibited by the law or controlled by the quarantine regulations of the receiving State.
   Such inspection shall be conducted only in the presence of the diplomatic agent or of his authorized representative.
@@ -375,11 +375,11 @@ A diplomatic agent shall not in the receiving State practise for personal profit
 
 ### Article 43
 
-The function of a diplomatic agent comes to an end, *inter alia:*
+The function of a diplomatic agent comes to an end, *inter alia*:
 
-- **((a))** on notification by the sending State to the receiving State that the function of the diplomatic agent has come to an end;
+- **(a)** on notification by the sending State to the receiving State that the function of the diplomatic agent has come to an end;
 
-- **((b))** on notification by the receiving State to the sending State that, in accordance with paragraph 2 of Article 9, it refuses to recognise the diplomatic agent as a member of the mission.
+- **(b)** on notification by the receiving State to the sending State that, in accordance with paragraph 2 of Article 9, it refuses to recognise the diplomatic agent as a member of the mission.
 
 ### Article 44
 
@@ -390,11 +390,11 @@ It must, in particular, in case of need, place at their disposal the necessary m
 
 If diplomatic relations are broken off between two States, or if a mission is permanently or temporarily recalled:
 
-- **((a))** the receiving State must, even in case of armed conflict, respect and protect the premises of the mission, together with its property and archives;
+- **(a)** the receiving State must, even in case of armed conflict, respect and protect the premises of the mission, together with its property and archives;
 
-- **((b))** the sending State may entrust the custody of the premises of the mission, together with its property and archives, to a third State acceptable to the receiving State;
+- **(b)** the sending State may entrust the custody of the premises of the mission, together with its property and archives, to a third State acceptable to the receiving State;
 
-- **((c))** the sending State may entrust the protection of its interests and those of its nationals to a third State acceptable to the receiving State.
+- **(c)** the sending State may entrust the protection of its interests and those of its nationals to a third State acceptable to the receiving State.
 
 ### Article 46
 
@@ -406,13 +406,13 @@ A sending State may with the prior consent of a receiving State, and at the requ
 
 - **(2.)** However, discrimination shall not be regarded as taking place:
 
-  - **((a))** where the receiving State applies any of the provisions of the present Convention restrictively because of a restrictive application of that provision to its mission in the sending State;
+  - **(a)** where the receiving State applies any of the provisions of the present Convention restrictively because of a restrictive application of that provision to its mission in the sending State;
 
-  - **((b))** where by custom or agreement States extend to each other more favourable treatment than is required by the provisions of the present Convention.
+  - **(b)** where by custom or agreement States extend to each other more favourable treatment than is required by the provisions of the present Convention.
 
 ### Article 48
 
-The present Convention shall be open for signature by all States Members of the United Nations or of any of the specialised agencies or Parties to the Statute of the International Court of Justice, and by any other State invited by the General Assembly of the United Nations to become a Party to the Convention, as follows: until 31 October 1961 at the Federal Ministry for Foreign Affairs of Austria and subsequently, until 31 March 1962, at the United Nations Headquarters in New York.
+The present Convention shall be open for signature by all States Members of the United Nations or of any of the specialised agencies or Parties to the Statute of the International Court of Justice, and by any other State invited by the General Assembly of the United Nations to become a Party to the Convention, as follows: until 31 October 1961 at the Federal Ministry for Foreign Affairs of Austria and subsequently, until 31 March 1962, at the United Nations Headquarters in New York.
 
 ### Article 49
 
@@ -434,9 +434,9 @@ The instruments of accession shall be deposited with the Secretary-General of th
 
 The Secretary-General of the United Nations shall inform all States belonging to any of the four categories mentioned in Article 48:
 
-- **((a))** of signatures to the present Convention and of the deposit of instruments of ratification or accession, in accordance with Articles 48, 49 and 50;
+- **(a)** of signatures to the present Convention and of the deposit of instruments of ratification or accession, in accordance with Articles 48, 49 and 50;
 
-- **((b))** of the date on which the present Convention will enter into force, in accordance with Article 51.
+- **(b)** of the date on which the present Convention will enter into force, in accordance with Article 51.
 
 ### Article 53
 
@@ -444,6 +444,6 @@ The original of the present Convention, of which the Chinese, English, French, R
 
 In witness whereof the undersigned Plenipotentiaries, being duly authorised thereto by their respective Governments, have signed the present Convention.
 
-Done at Vienna, this eighteenth day of April one thousand nine hundred and sixty-one.
+Done at Vienna, this eighteenth day of April one thousand nine hundred and sixty-one.
 
-[*Signatures not reproduced*.]
+[*Signatures not reproduced.*]

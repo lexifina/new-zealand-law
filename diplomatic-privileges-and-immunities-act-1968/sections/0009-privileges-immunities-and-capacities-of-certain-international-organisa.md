@@ -1,21 +1,31 @@
-# Section 9: Privileges, immunities, and capacities of certain international organisations and persons connected therewith
+# Section 9: Privileges, immunities, and capacities of certain international organisations and associated persons
 
-- **((1))** This section shall apply to any organisation declared by the Governor-General, by Order in Council, to be an organisation of which two or more States or the Governments thereof are members.
+- **(1)** This section shall apply to any organisation declared by the Governor-General, by Order in Council, to be an organisation of which 2 or more States or the Governments thereof are members.
 
-- **((2))** The Governor-General may from time to time, by Order in Council,—
+- **(2)** The Governor-General may from time to time, by Order in Council,—
 
-  - **((a))** Provide that any organisation to which this section applies (hereinafter referred to as the organisation) shall, to such extent as may be specified in the order, have the privileges and immunities specified in the Second Schedule to this Act, and shall also have the legal capacities of a body corporate:
+  - **(a)** provide that any organisation to which this section applies (hereinafter referred to as the *organisation*) shall, to such extent as may be specified in the order, have the privileges and immunities specified in Schedule 2, and shall also have the legal capacities of a body corporate:
 
-  - **((b))** Confer upon—
+  - **(b)** confer upon—
 
-    - **((i))** Any persons who are representatives (whether of Governments or not) on any organ of the organisation or at any conference convened by the organisation or are members of any committee of the organisation or of any organ thereof:
+    - **(i)** any persons who are representatives (whether of Governments or not) on any organ of the organisation or at any conference convened by the organisation or are members of any committee of the organisation or of any organ thereof:
 
-    - **((ii))** Such officers or classes of officers of the organisation as are specified in the order, being the holders of such high offices in the organisation as are so specified:
+    - **(ii)** such officers or classes of officers of the organisation as are specified in the order, being the holders of such high offices in the organisation as are so specified:
 
-    - **((iii))** Such persons employed on missions on behalf of the organisation as are specified in the order,— to such extent as may be specified in the order, the privileges and immunities specified in the Third Schedule to this Act:
+    - **(iii)** such persons employed on missions on behalf of the organisation as are specified in the order,—
 
-  - **((c))** Confer upon such other classes of officers and servants of the organisation as are specified in the order, to such extent as may be so specified, the privileges and immunities specified in the Fourth Schedule to this Act,—
+    to such extent as may be specified in the order, the privileges and immunities specified in Schedule 3:
 
-  and the Fifth Schedule to this Act shall have effect for the purpose of extending to the staffs of such representatives and members as are mentioned in subparagraph (i) of paragraph (b) of this subsection and to the members of the families forming part of the household of officers of the organisation any privileges and immunities conferred on the representatives, members, or officers under that paragraph, except in so far as the operation of the said Fifth Schedule is excluded by the order conferring the privileges and immunities:
+  - **(c)** confer upon such other classes of officers and servants of the organisation as are specified in the order, to such extent as may be so specified, the privileges and immunities specified in Schedule 4,—
 
-  Provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of Her Majesty in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
+  and Schedule 5 shall have effect for the purpose of extending to the staffs of such representatives and members as are mentioned in paragraph (b)﻿(i) and to the members of the families forming part of the household of officers of the organisation mentioned in paragraph (b)﻿(ii) any privileges and immunities conferred on the representatives, members, or officers under those subparagraphs, except in so far as some or all of the operation of the said Schedule 5 is excluded by the order conferring the privileges and immunities:
+
+  provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of Her Majesty in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
+
+## History
+
+- Section 9 heading: amended, on 2 March 2004, by section 4(2) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9(2): amended, on 2 March 2004, by section 4(3)﻿(a) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9(2): amended, on 2 March 2004, by section 4(3)﻿(b) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9(2): amended, on 2 March 2004, by section 4(3)﻿(c) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9(2): amended, on 2 March 2004, by section 4(3)﻿(d) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).

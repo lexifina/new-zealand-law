@@ -1,9 +1,9 @@
 # Section 27: Repeals
 
-- **((1))** The following enactments are hereby repealed:
+- **(1)** The following enactments are hereby repealed:
 
-  - **((a))** The Diplomatic Immunities and Privileges Act 1957:
+  - **(a)** the Diplomatic Immunities and Privileges Act 1957:
 
-  - **((b))** So much of the Second Schedule to the Western Samoa Act 1961 as relates to the Diplomatic Immunities and Privileges Act 1957.
+  - **(b)** *Amendment(s) incorporated in the Act(s).*
 
-- **((2))** As from the commencement of this Act, sections 3 and 5 of the Act of the Parliament of Great Britain intituled the Diplomatic Privileges Act 1708 shall cease to have effect as part of the law of New Zealand.
+- **(2)** As from the commencement of this Act, sections 3 and 5 of the Act of the Parliament of Great Britain intituled the Diplomatic Privileges Act 1708 shall cease to have effect as part of the law of New Zealand.

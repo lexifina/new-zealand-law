@@ -1,3 +1,7 @@
 # Section 22: Certificate of Minister
 
-If in any proceedings any question arises whether or not any person or any organisation is or was at any time or in respect of any period accorded any privilege or immunity under or by virtue of this Act, a certificate issued by the Minister stating any fact relevant to that question shall be conclusive evidence of that fact.
+If in any proceedings any question arises whether or not any person or any organisation or the Commonwealth Secretariat is or was at any time or in respect of any period accorded any privilege or immunity under or by virtue of this Act, a certificate issued by the Minister stating any fact relevant to that question shall be conclusive evidence of that fact.
+
+## History
+
+- Section 22: amended, on 8 December 1971, by section 2(2)﻿(c) of the Diplomatic Privileges and Immunities Amendment Act 1971 (1971 No 96).

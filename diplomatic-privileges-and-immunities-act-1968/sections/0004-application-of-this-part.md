@@ -1,3 +1,3 @@
 # Section 4: Application of this Part
 
-The provisions of this Part of this Act shall, with respect to the matters dealt with therein, have effect in substitution for any previous enactment or rule of law in force in New Zealand immediately before the commencement of this Act.
+The provisions of this Part shall, with respect to the matters dealt with therein, have effect in substitution for any previous enactment or rule of law in force in New Zealand immediately before the commencement of this Act.

@@ -1,9 +1,7 @@
 # Section 3: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-“The Convention” means the Vienna Convention on Diplomatic Relations signed in 1961, a copy of the English text of which is set out in the First Schedule to this Act:
+## History
 
-“Mission” means a diplomatic mission of any State:
-
-Expressions defined in Article 1 of the Convention have the meanings so defined.
+- Section 3: repealed, on 8 March 1985, by section 2(3) of the Diplomatic Privileges and Immunities Amendment Act 1985 (1985 No 12).
