@@ -1,0 +1,3 @@
+# Section 2: Compensation for damage to land substantially fenced.
+
+Whenever any cattle shall trespass on land which shall be substantially fenced and shall do any damage thereon, it shall be lawful for any two Justices of the Peace, upon application of the person suffering such damage, to hear and determine the case in a summary way, and on being satisfied as to the amount of such damage by the oath or solemn affirmation as the case may require of two witnesses competent from practical knowledge or otherwise to estimate the same, to award to the party sustaining such damage any sum not exceeding twenty pounds by way of compensation for the same.
