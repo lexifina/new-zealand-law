@@ -1,0 +1,5 @@
+# Section 22: Liability of specific devise or bequest where estate primarily liable is insufficient.
+
+### Ibid., s. 16
+
+If any testator’s estate primarily liable for the payment of his debts is insufficient for that purpose, each of his specifically devised or bequeathed estates (if more than one) shall be liable to make good the deficiency, in the proportion that the value of each of those estates bears to the aggregate value of the specifically devised or bequeathed estates of the testator.
