@@ -1,0 +1,3 @@
+# Section 4: Proviso as to payments by lodger to superior landlord.
+
+Any payment made by any lodger pursuant to the second section of this Act shall be deemed a valid payment on account of any rent due from him to his immediate landlord.
