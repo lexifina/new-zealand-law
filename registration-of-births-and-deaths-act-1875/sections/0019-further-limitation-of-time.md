@@ -1,0 +1,3 @@
+# Section 19: Further limitation of time.
+
+It shall not be lawful for any Registrar to register the birth of any child after the expiration of six months following such birth, if in the colony (except as hereinafter provided by section twenty-one), or after the arrival therein of the child, if born at sea or out of the colony; and every person who shall knowingly register or cause to be registered the birth of any child, except as herein provided, after the expiration of six months following such birth or arrival in the colony, shall forfeit and pay for every such offence a sum not exceeding twenty pounds; and no register or certified copy of a register of birth made contrary to this provision shall be received in evidence to prove the birth of any child.

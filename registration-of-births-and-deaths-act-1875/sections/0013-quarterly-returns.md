@@ -1,0 +1,3 @@
+# Section 13: Quarterly returns.
+
+Every Registrar shall, in the months of April, July, October, and January in each year, transmit to the Registrar-General the duplicates of all entries certified under his hand as true copies of all entries of births and deaths made in the Register Books in his office during the three months next preceding, or a certificate under his hand that there have been no such entries, as the case may be; and every Registrar who shall refuse or neglect to do so shall be liable for every such offence to forfeit and pay a sum not exceeding ten pounds, to be recovered in a summary way.

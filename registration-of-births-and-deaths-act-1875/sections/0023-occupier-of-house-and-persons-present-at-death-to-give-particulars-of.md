@@ -1,0 +1,6 @@
+# Section 23: Occupier of house and persons present at death to give particulars of death to Registrar.
+
+In each case of the death of any person it shall be the duty of the occupier of the house or tenement in which such death took place, and of the relatives of the deceased present at such death, and of each person present at such death, and, in default, of the undertaker having charge of the funeral, within thirty-one days (inclusive of the day of the death), to inform the Registrar of the particulars required to be registered concerning such death, and to attend at the Registrar’s office and sign the register:
+Provided that if any of the persons who are required by this section to give to the Registrar information relating to the death shall attend at the Registrar’s office and cause the death to be registered, no penalty shall be imposed on the remainder of such persons for not having given the information:
+
+Provided further that either of the persons so required to give information may, by writing under his hand, depute some person, acquainted with and becoming responsible under the provisions and penalties of this Act for the truth of the particulars required to be registered touching such death, to attend at the Registrar’s office, inform the Registrar of the said particulars, and sign the register.

@@ -1,0 +1,4 @@
+# Section 40: General Registry indexes.
+
+The Registrar-General shall cause indexes of the certified copies transmitted to him by the Registrars according to the provisions of this Act to be made and kept in his office, and shall permit any person demanding to do so to search any such index, and to have a copy, certified under the Registrar-General’s hand, of any entry of a birth or death duly returned and certified to him by any Registrar.
+And for every search in any index or records in the office of the Registrar-General a fee of five shillings shall be paid by the person requiring such search; and for every certified copy of any entry in the records of his office there shall be paid a fee of two shillings and sixpence, or if such certified copy be under the seal of the Registrar-General, a fee of five shillings.

@@ -1,0 +1,4 @@
+# Section 51: Books containing entries of births and deaths registered before the coming into operation of The Registration Act, 1858, to be sent to the Registrar-General.
+
+All persons having the custody of any book or writing containing entries of births or deaths registered under the provisions of any Act or Ordinance in force for the registration of births and deaths prior to The Registration Act, 1858, being brought into operation, shall forward such book or writing to the Registrar-General, who shall cause indexes of the same to be made, and shall safely keep such books writings and indexes among the other records of births and deaths in his office.
+Certified copies of any entry contained in any such book or writing may be made or given in like manner as other certified copies may be made or given under this Act, and the provisions of sections forty, forty-one, and forty-five of this Act shall extend and apply to the matters in this section provided for.

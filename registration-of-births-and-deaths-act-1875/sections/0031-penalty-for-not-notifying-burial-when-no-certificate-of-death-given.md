@@ -1,0 +1,3 @@
+# Section 31: Penalty for not notifying burial when no certificate of death given.
+
+Every person who shall bury or perform any funeral or religious service for or at the burial of any dead body, or shall in any other way dispose of a dead body for which no certificate shall have been duly made and delivered as aforesaid, either by the Registrar or by the Coroner or Justice of the Peace holding an inquest on the body, and who shall not within seven days give or forward a written notice thereof to the Registrar of the district, shall be liable to forfeit and pay a sum not exceeding ten pounds for every such offence, to be recovered in a summary way.
