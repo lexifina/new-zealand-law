@@ -1,0 +1,28 @@
+# Section 3: Restriction on exercise by mortgagee of his rights.
+
+- **((1))** Subject to the provisions of this section, no power to sell land or to enter into possession of land conferred by any mortgage shall become or be deemed to have become exercisable, and no moneys secured by any mortgage of land shall become or be deemed to have become payable, by reason of any default (whether made before or after the passing of this Act) in the payment of any moneys so secured or in the performance or observance of any other covenant expressed or implied in the mortgage unless and until the mortgagee serves on the owner for the time being of the land subject to the mortgage a notice specifying the default complained of and a date on which the power will become exercisable or the moneys will become payable, as the case may be, and requiring the owner to remedy the default, and the owner fails to remedy the default before the date so specified.
+
+- **((2))** The date to be specified in the notice as aforesaid shall not be earlier than one month from the service of the notice nor earlier than the date on which the power would have become exercisable or the moneys would have become payable if this section had not been passed.
+  A notice under this section may be served before the last-mentioned date.
+
+- **((3))** Where any land that is subject to the mortgage is also subject to any subsequent mortgage, and the mortgagee has actual notice of the name and address of the subsequent mortgagee, he shall forthwith after serving the notice on the owner serve a copy of the notice on the subsequent mortgagee.
+  Failure to comply with the provisions of this subsection shall not of itself prevent any of the powers referred to in subsection one of this section from becoming or being deemed to have become exercisable, or prevent any moneys secured by a mortgage from becoming or being deemed to have become payable.
+
+- **((4))** Where the notice relates to a power to enter into possession of any land the Court may in its discretion, upon the application of the mortgagee made *ex parte* or otherwise as the Court thinks fit, grant leave to the mortgagee to exercise the power at any time before the date specified in the notice, but not earlier than the date on which the power would have become exercisable if this section had not been passed.
+  Leave may be granted under this subsection either unconditionally or upon or subject to such conditions as the Court thinks fit.
+
+- **((5))** If at any time after the first day of January, nineteen hundred and forty, the mortgagee exercises the power of sale conferred by any mortgage of land and the amount realized is less than the amount owing under the covenant to repay expressed or implied in the mortgage, no action to recover the amount of the deficiency or any part thereof shall be commenced by the mortgagee against any person (not being the owner of the land subject to the mortgage at the time of the exercise of the power of sale) unless the mortgagee, at least one month before the exercise of the power of sale, serves on that person notice of his intention to exercise the power of sale and to commence action against that person to recover the amount of the deficiency in the event of the amount realized being less than the amount owing under the covenant to repay.
+
+- **((6))** The provisions of this section shall apply to mortgages executed either before or after the passing of this Act and shall have effect notwithstanding any stipulation to the contrary.
+
+- **((7))** Nothing in this section shall be construed to affect any sale or entry into possession made before the passing of this Act, or any proceedings commenced before the passing of this Act for the recovery of any moneys secured by a mortgage.
+
+- **((8))** Notwithstanding anything to the contrary in the foregoing provisions of this section, if before the passing of this Act any mortgagee for the time being entitled by reason of any default of the mortgagor to exercise the power of sale conferred by his mortgage has made an application to a Registrar of the Supreme Court to conduct the sale of the whole or any part of the land that is subject to the mortgage, the sale may be proceeded with and completed as if this Act had not been passed:
+
+  Provided that in any such case the sale shall not be proceeded with if, before the time fixed for the sale, the mortgagor remedies the default complained of by the mortgagee in his application to the Registrar and pays to the mortgagee the expenses already incurred by him in connection with the intended sale and any moneys expended by him on or about the land subsequently to the time when he made his application to the Registrar; and for the purposes of this provision the Registrar, on the application of the mortgagor, may, if he thinks fit, postpone the sale for any period not exceeding one month.
+
+### 1937, No. 30
+
+- **((9))** The provisions of this section shall be in addition to and not in derogation of the provisions of section seven of the Mortgagors and Lessees Rehabilitation Amendment Act, 1937.
+
+- **((10))** For the purposes of this section the term owner, in relation to any land subject to a mortgage, means the original mortgagor, or if it appears from any register kept under the Land Transfer Act, 1915, or from any instrument or instruments registered under the Deeds Registration Act, 1908, that his estate or interest has been transferred or conveyed, whether by operation of law or otherwise, means the person appearing from the register or instrument or instruments to be entitled to that estate or interest.
