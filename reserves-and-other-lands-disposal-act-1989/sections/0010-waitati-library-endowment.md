@@ -7,10 +7,10 @@ And whereas each lessee is desirous of purchasing from the Council the reversion
 And whereas the Council is desirous of selling that estate in each such parcel of the land and applying the net proceeds of sale for the benefit of the library maintained by the Council in the Township of Waitati:
 Be it therefore enacted as follows:
 
-- **((1))** The land to which this section relates is hereby declared to be vested in the Silverpeaks County Council for an estate in fee simple as an endowment for the benefit of the library maintained by the Council in the Township of Waitati, subject to all existing leases (including any rights of renewal therein) affecting the land.
+- **(1)** The land to which this section relates is hereby declared to be vested in the Silverpeaks County Council for an estate in fee simple as an endowment for the benefit of the library maintained by the Council in the Township of Waitati, subject to all existing leases (including any rights of renewal therein) affecting the land.
 
-- **((2))** Where any land to which this section relates is sold or otherwise disposed of, the net proceeds of sale or other disposal shall, notwithstanding anything in section 230 of the Local Government Act 1974, be applied by the Council towards the maintenance and operation of a public library in the Township of Waitati and for no other purpose.
+- **(2)** Where any land to which this section relates is sold or otherwise disposed of, the net proceeds of sale or other disposal shall, notwithstanding anything in section 230 of the Local Government Act 1974, be applied by the Council towards the maintenance and operation of a public library in the Township of Waitati and for no other purpose.
 
-- **((3))** Section 4 of the Reserves and Other Lands Disposal Act 1970 is hereby consequentially repealed.
+- **(3)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((4))** This section relates to all that piece of land in the Otago Land District comprising 2410 square metres, more or less, being parts Sections 7, 8, and 9, Block X, Town of Blueskin, and being all the land comprised and described in certificate of title No. 5A/1306 (Otago Registry) (S.O. Plan 9923).
+- **(4)** This section relates to all that piece of land in the Otago Land District comprising 2 410 square metres, more or less, being parts Sections 7, 8, and 9, Block X, Town of Blueskin, and being all the land comprised and described in certificate of title No 5A/1306 (Otago Registry) (SO Plan 9923).

@@ -10,7 +10,7 @@
 - [Section 4: Gore library reserve](sections/0004-gore-library-reserve.md)
 - [Section 5: Hawera post and telegraph reserve](sections/0005-hawera-post-and-telegraph-reserve.md)
 - [Section 6: Nelson Lakes National Park](sections/0006-nelson-lakes-national-park.md)
-- [Section 7: Ngati Whakaue Endowment](sections/0007-ngati-whakaue-endowment.md)
+- [Section 7: Ngati Whakaue Endowment](sections/0007-ngati-whakaue-endowment.md) *(repealed)*
 - [Section 8: Otago Harbour Board](sections/0008-otago-harbour-board.md)
 - [Section 9: Waipukurau Reserve](sections/0009-waipukurau-reserve.md)
 - [Section 10: Waitati Library Endowment](sections/0010-waitati-library-endowment.md)
