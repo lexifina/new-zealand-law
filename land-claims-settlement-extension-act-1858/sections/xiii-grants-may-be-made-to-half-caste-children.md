@@ -1,0 +1,4 @@
+# Section XIII: Grants may be made to half-caste children.
+
+In any case where land has heretofore been set apart by Natives for the maintenance of persons of the Half-caste Race, it shall be lawful for the Governor at his discretion, on the recommendation of the Commissioners, to grant such land or any pan thereof, either to such persons or to Trustees for their benefit, and under such regulations and limitations as to him shall seem fit.
+Provided always, that in any case where land which would otherwise have been granted may have been alienated by the Government, it shall be lawful for the Governor, at his discretion, on the recommendation of the Commissioners, to grant other land in lieu thereof, equivalent in value (to be determined by the Commissioners) to the land alienated at the time the same was taken by the Government.

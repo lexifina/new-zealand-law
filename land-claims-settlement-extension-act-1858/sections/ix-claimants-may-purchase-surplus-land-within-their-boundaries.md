@@ -1,0 +1,5 @@
+# Section IX: Claimants may purchase surplus land within their boundaries.
+
+Whenever the exterior boundaries of the land comprised in any Claim or Grant examined by the Commissioners shall contain a larger quantity than can be granted under the Act of 1856, it shall be lawful for the Governor, if he shall think fit, on the recommendation of the Commissioners, to grant to the Claimant a Pre-emptive Right of purchasing the residue or any part thereof, at the price of ten shillings per acre, whereupon the Commissioners may direct a Grant of such Residue or part to be issued:
+Provided always, that if the Commissioners shall be satisfied the land is of such inferior character as not to be worth ten shillings per acre, they may recommend the Governor to reduce the price thereof to any sum not less than five shillings per acre, and the Governor may, if he think fit, reduce it accordingly:
+Provided also, that such Pre-emptive Right shall be exercised within six months after the same shall have been granted.

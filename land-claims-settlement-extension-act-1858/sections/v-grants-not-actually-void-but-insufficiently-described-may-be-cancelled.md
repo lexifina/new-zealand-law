@@ -1,0 +1,3 @@
+# Section V: Grants not actually void, but insufficiently described, may be cancelled.
+
+In the case of any Grant called in by the Attorney General, which shall on examination before the Commissioners, not appear to be actually void or voidable, but in which there shall be any uncertainty, inaccuracy or insufficiency of description, or in which the description shall not agree with the Survey, or in which the Endorsement authorised by the Ordinance for Quieting Titles in New Ulster, Session X, No. 4, shall have been erroneously or insufficiently made, or in which from any other reason the Grant may appear to be of doubtful validity, the Commissioners may cancel the Grant and direct the issue of a new Grant in like manner as last aforesaid.
