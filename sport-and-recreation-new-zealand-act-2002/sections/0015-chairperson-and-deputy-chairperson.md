@@ -1,5 +1,7 @@
 # Section 15: Chairperson and deputy chairperson
 
-- **((1))** The person who, immediately before the commencement of this Act, held office as the presiding member of the Hillary Commission is deemed to be appointed as the chairperson of the board under clause 9(1) of Schedule 2.
+*[repealed]*
 
-- **((2))** The person who, immediately before the commencement of this Act, held office as the deputy presiding member of the Hillary Commission is deemed to be appointed as the deputy chairperson of the board under clause 9(1) of Schedule 2.
+## History
+
+- Section 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

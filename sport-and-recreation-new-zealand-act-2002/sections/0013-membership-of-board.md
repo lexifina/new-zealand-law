@@ -1,7 +1,13 @@
 # Section 13: Membership of board
 
-- **((1))** The board must consist of at least 5, but not more than 9, members appointed by the Minister.
+- **(1)** The board must consist of at least 5, but not more than 9, members.
 
-- **((2))** The Minister must only appoint a person as a member who, in the Minister’s opinion, has the skills, knowledge, and experience that will enable the Agency to perform its functions.
+- **(2)**
 
-- **((3))** Schedules 1 to 3 apply to the board and its members.
+- **(3)**
+
+## History
+
+- Section 13(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 17: Board’s powers
 
-The board has all the powers necessary for carrying out its role under section 16.
+*[repealed]*
+
+## History
+
+- Section 17: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

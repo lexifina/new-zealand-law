@@ -1,5 +1,7 @@
 # Section 28: Board may appoint committee
 
-- **((1))** The board may, by resolution, appoint a committee to perform any of the board’s functions and duties, or exercise any of its powers, that are delegated to the committee under section 23.
+*[repealed]*
 
-- **((2))** The board may, by resolution, alter, discharge, continue, or reconstitute a committee appointed under subsection (1).
+## History
+
+- Section 28: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

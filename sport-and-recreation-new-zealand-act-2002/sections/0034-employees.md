@@ -1,5 +1,7 @@
 # Section 34: Employees
 
-- **((1))** The Agency may employ any employees (including employees on secondment from other organisations) it thinks necessary for the efficient performance of its functions.
+*[repealed]*
 
-- **((2))** Subject to the terms and conditions of employment, the Agency may at any time terminate or suspend the employment of any of its employees.
+## History
+
+- Section 34: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

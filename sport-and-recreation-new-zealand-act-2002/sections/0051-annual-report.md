@@ -1,11 +1,7 @@
 # Section 51: Annual report
 
-- **((1))** The Agency must, as soon as practicable after the end of each financial year, give to the Minister a report on its operations during that financial year.
+*[repealed]*
 
-- **((2))** The Agency must include in its annual report—
+## History
 
-  - **((a))** financial statements prepared by it, in accordance with Part V of the Public Finance Act 1989, for the financial year to which the report relates; and
-
-  - **((b))** the audit report and the management statement relating to those financial statements.
-
-- **((3))** The Minister must present a copy of the report to the House of Representatives under section 44A of the Public Finance Act 1989.
+- Section 51: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

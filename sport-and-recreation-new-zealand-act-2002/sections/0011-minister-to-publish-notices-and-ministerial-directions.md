@@ -1,7 +1,7 @@
 # Section 11: Minister to publish notices and Ministerial directions
 
-The Minister must, as soon as practicable after giving a direction under section 10(1)﻿(a),—
+*[repealed]*
 
-- **((a))** publish a copy of it in the *Gazette*; and
+## History
 
-- **((b))** present a copy of it to the House of Representatives.
+- Section 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 9: Powers
 
-Subject to section 49, the Agency has full rights, powers, and privileges for the purposes of performing its functions.
+*[repealed]*
+
+## History
+
+- Section 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,27 +1,7 @@
 # Section 36: Personnel policy
 
-- **((1))** The Agency must operate a personnel policy that complies with the principle of being a good employer.
+*[repealed]*
 
-- **((2))** In this section, a *good employer* is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+## History
 
-  - **((a))** good and safe working conditions; and
-
-  - **((b))** an equal employment opportunities programme; and
-
-  - **((c))** the impartial selection of suitably qualified persons for appointment; and
-
-  - **((d))** recognition of—
-
-    - **((i))** the aims and aspirations of Māori; and
-
-    - **((ii))** the employment requirements of Māori; and
-
-    - **((iii))** the need for involvement of Māori as employees of the Agency; and
-
-  - **((e))** opportunities for the enhancement of the abilities of individual employees; and
-
-  - **((f))** recognition of the aims and aspirations, and the cultural differences, of Pacific Island people and ethnic and minority groups; and
-
-  - **((g))** recognition of the employment requirements of women; and
-
-  - **((h))** recognition of the employment requirements of people with disabilities.
+- Section 36: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

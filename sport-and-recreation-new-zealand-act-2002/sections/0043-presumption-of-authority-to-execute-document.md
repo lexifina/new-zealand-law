@@ -1,3 +1,7 @@
 # Section 43: Presumption of authority to execute document
 
-Every person who appears to be authorised under section 42 to execute a document on behalf of the Agency is, in the absence of evidence to the contrary, presumed to be acting in accordance with that authority.
+*[repealed]*
+
+## History
+
+- Section 43: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

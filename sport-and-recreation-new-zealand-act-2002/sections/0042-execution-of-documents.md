@@ -1,7 +1,7 @@
 # Section 42: Execution of documents
 
-The Agency may,—
+*[repealed]*
 
-- **((a))** in writing, authorise any 1 or more members or employees of the Agency to execute any deed, instrument, contract, or other document on its behalf; and
+## History
 
-- **((b))** at any time, revoke the authority in the same manner.
+- Section 42: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

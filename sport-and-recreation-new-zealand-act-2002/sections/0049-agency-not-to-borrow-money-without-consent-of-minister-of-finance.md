@@ -1,3 +1,7 @@
 # Section 49: Agency not to borrow money without consent of Minister of Finance
 
-Despite section 9, the Agency must not borrow or contract to borrow any money, or renew any loan made to the Agency, without the prior written consent of the Minister of Finance.
+*[repealed]*
+
+## History
+
+- Section 49: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
