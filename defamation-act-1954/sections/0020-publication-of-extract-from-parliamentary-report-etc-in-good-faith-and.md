@@ -1,0 +1,3 @@
+# Section 20: Publication of extract from parliamentary report, etc., in good faith and without malice. 1908, No. 101, s. 256 Defamation Act 1952, s. 9(1) (U.K.)
+
+In any civil or criminal proceeding commenced or prosecuted in respect of the publication of any extract from or abstract of any such report, paper, votes, or proceedings as are referred to in section eighteen of this Act, the defendant may give in evidence the report, paper, votes, or proceedings, and show that the extract or abstract was published in good faith and without malice; and if that is the opinion of the jury a verdict of not guilty shall be entered for the defendant.

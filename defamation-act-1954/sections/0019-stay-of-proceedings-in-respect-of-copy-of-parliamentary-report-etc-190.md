@@ -1,0 +1,3 @@
+# Section 19: Stay of proceedings in respect of copy of parliamentary report, etc. 1908, No. 101, s. 255
+
+Where any civil or criminal proceeding is commenced or prosecuted in respect of the publication of any copy of any such report, paper, votes, or proceedings as are referred to in section eighteen of this Act, any defendant may, at any stage of the proceeding, lay before the Court the report, paper, votes, or proceedings, and the copy, with an affidavit verifying the report, paper, votes, or proceedings, and the correctness of the copy, and thereupon the Court shall immediately stay the proceeding, and the proceeding shall be deemed to be finally determined by virtue of this section.
