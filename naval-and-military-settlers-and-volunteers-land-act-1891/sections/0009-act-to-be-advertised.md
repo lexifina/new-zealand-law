@@ -1,0 +1,3 @@
+# Section 9: Act to be advertised.
+
+For the purpose of duly advertising this Act throughout the colony, the Defence Minister, as soon as may be after the passing thereof, shall cause printed placards to be affixed in conspicuous places in the various land offices, and at such post-offices and other public offices or places as he shall think fit, drawing the attention of all soldiers, seamen, and Volunteers who have heretofore had claims rejected, and of the widows and children of such men, to the provisions of section six; and shall in such notices indicate in a particular manner the latest date at which claims are to be sent in to the Commissioner of Crown Lands of the district where the claimant resides for rehearing under the provisions of this Act.
