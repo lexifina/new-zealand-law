@@ -1,0 +1,3 @@
+# Section 19: Investigation of claims of interested Natives.
+
+Upon the application of any Native who shall claim to be interested in or entitled to the benefit of any contract or agreement heretofore made or entered into for the sale, transfer, lease, or alienation of any land, whether to the Crown or otherwise, and shall allege that he is aggrieved by reason of such contract or agreement not having been carried out in whole or in part, or by reason of any deviation from the terms of such contract or agreement, the Court may inquire into the circumstances of each such case and report fully thereon to the General Assembly.

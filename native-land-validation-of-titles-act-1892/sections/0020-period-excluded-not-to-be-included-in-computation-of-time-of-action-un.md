@@ -1,0 +1,3 @@
+# Section 20: Period excluded not to be included in computation of time of action under previous Acts.
+
+The period of time commencing from the date of the passing of The Native Land Court Acts Amendment Act, 1889, to the end of the next session of the General Assembly shall not be included in computing the period of time limited by any statute of limitation as the time after the expiration of which no action may be brought or proceedings taken in respect of any matter with regard to which such action or proceeding is prohibited by The Native Land Court Acts Amendment Act, 1889, by The Native Land Laws Amendment Act, 1890, by The Native Land Court Acts Amendment Act, 1891, or by this Act.

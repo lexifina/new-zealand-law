@@ -1,0 +1,7 @@
+# Section 5: Mode of inquiry. Certificates may be given.
+
+Notice of the time and place of holding such inquiry shall be given in such manner as the Chief Judge may direct.
+Subject to any rules that may be made in that behalf the Court shall investigate the circumstances attending any transaction in respect of which such application for inquiry is made, as nearly as may be in the manner in which matters within its ordinary jurisdiction are investigated.
+The evidence taken upon such inquiry shall be reduced to writing, and signed by the several witnesses giving the same and by the presiding Judge, and at the close of such inquiry shall be transmitted to the Chief Judge with the decision of the Court thereon.
+If it shall appear to the Court that the transaction in respect of which such inquiry is held is fair and reasonable, and not in any way contrary to equity and good conscience, and that each Native owner has received the share to which he is entitled of the purchase-money or other consideration agreed upon as the consideration for the alienation intended to be effected, and that the stamps and other duties properly payable in respect of the alienation have been paid, or security given for the payment of such duties before completion of the title, the Court may give a certificate to that effect.
+Such certificate may be given as to the whole, or given as to some and withheld as to others, of the shares or interests of the Native owners who executed such deed or signed the document in question.

@@ -1,0 +1,3 @@
+# Section 7: Partition may be ordered.
+
+The Court may, during the course of an inquiry under this Act, or at any time before granting such certificate, if the circumstances of the case appear to the Court to require it, direct that a partition of the land be made, or, if a partition has already been made, that further inquiry be made for the purpose of varying or amending such partition, if found expedient, and the Court shall thereupon have jurisdiction forthwith to make a partition, or to affirm, vary, or amend a partition already made, as may seem just; and such partition, so made or so affirmed, varied, or amended as aforesaid, shall be as valid and effectual as if made in pursuance of an application for partition under The Native Land Court Act, 1886.
