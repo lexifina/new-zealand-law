@@ -1,0 +1,3 @@
+# Section 71: Funds of other administering bodies.
+
+Where an administering body is appointed to control and manage one or more reserves, the funds of the administering body shall consist of all moneys received by it under or by virtue of this Act or in any other manner whatsoever in respect of the reserves under its control, and all such moneys shall, if the Minister so requires, within seven days after receipt by the Treasurer or other proper officer of the administering body be paid into such bank as the administering body from time to time appoints to an account to be called The [*Name of administering body*] Account.

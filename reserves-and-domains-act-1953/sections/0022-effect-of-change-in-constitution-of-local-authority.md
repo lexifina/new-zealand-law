@@ -1,0 +1,3 @@
+# Section 22: Effect of change in constitution of local authority.
+
+Where any public reserve has been vested in a local authority or any local authority has been appointed to control and manage a public reserve, and that local authority is subsequently changed or reconstituted as a local authority of a different type or is incorporated in another local authority, the public reserve or the control or management thereof, as the case may be, shall as from the date of the change, reconstitution, or incorporation be deemed to be vested in the new or incorporating local authority upon the same terms and conditions as it was held by the first-mentioned local authority before the change, reconstitution, or incorporation was effected.
