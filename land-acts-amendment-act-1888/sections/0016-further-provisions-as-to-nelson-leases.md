@@ -1,0 +1,3 @@
+# Section 16: Further provisions as to Nelson leases.
+
+The provisions of section thirty-three of The Land Act Amendment Act, 1887, shall have full force and effect with respect to all leases issued and still subsisting under any of the provisions contained in the Appendix E to The Land Act, 1877, or in the Third Schedule of The Land Act 1877 Amendment Act, 1882, or in the Appendix C to The Land Act, 1885, and to all leases which may hereafter be issued under the last mentioned Appendix C. And all provisions of any other Act repugnant to the provisions of this section are hereby repealed in so far as they are repugnant as aforesaid.
