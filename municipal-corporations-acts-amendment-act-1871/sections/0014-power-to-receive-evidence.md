@@ -1,0 +1,3 @@
+# Section 14: Power to receive evidence.
+
+The Council shall touching all such objections have authority to hear receive and examine evidence and by summons under the hand of the Mayor or person who shall act as Chairman at the meeting of the Council to require all such persons as the Council may think fit to appear personally before the Council at their office at a time to be fixed in and by such summons and to produce to such Council all such books and papers in their possession or under their control as may appear necessary for the purpose of their examination and the Mayor or person who shall act as Chairman at the meeting shall administer and take for the Council all necessary oaths affirmations and declarations.

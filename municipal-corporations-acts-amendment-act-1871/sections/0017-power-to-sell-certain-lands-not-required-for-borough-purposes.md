@@ -1,0 +1,3 @@
+# Section 17: Power to sell certain lands not required for borough purposes.
+
+Subject to the approval of the Superintendent it shall be lawful for the Council of any city or borough by special order to authorize the sale and conveyance of any lands which have been acquired by purchase from any person and which may not be required for the purposes of such city or borough or the public works thereof in the opinion of a majority of the Council for the time being of such city or borough in such manner and subject as aforesaid as the Council of such city or borough may think fit and by deed under their common seal to assure such lands for the estate and interest of such city or borough therein or for any less estate or interest.

@@ -1,0 +1,3 @@
+# Section 42: Governor may annex reclaimed land to borough notwithstanding the whole or a majority of the inhabitants petition against such annexation.
+
+The power conferred on the Governor by the eighteenth section of the said Act of annexing to any borough or to any ward or in separate parts to any two or more wards of a borough any portion of territory adjoining such borough may in the case of land reclaimed from the sea be exercised notwithstanding that the whole or the majority of the inhabitant householders of such portion petition the Governor that such annexation be not made and notwithstanding that the population of such portion is less than that required by the said eighteenth section of the said Act.
