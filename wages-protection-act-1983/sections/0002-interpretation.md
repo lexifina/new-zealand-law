@@ -2,16 +2,22 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Employer” means a person employing any worker or workers; and includes any manager, foreman, clerk, agent, or other person engaged on behalf of that person in the hiring, employment, or supervision of the service or work of any worker:
+**employer** means a person employing any worker or workers; and includes any manager, foreman, clerk, agent, or other person engaged on behalf of that person in the hiring, employment, or supervision of the service or work of any worker
 
-“Financial institution” means a financial institution within the meaning of section 2 of the Reserve Bank of New Zealand Act 1964; and includes the Post Office Savings Bank and the Reserve Bank of New Zealand:
+**financial institution** means a financial institution within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989; and includes the Post Office Savings Bank and the Reserve Bank of New Zealand
 
-“Local authority” means a local authority within the meaning of the Local Authorities Loans Act 1956; and includes a local authority within the meaning of paragraphs (a) and (b) of the definition of that term in section 2 of that Act:
+**local authority** means a local authority within the meaning of the Local Government Act 2002
 
-“Money”, in relation to any wages, means any New Zealand coin or New Zealand banknotes, or combination of both, the tender of which in respect of the payment of those wages is legal tender:
+**money**, in relation to any wages, means any New Zealand coin or New Zealand banknotes, or combination of both, the tender of which in respect of the payment of those wages is legal tender
 
-“Specified cheque”, in relation to the payment of wages to any worker, means a cheque payable to, or to the order of, that worker:
+**specified cheque**, in relation to the payment of wages to any worker, means a cheque payable to, or to the order of, that worker
 
-“Wages” means salary or wages; and includes time and piece wages, and overtime, bonus, or other special payments agreed to be paid to a worker for the performance of service or work; and also includes any part of any wages:
+**wages** means salary or wages; and includes time and piece wages, and overtime, bonus, or other special payments agreed to be paid to a worker for the performance of service or work; and also includes any part of any wages
 
-“Worker” means any person in any manner employed in any service or work for wages; and, in relation to any employer, means a worker employed by that employer.
+**worker** has the same meaning as that given to the term employee by section 6 of the Employment Relations Act 2000; and, in relation to any employer, means a worker employed by that employer.
+
+## History
+
+- Section 2 *financial institution*: amended, on 1 February 1990, pursuant to section 186(1) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *worker*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
