@@ -1,0 +1,3 @@
+# Section 34: Inspection of quartz-mine.
+
+The persons employed in a quartz-mine may, at their own cost, appoint two of their number to inspect the mine; and the persons so appointed shall be allowed once at least in every month to go to every part thereof, and to inspect the shafts, levels, stopes, and other working-places, also all airways, ventilating apparatus, old workings, and machinery; and the owner, agent, and manager (who may, if they think fit, accompany them), and all persons in the mine shall afford every facility for the purpose of such inspection; and the persons so appointed shall make a true report of such inspection, and such report shall be recorded in a book to be kept at the mine for the purpose, and shall be signed by the persons reporting.
