@@ -1,0 +1,3 @@
+# Section 2: Provision for appointment of Deputy Superintendent of Wellington.
+
+The Superintendent of the Province of Wellington may by warrant under his hand appoint such person as he may think fit, being an elector of such province, to be Deputy Superintendent of such province; and every person so appointed shall have and may do perform and exercise all the acts powers duties and authorities which lawfully might be done performed or executed by such Superintendent, as fully and effectually to all intents and purposes as if su6h Deputy Superintendent were Superintendent of the Province of Wellington, and notwithstanding that such Superintendent shall continue to reside within the province.
