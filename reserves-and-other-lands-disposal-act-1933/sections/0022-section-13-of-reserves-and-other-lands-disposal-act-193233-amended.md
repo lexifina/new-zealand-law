@@ -1,7 +1,7 @@
-# Section 22: Section 13 of Reserves and other Lands Disposal Act, 1932–33, amended.
+# Section 22: Section 13 of Reserves and other Lands Disposal Act 1932–33 amended
 
-Section thirteen of the Reserves and other Lands Disposal Act, 1932–33, is hereby amended as follows :—
+*[repealed]*
 
-- **((a))** By inserting, as from the passing of that Act, after the words two hundred and sixteen, the words and section two hundred and forty-six:
+## History
 
-- **((b))** By omitting the words nineteen hundred and thirty-four, and substituting the words nineteen hundred and thirty-five.
+- Section 22: repealed, on 26 October 1935, by section 8(1) of the Land Laws Amendment Act 1935 (1935 No 25).
