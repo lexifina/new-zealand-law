@@ -1,0 +1,13 @@
+# Section 4: Magistrate may, on application of tenant, make an order continuing the operation of rent-restriction legislation with respect to any specified dwellinghouse.
+
+- **((1.))** Save as provided in this section, Part I of the War Legislation Amendment Act, 1916, and the amendments thereof, shall not apply to any dwellinghouse, or part of a dwellinghouse, after the first day of August, nineteen hundred and twenty-seven.
+
+- **((2.))** At any time before the first day of August, nineteen hundred and twenty-seven, application may be made to a Stipendiary Magistrate, by or on behalf of the tenant of any dwellinghouse or part of a dwellinghouse to which Part I of the War Legislation Act, 1916, and its amendments are then applicable, for an order declaring that the said enactments, as amended by this Act, shall continue to apply to that dwellinghouse or part of a dwellinghouse after the said date.
+
+- **((3.))** On the first day of August, nineteen hundred and twenty-seven, or at any time thereafter, application may be made to a Stipendiary Magistrate, by or on behalf of the tenant of any dwellinghouse or part of a dwellinghouse to which Part I of the War Legislation Act, 1916, and its amendments were applicable immediately before the said date, for an order declaring that the said enactments as amended by this Act shall be reapplied to that dwellinghouse or part of a dwellinghouse.
+
+- **((4.))** On the hearing of any application under subsection two or subsection three hereof the Magistrate shall take into consideration the hardship that would be caused to the tenant or any other person by the refusal of the application and the hardship that would be caused to the landlord or any other person by the grant of the application; and on proof to his satisfaction that the tenant or some other person would, by reason of the refusal of the application, suffer greater hardship than the landlord or any other person would suffer by reason of the grant of the application, but not otherwise, the Magistrate may make an order with respect to the said dwellinghouse or part of a dwellinghouse continuing the operation of the said enactments or restoring their operation, as the case may be.
+
+- **((5.))** Any order made on an application dated later than the first day of August, nineteen hundred and twenty-seven, may be made retrospective to that date or to any later date that the Magistrate in his discretion determines.
+
+- **((6.))** Nothing in this section shall affect the right conferred on a landlord by section nine of the Housing Amendment Act, 1921–22, to obtain an order for recovery of possession of any dwellinghouse, or for the ejectment of a tenant therefrom, on any of the grounds specified in that section.
