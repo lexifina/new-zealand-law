@@ -1,0 +1,3 @@
+# Section IV: Wine &c may be delivered from Warehouse free of duty for Officers &c.
+
+It shall be lawful for the Governor by any Order in Council from time to time to declare that any wine ale beer or spirits may be delivered out of Bond without payment of duties of Customs for the consumption of any such Officers as aforesaid subject nevertheless to such Regulations as in any such Order in Council shall be prescribed and such wine ale beer and spirits may be delivered out of Bond accordingly and the Governor may from time to time by any further Order in Council rescind or alter any such Order.
