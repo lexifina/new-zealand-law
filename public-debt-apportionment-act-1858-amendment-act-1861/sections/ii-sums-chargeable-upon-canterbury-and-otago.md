@@ -1,0 +1,3 @@
+# Section II: Sums chargeable upon Canterbury and Otago.
+
+On and from the 1st day of July 1861 there shall be primarily chargeable upon the respective Provincial Revenues of the Provinces of Canterbury and Otago in lieu of the principal sum together with the annual charge in respect thereof made chargeable thereon as aforesaid the following sums that is to say upon the Provincial Revenue of the Province of Canterbury the principal sum of £74000 together with the annual charge in respect thereof and upon the Provincial Revenue of the Province of Otago the principal sum of £81000 together with the annual charge in respect thereof.
