@@ -1,0 +1,7 @@
+# Section 35: Repeals and savings
+
+- **((1))** The enactments specified in the Schedule to this Act are hereby repealed.
+
+- **((2))** All regulations of the Society which originated under any of the enactments hereby repealed and are subsisting or in force at the commencement of this Act shall enure for the purposes of this Act as fully and effectually as if they had originated as rules of the Society under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to be rules of the Society and to have so originated; and every reference to any regulation of the Society in any enactment or document shall, after the commencement of this Act, unless inconsistent with the context, be read as a reference to a rule of the Society made under the corresponding provision of this Act.
+
+- **((3))** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
