@@ -1,0 +1,4 @@
+# Section 2: Exhibition of invention at Industrial Exhibition not to prejudice patent rights.Proviso.
+
+The exhibition of an invention at an Industrial Exhibition (notified to be such by the Governor in Council under the powers hereinafter contained), or the publication of any description of the invention during the period of the holding of the Exhibition, or the use of the invention for the purpose of the Exhibition in the place where the Exhibition is held, or the use of the invention during the period of the holding of the Exhibition by any person elsewhere, without the privity or consent of the inventor, shall not prejudice the right of the inventor or his legal personal representative to apply for and obtain protection and a patent in respect of the invention, or the validity of any patent granted on the application:
+Provided that the application for a patent must be made before or within six months from the date of the opening of the Exhibition.
