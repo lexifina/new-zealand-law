@@ -1,0 +1,5 @@
+# Section 21: Appointment of Inspectors by Council in special cases
+
+- **((1))** Where any local authority or approved organisation does not appoint any Inspector under section twenty of this Act, or at any time is employing such number of Inspectors as, in the opinion of the Council, is insufficient for the purposes of controlling, preventing, and eradicating hydatids in its district or area, or where the appointment of any Inspector is revoked pursuant to subsection seven of that section, the Council may in respect of the district of the local authority, or, as the case may be, of the area over which the organisation exercises jurisdiction, appoint such Inspectors as the Council considers necessary or desirable.
+
+- **((2))** The cost of employing any Inspectors appointed under subsection one of this section shall, to the extent to which the funds in its Hydatid Control Account are sufficient for the purpose, be borne by the local authority or organisation, as the case may be, or be refunded to the Council by the local authority or organisation in any case where that cost is first paid by the Council.
