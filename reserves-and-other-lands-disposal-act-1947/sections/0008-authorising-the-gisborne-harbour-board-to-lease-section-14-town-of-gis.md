@@ -1,0 +1,3 @@
+# Section 8: Authorising the Gisborne Harbour Board to lease Section 14, Town of Gisborne
+
+Notwithstanding the provisions of section 30 of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1916 or of any other Act, the Gisborne Harbour Board (in this section referred to as the *Board*) is hereby empowered to lease, in accordance with the provisions of Public Bodies' Leases Act 1908, the land situated in the Gisborne Land District, containing by admeasurement 37 perches, more or less, being Section 14, Town of Gisborne, which said land is vested in the Board for the purposes of a pilot station and for harbour improvement purposes.
