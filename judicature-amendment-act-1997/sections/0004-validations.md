@@ -1,0 +1,7 @@
+# Section 4: Validations
+
+- **((1))** All persons who have, in the period beginning on 1 April 1988 and ending with the commencement of this Act, been appointed under the State Sector Act 1988 as Registrars, Deputy Registrars, ushers, Clerks, criers, or other officers of the High Court or the Court of Appeal are deemed to be, and to have always been, validly appointed to their respective offices.
+
+- **((2))** Where any person is deemed, by subsection (1), to have been validly appointed as an officer of the High Court, any action taken by that person, in his or her capacity as an officer of the High Court, in the period beginning on 1 April 1988 and ending with the commencement of this Act, is deemed to be, and to have always been, as valid as it would have been if that person had been validly appointed to the office in accordance with section 27 of the principal Act (in the form in which that section stood at the time of that person’s appointment).
+
+- **((3))** Where any person is deemed, by subsection (1), to have been validly appointed as an officer of the Court of Appeal, any action taken by that person in his or her capacity as an officer of the Court of Appeal, in the period beginning on 1 April 1988 and ending with the commencement of this Act, is deemed to be, and to have always been, as valid as it would have been if that person had been validly appointed to the office in accordance with section 72 of the principal Act (in the form in which that section stood at the time of that person’s appointment).
