@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**concession, Conservation Board, and conservation management strategy** have the same meanings as in section 2(1) of the Conservation Act 1987
+**concession**, **Conservation Board**, and **conservation management strategy** have the same meanings as in section 2(1) of the Conservation Act 1987
 
 **existing encumbrance** means an easement, licence, lease, permit, or other right or authority for the time being in force
 
@@ -12,8 +12,8 @@ In this Act, unless the context otherwise requires,—
 
 **West Coast Accord** means—
 
-- **((a))** the agreement dated 6 November 1986 and executed by the Minister for the Environment on behalf of the Crown and by the West Coast United Council, Native Forests Action Council, Royal Forest and Bird Protection Society of New Zealand, Federated Mountain Clubs of New Zealand, West Coast Timber Association, and Westland Timber Workers’ Union; and
+- **(a)** the agreement dated 6 November 1986 and executed by the Minister for the Environment on behalf of the Crown and by the West Coast United Council, Native Forests Action Council, Royal Forest and Bird Protection Society of New Zealand, Federated Mountain Clubs of New Zealand, West Coast Timber Association, and Westland Timber Workers’ Union; and
 
-- **((b))** any express or implied term in the agreement; and
+- **(b)** any express or implied term in the agreement; and
 
-- **((c))** any amendment to the agreement.
+- **(c)** any amendment to the agreement.
