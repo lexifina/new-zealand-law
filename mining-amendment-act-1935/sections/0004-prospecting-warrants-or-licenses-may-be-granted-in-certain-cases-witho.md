@@ -1,0 +1,3 @@
+# Section 4: Prospecting warrants or licenses may be granted in certain cases without applicant paying or giving security for compensation.
+
+Where the Commissioner of Crown Lands for the district in which the land comprised in an application for a prospecting warrant or license is situated reports to the Warden that the land is of little or no value for agricultural or pastoral purposes and that the damage likely to be caused to the land by prospecting pursuant to the warrant or license is negligible, the Warden may, if he thinks fit, order that the provisions of paragraph (*c*) of section seventy-five of the principal Act shall not apply with respect to the granting of a warrant or license pursuant to that application.
