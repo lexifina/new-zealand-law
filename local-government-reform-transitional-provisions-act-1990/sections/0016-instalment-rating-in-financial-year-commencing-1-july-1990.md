@@ -1,0 +1,5 @@
+# Section 16: Instalment rating in financial year commencing 1 July 1990
+
+Where a local authority that has adopted the transitional rating procedure during the transitional quarter, levies, in accordance with section 153 of the Rating Powers Act 1988, an instalment of rates before the making of rates for the financial year commencing on the 1st day of July 1990, that section shall be read, in relation to the rates assessment issued in respect of that instalment of rates, as if, for paragraph (a), there were substituted the following paragraph:
+
+- **(“(a))** In the case of every rates assessment issued before the date of the passing of the resolution to make the rate, and, if the local authority so decides, every rates assessment issued within 2 months after that date, the amount assessed may, where the transitional rating procedure was adopted in accordance with section 6 of the Local Government Reform (Transitional Provisions) Act 1990 during the financial year ending on the 30th day of June 1990, be an amount not exceeding that for which an assessment was issued in that financial year:”.
