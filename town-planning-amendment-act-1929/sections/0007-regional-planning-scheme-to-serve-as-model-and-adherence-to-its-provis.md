@@ -1,0 +1,3 @@
+# Section 7: Regional planning scheme to serve as model, and adherence to its provisions to be optional and not compulsory.
+
+It shall not be obligatory on any local authority or public body in the performance of its public duties and functions to adhere to the provisions of any regional planning scheme, but the purpose of such scheme shall be to serve as a guide to local authorities engaged in the preparation of town-planning schemes or of extra-urban planning schemes and also as a guide to local authorities, public bodies, and other persons in relation to the conservation or development within the region of the public utilities, services, industries, amenities, and other matters dealt with or adverted to in the scheme.
