@@ -1,0 +1,5 @@
+# Section 7: Benefits conferred by sections 2 and 3 of Discharged Soldiers Settlement Amendment Act, 1917, extended to certain undischarged soldiers, and to the widows of soldiers.
+
+- **((1.))** All persons who have served beyond the seas as members of an Expeditionary Force, and who, having returned to New Zealand, have for any reason not been discharged from that Force, shall be entitled as if they were discharged soldiers within the meaning of the principal Act to the benefits provided by section two and section three of the Discharged Soldiers Settlement Amendment Act, 1917.
+
+- **((2.))** The widow of any person who has served beyond the seas as a member of an Expeditionary Force under the Expeditionary Forces Act, 1915, or of any person who, being a resident of New Zealand, has served as a member of any other of His Majesty’s Military or Naval Forces, shall be entitled to the benefits conferred on discharged soldiers by section two and section three of the Discharged Soldiers Settlement Amendment Act, 1917.

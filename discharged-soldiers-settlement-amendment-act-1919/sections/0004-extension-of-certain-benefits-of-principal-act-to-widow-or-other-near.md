@@ -1,0 +1,3 @@
+# Section 4: Extension of certain benefits of principal Act to widow or other near relative of deceased soldier who has been in receipt of financial assistance under principal Act.
+
+If any person dies to whom financial assistance has been granted by way of loan under the principal Act or any amendment thereof and his beneficial interest in the land in respect whereof such assistance was granted is acquired by his widow, or by any of his children, or by his father or mother, further financial assistance in respect of that land may be granted to his successor in the same manner in all respects as if his successor were a discharged soldier entitled to all the benefits of the principal Act.

@@ -1,0 +1,3 @@
+# Section 10: Commissioners of Crown Lands may execute releases of mortgages and other documents on behalf of Crown.
+
+Where any land has been mortgaged or has been conveyed by way of mortgage as security for a loan under the principal Act or its amendments or under the Repatriation Act, 1918, any Commissioner of Crown Lands appointed under the Land Act, 1908, may sign, for and on behalf of His Majesty the King, all deeds or other instruments required for the discharge or assignment of the mortgage debt or for the reconveyance of the mortgaged land to the mortgagor or other person entitled thereto.
