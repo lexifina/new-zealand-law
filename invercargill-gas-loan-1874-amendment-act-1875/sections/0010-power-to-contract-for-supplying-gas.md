@@ -1,0 +1,3 @@
+# Section 10: Power to contract for supplying gas.
+
+The Council may from time to time enter into any contract with any person body of persons or body corporate for lighting or supplying with gas any public or private buildings in the said town or outside the boundaries thereof, or for providing any person body of persons or body corporate with pipes burners meters and lamps, and for the repairs thereof, and may also from time to time enter into any contract with any person for lighting the streets within the Town of Invercargill or any of them with gas, and for providing such persons with lamps lamp posts burners and pipes for such purpose, and for the repairs thereof, in such manner and upon such terms as shall be agreed upon between the Council and the said persons.
