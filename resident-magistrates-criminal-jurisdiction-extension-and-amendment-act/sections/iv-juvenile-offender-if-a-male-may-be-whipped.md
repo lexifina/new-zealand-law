@@ -1,0 +1,3 @@
+# Section IV: Juvenile offender if a male may be whipped.
+
+When any person shall be charged with having committed or having attempted to commit or with having been an aider abettor counsellor or procurer in the commission of larceny and whose age at the period of the commission or attempted commission of such offence shall not in the opinion of the Resident Magistrate before whom he or she shall be brought or appear exceed the age of fourteen years it shall be lawful for any such Resident Magistrate upon conviction thereof upon his own confession or upon proof to sentence the offender to be imprisoned for any term not exceeding two calendar months or if a male to be once privately whipped either instead of or in addition to such imprisonment.

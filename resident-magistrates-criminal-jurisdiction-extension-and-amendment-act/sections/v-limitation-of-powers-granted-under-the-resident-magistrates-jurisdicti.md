@@ -1,0 +1,3 @@
+# Section V: Limitation of powers granted under The Resident Magistrates’ Jurisdiction Extension Act 1862.
+
+In every case when the second and third sections of The Resident Magistrates’ Jurisdiction Extension Act 1862 shall have been or may hereafter be brought into force with respect to the Resident Magistrate’s Court of any district by Proclamation in the *New Zealand Gazette* the powers thereby conferred or to be conferred shall be held and taken to have been conferred on the Resident Magistrate of such Court and on any person thereafter appointed Resident Magistrate of such Court only while holding Courts within the District specified in such Proclamation.
