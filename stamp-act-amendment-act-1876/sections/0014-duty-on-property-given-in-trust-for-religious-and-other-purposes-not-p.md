@@ -1,0 +1,3 @@
+# Section 14: Duty on property given in trust for religious and other purposes not paid at the coming into operation of the Act of 1875 to be considered within the exemptions provided for in the said Act.
+
+Where at the time of the coming into operation of the said Act any duty shall have been payable upon or in respect of any real or personal property devised or bequeathed to or in trust for any corporation or body of persons appointed or associated for religious charitable or educational purposes, but shall not have been paid, such property shall be and be deemed to be within the exemptions from duty, provided for in the Second Schedule to the said Act.
