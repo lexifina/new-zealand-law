@@ -1,0 +1,3 @@
+# Section 22: Rules and Standing Orders.
+
+For the purpose of securing punctuality of attendance by the Members of the said Council, and the prevention of meetings of the said Council being holden without convenient notice to the several Members thereof, and for maintaining order and method in the despatch of business and in the conduct of all debates in the said Council, it shall be lawful for the Governor or Lieutenant-Governor and he is hereby required to frame and propose to the said Council for their adoption such Standing Rules and Orders (not being repugnant hereto) as may be necessary in that behalf.

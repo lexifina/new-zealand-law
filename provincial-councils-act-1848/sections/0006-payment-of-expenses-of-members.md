@@ -1,0 +1,3 @@
+# Section 6: Payment of expenses of Members.
+
+Every Member of the said Council who shall be summoned to attend any meeting thereof whose ordinary place of abode shall be more than twenty-five miles from the place where the meetings of the Council shall be holden, shall be entitled to receive, and there shall be paid over to him on the first day of each Session by the Clerk of the Council, the sum of fifty pounds for and towards defraying the travelling and other expenses incurred by such Member in attending the meeting of the Council; and all sums so paid shall be chargeable upon and payable out of the general revenue of the Province.
