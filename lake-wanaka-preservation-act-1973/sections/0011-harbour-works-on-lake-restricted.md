@@ -1,9 +1,11 @@
 # Section 11: Harbour works on lake restricted
 
-- **((1))** The Minister of Transport shall not approve any plan deposited pursuant to section 178 of the Harbours Act 1950 in respect of any harbour works or other structure to be undertaken or constructed on, in, over, through, or across the lake without first referring the matter to the Minister for the Environment for his approval.
+No regional council shall grant a resource consent under the Resource Management Act 1991 authorising any activity in relation to the lake that is referred to in section 13 or section 14 of that Act without first—
 
-- **((2))** When considering any matter referred to him under subsection (1) of this section, the Minister for the Environment shall have regard to—
+- **(a)** seeking the advice of the Guardians of Lake Wanaka on the proposed activity concerned, and considering all advice received from them within a reasonable time of its being sought; and
 
-  - **((a))** The purposes of this Act; and
+- **(b)** having regard to the purposes of this Act.
 
-  - **((b))** Any advice concerning the matter which may be given to him by the Guardians of Lake Wanaka.
+## History
+
+- Section 11: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
