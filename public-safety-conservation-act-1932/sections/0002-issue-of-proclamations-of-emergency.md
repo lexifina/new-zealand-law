@@ -1,0 +1,7 @@
+# Section 2: Issue of Proclamations of Emergency.
+
+- **((1))** If at any time it appears to the Governor-General that any action has been taken or is immediately threatened by any persons or body of persons of such a nature and on so extensive a scale as to be calculated, by interfering with the supply and distribution of food, water, fuel, or light or with the means of locomotion, to deprive the community or any substantial portion of the community of the essentials of life, or if at any time it appears to the Governor-General that any circumstances exist, or are likely to come into existence, whereby the public safety or public order is or is likely to be imperilled, the Governor-General may, by Proclamation approved in Executive Council (hereinafter referred to as a Proclamation of Emergency), declare that a state of emergency exists throughout New Zealand or, according to the tenor of the Proclamation, throughout any area or areas that may be specified or defined in the Proclamation in that behalf.
+
+- **((2))** No such Proclamation shall be in force for more than one month, without prejudice to the issue of another Proclamation at or before the end of that period.
+
+- **((3))** Where a Proclamation of Emergency has been made, the occasion thereof shall forthwith be communicated to Parliament if Parliament is then in session, and if Parliament is not then in session, shall be communicated to Parliament within fourteen days after the commencement of the next ensuing session.
