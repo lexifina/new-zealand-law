@@ -1,0 +1,3 @@
+# Section 22: Authorizing payments to certain officers of Railway Department in excess of statutory scale.
+
+Notwithstanding anything in the Government Railways Act, 1908, or the Government Railways Amendment Act, 1911, it shall be lawful to pay to the members of the Second Division and to casual employees of the Working Railways Department in respect of the period from the first day of April, nineteen hundred and twelve, to the thirty-first day of March, nineteen hundred and thirteen, an allowance sufficient to produce a minimum remuneration of nine shillings a day, and to pay a relatively higher remuneration to members and casual employees who are already in receipt of a rate of pay equal to or in excess of nine shillings a day.
