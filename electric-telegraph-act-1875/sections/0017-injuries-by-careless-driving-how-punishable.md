@@ -1,0 +1,3 @@
+# Section 17: Injuries by careless driving, how punishable.
+
+If any damage shall be caused to any of such wires cords posts piers abutments apparatus or works as aforesaid, or any apparatus material or property relating to such lines as aforesaid, by any vehicle drawn by horses or other animals, or anything loaded, on any such vehicle coming in contact with any such wires cords posts piers abutments apparatus works material or property as aforesaid, the driver or person in charge of such vehicle shall *primâfacie* be deemed to have been guilty of an offence under the sixteenth section of this Act without any proof of carelessness or misconduct, but such person shall be entitled to rebut such presumption.

@@ -1,0 +1,7 @@
+# Section 9: Entry not to be made on land without consent.
+
+The Commissioner shall not enter upon any land whatsoever, not being Crown lands, for the purpose of constructing any telegraph, except by day, or until after one week’s notice to the owner or occupier of such land, or his or their authorized agent, of the intention to construct such telegraph upon such land, unless with the consent in writing of such owner or occupier or agent:
+
+Provided that if the owner or occupier cannot, after reasonable inquiry, be found, then it shall be sufficient if the Commissioner cause one week’s notice in writing under his hand, of his intention to enter upon such land, or any part thereof, for the purposes of this Act, to be published in some newspaper circulating in the district where such land shall be situated, and to be posted in some conspicuous place on the ground so proposed to be taken as aforesaid, and after the expiration of the time mentioned in such notice the Commissioner may exercise all the powers hereby vested in him as effectually as if notice had been served on the owner or occupier of such land or his or their authorized agent:
+
+Provided further, that the power given by this and the two last preceeding sections shall not be exercised in over or upon any homestead, yard, garden, pleasure-ground, or ornamental wood, without the consent in writing of the owner and occupier thereof, or of his or their duly authorized agent.

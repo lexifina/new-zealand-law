@@ -1,0 +1,3 @@
+# Section 20: Telegrams not to be produced in evidence.
+
+Except as hereinafter provided, no officer clerk operator or other person employed in or about the working of any such line of telegraph shall, on the trial of any issue, whether civil or criminal, or of any matter or question, or on any inquiry in any Court of Justice, or before any person having by law or by consent of parties authority to hear receive and examine evidence, be competent or compellable to give evidence of the contents of any message despatch or communication transmitted or conveyed, or presented to be transmitted or conveyed, by any such line, nor to produce under any writ of subpoena summons or order the original of any such message despatch or communication signed by or on behalf of the sender.

@@ -1,0 +1,5 @@
+# Section 28: How compensation to be determined.
+
+The amount of any compensation to be paid in any of the cases mentioned in the last preceding section shall, in case of dispute, be settled and determined in manner provided by Part VI. of The Immigration and Public Works Act Amendment Act, 1871, as amended by subsequent Acts, and the said Part VI. as amended as aforesaid shall, so far as applicable, be deemed to be incorporated with this Act.
+
+In case any infant whose lands are taken or injuriously affected has no legal guardian resident in the colony, the word guardian, when used in The Lands Clauses Consolidation Act, 1863, shall be held to mean the Registrar or Deputy Registrar of the Supreme Court of the judicial district in which the lands affected are situated; but if there be more than one such Registrar or Deputy Registrar in any district, then the word guardian, shall be held to mean the Registrar or Deputy Registrar whose office is nearest to the place where such lands are situated.
