@@ -1,0 +1,25 @@
+# Section 169: New section 84B inserted
+
+After section 84, the following is inserted:
+
+## “84B: Supplies of services made before insertion of section 8(4B)
+
+- **(“(1))** This section applies to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
+
+  - **(“(a))** the supply has a time of performance under section 84(1) to (1B) that is, or would be if the supply were made by a registered person, before the date on which section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force and—
+
+    - **(“(i))** the supply would, but for this section, be treated by section 9 or sections 21 to 21H as taking place on or after that date; and
+
+    - **(“(ii))** the value of the supply is ascertainable; or
+
+  - **(“(b))** the supply has a time of performance under section 84(1) to (1B) that is, or would be if the supply were made by a registered person, on or after the date on which section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force and the supply would, but for this section, be treated by section 9 or sections 21 to 21H as taking place before that date.
+
+- **(“(2))** A supply of services that satisfies subsection (1)﻿(a) is made at the time given by section 9 or sections 21 to 21H.
+
+- **(“(3))** A supply of services that satisfies subsection (1)﻿(b) is made at the time given by—
+
+  - **(“(a))** section 9 or sections 21 to 21H, for the purpose of section 8:
+
+  - **(“(b))** the date on which section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force, for the purpose of section 20.
+
+- **(“(4))** A payment that is in respect of a supply that satisfies subsection (1)﻿(b), and is made or received by a person before the date on which section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force, is treated for the purpose of section 20(3)﻿(b)﻿(i) and (4)﻿(b)﻿(i) as having been made or received by the person on that date.”
