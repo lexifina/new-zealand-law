@@ -1,0 +1,3 @@
+# Section 4: When three-fourths of riding included in any one or more municipalities it shall cease to be a riding.
+
+When not less than three-fourths of the area originally included within any riding shall have been included in any one or more municipalities, such riding shall cease to be a riding of the county, and the member or members representing such riding shall cease to be a member of the County Council; and any portion or portions of such riding not included within a municipality shall be added to any one or more of the ridings of the county, in such manner as may be determined by the County Council.
