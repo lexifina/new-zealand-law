@@ -1,0 +1,3 @@
+# Section IV: Fees, &c., in respect of proceedings before Resident Magistrates or Justices of the Peace payable to Treasurers of respective Provinces.
+
+The fees, fines, and penalties received in any Province in respect of any proceedings there before any Resident Magistrates or Justice of the Peace (except the Resident Magistrates whose salaries are payable out of the Civil List) or such part of such fees, fines, and penalties, as would be payable to any Treasurer for the public uses of the Colony, shall, until the 30th day of June, 1858, be payable and paid to the Treasurers of the several Provinces in which such fees, fines, and penalties, shall respectively have arisen, for the public uses of such Provinces respectively.
