@@ -1,0 +1,3 @@
+# Section 32: Copies of such registry and original informations depositions &c. taken at Petty Sessions to be transmitted to Attorney-General.
+
+And be it further enacted and ordained, That copies of the said registry or record and of all depositions and other evidence taken in relation thereto and all original informations depositions and other evidence and proceedings in every and any criminal case heard sworn taken and entered into before the said Courts of Petty Sessions or transmitted thereto, together with the recognizances therein, shall once in every month at the least be transmitted to the Attorney- General of the said Colony of New Zealand or other law officer of the Crown duly appointed for that purpose.

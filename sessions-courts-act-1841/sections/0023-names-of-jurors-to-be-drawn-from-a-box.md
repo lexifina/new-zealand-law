@@ -1,0 +1,3 @@
+# Section 23: Names of jurors to be drawn from a box.
+
+And be it further enacted and ordained, That at the sitting of the said Courts for the trial of any such issue as aforesaid, the name condition and place of abode of each juror summoned as aforesaid shall be written on a separate piece of card or paper and put into a box, and when such issue is called on to be tried the Clerk of the Peace or other ministerial officer of the said Court shall in open Court draw therefrom until twelve men appear who are not objected to or challenged, and after the trial such names shall be returned into the box to be kept with the other undrawn names, and so *tolies quoties*, as long as any issue remain to be tried.

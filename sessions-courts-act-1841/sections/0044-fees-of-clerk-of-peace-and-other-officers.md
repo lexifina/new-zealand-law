@@ -1,0 +1,6 @@
+# Section 44: Fees of Clerk of Peace and other officers.
+
+### Penalty for neglect of Sheriff.
+
+And be it further enacted and ordained, That the Clerk of the Peace and other officers shall be entitled to their usual and legal fees on the discharge of any forfeited recognizance and other duties performed under this Ordinance, the amount thereof to be fixed where the same may not otherwise be ascertained by law by the said Courts of General or Quarter Sessions; and in case any Sheriff or other officer as aforesaid shall refuse or neglect to do and perform any duty act or thing imposed upon or required from him in manner by this Ordinance directed, then and in every case such Sheriff or other officer or Clerk of the Peace so refusing or neglecting shall forfeit the penalty of no less than ten nor more than one hundred pounds, to be recovered by any person or persons who will sue for the same, together with full costs of suit by action of debt or on the case in any competent Court in New Zealand wherein no essoign protection wager of law or any more than one imparlance shall be allowed:
+Provided that the party suing shall give sufficient surety at the discretion of such Court for payment of costs if a verdict be given against the suer.

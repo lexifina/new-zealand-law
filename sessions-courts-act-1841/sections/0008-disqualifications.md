@@ -1,0 +1,3 @@
+# Section 8: Disqualifications.
+
+And be it enacted ordained and declared, That the following persons shall not be qualified to serve on any such jury as aforesaid, that is to say,—Every man not being a natural-horn or naturalized subject of the Queen, and every man who hath been or shall be attainted of any treason or felony or convicted of any crime that is infamous (unless he shall have received for such crime a pardon, or shall be under the benefit and protection of some Act of Parliament having the force and effect of a pardon, under the Great Seal, for such crime), and every man of bad fame or of dishonest life or conduct or of immoral character or repute.

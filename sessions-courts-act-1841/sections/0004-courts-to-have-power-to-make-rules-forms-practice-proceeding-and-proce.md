@@ -1,0 +1,7 @@
+# Section 4: Courts to have power to make rules, forms, practice, proceeding, and process for the conduct and despatch of business.
+
+### A copy thereof to be transmitted to the Judge or Judges of the Supreme Court of New Zealand, who may revoke or alter the same. Rules may be acted upon until so revoked or altered.
+
+And be it further enacted and ordained, That the said Courts of General and Quarter Sessions, when and as the same shall be established throughout the said Colony of New Zealand, shall or lawfully may from time to time make and prescribe all such rules and forms practice proceeding and process for the conduct and despatch of business therein respectively as to such Courts shall seem proper, and the same from time to time shall or may revoke alter or vary as occasion shall or may require:
+Provided always that a copy of every such rule and form so made and prescribed shall, within two months next following the making thereof, be transmitted by the Clerk of the Peace acting at or in such Court to the Judge or Judges of the Supreme Court of New Zealand, or in the non-appointment or absence of such Judge or Judges, to such other person or persons as the Governor of the said Colony may appoint, who shall have power to approve revoke or alter the same as to him or them shall seem expedient:
+Provided that until so revoked or altered by the Judge or Judges, or such other person or persons as aforesaid, the said rules and forms shall and may be acted upon in the said Courts.

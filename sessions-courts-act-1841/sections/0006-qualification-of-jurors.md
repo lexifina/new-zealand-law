@@ -1,0 +1,3 @@
+# Section 6: Qualification of jurors.
+
+And be it further enacted and ordained, That every man (except as hereinafter excepted) between the ages of twenty-one and sixty years, residing within fifty miles of each of the towns appointed or hereafter to be appointed as places at which such Courts of General and Quarter Sessions shall be holden under this Ordinance, and who shall have resided in the said Colony for at least six months, and who shall be of good fame and character, shall be qualified and liable to serve on juries for the trials of crimes offences and misdemeanours and of all such issues joined in the said Courts of General and Quarter Sessions as aforesaid.

@@ -1,0 +1,3 @@
+# Section 28: A registry of all acts and proceedings to be kept.
+
+And be it further enacted and ordained, That a registry or record in writing shall be kept by each and every Clerk of Petty Sessions of all acts or orders and proceedings done at such Petty Sessions, whether in civil or criminal cases, in the manner and form set forth in the Schedule B to this Ordinance annexed, such registry or record to be signed on each day on which such Petty Sessions shall be holden by all the Justices present, and that no summons warrant conviction committal information recognizance or any other magisterial act or order of any kind be issued or signed at such Petty Sessions without the making an entry thereof in the said registry or record.

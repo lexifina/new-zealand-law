@@ -1,0 +1,3 @@
+# Section 49: Chief and other constables shall attend and obey all warrants orders &c. of Justices.
+
+And be it therefore enacted and ordained, That every chief and other constable shall attend and every such chief and other constable is hereby required when not engaged on other actual duty to attend at the several General, Quarter, and Petty Sessions, when and as the same shall be held within the district county or town or other respective place where such constable shall be stationed or in which he shall act; and every such chief and other constable shall obey and execute all warrants orders and commands of such Justices at General, Quarter, or Petty Sessions assembled in all cases, civil as well as criminal.

@@ -1,0 +1,6 @@
+# Section 10: Power for Governor to appoint Visiting Justices for distant parts of the Colony.
+
+### Speedily.
+
+And whereas there are in various remote parts of the said Colony divers whaling and other fishing establishments and other settlements and other places of business in or near which justice can only be well and speedily administered by Visiting Justices of the Peace:
+Be it therefore further enacted and ordained, That it shall and may be lawful for the Governor for the time being, from time to time and as often as he shall think proper, to nominate and appoint two or more Justices of the Peace of the said Colony to visit and perambulate in all or any of the districts thereof; and such Visiting Justices shall and may proceed at any place or places (except where Petty Sessions are appointed to be holden as aforesaid, or within twenty miles thereof) to hear and determine all matters and business cognizable by and before two Justices, and to have act upon and possess all the powers and authorities of a Court of Petty Sessions under this Ordinance; and the proceedings of such Visiting Justices shall be entered in a registry or record thereof, to be transmitted by such Justices to such Court of Petty Sessions as the Governor for the time being shall direct.

@@ -1,0 +1,3 @@
+# Section 2: Courts of General and Quarter Sessions to be holden for the Colony of New Zealand at Auckland, Port Nicholson, and Russell, and such other places and at such times as the Governor by any Proclamation shall appoint.
+
+And be it further enacted and ordained, That Courts of General and Quarter Sessions for the Colony of New Zealand shall be holden in and for the said Colony at the following places, that is to say,—At Auckland, Port Nicholson, Russell, and at such other places within the said Colony and at such times respectively as the Governor for the time being by any Proclamation to be duly issued for that purpose shall from time to time appoint and at no other place whatsoever.

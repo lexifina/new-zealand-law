@@ -1,0 +1,3 @@
+# Section 24: Talesmen.
+
+And be it further enacted and ordained, That when any issue so to be tried by such a jury be called on, and a sufficient number of jurors summoned to attend such Court shall not be in attendance, it shall be competent for the Attorney-General, or such other person prosecuting as aforesaid, or for the party in whose case such issue is about to be tried as aforesaid, to pray a tales; and the Court may then command the Sheriff or Deputy Sheriff forthwith to summon, *viva voce*, as many good and lawful men of the by-standers as shall be sufficient to make up a full jury for the trial of such issue as aforesaid.

@@ -1,0 +1,3 @@
+# Section 30: Justices at Petty Sessions may determine cases, although complaint made before other Justices.
+
+And be it further enacted and ordained, That it shall and may be lawful to and for any Justices at Petty Sessions to hear and proceed with and determine upon any case in which such Justices have jurisdiction, although the complaint may have been received and the summons or warrant for the same issued by any other Justice acting singly or by any other Justices at a previous meeting of such Petty Sessions, in such and the like manner as if the first complaint was made and the summons or warrant issued by the same Justices before whom the subsequent proceedings were had and taken.

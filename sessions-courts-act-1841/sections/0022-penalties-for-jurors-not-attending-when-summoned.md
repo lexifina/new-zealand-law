@@ -1,0 +1,3 @@
+# Section 22: Penalties for jurors not attending when summoned.
+
+And be it further enacted and ordained, That if any person being duly summoned to attend any General and Quarter Sessions as aforesaid shall make default and fail to attend the same, such person shall upon proof on oath of having been duly summoned as aforesaid be fined and forfeit a sum of not more than ten pounds at the discretion of the Justices sitting in the said Courts, to be sued for recovered and appropriated as hereinafter directed, unless some just cause for such defaulter’s absence shall be made to appear by oath or affidavit.
