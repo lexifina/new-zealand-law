@@ -1,0 +1,3 @@
+# Section 33: Evidence of delivery of bill.
+
+It shall not in any case be necessary in the first instance for any solicitor, or executor, administrator, or assignee of such solicitor, in proving a compliance with this Act, to prove the contents of the bill he may have delivered or left; but it shall be sufficient to prove that a bill of fees, charges, or disbursements, subscribed in the manner aforesaid, or enclosed in or accompanied by such letter as aforesaid, was delivered or left in manner aforesaid; but nevertheless it shall be competent for the other party to show that the bill so delivered or left was not such a bill as constituted a *bond fide* compliance with this Act.

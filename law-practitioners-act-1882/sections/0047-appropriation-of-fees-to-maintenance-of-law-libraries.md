@@ -1,0 +1,3 @@
+# Section 47: Appropriation of fees to maintenance of law libraries.
+
+All fees payable and received under The Law Practitioners Act, 1861, and any Acts amending the same, and under this Act, in any judicial district, shall, until the establishment of a District Law Society, be applied, in such proportions and in such manner as the Judges, or any three or more of them, shall from time to time direct, in the purchase and maintenance of law libraries at such towns in New Zealand as such Judges, or any three or more of them, shall appoint, and all such libraries shall be for the use of the Court and the barristers and solicitors of such Court.

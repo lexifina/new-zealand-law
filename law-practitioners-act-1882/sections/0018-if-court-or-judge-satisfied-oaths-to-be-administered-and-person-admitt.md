@@ -1,0 +1,3 @@
+# Section 18: If Court or Judge satisfied, oaths to be administered, and person admitted.
+
+If the Court or the said Judge thereof shall he satisfied by such examination and inquiry, or by a certificate of examiners such as hereinafter mentioned, that such person is duly qualified and competent to act as a solicitor of the Court, the Court or Judge shall administer or cause to be administered to such person the oaths herein prescribed, and, after such oaths shall have been taken, shall cause such person to be admitted and his name to be enrolled as a solicitor of such Court, which admission shall be in writing signed by the Judges or a Judge of the said Court.

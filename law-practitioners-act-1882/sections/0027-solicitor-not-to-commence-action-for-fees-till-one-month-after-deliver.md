@@ -1,0 +1,5 @@
+# Section 27: Solicitor not to commence action for fees till one month after delivery of the bill.
+
+No solicitor, or executor, administrator, or assignee of any solicitor, shall commence or maintain any action for the recovery of any fees, charges, or disbursements for any business done by such solicitor until the expiration of one month after such solicitor, or executor, administrator, or assignee of such solicitor, shall have delivered to the party to be charged therewith, or left for him at his place of business, dwellinghouse, or last known place of abode, or forwarded by post in a registered letter, a bill of such fees, charges, and disbursements signed by such solicitor (or, in the case of a partnership, by any of the partners with the name of such partnership), or by the executors, administrators, or assignees of such solicitor, or enclosed in or accompanied by a letter signed in like manner referring to such bill:
+
+Provided that nothing in this section contained shall be deemed to repeal, annul, or limit the operation of any enactment wherein special provision is made as to solicitors* bills of costs.
