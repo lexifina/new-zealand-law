@@ -1,0 +1,3 @@
+# Section 44: Damage in fire-fighting to be damage by fire within meaning of fire policy.
+
+No liability shall attach to the Crown or any Fire Authority, Fire Board, local authority, or fire brigade, or to the Director or any Conservator of Forests, Fire Officer, officer or member of a fire brigade, or other person whatsoever in respect of any damage to property occasioned by the Director, Conservator, Fire Officer, officer or member of the fire brigade, or other person in the *bona fide* exercise of his powers, duties, or obligations at or in connection with any fire, but the damage shall be deemed to be damage by fire within the meaning of any policy of insurance against fire covering the damaged property.

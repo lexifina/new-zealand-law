@@ -1,0 +1,3 @@
+# Section 16: Effect of broadcast warning.
+
+On any day in respect of which the Minister or Director has caused to be broadcast from any broad-casting station a warning of the likelihoodof the occurrence of weather conditions which may present an extreme fire hazard whereby life and property may be endangered by the outbreak or spreadingof fires in any specified area, no person shall in that area light any fire in the open air or cause or permit any such fire to be lighted, notwithstanding any permit, direction, or authority which may have been issued or given to him under this or any other Act.

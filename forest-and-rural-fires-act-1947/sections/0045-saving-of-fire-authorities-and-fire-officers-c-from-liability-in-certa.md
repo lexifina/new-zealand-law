@@ -1,0 +1,3 @@
+# Section 45: Saving of Fire Authorities and Fire Officers, &c., from liability in certain cases.
+
+No liability shall attach to the Crown or to any Fire Authority or to the Director or any Conservator of Forests or Fire Officer in respect of any loss or damage sustained by any person as the result of the doing of any act, matter, or thing pursuant to any order, direction, requirement, or permit given, imposed, or granted by the Director or by any Conservator of Forests or Fire Officer pursuant to this Act if the order, direction, requirement, or permit was given, imposed, or granted in good faith.

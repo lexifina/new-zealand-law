@@ -1,0 +1,13 @@
+# Section 30: Requisition of assistance to extinguish fires.
+
+- **((1))** In the event of a fire occurring in any rural fire district a Fire Officer may require any fit male person over the age of eighteen years residing or working within the rural fire district or within five miles of the boundary thereof to assist in extinguishing the fire.
+
+- **((2))** In any case where a fire occurs in a soil conservation district or in a county area while an order is in force under section eighteen of this Act in respect of any specified area a Fire Officer may require any fit male person over the age of eighteen years residing or working in the specified area, or within five miles of the boundary thereof to assist in extinguishing the fire.
+
+- **((3))** In any case where a fire occurs in a soil conservation district or in a county area while no order is in force under section eighteen of this Act, or if in the opinion of the Fire Officer the area affected by any such order as aforesaid is not great enough, and owing to weather or other conditions there is an extreme fire hazard whereby life and property may be endangered by the spreading of the fire, the Fire Officer may issue or cause to be issued, either by radio or by other effective means, a notice declaring that there is a local fire emergency in such area as may be specified, and in that case the Fire Officer may require any fit male person over the age of eighteen years residing or working in the specified area or within five miles of the boundary thereof to assist in extinguishing the fire.
+
+- **((4))** In exercising any power under the foregoing provisions of this section, the Fire Officer shall leave available a sufficient number of men to protect other property.
+
+- **((5))** All persons, other than members of a voluntary rural fire-fighting organization, who in response to a requirement pursuant to this section, or by arrangement with the Fire Officer, render assistance shall be entitled to be remunerated by the Fire Authority under such circumstances, at such rate, and subject to such conditions as may be prescribed by regulations under this Act or as may be approved by the Minister if there are no such regulations or in cases where the regulations do not apply, and they shall be deemed for the purposes of the Workers’ Compensation Act, 1922, while so acting to be employed by the Fire Authority.
+
+- **((6))** Regulations may be made under this Act for the purpose of prescribing the terms and conditions on or subject to which persons whose services are required under this section or who otherwise assist in fire-fighting operations shall serve the Fire Authority.
