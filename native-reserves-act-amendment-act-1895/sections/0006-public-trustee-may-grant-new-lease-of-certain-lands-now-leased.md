@@ -1,0 +1,3 @@
+# Section 6: Public Trustee may grant new lease of certain lands now leased.
+
+Where land vested in the Public Trustee under the principal Act or The West Coast Settlement Reserves Act, 1892, was, on the first day of September, one thousand eight hundred and ninety-five, subject to a valid lease for a term of more than fourteen years from the date of the commencement of such lease (hereinafter called the original lease), without any right in the lessee to a renewal or to valuation for improvements, the Public Trustee, at his discretion, and subject to such conditions as he thinks fit, may grant to such lessee a new lease of such land.
