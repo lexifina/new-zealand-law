@@ -1,0 +1,3 @@
+# Section 35: Now entries made in the books of the Registrar of Deeds in reference to cancelled grants.
+
+Every entry in the books of the Registrar of Deeds relating to any land comprised in any grant, cancelled under the provisions of section eleven relating to grants made in the names of persons not entitled to the land comprised therein, shall be cancelled by writing opposite thereto, or across the face thereof, the words Cancelled by authority of ‘The Crown Grants Act, 1883,’ and such entry shall be signed by the Registrar of Deeds of the registration district wherein the land comprised in the grant is situated, or his deputy; and such entry shall be thereby cancelled, and thereafter be of no force or effect whatever.

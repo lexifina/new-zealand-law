@@ -1,0 +1,5 @@
+# Section 12: Grant to wrong person, land may be reconveyed or grant cancelled.
+
+Whenever the name of any person not entitled to the land comprised in any Crown grant has been or may be inserted by mistake in any grant of such land instead of the name of the person really entitled thereto, or where the name of any person entitled to be included in the grant as a grantee has been erroneously omitted, a reconveyance of such land to Her Majesty, her heirs and successors, shall be indorsed on the grant, and executed by the person to whom the land has been or may be erroneously granted.
+
+If such reconveyance cannot be obtained, the Governor, after a statutory declaration having been furnished by the Commissioner of Crown Lands, setting forth the existence and causes of the error, the reasons wherefor the reconveyance is not obtainable, the name of the person entitled to the grant, and the nature of his title, may cancel the erroneous grant and issue a new grant of the same land to the person entitled thereto.

@@ -1,0 +1,3 @@
+# Section 38: Effect of copy as evidence.
+
+A copy of any such entry or copy kept, or hereafter to be kept, as of record, of any such Crown grant, certified to be a true copy under the hand of the Minister, shall, upon proof being made that such certificate has been signed by the Minister (and whom it shall not be necessary to prove to be such Minister), have the same force and effect for the purposes of evidence, to all intents and purposes whatsoever, as if the original Crown grant, of which the copy so produced and certified shall purport to be a copy of the copy as aforesaid, had been produced in evidence.

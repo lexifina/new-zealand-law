@@ -1,0 +1,3 @@
+# Section 34: In case of dispute as to whom grant should be delivered, it may be deposited.
+
+When any dispute shall arise as to the person to whom any Crown grant of land ought to be delivered, the officer for the time being having the custody thereof, upon payment by any person of all the fees payable in respect thereof, and for the registration and deposit thereof, may cause the same to be registered in the proper registration office, and afterwards may deposit the same, for safe custody and reference under The Deeds Registration Act, 1868; and such officer, and every other person, shall be thereby indemnified against all actions, suits, claims, and demands in respect of such grant.

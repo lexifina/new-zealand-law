@@ -1,0 +1,3 @@
+# Section 26: Declaration to be inserted in grant that legal estate vests from such date in grantee.
+
+In all the foregoing cases the Commissioner of Crown Lands, or other officer charged with the preparation of Crown grants, may insert in the *habendum* of any Crown grant of land, with respect to which it is desired to antevest the legal estate as aforesaid, the date in each case as ascertained and certified in manner hereinbefore provided with respect to the class of cases to which such grant may belong; and the date so inserted shall, for the purposes of the twenty-second section, be deemed to be the date at which the grantee became entitled to a Crown grant of the lands comprised therein.
