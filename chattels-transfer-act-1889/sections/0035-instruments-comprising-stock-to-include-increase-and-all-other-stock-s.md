@@ -1,0 +1,3 @@
+# Section 35: Instruments comprising stock to include increase and all other stock similarly branded.
+
+An instrument comprising stock shall, unless the contrary be expressed therein, be deemed to include not only the stock comprised therein as provided by the last-preceding section, but also the increase of such stock, and all stock the property of the grantor, branded or which shall have been branded with the brand or marked or which shall have been marked with the mark specified in the instrument, or which the grantor shall have covenanted or agreed by such instrument to so brand or mark, and which shall after the execution of such instrument be depasturing or be at, in, or upon any lands or premises mentioned in such instrument or in the schedule thereto.

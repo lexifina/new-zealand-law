@@ -1,0 +1,3 @@
+# Section 22: Upon filing of memorandum, debt to be vacated and interest of grantee in chattels to revest.
+
+From and after the filing of any such memorandum, the debt or charge created by the said instrument shall be vacated to the extent specified in such memorandum, and the interest of the grantee of the instrument in the chattels comprised therein and expressed to be discharged by the said memorandum shall vest in the person for the time being entitled to the equity of redemption therein to the extent to which such interest is expressed to be relinquished by the said memorandum, but subject to any lien or equity affecting the same.

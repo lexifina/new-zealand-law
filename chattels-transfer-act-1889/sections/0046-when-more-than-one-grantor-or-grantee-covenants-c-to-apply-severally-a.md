@@ -1,0 +1,3 @@
+# Section 46: When more than one grantor or grantee, covenants, &c., to apply severally as well as jointly.
+
+Whenever there is more than one grantor or more than one grantee of any instrument, then any covenants, conditions, provisoes, powers, and agreements expressed in such instrument, or implied therein by this Act, and imposing an obligation on such grantors or grantees, or enuring for the benefit of such grantors or grantees, shall be deemed to impose such obligation, or confer such benefit, as the case may be, severally as well as jointly, unless and in so far as a contrary intention appears.

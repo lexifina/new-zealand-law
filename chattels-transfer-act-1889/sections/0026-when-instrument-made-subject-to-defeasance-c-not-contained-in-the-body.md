@@ -1,0 +1,5 @@
+# Section 26: When instrument made subject to defeasance, &c., not contained in the body thereof.
+
+If any instrument shall be made or given subject to any defeasance, condition, or declaration of trust not contained in the body thereof, such defeasance, condition, or declaration of trust shall for the purposes of this Act be taken as part of such instrument, and shall be written on the same paper or parchment on which such instrument shall be written, otherwise such instrument shall be void so far as regards the property in or right to the possession of any chattels comprised in or affected by such instrument:
+
+Provided that in the case of a document also securing the payment of moneys payable by virtue of an instrument, or any part of such moneys, it shall not be necessary for the purposes of this section to write such document on the same paper or parchment, if the date, names of the parties thereto, nature of the security and amount secured by such document be set forth in such instrument or some schedule thereto.

@@ -1,0 +1,3 @@
+# Section 23: If grantee absent from colony, Colonial Treasurer may discharge instrument by way of security.
+
+In case the grantee of any instrument by way of security shall be absent from the colony, and there be no person in the colony authorised to discharge the same on his behalf at or after the date appointed for the payment of the moneys secured by such instrument, the Colonial Treasurer may receive such moneys in trust for the person entitled thereto, and may sign a memorandum of satisfaction in lieu of such person, and, upon the filing thereof, such memorandum, signed by the Colonial Treasurer, shall be as effectual as a memorandum signed by the person entitled to such moneys.

@@ -1,0 +1,3 @@
+# Section 19: Office-copies of instruments may be obtained.
+
+Any person shall be entitled to have an office-copy or an extract of any instrument registered as aforesaid, or the filed copy thereof, and of any affidavit filed under this Act, upon paying for the same at the rate of fourpence for every folio of seventy-two words contained in such copy or extract, or if he makes such copy or extract himself the Registrar shall, upon satisfying himself that such copy or extract is correctly made, certify to the same upon payment of a fee of two shillings for each instrument or extract thereof, and of one penny for every folio of seventy-two words after the first ten folios.

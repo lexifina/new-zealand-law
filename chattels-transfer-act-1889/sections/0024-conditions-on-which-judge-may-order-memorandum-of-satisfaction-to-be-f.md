@@ -1,0 +1,3 @@
+# Section 24: Conditions on which Judge may order memorandum of satisfaction to be filed.
+
+Any Judge of the Supreme Court may, upon application made to him for that purpose, order a memorandum of satisfaction to be filed in respect of any instrument by way of security if it shall appear to him that the debt (if any) for which such instrument is given as security has been satisfied or discharged, or that the obligation for securing the performance of which the instrument has been given has been performed; and thereupon such order may be filed by the Registrar and entered in his book in like manner as if the same had been a memorandum within the meaning of section twenty-one hereof.

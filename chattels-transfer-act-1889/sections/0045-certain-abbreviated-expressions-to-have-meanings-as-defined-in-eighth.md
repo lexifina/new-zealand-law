@@ -1,0 +1,3 @@
+# Section 45: Certain abbreviated expressions to have meanings as defined in Eighth Schedule.
+
+Such of the expressions defined in the Eighth Schedule hereto as shall be used in any instrument, or in any of the covenants, powers, provisoes, or agreements implied therein by this Act, shall, unless the contrary is expressed in such instrument, or unless manifestly inconsistent with the context thereof, have the meaning given to the same in the said Eighth Schedule, and such meaning shall be implied in such instrument as fully and effectually as if the same were set forth therein in the words of the said Eighth Schedule.
