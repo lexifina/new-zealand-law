@@ -1,9 +1,9 @@
 # Section 10: Consequential amendments
 
-- **((1))** The enactments specified in the First Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+- **(1)** The enactments specified in Schedule 1 are hereby amended in the manner indicated in that schedule.
 
-- **((2))** Section 3 of the District Courts Amendment Act 1991 is hereby consequentially repealed.
+- **(2)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((3))** The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+- **(3)** The enactments specified in Schedule 2 are hereby amended in the manner indicated in that schedule.
 
-- **((4))** Subsection (3) of this section, and the Second Schedule to this Act, shall come into force on the 1st day of October 1995.
+- **(4)** Subsection (3), and Schedule 2, shall come into force on 1 October 1995.

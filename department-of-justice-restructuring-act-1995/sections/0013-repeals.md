@@ -1,5 +1,5 @@
 # Section 13: Repeals
 
-- **((1))** The enactments specified in the Seventh Schedule to this Act are hereby consequentially repealed.
+- **(1)** The enactments specified in Schedule 7 are hereby consequentially repealed.
 
-- **((2))** This section, and the Seventh Schedule to this Act, shall come into force on the 1st day of October 1995.
+- **(2)** This section, and Schedule 7, shall come into force on 1 October 1995.
