@@ -1,0 +1,36 @@
+# New Zealand University Act 1874
+
+- Act 1874 No 53
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: “The New Zealand University Act, 1870,” repealed.](sections/0002-the-new-zealand-university-act-1870-repealed.md)
+- [Section 3: Saving existing rights, &c.](sections/0003-saving-existing-rights-c.md)
+- [Section 4: University under the said Act to remain the University of New Zealand, and be incorporated.](sections/0004-university-under-the-said-act-to-remain-the-university-of-new-zealand.md)
+- [Section 5: Of what University consists.](sections/0005-of-what-university-consists.md)
+- [Section 6: Two Courts, Senate and Convocation.](sections/0006-two-courts-senate-and-convocation.md)
+- [Section 7: Constitution of Senate.](sections/0007-constitution-of-senate.md)
+- [Section 8: Constitution of Convocation.](sections/0008-constitution-of-convocation.md)
+- [Section 9: Register of graduates constituting Convocation to be kept.](sections/0009-register-of-graduates-constituting-convocation-to-be-kept.md)
+- [Section 10: Senate to have control of affairs of University.](sections/0010-senate-to-have-control-of-affairs-of-university.md)
+- [Section 11: Proceedings of Senate.](sections/0011-proceedings-of-senate.md)
+- [Section 12: Senate to have power to appoint and remove Examiners, &c.](sections/0012-senate-to-have-power-to-appoint-and-remove-examiners-c.md)
+- [Section 13: Chancellor to be custodian of seal.](sections/0013-chancellor-to-be-custodian-of-seal.md)
+- [Section 14: Meetings of Senate.First meeting.](sections/0014-meetings-of-senate-first-meeting.md)
+- [Section 15: Powers vested in Convocation.](sections/0015-powers-vested-in-convocation.md)
+- [Section 16: Senate to convene meeting of Convocation.](sections/0016-senate-to-convene-meeting-of-convocation.md)
+- [Section 17: Senate to determine where Convocation to meet.](sections/0017-senate-to-determine-where-convocation-to-meet.md)
+- [Section 18: Notice of meeting of Convocation to be advertised.Election of Fellows.](sections/0018-notice-of-meeting-of-convocation-to-be-advertised-election-of-fellows.md)
+- [Section 19: Chairman of Convocation.](sections/0019-chairman-of-convocation.md)
+- [Section 20: Members of Senate or Convocation may vote by proxy.](sections/0020-members-of-senate-or-convocation-may-vote-by-proxy.md)
+- [Section 21: Examinations of candidates for degrees.](sections/0021-examinations-of-candidates-for-degrees.md)
+- [Section 22: Affiliated institutions.](sections/0022-affiliated-institutions.md)
+- [Section 23: Power to confer degrees.](sections/0023-power-to-confer-degrees.md)
+- [Section 24: *Ad eundem* degrees.](sections/0024-ad-eundem-degrees.md)
+- [Section 25: Power to grant certificates of proficiency.](sections/0025-power-to-grant-certificates-of-proficiency.md)
+- [Section 26: Fees to be carried to General Fee Fund.](sections/0026-fees-to-be-carried-to-general-fee-fund.md)
+- [Section 27: Colonial Treasurer to pay £3,000 per annum for maintaining University, &c.](sections/0027-colonial-treasurer-to-pay-3-000-per-annum-for-maintaining-university-c.md)
+- [Section 28: Senate to make report in April of every year of proceedings during past year.](sections/0028-senate-to-make-report-in-april-of-every-year-of-proceedings-during-pas.md)
+- [Section 29: Governor to be *ex officio* Visitor.](sections/0029-governor-to-be-ex-officio-visitor.md)
+- [Section 30: Lands reserved under University Endowment Act, how to be dealt with.](sections/0030-lands-reserved-under-university-endowment-act-how-to-be-dealt-with.md)

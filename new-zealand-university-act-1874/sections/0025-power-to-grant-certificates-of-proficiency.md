@@ -1,0 +1,5 @@
+# Section 25: Power to grant certificates of proficiency.
+
+The said Senate shall have power, after examination, to grant certificates of proficiency in such branches of knowledge as the said Senate shall from time to time, by statute or regulation made in that behalf, determine:
+And in addition to the examination of candidates for degrees, the Senate may cause from time to time to be held examinations of persons who shall have prosecuted the study of such branches of knowledge, and who shall be candidates for such certificates of proficiency as aforesaid; and on every such examination the candidates shall be examined by Examiners appointed by the said Senate.
+And every such candidate as shall be declared by the Examiners to be entitled to receive such certificate, shall receive from the Chancellor, or in his absence the Vice-Chancellor, a certificate under the seal of the University; and such reasonable fees shall be charged for such certificates as the Senate may from time to time direct.
