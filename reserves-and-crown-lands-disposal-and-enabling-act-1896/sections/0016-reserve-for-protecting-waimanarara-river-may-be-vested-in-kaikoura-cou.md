@@ -1,0 +1,3 @@
+# Section 16: Reserve for protecting Waimanarara River may be vested in Kaikoura County.
+
+Sections 2 of 29, 30, 31, and 32, in the District of Kaikoura Suburban, containing in all two hundred and twenty-eight acres two roods and fifteen perches, more or less, which were reserved for the purpose of the protection of river-banks, may be vested by the Governor in the Corporation of the County of Kaikoura for an estate in fee-simple in trust for the improvement and protection of the Waimanarara River; and an Order in Council dated the fourteenth day of July, one thousand eight hundred and eighty-five, purporting to vest the said sections in the Kaikoura Board of River Conservators, is hereby declared to be void.

@@ -1,0 +1,3 @@
+# Section 15: Reserve for harbour purposes may be vested in Kaikoura County.
+
+Section 275, Block XI., Mount Fyfe Survey District, Land District of Marlborough, containing seventy-nine acres two roods, more or less, which was originally reserved for purposes of public utility, may be vested by the Governor in the Corporation of the County of Kaikoura for an estate in fee-simple upon trust as a reserve for harbour purposes, subject nevertheless to such terms and conditions as he thinks fit to impose respecting the resumption of the same, or of any portion thereof, at any time and from time to time, by the Crown for lighthouse purposes, or the exchange of the same for other land for lighthouse purposes.

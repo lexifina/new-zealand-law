@@ -1,0 +1,3 @@
+# Section 23: Endowment for public library, Township of Hamilton.
+
+The Governor may, by *Gazette* notice, reserve the whole or any portion of Sections 13 and 14, Block IV., Upper Taieri District, Land District of Otago, containing four hundred and thirty-four acres one rood and thirty-five perches, more or less, for the purpose of an endowment for a public library in the Township of Hamilton, and may, by *Gazette* notice, grant the same to any corporate body for an estate in fee-simple upon trust for that purpose, upon such conditions as to resumption by the Crown or otherwise in the event of the library ceasing to exist, or to be satisfactorily conducted, as the Governor thinks fit.

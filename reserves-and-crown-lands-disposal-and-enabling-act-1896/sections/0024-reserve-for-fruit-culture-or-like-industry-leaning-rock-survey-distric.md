@@ -1,0 +1,4 @@
+# Section 24: Reserve for fruit-culture or like industry, Leaning Rock Survey District.
+
+Whereas Section 72, Block I., Leaning Rock Survey District, Land District of Otago, containing one hundred and forty-five acres three roods and four perches, more or less, was by The Reserves Management Ordinance (Otago), 1872, vested in the Trustees of the Dunstan Racecourse, and is not now required for the purpose for which it was so vested:
+Be it therefore enacted that the Governor may, by *Gazette* notice, resume possession of the said land, and from and after the date of the gazetting of such notice the said land shall be deemed to be a reserve for experimental purposes in connection with fruit-culture or other like industry, freed from any trust, control, reservation, or incumbrance, actual or implied, by virtue of the said ordinance.
