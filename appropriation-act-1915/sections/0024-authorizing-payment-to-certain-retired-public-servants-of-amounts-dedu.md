@@ -1,0 +1,3 @@
+# Section 24: Authorizing payment to certain retired public servants of amounts deducted from their superannuation allowances.
+
+Notwithstanding anything in the Public Service Classification and Superannuation Act, 1908, or any other Act, payment may be made to John Strauchon, Esquire, Charles Ranken Vickerman, Esquire, George Hogben, Esquire, and Donald Petrie, Esquire, respectively of a sum equal in each case to the amount deducted from his superannuation allowance under the said Act and its amendments in respect of fees received by him for services rendered to the Government Service while acting on Commissions or as assessor after retirement therefrom and prior to the passing of this Act.
