@@ -1,0 +1,3 @@
+# Section 4: Minister of Finance may acquire shares in certain societies
+
+The Minister of Finance may from time to time on behalf of Her Majesty the Queen subscribe for or otherwise acquire, without further appropriation than this section, shares or interests in Producers Meats (North Island) Limited and in Primary Producers Co-operative Society Limited (being societies registered under the Industrial and Provident Societies Act 1908), and may from time to time exercise on behalf of Her Majesty all Her Majesty’s rights and powers as the holder of any such shares or interests or as a member of either of those societies.
