@@ -1,0 +1,3 @@
+# Section II: Defendant entitled to costs if successful against the Crown.
+
+If in any such information, action, suit, or other proceeding, judgment shall be given against the Crown, the Defendant or Defendants shall be entitled to recover costs in like manner and subject to the same rules and provisions as though such proceedings had been between subject and subject; and it shall be lawful for the Colonial Treasurer upon the warrant of the Governor, which he is hereby required to issue, to pay such costs out of any moneys which may be hereafter voted by the Parliament of the Colony for that purpose.
