@@ -1,0 +1,3 @@
+# Section 3: Power of entry and search on boats or vessels hovering about Her Majesty’s ships.
+
+Any officer in Her Majesty’s service, or warrant or petty officer of the navy, or non-commissioned officer of marines, with or without seamen or persons under his command, may lawfully enter into or upon and search any boat or vessel hovering about or approaching, or which may have hovered about or approached, any of Her Majesty’s ships or vessels, and if any spirituous or fermented liquor be found on board such boat or vessel, to seize such spirituous or fermented liquor, and the same shall be forfeited to Her Majesty.

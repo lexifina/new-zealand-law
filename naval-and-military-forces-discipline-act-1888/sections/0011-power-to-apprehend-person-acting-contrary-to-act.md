@@ -1,0 +1,3 @@
+# Section 11: Power to apprehend person acting contrary to Act.
+
+So far as regards Her Majesty’s Naval Forces, any officer in Her Majesty’s service or any such warrant or petty officer or non-commissioned officer as aforesaid, or any constable, and so far as regards the Defence Forces, any commissioned officer of such forces, or any non-commissioned officer thereof, or any constable may with or without any warrant or other process, apprehend or cause to be apprehended any offender or person acting contrary to the provisions of this Act, and bring him or cause him to be brought before a Justice of the Peace for the purpose of being dealt with under this Act.

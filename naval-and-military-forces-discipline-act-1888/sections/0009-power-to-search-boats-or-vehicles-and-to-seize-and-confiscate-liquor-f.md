@@ -1,0 +1,3 @@
+# Section 9: Power to search boats or vehicles and to seize and confiscate liquor found therein.
+
+Any officer in the said Defence Forces or non-commissioned officer of such forces with or without persons under his command, may lawfully enter into or upon and search any boat or vessel, or any conveyance, or vehicle of any kind hovering about or approaching, or which may have hovered about or approached, any such camp, barrack, fort, or other place as aforesaid, and if any spirituous or fermented liquor be found on board such boat or vessel, or in or on such conveyance or vehicle, may seize such spirituous or fermented liquor, and the same shall be forfeited to Her Majesty.
