@@ -1,0 +1,3 @@
+# Section 19: Entry upon lands to ascertain existence of rabbits.
+
+Within any district, the Inspector, and, in any part of the colony not included within any district, any Resident Magistrate upon the application of any Inspector, may respectively by writing under their hands authorize any person at any reasonable hour to enter upon any land, whether enclosed or not, after having given twenty-four hours' notice to the landowner, for the purpose of ascertaining if there are rabbits running at large thereupon, and to use all such means and to take all such measures as may be necessary for destroying any such rabbits as may be found there.
