@@ -1,0 +1,3 @@
+# Section VI: Powers for enforcing payment of Tax.
+
+If any person shall refuse or neglect to pay any amount due from him under this Act the Chief Commissioner or any two Commissioners of the Waste Land Board may authorise in writing any person to levy the same by distress and sale of the goods and chattels of the person so refusing or neglecting wherever the same may be found or such Chief Commissioner or other Commissioners may authorise in writing any person to sue in his own name for the amount due in any Court of competent jurisdiction and such suit shall be heard and determined by such Court.

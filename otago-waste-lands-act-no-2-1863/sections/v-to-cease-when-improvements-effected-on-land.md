@@ -1,0 +1,3 @@
+# Section V: To cease when improvements effected on Land.
+
+Provided always that the said tax shall cease to be payable in respect of any land when and so soon as the purchaser thereof his heirs or assigns shall prove to the satisfaction of the Waste Land Board that a sum of money equal to Forty shillings per acre has been expended in improvements thereon or that the sum of Twenty shillings per acre in addition to the original purchase money has been paid to the receiver of Land Revenue for the redemption of such tax thereon and shall have obtained from the said Board a certificate in writing under the hand of the Chief Commissioner or under the hands of two Commissioners of the said Board to the effect that such proof or payment respectively has been made.
