@@ -1,0 +1,23 @@
+# Section 20: Appeals
+
+- **((1))** Any person who is dissatisfied with—
+
+  - **((a))** Any decision of the Director-General to decline an application by that person for approval as a New Zealand accredited body; or
+
+  - **((b))** Any decision of the Director-General to revoke or suspend that person’s approval as a New Zealand accredited body,—
+
+  may appeal to a District Court against the decision.
+
+- **((2))** An appeal under this section must be brought within 28 days after notice of the decision was communicated to the appellant, or within such further time as a District Court may allow on application made before or after the expiration of that period.
+
+- **((3))** Every appeal under this section must be heard as soon as practicable after the appeal is lodged.
+
+- **((4))** Where, before an appeal against a decision to suspend a person’s approval as a New Zealand accredited body has been dealt with, the approval is revoked, the Court may treat the appeal as an appeal against the decision to revoke the approval.
+
+- **((5))** On the hearing of an appeal under this section the District Court may confirm, reverse, or modify the decision of the Director-General, or may give any decision that the Director-General could have given or made in respect of the matter.
+
+- **((6))** Nothing in this section gives a District Court power to review any part of the decision of the Director-General other than the part against which the appellant has appealed.
+
+- **((7))** Subject to any order of the Court, every decision appealed against under this section continues in force and has effect according to its tenor pending the determination of the appeal.
+
+- **((8))** The decision of a District Court on any appeal under this section is final.
