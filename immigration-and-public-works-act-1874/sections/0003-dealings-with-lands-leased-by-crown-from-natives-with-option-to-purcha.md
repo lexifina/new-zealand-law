@@ -1,0 +1,12 @@
+# Section 3: Dealings with lands leased by Crown from Natives, with option to purchase, prohibited.
+
+Whereas by the thirty-fourth section of The Immigration and Public Works Act, 1870, it is enacted that the Governor may from time to time, in the name and on behalf of Her Majesty, purchase or in anywise acquire any land in the North Island of New Zealand, or any interests therein, which the owners thereof may be willing to sell convey or surrender:
+
+And whereas, under and by virtue of the said authority, the Governor has acquired divers leases or agreements for leases of lands from the Native owners thereof, and in such leases and agreements stipulations are contained that the lessors or Native owners shall not sell the lands affected thereby to any person but Her Majesty, or stipulations to the same effect or of a like kind:
+
+And whereas it is expedient, during the currency of such leases or agreements, and until the Governor has exercised his option to purchase the lands affected thereby, that all persons should be prohibited from purchasing or acquiring any right title or interest in such lands except from Her Majesty:
+
+Be it therefore enacted that it shall not be lawful for any person whatsoever to purchase or acquire any right title or interest, except from Her Majesty, in any lands in the North Island of New Zealand any such lease or agreement for lease as aforesaid of which has been acquired by or on behalf of the Governor or Her Majesty, under the powers contained in the said Immigration and Public Works Act, 1870, or any Act amending the same:
+Provided however that the restrictions imposed by this section shall cease to have any force or effect in respect of any lands the leases of which shall have expired by effluxion of time or shall have been otherwise determined.
+
+All lands to which the provisions of this section apply shall be notified by the Governor in the General Government *Gazette*; such notice may, unless the lands have been accurately surveyed, describe the land in such manner as the Governor shall think sufficient, and shall specify the period of the lease or agreement for lease, and every such notice shall be conclusive evidence that the lands described therein are and remain subject to the provisions of this section during the period specified in such notice; and no deeds or other documents purporting to affect such lands contrary to this section shall be of any force or validity, or be registered in the Register of Deeds.

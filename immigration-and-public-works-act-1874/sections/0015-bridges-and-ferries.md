@@ -1,0 +1,3 @@
+# Section 15: Bridges and ferries.
+
+The provisions contained in the sections of The Bridges and Ferries Act, 1868, numbered from three to nine, both inclusive, shall apply to bridges and ferries already or hereafter to be constructed or established by the Governor, as if the same had been constructed or established under the said Bridges and Ferries Act, 1868, by some person under the authority of the Governor; and the Governor is hereby declared to have had and shall have authority to build any such bridge dam wharf or other erection as he may think fit, on any river stream or creek, and shall have the same power and authority to construct bridges and establish ferries as by the said Bridges and Ferries Act he is empowered to confer on a person.
