@@ -1,0 +1,5 @@
+# Section 10: On death of investor payment from Investment Account may be made without probate or letters of administration.
+
+- **((1))** Where on the death of any investor the total amount standing to his credit in any Investment Account or Investment Accounts, together with any amount standing to his credit in the Post Office Savings-bank or in any authorized savings-bank, does not exceed two hundred pounds, the Postmaster-General or the trustees of an authorized savings-bank, as the case may be, may, without requiring probate or letters of administration, pay the whole or any part of the moneys in the Investment Account as if they were moneys to which section eighty-eight of the Post and Telegraph Act, 1928, or section two of the Savings-banks Amendment Act, 1927, as the case may be, were applicable.
+
+- **((2))** Where any moneys are paid under the authority of this section, the interest for the period between the date of investment and the date of payment shall not exceed the amount of interest that would have been payable if those moneys had been deposited in the Post Office Savings-bank on the date on which they were invested in the Investment Account.
