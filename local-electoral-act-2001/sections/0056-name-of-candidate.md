@@ -1,0 +1,17 @@
+# Section 56: Name of candidate
+
+An electoral officer must not accept the nomination of a candidate if the electoral officer is not satisfied, by the evidence (if any) that the electoral officer requires, that the name under which the candidate is nominated is—
+
+- **((a))** the name under which the candidate’s birth was registered; or
+
+- **((b))** the name which the candidate adopted by deed poll or by statutory declaration under section 21 of the Births, Deaths, and Marriages Registration Act 1995, at least 6 months before nomination day; or
+
+- **((c))** the name by which the candidate was commonly known during the 6 months before nomination day, not being a name that—
+
+  - **((i))** might cause offence to a reasonable person; or
+
+  - **((ii))** is unreasonably long; or
+
+  - **((iii))** without adequate justification, is, or includes, or resembles an official title or rank; or
+
+  - **((iv))** is likely to cause confusion or to mislead electors.
