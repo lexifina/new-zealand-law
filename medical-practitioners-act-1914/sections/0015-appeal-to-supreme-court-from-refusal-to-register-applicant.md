@@ -1,0 +1,3 @@
+# Section 15: Appeal to Supreme Court from refusal to register applicant.
+
+If any applicant who has been refused registration as aforesaid is disssatified with the direction of the Board, he may apply to the Supreme Court for an order to the Registrar-General that the applicant be registered under this Act, and thereupon the Court may order that the person applying be so registered accordingly, or may make any such other order as it thinks fit, or may refuse to make any order in the matter, and in any such case the costs of the proceedings shall be in the discretion of the Court.

@@ -1,0 +1,3 @@
+# Section 25: Penalty for accepting commission from chemist.
+
+Every medical practitioner is liable to a fine not exceeding twenty pounds who solicits, accepts, or agrees to accept from any registered chemist, or from any person being the proprietor or manager of any open shop or place of business for the compounding and dispensing of prescriptions, any monetary gift or other consideration or concession, either directly or indirectly, as commission on prescriptions prescribed by such medical practitioner, or who uses in the course of his business any prescription forms or envelopes or other wrappers having written or printed thereon any reference to the name, shop, or place of business of such registered chemist, proprietor, or manager.

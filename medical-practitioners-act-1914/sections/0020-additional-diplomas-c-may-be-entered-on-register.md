@@ -1,0 +1,3 @@
+# Section 20: Additional diplomas, &c., may be entered on register.
+
+Every registered medical practitioner who obtains any medical or surgical diploma, other than that by virtue whereof he is registered, may apply to the Board to amend the register so far as it relates to the qualifications of that medical practitioner; and on such application the Board shall, if satisfied that the applicant is entitled to the diploma in respect of which the application is made, direct the Registrar-General to amend the register accordingly, and the Registrar-General shall thereupon insert in the register particulars as to that diploma.

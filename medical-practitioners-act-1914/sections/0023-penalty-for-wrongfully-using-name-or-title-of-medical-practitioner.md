@@ -1,0 +1,3 @@
+# Section 23: Penalty for wrongfully using name or title of medical practitioner.
+
+Every person commits an offence and is liable to a fine of five pounds for each day during which the offence continues who, not being registered under this Act, practises medicine or surgery, or any branch of medicine or surgery, under the style or title of a physician, surgeon, doctor, licentiate in medicine or surgery, bachelor of medicine, or medical practitioner, or under any name, title, addition, or description implying that he holds any diploma or degree in medicine or surgery or in any branch of medicine or surgery, or is otherwise specially qualified to practise medicine or surgery or any branch of medicine or surgery.
