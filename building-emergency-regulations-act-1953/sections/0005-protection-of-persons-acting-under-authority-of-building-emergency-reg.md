@@ -1,0 +1,3 @@
+# Section 5: Protection of persons acting under authority of building emergency regulations.
+
+Except as otherwise expressly provided in building emergency regulations, no action, claim, or demand whatsoever shall lie or be made or allowed by or in favour of any person against the Crown, or any Minister of the Crown, or any Department, or any officer or person acting in the execution or intended execution of any building emergency regulations, for or in respect of any damage, loss, or injury sustained or alleged to have been sustained by reason of anything done or purporting to be done under the authority of any building emergency regulations.
