@@ -1,0 +1,3 @@
+# Section 8: Empowering local authorities to expend moneys in connection with Canterbury centennial celebrations
+
+It shall be lawful and be deemed to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of the Provincial District of Canterbury to expend moneys out of its general fund or account towards celebrating and commemorating the 100th anniversary of the settlement of Canterbury, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Canterbury-New Zealand Centennial Association, Incorporated, for any such purpose.
