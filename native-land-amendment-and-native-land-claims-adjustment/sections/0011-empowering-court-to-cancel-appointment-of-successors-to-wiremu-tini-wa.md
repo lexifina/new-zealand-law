@@ -1,0 +1,5 @@
+# Section 11: Empowering Court to cancel appointment of successors to Wiremu Tini Waitapu (deceased) in Palmerston North Native Reserve and to rehear application for succession.
+
+- **((1))** To give effect to the recommendation of the Chief Judge of the Native Land Court, bearing date the twentieth day of January, nineteen hundred and twenty, made in accordance with the provisions of section five of the Native Land Amendment and Native Land Claims Adjustment Act, 1918, with respect to the interest of Wiremu Tini Waitapu (deceased) in the Palmerston North Native Reserve, the Native Land Court is hereby empowered to cancel and declare void and of no effect the order of the said Court dated the twenty-eighth day of February, eighteen hundred and eighty-eight, appointing successors to the said Wiremu Tini Waitapu (deceased), and the said Court is hereby further empowered to rehear the application for succession as if such order had not been made.
+
+- **((2.))** The provisions of this section shall not invalidate any valid alienation made in respect of the said land before the passing of this Act.

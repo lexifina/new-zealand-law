@@ -1,0 +1,5 @@
+# Section 21: Granting leave to appeal against appointment of successors to Wiremu Tamihana (deceased) in the Whangape Lot 65b 2c Block.
+
+- **((1.))** Notwithstanding the time for appealing from an order of the Native Land Court, dated the twenty-first day of June, nineteen hundred and fifteen, granting succession to Wiremu Tamihana (deceased) in respect of the Whangape Lot 65fb 2c Block has expired, an appeal from such final order may be brought by any person interested therein by notice of appeal given in the prescribed manner within three months after the date of the passing of this Act, and the Appellate Court is hereby authorized to hear and determine such appeal, if brought as aforesaid, as if such appeal had been brought within the time prescribed by section forty-eight of the Native Land Act, 1909, and all the rules as to lodging security and otherwise shall apply accordingly.
+
+- **((2.))** The provisions of this section shall not prejudicially affect any valid alienation made in respect of the said land.

@@ -1,0 +1,5 @@
+# Section 20: Authorizing Court to determine in what manner a certain arrangement relating to the Mangapoike No. 2a 4 Block can best be carried out.
+
+The Native Land Court is hereby authorized, on the application of the East Coast Trust Lands Commissioner or any person interested, to determine in what manner an arrangement or understanding recorded on the sixth day of July, eighteen hundred and ninety-six, in Gisborne Minute-book, Volume 25, folio 219, on the definition of the Crown’s interest in the Mangapoike No. 2 Block and its divisions (whereby certain sections of Native owners of some divisions were to account to the owners of another division in respect of the interests purchased by the Crown in various divisions, but awarded for convenience’ sake in one portion in the Mangapoike No. 2a 4 Block) can best be carried into effect, according to the equities of the case, and to make an order or orders accordingly:
+
+Provided that any such order shall not prejudicially affect the Crown or any person claiming under any valid alienation of any land affected by such arrangement.

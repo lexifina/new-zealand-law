@@ -1,0 +1,3 @@
+# Section 13: Empowering Chief Judge to include certain names in titles to Tarawera and Tatarakina Blocks.
+
+To give effect to the recommendation of the Native Land Court, bearing date the ninth day of August, nineteen hundred and twenty, made in accordance with the provisions of section twenty-five of the Native Land Amendment and Native Land Claims Adjustmentment Act, 1919, with respect to the Tarawera and Tatarakina Blocks, the Chief Judge of the said Court is hereby empowered to include the names of the following Natives in the titles to the said blocks—namely, Hoani Ngarangi, Rahera te Hautai, Soriana Hinehou, and Wirihana Ponomai.

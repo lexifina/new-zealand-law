@@ -1,0 +1,5 @@
+# Section 15: Empowering Court to amend order of succession to Raihi te Uru (deceased) in Mangorewa-Kaharoa No. 6e Section 3 No. 2 Block.
+
+To give effect to the recommendation of the Chief Judge of the Native Land Court, bearing date the twenty-sixth day of May, nineteen hundred and twenty, made in accordance with the provisions of section twenty-four of the Native Land Amendment and Native Land Claims Adjustment Act, 1916, with respect to the interest of Te Raihi te Uru (deceased) in Mangorewa-Kaharoa No. 6e Section 3 No. 2 Block, the Native Land Court is hereby empowered to amend an order of the said Court, dated the seventeenth day of March, nineteen hundred and eight, appointing successors to the interest of the said Te Raihi te Uru (deceased) with respect to the said land in such manner as shall appear to the said Court to be in accord with the equities of the case; and the District Land Registrar for the Land Registration District of Auckland is hereby authorized to make such amendments in the registered orders and titles affected thereby as may be necessary:
+
+Provided that no valid alienation shall be prejudiced by any such amendment.

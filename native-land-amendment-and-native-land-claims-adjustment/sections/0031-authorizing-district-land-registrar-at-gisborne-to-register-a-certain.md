@@ -1,0 +1,3 @@
+# Section 31: Authorizing District Land Registrar at Gisborne to register a certain lease to Runga te Ngaio and another against title of Nuhaka No. 2e 3d 4 Block.
+
+The District Land Registrar at Gisborne is hereby directed and authorized, on the application of the Tairawhiti District Maori Land Board, to register a certain lease granted by the said Board on the ninth day of March, nineteen hundred and sixteen, to Runga te Ngaio, and another against the title of Nuhaka No. 2e 3d 4 Block, as a lease under Part XVI of the Native Land Act, 1909, notwithstanding that since the granting of such lease the said land has been taken out of such Part XVI of the said Act.
