@@ -1,0 +1,7 @@
+# Section 4: Applications to Council
+
+Section 13d of the principal Act (as inserted by section 2 of the Ministry of Transport Amendment Act 1971) is hereby amended by repealing subsections (1) and (2), and substituting the following subsections:
+
+- **(“(1))** Every Regional Transport Authority and every person or body described in paragraph (b) of section 13c(2) of this Act which proposes to borrow, or seek a grant of, money from the Council under paragraph (d) of the said section shall, where the transport services referred to in the said paragraph (b) are provided in an area other than a Regional Transport District, submit to the Council an application and statement giving such information and particulars as may be required by the Council, which information and particulars shall be verified in such manner as may be required by the Council.
+
+- **(“(2))** Every person or body described in paragraph (b) of section 13c(2) of this Act which proposes to borrow, or seek a grant of, money from the Council under paragraph (d) of the said section shall, where the transport services referred to in the said paragraph (b) are provided in a Regional Transport District, submit to the Regional Transport Authority for that District an application and statement giving such information and particulars as may be required by the Council, which shall be forwarded forthwith by that Authority to the Council together with any recommendations or comments that the Authority may wish to make.”
