@@ -1,0 +1,3 @@
+# Section 13: Power to Trustees to appoint agents.
+
+The said Trustees are hereby empowered to appoint from time to time such persons as they may think fit to be agents for the management of the trust property in such places and in such manner as the said Trustees may direct, and to remove such agents or any of them at their discretion, and to invest such agents for the time being with such powers and authorities as may be deemed necessary for the efficient and profitable management of the trust property aforesaid, and to allow to such agents out of the trust funds such reasonable remuneration for their services and in such manner as to the Trustees may seem fit.

@@ -1,0 +1,3 @@
+# Section 2: Vacancies how to be supplied.
+
+In case any person who by virtue of his office or otherwise would be a Trustee under the provisions of this Ordinance shall be unwilling to act as such Trustee or be desirous of being discharged from such trust, and in case the said William Spain shall cease to hold the office of Commissioner of Land Claims, His Excellency the Governor shall forthwith by warrant under his hand appoint provisionally, subject to Her Majesty’s confirmation, some fit person to be a Trustee in the place of the person so declining to act or desiring to be discharged, or of the officer whose office shall so have ceased to exist.

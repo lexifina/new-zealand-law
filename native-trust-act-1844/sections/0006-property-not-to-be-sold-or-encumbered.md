@@ -1,0 +1,4 @@
+# Section 6: Property not to be sold or encumbered.
+
+And whereas it is desirable that all property real or personal which shall be at any time granted or conveyed devised bequeathed or given to the said Trustees upon the trusts hereinbefore declared, shall remain vested in the said Trustees for the time being free from any charge or encumbrance whatsoever, and be managed laid out and invested by them in such manner as that the best yearly income which can be reasonably made to arise therefrom may be available for the purposes of this Ordinance:
+Be it therefore enacted as follows, that is to say,—The said Trustees shall not mortgage charge or encumber the said property real or personal or any part thereof, or the rents issues or proceeds thereof or any part thereof, nor shall they alienate or dispose of such real property as aforesaid or any part thereof except as hereinafter mentioned, that is to say:—

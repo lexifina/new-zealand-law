@@ -1,0 +1,3 @@
+# Section 14: Schoolmasters &c.
+
+The said Trustees are also hereby empowered to appoint from time to time such persons as they may think fit to be Masters or Mistresses of schools to be established under the provisions of this Ordinance, and to remove such Masters or Mistresses or any of them at their discretion, and to allow such Masters and Mistresses out of the trust fund such remuneration and in such manner as to the Trustees may seem fit, and from time to time to prescribe the system of instruction to be pursued in such schools, and to make rules for the regulation and government thereof.
