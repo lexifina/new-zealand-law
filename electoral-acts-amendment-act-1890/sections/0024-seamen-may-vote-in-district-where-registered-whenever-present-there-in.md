@@ -1,0 +1,3 @@
+# Section 24: Seamen may vote in district where registered whenever present there in election time.
+
+Notwithstanding anything contained in the last-preceding section, every seaman as aforesaid who at the time of any election for the district where an elector’s right has been issued to him shall be present within such district may vote therein by applying to and producing to any Returning Officer the elector’s right issued to him; and the Returning Officer, on being satisfied that the applicant is entitled to vote at such election, shall mark a voting-paper as in ordinary cases and give it to the voter, and, having indorsed the elector’s right as mentioned in the last section, shall return it to such voter.
