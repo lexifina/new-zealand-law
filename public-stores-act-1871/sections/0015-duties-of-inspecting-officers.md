@@ -1,0 +1,3 @@
+# Section 15: Duties of Inspecting Officers.
+
+It shall be the duty of every Storekeeper or Sub-storekeeper at the request of the Inspector of Stores or Inspecting Officer (as the case may be) to prepare a complete and detailed list of stores in his custody and the Inspector of Stores or Inspecting Officer shall compare the same with such stores and with the books in which the stores are recorded The Inspector of Stores shall forward such lists to the Minister of the Department to which the stores belong with any remarks he may think fit to make respecting their condition or the results of such inspection.

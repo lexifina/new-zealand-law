@@ -1,0 +1,3 @@
+# Section 22: Order for delivery may be made.
+
+In case of the neglect or refusal of any person so to deliver up any such stores as aforesaid it shall be the duty of any Storekeeper or Sub-storekeeper to take proceedings on behalf of Her Majesty to recover the penalty imposed by the last section in the manner provided by this Act and upon the hearing of any complaint or information for the recovery thereof any Resident Magistrate or two Justices of the Peace may order that the specific stores in respect of which any such notice shall have been given and so detained or refused or neglected to be delivered up as aforesaid shall be forthwith delivered and given up to the Storekeeper or Sub-storekeeper who may take such proceedings as aforesaid.

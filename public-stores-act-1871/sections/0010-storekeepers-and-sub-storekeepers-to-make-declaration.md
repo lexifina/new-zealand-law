@@ -1,0 +1,3 @@
+# Section 10: Storekeepers and Sub-storekeepers to make declaration.
+
+Every Storekeeper or Sub-storekeeper as the case may he shall transmit with every such account a declaration which he shall make and sign in the presence of a competent witness to the effect that such account contains a true and complete statement of all the stores received into issued out of or remaining in his custody during the period to which such account shall relate and that he has ascertained by due inspection that the stores stated in such account to be remaining in his custody at the conclusion of such period are in his custody and possession accordingly.

@@ -1,0 +1,3 @@
+# Section 2: Public Stores Act 1867 repealed. Saving of remedies.
+
+The Public Stores Act 1867 and all regulations made under the authority thereof are hereby repealed Provided that all offences against the provisions of the said Act or any regulations made thereunder and all penalties awarded or incurred thereunder respectively and all rights and liabilities having become vested or having accrued and all proceedings acts and things lawfully had commenced or done under or by virtue of the said Act before the coming into operation of this Act may and shall respectively be prosecuted recovered enforced and continued and be of the same force and effect as if this Act had not been passed.

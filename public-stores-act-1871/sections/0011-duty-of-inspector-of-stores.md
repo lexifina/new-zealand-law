@@ -1,0 +1,3 @@
+# Section 11: Duty of Inspector of Stores.
+
+It shall be the duty of the Inspector of Stores to examine all accounts of public stores transmitted to him by the different Storekeepers or Sub-storekeepers as far as they may relate to the receipt issue and expenditure thereof and to inspect or cause to be inspected by Inspecting Officers (to be appointed from time to time for that purpose by a Minister) all public stores at least once during the year Provided that such Inspecting Officers shall be in no way concerned in the custody or expenditure of such stores or in providing or contracting to provide for the same or any part thereof.
