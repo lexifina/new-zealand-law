@@ -6,6 +6,6 @@ And whereas the church on the site is old, in need of maintenance, and is no lon
 And whereas the General Trust Board wishes to sell all or part of the land to fund the building of new church facilities:
 Be it therefore enacted as follows:
 
-- **((1))** The General Trust Board of the Anglican Diocese of Auckland may dispose of the land to which this section relates by sale or otherwise, freed and discharged from all trusts, reservations, and restrictions.
+- **(1)** The General Trust Board of the Anglican Diocese of Auckland may dispose of the land to which this section relates by sale or otherwise, freed and discharged from all trusts, reservations, and restrictions.
 
-- **((2))** This section relates to that piece of land situated in the Auckland Land District comprising 4046 square metres, more or less, being Allotment 333 of the Parish of Paremoremo, situated in Block III, Waitemata Survey District, and being all the land comprised and described in certificate of title Volume 382, folio 293 (Auckland Registry).
+- **(2)** This section relates to that piece of land situated in the Auckland Land District comprising 4046 square metres, more or less, being Allotment 333 of the Parish of Paremoremo, situated in Block III, Waitemata Survey District, and being all the land comprised and described in certificate of title Volume 382, folio 293 (Auckland Registry).
