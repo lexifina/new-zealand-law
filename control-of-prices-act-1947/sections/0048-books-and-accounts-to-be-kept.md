@@ -1,0 +1,3 @@
+# Section 48: Books and accounts to be kept.
+
+Every person carrying on any business which includes the production, manufacture, sale, or supply of any goods shall, for the purposes of this Act, keep proper books and accounts and costing records (including any that may be specifically required by the Tribunal), and except as otherwise authorized in writing by the Tribunal shall preserve such books and accounts and costing records, including all invoices and copies of invoices, and all vouchers, agreements, correspondence, cables, telegrams, and other documents relating to his purchases, costs, and sales.

@@ -1,0 +1,3 @@
+# Section 26: Penalties.
+
+Every person who (whether as seller or buyer or otherwise howsoever) commits or attempts to commit, or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit, or conspires with any other person to commit any offence against the foregoing provisions of this Part of this Act shall be liable, in the case of an individual, to a fine not less than fifty pounds but not exceeding one thousand pounds, or to imprisonment for a term not exceeding six months, or to both such fine and such imprisonment, and, in the case of a company or other corporation, to a fine not less than fifty pounds but not exceeding five thousand pounds.
