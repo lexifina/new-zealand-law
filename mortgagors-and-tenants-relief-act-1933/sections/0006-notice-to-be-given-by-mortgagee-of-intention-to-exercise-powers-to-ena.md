@@ -1,0 +1,8 @@
+# Section 6: Notice to be given by mortgagee of intention to exercise powers, to enable mortgagor to apply for relief. 1931, No. 3, s. 5(1)–(3) 1932, No. 1, s. 8 1932, No. 17, s. 5(2)
+
+- **((1))** Except as may be otherwise expressly provided in this Act, a mortgagee under a mortgage to which this Part of this Act applies, before proceeding to do any act or exercise any power referred to in the last preceding section, shall give to the mortgagor notice in writing of his intention to do such act or exercise such power.
+
+- **((2))** Such notice shall contain an address for service, and shall be signed by the mortgagee or by some duly authorized attorney or agent of the mortgagee, and shall be deemed to be duly given if delivered to the mortgagor personally, or if posted by registered letter addressed to the mortgagor at his last known place of abode in New Zealand.
+  A notice so posted shall be deemed to have been given at the time when the registered letter would in the ordinary course be delivered.
+
+- **((3))** If the mortgagor does not, within one calendar month after the giving of any such notice of intention to exercise any power or issue any process of execution in respect of land or an insurance policy, or to file a bankruptcy petition or a winding-up petition, or within fourteen days after the giving of any such notice of intention to exercise any power or issue any process of execution in respect of chattels, make an application to the Court for relief as hereinafter provided, the mortgagee may, subject to the following provisions of this Act, proceed on the expiration of the said calendar month or fourteen days, as the case may be, to do such act or exercise such power as aforesaid.

@@ -1,0 +1,3 @@
+# Section 17: Power of Court to discharge or vary orders for relief.
+
+Where pursuant to this Act or to any enactment hereby repealed the Court has, whether before or after the passing of this Act, made any order in relief of a mortgagor or lessee, any person who was a party to the proceedings or who is interested in the property affected may from time to time, with the leave of the Court, apply to the Court for the discharge or variation of the order, and upon any such application the Court may, subject to such terms and conditions (if any) as it thinks fit to impose, either discharge the order in whole or in part or vary it in such manner as it deems just and equitable under the circumstances of the case.

@@ -1,0 +1,3 @@
+# Section 27: Powers of mortgagee or lessor not revived on expiry of Court’s order. 1931, No. 47, s. 13
+
+Where pursuant to this Act or to any enactment hereby repealed the Court has, whether before or after the passing of this Act, made any order in relief of a mortgagor or lessee, the expiry of such order, or the repeal or expiry of this Act, shall not revive any rights or powers of the mortgagee or lessor in respect of any default made by the mortgagor or lessee before the date of the order of the Court granting such relief as aforesaid, unless, in the case of a continuing default, such default has continued after the date of such expiry or repeal.
