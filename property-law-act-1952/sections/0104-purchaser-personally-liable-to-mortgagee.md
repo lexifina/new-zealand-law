@@ -1,0 +1,11 @@
+# Section 104: Purchaser personally liable to mortgagee.
+
+### 1951, No. 84, s. 32
+
+- **((1))** Where a person acquires any land by conveyance or transfer subject to any mortgage, the person acquiring the land shall, unless a contrary intention appears in the mortgage, and irrespective of whether he has signed the conveyance or transfer, become personally liable to the mortgagee for the payment of all principal money and interest secured by the mortgage, and shall also become personally liable to the mortgagee for the fulfilment and observance of any other covenant or agreement contained or implied in the mortgage as if he were an original mortgagor of the land and had covenanted with the mortgagee for such payment as aforesaid and for the fulfilment and observance of such covenants and agreements as aforesaid, and the mortgagee shall have remedy directly against that person accordingly, but nothing herein shall extinguish the liability of any original mortgagor under the mortgage or the liability of any intermediate transferee of the land acquired by him subject to the mortgage aforesaid.
+
+- **((2))** Nothing in this section shall render an executor or administrator personally liable in respect of the estate of a deceased person except to the extent of the assets of the deceased under his control as executor or administrator.
+
+- **((3))** Notwithstanding anything to the contrary in any mortgage, it shall not be obligatory on any mortgagor or any person acquiring land as aforesaid to procure or execute any covenant or contract by that person for the payment of principal, interest, or other moneys secured by or the observance or performance of the covenants, conditions, or agreements contained or implied in the mortgage, and no covenant, contract, or condition by a mortgagor or by any such person acquiring the land as aforesaid (whether expressed in a mortgage or in any instrument collateral to the mortgage) to procure the execution of or to execute any such covenant, condition, or agreement shall have any effect whatever.
+
+- **((4))** This section applies to all mortgages where land subject to the mortgage is acquired as aforesaid after the commencement of this Act.

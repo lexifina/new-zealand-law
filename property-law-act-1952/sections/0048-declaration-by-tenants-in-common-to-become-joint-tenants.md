@@ -1,0 +1,5 @@
+# Section 48: Declaration by tenants in common to become joint tenants.
+
+### Ibid., s. 18
+
+Any two or more persons in whom any property is beneficially vested as tenants in common may by deed declare that they will be joint tenants thereof, and thereupon the property shall vest in them as joint tenants.

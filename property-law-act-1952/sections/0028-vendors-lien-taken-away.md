@@ -1,0 +1,5 @@
+# Section 28: Vendor’s lien taken away.
+
+### 1908, No. 152, s. 9
+
+No vendor of any land shall have any equitable lien thereon by reason of the non-payment of the purchase money or any part of the purchase money for the same.

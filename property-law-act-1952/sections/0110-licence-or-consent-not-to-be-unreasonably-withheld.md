@@ -1,0 +1,7 @@
+# Section 110: Licence or consent not to be unreasonably withheld.
+
+### 1936, No. 31, s. 19
+
+- **((1))** In all leases, whether made before or after the commencement of this Act, containing a covenant, condition, or agreement against assigning, underletting, charging, or parting with the possession of demised premises or any part thereof without licence or consent, that covenant, condition, or agreement shall, notwithstanding any express provision to the contrary, be deemed to be subject to a proviso to the effect that the licence or consent is not to be unreasonably withheld, but this proviso does not preclude the right of the landlord to require payment of a reasonable sum in respect of any legal or other expenses incurred in connection with any such licence or consent.
+
+- **((2))** In this section the term lease has the same meaning as in section one hundred and seventeen of this Act.

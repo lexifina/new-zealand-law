@@ -1,0 +1,5 @@
+# Section 85: Restriction on consolidation.
+
+### 1908, No. 152, s. 74; 1939, No. 7, s. 8
+
+A mortgagor seeking to redeem any one mortgage shall, by virtue of this Act, be entitled to do so without paying any money due under any separate mortgage made by him, or by any person through whom he claims, on property other than that comprised in the mortgage that he seeks to redeem.
