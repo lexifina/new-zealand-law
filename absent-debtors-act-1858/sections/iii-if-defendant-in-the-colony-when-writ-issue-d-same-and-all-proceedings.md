@@ -1,0 +1,4 @@
+# Section III: If Defendant in the colony when writ issue, d same and all proceedings to be set aside, and if canse of action did not arise in the colony attachment to be dissolved.
+
+Provided always that if it shall at any time appear that the Defendant was within the jurisdiction of the Court at the time of issuing the writ, the said writ, and all proceedings thereupon, shall be set aside on application to the Supreme Court or a Judge thereof, with such Costs, to be paid by the Plaintiff to such person, and in such manner, as the said Court or Judge shall direct.
+And in case it shall at any time appear that the cause of action did not arise in respect of a breach of contract made, or to be wholly or in part performed, in the said Colony, the attachment shall be forthwith dissolved by order of the Court or any Judge thereof, with costs to be paid by the Plaintiff to such parties, and in such manner as such Court or Judge shall direct.

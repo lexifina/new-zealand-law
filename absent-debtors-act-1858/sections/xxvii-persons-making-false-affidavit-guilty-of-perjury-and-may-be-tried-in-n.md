@@ -1,0 +1,3 @@
+# Section XXVII: Persons making false affidavit guilty of perjury and may be tried in New Zealand.
+
+If any person shall wilfully and corruptly make a false affidavit before any person authorised by Law to administer an oath as aforesaid, or before such Consul General, Consul, Vice-Consul, or Consular Agent, every person so offending shall be deemed and taken to be guilty of perjury, in like manner as if such false affidavit had been made in New Zealand upon competent authority, and shall and may be dealt with, indicted, tried, and if convicted sentenced, and his offence may be laid and charged to have been committed in any place within the Colony in which he shall be apprehended or be in custody.

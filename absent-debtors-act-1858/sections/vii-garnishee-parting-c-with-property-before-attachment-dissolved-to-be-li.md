@@ -1,0 +1,3 @@
+# Section VII: Garnishee parting &c. with property before attachment dissolved to be liable to damages
+
+If any such Garnishee shall, without leave of the Supreme Court or one of the Judges thereof, at any time after such service and before the said attachment shall be dissolved, sell or otherwise knowingly dispose of, or part with any such property, or pay over any such debt or any part thereof, excepting only to or to the use of the Plaintiff in the action, he shall upon application in a summary way to the said Court or to a Judge thereof, and on proof of the facts pay such damages to the Plaintiff as such Court or Judge shall in that behalf think fit to order.
