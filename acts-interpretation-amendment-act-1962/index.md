@@ -1,0 +1,8 @@
+# Acts Interpretation Amendment Act 1962
+
+- Act 1962 No 9
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Savings](sections/0002-savings.md)
