@@ -1,0 +1,7 @@
+# Section 2: Incorporation of University.
+
+### Ibid, sec. 4
+
+The body corporate established by The New Zealand University Act, 1870, under the name of The University of New Zealand shall (with all alterations subsequently made by Act in the constitution of the said body corporate) remain and be the University of New Zealand as a body politic and corporate by that name, having perpetual succession and a common seal, and may by the same name sue and be sued in all Courts of New Zealand and be capable in law to take, purchase, and hold all goods, chattels, and personal property, and to receive, take, purchase, and hold for ever, not only such lands and possessions as are from time to time exclusively used and occupied by the said University for its immediate requirements, but also any other lands and possessions in or out of New Zealand, and to grant, demise, alienate, or otherwise dispose of all or any of its property, and also to do all other matters and things incidental or appertaining to a body politic;
+
+Provided that it shall not be lawful for the University, unless with the approval of the Governor in Council, to alienate, mortgage, charge, or demise any lands except by way of lease for any term not exceeding twenty-one years for rural land and sixty years for building land from the time when such lease is made, and in and by such lease there shall be the highest rent reserved that can be reasonably obtained for the lands thereby demised without fine.
