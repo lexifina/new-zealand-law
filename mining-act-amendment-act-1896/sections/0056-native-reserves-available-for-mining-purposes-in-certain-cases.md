@@ -1,0 +1,4 @@
+# Section 56: Native reserves available for mining purposes in certain cases.
+
+Whereas in many cases aboriginal Natives, when ceding blocks of land to the Crown for mining purposes, have reserved certain areas used or intended to be used by them as residences, cultivations, burial-grounds, or otherwise, and it is expedient that such areas should be available for mining purposes, provided the use for which they were so reserved is not thereby prejudicially affected:
+Be it therefore enacted that such areas shall, on and after the first day of February, one thousand eight hundred and ninety-seven, be available for mining purposes in like manner in all respects as if they had been ceded as aforesaid for those purposes, and in every such case the provisions of section fifty-four hereof shall apply.

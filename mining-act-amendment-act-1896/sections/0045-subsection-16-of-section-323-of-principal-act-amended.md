@@ -1,0 +1,3 @@
+# Section 45: Subsection (16) of section 323 of principal Act amended.
+
+Subsection sixteen of section three hundred and twenty-three of the principal Act is hereby amended by repealing the words Not more than four persons shall be lowered or raised in one cage in any mine, and by inserting in lieu thereof the words The maximum number of persons that may lawfully be lowered or raised in one cage in any mine shall not exceed four, or such greater number as the Inspector, having regard to the size and strength of the cage gear and machinery, by writing under his hand, shall so specially authorise.
