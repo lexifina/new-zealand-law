@@ -1,0 +1,3 @@
+# Section 188: Persons registered under Physiotherapy Act 1949 deemed to be registered under this Act
+
+Every person who, immediately before the commencement of this section, was registered as a physiotherapist under the Physiotherapy Act 1949 (including a person who, immediately before that commencement, was so registered by virtue of a provisional certificate of registration or a certificate of temporary registration under that Act) is, on the commencement of this section, deemed to be registered, under this Act, with the Physiotherapy Board as a practitioner of the profession of physiotherapy.
