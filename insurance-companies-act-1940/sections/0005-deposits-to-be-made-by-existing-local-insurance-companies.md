@@ -1,0 +1,10 @@
+# Section 5: Deposits to be made by existing local insurance companies.
+
+- **((1))** Subject to the provisions of this section and of section eleven of this Act, every local company which at the commencement of this Act is carrying on in New Zealand any class of insurance business specified in the Schedule to this Act shall, not later than the thirty-first day of March, nineteen hundred and forty-one, in respect of that class of business, deposit with the Public Trustee in money the sum of one thousand pounds, together with a further sum of one thousand pounds for each complete two thousand five hundred pounds of premium income earned by the company in respect of that class of business in its last financial year ended before the first day of October, nineteen hundred and forty.
+
+- **((2))** If the premium income earned by any local company in respect of any class of insurance business in any financial year after the year referred to in the last preceding subsection is such that if the deposit under that subsection had been fixed by reference thereto it would have exceeded the deposits already made by the company under this section in respect of that class of business, then in every such case the company shall, within six months after the end of that financial year, deposit with the Public Trustee in money the amount by which the deposits already made would have been so exceeded.
+
+- **((3))** No company shall be required under this section to deposit in respect of any class of insurance business a greater sum than the sum specified in the Schedule to this Act in respect of that class of business.
+
+- **((4))** Every local company to which this section applies shall lodge with the Public Trustee, not later than the thirty-first day of March, nineteen hundred and forty-one, a statement setting forth in respect of each class of insurance business carried on by the company the premium income earned by the company in its last financial year ended before the first day of October, nineteen hundred and forty.
+  Every such statement shall be verified by a statutory declaration made by a director or by the secretary of the company.
