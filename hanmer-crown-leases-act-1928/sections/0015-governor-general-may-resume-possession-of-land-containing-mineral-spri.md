@@ -1,0 +1,4 @@
+# Section 15: Governor-General may resume possession of land containing mineral springs or natural gas.
+
+In the event of any mineral spring, hot spring, mud spring, geyser, or natural gas being or hereafter appearing on any Crown land situated within the Hanmer Town Area and held under lease or license granted after the passing of this Act, whether such lease or license is granted under this Act or the Land Act, 1924, or any other authority, the Governor-General may by Proclamation at any time resume the whole or any portion of the land comprised in such lease or license.
+On such resumption the holder of the lease or license shall be entitled to compensation to be determined in the manner prescribed by the Public Works Act, 1908, save that in assessing the amount of compensation to be paid no account shall be taken of the presence on the land of any mineral spring, hot spring, mud spring, geyser, or natural gas.
