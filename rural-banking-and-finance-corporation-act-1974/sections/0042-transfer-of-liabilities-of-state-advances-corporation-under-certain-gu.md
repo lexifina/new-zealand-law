@@ -1,0 +1,7 @@
+# Section 42: Transfer of liabilities of State Advances Corporation under certain guarantees and indemnities
+
+- **((1))** Where, at any time before the 1st day of April 1974, the State Advances Corporation has pursuant to section 20 of the State Advances Corporation Act 1965, or otherwise, given any guarantee or indemnity to a lender of money in respect of a loan made to a primary producer or service provider, the State Advances Corporation and the Rural Banking and Finance Corporation may at any time on or after the 1st day of April 1974 agree in writing that the liability of the State Advances Corporation under the guarantee or indemnity shall be discharged and be assumed by the Rural Banking and Finance Corporation; and thereupon all liability of the State Advances Corporation under the guarantee or indemnity shall be deemed to be discharged with effect from the date on which the guarantee or indemnity was given, and such liability shall be deemed to have been assumed by the Rural Banking and Finance Corporation with effect from the date on which the guarantee or indemnity was given.
+
+- **((2))** The Rural Banking and Finance Corporation shall forthwith deliver a copy of any agreement made under subsection (1) of this section to the lender to whom the guarantee or indemnity referred to in the agreement was given.
+
+- **((3))** Subsection (1) of this section shall not apply to any guarantee or indemnity in respect of which a claim has been made by any lender against the State Advances Corporation.
