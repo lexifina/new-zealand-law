@@ -1,0 +1,3 @@
+# Section 3: Appropriation of £8,080,225, and fees, out of Consolidated Fund.
+
+All sums granted as aforesaid out of the Consolidated Fundby this Act, together with the sums granted out of that fund by the other Acts mentioned in the First Schedule hereto, amountingin the whole to eight million and eighty thousand two hundredand twenty-five pounds, as appears by the said Schedule, togetherwith the fees collected by such public officers as are authorizedto retain the same in lieu of salary, are hereby appropriated forthe several services and purposes expressed in the several votesspecified in the Abstract in the said First Schedule.
