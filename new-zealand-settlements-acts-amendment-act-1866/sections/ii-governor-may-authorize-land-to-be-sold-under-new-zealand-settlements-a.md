@@ -1,0 +1,3 @@
+# Section II: Governor may authorize land to be sold under New Zealand Settlements Acts for such price or consideration as he may think fit.
+
+So much of the sixteenth section of The New Zealand Settlements Amendment and Continuance Act 1866 as provides that the land therein referred to shall not be sold thereunder except for cash nor at a less rate than ten shillings per acre is hereby repealed And it is hereby expressly declared and provided that the land in the said section referred to shall be sold for such consideration or at such price and whether for cash or otherwise as the Governor shall from time to time prescribe.

@@ -1,0 +1,3 @@
+# Section VII: Governor’s proclamation published second day of September not to relieve persons who by terms of said Acts were excluded from compensation under Acts.
+
+None of the persons who under the provisions of the said Acts or any or either of the said Acts would have been excluded from compensation in respect of any of the lands taken under the said Acts or either of them or purporting to have been so taken shall be relieved from such exclusion by anything in the proclamation made by the Governor bearing date the second day of September one thousand eight hundred and sixty-five published in the *New Zealand Gazette* on the fifth day of September aforesaid.
