@@ -1,0 +1,7 @@
+# Section 35: Recording convictions.
+
+- **((1.))** Where after the passing of this Act a record of any conviction is indorsed on a license, a corresponding record against the offender shall be made in Part I. of the register; and where at any time after the passing of this Act a record of three convictions within three years is made in the register against the same person, such person’s license shall be cancelled, and he shall be permanently disqualified from holding a license.
+
+- **((2.))** Where such record or indorsement is in respect of any offence mentioned in sections one hundred and forty-six, one hundred and forty-seven, one hundred and forty-nine, or one hundred and ninety-two of the principal Act, or in section forty of this Act, a corresponding record against the premises in which the offence was committed shall also be made in Part II. of the register; and where a record of three convictions within three years is made in the register against the same premises (whether the conviction was of the same person or not), the license in respect of such premises shall (unless the Committee, on the application of the owner, otherwise determines) be forfeited, and no license shall thereafter be granted in respect thereof for a period of two years from the date of the third of such indorsements:
+
+  Provided that should any licensing poll be taken during the two years aforesaid, and continuance be declared to be carried, then, for the purpose of computing the total number of licenses that are to continue, the forfeited license shall be included.

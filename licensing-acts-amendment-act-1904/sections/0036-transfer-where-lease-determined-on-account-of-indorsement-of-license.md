@@ -1,0 +1,3 @@
+# Section 36: Transfer where lease determined on account of indorsement of license.
+
+Where two or more records of convictions have been made in Part II. of the Register of Licenses against any licensed premises, and another such record would disqualify the premises under the last preceding section from receiving a license, the licensee, if a tenant, shall be deemed to have forfeited his lease, and the Licensing Committee may by order, on the application of the immediate landlord, cancel the license, and authorise any person nominated by such landlord and approved by the Committee to carry on the business of such premises until the end of the period for which the license was granted in the same manner as if the license had been formally transferred to such person.
