@@ -1,0 +1,4 @@
+# Section 4: Allowances to certain Railway servants in respect of overtime.
+
+Notwithstanding any Act to the contrary, there may, for the period commencing with the eighteenth day of August, nineteen hundred and seven, and ending with the thirty-first day of March, nineteen hundred and eight, be paid to members of the Second Division of the Government Railways Department whose pay does not exceed ten shillings for eight hours work a day, allowances in respect of the time during which such members work in excess of eight hours a day.
+Such allowances may be paid out of moneys granted by this Act or any other Act passed during this session of Parliament granting money for the services of the year ending on the thirty-first day of March, nineteen hundred and eight, and the aggregate amount of such allowances paid during the period above mentioned shall not exceed two thousand five hundred pounds.
