@@ -1,0 +1,7 @@
+# Section 16: Arbitration Court may by general order amend awards or industrial agreements with respect to rates of wages.
+
+- **((1))** At any time and from time to time at intervals of not less than six months while this Part of this Act remains in force the Court shall have power, subject to the conditions hereinafter in this Part of this Act expressed, to amend, in such manner as it thinks fit, the provisions of awards or industrial agreements in so far as such provisions determine the rates of remuneration of workers.
+
+- **((2))** In exercising the powers conferred upon it by this section the Court shall take into account the economic and financial conditions affecting trade and industry in New Zealand, and all other considerations which it deems relevant, and may, by general order, make such reduction or increase in the rates of remuneration payable under the provisions of any award or industrial agreement as it thinks just and equitable:
+
+  Provided that before making any general order under this section the Court shall afford such opportunity as it thinks proper to representatives appointed by the parties bound by awards and industrial agreements to be heard by the Court with respect to the amount by which any rates of remuneration should be decreased or increased, save that the failure of any parties to appoint any such representative shall not affect the validity of any general order made by the Court under this section.
