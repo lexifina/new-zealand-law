@@ -1,0 +1,3 @@
+# Section 15: Rule of remorseless construction abolished
+
+Where a Court is construing a will or other instrument, whether made before or after the commencement of this Act, and the will or instrument makes a disposition of any property, the Court may have regard to the fact that, while under one possible construction the disposition would or might be void as infringing the rule against perpetuities, under another possible construction it would or might be valid; and, in considering which of those constructions is to be preferred, the Court may take into account that the maker thereof would probably have intended the construction under which the disposition would be valid.
