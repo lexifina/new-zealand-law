@@ -1,0 +1,36 @@
+# Potato Growing Industry Act 1950
+
+- Act 1950 No 4
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Potato Board established.](sections/0003-potato-board-established.md)
+- [Section 4: Membership of Board.](sections/0004-membership-of-board.md)
+- [Section 5: Terms of office of members of Board.](sections/0005-terms-of-office-of-members-of-board.md)
+- [Section 6: Election of members.](sections/0006-election-of-members.md)
+- [Section 7: Chairman of Board.](sections/0007-chairman-of-board.md)
+- [Section 8: Deputies of members.](sections/0008-deputies-of-members.md)
+- [Section 9: Extraordinary vacancies.](sections/0009-extraordinary-vacancies.md)
+- [Section 10: Filling of extraordinary vacancy where member elected.](sections/0010-filling-of-extraordinary-vacancy-where-member-elected.md)
+- [Section 11: Meetings of Board.](sections/0011-meetings-of-board.md)
+- [Section 12: Advisory and technical subcommittees.](sections/0012-advisory-and-technical-subcommittees.md)
+- [Section 13: Remuneration and travelling expenses of members of Board.](sections/0013-remuneration-and-travelling-expenses-of-members-of-board.md)
+- [Section 14: Functions of Board.](sections/0014-functions-of-board.md)
+- [Section 15: Levy on potatoes sold by growers.](sections/0015-levy-on-potatoes-sold-by-growers.md)
+- [Section 16: Application of moneys received by Board.](sections/0016-application-of-moneys-received-by-board.md)
+- [Section 17: Board not to borrow without consent of Minister of Finance.](sections/0017-board-not-to-borrow-without-consent-of-minister-of-finance.md)
+- [Section 18: Agents of Board.](sections/0018-agents-of-board.md)
+- [Section 19: Board may contract with growers.](sections/0019-board-may-contract-with-growers.md)
+- [Section 20: Appointment of authorized wholesalers.](sections/0020-appointment-of-authorized-wholesalers.md)
+- [Section 21: Contracts of Board.](sections/0021-contracts-of-board.md)
+- [Section 22: General powers of Board.](sections/0022-general-powers-of-board.md)
+- [Section 23: Reports by Board to Minister.](sections/0023-reports-by-board-to-minister.md)
+- [Section 24: Officers of the Board.](sections/0024-officers-of-the-board.md)
+- [Section 25: Audit of accounts.](sections/0025-audit-of-accounts.md)
+- [Section 26: Annual report and accounts to be presented to Parliament.](sections/0026-annual-report-and-accounts-to-be-presented-to-parliament.md)
+- [Section 27: Exemption from taxation.](sections/0027-exemption-from-taxation.md)
+- [Section 28: Members of Board not personally liable for its acts.](sections/0028-members-of-board-not-personally-liable-for-its-acts.md)
+- [Section 29: Offences.](sections/0029-offences.md)
+- [Section 30: Regulations.](sections/0030-regulations.md)
