@@ -1,0 +1,4 @@
+# Section 3: Power of Provincial Council to compel attendance of persons to give evidence &c.
+
+The Provincial Councils of the Provinces of New Zealand shall severally have power, by warrant of the Speakers thereof respectively, to require all persons whomsoever within any such Province, except the Governor, the Judges of the Supreme Court, the Members of the Executive Council of the Colony, the Members of the General Assembly, and the Superintendents of Provinces, to attend such Provincial Council, or any Committee of the same, for the purpose of giving evidence on any matter relating to the public service of the Province, and also to require all such persons within such Province, except as aforesaid, to produce any books papers and documents relating to the public service thereof:
+Provided that no such attendance before such Council or Committee shall be required to continue beyond a longer period than six consecutive days during any one Session.

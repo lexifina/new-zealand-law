@@ -1,0 +1,3 @@
+# Section 10: In proceedings for printing any extract or abstract of any report &c. if shown that such extract or bstract was *banâ fide* made, defendant entitled to verdict of not guilty.
+
+It shall be lawful, in any civil or criminal proceeding heretofore or to be hereafter commenced or prosecuted for printing any extract from or abstract of any such report paper votes or proceedings, to give in evidence under the general issue such report paper votes or proceedings, and to show that such extract or abstract was published *bonâ fide* and without malice, and if such shall be the opinion of the jury, a verdict of not guilty shall be entered for such defendant.
