@@ -1,0 +1,3 @@
+# Section V: Lands and personal estate to vest in trustees.
+
+Upon such notification being made in the *New Zealand Gazette* the lands in the said Crown Grant specified and all moneys securities for moneys debts goods chattels rights credits and other personal estate whatever previously held by the outgoing trustee or trustees upon the trusts in the said Crown Grant set forth shall forthwith vest in the trustee or trustees thus appointed conjointly with the continuing trustees (if any) without any transfer assignment conveyance or other assurance whatever to hold upon the trusts contained in the said Crown Grant.

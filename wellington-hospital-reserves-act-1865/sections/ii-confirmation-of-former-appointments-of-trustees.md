@@ -1,0 +1,3 @@
+# Section II: Confirmation of former appointments of trustees.
+
+All persons whose appointments as trustees of the Wellington Hospital Reserves have at any time heretofore been notified in the *New Zealand Gazette* by direction of the Governor or by the officer lawfully administering the Government shall be deemed to have been duly appointed as such trustees and all acts deeds and agreements which have been or may hereafter be done executed or entered into by them in pursuance of the trusts in the said Crown Grant set forth shall be deemed as valid as if they had been appointed under and by virtue of this Act.
