@@ -1,0 +1,3 @@
+# Section 152: Sending lunatics away for health.
+
+The superintendent of any asylum, the manager of any hospital, the keeper of any licensed house, or the occupier of any private house in which any lunatic is detained, with the consent in writing of the medical officer or the medical practitioner who shall be the keeper or attendant thereof if not himself such keeper, and in any case with the consent in writing of the Inspector, may send or take under proper control any lunatic to any specified place for any definite time for the benefit of his health, and also permit any lunatic to be absent from any such asylum, hospital, licensed house, or private house upon trial for such period as may be thought fit.

@@ -1,0 +1,3 @@
+# Section 127: Copies of documents, &c., to be preserved.
+
+The Colonial Secretary shall preserve every copy transmitted as aforesaid of the order, statement, and certificate or certificates for the reception of any lunatic into a house, and every statement and notice which may be transmitted with respect to any such lunatic as aforesaid, and shall enter the same in a book to be kept for that purpose to be called the Private Register, and such Private Register shall be kept by such Colonial Secretary in his own custody, and shall be inspected only by such persons as the Colonial Secretary shall by writing under his hand direct.

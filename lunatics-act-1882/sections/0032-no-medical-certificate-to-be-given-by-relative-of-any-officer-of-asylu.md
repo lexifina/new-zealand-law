@@ -1,0 +1,3 @@
+# Section 32: No medical certificate to be given by relative of any officer of asylum.
+
+No medical practitioner who, or whose father, brother, son, or partner, or assistant, shall be an officer in or a medical officer of an asylum, hospital, or licensed house, or wholly or partly the proprietor, or the mortgagee or lessee, or an officer or a regular professional attendant, in a licensed house, or who shall receive a percentage on, or otherwise be interested in, the payments to be made by or on account of any lunatic received into an asylum, hospital, or licensed house, shall make any application or sign a certificate for the reception of a lunatic into any asylum, hospital, or licensed house.

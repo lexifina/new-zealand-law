@@ -1,0 +1,3 @@
+# Section 167: Lunatic not to be removed if dangerous, unless Inspector consents.
+
+Notwithstanding anything hereinbefore contained, no lunatic shall be removed under any of the powers herein contained from any asylum, hospital, or house if the medical officer of such asylum or hospital, or the resident or visiting medical practitioner of such house, shall by writing under his hand certify that in his opinion such lunatic is dangerous, or, from the state of his bodily health or otherwise, is unfit to be removed, together with the grounds on which such opinion shall be founded, unless the Inspector shall, after such certificate shall have been produced to him, give his consent in writing that such lunatic shall be removed.

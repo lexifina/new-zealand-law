@@ -1,0 +1,3 @@
+# Section 60: Deaths of lunatics to be notified to Inspector. Form No. 13.
+
+In case of the death of any lunatic in any asylum, a notice and statement, according to the Form No. 13, of the death and apparent cause of the death of such lunatic, and the name or names of any person or persons present at the death, shall (in addition to any notice respecting such death required by any law now or hereafter in force relating to the registration of deaths), within twenty-four hours after such death, be drawn up and signed by the clerk of such asylum, and transmitted to the Inspector and the Coroner whose residence shall be nearest to the asylum in which the lunatic shall have died.

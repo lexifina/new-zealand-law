@@ -1,0 +1,3 @@
+# Section 72: License for one year, and for a certain number of patients. Form No. 17.
+
+Upon payment of such fee as the Governor may prescribe, and subject to the provisions hereinafter contained, and to such other provisions and conditions as to him shall seem fit, the Governor may, by writing under his hand as nearly as may be in Form No. 17, grant to any person, or to two or more persons jointly, a license for any period not exceeding twelve months to keep a house for the reception of a certain number, to be mentioned in such license, of lunatics of either sex, and from time to time may renew or revoke such license.

@@ -1,0 +1,3 @@
+# Section 16: Order to bring lunatic before Magistrate. Form No. 6.
+
+If, upon such personal visit, examination, and inquiry by such Resident Magistrate as last aforesaid, or upon the report of such medical practitioner, it appear to such Resident Magistrate that such person is a lunatic, and is not under proper care and control, or is cruelly treated or neglected by any relative or other person having the care or charge of him, such Resident Magistrate may, by an order under his hand, in the Form No. 6, require any constable to bring such person before any Resident Magistrate having jurisdiction where such person shall be found.

@@ -1,0 +1,3 @@
+# Section 142: Penalty for refusing admittance.
+
+If the superintendent of any asylum, or the manager of any hospital, or the keeper of a licensed house, or the occupier of any private house in which a lunatic shall be detained, shall refuse admission to, or shall prevent or obstruct the admission to, any lunatic of any relation, friend, or other person who shall produce such order of admission as aforesaid, he or they, and each of them, shall for every such refusal, prevention, or obstruction, be liable to a penalty not exceeding twenty pounds, unless he shall have so acted upon a written order from the medical attendant to such asylum, hospital, licensed house, or private house.

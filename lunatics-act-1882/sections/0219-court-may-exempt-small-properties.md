@@ -1,0 +1,3 @@
+# Section 219: Court may exempt small properties.
+
+Where it shall be made to appear to the Court that the net amount or net estimated value of the estate of a lunatic does not exceed the sum of five hundred pounds sterling in respect of the corpus thereof, or the sum of fifty pounds sterling per annum in respect of the income thereof, such Court may order, if it shall think fit, that no percentage be levied or paid in relation to the proceedings in the matter or the estate as from the date of the order, or such other time as such Court shall direct, during the continuance of the lunacy or until further order.

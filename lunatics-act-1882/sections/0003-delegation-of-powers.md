@@ -1,0 +1,3 @@
+# Section 3: Delegation of powers.
+
+The Governor in Council may from time to time direct that all or any of the powers, functions, duties, and authorities by this Act vested in or required to be performed by the Colonial Secretary within any part or division of the colony shall be exercised or performed by any person the Governor may think fit, subject to any limitations or restrictions which he may think fit, and thereupon such functions, powers, duties, and authorities may by such person be exercised or performed within the part or division of the colony specified in such order; and in like manner may alter or revoke any such order.

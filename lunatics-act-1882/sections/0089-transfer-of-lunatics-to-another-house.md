@@ -1,0 +1,3 @@
+# Section 89: Transfer of lunatics to another house.
+
+If any licensed house shall be pulled down, or taken for public purposes under the provisions of any Act, or shall be rendered unfit for the accommodation of lunatics by fire, earthquake, tempest, or other accident, or if the person keeping such house shall desire to transfer the lunatics to another house, the Colonial Secretary may grant to the person whose house shall have been so pulled down, taken, or so rendered unfit, or who shall so desire to transfer his lunatics, a license to keep such other house for the reception of lunatics for such time as the Colonial Secretary shall think fit.

@@ -1,0 +1,3 @@
+# Section 67: Hospitals to provide wards for temporary reception of lunatics.
+
+The Governor in Council may from time to time make and alter and repeal orders and regulations, requiring the Board or other body or the persons in whose hands shall be vested the management of any public hospital (herein referred to as the Board) receiving pecuniary aid from the public revenue, to provide wards for the temporary reception of lunatics; and may also from time to time make and alter and repeal orders and regulations providing for the construction of such wards; and the Board are hereby required to conform to and comply with such orders and regulations.

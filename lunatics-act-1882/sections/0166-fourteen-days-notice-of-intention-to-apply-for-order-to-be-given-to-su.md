@@ -1,0 +1,3 @@
+# Section 166: Fourteen days’ notice of intention to apply for order to be given to superintendent of asylum, &c.
+
+But no such order shall be made for the removal of any such lunatic until after fourteen days’ notice of the intention to apply for such an order shall have been given to the superintendent of the asylum, or the manager of the hospital, or keeper or occupier of the house in which such lunatic shall be confined, or to the person in whose care or custody such lunatic shall be, unless such superintendent, manager, keeper, or occupier, or person shall himself be the person applying for such order.

@@ -1,0 +1,3 @@
+# Section 277: Moneys to accumulate during six years.
+
+So much of the said moneys as shall not be so paid out of the Public Trustee’s Account shall, notwithstanding any law now or hereafter in force relating to the collection and management of public moneys, remain to the credit of the Public Trustee’s Account for a period of six years after the death of such lunatic, and shall at the end of such period be carried to the Consolidated Fund, and form part of the revenue of the colony; but no time during which the person applying for any such order of the Court shall have been an infant, or *femme couverte*, or of unsound mind, or beyond the seas, shall be taken into account in estimating the said period of six years.

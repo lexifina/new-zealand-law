@@ -1,0 +1,3 @@
+# Section 114: Part maintenance to be provided under The Destitute Persons Act, 1877.
+
+If such householder as last mentioned has not entered into any arrangement for payment for the board and lodging and taking care of such lunatic, and the estate of such lunatic is not sufficient to pay for the same, the Resident Magistrate making the order may ascertain what person, if any, is liable under the provisions of The Destitute Persons Act, 1877, or any Act for the time being in force for the like purposes, to pay for the maintenance of such lunatic, and may order such person to pay to such householder the amount for which he is liable under the said Act for or towards the maintenance of such lunatic.

@@ -1,0 +1,3 @@
+# Section 77: Medical man to be resident where more than one hundred lunatics.
+
+Every such house containing more than one hundred lunatics shall have at all times a medical practitioner, who shall not be the licensee or proprietor thereof, resident therein, who shall be the keeper thereof; and it shall be lawful for any person to whom a license shall be granted to remove the keeper named in the notice or any other keeper appointed under the provisions hereof, and to appoint another keeper in his place, upon giving a notice, containing the true Christian name and surname and occupation of the new keeper, to the Colonial Secretary.

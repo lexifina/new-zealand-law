@@ -1,0 +1,3 @@
+# Section 125: Order of Colonial Secretary thereon.
+
+If upon such inquiry it shall appear that such person is a lunatic, and that there are circumstances rendering the removal of such lunatic to the care of an asylum, hospital, or licensed house necessary or expedient, the Colonial Secretary may order the removal of such lunatic accordingly; and the order of the Colonial Secretary under his hand shall be sufficient authority to the superintendent of the asylum, or the manager of the hospital, or the keeper of the licensed house to which the lunatic shall be sent, to receive and detain such lunatic accordingly.

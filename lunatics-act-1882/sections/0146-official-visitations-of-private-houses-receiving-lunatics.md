@@ -1,0 +1,3 @@
+# Section 146: Official visitations of private houses receiving lunatics.
+
+The Inspector and any official visitor may, at all reasonable times, visit every house in which a person is received as a lunatic, and inquire and report to the Colonial Secretary on the treatment and state of health, both bodily and mental, of such person, and as to the moneys paid to the licensee or occupier on account of any lunatic under the care of such licensee or occupier; and a copy of every such report shall be entered in a private register to be kept for that purpose by the Colonial Secretary, or such person as he may from time to time appoint.

@@ -1,0 +1,5 @@
+# Section 147: Letters of lunatics to be forwarded, or else submitted to Inspector unopened.
+
+Every letter written by a lunatic in any asylum, hospital, licensed house, or private house in which any lunatic is detained, and addressed to any Responsible Minister of the Crown, Judge of the Supreme Court, Inspector, or official visitor, shall be forwarded unopened.
+
+Every letter written by any such lunatic and addressed to any other person shall be forwarded to the person to whom it shall be addressed, unless the superintendent of such asylum, or the manager of such hospital, or the keeper of such licensed house, or the occupier of such private house, prohibit the forwarding of such letter, by indorsement to that effect under his hand on the letter; in which case he shall lay the letter so indorsed unopened before the Inspector or official visitor who shall next thereafter visit such asylum, hospital, licensed house, or private house where any single lunatic shall be kept, on his or their next visit.

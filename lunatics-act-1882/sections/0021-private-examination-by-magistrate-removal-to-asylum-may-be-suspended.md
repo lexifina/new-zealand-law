@@ -1,0 +1,3 @@
+# Section 21: Private examination by Magistrate. Removal to asylum may be suspended.
+
+Any Resident Magistrate, upon such information on oath as aforesaid or upon his own knowledge in any of the cases aforesaid, may examine the person believed to be a lunatic, at his own abode or elsewhere, and proceed in all respects as if such person were brought before him as hereinbefore mentioned, and may suspend the execution of any such order for removing any such person as aforesaid to any such asylum or hospital for such period, not exceeding fourteen days, as he may deem meet, and in the meantime give such directions or make such arrangements for the proper care and control of such person as he shall consider necessary.

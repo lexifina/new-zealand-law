@@ -1,0 +1,3 @@
+# Section 161: Order to be in duplicate. Disposal of orders.
+
+Such order shall be made in duplicate; and one duplicate shall be delivered and left with the superintendent of the asylum, or the manager of the hospital, or keeper of the licensed house, or occupier of the private house from which the lunatic shall be removed, and the other shall be delivered to and left with the superintendent of the asylum, or the manager of the hospital, keeper of the licensed house, or occupier of the private house to which the lunatic shall be removed; and such order shall be a sufficient authority for the removal of such lunatic, and also for his reception into the asylum, hospital, licensed house, or private house to which he shall be ordered to be removed.

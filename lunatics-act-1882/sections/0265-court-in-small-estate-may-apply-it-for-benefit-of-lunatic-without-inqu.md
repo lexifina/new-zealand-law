@@ -1,0 +1,5 @@
+# Section 265: Court in small estate may apply it for benefit of lunatic without inquisition.
+
+Where, by the report of the Public Trustee, or by affidavit or otherwise, in the course of any proceedings in the Supreme Court, it shall be established to the satisfaction of such Court that any person is a lunatic of whose estate a committee has not been appointed, and that his estate does not exceed one thousand pounds in value, or that the income thereof does not exceed one hundred pounds per annum, the Court may, without directing any inquiry under a commission of lunacy, make such order as it may consider expedient for the purpose of rendering the estate of such person, or the income thereof, available for the payment of his debts, for his maintenance or benefit, or for carrying on his trade or business:
+
+Provided that the alleged lunatic shall have such personal notice of the application for such order as aforesaid as the Judges of the Supreme Court shall by special order, or any general order, to be made as hereinafter mentioned, direct.

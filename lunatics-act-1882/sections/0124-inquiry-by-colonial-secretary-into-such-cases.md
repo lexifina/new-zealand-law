@@ -1,0 +1,3 @@
+# Section 124: Inquiry by Colonial Secretary into such cases.
+
+If the Colonial Secretary shall have reason to believe or suspect that any lunatic, or any person treated as a lunatic, of whose condition no such intimation shall have been made, is detained or kept or is dwelling in any house, and that the lunacy of such person has endured for any period beyond a year after the same has become apparent, and is such as to have required coercion or restraint, or if such intimation shall have been made as in the last section mentioned, and the reasons stated appear to the Colonial Secretary to be insufficient, and he shall be of opinion that it is necessary that inquiry should be made into the case, he may order such inquiry to be made as he shall think fit.

@@ -1,0 +1,3 @@
+# Section 164: Copy of order to be left at house to which lunatic is transferred.
+
+A copy of the order and certificate or certificates upon which such lunatic shall have been received into the asylum, hospital, or house from which he shall be removed, certified under the hand of the superintendent, manager, keeper, or occupier of such asylum, hospital, or house to be a true copy, shall be furnished by such superintendent, manager, keeper, or occupier free of expense, and shall be delivered, with one duplicate of the said order of removal and consent, to the superintendent of the asylum, manager of the hospital, or keeper or occupier of the house to which, or to the person to whose care or charge, such lunatic shall be removed.

@@ -1,0 +1,3 @@
+# Section 287: Receipt of superintendent, &c., of asylum sufficient.
+
+If any trustee or other person having the possession, custody, charge, or care of the estate of any lunatic, or if any person having in his hands any stock, interest, dividend, or annuity due to any such lunatic, shall upon any such order pay any money to the superintendent, manager, gaoler, keeper, or occupier of any such asylum, hospital, prison, licensed house, or house to defray the charge incurred in or for the removal, maintenance, clothing, medicine, care, or charge of such lunatic, the receipt of such superintendent, manager, gaoler, keeper, or occupier shall be a good discharge to such trustee or other person as aforesaid.

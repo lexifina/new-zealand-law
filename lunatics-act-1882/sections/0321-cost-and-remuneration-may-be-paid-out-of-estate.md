@@ -1,0 +1,3 @@
+# Section 321: Cost and remuneration may be paid out of estate.
+
+The Court may order the costs and expenses of and relating to the petitions, applications, orders, directions, conveyances, and transfers to be presented or made in pursuance of sections two hundred and sixty-eight to two hundred and eighty-eight, inclusive, and sections two hundred and eighty-nine to three hundred and twenty-three, inclusive, of this Act, or any of them, to be paid and raised out of or from the land or stock, or the rents or dividends, in respect of which the same respectively shall be presented or made, in such manner as it may think proper.

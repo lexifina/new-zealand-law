@@ -1,0 +1,3 @@
+# Section 141: Admission of friends of lunatics.
+
+The Colonial Secretary, or any Inspector, or any official visitor may give an order in writing for the admission to any lunatic confined in any asylum, hospital, licensed house, or private house of any relation or friend of such lunatic, or of any medical or other person whom any relation or friend of such lunatic shall desire to be admitted to him; and such order of admission may be either for a single admission, or for an admission for any limited number of times, or for admission generally at all reasonable times; and either with or without any restriction as to such admission or admissions being in the presence of a superintendent, manager, keeper, or occupier or not, or otherwise.

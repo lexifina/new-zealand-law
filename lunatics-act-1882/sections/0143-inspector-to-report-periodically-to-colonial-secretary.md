@@ -1,0 +1,3 @@
+# Section 143: Inspector to report periodically to Colonial Secretary.
+
+Each Inspector shall, at the expiration of every six months, report to the Colonial Secretary the number of official visits which he shall have made, and the number of lunatics whom he shall have seen, and shall, early in the succeeding year, make to the Colonial Secretary a report of the state and condition of the several asylums, hospitals, licensed houses, and other places visited by him during the previous year under this Act, and of the care of the lunatics therein, and of such other particulars as he shall think deserving of notice.
