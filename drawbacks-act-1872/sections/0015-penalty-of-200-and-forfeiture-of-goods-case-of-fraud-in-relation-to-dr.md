@@ -1,0 +1,3 @@
+# Section 15: Penalty of £200 and forfeiture of goods case of fraud in relation to drawbacks.
+
+Every person who shall be in any way personally concerned in dealing in any manner with any goods entered for drawback with intent to obtain by fraud a drawback of duties, or who shall be personally concerned in fraudulently obtaining or attempting to obtain a drawback of duties on any goods entered for drawback, shall in every such case forfeit not exceeding two hundred pounds, or treble the value of the goods or the amount of the drawback claimed, at the election of the Commissioner, and the said goods shall be forfeited.

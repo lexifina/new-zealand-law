@@ -1,0 +1,4 @@
+# Section 13: Debentures must be accompanied by landing certificate.
+
+A certificate of the due landing of the goods cleared for drawback must accompany every drawback debenture presented for payment, and such certificate must be signed by the Collector or Chief Officer of Customs or other acknowledged official at the port or place to which such goods were shipped if such port or place is within the British Dominions or the United States of America, or if such port or place be elsewhere then by the British Consular Officer at such port or place or by such other person as the Commissioner may from time to time appoint for the purpose:
+Provided that in cases where the exporter cannot produce such certificate the Commissioner may authorize the same to be dispensed with on production of such other evidence in lieu thereof as he may consider satisfactory.
