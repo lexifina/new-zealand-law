@@ -1,0 +1,3 @@
+# Section VII: Procedure in extinguishing Native Title.
+
+Where under the provisions of the said Act the assent of the Aboriginal Inhabitants is required to bringing land under the operation of the Act the Governor may by Order in Council declare such assent to have been ascertained and thereupon the title of the Aboriginal Inhabitants in the land to which the same shall relate shall be deemed to be extinguished and the land shall from the date of such Order in Council vest in Her Majesty for the purposes and subject to the provisions of the said Act as altered by this Act and that as effectually as if the same had been ceded and conveyed by such Aboriginal Inhabitants to Her Majesty.
