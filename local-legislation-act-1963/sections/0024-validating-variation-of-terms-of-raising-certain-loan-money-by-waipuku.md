@@ -1,11 +1,7 @@
 # Section 24: Validating variation of terms of raising certain loan money by Waipukurau Borough Council
 
-Whereas by Order in Council made on the twenty-third day of October, nineteen hundred and fifty-six, consent was given to the borrowing by the Waipukurau Borough Council (in this section referred to as the Council) of a sum of thirty-three thousand pounds to be known as the Sewage Disposal and Water Supply Loan 1956 (in this section referred to as the loan):
-And whereas two of the conditions determined by the Local Government Loans Board (in this section together with its successor, the Local Authorities Loans Board, referred to as the Board) in respect of the loan were that the loan should extend over a term of thirty years and that the loan together with interest thereon should be repaid by equal aggregate annual or half-yearly instalments extending over that period:
-And whereas the Council borrowed as portions of the loan a sum of one thousand pounds and a sum of two thousand four hundred pounds for terms of five years and established sinking funds to provide for the repayment thereof:
-And whereas on the fourth day of July, nineteen hundred and fifty-eight, the Board sanctioned the raising of the sum of eight thousand pounds as portion of the loan on conditions providing for a term of ten years and for the repayment of that portion of the loan together with interest thereon by equal aggregate annual or half-yearly instalments:
-And whereas the Council raised a sum of five thousand pounds for a term of twelve years and a sum of one thousand five hundred pounds for a term of twenty years and established sinking funds in respect of each of the said sums to provide for the repayment thereof:
-And whereas it is desirable that the action of the Council in borrowing the said sums otherwise than in accordance with the conditions determined by the Board be validated:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The action of the Council in raising the said sums of one thousand pounds, two thousand four hundred pounds, five thousand pounds, and one thousand five hundred pounds as parts of the loan, otherwise than in accordance with the conditions determined by the Board, is hereby validated and the said sums shall be deemed to have been lawfully borrowed and all debentures and stock issued in respect thereof shall be deemed to have been lawfully executed and issued and shall have full force and effect according to their tenor.
+## History
+
+- Section 24: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).

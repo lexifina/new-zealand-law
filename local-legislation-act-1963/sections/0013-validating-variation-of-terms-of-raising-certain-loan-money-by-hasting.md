@@ -1,9 +1,7 @@
 # Section 13: Validating variation of terms of raising certain loan money by Hastings City Council
 
-Whereas by Order in Council made on the twenty-ninth day of August, nineteen hundred and sixty-two, consent was given to the raising by the Hastings City Council (in this section referred to as the Council) of a loan of seven thousand five hundred pounds to be known as the Nelson Park Grandstand Supplementary Loan 1962 (in this section referred to as the loan):
-And whereas two of the conditions determined by the Local Authorities Loans Board in respect of the raising of the loan were that the loan should extend over a term of twenty-five years and that the loan together with interest thereon should be repaid by equal aggregate annual or half-yearly instalments:
-And whereas the Council raised the loan on terms that it should be repaid by twenty half-yearly payments of one hundred pounds each on the fifteenth days of May and November in each year from the fifteenth day of May, nineteen hundred and sixty-three, to the fifteenth day of November, nineteen hundred and seventy-two, both inclusive, and by additional payments of one thousand five hundred pounds and four thousand pounds on the fifteenth day of November, nineteen hundred and sixty-eight, and the fifteenth day of November, nineteen hundred and seventy-two, respectively, together with interest varying from five and one eighth to five and three eighths per cent per annum:
-And whereas it is desirable that the action of the Council be validated:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The action of the Council in raising the loan otherwise than in accordance with the conditions determined by the Local Authorities Loans Board is hereby validated and the said sum of seven thousand five hundred pounds shall be deemed to have been lawfully borrowed and all debentures and stock issued in respect thereof shall be deemed to have been lawfully executed and issued and shall have full force and effect according to their tenor.
+## History
+
+- Section 13: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).

@@ -1,11 +1,7 @@
 # Section 35: Validating *ex gratia* payment by North Shore Drainage Board
 
-Whereas by three agreements each dated the twelfth day of December, nineteen hundred and fifty-eight, and each made between the North Shore Drainage Board (in this section referred to as the Board), of the one part, and McBreen Jenkins Construction (1955) Limited, a duly incorporated company having its registered office at Whangarei, and George Stephen Baillie, of Manurewa, contractor, carrying on business together in co-partnership under the style or firm name of McBreen Jenkins Baillie Co.
-(in this section referred to as the contractor), of the other part, the contractor agreed to undertake certain works for the Board for sums amounting in the aggregate to the sum of one hundred and fifty-one thousand five hundred and fifty pounds two shillings and sixpence, upon the terms and conditions contained in the said agreements:
-And whereas each of the said agreements provided that all money payable to the contractor be paid, at the option of the Board, either in cash or by the allotment to the contractor of registered stock in the Board’s Main Works Loan 1957:
-And whereas part of the said sum of one hundred and fifty-one thousand five hundred and fifty pounds two shillings and sixpence, namely forty-two thousand five hundred and ninety-five pounds, was paid by the Board to the contractor by the allotment of registered stock in the said loan issued for a term of ten years at par and bearing interest at the rate of five pounds per cent per annum:
-And whereas the contractor sold the said registered stock and suffered a loss amounting to the sum of one thousand two hundred and twenty-four pounds twelve shillings and ninepence:
-And whereas the Board, being satisfied that the possibility of sustaining such a loss was not contemplated by the contractor at the time when the said agreements were entered into, made payment of the amount of the loss to the contractor:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The expenditure and payment by the Board of the sum of one thousand two hundred and twenty-four pounds twelve shillings and ninepence to the contractor by way of compensation is hereby validated and declared to have been lawfully made.
+## History
+
+- Section 35: repealed, on 18 November 1992, by section 6(1) of the Local Legislation Act 1992 (1992 No 103).
