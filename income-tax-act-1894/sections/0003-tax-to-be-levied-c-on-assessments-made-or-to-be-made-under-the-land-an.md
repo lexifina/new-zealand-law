@@ -1,0 +1,3 @@
+# Section 3: Tax to be levied, &c., on assessments made or to be made under “The Land and Income Assessment Act, 1891.”
+
+The said duties of income-tax hereinbefore mentioned shall be charged, levied, collected, paid, and enforced upon assessments made or that may hereafter be made under the provisions of The Land and Income Assessment Act, 1891; and wherever in this Act any reference is made to any income, or to any bank, company, association, person, or agent, as being chargeable by law, it shall be understood such reference relates to income, or to a bank, company, association, person, or agent, assessed or liable to be assessed, or who or which may hereafter be assessed or be liable to be assessed, under such Act as the case may be.
