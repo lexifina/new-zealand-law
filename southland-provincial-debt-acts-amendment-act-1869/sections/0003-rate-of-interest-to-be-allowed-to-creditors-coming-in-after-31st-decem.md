@@ -1,0 +1,3 @@
+# Section 3: Rate of interest to be allowed to creditors coming in after 31st December 1868.
+
+The rate of interest to be allowed to creditors whose claims shall not have been examined into and certified by the Auditor before the first day of January one thousand eight hundred and sixty-nine shall from the first of January one thousand eight hundred and sixty-six to the thirty-first of December one thousand eight hundred and sixty-eight both days inclusive be at the rate of six pounds per centum per annum upon the amount of their claims and from and after the said thirty-first day of December one thousand eight hundred and sixty-eight shall be at the rate of five pounds per centum per annum upon the amount of such claim.
