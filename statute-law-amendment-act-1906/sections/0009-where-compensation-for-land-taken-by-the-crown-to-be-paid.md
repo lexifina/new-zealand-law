@@ -1,0 +1,3 @@
+# Section 9: Where compensation for land taken by the Crown to be paid.
+
+Where land is taken or otherwise acquired by the Crown under The Public Works Act, 1905, or The Land for Settlements Consolidation Act, 1900, then, in the absence of any order of the Compensation Court or agreement of the parties to the contrary, the place of payment of the compensation or purchase-money for the land shall be such office of the bank at which the Public Account is kept as is situate nearest to the residence of the claimant if he resides in New Zealand, and the Treasury at Wellington if he does not reside in or is absent from New Zealand.
