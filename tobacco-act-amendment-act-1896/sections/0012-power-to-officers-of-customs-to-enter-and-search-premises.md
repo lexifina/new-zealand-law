@@ -1,0 +1,3 @@
+# Section 12: Power to officers of Customs to enter and search premises.
+
+Any officer of Customs having a writ of assistance issued or in force under any Act relating to the Customs, or any other person duly authorised in writing by the Commissioner, or by warrant signed by any Justice, may at any time enter any land, factory, shop, store, shed, house, or building, or premises or place of any kind, whether registered or licensed or not under the principal Act or this Act, and may there search for and seize and take away any tobacco (whether manufactured or not) there found, upon which the duty properly chargeable thereon has not been paid, or which is there unlawfully stored or in the unlawful possession of any person.
