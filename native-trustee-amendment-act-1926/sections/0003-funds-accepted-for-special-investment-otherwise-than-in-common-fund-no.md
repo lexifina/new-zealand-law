@@ -1,0 +1,8 @@
+# Section 3: Funds accepted for special investment otherwise than in Common Fund not guaranteed.
+
+- **((1.))** Moneys expressly directed to be invested otherwise than in the Common Fund created by section four of the Native Trustee Amendment Act, 1921–22, shall not form part of such Common Fund, and the Native Trustee may accept such moneys from any Native or incorporation of owners of Native land, and may invest the same in accordance with such direction; but such investments shall not be entitled to the protection afforded by the principal Act; and any loss or deficiency in respect of any such investments, or of the money received therefrom or realized thereby, shall be borne by the depositor or estate or incorporation to which such moneys belong, or, if received or realized, would belong.
+
+- **((2.))** Section twenty-four of the principal Act shall not apply to deposits under this section.
+
+- **((3.))** Forthwith upon the receipt by the Native Trustee of any such moneys he shall make reasonable effort to find an investment therefor in accordance with the special directions contained in the trust instrument (if any), and if the whole of such moneys cannot be so invested within one calendar month from the date of the receipt thereof the Native Trustee may, until such moneys can be so invested, temporarily appropriate and allocate as investment for such moneys, or any part thereof, one or more existing investments of the Common Fund of the same nature and kind as is required by the trust instrument.
+  Any Common Fund investment while so appropriated and allocated as a special investment shall not be entitled to the protection afforded to Common Fund investments.
