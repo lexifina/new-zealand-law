@@ -1,0 +1,8 @@
+# Section 9: Special authority for joint action by the Gisborne Borough Council and the Cook and Waikohu County Councils.
+
+- **((1))** For the purpose of establishing an aerodrome in accordance with the provisions of the last preceding section, the Gisborne Borough Council, the Cook County Council, and the Waikohu County Council may raise a joint special loan for an amount not exceeding five thousand pounds, in accordance with the provisions of Part IT of the Local Bodies’ Loans Act, 1926, but without taking the steps described in sections nine to thirteen of that Act.
+
+- **((2))** The powers conferred by the last preceding subsection shall not be exercised except pursuant to a resolution passed at a special meeting of each of the local authorities concerned and confirmed at a subsequent meeting thereof (either ordinary or special) held not sooner than the tenth day after the day of such special meeting.
+  Public notice of the place and date fixed for such subsequent meeting, and of the resolution proposed to be confirmed thereat, shall be given at least twice in the period intervening between the two meetings.
+
+- **((3))** The Local Government Loans Board shall not sanction any proposal to raise a loan under the authority of this section unless it is satisfied, on the production of particulars by the local authorities concerned, either that the proposed work can be carried out at a cost not exceeding the sum of five thousand pounds, or that the local authorities will be able to pay the cost of such work, in so far as it may exceed five thousand pounds, out of moneys other than loan-moneys.
