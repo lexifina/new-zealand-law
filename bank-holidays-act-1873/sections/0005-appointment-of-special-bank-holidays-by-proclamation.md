@@ -1,0 +1,4 @@
+# Section 5: Appointment of special bank holidays by Proclamation.
+
+It shall be lawful for the Governor, by Order in Council, from time to time, as to him may seem fit, to appoint a special day to be observed as a bank holiday, either throughout the Colony or in any part thereof, or in any Province County city town or place therein; and any day so appointed shall be kept as a close holiday in all banks within the locality mentioned in the Proclamation hereinafter mentioned, and shall, as regards bills of exchange and promissory notes payable in such locality, be deemed to be a bank holiday for all the purposes of this Act:
+Provided that the appointment of any such day to be observed as a bank holiday shall be made by Proclamation to be published in the *New Zealand Gazette* at least seven days before the day so appointed as aforesaid.

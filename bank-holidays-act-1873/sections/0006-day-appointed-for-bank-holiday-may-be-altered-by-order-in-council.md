@@ -1,0 +1,3 @@
+# Section 6: Day appointed for bank holiday may be altered by Order in Council.
+
+It shall be lawful for the Governor in like manner from time to time, by Order in Council, when it shall be made to appear to him that in any year it is inexpedient that a day by this Act appointed for a bank holiday should be a bank holiday, to declare that such day shall not in such year be a bank holiday, and to appoint such other day as to the Governor in Council may seem fit to be a bank holiday instead of such day; and thereupon the day so appointed shall in such year be substituted for the day so appointed by this Act.
