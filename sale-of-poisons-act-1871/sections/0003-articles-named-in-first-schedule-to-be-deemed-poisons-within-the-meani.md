@@ -1,0 +1,3 @@
+# Section 3: Articles named in First Schedule to be deemed poisons within the meaning of this Act.
+
+The several articles named or described in the First Schedule hereto shall be deemed to be poisons within the meaning of this Act and the Governor by Order in Council may from time to time declare that any article in such order named shall be deemed a poison within the meaning of this Act and such order shall he advertised in the *New Zealand Gazette* and on the expiration of three months from such advertisement the article named in such resolution shall he deemed to he a poison within the meaning of this Act.

@@ -1,0 +1,3 @@
+# Section 4: Sale of poisons by unregistered persons prohibited.
+
+From and after the thirty-first day of December one thousand eight hundred and seventy-one it shall be unlawful for any person to sell or keep open shop for retailing dispensing or compounding poisons in any part of New Zealand unless such person shall be registered under this Act in the register kept under this Act for the Province or other Division in which he so sells or keeps open shop and conform to such regulations as to the keeping dispensing and selling of such poisons as may from time to time be prescribed by the Governor in Council which regulations the Governor in Council is hereby authorized from time to time to make and to vary or rescind as may seem expedient.
