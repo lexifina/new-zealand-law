@@ -1,0 +1,3 @@
+# Section 4: Provincial Loan Fund Account.
+
+All moneys raised by or being the proceeds of any Loan and by law specially and distinctly appropriated by any Act or Ordinance of any Legislature of any Province whether such Loan be for a special purpose or not shall be carried to a separate branch of The Provincial Account to be called The Loan Fund and the Superintendent of such Province shall cause a separate and distinct account of the receipts of and disbursements from such proceeds of each Loan and a separate and distinct balance sheet of each such account to be made up and forwarded to the Provincial Auditor at the times and in the manner provided by the said Act and this Act.

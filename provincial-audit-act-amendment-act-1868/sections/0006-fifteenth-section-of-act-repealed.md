@@ -1,0 +1,5 @@
+# Section 6: Fifteenth section of Act repealed.
+
+### Sums not expended to be subject to re-appropriation.
+
+The fifteeenth section of the said Act is hereby repealed and in lieu thereof it is enacted that all sums of money which by any Act or Ordinance of any Provincial Council are or shall be appropriated to the public service of any Province in any, financial period and which shall not be expended during such period shall be carried to the credit of the Revenue of the following period and shall not be applied in any future period to the particular service for which the appropriation shall have been made unless a contract or engagement shall have been made or entered into before the expiration of such financial period by which a liability so to issue or apply the same shall have been incurred and unless some part of the moneys authorized to be applied in the performance of such contract shall have been issued and applied during the financial period for which such appropriation shall have been made but such sums shall be subject to the appropriation of the Provincial Council as revenue of the period ensuing.
