@@ -1,0 +1,3 @@
+# Section 14: Validating certain expenditure incurred by Otorohanga Borough Council
+
+The expenditure by the Otorohanga Borough Council, during the financial year ended with the thirty-first day of March, nineteen hundred and sixty-six, of the sum of seventy-three pounds sixteen shillings and sixpence and, during the financial year ended with the thirty-first day of March, nineteen hundred and sixty-seven, of the sum of eighty-three pounds three shillings and ninepence in connection with the official opening of the Otorohanga Flood Protection Works is hereby validated and declared to have been lawfully incurred.
