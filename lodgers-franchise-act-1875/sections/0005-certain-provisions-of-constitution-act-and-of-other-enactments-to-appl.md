@@ -1,0 +1,3 @@
+# Section 5: Certain provisions of Constitution Act and of other enactments to apply.
+
+The provisions contained in the fourth, sixth, eighth, and forty-second sections of the Constitution Act, and all other enactments relating to qualifications of electors and candidates, and to the registration of persons entitled to vote, and to the election of members of the House of Representatives, Superintendents of Provinces, and members of Provincial Councils, shall be construed and read as if the enactments contained in the second section hereof were contained in the seventh section of the Constitution Act, and shall apply, as nearly as circumstances admit, to any person hereby authorized to vote and to the qualification hereby created.
