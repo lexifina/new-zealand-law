@@ -1,0 +1,15 @@
+# Section 3: Capacity of married women.
+
+### 1936, No. 31, s. 12
+
+Subject to the provisions of this Act, and subject as respects actions in tort between husband and wife to the provisions of section nine hereof, a married woman shall—
+
+- **((a))** Be capable of acquiring, holding, and disposing of any property; and
+
+- **((b))** Be capable of rendering herself, and being rendered, liable in respect of any tort, contract, debt, or obligation; and
+
+- **((c))** Be capable of suing and being sued either in tort or in contract or otherwise; and
+
+- **((d))** Be subject to the law relating to the enforcement of judgments and orders,—
+
+in all respects as if she were unmarried.

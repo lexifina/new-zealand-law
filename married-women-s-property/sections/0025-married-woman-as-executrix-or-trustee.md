@@ -1,0 +1,5 @@
+# Section 25: Married woman as executrix or trustee.
+
+### Ibid., s. 24
+
+A married woman who is an executrix or administratrix alone or jointly with any other person or persons of the estate of any deceased person, or a trustee alone or jointly as aforesaid of property subject to any trust, may sue or be sued, and may transfer or join in transferring any such annuity or deposit as aforesaid, or any sum forming part of the public stocks or funds of New Zealand, or of any other stocks or funds transferable as aforesaid, or any share, stock, debenture, debenture stock, or other benefit, right, claim, or other interest of or in any such corporation, company, public body, or society in that character, without her husband, as if she were unmarried.
