@@ -1,0 +1,3 @@
+# Section 4: Confiscated Lands.
+
+Including all sums which under the authority of The Imprest Supply Act, 1874, have been issued out of the proceeds of the sale or other disposal of lands taken under The New Zealand Settlements Act, 1863, or any Acts amending the same, there shall and may be issued and applied, out of so much of such proceeds as aforesaid as by the last preceding section are subject to appropriation by the General Assembly, any sum or sums not exceeding in the whole fourteen thousand seven hundred and forty-six pounds seven shillings and sixpence (£14,746 7s. 6d.) for and towards the services and purposes specified in the Third Schedule hereto.

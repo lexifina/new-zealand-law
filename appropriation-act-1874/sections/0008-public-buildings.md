@@ -1,0 +1,3 @@
+# Section 8: Public Buildings.
+
+Out of the moneys authorized to be raised under The General Purposes Loan Act, 1873, and applicable to public buildings, and so far as the moneys raised under the said Act and applicable as aforesaid are insufficient, then out of the moneys authorized to be raised under The Immigration and Public Works Loan Act, 1874, and applicable to public buildings, there may be issued and applied any sum or sums not exceeding in the whole ninety-six thousand eight hundred and fifteen pounds (£96,815) for or towards the costs charges and expenses of the services and purposes specified in the Seventh Schedule hereto.
