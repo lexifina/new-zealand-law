@@ -1,0 +1,3 @@
+# Section 7: Deeds conveying property for religious educational or charitable purposes exempt from duty.
+
+From and after the coming into operation of this Act, every conveyance assignment transfer or other assurance of any real or personal property of whatsoever nature made or executed by any person or persons to any other person or persons, or to any corporate body on behalf of or in trust for any religious denomination congregation society or body of persons associated or incorporated for religious or charitable purposes, or for the promotion of education, shall be exempt from all Stamp duty whatsoever imposed by the said Act and this Act.

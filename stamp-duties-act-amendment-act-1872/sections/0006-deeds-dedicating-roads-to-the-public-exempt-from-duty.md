@@ -1,0 +1,5 @@
+# Section 6: Deeds dedicating roads to the public exempt from duty.
+
+Whenever any person or any corporate body shall, at any time heretofore or at any time hereafter, by any deed or instrument in writing, have dedicated and set apart for the use of the public or of all Her Majesty’s subjects a free and perpetual roadway (whether or not the land forming such roadway may or may not have been granted or conveyed to Her Majesty the Queen, or to any body or person or persons as trustees on behalf of the public or otherwise), every such deed or instrument shall be wholly exempt from any duty imposed by the said Act and this Act:
+Provided that in any case heretofore where any duty imposed by the said Act and this Act may have been paid in respect of any such deed or instrument, the person or corporate body paying the same shall not be entitled to have the same refunded:
+Provided further that to entitle any person or corporate body to claim the exemption hereby given, such deed or instrument shall be framed only to effect such dedication as aforesaid, unless such deed or instrument would be entitled to exemption from duty under the said Act on any other ground.

@@ -1,0 +1,4 @@
+# Section 5: Certain companies exempted from annual duty.
+
+All companies or associations formed for any of the purposes or objects mentioned in the Schedule hereto, and which companies now carry on or may hereafter carry on business in New Zealand, shall be wholly exempt from the provisions of The Stamp Duties Act Amendment Act, 1871, and this Act, which require such companies or associations to take out a yearly license and to pay duty thereon, as in the said Act and this Act mentioned:
+And if any question shall be raised whether the purposes or objects for which any company or association is formed falls within the descriptions specified in the Schedules hereto or not, the decision of the Commissioners of Stamp Duties on such questions shall be final and conclusive on all persons and for all purposes.

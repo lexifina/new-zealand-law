@@ -1,0 +1,4 @@
+# Section 18: Unstamped receipt inadmissible in evidence until duty and penalty paid.
+
+No unstamped receipt liable to duty charged by the said Act or this Act shall be received or receivable in any Court in any action suit or proceeding, not being the trial or examination of any person on a criminal indictment information or charge, unless and until the amount of Stamp duty payable thereon, together with the amount of the penalty herein or by the said Act provided, shall first be paid to the Registrar or Clerk or other proper officer of the Court, in manner provided by the thirty-sixth and thirty-seventh sections of The Stamp Duties Act, 1866:
+Provided that such unstamped receipt shall be liable to the like fine as if the same had been presented to the Commissioners to be stamped with an adhesive stamp under the sixteenth section of this Act.

@@ -1,0 +1,3 @@
+# Section 27: Manner in which adhesive stamp is to be cancelled.
+
+Whenever by any of the Acts now in force, or that may hereafter be in force, imposing Stamp duty upon any instrument, and on which it is required or permitted that an adhesive stamp may be used, it shall be sufficient if the person required by law to cancel such adhesive stamp cancels the same by writing on or across the stamp his name or initials, or the name or initials of his firm, together with the true date of his so writing, so that the stamp may be effectually cancelled and rendered incapable of being used for any other instrument.

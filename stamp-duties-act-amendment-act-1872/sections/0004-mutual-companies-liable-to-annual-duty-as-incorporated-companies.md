@@ -1,0 +1,3 @@
+# Section 4: Mutual companies liable to annual duty as incorporated companies.
+
+Any mutual or co-operative company or association consisting of more than twenty persons, carrying on Life Insurance business in New Zealand, whether in partnership or not, and whether for profit or not, but in such a manner as that the same have not or shall not appear to have any nominal capital in respect of which duty may be assessed as provided by The Stamp Duties Act Amendment Act, 1871, shall nevertheless be liable to and chargeable with duty at the maximum rate mentioned in the Schedule to that Act, anything therein contained to the contrary notwithstanding.
