@@ -1,0 +1,3 @@
+# Section 24: Steamers carrying mails exempt from dues in certain cases.
+
+The Board shall not levy any rates tolls or dues of any kind in respect of any steamships carrying mails to or from places outside the Colony of New Zealand under any contract made with the Postmaster-General in cases where it is provided by the terms of such contract that such steamships shall be exempt therefrom.

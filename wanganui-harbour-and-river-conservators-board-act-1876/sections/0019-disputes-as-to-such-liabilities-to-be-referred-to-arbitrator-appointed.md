@@ -1,0 +1,3 @@
+# Section 19: Disputes as to such liabilities to be referred to Arbitrator appointed by Governor.
+
+In case any question shall arise as to what, on the constitution of the Board, were existing claims debts and liabilities in connection with the bridge and wharf, such question shall be referred to some person to he appointed by the Governor, who shall make such inquiry as the Governor shall direct, and, for the purposes of such inquiry, such person shall have power to call for and compel the production of books and accounts and to examine witnesses on oath, and the decision of such person on the question referred to him shall be final.
