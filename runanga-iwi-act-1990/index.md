@@ -1,0 +1,96 @@
+# Runanga Iwi Act 1990
+
+- Act 1990 No 125
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 4: Treaty of Waitangi](sections/0004-treaty-of-waitangi.md)
+- [Section 5: Essential characteristics of iwi](sections/0005-essential-characteristics-of-iwi.md)
+- [Section 6: Recognition of importance of iwi](sections/0006-recognition-of-importance-of-iwi.md)
+
+### Part I: Incorporation of Runanga
+
+- [Section 7: Iwi have right to incorporate runanga under this Act](sections/0007-iwi-have-right-to-incorporate-runanga-under-this-act.md)
+- [Section 8: Proposal to incorporate to be considered by hui](sections/0008-proposal-to-incorporate-to-be-considered-by-hui.md)
+- [Section 9: Charters](sections/0009-charters.md)
+- [Section 10: Registrars of Runanga](sections/0010-registrars-of-runanga.md)
+- [Section 11: Registry Offices](sections/0011-registry-offices.md)
+- [Section 12: Seal](sections/0012-seal.md)
+- [Section 13: Application for incorporation](sections/0013-application-for-incorporation.md)
+- [Section 14: Withdrawal of application](sections/0014-withdrawal-of-application.md)
+- [Section 15: Registrar to check application](sections/0015-registrar-to-check-application.md)
+- [Section 16: Application may be referred back](sections/0016-application-may-be-referred-back.md)
+- [Section 17: Public notice of application](sections/0017-public-notice-of-application.md)
+- [Section 18: Objections](sections/0018-objections.md)
+- [Section 19: Notice of hearing of opposed application](sections/0019-notice-of-hearing-of-opposed-application.md)
+- [Section 20: Consideration and determination of unopposed application](sections/0020-consideration-and-determination-of-unopposed-application.md)
+- [Section 21: Powers of Judge to call conference and give directions in respect of opposed application](sections/0021-powers-of-judge-to-call-conference-and-give-directions-in-respect-of-o.md)
+- [Section 22: Procedure](sections/0022-procedure.md)
+- [Section 23: Determination of application](sections/0023-determination-of-application.md)
+- [Section 24: Power of Court to make provisional order in respect of takiwa](sections/0024-power-of-court-to-make-provisional-order-in-respect-of-takiwa.md)
+- [Section 25: Incorporation of runanga](sections/0025-incorporation-of-runanga.md)
+
+### Part II: Incorporated Runanga
+
+- [Section 26: Status of runanga](sections/0026-status-of-runanga.md)
+- [Section 27: Contracts for services and disbursement of funds](sections/0027-contracts-for-services-and-disbursement-of-funds.md)
+- [Section 28: Special consideration to be given to rights of ruranga](sections/0028-special-consideration-to-be-given-to-rights-of-ruranga.md)
+- [Section 29: Taura here may be established](sections/0029-taura-here-may-be-established.md)
+- [Section 30: Disputes within iwi](sections/0030-disputes-within-iwi.md)
+- [Section 31: Disputes between runanga](sections/0031-disputes-between-runanga.md)
+- [Section 32: Further jurisdiction of Court](sections/0032-further-jurisdiction-of-court.md)
+- [Section 33: Amendment of charter](sections/0033-amendment-of-charter.md)
+- [Section 34: Name of incorporated runanga](sections/0034-name-of-incorporated-runanga.md)
+- [Section 35: Protection of members of runanga](sections/0035-protection-of-members-of-runanga.md)
+- [Section 36: Runanga to have registered office](sections/0036-runanga-to-have-registered-office.md)
+- [Section 37: Runanga to have auditor](sections/0037-runanga-to-have-auditor.md)
+- [Section 38: Disqualifications for appointment as auditor](sections/0038-disqualifications-for-appointment-as-auditor.md)
+- [Section 39: Books of account](sections/0039-books-of-account.md)
+- [Section 40: Yearly statements of account and report](sections/0040-yearly-statements-of-account-and-report.md)
+- [Section 41: Right to inspect statements of account](sections/0041-right-to-inspect-statements-of-account.md)
+- [Section 42: Winding up of incorporated runanga](sections/0042-winding-up-of-incorporated-runanga.md)
+- [Section 43: Application by iwi for winding up](sections/0043-application-by-iwi-for-winding-up.md)
+- [Section 44: Appointment of liquidator](sections/0044-appointment-of-liquidator.md)
+- [Section 45: Powers of liquidator](sections/0045-powers-of-liquidator.md)
+- [Section 46: Dissolution of incorporated runanga](sections/0046-dissolution-of-incorporated-runanga.md)
+- [Section 47: Application for directions](sections/0047-application-for-directions.md)
+- [Section 48: Liability of liquidator](sections/0048-liability-of-liquidator.md)
+- [Section 49: Discharge of liquidator](sections/0049-discharge-of-liquidator.md)
+- [Section 50: Remuneration of liquidator](sections/0050-remuneration-of-liquidator.md)
+- [Section 51: Dissolution by Registrar](sections/0051-dissolution-by-registrar.md)
+- [Section 52: Distribution of surplus assets on dissolution by Registrar](sections/0052-distribution-of-surplus-assets-on-dissolution-by-registrar.md)
+- [Section 53: Incorporated runanga not Crown agencies](sections/0053-incorporated-runanga-not-crown-agencies.md)
+
+### Part III: Authorised Voices of Iwi
+
+- [Section 54: Power of iwi to register authorised voice](sections/0054-power-of-iwi-to-register-authorised-voice.md)
+- [Section 55: Proposal to register authorised voice to be considered by hui](sections/0055-proposal-to-register-authorised-voice-to-be-considered-by-hui.md)
+- [Section 56: Registrars of Authorised Voices](sections/0056-registrars-of-authorised-voices.md)
+- [Section 57: Registry Offices](sections/0057-registry-offices.md)
+- [Section 58: Seal](sections/0058-seal.md)
+- [Section 59: Application for registration of authorised voice](sections/0059-application-for-registration-of-authorised-voice.md)
+- [Section 60: Procedure in relation to application](sections/0060-procedure-in-relation-to-application.md)
+- [Section 61: Withdrawal of application](sections/0061-withdrawal-of-application.md)
+- [Section 62: Registrar to check application](sections/0062-registrar-to-check-application.md)
+- [Section 63: Application may be referred back](sections/0063-application-may-be-referred-back.md)
+- [Section 64: Public notice of application](sections/0064-public-notice-of-application.md)
+- [Section 65: Objections](sections/0065-objections.md)
+- [Section 66: Notice of hearing of opposed application](sections/0066-notice-of-hearing-of-opposed-application.md)
+- [Section 67: Consideration and determination of unopposed application](sections/0067-consideration-and-determination-of-unopposed-application.md)
+- [Section 68: Powers of Judge to call conference and give directions in respect of opposed application](sections/0068-powers-of-judge-to-call-conference-and-give-directions-in-respect-of-o.md)
+- [Section 69: Procedure](sections/0069-procedure.md)
+- [Section 70: Determination of application](sections/0070-determination-of-application.md)
+- [Section 71: Provisional order in respect of takiwa](sections/0071-provisional-order-in-respect-of-takiwa.md)
+- [Section 72: Registration of authorised voice](sections/0072-registration-of-authorised-voice.md)
+- [Section 73: Role of authorised voice](sections/0073-role-of-authorised-voice.md)
+- [Section 74: Cancellation of registration](sections/0074-cancellation-of-registration.md)
+
+### Part IV: General Provisions
+
+- [Section 75: Constitution of Court](sections/0075-constitution-of-court.md)
+- [Section 76: Quorum and decision of Court](sections/0076-quorum-and-decision-of-court.md)
+- [Section 77: Iwi management plans](sections/0077-iwi-management-plans.md)
+- [Section 78: Regulations](sections/0078-regulations.md)
