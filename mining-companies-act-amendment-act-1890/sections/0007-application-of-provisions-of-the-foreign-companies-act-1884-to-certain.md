@@ -1,0 +1,3 @@
+# Section 7: Application of provisions of The Foreign Companies Act, 1884, to certain mining companies incorporated out of New Zealand.
+
+Any company or association duly incorporated elsewhere than in New Zealand, according to the laws in force in the country in which it is incorporated (other than a company or association incorporated in Great Britain or Ireland either by Royal Charter, or by any special Act of the Imperial Parliament, or under the provisions of any Act of such Parliament relating to public companies), and which is formed for mining purposes within the meaning of the said Act, shall be deemed to be a foreign company and liable to the provisions of The Foreign Companies Act, 1884.

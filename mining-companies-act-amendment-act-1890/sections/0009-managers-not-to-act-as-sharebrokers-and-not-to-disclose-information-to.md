@@ -1,0 +1,5 @@
+# Section 9: Managers not to act as sharebrokers, and not to disclose information to unauthorised persons. Penalty.
+
+No manager or secretary of any mining company shall carry on business or act as a sharebroker for the sale or disposal in any way of shares in mining companies liable to the provisions of the said Act and this Act, or in their stock or property of any kind, or be concerned or interested either as a partner or in any other capacity or manner directly or indirectly in the business of any such sharebroker, nor shall any such manager without the authority of the directors of the company for which he is such manager disclose or give to any person or persons not lawfully entitled to demand or require the same any information regarding the position, condition, prospects, or working of any mine or other property of the company; and if he shall commit a breach of this provision he shall be liable to a penalty not exceeding fifty pounds.
+
+For the purposes of this section the word manager includes any person acting as manager or secretary of a company, whether permanently or temporarily.

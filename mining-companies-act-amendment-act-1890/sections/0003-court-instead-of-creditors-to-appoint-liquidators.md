@@ -1,0 +1,3 @@
+# Section 3: Court instead of creditors to appoint liquidators.
+
+The power given by the said Act to the creditors of a company to appoint some fit person to be liquidator of the estate of the company, and to determine the remuneration of, and fix the security to be given by, the said liquidator, shall not hereafter be exercised by the creditors, but the making of any such appointment of liquidator, the determining the remuneration of, and fixing the security to be given by, the said liquidator, shall be made by the Court in which the winding-up proceedings are being carried on; and all provisions of the said Act contrary to or in conflict with this section shall be and the same are hereby repealed.
