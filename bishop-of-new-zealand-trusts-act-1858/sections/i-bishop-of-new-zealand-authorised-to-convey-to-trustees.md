@@ -1,0 +1,3 @@
+# Section I: Bishop of New Zealand authorised to convey to Trustees.
+
+Now therefore, be it enacted by the General Assembly of New Zealand, in Parliament assembled, and by the authority of the same; that it shall be lawful for the said Bishop of New Zealand to Convey and Assure the said hereditaments and premises, or any of them, to such Trustee or Trustees as the said General Synod shall appoint in that behalf; subject, nevertheless, to all the Trusts, and for the intents and purposes for which the same were respectively conveyed to or are held in Trust by the said George Augustus, Bishop of New Zealand.
