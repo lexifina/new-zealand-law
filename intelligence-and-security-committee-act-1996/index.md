@@ -24,7 +24,7 @@
 - [Section 15: Judicial proceedings](sections/0015-judicial-proceedings.md)
 - [Section 16: Privilege](sections/0016-privilege.md)
 
-*Disclosure of Information*
+*Disclosure of information*
 
 - [Section 17: Provision of information to Committee](sections/0017-provision-of-information-to-committee.md)
 - [Section 18: Restrictions on reports to House of Representatives](sections/0018-restrictions-on-reports-to-house-of-representatives.md)
