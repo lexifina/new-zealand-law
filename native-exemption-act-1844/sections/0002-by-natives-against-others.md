@@ -1,0 +1,4 @@
+# Section 2: By Natives against others.
+
+And to the end that, in cases where any crime or offence shall be committed by any person of the aboriginal race against the person or property of any other person not belonging to the said race, the law may be enforced against any such offender with the least possible risk of interrupting the peace of the community:
+Be it enacted, That where the person to be apprehended by virtue of any warrant of any Police Magistrate or other Justice of the Peace shall be beyond the limits of any town, such warrant shall, except where the ordinary course of proceeding shall be sanctioned by such special authority as aforesaid, be directed in blank to two of the principal chiefs of the tribe to which such person shall belong, and shall be forwarded by such Police Magistrate or other Justice of the Peace to the Chief Protector of Aborigines or Protector of the District, as the case may be.

@@ -1,0 +1,4 @@
+# Section 9: If convicted of theft &c., may pay four times the value of property stolen in lieu of other punishment.
+
+And be it further enacted, That in case any person of the aboriginal race shall be convicted upon any charge of theft or of receiving stolen goods, either by the verdict of a jury, or, in the case of theft, in a summary way before any Police Magistrate, every such person may after such conviction, and at any time before sentence passed, pay into the Court four times the value of the goods so stolen or received as aforesaid.
+Such payment being made no sentence shall be passed, but the person so convicted shall be discharged from custody, and shall be in the same condition in all respects as if he had received sentence and undergone his punishment in the ordinary course of law.
