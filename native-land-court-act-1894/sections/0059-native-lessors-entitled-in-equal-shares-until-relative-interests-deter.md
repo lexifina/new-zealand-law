@@ -1,0 +1,4 @@
+# Section 59: Native lessors entitled in equal shares until relative interests determined. Rents may be paid to Public Trustee.
+
+Unless otherwise provided in the lease or in some agreement signed by the lessors, of which notice shall have been given to the lessee, Native lessors shall be deemed to be entitled in equal shares to rent accruing to them until their relative interests be determined, or the leased land be partitioned:
+Provided that if there be any dispute between the Native lessors, or any of them, as to the division of any rent, any one of them may apply *ex parte* to a Judge to order that the same be paid to the Public Trustee; and such Judge may make such order as may seem just, and payment of such rent in accordance with such order shall be deemed a payment made under the lease.

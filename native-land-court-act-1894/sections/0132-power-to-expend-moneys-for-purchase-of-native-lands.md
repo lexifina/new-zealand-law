@@ -1,0 +1,3 @@
+# Section 132: Power to expend moneys for purchase of Native lands.
+
+The Colonial Treasurer may from time to time expend such sum or sums of money, out of any moneys for the time being available for the purchase of Native lands, as he may consider necessary for the purpose of surveying any lands to be disposed of under the last-preceding section, or for the purpose of laying off, constructing, or maintaining any road or means of access through or to the same, or for executing any works for the purpose of rendering such lands available for settlement, or of advertising or conducting any sale or other disposition thereof, or for any other purpose incidental to the disposal of the said lands.

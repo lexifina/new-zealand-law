@@ -1,0 +1,4 @@
+# Section 120: Holders of valid lease may, under certain circumstances, obtain renewal.
+
+Where a person has acquired from the owner a valid lease for a term one-half of which shall have expired on the first day of January, one thousand eight hundred and ninety-five, and such person is in actual beneficial occupation of the land demised, it shall be lawful for him, if the owners consent, within one year of the passing of this Act, to obtain a renewal of his lease for the whole or part of the land the subject thereof for a further term not exceeding fourteen years, upon such terms as may be agreed on between the owners and the lessee, and be approved by a Judge of the Native Land Court:
+Provided no lease shall in all exceed the term of twenty-one years from the first day of January, one thousand eight hundred and ninety-five, and provided that leases under The Native Reserves Act, 1882, may be included in the provisions of this section.

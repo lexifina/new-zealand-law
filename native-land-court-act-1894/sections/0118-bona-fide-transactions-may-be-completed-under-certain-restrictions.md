@@ -1,0 +1,11 @@
+# Section 118: *Bonâ fide* transactions may be completed under certain restrictions.
+
+Any person who may claim to have heretofore purchased or leased in accordance with law the share or interest of one or more out of several owners of any block of land, or of any subdivision thereof, and to have been in treaty at or prior to the date of the passing of this Act for the purchase or lease of other shares therein, may within six months from the passing of this Act notify such claim to the Commissioner of Crown Lands for the district and to the Chief Judge, and the Chief Judge shall thereupon inquire into or refer such claim to a Judge to inquire into the circumstances thereof; and such Judge, if he shall be satisfied that there has been a purchase or lease as alleged, and that the transaction was *bonâ fide*, and that such person has been in negotiation for the purchase or lease of other shares in the said block or subdivision, shall give his certificate to that effect, and thereupon any such person or any person claiming under him may, notwithstanding anything to the contrary contained in this Act, purchase or lease at any time within twelve months from the date of such certificate such of the remaining shares or interests in such block or subdivision as shall be specified in the said certificate:
+
+Provided that in the case of any block in respect to which it has been certified to, as in this section is provided, that one-half of the shares have been purchased or leased, the purchasor or lessee may agree with the remaining owners of shares to lease any of their shares or interests for any term not exceeding twenty-one years, though negotiations for the lease of the said shares or interests had not been commenced until after the passing of this Act:
+
+Provided always that every such purchase or lease shall be confirmed under the provisions of section fifty-three of this Act:
+
+Provided, further, that nothing herein contained shall be construed to enable the purchase of any freehold interest by a person who shall have received a certificate as aforesaid in respect of a lease only:
+
+Provided, further, that the provisions of this section shall not apply to the lands described in the Second Schedule of this Act, except in the case of leases for which the Trust Commissioner has given his certificate prior to the passing of this Act.

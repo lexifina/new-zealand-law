@@ -1,0 +1,3 @@
+# Section 126: Committee may alienate.
+
+Such Committee, or a majority of the members thereof for the time being holding office, may, with the consent of the Commissioner of Crown Lands for the district, or of such other person as the Governor may from time to time appoint as Native Lands Administration Officer for any Crown lands district, effect any alienation of the lands the owners of which are so incorporated as aforesaid, or of any part or parts thereof, upon such terms and in such mode as may from time to time be prescribed by the Governor in Council, either generally, or for a particular district or districts, block or blocks.

@@ -1,0 +1,9 @@
+# Section 65: Mode of securing payment of survey fees.
+
+The Court may charge by way of mortgage, on such terms as may seem just, any land or parcel of land to secure the payment of an amount to be certified by the Surveyor-General or Commissioner of Crown Lands for the district in which the land so surveyed is located as being the reasonable cost or portion of the cost of any survey thereof, whether heretofore made or in course of progress at the time of the passing of this Act, to such person as the Court may consider entitled to such payment, or may (subject to the approval of the Minister), in lieu of such mortgage, vest a defined portion of or interest in any such land in any such person in fee-simple in satisfaction and discharge of such cost of survey:
+Provided that no sale under any such mortgage shall be made until the expiration of six months after written notice, signed by or on behalf of the person claiming to exercise the power of sale, and specifying the land intended to be sold and the sum intended to be realised, shall have been lodged in the office of the Minister at Wellington.
+
+The Minister may, out of any moneys available for the purchase of Native lands, pay the amount claimed under any such mortgage, or such other amounts which the Surveyor-General shall certify as being a fair value for the same, and take an assignment thereof in the name of the Surveyor-General.
+
+Every such mortgage shall have the effect of a mortgage under the Land Transfer Act, and every alienation of land under any such mortgage shall be subject to the general statutory provisions for the time being affecting the acquisition of land from Natives, excepting as to the mode of execution of any deed effecting such alienation.
+A sale under any mortgage as aforesaid shall be a complete satisfaction of all claims in respect of the survey in payment whereof such charge was created.
