@@ -1,0 +1,8 @@
+# Section 38: Authorizing Dunedin Drainage and Sewerage Board to make *ex gratia* payment in respect of a contract.
+
+Whereas by an agreement dated the twenty-ninth day of June, nineteen hundred and fifty, made between Julian Kenneth Wooldridge, of Dunedin, contractor (in this section referred to as the contractor), of the one part, and the Dunedin Drainage and Sewerage Board (in this section referred to as the Board), of the other part, the contractor agreed to construct a duplication of the Kaikorai Valley Foul Sewer for the Board for the sum of nine thousand four hundred and thirty-four pounds sixteen shillings and elevenpence upon the terms and conditions contained in the said agreement:
+And whereas, by reason of certain unexpected difficulties encountered by the contractor, including the nature of the ground to be worked, statutory increases in wages, and additional work required in consequence of the methods of operation necessitated for the said work, the contractor was unable to complete the contract:
+And whereas the Board, being satisfied that the difficulties encountered were not and could not reasonably have been contemplated by the contractor at the time the said contract was entered into, is desirous of making a payment of one thousand two hundred and eighty-two pounds eight shillings and ninepence to the contractor, the said sum representing the difference between the contract price and the estimated reasonable cost of the work:
+Be it therefore enacted as follows:—
+
+The Board is hereby authorized and empowered to pay the sum of one thousand two hundred and eighty-two pounds eight shillings and ninepence to the contractor by way of compensation for the loss incurred by him in endeavouring to carry out the said contract.
