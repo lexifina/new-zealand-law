@@ -1,7 +1,7 @@
 # Section 3: Judges may issue practice notes
 
-The principal Act is hereby amended by inserting, after section 25, the following section:
+*[repealed]*
 
-## “25A
+## History
 
-The Judges of the Court may from time to time, for the guidance of parties to any class or classes of proceedings and their advisers, issue such instructions or suggestions (not being inconsistent with this Act or any Rules of Court) by way of practice notes as they think necessary or expedient for the proper conduct of such proceedings.”
+- Section 3: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

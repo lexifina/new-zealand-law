@@ -1,5 +1,7 @@
 # Section 16: Application of revenues of incorporation
 
-Section 46(1) of the Maori Affairs Amendment Act 1967 is hereby amended by adding the following paragraph:
+*[repealed]*
 
-- **(“(h))** In the purchase of any land or interest in land in accordance with section 50 of this Act.”
+## History
+
+- Section 16: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

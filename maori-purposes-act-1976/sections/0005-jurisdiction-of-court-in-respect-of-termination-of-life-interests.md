@@ -1,3 +1,7 @@
-# Section 5: Jurisdiction of Court in respect of termination of life interests
+# Section 5: Jurisdiction of court in respect of termination of life interests
 
-Section 30(1)﻿(1) of the principal Act (as added by section 2(2) of the Maori Affairs Amendment Act 1962) is hereby amended by repealing the second proviso.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

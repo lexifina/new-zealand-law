@@ -1,7 +1,7 @@
 # Section 8: Time limits in respect of applications for confirmation
 
-Section 225(1) of the principal Act is hereby amended—
+*[repealed]*
 
-- **((a))** By omitting the word six, and substituting the expression 3:
+## History
 
-- **((b))** By omitting the word twelve, and substituting the expression 4.
+- Section 8: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

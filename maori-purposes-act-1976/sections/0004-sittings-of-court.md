@@ -1,3 +1,7 @@
-# Section 4: Sittings of Court
+# Section 4: Sittings of court
 
-Section 29(2) of the principal Act is hereby amended by omitting the expression first day of April, and substituting the expression 1st day of January.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
