@@ -1,0 +1,3 @@
+# Section IV: Trustees to invest part of proceeds in erecting Chapel.
+
+The said Bishop or other the said Trustee for the time being, shall lay out and invest the money which shall arise from the sale of the hereditaments comprised in the said Deed of Grant, dated the 16th day of September, 1852 in the erection on any part of the said piece of land comprised in the said Deed of Grant dated the 5th day of November, 1853, of a Church or Chapel for the use of the Roman Catholic Natives, provided that the remaining portion of the same piece of land shall continue to be held upon the Trusts thereof declared by the said Deed of Grant, dated the 5th day of November, 1853.

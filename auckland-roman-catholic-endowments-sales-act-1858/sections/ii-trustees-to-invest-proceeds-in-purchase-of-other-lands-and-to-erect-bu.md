@@ -1,0 +1,4 @@
+# Section II: Trustees to invest proceeds in purchase of other lands and to erect buildings and hold the same upon like Trusts.
+
+The said Bishop or other the said Trustee for the time being shall immediately after such Sale, or so soon as convenient, lay out and invest the money which shall arise from the sale of the hereditaments comprised in the said Deed of Grant, dated the 19th day of August, 1850, in the purchase in his own name of other lands:
+Provided, that any part of the said money, not exceeding the value of the improvements on the hereditaments comprised in the said Deed of Grant, dated the 19th day of August, 1850, as estimated by some qualified person to be appointed for the purpose by the Governor, may, with the approval of the Governor, be laid out in the erection of a School House or other Buildings for the purposes of the Trust, upon the land so to be purchased, or in fencing, draining or otherwise improving the same.

@@ -1,0 +1,3 @@
+# Section V: Trustees receipt to be sufficient discharge.
+
+Every receipt which shall be given by the said Bishop or other the said Trustee for the time being, for the purchase money of the hereditaments hereby authorised to be sold, shall be a good, valid, and sufficient acquittance for the same, and every sale which shall be made and every contract which shall be entered into and every conveyance which shall be executed, by the said Bishop or other the Trustee for the time being, under the authority of this Act, shall be binding and conclusive on all persons claiming any benefit or interest under the Trusts of the said Deed of Grant of the 19th day of August 1850, or under the Trusts of the said Deed of Grant of the 16th day of September, 1852.
