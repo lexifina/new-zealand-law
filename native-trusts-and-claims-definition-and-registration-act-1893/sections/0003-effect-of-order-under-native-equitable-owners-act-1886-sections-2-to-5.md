@@ -1,0 +1,6 @@
+# Section 3: Effect of order under Native Equitable Owners Act, 1886, sections 2 to 5.
+
+Any order heretofore made or that may hereafter be made in pursuance of proceedings already commenced under sections two to five, both inclusive, of the said Act, declaring the persons beneficially entitled to any land subject to the said last-mentioned Act shall be deemed to have the effect of vesting such land in the persons so declared to be entitled for an estate of freehold in fee-simple, as tenants in common, as from the date of the making of such order, anything in The Native Lands Act, 1865, or any other Act to the contrary notwithstanding.
+And such persons, and the successors of such of them as may be dead, shall, on the production of such order to the District Land Registrar of the proper district, be entitled to be registered as proprietors and to have issued to them a certificate of title under The Land Transfer Act, 1885, in respect of the said land, antevesting to the date of the order of the Court.
+
+Where the title to the land the subject of such order is a Crown grant, such grant shall, upon the issue of a certificate as aforesaid, be deemed to be null and void as from the date of the making of such order.

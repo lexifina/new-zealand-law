@@ -1,0 +1,3 @@
+# Section 4: When land subject to a lease.
+
+Where land subject to the said Act is also subject to a lease for an unexpired term of years, any order made or certificate issued as aforesaid shall not prejudice the terms of the lease; but the lessee, after notice of such order or certificate, shall pay any rent to accrue due under his lease to the Natives for the time being registered as the owners of the land comprised in such lease in the proportions in which they appear in the certificate of title to be interested therein; and in case the relative interests shall not be specified, and in so far as the certificate shall not provide to the contrary, the Natives mentioned in the certificate shall be deemed entitled to receive their rent in equal shares.
