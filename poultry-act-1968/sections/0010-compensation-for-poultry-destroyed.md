@@ -1,0 +1,3 @@
+# Section 10: Compensation for poultry destroyed
+
+Where any poultry found to be affected or infected with any of the diseases specified in the Third Schedule to this Act has been destroyed pursuant to subsection (4) of section 9 of this Act, compensation shall be payable in accordance with section 42 of the Animals Act 1967 as if the poultry had been seized and slaughtered pursuant to regulations for the time being in force under Part III of that Act, and all the provisions of that Act relating to the payment of compensation in respect of the diseases specified in the First Schedule thereto shall apply accordingly.
