@@ -1,0 +1,36 @@
+# Crimes Amendment Act 1910
+
+- Act 1910 No 15
+
+## Contents
+
+- [Section 1: Short Title and commencement.](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Sentence for indictable offence may include reformative detention.](sections/0003-sentence-for-indictable-offence-may-include-reformative-detention.md)
+- [Section 4: Summary conviction may include reformative detention.](sections/0004-summary-conviction-may-include-reformative-detention.md)
+- [Section 5: Right of appeal as from sentence of imprisonment.](sections/0005-right-of-appeal-as-from-sentence-of-imprisonment.md)
+- [Section 6: Nature of reformative detention.](sections/0006-nature-of-reformative-detention.md)
+- [Section 7: Detention of future habitual criminals and offenders.](sections/0007-detention-of-future-habitual-criminals-and-offenders.md)
+- [Section 8: Repeal.](sections/0008-repeal.md)
+- [Section 9: Prisons Board.](sections/0009-prisons-board.md)
+- [Section 10: Meetings of Board.](sections/0010-meetings-of-board.md)
+- [Section 11: Appointment of officers.](sections/0011-appointment-of-officers.md)
+- [Section 12: Functions of Board.](sections/0012-functions-of-board.md)
+- [Section 13: Release on probation.](sections/0013-release-on-probation.md)
+- [Section 14: Cancellation of such licenses.](sections/0014-cancellation-of-such-licenses.md)
+- [Section 15: Penalty for breach of conditions of probationary license.](sections/0015-penalty-for-breach-of-conditions-of-probationary-license.md)
+- [Section 16: Further reformative detention on subsequent conviction and imprisonment.](sections/0016-further-reformative-detention-on-subsequent-conviction-and-imprisonmen.md)
+- [Section 17: Foregoing provisions not to apply after expiry of sentence of reformative detention.](sections/0017-foregoing-provisions-not-to-apply-after-expiry-of-sentence-of-reformat.md)
+- [Section 18: Detention upon return to prison of person on probation.](sections/0018-detention-upon-return-to-prison-of-person-on-probation.md)
+- [Section 19: Term of probationary license to be deemed part of sentence.](sections/0019-term-of-probationary-license-to-be-deemed-part-of-sentence.md)
+- [Section 20: Discharge of habitual criminals, &c.](sections/0020-discharge-of-habitual-criminals-c.md)
+- [Section 21: Person may be declared an habitual criminal, &c., notwithstanding former declaration to same effect.](sections/0021-person-may-be-declared-an-habitual-criminal-c-notwithstanding-former-d.md)
+- [Section 22: Effect of cumulative sentences of imprisonment.](sections/0022-effect-of-cumulative-sentences-of-imprisonment.md)
+- [Section 23: Reformative detention to be deemed imprisonment for certain purposes.](sections/0023-reformative-detention-to-be-deemed-imprisonment-for-certain-purposes.md)
+- [Section 24: Person detained in prison under this Act to be deemed a convict.](sections/0024-person-detained-in-prison-under-this-act-to-be-deemed-a-convict.md)
+- [Section 25: Determination of sentence of imprisonment.](sections/0025-determination-of-sentence-of-imprisonment.md)
+- [Section 26: Wages for labour to be credited and applied.](sections/0026-wages-for-labour-to-be-credited-and-applied.md)
+- [Section 27: Repeal.](sections/0027-repeal.md)
+- [Section 28: Reformatory prisons abolished.](sections/0028-reformatory-prisons-abolished.md)
+- [Section 29: Regulations.](sections/0029-regulations.md)
+- [Section 30: Royal prerogative of mercy not affected by this Act.](sections/0030-royal-prerogative-of-mercy-not-affected-by-this-act.md)
