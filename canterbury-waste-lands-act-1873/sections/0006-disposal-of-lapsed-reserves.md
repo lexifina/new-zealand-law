@@ -1,0 +1,3 @@
+# Section 6: Disposal of lapsed reserves.
+
+The Superintendent may nevertheless, immediately at the conclusion of every Session of the Provincial Council, again temporarily reserve any such land for any purpose until the next Session of such Provincial Council; or in case he shall not again temporarily reserve such land, he shall cause the same to be put up for sale by public auction at an upset price of forty shillings per acre, at such time and place of sale and in such mode of sale and payment of purchase money as he may think fit; and if such land be not sold at such auction, the same shall thereupon be open for sale as rural land.
