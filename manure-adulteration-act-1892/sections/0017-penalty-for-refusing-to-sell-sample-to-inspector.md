@@ -1,0 +1,3 @@
+# Section 17: Penalty for refusing to sell sample to Inspector.
+
+If any such Inspector shall so apply to purchase portions of not less than five packages of such manures so offered for sale within the county, and shall tender the price for the quantity he shall require for the purpose of analysis, not being more than shall be reasonably requisite, and the person offering such manures for sale shall refuse to sell the same to such Inspector, or to deliver to him an invoice-certificate thereof, as provided in section three of this Act, then such person shall be liable to a penalty not exceeding ten pounds, and not less than one pound.

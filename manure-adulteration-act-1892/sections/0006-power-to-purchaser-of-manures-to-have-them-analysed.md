@@ -1,0 +1,3 @@
+# Section 6: Power to purchaser of manures to have them analysed.
+
+Every purchaser of any manure under the provisions of this Act is entitled, on payment to an Analyst of such sum as may be agreed upon between such person and the Analyst, to have such manure analysed by such Analyst, and to receive from him a certificate of the result of such analysis, and for such purpose the said person shall deliver or send to such Analyst, within fourteen days after the delivery of such manure, and before bulk is otherwise broken, a sample thereof, sufficient in quantity for the purposes of such analysis, in the manner provided in the next section.
