@@ -1,0 +1,4 @@
+# Section XIX: After enquiry Plaintiff, on giving Bond, may proceed with action on a day to be fixed by the Court or Judge.
+
+After the enquiry and determination as provided in Section No. 11 of this Act shall have been made as aforesaid by the said Court or by a Judge thereof, it shall be lawful for the Plaintiff, on or alter a day to be fixed by the Court or Judge for such purpose, to proceed in his action in the same manner as though the Defendant resided in the Colony, and had been duly served with the process of the Court:
+Provided that a Bond as hereinafter prescribed shall have been first entered into; and if such Bond be not entered into within fifteen days after the day so to be fixed as aforesaid, and the action proceeded with, the attachment shall be *ipso facto* dissolved and the action terminated.

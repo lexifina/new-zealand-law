@@ -1,0 +1,3 @@
+# Section V: Writ and declaration and affidavit to be filed before writ of Foreign attachment issued.
+
+Before issuing a writ of Foreign attachment the Plaintiff shall file in the Supreme Court, instead of serving it on the Defendant, a copy of the writ in the action with the declaration annexed, and shall also file an affidavit verifying the matters contained in the declaration, and stating that the cause of action arose in respect of a breach of contract made, or to be wholly, or in part performed, in the Colony of New Zealand, and that the Defendant is not, to the best of the Plaintiff’s belief, within the said Colony.

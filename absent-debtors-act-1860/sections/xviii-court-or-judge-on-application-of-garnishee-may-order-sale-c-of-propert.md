@@ -1,0 +1,3 @@
+# Section XVIII: Court or Judge on application of Garnishee may order sale, &c., of property.
+
+It shall be lawful for the said Court or any Judge thereof at any time to authorise any Garnishee, on application being made by him, after due notice thereof to the Plaintiff, to sell or dispose of or otherwise deal with any real or personal property so attached as aforesaid, and any sum of money or any real or personal property received by virtue or in respect of such authority shall be thereafter held by such Garnishee, or be paid into Court, or invested or otherwise appropriated, subject to such attachment as aforesaid or otherwise, for the satisfaction of the Plaintiff as such Court or Judge shall think fit to order.
