@@ -21,7 +21,7 @@
 - [Section 12: Proceedings of Board not affected by irregularities](sections/0012-proceedings-of-board-not-affected-by-irregularities.md)
 - [Section 13: Functions and powers of Board](sections/0013-functions-and-powers-of-board.md)
 
-*Establishment of Fund and Financial Provisions*
+*Establishment of Fund and financial provisions*
 
 - [Section 14: The Winston Churchill Memorial Trust Fund](sections/0014-the-winston-churchill-memorial-trust-fund.md)
 - [Section 15: Donations to Board](sections/0015-donations-to-board.md)
@@ -30,13 +30,14 @@
 - [Section 18: Authorised expenditure](sections/0018-authorised-expenditure.md)
 - [Section 19: Conditions of grants, awards, or fellowships](sections/0019-conditions-of-grants-awards-or-fellowships.md)
 - [Section 20: Money to be banked](sections/0020-money-to-be-banked.md)
+- [Section 20A: Overdrafts](sections/0020a-overdrafts.md)
 - [Section 21: Accounts](sections/0021-accounts.md)
 - [Section 22: Exemption from taxation](sections/0022-exemption-from-taxation.md)
 - [Section 23: Annual report](sections/0023-annual-report.md)
 - [Section 24: Travelling allowances](sections/0024-travelling-allowances.md)
 - [Section 25: Unauthorised expenditure](sections/0025-unauthorised-expenditure.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 26: Office of Board](sections/0026-office-of-board.md)
 - [Section 27: Appointment of officers](sections/0027-appointment-of-officers.md)
