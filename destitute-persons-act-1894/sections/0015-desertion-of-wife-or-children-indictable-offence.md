@@ -1,0 +1,7 @@
+# Section 15: Desertion of wife or children indictable offence.
+
+Where any husband unlawfully deserts his wife, or leaves her without, or refuses, neglects, or fails to provide her with, adequate means of maintenance, or where any wife who has been deserted by her husband, or any mother who is a widow, deserts her children under the age of fourteen years, or leaves them or any of them without, or refuses, neglects, or fails to provide them or any of them with, adequate means of maintenance, or where any father deserts his children under the age of fourteen years, whether illegitimate or born in wedlock, or his wife’s children as referred to in section four, or leaves them or any of them without, or refuses, neglects, or fails to provide them or any of them with, adequate means of maintenance, and goes to reside beyond the Colony of New Zealand, either temporarily or permanently, such husband, wife, widow, or father shall be deemed to be guilty of an offence punishable by imprisonment with hard labour for a term of twelve months.
+
+In any of the cases specified in this section, if complaint be made on oath to a Magistrate by any reputable person, such Magistrate may, if satisfied that an offence has been committed within the meaning of this section, but not otherwise, issue his warrant for the apprehension of the person against whom such complaint has been made.
+
+No such warrant for apprehension shall be issued except by a Magistrate.

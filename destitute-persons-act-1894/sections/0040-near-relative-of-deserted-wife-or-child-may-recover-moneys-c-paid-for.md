@@ -1,0 +1,3 @@
+# Section 40: Near relative of deserted wife or child may recover moneys, &c., paid for maintenance.
+
+If the near relative (other than the father, stepfather, or stepmother) of any deserted and destitute wife or child shall, under the compulsion of an order made under the authority of this Act, pay any moneys for the maintenance of such wife or child, such near relative shall be entitled in a summary manner to recover from the husband or father, as the case may be, of such wife or child such moneys, with interest thereon at the rate of six pounds per centum per annum, and all costs which he shall be put to.
