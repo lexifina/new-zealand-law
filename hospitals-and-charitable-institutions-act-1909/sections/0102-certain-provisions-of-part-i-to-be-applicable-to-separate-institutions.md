@@ -1,0 +1,3 @@
+# Section 102: Certain provisions of Part I to be applicable to separate institutions.
+
+The provisions of Part I of this Act shall, to the extent indicated in the Seventh Schedule hereto, apply, with the necessary modifications, to a separate institution and to the Trustees and corporation thereof respectively; and in those provisions all references to an institution shall be read as references to a separate institution, and all references to a Hospital and Charitable Aid Board or to the members thereof shall be read as references to the Trustees or to the corporation of a separate institution, as may in the particular case be appropriate.

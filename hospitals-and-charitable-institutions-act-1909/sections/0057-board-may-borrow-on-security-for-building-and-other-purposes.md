@@ -1,0 +1,5 @@
+# Section 57: Board may borrow on security for building and other purposes.
+
+- **((1.))** For the purpose of erecting buildings, or making additions, alterations, or repairs to buildings, or of purchasing land, or of paying off any loan which has been theretofore raised by the Board or for which the Board is liable, a Hospital and Charitable Aid Board may borrow money, whether by way of bank overdraft or in any other manner; and as security for any such loan the Board may, with the consent of the Minister, mortgage or charge any land vested in it, but no mortgage or charge of any land which a Board has no power to sell shall contain or imply any power of sale.
+
+- **((2.))** For the purpose of meeting ordinary recurrent expenditure the Board may borrow money by way of bank overdraft, but the amount of any such overdraft shall not at any time in any financial year exceed the total amount of the contributions payable to the Board by contributory local authorities during that year and then unpaid, together with the estimated amount receivable by the Board during that year by way of subsidy under section thirty-eight hereof and then unpaid.

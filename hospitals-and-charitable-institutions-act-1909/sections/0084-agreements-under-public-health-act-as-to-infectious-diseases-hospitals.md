@@ -1,0 +1,5 @@
+# Section 84: Agreements under Public Health Act as to infectious diseases hospitals to cease to operate.
+
+- **((1.))** On the commencement of this Act every agreement between local authorities, or order of a Magistrate, as to the apportionment of the cost of the maintenance of a hospital for infectious diseases under the Public Health Act, 1908, or any former Act relating to such hospitals, shall, so far as it relates to the maintenance of that hospital, cease to be in force, and all expenditure thereafter incurred in respect of such maintenance shall be subject to the provisions of this Act.
+
+- **((2.))** Every agreement so made as aforesaid with respect to the establishment or initial equipment of any such hospital, and in force at the commencement of this Act, shall continue in force so far as it relates to such establishment or equipment, and shall be enforceable against the local authorities which are parties thereto by the Board of the district in which the hospital is or is proposed to be established.

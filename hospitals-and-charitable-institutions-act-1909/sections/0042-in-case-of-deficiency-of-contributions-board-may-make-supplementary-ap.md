@@ -1,0 +1,3 @@
+# Section 42: In case of deficiency of contributions Board may make supplementary apportionment.
+
+If at any time during any financial year a Board is of opinion that the contributions required by it from the contributory local authorities under the last preceding section are insufficient to meet the expenditure of the Board during that year, the Board may in respect of the deficiency make a supplementary estimate and apportionment in the same manner as in the last preceding section, and all the provisions of that section shall apply accordingly, with the necessary modifications, to any supplementary contribution so required from local authorities.
