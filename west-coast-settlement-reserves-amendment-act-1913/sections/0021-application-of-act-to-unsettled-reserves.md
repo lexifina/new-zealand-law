@@ -1,0 +1,5 @@
+# Section 21: Application of Act to unsettled reserves.
+
+And whereas there are certain areas of land comprised in the Schedule to the West Coast Settlement Reserves Act, 1881, which said areas of land have not been leased under the provisions of either the West Coast Settlement Reserves Act, 1881, and its amendments, or under the West Coast Settlement Reserves Act, 1892, but in respect of portions of which occupation licenses and leases for short terms have been granted and issued, the whole of which said areas of land are hereinafter referred to as the unsettled reserves:
+And whereas it is desirable and expedient to give the Native owners of the said unsettled reserves every facility to occupy and farm the same:
+Be it therefore enacted that the provisions of section fifteen of this Act shall, so far as the same are applicable, apply to the said unsettled reserves, but subject and without prejudice to all occupation licenses and leases which have been granted in respect of the unsettled reserves, or any portions thereof, and which are hereby declared to have been validly granted and issued.

@@ -1,0 +1,3 @@
+# Section 7: Valuers to assess values of lands comprised in leases expiring on or before 31st December, 1916.
+
+In respect of any present leases which will expire on or before the thirty-first day of December, nineteen hundred and sixteen, and in respect of which the lessees elect to take new leases, the capital value and the value of improvements as provided in the last preceding section shall be assessed as soon as possible after the coming into operation of this Act by three valuers, one of whom shall be appointed by the lessees, another by or on behalf of the Native owners of the said land as hereinafter provided, and the third shall be an officer of the Valuation Department to be appointed by the Valuer-General.

@@ -1,0 +1,3 @@
+# Section 20: Act not to apply to lessee whose lease has already expired and to whom new lease has already been granted.
+
+The rights conferred upon lessees by this Act shall not apply in the case of any lessee whose lease has expired prior to the coming into operation of this Act and to whom a new lease has already been granted by the Public Trustee, and in any such case the lessee shall not be entitled to any renewal at the expiration of the new lease so already granted to him, and at the expiration of such new lease shall have no further or other right than the right to be paid compensation in accordance with the terms of his said new lease.

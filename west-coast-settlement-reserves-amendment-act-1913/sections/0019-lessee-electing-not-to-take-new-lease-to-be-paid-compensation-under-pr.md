@@ -1,0 +1,6 @@
+# Section 19: Lessee electing not to take new lease to be paid compensation under present lease.
+
+- **((1.))** If any lessee elects not to accept a new lease of the land comprised in his present lease, he shall be paid compensation at the expiration of his present lease and in accordance with the provisions contained or implied in such lease, such payment being advanced by the Public Trustee in manner hereinbefore provided and charged against the lands in respect of which the said payment is made; and the Public Trustee shall, in such manner as he thinks best, lease the lands in respect of which the lessee shall not have elected as aforesaid for a period of ten years, computed from the expiration of the present lease, at the best improved rent obtainable, and without any right of renewal or compensation for improvements.
+  The provisions of sections fifteen and sixteen of this Act shall, *mutatis mutandis*, apply in any such case.
+
+- **((2.))** For the purposes of this section the date of the expiration of any lease to which section thirty-seven of the Reserves and other Lands Disposal and Public Bodies Empowering Act, 1912, has become applicable, and of which the lessee elects not to take a renewal, shall be the thirtieth day of June, nineteen hundred and fourteen.
