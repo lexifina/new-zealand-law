@@ -1,0 +1,5 @@
+# Section 11: Pirated copies to be forfeited.
+
+### Ibid, sec. 10
+
+All repetitions, copies, or imitations of any work of art wherein or in the design whereof there is subsisting copyright under this Part of this Act, and all repetitions, copies, or imitations of the design of such work of art, which, contrary to the provisions of this Part of this Act, are made outside New Zealand, are hereby absolutely prohibited to be imported into New Zealand except by or with the consent of the proprietor of the copyright thereof, or his agent authorised in writing; and if the proprietor of any such copyright, or his agent, declares to the Minister of Customs in writing that any goods imported are repetitions, copies, or imitations of any such work of art or of the design thereof, and so prohibited as aforesaid, then such goods may be detained by the officers of the Customs for such period as the Minister directs, to enable such proprietor or agent to establish the fact by judgment of a competent Court, or may be dealt with as prohibited goods under The Customs Law Act, 1908.
