@@ -1,0 +1,3 @@
+# Section 24: Section 159 of principal Act amended.
+
+Section one hundred and fifty-nine of the principal Act is hereby amended by omitting from subsection one thereof the words subsidies shall, without further appropriation than this Act, but subject to such other conditions and limitations as may be prescribed, be payable out of the Consolidated Fund to such Board, governing body, or managers as follows, and substituting the words there shall be paid to such Board, governing body, or managers, without further appropriation than this Act, but subject to such other conditions and limitations as may be prescribed, such sums as the Minister directs by way of subsidy, but not exceeding.

@@ -1,0 +1,5 @@
+# Section 7: Property in technical school vested in body other than Board of Managers to pass to governing body of combined schools.
+
+- **((1.))** In respect of any technical school combined as aforesaid, where there is a controlling authority of that school other than or in addition to the Board of Managers, the property, rights, and liabilities of such controlling authority in respect of that school shall, as from the date fixed for single control, vest in and become the property, rights, and liabilities of the governing body of the combined schools, save in so far as such property, rights, and liabilities may be expressly limited or excepted by the Governor-General by Order in Council gazetted.
+
+- **((2.))** In the event of any dispute as to what property, rights, and liabilities of the controlling authority shall pass as aforesaid to the governing body of the combined schools the Governor-General shall determine the matter by Order in Council, and every such Order in Council shall have effect according to its tenor.
