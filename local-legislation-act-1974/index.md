@@ -6,19 +6,19 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 
-*City, Borough, and County Councils*
+*City, borough, and county councils*
 
 - [Section 2: Authorising the Alexandra Borough Council to guarantee a loan](sections/0002-authorising-the-alexandra-borough-council-to-guarantee-a-loan.md)
 - [Section 3: Amending section 32 of the Local Legislation Act 1959](sections/0003-amending-section-32-of-the-local-legislation-act-1959.md)
 - [Section 4: Authorising Blenheim Borough Council to raise a special loan](sections/0004-authorising-blenheim-borough-council-to-raise-a-special-loan.md)
 - [Section 5: Authorising Blenheim Borough Council to graze cattle](sections/0005-authorising-blenheim-borough-council-to-graze-cattle.md)
-- [Section 6: Varying date on which farm-land roll of Waitemata City Council comes into force](sections/0006-varying-date-on-which-farm-land-roll-of-waitemata-city-council-comes-i.md)
+- [Section 6: Varying date on which farmland roll of Waitemata City Council comes into force](sections/0006-varying-date-on-which-farmland-roll-of-waitemata-city-council-comes-in.md)
 - [Section 7: Authorising the Taumarunui Borough Corporation to lease certain land for the purposes of a sale yard](sections/0007-authorising-the-taumarunui-borough-corporation-to-lease-certain-land-f.md)
-- [Section 8: Varying date on which farm-land rolls of Hutt County Council come into force](sections/0008-varying-date-on-which-farm-land-rolls-of-hutt-county-council-come-into.md)
+- [Section 8: Varying date on which farmland rolls of Hutt County Council come into force](sections/0008-varying-date-on-which-farmland-rolls-of-hutt-county-council-come-into.md)
 - [Section 9: Authorising Wairoa Borough Corporation and Wairoa County Corporation to extend cemetery within Wairoa Borough](sections/0009-authorising-wairoa-borough-corporation-and-wairoa-county-corporation-t.md)
 - [Section 10: Authorising Wellington City Council to use Electricity Renewal Fund for capital works, and providing for the suspension of appropriations to that fund](sections/0010-authorising-wellington-city-council-to-use-electricity-renewal-fund-fo.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 11: Authorising the Auckland Regional Authority to advance money or make an *ex gratia* payment](sections/0011-authorising-the-auckland-regional-authority-to-advance-money-or-make-a.md)
 - [Section 12: Validating certain payments made by the Tekapo Pest Destruction Board towards a superannuation scheme provided by the Australian Mutual Provident Society](sections/0012-validating-certain-payments-made-by-the-tekapo-pest-destruction-board.md)
