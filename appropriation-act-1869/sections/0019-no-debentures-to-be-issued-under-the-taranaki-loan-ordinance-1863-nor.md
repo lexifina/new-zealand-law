@@ -1,0 +1,3 @@
+# Section 19: No Debentures to be issued under The Taranaki Loan Ordinance 1863 nor Debentures under Public Debts Act 1867 in lieu thereof except as to £2,000.
+
+The Public Debts Act 1867 shall not be deemed to authorize the sale of any unissued debentures issuable under The Taranaki Loan Ordinance 1863 nor except as hereinafter provided to authorize the issue of any short-dated debentures in lieu of such unissued debentures Provided that it shall be lawful to issue debentures under the said Act or The Consolidated Loan Act 1867 for the purpose of raising the sum of two thousand pounds which said sum when raised shall be paid to the Provincial Account of the Province of Taranaki to be applied as the Superintendent and Provincial Council shall direct.
