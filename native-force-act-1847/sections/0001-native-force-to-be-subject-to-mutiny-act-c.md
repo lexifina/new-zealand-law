@@ -1,0 +1,3 @@
+# Section 1: Native force to be subject to Mutiny Act &c.
+
+All things contained in any Act of Parliament which shall for the time being be in force within the Colony of New Zealand for punishing mutiny and desertion and for the better payment of the army and their quarters, and in the Articles of War made in pursuance of any such Act, shall be in force with respect to such body of troops and to all the officers, non-commissioned officers, drummers, and privates of the same being mustered and in pay in all cases whatsoever in like manner as if the same formed part of the body of forces specially referred to in any such Act of Parliament.
