@@ -1,0 +1,3 @@
+# Section 21: No grants except English taught.
+
+No school shall receive any grant unless it is shown to the satisfaction of the Colonial Secretary by the report of the inspector or otherwise as the Colonial Secretary shall think fit that the English language and the ordinary subjects of primary English education are taught by a competent teacher and that the instruction is carried on in the English language as far as practicable Provided always that it shall be lawful for the Colonial Secretary to contribute to the maintenance or salaries of such Native teachers as shall conduct Native Schools in remote districts when it may be found impossible to provide English teachers.

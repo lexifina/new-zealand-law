@@ -1,0 +1,3 @@
+# Section 4: Balance of fund under Native Schools Act 1858 appropriated.
+
+And whereas there is at this time in the hands of the Colonial Treasurer the sum of three thousand two hundred pounds nineteen shillings and threepence sterling being the unexpended balance of sums appropriated by The Native Schools Act 1858 and available for special grants for school buildings and for defraying other expenses incident to the first establishment of schools and for improvements upon any school estate and for prizes and rewards for deserving scholars Be it enacted that notwithstanding the repeal of the said Act the said sum shall not lapse but it shall be applied to the purposes and in the manner specified in this Act.
