@@ -1,0 +1,3 @@
+# Section 10: Maintenance of a bridge when local body unable to defray the cost.
+
+In any case where, under the operation of the last preceding section, the Minister shall be satisfied that it would be unreasonable to require the cost of maintaining or repairing a bridge, ferry, or ford to be equally divided as in the said section mentioned, he may order that the whole cost of such maintenance or repair shall be charged upon the local body in his opinion most benefited by such bridge, ferry, or ford, or may, irrespective of the provisions of the said section, apportion the cost amongst the adjacent local bodies in proportion as he may deem them respectively to benefit from such bridge, ferry, or ford.

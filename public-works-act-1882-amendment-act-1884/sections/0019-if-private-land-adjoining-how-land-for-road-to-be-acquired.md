@@ -1,0 +1,3 @@
+# Section 19: If private land adjoining, how land for road to be acquired.
+
+When the road is required to be taken through private lands the Minister shall ascertain the cost of acquiring the land required for such road, and if such cost shall not exceed one-fifth· of the sum paid to the Crown as the purchase-money of the land to which access by road is sought to be obtained, then the cost of acquiring the land for such road shall be defrayed out of the Consolidated Fund; and if the cost shall exceed one-fifth of the sum so paid to the Crown, then the person applying for such road shall repay such excess to the Minister upon his demand, and may be required to make such payment, or to give security therefor, to the satisfaction of the Minister before such road be taken.
