@@ -1,0 +1,3 @@
+# Section 80: Inspector may require any defect to be remedied.
+
+In any case where in the opinion of the Inspector any provision of this Act imposing requirements as to safety, health, or welfare is not being observed or complied with or is being insufficiently observed or complied with in relation to any factory, or in any case where in the opinion of the Inspector there is any defect whatsoever in any factory, the Inspector may, by requisition to the occupier, require that the requirements of the Act be duly and properly observed and complied with, or, as the ease may be, that the defect be remedied to the satisfaction of the Inspector.

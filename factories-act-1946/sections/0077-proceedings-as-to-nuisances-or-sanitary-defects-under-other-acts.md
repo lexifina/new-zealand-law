@@ -1,0 +1,5 @@
+# Section 77: Proceedings as to nuisances or sanitary defects under other Acts.
+
+- **((1))** Where it appears to the Inspector that any nuisance or sanitary defect in or in relation to any factory or any building yard, or place adjacent to any factory may be remedied or dealt with under any enactment relating to the public health or local government more effectually than under this Act, the Inspector shall give notice of the nuisance or sanitary defect to the local authority, and it shall be the duty of the local authority to take all necessary action under that enactment to cause the nuisance to be abated or the defect to be remedied, and if the local authority fails to act within seven days, the Inspector shall give notice concerning the matter to the Medical Officer of Health.
+
+- **((2))** For the purposes of this section and the last preceding section the Inspector shall have the same power of entry on and inspection of any building, yard, or place adjacent to a factory as if those premises were part of the factory.

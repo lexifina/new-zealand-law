@@ -1,0 +1,3 @@
+# Section 44: Vessels containing dangerous liquids.
+
+Every vat, pan, fixed vessel, structure, sump, or pit of which the edge is less than three feet above the adjoining ground or platform shall, if it contains any scalding, corrosive, or poisonous liquid, either be securely covered or be securely fenced to at least that height, or where by reason of the nature of the work neither secure covering nor secure fencing to that height is practicable, all practicable steps shall be taken by covering, fencing, or other means to prevent any person from falling into the vat, pan, vessel, structure, sump, or pit.

@@ -1,0 +1,5 @@
+# Section 56: Ventilation and removal of steam, fumes, and dust.
+
+- **((1))** Every room in every factory shall be ventilated in such manner as to provide a sufficient supply of fresh air, and to carry off and render harmless, as far as practicable, all steam, fumes, dust, and other impurities arising in the course of the work carried on in the factory.
+
+- **((2))** In every factory in which, in connection with any process carried on, there is given off any steam, fume, dust, or other impurity of such a character and to such extent as to be likely to be injurious or offensive to the persons employed, or any substantial quantity of dust of any kind, all practicable measures shall be taken to protect the persons employed against inhalation of the steam, fume, dust, or other impurity and to prevent its accumulating in any workroom, and in particular, where the nature of the process makes it practicable, exhaust appliances shall be provided and maintained, as near as possible to the point of origin of the steam, fume, dust, or other impurity, so as to prevent it entering the air of any workroom.

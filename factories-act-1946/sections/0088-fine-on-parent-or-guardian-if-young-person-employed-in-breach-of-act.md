@@ -1,0 +1,3 @@
+# Section 88: Fine on parent or guardian if young person employed in breach of Act.
+
+In every case where a person under sixteen years of age is Employed in a factory in breach of this Act, then, irrespective of the fine to which the occupier of the factory is liable, the parent or guardian of the person so employed commits an offence and is liable to a fine not exceeding five pounds and to a further fine not exceeding one pound for each day during which the offence continues unless he satisfies the Court that the person under sixteen years of age was so employed without his knowledge, consent, or connivance.

@@ -1,0 +1,3 @@
+# Section 84: Registration of factory may be refused or cancelled for non-compliance with requisition.
+
+If an occupier of a factory fails to comply with a requisition of an Inspector within such time as may be fixed by the requisition or by the Magistrate on appeal, or, if no time for compliance is so fixed, within a reasonable time, the Inspector, in his discretion and without prejudice to the liability of the occupier in respect of any offence under this Act, may cancel the registration of the factory and refuse to re-register it, or on the expiry of a period of registration may refuse to re-register the factory, until the requisition is complied with.

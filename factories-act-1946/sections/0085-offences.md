@@ -1,0 +1,5 @@
+# Section 85: Offences.
+
+- **((1))** In every case where under this Act any requirement, obligation, rule, or provision is imposed or enacted or required to be observed with respect to or in connection with any factory, the conduct of its business, the treatment of the persons employed therein, or otherwise howsoever, the occupier shall cause such requirement, obligation, rule, or provision to be duly and faithfully complied with or observed, and if the requirement, obligation, rule, or provision is not duly and faithfully complied with or observed the occupier commits an offence and shall be liable accordingly.
+
+- **((2))** In any case where under this Act any requisition of an Inspector is served on the occupier of a factory and the requisition is not duly complied with within such time as may be fixed by the requisition or by the Magistrate on an appeal, or, if no time for compliance is so fixed, within a reasonable time, the occupier commits an offence and shall be liable accordingly.
