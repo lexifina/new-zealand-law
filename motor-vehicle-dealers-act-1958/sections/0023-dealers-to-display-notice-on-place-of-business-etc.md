@@ -1,0 +1,5 @@
+# Section 23: Dealers to display notice on place of business, etc.—
+
+- **((1))** Every person to whom a motor-vehicle dealer’s licence is granted shall exhibit and keep exhibited in a prominent place on his principal place of business and on every branch office where his business as a dealer is conducted, so as to be easily read from outside that place of business or branch office, a notice of his name and of the fact that he is licensed as a motor-vehicle dealer, together with the name or style under which he carries on business as a motor-vehicle dealer, if the business is not carried on in his own name.
+
+- **((2))** The information required by subsection one of this section to be specified in the notice referred to in that sub section shall also be clearly shown on all notices, advertisements, and other publications issued by the licensee and in all letters, accounts, agreements, and other documents sent out, entered into, or published by or on behalf of the licensee in or in the course of or in connection with his business as a motor-vehicle dealer.

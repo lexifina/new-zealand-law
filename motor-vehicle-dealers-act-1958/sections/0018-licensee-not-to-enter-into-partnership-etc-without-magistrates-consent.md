@@ -1,0 +1,15 @@
+# Section 18: Licensee not to enter into partnership, etc., without Magistrate’s consent
+
+- **((1))** No licensee shall after the issue of his licence employ any person as a responsible employee in respect of his business as a motor-vehicle dealer for a period of more than fourteen days without the prior consent of the Registrar of the Magistrate’s Court in which the licence was granted or, in any case to which the proviso to subsection four of this section applies, without the consent of a Magistrate.
+
+- **((2))** No licensee shall after the issue of his licence enter into any partnership with any person in respect of his business as a motor-vehicle dealer without the prior consent of the Registrar of the Magistrate’s Court in which the licence was granted or, in any case to which the proviso to subsection four of this section applies, without the consent of a Magistrate.
+
+- **((3))** Where a company registered under the Companies Act 1955 as a private company is a licensee under this Act, no person who is not at the date of the issue of the licence or, as the case may be, at the date of the last renewal of the licence an officer of the company shall act as an officer of the company for a period of more than fourteen days without the consent of the Registrar of the Magistrate’s Court in which the licence was granted or, in any case to which the proviso to subsection four of this section applies, without the consent of a Magistrate.
+
+- **((4))** Where any application is made to the Registrar for his consent under subsection one or subsection two or subsection three of this section, and the Registrar is satisfied as to the character and fitness of the proposed employee or officer or, as the case may be, the character, fitness, and financial position of the proposed partner, he shall grant the application:
+
+  Provided that, if he is not so satisfied, he shall refer the application to a Magistrate, who shall refuse to grant the application unless he is satisfied as to the character and fitness of the proposed employee or officer or, as the case may be, the character, fitness, and financial position of the proposed partner.
+
+- **((5))** Notwithstanding anything in subsection one or sub section three of this section, where within the period of fourteen days mentioned in those subsections an application has been made to the Registrar for his consent to the employment of any person as a responsible employee of the licensee or, as the case may be, to any person acting as an officer of the licensee, and the application has not been disposed of before the expiration of that period, that person may, subject to the provisions of sections ten and eleven of this Act, be so employed or act in that capacity pending the decision of the Registrar or the Magistrate on the application.
+
+- **((6))** Every person who commits a breach of this section commits an offence against this Act and, in addition to any penalty to which he may be held liable in respect of the offence, his licence or, as the case may be, the licence of the company shall be liable to cancellation under section twenty-five of this Act.
