@@ -1,0 +1,3 @@
+# Section 5: Mining property in a mining district to be rateable property.
+
+For the purposes of this Act, and notwithstanding anything to the contrary contained in The Rating Act, 1876, or The Rating Act, 1882, all mining property held by an occupier in any borough, town district, or county within a mining district, now or hereafter constituted under the Mining Acts, shall be deemed to be rateable property within the meaning of The Rating Act, 1882, as altered by this Act, and such property shall be liable to be rated by the local authority in like manner as other property in the district of such local authority is or may be rated under the said Act.

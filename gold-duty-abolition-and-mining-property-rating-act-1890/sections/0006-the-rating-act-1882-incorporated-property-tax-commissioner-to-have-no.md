@@ -1,0 +1,4 @@
+# Section 6: The Rating Act, 1882, incorporated. Property-tax Commissioner to have no power in respect of valuation.
+
+“The Rating Act, 1882,” with its several amendments, is hereby incorporated with this Act, and shall be in force for the purposes of this Act within every borough or town district which is comprised within a mining district; but the Property-tax Commissioner shall have no duty, power, or authority in respect of the valuation or the valuation-roll to be made under this Act or otherwise in relation thereto; and every such duty, power, or authority may, so far as necessary, for the purposes of this Act, be exercised by the local authority in accordance with the provisions of such first-mentioned Acts as modified by this Act.
+And the several provisions of the said first-mentioned Acts shall be modified accordingly; subject to which modification, all such provisions shall extend and apply to this Act.
