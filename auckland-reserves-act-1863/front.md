@@ -1,0 +1,7 @@
+# Auckland Reserves Act 1863: long title
+
+An Act to enable the Governor to grant to the Superintendent of the Province of Auckland the Government House Grounds in Auckland.
+
+Preamble.WHEREAS by the Public Domains Act 1860 all that piece or parcel of land situated in the city of Auckland containing 8 acres 3 roods and 5 perches more or less and known as the Government House Grounds bounded towards the North-east by Waterloo Quadrant 950 links and by a curved line connecting that street with Symonds-street on the East by the said curved line and by Symonds-street 970 links towards the South-west by the Wall of Albert Barracks 175 links 23 links 212 links 23 links 198 links 197 links 23 links 213 links 22 links 230 links 174 links 43 links and 70 links towards the West by the Military-road 558 links and by a curved line about 456 links and towards the North by a line 99 links was declared to be Crown Land subject to the provisions of the said Act and to be managed administered and dealt with by the Governor in manner therein set forth And whereas it has been arranged that the said piece or parcel of land shall be transferred to the Superintendent of the Province of Auckland and his successors for the sum of £25,000 to be expended as hereinafter mentioned.
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled and by the authority of the same as follows:—
