@@ -1,0 +1,3 @@
+# Section 40: Penalties for reckless or negligent driving, or being intoxicated in charge of a motor-vehicle.
+
+Every person commits an offence against this Act, and is liable to a fine not exceeding one hundred pounds, or to imprisonment for a term not exceeding three months, who recklessly or negligently drives a motor-vehicle on any road or who drives a motor-vehicle at a speed or in a manner which, having regard to all the circumstances of the case, is or might be dangerous to the public or to any person, or who, while in a state of intoxication, is in charge of any motor-vehicle on any road.

@@ -1,0 +1,9 @@
+# Section 79: Provisions applicable where a premium less than the proper premium is paid.
+
+- **((1))** If in accordance with the authority conferred by the last preceding section differential rates of insurance premiums are prescribed in respect of different classes of motor-vehicles, or in respect of different purposes for which motor-vehicles may be used, it shall not be lawful for the owner of any such vehicle to use it or permit it to be used unless the full amount of the insurance premium payable in respect thereof has been paid, but failure by an owner to comply with the requirements of this subsection shall not affect the contract of insurance.
+  Every owner who uses any motor-vehicle or permits any motor-vehicle to be used in contravention of this subsection shall be liable to a fine not exceeding ten pounds for every day on which it is so used, and shall also be liable to pay such penal rate of insurance premium as may be prescribed.
+
+- **((2))** If any liability under a contract of insurance made for the purposes of this Part of this Act in respect of any motor-vehicle arises at a time while a premium less than the appropriate prescribed premium has been paid by the owner, the insurance company shall be entitled to recover from the owner as a debt due to it an amount equal to the total amount paid by it in the settlement of claims in respect of the motor-vehicle, including costs, or, in the alternative to recover such penal rate of insurance premium as may be prescribed.
+
+- **((3))** Where after an insurance premium has been paid in respect of any motor-vehicle an additional premium becomes payable in respect thereof, the additional premium shall be paid to the Deputy Registrar.
+  All penal premiums shall be paid to the insurance company direct and not to the Deputy Registrar.

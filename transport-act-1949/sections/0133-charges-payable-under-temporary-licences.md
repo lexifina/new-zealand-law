@@ -1,0 +1,4 @@
+# Section 133: Charges payable under temporary licences.
+
+Notwithstanding anything contained in this Part of this Act, where any temporary licence for any transport service is granted under subsection two or subsection three of section eighty-five, or under section ninety-one, or under subsection two of section one hundred and six of this Act, the Chairman of the Licensing Authority or the Licensing Authority or other person, as the case may be, shall fix the charges payable in respect of that licence, and in so doing shall have regard as far as possible to any charges for the time being in force fixed in respect of any similar transport service carried on in the district of the Licensing Authority.
+There shall be no appeal from the decision of the Chairman or of the Licensing Authority or other person fixing those charges.

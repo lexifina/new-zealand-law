@@ -1,0 +1,7 @@
+# Section 108: Conditions as to vehicles and harbour ferries.
+
+- **((1))** No passenger-service licence or goods-service licence shall be construed to authorize the use on any road of any motor-vehicle prohibited by virtue of any classification of roads under section fifty-nine of this Act from using that road.
+
+- **((2))** It shall be a condition of every passenger-service licence or goods-service licence (whether inserted therein or not) that every vehicle to be used in connection with the service shall be maintained in a fit and proper condition to the satisfaction of the Commissioner, and that the requirements of any regulations made for this purpose are duly fulfilled, and also that no vehicle shall be used in connection with the service unless and until all fees payable in respect of the vehicle under any Act, regulation, or by-law have been duly paid.
+
+- **((3))** It shall be a condition of every harbour-ferry service licence (whether inserted therein or not) that the licensee shall pay all licence and other fees from time to time due and payable under any Act, or regulation, or by-law in respect of the harbour ferries to be used in the harbour-ferry service and will maintain current all appropriate certificates required by the Shipping and Seamen Act, 1908, in respect of those harbour ferries to enable them to carry passengers or goods for hire, as the case may be, within the limits of the harbour within which the service is to be carried on.

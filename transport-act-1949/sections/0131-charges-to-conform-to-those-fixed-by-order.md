@@ -1,0 +1,5 @@
+# Section 131: Charges to conform to those fixed by order.
+
+- **((1))** Every person who in carrying on any transport service imposes any charge which differs from the amount in that behalf allowed by any order of the Committee or of the Charges Appeal Authority, as the case may be, for the time being in force or which, in a case where a maximum charge and minimum charge have been fixed by the order, exceeds the maximum charge or is less than the minimum charge, commits an offence against this Act and shall be liable to a fine not exceeding ten pounds, and his licence shall be liable to revocation or suspension under the provisions of section one hundred and fifteen of this Act.
+
+- **((2))** Where the charges payable under any contract or proposed contract are fixed or altered by the Committee or by the Charges Appeal Authority it shall be deemed to be a condition of every licence to which the order relates that the licensee shall carry out the terms of the contract or proposed contract and carry the passengers or goods to which the contract or proposed contract relates at the charges fixed or altered by the said order.
