@@ -1,0 +1,5 @@
+# Section 24: Preventing concealment of whereabouts of child
+
+- **((1))** Where an application made under section 10 of this Act in respect of a child is received by the Authority, a District Court Judge or, if no District Court Judge is available, any Registrar (not being a member of the Police) may, on application in writing made on oath, where there are reasonable grounds for believing that any person will attempt to conceal the whereabouts of the child in order to defeat the claim of the applicant, issue a warrant authorising any member of the Police or a Social Worker, either by name or generally, to take possession of the child and place it in the care of some suitable person pending the order or further order of the Court having jurisdiction in the case.
+
+- **((2))** Subsections (4) to (6) of section 19 of the principal Act shall, so far as applicable and with all necessary modifications, apply in relation to every warrant issued under subsection (1) of this section as if every such warrant were a warrant issued under subsection (1) of that section.
