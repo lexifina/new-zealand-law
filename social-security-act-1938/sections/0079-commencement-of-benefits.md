@@ -1,0 +1,3 @@
+# Section 79: Commencement of benefits.
+
+Benefits of the several classes hereinbefore specified shall be available to the persons entitled thereto on and after the first day of April, nineteen hundred and thirty-nine, or, if for any reason arrangements for the effective administration of benefits of any of the prescribed classes cannot be completed on or before that date, such benefits shall be available on and after such later date as may be determined in that behalf by the Minister (being the earliest possible date on which arrangements for their effective administration can be brought into operation).

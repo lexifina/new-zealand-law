@@ -1,0 +1,7 @@
+# Section 112: Commissioner may grant personal exemptions.
+
+- **((1))** In addition to the exemptions provided for in the last preceding section, the Commissioner may, by writing under his hand, exempt from liability to pay any specified instalment or instalments of the Social Security Contribution, or any penalty imposed by section one hundred and sixteen or by subsection three of section one hundred and nineteen or by subsection three of section one hundred and twenty hereof, any person in respect of whom he is satisfied that the payment of the instalment or instalments or penalty would, by reason of the financial circumstances or sickness of the person concerned or of the sickness of any member of his family, constitute a serious hardship.
+
+- **((2))** Any exemption under this section may be made retrospective to such date as the Commissioner determines, but nothing in this section shall authorize the refund of any instalment or penalty.
+
+- **((3))** In lieu of exercising in respect of any instalment the powers of exemption conferred on him by this section, the Commissioner, if in any case he thinks fit so to do, may postpone the due date of that instalment; and may postpone the date notwithstanding that the due date may have passed.
