@@ -1,0 +1,7 @@
+# Section 9: Status and rights of officers employed in connection with Reparation Estates.
+
+No person in the employment of the Government of New Zealand in respect of the New Zealand Reparation Estates shall by virtue only of such employment be deemed to be or to have been employed in the New Zealand Public Service for the purposes of the Public Service Act, 1912, or the Public Service Classification and Superannuation Act, 1908, but all such persons shall be deemed to be and to have been officers of the Samoan Public Service, and the provisions of section sixteen of the Appropriation Act, 1924, shall, subject to the special provisions of this section, apply accordingly to all such persons who are permanently employed in respect of the said estates:
+
+Provided that the right of election conferred by subsection two of that section may be exercised at any time within six months after the passing of this Act by any person who is then permanently employed in respect of the said estates, and also that every person then so employed shall, in respect of his continuous service before the passing of this Act, be entitled to the benefits conferred by subsection five of the said section:
+
+Provided further that the amount paid in any year out of the Samoan Treasury into the Public Service Superannuation Fund, pursuant to section sixteen of the Appropriation Act, 1924, in respect of persons to whom this section applies shall, without further appropriation than this section, be refunded to the Samoan Treasury out of the New Zealand Reparation Estates Account.
