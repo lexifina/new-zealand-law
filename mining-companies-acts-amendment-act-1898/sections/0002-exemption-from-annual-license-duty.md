@@ -1,0 +1,3 @@
+# Section 2: Exemption from annual license duty.
+
+In addition to the companies and associations which by the Third Schedule to The Stamp Act, 1882, are exempted from the obligation to take out the therein-mentioned annual license and pay the duty in respect thereof, every chartered, incorporated, or joint-stock company or association (whether registered under this Act or not) which has mining purposes amongst its objects shall be similarly exempted so long as it satisfies the Commissioner of Stamps that its business in New Zealand is confined exclusively to mining operations, notwithstanding that the purposes for which it is formed are not mining purposes exclusively.
