@@ -1,0 +1,3 @@
+# Section 5: Collectors to leave Schedules at every house. Householder to fill up same.
+
+That the said Collectors shall, on or before the twenty-fifth day of March in each of the years hereinbefore particularized, leave at every house within the districts assigned to them respectively a Schedule, being a blank copy of the Schedule to this Ordinance annexed; and every householder able to write shall, on the thirty-first day of March, furnish in writing the information required by the said Schedule, by filling up the same and subscribing his name at the foot thereof, and shall deliver the same when called for to one of the said Collectors.

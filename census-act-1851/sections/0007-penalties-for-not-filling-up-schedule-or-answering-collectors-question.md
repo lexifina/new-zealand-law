@@ -1,0 +1,3 @@
+# Section 7: Penalties for not filling up Schedule or answering Collector’s questions.
+
+That every householder who shall wilfully refuse or without lawful excuse neglect to fill up the said Schedule to the best of his knowledge and belief, or to sign and deliver the same, or shall make sign or deliver, or cause to be made signed or delivered, any false return of any of the matters specified in the said Schedule, or who shall refuse to answer, or wilfully give a false answer to such questions as aforesaid, shall for every such refusal or wilfully false answer, forfeit a sum not exceeding five pounds nor less than twenty shillings.
