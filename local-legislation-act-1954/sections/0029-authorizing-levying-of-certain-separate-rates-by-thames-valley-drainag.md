@@ -1,13 +1,7 @@
-# Section 29: Authorizing levying of certain separate rates by Thames Valley Drainage Board.
+# Section 29: Authorizing levying of certain separate rates by Thames Valley Drainage Board
 
-Whereas the Thames Valley Drainage Board (in this section referred to as the Board) operates pumping units in certain parts of its district for the purpose of disposing of drainage and flood waters:
-And whereas, for the purpose of meeting the costs of operating and maintaining the said pumping units, the Board desires to define the areas of its district deriving benefit from the operation of the said pumping units, and to make and levy on all rateable property in those areas, during the years ending on the thirty-first day of March, nineteen hundred and fifty-five, the thirty-first day of March, nineteen hundred and fifty-six, and the thirty-first day of March, nineteen hundred and fifty-seven, separate rates, of such amount as will not produce more than would be produced by a uniform rate of twopence in the pound on the capital value of the said rateable property, or its equivalent on the unimproved value or annual value:
-And whereas the Board desires to levy the said separate rates on the said rateable property according to a classification on the basis of the degree of benefit derived from the operation of the said pumping units:
-And whereas it is desirable that provision should be made accordingly:
-Be it therefore enacted as follows:
+*[repealed]*
 
-- **((1))** The Board is hereby authorized and deemed to have been authorized to define from time to time by special order the boundaries of any area of its district which derives benefit from the operation of any of the said pumping units, and similarly to alter the boundaries of any such area.
+## History
 
-- **((2))** The Board is hereby authorized and deemed to have been authorized, for the purpose of operating and maintaining any of the said pumping units, to make and levy during the years ending on the thirty-first day of March, nineteen hundred and fifty-five, the thirty-first day of March, nineteen hundred and fifty-six, and the thirty-first day of March, nineteen hundred and fifty-seven, on all rateable property in any area defined pursuant to subsection one of this section, a separate rate of such amount as will not produce more than would be produced by a uniform rate of twopence in the pound on the capital value of the said rateable property, or its equivalent on the unimproved value or annual value.
-
-- **((3))** The Board is hereby authorized and deemed to have been authorized to classify, from time to time, in accordance with the provisions of section thirty-three of the Land Drainage Act 1908, all lands within any area defined pursuant to subsection one of this section according to the benefit derived from the operation of the said pumping units and all the provisions of that Act relating to the classification of lands for rating purposes shall apply to any classification made under the authority of this subsection.
+- Section 29: repealed, on 10 May 1956, by section 4(2) of the Land Drainage Amendment Act 1956 (1956 No 7).

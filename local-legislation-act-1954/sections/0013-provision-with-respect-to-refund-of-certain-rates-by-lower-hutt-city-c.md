@@ -1,9 +1,7 @@
-# Section 13: Provision with respect to refund of certain rates by Lower Hutt City Council.
+# Section 13: Provision with respect to refund of certain rates by Lower Hutt City Council
 
-Whereas, pursuant to the Rating Act 1925, a valuation list under the system of rating on the annual value was prepared for the City of Lower Hutt as at the fifteenth day of January, nineteen hundred and fifty-two, and subsequently became the valuation roll for that city:
-And whereas certain houses erected in the said city pursuant to the Housing Act 1919 (in this section referred to as the houses) were sold by the State Advances Corporation (in this section referred to as the Corporation) and notification of sale was received by the Lower Hutt City Council (in this section referred to as the Council) during the period commencing on the fifteenth day of January, nineteen hundred and fifty-two, and ending on the thirty-first day of March, nineteen hundred and fifty-two:
-And whereas the Council issued rate demands to the ratepayers concerned in respect of the houses for the year ended on the thirty-first day of March, nineteen hundred and fifty-three, based on the valuations of the houses appearing in the valuation roll:
-And whereas it has now been agreed that the valuations of the houses should be reduced and that the Council should refund to the ratepayers concerned the amount received by way of rates in excess of the amount payable on the reduced valuations:
-Be it therefore enacted as follows:
+*[repealed]*
 
-The Council is hereby authorized and shall be deemed to have been authorized to refund to the ratepayers concerned by means of a deduction upon payment of all rates otherwise due to the thirty-first day of March, nineteen hundred and fifty-five, a total sum of five hundred and fourteen pounds twelve shillings and twopence, being the amount of rates claimed in excess from those ratepayers who acquired houses from the Corporation and of which the notification of sale was received by the Council between the fifteenth day of January, nineteen hundred and fifty-two, and the thirty-first day of March, nineteen hundred and fifty-two.
+## History
+
+- Section 13: repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
