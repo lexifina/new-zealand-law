@@ -1,13 +1,13 @@
-# Section 15: Functions of Board
+# Section 15: Functions of board
 
-The functions of the Board shall be—
+The functions of the board shall be—
 
-- **((a))** To determine the categories of registration:
+- **(a)** to determine the categories of registration:
 
-- **((b))** To receive and consider applications for registration:
+- **(b)** to receive and consider applications for registration:
 
-- **((c))** To direct registration where the conditions of registration have been complied with:
+- **(c)** to direct registration where the conditions of registration have been complied with:
 
-- **((d))** To direct, in accordance with section 24 of this Act, that the name of any person shall be removed from the register:
+- **(d)** to direct, in accordance with section 24, that the name of any person shall be removed from the register:
 
-- **((e))** To exercise such other functions as may be conferred upon it by this Act.
+- **(e)** to exercise such other functions as may be conferred upon it by this Act.

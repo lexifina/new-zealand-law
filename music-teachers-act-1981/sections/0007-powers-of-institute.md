@@ -1,11 +1,15 @@
-# Section 7: Powers of Institute
+# Section 7: Powers of institute
 
-The Institute may—
+The institute may—
 
-- **((a))** Acquire, lease, sell, exchange, or mortgage, for the purposes of the Institute, any real or personal property:
+- **(a)** acquire, lease, sell, exchange, or mortgage, for the purposes of the institute, any real or personal property:
 
-- **((b))** Borrow money for such of the purposes of the Institute as the Council considers desirable:
+- **(b)** borrow money for such of the purposes of the institute as the council considers desirable:
 
-- **((c))** Invest any money in any investment for the time being authorised as a trustee investment by or under section 4 of the Trustee Act 1956:
+- **(c)** invest any money in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds:
 
-- **((d))** Do all things that are reasonably necessary to carry out the purposes of the Institute.
+- **(d)** do all things that are reasonably necessary to carry out the purposes of the institute.
+
+## History
+
+- Section 7(c): substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

@@ -1,3 +1,3 @@
 # Section 6: Registrar
 
-The Council shall appoint a Registrar who shall act as Registrar of the Institute and of the Board.
+The council shall appoint a registrar who shall act as registrar of the institute and of the board.

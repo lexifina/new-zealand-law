@@ -1,35 +1,35 @@
-# Section 9: Rules of Institute
+# Section 9: Rules of institute
 
-- **((1))** The Institute may make, amend, and rescind rules in accordance with section 10 of this Act, and not inconsistent with the provisions of this Act, relating to any of the following matters:
+- **(1)** The institute may make, amend, and rescind rules in accordance with section 10, and not inconsistent with the provisions of this Act, relating to any of the following matters:
 
-  - **((a))** The constitution of the Institute:
+  - **(a)** the constitution of the institute:
 
-  - **((b))** The admission of members of the Institute, and the circumstances under which persons shall cease to be members of the Institute:
+  - **(b)** the admission of members of the institute, and the circumstances under which persons shall cease to be members of the institute:
 
-  - **((c))** The constitution of the Council:
+  - **(c)** the constitution of the council:
 
-  - **((d))** The election, tenure of office, qualifications, and disqualification, of members of the Council and office holders of the Institute:
+  - **(d)** the election, tenure of office, qualifications, and disqualification, of members of the council and office holders of the institute:
 
-  - **((e))** The powers, duties, and functions of the Council and of the office holders, Registrar, and other employees of the Institute:
+  - **(e)** the powers, duties, and functions of the council and of the office holders, registrar, and other employees of the institute:
 
-  - **((f))** The establishment of branches of the Institute, the establishment of branch committees, the definition of the functions, powers, and duties of branch committees, and the rules governing their proceedings:
+  - **(f)** the establishment of branches of the institute, the establishment of branch committees, the definition of the functions, powers, and duties of branch committees, and the rules governing their proceedings:
 
-  - **((g))** The holding of meetings of the Council and of the members of the Institute:
+  - **(g)** the holding of meetings of the council and of the members of the institute:
 
-  - **((h))** The manner of voting at any meeting of the Council, or of the members of the Institute, and at any election:
+  - **(h)** the manner of voting at any meeting of the council, or of the members of the institute, and at any election:
 
-  - **((i))** The use and custody of the common seal of the Institute:
+  - **(i)** the use and custody of the common seal of the institute:
 
-  - **((j))** The classification of members of the Institute and the voting rights of the members in each classification:
+  - **(j)** the classification of members of the institute and the voting rights of the members in each classification:
 
-  - **((k))** The custody, investment, and expenditure of the funds and property of the Institute:
+  - **(k)** the custody, investment, and expenditure of the funds and property of the institute:
 
-  - **((l))** The establishment of scholarships and prizes:
+  - **(l)** the establishment of scholarships and prizes:
 
-  - **((m))** The appointment and removal of members of the Registration Board:
+  - **(m)** the appointment and removal of members of the registration board:
 
-  - **((n))** The procedure of the Registration Board:
+  - **(n)** the procedure of the registration board:
 
-  - **((o))** The regulation and good government of the Institute in all matters within its powers.
+  - **(o)** the regulation and good government of the institute in all matters within its powers.
 
-- **((2))** In making any rules under subsection (1)﻿(f) of this section the Institute may make rules permitting any branch to charge an annual membership fee not exceeding such amount as shall be stated in those rules.
+- **(2)** In making any rules under subsection (1)(f) the institute may make rules permitting any branch to charge an annual membership fee not exceeding such amount as shall be stated in those rules.
