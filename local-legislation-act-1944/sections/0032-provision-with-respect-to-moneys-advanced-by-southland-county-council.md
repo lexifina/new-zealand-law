@@ -1,30 +1,7 @@
-# Section 32: Provision with respect to moneys advanced by Southland County Council for drainage works in the Waimumu Stream Drainage District.
+# Section 32: Provision with respect to moneys advanced by Southland County Council for drainage works in the Waimumu Stream Drainage District
 
-### 1940, No. 16
+*[repealed]*
 
-Whereas by section four of the Local Legislation Act, 1940, the Southland County Council (in this section referred to as the Council) was authorized and empowered to advance to the Drainage Board of the Waimumu Stream Drainage District (in this section referred to as the Drainage Board) a sum not exceeding six hundred pounds for the purpose of carrying out the works of straightening, widening, and deepening the Waimumu Stream in the Waimumu Stream Drainage District (in this section referred to as the Drainage District), and the Drainage Board was authorized and empowered to make and levy in each of the financial years within the period which commenced on the first day of April, nineteen hundred and forty, and ended on the thirty-first day of March, nineteen hundred and forty-three, a separate rate calculated to produce one-third of the amount so advanced:
-And whereas the sum of six hundred pounds authorized to be so advanced was insufficient for the above-mentioned purpose by reason of further moneys being required for additional excavation work, compensation, bridges, protective works, and fencing in relation to the said works:
-And whereas the Council, without having authority at law, has advanced amounts in excess of the amount authorized by the said section four, and there is now owing to the Council, on account of such advances, the sum of five hundred pounds:
-And whereas the Drainage Board, for the purpose of refunding to the Council amounts advanced in excess of the amount authorized as aforesaid, made and levied in the financial year ended on the thirty-first day of March, nineteen hundred and forty-four, a separate rate upon rateable properties in the Drainage District of the same amount and in the same proportions as in the three financial years immediately preceding that year:
-And whereas doubts have arisen as to the validity of the last-mentioned rate and it is desirable that such doubts be removed:
-And whereas the Drainage Board has in hand the sum of fifty pounds five shillings and elevenpence but it is estimated that a further sum of four hundred and fifty pounds is required for the purpose of completing the work and for paying compensation in respect thereof:
-And whereas it is desirable that the Council should be empowered to provide that further sum by way of an advance to the Drainage Board and that the Drainage Board should be empowered to make and levy rates on rateable properties in the Drainage District for the purpose of refunding to the Council the sum of five hundred pounds advanced as aforesaid, together with the said further sum of four hundred and fifty pounds after the same shall have been advanced:
-Be it therefore enacted as follows:—
+## History
 
-- **((1))** The Council is hereby authorized and empowered to advance free of interest from its County Fund to the Drainage Board an amount not exceeding the sum of four hundred and fifty pounds (in addition to the sum mentioned in subsection one of section four of the Local Legislation Act, 1940, and all other sums already so advanced) by paying such sum into the separate bank account kept by the Drainage Board with the Bank of New Zealand at Invercargill and known as the Waimumu Stream Drainage Board Account.
-
-- **((2))** Upon payment by the Council of any sum of money as provided in the last preceding subsection, the Council may charge that sum to the separate account of the riding within which such part of the lands in the Drainage District as are within the County of Southland are situated.
-
-- **((3))** The amounts already paid by the Council by way of advances to the Drainage Board, in so far as those amounts in the aggregate exceed the amount authorized to be so advanced by section four of the Local Legislation Act, 1940, are hereby validated and declared to have been lawfully so paid and shall for all purposes be deemed to have been paid under the authority of this section.
-
-### Ibid, Vol. VII, p. 977
-
-- **((4))** The Drainage Board may, in respect of each of the financial years within the period commenced on the first day of April, nineteen hundred and forty-four, and ending on the thirty-first day of March, nineteen hundred and forty-eight, make and levy on all rateable property in the Drainage District, in manner prescribed by the Land Drainage Act, 1908, and the Rating Act, 1925, a separate rate calculated to produce one-fourth of the total of the amounts advanced and intended to be advanced by the Council under the authority of this section.
-
-- **((5))** The separate rates mentioned in the last preceding subsection may be made and levied in addition to any general rates levied by the Drainage Board during the financial years mentioned in that subsection.
-
-- **((6))** The Drainage Board shall, out of the proceeds of such separate rates, as and when they are received, and out of any other moneys in the Waimumu Stream Drainage Board Account, repay to the Council such amounts as shall from time to time be available for the purpose of repaying the amount paid into the Waimumu Stream Drainage Board Account under the authority of this section until the whole of that amount shall have been repaid.
-
-- **((7))** The separate rate made and levied during the financial year which ended on the thirty-first day of March, nineteen hundred and forty-four, on lands in the Drainage District, is hereby declared to have been lawfully made and levied.
-
-- **((8))** All moneys which shall hereafter be advanced by the Council under the authority of this section shall be expended on works of straightening, widening, and deepening the Waimumu Stream within the Drainage District, and in payment of compensation, and in the erection of protective works or fences in relation to the said works, and on other matters or things reasonably incidental to the said works, and any moneys heretofore advanced by the Council under the authority of section four of the Local Legislation Act, 1940, or of this section, and already expended on any of such works, matters, or things shall be deemed to have been lawfully expended.
+- Section 32: repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
