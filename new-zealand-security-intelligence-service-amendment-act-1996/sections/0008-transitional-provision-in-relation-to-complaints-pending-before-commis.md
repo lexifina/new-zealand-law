@@ -1,0 +1,3 @@
+# Section 8: Transitional provision in relation to complaints pending before Commissioner of Security Appeals
+
+Where any complaint made under section 18 of the New Zealand Security Intelligence Service Act 1969 is pending at the commencement of this Act, the person holding office as the Commissioner of Security Appeals immediately before the commencement of this Act may deal with any such complaint as if this Act had not been passed and as if sections 14 to 24 of the New Zealand Security Intelligence Service Act 1969 and the other enactments repealed by section 7 of this Act were still in force.
