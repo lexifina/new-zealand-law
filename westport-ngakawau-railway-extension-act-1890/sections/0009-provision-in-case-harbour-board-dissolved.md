@@ -1,0 +1,3 @@
+# Section 9: Provision in case Harbour Board dissolved.
+
+In the event of the said Harbour Board being dissolved or ceasing to exist from any cause, all moneys payable to the said Board under this Act shall be paid into the Public Account to the credit of a separate account therein, to be called The Westport Harbour Account, and the Colonial Treasurer may, until other provision is made by Parliament in that behalf, issue and pay the same out of the said account to defray the cost of any of the works or services which the Governor is empowered under the authority of this Act to execute or employ.
