@@ -1,0 +1,5 @@
+# Section 4: Provisions in case of bankruptcy.Ibid., s. 2
+
+- **((1))** Where it is provided by a term in a contract to which a bankrupt is a party that any differences arising thereout or in connection therewith shall be referred to arbitration, the said term shall, if the Official Assignee adopts the contract, be enforceable by or against him so far as relates to any such differences.
+
+- **((2))** Where a person who has been adjudged bankrupt had before the commencement of the bankruptcy become a party to a submission and any matter to which the submission applies requires to be determined in connection with or for the purposes of the bankruptcy proceedings, then, if the case is one to which subsection one of this section does not apply, any other party to the submission or the Official Assignee may apply to the Court having jurisdiction in the bankruptcy proceedings for an order directing that the matter in question shall be referred to arbitration in accordance with the submission, and that Court may, if it is of opinion that, having regard to all the circumstances of the case, the matter ought to be determined by arbitration, make an order accordingly.

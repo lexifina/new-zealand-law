@@ -1,0 +1,3 @@
+# Section 13: Interest on awards.Ibid., s. 11
+
+A sum directed to be paid by an award shall, unless the award otherwise directs, carry interest as from the date of the award and at the same rate as a judgment debt.
