@@ -1,0 +1,5 @@
+# Section 247: Record of convictions on license at discretion of Court.
+
+### 1881, No. 21, sec. 202
+
+Where any licensed person is convicted of any offence against this Act in respect of which a conviction is not required by this Act to be indorsed on the license of the offender, the Court may either pass sentence at once or postpone the same until the Register of Licenses in which the license of the offender is entered, or a copy of the entries therein relating to the license of the offender, certified to be a true copy by the Clerk of the Licensing Committee, is produced to the Court; and, after inspecting the entries therein in relation to the license of the offender, or such copy thereof as aforesaid, the Court shall declare, as part of its sentence, whether it will or will not cause a record of the conviction for such offence to be indorsed on the license of the offender, and, if it decides that such record is to be indorsed, the same shall be indorsed accordingly, for which purpose the license shall be produced to the Court by the offender, and the provisions of paragraphs (*c*) and (*d*) of the last preceding section hereof shall apply.
