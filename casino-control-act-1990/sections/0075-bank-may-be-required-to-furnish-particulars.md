@@ -1,0 +1,3 @@
+# Section 75: Bank may be required to furnish particulars
+
+The manager or other principal officer of a bank in which the holder of a casino licence keeps and maintains an account in relation to the operation of a casino shall, when so required in writing by the Authority, furnish to the Authority a statement of account and any other particulars required by the Authority to be so furnished, including copies of cheques or records relevant to the account; and no liability shall be incurred by the bank or the manager or other principal officer in respect of any breach of trust or otherwise by reason only of the furnishing of any statement or particulars or copies pursuant to this section.

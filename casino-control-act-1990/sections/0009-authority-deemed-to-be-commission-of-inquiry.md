@@ -1,0 +1,7 @@
+# Section 9: Authority deemed to be Commission of Inquiry
+
+- **((1))** The Authority shall, within the scope of its jurisdiction, be deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908, and, subject to the provisions of this Act and of any regulations made under this Act, the provisions of that Act shall apply accordingly.
+
+- **((2))** For the purposes of this section, the power to issue summonses requiring the attendance of witnesses before the Authority or the production of documents, or to do any other act preliminary or incidental to the hearing of any matter by the Authority may be exercised by the chairperson or the secretary of the Authority purporting to act by direction or with the authority of the chairperson.
+
+- **((3))** In addition to its powers under the Commissions of Inquiry Act 1908, the Authority may at any time, if it thinks fit, rehear any matter that has been determined by it.
