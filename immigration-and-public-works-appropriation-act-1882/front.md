@@ -1,0 +1,8 @@
+# Immigration and Public Works Appropriation Act 1882: long title
+
+An Act to appropriate certain Sums of Money for the Purposes of Immigration and Public Works.
+
+MOST GRACIOUS SOVEREIGN,—Whereas by the several Acts of the General Assembly mentioned in the First Schedule to this Act certain sums of money, amounting in the whole to the sum of twenty-one millions seven hundred thousand pounds, have been authorized to be raised by loan; and by the said Acts, and by the several Acts mentioned in the Second Schedule to this Act, various sums of the moneys so to be raised have been authorized to be issued and applied to the several works and services mentioned in the said Acts and the Schedules thereto; and various sums of money, amounting in the whole to the sum of eighteen millions one hundred and fifty-six thousand nine hundred and eighty pounds, have been so issued and applied, as in the first column of the Third Schedule to this Act set forth:
+And whereas it is expedient that a portion of the unexpended balance of the moneys so authorized to be raised, together with other moneys in the Fourth Schedule mentioned, should be appropriated for carrying on the said works and services:We, Your Majesty’s most dutiful and loyal subjects, the House of Representatives of New Zealand, in Parliament assembled, have resolved to grant unto Your Majesty, towards making good the Supply which we have cheerfully granted to Your Majesty in this session of Parliament, the sums hereinafter mentioned, and do therefore most humbly beseech Your Majesty that it may be enacted, and
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
