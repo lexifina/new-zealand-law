@@ -1,3 +1,7 @@
 # Section 3: Exempting Meat Industry Research Institute from liability for payment of rates levied by Waikato County Council
 
-The Meat Industry Research Institute of New Zealand Incorporated (in this section referred to as the Institute) shall be exempt for a period of two years from the thirty-first day of March, nineteen hundred and fifty-nine, from liability for the payment of rates levied by the Waikato County Council under the Rating Act 1925, in respect of that portion of Allotment 316 of the Parish of Kirikiriroa, situated in the County of Waikato, containing six acres and fifteen perches and one-half of a perch, more or less, occupied by the Institute.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).

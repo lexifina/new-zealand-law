@@ -1,7 +1,7 @@
 # Section 23: Amending Waimakariri Harbour Act 1946
 
-- **((1))** Section ten of the Waimakariri Harbour Act 1946, is hereby amended by repealing subsection two and substituting the following subsection:
+*[repealed]*
 
-  - **(“(2))** One-third of the rent received from the buildings known as Hansens Buildings which have become vested in the Corporation under section six hereof, shall, for a period of nine years commencing on the first day of April, nineteen hundred and fifty-eight, be utilised exclusively as a fund for the rebuilding and replacement of the said Hansens Buildings.”
+## History
 
-- **((2))** This section shall be deemed to have come into force on the first day of April, nineteen hundred and fifty-eight.
+- Section 23: repealed (with effect on 1 April 1960), on 25 October 1960, by section 12(3) of the Local Legislation Act 1960 (1960 No 107).

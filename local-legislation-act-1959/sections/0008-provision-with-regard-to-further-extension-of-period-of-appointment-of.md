@@ -1,7 +1,7 @@
 # Section 8: Provision with regard to further extension of period of appointment of Commissioner for County of Matakaoa
 
-- **((1))** Section ten of the Local Legislation Act 1932–33 is hereby amended by repealing subsection eleven, as amended by section ten of the Local Legislation Act 1956, and substituting the following subsection:
+*[repealed]*
 
-  - **(“(11))** The first election of Councillors of the county to be held after the appointment of the Commissioner shall be the election to be held pursuant to the Local Elections and Polls Act 1953, on the third Saturday in November, nineteen hundred and sixty-five.”
+## History
 
-- **((2))** Section ten of the Local Legislation Act 1956 is hereby repealed.
+- Section 8: repealed, on 1 January 1962, by section 2(3) of the Local Elections and Polls Amendment Act 1961 (1961 No 22).
