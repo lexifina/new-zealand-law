@@ -1,0 +1,3 @@
+# Section 15: Penalty on uncovered openings in the footway.
+
+Be it enacted, That if any owner or occupier of premises having iron or wooden rails bars or trap-doors over the areas or openings to any kitchen cellar or other part of a building beneath the surface of the footway, shall neglect to keep the same in repair or shall leave the same open (save at such reasonable times at which coals wood or other things shall be in process of putting down or taking up), so as to endanger persons passing and repassing, shall be liable to a fine of not more than five pounds nor less than forty shillings.

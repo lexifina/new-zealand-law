@@ -1,0 +1,3 @@
+# Section 24: Limits of the town to be set out.
+
+Be it enacted, That the Commissioners for the Repairs of Streets, the Resident Magistrate, where there are no such Commissioners, or any person deputed by them or him, may set out and mark the length and breadth of the footways and carriage-ways, as well as the limits of any town within or to be brought within the operation of this Ordinance, and such Commissioners for the repairs of streets, or Resident Magistrate where there are no such Commissioners, or any person deputed by them or him, shall not be deemed a trespasser by entering upon the property of any person for the purpose of setting out or measuring the limits of the footways carriage-ways or towns within or to be brought within the operation of this Ordinance.

@@ -1,0 +1,3 @@
+# Section 27: Declaring the limits of the Ordinance.
+
+Be it enacted, That the provisions of this Ordinance shall immediately be in force within such limits of the Town of Wellington as marked on the map of the Surveyor-General of the New Zealand Company, as the Lieutenant-Governor, with the advice of the Executive Council, may proclaim; and it shall be lawful for the Lieutenant- Governor, with the advice of the Executive Council, from time to time, by Proclamation in the Government *Gazette*, to specify any further or other limits of towns within which any of the provisions of this Ordinance shall be enforced, upon a requisition to that effect from a majority of the Magistrates of the district in which such town is situate.
