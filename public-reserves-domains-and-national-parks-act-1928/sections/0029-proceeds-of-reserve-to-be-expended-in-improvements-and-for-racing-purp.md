@@ -1,0 +1,3 @@
+# Section 29: Proceeds of reserve to be expended in improvements, and for racing purposes.
+
+All moneys received by the trustees as the rents, issues, and profits of the reserve shall forthwith after receipt by the treasurer or other proper officer of the trustees be paid into such bank as the trustees from time to time appoint to an account to be called The [*Name of racecourse reserve*] Trustees Account, and, after deducting therefrom all necessary expenses incurred in the management of the reserve, be applied in and towards the fencing of the reserve or any part thereof, the erection of stands or pavilions thereon, the cultivation and improvement thereof, and in rendering any part thereof that may be set apart as a racecourse suitable for that purpose.

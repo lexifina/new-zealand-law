@@ -1,0 +1,5 @@
+# Section 99: Trustees of public reserves and members of Domain and National Park Boards may enter into certain contracts with trustees or Boards.
+
+Notwithstanding anything to the contrary in any Act or in any rule of law, it shall be lawful for any person being one of the trustees of a public reserve, or a member of a special Board, or a member of a Domain Board or a National Park Board, to contract with the trustees or Board for the supply of anything to or the doing of any work for the trustees or Board where the payment to be made by or on behalf of the trustees or Board in respect of any such contract does not exceed five pounds in the case of a single contract, or ten pounds altogether in any financial year in the case of two or more contracts:
+
+Provided that in any special case the Audit Office, where application is made to it in that behalf before the contract is made, may authorize payment and receipt of such amount as it thinks fit not exceeding in the aggregate twenty pounds in any financial year in respect of any contract or of two or more contracts.

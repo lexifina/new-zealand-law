@@ -1,0 +1,5 @@
+# Section 13: District Land Registrar not to give effect to dealings not in conformity with trusts.
+
+- **((1))** No District Land Registrar shall without special authority of law register or otherwise give effect under the Land Transfer Act, 1915, to any dealing with any public reserve except in conformity with the trusts upon which such reserve is held for the time being.
+
+- **((2))** The provisions of clauses one, two, three, and five of Appendix I to the Land Transfer Act, 1915, shall apply not only to land set apart or reserved by the Crown as public reserves but also to any other lands being public reserves as defined in this Act, and the notification provided for by the said clause two shall in the case of such other lands be made by the local authority or trustees in which or in whom any such other land is vested, and may be made by its inclusion in any memorandum of transfer of such other land to such local authority or trustees, or in any application to bring any such land under the provisions of the Land Transfer Act, 1915.

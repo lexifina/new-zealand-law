@@ -1,0 +1,5 @@
+# Section 6: Governor-General in Council may in cases of doubt declare land to be public reserve, or define purposes thereof.
+
+- **((1))** If in the opinion of the Governor-General there is any doubt or uncertainty as to whether any land was immediately before the commencement of this Act a public reserve within the meaning of section two of the Public Reserves and Domains Act, 1908, he may by Order in Council declare either that such land as defined in such Order is a public reserve within the meaning of this Act for such purpose or purposes as are stated in such Order, or that it is not a public reserve; and every such Order shall have effect according to its tenor.
+
+- **((2))** The Governor-General may (except where a reserve is given or dedicated by or pursuant to a deed of trust or a will) in like manner define the purpose to which any public reserve (whether reserved or set apart before or after the commencement of this Act) shall be dedicated in any case where doubt exists as to such purpose.

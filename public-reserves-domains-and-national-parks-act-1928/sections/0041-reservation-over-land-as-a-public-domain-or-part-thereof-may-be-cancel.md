@@ -1,0 +1,5 @@
+# Section 41: Reservation over land as a public domain or part thereof may be cancelled.
+
+- **((1))** The Governor-General may from time to time by Order in Council, but subject to compliance with the requirements of subsection two of section seven hereof, declare that the land comprised in a public domain or part thereof shall cease to be subject to this Part of this Act, and declare either that such land shall be a public reserve for the purposes of Part I of this Act, or Crown land available for disposal by way of sale for cash under the Land Act, 1924; and every such Order shall take effect according to the tenor thereof.
+
+- **((2))** A sum or sums equal to the moneys paid to the credit of the Land for Settlements Account as proceeds of the sale of lands pursuant to the authority conferred by the last preceding subsection shall as directed by the Minister, and without further appropriation than this section, be paid out of that account for the purpose of purchasing lands to be held as public domains or as part of existing domains, or for the improvement and development of domains.

@@ -1,0 +1,5 @@
+# Section 88: Board may provide accommodation for tourist traffic.
+
+- **((1))** The Board may establish or provide or assist in the establishment or provision by persons or companies of huts, hostels, accommodation-houses, and other buildings and conveniences, and may let or lease any such buildings or conveniences on such terms and conditions as the Board with the approval of the Minister thinks fit, or the Board may itself control, carry on, or conduct any such buildings or conveniences; and the Board may establish and maintain recreation-grounds within such parts of the park as it may from time to time decide; and for the use of any such buildings, conveniences, or recreation-grounds, or in connection therewith the Board with the approval of the Minister may make such charges as it from time to time determines.
+
+- **((2))** For the purpose of facilitating the provision of any such buildings or conveniences by persons or companies the Board may with the consent of the Minister and subject to such terms and conditions as he approves lease any lands within the park as sites for such buildings or conveniences.
