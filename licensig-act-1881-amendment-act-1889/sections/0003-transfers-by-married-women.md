@@ -1,0 +1,3 @@
+# Section 3: Transfers by married women.
+
+Notwithstanding anything contained in the said Act, every married woman who is at present the holder of a license (except a packet license, a wholesale license, or a conditional license) shall, until the thirty-first day of March, one thousand eight hundred and ninety, be deemed to be a *feme sole* for the purpose of holding such license, and a valid and effectual transfer of the license held by any such married woman may be made at any time before the said thirty-first day of March, one thousand eight hundred and ninety, under the provisions of the said Act, and such transfer shall confer upon the transferee all the privileges and impose upon him all the duties, obligations, and liabilities of a licensed person.
