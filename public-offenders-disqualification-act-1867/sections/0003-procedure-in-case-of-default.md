@@ -1,0 +1,3 @@
+# Section 3: Procedure in case of default.
+
+After the passing of this Act whenever it shall appear to the Auditor that any public money has been expended used or taken by any person for any other purpose than the public service he shall at once report the same to the Attorney-General and thereupon it shall be the duty of the Attorney-General to commence a criminal prosecution or if it shall seem to him fit to issue his fiat for a writ of *capias ad respondendum* as provided by the sixth section of The Crown Debts Act 1866 with or without such endorsement as in the same section is specified against the person so reported as having wrongfully expended used or taken such money and shall continue and carry on such prosecution or suit in due course of law.
