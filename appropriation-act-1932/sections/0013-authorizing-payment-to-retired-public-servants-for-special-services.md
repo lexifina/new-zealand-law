@@ -1,0 +1,3 @@
+# Section 13: Authorizing payment to retired public servants for special services.
+
+Notwithstanding anything to the contrary in section thirty-three of the Public Service Superannuation Act, 1927, it shall be and be deemed to have been lawful to pay out of the Public Service Superannuation Fund to Walter Newton, Esquire, late Secretary for Labour, the full amount of his retiring-allowance under that Act in respect of the period for which he has heretofore received or may hereafter receive (during the current financial year) payments from Government funds for services rendered to the Government as Conciliation Commissioner appointed under the Industrial Conciliation and Arbitration Act. 1925.
