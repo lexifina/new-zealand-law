@@ -1,0 +1,13 @@
+# Section 41: New section 215A inserted
+
+The principal Act is amended by inserting, after section 215, the following section:
+
+## “215A: Offences in relation to certain detained goods
+
+- **(“(1))** Every person commits an offence who, having custody of goods pursuant to section 166F(1), acts in breach of any requirement of or imposed pursuant to section 166F(2) or (3).
+
+- **(“(2))** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
+
+- **(“(3))** Every person commits an offence who, without the permission of the Chief Executive, takes or carries away or otherwise converts to his or her own use goods to which section 166F(2) and (3) applies.
+
+- **(“(4))** Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 12 months, or to a fine not exceeding an amount equal to 3 times the value of the goods to which the offence relates.”
