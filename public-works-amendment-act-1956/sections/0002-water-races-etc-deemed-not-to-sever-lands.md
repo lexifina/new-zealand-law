@@ -1,0 +1,5 @@
+# Section 2: Water races, etc., deemed not to sever lands
+
+Section one hundred and twenty-five of the principal Act is hereby amended by adding the following subsection:
+
+- **(“(11))** For the purposes of this Act, where any piece of the land of any owner is separated from any other piece of the land of that owner by only a drain, water race, or stream, whether natural or artificial, of which the ownership or control is vested in another person or local or public authority or the Crown, the first-mentioned piece of land shall not on that account, or on account of any reserve along the banks thereof, be deemed to be without any existing access by road, street, or private street, or to be without any frontage to an existing road, street, or private street, if that other piece of land has such access or frontage and if a permanent right of way for persons, vehicles, machinery, goods, and stock between the two pieces of land across that drain, race, stream, or reserve is held by the owner of the land and will run with the land.”
