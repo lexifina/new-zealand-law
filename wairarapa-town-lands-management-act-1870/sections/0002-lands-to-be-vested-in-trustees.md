@@ -1,0 +1,3 @@
+# Section 2: Lands to be vested in Trustees.
+
+All the estate and interest of the said Charles Rooking Carter in the lands and hereditaments described in the Schedules A and B shall upon the passing of this Act be divested and the same lands shall be and they are hereby vested in Henry Humphrey Jackson Samuel Moles and Moritz Hirschberg all of Greytown and in Alfred William Renall Joseph Masters and Robert Hare all of Masterton as joint tenants in fee-simple all of whom as well as any future Trustees of the said lands and hereditaments under the provisions of this Act are hereinafter called the Trustees.
