@@ -1,0 +1,6 @@
+# Section 9: If Crown resume land for public purpose under authority of general or special Act, then, notwithstanding Proclamation under Public Works Act, no compensation payable otherwise than as provided in enabling Act.
+
+Section eleven of The Public Works Act 1882 Amendment Act, 1885, is hereby repealed, and the following is enacted in lieu thereof:—
+
+In any case where the Queen or the Governor may have been or may hereafter be entitled to resume or take possession of land under the authority of any Act of the General Assembly, then, notwithstanding the issue of a Proclamation under the principal Act, or any Act thereby repealed, or any Act repealed by The Public Works Act, 1876, taking such land for any public purpose, and notwithstanding that any special provisions contained in such authorising Act as to the resumption or taking of such land may not have been complied with, no compensation shall be paid or payable in respect thereof otherwise than as may be specially provided in the Act by virtue of which the Queen or the Governor, or any person on behalf of the Queen or the Governor, is entitled to resume or take possession as aforesaid:
+Provided such Proclamation shall have been issued during the currency of such authority.

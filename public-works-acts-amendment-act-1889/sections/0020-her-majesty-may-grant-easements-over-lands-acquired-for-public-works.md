@@ -1,0 +1,3 @@
+# Section 20: Her Majesty may grant easements over lands acquired for public works.
+
+Her Majesty in the case of unopened railways, or the New Zealand Railway Commissioners in the case of opened railways, may from time to time grant to any person any easement in, upon, through, over, or under any land taken or acquired for a public work, subject to such conditions and payment of rent as Her Majesty or the New Zealand Railway Commissioners respectively shall think fit, and subject to revocation without compensation, at any time when the service of the public requires it, and subject also to immediate revocation in case of the breach of any conditions under which such easement was granted.
