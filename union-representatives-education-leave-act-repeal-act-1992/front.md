@@ -2,4 +2,4 @@
 
 An Act to repeal the Union Representatives Education Leave Act 1986, and to make provision incidental thereto
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Be it enacted by the Parliament of New Zealand as follows:
