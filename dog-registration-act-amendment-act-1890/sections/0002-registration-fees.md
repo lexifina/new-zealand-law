@@ -1,0 +1,3 @@
+# Section 2: Registration fees.
+
+Notwithstanding anything contained in The Dog Registration Act, 1880, or The Dog Registration Act Amendment Act, 1882, any shepherd or drover not being a resident of any borough or town district, or any farmer, shall, upon making the declaration prescribed in the Schedule hereto, be entitled to have any number of sheep-or cattle-dogs not exceeding three registered upon payment of a fee not exceeding two shillings and sixpence each; and, if any such declaration be false or untrue, the person wilfully making such false declaration shall be liable to a penalty not exceeding twenty pounds, or to imprisonment for any period not exceeding one month.
