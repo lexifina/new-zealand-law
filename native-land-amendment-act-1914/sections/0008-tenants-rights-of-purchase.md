@@ -1,0 +1,3 @@
+# Section 8: Tenants’ rights of purchase.
+
+The rights conferred by section one hundred and ten of the amending Act of 1913 upon tenants of land acquired by the Crown of acquiring the reversion of such land shall not be exercisable in respect of any land by the tenant thereof under any lease which the Minister of Lands has determined or may determine under the provisions of section three hundred and seventy-five of the principal Act, and shall not be exercisable in any case unless and until the Commissioner of Crown Lands shall have notified such tenant in writing that such right has become exercisable.

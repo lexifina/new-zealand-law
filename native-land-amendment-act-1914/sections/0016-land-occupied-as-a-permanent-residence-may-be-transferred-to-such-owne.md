@@ -1,0 +1,5 @@
+# Section 16: Land occupied as a permanent residence may be transferred to such owner.
+
+- **((1.))** Where any land is vested in a District Maori Land Board with power of sale or lease and any part of such land is occupied as a permanent residence by any Native owner of such land the Board may, if satisfied that such Native owner would on a partition of the block be entitled to the land so occupied by him, transfer to such owner in fee-simple the land so occupied, together with such adjoining land in his exclusive occupation as shall appear just, but the land so transferred shall not exceed in value the value of the interest to which such owner would be entitled on partition, and his interest in the remainder of the block shall by such transfer be reduced by the unimproved value of the land so transferred or be deemed to be extinguished, as the case may be.
+
+- **((2.))** Any land transferred under this section shall be inalienable, except with the consent of the District Maori Land Board.
