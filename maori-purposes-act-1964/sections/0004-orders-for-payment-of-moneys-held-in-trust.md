@@ -1,3 +1,7 @@
 # Section 4: Orders for payment of moneys held in trust
 
-Subsection (1) of section 32 of the principal Act is hereby amended by inserting, after the words Public Service, the words or any body corporate under Part XXII of this Act.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 1 July 1993, by section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
