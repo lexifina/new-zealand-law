@@ -1,0 +1,3 @@
+# Section 131: Notice to be given by defendant of intention to defend action in Magistrate’s Court.
+
+In an action in a Magistrate’s Court for the recovery of tax, if the summons is served on the defendant at least thirty days before the day appointed for hearing, then unless within the time limited by law for filing a notice of intention to defend an action in that Court notice of that intention is duly filed by or on behalf of the defendant, judgment shall be given for the amount claimed and costs without allowing any defence, and without it being necessary for the Commissioner or any one on his behalf to appear in Court or to prove the liability of the defendant.

@@ -1,0 +1,3 @@
+# Section 94: Special provisions with respect to income of banking companies.
+
+Notwithstanding anything to the contrary in this Act, the taxable income of a banking company shall in each year be deemed to be a sum equal to thirty shillings in every hundred pounds of the average of its total assets and liabilities for the four quarters of the year according to the sworn statements published in the *Gazette* as required by law, less an amount equal to the income derived by the banking company during that year as interest on debentures issued under the New Zealand Loans Amendment Act, 1915, and income-tax shall be payable accordingly.

@@ -1,0 +1,3 @@
+# Section 41: Unimproved value, as shown on district valuation roll, to be adopted for purposes of this Act.
+
+Subject to the following provisions of this Part of this Act, if the unimproved value of any land appears on the district valuation roll in force under the Valuation of Land Act, 1908, on the thirty-first day of March in the year preceding the year of assessment, whether in the name of the taxpayer or of any predecessor in title, trustee, or other person, the unimproved value so appearing on that roll shall be deemed and be taken to be the unimproved value of that land on that day for the purposes of this Act.

@@ -1,0 +1,3 @@
+# Section 102: In certain cases Commissioner may treat person carrying on business in New Zealand as agent of other person carrying on business out of New Zealand.
+
+When the Commissioner is satisfied that any person carrying on business in New Zealand (herein called the agent) is so far under the control of any person carrying on business out of New Zealand (herein called the principal) that the relation between them is in effect that of agent and principal, he may treat the business carried on in New Zealand as that of the principal, and as being carried on by the agent on his behalf, and may require returns to be made, and may make assessments accordingly, and the principal and agent shall be liable for income-tax accordingly.

@@ -1,0 +1,3 @@
+# Section 43: Where unimproved value shown on subsidiary valuation roll, such value to be adopted.
+
+Notwithstanding anything hereinbefore contained, if the unimproved value of any land appears on the subsidiary roll in force under the Land for Settlements Act, 1908, on the thirty-first day of March in the year preceding the year of assessment, whether in the name of the taxpayer or of any predecessor in title, trustee, or other person, the unimproved value so appearing on that roll shall be deemed and taken to be the unimproved value of that land on that day for the purposes of this Act in lieu of the value appearing on the district valuation roll.

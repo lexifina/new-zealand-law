@@ -1,0 +1,5 @@
+# Section 46: Taxpayer’s own valuation of unimproved value may be accepted in certain cases.
+
+- **((1.))** Notwithstanding anything contained in this Part of this Act, if any taxpayer, in any return made by him for the purposes of land-tax, estimates, for the purposes of this section, any land owned by him as of an unimproved value in excess of the unimproved value computed in accordance with this Act and appearing in the district valuation roll in force on the thirty-first day of March preceding the year of assessment, and in excess of the unimproved value (if any) appearing on the subsidiary roll in force on that day, the value so stated in the return shall be deemed to be the unimproved value of the land on the thirty-first day of March preceding the year of assessment, and land-tax shall be assessed accordingly.
+
+- **((2.))** For the purpose of the compulsory taking of land under the Land for Settlements Act, 1908, any such return shall for a period of twelve months after the date thereof have the same effect as if the unimproved value so stated therein appeared in the subsidiary roll for the time being in force.

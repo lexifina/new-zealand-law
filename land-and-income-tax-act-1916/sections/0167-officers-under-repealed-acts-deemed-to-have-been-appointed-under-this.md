@@ -1,0 +1,3 @@
+# Section 167: Officers under repealed Acts deemed to have been appointed under this Act.
+
+The Commissioner of Taxes, Deputy Commissioner of Taxes, and all other officers holding office at the commencement of this Act under the Land and Income Assessment Act, 1908, shall be deemed to have been duly appointed to the like offices under this Act, and to have duly taken the oath of office required by this Act, and for all purposes whatever the office of Commissioner of Taxes under this Act shall be deemed to be the same office as that of the Commissioner of Taxes under the Land and Income Assessment Act, 1908.

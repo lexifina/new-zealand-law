@@ -1,0 +1,3 @@
+# Section 23: Commissioner may amend assessment on objection. Objection may, on application of objector, be submitted to Stipendiary Magistrate.
+
+The Commissioner shall consider all such objections, and may alter the assessment pursuant thereto; but an objection which is not allowed by the Commissioner shall, if the objector so desires, be heard and determined in a Magistrate’s Court, before a Stipendiary Magistrate alone; and the Court shall for the purpose of hearing and determining the objection, whatever the amount involved, have all the powers vested in it in its ordinary civil jurisdiction as if in an action between the objecting taxpayer and the Commissioner.

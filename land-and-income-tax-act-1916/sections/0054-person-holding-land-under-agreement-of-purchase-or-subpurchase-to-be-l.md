@@ -1,0 +1,3 @@
+# Section 54: Person holding land under agreement of purchase or subpurchase to be liable for ordinary land-tax in respect thereof.
+
+For the purposes of ordinary land-tax every agreement for the purchase or subpurchase of any estate or interest in land, whether made before or after the passing of this Act, shall, while it remains in force, have the same operation as if it had been carried into effect by a conveyance or transfer of that estate or interest; and the purchaser or subpurchaser, or any person claiming through or under him, shall be deemed to be the owner of that estate or interest, and shall be liable to ordinary land-tax thereon accordingly.

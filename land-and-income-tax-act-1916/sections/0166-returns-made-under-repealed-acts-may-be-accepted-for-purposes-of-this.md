@@ -1,0 +1,3 @@
+# Section 166: Returns made under repealed Acts may be accepted for purposes of this Act.
+
+All returns which have, before the commencement of this Act, been made in respect of land owned on the thirty-first day of March, nineteen hundred and sixteen, or in respect of income derived during the year ending on that day, in accordance with the provisions of any enactment hereby repealed, shall be deemed to have been also made under this Act, and may be accepted and acted upon by the Commissioner accordingly; but the Commissioner may, so far as he thinks necessary, require all persons to make further returns in respect of that land or income under this Act.
