@@ -1,0 +1,3 @@
+# Section 4: Indemnity to Sheriffs &c.
+
+No Sheriff Deputy Sheriff Bailiff or other Officer who may at any time heretofore have carried or conveyed any person to gaol or prison under and by virtue of any writ process or attachment whatsoever without waiting such period of four-and-twenty hours as aforesaid before carrying or conveying such person to gaol or prison shall be liable to any prosecution action suit or other proceeding whatsoever which has or might have arisen or accrued against any such Sheriff Deputy Sheriff Bailiff or other officer as aforesaid for or by reason of the premises nor to any costs or expenses claims or demands whatsoever in respect thereof or in relation thereto.
