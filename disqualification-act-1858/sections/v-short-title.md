@@ -1,0 +1,3 @@
+# Section V: Short Title.
+
+The Short Title of this Act shall be The Disqualification Act, 1858.

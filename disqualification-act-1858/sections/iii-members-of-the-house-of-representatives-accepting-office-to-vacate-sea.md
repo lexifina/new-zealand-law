@@ -1,0 +1,3 @@
+# Section III: Members of the House of Representatives accepting office to vacate seat.
+
+If any Member of the House of Representatives, or the Superintendent of any Province, or any Member of a Provincial Council shall hereafter accept any such office of emolument or place of profit, during such time as he shall be a Member of the said House, or the Superintendent of a Province, or a Member of a Provincial Council, his seat as a Member, or his office as Superintendent respectively, shall thereby become vacant, and a Writ shall issue for a new election in the same manner as though such Member or Superintendent had resigned his said seat or office.
