@@ -1,0 +1,3 @@
+# Section 10: District Land Registrar to enter memorial of Public Trustee’s title.
+
+It shall be the duty of the District Land Registrar of the district under The Land Transfer Act, 1885, in which the land referred to in section nine is situated, forthwith after the passing of this Act, to enter a memorial to be signed by him in the register upon the folium constituted by the Crown grant or other instrument of title of such land, stating that by the principal Act and this Act such land is vested in fee-simple in the Public Trustee; and the District Land Registrar shall, if the Public Trustee requires him, issue certificates of title to the Public Trustee for such land.
