@@ -1,0 +1,3 @@
+# Section 11: Award may be registered against land.
+
+The instrument containing the agreement between the Public Trustee and the adjoining owner as to the amount to be contributed by such owner as aforesaid, or a copy of the award of the Compensation Court in such cases where an award is obtained under the Public Works Act, may be registered against the title of the land in respect of which the agreement is made or the award is delivered, and such amount shall be a charge against such land until the whole of the moneys due thereunder shall be paid, and shall take precedence of any mortgage registered against such lands after the passing of this Act.
