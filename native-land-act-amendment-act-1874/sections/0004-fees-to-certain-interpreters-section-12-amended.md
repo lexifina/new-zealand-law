@@ -1,0 +1,4 @@
+# Section 4: Fees to certain interpreters. Section 12 amended.
+
+So much of the twelfth section of the said Act as provides that the salaries payable to interpreters shall be appropriated by the General Assembly shall be deemed and construed to be limited to such interpreters acting as Clerk or Secretary to a Judge of the Court as may have been or may be appointed under the eleventh section of the said Act.
+And to all other interpreters appointed under the twelfth section of the said Act there shall be payable by the person or persons liable to pay the same, for any work done by such interpreters in their official capacity, such fees as may from time to time be fixed by regulations to be made by the Governor in Council, who may also from time to time similarly diminish increase abolish or vary any such fees.
