@@ -1,0 +1,3 @@
+# Section 5: Rights of local authorities in respect of fire insurance.
+
+Notwithstanding anything to the contrary expressed or implied in any mortgage, where any money is advanced by any local authority under the principal Act for the purpose of enabling a building to be erected, any fire insurance policy in respect of that building shall be in the name of the local authority, and in the event of the building being destroyed or damaged by fire the local authority shall be entitled to receive the insurance-moneys and the provisions of paragraph five of the Fourth Schedule to the Land Transfer Act, 1915, shall apply in respect of those moneys as if the advance were secured by a mortgage under that Act.
