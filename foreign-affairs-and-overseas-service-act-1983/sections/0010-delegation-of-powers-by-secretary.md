@@ -1,0 +1,41 @@
+# Section 10: Delegation of powers by Secretary
+
+- **((1))** Subject to subsection (2) of this section, the Secretary may from time to time, by writing under the Secretary’s hand, either generally or particularly, and either unconditionally or subject to any conditions the Secretary thinks fit, delegate to such officer or officers or employee or employees of the Ministry as the Secretary thinks fit all or any of the powers exercisable by the Secretary under this Act or any other enactment, including any power delegated to the Secretary under this Act.
+
+- **((2))** The Secretary shall not—
+
+  - **((a))** Delegate the power of delegation conferred on the Secretary by subsection (1) of this section; or
+
+  - **((b))** Without the written consent of the Minister delegate any power delegated to the Secretary by the Minister; or
+
+  - **((c))** Without the written consent of the State Services Commission, delegate any power delegated to the Secretary under the State Services Act 1962.
+
+- **((3))** Subject to—
+
+  - **((a))** The conditions (if any) subject to which any power was delegated under subsection (1) of this section; and
+
+  - **((b))** Any general or special directions given by the Secretary,—
+
+  every person to whom any powers are delegated under subsection (1) of this section may exercise those powers in the same manner and with the same effect as if they had been conferred on that person directly and not by delegation.
+
+- **((4))** A delegation under this section may be ??de to—
+
+  - **((a))** A specified officer or employee of the Ministry:
+
+  - **((b))** The holder for the time being of a specified office in the Ministry:
+
+  - **((c))** Officers or employees of the Ministry of any specified class or classes:
+
+  - **((d))** The holders for the time being of any specified offices, or class or classes of office, in the Ministry.
+
+- **((5))** Every delegation under subsection (1) of this section shall be revocable at will, and until revoked shall continue in force according to its tenor; and if the Secretary by whom it was made ceases to hold office, it shall continue to have effect as if made—
+
+  - **((a))** By the Secretary for the time being; or
+
+  - **((b))** if there is no Secretary for the time being, by the person for the time being acting under section 7(3) of this Act.
+
+- **((6))** In the absence of proof to the contrary, where any person purports to act pursuant to a delegation under subsection (1) of this section, the action concerned shall be deemed to be presumed to be in accordance with that delegation.
+
+- **((7))** No delegation under subsection (1) of this section shall affect or prevent the exercise of any power by the Secretary.
+
+- **((8))** This section shall apply to all members of the overseas service as if each were an officer of the Ministry holding a specified office in the Ministry.
