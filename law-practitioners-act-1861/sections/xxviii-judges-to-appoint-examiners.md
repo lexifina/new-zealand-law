@@ -1,0 +1,3 @@
+# Section XXVIII: Judges to appoint examiners.
+
+For the purpose of facilitating the examination and enquiry respecting the previous admission or the service as Clerk of any person and of his fitness and competency to act as a Solicitor the Judges of the Court shall have power from time to time to appoint either themselves or some one of them either alone or in conjunction with some other persons or person or to appoint some other persons only such as they may think fit to be Examiners and to give the Certificates that any person applying for admission as a Solicitor has satisfactorily passed an examination for the purposes hereinbefore mentioned.

@@ -1,0 +1,3 @@
+# Section XVII: No Solicitor to have more than two Clerks.
+
+No Solicitor shall have more than two Clerks at one and the same time bound by such contract in writing as aforesaid to serve him as Clerks and no Solicitor shall have or retain any Clerk bound by contract in writing as aforesaid after such Solicitor shall have discontinued or left off practising as or carrying on the business of a Solicitor nor whilst such Solicitor shall be retained or employed as a Clerk by any other Solicitor and service by any Clerk under articles to a Solicitor during any part of the time that such Solicitor shall be so employed as Clerk by any other Solicitor shall not be deemed or accounted good service under such articles.

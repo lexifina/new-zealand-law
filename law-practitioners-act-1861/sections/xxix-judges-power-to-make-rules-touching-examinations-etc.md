@@ -1,0 +1,3 @@
+# Section XXIX: Judges’ power to make rules touching examinations etc.
+
+The Judges shall also have power from time to time to make such General Rules and Regulations touching such examination and touching the evidence of previous admission and of service as a Clerk and of character and touching any other matters relating to the admission and enrolment of Solicitors as the Judges may think fit which Rules and Regulations shall prescribe examinations in Law and general knowledge including a competent knowledge of the Latin tongue Provided always that no examination shall be required in general knowledge until the Rules prescribing the same shall have been made and published for six months previously to such examination.

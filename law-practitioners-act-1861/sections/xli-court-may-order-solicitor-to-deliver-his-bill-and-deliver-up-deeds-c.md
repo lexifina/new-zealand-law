@@ -1,0 +1,3 @@
+# Section XLI: Court may order Solicitor to deliver his bill and deliver up deeds &c.
+
+It shall be lawful for the said Court or Judge in the same cases in which they are respectively authorised to refer a bill which has been so as aforesaid delivered or left to make such order for delivery by the Solicitor or the Executor Administrator or Assignee of any Solicitor of such bill as aforesaid and for the delivery up of deeds documents or papers in his possession custody or power or otherwise touching the same in the same manner as has heretofore been made as regards Solicitors by such Court or Judge respectively where any such business had been transacted in the Court.

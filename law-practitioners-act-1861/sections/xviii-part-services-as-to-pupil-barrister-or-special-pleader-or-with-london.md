@@ -1,0 +1,3 @@
+# Section XVIII: Part services as to pupil Barrister or Special Pleader or with London Agent may be allowed for.
+
+In the calculation of the time of actual service of a Clerk to an Attorney or Solicitor in England or Wales any period of time during which the Clerk may have been employed as Pupil of a Barrister or certificated Special Pleader in England or Wales or as Clerk to the London Agent of such Attorney or Solicitor and which by the law of England would be allowed as good service for a part of the term contracted for shall be taken into consideration and allowed for the purposes of this Act.

@@ -1,0 +1,3 @@
+# Section XXXII: Application for striking Solicitor off the Roll for defect in articles &c to be made within twelve months of admission.
+
+No person who has been admitted and enrolled shall be liable to be struck off the Roll for or on account of any defect in the articles of Clerkship or in his service under such articles or in his admission and enrolment unless the application for striking him off the Rolls be made within twelve months from the time of his admission and enrolment or within twelve months after the passing of this Act provided that such articles service admission or enrolment be without fraud and such person shall have been qualified to be admitted according to the Law for the time being in force.

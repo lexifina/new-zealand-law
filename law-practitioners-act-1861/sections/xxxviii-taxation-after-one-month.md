@@ -1,0 +1,3 @@
+# Section XXXVIII: Taxation after one month.
+
+In case no such application as aforesaid shall be made within such month as aforesaid then it shall be lawful for such reference to be made as aforesaid either upon the application of the Solicitor or the Executor Administrator or Assignee of the Solicitor whose bill may have been so as aforesaid delivered or left or upon the application of the party chargeable by such bill with such directions and subject to such conditions as the Judge making such reference shall think proper and such Judge may restrain such Solicitor or the Executor Administrator or Assignee of such Solicitor from commencing or prosecuting any action touching such demand pending such reference upon such terms as shall be thought proper.

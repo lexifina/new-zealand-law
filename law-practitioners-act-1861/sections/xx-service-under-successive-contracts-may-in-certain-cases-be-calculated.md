@@ -1,0 +1,3 @@
+# Section XX: Service under successive contracts may in certain cases be calculated.
+
+In calculating the whole or any portion of the time of service of any Clerk in England or Wales Ireland Scotland Australia or Tasmania for the purpose of this Act any time which such Clerk may have served under a second or other subsequent contract of service to any Attorney Solicitor Writer or Proctor and which might have been allowed by the law of such country as good service for the purpose of the Clerk being admitted as an Attorney Solicitor Writer or Proctor in such country shall be taken into consideration and allowed.

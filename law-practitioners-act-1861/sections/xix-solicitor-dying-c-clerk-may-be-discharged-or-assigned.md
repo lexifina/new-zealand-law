@@ -1,0 +1,3 @@
+# Section XIX: Solicitor dying, &c., Clerk may be discharged or assigned.
+
+If any Solicitor to or with whom any such Clerk shall be so bound shall die before the expiration of the term for which such Clerk shall be bound or shall discontinue or leave off practice as a Solicitor or if such contract shall by mutual consent of the parties be cancelled or in case such Clerk shall be legally discharged before the expiration of such term by any Rule or Order of the Court such Clerk may in any of the said cases by another contract in writing be bound to serve as Clerk to any other practising Solicitor during the residue of the said term and service under such second or other contract shall be deemed and taken to be good and effectual.

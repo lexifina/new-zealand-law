@@ -1,0 +1,3 @@
+# Section XXVI: If Court or Judge satisfied Oaths to be administered and person admitted.
+
+If the Court or the said Judge thereof shall be satisfied by such examination and enquiry or by a Certificate of Examiners such as hereinafter mentioned that such person is duly qualified and competent to act as a Solicitor of the Court the Court or Judge shall administer or cause to be administered to such person the Oaths herein prescribed and after such Oaths shall have been taken shall cause such person to be admitted and his name to be enrolled as a Solicitor of such Court which admission shall be in writing signed by the Judges or a Judge of the said Court.
