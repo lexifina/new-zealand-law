@@ -1,0 +1,3 @@
+# Section 15: Validating payment to retired Civil servants for services on a Commission of Inquiry.
+
+Notwithstanding anything in the Public Service Classification and Superannuation Act, 1908, or any other Act, payment may be made to Charles Ranken Vickerman, Esquire, and William Charles Kensington, Esquire, of sums equal to the amounts deducted from their superannuation allowances under the said Act in respect of the fees received or receivable by them respectively for services rendered to the Government while acting under the Commissions of Inquiry Act, 1908, to inquire and report on certain matters in connection with the Wairau and the Waikato Rivers or either of those rivers.

@@ -1,0 +1,6 @@
+# Section 27: Validating raising of amount in excess of £16,000,000 under Finance Act, 1916.
+
+Whereas by section thirty-five of the Finance Act, 1916, the Minister of Finance was empowered to raise moneys not exceeding in the whole the sum of sixteen million pounds:
+And whereas by section thirty-six of the said Act the Postmaster-General was empowered to issue war-loan certificates for the purpose of facilitating the raising of the said moneys, provided, amongst other things, that the total amount represented by the said certificates and not redeemed, together with the amount represented by outstanding debentures or other securities issued in respect of moneys authorized to be raised as aforesaid, should not exceed the said sum of sixteen million pounds:
+And whereas it has been ascertained that the total amount of such moneys which has been raised, and which is represented by the certificates, debentures, or other securities aforesaid, exceeds the said sum of sixteen million pounds:
+It is hereby enacted that the amount so raised in excess shall be deemed to have been authorized by the said Finance Act, and securities may be issued and all things necessary may be done in respect of the said excess as though such excess had formed part of the said sum of sixteen million pounds.

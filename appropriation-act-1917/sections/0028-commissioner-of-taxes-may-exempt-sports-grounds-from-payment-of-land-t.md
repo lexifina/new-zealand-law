@@ -1,0 +1,3 @@
+# Section 28: Commissioner of Taxes may exempt sports-grounds from payment of land-tax and income-tax.
+
+Notwithstanding anything to the contrary in the Land and Income Tax Act, 1916, or the Finance Act, 1917, the Commissioner of Taxes may, in his discretion, exempt any society or association of persons from payment of land-tax and income-tax, either in whole or in part, in respect of land or the income derived from land used as grounds for the purposes of cricket or football or other athletic sports if he is satisfied that the revenues derived from such grounds have suffered, in consequence of the war, to such an extent as to make the payment of the said taxes a hardship.
