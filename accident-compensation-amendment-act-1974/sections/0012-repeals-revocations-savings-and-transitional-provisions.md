@@ -1,0 +1,21 @@
+# Section 12: Repeals, revocations, savings, and transitional provisions
+
+- **((1))** The enactments specified in the First Schedule to this Act are hereby repealed on the 1st day of April 1975.
+
+- **((2))** The regulations and order specified in the Second Schedule to this Act are hereby revoked on the 1st day of April 1975.
+
+- **((3))** Section 1 of the Criminal Injuries Compensation Act 1963 is hereby repealed on the 1st day of April 1975 or on the date of the passing of the Penal Institutions Amendment Act 1975, whichever is the later.
+
+- **((4))** The enactments, regulations, and order repealed or revoked by subsections (1) and (2) of this section, so far as they were in force immediately before the commencement of this section, shall continue (notwithstanding their repeal or revocation by this section) to apply to all rights, duties, liabilities, obligations, powers, conditions, exceptions, and limitations thereunder existing immediately before the commencement of this section as if they had not been repealed or revoked, except that, in relation to any such rights, duties, liabilities, obligations, powers, conditions, exceptions, and limitations,—
+
+  - **((a))** The functions vested in the Crimes Compensation Tribunal established under the Criminal Injuries Compensation Act 1963 shall, as from the commencement of this section, be exercised by the Accident Compensation Commission in place of the Crimes Compensation Tribunal:
+
+  - **((b))** Subject to paragraph (c) of this subsection, all references in the said enactments, regulations, and order to the Crimes Compensation Tribunal or the Tribunal shall be read as references to the Commission:
+
+  - **((c))** Without limiting or restricting the provisions of the principal Act, sections 4 to 11, 14, 24, and 30, subsections (1), (1a), (1b), (1c), (2), and (11) of section 12, and subsections (1), (2), (2a), and (3) of section 23 of the Criminal Injuries Compensation Act 1963 shall have no application where the functions mentioned in paragraph (a) of this subsection are being exercised by the Commission, and subsections (7) and (8) of section 17 of that Act shall be subject to section 5 of the principal Act:
+
+  - **((d))** In the exercise of those functions, the Commission, in determining the amount, if any, to be awarded for compensation under the said enactments, regulations, and order in respect of any injury, or death resulting therefrom, shall make such deductions (if any) as it thinks fit in respect of any compensation which may have been paid or is payable under the principal Act in respect of the same injury, or (as the case may be) the death resulting therefrom, in pursuance of any claim made under that Act.
+
+- **((5))** If, in any case where a person (on or after the 1st day of April 1974 and before the 1st day of April 1975) has suffered personal injury by accident in respect of which he had cover under the principal Act, and an award is or has been made in respect of that injury, or death resulting therefrom, under the enactments, regulations, and order repealed or revoked by subsections (1) and (2) of this section in pursuance of an application made thereunder, and if a claim is or has been made under the principal Act for compensation under that Act in respect of the same injury, or (as the case may be) the death resulting therefrom, the Commission shall make such deductions (if any) as it thinks fit from the compensation that would otherwise be payable under the principal Act, in respect of the compensation awarded under the said enactments, regulations, and order.
+
+- **((6))** The enactments and regulations repealed or revoked by subsections (1) and (2) of this section, so far as they were in force immediately before the commencement of this section, shall continue (notwithstanding their repeal or revocation by this section) to apply to all claims to compensation for loss of or damage to real or personal property under section 22a of the Criminal Injuries Compensation Act 1963 while that section remains in force as if every reference in the said enactments and regulations to the Crimes Compensation Tribunal were a reference to a Magistrate’s Court presided over by a Magistrate.
