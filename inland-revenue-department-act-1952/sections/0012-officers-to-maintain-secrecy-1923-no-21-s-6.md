@@ -1,0 +1,13 @@
+# Section 12: Officers to maintain secrecy. 1923, No. 21, s. 6
+
+- **((1))** Every officer of the Department—
+
+  - **((a))** Shall maintain and aid in maintaining the secrecy of all matters relating to the Inland Revenue Acts which come to his knowledge, and shall not communicate any such matters to any person, except for the purpose of carrying into effect the Inland Revenue Acts or any other enactment imposing taxes or duties payable to the Crown; and also
+
+  - **((b))** Shall, before he begins to perform any official duty under the Inland Revenue Acts, take and subscribe an oath of fidelity and secrecy in the form prescribed by the Commissioner to maintain secrecy in conformity with this section, which oath may be administered by the Commissioner, or the Chief Deputy Commissioner, or a Deputy Commissioner, or a District Commissioner of Taxes, or a District Commissioner of Stamp Duties, or any Justice.
+
+- **((2))** Without limiting the generality of paragraph (*a*) of subsection one of this section, it is hereby declared that no officer of the Department shall be required to produce in any Court any book or document or to divulge or communicate to any Court any matter or thing coming under his notice in the performance of his duties as an officer of the Department, except when it is necessary to do so for the purpose of carrying into effect any provision of the Inland Revenue Acts or any other enactment imposing taxes or duties payable to the Crown.
+
+- **((3))** Where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any country or territory outside New Zealand, or where pursuant to a provision of any of the Inland Revenue Acts a reciprocal arrangement has been made with the Government of any country or territory outside New Zealand affecting the incidence of tax or duty, the obligation as to secrecy imposed by this section shall not prevent the Commissioner or any authorized officer of the Department from disclosing to any authorized officer of the Government of any such country or territory such information as is required by that Government to give effect to the reciprocal law or concession or to the reciprocal arrangement.
+
+- **((4))** Every person who wilfully acts in contravention of the provisions of this section or in contravention of the true intent of any such oath shall be liable on summary conviction before a Magistrate to imprisonment for a term not exceeding six months or to a fine not exceeding one hundred pounds.

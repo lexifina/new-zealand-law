@@ -1,0 +1,7 @@
+# Section 14: Information to be furnished on request of Commissioner. 1921, No. 21, s. 64(3), (4); 1923, No. 21, s. 163; 1923, No. 26, s. 66; 1948, No. 35, s. 20(3); 1948, No. 78, s. 12
+
+- **((1))** Every person (including any officer employed in or in connection with any Department of the Government or by any public authority, and any other public officer) shall, if required by the Commissioner or by any officer of the Department authorized by him in that behalf, furnish in writing any information and produce any books and documents which the Commissioner or officer considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts, and which may be in the knowledge, possession, or control of that person.
+
+- **((2))** Without limiting the foregoing provisions of this section, it is hereby declared that the information in writing which may be required under this section shall include lists of shareholders of companies, with the amount of capital contributed by and dividends paid to each shareholder, copies of balance sheets and of profit and loss accounts and other accounts, and statements of assets and liabilities.
+
+- **((3))** The Commissioner or any officer of the Department authorized by him in that behalf may require that any written information or particulars furnished under this section shall be verified by statutory declaration or otherwise.
