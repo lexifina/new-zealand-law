@@ -1,0 +1,3 @@
+# Section 12: Power to company to issue mortgage debentures not exceeding amount of registered securities nor exceeding five times uncalled capital.
+
+Upon the securities so from time to time registered the Company may found and issue its mortgage debentures, but so that the aggregate principal sum secured by all the mortgage debentures shall never exceed at any one time the then total amount (to be ascertained in the manner hereinafter provided) of the registered securities of the company, and also shall never exceed five times the amount for the time being uncalled of its subscribed share capital.

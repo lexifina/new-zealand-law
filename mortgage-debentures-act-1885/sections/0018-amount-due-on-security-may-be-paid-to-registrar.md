@@ -1,0 +1,8 @@
+# Section 18: Amount due on security may be paid to Registrar.
+
+Whenever any person shall be entitled to redeem a security which has been registered under the provisions of this Act, he may pay the amount of principal and interest due by him upon such security to the Registrar, who shall receive the same and shall cause an entry to be made in the Register of Securities of such moneys having been received and of the security being discharged.
+Such Registrar shall also indorse upon such security a receipt for such principal and interest, which shall have the effect of vesting the property in such security in the mortgagor thereof, his executors, administrators, or assigns freed and discharged from such security and all debentures affecting the same; and such Registrar shall deliver to such mortgagor, his executors, administrators, or assigns all title deeds and muniments of title which were delivered to the Registrar for registration under the provisions in that behalf contained in this Act.
+
+### Payment out to company of sum paid in.
+
+Upon the company proving to the satisfaction of the Registrar either that a security at least equal in value to the amount so paid to the Registrar as aforesaid has been registered in the manner provided by this Act, or that an equivalent amount of the company’s mortgage debentures has been cancelled, the Registrar shall direct the payment to the company of the amount of the sum so paid to and entered by him in the register of securities, and shall allow such sum to be freed and discharged, and shall cause an entry to be made in the register of securities of the payment out and discharge of such sum.

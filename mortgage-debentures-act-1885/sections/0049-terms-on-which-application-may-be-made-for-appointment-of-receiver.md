@@ -1,0 +1,3 @@
+# Section 49: Terms on which application may be made for appointment of Receiver.
+
+If, within fourteen days after the interest accruing upon any mortgage debenture has become payable, and after demand thereof in writing made upon the company by the person entitled thereto, such interest be not paid, or if within three weeks after the principal money secured by any mortgage debenture has become payable, and after demand thereof in writing made as aforesaid, such principal money be not paid, the person at the time entitled to the receipt of such interest or principal respectively may apply for the appointment of a Receiver as hereinafter provided.

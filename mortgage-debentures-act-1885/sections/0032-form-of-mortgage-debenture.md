@@ -1,0 +1,3 @@
+# Section 32: Form of mortgage debenture.
+
+Every mortgage debenture from time to time issued by the company shall be an instrument in writing under the common seal of the company, and bearing the signatures of at least two of the directors and the countersignature of the manager, secretary, or accountant of the company, and shall be in accordance with Form D in the Schedule to this Act, or as near thereto as circumstances will admit; and, in the case of mortgage debentures issued by the company and transferable by delivery, and payable by notice as hereinafter provided, every such mortgage debenture shall have inserted therein the words contained within the bracket in the Form D, or as near thereto as circumstances will admit.

@@ -1,0 +1,3 @@
+# Section 62: Further certificates may be issued by Registrar.
+
+The certificate in the last-preceding section mentioned may be applied for by the company and issued by the Registrar from time to time, and as often as it appears to the satisfaction of the Registrar that the registered securities of the company are of an aggregate value, to be ascertained in manner provided by this Act, sufficient to enable the company to raise further sums by the issue of its mortgage debentures in addition to any sums which may have been authorized to be raised by the company by certificates previously issued by the Registrar.

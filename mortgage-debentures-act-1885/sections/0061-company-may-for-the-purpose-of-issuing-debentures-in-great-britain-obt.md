@@ -1,0 +1,7 @@
+# Section 61: Company may, for the purpose of issuing debentures in Great Britain, obtain a certificate from Registrar.
+
+For the purpose of facilitating the issue by the company of its mortgage debentures in Great Britain, the company shall from time to time, before issuing any of its mortgage debentures in Great Britain, apply to the Registrar of the district in which the company is carrying on business for a certificate, as hereinafter provided; and upon such application the Registrar, after having satisfied himself that securities have been duly registered by the company, in accordance with the provisions of this Act, in the Lands Registry Office of an aggregate value sufficient to enable the company to raise by the issue of mortgage debentures the sum proposed to be raised, shall prepare a certificate under his hand containing the following particulars:—
+
+- **((a.))** That the aggregate value of the securities duly deposited by the company in accordance with the provisions of this Act, after taking into consideration the mortgage debentures already issued and registered by the company, is sufficient to authorize it to raise, by the further issue of mortgage debentures, an amount not exceeding in the aggregate the sum of £
+
+- **((b.))** That the company is duly incorporated under The Companies Act, 1882, or the Acts repealed thereby, or under some other Act of the General Assembly, public or private, and that this Act applies to the company so incorporated.

@@ -1,0 +1,3 @@
+# Section 84: Stamp Acts applied to stamps under this Act.
+
+The Stamp Act, 1882, and any Acts from time to time in force relating to stamps shall, in every respect far as may be possible, apply to the stamps to be provided in pursuance of this Act, and to documents on which the stamps are impressed, and to collecting and securing the sums of money denoted by stamps, and to preventing, detecting, and punishing all frauds, forgeries, and other offences relating thereto, as fully as if the provisions were in this Act repeated and specially enacted with reference to such stamps and sums of money respectively.

@@ -1,0 +1,3 @@
+# Section 70: Terms on which mortgage debentures may be issued.
+
+Every such mortgage debenture shall be for the payment of a principal sum, at a fixed time to be named therein not less than six months nor exceeding twenty years from the date, or at any time on not less than twelve calendar months’ previous notice being given to the company or its agents in Great Britain by the holder for the time being of the mortgage debentures, with interest thereon in the meantime at such rate as may be agreed upon, payable half-yearly or otherwise; and no mortgage debenture shall be issued for a less principal sum than fifty pounds.

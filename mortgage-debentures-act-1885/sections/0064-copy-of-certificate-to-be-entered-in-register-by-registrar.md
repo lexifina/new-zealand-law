@@ -1,0 +1,3 @@
+# Section 64: Copy of certificate to be entered in register by Registrar.
+
+The Registrar shall from time to time enter in the register of mortgage debentures of the company kept at the Land Registry Office copies of the certificates mentioned in sections sixty-one and sixty-two and shall from time to time, as soon as possible after the application for the same by the company, send the certificates to the English Agent, who shall receive and retain the same in his office; and any persons may inspect and make copies of and extracts from them respectively, on payment in money of such fees as the English Agent may from time to time be authorized by the Governor to charge.

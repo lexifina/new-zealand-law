@@ -1,0 +1,3 @@
+# Section 36: Company to keep register of securities.
+
+The company shall keep a register, to be called the Register of Securities, in which shall be entered the date of every deed or other instrument registered at the Lands Registry Office for the purposes of this Act, its nature, whether mortgage, grant of annuity, rent-charge, or other security, the amount of the principal money or the amount and duration of the annuity thereby secured, the tenure, extent, and situation of the property upon which the security is taken, and, if there are any charges which take priority of the company’s security, then the amount of such prior charges and the description of the parties thereto.

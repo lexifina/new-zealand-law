@@ -1,0 +1,3 @@
+# Section 67: Form of mortgage debenture to be issued in Great Britain.
+
+The company, after obtaining from the Registrar the certificate mentioned in sections sixty-one and sixty-two, may prepare its mortgage debentures and coupons for issue in Great Britain, in accordance with Forms D, E, and F in the Schedule of this Act, or as near thereto as circumstances admit; provided, in the case of such mortgage debentures, it shall not be necessary to affix the common seal of the company thereto, nor the signatures of any of the directors, nor the countersignature of the manager, secretary, or accountant of the company.

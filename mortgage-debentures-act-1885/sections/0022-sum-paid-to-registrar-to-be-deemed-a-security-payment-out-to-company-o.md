@@ -1,0 +1,5 @@
+# Section 22: Sum paid to Registrar to be deemed a security. Payment out to company of sum paid in.
+
+The Registrar shall receive the sum so paid under the provisions of the last-mentioned section, and shall cause an entry to be made of the amount thereof in the register of securities; and such sum shall, so long as the same is held by the Registrar, be deemed to be a security within the meaning of this Act, and charged with the payment of the mortgage debentures of the company for the time being issued and outstanding.
+
+Upon the company proving, to the satisfaction of the Registrar, either that a security at least equal in value to the amount so paid to the Registrar as aforesaid has been registered in the manner provided by this Act, or that an equivalent amount of the company’s mortgage debentures has been cancelled, he shall direct payment to the company of the amount of the sum so paid to and entered by him in the register of securities, and shall allow such sum to be freed and discharged, and shall cause an entry to be made in the register of securities of the payment out and discharge of such sum.
