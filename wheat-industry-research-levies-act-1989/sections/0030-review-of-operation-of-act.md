@@ -2,18 +2,18 @@
 
 As soon as practicable after the expiry of the period of 3 years beginning on the date of commencement of this Act, and then at intervals of not more than 3 years, the Committee shall—
 
-- **((a))** Review the operation of this Act since—
+- **(a)** review the operation of this Act since—
 
-  - **((i))** The date of its commencement (in the case of the first review carried out under this paragraph); or
+  - **(i)** the date of its commencement (in the case of the first review carried out under this paragraph); or
 
-  - **((ii))** The date of the last review carried out under this paragraph (in the case of every subsequent review); and
+  - **(ii)** the date of the last review carried out under this paragraph (in the case of every subsequent review); and
 
-- **((b))** Consider—
+- **(b)** consider—
 
-  - **((i))** Whether the Committee should be retained or abolished; and
+  - **(i)** whether the Committee should be retained or abolished; and
 
-  - **((ii))** Whether any amendments to this Act are necessary or desirable; and
+  - **(ii)** whether any amendments to this Act are necessary or desirable; and
 
-  - **((iii))** Whether or not this Act should be repealed; and
+  - **(iii)** whether or not this Act should be repealed; and
 
-- **((c))** Report its findings to the Minister.
+- **(c)** report its findings to the Minister.

@@ -2,52 +2,57 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Auditor” means a person who is qualified for appointment as auditor of a company under the Companies Act 1955:
+**auditor** means a person who is qualified for appointment as auditor of a company under the Companies Act 1993
 
-“Bakers Association” means the New Zealand Association of Bakers Incorporated:
+**Bakers Association** means the New Zealand Association of Bakers Incorporated
 
-“Baking Industry Research Trust Account” means the account established pursuant to section 17(3) of this Act:
+**Baking Industry Research Trust Account** means the account established pursuant to section 17(3)
 
-“Committee” means the Wheatgrowing, Flourmilling, and Baking Research Liaison Committee established by section 28 of this Act:
+**Committee** means the Wheatgrowing, Flourmilling, and Baking Research Liaison Committee established by section 28
 
-“Document” has the meaning given to it by section 2(1) of the Official Information Act 1982:
+**document** has the meaning given to it by section 2(1) of the Official Information Act 1982
 
-“Feed manufacturer” means a person whose business or part of whose business is the processing of grain for the production of stock food:
+**feed manufacturer** means a person whose business or part of whose business is the processing of grain for the production of stock food
 
-“Financial year” means the period of 12 months ending on the 30th day of June:
+**financial year** means the period of 12 months ending on 30 June
 
-“Flour” means flour derived from wheat:
+**flour** means flour derived from wheat
 
-“Flourmillers Association” means the New Zealand Flourmillers Association Incorporated:
+**Flourmillers Association** means the New Zealand Flourmillers Association Incorporated
 
-“Flourmilling Industry Research Trust Account” means the account established pursuant to section 17(2) of this Act:
+**Flourmilling Industry Research Trust Account** means the account established pursuant to section 17(2)
 
-“Grain merchant” means a person whose business or part of whose business is the buying and selling of wheat and who purchases more than 30 tonnes of wheat in any year:
+**grain merchant** means a person whose business or part of whose business is the buying and selling of wheat and who purchases more than 30 tonnes of wheat in any year
 
-“Importer” has the meaning given to it by section 2(1) of the Customs Act 1966:
+**importer** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
-“Industry Association” means—
+**Industry Association** means—
 
-- **((a))** United Wheatgrowers:
+- **(a)** United Wheatgrowers:
 
-- **((b))** The Flourmillers Association:
+- **(b)** the Flourmillers Association:
 
-- **((c))** The Bakers Association:
+- **(c)** the Bakers Association
 
-“Minister” means the Minister of Science and Technology:
+**Minister** means the Minister of Science and Technology
 
-“Purchaser of wheat” means a person (other than a flourmiller, grain merchant, or feed manufacturer) who purchases more than 30 tonnes of wheat in any year:
+**purchaser of wheat** means a person (other than a flourmiller, grain merchant, or feed manufacturer) who purchases more than 30 tonnes of wheat in any year
 
-“Referendum” means a referendum held pursuant to section 9 of this Act:
+**referendum** means a referendum held pursuant to section 9
 
-“Research Trust Account” means a bank account established pursuant to section 17 of this Act:
+**Research Trust Account** means a bank account established pursuant to section 17
 
-“United Wheatgrowers” means United Wheatgrowers (N.Z.) Limited, a company formed and registered under the Companies Act 1933:
+**United Wheatgrowers** means United Wheatgrowers (N.Z.) Limited, a company formed and registered under the Companies Act 1933
 
-“Wheatgrowing Industry Research Trust Account” means the account established pursuant to section 17(1) of this Act:
+**Wheatgrowing Industry Research Trust Account** means the account established pursuant to section 17(1)
 
-“Working day” means any day of the week other than—
+**working day** means any day of the week other than—
 
-- **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-- **((b))** A day in the period beginning with the 25th day of December in any year and ending with the 15th day of January in the following year.
+- **(b)** a day in the period beginning with 25 December in any year and ending with 15 January in the following year.
+
+## History
+
+- Section 2 *auditor*: amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 *importer*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
