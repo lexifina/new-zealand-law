@@ -1,0 +1,3 @@
+# Section 2: Superintendent and Provincial Council of Canterbury may pass Ordinance altering reserve.
+
+It shall be lawful for the Superintendent and Provincial Council of Canterbury, by Ordinance to be passed in that behalf, to enact that all or any of the portions of reserves described in the Schedule to this Act, being portions of reserves for public gardens and recreation grounds in the Township of Geraldine, in the said Province, shall be sold by auction as town lands or reserved for public purposes, and to provide that reserves for the purposes of public gardens and recreation grounds of equal extent to those so sold or reserved shall be made in the said township.
