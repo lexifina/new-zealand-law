@@ -1,0 +1,3 @@
+# Section VII: Where property perishable Court or Judge may order it to be sold before Letters of Administration granted.
+
+If any person deceased shall have left behind him property of a perishable nature and whereof the value may be greatly diminished in the interval before Letters of Administration can be duly granted the Supreme Court or any Judge thereof may upon application to him for that purpose make an order authorizing the sale of such property by some person therein named or authorizing some person to take charge thereof and may direct the property to be delivered or the proceeds thereof if sold to be paid to the curator of the district within which such deceased person was resident at the time of his death on account of the estate of the deceased.

@@ -1,0 +1,3 @@
+# Section VIII: Where two rules granted for the same estate the latter to be set aside.
+
+If after the grant to any curator of any rule or order to administer an estate it shall be made to appear to the Court or the Judge thereof in whose Judicial District such rule was granted that before such rule was granted a like rule had been granted to another curator the Court or such Judge shall set aside the rule which shall appear to have been last granted without prejudice however to any act done or proceeding taken or commenced thereunder and every proceeding so commenced may be continued and completed notwithstanding.

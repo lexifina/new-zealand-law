@@ -1,0 +1,3 @@
+# Section IX: Per centage deducted under Intestate Estates Fund how to be applied.
+
+The sums of money which have been or shall hereafter be deducted by the Colonial Treasurer from the moneys paid to the credit of the Intestate Estates Fund under and by virtue of the sixteenth section of The Intestate Estates Act 1865 shall not be passed to the credit of or form part of the general revenue of the Colony but shall be kept in a separate account and shall form a fund for payment of salaries of curators and of such other expenses incurred in carrying out the provisions of The Intestate Estates Act 1865 and this Act as shall from time to time be directed to be charged upon such fund by the Governor.
