@@ -1,0 +1,3 @@
+# Section 50: Liability for causing inspector to incur expense
+
+Where any person causes an inspector to incur any expense that the inspector would not otherwise have incurred, by failing to comply with or acting in contravention of any provision of this Act or any regulations made under this Act, or by failing to comply with or acting in contravention of any order or direction or requirement or conditions reasonably and properly given or imposed in accordance with this Act or any such regulations, that person shall, upon conviction, reimburse the Crown for the amount of any such expense that is, in the opinion of the convicting Court, reasonably and properly incurred, and that amount shall be recoverable from that person in like manner as a fine.
