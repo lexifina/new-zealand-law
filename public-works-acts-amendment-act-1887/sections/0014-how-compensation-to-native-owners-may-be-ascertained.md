@@ -1,0 +1,5 @@
+# Section 14: How compensation to Native owners may be ascertained.
+
+The portion of section twenty-six of The Public Works Act, 1882, from its commencement to the words Her Majesty at end of paragraph (b), subsection (1), is hereby repealed, and the following is enacted in lieu thereof:—
+
+For the purpose of ascertaining the amount of compensation to be paid to the Natives interested in any Native land taken as aforesaid, or to the Native owners of any land under Crown grant, certificate of title, or memorial of ownership, the Minister may cause application to be made to the Native Land Court to ascertain what amount of compensation ought to be paid to the owners of, or other persons interested in, such land, and as to who are the persons entitled to be paid such compensation, and what land is affected by the Order in Council or Proclamation issued under the powers herein contained; and, after hearing such evidence as may be produced before it, or may be thought necessary, the Court may make such order or orders as to it shall seem fit.

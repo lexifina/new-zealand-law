@@ -1,0 +1,4 @@
+# Section 30: Crown land leased for mining purposes, and required for any public work, may be resumed without payment of compensation, except for actual damage done to mine.
+
+Section eighteen of The Public Works Act, 1882, is hereby amended by the addition of the following words at the end of the said section:
+And in case any of the land so taken shall be leasehold land of the Crown, held under lease granted under the provisions of ‘The Westland and Nelson Coal Fields Administration Act, 1877,’ or any other Act relating to the granting of leases of land or licenses to hold land for mining purposes, then and in such case the lessee or licensee or lessees or licensees of such land shall not be entitled to claim compensation in respect of any land so taken; but shall only be entitled to claim compensation for actual loss sustained through damage to his or their mine or the works connected therewith by reason of the taking of such land.

@@ -1,0 +1,4 @@
+# Section 36: Governor may grant surplus land in lieu of compensation.
+
+The Governor may grant, in payment or satisfaction, or in part payment or satisfaction, for any land which has been taken or which may hereafter be taken, or for any damage done or which may hereafter be done by reason of the construction or use of a public work, to the person or persons from whom such land has been taken or to whom such damage has been done any land reserved or taken for the use, convenience, or enjoyment of the said public work, but which is not required for such public work:
+Provided that, before such land is conveyed or transferred, the Minister shall certify that the land to be conveyed has been valued by a competent person, and that the total value, with money compensation (if any) does not amount to more than the sum which would be paid by Government for the land taken and the damage done if compensation for same were made wholly in money in the usual way.

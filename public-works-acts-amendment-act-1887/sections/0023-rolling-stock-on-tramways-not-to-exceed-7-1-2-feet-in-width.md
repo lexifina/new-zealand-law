@@ -1,0 +1,3 @@
+# Section 23: Rolling-stock on tramways not to exceed 7 1/2 feet in width.
+
+Notwithstanding anything contained in The Tramways Act, 1872, or in any order issued thereunder, it shall be lawful for the proprietors or persons working any tramway within any borough, county, Town Board, or Road Board district, with the consent of the local bodies, to use carriages or rolling-stock thereon the breadth of which, including anything attached thereto, shall not exceed seven and one-half feet, notwithstanding that the same may extend more than eleven inches on each side beyond the outer edge of the wheels of such carriages.
