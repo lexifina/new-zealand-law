@@ -1,0 +1,27 @@
+# Section 36: Regulations
+
+- **((1))** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+  - **((a))** prescribing minimum energy performance standards for energy-using products and services, including all vehicles:
+
+  - **((b))** prescribing requirements in relation to the labelling of products, including all vehicles, in terms of their energy efficiency or proficiency in conserving energy:
+
+  - **((c))** requiring specified classes of persons to provide, on the request of the Authority, evidence in the specified form that a minimum energy performance standard prescribed under paragraph (a) has been complied with:
+
+  - **((d))** prescribing, for the purposes of paragraphs (a) to (c), the form and manner of testing or verifying the energy performance of energy-using products and services, including vehicles:
+
+  - **((e))** requiring, for the purposes of paragraphs (a) to (c), specified classes of persons to certify, in the prescribed form and manner, as to the energy performance of energy-using products and services, including vehicles:
+
+  - **((f))** requiring specified classes of persons to supply prescribed information to the Authority for the purpose of compiling statistics on energy efficiency, energy conservation, and the use of renewable sources of energy:
+
+  - **((g))** prescribing offences in respect of the contravention of, or non-compliance with, any provision of any regulations made under this section:
+
+  - **((h))** prescribing the amount of the fines that may be imposed in respect of any offences against any regulation made under this section, which fines must be an amount not exceeding $10,000.
+
+- **((2))** Before making regulations under this section, the Minister must—
+
+  - **((a))** publicly notify the proposal to make the regulations; and
+
+  - **((b))** give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposed regulations; and
+
+  - **((c))** consult with such persons as the Minister in each case considers appropriate.
