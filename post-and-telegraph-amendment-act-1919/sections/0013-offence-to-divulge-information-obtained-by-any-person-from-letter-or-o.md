@@ -1,0 +1,3 @@
+# Section 13: Offence to divulge information obtained by any person from letter or other postal packet opened in error.
+
+Every person who, having opened any postal packet not intended for him, or having procured or suffered any other person wrongfully to open any postal packet, whether or not the opening of such postal packet constitutes an offence under section ninety-one of the principal Act, shall be liable on summary conviction to a fine not exceeding fifty pounds if without good and sufficient cause, the proof whereof shall lie upon him, he divulges to any person any information obtained by him from the contents of such postal packet.

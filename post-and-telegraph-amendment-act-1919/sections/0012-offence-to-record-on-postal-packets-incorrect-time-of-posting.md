@@ -1,0 +1,3 @@
+# Section 12: Offence to record on postal packets incorrect time of posting.
+
+Every person commits an offence and is liable to a fine not exceeding fifty pounds who fraudulently marks any postal packet so as to lead any person to believe that such postal packet was posted at a time other than the time when it was in fact passed, or who counsels, procures, aids, abets, or incites any other person so to mark any such packet.
