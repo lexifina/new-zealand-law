@@ -1,9 +1,0 @@
-# Section 11: Valuer-General’s approval required before general revaluation may be implemented
-
-- **((1))** As soon as reasonably practicable after receipt of all information required under section 10, the Valuer-General must either—
-
-  - **((a))** Certify his or her approval of the general revaluation, and notify the territorial authority accordingly; or
-
-  - **((b))** Notify the territorial authority that he or she declines to approve implementation of the general revaluation on the basis that it does not meet appropriate standards, giving reasons and specifying the areas where correction or improvement is required before approval will be given under this section.
-
-- **((2))** No rate may be levied on the basis of the values proposed in the general revaluation unless the Valuer-General has certified his or her approval of the general revaluation under this section.

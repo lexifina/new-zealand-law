@@ -1,17 +1,7 @@
 # Section 24: Special rateable values of residential land in commercial or industrial areas
 
-- **((1))** A territorial authority may at any time, of its own motion or on the written application of the owner or occupier of the land, determine for the purposes of Part XI of the Rating Powers Act 1988 the special rateable value of any land that—
+*[repealed]*
 
-  - **((a))** Is classified as being for use or development exclusively or principally for commercial or industrial purposes under an operative or proposed district plan; and
+## History
 
-  - **((b))** Is used exclusively or principally for residential purposes.
-
-- **((2))** The special rateable value of any land is to be determined under this section upon the assumption that—
-
-  - **((a))** The actual use to which the land is being put is a use permitted as of right in an operative district plan in force for the district in which the land is situated (whether or not such a plan is for the time being actually in force); and
-
-  - **((b))** That use will be continued for the purposes specified in subsection (1)﻿(b); and
-
-  - **((c))** The improvements on the land will be continued and maintained or replaced in order to enable the land to continue to be so used.
-
-- **((3))** No objection to the amount of any special rateable value determined under this section may be upheld except to the extent that the objector proves that the special rateable value does not preserve uniformity with existing roll values of comparable parcels of land classified as being for use or development exclusively or principally for residential purposes under the district plan for the district in which the land is situated.
+- Section 24: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

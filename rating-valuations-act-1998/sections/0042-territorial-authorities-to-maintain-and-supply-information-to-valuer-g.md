@@ -2,6 +2,6 @@
 
 A territorial authority must—
 
-- **((a))** Keep and maintain all information and documents required to be kept and maintained by it, by or under this Act, to the standard set in rules made under this Act; and
+- **(a)** keep and maintain all information and documents required to be kept and maintained by it, by or under this Act, to the standard set in rules made under this Act; and
 
-- **((b))** Supply such information and documents to the Valuer-General at the Valuer-General’s request without charge.
+- **(b)** supply such information and documents to the Valuer-General at the Valuer-General's request without charge.

@@ -1,7 +1,11 @@
 # Section 9: General revaluation of rolls at 3-yearly intervals
 
-- **((1))** A territorial authority must revise its district valuation roll at intervals of not more than 3 years by revaluing every separate property within its district to ensure that the roll represents values current as at the date of the revaluation.
+- **(1)** A territorial authority must revise its district valuation roll at intervals of not more than 3 years by revaluing every rating unit within its district to ensure that the roll represents values current as at the date of the revaluation.
 
-- **((2))** Any such general revaluation is to be undertaken on the basis of values as at such date as is determined by the territorial authority and advised to the Valuer-General.
+- **(2)** Any such general revaluation is to be undertaken on the basis of values as at such date as is determined by the territorial authority and advised to the Valuer-General.
 
-- **((3))** Any such general revaluation must comply with rules made by the Valuer-General for the purpose.
+- **(3)** Any such general revaluation must comply with rules made by the Valuer-General for the purpose.
+
+## History
+
+- Section 9(1): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

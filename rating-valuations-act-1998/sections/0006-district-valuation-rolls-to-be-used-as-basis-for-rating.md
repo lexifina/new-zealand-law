@@ -1,5 +1,7 @@
 # Section 6: District valuation rolls to be used as basis for rating
 
-- **((1))** All local authorities must use the values in the relevant district valuation roll, as approved by the Valuer-General under section 11 and as amended from time to time, as the authoritative roll for rating purposes.
+*[repealed]*
 
-- **((2))** Every rate levied by a local authority is to be levied in accordance with section 123 of the Rating Powers Act 1988 on the basis of the values appearing in the relevant district valuation roll.
+## History
+
+- Section 6: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

@@ -1,105 +1,122 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+In this Act, unless the context otherwise requires,—
 
-  “Annual value”, in relation to any rateable property, means the greater of—
+**annual value**, in relation to any rating unit, means the greater of—
 
-  - **((a))** The rent at which the property would let from year to year, reduced by—
+- **(a)** the rent at which the unit would let from year to year, reduced by—
 
-    - **((i))** Twenty percent in the case of houses, buildings, and other perishable property; and
+  - **(i)** 20% in the case of houses, buildings, and other perishable property; and
 
-    - **((ii))** Ten percent in the case of land and other hereditaments:
+  - **(ii)** 10% in the case of land and other hereditaments:
 
-  - **((b))** Five percent of the capital value of the fee simple of the property:
+- **(b)** 5% of the capital value of the fee simple of the unit
 
-  “Capital value” of land means, subject to sections 20 and 21, the sum that the owner’s estate or interest in the land, if unencumbered by any mortgage or other charge, might be expected to realise at the time of valuation if offered for sale on such reasonable terms and conditions as a bona fide seller might be expected to require:
+**capital value** of land means, subject to sections 20 and 21, the sum that the owner's estate or interest in the land, if unencumbered by any mortgage or other charge, might be expected to realise at the time of valuation if offered for sale on such reasonable terms and conditions as a bona fide seller might be expected to require
 
-  “Department” means Land Information New Zealand, or such other department or ministry as has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act:
+**department** means Land Information New Zealand, or such other department or ministry as has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
 
-  “District” means the district over which the jurisdiction of a local authority to levy rates extends:
+**district** means the district over which the jurisdiction of a local authority to set rates extends
 
-  “District plan” means a district plan within the meaning of the Resource Management Act 1991:
+**district plan** means a district plan within the meaning of the Resource Management Act 1991
 
-  “District valuation roll” means a roll prepared for a district under section 7 and approved under section 11; and valuation roll and roll have corresponding meanings:
+**district valuation roll** means a roll prepared for a district under section 7 and approved under section 11; and **valuation roll** and **roll** have corresponding meanings
 
-  “Equalisation adjustment” means an adjusted valuation under section 192 or section 196 of the Rating Powers Act 1988:
+**existing roll values**, in the situation where a valuation is required to preserve uniformity with existing roll values of comparable parcels of land, means the values appearing on the district valuation roll—
 
-  “Equalisation certificate” means a certificate of adjusted values received by a special purpose authority or territorial authority under section 193 or section 196 of the Rating Powers Act 1988:
+- **(a)** as revised in the most recent general revaluation of that roll approved by the Valuer-General under section 11; and
 
-  “Existing roll values”, in the situation where a valuation is required to preserve uniformity with existing roll values of comparable parcels of land, means the values appearing on the district valuation roll—
+- **(b)** as updated in consequence of any alterations made in connection with that general revision under section 35 or section 39
 
-  - **((a))** As revised in the most recent general revaluation of that roll approved by the Valuer-General under section 11; and
+**general revaluation** means the periodic revaluation of all rating units on a valuation roll required by section 9
 
-  - **((b))** As updated in consequence of any alterations made in connection with that general revision under section 35 or section 39:
+**improvements**, in relation to any land, means all work done or material used at any time on or for the benefit of the land by the expenditure of capital or labour, so far as the effect of the work done or material used is to increase the value of the land and its benefit is not exhausted at the time of valuation; but does not include—
 
-  “General revaluation” means the periodic revaluation of all properties on a valuation roll required by section 9:
+- **(a)** work done or material used in—
 
-  “Improvements”, in relation to any land, means all work done or material used at any time on or for the benefit of the land by the expenditure of capital or labour by any owner or occupier of the land, so far as the effect of the work done or material used is to increase the value of the land and its benefit is not exhausted at the time of valuation; but does not include—
+  - **(i)** the provision of roads or streets, or in the provision of water, drainage or other amenities in connection with the subdivision of the land for building purposes:
 
-  - **((a))** Work done or material used, whether or not by the owner or occupier of the land, in—
+  - **(ii)** the draining, excavation, filling, or reclamation of the land, or the making of retaining walls or other related works:
 
-    - **((i))** The provision of roads or streets, or in the provision of water, drainage or other amenities in connection with the subdivision of the land for building purposes:
+  - **(iii)** the grading or levelling of the land or the removal of rocks, stone, sand, or soil:
 
-    - **((ii))** The draining, excavation, filling, or reclamation of the land, or the making of retaining walls or other related works:
+  - **(iv)** the removal or destruction of vegetation, or the effecting of any change in the nature or character of the vegetation:
 
-    - **((iii))** The grading or levelling of the land or the removal of rocks, stone, sand, or soil:
+  - **(v)** the alteration of soil fertility or of the structure of the soil:
 
-    - **((iv))** The removal or destruction of vegetation, or the effecting of any change in the nature or character of the vegetation:
+  - **(vi)** the arresting or elimination of erosion or flooding:
 
-    - **((v))** The alteration of soil fertility or of the structure of the soil:
+- **(b)** except in the case of land owned or occupied by the Crown or by a statutory public body, work done or material used on or for the benefit of the land by the Crown or any statutory body except to the extent that it has been paid for by way of direct contribution
 
-    - **((vi))** The arresting or elimination of erosion or flooding:
+**land** means all land, tenements, and hereditaments, whether corporeal or incorporeal, in New Zealand, and all chattel or other interests in the land, and all trees growing or standing on the land
 
-  - **((b))** Except in the case of land owned or occupied by the Crown or by a statutory public body, work done or material used on or for the benefit of the land by the Crown or any statutory body except to the extent that it has been paid for by way of direct contribution:
+**Land Valuation Tribunal** or **Tribunal** means a Land Valuation Tribunal established under the Land Valuation Proceedings Act 1948
 
-  “Land” means all land, tenements, and hereditaments, whether corporeal or incorporeal, in New Zealand, and all chattel or other interests in the land, and all trees growing or standing on the land:
+**land value**, in relation to any land, and subject to sections 20 and 21, means the sum that the owner's estate or interest in the land, if unencumbered by any mortgage or other charge, might be expected to realise at the time of valuation if—
 
-  “Land Valuation Tribunal” or Tribunal means a Land Valuation Tribunal established under the Land Valuation Proceedings Act 1948:
+- **(a)** offered for sale on such reasonable terms and conditions as a bona fide seller might be expected to impose; and
 
-  “Land value”, in relation to any land, and subject to sections 20 and 21, means the sum that the owner’s estate or interest in the land, if unencumbered by any mortgage or other charge, might be expected to realise at the time of valuation if—
+- **(b)** no improvements had been made on the land
 
-  - **((a))** Offered for sale on such reasonable terms and conditions as a bona fide seller might be expected to impose; and
+**local authority** means a territorial authority or regional council
 
-  - **((b))** No improvements had been made on the land:
+**minerals** includes all minerals, metals, coal, oil, kauri gum, clay, stone, gravel, sand, precious stones, and water; and includes petroleum within the meaning of Part 1 of the Crown Minerals Act 1991
 
-  “Local authority” means a local authority or public body specified in Part I or Part II or Part III of the First Schedule of the Local Government Act 1974:
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  “Minerals” includes all minerals, metals, coal, oil, kauri gum, clay, stone, gravel, sand, precious stones, and water; and includes petroleum within the meaning of Part I of the Crown Minerals Act 1991:
+**owner** means the person who, whether jointly or separately, is seised or possessed of or entitled to any estate or interest in land constituting a rating unit
 
-  “Minister” means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+**ratepayer** has the same meaning as in section 11 of the Local Government (Rating) Act 2002
 
-  “Occupier” has the same meaning as in section 2 of the Rating Powers Act 1988:
+**rates** means general rates, uniform annual general charges and targeted rates under the Local Government (Rating) Act 2002
 
-  “Owner” means the person who, whether jointly or separately, is seised or possessed of or entitled to any estate or interest in land:
+**rating unit** has the meaning given to it under sections 5B and 5C
 
-  “Rates” means all rates and charges under the Rating Powers Act 1988, including charges deemed to be rates under section 32 of that Act:
+**regional council** means a regional council within the meaning of the Local Government Act 2002
 
-  “Rates-postponement value”, in relation to any land, means the rates-postponement value of the land determined under section 22:
+**registered valuer** means a valuer registered under the Valuers Act 1948
 
-  “Regional council” has the same meaning as in section 2 of the Local Government Act 1974:
+**territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-  “Registered valuer” means a valuer registered under the Valuers Act 1948:
+**valuation services**—
 
-  “Special purpose authority” has the same meaning as in section 191 of the Rating Powers Act 1988:
+- **(a)** includes—
 
-  “Special rateable value”, in relation to any land, means the special rateable value of the land determined under any of sections 23 to 27:
+  - **(i)** the fixing or altering of the values of any rating unit:
 
-  “Territorial authority” has the same meaning as in section 2 of the Local Government Act 1974:
+  - **(ii)** the altering of any such value on objection:
 
-  “Valuation services”—
+  - **(iii)** the distribution of the rateable value of a rating unit for the purpose of section 27(5) of the Local Government (Rating) Act 2002:
 
-  - **((a))** Includes—
+- **(b)** does not include—
 
-    - **((i))** The fixing or altering of the values of any property:
+  - **(i)** services in relation to the preparation or maintenance of a district valuation roll that are of a clerical or minor nature only and do not require expertise in the area of valuation:
 
-    - **((ii))** The altering of any such value on objection:
+  - **(ii)** any services specified for the purposes of this paragraph in rules made under this Act
 
-    - **((iii))** The making of an equalisation certificate:
+**value of improvements** means the added value which at the date of valuation the improvements give to land.
 
-  - **((b))** Does not include—
+## History
 
-    - **((i))** Services in relation to the preparation or maintenance of a district valuation roll that are of a clerical or minor nature only and do not require expertise in the area of valuation:
-
-    - **((ii))** Any services specified for the purposes of this paragraph in rules made under this Act:
-
-  “Value of improvements” means the added value which at the date of valuation the improvements give to land.
+- Section 2 *annual value*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *annual value* paragraph (a): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *annual value* paragraph (b): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *district*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *equalisation adjustment*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *equalisation certificate*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *general revaluation*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *improvements*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *improvements* paragraph (a): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *local authority*: substituted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *occupier*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *owner*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *ratepayer*: inserted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *rates*: substituted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *rates-postponement value*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *rating unit*: inserted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *special purpose authority*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *special rateable value*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *valuation services* paragraph (a)(i): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *valuation services* paragraph (a)(iii): substituted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

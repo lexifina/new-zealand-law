@@ -1,47 +1,56 @@
 # Section 5: Valuer-General may make rules setting requirements in relation to valuations and district valuation rolls
 
-- **((1))** The Valuer-General may from time to time make rules for all or any of the following purposes:
+- **(1)** The Valuer-General may from time to time make rules for all or any of the following purposes:
 
-  - **((a))** Prescribing standards, specifications, and methodologies for the rating valuation process, including—
+  - **(a)** prescribing standards, specifications, and methodologies for the rating valuation process, including—
 
-    - **((i))** The data which must be gathered and the form in which it is gathered:
+    - **(i)** the data which must be gathered and the form in which it is gathered:
 
-    - **((ii))** The processes which must be followed in gathering the data:
+    - **(ii)** the processes which must be followed in gathering the data:
 
-    - **((iii))** The processes for forwarding that data to the Valuer-General:
+    - **(iii)** the processes for forwarding that data to the Valuer-General:
 
-  - **((b))** Prescribing who may carry out valuations or provide valuation services for the purposes of this Act:
+  - **(b)** prescribing who may carry out valuations or provide valuation services for the purposes of this Act:
 
-  - **((c))** Prescribing rules as to the maintenance and content of district valuation rolls:
+  - **(c)** prescribing rules as to the maintenance and content of district valuation rolls (including what constitutes a rating unit in accordance with sections 5B and 5C):
 
-  - **((d))** Providing for the auditing and monitoring of general revaluations, and of alterations during the currency of a roll:
+  - **(ca)** prescribing rules as to the distribution of rateable values for the purpose of section 27(5) of the Local Government (Rating) Act 2002:
 
-  - **((e))** Providing for the auditing and monitoring of equalisation adjustments and special rating areas:
+  - **(d)** providing for the auditing and monitoring of general revaluations, and of alterations during the currency of a roll:
 
-  - **((f))** Requiring the provision of information to the Valuer-General or any other person or body specified by the Valuer-General relating to valuations, general revaluations, equalisation adjustments, special rating areas, and alterations during the currency of a roll by territorial authorities:
+  - **(e)**
 
-  - **((g))** Providing for the manner in which any valuation is to be reviewed by a territorial authority as a result of an objection:
+  - **(f)** requiring the provision of information to the Valuer-General or any other person or body specified by the Valuer-General relating to valuations, general revaluations, and alterations during the currency of a roll by territorial authorities:
 
-  - **((h))** Providing for such other matters relating to valuations and valuation services as are contemplated by or necessary for giving full effect to the provision of this Act or as may be necessary or desirable to allow the Valuer-General to perform his or her functions under this Act or any related Act.
+  - **(g)** providing for the manner in which any valuation is to be reviewed by a territorial authority as a result of an objection:
 
-- **((2))** Any such rules may—
+  - **(h)** providing for such other matters relating to valuations and valuation services as are contemplated by or necessary for giving full effect to the provision of this Act or as may be necessary or desirable to allow the Valuer-General to perform his or her functions under this Act or any related Act.
 
-  - **((a))** Provide for when any valuation is to take effect:
+- **(2)** Any such rules may—
 
-  - **((b))** Apply generally throughout New Zealand, or only to such local authority or authorities or such district or districts as may be specified in the rules:
+  - **(a)** provide for when any valuation is to take effect:
 
-  - **((c))** Exempt from their application any territorial authority which has commenced a general revaluation until the completion of that general revaluation.
+  - **(b)** apply generally throughout New Zealand, or only to such local authority or authorities or such district or districts as may be specified in the rules:
 
-- **((3))** Before making any rules under this section, the Valuer-General must—
+  - **(c)** exempt from their application any territorial authority which has commenced a general revaluation until the completion of that general revaluation.
 
-  - **((a))** Publish a notice of his or her intention to make the rules in daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively, and also publish the notice in the *Gazette*; and
+- **(3)** Before making any rules under this section, the Valuer-General must—
 
-  - **((b))** Give interested persons a reasonable time, which must be specified in the notice, to make submissions on the proposed rules; and
+  - **(a)** publish a notice of his or her intention to make the rules in daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively, and also publish the notice in the *Gazette*; and
 
-  - **((c))** Consult with such persons or groups representative of valuers, local authorities, and other interested persons as the Valuer-General thinks appropriate having regard in each case to the content and effect of the proposed rules.
+  - **(b)** give interested persons a reasonable time, which must be specified in the notice, to make submissions on the proposed rules; and
 
-- **((4))** As soon as practicable after making any rules under this section, the Valuer-General must notify their making in the *Gazette*.
+  - **(c)** consult with such persons or groups representative of valuers, local authorities, and other interested persons as the Valuer-General thinks appropriate having regard in each case to the content and effect of the proposed rules.
 
-- **((5))** The *Gazette* notice must specify where copies of the rules may be inspected and obtained.
+- **(4)** As soon as practicable after making any rules under this section, the Valuer-General must notify their making in the *Gazette*.
 
-- **((6))** Any rules made under this section are to be treated for the purposes of the Regulations Disallowance Act 1989 (but not for the purposes of the Acts and Regulations Publication Act 1989) as if they were regulations within the meaning of that Act.
+- **(5)** The *Gazette* notice must specify where copies of the rules may be inspected and obtained.
+
+- **(6)** Any rules made under this section are to be treated for the purposes of the Regulations Disallowance Act 1989 (but not for the purposes of the Acts and Regulations Publication Act 1989) as if they were regulations within the meaning of that Act.
+
+## History
+
+- Section 5(1)(c): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(ca): inserted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(e): repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(1)(f): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
