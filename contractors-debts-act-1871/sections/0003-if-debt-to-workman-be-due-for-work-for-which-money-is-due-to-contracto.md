@@ -1,0 +1,3 @@
+# Section 3: If debt to workman be due for work for which money is due to contractor workman may by serving notice require payment thereout. Second Schedule.
+
+If the work done be work or part of or incidental to work for the doing of which any moneys may be due or accruing due to the defendant in such proceeding (hereinafter referred to as the contractor) under any express or implied contract with any third person the plaintiff in such proceeding (hereinafter referred to as the workman) may obtain payment of the sum mentioned in the certificate out of such moneys by serving on such third person (hereinafter referred to as the contractee) a notice in the form in the Second Schedule together with a copy of the certificate issued to him as aforesaid.

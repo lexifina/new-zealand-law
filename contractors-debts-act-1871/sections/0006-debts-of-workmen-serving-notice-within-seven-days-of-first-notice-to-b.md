@@ -1,0 +1,3 @@
+# Section 6: Debts of workmen serving notice within seven days of first notice to be paid rateably without priority.
+
+The priority of assignments as aforesaid shall be determined by the order of service of notice on the contractee but all notices served within seven days of the first notice served in respect of the same contractor in any one year shall be deemed to be served at the same time for the purpose of securing the equal distribution of moneys due and accruing due to the contractor amongst all workmen serving notice within such period of seven days rateably in proportion to the amount of their respective debts until payment of all in full and until such period of seven days has expired no workman’s debt shall be paid by the contractee out of such moneys.
