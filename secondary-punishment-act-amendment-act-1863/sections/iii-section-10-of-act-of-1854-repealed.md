@@ -1,0 +1,5 @@
+# Section III: Section 10 of Act of 1854 repealed.
+
+### Rules and Regulations to be made.
+
+Section X of The Secondary Punishment Act 1854 is hereby repealed and in lieu thereof it is enacted as follows:— It shall be lawful for the Governor from time to time to make such rules and regulations as to him shall seem meet for the employment safe custody management and discipline of convicts under sentence of penal servitude and to enforce the observance of such rules and regulations by solitary confinement for any period not exceeding one month at any one time or for three months in periods of one month at intervals of at least one month each by placing in irons whipping not exceeding 50 lashes at one time by imprisonment not exceeding 12 months in addition to the original sentence and by such other prison discipline as may be prescribed in that behalf Provided always that no rule or regulation awarding any such punishment as aforesaid shall come into operation until a copy thereof shall have been first published in the *New Zealand Government Gazette*.
