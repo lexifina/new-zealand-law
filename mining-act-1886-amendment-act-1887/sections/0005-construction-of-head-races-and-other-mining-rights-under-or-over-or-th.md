@@ -1,0 +1,3 @@
+# Section 5: Construction of head-races and other mining rights under, or over, or through other constructed head-races and mining rights.
+
+Any person or persons shall, with the consent of a Warden, be entitled to construct a head-race, tail-race, or flood-race, or drive any tunnel under or over or through any constructed head-race, tail-race, flood-race, or tunnel, or through any machine-, business-, or residence-site, provided it does not interfere with the proper working of the same, and that compensation shall be allowed for estimated damage (if any); and the amount of such compensation shall, if necessary, be decided by arbitration.
