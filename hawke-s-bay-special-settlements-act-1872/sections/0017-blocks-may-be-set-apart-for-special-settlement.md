@@ -1,0 +1,4 @@
+# Section 17: Blocks may be set apart for special settlement.
+
+It shall be lawful for the Superintendent of the Province of Hawke’s Bay, with the consent of the Provincial Council, by Proclamation in the Government *Gazette* of the said Province, to set aside out of the Waste Lands within the Province of Hawke’s Bay the Native title of which has been extinguished, any block or blocks for the purpose of special settlement, not exceeding in the whole thirty thousand acres, on such terms as may be sanctioned by the Governor in Council, anything in the existing regulations for the management or disposal of the Waste Lands in the Province to the contrary notwithstanding:
+Provided always that no land shall be sold at a less price than land of a similar description is now sold at under “The Waste Lands Regulations Act, 1858,” and that the proceeds thereof shall be subject to any lien already imposed thereon by any Act of the General Assembly.
