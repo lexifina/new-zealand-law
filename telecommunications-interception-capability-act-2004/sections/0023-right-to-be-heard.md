@@ -2,6 +2,6 @@
 
 Before deciding an application for a compliance order, the High Court must—
 
-- **((a))** hear the applicant; and
+- **(a)** hear the applicant; and
 
-- **((b))** hear any person against whom the order is sought who wishes to be heard.
+- **(b)** hear any person against whom the order is sought who wishes to be heard.
