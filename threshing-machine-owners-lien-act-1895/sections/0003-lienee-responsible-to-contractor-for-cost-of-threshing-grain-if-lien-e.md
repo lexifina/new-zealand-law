@@ -1,0 +1,3 @@
+# Section 3: Lienee responsible to contractor for cost of threshing grain, if lien enforced.
+
+When any crop which is subject to a valid security, duly registered under the provisions of The Chattels Transfer Act, 1889, has been threshed by a contractor, and the amount of the cost of the work of threshing, or any part thereof, remains unpaid at the time of the realisation of such security by the grantee, then, if the contractor gives notice in writing to the grantee of his claim within seven days after such realisation, the amount of the reasonable cost of the threshing of the crop so realised by the grantee shall be a charge upon the proceeds of the realisation of such crop.
