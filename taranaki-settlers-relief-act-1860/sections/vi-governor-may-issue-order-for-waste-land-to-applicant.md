@@ -1,0 +1,5 @@
+# Section VI: Governor may issue Order for Waste Land to applicant.
+
+It shall be lawful for the Governor after being satisfied of the truth of such Declaration to issue to such applicant an Order entitling such applicant to select from the Waste Lands of the Crown within the Province specified in such Declaration, Land of the value of Forty Pounds, estimated at the fixed or upset price of Lands in such Province, and subject to the conditions hereinafter mentioned:
+Provided always that no such Order shall be issued for any greater quantity of Land than forty acres, unless to applicants under sub-section *b*, Clause III, when such larger grant shall be made as shall be recommended by the Provincial Council and Superintendent of the Province in which such grant shall be applied for:
+Provided that no such Order shall be issued with respect to any Province until the Superintendent thereof shall have declared by Proclamation in the *Government Gazette* of the said Province that this Act is in force in such Province.
