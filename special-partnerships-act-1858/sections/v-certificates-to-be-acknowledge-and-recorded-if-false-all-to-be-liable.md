@@ -1,0 +1,4 @@
+# Section V: Certificates to be acknowledge and recorded. If false, all to be liable as general Partners.
+
+No such Partnership shall be deemed formed until such Certificate as aforesaid shall have been acknowledged by each Partner before some Justice of the Peace, and registered in the office of the Supreme Court, in a book to be kept for that purpose, open to public inspection; and if any false statement shall be made in any such Certificate, all the persons interested in the Partnership shall be liable for all the engagements thereof as general Partners:
+Provided that no clerical error, or matter not of substance, shall be deemed false within the meaning of this section, unless some person may have been prejudiced thereby, in which case the special Partners shall be liable to the person so prejudiced.

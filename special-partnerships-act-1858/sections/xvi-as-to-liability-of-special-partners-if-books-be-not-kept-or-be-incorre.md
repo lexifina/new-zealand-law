@@ -1,0 +1,3 @@
+# Section XVI: As to liability of special Partners if books be not kept, or be incorrectly kept.
+
+If the books of any special Partnership shall, with the knowledge or privity of the special Partners, or any of them, be kept incorrectly, or contain any false or deceptive entries, whereby the ascertainment of the matters mentioned in the first part of the ninth Section of this Act shall or may be affected, the certified Capital of such special Partners, or such one or more of them having such knowledge or privity shall, as against creditors, be deemed to have been withdrawn, and they or he, shall be liable accordingly under the provisions of the said ninth Section.

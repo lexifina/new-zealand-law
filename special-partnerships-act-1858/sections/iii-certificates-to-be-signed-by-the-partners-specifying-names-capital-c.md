@@ -1,0 +1,3 @@
+# Section III: Certificates to be signed by the Partners, specifying names, capital, &c.
+
+All the persons forming any such Partnership shall, before commencing business, sign a Certificate containing the style of the firm under which the Partnership is to be conducted, the names and places of residence of all the Partners, distinguishing the general from the special Partners, the amount of capital which each special Partner contributes, and also, if any, the amount contributed by the general Partners to the common stock, the general nature of the business to be transacted, the principal place at which it is to be transacted, the time when such Partnership is to commence, and when it is to terminate.

@@ -1,0 +1,3 @@
+# Section IV: Style of Partnership.
+
+Such style or Firm shall contain the names of general Partners only, or the name of one such Partner with (in either case) the addition of the words and Company, and the general Partners only shall transact the business of the Partnership, and if in the carrying on of such business, or in any contract connected therewith, the name of any special Partner shall be used with his consent or privity, or if he shall personally make any contract respecting the concerns of the Partnership, every such special Partner shall be deemed to be a general Partner with respect to the contract or matter in which his name has been so used, or as to which he shall have so contracted.
