@@ -1,0 +1,3 @@
+# Section 44: Certificates of title may be issued to His Majesty.
+
+Notwithstanding anything to the contrary in any Act or rule of law, a certificate of title under the Land Transfer Act, 1915, may, upon application made by or on behalf of the Minister, be issued without fee in the name of His Majesty in respect of any land, or estate in fee-simple, or lease for the time being vested in the Crown for the purposes of any of the provisions of the principal Act, and no transfer or mortgage to His Majesty for the purposes aforesaid of any estate or interest in land comprised in any certificate of title shall operate as a merger of that estate or interest.

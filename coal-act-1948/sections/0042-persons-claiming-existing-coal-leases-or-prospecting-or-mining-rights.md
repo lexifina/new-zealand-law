@@ -1,0 +1,28 @@
+# Section 42: Persons claiming existing coal leases or prospecting or mining rights entitled to lease or licence under principal Act.
+
+- **((1))** Subject to the provisions of this section and of section four and of subsection two of section twenty-nine of this Act, every coal lease or other contract (not being a coal-mining right under the principal Act or a lease or other contract under Part III of that Act) that authorizes any person to prospect or mine for coal or to carry on coal-mining operations on any land, and is subsisting at the date of the commencement of this Act, shall be deemed to be determined on that date.
+
+- **((2))** Every person who on the passing of this Act was entitled to prospect or mine for coal or to carry on coal-mining operations on any land by virtue of any coal lease or other contract (not being a coal-mining right under the principal Act or a lease or other contract under Part III of that Act) entered into with the owner of the land or with any other competent person may give notice in writing to the Under-Secretary of the existence and nature of the right and particulars of the land affected thereby, accompanied by certified copies of all documents by virtue of which the right is claimed.
+
+- **((3))** Every person who on the passing of this Act was actually carrying on any coal-mining operations on any private land owned by him may give notice in writing to the Under-Secretary of the nature of the mining operations and particulars of the land affected thereby.
+
+- **((4))** The Under-Secretary shall cause to be kept a register of all notices received under this section.
+
+- **((5))** Every person who, being in the opinion of the Minister entitled to do so, has given notice under this section in respect of any land shall, on application duly made in that behalf before the commencement of this Act, be entitled to the grant of a coal-mining right under Part I of the principal Act in respect of the same land, or (in the case of a notice under subsection three of this section) in respect of so much of his land as the Warden or Commissioner with the approval of the Minister considers reasonable having regard to the scope of his operations:
+
+  Provided that this subsection shall not apply with respect to contracts entered into after the first day of August, nineteen hundred and forty-eight, or to mining operations commenced after that date, unless the Minister in any case in his discretion otherwise determines.
+
+- **((6))** Notwithstanding anything to the contrary in Part I of the principal Act, the terms and conditions of any coal-mining right granted in the case of a notice under subsection two of this section shall be so fixed as to be in the opinion of the Warden or Commissioner as approved by the Minister not more onerous or less advantageous to the lessee or licensee than the terms and conditions of the coal lease or other contract to which the notice relates.
+
+- **((7))** The royalty or rent payable under any coal-mining right granted in the case of any notice under this section shall be fixed by reference to the royalty or rent (including any royalty payable under a royalty mortgage) taken into account, in respect of the coal lease or other contract or the coal to which the notice relates, for the purpose of determining the global sum under section seventeen of this Act.
+
+- **((8))** Where any person entitled to give a notice under subsection two or subsection three of this section in respect of any coal lease or other contract or in respect of any land does not do so, the owner of any mortgage or encumbrance affecting that person’s estate or interest under the coal lease or other contract or in the land may give a notice under subsection two or subsection three of this section, and, if any such notice is given not later than one month after the commencement of this Act, the person giving the notice or the lessee or licensee or owner, as the Warden or Commissioner with the approval of the Minister determines, shall, subject to the provisions of this section, be entitled to the grant of a coal-mining right under this section.
+
+- **((9))** This section shall bind the Crown, and shall apply to coal leases or other contracts held by or on behalf of His Majesty.
+
+- **((10))** Every coal-mining right granted under this section to a person who was carrying on any coal-mining operations by virtue of any contract shall be subject to all encumbrances (other than royalty mortgages), liens, and interests (if any) to which that contract was subject on the date of the granting of the coal-mining right.
+  For the purposes of this subsection, all references in any Act or in any agreement, deed, instrument, notice, or other document whatsoever to that contract or to the estate or interest of the lessee or licensee thereunder shall, unless inconsistent with the context or with the provisions of this section, be deemed to be references to the coal-mining right or to the estate or interest of the lessee or licensee thereunder, as the case may be.
+
+- **((11))** Upon the registration under the Land Transfer Act, 1915, of any coal-mining right granted under this section to a person who was carrying on any coal-mining operations by virtue of any contract registered under that Act, the District Land Registrar shall record on the coal-mining right all encumbrances, liens, and interests registered against the coal-mining right, in the order of their registered priority.
+
+- **((12))** Where an application for a coal-mining right has been duly applied for under this section the Warden or Commissioner may, with the approval of the Minister, authorize the applicant to carry on any mining operations pending the grant of the coal-mining right.
