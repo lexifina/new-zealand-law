@@ -1,0 +1,3 @@
+# Section X: Governor of New Zealand or Superintendent of a Province may alter protection of Animals &c.
+
+It shall be lawful for the Governor of New Zealand in Council by Proclamation published in the *New Zealand Gazette* as to any part or parts of the Colony to declare that the whole or any of the Animals or Birds specified in the second section of this Act or any other Animals or Birds which may be hereafter proclaimed as under the protection of this Act may be hunted taken or killed during the months of March April May June and July in each year before the first day of March one thousand eight hundred and seventy.
