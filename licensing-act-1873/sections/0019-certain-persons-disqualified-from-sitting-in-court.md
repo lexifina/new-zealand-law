@@ -1,0 +1,3 @@
+# Section 19: Certain persons disqualified from sitting in Court.
+
+No person shall be qualified to be appointed or to sit as a member of such Court who is a brewer wine or spirit merchant maltster distiller importer of or a dealer in alcoholic liquors, or in partnership with any such person, or the owner in fee or for any less estate of any licensed house or house or building in which any trade in a manufacture of alcoholic liquors is carried on, or interested therein, or as mortgagee or otherwise in any such house or building; and any person so disqualified acting or sitting as a member of any Licensing Court shall be liable to a penalty of fifty pounds for every such offence.

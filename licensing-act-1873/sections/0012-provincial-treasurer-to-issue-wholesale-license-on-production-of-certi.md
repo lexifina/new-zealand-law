@@ -1,0 +1,5 @@
+# Section 12: Provincial Treasurer to issue wholesale license on production of certificate.
+
+The Provincial Treasurer of any Province, or if there shall be no such person, then any other person or persons appointed by the Governor, may and shall issue to any person a wholesale license for any house or premises within any town or borough, or in any licensing district, on production of a certificate from any Licensing Court held under this Act.
+Applications for wholesale licenses shall be lodged with the Clerk of the Court at the same time and in the same manner as hereinafter provided for the application for and granting of certificates for publicans’ licenses; but no certificate of householders shall be necessary in the case of wholesale licenses or steam packet licenses:
+Provided always that in any Province where such license fees have been made portion of municipal revenue, any person authorized by any such Municipality shall have power to issue such licenses on the production of such certificate as aforesaid.

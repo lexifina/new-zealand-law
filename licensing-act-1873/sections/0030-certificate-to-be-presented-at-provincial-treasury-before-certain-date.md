@@ -1,0 +1,3 @@
+# Section 30: Certificate to be presented at Provincial Treasury before certain date.
+
+Every such certificate shall be void unless the same shall have been presented at the office of the Provincial Treasurer, and the fee payable in respect of the license to be issued by him be paid in respect thereof, on or before the thirtieth of June next following the sitting of the Annual Licensing Court at which such certificate was granted; and upon such presentation and payment, the Provincial Treasurer shall issue a publican’s license, in the form in Schedule C hereunto annexed, to the person named in such certificate.

@@ -1,0 +1,3 @@
+# Section 20: Notice of Annual Licensing Court to be published.
+
+The Clerk of the Court shall cause a notice of such Annual Licensing Court to be inserted not less than three times in one or two newspapers published in the nearest town, and usually circulating in the district, at least one calendar month previous to the date of such Court, and such notice shall set forth the names of all applicants in respect of premises previously or not previously licensed, together with the situation of the premises in respect of which their applications have severally been made, and shall also deliver notices of such Court specially to the members thereof.

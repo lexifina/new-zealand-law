@@ -1,0 +1,3 @@
+# Section 11: Packet license may be granted to master of vessel.
+
+The packet license shall be in the form in the Schedule D hereunto annexed, and may be granted to the master or commander for the time being of any steam packet or other vessel therein mentioned, being a vessel making passages and carrying passengers from any place to any other place within the said Colony of New Zealand; and such master or commander shall be thereby authorized, while such packet or vessel is actually being navigated between any port or harbour or on any river or lake within the limits of the said Colony, to sell and dispose of any alcoholic liquors on board such packet or vessel to any *bona fide* passengers by such packet or vessel.
