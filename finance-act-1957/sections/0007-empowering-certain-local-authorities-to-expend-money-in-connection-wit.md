@@ -1,0 +1,3 @@
+# Section 7: Empowering certain local authorities to expend money in connection with South Canterbury centennial celebrations
+
+It shall be lawful and be deemed always to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of that part of the Provincial District of Canterbury south of the Rakaia River to expend money out of its general fund or account towards celebrating and commemorating the hundredth anniversary of the settlement of South Canterbury, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the South Canterbury Centennial Association Incorporated for any such purpose.
