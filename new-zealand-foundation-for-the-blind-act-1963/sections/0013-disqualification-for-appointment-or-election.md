@@ -1,0 +1,11 @@
+# Section 13: Disqualification for appointment or election
+
+The following persons shall be incapable of being appointed or elected as Trustees:
+
+- **((a))** Any person who is not of full age and capacity:
+
+- **((b))** An alien:
+
+- **((c))** A bankrupt who has not obtained his order of discharge or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled:
+
+- **((d))** A person convicted of any offence punishable by imprisonment, unless he has received a full pardon or has served his sentence or otherwise suffered the penalty imposed upon him.
