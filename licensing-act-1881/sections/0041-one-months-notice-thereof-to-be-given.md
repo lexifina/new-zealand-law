@@ -1,0 +1,3 @@
+# Section 41: One month’s notice thereof to be given.
+
+The Clerk of the Licensing Committee in every licensing district at which any quarterly licensing meeting is to be held shall, one calendar month at least before the holding of such meeting, cause a notice thereof to be fixed to the outer door of the Courthouse or other building where the meetings of the Licensing Committee are held, and of every other Courthouse within the licensing district, whether the same be a Courthouse where meetings of the Licensing Committee are held or not, and shall also cause an advertisement of the time and place of holding such licensing meeting to be inserted at least thrice in at least one newspaper circulating in the district.

@@ -1,0 +1,3 @@
+# Section 107: Temporary license in case of accident to premises by fire, &c.
+
+If the licensed premises of any licensed publican shall be rendered unfit for the carrying on of his business, by fire, tempest, or other calamity, any Chairman or any two members of the Licensing Committee, upon the application by or on behalf of such licensed publican, may, if he or they shall see fit so to do, by order under his or their hand authorize such licensed publican temporarily to carry on his business in some neighbouring house (although not having the accommodation required by this Act) for any period not exceeding six calendar months, to allow of the rebuilding or repair of the premises so rendered unfit as aforesaid.

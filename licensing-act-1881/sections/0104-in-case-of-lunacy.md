@@ -1,0 +1,3 @@
+# Section 104: In case of lunacy.
+
+In case any licensed person becomes a lunatic within the meaning of the Act for the time being in force relating to lunacy, the Chairman or any two members of the Licensing Committee may, upon the application of the wife or any member of the family of such lunatic, or any person on behalf of such family, authorize an agent to carry on the business of the licensed premises of such lunatic until the end of the period for which his license was granted, unless he shall be sooner discharged; and thereupon such agent shall be subject and liable to the same duties, obligations, and penalties as if he were licensed in respect of such premises.

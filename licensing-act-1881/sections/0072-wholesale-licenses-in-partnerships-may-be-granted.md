@@ -1,0 +1,3 @@
+# Section 72: Wholesale licenses in partnerships may be granted.
+
+Wholesale licenses may be issued in the name of the firm or copartnership where two or more persons carry on business as spirit merchants in copartnership, but a separate license shall be required in respect of every separate district wherein such firm carries on business.

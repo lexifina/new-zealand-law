@@ -1,0 +1,5 @@
+# Section 135: Forfeiture of license for neglect of premises.
+
+If any innkeeper shall permit any person to manage, superintend, or conduct the business of his licensed premises during his absence for a longer period than fourteen days in any one year without the previous consent in writing of two members of the Licensing Committee, or shall, whether present in such premises or not, permit any unlicensed person to be in effect the keeper thereof, or shall fail to maintain such premises and the accommodation thereof at the standard hereby required, or, if the license in respect of such premises was granted prior to the commencement of this Act, at the standard heretofore required, or shall allow such premises to become ruinous or dilapidated, he shall be liable to forfeit his license.
+
+But if such premises shall have become ruinous or dilapidated by reason of fire, tempest, or other cause beyond the control of the licensee, the license shall not be forfeited until a reasonable time has elapsed for the reinstatement of such premises.

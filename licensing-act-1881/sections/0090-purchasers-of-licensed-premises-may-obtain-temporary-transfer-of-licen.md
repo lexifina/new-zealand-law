@@ -1,0 +1,7 @@
+# Section 90: Purchasers of licensed premises may obtain temporary transfer of license.
+
+Any person, being the holder of a license under this Act other than a packet license, a wholesale license, or a conditional license, who shall during the currency thereof sell or assign his house or premises in respect of which such license was granted, may make application to the Chairman or any two members of the Licensing Committee, in such one of the forms in the Third Schedule as shall be applicable, for a temporary transfer of such license to the person named in such notice, at any time after he shall have delivered a notice of his intended application in the same manner as notice is required to be given of an application for a license.
+
+If such Chairman or any two members of the Licensing Committee think fit, be or they may at once, upon production of a receipt for the payment by the applicant of a fee of two pounds to the proper treasurer, by a memorandum under his or their hand indorsed upon the original license in the form in the Seventh Schedule, or to the like effect, grant such temporary transfer of such license accordingly:
+
+And the effect thereof shall be to authorize the person named in such memorandum to carry on the business specified in such license, at the house or premises in respect of which the same is held, until the next quarterly licensing meeting after such temporary transfer shall have been granted, and no longer.

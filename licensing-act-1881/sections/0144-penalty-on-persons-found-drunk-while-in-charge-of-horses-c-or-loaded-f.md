@@ -1,0 +1,3 @@
+# Section 144: Penalty on persons found drunk while in charge of horses, &c., or loaded firearms.
+
+Every person who in any highway or other public place, whether a building or not, is guilty while drunk of riotous or disorderly behaviour, or who is drunk while in charge, on any highway or other public place, of any carriage, horse, cattle, or steam-engine, or who is drunk when in possession of any loaded firearms, may be apprehended, and, on conviction before any one or more Justices of the Peace, shall be liable to a penalty of not less than twenty shillings nor more than sixty shillings, or, in the discretion of the convicting Justices, to imprisonment, with or without hard labour, for any term not exceeding one month.

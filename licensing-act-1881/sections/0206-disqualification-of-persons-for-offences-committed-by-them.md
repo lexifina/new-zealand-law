@@ -1,0 +1,7 @@
+# Section 206: Disqualification of persons for offences committed by them.
+
+If any licensed person is convicted of any offence against the one hundred and forty-sixth, one hundred and forty-seventh, one hundred and forty-ninth, or one hundred and sixty-sixth sections of this Act, (relating respectively to permitting drunkenness, keeping a disorderly house, permitting gambling, and supplying children with liquor,) and two previous convictions for offences (whether of the same or different kinds) against some one or more of the same sections shall be proved to have been made against him within the five years next preceding, he shall be disqualified for a term of five years from holding any license; and,
+
+If such three convictions shall have been made against him while be was licensed in respect of the same premises, the premises in respect of which his license was granted shall, unless the Court having cognizance of the case in its discretion thinks fit otherwise to order, be disqualified from receiving any license for a term of two years from the date of such third conviction.
+
+Nothing in this or the preceding section contained shall prevent the infliction of any pecuniary penalty or any term of imprisonment to which such licensed person would otherwise be liable, or shall preclude the exercise of any power given by any other section of this Act of disqualifying such licensed person or such premises for a longer period than the term mentioned in this section.

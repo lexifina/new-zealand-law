@@ -1,0 +1,3 @@
+# Section 66: Costs of objectors, if successful, may be ordered.
+
+If the Licensing Committee shall refuse to grant any application, they may order payment of a sum to meet the reasonable costs and expenses of the person who shall have objected successfully to the granting of such application to be paid to such person by the unsuccessful applicant; and, if the opposition to any application shall appear vexatious or malicious, the Licensing Committee may order payment of a sum to meet the reasonable costs and expenses of the successful applicant, to be paid to him by the person unsuccessfully opposing the application.
