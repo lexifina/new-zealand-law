@@ -1,0 +1,4 @@
+# Section 7: Provision enabling Greymouth Harbour Board to repay £1,000 to the Public Works Fund.
+
+The sum of -one thousand pounds mentioned in Class VIII. of the Second Schedule to this Act shall be issued and paid by way of an advance to the Greymouth Harbour Board for the purposes therein mentioned, and shall be repaid by the said Board to the Colonial Treasurer within three months from the passing of this Act without any interest, and may be so repaid either in one sum or in several sums out of the special fund account of the Harbour Fund created by or under The Greymouth Harbour Board Act, 1884; and when so repaid shall form part of the Public Works Fund.
+The said sum shall be accepted by the persons to whom the same is payable by the Board in full satisfaction of all claims and demands which such persons now have or may have had against the said Board in respect of the matters mentioned in the said Second Schedule or otherwise arising thereout or therefrom.
