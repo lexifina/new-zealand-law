@@ -1,0 +1,3 @@
+# Section 22: Coroner or Justices may order a *post mortem* examination. Ib s. 1.
+
+The Coroner either in such summons as aforesaid or by an order in writing may at any time before the termination of the inquest or inquiry direct any legally qualified medical practitioner to perform a *post mortem* examination of the body of the deceased Provided that if in any case it appear to the Coroner that the death of such deceased person was probably caused partly or entirely by the improper or negligent treatment of any medical practitioner or other person then such practitioner or other person shall not be allowed to perform or assist at any such examination or analysis although he shall in every such case be allowed to be present thereat.

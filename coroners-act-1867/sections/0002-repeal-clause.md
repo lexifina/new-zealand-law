@@ -1,0 +1,3 @@
+# Section 2: Repeal clause.
+
+Upon the commencement of this Act the Act of the Imperial Parliament mentioned in the first Schedule hereto shall to the extent to which the same is therein expressed to cease to operate shall cease to operate or to have any force or effect in the Colony and upon the commencement of this Act the Acts of the General Assembly mentioned in the said first Schedule to the extent to which the same are therein expressed to be repealed shall be respectively repealed but nothing herein contained shall in anywise affect any act or thing lawfully done or proceedings taken or commenced at the time of the commencement of this Act.

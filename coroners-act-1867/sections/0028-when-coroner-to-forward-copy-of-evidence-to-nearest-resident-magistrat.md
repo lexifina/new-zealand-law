@@ -1,0 +1,3 @@
+# Section 28: When Coroner to forward copy of evidence to nearest Resident Magistrate.
+
+Whenever upon the termination of any inquest held under this Act a verdict of wilful murder shall have been returned and in all other cases when it shall appear to the Coroner holding the inquest that it would be proper that a further investigation into the circumstances attending the matter giving occasion for such inquest should take place it shall be the duty of such Coroner to cause a copy of the evidence taken on such inquest to be forwarded forthwith to the nearest Resident Magistrate who shall thereupon cause such investigation as may appear to him to be proper or necessary to be forthwith made.

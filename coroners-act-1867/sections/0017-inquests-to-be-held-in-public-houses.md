@@ -1,0 +1,3 @@
+# Section 17: Inquests to be held in public-houses.
+
+Every holder of a publican’s license under any law now or hereafter in force relating to publican’s licenses shall at the request of any Justice of the Peace or officer or constable of police receive into the house mentioned in such license or upon the premises occupied therewith any dead body that may be brought to such house for the purpose of an inquest being held thereon and for every dead body so received he shall be paid the sum of one pound out of any money which may be appropriated for such purpose and if he shall refuse to receive such dead body for the purpose aforesaid he shall on conviction thereof before any Justice of the Peace forfeit and pay any sum not exceeding five pounds.

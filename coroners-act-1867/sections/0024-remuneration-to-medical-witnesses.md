@@ -1,0 +1,3 @@
+# Section 24: Remuneration to medical witnesses.
+
+When any legally qualified medical practitioner has attended at an inquest or inquiry in obedience to any such summons as aforesaid he shall for such attendance and for giving evidence at such inquest or inquiry be entitled to remuneration according to the scale of fees to medical witnesses specified in the third Schedule hereto Provided that no remuneration shall be paid for the performance of any *post mortem* examination instituted without the previous direction of the Coroner Provided also that where the death shall have happened in any public hospital gaol or other public building no medical officer appointed with salary to attend such hospital gaol or building shall be entitled to any such remuneration.

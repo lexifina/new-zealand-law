@@ -1,0 +1,3 @@
+# Section 25: Medical witnesses neglecting to attend to forfeit and pay a penalty.
+
+Where any such summons or order of any Coroner as aforesaid shall have been served upon any medical practitioner to whom the same was directed or shall have been left at his usual residence in sufficient time for him to obey the same and he shall nevertheless not obey such summons or order he shall for such neglect forfeit and pay a penalty or sum of not less than three pounds nor more than twenty pounds to be recovered in a summary way before any two Justices unless he shall at the hearing of the case show a good and sufficient excuse for such neglect to the satisfaction of such Justices.

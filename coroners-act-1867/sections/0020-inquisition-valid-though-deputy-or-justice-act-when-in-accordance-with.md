@@ -1,0 +1,3 @@
+# Section 20: Inquisition valid though Deputy or Justice act when in accordance with the sixth seventh and twelfth sections Deputy or Justice ought not to have acted.
+
+Notwithstanding that any Deputy Coroner or Justice of the Peace shall act as Coroner and as such have held any inquest when or at such place or at such time or under such circumstances as in accordance with the provisions in the sixth seventh and twelfth sections of this Act such Deputy or Justice ought not to have so acted or held such inquest the finding upon such inquest shall have the same force and effect and shall be as valid as if a Coroner had acted or held such inquest.
