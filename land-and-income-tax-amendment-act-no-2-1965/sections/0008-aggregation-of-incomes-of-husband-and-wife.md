@@ -1,0 +1,3 @@
+# Section 8: Aggregation of incomes of husband and wife
+
+Section 104 of the principal Act (as substituted by section 14(1) of the Land and Income Tax Amendment Act 1960) is herebv amended by omitting from subparagraph (ii) of paragraph (a) of subsection (4), and also from subparagraph (vi), the words section 79a (excluding the amount specified in paragraph (iii) of subsection (2) of that section) or section 80 of this Act, and substituting in each case the words paragraph (a) of subsection (1) of section 79a of this Act (excluding so much of the special exemption under that paragraph as has been calculated by reference to sections 81 to 84b of this Act) or under subsection (2) of section 79a of this Act or under section 80 of this Act.
