@@ -1,0 +1,3 @@
+# Section 15: District Land Registrar to alter titles, &c., so as to record alterations effected by this Part of this Act.
+
+The District Land Registrar, on receipt of a certificate signed by a Commissioner of Crown Lands, setting forth particulars as to any reduction made pursuant to this Part of this Act in the capital value of any land, or in the rental payable under any lease or license, or in the amount of any mortgage, or as to the extension of any term, or as to any other matter arising out of this Part of this Act, shall endorse a memorial of such certificate on the registered copy of the lease or license, or certificate of title, or mortgage, or other document, as the case may require.

@@ -1,0 +1,3 @@
+# Section 26: Limitation as to thirds and fourths.
+
+Where thirds or fourths are payable under the provisions of section one hundred and forty-five of the Land Act, 1908, in respect of any land acquired by His Majesty as mortgagee, as referred to in section two of the Discharged Soldiers Settlement Amendment Act, 1921–22, and thereafter disposed of by way of lease or license or on deferred payments, the net price or value of the land, within the meaning of the said section one hundred and forty-five, shall not include any moneys added to the original capital value in respect of outstanding amounts of advances made under the principal Act in respect of that land.
