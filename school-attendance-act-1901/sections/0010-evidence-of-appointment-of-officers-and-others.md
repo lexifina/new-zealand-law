@@ -1,0 +1,3 @@
+# Section 10: Evidence of appointment of officers and others.
+
+A certificate under the hand of a Secretary of an Education Board, showing that the person named therein is a Truant Officer, shall be sufficient evidence of the appointment of such Truant Officer; and, similarly, a certificate under the hand of the Chairman of a School Committee shall be sufficient evidence of the appointment of the Secretary of the School Committee, or of the election of a member of the same; and in any proceedings under this Act the election or appointment of the person acting as Chairman of the School Committee, or as Secretary of the Education Board, or the signature to any such certificate, shall not be inquired into or disputed.
