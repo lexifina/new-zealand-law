@@ -1,0 +1,3 @@
+# Clause 46.1: *Time Limit*
+
+The time limit referred to in Article 19 shall be two months from the date of transmittal of the international search report to the International Bureau and to the applicant by the International Searching Authority or 16 months from the priority date, whichever time limit expires later, provided that any amendment made under Article 19 which is received by the International Bureau after the expiration of the applicable time limit shall be considered to have been received by that Bureau on the last day of that time limit if it reaches it before the technical preparations for international publication have been completed.
