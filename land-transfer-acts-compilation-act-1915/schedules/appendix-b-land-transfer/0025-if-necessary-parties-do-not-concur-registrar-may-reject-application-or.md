@@ -1,0 +1,5 @@
+# Clause 25: If necessary parties do not concur, Registrar may reject application, or may order service of notices.
+
+### Ib., s. 25
+
+If it appears to the Registrar and Examiner that any person interested (other than as a lessee under a lease for years) is not a party to such application, or that the evidence adduced by the applicant in support of his claim or of any matters which he is required to prove is deficient in any essential particular, the Registrar and Examiner may either reject such application, or at discretion may limit a time, by advertisement as aforesaid, within which caveat may be lodged forbidding the bringing of such land under this Act, and in such latter case may direct that such notices shall be served by the applicant upon such persons and in such form and manner as the Registrar and Examiner deem necessary, and that, in addition to the advertisements prescribed in section twenty-three hereof, notice of such application be advertised at the cost of the applicant in any gazette or newspaper published in New Zealand or elsewhere.
