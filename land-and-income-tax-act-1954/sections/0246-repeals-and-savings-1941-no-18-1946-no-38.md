@@ -1,0 +1,11 @@
+# Section 246: Repeals and savings. 1941, No. 18 1946, No. 38
+
+- **((1))** The enactments specified in the Second Schedule to this Act are hereby repealed.
+
+- **((2))** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
+
+- **((3))** For all purposes whatsoever in respect of any tax which at the commencement of this Act has been already assessed or paid or is still assessable or payable in or for the year ending with the thirty-first day of March, nineteen hundred and fifty-five, or in or for any previous year, in accordance with the provisions of any enactment hereby repealed, that enactment and all the provisions thereof, including its penal provisions, and all regulations, warrants, and other acts of authority originating thereunder, shall, notwithstanding the repeal thereof, be deemed to remain in full force and effect; and all proceedings under any such enactment, including proceedings for the recovery of any fine or penalty in respect of any offence committed, whether before or after the commencement of this Act, may be instituted or continued accordingly as if the enactment concerned had not been repealed.
+
+- **((4))** All proceedings in respect of offences committed or alleged to be committed against any enactment hereby repealed before the commencement of this Act may be instituted or continued as if this Act had not been passed.
+
+- **((5))** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of subsections nine and ten of section three of the Land and Income Tax Amendment Act 1941 and subsection two of section three of the Land and Income Tax Amendment Act 1946 shall not affect the amendments made by those subsections.

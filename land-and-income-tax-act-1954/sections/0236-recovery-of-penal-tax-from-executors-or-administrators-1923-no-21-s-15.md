@@ -1,0 +1,5 @@
+# Section 236: Recovery of penal tax from executors or administrators. 1923, No. 21, s. 157
+
+- **((1))** Penal tax shall be assessable against and recoverable from the executors or administrators of a deceased taxpayer, but, if so assessed, the amount thereof shall be recoverable only as a debt incurred by the deceased in his lifetime.
+
+- **((2))** No penal tax shall be recoverable from any person other than the taxpayer himself, or his executors or administrators.

@@ -1,0 +1,5 @@
+# Section 109: Debentures issued free of income tax. 1923, No. 21, s. 171
+
+- **((1))** Nothing in section one hundred and eight of this Act shall be so construed as to render void any contract, agreement, or arrangement made or entered into by any company (whether before or after the commencement of this Act) to the effect that the interest on any debentures issued by that company shall be free of income tax; and all such contracts, agreements, and arrangements are hereby declared to be valid and effective in accordance with this section unless the company is expressly or impliedly prohibited, by its memorandum or articles of association, from making or entering into any such contract, agreement, or arrangement.
+
+- **((2))** Where any debentures issued by a company purport to be issued free of income tax the company shall be liable for the payment of the income tax payable in respect thereof, and the debenture holders shall be entitled to receive the full amount of interest payable pursuant to the debentures.

@@ -1,0 +1,5 @@
+# Section 125: Deduction for patent expenses. 1945, No. 37, s. 13
+
+- **((1))** In calculating the assessable income derived by any taxpayer during any income year, the Commissioner may allow such deduction as he thinks fit in respect of any expenditure incurred by the taxpayer during that year in connection with the grant, maintenance, or extension of a patent used by him in the production of his assessable income for that year.
+
+- **((2))** Where a patent has been granted in respect of any invention, the Commissioner, in calculating the assessable income derived during any income year by any taxpayer who has used the patent in the production of his assessable income for that year and who, whether alone or in conjunction with any other person, actually devised the invention, may allow such deduction as he thinks fit in respect of any expenditure incurred by the taxpayer in connection with the devising of the invention (not being expenditure in respect of which, or of assets representing which, a deduction is otherwise allowable).

@@ -1,0 +1,3 @@
+# Section 150: Partial exemption of life insurance companies. 1923, No. 21, s. 96 1930, No. 8, s. 10 1936, No. 34, s. 10
+
+Unless otherwise provided in the annual taxing Act for any year, the amount of income tax payable by any company carrying on the business of life insurance (other than income tax payable in respect of income derived otherwise than from the business of life insurance or in respect of income derived from debentures issued by a company or by a local or public authority) shall be nine-twentieths of the amount that would be payable by the company if this section had not been passed.
