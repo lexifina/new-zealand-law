@@ -1,0 +1,7 @@
+# Section 26: Land certification
+
+- **((1))** Before a District Land Registrar issues a certificate of title in respect of any land vested in a State enterprise pursuant to section 24(1) of this Act, the District Land Registrar shall request from the Director-General of Survey and Land Information a certificate in the form set out in the Second Schedule to the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+
+- **((2))** Where any land that has been vested in a State enterprise pursuant to section 24(1) of this Act and for which no certificate of title has been issued in the name of that enterprise, is to be transferred to any other person, the District Land Registrar shall, before issuing a certificate of title, request from the Director-General of Survey and Land Information a certificate in the form set out in the Second Schedule to the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land and any other matters that the District Land Registrar considers appropriate.
+
+- **((3))** A certificate in accordance with subsection (1) or subsection (2) of this section shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated therein.
