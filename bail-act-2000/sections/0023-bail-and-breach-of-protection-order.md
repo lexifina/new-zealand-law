@@ -1,0 +1,9 @@
+# Section 23: Bail and breach of protection order
+
+- **((1))** If a person is arrested under section 50 of the Domestic Violence Act 1995 and charged with an offence against section 49 of that Act, the person must not be released on bail by a member of the police under section 21 during the 24 hours immediately following the arrest.
+
+- **((2))** Nothing in subsection (1) limits or affects the obligation of the police to bring a person who is charged with an offence before a court as soon as possible.
+
+- **((3))** If a person to whom subsection (1) applies is not brought before a court during the 24 hours immediately following the arrest, the person may, at the expiry of that period, be released on bail by a member of the police under section 21.
+
+- **((4))** If a person to whom subsection (1) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a member of the police under section 21 in respect of any of those offences during the 24 hours immediately following the arrest for an offence against subsection (1)﻿(a) or subsection (1)﻿(b) of section 49 of the Domestic Violence Act 1995.
