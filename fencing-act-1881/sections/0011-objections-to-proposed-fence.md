@@ -1,0 +1,3 @@
+# Section 11: Objections to proposed fence.
+
+If any person upon whom a notice to fence is served shall object to the kind of fence specified in such notice, and shall desire to erect a sufficient fence of a different kind, he may, within twenty-eight days of receiving such notice, signify such objection and desire in writing to the giver thereof; and thereupon (unless the parties can agree upon the kind of fence to be erected) the question of the description of fence which shall be erected, and the cost thereof, shall be determined by a Resident Magistrate in the manner provided by section thirty-two of this Act.

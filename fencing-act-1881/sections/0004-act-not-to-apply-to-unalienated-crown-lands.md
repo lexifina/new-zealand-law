@@ -1,0 +1,3 @@
+# Section 4: Act not to apply to unalienated Crown lands.
+
+This Act shall not apply to any unalienated Crown lands, or public reserves, nor shall the Crown, the Governor, any Land Board, nor any public officer appointed by the Governor or by the Governor in Council for the administration, management, or control of the Crown lands, or public reserves, or who may by virtue of his office, however styled, have any such management or control, be liable under the authority of this Act to make any contribution toward the construction or repairing of any dividing fence between the land of any occupier and any Crown lands.

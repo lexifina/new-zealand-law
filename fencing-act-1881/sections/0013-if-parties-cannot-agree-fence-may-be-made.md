@@ -1,0 +1,3 @@
+# Section 13: If parties cannot agree, fence may be made.
+
+If, within two months when the land to be fenced is open land, and within six months when the land is covered with standing bush, after the service of a notice to fence, the giver and receiver thereof do not enter into an agreement as to the nature of the fence to be made and the cost thereof and the mode and time of making the same, and if the receiver thereof shall not serve on the giver thereof an objection to the kind of fence specified in manner provided by section eleven of this Act, then the person giving the notice to fence may proceed to erect a fence sufficient within the meaning of this Act.

@@ -1,0 +1,5 @@
+# Section 20: Where river, &c., natural boundary, power to agree on line of fence.
+
+When a river, creek, natural watercourse, or rocky or impracticable land, forms the boundary of contiguous lands, the occupiers of such contiguous lands may agree upon a line of fence on either side of such river, creek, or natural watercourse, and, in the event of their not making any such agreement, either party may apply to the Resident Magistrate of the district, who may appoint one or more persons to inspect the proposed line of fencing and who shall determine whether any fence is necessary, and decide the line of fence to be erected, and whether any and what compensation in the shape of an annual payment shall be paid to either of the parties occupying such contiguous lands in consideration of loss of occupation of land.
+
+The occupation of lands on either side of such line of fence shall not be deemed adverse possession, and shall not affect the title to or possession of any such lands, save for the purposes of this Act.
