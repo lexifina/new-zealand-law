@@ -1,0 +1,3 @@
+# Section 6: Commissioners.
+
+The number of Commissioners shall be eleven, of whom five shall be a quorum; and the Superintendent of the Province of Auckland, the Speaker of the Provincial Council, the Mayor of the City of Auckland, the Provincial Secretary for the time being, and their successors in office, and James McCosh Clark, Esquire, Francis Dart Fenton, Esquire, Theophilus Heale, Esquire, William Thorne Buckland, Esquire, Thomas Macready, Esquire, and James Mackay, junior, Esquire, and their successors, to be appointed as hereinafter provided, together with one person to be from time to time nominated and appointed as hereinafter mentioned by the Council of the Borough of Auckland, shall be the Commissioners.

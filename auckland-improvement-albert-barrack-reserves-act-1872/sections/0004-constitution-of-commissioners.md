@@ -1,0 +1,3 @@
+# Section 4: Constitution of Commissioners.
+
+There shall be a Board of Commissioners under the style of the Auckland Improvement Commissioners (hereinafter called the Commissioners), who shall manage and dispose of the said land, and shall lay out and apply any moneys which from time to time shall come into their hands as such Commissioners, in the formation of a place for recreation, and in laying out and planting the same, and such other parts thereof as they may think fit (subject to this Act), and in forming streets and approaches, and who shall have all necessary powers and authorities for carrying this Act into execution.

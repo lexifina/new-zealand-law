@@ -1,0 +1,3 @@
+# Section 21: Application of moneys.
+
+All moneys coming into the hands of the Commissioners by virtue of this Act shall be applied in the payment of interest on the money borrowed and for a sinking fund as aforesaid, and in payment for clerical professional and other assistance, and for the formation of streets and approaches, and for making or altering streets, and for planting laying out and fencing the proportion of the said land reserved as aforesaid for recreation, and generally for the purpose of carrying this Act into execution; and the surplus shall be applied to such educational purposes as may be from time to time directed by Act of the Provincial Legislature of Auckland.
