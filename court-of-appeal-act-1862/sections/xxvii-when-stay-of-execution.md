@@ -1,0 +1,3 @@
+# Section XXVII: When stay of Execution.
+
+Notice of appeal shall except in cases of a decree or rule for an injunction to stay or prevent irreparable injury be a stay of execution provided bail to pay the sum recovered and costs or to perform the judgment decree or order of the Court and to pay the costs or to pay costs where the appellant was plaintiff below be given in like manner and to the same amount as for bail in error (as hereinafter is provided) within four days after the decision complained of or before execution delivered to the Sheriff but otherwise such notice shall not operate as a stay of execution.

@@ -1,0 +1,3 @@
+# Section XXXVIII: Provision for disabilities.
+
+If any person entitled to bring error be at the time of the judgment signed or award made within the age of 21 years or a married woman or of unsound mind or out of the Colony of New Zealand such person shall be at liberty to commence proceedings in error at any time within three years after coming to the age of 21 years or ceasing to be a married woman or becoming of sound mind or coming into the Colony respectively or if the opposite party be out of the Colony at the time of the judgment signed error may be brought against him provided the proceedings in error be commenced and prosecuted with effect against him within three years after he has come into the Colony.

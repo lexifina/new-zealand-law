@@ -1,0 +1,3 @@
+# Section XLVI: Error by several joint parties.
+
+In case error be brought upon a judgment given against several persons and one or some of them only shall proceed in error the memorandum alleging error and the note of the receipt of such memorandum shall state the names of the persons by whom the proceedings are taken and the proceedings shall be continued in their names but if the others elect to join before the case is set down for argument in the Court of Appeal they may give notice thereof to the Registrar who shall thereupon enter a suggestion to that effect and they shall then become Plaintiffs in Error.

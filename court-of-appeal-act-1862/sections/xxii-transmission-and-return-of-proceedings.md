@@ -1,0 +1,3 @@
+# Section XXII: Transmission and return of Proceedings.
+
+As soon as the Supreme Court or a Judge at Chambers shall have made an order for the removal of any case under sections 18 19 or 20 to the Court of Appeal the Registrar of the Supreme Court for the Judicial District in which such order was made shall forthwith transmit to the Registrar of the Court of Appeal the pleadings cases rules and affidavits and all other documents and proceedings in the action motion petition or application and after the decision of the said Court of Appeal thereon the Registrar of such Court of Appeal shall remit the same along with a note of the decision of such Court thereon certified by the presiding Judge to such Registrar of the Supreme Court as aforesaid.

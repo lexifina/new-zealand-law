@@ -1,0 +1,3 @@
+# Section LXXXII: Regulations as to fine and imprisonment, if judgment affirmed.
+
+When the judgment shall have been payment of a fine and imprisonment until such fine be paid either with or without imprisonment for a certain time and the defendant or defendants shall have paid the fine or the same or any part thereof shall have been levied and shall have been received back under the provisions hereinbefore contained and the judgment upon error brought shall be affirmed the defendant or defendants shall not be entitled by reason of such payment as aforesaid to be discharged from imprisonment notwithstanding the expiration of any certain time of imprisonment for which the original judgment shall have been given until the fine shall be again paid.

@@ -1,0 +1,3 @@
+# Section LXXXIV: Setting down case for argument, transmission and return of process.
+
+Upon receipt by the Registrar of the Supreme Court of the joinder in error he shall cause the case to be set down for argument in the Court of Appeal at its next practicable sitting and he shall as soon as may be transmit the same to the Registrar of the Court of Appeal and the Court of Appeal may and shall thereupon review the proceedings and give judgment as it shall be advised thereon and such proceedings and judgment as altered or affirmed shall be remitted by the Registrar of the Court of Appeal to the Registrar of the Supreme Court by whom the same shall have been transmitted and such further proceedings as may be necessary thereon shall be awarded by the Supreme Court.

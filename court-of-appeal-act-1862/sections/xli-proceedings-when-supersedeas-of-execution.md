@@ -1,0 +1,3 @@
+# Section XLI: Proceedings when Supersedeas of Execution.
+
+Proceedings for error in law shall be deemed a *supersedeas* of the execution from the time of the service of the copy of such note and of the memorandum and statement of the grounds of error as last aforesaid until default in putting in bail or an affirmance of the judgment or discontinuance of the proceedings in error or until the proceedings in error shall be otherwise disposed of without a reversal of the judgment Provided always that if the grounds of error shall appear to be frivolous the Court or a Judge may on summons order execution to issue.

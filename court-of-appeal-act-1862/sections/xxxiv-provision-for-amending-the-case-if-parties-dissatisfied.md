@@ -1,0 +1,3 @@
+# Section XXXIV: Provision for amending the case if parties dissatisfied.
+
+The Judge who shall state such case as in the last section mentioned shall before transmitting the same to the Court of Appeal cause the same on application for that purpose to the Registrar of the Supreme Court to be shewn and a copy to be given to the parties interested or their Solicitors and if such parties or either of them shall within three days after such case shall have been so shewn object to the statement of the case by the Judge such Judge shall cause the parties to come before him at Chambers by summons and shall if he think fit on hearing the parties or either of them who may appear before him amend or alter such case or finally adopt the same.

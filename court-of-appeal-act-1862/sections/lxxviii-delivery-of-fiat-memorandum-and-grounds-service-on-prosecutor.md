@@ -1,0 +1,3 @@
+# Section LXXVIII: Delivery of *Fiat*. Memorandum and grounds. (Service on Prosecutor.)
+
+The party alleging error may deliver to the Registrar of the Supreme Court the *fiat* last mentioned and also a memorandum in writing alleging that there is error in law in the record and proceedings and stating the grounds of error to be relied on whereupon the said Registrar shall file such *fiat* and such memorandum and deliver to the party lodging the same a note of the receipt thereof and a copy of such note and of such memorandum shall within six days of the delivery of such *fiat* and memorandum to the Registrar be served by the party alleging error upon the prosecutor.

@@ -1,0 +1,9 @@
+# Section XXXV: If Supreme Court think rule to strike Barrister or Solicitor off the roll, should be made absolute or doubt thereon, case to be sent to Court of Appeal.
+
+### Nothing to prevent Supreme Court from discharging rule. Or from suspending Barrister or Solicitor from practice.
+
+Whenever a rule *nisi* has been granted by the Supreme Court calling upon a Barrister or Solicitor on the rolls thereof to shew cause why he should not be struck off the rolls if upon cause being shewn the said Supreme Court shall be of opinion that the rule ought to be made absolute or that it is doubtful whether the rule ought to be discharged or made absolute such Court shall reserve the case for the consideration of the Court of Appeal at its next silting and shall cause such rule and all affidavits made in support of or against such rule and all other proceedings referred to in such rule to be forthwith transmitted to the Registrar of such Court of Appeal and the Court of Appeal shall at its next sitting whether the party or his counsel appear in support of or against such rule or not decide thereupon and order such rule to be made absolute or to be discharged as it shall think fit.
+
+Provided that nothing herein contained shall prevent the Supreme Court from discharging the rule *nisi* hereinbefore mentioned on cause being shown before if it shall think fit.
+
+Provided also that nothing herein contained shall prevent the Supreme Court from directing and ordering but such Court may direct and order if it shall think fit on cause being shown against such rule that the Barrister or Solicitor against whom it has been granted shall be suspended from acting as a Barrister or Solicitor and from enjoying all or any of the privileges of such Barrister or Solicitor until the decision of the Court of Appeal upon such rule.

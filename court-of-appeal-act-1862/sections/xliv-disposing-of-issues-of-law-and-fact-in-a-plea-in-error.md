@@ -1,0 +1,3 @@
+# Section XLIV: Disposing of Issues of Law and Fact in a plea in Error.
+
+After the delivery by the Defendant in error of a plea in error as hereinbefore last mentioned the pleadings thereupon shall proceed as in the ordinary course of an action and if in such pleadings an issue of law be raised by demurrer the case shall be set down for argument as hereinafter is provided for when there has been a joinder in error but if in such pleadings an issue or issues of fact be raised the Supreme Court or a Judge shall on the application of either party settle the issue or issues to be tried and summon a Jury to try such issue or issues on such day as such Court or Judge may think fit and the said Judge or some other Judge of the Supreme Court shall preside at such trial.

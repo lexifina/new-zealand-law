@@ -1,0 +1,3 @@
+# Section LXII: Judgment of Court of Appeal when Appellant does not appear.
+
+If the party appealing under either of the last two sections do not appear in person or by Counsel before the Court of Appeal such Court shall affirm the order or judgment appealed against and if the party appealed against shall appear in person or by Counsel the Court of Appeal may in its discretion make an order that the costs of the appeal shall be paid by the appellant and the jugdment of the said Court of Appeal shall have the same effect and consequences and the same proceedings may be taken thereon as if the judgment had been given in the District Court and the said last mentioned Court had jurisdiction to give such judgment.
