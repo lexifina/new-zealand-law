@@ -1,0 +1,3 @@
+# Section 3: Renewed leases of education reserves to be subject to encumbrances affecting expired leases.
+
+Where on the expiration of any lease of an education reserve granted under the principal Act or under any other authority the holder is granted a renewal thereof, or is granted a new lease of the same land pursuant to any right, power, or authority, such new lease shall be deemed to be subject to all existing encumbrances, liens, and interests (if any) registered against the expired lease, and the District Land Registrar shall record on the new lease all such encumbrances, liens, and interests accordingly in the order of their registered priority.
