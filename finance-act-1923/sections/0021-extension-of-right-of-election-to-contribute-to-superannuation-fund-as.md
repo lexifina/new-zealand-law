@@ -1,0 +1,5 @@
+# Section 21: Extension of right of election to contribute to Superannuation Fund as if Public Expenditure Adjustment Act had not been passed.
+
+- **((1.))** The right conferred on contributors to the Public Service Superannuation Fund, the Teachers’ Superannuation Fund, or the Government Railways Superannuation Fund by section eleven of the Public Expenditure Adjustment Act, 1921–22, to elect to continue to contribute to any such fund as if their salaries or wages had not been reduced by the operation of that Act is hereby extended to empower any such contributor who, after the thirty-first day of December, nineteen hundred and twenty-one, and before the passing of the Public Expenditure Adjustment Act, 1921–22, was appointed to any position to elect to contribute on the basis of the salary that would on the date of such appointment have been appropriate to that position if the Public Expenditure Adjustment Act, 1921–22, had not been passed.
+
+- **((2.))** Any election under this section may be made at any time before the thirty-first day of December, nineteen hundred and twenty-three.

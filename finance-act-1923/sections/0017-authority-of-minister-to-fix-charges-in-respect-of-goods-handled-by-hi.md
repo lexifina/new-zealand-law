@@ -1,0 +1,6 @@
+# Section 17: Authority of Minister to fix charges in respect of goods handled by him but not carried on the railway.
+
+- **((1.))** The power to fix scales of charges conferred on the Minister of Railways by section ten *of* the Government Railways Act, 1908, shall include, and shall be deemed always to have included, the power to fix scales of charges for sorting goods brought on to the railway and sorted by the Minister in any shed on the railway or on any other part of the railway, whether such goods are or are intended to be carried on the railway or not, and notwithstanding that such goods may be brought on to the railway in pursuance of any agreement or arrangement entered into or made by the Minister with respect to the working by the Minister of any wharf or jetty.
+
+- **((2.))** The Minister of Railways may, on application in that behalf made within three months after the passing of this Act, authorize the refund of any moneys received by him on or before the twenty-eighth day of November, nineteen hundred and twenty-two, by way of charges for sorting goods landed at the Wanganui wharf and not carried on the railway, to the person or persons by whom any such moneys were paid to the Minister.
+  Any such refund may be made without further appropriation than this section.

@@ -1,0 +1,13 @@
+# Section 23: Special provision as to service of R. H. W. Richardson for superannuation purposes.
+
+Whereas a superannuation fund under the Local Authorities Superannuation Act, 1908, was established by the Westport Harbour Board as from the first day of April, nineteen hundred and eighteen, for the benefit of the permanent employees of that Board:
+And whereas permanent employees of the Board at that date were required, by the resolution establishing the fund, to become contributors thereto within six months from that date:
+And whereas Robert Henry Watson Richardson, one of such permanent employees, being then absent with the Expeditionary Force, was unable to comply with such requirement:
+And whereas he did not become a contributor to the said fund until the first day of October, nineteen hundred and twenty:
+And whereas by virtue of the Westport Harbour Act, 1920, he is now a contributor to the Public Service Superannuation Fund, but by reason of his not having become a contributor to the Westport Harbour Board’s Superannuation Fund within the time limited as aforesaid is not entitled to count for the purposes of a retiring-allowance under the Public Service Classification and Superannuation Act, 1908, the portion of his service as a permanent employee of the Westport Harbour Board prior to the first day of October, nineteen hundred and twenty, aforesaid:
+And whereas it is deemed equitable that he should be entitled to count such service for the purpose of such retiring-allowance:
+Be it therefore enacted as follows:—
+
+- **((1.))** The said Robert Henry Watson Richardson, on payment by him into the Public Service Superannuation Fund of an amount determined as hereinafter in this section provided, shall be entitled to count for the purpose of a retiring-allowance under the Public Service Classification and Superannuation Act, 1908, the whole period of his service as a permanent employee of the Westport Harbour Board, and such service shall, notwithstanding his absence from duty for any period, be deemed to be continuous service.
+
+- **((2.))** The amount to be paid by him into the Public Service Superannuation Fund pursuant to this section shall be such amount as the Public Service Superannuation Board may determine, not exceeding the amount that he would have paid into the Westport Harbour Board’s Superannuation Fund for the period elapsing between the first day of April, nineteen hundred and eighteen, and the said first day of October, nineteen hundred and twenty, had he become a contributor thereto on such first-mentioned date, together with interest thereon at such rate and for such period as the said Superannuation Board may determine.

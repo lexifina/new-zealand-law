@@ -1,0 +1,6 @@
+# Section 12: Special provisions as to subsidy payable in cases where two or more counties have united.
+
+Notwithstanding anything to the contrary in section nine of the Appropriation Act, 1916, but subject to the limitations imposed by subsection four or subsection five (as the case may require) of that section, the amount of subsidy payable to the Council of any county that may hereafter be formed by the union of two or more counties shall not in any year be less than the aggregate amount of subsidy paid or payable to the Councils of the united counties in respect of the general rates levied by them in the year immediately preceding their union:
+
+Provided that if any area forming part of a united county is thereafter excluded therefrom the amount of subsidy payable to the Council of the united county in any year after such exclusion shall, save as hereinafter otherwise provided, be reduced by the amount by which the aggregate amount of the subsidies payable to the uniting counties for the year preceding their union would have been reduced if the aforesaid area had been excluded from any of those counties before the beginning of that year.
+This proviso shall not operate to reduce the amount of subsidy payable to the Council of the united county below the maximum amount fixed by section nine of the Appropriation Act, 1916.
