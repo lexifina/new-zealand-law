@@ -1,0 +1,7 @@
+# Section 19: Transitional provisions
+
+- **((1))** Any proceedings which have been taken under section 38 of the principal Act by the Commission and which, at the commencement of this Act, are pending before the Equal Opportunities Tribunal may be continued and completed by the Proceedings Commissioner as if they had been instituted by him and section 38 of the principal Act (as amended by section 12 of this Act) shall apply accordingly with all necessary modifications.
+
+- **((2))** Any proceedings which have been taken under the principal Act by the Commission and which, at the commencement of this Act, are pending before a District Court or the High Court may be continued and completed by the Proceedings Commissioner as if they had been instituted by him and the provisions of the principal Act shall apply accordingly with all necessary modifications.
+
+- **((3))** Notwithstanding the provisions of section 17 of this Act, where, at the commencement of this Act, proceedings are pending before the Arbitration Court in respect of any matter which has been referred to the Arbitration Court under section 70 of the principal Act, those proceedings may be continued and completed by the Proceedings Commissioner as if they had been instituted by him, and the provisions of section 71 of the principal Act shall apply accordingly with all necessary modifications as if this Act (other than this section and the provisions relating to the Proceedings Commissioner) had not been passed.
