@@ -1,0 +1,3 @@
+# Section 16: Wife and children exempt from succession duty in certain cases.
+
+If the successor is the wife of the deceased, or a child, grandchild, or other descendant of the deceased, no succession duty shall be payable in respect of any such succession the value of which does not exceed twenty thousand pounds; and in the case of any such succession the value of which exceeds twenty thousand pounds, succession duty shall be payable at the rate of two per centum of the total value thereof, save that the succession duty so payable shall not in any case exceed the amount by which the value of the succession exceeds twenty thousand pounds.

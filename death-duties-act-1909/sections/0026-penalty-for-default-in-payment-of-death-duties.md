@@ -1,0 +1,3 @@
+# Section 26: Penalty for default in payment of death duties.
+
+If the full amount of death duties is not paid within three months after notice has been given to the administrator of the assessment thereof by the Commissioner, or within such extended period as the Commissioner thinks fit to allow on the application of the administrator made before the expiration of the said period of three months, there shall be added by way of penalty a further sum equal to five per centum of the duty so unpaid, and the additional sum shall be deemed to be estate duty or succession duty, as the case may be, and shall be chargeable and recoverable accordingly.
