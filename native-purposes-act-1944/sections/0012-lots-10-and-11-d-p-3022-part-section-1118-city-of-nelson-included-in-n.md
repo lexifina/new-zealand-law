@@ -1,0 +1,8 @@
+# Section 12: Lots 10 and 11, D.P. 3022, Part Section 1118, City of Nelson, included in Nelson Native Reserve.
+
+### 1882, No. 52 1887, No. 29
+
+Whereas, for the purpose of utilizing more effectively certain leasehold interests in the Nelson Native Reserve, the registered proprietor of an estate in fee-simple in those parcels of land situated in the City of Nelson, containing together two perches and six-tenths of a perch, more or less, being Lots 10 and 11 on Deposited Plan Number 3022, being parts of Section 1118 of the said City of Nelson, and being the land comprised and described in certificate of title, Volume 90, folio 51, Nelson Registry (hereinafter referred to as the said land), has transferred all his estate and interest in the said land to the Native Trustee to the intent that the said land should be held by the Native Trustee upon and subject to the same trusts and conditions as the Nelson Native Reserve aforesaid:
+Be it therefore enacted as follows:—
+
+The said land shall be deemed, as from the twenty-third day of September, nineteen hundred and forty-three, to be subject to the Native Reserves Act, 1882, and the Westland and Nelson Native Reserves Act, 1887, and to form part of the Nelson Native Reserve, and shall be held by the Native Trustee for the same estate, upon the same trusts and with the same functions, powers, duties, liabilities, and engagements as if it had originally formed part of the Nelson Native Reserve, and the Native Trustee shall be deemed to have had full power and authority to include the said land in memoranda of lease registered Numbers 2764 and 2765.
