@@ -1,0 +1,3 @@
+# Section 26: Public Trustee may act on written statements or declarations as to matters of pedigree or relationship.
+
+The Public Trustee, acting in good faith, shall not in the case of estates the net value of which does not exceed five hundred pounds be liable for accepting as correct and acting upon the faith of any written statement or statutory declaration by any person, in or out of New Zealand, whom he believes to be trustworthy, as to any birth, death, marriage, or other matter of pedigree or relationship, or other matter of fact, upon which the title to any estate or any part thereof may depend.
