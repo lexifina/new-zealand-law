@@ -1,0 +1,3 @@
+# Section 2: Governor may delegate powers.
+
+It shall be lawful for the Governor from time to time to delegate to any person or persons all or any of the powers conferred on or vested in the Governor by the said Ordinance intituled An Ordinance to provide for the Establishment and Maintenance of a Constabulary Force and to restrict any such delegation so as to enable the person or persons named therein to exercise the powers aforesaid only within any Province County or other division of the Colony to be specified or described in such delegation and any such delegation it shall be lawful for the Governor in Council from time to time to suspend or revoke.
