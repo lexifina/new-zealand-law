@@ -1,0 +1,3 @@
+# Section 2: Dunedin City Council: *Ex gratia* payment remitting penalty
+
+The Mayor, Councillors, and Citizens of the City of Dunedin (in this section referred to as the Corporation) is hereby authorised and empowered to make to Kono Construction Limited (in this section referred to as the said company) an *ex gratia* payment of $2,557.80 (being the amount deducted by the Corporation, by way of penalty for late completion, from the amount agreed to be paid by it to the said company for the completion of certain works at 62 Helensburgh Road, Dunedin pursuant to an agreement dated the 5th day of April 1972 made between the Corporation and the said company).

@@ -1,0 +1,3 @@
+# Section 3: Dunedin City Council: *Ex gratia* payment to contractor for increased fuel costs
+
+The Mayor, Councillors, and Citizens of the City of Dunedin (in this section referred to as the Corporation) is hereby authorised to make to McConnell Dowell Constructors Limited (in this section referred to as the Company) an *ex gratia* payment of $31,224.57 in respect of the increase, during the laying of a pipeline from Deep Stream to the City of Dunedin pursuant to a contract between the Corporation and the Company dated the 18th day of December 1972, of the cost of the lubricants and fuel used by the Company in laying that pipeline.
