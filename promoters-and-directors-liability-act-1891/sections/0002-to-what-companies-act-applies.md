@@ -1,0 +1,3 @@
+# Section 2: To what companies Act applies.
+
+This Act shall apply to or in respect of a company formed or registered, or intended to be formed or registered, under the provisions of The Companies Act, 1882, or to a company formed or registered, or intended to be formed or registered, under the provisions of The Mining Companies Act, 1886, or formed or intended to be formed under any other Act of the General Assembly now or hereafter in force, and the provisions of this Act shall be construed in accordance with the Act under which the company is created, formed, or registered, or intended to be created, formed, registered, or constituted, as the case may require.
