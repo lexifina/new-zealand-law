@@ -1,0 +1,9 @@
+# Thermal Springs District Act 1881 Amendment Act 1883: long title
+
+An Act to amend The Thermal Springs District Act, 1881.
+
+Preamble.WHEREAS an arrangement was made on or about the twenty-fifth day of November, one thousand eight hundred and eighty, by Francis Dart Fenton, Esquire, on behalf of the Government of New Zealand, with the chiefs of the Ngatiwhakaua tribe (hereinafter called the said tribe) that the title to certain lands adjacent to Lake Rotorua should be investigated and the ownership thereof certified by the Native Land Court; and that the said land should be then brought under the operation of The Thermal Springs District Act, 1881 (hereinafter called the said Act):
+And whereas the Native Land Court duly investigated the title of the said lands and certified the title thereto to be vested in the said tribe:
+And whereas the said arrangement was, on or about the twentieth day of November, one thousand eight hundred and eighty-one, confirmed by the said tribe:
+And whereas, on or about the twenty-fifth day of February, one thousand eight hundred and eighty-three, a further agreement was made between Henry Tacy Clarke, on behalf of the Government of New Zealand, and the chiefs and people of the said tribe, whereby it was agreed that all those portions of the arrangement made between the said Francis Dart Fenton and the said tribe which remained unfulfilled should be carried out, subject to certain modifications in the said agreement mentioned:
+And whereas it is expedient that the arrangement and agreement so made as aforesaid should be confirmed, and provision made for giving effect to same and to the intention and objects of the said Act:Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—

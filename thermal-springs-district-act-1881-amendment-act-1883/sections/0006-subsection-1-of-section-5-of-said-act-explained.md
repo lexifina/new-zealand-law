@@ -1,0 +1,3 @@
+# Section 6: Subsection (1) of section 5 of said Act explained.
+
+Subsection one of section five of the said Act shall be deemed and construed to include or extend to the cession by the Native proprietors of any land, to provide for or promote the construction or extension of a railway from a junction with the Waikato-Thames Railway to Rotorua, and the land so ceded may be held, dealt with, or disposed of in such manner and on such terms and conditions as the Governor may think fit or prescribe, provided that the consent of the Native proprietors or the said tribe, ascertained in such manner as the Governor shall direct, be first obtained.
