@@ -1,0 +1,7 @@
+# Section 6: Deputies
+
+- **((1))** On the occurrence from any cause of a vacancy in the office of Director-General (whether by reason of death or resignation, or for any other reason), and in the case of absence of the Director-General (from whatever cause arising), and from time to time while such vacancy or absence continues, all or any of the functions, powers, and duties of the Director-General or pertaining to his position may be exercised and performed by any other officer of the Corporation who is for the time being directed by the State Services Commission to exercise and perform them, whether the direction has been given before the vacancy or absence occurs or while it continues.
+
+- **((2))** No direction given by the State Services Commission under subsection (2) of this section and no acts done by an officer acting pursuant to any such direction shall in any proceedings be questioned on the ground that the occasion for the direction had not arisen or had ceased, or on the ground that the officer had not been appointed to the office of Director-General.
+
+- **((3))** The Secretary to the Treasury may from time to time authorise any other officer of the Treasury to act in his place at any meeting of the Corporation, or of any committee, from which the Secretary is absent; and while any officer so authorised acts in the place of the Secretary at such a meeting, he shall be deemed for all purposes to be a member of the Corporation or committee.
