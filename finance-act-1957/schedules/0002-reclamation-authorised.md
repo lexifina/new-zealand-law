@@ -1,9 +1,9 @@
-# SECOND SCHEDULE: Reclamation Authorised
+# Schedule 2: Reclamation authorised
 
-*Made under Section 5*
+*[repealed]*
 
-Firstly, all that area in the North Auckland Land District situated in Block VI, Otahuhu Survey District, containing by admeasurement 42 acres 1 rood 10 perches, more or less, being land below high water mark in the Manukau Harbour (S.O. plan 40219):
+*Made under s 5*
 
-Secondly, all that area in the North Auckland Land District situated in Block VI, Otahuhu Survey District, containing by admeasurement 4 acres 3 roods, more or less, being land below high water mark in the Manukau Harbour (S.O. plan 40219):
+## History
 
-As the same are delineated on the plan marked M.D. 10168 deposited in the office of the Minister of Marine, Wellington, and thereon coloured blue.
+- Schedule 2: repealed, on 1 April 1982, by section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).

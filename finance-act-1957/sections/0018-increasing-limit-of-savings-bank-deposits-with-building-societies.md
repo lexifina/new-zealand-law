@@ -1,3 +1,7 @@
 # Section 18: Increasing limit of savings bank deposits with building societies
 
-Section thirty-two of the Finance Act 1932 (No. 2) is hereby amended by omitting from paragraph (a) of subsection four the words two hundred pounds, and substituting the words four hundred pounds.
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 1 January 1966, by section 139(1) of the Building Societies Act 1965 (1965 No 22).
