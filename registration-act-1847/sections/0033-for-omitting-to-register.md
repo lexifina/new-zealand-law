@@ -1,0 +1,3 @@
+# Section 33: For omitting to register.
+
+Every person who shall refuse or without reasonable cause omit to register any marriage solemnized by him or in his presence or which he ought to register, and every Deputy Registrar who shall refuse or without reasonable cause omit to register any birth or death or marriage of which he shall have had due notice as aforesaid, and every person having the custody of any register book or certified copy thereof or of any part thereof who shall carelessly lose or injure the same or carelessly allow the same to be injured whilst in his keeping, shall forfeit and pay a sum not exceeding fifty pounds for every such offence, to be recovered in a summary way.

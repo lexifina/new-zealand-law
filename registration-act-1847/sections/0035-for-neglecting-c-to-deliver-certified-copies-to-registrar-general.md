@@ -1,0 +1,3 @@
+# Section 35: For neglecting &c. to deliver certified copies to Registrar-General.
+
+Every person who is hereby required to make and deliver to the Registrar-General a certified copy of the entries of any births deaths or marriages registered by him, or the certificate herein required that there have been no entries since the last certificate, and who after being duly required to deliver such certified copy or such certificate as aforesaid shall refuse or during one calendar month neglect so to do, shall be liable for every such offence to forfeit a sum not exceeding ten pounds, to be recovered in a summary way.
