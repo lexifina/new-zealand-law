@@ -1,0 +1,3 @@
+# Section 31: Commissioner may be required to reduce assessment or purchase land.
+
+If any person, at any time during a triennial period, shall be dissatisfied with the amount at which the whole or any portion of his land is assessed, he shall be entitled to call upon the Commissioner either to reduce the assessment to the sum at which it was valued in the return of such person, or else to purchase such land at the sum at which the same was valued in such return; and the Commissioner shall, at his discretion, reduce the assessment accordingly, or shall, upon obtaining the consent of the Governor in Council, and upon having the land duly conveyed or assured to the Crown, purchase the same as hereinbefore provided.

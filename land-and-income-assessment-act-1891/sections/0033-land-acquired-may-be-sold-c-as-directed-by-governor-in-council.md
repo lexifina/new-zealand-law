@@ -1,0 +1,3 @@
+# Section 33: Land acquired may be sold, &c., as directed by Governor in Council.
+
+Any land or interest therein purchased under section thirty shall belong to Her Majesty from the date of the payment of the purchase-money thereof, and the title thereto shall absolutely vest in Her Majesty, without any conveyance or transfer, from the date of the gazetting of a notice by the Governor that he has so purchased it as aforesaid; and the same shall be sold or otherwise dealt with in such manner as the Governor in Council may direct, and the Governor is hereby empowered, in the name of Her Majesty, to convey, assure, or otherwise transfer the same to the purchaser thereof.

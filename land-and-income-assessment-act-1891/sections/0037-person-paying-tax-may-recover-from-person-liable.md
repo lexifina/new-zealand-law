@@ -1,0 +1,3 @@
+# Section 37: Person paying tax may recover from person liable.
+
+Every person who, under the provisions of this Act, has been compelled to pay any tax in respect of land or mortgage for or on behalf of any other person shall be entitled to recover from the actual owner of such land or mortgage the amount of any such tax so paid by him, together with all costs of proceedings attending the recovery thereof; and in the case of a mortgage the amount of tax so paid may be added to the principal secured by the mortgage, and shall be charged with interest accordingly, or, at the option of the person paying the same, may be recovered as a debt due to him.
