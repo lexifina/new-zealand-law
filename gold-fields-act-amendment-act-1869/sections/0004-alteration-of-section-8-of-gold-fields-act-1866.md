@@ -1,0 +1,5 @@
+# Section 4: Alteration of section 8 of Gold Fields Act 1866.
+
+Section eight of The Gold Fields Act 1866 is hereby repealed and the following clause substituted—
+
+It shall be lawful to issue any number of miners’ rights to any person company or corporation applying for the same and the holders of such miners’ rights shall be entitled to occupy or hold any number of claims or parts of or interests in claims Provided that the aggregate area so occupied or held does not exceed the quantity of land which can for the time being be lawfully held or occupied under such miners’ rights Provided also that there shall be employed not less than after the rate of one man being the holder of a miners’ right for every claim so held or occupied and in this section the word claim shall be taken to mean the greatest area which according to the regulations relating to the area of claims of each respective kind for the time being in force on the Gold Field where such claims are situate can be lawfully occupied by one holder of one miner’s right.
