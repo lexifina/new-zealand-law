@@ -1,0 +1,3 @@
+# Section 20: Certificate as to amount of debt of company.
+
+A certificate in the form or to the effect set forth in the Third Schedule of this Act, under the common seal of the company, and purporting to be signed by two of the directors for the time being of the said company, stating the amount previously borrowed and then outstanding and unpaid, shall be conclusive evidence in any Court of judicature, as against the said company, that no more than the total sum of money mentioned in the said certificate had, at the date of such certificate, been previously borrowed and then remained outstanding and unpaid.

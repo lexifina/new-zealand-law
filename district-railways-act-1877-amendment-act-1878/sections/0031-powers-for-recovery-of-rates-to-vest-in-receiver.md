@@ -1,0 +1,3 @@
+# Section 31: Powers for recovery of rates to vest in Receiver.
+
+All powers for the recovery of rates, tolls, rents, or other moneys of the company shall, after the appointment of a Receiver, and in respect of all moneys hereby vested in him, cease to be exercised by the company, and shall be exercised by the Receiver.

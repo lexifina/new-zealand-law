@@ -1,0 +1,5 @@
+# Section 9: When County Council or Borough Council neglects or refuses to levy rate, company may do so.
+
+Where, under the provisions of the said Act, any County Council or Borough Council shall be directed to levy and raise a special rate, and such County Council or Borough Council refuses to do so, or fails for three calendar months after being so directed to levy such rate or any part thereof, then it shall be lawful for the directors of the company for whose benefit such rate is to be raised, or for a majority of such directors, to levy and raise such rate or any part thereof.
+Such directors, or the majority thereof, shall, so far as concerns such rate and the levying and raising thereof, have all the powers, duties, and functions which by law a County Council or Borough Council has with respect to the levying and raising of a special rate:
+Provided always that in no case shall such rate be greater than that proposed to be levied by the company under section eleven, subsection five, of the said Act.

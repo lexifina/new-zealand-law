@@ -1,0 +1,51 @@
+# District Railways Act 1877 Amendment Act 1878
+
+- Act 1878 No 21
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 3: Repeal of section 12 of District Railways Act, 1877.](sections/0003-repeal-of-section-12-of-district-railways-act-1877.md)
+- [Section 4: Repeal of part of section 14 of District Railways Act, 1877.](sections/0004-repeal-of-part-of-section-14-of-district-railways-act-1877.md)
+- [Section 5: Repeal of section 16 of District Railways Act, 1877.](sections/0005-repeal-of-section-16-of-district-railways-act-1877.md)
+- [Section 6: Amendment of section 56 of District Railways Act, 1877.](sections/0006-amendment-of-section-56-of-district-railways-act-1877.md)
+- [Section 7: Repeal of part section 48 of District Railways Act, 1877.Mortgages to be subject to power of purchase reserved to Governor.](sections/0007-repeal-of-part-section-48-of-district-railways-act-1877-mortgages-to-b.md)
+- [Section 8: Mortgagee not to sell, or apply for order to sell, without first giving notice to Governor.](sections/0008-mortgagee-not-to-sell-or-apply-for-order-to-sell-without-first-giving.md)
+- [Section 9: When County Council or Borough Council neglects or refuses to levy rate, company may do so.](sections/0009-when-county-council-or-borough-council-neglects-or-refuses-to-levy-rat.md)
+- [Section 10: In case of purchase by Governor, what money to be paid to company.](sections/0010-in-case-of-purchase-by-governor-what-money-to-be-paid-to-company.md)
+- [Section 11: Company not to borrow beyond four-fifths of cost of railway.](sections/0011-company-not-to-borrow-beyond-four-fifths-of-cost-of-railway.md)
+- [Section 12: Mortgagee not compelled to take mortgage money till time expired.](sections/0012-mortgagee-not-compelled-to-take-mortgage-money-till-time-expired.md)
+- [Section 13: Power to company to borrow.](sections/0013-power-to-company-to-borrow.md)
+- [Section 14: Form of mortgage debenture.](sections/0014-form-of-mortgage-debenture.md)
+- [Section 15: Time and place of payment.](sections/0015-time-and-place-of-payment.md)
+- [Section 16: Interest payable not to exceed seven per cent.](sections/0016-interest-payable-not-to-exceed-seven-per-cent.md)
+- [Section 17: Debentures and coupons transferable by delivery.](sections/0017-debentures-and-coupons-transferable-by-delivery.md)
+- [Section 18: Agents for raising loans.](sections/0018-agents-for-raising-loans.md)
+- [Section 19: Such mortgage to be first charge.](sections/0019-such-mortgage-to-be-first-charge.md)
+- [Section 20: Certificate as to amount of debt of company.](sections/0020-certificate-as-to-amount-of-debt-of-company.md)
+- [Section 21: Certificate as to amount to be borrowed.](sections/0021-certificate-as-to-amount-to-be-borrowed.md)
+- [Section 22: Certificate as to cost or value of railway.](sections/0022-certificate-as-to-cost-or-value-of-railway.md)
+- [Section 23: Penalty for falsely sealing or signing certificates.](sections/0023-penalty-for-falsely-sealing-or-signing-certificates.md)
+- [Section 24: Creditors of company to have no claim on colonial revenue.](sections/0024-creditors-of-company-to-have-no-claim-on-colonial-revenue.md)
+- [Section 25: Sinking fund.](sections/0025-sinking-fund.md)
+- [Section 26: May be charged on net profits of company.](sections/0026-may-be-charged-on-net-profits-of-company.md)
+- [Section 27: Sinking fund to be applied to pay off loan.](sections/0027-sinking-fund-to-be-applied-to-pay-off-loan.md)
+- [Section 28: Company may re-borrow to pay off loans.](sections/0028-company-may-re-borrow-to-pay-off-loans.md)
+- [Section 29: If mortgage not paid when due, Receiver may be appointed.](sections/0029-if-mortgage-not-paid-when-due-receiver-may-be-appointed.md)
+- [Section 30: Company’s property to vest in Receiver.](sections/0030-companys-property-to-vest-in-receiver.md)
+- [Section 31: Powers for recovery of rates to vest in Receiver.](sections/0031-powers-for-recovery-of-rates-to-vest-in-receiver.md)
+- [Section 32: Receiver to give security.](sections/0032-receiver-to-give-security.md)
+- [Section 33: Application of money by Receiver.](sections/0033-application-of-money-by-receiver.md)
+- [Section 34: When loan paid off, Receiver’s power to cease.](sections/0034-when-loan-paid-off-receivers-power-to-cease.md)
+- [Section 35: Mortgage to be a debt of the body corporate.](sections/0035-mortgage-to-be-a-debt-of-the-body-corporate.md)
+- [Section 36: Appeal against classification.](sections/0036-appeal-against-classification.md)
+- [Section 37: Amount of guaranteed interest.](sections/0037-amount-of-guaranteed-interest.md)
+
+### Schedules
+
+- [FIRST SCHEDULE: Form of Debenture](schedules/0001-form-of-debenture.md)
+- [SECOND SCHEDULE: Form of Coupon](schedules/0002-form-of-coupon.md)
+- [THIRD SCHEDULE: District Railways Act, 1877, and District Railways Act 1877 Amendment Act, 1878.](schedules/0003-district-railways-act-1877-and-district-railways-act-1877-amendment-ac.md)
+- [FOURTH SCHEDULE: The District Railways Act, 1877, and The District Railways Act 1877 Amendment Act, 1878.](schedules/0004-the-district-railways-act-1877-and-the-district-railways-act-1877-amen.md)
+- [FIFTH SCHEDULE](schedules/0005.md)
