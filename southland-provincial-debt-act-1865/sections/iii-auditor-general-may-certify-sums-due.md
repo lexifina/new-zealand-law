@@ -1,0 +1,3 @@
+# Section III: Auditor-General may certify sums due.
+
+Upon examination of any report of such person or persons the Auditor-General of the Colony of New Zealand if he shall be satisfied that a sum of money is due on account of any debt or claim reported may certify to the Colonial Treasurer what amount is due on account of the debt or claim reported and upon such certificate being made to the Colonial Treasurer by the said Auditor-General such claim shall for the amount set forth in such certificate be a claim against the Colony of New Zealand under the provisions of this Act and be satisfied as hereinafter provided.

@@ -1,0 +1,3 @@
+# Section IV: Superintendent must first certify amount.
+
+Before the Auditor-General shall give any such certificate to the Colonial Treasurer the Superintendent for the time being of the said Province shall in writing certify to the Auditor-General that he is desirous that the amount which the Auditor-General finds to be due shall be made a claim against the ordinary revenue of the Colony of New Zealand and shall also deposit with the Auditor-General an agreement or undertaking in such form as the Auditor-General shall approve whereby the claimant or creditor as the case may be obliges himself to accept the amount which the Auditor-General has found to be due in full satisfaction of the claim or debt either in money or in debentures under this Act.
