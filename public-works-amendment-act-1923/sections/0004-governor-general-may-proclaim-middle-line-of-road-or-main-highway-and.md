@@ -1,0 +1,7 @@
+# Section 4: Governor-General may proclaim middle-line of road or main highway, and thereafter take land required therefor.
+
+- **((1.))** Where, under the powers conferred on him by the principal Act, the Governor-General desires to construct a road over land not previously acquired or set apart for a road, or where the lines of a main highway as defined under the Main Highways Act, 1922, lie over any land not so acquired or set apart, the Governor-General may issue a Proclamation defining the middle-line of the road or main highway or any part thereof, and in such case the provisions of section one hundred and eighty-eight of the principal Act shall, as far as applicable and with the necessary modifications, apply in respect of the construction of such road or main highway in like manner as if a railway were to be constructed.
+
+- **((2.))** For the purposes of this section all references to the Minister in the said section one hundred and eighty-eight shall be deemed to be references to the Minister or the Main Highways Board, and the reference in paragraph (*l*) thereof to the Public Works Account shall be deemed to be a reference to the Public Works Account or the Main Highways Account, as in any such case may be required.
+
+- **((3.))** The provisions of sections eighteen and nineteen of the principal Act shall not apply to the taking of land for the construction of a road or main highway in respect of which a Proclamation has been issued as aforesaid.
