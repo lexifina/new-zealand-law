@@ -1,0 +1,3 @@
+# Section 3: Same, with fee, to be forwarded to Registrar.
+
+The Clerk of the Court in which such affidavit and fee shall be lodged shall forthwith forward the same to the Registrar, or if there be no Registrar, the Deputy Registrar of the Supreme Court in the Province in which such registered office is, or in which the last registered office of such Company was, who shall forthwith publish a copy of such affidavit, together with a notice in the form in the Second Schedule hereto, in three consecutive issues of the *New Zealand Gazette*, and in three consecutive issues of the *Gazette* of such Province as aforesaid, and in three consecutive issues of some newspaper published and generally circulated within such Province.
