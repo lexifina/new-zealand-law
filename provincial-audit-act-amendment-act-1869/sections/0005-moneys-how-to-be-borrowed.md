@@ -1,0 +1,3 @@
+# Section 5: Moneys how to be borrowed.
+
+All such money shall be borrowed either by way of Overdraft upon the Provincial Account at the Bank at which such Provincial Account may be kept or upon the security of a Deficiency Bill or Deficiency Bills which shall be signed by the Superintendent and shall be countersigned by the Provincial Treasurer and Provincial Auditor and shall not have a currency extending beyond twelve months from the issue thereof and the proceeds of every such Overdraft or Deficiency Bill shall be paid into the Provincial Account and except for the purposes of the third section of this Act and except for ascertaining the amount for which Special Orders may be issued in any period shall be deemed and treated as Provincial Revenue.
