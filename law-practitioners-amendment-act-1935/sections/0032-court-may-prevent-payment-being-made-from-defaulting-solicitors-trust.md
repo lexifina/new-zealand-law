@@ -1,0 +1,3 @@
+# Section 32: Court may prevent payment being made from defaulting solicitors’ trust accounts.
+
+The Court or a Judge thereof, if satisfied that there is reasonable cause to believe that any solicitor has been guilty of theft or of any improper conduct in relation to the money or property of any other person, may on the *ex parte* or other application of the New Zealand Law Society or any District Law Society order that no payment shall be made without the leave of the Court by any banker out of any trust account in the name of such solicitor or in the name of any firm in which such solicitor is a partner or is held out to be a partner.

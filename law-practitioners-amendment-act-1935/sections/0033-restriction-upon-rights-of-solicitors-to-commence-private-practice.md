@@ -1,0 +1,7 @@
+# Section 33: Restriction upon rights of solicitors to commence private practice.
+
+- **((1))** Except with the authority of the Court given in accordance with the next succeeding subsection, no person who becomes qualified to be admitted and enrolled as a solicitor of the Court after the first day of May, nineteen hundred and thirty-nine, shall commence practice as a solicitor on his own account, whether in partnership or otherwise, unless he has had at least three years’ legal experience in the office of a barrister or solicitor or firm of solicitors in active practice, or in the legal branch of a Government Department.
+
+- **((2))** Any solicitor who is debarred by the foregoing provisions of this section from commencing practice as aforesaid may apply in a summary manner to the Court for leave to commence practice on his own account, and the Court may in its discretion, if satisfied that the applicant by reason of his age, qualifications, and experience is a fit and proper person to be permitted to practise as a solicitor, grant such leave subject to such conditions (if any) as in the circumstances it thinks proper.
+
+- **((3))** Every person who commences practice as a solicitor in contravention of the provisions of this section commits an offence, and is liable on summary conviction to a fine of fifty pounds, and to a further fine of ten pounds for every day after such conviction on which he continues to carry on his practice as a solicitor in breach of this section.
