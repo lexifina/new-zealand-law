@@ -1,0 +1,4 @@
+# Section 13: Reservation to be proclaimed in New Zealand Government *Gazette*.
+
+Whenever any land shall have been set apart by the Governor of New Zealand as a public reserve, and shall, by Proclamation to be published in the New Zealand Government *Gazette*, have been declared to have been so set apart as a reserve made for the General Government, such land shall not thereafter be alienated by way of sale mortgage lease or otherwise:
+Provided always that if, at any future time, any such land shall not be required by the General Government, it shall be lawful for the Governor, after receiving for the General Government a reasonable sum for the improvements made thereon, to grant the same or any part thereof to the Superintendent of the Province in which such land is situate, and his successors, and the said land so granted shall thenceforth he deemed in all respects to have been land granted under the first section of this Act.
