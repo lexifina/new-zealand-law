@@ -1,0 +1,8 @@
+# Section 5: Owners to pay insurance premiums with annual license fees.
+
+- **((1))** Every owner of a motor - vehicle on making application for the issue of a license or of registration-plates in respect of that vehicle pursuant to the Motor-vehicles Act, 1924, for the year commencing on the first day of June, nineteen hundred and twenty-nine, or for any period thereafter, shall pay to the Deputy Registrar the insurance premium in respect of that motor-vehicle prescribed pursuant to the provisions hereinafter contained, and shall in the prescribed form nominate the insurance company with which the contract of insurance is to be made, being in every case an insurance company then bound in accordance with the foregoing provisions of this Act to undertake insurance business in terms of this Act.
+  If in respect of any motor-vehicle any person other than the owner pays the insurance premium and nominates an insurance company as herein provided, such person shall be deemed to be duly authorized by the owner to make such nomination.
+
+- **((2))** No license or registration-plates shall be issued for any period in respect of any motor-vehicle unless and until the owner or his agent as aforesaid has paid the prescribed insurance premium for that period in accordance with this Act and has nominated in the prescribed manner the insurance company with which the contract of insurance is to be made.
+
+- **((3))** This section shall apply equally whether application for a license or for registration-plates is made under section eleven or under section eighteen of the Motor-vehicles Act, 1924.

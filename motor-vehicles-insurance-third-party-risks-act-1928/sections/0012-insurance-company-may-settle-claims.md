@@ -1,0 +1,4 @@
+# Section 12: Insurance company may settle claims.
+
+An insurance company party to a contract of insurance under this Act may for the purposes of such contract undertake the settlement of any claim against the owner, and may take over during such period as it thinks proper the conduct and control on behalf of the owner of any proceedings taken or had to enforce any such claim, or for the settlement of any question arising with reference thereto, and may defend or conduct such proceedings in the name of the owner and on his behalf, and shall indemnify the owner against all costs and expenses of and incidental to any such proceedings while the company retains the conduct and control thereof.
+The owner shall sign all such warrants and authorities as the company may require for the purpose of enabling the company to have the conduct and control of any such proceedings.
