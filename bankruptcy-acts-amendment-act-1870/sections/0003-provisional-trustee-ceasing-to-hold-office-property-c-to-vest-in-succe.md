@@ -1,0 +1,3 @@
+# Section 3: Provisional Trustee ceasing to hold office property &c. to vest in successor.
+
+Whenever any Provisional Trustee shall die resign or be removed from or otherwise cease to hold the office of Provisional Trustee all estates properties and rights which may have become vested in such Trustee by virtue of his office shall on his ceasing to be such Trustee and on the notification of the appointment of his successor in the said office of Provisional Trustee in the *New Zealand Gazette* be transferred to and vested in the person so appointed as such successor with the like powers authorities and discretions as his predecessor in the said office.
