@@ -1,0 +1,3 @@
+# Section 3: Governor may grant land selected.
+
+It shall be lawful for His Excellency the Governor at any time to issue to the said George Green or his assigns a grant or grants of the said land or lands so selected by him or them within the said period of six months so limited as aforesaid for that purpose Provided always that before any such grant or such grants shall be issued it shall be proved to the satisfaction of the Governor that all expenses of James Spencer and other persons charged upon the said land or lands by The Green and Spencer Land Claims Act 1868 and The Green and Spencer Amendment Act 1870 shall have been liquidated or otherwise duly provided for.

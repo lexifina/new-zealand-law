@@ -1,0 +1,3 @@
+# Section 6: Interpretation.
+
+Before the union of the Provinces of Southland and Otago the provisions of this Act relating to the Province of Southland shall be deemed to apply to so much of the united Province of Otago and Southland as shall be within the present Province of Southland and the provisions relating to the Province of Otago shall be deemed to apply to so much of the united Province as shall be within the present Province of Otago and the provisions of this Act relating to the Provincial Governments of Otago and Southland respectively shall be deemed to apply to the Provincial Government of the said united Province.
