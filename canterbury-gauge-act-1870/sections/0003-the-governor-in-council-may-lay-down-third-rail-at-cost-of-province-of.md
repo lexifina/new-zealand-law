@@ -1,0 +1,3 @@
+# Section 3: The Governor in Council may lay down third rail at cost of Province of Canterbury.
+
+Whenever it shall seem to the Governor in Council advisable to do so in order to connect the line of railway south of the Rakaia or north of Rangiora with a narrow gauge railway on either side he may cause a third line of rail to be laid along the whole of the lines between Rangiora and Addington and between Rakaia and Lyttelton and the cost of the same shall be a charge upon the revenues of the Province of Canterbury and shall be deducted out of any moneys coming to the said Province from the Colonial Treasury.
