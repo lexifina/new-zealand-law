@@ -1,0 +1,3 @@
+# Section III: Amendment of sections 28 and 61 of Arms Act 1860.
+
+In the twenty-eighth section of The Arms Act 1860 the words a misdemeanour shall be substituted for the word felony and in the sixty-first section of the said Arms Act 1860 there shall be added after the words three years the words following or to be imprisoned for any term not exceeding two years with or without hard labour and with or without solitary confinement And the said Arms Act 1860 shall hereafter be read and construed as if the words hereby substituted and added had been originally substituted in and added to the said Arms Act 1860.
