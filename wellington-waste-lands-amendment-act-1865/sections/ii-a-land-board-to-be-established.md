@@ -1,0 +1,3 @@
+# Section II: A Land Board to be established.
+
+After the passing of this Act there shall be Waste Land Board for the Province of Wellington which shall consist of the Land Commissioner of the Province and the Provincial Secretary of the Province for the time being a Chief Surveyor of the Province and one member of the Provincial Council elected by the Provincial Council at the first or any subsequent session of such Council who shall hold office during the period of the existence of such Council and after the termination of such Council by effluxion of time or otherwise until the first sessions of the next Council.

@@ -1,0 +1,3 @@
+# Section IV: How vacancy of member of Council to be supplied.
+
+If the member of the Provincial Council so appointed shall cease to be a member of the Council or die or be absent from the sittings of the Board for three months or otherwise become incapacitated to act as a member of the Board the Speaker of the Council shall appoint some other person being a member of the Council to perform his duty as a member of the Board until the next session of the Council but if in consequence of the termination of the Council or otherwise there shall be no Speaker the Superintendent shall appoint a member to supply such vacancy who shall hold office only until the sitting of the next session of the Council.
