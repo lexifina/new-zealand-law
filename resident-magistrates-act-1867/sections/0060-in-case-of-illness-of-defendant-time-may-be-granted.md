@@ -1,0 +1,3 @@
+# Section 60: In case of illness of defendant time may be granted.
+
+If it shall at any time appear to the satisfaction of the Court by the oath of any person or otherwise that any defendant is unable from sickness or other sufficient cause to pay and discharge the debt or damages recovered against him or any instalment thereof ordered to be paid as aforesaid it shall be lawful for the Court in its discretion to suspend any judgment order or execution given made or issued in such action for such time and on such terms as the Court shall think fit and so from time to time until it shall appear by the like proof as aforesaid that such temporary cause of disability has ceased.

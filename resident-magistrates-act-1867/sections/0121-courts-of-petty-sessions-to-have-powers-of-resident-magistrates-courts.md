@@ -1,0 +1,3 @@
+# Section 121: Courts of Petty Sessions to have powers of Resident Magistrates’ Courts and Resident Magistrates except in extended jurisdiction.
+
+Every Court of Petty Sessions established under The Petty Sessions Act 1865 shall have and exercise the same powers and the same jurisdiction in all cases both civil and criminal as a Resident Magistrate’s Court has or as may be exercised by a Resident Magistrate of a district appointed under the authority of this Act saving always the extended jurisdiction in civil cases which the Governor is hereby authorized to confer by proclamation upon Resident Magistrates’ Courts of districts.

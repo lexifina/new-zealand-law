@@ -1,0 +1,3 @@
+# Section 132: Justices to pay over fees and fines to clerk of district where they reside.
+
+Every Justice of the Peace or clerk to a Justice of the Peace who shall receive any fees fines or other moneys by virtue of his office shall once at least in every month deliver a true and exact account thereof and pay over the same to the clerk of the Resident Magistrate’s Court or clerk of the Court of Petty Sessions of the district within which such Justice shall have acted and such fees shall have been received and such clerk shall receive pay over and account for such fees fines and moneys in like manner as for other moneys received by him by virtue of his office as such clerk.

@@ -1,0 +1,3 @@
+# Section 15: Bailiff’s fees.
+
+For service of process from any Resident Magistrate’s Court the bailiff or his assistant shall be entitled to receive the fees specified in Schedule E. to this Act annexed which fees shall be accounted for to the clerk of the said Court who shall pay over the same in like manner as other fees received by such clerk Provided that it shall be lawful for the Resident Magistrate to refund to the bailiff or his assistants out of the fees which shall be received in respect of Schedule E. to this Act annexed any money actually expended by him or them in serving such process as aforesaid.

@@ -1,0 +1,3 @@
+# Section 75: No second imprisonment.
+
+Where any person shall have been imprisoned under the provisions of this Act under any such warrant of commitment as aforesaid he shall not be liable at any time hereafter to be again taken in execution or committed to prison for the debt or sum of money with respect to which he shall have been so imprisoned Provided always that no imprisonment under this Act shall in anywise deprive the plaintiff of any right to take out execution or successive executions against the goods and chattels of the defendant in the same manner as if such imprisonment had not taken place.

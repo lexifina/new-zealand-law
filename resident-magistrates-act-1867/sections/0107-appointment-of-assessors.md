@@ -1,0 +1,3 @@
+# Section 107: Appointment of assessors.
+
+It shall be lawful for the Governor from time to time to appoint aboriginal Natives of the greatest authority and best repute in their respective tribes to be assessors of the Resident Magistrate for the purposes of this Act and of The Native Circuit Courts Act 1858 and Native Circuit Courts Act Amendment Act 1862 and such assessors from time to time to remove and every such assessor shall have jurisdiction within such portion of the Colony as shall be by such appointment specified or generally throughout the Colony Provided that every person lawfully holding the office of Native assessor immediately before this Act comes into operation shall continue to hold such office and be deemed to have been appointed under this Act.

@@ -1,0 +1,3 @@
+# Section 48: Proceedings when plaintiff does not appear.
+
+If at the time and place of trial or at any continuation or adjournment of the Court or cause the plaintiff shall fail to appear the cause shall be struck out and if the defendant shall appear and shall not admit the demand it shall be lawful for the Court to adjudge to the defendant by way of costs such sum as the Court in its discretion shall think fit but if the defendant admit the cause of action to the full amount claimed and pay the fees payable in the first instance by the plaintiff the Court may proceed to give judgment as if the plaintiff had appeared Provided that the Court may order any such cause to be reinstated if it shall think fit.

@@ -1,0 +1,3 @@
+# Section 27: One of several persons jointly liable may be sued.
+
+Where any plaintiff shall have any demand recoverable under this Act against two or more persons jointly answerable it shall be sufficient if any one of such persons be served with process and judgment may be obtained and enforced against the person or persons so served notwithstanding that others jointly liable may not have been served or sued or may not be within the district or within the Colony and every such person against whom judgment shall have been obtained under this Act and who shall have satisfied such judgment shall have a right of action for contribution against the persons so jointly liable.

@@ -1,0 +1,3 @@
+# Section 78: Warrants to run in any part of the Colony.
+
+Process issued under the authority of the Court or of any Resident Magistrate or Justices of the Peace in their civil jurisdiction may be executed in any part of the Colony and constables and other peace officers within their several jurisdictions shall aid in the execution of any warrant if called upon so to do and any constable or other peace officer unlawfully refusing or neglecting to obey the provisions of this section when called upon to do so shall be liable on conviction thereof before any two Justices of the Peace to a penalty not exceeding ten pounds or to be imprisoned for a period not exceeding one month.

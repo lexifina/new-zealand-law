@@ -1,0 +1,3 @@
+# Section 97: Rule or order may be granted in certain cases at discretion of Supreme Court.
+
+Any action commenced in a Resident Magistrate’s Court where the debt or damage claimed exceeds twenty pounds may be removed by rule or order into the Supreme Court if the Supreme Court or a Judge thereof shall deem it desirable that the cause shall be tried in the Supreme Court and if the party applying for such writ shall give security to be approved of by the Registrar of the Supreme Court for the amount of the claim and the costs (not exceeding fifty pounds) of the trial and shall further assent to such terms if any as the Supreme Court or Judge shall think fit to impose.

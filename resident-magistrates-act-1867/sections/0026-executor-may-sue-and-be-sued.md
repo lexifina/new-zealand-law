@@ -1,0 +1,3 @@
+# Section 26: Executor may sue and be sued.
+
+It shall be lawful for any executor or administrator to sue and be sued in any Resident Magistrate’s Court in like manner as if he were a party in his own right and in any such case the Court shall give such judgment as would in the like case be given in the Supreme Court and where by any such judgment any sum of money whether for debt damage or costs shall have been adjudged to be paid by an executor or administrator execution shall be had of the assets of the testator or intestate or of the proper goods and chattels of the executor or administrator according as execution might in the like case be had upon a judgment obtained in the Supreme Court.

@@ -1,0 +1,3 @@
+# Section 120: Resident Magistrate may issue execution upon judgments obtained in abolished District Courts.
+
+It shall be lawful for any Resident Magistrate having jurisdiction within any part of the district comprised within the boundaries of any District Court under The District Courts Act 1858 which or the operation of which may have been abolished or suspended on receiving a copy of any judgment of such District Court certified under the hand of the late Judge or clerk of the District Court in which such judgment shall have been given and an affidavit that the same has not been satisfied to issue a distress or execution and order such proceedings therein to enforce satisfaction of such judgment as if such judgment had been originally obtained in his own Court.

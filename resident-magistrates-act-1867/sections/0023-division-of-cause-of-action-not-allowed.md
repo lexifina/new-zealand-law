@@ -1,0 +1,3 @@
+# Section 23: Division of cause of action not allowed.
+
+It shall not be lawful for any plaintiff to divide a cause of action for the purpose of bringing two or more suits in any Resident Magistrate’s Court but any person having a cause of action which but for the largeness of the amount claimed might have been lawfully tried in any Resident Magistrate’s Court may by abandoning the excess bring it within the jurisdiction of such Court and the judgment of the Court thereupon shall be in full discharge to the defendant of all demands in respect of such cause of action Provided always that such abandonment be stated in the particulars annexed to the summons.

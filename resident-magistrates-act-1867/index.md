@@ -1,0 +1,186 @@
+# Resident Magistrates' Act 1867
+
+- Act 1867 No 13
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Repeal clause.](sections/0002-repeal-clause.md)
+- [Section 3: Interpretation clause.](sections/0003-interpretation-clause.md)
+
+*CREATION AND CONSTITUTION OF COURTS*
+
+- [Section 4: Resident Magistrates to be appointed.](sections/0004-resident-magistrates-to-be-appointed.md)
+- [Section 5: Mode of appointment and tenure of office.](sections/0005-mode-of-appointment-and-tenure-of-office.md)
+- [Section 6: To have the powers of two Justices of the Peace.](sections/0006-to-have-the-powers-of-two-justices-of-the-peace.md)
+- [Section 7: Resident Magistrates to hold Courts for certain districts.](sections/0007-resident-magistrates-to-hold-courts-for-certain-districts.md)
+- [Section 8: Where within the extended jurisdiction more Resident Magistrates than one may be appointed for the district the Governor to appoint who are to exercise the extended jurisdiction.](sections/0008-where-within-the-extended-jurisdiction-more-resident-magistrates-than.md)
+- [Section 9: No Resident Magistrate to practise.](sections/0009-no-resident-magistrate-to-practise.md)
+- [Section 10: Justice of the Peace may sit with Resident Magistrate.](sections/0010-justice-of-the-peace-may-sit-with-resident-magistrate.md)
+- [Section 11: Clerk to be appointed.](sections/0011-clerk-to-be-appointed.md)
+- [Section 12: Duties of clerk.](sections/0012-duties-of-clerk.md)
+- [Section 13: Bailiffs to be appointed.](sections/0013-bailiffs-to-be-appointed.md)
+- [Section 14: Duties of bailiffs.](sections/0014-duties-of-bailiffs.md)
+- [Section 15: Bailiff’s fees.](sections/0015-bailiffs-fees.md)
+- [Section 16: Two Justices may act in the place of Resident Magistrate.](sections/0016-two-justices-may-act-in-the-place-of-resident-magistrate.md)
+- [Section 17: No Resident Magistrate to sue or be sued in any Court within his district but power to do so in adjoining district.](sections/0017-no-resident-magistrate-to-sue-or-be-sued-in-any-court-within-his-distr.md)
+- [Section 18: Clerk may adjourn Court.](sections/0018-clerk-may-adjourn-court.md)
+
+*JURISDICTION OF COURTS*
+
+- [Section 19: Jurisdiction in civil cases.](sections/0019-jurisdiction-in-civil-cases.md)
+- [Section 20: Cases above twenty pounds may be tried by consent.](sections/0020-cases-above-twenty-pounds-may-be-tried-by-consent.md)
+- [Section 21: Power to Governor to extend jurisdiction.](sections/0021-power-to-governor-to-extend-jurisdiction.md)
+- [Section 22: Governor may suspend or abolish extended jurisdiction.](sections/0022-governor-may-suspend-or-abolish-extended-jurisdiction.md)
+- [Section 23: Division of cause of action not allowed.](sections/0023-division-of-cause-of-action-not-allowed.md)
+- [Section 24: Minors may sue.](sections/0024-minors-may-sue.md)
+- [Section 25: No privilege allowed.](sections/0025-no-privilege-allowed.md)
+- [Section 26: Executor may sue and be sued.](sections/0026-executor-may-sue-and-be-sued.md)
+- [Section 27: One of several persons jointly liable may be sued.](sections/0027-one-of-several-persons-jointly-liable-may-be-sued.md)
+- [Section 28: Person suing in Supreme Court in matter triable in Resident Magistrate’s Court allowed no costs.](sections/0028-person-suing-in-supreme-court-in-matter-triable-in-resident-magistrate.md)
+
+*PROCEDURE AND PRACTICE OF COURTS*
+
+- [Section 29: Process to be served by any person the Resident Magistrate may direct.](sections/0029-process-to-be-served-by-any-person-the-resident-magistrate-may-direct.md)
+- [Section 30: Except by leave of Court party to appear personally or by barrister or solicitor.](sections/0030-except-by-leave-of-court-party-to-appear-personally-or-by-barrister-or.md)
+- [Section 31: Mode of commencing suit.](sections/0031-mode-of-commencing-suit.md)
+- [Section 32: Summons to be issued.](sections/0032-summons-to-be-issued.md)
+- [Section 33: When summons to be issued and served.](sections/0033-when-summons-to-be-issued-and-served.md)
+- [Section 34: Upon what condition summons to be issued against defendant residing beyond district.](sections/0034-upon-what-condition-summons-to-be-issued-against-defendant-residing-be.md)
+- [Section 35: Summons to give evidence and penalty for disobedience.](sections/0035-summons-to-give-evidence-and-penalty-for-disobedience.md)
+- [Section 36: Misnomer not to vitiate plaint or summons.](sections/0036-misnomer-not-to-vitiate-plaint-or-summons.md)
+- [Section 37: Mode of service of summons.](sections/0037-mode-of-service-of-summons.md)
+- [Section 38: Proof of service of summons.](sections/0038-proof-of-service-of-summons.md)
+- [Section 39: Summonses warrants &c. addressed to Natives to be accompanied by a Maori translation.](sections/0039-summonses-warrants-c-addressed-to-natives-to-be-accompanied-by-a-maori.md)
+- [Section 40: Allowances to witnesses.](sections/0040-allowances-to-witnesses.md)
+- [Section 41: Power to Resident Magistrate to change venue.](sections/0041-power-to-resident-magistrate-to-change-venue.md)
+- [Section 42: Confession of debt.](sections/0042-confession-of-debt.md)
+- [Section 43: Agreement between parties.](sections/0043-agreement-between-parties.md)
+- [Section 44: Payment into Court.](sections/0044-payment-into-court.md)
+- [Section 45: Delivery of specific chattel and payment into Court of damages for detention allowed.](sections/0045-delivery-of-specific-chattel-and-payment-into-court-of-damages-for-det.md)
+- [Section 46: Parts of documents not relating to matters in dispute may be sealed up.](sections/0046-parts-of-documents-not-relating-to-matters-in-dispute-may-be-sealed-up.md)
+- [Section 47: The Court may examine witness on oath.](sections/0047-the-court-may-examine-witness-on-oath.md)
+- [Section 48: Proceedings when plaintiff does not appear.](sections/0048-proceedings-when-plaintiff-does-not-appear.md)
+- [Section 49: When Resident Magistrate may nonsuit plaintiff or adjudge costs to defendant.](sections/0049-when-resident-magistrate-may-nonsuit-plaintiff-or-adjudge-costs-to-def.md)
+- [Section 50: In case of non-appearance of defendant Magistrate may hear and determine *exparte*.](sections/0050-in-case-of-non-appearance-of-defendant-magistrate-may-hear-and-determi.md)
+- [Section 51: No claim to set-off &c. to be allowed except on notice being first given.](sections/0051-no-claim-to-set-off-c-to-be-allowed-except-on-notice-being-first-given.md)
+- [Section 52: Cases may be put off or adjourned.](sections/0052-cases-may-be-put-off-or-adjourned.md)
+- [Section 53: Costs.](sections/0053-costs.md)
+- [Section 54: When and to what extent costs of professional assistance may be allowed.](sections/0054-when-and-to-what-extent-costs-of-professional-assistance-may-be-allowe.md)
+- [Section 55: Costs in case of nonsuit.](sections/0055-costs-in-case-of-nonsuit.md)
+- [Section 56: Money to be paid to clerk of Court to be paid over to parties entitled thereto.](sections/0056-money-to-be-paid-to-clerk-of-court-to-be-paid-over-to-parties-entitled.md)
+- [Section 57: Bailiff and gaoler to pay moneys to clerk.](sections/0057-bailiff-and-gaoler-to-pay-moneys-to-clerk.md)
+- [Section 58: Restitution of goods detained.](sections/0058-restitution-of-goods-detained.md)
+- [Section 59: In civil cases distress warrant may issue.](sections/0059-in-civil-cases-distress-warrant-may-issue.md)
+- [Section 60: In case of illness of defendant time may be granted.](sections/0060-in-case-of-illness-of-defendant-time-may-be-granted.md)
+- [Section 61: Execution when money ordered to be paid by instalments.](sections/0061-execution-when-money-ordered-to-be-paid-by-instalments.md)
+- [Section 62: Execution how to issue when there are cross judgments.](sections/0062-execution-how-to-issue-when-there-are-cross-judgments.md)
+- [Section 63: Time of application for distress warrant to be noted and executed in order of date.](sections/0063-time-of-application-for-distress-warrant-to-be-noted-and-executed-in-o.md)
+- [Section 64: Priority of execution of writs and of warrants from District Courts and Resident Magistrates’ Courts.](sections/0064-priority-of-execution-of-writs-and-of-warrants-from-district-courts-an.md)
+- [Section 65: What property may be seized.](sections/0065-what-property-may-be-seized.md)
+- [Section 66: Property seized how to be disposed of.](sections/0066-property-seized-how-to-be-disposed-of.md)
+- [Section 67: No sale of goods seized to take place until five days after seizure.](sections/0067-no-sale-of-goods-seized-to-take-place-until-five-days-after-seizure.md)
+- [Section 68: Bailiff not required to have license to sell.](sections/0068-bailiff-not-required-to-have-license-to-sell.md)
+- [Section 69: Landlord to be allowed rent.](sections/0069-landlord-to-be-allowed-rent.md)
+- [Section 70: In cases of replevin bailiff to sell sufficient to pay costs.](sections/0070-in-cases-of-replevin-bailiff-to-sell-sufficient-to-pay-costs.md)
+- [Section 71: In cases of interpleader amount of debt and costs to be paid into Court.](sections/0071-in-cases-of-interpleader-amount-of-debt-and-costs-to-be-paid-into-cour.md)
+- [Section 72: Procedure on claim to goods or chattels taken in execution.](sections/0072-procedure-on-claim-to-goods-or-chattels-taken-in-execution.md)
+- [Section 73: Amount of debt and costs to be endorsed on distress warrant.](sections/0073-amount-of-debt-and-costs-to-be-endorsed-on-distress-warrant.md)
+- [Section 74: Party may be committed.](sections/0074-party-may-be-committed.md)
+- [Section 75: No second imprisonment.](sections/0075-no-second-imprisonment.md)
+- [Section 76: Imprisonment under civil process to be in public gaol of Province.](sections/0076-imprisonment-under-civil-process-to-be-in-public-gaol-of-province.md)
+- [Section 77: Debtor to be discharged from custody on payment of debt and costs.](sections/0077-debtor-to-be-discharged-from-custody-on-payment-of-debt-and-costs.md)
+- [Section 78: Warrants to run in any part of the Colony.](sections/0078-warrants-to-run-in-any-part-of-the-colony.md)
+- [Section 79: Judgment not to be void for want of form.](sections/0079-judgment-not-to-be-void-for-want-of-form.md)
+- [Section 80: Resident Magistrate may amend defects and errors in civil proceeding.](sections/0080-resident-magistrate-may-amend-defects-and-errors-in-civil-proceeding.md)
+- [Section 81: How process to be served beyond district](sections/0081-how-process-to-be-served-beyond-district.md)
+
+*RECOVERY OF POSSESSION OF TENEMENTS*
+
+- [Section 82: Landlord of tenements may recover possession thereof on determination of lease.](sections/0082-landlord-of-tenements-may-recover-possession-thereof-on-determination.md)
+- [Section 83: Landlord suing for possession may add claim for rent or mesne profits.](sections/0083-landlord-suing-for-possession-may-add-claim-for-rent-or-mesne-profits.md)
+- [Section 84: Landlord having power of re-entry for arrears of rent may sue for possession without first making entry.](sections/0084-landlord-having-power-of-re-entry-for-arrears-of-rent-may-sue-for-poss.md)
+- [Section 85: Summons in action for possession of tenement how to be served.](sections/0085-summons-in-action-for-possession-of-tenement-how-to-be-served.md)
+- [Section 86: Sub-tenant to give notice of action to his immediate landlord and the latter may be let in to defend possession.](sections/0086-sub-tenant-to-give-notice-of-action-to-his-immediate-landlord-and-the.md)
+- [Section 87: When rent is in arrear and land lies deserted and without distress landlord may recover possession.](sections/0087-when-rent-is-in-arrear-and-land-lies-deserted-and-without-distress-lan.md)
+- [Section 88: When land is occupied by any one without right title or license true owner on proof of title may bring action to recover same.](sections/0088-when-land-is-occupied-by-any-one-without-right-title-or-license-true-o.md)
+- [Section 89: If defendant give proof of title or give security for payment of costs in case action for possession of the land be brought against him Magistrate is to dismiss the case.](sections/0089-if-defendant-give-proof-of-title-or-give-security-for-payment-of-costs.md)
+- [Section 90: Resident Magistrate may order delivery of possession of premises and award damages but unless defendant has admitted plaintiff's right to possession plaintiff must before issue of warrant give security to meet any action of damages which may be brought against him.](sections/0090-resident-magistrate-may-order-delivery-of-possession-of-premises-and-a.md)
+- [Section 91: Warrant sufficient authority to bailiff for entering premises within certain hours.](sections/0091-warrant-sufficient-authority-to-bailiff-for-entering-premises-within-c.md)
+- [Section 92: Warrant to be in force for three months.](sections/0092-warrant-to-be-in-force-for-three-months.md)
+- [Section 93: Protection to Magistrate issuing warrant and bailiff executing some.](sections/0093-protection-to-magistrate-issuing-warrant-and-bailiff-executing-some.md)
+- [Section 94: Suing out warrant without right deemed a trespass.](sections/0094-suing-out-warrant-without-right-deemed-a-trespass.md)
+- [Section 95: Owner of property not a trespasser on account of irregularity in execution of warrant but may be sued for special damage.](sections/0095-owner-of-property-not-a-trespasser-on-account-of-irregularity-in-execu.md)
+
+*REMOVAL OF CAUSES INTO SUPREME COURT*
+
+- [Section 96: Jugdment to be final.](sections/0096-jugdment-to-be-final.md)
+- [Section 97: Rule or order may be granted in certain cases at discretion of Supreme Court.](sections/0097-rule-or-order-may-be-granted-in-certain-cases-at-discretion-of-supreme.md)
+- [Section 98: Rule or summons to show cause why a rule or order or writ of prohibition should not issue to be a stay of proceedings.](sections/0098-rule-or-summons-to-show-cause-why-a-rule-or-order-or-writ-of-prohibiti.md)
+
+*RE-HEARING AND APPEALS*
+
+- [Section 99: Re-hearing.](sections/0099-re-hearing.md)
+- [Section 100: Appeals.](sections/0100-appeals.md)
+- [Section 101: Appeal in all cases of action for recovery of possession of tenements.](sections/0101-appeal-in-all-cases-of-action-for-recovery-of-possession-of-tenements.md)
+- [Section 102: Parties may agree not to appeal.](sections/0102-parties-may-agree-not-to-appeal.md)
+
+*JURISDICTION AS TO NATIVES*
+
+- [Section 103: Natives not to be apprehended or imprisoned except by authority of Resident Magistrate or Chairman of Petty Sessions](sections/0103-natives-not-to-be-apprehended-or-imprisoned-except-by-authority-of-res.md)
+- [Section 104: Native charged with larceny and confessing may be summarily convicted.](sections/0104-native-charged-with-larceny-and-confessing-may-be-summarily-convicted.md)
+- [Section 105: Native convicted of theft may be discharged upon paying four times the value of property stolen.](sections/0105-native-convicted-of-theft-may-be-discharged-upon-paying-four-times-the.md)
+- [Section 106: Value in certain cases to be awarded to owner of stolen property.](sections/0106-value-in-certain-cases-to-be-awarded-to-owner-of-stolen-property.md)
+- [Section 107: Appointment of assessors.](sections/0107-appointment-of-assessors.md)
+- [Section 108: Jurisdiction in cases between Natives.](sections/0108-jurisdiction-in-cases-between-natives.md)
+- [Section 109: Mode of hearing Native cases.](sections/0109-mode-of-hearing-native-cases.md)
+- [Section 110: Judgment in Native cases.](sections/0110-judgment-in-native-cases.md)
+- [Section 111: Jurisdiction in cases between Native and European.](sections/0111-jurisdiction-in-cases-between-native-and-european.md)
+- [Section 112: Distress warrants against Natives to be signed by Resident Magistrate of district where executed.](sections/0112-distress-warrants-against-natives-to-be-signed-by-resident-magistrate.md)
+- [Section 113: Resident Magistrate may delay execution against Native.](sections/0113-resident-magistrate-may-delay-execution-against-native.md)
+- [Section 114: Payment of assessors.](sections/0114-payment-of-assessors.md)
+- [Section 115: Chairman of Petty Sessions to exercise power of Resident Magistrate in Native cases.](sections/0115-chairman-of-petty-sessions-to-exercise-power-of-resident-magistrate-in.md)
+- [Section 116: Governor may proclaim sections specially relating to Natives to be inoperative in certain districts and may cancel such proclamation.](sections/0116-governor-may-proclaim-sections-specially-relating-to-natives-to-be-ino.md)
+
+*PROTECTION OF PERSONS ACTING IN PURSUANCE OF ACT*
+
+- [Section 117: Protection of persons acting under this Act against vexatious actions.](sections/0117-protection-of-persons-acting-under-this-act-against-vexatious-actions.md)
+- [Section 118: No bailiff or party deemed a trespasser for irregularity or informality merely.](sections/0118-no-bailiff-or-party-deemed-a-trespasser-for-irregularity-or-informalit.md)
+
+*MISCELLANEOUS PROVISIONS*
+
+- [Section 119: Resident Magistrates of district to have powers of Police Magistrates.](sections/0119-resident-magistrates-of-district-to-have-powers-of-police-magistrates.md)
+- [Section 120: Resident Magistrate may issue execution upon judgments obtained in abolished District Courts.](sections/0120-resident-magistrate-may-issue-execution-upon-judgments-obtained-in-abo.md)
+- [Section 121: Courts of Petty Sessions to have powers of Resident Magistrates’ Courts and Resident Magistrates except in extended jurisdiction.](sections/0121-courts-of-petty-sessions-to-have-powers-of-resident-magistrates-courts.md)
+- [Section 122: In outlying districts any Resident Magistrate or two Justices may act except in extended jurisdiction.](sections/0122-in-outlying-districts-any-resident-magistrate-or-two-justices-may-act.md)
+- [Section 123: Warrants how to be signed.](sections/0123-warrants-how-to-be-signed.md)
+- [Section 124: Contempt of Court.](sections/0124-contempt-of-court.md)
+- [Section 125: Assaulting bailiff in execution of his duty.](sections/0125-assaulting-bailiff-in-execution-of-his-duty.md)
+- [Section 126: Penalty on officers neglecting or refusing duty.](sections/0126-penalty-on-officers-neglecting-or-refusing-duty.md)
+- [Section 127: Governor to fix fees.](sections/0127-governor-to-fix-fees.md)
+- [Section 128: All fees to be prepaid.](sections/0128-all-fees-to-be-prepaid.md)
+- [Section 129: Table of fees to be suspended in Court and clerk’s office.](sections/0129-table-of-fees-to-be-suspended-in-court-and-clerks-office.md)
+- [Section 130: Bailiffs answerable for neglect to levy execution.](sections/0130-bailiffs-answerable-for-neglect-to-levy-execution.md)
+- [Section 131: Penalties on officers for extortion.](sections/0131-penalties-on-officers-for-extortion.md)
+- [Section 132: Justices to pay over fees and fines to clerk of district where they reside.](sections/0132-justices-to-pay-over-fees-and-fines-to-clerk-of-district-where-they-re.md)
+- [Section 133: Fees and fines to be paid to Colonial Treasurer and accounts kept as he shall direct.](sections/0133-fees-and-fines-to-be-paid-to-colonial-treasurer-and-accounts-kept-as-h.md)
+- [Section 134: Clerk and bailiff to give security.](sections/0134-clerk-and-bailiff-to-give-security.md)
+- [Section 135: Forms in Schedule C. to be deemed valid.](sections/0135-forms-in-schedule-c-to-be-deemed-valid.md)
+- [Section 136: Governor may make rides as to proceedings in cases not provided for in Act.](sections/0136-governor-may-make-rides-as-to-proceedings-in-cases-not-provided-for-in.md)
+- [Section 137: Justices Protection Act 1866 declared to extend to Justices and Native Assessors in their civil jurisdiction.](sections/0137-justices-protection-act-1866-declared-to-extend-to-justices-and-native.md)
+- [Section 138: Receipts not liable to Stamp Duty.](sections/0138-receipts-not-liable-to-stamp-duty.md)
+- [Section 139: Solicitor shall deliver bill of costs within seven days.](sections/0139-solicitor-shall-deliver-bill-of-costs-within-seven-days.md)
+- [Section 140: No action to be brought for recovery of the same.](sections/0140-no-action-to-be-brought-for-recovery-of-the-same.md)
+- [Section 141: Resident Magistrate may fix amount of costs.](sections/0141-resident-magistrate-may-fix-amount-of-costs.md)
+- [Section 142: Costs taxed after notice.](sections/0142-costs-taxed-after-notice.md)
+- [Section 143: Original bill of costs to be taxed.](sections/0143-original-bill-of-costs-to-be-taxed.md)
+- [Section 144: Commencement of Act.](sections/0144-commencement-of-act.md)
+
+### Schedules
+
+- [Schedule A: Containing Description of the Ordinances and Acts Repealed in whole or in part by this Act](schedules/a-containing-description-of-the-ordinances-and-acts-repealed-in-whole-or.md)
+- [Schedule B: Imperial Acts or Parts of Imperial Acts declared no longer operative within the Colony of New Zealand](schedules/b-imperial-acts-or-parts-of-imperial-acts-declared-no-longer-operative-w.md)
+- [Schedule C](schedules/c.md)
+- [Schedule D: Allowances to Witnesses](schedules/d-allowances-to-witnesses.md)
+- [Schedule E: Table of Fees to be taken in respect of Proceedings under this Act by Bailiffs](schedules/e-table-of-fees-to-be-taken-in-respect-of-proceedings-under-this-act-by.md)
+- [Schedule F: Table of Fees to be taken in respect of Proceedings under this Act by Resident Magistrates Justices of the Peace or their Clerks](schedules/f-table-of-fees-to-be-taken-in-respect-of-proceedings-under-this-act-by.md)

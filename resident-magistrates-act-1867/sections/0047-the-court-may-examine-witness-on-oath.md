@@ -1,0 +1,3 @@
+# Section 47: The Court may examine witness on oath.
+
+The Court in all actions brought in the Court shall have full power to determine all questions as well of fact as of law and to give such judgment between the parties as it shall find to stand with equity and good conscience and to examine witnesses on oath and the Court shall be at liberty to receive any such evidence as to it may seem fit whether the same shall be strictly legal evidence or not and in any judgment to prescribe such terms and conditions as to the time and mode of satisfying such judgment as it shall deem just and reasonable.

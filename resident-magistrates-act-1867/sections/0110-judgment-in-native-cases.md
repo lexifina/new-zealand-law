@@ -1,0 +1,3 @@
+# Section 110: Judgment in Native cases.
+
+Every such case shall be determined by the Resident Magistrate or Chairman of Petty Sessions in such manner as he shall find to stand with equity and good conscience with the concurrence of one at least of the two assessors If either of the assessors shall dissent from such judgment no act shall be done or proceeding taken to carry such judgment into execution until such assessor shall have signified his concurrence therewith but if such concurrence be not signified within one month from the date of judgment given it shall be lawful for the Resident Magistrate or Chairman if he shall think fit to direct that the case be reheard before himself and two other assessors to be chosen in manner aforesaid.

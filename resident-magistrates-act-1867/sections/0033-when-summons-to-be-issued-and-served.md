@@ -1,0 +1,3 @@
+# Section 33: When summons to be issued and served.
+
+Such summons shall be issued and served forty-eight hours at least before the day on which the defendant is to appear or at such longer interval before such day as the Resident Magistrate Justice of the Peace or clerk issuing the same may appoint Provided that a summons may issue and be served at any time before the holding of the Court if the Resident Magistrate or Justice of the Peace issuing the summons is satisfied that the defendant is about to remove out of the jurisdiction of the Court but in every such case the Court may at its discretion and on such terms as it shall think fit adjourn the hearing.

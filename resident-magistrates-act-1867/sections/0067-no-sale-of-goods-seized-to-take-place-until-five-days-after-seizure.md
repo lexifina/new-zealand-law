@@ -1,0 +1,3 @@
+# Section 67: No sale of goods seized to take place until five days after seizure.
+
+No sale of any goods which shall be taken in execution as aforesaid shall be made until after the end of five days next following the day on which such goods shall have been so taken unless such goods shall be of a perishable nature or upon the request in writing of the party whose goods shall have been taken and until such sale the goods shall be deposited by the bailiff in some fit place or they may remain upon tenements occupied by the owner thereof at his request in the custody of a fit person to be put in possession by the bailiff.

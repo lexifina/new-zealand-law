@@ -1,0 +1,3 @@
+# Section 76: Imprisonment under civil process to be in public gaol of Province.
+
+When any person shall under the provisions hereinbefore contained be committed to prison from any Resident Magistrate’s Court or Court of Petty Sessions by any Resident Magistrate or any two Justices of the Peace he shall be committed to prison and be imprisoned in some public gaol in the Province in which such Court is situate and shall be kept in that part of such gaol in which debtors imprisoned in such gaol under civil process from the Supreme Court are usually confined and be subject to any regulations made in respect of such debtors for the time being in force.

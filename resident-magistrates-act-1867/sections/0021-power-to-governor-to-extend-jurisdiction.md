@@ -1,0 +1,3 @@
+# Section 21: Power to Governor to extend jurisdiction.
+
+It shall be lawful for the Governor from time to time or at any time by proclamation in the *New Zealand Gazette* to declare that the limit of jurisdiction of the Resident Magistrate’s Court of any district shall be extended to fifty pounds or to one hundred pounds as he may think proper and thereupon such Court shall have power to hear and determine any case in which the amount of the debt or damage claimed shall not exceed the limit fixed by such proclamation and which might have been lawfully tried in such Court in case the amount of the debt or damage claimed therein had not exceeded twenty pounds.

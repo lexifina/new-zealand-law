@@ -1,0 +1,3 @@
+# Section 20: Cases above twenty pounds may be tried by consent.
+
+The Resident Magistrate’s Court of any district shall have power to hear and determine any case in which the amount claimed or value of the specific moveable property sought to be recovered shall exceed twenty pounds Provided that the parties thereto shall agree by memorandum (1) signed by them or by their solicitors that the case shall be tried by such Court and provided that the case is such as might have been lawfully tried in such Court if the amount claimed or value of property sought to be recovered had not exceeded twenty pounds.

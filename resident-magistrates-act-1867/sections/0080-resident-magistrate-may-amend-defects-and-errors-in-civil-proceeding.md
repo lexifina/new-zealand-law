@@ -1,0 +1,3 @@
+# Section 80: Resident Magistrate may amend defects and errors in civil proceeding.
+
+The Resident Magistrate may at all times amend all defects and errors in any civil proceeding in his Court whether there is anything in writing to amend by or not and whether the defect or error be that of the party applying to amend or not and all such amendments may be made with or without costs and upon such terms as to the Resident Magistrate may seem fit and all such amendments as may be necessary for the purpose of determining in the existing suit the real question in controversy between the parties shall be so made if duly applied for.

@@ -1,0 +1,3 @@
+# Section 14: Duties of bailiffs.
+
+The bailiff shall attend the sittings of the Court and shall serve all summonses within ten miles of the Court House or within such other distance as may be prescribed by any general rule to be made for the Court by the Resident Magistrate and shall also serve all orders and execute all warrants issued out of the Court and shall in the execution of his duties be under the order and direction of the Resident Magistrate and every such bailiff shall be responsible for all the acts and defaults of himself and those acting under him and by his authority in like manner as any sheriff in New Zealand is responsible for the acts and defaults of himself and his officers.
