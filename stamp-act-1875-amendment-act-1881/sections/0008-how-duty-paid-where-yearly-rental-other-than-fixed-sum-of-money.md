@@ -1,0 +1,5 @@
+# Section 8: How duty paid where yearly rental other than fixed sum of money.
+
+Where the yearly rental payable under a lease is wholly or partly a royalty, payable either in money, produce, or goods, or any other consideration whatever other than a fixed sum of money, then if it be stipulated that the amount of such money, or the value of such produce or goods, is to amount to at least to or not to exceed a given sum, or where the lessee is specially charged with or has the option of paying after any permanent rate of conversion, the yearly amount of such money and value of such produce or goods is, for the purpose of assessing all duties payable under The Stamp Act, 1875, and this Act, to be estimated at such given sum or according to such given rate.
+
+Wherever there is no possible means under the lease of discovering what may be the maximum or minimum value of the consideration dealt with by this section, then the duty payable under The Stamp Act, 1875, in respect of such lease shall be a fixed sum of five pounds, and that payable under this Act shall be a fixed sum of ten pounds.
