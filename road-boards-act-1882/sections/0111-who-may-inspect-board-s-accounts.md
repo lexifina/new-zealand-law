@@ -1,0 +1,3 @@
+# Section 111: Who may inspect Board's accounts.
+
+Any member of the Board, or ratepayer, or the Clerk, or any person holding any security charged upon the property of the Corporation of the district, or upon a rate on the property in the district or any part thereof, may inspect the accounts of the Treasurer, or of the Clerk if there be no Treasurer, and take copies from any part thereof, at all reasonable times; and any person refusing or obstructing such inspection or copying of any account in his custody or control shall be liable to a penalty not exceeding fifty pounds for every such offence.

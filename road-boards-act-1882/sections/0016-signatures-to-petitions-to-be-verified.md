@@ -1,0 +1,3 @@
+# Section 16: Signatures to petitions to be verified.
+
+The signatures to any petition made under any of the provisions of this Act shall be verified by the solemn declaration in the form or to the effect contained in the Second Schedule, signed by some person or persons witnessing such signatures; and any person who forges any such petition or any signature thereto, or utters the same knowing it to be forged, or makes any such declaration knowing the same to be false, shall be liable to a penalty of not less than fifty pounds nor more than five hundred pounds, and also to be imprisoned with hard labour for any period not exceeding twelve months.

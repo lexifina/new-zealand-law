@@ -1,0 +1,3 @@
+# Section 37: Council or Governor to appoint when there is a failure.
+
+Whenever there is a failure from any cause whatever to elect a member or members of a Road Board at any election, then the Council of the county in which the district is situate shall at its next meeting appoint some one or more persons who, after their appointment has been gazetted, shall for all purposes whatsoever be members of the Road Board as if they had been duly elected as such; and if the Council refuse or neglect so to appoint, or if The Counties Act, 1876, be not in operation in the county, then the Governor in Council may appoint in like manner.

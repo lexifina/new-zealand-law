@@ -1,0 +1,3 @@
+# Section 116: Estimate of proposed special rate to be open to public inspection.
+
+Before making any such separate rate the Board shall cause an estimate to be prepared of the proposed expenditure of such rate, the period for which the rate is to be made, showing any sums already available for such purpose, the additional sum required, the total rateable value of rateable property within such portion, and the rate thereon necessary to raise the money required; and such estimate, being approved by the Board, shall for at least fourteen days before making the proposed rate be left at the office of the Board, or at some other place in the district to be publicly notified, and open for inspection of all ratepayers.

@@ -1,0 +1,3 @@
+# Section 22: Where petition should be addressed to Governor.
+
+If the whole of The Counties Act, 1876, shall not be in operation or in force in the county in which the district is situate the ratepayers of which desire to petition under this Act, then, if such petition is one which ought by virtue of the other provisions of this Act to be addressed to and dealt with by the Council, then and in such case the same shall be addressed to the Governor and dealt with by the Governor in Council, who shall have all the powers and be bound by all the conditions hereby conferred or imposed respectively upon Councils under this Act in connection with the matters dealt with by this Part of this Act.

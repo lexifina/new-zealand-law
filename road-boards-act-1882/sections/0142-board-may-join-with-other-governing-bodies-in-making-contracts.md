@@ -1,0 +1,3 @@
+# Section 142: Board may join with other governing bodies in making contracts.
+
+Any Board may join with any other one or more governing bodies in contracting with any person or persons for the execution of any works the construction of which will be either wholly or partially within or without its district which, in the opinion of the Board, will be beneficial to the ratepayers of its district, and such contract may provide for the apportionment of the cost of such works among the governing bodies parties thereto in such proportions as shall be thought fair and equitable by the parties thereto.

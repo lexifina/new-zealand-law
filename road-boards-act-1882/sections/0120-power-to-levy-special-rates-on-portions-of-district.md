@@ -1,0 +1,3 @@
+# Section 120: Power to levy special rates on portions of district.
+
+Where it appears to any Board that any work which the Board is authorized to execute is for the special benefit of any particular portion of the road district, the Board may in like manner for defraying the expenses incurred in executing such work, by special order distinctly defining such portion, make and levy a special rate on all property within the portion so defined, subject to the same limitations and conditions as in the last preceding section mentioned, save that the public notice shall in such case contain a description of the portion of the district in which the rate is proposed to be levied.
