@@ -1,0 +1,52 @@
+# Native Lands Act 1867
+
+- Act 1867 No 43
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Repeal of Native Lands Act 1866.](sections/0002-repeal-of-native-lands-act-1866.md)
+- [Section 3: Governor may sign by stamp.](sections/0003-governor-may-sign-by-stamp.md)
+- [Section 4: Governor in Council may suspend Acts.](sections/0004-governor-in-council-may-suspend-acts.md)
+- [Section 5: Notice of Court sitting to be published.](sections/0005-notice-of-court-sitting-to-be-published.md)
+- [Section 6: Governor to appoint Inspector of Surveys.](sections/0006-governor-to-appoint-inspector-of-surveys.md)
+- [Section 7: Interpreters to be appointed by Governor or Chief Judge.](sections/0007-interpreters-to-be-appointed-by-governor-or-chief-judge.md)
+- [Section 8: Court may order claimants to deposit money as security for costs.](sections/0008-court-may-order-claimants-to-deposit-money-as-security-for-costs.md)
+- [Section 9: Court empowered to make rules for reception of evidence given in cases previously heard.](sections/0009-court-empowered-to-make-rules-for-reception-of-evidence-given-in-cases.md)
+- [Section 10: Notification in *Gazette* that Native title had been extinguished to be received as conclusive proof that such title had been extinguished.](sections/0010-notification-in-gazette-that-native-title-had-been-extinguished-to-be.md)
+- [Section 11: Interpretation.](sections/0011-interpretation.md)
+- [Section 12: Certificates of Title to contain recitals.](sections/0012-certificates-of-title-to-contain-recitals.md)
+- [Section 13: Lands in Native Reserves granted to be inalienable for more than twenty-one years.](sections/0013-lands-in-native-reserves-granted-to-be-inalienable-for-more-than-twent.md)
+- [Section 14: Governor in Council may assent to alienation of land so granted.](sections/0014-governor-in-council-may-assent-to-alienation-of-land-so-granted.md)
+- [Section 15: Yearly rack-rent to be reserved in all leases.](sections/0015-yearly-rack-rent-to-be-reserved-in-all-leases.md)
+- [Section 16: Judge empowered to sit with one assessor.](sections/0016-judge-empowered-to-sit-with-one-assessor.md)
+- [Section 17: Recital of twenty third section of the said Act.](sections/0017-recital-of-twenty-third-section-of-the-said-act.md)
+- [Section 18: Certificates to be transmitted to Governor before issue.](sections/0018-certificates-to-be-transmitted-to-governor-before-issue.md)
+- [Section 19: Governor may issue grants at once on certificates.](sections/0019-governor-may-issue-grants-at-once-on-certificates.md)
+- [Section 20: Restrictions on the alienability of land.](sections/0020-restrictions-on-the-alienability-of-land.md)
+- [Section 21: Restriction to be endorsed on certificate](sections/0021-restriction-to-be-endorsed-on-certificate.md)
+- [Section 22: Words in such grant substituted for therein in the second place where it occurs in the forty-sixth section of the said Act.](sections/0022-words-in-such-grant-substituted-for-therein-in-the-second-place-where.md)
+- [Section 23: Word one substituted for five in fiftieth section of the said Act.](sections/0023-word-one-substituted-for-five-in-fiftieth-section-of-the-said-act.md)
+- [Section 24: In fifty-fifth section of said Act doubts as to duties on leases settled.](sections/0024-in-fifty-fifth-section-of-said-act-doubts-as-to-duties-on-leases-settl.md)
+- [Section 25: Duties on first sales &c. within what period payable.](sections/0025-duties-on-first-sales-c-within-what-period-payable.md)
+- [Section 26: Registration of Deeds &c.](sections/0026-registration-of-deeds-c.md)
+- [Section 27: Charge for examination of surveys.](sections/0027-charge-for-examination-of-surveys.md)
+- [Section 28: Power to alter fees fixed by sixty-second section of the said Act.](sections/0028-power-to-alter-fees-fixed-by-sixty-second-section-of-the-said-act.md)
+- [Section 29: Fees payable to valuers.](sections/0029-fees-payable-to-valuers.md)
+- [Section 30: Fee to be payable for surveyor’s license.](sections/0030-fee-to-be-payable-for-surveyors-license.md)
+- [Section 31: When surveyor’s charges not paid Crown Grant not to be registered.](sections/0031-when-surveyors-charges-not-paid-crown-grant-not-to-be-registered.md)
+- [Section 32: Recital of seventy-fourth section of the said Act.](sections/0032-recital-of-seventy-fourth-section-of-the-said-act.md)
+- [Section 33: Native may consent to charge Native land claimed by him with money advanced for payment of costs of surveys &c.](sections/0033-native-may-consent-to-charge-native-land-claimed-by-him-with-money-adv.md)
+- [Section 34: After instrument registered certificate of title or Crown Grant not to be delivered to Native without consent of lender of the money.](sections/0034-after-instrument-registered-certificate-of-title-or-crown-grant-not-to.md)
+- [Section 35: If Native applies for Crown Grant if lender does not consent court may make conditional order for delivery after execution of a mortgage to the lender.](sections/0035-if-native-applies-for-crown-grant-if-lender-does-not-consent-court-may.md)
+- [Section 36: Crown Grant and not certificate of title to issue where land charged with moneys borrowed for costs of surveys &c.](sections/0036-crown-grant-and-not-certificate-of-title-to-issue-where-land-charged-w.md)
+- [Section 37: Governor may refer to Native Land Court subdivisions of and other matters relating to land given to Natives as compensation under New Zealand Settlements Acts or under The Confiscated Lands Act 1867.](sections/0037-governor-may-refer-to-native-land-court-subdivisions-of-and-other-matt.md)
+- [Section 38: Native land subject to agreements in *esse* at time of passing Native Lands Act 1865 to be excluded from operation of Acts till 31st December 1868 but agreements may be referred to court by Governor.](sections/0038-native-land-subject-to-agreements-in-esse-at-time-of-passing-native-la.md)
+- [Section 39](sections/0039.md)
+- [Section 40: Governor may refer claims made to land in Manawatu block.](sections/0040-governor-may-refer-claims-made-to-land-in-manawatu-block.md)
+- [Section 41: Eighty-second section of the said Act repealed as to land in Manawatu block not included in deed.](sections/0041-eighty-second-section-of-the-said-act-repealed-as-to-land-in-manawatu.md)
+
+### Schedules
+
+- [FIRST SCHEDULE](schedules/0001.md)
+- [SECOND SCHEDULE](schedules/0002.md)

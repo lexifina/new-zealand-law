@@ -1,0 +1,3 @@
+# Section 34: After instrument registered certificate of title or Crown Grant not to be delivered to Native without consent of lender of the money.
+
+After any such instrument as aforesaid shall have been registered no certificate of title to any land or Crown Grant thereof shall be delivered to any Native who has caused to be registered any such instrument as aforesaid in which such land is described unless with the consent of the person named therein or his personal representatives but if it shall at any time be proved to the satisfaction of the court that the moneys mentioned in such instrument have been repaid an entry may be ordered to be made to that effect and the registration of such instrument be cancelled.

@@ -1,0 +1,3 @@
+# Section 12: Certificates of Title to contain recitals.
+
+Whenever under the said Act the court constituted by the said Act shall as to any claim made under the said Act for investigation of title in respect of land comprised in any Native reserve either before or after the coming into operation of this Act hereafter make a final order on any such claim and shall issue a certificate of title in respect of any such land such certificate shall contain by way of recital a statement by the court that the land comprised in and to be affected by such certificate is a Native reserve within the meaning of this Act and that it is subject to the provisions of this Act.

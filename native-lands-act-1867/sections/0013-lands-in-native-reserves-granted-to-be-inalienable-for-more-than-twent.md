@@ -1,0 +1,3 @@
+# Section 13: Lands in Native Reserves granted to be inalienable for more than twenty-one years.
+
+Every Crown Grant which shall hereafter be issued of any land comprised in any Native reserve shall contain a provision that the land therein comprised shall be inalienable except with the consent of the Governor by sale or mortgage or by lease for a longer period than twenty-one years from the making of any such lease this and the two following sections of this Act shall apply not only to Native reserves the investigations of the title to which shall be hereafter commenced but also to Native reserves the investigations of the title to which have been commenced or completed before the passing of this Act.
