@@ -1,0 +1,14 @@
+# Section 16: Liability of shareholders of company
+
+- **((1))** For the purposes of this section—
+
+  - **((a))** The term business premises means any piece of land included within the area of a building used for business purposes, together with such additional land as immediately adjoins that building and is used and occupied in connection therewith and does not exceed in extent the area of the building itself.
+    When any area so adjoining a building and used and occupied in connection therewith exceeds the area of the building, the Commissioner shall from time to time determine, as he thinks fit, what part of that adjoining area, equal to the area of the building, shall be deemed to be business premises:
+
+  - **((b))** A building shall be deemed to be used for business purposes if it is exclusively or principally used, whether by the owner or by any occupier or occupiers, for the purposes of any business:
+
+  - **((c))** The term shareholder shall include all persons on whose behalf a share in the company is held by a trustee or by any other person.
+
+- **((2))** For the purposes of this Part of this Act all land owned by a company shall be deemed (though not to the exclusion of the liability of the company or of any other person) to be owned in common by the shareholders of that company in the proportions which their interests in the paid-up capital of the company bear to the total paid-up capital; and the said shareholders shall be individually assessed and liable for land tax accordingly in the manner provided by section 14 of this Act, and shall be entitled to the same deduction as is therein provided; and all references in that section to a joint assessment shall be read as references to the assessment of the company.
+
+- **((3))** No shareholder shall be liable to land tax under this section if his assessable interest, calculated in accordance with this section, in the land (other than business premises) owned by the company is less than $1,000.

@@ -1,0 +1,3 @@
+# Section 35: Presumption as to authority
+
+A return purporting to be made by or on behalf of any person shall for all purposes be deemed to have been made by that person or by his authority, as the case may be, unless the contrary is proved.

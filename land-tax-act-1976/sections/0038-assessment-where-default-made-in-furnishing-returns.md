@@ -1,0 +1,3 @@
+# Section 38: Assessment where default made in furnishing returns
+
+If any person makes default in furnishing any return, or if the Commissioner is not satisfied with the return made by any person, or if the Commissioner has reason to suppose that any person, although he has not made a return, is a taxpayer, he may make an assessment of the amount on which in his judgment tax ought to be levied and of the amount of that tax, and that person shall be liable to pay the tax so assessed, save in so far as he establishes on objection that the assessment is excessive or that he is not chargeable with tax.
