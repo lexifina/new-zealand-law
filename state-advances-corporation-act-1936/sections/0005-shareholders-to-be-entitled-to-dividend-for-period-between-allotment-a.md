@@ -1,0 +1,7 @@
+# Section 5: Shareholders to be entitled to dividend for period between allotment and cancellation of shares.
+
+In addition to any payment in cash or in stock to which the shareholders of the Corporation are entitled under the last preceding section, there shall on the fifteenth day of June, nineteen hundred and thirty-six, be payable by the Corporation to or on account of the shareholders registered as on the fourteenth day of June, nineteen hundred and thirty-six (including the Minister of Finance in respect of the shares allotted to him pursuant to subsection two of section six of the principal Act), a dividend computed as follows:—
+
+- **((a))** For the period of twelve months ending on the fourteenth day of June, nineteen hundred and thirty-six, every shareholder shall be entitled to receive in respect of each share a dividend calculated at the rate of four and one-half per centum per annum on the sum of five shillings:
+
+- **((b))** In addition to the amount calculated in accordance with the last preceding paragraph, every shareholder who on the twenty-seventh day of May, nineteen hundred and thirty-six, was the holder of any shares on which the sum of ten shillings was then paid-up shall be entitled in respect of each such share to a further amount by way of dividend calculated at the rate of four and one-half per centum per annum on the sum of five shillings for a period of two and one-half months.

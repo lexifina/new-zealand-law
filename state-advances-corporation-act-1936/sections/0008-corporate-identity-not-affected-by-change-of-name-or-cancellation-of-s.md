@@ -1,0 +1,3 @@
+# Section 8: Corporate identity not affected by change of name or cancellation of shares.
+
+Notwithstanding the change of its name or the cancellation of its shares in accordance with the foregoing provisions of this Act, the Corporation on and after the fifteenth day of June, nineteen hundred and thirty-six, shall be and shall continue to be the same body corporate as that which was constituted by section nine of the principal Act (being a body corporate with perpetual succession and a common seal, and being capable of holding real and personal property, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer).
