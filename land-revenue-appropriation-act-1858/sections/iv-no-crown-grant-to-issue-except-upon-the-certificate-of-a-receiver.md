@@ -1,0 +1,3 @@
+# Section IV: No Crown Grant to issue except upon the certificate of a Receiver.
+
+All Revenue and Receipts arising from the sale, letting, disposal, and occupation of the Waste Lands of the Crown within the Colony shall be paid to such Receivers and to no other persons, and no Crown Grant of any Land shall be issued, unless and until a Receiver of Land Revenue shall have certified, in a form to be from time to time prescribed by the Governor for that purpose, to the effect that such Land has been disposed of in conformity with a Law (to be specified in such certificate) for the time being in force for the disposal of the Waste Lands of the Crown, and that all money then due in respect of such Land has been received by him in cash.

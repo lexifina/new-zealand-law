@@ -1,0 +1,4 @@
+# Section VI: One sixth of the Land Revenue of Provinces of Auckland, New Plymouth, and Wellington to be expended on purchase of Native Lands.
+
+The one sixth part of the gross land revenue so to be paid out of the land revenue of the several Provinces of Auckland, New Plymouth, and Wellington, shall be expended in the extinguishment of the Native title over lands situate in each of the said Provinces respectively, and for no other purpose whatever; and the said one-sixth shall be payable so long as there shall be lands in the said Provinces respectively, over which it shall be deemed desirable that the Native title should be extinguished:
+Provided always, that until any such money shall be required, it shall be lawful for the Governor to invest the same, or any part thereof, in such manner and upon such security as he shall think fit for the benefit of the Province in respect of which the same shall be received.
