@@ -1,0 +1,5 @@
+# Section 7: Method of allocation of moneys in National Endowment Account available for educational purposes.
+
+- **((1.))** The moneys at the commencement of any financial year in the National Endowment Account and available for the purposes of education, as provided by section two hundred and sixty-three of the Land Act, 1908, shall, after making thereout the payments provided for by section thirty-two of the New Zealand University Amendment Act, 1914, be allocated, so far as required for the purposes hereinafter mentioned, in such proportions as the Minister of Education determines, to the credit of the several votes of the Consolidated Fund as appearing in the appropriations for that year for the purposes of higher, secondary, or primary education, whether general or technical, and shall be available accordingly for the payment of all charges against such votes for that financial year.
+
+- **((2.))** Section two hundred and sixty-four of the Land Act, 1908, shall be read subject to the provisions of this section.
