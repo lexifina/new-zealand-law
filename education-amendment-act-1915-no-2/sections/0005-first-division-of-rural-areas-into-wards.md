@@ -1,0 +1,3 @@
+# Section 5: First division of rural areas into wards.
+
+Notwithstanding anything to the contrary in the principal Act, the first division of the rural areas of the education districts into wards shall be made by the Minister by notice gazetted, either concurrently with or at any time after the gazetting of the notice setting forth the names and boundaries of those districts, and the Minister may exercise accordingly the powers conferred upon a Board by section fourteen of the principal Act; and such division of the rural areas shall, for the purposes of the first election of the Boards of such districts, take effect in anticipation of the coming into existence of those districts on the second Wednesday in August, nineteen hundred and sixteen.
