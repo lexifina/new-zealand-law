@@ -1,0 +1,3 @@
+# Section 25: Rules &c. under hand of Registrar of Supreme Court to be received without proof of signature.
+
+All rules alteration of rules transcript or copy of or extracts from all rules and alteration of rules, and all awards writings and documents of what nature or kind soever, relating to any Society or branch directed by this Act to be certified by the Registrar or Deputy Registrar of the Supreme Court having the custody thereof and purporting to be signed by him shall, in the absence of anything to the contrary, be received in all Courts of Law or Equity and elsewhere without proofs of the signature thereto.
