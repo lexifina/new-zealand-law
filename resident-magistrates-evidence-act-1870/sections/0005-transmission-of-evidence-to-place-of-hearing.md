@@ -1,0 +1,3 @@
+# Section 5: Transmission of evidence to place of hearing.
+
+The evidence so reduced into writing and signed as aforesaid together with the documents if any produced in evidence at such examinations or notice of such non-appearance of the party applying for the same or copies of such documents certified by the Resident Magistrate or one of the Justices transmitting the same shall be transmitted to the Resident Magistrate out of whose Court the summons shall have issued if not taken in such Court Either party shall be entitled to a copy of all or any part of such evidence and of all or any part of such documents or copies on payment at the rate of fourpence for every folio of seventy-two words on application at the Court where the hearing of the action is to take place.
