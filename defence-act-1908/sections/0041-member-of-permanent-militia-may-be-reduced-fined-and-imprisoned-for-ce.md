@@ -1,0 +1,5 @@
+# Section 41: Member of Permanent Militia may be reduced, fined, and imprisoned for certain offences.
+
+### 1886, No. 17, sec. 77 1907, No. 38, sec. 9
+
+Every member as aforesaid, upon conviction by such Magistrate, Justices, or Court of Inquiry of any offence against the regulations, or of desertion during the period for which he has engaged to serve, or of refusing to serve, or of taking a bribe or any gratuity whatever for suffering any person lawfully in his custody to escape, or of wilfully neglecting to execute any order given to him by his superior officer, may be reduced to a lower grade, and shall also be liable to a fine not exceeding twenty pounds nor less than five shillings, and shall, in addition to such fine or in default of payment thereof, be liable to imprisonment for not less than one week nor more than six months in any prison or place of confinement within New Zealand; or the convicting Magistrate, Justices, or Court of Inquiry may, at his or their discretion, without inflicting any fine, sentence any such offender to six months’ imprisonment with or without hard labour.
