@@ -1,0 +1,7 @@
+# Section 3: Disposal of land in special cases
+
+Section 67 of the principal Act (as amended by section 2 of the Land Amendment Act 1959) is hereby further amended by adding the following subsection:
+
+- **(“(4))** Any Crown land available for disposal under this Act which in the opinion of the Board ought not for any reason to be permanently alienated from the Crown by way of sale until a period of time has elapsed or certain conditions have been fulfilled may be leased for any term, not exceeding thirty-three years, at such rent and subject to such terms and conditions as the Board in each case determines.
+  Any such lease may confer on the lessee the right on the expiry thereof, if all the terms and conditions have been complied with, to elect to purchase the land for cash or on deferred payments or to take a renewable lease under this Act at such price or rental value and subject to such terms and conditions as the Board may then in each case determine.
+  If the lessee is dissatisfied with the price or rental value determined by the Board, he may require the price or rental value to be determined by the Land Valuation Court, and thereupon the provisions of this Act relating to appeals to the Land Valuation Court shall, with the necessary modifications, apply, as if the lessee were the lessee under a renewable lease exercising his right to acquire the fee simple or his right of renewal of his lease, as the case may be.”
