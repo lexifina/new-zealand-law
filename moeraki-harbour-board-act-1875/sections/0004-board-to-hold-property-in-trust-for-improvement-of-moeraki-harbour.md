@@ -1,0 +1,3 @@
+# Section 4: Board to hold property in trust for improvement of Moeraki harbour.
+
+The Moeraki Harbour Board (hereinafter called the said Board) may acquire and hold all goods, chattels, and personal property whatsoever which may be required for the improvement, maintenance, working, and management of the said harbour, and acquire and hold to them and their successors all such lands and hereditaments as they may deem necessary as a site or sites for wharfs or warehouses connected with the said harbour, or for a road or roads thereto, or for any other purposes which they may deem necessary or advisable for the improvement and maintenance and working of the said harbour, and the construction and maintenance of works connected therewith.

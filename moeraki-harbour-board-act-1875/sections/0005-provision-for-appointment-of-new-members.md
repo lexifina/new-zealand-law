@@ -1,0 +1,3 @@
+# Section 5: Provision for appointment of new members.
+
+So often as any member of the said Board shall die, resign, or become incapable to act, or be absent from the said Province for the space of six consecutive calendar months, or be removed from office, the said Superintendent shall appoint, by proclamation in the *Otago Provincial Government Gazette*, either permanently or temporarily, as occasion may require, another or other fit and proper person or persons to be a member or members of the said Board in the room or stead of the member or members so dying resigning becoming incapable to act or continuing absent as aforesaid.
