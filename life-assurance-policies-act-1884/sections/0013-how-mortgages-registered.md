@@ -1,0 +1,5 @@
+# Section 13: How mortgages registered.
+
+A mortgage, if not to the company liable under the policy, shall be registered by leaving the same, executed as aforesaid, with the policy and a certified copy of the mortgage, at the office of the company, whereupon the secretary shall, if the mortgage be, in his opinion, in due form and properly executed, indorse on such policy a memorandum, in the form or to the effect set forth in the Seventh Schedule hereto, and also shall indorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in the Eighth Schedule hereto, and shall retain the certified copy of the mortgage in the office of the company, and shall return the policy and the original mortgage, with the respective indorsements thereon signed by himself, to the person leaving the same.
+
+A mortgage to the company liable under the policy shall be registered by indorsing the memoranda above mentioned on the mortgage and on the policy respectively, and the secretary shall retain the policy and the mortgage in the office of the company.

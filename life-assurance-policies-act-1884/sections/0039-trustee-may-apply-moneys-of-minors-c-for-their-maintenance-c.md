@@ -1,0 +1,3 @@
+# Section 39: Trustee may apply moneys of minors, &c., for their maintenance, &c.
+
+The Public Trustee, whether acting under the thirty-sixth section or by special appointment, or any other trustee of moneys payable under a policy to or for the benefit of a minor, or other person incapable as aforesaid, howsoever such trustee may be appointed, unless otherwise directed by the instrument appointing him trustee, may apply either the corpus or the interest of such moneys, in such mode as he shall in his own absolute discretion think fit, for the maintenance, education, protection, or advancement in life of any minor, or of any other person on whose behalf he holds the same.

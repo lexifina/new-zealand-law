@@ -1,0 +1,3 @@
+# Section 23: Registration may be ordered by Judge of Supreme Court.
+
+If any secretary shall refuse for any reason whatsoever to register any document or matter the registration whereof by him is hereby provided for, it shall be lawful for any person desiring to have such registration effected to call upon such secretary, by summons before a Judge of the Supreme Court in Chambers, to show cause why such registration should not be effected, and, after hearing such evidence as may be brought before him, either *vivâ voce* or upon affidavit, such Judge may make an order compelling such registration to be effected or otherwise as he shall think fit, and may make such order either with or without costs.

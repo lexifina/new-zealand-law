@@ -1,0 +1,3 @@
+# Section 19: How discharges registered.
+
+A memorandum of discharge shall be registered by leaving the mortgage, with such memorandum indorsed thereon, together with the policy, at the office of the company, whereupon the secretary shall, if the same be in his opinion in due form and properly executed, indorse on such policy a memorandum in the form or to the effect set forth in the Tenth Schedule hereto, and shall also indorse on the mortgage a memorandum of the same having been registered in the form or to the effect set forth in the Eleventh Schedule hereto, and shall return the mortgage and policy so indorsed to the person leaving the same, unless such mortgage be to the company, in which case the mortgage and policy shall be retained by the secretary.

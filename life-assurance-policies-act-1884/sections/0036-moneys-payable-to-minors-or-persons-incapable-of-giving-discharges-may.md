@@ -1,0 +1,3 @@
+# Section 36: Moneys payable to minors or persons incapable of giving discharges may be made to Public Trustee, unless trustee appointed.
+
+When any moneys become payable under a policy to or for the benefit of a minor, or to or for any person otherwise incapable of exercising his rights, and if there be not any trustee or other person capable in law of giving a valid discharge for such moneys on behalf of such minor or other person so incapable as aforesaid, the moneys becoming payable to or for such minor or person otherwise incapable of exercising his rights may be paid to the Public Trustee, unless another trustee or other person as aforesaid is appointed in due course of law.

@@ -1,0 +1,8 @@
+# Section 43: Conditions on which payments may be made without requiring probate or administration.
+
+In any case in which the moneys payable under any policy insuring a sum not exceeding two hundred pounds, exclusive of profits, are payable to the executor or administrator of any deceased person, including payments made under the thirty-fifth section hereof, the company, without requiring probate or letters of administration, may pay such moneys, together with any profits which may have been added to such policy, to any person being either the husband, wife, father, mother, child, brother, sister, nephew, or niece of such deceased person, or to any person who can prove himself, to the satisfaction of the company, to be entitled to the effects of the deceased person under his will (if any), or under the statutes for the distribution of the effects o intestates, or to be entitled to obtain probate of the will of such deceased person or to take out letters of administration of his property.
+And the company shall in every such case as aforesaid be thereby discharged from further liability in respect of the claim so paid.
+
+Provided, however, that the company may in any such case as aforesaid, if it thinks fit, require probate or letters of administration to be taken out, and thereupon pay such moneys to the executor or administrator of the deceased.
+
+All persons to whom such moneys as aforesaid are paid shall apply the same in due course of administration; and if the company thinks fit it may require such persons to give sufficient security by bond or otherwise that the moneys so paid will be so applied, but the company shall not be bound to see to the application of any such moneys.
