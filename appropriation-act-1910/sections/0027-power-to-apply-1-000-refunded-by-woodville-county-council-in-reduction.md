@@ -1,0 +1,6 @@
+# Section 27: Power to apply £1,000 refunded by Woodville County Council in reduction of inscribed loan.
+
+Whereas the Woodville County Council obtained from the Minister of Finance during the year nineteen hundred and seven a loan of three thousand pounds, under the provisions of the Local Bodies’ Loans Act, 1901, for the construction of a bridge across the Manawatu River known as Harding’s Road Bridge:
+And whereas, owing to a subsidy of one thousand pounds having been granted and paid to the said county by the Minister of Public Works towards the cost of the said bridge, the whole of the said sum of three thousand pounds borrowed for the erection of the said bridge was not required, and the sum of one thousand pounds was repaid by the said Council to the Public Account to the credit of the Public Works Fund:
+And whereas it is desirable to permit the said sum of one thousand pounds so paid to the Public Account to be applied in part repayment of the said loan:
+Be it therefore enacted as follows: the said sum of one thousand pounds shall, by the Minister of Finance, be paid out of the Public Works Fund, without further appropriation than this Act, and shall be applied by him in reduction of the said loan.
