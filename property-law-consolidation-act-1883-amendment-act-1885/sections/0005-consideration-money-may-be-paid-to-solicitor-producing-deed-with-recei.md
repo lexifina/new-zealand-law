@@ -1,0 +1,3 @@
+# Section 5: Consideration-money may be paid to solicitor producing deed with receipt indorsed.
+
+When a solicitor for a vendor or mortgagee produces a deed or instrument having in the body thereof or indorsed thereupon a receipt for consideration-money, or other consideration, the deed or instrument being executed or the endorsed receipt being signed by the person entitled to give a receipt for that consideration, the deed shall be sufficient authority to the person liable to pay or give the same for his paying or giving the same to the solicitor, without the solicitor producing any separate or other direction or authority in that behalf from the person who executed or signed the deed, instrument, or receipt.

@@ -1,0 +1,4 @@
+# Section 8: Conveyances, &c., by executors, &c., valid.
+
+Every conveyance made by any executor or administrator acting under any probate or letters of administration shall be, and shall be deemed to have been, so far as it shall affect a *bonâ fide* purchaser, without fraud, or any person claiming through him, as valid and effectual as if the deceased person whose estate shall be, or have been, vested in him, had made the same, and the receipt or receipts in writing of the executor or administrator shall be a sufficient discharge to any purchaser for the purchase-money thereby expressed to have been received; and no such purchaser or his representative shall be concerned to see to the application of the purchase-money by him paid, or to inquire whether the sale or conveyance by such executor or administrator has been irregular or improper.
+Provided that nothing herein shall affect any action now pending in any Court.
