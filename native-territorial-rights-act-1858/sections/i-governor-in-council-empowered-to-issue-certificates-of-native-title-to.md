@@ -1,0 +1,3 @@
+# Section I: Governor in Council empowered to issue Certificates of Native Title to Tribes, &c.
+
+Upon the application of any Tribe, Community, or Individuals of the Aboriginal Inhabitants of New Zealand, and upon the Governor in Council being satisfied that such Tribe, Community, or Individuals are entitled, according to Native Custom, to the exclusive use and occupancy of any lands within the Colony over which the Native Title has not been extinguished, it shall be lawful for the Governor at his discretion, to issue under his hand to the Tribe, Community, or Individuals, so appearing entitled, a Certificate of their Title to such Lands.
