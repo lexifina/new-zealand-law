@@ -1,0 +1,4 @@
+# Section 15: Limitation of imprests in the colony.
+
+So much of the ninth section of The Public Revenues Act, 1872, and of the third section of The Public Revenues Act, 1874, as provides that the balance of the imprests within the colony unaccounted for shall never at any time exceed fifty thousand pounds of the moneys of the Consolidated Fund, and one hundred and twenty thousand pounds of moneys of the Special Funds, is hereby repealed; and in lieu thereof it is hereby enacted that the balance of imprests within the colony unaccounted for shall never at any time exceed seventy-five thousand pounds of the moneys of the Consolidated Fund, nor ninety-five thousand pounds of the moneys of the Special Funds:
+Provided that this section shall not apply to moneys issued on imprest out of the New Zealand Public Account.

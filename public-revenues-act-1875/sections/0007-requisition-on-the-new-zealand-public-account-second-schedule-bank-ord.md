@@ -1,0 +1,4 @@
+# Section 7: Requisition on the New Zealand Public Account. Second Schedule. Bank Order.
+
+The Colonial Treasurer shall, so often as occasion requires, prepare and send to the Commissioners of Audit a Requisition in the form in the Second Schedule hereto annexed, setting forth the several sums required to be issued out of the New Zealand Public Account under each vote or other authority of Parliament:
+And the Commissioners, being satisfied that each such sum has been duly appropriated, and is within the amount so appropriated, shall countersign such Requisition, and shall issue an Order on the Bank and send it to the Colonial Treasurer; and such Order, being countersigned by the Colonial Treasurer or other Minister in his behalf, shall be authority to the Bank to pay or transfer the amount named in such Order as hereinafter mentioned.
