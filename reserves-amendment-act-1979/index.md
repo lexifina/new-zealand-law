@@ -1,0 +1,36 @@
+# Reserves Amendment Act 1979
+
+- Act 1979 No 63
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Governor-General may declare reserve to be National reserve](sections/0003-governor-general-may-declare-reserve-to-be-national-reserve.md)
+- [Section 4: Classification of reserves](sections/0004-classification-of-reserves.md)
+- [Section 5: Administration of Government purpose reserves](sections/0005-administration-of-government-purpose-reserves.md)
+- [Section 6: Administration of local purpose reserves](sections/0006-administration-of-local-purpose-reserves.md)
+- [Section 7: Esplanade reserves](sections/0007-esplanade-reserves.md)
+- [Section 8: Public notification of change of classification or revocation of reserve](sections/0008-public-notification-of-change-of-classification-or-revocation-of-reser.md)
+- [Section 9: Period for giving notice of objection during Christmas period](sections/0009-period-for-giving-notice-of-objection-during-christmas-period.md)
+- [Section 10: Change of purpose of reserve by territorial authority](sections/0010-change-of-purpose-of-reserve-by-territorial-authority.md)
+- [Section 11: Vesting of certain reserves](sections/0011-vesting-of-certain-reserves.md)
+- [Section 12: Control and management by the Crown of land that is not a reserve](sections/0012-control-and-management-by-the-crown-of-land-that-is-not-a-reserve.md)
+- [Section 13: Preparation of management plan without prior public notice in certain cases](sections/0013-preparation-of-management-plan-without-prior-public-notice-in-certain.md)
+- [Section 14: Administering body to send draft management plan to Commissioner](sections/0014-administering-body-to-send-draft-management-plan-to-commissioner.md)
+- [Section 15: Management plans for Government purpose wildlife reserves](sections/0015-management-plans-for-government-purpose-wildlife-reserves.md)
+- [Section 16: Public notice of intention to grant easements waived in certain circumstances](sections/0016-public-notice-of-intention-to-grant-easements-waived-in-certain-circum.md)
+- [Section 17: Leasing powers in respect of recreation reserves (except farming, grazing, or afforestation leases)](sections/0017-leasing-powers-in-respect-of-recreation-reserves-except-farming-grazin.md)
+- [Section 18: Public notice of intention to grant leases waived in certain circumstances](sections/0018-public-notice-of-intention-to-grant-leases-waived-in-certain-circumsta.md)
+- [Section 19: Leasing powers in respect of historic reserves](sections/0019-leasing-powers-in-respect-of-historic-reserves.md)
+- [Section 20: Leases in respect of reserves for aerodrome purposes](sections/0020-leases-in-respect-of-reserves-for-aerodrome-purposes.md)
+- [Section 21: Purchase of land by certain administering bodies without approval of Minister](sections/0021-purchase-of-land-by-certain-administering-bodies-without-approval-of-m.md)
+- [Section 22: Conservation covenants to preserve historical values](sections/0022-conservation-covenants-to-preserve-historical-values.md)
+- [Section 23: Payment of legal and other expenses for use of land for reserve purposes](sections/0023-payment-of-legal-and-other-expenses-for-use-of-land-for-reserve-purpos.md)
+- [Section 24: Minister may authorise certain administering bodies to spend proceeds from certain reserves for other purposes](sections/0024-minister-may-authorise-certain-administering-bodies-to-spend-proceeds.md)
+- [Section 25: Penalty for offences relating to National reserves](sections/0025-penalty-for-offences-relating-to-national-reserves.md)
+- [Section 26: Penalty for breach of bylaws relating to National reserves](sections/0026-penalty-for-breach-of-bylaws-relating-to-national-reserves.md)
+- [Section 27: Notices](sections/0027-notices.md)
+- [Section 28: Rights of objection and of making submissions](sections/0028-rights-of-objection-and-of-making-submissions.md)
+- [Section 29: Period for making of objections and submissions reduced](sections/0029-period-for-making-of-objections-and-submissions-reduced.md)
+- [Section 30: Consequential amendments](sections/0030-consequential-amendments.md)

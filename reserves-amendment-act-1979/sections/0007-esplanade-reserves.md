@@ -1,0 +1,5 @@
+# Section 7: Esplanade reserves
+
+Section 23(2)﻿(a) of the principal Act (as amended by section 3(5) of the Local Government Amendment Act 1978) is hereby amended by repealing the second proviso, and substituting the following proviso:
+
+“Provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under section 167 of the Land Act 1948, or section 190(3) or Part XXV of the Municipal Corporations Act 1954 or Part II of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part XXV or Part II or under Part XX of the Local Government Amendment Act 1978 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:”.
