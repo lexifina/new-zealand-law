@@ -1,0 +1,3 @@
+# Section 3: Provision for payment of family allowances towards maintenance of children.
+
+Subject to the provisions of this Act, an allowance under this Act shall, on application in the prescribed form made to the Commissioner by any person being the father of three or more children, be payable at the rate of two shillings a week for every child of the applicant in excess of two, but so that the average weekly income from all sources of the family of the applicant, including any allowance payable under this Act, shall not exceed four pounds together with two shillings for each child of the applicant in excess of two.
