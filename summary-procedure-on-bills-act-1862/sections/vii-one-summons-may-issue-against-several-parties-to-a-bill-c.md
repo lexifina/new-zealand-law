@@ -1,0 +1,3 @@
+# Section VII: One Summons may issue against several Parties to a Bill &c.
+
+The holder of any Bill of Exchange Promissory Note or Cheque may if he thinks fit issue one Writ of Summons according to this Act against all or any number of the parties in such Bill Note or Cheque resident within the judicial district in which such Writ is issued and such Writ of Summons shall be the commencement of an action or actions against the parties therein named respectively and all subsequent proceedings against such respective parties shall be in like manner so far as may be as if separate Writs of Summons had been issued.
