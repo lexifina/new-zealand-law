@@ -1,0 +1,3 @@
+# Section 16: References to county when Act suspended, &c., how construed.
+
+Wherever in this or any Act now or hereafter to be passed reference is made to a county in which the said Act has been suspended, or is not in operation therein, or is not in force therein, or by other words of similar purport, such reference shall be construed to be a reference to a county such as is referred to in the eleventh section of the said Act, or to one of the counties mentioned in the Second Schedule to the said Act, unless a resolution of the General Assembly such as specified in the sixth section of the said Act has been passed respecting the same, or to a county respecting which such a Proclamation as is hereinbefore provided for has been issued.

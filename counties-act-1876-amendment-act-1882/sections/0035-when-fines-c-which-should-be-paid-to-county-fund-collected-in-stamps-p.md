@@ -1,0 +1,3 @@
+# Section 35: When fines, &c., which should be paid to county fund collected in stamps, provision for paying to county fund.
+
+Whenever any fines or penalties which ought to be paid over to the county fund under section one hundred and three of the said Act are by law required to be paid in stamps, and have been so paid, the Clerk of the Court, or such officer as specified in the said section one hundred and three, shall certify to the Colonial Treasurer the amount of same, that they have been so paid, and the name of the Council entitled to receive the same; and thereupon the Colonial Treasurer, without the necessity of any appropriation by Parliament, shall pay the same out of the Consolidated Fund to the county fund of the said county.

@@ -1,0 +1,3 @@
+# Section 11: Effect of Proclamation in vesting property, &c.
+
+The directions contained in such Proclamation as to the matters referred to in the ninth section hereof shall have the effect of absolutely vesting in the Road Boards or Town Boards mentioned therein, both at law and in equity, the property or rates disposed of in the proportions or manner therein set forth, and also of imposing upon the Road Boards or Town Boards therein mentioned the liabilities thereby imposed in the proportions therein set forth as fully and effectually as if such Boards had themselves lawfully incurred such liabilities.

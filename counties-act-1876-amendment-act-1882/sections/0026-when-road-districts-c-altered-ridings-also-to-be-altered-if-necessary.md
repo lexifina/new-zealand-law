@@ -1,0 +1,3 @@
+# Section 26: When road districts, &c., altered, ridings also to be altered, if necessary.
+
+If the boundaries of any road district or subdivision be altered, or if any new road district be constituted, or if any road district be merged in a county, or if any town district be formed or its boundaries altered, thus causing any one or more of the ridings of the county to be not in conformity with the provisions of section twenty-three hereof; then and in such case the Council shall, within three months from the happening of one or other of such events, pass a special order altering the ridings accordingly, and the provisions of sections twenty-four and twenty-five shall, *mutatis mutandis*, apply thereto.

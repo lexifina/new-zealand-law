@@ -1,0 +1,3 @@
+# Section 61: And to regulate the conditions of water supply from county works.
+
+The Council may also make, alter, or repeal by-laws to prescribe the terms and conditions upon which any works constructed by the Council for the purpose of water supply, irrigation, or drainage of land, may be used, and the rates to be charged, levied, and paid for the use of such works, and for the water supplied to any person by such works; and to prescribe, in addition to any penalty imposed for breach of a by-law, that the Council may sue any person for the amount of any damage done by such person to any such works, or in respect of any water unlawfully taken or diverted by any person from any such works.

@@ -1,0 +1,3 @@
+# Section 48: Power of levying special works rates over part of county
+
+Where it appears to any Council that any work which the Council is authorized to execute is for the special benefit of any particular portion of the county, the Council may in like manner, for defraying the expenses incurred in executing such Work, by special order distinctly defining such portion, make and levy a special works rate on all property within the portion so defined, subject to the same limitations and conditions as in the last preceding section mentioned, save that the public notice shall in such case contain a description of the portion of the county in which the rate is proposed to be levied.
