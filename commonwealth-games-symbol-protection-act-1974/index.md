@@ -11,4 +11,4 @@
 
 ### Schedules
 
-- [Schedule : Official Symbol of the Xth British Commonwealth Games](schedules/9999-official-symbol-of-the-xth-british-commonwealth-games.md)
+- [Schedule: Official symbol of the Xth British Commonwealth Games](schedules/schedule-official-symbol-of-the-xth-british-commonwealth-games.md)
