@@ -1,0 +1,3 @@
+# Section 6: Special terms may be inserted in export licenses to ensure that raw opium does not reach countries prohibiting entry.
+
+If at any time the importation of raw opium into any country is prohibited or restricted by the laws of that country there may, while that prohibition or restriction is in force, be attached to every license granted by the Comptroller authorizing the exportation of raw opium from New Zealand such supplementary conditions as appear to him necessary for preventing or restricting, as the case may be, the exportation of raw opium from New Zealand to that country during such time as the importation of raw opium into that country is so prohibited or restricted.

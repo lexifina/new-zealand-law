@@ -1,0 +1,5 @@
+# Section 3: Governor-General may declare additional drugs or exempt certain preparations.
+
+- **((1))** The Governor-General may from time to time, by Order in Council, declare that any drug, preparation, or substance not included in the Schedule to this Act shall be a dangerous drug within the meaning of this Act if he is of opinion that such drug, preparation, or substance produces or is likely, if improperly used, to produce ill effects similar to those produced by the abuse of any of the dangerous drugs set out in the said Schedule.
+
+- **((2))** The Governor-General may from time to time, by Order in Council, declare that any preparation which is a dangerous drug shall cease to be a dangerous drug within the meaning of this Act if he is satisfied that by reason of its composition it cannot give rise to the drug habit, and that in practice its composition precludes the recovery of the drug the inclusion of which in the preparation brings it within the meaning of the term dangerous drug.

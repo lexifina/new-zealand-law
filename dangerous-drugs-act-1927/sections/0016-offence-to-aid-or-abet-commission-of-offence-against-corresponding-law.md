@@ -1,0 +1,3 @@
+# Section 16: Offence to aid or abet commission of offence against corresponding law in another country.
+
+Every person who in New Zealand aids, abets, counsels, or procures the commission in any place outside New Zealand of any offence punishable under the provisions of any law corresponding to this Act and in force in that place, or who does any act preparatory to or in furtherance of the commission out of New Zealand of any act which if committed in New Zealand would constitute an offence against this Act, is guilty of an offence, and shall be liable to a fine of five hundred pounds or to imprisonment for twelve months, or to both such fine and imprisonment.
