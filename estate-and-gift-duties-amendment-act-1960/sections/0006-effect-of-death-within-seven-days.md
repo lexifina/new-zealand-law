@@ -1,0 +1,3 @@
+# Section 6: Effect of death within seven days
+
+Where the payer dies within seven days after any payment was made by him under this Part of this Act, not being a payment to which section 5 of this Act applies, the amount of that payment shall constitute a debt owing by the Crown to the payer at the date of his death and be included in his dutiable estate, and, to the extent to which the amount of that payment is not applied in satisfaction in whole or in part, as the case may be, of the net estate duty payable in the estate of the payer (after making any deduction therefrom under section 7 of this Act where that section is applicable), it shall be refunded.
