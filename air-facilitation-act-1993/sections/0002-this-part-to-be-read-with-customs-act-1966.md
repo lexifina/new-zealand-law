@@ -1,3 +1,7 @@
 # Section 2: This Part to be read with Customs Act 1966
 
-This Part of this Act shall be read together with and deemed part of the Customs Act 1966 (hereafter in this Part referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Part 1: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
