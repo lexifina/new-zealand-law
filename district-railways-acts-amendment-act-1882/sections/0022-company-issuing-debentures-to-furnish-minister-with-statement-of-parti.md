@@ -1,0 +1,3 @@
+# Section 22: Company issuing debentures to furnish Minister with statement of particulars.
+
+Any company which has issued debentures under the said Acts or either of them shall, within six calendar months after the passing of this Act, and any company which shall hereafter issue any debentures under the said Acts and this Act, or either or any of them, shall, within six calendar months after so issuing, furnish the Minister with a written statement of the amount, rate of interest, currency, time of payment, and other the particulars of such debentures respectively, and shall within three calendar months after any interest on any such debenture shall become payable satisfy the Minister by evidence that such interest has been paid.
