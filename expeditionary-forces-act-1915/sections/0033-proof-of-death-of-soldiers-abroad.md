@@ -1,0 +1,6 @@
+# Section 33: Proof of death of soldiers abroad.
+
+- **((1.))** In proof of the death in any place out of New Zealand of any person who has left New Zealand (whether before or after the passing of this Act) as a member of an Expeditionary Force, and in proof of the date or approximate date of his death (whether before or after the passing of this Act), and in proof of the fact that he did so leave New Zealand, any Court may in any proceeding accept as sufficient evidence a certificate under the hand of the Minister of Defence expressed to be given in pursuance of this Act and on the faith of official intimation received by him.
+  Judicial notice may be taken of the signature of the Minister of Defence to any such certificate.
+
+- **((2.))** In proof of the fact that any person (other than one who has left New Zealand as a member of an Expeditionary Force) has, whether before or after the passing of this Act, died put of New Zealand while on active military or naval service during the present war, and in proof of the date or approximate date of his death, any Court may in any proceeding accept as sufficient the sworn testimony of any person, by affidavit or otherwise, that on the faith of official intimation received by him he believes that such death has so occurred.

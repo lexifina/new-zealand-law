@@ -1,0 +1,3 @@
+# Section 26: Validation of sentences heretofore passed on members of Force.
+
+All sentences which before the passing of this Act (and whether in or out of New Zealand) have been passed by Courts-martial, or by officers purporting to exercise summary jurisdiction under the Army Act, upon any person as being a member of any such Expeditionary Force as is mentioned in the last preceding section are hereby validated and confirmed, and no such sentence shall be questioned in any Court or in any proceedings, whether on the ground of the improper constitution of the Court by which such sentence was passed or on any other ground.
