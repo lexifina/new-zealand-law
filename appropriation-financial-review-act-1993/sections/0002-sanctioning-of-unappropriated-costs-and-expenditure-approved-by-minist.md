@@ -1,0 +1,5 @@
+# Section 2: Sanctioning of unappropriated costs and expenditure approved by Minister of Finance
+
+Whereas, for the year ended with the 30th day of June 1992, the Minister of Finance, citing as authority section 12 of the Public Finance Act 1989, approved, for that year, the incurring, in excess of or without appropriation by Parliament, of costs on the classes of outputs shown in column 4 of the First Schedule to this Act (the costs so approved being shown in each case in the First Schedule to this Act against the class of output for which the approval was given) and similarly approved for that year the expenditure, in excess of or without appropriation by Parliament, of the public money on the payments on behalf of the Crown shown in column 5 of the First Schedule to this Act (the public money so approved being shown in each case in the First Schedule to this Act against the payment on behalf of the Crown for which the approval was given):
+And whereas such costs were incurred and such expenditure was made accordingly:
+Be it therefore enacted that the incurring of those costs and the expenditure of that public money is hereby sanctioned.
