@@ -1,0 +1,3 @@
+# Section 3: Duties how to be levied and paid.
+
+The duties hereby imposed shall be raised levied collected and paid in like manner as if the said duties had been imposed by the Ordinance, Session I. No. 3, to provide for the collection of duties of Customs imposed on goods imported into and for the general regulation of the revenue of Customs in the Colony of New Zealand and its dependencies; and subject also to all such provisions and regulations as may for the time being be in force under or by virtue of any Colonial Ordinance for the collection of and for the general regulation of the revenue of Customs in the Colony of New Zealand.
