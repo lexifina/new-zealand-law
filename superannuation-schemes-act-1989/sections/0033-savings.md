@@ -1,0 +1,3 @@
+# Section 33: Savings
+
+Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by the Superannuation Schemes Amendment Act 1987) by section 32 of this Act, all superannuation annuities, superannuation allowances, annuities, amounts, expenses, and refunds that are payable out of the Consolidated Account under sections 5a(2), 6(4), and 7(6) of that Act (which relate to certain payments out of the Consolidated Account as a result of the dissolution of the New Zealand Superannuation Corporation and the New Zealand Superannuation Scheme) snail continue to be so payable as if those sections and section 5a(3) of that Act had not been repealed.
