@@ -1,0 +1,3 @@
+# Section 2: No transfer of bank shares to be complete until approved of by directors of bank.
+
+Notwithstanding the provisions in any deed of settlement or in any Act constituting or regulating the business of any bank, no transfer of the shares on which there is any liability of any bank carrying on business in New Zealand shall be complete or operative to vest such shares in any person, or to relieve the transferor of such share from liability in respect of any share or shares purported to be transferred, until such transfer shall be approved of in writing by the directors of the bank in which the shares are held.
