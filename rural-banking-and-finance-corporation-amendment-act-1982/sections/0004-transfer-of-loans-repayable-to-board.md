@@ -1,0 +1,9 @@
+# Section 4: Transfer of loans repayable to Board
+
+- **((1))** All the property, estates, interests, rights, privileges, and powers of the Board (whether in its own behalf or on behalf of the Crown) in and in respect of every relevant loan, and in respect of all property, of whatsoever nature, against or over which any relevant security is secured or registered, and under any agreement under section 17 of the Act, are hereby vested, without conveyance, transfer, or assignment, in the Corporation, subject in each case to all liabilities, charges, obligations, trusts, covenants, and conditions affecting that loan, security, or agreement.
+
+- **((2))** Every Registrar of Deeds, Registrar of the High Court, and District Registrar of Companies shall, without payment of any fee, do all such things, and make all such entries in his registers, as are necessary to give full effect to the vesting in the Corporation of the property, estates, interests, rights, privileges, and powers so vested by subsection (1) of this section.
+
+- **((3))** Every District Land Registrar shall, without payment of any fee, in respect of land details of the persons having registered estates and interests in which are contained in his registers, register the Corporation as the proprietor of every estate and interest in land of which Her Majesty the Queen is registered as proprietor pursuant to a relevant security, and otherwise do all such things and make all such entries in his registers as are necessary to give full effect to the vesting in the Corporation of the property, estates, interests, rights, privileges, and powers so vested by subsection (1) of this section.
+
+- **((4))** Notwithstanding subsection (2) and subsection (3) of this section or any provision in any Act to the contrary, no person making an entry in a register pursuant to either subsection shall be required to make that entry upon any duplicate original, duplicate, or outstanding copy of any document.
