@@ -1,0 +1,5 @@
+# Section 2: Governor may withdraw open lands from Forests Act. Proviso.
+
+The Governor in Council may from time to time, by Proclamation gazetted, rescind, amend, or alter, in part or in whole, any previous Proclamation issued under section three of The New Zealand State Forests Act, 1885, and declare any open lands, or any lands where the bush is cut, burned, or otherwise destroyed, or which may no longer be required for State Forest purposes, to be no longer within the provisions of the aforesaid Act; and all lands so proclaimed shall, from and after the date of the gazetting of such Proclamation, be deemed to be Crown lands and subject to The Land Act, 1885, and its amendments:
+
+Provided always that no such Proclamation shall be issued in respect of any land on the ground that it is no longer required for State Forest purposes until a plan showing the extent and position of such land, and a statement of the reasons why it is no longer required for State Forest purposes, shall have been laid before both Houses of Parliament for a period of thirty days without any resolution objecting thereto being passed by either House.
