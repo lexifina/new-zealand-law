@@ -1,0 +1,7 @@
+# Section 8: Further provisions for valuation of goods for assessment of Customs duties in certain cases.
+
+Section twenty-three of the Customs Amendment Act, 1921, is hereby amended by adding to subsection two the following proviso:—
+
+“Provided that in the case of any goods being the produce or manufacture of a country not forming part of the British dominions, and being goods of a class or kind produced in some part of the British dominions, the Minister may, in the exercise of the powers conferred on him by the foregoing provisions of this section, determine a nominal value of those goods (whether such value is in his opinion the true current domestic value or not) if in his opinion the importation of those goods would, save for the provisions of this section, be likely to prejudicially or injuriously affect any industry or business established or carried on in New Zealand or elsewhere in the British dominions.
+The nominal value so determined shall be such that the cost of the goods to the importer, including the duty payable thereon, shall not exceed by more than twenty per centum the cost of similar goods, as determined by the Minister, including the duty thereon, imported from and being the produce or manufacture of some part of the British dominions.
+The nominal value fixed by the Minister shall be final, and shall, for the purposes of the assessment of duties, be deemed to be the current domestic value.”
