@@ -1,0 +1,3 @@
+# Section 8: Penalty on divulging information obtained under Census Acts.
+
+The information obtained pursuant to the said Act or to this Act shall be used only for the purpose of compiling the accounts by the said Act and by this Act authorized to be taken and any person who shall divulge or for any other purpose make use of the information so obtained shall for every such offence forfeit the sum of twenty pounds recoverable by way of summary proceeding in the manner directed by The Justices of the Peace Act 1866 or by any Act in force for regulating summary proceedings before Justices of the Peace.
