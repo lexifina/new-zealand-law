@@ -1,0 +1,3 @@
+# Section 3: Incorporation of Trustees.
+
+The Trustees shall be a corporate body by the name of The Trustees of the Blueskin Athenaeum, with perpetual succession and a common seal, and with full power and authority by that name to sue and be sued in all Courts whatsoever, and shall be capable in law for the purposes and subject to this Act to do and suffer all such acts and things as bodies corporate may do and suffer, with power to take and hold all such lands tenements or hereditaments as may be in any manner vested in the Trustees either as a site for an Athenæum or for any other purpose in connection therewith.
