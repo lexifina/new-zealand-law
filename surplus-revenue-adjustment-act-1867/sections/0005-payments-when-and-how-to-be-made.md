@@ -1,0 +1,3 @@
+# Section 5: Payments when and how to be made.
+
+The sums so payable to the General Government by each of such Provinces shall be payable in four equal quarterly instalments whereof the first shall be payable on the thirtieth day of September in the present year and the Colonial Treasurer may deduct all such sums payable by any Province as they shall become due from any moneys payable to such Province and shall forthwith pay over all sums so received to the Provincial accounts of the Provinces hereby entitled to receive the same in proportion to the amounts of their several claims under this Act.
