@@ -1,0 +1,7 @@
+# Section 4: Arbitration Court to certify that scheme is favourable to workers.
+
+- **((1.))** No scheme under this Act for the issue of labour shares by any company and no alteration of such scheme shall be valid unless and until the Court of Arbitration under the Industrial Conciliation and Arbitration Act, 1908, on application by the company, and after taking steps to ascertain the views of the company and the workers employed thereby, certifies that in its opinion the scheme would be favourable to the general body of the workers.
+
+- **((2.))** If at any time complaint is made to the Court by or on behalf of the company or the workers that the provisions of the scheme are no longer favourable to the workers, or that the provisions of the scheme are being violated, or that the scheme is not being fairly administered, or that the scheme is proving detrimental to the business of the company, or that satisfactory reasons exist for revoking the certificate, the Court shall examine into the complaint, and, if satisfied that good cause exists for such complaint, may, on such terms and conditions as it thinks fit, revoke the certificate.
+
+- **((3.))** All labour shares issued by the company shall thereupon be deemed to have been surrendered, and there shall be payable either in cash or in capital shares, at the option of the company, to all the holders of labour shares the value of those shares, computed in accordance with the regulations of the company.
