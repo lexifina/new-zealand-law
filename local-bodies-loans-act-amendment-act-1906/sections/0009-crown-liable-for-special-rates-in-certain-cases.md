@@ -1,0 +1,3 @@
+# Section 9: Crown liable for special rates in certain cases.
+
+In any case where land liable to any special rate is acquired by the Crown, the Crown shall be liable for payment of such rate for any year during which there is no occupier of the land within the meaning of The Bating Act, 1894.
