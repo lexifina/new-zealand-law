@@ -1,0 +1,3 @@
+# Section 19: Contributor may get back his money or a proportion thereof before first advertised meeting.
+
+It shall be lawful for any contributor of money for a charitable purpose after any advertisement shall have been published as in section six mentioned and before the day in such advertisement for such meeting as therein mentioned but not afterwards to demand from the holder of the money so paid or raised the amount of his contribution or a rateable proportion thereof out of the residue left after deductions made for reasonable expenses and expenditure in pursuance of the original purpose and such money holder shall thereupon pay such amount or proportion to such contributor.
