@@ -1,0 +1,5 @@
+# Section 2: Extending time for affixing registration plates and annual licences to motor vehicles in certain cases.
+
+Section fifteen of the principal Act is hereby amended by adding to paragraph (*b*) of subsection one the following proviso:
+
+“Provided that, where any person is charged with an offence against this paragraph alleged to have been committed during the first seven days of any licensing year, it shall be a good defence if the defendant satisfies the Court that at the time of the alleged offence registration plates for the motor vehicle and a licence to use the motor vehicle for the immediately preceding licensing year were affixed to the motor vehicle in the prescribed manner and that before that time an application for a licence to use the motor vehicle for the current licensing year together with the prescribed form of nomination of an insurance company for the purposes of Part V of this Act and the appropriate fees and insurance premiums had been forwarded to a Deputy Registrar of Motor Vehicles.”
