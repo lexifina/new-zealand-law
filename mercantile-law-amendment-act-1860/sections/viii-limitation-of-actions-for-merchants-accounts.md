@@ -1,0 +1,3 @@
+# Section VIII: Limitation of Actions for Merchants’ Accounts.
+
+All Actions Of Account, or for not Accounting, and Suits for such Accounts as concern the Trade of Merchandize between Merchant and Merchant, their Factors or Servants, shall be commenced and sued within six years after the cause of such Actions or Suits, or when such cause has already arisen then within six years after the passing of this Act, and no Claim in respect of a matter which arose more than six years before the commencement of such Action or Suit, shall be enforceable by Action or Suit, by reason only of some other matter of Claim comprised in the same Account having arisen within six years next before the commencement of such Action or Suit.
