@@ -1,0 +1,3 @@
+# Section 2: Unauthorised expenditure
+
+Section 22 of the principal Act (as amended by section 7(1) of the Decimal Currency Act 1964) is hereby amended by omitting the words four hundred dollars, and substituting the expression $800.
