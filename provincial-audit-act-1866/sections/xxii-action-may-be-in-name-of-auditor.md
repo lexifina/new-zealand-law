@@ -1,0 +1,3 @@
+# Section XXII: Action may be in name of Auditor.
+
+In any such prosecution or action as aforesaid no other evidence of the right of the Provincial Auditor to prosecute or sue shall he required except the production of the Governor’s warrant whereby he shall have been appointed or of the Speaker’s warrant appointing him if he shall have been appointed before the passing of this Act And the money in respect of which such prosecution or suit may be instituted may be laid or be alleged to be the property of the said Provincial Auditor Provided that all penalties recovered under this Act shall be paid into the Colonial Treasury and shall form part of the ordinary revenue of the Colony.

@@ -1,0 +1,3 @@
+# Section XII: Proviso if warrants in excess.
+
+Provided that if any such warrant in excess of or without the appropriation of such Act or Ordinance be submitted to the Provincial Auditor for his signature then if the same shall be accompanied by a special order signed by the Superintendent expressly directing the Provincial Auditor to certify such warrant then and in that case it shall be the duty of the Provincial Auditor to certify the same accordingly Provided that the whole amount in any financial year of such special orders for the issue of money without such legal authorization as aforesaid shall not exceed in amount one twentieth part of the amount of the ordinary Provincial Revenues of the preceding year.

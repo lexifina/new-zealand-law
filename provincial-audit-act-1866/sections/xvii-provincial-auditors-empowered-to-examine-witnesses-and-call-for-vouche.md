@@ -1,0 +1,3 @@
+# Section XVII: Provincial Auditors empowered to examine witnesses and call for vouchers &c.
+
+Every Provincial Auditor is hereby empowered to call for all books papers and vouchers relating to the account forwarded to him as aforesaid for examination and also to examine witnesses touching the said account and every person is hereby required to give such attendance and produce such books papers and vouchers as the Provincial Auditor shall order or direct by summons under his hand stating the object for which such person is required to attend and specifying the books papers and vouchers to be produced.

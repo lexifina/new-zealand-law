@@ -1,0 +1,3 @@
+# Section III: Governor to appoint Provincial Auditor and Deputy Provincial Auditor. Auditors and Deputy Auditors appointed under The Provincial Audit Act 1861 to continue in office.
+
+The Governor shall appoint for every Province in New Zealand some fit and proper person to be Auditor of the Public Accounts of such Province and also some other fit and proper person to be the Deputy Auditor Provided that every Auditor and Deputy Auditor appointed under The Provincial Audit Act 1861 and holding office at the time of the coming into operation of this Act shall continue to hold office notwithstanding the passing of this Act and shall in all respects be deemed to have been appointed and shall hold office and remain as if appointed under this Act.
