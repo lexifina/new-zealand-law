@@ -1,0 +1,5 @@
+# Section 28: Search for petroleum, &c.
+
+Where any Justice of the Peace is satisfied, by information on oath, that there is reasonable ground to believe that any petroleum or any specially-dangerous goods is or are being kept, sent, conveyed, or exposed for sale, in contravention of this Act, at any place, whether a building or not, or in any ship or vessel of any kind, or in any vehicle, such Justice shall grant a warrant by virtue whereof any person named in such warrant may enter the place, ship, vessel, or vehicle named in such warrant, and every part thereof, and examine the same and search for petroleum and specially-dangerous goods therein.
+
+If any petroleum or specially-dangerous goods be found therein which is or are kept, sent, conveyed, or exposed for sale in contravention of this Act, the person named in the warrant or his assistants may seize and remove such petroleum and specially-dangerous goods, arid also any barrel, receptacle, or vessel containing the same, and detain such petroleum or specially-dangerous goods, barrels, receptacles, or vessels, until two or more Justices have determined whether the same are or not forfeited.

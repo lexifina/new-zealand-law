@@ -1,0 +1,5 @@
+# Section 23: Officer of local authority or police may enter premises to obtain samples of petroleum, &c.
+
+Any person authorized by the local authority, and any officer of police, is hereby authorized to enter any building or premises, or any description of ship or vessel, at any reasonable hour in the daytime, where any petroleum or other inflammable oil is kept, either in hulk or in detailed quantities, and may purchase such petroleum or oil from any dealer in it, or may, on producing a copy of his appointment purporting to be certified by the Clerk or some member of the local authority, or producing some other sufficient authority, require the dealer to show him every or any place and all or any of the receptacles in which any petroleum or inflammable oil in his possession is kept, and to give him samples thereof on payment of the value of such samples.
+
+For the purposes of this and the next four succeeding sections the term dealer, shall mean any dealer or vendor of petroleum or other inflammable oil, or his agent or servant, or the person in charge of any building, premises, ship or vessel, as aforesaid, where such petroleum or oil is kept.

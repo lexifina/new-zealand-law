@@ -1,0 +1,3 @@
+# Section 29: Penalty for refusing admittance to officer.
+
+Any person who, by himself, or by any one in his employ, or acting by his direction or with his consent, refuses or fails to show or admit into any place occupied by or under the control of such person any person demanding to enter in pursuance of the powers hereinbefore contained, or in any way obstructs or prevents any person in or from making any such search, examination, or seizure, shall be liable to pay a penalty not exceeding twenty pounds, and to forfeit all petroleum or specially-dangerous goods, and every barrel, receptacle, or vessel containing the same which is or are found in his possession or under his control.
