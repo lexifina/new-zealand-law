@@ -1,0 +1,3 @@
+# Section 25: Making provision for a financial adjustment consequent upon an alteration of the boundaries of Howick Town District.
+
+The provisions of section one hundred and forty-five of the Municipal Corporations Act, 1920, shall, with the necessary modifications, apply with respect to the alteration of the boundaries of the Howick Town District, made pursuant to the provisions of the Town Boards Act, 1908, by Proclamation dated the twenty-third day of February, nineteen hundred and thirty-one, and gazetted on the twenty-sixth day of the same month, in all respects as if the said district were a borough, and as if such alteration of boundaries had been made on the date of the passing of this section.
