@@ -1,0 +1,3 @@
+# Section XIII: Forgery of declaration or certificate to be a misdemeanour.
+
+Every person who knowingly and wilfully makes or assists in making a false or fraudulent declaration or certificate with respect to any vessel requiring a certificate under this Act or who knowingly and wilfully forges counterfeits or fraudulently alters or assists in forging counterfeiting or fraudulently altering any declaration or certificate required by this Act or any words or figures in any such declaration or certificate shall be deemed guilty of a misdemeanour and shall be liable on summary conviction to a penalty not exceeding fifty pounds or to imprisonment with or without hard labour in any gaol or house of correction in the Colony for any period not exceeding six months.

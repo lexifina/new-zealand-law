@@ -1,0 +1,3 @@
+# Section XXXVIII: Misdemeanours or offences may be prosecuted by indictment or summarily.
+
+All misdemeanours or offences created by this Act may be prosecuted by information or other appropriate legal proceedings at the suit of Her Majesty’s Attorney-General for the Colony in any Court having appropriate jurisdiction and shall be punishable with fine or imprisonment or both as the Court thinks fit and all penalties and other sums of money hereby made payable or recoverable may be recovered with costs and all offences hereby made punishable may unless previously punished as misdemeanours be prosecuted and punished and the costs of such prosecution recovered at the suit of any person by summary proceedings before two or more Justices of the Peace in the Colony.

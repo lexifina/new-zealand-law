@@ -1,0 +1,3 @@
+# Section XIV: Certificate or copy to be exhibited on board.
+
+The owner or master of any such steam vessel shall forthwith on receipt of any such certificate as aforesaid by him or his agent from the Postmaster-General cause the same or a true copy thereof in distinct and legible characters to be put up in some conspicuous part of the vessel so as to be visible to all persons on board the same and shall cause it to be continued so to be put up so long as such certificate remains in force and such vessel is in use and in default such owner or if he can prove the default to have been caused by the master such master shall for every such offence be liable to a forfeiture or penalty not exceeding five pounds.

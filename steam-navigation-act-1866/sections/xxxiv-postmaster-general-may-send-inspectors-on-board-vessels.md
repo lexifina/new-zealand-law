@@ -1,0 +1,3 @@
+# Section XXXIV: Postmaster-General may send Inspectors on board vessels.
+
+The Postmaster-General may from time to time whenever it seems expedient to him so to do appoint any of the Inspectors or Surveyors to be appointed as aforesaid or any other fit person as an Inspector to go on board any ship or vessel reported to have sustained any damage as aforesaid to report to him whether the provisions of this Act or the regulations made under or by virtue of this Act have been complied with and also whether the hull and machinery of such vessel if the same be a steam vessel are sufficient and in good condition and to report to him upon the nature and causes of any accident or damage which such vessel has sustained or caused or is said to have sustained or caused.

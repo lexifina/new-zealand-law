@@ -1,0 +1,3 @@
+# Section XLVII: Postmaster-General may delegate authority &c.
+
+It shall be lawful for the Postmaster-General for the time being at any time and from time to time as he shall think fit by any document in writing under his hand to delegate to any person or persons all or any of the powers duties or authorities by this Act conferred or imposed upon him and such delegation of authority may be either generally for the whole Colony or may be specially for any particular part or parts thereof to be specified in the document whereby the powers duties and authorities shall be delegated and every such document shall be published in the *New Zealand Gazette* and until so published shall have no effect or validity.

@@ -1,0 +1,3 @@
+# Section XII: Governor may make regulations admitting sea-going certificates issued in any British Colony.
+
+It shall be lawful for the Governor in Council to make regulations whereby a sea-going certificate duly issued to any steam vessel by the lawfully constituted authorities of any British Colony shall be as valid and effectual for the purposes of this Act as a similar certificate duly issued and in force under the provisions of this Act Provided that it shall be lawful for the Postmaster-General at any time to suspend the operation within New Zealand of any such certificate issued in any other British Colony.
