@@ -1,0 +1,12 @@
+# Section 8: Licensee obliged to carry on prospecting operations.
+
+- **((1))** Within three months after the grant of a prospecting license the licensee shall commence to make a geological, geophysical, or other investigation for mining purposes of the land comprised in the license, and he shall continue the investigation with reasonable diligence throughout the currency of the license:
+
+  Provided that the obligations imposed by this subsection shall be deemed to be suspended whenever the licensee is drilling at least one well on the land with reasonable diligence.
+
+- **((2))** Within three years after the grant of a prospecting license, or within such extended period as may be allowed by the Minister under the next succeeding subsection, the licensee shall install upon the land comprised in the license an adequate drilling outfit and shall commence drilling on that land at least one well, and shall continue the drilling of each well commenced, with reasonable diligence, until the well is productive or is proved to the satisfaction of the Minister to be unsuccessful.
+  The licensee shall thereafter during the currency of the license drill and continue drilling with reasonable diligence on the said land at least one well at a time until the well is productive or is proved to the satisfaction of the Minister to be unsuccessful.
+
+- **((3))** Where the Minister is satisfied that the licensee is making an investigation of the land comprised in the license in accordance with subsection one of this section and is drilling with reasonable diligence at least one well on the land comprised in some other prospecting license held by the licensee, the Minister, on the application of the licensee, shall extend for such period as he thinks fit the time prescribed by the last preceding subsection for the installation of a drilling outfit and the commencement of drilling on the land comprised in the first-mentioned license in any case where the drilling outfit already installed is situated within one hundred miles of any part of the land comprised in the license to which the application for extension relates, and in any other case the Minister, in his discretion, may extend such time.
+
+- **((4))** Any extension under the last preceding subsection may be at any time revoked by the Minister if the licensee fails to continue the operations in consideration of which the extension was granted.
