@@ -1,0 +1,3 @@
+# Section 55: Form of indictment for escape, &c.
+
+In any indictment against any offender for being found at large contrary to the provisions of the thirty-second and thirty-third sections of this Act, and also in any indictment against any person who shall rescue or attempt to rescue or assist in rescuing or attempting to rescue any prisoner from custody, or who shall aid or assist any prisoner to escape from such custody, it shall be sufficient to charge and allege the sentence or order made for the imprisonment of such prisoner, without charging or alleging any indictment trial or conviction of such offender.

@@ -1,0 +1,3 @@
+# Section 53: Misdemeanants of first division.
+
+In every prison to which this Act applies, and in which prisoners convicted of misdemeanour may be confined, prisoners convicted of misdemeanour and not sentenced to hard labour shall be divided into at least two divisions, one of which shall be called the first division; and whenever any person convicted of misdemeanour is sentenced to imprisonment without hard labour, it shall be lawful for the Court or Judge before whom such person has been tried, to order, if such Court or Judge think fit, that such person shall be treated as a misdemeanant of the first division, and a misdemeanant of the first division shall not be deemed to be a criminal prisoner within the meaning of this Act.

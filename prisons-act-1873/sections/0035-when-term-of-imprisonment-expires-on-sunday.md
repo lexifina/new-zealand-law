@@ -1,0 +1,4 @@
+# Section 35: When term of imprisonment expires on Sunday.
+
+Any prisoner confined in a prison whose term of imprisonment would according to his sentence, or the rules relating to remission of sentences for good conduct or otherwise, expire on any Sunday, shall be entitled to his discharge on the Saturday next preceding such Sunday, and every gaoler of every prison having the custody of any such prisoner as aforesaid is hereby required and authorized to discharge such prisoner on the Saturday next preceding any such Sunday.
+All sentences of imprisonment on any offenders convicted at any criminal sittings of the Supreme Court shall date from the first day of holding such sittings, and all other sentences of imprisonment from the date of signing any warrant of commitment under which any offender is detained in custody, unless such prisoner was at large at the date of signing such warrant, in which case the sentence shall date from the time of arrest of the prisoner.

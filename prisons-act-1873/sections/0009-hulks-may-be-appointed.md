@@ -1,0 +1,3 @@
+# Section 9: Hulks may be appointed.
+
+The Governor may from time to time, by Proclamation published in the *New Zealand Gazette*, appoint any hulk ship or floating prison (hereinafter referred to as hulk) to be used as and to be a public prison for the reception and safe keeping of prisoners convicted and sentenced for any offences by any Court in New Zealand, and may from time to time define, by Proclamation published as aforesaid, the limits and boundaries around such hulk within which no person shall come, and the place of embarking and landing prisoners to and from such hulk, and any such Proclamation as aforesaid may from time to time be altered or revoked by the Governor.

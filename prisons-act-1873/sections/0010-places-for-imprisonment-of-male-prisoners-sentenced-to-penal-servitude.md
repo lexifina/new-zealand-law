@@ -1,0 +1,3 @@
+# Section 10: Places for imprisonment of male prisoners sentenced to penal servitude.
+
+The Governor may from time to time, by Proclamation published in the *New Zealand Gazette*, appoint any place or places in New Zealand at which male offenders under any sentence of penal servitude may be kept, and may in like manner revoke any such Proclamation, and every place so appointed shall be deemed to be a public prison, but only for male offenders under such sentence as aforesaid; but whether such place or places shall have been appointed or not, such male offenders may be kept in any public prison.

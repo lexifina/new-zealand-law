@@ -1,0 +1,3 @@
+# Section 24: On prisoner being put in irons, notice to be given forthwith to one of the Visiting Justices.
+
+No prisoner shall be put in irons or under mechanical restraint by the gaoler of any prison except in case of urgent necessity, and the particulars of every such case shall be forthwith entered in the gaoler’s journal, and notice forthwith given thereof to one of the Visiting Justices; and no prisoner shall be kept in irons or under mechanical restraint for more than twenty-four hours without an order in writing from a Visiting Justice, specifying the cause thereof and the time during which the prisoner is to be kept in irons or under mechanical restraint, which order shall be preserved by the gaoler as his warrant.

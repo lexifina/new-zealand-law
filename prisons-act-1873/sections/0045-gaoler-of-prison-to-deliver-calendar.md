@@ -1,0 +1,3 @@
+# Section 45: Gaoler of prison to deliver calendar.
+
+The gaoler of every prison shall deliver or cause to be delivered to the Judges of the Supreme Court and of District Courts, and the Justices in Quarter or other Sessions of the Peace respectively, a calendar of all prisoners in custody for trial at each forthcoming Circuit Court or sittings of the Supreme Court for trial of criminal cases, and sittings of each District Court or Sessions of the Peace for the trial of criminal cases, in the same way as the gaoler of a gaol in England is now required by law to deliver a calendar of prisoners to Judges of Assize and Justices in Quarter Sessions, in his custody for trial.
