@@ -1,0 +1,17 @@
+# Section 32: Notice to be given of proposed actions against Corporation.
+
+- **((1))** No action or proceeding shall lie against the Corporation, or any director, officer, or employee thereof or other person acting under the authority or in the execution or intended execution or in pursuance of this Act, for any alleged irregularity, or trespass, or nuisance, or negligence, or any act or omission whatever, unless notice in writing specifying the cause of the action or proceeding, and the name and residence of the intending plaintiff or prosecutor, and of his solicitor or agent in the matter, is given by the intending plaintiff or prosecutor to the intended defendant one month at least before the commencement of the action or proceeding.
+
+- **((2))** Every such action or proceeding shall be commenced within twelve months next after the act or thing complained of is done or omitted, or, in the case of a continuation of damage, within six months next after the doing of such damage has ceased, and not afterwards.
+
+- **((3))** Every such action or proceeding shall be laid and tried in the Court nearest to the place where thecause of action or a material part thereof arose, and not elsewhere.
+
+- **((4))** In any such action or proceeding the defendant may plead generally that the act or thing complained of was done or omitted under the authority or in the execution or intended execution or in pursuance of this Act and may give all special matter in evidence.
+
+- **((5))** On the trial or hearing of any such action or proceeding the plaintiff or prosecutor shall not be permitted to go into evidence of any cause or ground thereof not stated in the notice given by him under this section.
+
+- **((6))** The plaintiff in any such action shall not succeed if tender of sufficient amends is made by the defendant within one month after the giving of the notice of action, and in case no tender has been made the defendant may, in accordance with the practice of the Court in which the action is brought, or by leave of the Court, at any time pay into the Court such sum of money as the defendant thinks fit, whereupon such proceeding and order shall be had and made in and by the Court as may be had and made on the payment of money into Court in an ordinary action.
+
+- **((7))** In cases of injury to the person the person injured shall permit himself to be examined by any medical practitioner appointed by the Corporation, and in every case the property injured, and all accounts and vouchers in respect of the injury (whether to person or property), may be examined by any person appointed by the Corporation or the Chairman thereof.
+
+- **((8))** In cases of injury to the person (whether resulting in death or not) the Court may, before or at the trial or hearing, waive the non-compliance or insufficient compliance with subsections one and two of this section, if satisfied that there was reasonable excuse, and on such terms as the Court thinks fit.
