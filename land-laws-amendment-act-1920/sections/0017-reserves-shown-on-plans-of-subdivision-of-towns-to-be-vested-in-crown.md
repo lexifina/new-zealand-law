@@ -1,0 +1,3 @@
+# Section 17: Reserves shown on plans of subdivision of towns to be vested in Crown in trust for purposes indicated on plan.
+
+On the deposit under the Land Transfer Act, 1915, or the Deeds Registration Act, 1908, by the owner of any private land of any plan of subdivision within the meaning of section three of the Land Laws Amendment Act, 1912, all lands shown on such plan as reserves shall be deemed to be vested in His Majesty the King, free from encumbrances, and shall be held as reserves set apart for the purposes indicated on that plan, and shall be subject to the provisions of the Public Reserves and Domains Act, 1908.

@@ -1,0 +1,3 @@
+# Section 18: Extension of provisions as to postponement of rent by Crown tenants in event of natural disaster or other cause.
+
+The provisions of section thirteen of the Land Laws Amendment Act, 1912 (relating to the postponement of the payment of rent by Crown tenants), shall extend and apply to the holder of any lease of a small grazing-run, to the holder of any lease under the Mining Districts Land Occupation Act, 1894, or Part VIII of the Land Act, 1908, for the occupation of Crown lands in a mining district, and to the holder of a license under the regulations for the occupation of pastoral lands within the Hauraki Mining District, the Karamea Mining District, and the Westland Mining District respectively, made under the Land Act, 1892, or the Land Act, 1908.
