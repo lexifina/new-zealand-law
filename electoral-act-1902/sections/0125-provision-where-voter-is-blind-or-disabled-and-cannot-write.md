@@ -1,0 +1,3 @@
+# Section 125: Provision where voter is blind or disabled and cannot write.
+
+If any voter is blind, or is unable to read or write, and so desires, the Returning Officer shall, together with not more than two scrutineers, retire with him into the inner compartment, and there make up the ballot-paper according to the instruction of the voter, and erase therefrom the names of the candidates for whom he does not wish to vote; and such Returning Officer shall sign his own name at the foot thereof, and, if so required by the voter, shall allow a scrutineer or scrutineers to inspect such ballot-paper before depositing it in the ballot-box.

@@ -1,0 +1,3 @@
+# Section 222: Time may be extended in cases of a technical nature.
+
+Within twenty-one days before or after the day appointed for doing any act, matter, or thing required by this Act to be done on or before a day certain, the Governor in Council may extend the time allowed for doing any such act, matter, or thing, and adopt or cause to be adopted such measures as are necessary to remove any obstacle or difficulty of a technical or formal nature by which the carrying-out of the provisions of this Act may be impeded, and supply any deficiency which may be required to be supplied in order to enable the said provisions to be carried out.

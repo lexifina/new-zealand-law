@@ -1,0 +1,3 @@
+# Section 210: Prosecutor not to be entitled to costs unless he enters into recognisance.
+
+The said Court shall not order payment of the costs of a prosecution for any offence against the provisions of this Act unless the prosecutor, before or upon the finding of the indictment or the granting of the information, enters into a recognisance, with two sufficient sureties to be approved of by the Registrar of the Supreme Court, in the sum of one hundred pounds, to be acknowledged before a Judge of the Supreme Court, with the condition following, that is to say: that the prosecutor will conduct the prosecution with effect, and will pay to the defendant or defendants, in case he or they are acquitted, his or their costs.

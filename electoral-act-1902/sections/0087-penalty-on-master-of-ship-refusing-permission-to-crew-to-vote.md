@@ -1,0 +1,3 @@
+# Section 87: Penalty on master of ship refusing permission to crew to vote.
+
+Every master of a ship which happens to be in any port of the colony at the time of any general or by-election for any district, at the request of any of the crew being electors at such election for such district, and on production of their respective elector’s right in respect of the said election, shall allow such person or persons to go ashore at a proper time to admit of their voting for such election; and every master who without reasonable cause commits any breach of this section is liable to a fine not exceeding fifty pounds, or to imprisonment with hard labour for a period not exceeding one month.

@@ -1,0 +1,3 @@
+# Section 33: Proceedings for cancelling previous registration on change of registration.
+
+Every Registrar who inserts the name of any person on the roll in respect of any claim made under the last preceding section shall indorse on such claim the words Registered in the Electoral District of [*Name of district*], and shall sign and date the claim and file it in his office, and forthwith transmit a copy thereof to the Registrar of the district where the claimant was previously registered, who shall forthwith erase the name of that person from the roll of such last-mentioned district, and append his initials to the erasure, and, having indorsed the copy of the claim with a note of such erasure, shall file it in his office.

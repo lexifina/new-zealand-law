@@ -1,0 +1,3 @@
+# Section 200: Reversal of disqualification procured through perjury.
+
+Where a person is subject to any incapacity under this Act by reason of any conviction or any report of an Election Court, and any witness who gave evidence against such incapacitated person upon the proceeding for such conviction or report is convicted of perjury in respect of that evidence, the incapacitated person may apply to the Supreme Court, and the Court, if satisfied that the conviction or report so far as respects such person was based upon perjury, may order that such incapacity shall thenceforth cease, and the same shall cease accordingly.

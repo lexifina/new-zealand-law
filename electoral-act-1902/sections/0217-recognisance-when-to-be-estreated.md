@@ -1,0 +1,3 @@
+# Section 217: Recognisance, when to be estreated.
+
+If a petitioner in an election petition fails for the space of six months after demand to pay any person summoned as a witness oil his behalf, or to the respondent, any sum certified to be due to him for his costs, charges, and expenses, and if such failure is within one year after such demand proved to the satisfaction of a Judge of the Supreme Court, in any such case every person who has entered into a recognisance relating to such petition shall be held to have made default in his said recognisance, and the same shall be dealt with as provided by The Crown Suits Act, 1881, in respect of recognisances.

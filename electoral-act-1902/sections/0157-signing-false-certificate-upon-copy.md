@@ -1,0 +1,3 @@
+# Section 157: Signing false certificate upon copy.
+
+Every person required by this Act to sign any certificate upon any copy of a document that such copy has been duly received, under the provisions of section one hundred and fifty-four hereof, who wilfully signs any such certificate knowing the same to be false commits a crime, and is liable at the discretion of the Court to imprisonment with hard labour for any term not exceeding fourteen years and not less than three years, or to imprisonment for any term not exceeding two years, with or without hard labour and with or without solitary confinement.

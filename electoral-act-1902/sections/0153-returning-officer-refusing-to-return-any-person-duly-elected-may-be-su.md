@@ -1,0 +1,3 @@
+# Section 153: Returning Officer refusing to return any person duly elected may be sued.
+
+If any Returning Officer wilfully delays or fails to return any person who ought to be returned, such person may, in case it is determined on the hearing of an election petition by a competent tribunal that such person was entitled to have been returned, sue that officer in the Supreme Court, and recover double the damages he has sustained by reason thereof, together with full costs of suit, provided such action is commenced within one year after the commission or omission of the act on which the said action is grounded, or within six months after the conclusion of the trial relating to such election.
