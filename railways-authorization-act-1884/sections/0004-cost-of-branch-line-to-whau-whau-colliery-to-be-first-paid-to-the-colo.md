@@ -1,0 +1,3 @@
+# Section 4: Cost of branch line to Whau Whau Colliery to be first paid to the colony, or bank guarantee for cost lodged with Colonial Treasurer.
+
+Before entering into any contract for the construction of the branch line to the Whau Whau Colliery, the Governor shall be satisfied that an amount at least equal to the amount of the tender for such construction has been paid to the Public Account of the colony by the Whangarei Coal-Mining Company (Limited), or else that a guarantee by some bank, approved by the Minister for Public Works, has been lodged with the Colonial Treasurer binding the said bank to provide funds as required for the construction of the said railway up to at least the amount of the said tender.

@@ -1,0 +1,3 @@
+# Section 7: Cost of branch line to Kaitangata Lake to be first paid to the Public Account.
+
+Before entering into any contract for the construction of the branch line of railway from the Waitaki-Bluff main line of railway to the southern end of the Kaitangata Lake, the Governor shall be satisfied that the whole of the estimated cost of the construction and completion of such railway has been paid to the Public Account by the Kaitangata Lake Coal Company (Limited), or else that a guarantee by some bank, approved by the Minister for Public Works, has been lodged with the Colonial Treasurer, binding the said bank to provide funds, as required for the construction of the said railway, up to at least the amount of the said contract.
