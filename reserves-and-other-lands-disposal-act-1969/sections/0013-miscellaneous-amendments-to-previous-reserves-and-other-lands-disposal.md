@@ -1,15 +1,12 @@
 # Section 13: Miscellaneous amendments to previous Reserves and Other Lands Disposal Acts
 
-- **((1))** Section 5 of the Reserves and Other Lands Disposal Act 1961 is hereby amended by inserting in the description of the land secondly described in subsection (2), after the words and figures “Sections 4, 5, 6, 7, 8, and 9”, the words and figure “and parts Section 2”.
+- **(1)** *Amendment(s) incorporated in the Act(s)*.
 
-- **((2))** Section 14 of the Reserves and Other Lands Disposal Act 1968 is hereby amended by repealing subsection (25), and substituting the following subsection:
+- **(2)**
 
-  - **(“(25))** The following enactments are hereby repealed:
+- **(3)**
 
-    - **(“(a))** Subsections (8), (9), (9a), (9b), and (10) of section 10 of the Finance Act (No. 2) 1943:
+## History
 
-    - **(“(b))** Section 7 of the Finance Act 1951:
-
-    - **(“(c))** Section 16 of the Finance Act (No. 2) 1955.”
-
-- **((3))** Subsection (1) of this section shall be deemed to have come into force on the 1st day of December 1961, and subsection (2) of this section shall be deemed to have come into force on the 17th day of December 1968.
+- Section 13(2): repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 13(3): repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
