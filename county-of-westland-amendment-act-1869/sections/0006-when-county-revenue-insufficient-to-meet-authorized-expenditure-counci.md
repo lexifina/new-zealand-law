@@ -1,0 +1,3 @@
+# Section 6: When County Revenue insufficient to meet authorized expenditure Council empowered to borrow to extent of one-fifth of previous year’s County Revenue.
+
+If the current income of The County of Westland Account shall be at any time insufficient to provide the sums which may have been authorized to be expended by the County Council it shall be lawful for the County Council to borrow from any Bank or other person any sum or sums of money provided that the total so borrowed shall not at any time exceed including existing overdrafts onefifth of the previous year’s Revenue of the County as hereinafter defined and the principal and interest of all moneys so borrowed shall be a first charge upon the accruing income of the County of Westland Account.

@@ -1,0 +1,3 @@
+# Section 8: Moneys how to be borrowed.
+
+All such money shall be borrowed either by way of Overdraft upon the County of Westland Account at the Bank at which such Account may be kept or upon the security of a Deficiency Bill or Deficiency Bills which shall be signed by the Chairman of the County Council and shall be countersigned by the County Treasurer and County Auditor and shall not have a currency extending beyond six months from the issue thereof and the proceeds of every such Overdraft or Deficiency Bill shall be paid into the said Account and except for the purposes of the sixth section of this Act shall be deemed and treated as Revenues of the said County.
