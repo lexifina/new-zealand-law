@@ -1,0 +1,3 @@
+# Section 24: Treasurer to issue licenses.
+
+The Resident Magistrates of the said towns shall forthwith transmit every license granted to the County Treasurer and shall also further notify to such person to whom a license shall have been granted that such license is ready to be issued and such Treasurer shall issue the license to the licensee upon his application for the same and upon payment of the sum in the said Ordinance and this Act prescribed as the fee for such license according to the nature thereof and such Treasurer shall indorse on each license so issued by him a receipt for the sum paid to him in respect thereof.
