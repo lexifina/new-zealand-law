@@ -1,0 +1,3 @@
+# Section 61: Act not to extend to engines or machinery on railways under control of Government, nor to steam vessels or machinery of such vessels.
+
+Nothing contained in this Act shall apply to or affect any engines, boilers, or machinery used on or employed in the working of any railway or other public work constructed on behalf of Her Majesty the Queen or the Government of the colony under the authority of any Act heretofore in force, or that may now or hereafter be in force; nor shall this Act prejudice or in any way interfere with the special powers of inspection and regulation of steam vessels and the machinery of such vessels, as such powers are contained in The Shipping and Seamen’s Act, 1877.

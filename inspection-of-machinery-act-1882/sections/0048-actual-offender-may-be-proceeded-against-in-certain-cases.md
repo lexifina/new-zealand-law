@@ -1,0 +1,3 @@
+# Section 48: Actual offender may be proceeded against in certain cases.
+
+In any case where it shall appear to an Inspector at the time of discovering the offence that the owner had used all due diligence to enforce the execution of this Act, and also by what person the offence had been committed, and also that it had been committed without the personal knowledge, consent, or connivance of the owner, and in contravention of his orders, then the Inspector may proceed against the person whom he shall believe to be the actual offender in the first instance, without first proceeding against the owner.

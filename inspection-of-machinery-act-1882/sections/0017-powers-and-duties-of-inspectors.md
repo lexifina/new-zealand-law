@@ -1,0 +1,3 @@
+# Section 17: Powers and duties of Inspectors.
+
+Every Inspector is hereby empowered to enter into any building, place, or premises within his district wherein there may be placed or erected any machinery, whether the same may be declared to be subject to the provisions of this Act or not, or into or upon any place or premises where such machinery may be in use or working or may be kept, and such entry may be made at any time either by day or by night, and whether such machinery is in operation or working or not, and then and there to inspect and examine such machinery, and the appliances connected therewith or belonging thereto, in order that it may be ascertained whether the provisions of this Act have been complied with.
