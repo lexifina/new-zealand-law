@@ -1,0 +1,5 @@
+# Wellington Airport Amendment Act 1996: long title
+
+An Act to amend the Wellington Airport Act 1990
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
