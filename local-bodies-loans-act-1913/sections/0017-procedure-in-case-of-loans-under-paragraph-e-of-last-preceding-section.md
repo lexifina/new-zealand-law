@@ -1,0 +1,3 @@
+# Section 17: Procedure in case of loans under paragraph (*e*) of last preceding section.
+
+Where it is proposed to raise a special loan under the authority of paragraph (*e*) of section sixteen hereof in respect of part of a district which is not a legal subdivision, the special roll of the ratepayers of that part shall be prepared, completed, and deposited, and objections thereto shall be heard and determined, in the manner prescribed by subsection three of section three hereof, save that the special roll shall be deposited for public inspection not less than seven days before any steps are taken under the said paragraph (*e*) of section sixteen.
