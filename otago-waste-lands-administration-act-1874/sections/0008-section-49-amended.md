@@ -1,0 +1,3 @@
+# Section 8: Section 49 amended.
+
+And whereas it is expedient that applications for licenses to occupy land in districts or blocks set apart under the provisions of the forty-seventh section of the said Act should be made to any Land Office and in any Land District, it is hereby enacted that section forty-nine of the said Act shall henceforth be construed and read as if the word any was inserted in lieu of a before the words Land Officer in the second line of the said section, and as if the word any had been inserted in the third line of the said section before the word district in lieu of the word the.

@@ -1,0 +1,4 @@
+# Section 2: Rural lands, when open for sale.
+
+Notwithstanding anything in The Otago Waste Lands Act, 1872, (hereinafter referred to as the said Act,) contained, all lands which may at any time hereafter be constituted into a hundred shall not be open for sale or lease until the expiration of thirty days from and after the first publication of the Proclamation constituting the hundred:
+Provided always that it shall be lawful for the Superintendent from time to time, by Proclamation in the Provincial Government *Gazette*, to fix a date after the said period of thirty days as the date on and after which the lands comprised in such hundred shall be open for sale or lease as aforesaid, and in such case such lands shall not be open until the date mentioned in such last-mentioned Proclamation or the last of such Proclamations, as the case may be.
