@@ -1,0 +1,3 @@
+# Section 17: Diminished supply
+
+Notwithstanding anything to the contrary in section 15 of this Act, if during any irrigation season water from the water supply works fails or becomes diminished so that it is impracticable to supply to any land the quantity of water referred to in section 15 of this Act or such further supply as may have been agreed to by the Minister, no person shall by reason of any such failure or diminished supply have any claim to compensation or any right of action or other remedy against the Crown or the Minister, but the occupier of the land shall be entitled to such reduction in the irrigation charge payable for that season as the Minister considers reasonable.

@@ -1,0 +1,3 @@
+# Section 18: Alteration of irrigation charge
+
+Notwithstanding anything to the contrary in this Act, the irrigation charge may, after the expiration of ten years from the date of the completion of the water supply works and after giving reasonable notice to the occupiers, be altered by the Governor-General by Order in Council to cover any difference between the estimated and actual costs of construction of the works, including any compensation paid; and thereafter at yearly intervals may likewise be altered to cover any variations in the cost of operation and maintenance and in the quantity of water bought, and the cost of any renewal of the water supply works.

@@ -1,0 +1,3 @@
+# Section 15: Water entitlement
+
+From the time when water is made fully available to any land in the irrigation district, the occupier of that land shall, subject to the provisions of sections 16 and 17 of this Act and subject to all amounts due to the Minister under sections 12 and 16 of this Act having been paid, be entitled to receive from appropriate supply points, at such rate of flow and for such periods as may from time to time be determined by the Minister, the water quota in each irrigation season for each acre of land commanded by supply points and not exempted under section 13 of this Act until the water supply works are at the discretion of the Minister abandoned, discontinued, or disposed of by the Minister.
