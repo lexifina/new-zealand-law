@@ -1,0 +1,12 @@
+# Greymouth Harbour Board Amendment Act 1935: long title
+
+An Act to make Provision for the Assumption by the Government of Direct Liability for certain Debentures issued by the Greymouth Harbour Board and Guaranteed by the Government, and for Matters incidental thereto.
+
+Preamble.WHEREAS by the Greymouth Harbour Board Loans Consolidation Act, 1910, the Greymouth Harbour Board (hereinafter referred to as the Board) was authorized to redeem and convert its existing loans with the exception of a sum of one hundred thousand pounds mentioned in the said Act, and to raise further loans subject to the limitations imposed by that Act:
+And whereas pursuant to that authority the Board borrowed the sum of two hundred and sixty thousand pounds by the issue of two hundred and sixty debentures of one thousand pounds each:
+And whereas payment of the principal moneys and interest secured by the said debentures was guaranteed by the Government under section fifteen of the said Act:
+And whereas the said sum of one hundred thousand pounds mentioned in the said Act as aforesaid has been repaid by the Board:
+And whereas it has been agreed by the Government and the Board that it is desirable that the Government should assume direct liability for the said debentures and that the liability of the Board in respect thereof should cease, upon the following conditions, namely—First, that the Government should cease to pay the subsidy now payable to the Board under section five of the Greymouth Harbour Board Amendment Act, 1920; secondly, that the accumulated sinking fund provided for repaying the said debentures should be transferred to the Crown; thirdly, that the proportion of the special rate under section twelve of the Greymouth Harbour Board Act, 1884, now payable to the Board should in future be payable to the Crown; fourthly, that the authority to raise further loans conferred on the Board by the said Greymouth Harbour Board Loans Consolidation Act, 1910, should cease; and fifthly, that as from the day appointed for the next general elections of members of County Councils and Borough Councils the Board should be reconstituted so as to consist partly of non-elective members and partly of elective members:
+And whereas the details of the reconstitution of the Board have not yet been agreed upon:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
