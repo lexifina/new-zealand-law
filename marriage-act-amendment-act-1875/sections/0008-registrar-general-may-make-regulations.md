@@ -1,0 +1,3 @@
+# Section 8: Registrar-General may make regulations.
+
+It shall be lawful for the Registrar-General from time to time to make amend alter and revoke regulations (not being repugnant to the provisions of any Act lawfully in force for regulating marriages in the colony) for the general management of the Registry Offices, and the preparation and transmission of all returns required from Registrars and Officiating Ministers respectively, and for the more effectually carrying out the provisions of any or all Marriage Acts in force in the colony; and such regulations, after being approved by the Governor, shall be obeyed accordingly.

@@ -1,0 +1,6 @@
+# Section 4: Registrar-General to keep indexes, and may give certified copies of entries &c.
+
+The Registrar-General shall cause indexes to be made of the certified copies of entries of marriages forwarded to him under the provisions of The Marriage Act Amendment Act, 1858, and shall permit any person demanding to do so to search any such index, and to have a copy, certified under the Registrar-General’s hand, of any record of any marriage, the particulars of which have been duly forwarded to the Registrar-General by the Officiating Minister or Registrar by whom such marriage was celebrated or registered, as may be authorized by the Acts for regulating marriages which may be in force in the colony.
+
+For every search in any index or marriage records in the office of the Registrar-General a fee of five shillings shall be paid by the person requiring such search, and for every certified copy of any marriage entry in the records of his office there shall be paid a fee of two shillings and sixpence, or if such certified copy be under the seal of the Registrar-General, a fee of five shillings.
+Certified copies of marriage returns made or given by the Registrar-General, and purporting to be signed by him, shall be received as *primâ facie* evidence in any Court of justice within the colony of the fact of the marriage to which it relates having been solemnized.
