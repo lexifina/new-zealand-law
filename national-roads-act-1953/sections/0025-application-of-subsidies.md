@@ -1,0 +1,9 @@
+# Section 25: Application of subsidies.
+
+- **((1))** All moneys received by any local authority by way of subsidy under this Act shall be kept in a separate account by the local authority, and shall be expended on the construction and maintenance of roads, and the moneys to become available to any local authority under this Act in any subsequent financial year shall not be available as security for any loan:
+
+  Provided that, if the roads in the district of the local authority have in the opinion of the Board been constructed to a satisfactory standard and are in that opinion adequately maintained, the local authority may, with the prior approval of the Board, apply surplus moneys from its subsidy from the Fund for that financial year to any works of benefit or advantage to users of motor vehicles or public safety in relation to motor vehicles.
+
+- **((2))** If at any time the Board has cause to believe that any road is not in reasonable or satisfactory condition it may inquire into the circumstances, and if, in the opinion of the Board, the local authority in control of the road has not carried out work which the Board considers necessary and justified in the interests of road users having regard to the moneys available to the local authority, the Board may by notice require the local authority to undertake such work as it may specify and within such period as may be stated in the notice.
+
+- **((3))** In the event of the local authority not undertaking the work as required and within the period specified in the notice, the Board itself may arrange for the work to be carried out and may recover the cost thereof from the local authority, either as a debt due to the Crown or by deducting the amount from payments then due or becoming due to the local authority from the Fund.
