@@ -1,0 +1,9 @@
+# Section 17: Private trust property may be placed in Public Trust Office. Also securities of Friendly and other Societies.
+
+Any private person public or other company or association or charitable or other public body within or without the Colony of New Zealand may, subject to the provisions of this Act, place any property belonging to or vested in him or them, or within his or their lawful custody or control, in the Public Trust Office, by deed or will conveying devising or otherwise vesting such property to the Public Trustee alone, upon the trust and for the uses and with the powers in such deed or will expressed, and defining the nature and extent of the powers intended to be vested in the Public Trustee in respect of such property.
+
+### Also securities of Friendly and other Societies.
+
+Any Building or Land Society, and any Society established under the Acts relating to Friendly Societies, may by the rules or regulations of such Society provide that the property of such Society or any part thereof shall be placed in the Public Trust Office, and by such rules or regulations define the trusts and uses upon or for which the Public Trustee is to hold such property, and the powers be is to exercise with regard thereto; and in such case, the Committee or other governing body of such Society shall obey such rules or regulations, and by an instrument in writing convey such property to the Public Trustee upon the trust, and for the uses and with the powers in such instrument expressed, and defining the nature and extent of such powers intended to be invested in the Public Trustee in respect of such property:
+
+Provided that nothing in this section shall be deemed to give any such person company or body any further powers of disposing of any such property, or of creating any further powers thereover, or of attaching any other trusts thereto, than be or they might have exercised without this Act.

@@ -1,0 +1,3 @@
+# Section 8: Public Trustee not to have seat in Parliament.
+
+The Public Trustee shall be incapable of having a seat in the Executive Council or in either House of the General Assembly, or of holding the office of Superintendent, or of having a seat in any Provincial or County Council, or of entering into any contract with the General or any Provincial Government for any gain or profit, or of engaging in any trade or business except as a shareholder in any public company, or of becoming the trustee guardian committee administrator executor agent or attorney of any person or persons in respect of any property other than as provided by this Act.

@@ -1,0 +1,4 @@
+# Section 13: Regulations.
+
+The Governor may, by Order in Council, make and from time to time revoke or alter regulations for the conduct of the business in the Public Trust Office, and for determining the duties of the officers and servants employed therein, and for the custody of the property placed therein, and for fixing scales of charges upon such property for the cost of managing the same, and for the receipt and payment of moneys belonging to or accruing from such property, and for keeping rendering and auditing accounts of such moneys, and for directing in what Bank the same shall be kept, and for determining what part of and in what securities such moneys shall be invested, and for the safe custody of such securities:
+Provided that no such regulation shall be repugnant to any of the provisions of this Act.
