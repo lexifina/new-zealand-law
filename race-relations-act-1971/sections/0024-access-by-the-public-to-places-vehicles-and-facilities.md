@@ -1,0 +1,13 @@
+# Section 24: Access by the public to places, vehicles, and facilities
+
+- **((1))** Every person commits an offence who—
+
+  - **((a))** Refuses to allow any other person access to or use of any place or vehicle which members of the public are entitled or allowed to enter or use; or
+
+  - **((b))** Refuses any other person the use of any facilities in that place or vehicle which are available to members of the public; or
+
+  - **((c))** Requires any other person to leave or to cease to use that place or vehicle or those facilities— by reason of the colour, race, or ethnic or national origins of that person or of any relative of that person as defined in section 3 of this Act or of any associate of that person.
+
+- **((2))** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $400.
+
+- **((3))** In this section the term vehicle includes a vessel, an aircraft, or a hovercraft.

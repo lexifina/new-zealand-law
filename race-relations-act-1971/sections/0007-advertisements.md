@@ -1,0 +1,3 @@
+# Section 7: Advertisements
+
+It shall be unlawful for any person to publish or display, or to cause or allow to be published or displayed, any advertisement or notice which indicates, or could reasonably be understood as indicating, an intention to commit a breach of any of the provisions of sections 3 to 6 of this Act.
