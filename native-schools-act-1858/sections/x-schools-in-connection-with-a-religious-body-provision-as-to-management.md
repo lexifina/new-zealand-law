@@ -1,0 +1,4 @@
+# Section X: Schools in connection with a Religious Body. Provision as to management.
+
+Every School aided under this Act shall be in connection with some Religious Body and shall be managed and superintended in such wise, as the Governor, in concert with the Head or Governing Body of such Religious Body, shall from time to time determine upon:
+Provided that Schools in connection with the Church of England, the Society of Wesleyan Methodists, and the Church of Rome, respectively, shall continue to be managed and superintended in the same manner as Schools in connection with the said Bodies and lately in receipt of aid from the sum appropriated by the Constitution Act for Native purposes, are managed and superintended at the passing of this Act, unless and until alterations in the mode of such management and superintendence shall be determined upon in manner aforesaid.

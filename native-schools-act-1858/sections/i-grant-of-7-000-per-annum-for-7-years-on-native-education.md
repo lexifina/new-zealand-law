@@ -1,0 +1,3 @@
+# Section I: Grant of £7,000 per annum for 7 years on Native Education.
+
+Out of the Ordinary Revenue of New Zealand there shall be payable to Her Majesty, for the period of seven years, commencing from the 30th day of June, 1858, the annual sum of £7,000; and such annual sum shall be applied at the discretion of the Governor, but subject to the provisions of this Act, in maintaining or contributing towards the maintenance in New Zealand of Schools for the Education of persons of the Aboriginal Native Race (whether children or adults) and of Half-caste Children being Orphans, or the Children of indigent persons.
