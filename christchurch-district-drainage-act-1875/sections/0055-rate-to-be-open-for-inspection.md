@@ -1,0 +1,3 @@
+# Section 55: Rate to be open for inspection.
+
+The statement of the proposed rate and the rate immediately after the same is made shall be open to the inspection of any person interested or rated in such rate at all reasonable times, and any such person may take copies of or extracts from such statement or rate without paying anything for the same; and any person having the custody of such statement or rate who shall refuse to permit, or shall not on request by any person so interested or rated as aforesaid, permit him to take copies of or extracts from such statement or rate, shall for every such offence be liable to a penalty of five pounds.

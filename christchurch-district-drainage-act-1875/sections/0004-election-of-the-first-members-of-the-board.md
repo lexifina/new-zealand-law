@@ -1,0 +1,3 @@
+# Section 4: Election of the first members of the Board.
+
+The ratepayers of each of the said several districts described in the First Schedule hereto shall, on such day or days as the Superintendent shall appoint in that behalf, elect one person being a ratepayer in respect of property within the several districts respectively to be the first members of the Board for the said several districts respectively; and for this purpose a ratepayer shall be defined to be a person who has during the year immediately preceding such election been rated for Municipal or Road Board purposes in respect of property situate within the several districts respectively.

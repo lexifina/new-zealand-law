@@ -1,0 +1,3 @@
+# Section 76: Borrowed moneys charged upon rates.
+
+The principal moneys so borrowed, with interest as aforesaid, shall be a first charge on the rates authorized by this Act to be levied by the Board, and from and after the exercise by the Board of the power of borrowing hereby conferred, it shall be the duty of the Board, and they are hereby required, pursuant to the powers in that behalf hereinbefore conferred on them, annually to make and levy a rate which shall produce and realize sufficient moneys to pay the interest on the sums which may for the time being have been borrowed and owing by the Board, and to provide a sinking fund for the repayment of the sums so borrowed as herein provided.

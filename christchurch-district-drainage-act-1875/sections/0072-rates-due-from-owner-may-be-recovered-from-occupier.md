@@ -1,0 +1,3 @@
+# Section 72: Rates due from owner may be recovered from occupier.
+
+When the owner of any rateable property is rated in respect thereof, and the rate remains unpaid for three months, the Board or their collector as aforesaid may demand the amount of such rate or any part thereof from the occupier for the time being of such rateable property, and on non-payment thereof may recover the same before any Justice in like manner as rates may be recovered from any occupier liable to be rated, and every such occupier shall be entitled to deduct from the rent payable by him to such owner so much as was so paid by or recovered from him.

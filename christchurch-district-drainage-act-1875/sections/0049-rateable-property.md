@@ -1,0 +1,4 @@
+# Section 49: Rateable property.
+
+All land within the district shall be rateable property within the meaning of this Act, save and except land the property of Her Majesty and unoccupied, unless the same shall have been sold or leased or contracted to be sold or leased, land the property of Her Majesty and used for public purposes, land and buildings in occupation of the Crown or the Government of the colony:
+Provided that nothing herein contained shall exempt from being rated hereunder any lands of the Crown occupied under a license from the Crown or other lawful authority, nor lands of the Crown which have been or shall hereafter be sold or leased, or which have been or shall be contracted to be sold or leased, on the ground that no grant or lease from the Crown has been made to the purchaser or proposed lessee or tenant thereof, but such lands shall be liable to be rated as if a Crown grant or lease thereof had been made and issued.

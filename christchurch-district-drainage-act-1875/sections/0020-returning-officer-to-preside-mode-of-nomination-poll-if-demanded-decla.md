@@ -1,0 +1,4 @@
+# Section 20: Returning Officer to preside. Mode of nomination. Poll, if demanded. Declaration of election, if no poll demanded.
+
+The Returning Officer for each district shall preside and regulate the proceedings at such meeting within his district, and at any such meeting as aforesaid any person or persons may if he or they consent thereto, be nominated by any elector and seconded by any other elector as a member or members of the Board.
+If more candidates are proposed than the number to be elected a poll may be demanded, and shall be taken in manner hereinafter mentioned, but if not, or if no poll is demanded, a declaration by the Returning Officer presiding at any such meeting that the candidate or candidates is or are elected a member or members of the Board for any such district shall be conclusive evidence of the fact.

@@ -1,0 +1,3 @@
+# Section 43: Penalty for interfering with drains &c.
+
+Every person, not being authorized for that purpose by the Board, who shall, without the consent of the Board, make any drain into any watercourse sewer or drain vested in the Board by this Act, or who shall, without such consent, stop or obstruct any such last-mentioned watercourse sewer or drain, shall on conviction forfeit and pay for every such offence a penalty not exceeding fifty pounds, and the Board may cause such branch drain to be re-made as they think fit, and all expenses incurred thereby shall be repaid to the Board by the person making such branch drain, and may be recovered before any Justice in a summary way.

@@ -1,0 +1,3 @@
+# Section 87: Appointment of officers &c. Security to be given by officers.
+
+The Board may from time to time appoint and employ a treasurer clerk surveyor engineers valuers collectors and all such other officers to assist in the execution of this Act as they shall think proper and necessary, and from time to time to remove any of such officers and appoint others in the room of such as shall be so removed, or as may die resign or discontinue their offices, and may pay such salaries and allowances to the said officers respectively as the Board shall think reasonable which said officers shall before they act in the execution of their respective offices, give such security for the due execution thereof as the Board shall require.

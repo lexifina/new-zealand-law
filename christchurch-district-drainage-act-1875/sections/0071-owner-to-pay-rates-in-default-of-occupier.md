@@ -1,0 +1,3 @@
+# Section 71: Owner to pay rates in default of occupier.
+
+When the occupier of any rateable property is rated in respect thereof, and the rate remains unpaid for three months, the Board or their collector may demand the amount of such or any part thereof from the owner of the rateable property, and on non-payment thereof may recover the same from such owner, before any Justice, and subject to any agreement previously made between the said owner and occupier, the said owner may recover the sums so paid, if not paid on demand from such occupier, as arrears of rent could be recovered from the said occupier by the said owner.

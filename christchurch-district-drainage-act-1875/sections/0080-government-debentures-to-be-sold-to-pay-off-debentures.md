@@ -1,0 +1,3 @@
+# Section 80: Government debentures to be sold to pay off debentures.
+
+As often as any moneys shall become due and payable as principal money secured by any debentures as aforesaid the Board shall cause the Government debentures or other securities in which the said sinking fund shall have been invested, or such part thereof as may be required for that purpose, to be sold or otherwise converted into money, and shall apply the moneys arising from such sale or conversion, and if requisite any other moneys received by the Board by virtue of any rates, to the payment and satisfaction of the debentures upon which the principal money shall have become due and payable.
