@@ -1,0 +1,3 @@
+# Section 3: Maintenance of illegitimate child at industrial school.
+
+The putative father of any illegitimate child committed on account of destitution as an inmate of an industrial school under The Industrial Schools Act, 1882, shall be liable to pay the whole cost of maintaining such child at the said school, or so much of such cost as shall not be paid, notwithstanding that such putative father has previously, under the provisions of The Destitute Persons Act, 1877, or otherwise, paid to the said mother or to any other person any sum or sums for the maintenance of such child, or under any composition with any person in respect of such maintenance.
