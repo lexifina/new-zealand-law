@@ -1,0 +1,37 @@
+# State Services Conditions of Employment Amendment Act (No. 2) 1987
+
+- Act 1987 No 81
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Method of prescribing conditions of employment](sections/0003-method-of-prescribing-conditions-of-employment.md)
+- [Section 4: Consultation with Higher Salaries Commission](sections/0004-consultation-with-higher-salaries-commission.md)
+- [Section 5: Steps to be taken before issue of a determination](sections/0005-steps-to-be-taken-before-issue-of-a-determination.md)
+- [Section 6: Application for review of conditions of employment](sections/0006-application-for-review-of-conditions-of-employment.md)
+- [Section 7: Amending determinations](sections/0007-amending-determinations.md)
+- [Section 8: Arbitration Commission orders to have effect as determinations](sections/0008-arbitration-commission-orders-to-have-effect-as-determinations.md)
+- [Section 9: Consolidating determinations](sections/0009-consolidating-determinations.md)
+- [Section 10: Mediation](sections/0010-mediation.md)
+- [Section 11: Criteria](sections/0011-criteria.md)
+- [Section 12: Criteria for general review of remuneration](sections/0012-criteria-for-general-review-of-remuneration.md)
+- [Section 13: Disputes as to application of determinations](sections/0013-disputes-as-to-application-of-determinations.md)
+- [Section 14: Disputes as to occupational classifications](sections/0014-disputes-as-to-occupational-classifications.md)
+- [Section 15: Public Sector Tribunal and Single Service Tribunals](sections/0015-public-sector-tribunal-and-single-service-tribunals.md)
+- [Section 16: Appeals to Court of Appeal](sections/0016-appeals-to-court-of-appeal.md)
+- [Section 17: Court of Appeal may refer appeals back for reconsideration](sections/0017-court-of-appeal-may-refer-appeals-back-for-reconsideration.md)
+- [Section 18: Power of Minister to refer to Labour Court existing or threatened strike or lockout affecting essential service or export slaughterhouse](sections/0018-power-of-minister-to-refer-to-labour-court-existing-or-threatened-stri.md)
+- [Section 19: Secret ballot on issue of a return to work](sections/0019-secret-ballot-on-issue-of-a-return-to-work.md)
+- [Section 20: Power of employing authority or employer to make deductions from wages or salary in certain circumstances](sections/0020-power-of-employing-authority-or-employer-to-make-deductions-from-wages.md)
+- [Section 21: Suspension of non-striking employees where work not available during strike](sections/0021-suspension-of-non-striking-employees-where-work-not-available-during-s.md)
+- [Section 22: Enforcement of penalties](sections/0022-enforcement-of-penalties.md)
+- [Section 23: Application of this Part to Crown generally](sections/0023-application-of-this-part-to-crown-generally.md)
+- [Section 24: Interpretation](sections/0024-interpretation.md)
+- [Section 25: Enforcement of union membership clauses](sections/0025-enforcement-of-union-membership-clauses.md)
+- [Section 26: Application for exemption](sections/0026-application-for-exemption.md)
+- [Section 27: Discrimination](sections/0027-discrimination.md)
+- [Section 28: New sections inserted](sections/0028-new-sections-inserted.md)
+- [Section 29: Excluding appeal in certain cases](sections/0029-excluding-appeal-in-certain-cases.md)
+- [Section 30: Fees and allowances](sections/0030-fees-and-allowances.md)
+- [Section 31: Transitional provisions](sections/0031-transitional-provisions.md)
