@@ -1,0 +1,7 @@
+# Section 10: Real estate under administration by Public Trustee under sections 20 to 28 of The Public Trust Office Act Amendment Act, 1873, and 10 and 11 of The Public Trust Office Act, 1876, to become subject to this Act.
+
+### If same under The Land Transfer Act, 1885, Public Trustee may be registered as proprietor without production of instrument of title.
+
+As to real estate taken possession of and in course of administration by the Public Trustee under sections twenty to twenty-eight inclusive of The Public Trust Office Act Amendment Act, 1873, and sections ten and eleven of The Public Trust Office Act, 1876, at the time this Act comes into operation, such real estate shall, upon the coming into operation of this Act, become vested in the Public Trustee, and the powers of the Public Trustee shall, with respect thereto, be the same as if such real estate had directly under section five of this Act become subject thereto.
+As to such real estate, it shall be conclusive evidence, whether for the purposes of The Land Transfer Act, 1885, or otherwise, if the Public Trustee shall in writing certify under his hand and corporate seal that such real estate is so subject to the provisions of this section.
+If such real estate is under The Land Transfer Act, 1885, the District Land Registrar shall, upon an application in writing by the Public Trustee setting forth a description of such real estate, and without the production of any instrument of title, register the Public Trustee as proprietor in the same manner as is provided in section eight hereof.

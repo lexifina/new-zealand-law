@@ -1,0 +1,3 @@
+# Section 16: If, within twenty years, no person establishes his title, then land, real estate, or money to become property of the Crown.
+
+If, within twenty years from the date of the notice in the *Gazette* referred to in section five hereof, or as to real estate or land referred to in sections nine and ten hereof, then if within twenty years from the passing of this Act, no person establishes to the satisfaction of a Judge of the Supreme Court his title to such land or real estate, or the moneys arising therefrom, the estate or interest of such person in such land, real estate, or money shall become the property of the Crown.
