@@ -1,0 +1,3 @@
+# Section 2: Superintendent to make provisions for registration &c conduct of elections generally.
+
+The Superintendent of the Province of Nelson shall, as soon as conveniently may be after the passing of this Act, by Proclamation to be published in the Government *Gazette* of the said Province, make all necessary provisions for the registration and revision of lists of all persons qualified to vote at the elections to be holden as aforesaid, and for the appointing of returning officers, and the conducting such elections, and for determining the validity of such elections, and otherwise for insuring the orderly effective and impartial conduct of such elections.

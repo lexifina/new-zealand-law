@@ -1,0 +1,3 @@
+# Section 9: To administer the funds for the benefit of the Province of Nelson.
+
+Subject to the provisions of this Act the Trustees to be elected as aforesaid shall and may dispose of the said trust funds for the benefit of the said Province of Nelson to the purposes mentioned and set forth in the hereinbefore recited Act, and in such proportions as to any of the said purposes as to them shall seem meet, and shall and may in all things conduct and manage the affairs and business of the said trust, and enter into make do and execute all such contracts engagements acts deeds matters and things as may be necessary or expedient for the disposal and appropriation of the said trust fund, and for the conduct and management of the affairs and business of the said trust.
