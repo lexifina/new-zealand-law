@@ -1,0 +1,5 @@
+# Section 47: Evidence of parties.
+
+### 15 & 16 Geo. V, c. 49, s. 198
+
+The parties to any proceedings instituted in consequence of adultery, and the husbands and wives of the parties, shall be competent to give evidence in the proceedings; but no witness in any such proceedings, whether a party thereto or not, shall be liable to be asked or be bound to answer any question tending to show that he or she has been guilty of adultery, unless he or she has already given evidence in the same proceedings in disproof of the alleged adultery.

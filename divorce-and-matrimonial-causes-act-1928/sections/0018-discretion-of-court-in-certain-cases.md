@@ -1,0 +1,3 @@
+# Section 18: Discretion of Court in certain cases.
+
+In every case where the ground on which relief is sought is one of those specified in paragraphs (*h*), (*i*), and (*j*) of section ten of this Act, and the petitioner has proved his or her case, the Court shall have a discretion as to whether or not a decree shall be made; but if upon the hearing of a petition praying for relief on the ground specified in paragraph (*i*) or paragraph (*j*) aforesaid the respondent opposes the making of a decree, and it is proved to the satisfaction of the Court that the separation was due to the wrongful act or conduct of the petitioner, the Court shall dismiss the petition.
