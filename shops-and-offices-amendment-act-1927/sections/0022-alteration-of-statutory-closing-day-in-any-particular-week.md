@@ -1,0 +1,3 @@
+# Section 22: Alteration of statutory closing-day in any particular week.
+
+Notwithstanding anything to the contrary in the principal Act or in any award or industrial agreement, the Minister may, on the application of the local authority, in any special case direct with respect to any specified locality the observance in any particular week of the statutory closing-day on some other day of that week and the giving of the weekly half-holiday to assistants on such other day, and make such consequential adjustment as may be necessary of the closing-hours of and the hours of employment in shops in such locality during such week.

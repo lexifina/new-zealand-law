@@ -1,0 +1,36 @@
+# Shops and Offices Amendment Act 1927
+
+- Act 1927 No 53
+
+## Contents
+
+- [Section 1: Short Title and commencement.](sections/0001-short-title-and-commencement.md)
+- [Section 2: Section 2 of principal Act amended.](sections/0002-section-2-of-principal-act-amended.md)
+- [Section 3: Section 3 of principal Act amended.](sections/0003-section-3-of-principal-act-amended.md)
+- [Section 4: Repeal.](sections/0004-repeal.md)
+- [Section 5: Section 5 of principal Act amended.](sections/0005-section-5-of-principal-act-amended.md)
+- [Section 6: Dining- and cloakroom provision for women employed in shops.](sections/0006-dining-and-cloakroom-provision-for-women-employed-in-shops.md)
+- [Section 7: Section 8 of principal Act amended.](sections/0007-section-8-of-principal-act-amended.md)
+- [Section 8: Shops may be opened for telephonic, telegraphic, or postal business at any hour.](sections/0008-shops-may-be-opened-for-telephonic-telegraphic-or-postal-business-at-a.md)
+- [Section 9: Section 14 of principal Act amended.](sections/0009-section-14-of-principal-act-amended.md)
+- [Section 10: Section 21 of principal Act amended.](sections/0010-section-21-of-principal-act-amended.md)
+- [Section 11: Section 26 of principal Act amended.](sections/0011-section-26-of-principal-act-amended.md)
+- [Section 12: Section 30 of principal Act amended.](sections/0012-section-30-of-principal-act-amended.md)
+- [Section 13: Section 32 of principal Act amended.](sections/0013-section-32-of-principal-act-amended.md)
+- [Section 14: Minister may apply section 31 of principal Act to certain districts.](sections/0014-minister-may-apply-section-31-of-principal-act-to-certain-districts.md)
+- [Section 15: Provision for fixing hours on Sunday during which chemists’ shops shall be closed.](sections/0015-provision-for-fixing-hours-on-sunday-during-which-chemists-shops-shall.md)
+- [Section 16: Section 35 of principal Act amended.](sections/0016-section-35-of-principal-act-amended.md)
+- [Section 17: Section 69 of principal Act amended.](sections/0017-section-69-of-principal-act-amended.md)
+- [Section 18: Restriction on occupier of a shop in one district from delivering goods after working-hours in any other district.](sections/0018-restriction-on-occupier-of-a-shop-in-one-district-from-delivering-good.md)
+- [Section 19: Exemptions from closing-hour provisions may be granted by Magistrates.](sections/0019-exemptions-from-closing-hour-provisions-may-be-granted-by-magistrates.md)
+- [Section 20: Exemption from prohibition against sale of goods imposed by section 33 of principal Act on certain occupiers.](sections/0020-exemption-from-prohibition-against-sale-of-goods-imposed-by-section-33.md)
+- [Section 21: Persons exempted may be deemed not to be occupiers of shops for purposes of requisitions or petitions.](sections/0021-persons-exempted-may-be-deemed-not-to-be-occupiers-of-shops-for-purpos.md)
+- [Section 22: Alteration of statutory closing-day in any particular week.](sections/0022-alteration-of-statutory-closing-day-in-any-particular-week.md)
+- [Section 23: Registration of fruiterers’ shops where two or more persons engaged.](sections/0023-registration-of-fruiterers-shops-where-two-or-more-persons-engaged.md)
+- [Section 24: Certain persons not entitled to sign requisitions or petitions under sections 32 and 33 of principal Act.](sections/0024-certain-persons-not-entitled-to-sign-requisitions-or-petitions-under-s.md)
+- [Section 25: Special provisions as to sale of tobacco, &c., by persons other than tobacconists.](sections/0025-special-provisions-as-to-sale-of-tobacco-c-by-persons-other-than-tobac.md)
+- [Section 26: Section 40 of principal Act amended.](sections/0026-section-40-of-principal-act-amended.md)
+- [Section 27: Correction of references in sections of the principal Act.](sections/0027-correction-of-references-in-sections-of-the-principal-act.md)
+- [Section 28: Section 72 of principal Act amended.](sections/0028-section-72-of-principal-act-amended.md)
+- [Section 29: Mode of determining whether building or place is a shop or a restaurant.](sections/0029-mode-of-determining-whether-building-or-place-is-a-shop-or-a-restauran.md)
+- [Section 30: Modifying application of section 40 of principal Act to certain female assistants.](sections/0030-modifying-application-of-section-40-of-principal-act-to-certain-female.md)
