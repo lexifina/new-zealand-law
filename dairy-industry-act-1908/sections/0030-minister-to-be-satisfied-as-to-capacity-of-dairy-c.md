@@ -1,0 +1,13 @@
+# Section 30: Minister to be satisfied as to capacity of dairy, &c.
+
+### Ibid, sec. 35
+
+The loan shall not be granted unless and until the company supplies evidence in writing to the satisfaction of the Minister—
+
+- **((a.))** That the dairy factory will be of sufficient capacity to efficiently manufacture not less than such quantity of dairy-produce per working-day as is agreed on between the company and the Minister prior to the grant of the loan:
+
+- **((b.))** That within a reasonable and practicable radius of the company’s factory there is an available supply of milk in quantities sufficient for the purposes of the factory:
+
+- **((c.))** That satisfactory contracts have been entered into or arrangements made for the regular supply of milk or cream to the company in quantities sufficient to keep the dairy factory regularly and constantly employed during the ordinary working-season to the full extent of its average capacity for a period of not less than three years from the date on which, after the grant of the loan, the company commences the manufacture of dairy-produce:
+
+- **((d.))** That at least one-fourth of the capital has been called up and utilised for the purposes mentioned in section twenty-seven hereof.
