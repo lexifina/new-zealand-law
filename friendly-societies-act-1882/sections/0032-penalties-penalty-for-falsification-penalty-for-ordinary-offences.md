@@ -1,0 +1,3 @@
+# Section 32: Penalties. Penalty for falsification. Penalty for ordinary offences.
+
+If any person wilfully sends, makes, orders, or allows to be made or sent, any entry, erasure in, or omission from any balance-sheet of a registered society or registered branch, or any contribution or collecting-book, or any return or document required to be sent, produced, or delivered for the purposes of this Act, with intent to falsify the same, or to evade any of the provisions of this Act, he is liable to a penalty not exceeding fifty pounds, recoverable at the suit of the Registrar or of any person aggrieved.
