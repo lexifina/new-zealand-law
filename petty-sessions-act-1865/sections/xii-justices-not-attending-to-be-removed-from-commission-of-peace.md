@@ -1,0 +1,3 @@
+# Section XII: Justices not attending to be removed from commission of peace.
+
+Any Justice of the Peace who shall except from some unavoidable cause or accident fail twice in any current year in attending such Court on the days appointed for his attendance according to such rota or list so settled shall be removed from the commission of the peace by the Governor and shall be disqualified from being replaced in such commission for the space of one year from the date of such removal Provided such Justice of the Peace does not reside further than twenty-five miles from the place of meeting of the Petty Sessions.
