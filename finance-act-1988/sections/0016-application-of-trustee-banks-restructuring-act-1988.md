@@ -1,0 +1,5 @@
+# Section 16: Application of Trustee Banks Restructuring Act 1988
+
+- **((1))** The excluded assets, or any assets into which they may become converted, and the reserves of Trust Bank Wanganui shall, with effect from the appointed day, be deemed to constitute the undertaking of Trust Bank Wanganui within the meaning and for the purposes of the Trustee Banks Restructuring Act 1988 and in the application of the provisions of that Act in relation to Trust Bank Wanganui and its successor company the provisions of that Act shall apply only in respect of those assets and reserves.
+
+- **((2))** For the purposes of the Trustee Banks Restructuring Act 1988 the undertaking of Trust Bank Eastern and Central shall, on and after the appointed day, include the undertaking of Trust Bank Wanganui as vested in Trust Bank Eastern and Central by virtue of this Part of this Act and in the application of the provisions of that Act in relation to Trust Bank Eastern and Central and its successor company those provisions shall apply in respect of its undertaking including that undertaking.
