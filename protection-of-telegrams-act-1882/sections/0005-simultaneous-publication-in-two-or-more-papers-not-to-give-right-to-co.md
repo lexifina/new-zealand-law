@@ -1,0 +1,3 @@
+# Section 5: Simultaneous publication in two or more papers not to give right to copy without permission.
+
+The simultaneous publication of the same telegraphic message in two or more newspapers shall not be deemed to authorize the republication of the same in any other newspaper, without the consent in writing of one of the original receivers, as hereinbefore provided, or in case such telegraphic message shall have been furnished to such papers by any company or association, and shall have printed above it words showing that it has been so supplied, then the written consent of such company or association.
