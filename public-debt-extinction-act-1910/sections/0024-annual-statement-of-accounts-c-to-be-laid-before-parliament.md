@@ -1,0 +1,3 @@
+# Section 24: Annual statement of accounts, &c., to be laid before Parliament.
+
+An account of the proceedings of the Board, and of the moneys invested by the Superintendent and the securities held by him, the rate of interest earned by them, the amount of the public debt repaid during the year, the expenses of administering the Act, and such other particulars as may be prescribed by regulations, shall be made up to the last day of each financial year, and shall, together with the Controller and Auditor-General’s certificate, be laid upon the table of both Houses of Parliament within twenty-eight days after the commencement of the then next session.
