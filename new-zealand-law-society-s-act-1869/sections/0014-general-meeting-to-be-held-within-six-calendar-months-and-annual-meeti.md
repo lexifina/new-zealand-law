@@ -1,0 +1,3 @@
+# Section 14: General meeting to be held within six calendar months and annual meeting in the month of October. And other general meetings as appointed.
+
+A general meeting of the members of the Society shall be held within the space of six calendar months after the passing of this Act for the making and ordaining bye-laws rules and orders for the government of the Society and that an annual meeting shall thereafter be held in the month of October in every year or as soon thereafter as conveniently may be for the election of the President Vice-President and the Council and for the other purposes of the Society and that other general meetings may be held from time to time as occasion shall require and as the bye-laws shall direct.

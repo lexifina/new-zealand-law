@@ -1,0 +1,3 @@
+# Section 9: The Society to be governed by a President Vice-President and Council to consist of not more than fifteen nor less than nine.
+
+And for the better rule and government of the Society and for the better direction and management of the concerns thereof there shall be a Council of the Society to be elected from among such of the members as shall be Barristers or Solicitors practising in New Zealand and a President and Vice-President of the Society shall be elected from the Council and such Council including the President and Vice-President shall consist of not more than fifteen nor less than nine.
