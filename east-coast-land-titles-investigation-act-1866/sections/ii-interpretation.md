@@ -1,0 +1,3 @@
+# Section II: Interpretation.
+
+The words The Native Land Court used in this Act shall mean the Native Land Court of New Zealand constituted under The Native Lands Act 1865 and the provisions of The Native Lands Act 1865 respecting the powers and proceedings of the said Court shall except as herein is otherwise provided be applicable to the proceedings of the said Court under this Act And the words such Natives or other persons as shall not have been engaged in the rebellion shall include all persons appearing to be entitled to land within the said district who shall come within the descriptions contained in the fifth clause of The New Zealand Settlements Act 1863.
