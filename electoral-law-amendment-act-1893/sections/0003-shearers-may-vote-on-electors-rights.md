@@ -1,0 +1,5 @@
+# Section 3: Shearers may vote on electors’ rights.
+
+All provisions of Part III. of the said Act in relation to voting by commercial travellers by means of electors’ rights are hereby extended to shearers; and sections sixty-one, sixty-two, sixty-four, sixty-six, and the Eighth Schedule of the said Act, shall be read and shall take effect as if the words or shearer had been originally inserted after the words commercial traveller, wherever the same occur in the aforesaid sections and schedule, and as if in subsection two of section sixty-two the words or shearers had been inserted after or commercial travellers (within brackets), and as if in the last paragraph of the same section the words and shearers had been inserted therein after the words commercial travellers.
+
+In this Act, and for the purposes thereof and of the said Act, shearer means and includes every person who, during the season of the year for shearing sheep in any locality, is *bonâ fide* employed by any owner of sheep in such locality for shearing his sheep.
