@@ -1,0 +1,4 @@
+# Section 51: Term of farm leases under this Part.
+
+Every farm lease containing any provisions for the payment of compensation for improvements effected by the lessee shall be for a term of twenty-one years.
+Every such lease shall contain a provision that if the Maori Trustee does not, at least six months before the termination of the term of the lease give notice to the lessee that he desires to resume possession of the land, the lessee shall have the right to elect to renew the lease for a further term of twenty-one years, subject to the right of the Maori Trustee, on giving six months’ notice to the lessee of his desire so to do, to resume possession of the land at any time during the currency of the term on the payment to the lessee of the amount of the compensation for improvements effected by him to which he is then entitled.

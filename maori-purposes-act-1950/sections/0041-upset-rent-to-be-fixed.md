@@ -1,0 +1,3 @@
+# Section 41: Upset rent to be fixed.
+
+Before offering any land for lease by public tender, or before calling for applications by owners for a lease of land in accordance with the provisions of this Part of this Act, the Maori Trustee shall request the Valuer-General to make a special valuation of the land in the same manner as if it were a valuation under the Valuation of Land Act, 1925; and the Maori Trustee shall fix an upset rent of the land which shall be equal to five per cent of the unimproved value of the land as disclosed by the special valuation so made and he shall offer the land for lease by public tender or call for applications by owners for a lease of the land at the upset rent so fixed.

@@ -1,0 +1,12 @@
+# Section 22: Notice of valuations and right of objection thereto.
+
+- **((1))** As soon as practicable after making any special valuation as aforesaid the Valuer-General shall serve a copy of the certificate setting forth the particulars of the valuation on the lessee and the owner of the land.
+
+- **((2))** In the case where the land is owned by two or more owners in common the Valuer-General shall, instead of serving copies of the valuation upon the owners, serve a copy on the Maori Trustee, who shall forthwith, in such manner as he thinks fit, notify the particulars of the valuation to the owners, but failure on the part of the Maori Trustee to notify the owners or any of them shall not render him liable for damages or otherwise in any action brought at the suit of the owners, nor shall any such failure in any way invalidate or affect any valuation made as aforesaid.
+
+- **((3))** Where the lessee or any owner desires to object to any of the values set out in a certificate of valuation he shall, within two months from a date specified by the Valuer-General, or within such extended time as the Valuer-General may, in his discretion, appoint, give notice in writing of his objection to the Valuer-General and shall set out therein the grounds of his objection.
+  A copy of the notice of objection shall forthwith be transmitted by the Valuer-General to the lessee, where the objection is made by any owner, and, where the objection is made by the lessee, a copy of the objection shall be transmitted to the owner or to the Maori Trustee in the case where the certificate of valuation was served on him.
+
+- **((4))** If within the period of two months or within the extended time appointed by the Valuer-General as aforesaid the lessee or any owner neglects or fails to lodge any objection, the lessee or the owner or owners shall be deemed to have agreed to the values set out in the certificate.
+
+- **((5))** All objections made in the manner prescribed by this section shall be heard and determined in the same manner as if they were objections made to valuations under the Valuation of Land Act, 1925, and all the provisions of that Act relating to objections and the determination and disposal thereof shall extend and apply accordingly and if, on the hearing of any objection, any alteration in the valuation is made, the Valuer-General shall amend the certificate of valuation accordingly.
