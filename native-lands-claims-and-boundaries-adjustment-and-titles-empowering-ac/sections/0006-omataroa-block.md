@@ -1,0 +1,3 @@
+# Section 6: Omataroa Block.
+
+To give effect to the arrangement entered into on behalf of the Crown for the return to certain Natives of the Omataroa Block, otherwise Lot Sixty, Rangitaiki, and with a view to the issue of a Land Transfer title for the same, the said Court is hereby empowered and directed to inquire and determine who are the persons entitled under the original arrangement entered into with regard to the said block by John Alexander Wilson, Esquire, on behalf of the Crown, in January, one thousand eight hundred and sixty-seven, or under any modification of such arrangement by any person duly authorised in that behalf.
