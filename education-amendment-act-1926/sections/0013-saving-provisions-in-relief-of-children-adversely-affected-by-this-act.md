@@ -1,0 +1,5 @@
+# Section 13: Saving provisions in relief of children adversely affected by this Act.
+
+- **((1.))** Notwithstanding the provisions of this Act, candidates who on the first day of December, nineteen hundred and twenty-seven, are over thirteen but not over fourteen in the case of Junior National Scholarships and over fifteen but not over sixteen in the case of Senior National Scholarships may be allowed to compete, subject to regulations in that behalf, at the examinations for scholarships to be held in the year nineteen hundred and twenty-seven, and may be awarded scholarships.
+
+- **((2.))** Regulations made pursuant to subsection five of section one hundred and two of the principal Act as amended by this Act, determining the total number of scholarships to be awarded in the year ending on the thirty-first day of December, nineteen hundred and twenty-seven, shall not fix a less number than three-fourths of the total number of scholarships awarded in the year ended on the thirty-first day of December, nineteen hundred and twenty-six.
