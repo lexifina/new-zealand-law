@@ -1,0 +1,5 @@
+# Section 72: Power to extend boundaries.
+
+### 1892, No. 29, sec. 5
+
+No Water-supply Board shall have power to extend the boundaries of the district under its control, or to take possession of any water-races theretofore under the control of any Road Board, unless and until a poll of the ratepayers within the area of such proposed extension shall have been taken as provided under The Local Elections and Polls Act, 1908, upon the question of such proposed extension, and the same is sanctioned by two-thirds of the total number of such ratepayers, representing at least one-half of the rateable value of the area included within such proposed extension; and if any such proposal is affirmed by the requisite number of votes, representing not less than the rateable value aforesaid, then the Water-supply Board shall pay to such Road Board an amount equal to the total sum of all liabilities on the part of such Road Board in respect of such water-races as have been taken possession of as aforesaid.
