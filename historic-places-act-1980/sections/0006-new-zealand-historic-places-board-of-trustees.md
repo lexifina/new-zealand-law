@@ -1,0 +1,5 @@
+# Section 6: New Zealand Historic Places Board of Trustees
+
+- **((1))** There is hereby established a Board of Trustees to be called the New Zealand Historic Places Board of Trustees.
+
+- **((2))** Wherever this Act or any other enactment provides for the Trust to carry out any function or power, that function or power shall, unless the context otherwise requires, vest in and be undertaken by the Board.

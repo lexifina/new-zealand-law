@@ -1,0 +1,15 @@
+# Section 46: Protection of archaeological sites
+
+- **((1))** It shall not be lawful for any person to destroy, damage, or modify, or cause to be destroyed, damaged, or modified, the whole or any part of any archaeological site, knowing or having reasonable cause to suspect that it is an archaeological site, whether or not the site is a registered site.
+
+- **((2))** Notwithstanding subsection (1) of this section, any person wanting to destroy, damage, or modify the whole or any part of any archaeological site, shall first apply to the Trust for an authority to do so, and the Trust may grant an authority subject to such conditions as it sees fit, or may decline to grant an authority.
+
+- **((3))** Any officer or employee of the Trust, or any person authorised by the Trust, with such assistants as he thinks fit, may from time to time and during the daytime enter land after giving the owner or occupier thereof 24 hours’ previous notice of the intended entry, for the purpose of carrying out an investigation for the purpose of obtaining information to decide whether to grant an authority pursuant to subsection (2) of this section.
+
+- **((4))** Where the Trust has reasonable cause to believe that work that will destroy, damage, or modify any archaeological site will proceed and where no application for an authority has been made, the Trust may carry out an investigation for the purpose of obtaining information on whether or not an archaeological site exists and whether an authority is necessary, and may recover an amount not exceeding the cost of such investigation from the owner or occupier of the land on which there is believed to be a site.
+
+- **((5))** All archaeological work done pursuant to subsection (3) or subsection (4) of this section shall conform to accepted archaeological practice and the land shall be returned to its former state as near as possible, unless otherwise agreed with the owner.
+
+- **((6))** Where the Trust imposes the condition that a scientific archaeological investigation shall be carried out by or on behalf of the Trust, before any authority is given to any person to carry out such destruction, damage, or modification, that person shall pay the Trust an amount equal to the cost of carrying out the investigation, except where the Trust is satisfied that such destruction, damage, or modification is solely for farming or agricultural purposes.
+
+- **((7))** In the case of hardship or other special circumstances, the Trust may reduce the amount payable under any subsection of this section to such amount as it considers equitable or waive the requirement altogether.

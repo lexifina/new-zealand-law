@@ -1,0 +1,5 @@
+# Section 32: Annual report
+
+- **((1))** The Trust shall, as soon as practicable after the end of each financial year, furnish to the Minister a report of the proceedings and operations of the Trust for that financial year, together with a copy of its accounts for that financial year certified by the Audit Office.
+
+- **((2))** A copy of the report (including the accounts so certified attached thereto) shall be laid before Parliament as soon as practicable after it has been received by the Minister.
