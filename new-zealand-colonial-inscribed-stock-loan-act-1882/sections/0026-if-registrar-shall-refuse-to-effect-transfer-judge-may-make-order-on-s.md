@@ -1,0 +1,3 @@
+# Section 26: If Registrar shall refuse to effect transfer, Judge may make order on summons.
+
+If the Registrar shall refuse, for any reason whatsoever, to effect any transfer hereby provided for, it shall be lawful for any person desiring to have such transfer effected to call upon the Registrar, by summons before a Judge of the Supreme Court in chambers, to show cause why such transfer should not be effected; and, after hearing such evidence as may be brought before him, either *vivâ voce* or upon affidavit, such Judge may make an order compelling such transfer to be effected or otherwise as he shall think fit, and may make such order either with or without costs, or upon such terms and conditions as he shall think fit.

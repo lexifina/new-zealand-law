@@ -1,0 +1,5 @@
+# Section 12: Judge of Supreme Court may prohibit dealings with any Inscribed Stock.
+
+A Judge of the Supreme Court, upon the summary application of any interested person, made either by petition or otherwise, and either *ex parte* or upon service of notice upon any other person, as such Judge may direct, may issue an order prohibiting, for a time to be named in such order, any dealings with any Inscribed Stock mentioned in such order, not being stock for which a certificate to bearer has been issued, and it shall be in the discretion of such Judge to make or refuse any such order, and to annex thereto any terms or conditions he may think fit, and to discharge such order when granted, with or without costs, and generally to act in the premises in such manner as in his opinion the justice of the case requires; and the Registrar, without being made a party to the proceedings, upon being served with such order or an office copy thereof shall obey the same.
+
+The Registrar shall, on being so served, make an entry of such order in the prescribed form in the register.
