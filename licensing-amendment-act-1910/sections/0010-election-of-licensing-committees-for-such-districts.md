@@ -1,0 +1,3 @@
+# Section 10: Election of Licensing Committees for such districts.
+
+On the coming into force of a determination in favour of the restoration of licenses in any district, a Licensing Committee shall thereupon be constituted for the district in accordance with the principal Act, save that the first election of the elective members of the Committee shall take place on a day appointed by the Governor in that behalf by notice in the *Gazette;* and all succeeding periodical elections shall take place on the second Tuesday in March in the same year in which elections of Licensing Committees take place in accordance with the principal Act.

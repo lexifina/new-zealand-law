@@ -1,0 +1,10 @@
+# Section 32: Minister’s notice under section 16 or section 24 final.
+
+- **((1.))** Any notice or amended notice, as the case may be, published by the Minister under the provisions of section sixteen or of section twenty-four hereof shall be final and conclusive for all purposes, and the result of the poll as stated therein shall not be questioned in any proceedings whatsoever.
+
+- **((2.))** A determination or order of any Court under section thirty-three of the principal Act shall not affect the validity or the result of the poll in respect to national prohibition.
+
+- **((3.))** If the Attorney-General, within fourteen days after the publication of the *Gazette* notice provided in sections sixteen or twenty-four hereof, certifies that he is satisfied that a *prima facie* case has been established that irregularities within the meaning of paragraph (c) of section thirty-five of the principal Act have been committed in connection with such poll, which might have materially affected the result of the poll, then nothing in this section shall preclude the right provided for by section thirty of the principal Act to demand an inquiry as to the conduct of the poll, and the Court shall, on such inquiry, have all the powers conferred by sections thirty to thirty-six of the principal Act, and the period of fourteen days mentioned in the said section thirty shall, if the Attorney-General so certifies, be extended to twenty-eight days, provided that the inquiry shall be limited to irregularities under the said paragraph (c) of section thirty-five.
+
+- **((4.))** Whenever a licensing poll is declared void under this section a fresh poll shall be taken on a day to be fixed by the Minister, and in the manner prescribed by the principal Act as amended by this Act, and the determination of the electors at such fresh poll shall take effect and come into force as if the said poll were an ordinary licensing poll.
+  At any such poll the same roll of electors shall be used as was used at the voided poll.

@@ -1,0 +1,3 @@
+# Section 5: Provisions where proposal for no-license not carried.
+
+If the proposal that no licenses shall be granted in the district is not carried, the number of licenses of each description subsisting at the date of the poll shall continue as they are until such proposal or determination is superseded by the coming into force of a subsequent determination that no licenses shall be granted in the district; subject nevertheless to the power of the Licensing Committee to refuse to renew licenses objected to under section one hundred and nine of the principal Act, and subject also to the provisions of that Act relating to the forfeiture or increase of licenses.

@@ -1,0 +1,3 @@
+# Section 13: Certain districts are no-license districts.
+
+The licensing districts of Clutha, Mataura, Invercargill, Ashburton, Oamaru, Grey Lynn, Bruce, Wellington Suburbs, Wellington South, Masterton, Ohinemuri, and Eden, as the said districts respectively are now constituted, are and shall for all purposes be deemed to be and to have been from the date of the taking of the last licensing poll no-license districts, the electors whereof have duly determined in manner prescribed by the principal Act that no licenses be granted therein; and the provisions of sections six and seven of this Act shall apply to each of the said districts.

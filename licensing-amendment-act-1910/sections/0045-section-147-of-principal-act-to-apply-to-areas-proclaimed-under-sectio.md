@@ -1,0 +1,3 @@
+# Section 45: Section 147 of principal Act to apply to areas proclaimed under section 272 thereof.
+
+The provisions of section one hundred and forty-seven of the principal Act shall apply within all areas proclaimed in pursuance of section two hundred and seventy-two of that Act, or in pursuance of any former Act, in the same manner as if such proclaimed areas were districts in which, by reason of the determination of the electors at a licensing poll, no licenses exist, and those provisions shall be construed as being supplementary to and not as being in abrogation of the provisions of section two hundred and seventy-three of the principal Act.

@@ -1,0 +1,3 @@
+# Section 39: Warrant to search suspected premises.
+
+Any Justice of the Peace, if satisfied by information on oath that there is reasonable ground to suspect that any premises are kept or used as a place of resort for the consumption of liquor in breach of section thirty-seven hereof or for any of the purposes mentioned in section thirty-eight hereof, may, in his discretion, grant a warrant under his hand, by virtue whereof it shall be lawful for any constable named in that warrant, at any time or times by day or night within one month thereafter, to enter, with or without such assistants as he may deem requisite, and by force if need be, the premises named in the warrant and every part thereof and examine the same.
