@@ -1,0 +1,3 @@
+# Section 9: In case of dispute as as to whom Crown Grant should be delivered it may be deposited.
+
+When any dispute shall arise as to the person to whom any Crown Grant of land ought to be delivered it shall be lawful for the officer for the time being having the custody thereof upon payment by any person of all the fees payable in respect thereof and for the registration and deposit thereof to cause the same to be registered in the proper registration office and afterwards to deposit the same for safe custody and reference under The Deeds Registration Act 1868 and such officer and every other person shall be thereby indemnified against all actions suits claims and demands in respect of such grant.

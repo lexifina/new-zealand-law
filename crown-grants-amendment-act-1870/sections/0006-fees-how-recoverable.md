@@ -1,0 +1,3 @@
+# Section 6: Fees how recoverable.
+
+The said fees shall be recoverable by the Receiver of Land Revenue for the Province or County in which the land comprised in the grant shall be situate and not by the Commissioner of Crown Lands and shall be recoverable upon complaint in a summary way before a Resident Magistrate or any two Justices of the Peace The complaint may be in the form in the Second Schedule hereto The Resident Magistrate or Justices hearing any complaint under this Act shall have the same powers and jurisdiction in all respects as in the case of complaints made under The Justices of the Peace Act 1866.
