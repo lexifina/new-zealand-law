@@ -1,0 +1,3 @@
+# Section 5: How deposits may be withdrawn.
+
+On demand of the depositor or party legally authorized to claim on account of a depositor made upon the Chief Postmaster of the Province in which the depositor’s account is kept in such form as the said regulations shall prescribe for repayment of any deposit or part thereof the authority of the said Chief Postmaster for such repayment shall be transmitted to the depositor forthwith and the depositor shall be absolutely entitled to payment of any sum or sums that may be due to him within one week at furthest after the lapse of the time when such warrant for payment could by ordinary post be received by the depositor at the post office named in his demand.
