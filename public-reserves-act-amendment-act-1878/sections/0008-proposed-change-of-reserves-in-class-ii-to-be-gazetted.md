@@ -1,0 +1,5 @@
+# Section 8: Proposed change of reserves in Class II. to be gazetted.
+
+In the case of any public reserve now or hereafter vested in Her Majesty or the Governor for any of the purposes named in Part II. of the Schedule hereto, whether the same be granted or not, and in the case of any reserve made under the authority of section one hundred and forty-four of The Land Act, 1877: if it shall, in the opinion of the Governor, be expedient to change the purpose of such reserve or any part thereof, from the purpose or presumed purpose for which it was set apart, to any other purpose; or if it shall, in the opinion of the Governor, be expedient to exchange any of the land comprised in such reserve for other land of equal value, to be dedicated to one or more of the purposes named in the said Part II.:
+
+The Governor may, by notice published in the *Gazette*, declare his intention to make such change, exchange, or dedication, as the case may be, and, in such notice, declare the manner and terms in which the same is intended to be so made.

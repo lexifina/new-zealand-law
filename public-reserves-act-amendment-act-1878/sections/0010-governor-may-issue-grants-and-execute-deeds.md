@@ -1,0 +1,3 @@
+# Section 10: Governor may issue-grants and execute deeds.
+
+For the purpose of giving full effect to any Order in Council as hereinbefore provided, the Governor may issue such grants, and execute such deeds, assurances, and instruments, as the circumstances of each case may require, and may antevest the legal estate as he may think necessary or advisable; and any instrument signed by the Governor, and purporting to change, exchange, or dedicate any reserve, or part thereof, in pursuance of any such Order in Council, shall be conclusive evidence that all provisions relating to such changing, exchanging, or dedication have been complied with, and that such change, exchange, or dedication is duly and lawfully made.
