@@ -1,0 +1,5 @@
+# Section 41: Provision regarding certain agreements made in regard to Waiteti No. 2 Block, Sections 1b and 2a.
+
+In order to give effect to portions of the report of the Commission (as defined in the Native Land Settlement Act, 1907) set forth in parliamentary paper G.-1n, session 1908, in respect of an agreement purporting to be made between the Native proprietors of Waiteti No. 2 Block (Sections 1b and 2a) and the Rotorua Timber Company, and of an agreement between the Native proprietors of Rotoma and Tautara Blocks and Hone Mariana, Kinihori Te Hira, and Pera Mariana, the Governor may authorise the President of the Waiariki Maori Land Board on behalf of such proprietors respectively to execute such agreements, with any modifications he may deem necessary; and upon such execution such agreements shall be deemed to be instruments of alienation duly approved and valid within the meaning of section twenty-six of the Maori Land Claims Adjustment and Laws Amendment Act, 1907:
+
+Provided that the said Hone Mariana, Kinihori Te Hira, and Pera Mariana shall not transfer their rights under the said agreement without the consent of the Governor.

@@ -1,0 +1,7 @@
+# Section 38: Powers to Wellington Education Board to acquire land in Township of Parata.
+
+Whereas the Education Board of the District of Wellington (hereinafter referred to as the said Board) is desirous of acquiring for the purposes of a public school all that parcel of land containing two acres one rood thirty-six perches, and situate in and being the Sections 18, 19, and 23 of Block IV on the plan of the Township of Parata:
+And whereas, pursuant to the provisions of the Native Townships Act, 1895, such land is vested in His Majesty the King in trust for the Native owners according to their relative shares or interest therein:
+Be it therefore enacted as follows:—
+
+His Majesty the King may grant the said piece of land in fee-simple to the said Board as a site for a public school and teacher’s dwelling; and the District Land Registrar of the Land District of Wellington shall recall, amend, or cancel, as the case may require, any certificate of title heretofore issued by him in respect of the said land in accordance with the provisions of the Native Townships Act, 1895; and every person, whether Native or European, hereby deprived of any estate or interest in the said land is hereby declared entitled to receive compensation for the same from the said Board, and the amount of such compensation shall be determined in manner provided by Part IV of the Public Works Act, 1908, as if the said land had been Native land taken for public works.

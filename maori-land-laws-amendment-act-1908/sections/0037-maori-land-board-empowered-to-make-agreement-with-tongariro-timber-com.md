@@ -1,0 +1,29 @@
+# Section 37: Maori Land Board empowered to make agreement with Tongariro Timber Company.
+
+Whereas in the year nineteen hundred and six a certain memorandum of agreement was entered into between a majority of the Native owners of certain blocks of land situated in the Taupo West County of the one part, and the Tongariro Timber Company (Limited) (hereinafter referred to as the company) of the other part, whereby the said owners purported to grant to the company the right of cutting and removing the timber on the said lands and certain other rights incidental or subsidiary thereto:
+And whereas the said agreement has been referred for report to the Maniopoto-Tuwharetoa District Maori Land Board in pursuance of section twenty-six of the Maori Land Claims Adjustment and Laws Amendment Act, 1907:
+And whereas the said Board has approved of the said agreement, subject, however, to certain modifications specified by the Board being made therein:
+And whereas the said agreement has been further referred by the Native Minister to the Commissioners holding office as recited in the Preamble to the Native Land Settlement Act, 1907, and has been approved by the said Commissioners, subject, however, to certain further modifications specified by them being made therein:
+And whereas the said agreement and the said recommendations of the Commissioners are set forth in parliamentary paper G.-1t, of the year nineteen hundred and eight:
+And whereas it is desired by the said Native owners and by the company that the said agreement, modified as aforesaid, should be given the force of law, and that provisions in that behalf should be made as hereinafter appearing:
+Be it therefore enacted:—
+
+- **((1.))** The Maniopoto-Tuwharetoa District Maori Land Board is hereby authorised and empowered to enter into and to execute in its own name, on behalf of all the Native owners of the lands described in the schedule to the hereinbefore-recited agreement (as set forth in the said parliamentary paper) or affected by the Order in Council hereinafter referred to, an agreement with the said Tongariro Timber Company (Limited) respecting the lands aforesaid.
+
+- **((2.))** The agreement so to be made shall incorporate the terms and provisions of the hereinbefore-recited agreement, with such modifications, additions, or omissions as may be approved by the said Commissioners.
+
+- **((3.))** The agreement so to be made shall have no effect or operation until and unless it is approved by the said Commissioners by writing under their hands.
+
+- **((4.))** On such approval being so given, the agreement so approved shall, notwithstanding the provisions of any Act to the contrary, be deemed to be valid and effectual for all purposes, and shall take effect according to the tenor thereof in the same manner in all respects as if it had been duly made and executed by the said Board as the lawfully authorised agent in that behalf of all the Native owners of the said lands, and as if all the said owners had been fully competent to make or authorise the making of the same.
+
+- **((5.))** The agreement so approved shall be deemed to be in substitution for and in discharge of the agreement hereinbefore recited.
+
+- **((6.))** On a copy of the agreement so made and approved being deposited with the District Land Registrar of the district in which the said lands are situated he may, without further authority than this Act, and notwithstanding anything to the contrary in the Land Transfer Act, 1908, register the said agreement in such manner as he thinks fit against the titles to the lands affected thereby, and the registration of the agreement shall have the same effect in conferring priority of title as against any unregistered right, title, or interest as if it were the registration of a transfer or other disposition of the legal estate in the land.
+
+- **((7.))** The agreement so made and approved may be at any time and from time to time thereafter modified by mutual agreement between the company and the said Board in such manner as the Board thinks fit, and all the provisions of this section with respect to the original agreement so approved shall extend and apply to any such modification thereof, save that the approval of the Native Minister shall in respect of any such modification be substituted for the approval of the said Commissioners.
+
+- **((8.))** The Order in Council made on the twenty-second day of January, nineteen hundred and eight, under section four of the Native Land Laws Amendment Act, 1895, and published in the *Gazette* of the thirtieth day of January, nineteen hundred and eight, on pages 363, 364, and 365 thereof, is hereby declared to be and to have been valid and effectual for all purposes, and the provisions thereof shall have full effect accordingly.
+
+- **((9.))** For the purpose of carrying into effect the said Order in Council or any agreement executed in accordance with the foregoing provisions of this section, the said Board may from time to time, in its own name and on behalf of the Native owners thereof, execute a transfer to the company of any part or parts of the lands aforesaid or of the lands affected by the said Order in Council, and every such transfer shall, notwithstanding the provisions of any Act to the contrary, be effectual to vest the lands comprised therein in the company for an estate in fee-simple free from any right, title, estate, or interest of the Native owners therein or thereto.
+
+- **((10.))** Notwithstanding anything contained in any other Act, no further or other authority, declaration, proceeding, or qualification whatever shall be necessary for enabling the said Board or the company to enter into the said agreement, or the Board to transfer or the company to acquire any such land, and the District Land Registrar shall register all such transfers accordingly.

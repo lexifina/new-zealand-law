@@ -1,0 +1,5 @@
+# Section 28: Extension of time for making application under section 26 of Maori Land Claims Adjustment and Laws Amendment Act, 1907.
+
+Notwithstanding anything to the contrary in section twenty-six of the Maori Land Claims Adjustment and Laws Amendment Act, 1907, an application under that section may be made to a Maori Land Board at any time within six months after the passing of this Act, and the provisions of that section shall apply to any such application accordingly:
+
+Provided always that the Board may, in its discretion, rehear any application properly made under section twenty-six of the Maori Land Claims Adjustment and Laws Amendment Act, 1907, or under this section; and upon such rehearing the Board may report in accordance with section twenty-six or this section, as the case may be, as to any such application so far as the same may not have been given effect to by Order in Council, and thereupon the Minister may, and the Governor in Council may (if he or they think proper so to do), exercise in respect of the same all and singular the powers exercisable in respect of the original application or such part thereof as aforesaid.
