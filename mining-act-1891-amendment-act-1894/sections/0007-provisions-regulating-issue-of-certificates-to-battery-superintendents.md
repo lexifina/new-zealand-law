@@ -1,0 +1,7 @@
+# Section 7: Provisions regulating issue of certificates to battery superintendents.
+
+- **((1.))** Any person of good repute who for a period of twelve months has been in actual and continuous charge of the machinery and appliances of any mine in which for that period cyanide of potassium has been continuously used in the treatment of ore for the extraction of gold or silver may, on application to the Board of Examiners not later than the first day of January, one thousand eight hundred and ninety-five, receive a battery superintendent’s certificate without undergoing examination, provided be pays a fee of one pound, and satisfies the Board that he has been in such continuous charge as aforesaid.
+
+- **((2.))** After the first day of January, one thousand eight hundred and ninety-five, any person who seeks to obtain a battery superintendent’s certificate shall apply in writing to the Secretary of the Board of Examiners to be examined as to his competency, and on passing such examination to the satisfaction of the Board he shall be entitled to such certificate as aforesaid.
+
+- **((3.))** The provisions of sections three hundred and eighteen and three hundred and nineteen of the principal Act, as to the disqualification of mine managers, and as to the penalties in case of their acting without certificates or in case of any person employing them when disqualified or without certificates, and as to production of certificates to Inspectors, are incorporated herewith, and shall apply to every person acting in the capacity of battery superintendent.
