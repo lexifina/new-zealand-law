@@ -1,0 +1,8 @@
+# Survey Amendment Act 1988
+
+- Act 1988 No 33
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Surveyor-General](sections/0002-surveyor-general.md)
