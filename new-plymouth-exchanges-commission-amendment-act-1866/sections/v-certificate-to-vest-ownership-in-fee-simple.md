@@ -1,0 +1,3 @@
+# Section V: Certificate to vest ownership in fee-simple.
+
+Every such certificate shall for the purpose of completing the exchange so agreed or arranged vest and be deemed and taken to vest in the person therein certified to be the owner of the land for an estate of inheritance in fee simple subject to a contract to exchange such land with the Superintendent of Taranaki for such other land being part of the public reserves of the Town of New Plymouth or land by such exchanges as aforesaid arranged to be taken for the same as shall also be described in such certificate and every such certificate shall contain or have indorsed thereon plans of the land to be exchanged.
