@@ -1,0 +1,3 @@
+# Section 131: Provision when fines, &c., are collected by stamps.
+
+Whenever any fines or penalties which ought to be paid over to the Borough Fund are by law required to be paid in stamps, and have been so paid, the Clerk or other proper officer aforesaid shall certify to the Colonial Treasurer the amount of the same, that they have been so paid, and the name of the borough entitled to receive the same; and thereupon the Colonial Treasurer, without the necessity of any appropriation by Parliament, shall pay the amount of such fines or penalties out of the Consolidated Fund to the Borough Fund of the said borough.

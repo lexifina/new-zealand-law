@@ -1,0 +1,3 @@
+# Section 136: Annual estimates.
+
+Before making any such rate the Council shall cause an estimate to be prepared of the proposed expenditure of the Council during the period for which the rate is to be made, showing any sums already available for such purpose, the additional sum required, the total rateable value of the property on the valuation roll, and the rate thereon necessary to raise the money required; and such estimate, being approved by the Council, shall be publicly notified in the borough one week before making the proposed rate.

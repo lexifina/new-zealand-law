@@ -1,0 +1,3 @@
+# Section 141: Separate rates may be levied for works in part of borough.
+
+Where it appears that any work which the Council is authorized to execute is for the special benefit of any particular portion of the borough, the Council may, for defraying the expenses incurred in executing such work, by special order distinctly defining such portion, make and levy a separate rate on such part of the borough, and such separate rate may be an annual recurring rate until such work or improvement is paid for; but the total amount of all such separate rates made for any one year in any part of the borough shall not exceed one shilling in the pound.

@@ -1,0 +1,7 @@
+# Section 207: Sinking Fund Commissioners deemed to be corporate bodies.
+
+All Commissioners of Sinking Funds appointed under the last-preceding section, or the Acts or Ordinances hereby repealed, or under any Act or Ordinance repealed by any of such Acts or Ordinances, shall be and be deemed to have been, from the time of their appointment, bodies corporate with perpetual succession and a common seal, and power to do and suffer all things which bodies corporate may do and suffer, and with authority for any two of such Commissioners to exercise the functions of the corporate body.
+
+The Trustees for the Sinking Bunds of the Borough of the City of Dunedin appointed under The Otago Municipal Corporations Ordinance, 1865, shall be deemed to have been, from the time of their original appointment, a body corporate appointed under the provisions of this section, under the name of The Dunedin City Sinking Fund Commissioners, and in their corporate capacity shall be the Commissioners for the sinking funds created under The City of Dunedin Loans Consolidation Act, 1877, and under any other Act or Ordinance creating a sinking fund for any other loans raised by the said city.
+
+All vacancies arising in the office of any Commissioner or Trustee of Sinking Funds under this Act, or under any Act repealed by this Act, or under Act or Ordinance in this section before mentioned, shall be filled up as they arise by new appointments to be made by the Council, anything contained in any Act whatever heretofore in force to the contrary notwithstanding.

@@ -1,0 +1,3 @@
+# Section 167: To be audited and published.
+
+The Auditor or an Audit officer authorized by him shall forthwith attend at the office of the Council, and shall examine the said half-yearly abstracts, and shall compare them with the Treasurer’s books, and with the hank pass-books, bank receipts given to Collectors, vouchers and other documents explaining and supporting the same; and the Auditor shall, within fifteen days after receiving any such half-yearly balance-sheet, or as soon as thereafter may be possible, certify to the same, either wholly or with such exceptions as he may think fit, and return it to the Treasurer, who shall forthwith lay the same before the Council.

@@ -1,0 +1,3 @@
+# Section 44: When road or town district incorporated in borough, Auditor-General shall award amount of debts payable by Corporation.
+
+In any case in which a road district or town district shall have been or shall he incorporated in one or more boroughs, all persons to whom the Road or Town Board and ratepayers of such road district or town district are or shall be indebted may lodge particulars of their debts with the Controller and Auditor-General, or such other person as the Governor may appoint, who shall hold an inquiry and shall make an award as to the amount of such debts payable by the Corporations of such boroughs respectively, and which award shall be final, and shall have the effect of an award under section thirty-eight.

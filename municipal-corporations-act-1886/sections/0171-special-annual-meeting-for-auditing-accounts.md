@@ -1,0 +1,3 @@
+# Section 171: Special annual meeting for auditing accounts.
+
+Upon the fourth Tuesday in May in each year, the Council shall hold a special meeting for considering such balance-sheet and statements, and the report of the Auditor; and, if they think that such balance-sheet fails to show fully and truly all the dealings with the borough funds, may make such alterations therein, not being contrary to the report of the Auditor or to the provisions of this Act, as they think fit, and shall finally settle the same; and the Mayor shall sign the balance-sheet so settled, which, when so signed, shall he deemed to be the true accounts of the borough for all purposes.

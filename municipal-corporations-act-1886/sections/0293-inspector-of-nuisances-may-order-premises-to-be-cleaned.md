@@ -1,0 +1,3 @@
+# Section 293: Inspector of Nuisances may order premises to be cleaned.
+
+By an order in writing under the hand of the Mayor, or of any Justice of the Peace, if the matter is urgent and the Mayor is absent or cannot act, the Inspector of Nuisances may direct the owner of any private street or right-of-way, or the owner or occupier of any land or buildings within the borough, within a time stated in such order, effectually to clean and purify the same or any part thereof or any premises attached thereto, or to abate any nuisance thereon, and the said Inspector shall report his proceedings under such order to the Council at its next ordinary meeting.

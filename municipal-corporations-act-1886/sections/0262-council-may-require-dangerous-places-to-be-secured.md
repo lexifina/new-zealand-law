@@ -1,0 +1,3 @@
+# Section 262: Council may require dangerous places to be secured.
+
+The Council may, by an order in writing, require the owner or occupier of any land upon which there is any hole, well, excavation, or other place dangerous to persons passing along any street or public place or private street in the borough, forthwith to fill in, cover, or enclose the same; and, if such order is not obeyed to the satisfaction of the Council within twenty-four hours from the service thereof, the Council may fill in, cover, or enclose such dangerous place as it thinks fit, and may recover the cost of so doing from such owner or occupier.

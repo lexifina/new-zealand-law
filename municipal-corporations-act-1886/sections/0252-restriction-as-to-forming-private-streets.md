@@ -1,0 +1,3 @@
+# Section 252: Restriction as to forming private streets.
+
+No person shall lay out or make any private street, or grant or reserve a right-of-way in any borough, except by permission of the Council; and, subject to the provision hereinbefore contained as to minimum of width in the case of private streets, the Council may impose upon the person laying out or desiring to lay out such private street, or granting or reserving such right-of-way, such conditions as to width, entrances, course, formation of footways, cost of formation, and otherwise in all respects whatsoever as the Council shall think fit.

@@ -1,0 +1,3 @@
+# Section 35: Foreshore may be added to a borough, and included in wards.
+
+The Governor may at any time, by Proclamation, upon the petition publicly notified of the Mayor and Council of a borough, alter the boundaries of a borough so as to include therein any part of the foreshore, or any land reclaimed from the sea adjacent to such borough, or any land which ought reasonably to be included in the borough; and, in the Proclamation making such alteration, may declare that the land proposed to be included within such borough shall be added to a particular ward thereof, or may declare what portions of such land shall he added to any of the wards of the borough respectively.

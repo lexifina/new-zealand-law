@@ -1,0 +1,5 @@
+# Section 73: When borough extended, new burgess rolls to be made.
+
+Whenever any adjoining district is incorporated into a borough under section thirty-two the Town Clerk shall forthwith make up from the burgess roll or rolls in force in such borough, or any ward thereof, and from the ratepayers’ roll in force in any such district, a new burgess roll for the borough or ward as the case may be, and shall place on the roll for such borough or ward the name of each burgess or ratepayer who appears from such rolls respectively to be entitled to vote therein, and shall assign to each such person the number of votes to which, under this Act, he is entitled in respect of his property situated in such borough or ward, or in the part of the district incorporated therein as aforesaid.
+
+The expression ratepayers’ roll shall mean the roll in force in the district the whole or part of which has been so incorporated as aforesaid, and upon which the ratepayers in such district would be entitled to vote for the election of members of the local governing body having control of the roads or streets therein, by whatever name the same may be designated.

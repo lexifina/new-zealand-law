@@ -1,0 +1,3 @@
+# Section 16: In certain cases Governor may validate proceedings.
+
+In any case in which by any misadventure or accident anything is at any time not done or cannot be done at the time required by this Act, or is done after such time, or is otherwise irregularly done in matter of form, the Governor may, by Order in Council, gazetted and publicly notified, from time to time make provision for any such case, and may at any time before or after the time within which anything is required to be done, extend such time, or may validate anything so done after the time required, or so irregularly done in matter of form, so that the true intent and purpose of this Act may have effect.
