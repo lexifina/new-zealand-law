@@ -1,0 +1,5 @@
+# Section 21: Jury process.
+
+### Seventh Schedule.
+
+Whenever common jurors are required for the trial of issues civil or criminal or for the assessment of damages in the Supreme Court or for the trial of criminal issues in any District Court or Court of Sessions of the Peace it shall be the duty of the Registrar clerk or other proper officer of such Courts respectively at which any such trial or inquiry by jury is to be held to issue a precept to the Sheriff of the sheriff’s district within which such trial is to be held under their respective hands commanding him to summon a sufficient number of jurors to attend and serve on such trial which precept shall be in the form contained in the seventh Schedule to this Act or to the like effect and every such precept shall be delivered to the Sheriff or other person to whom the same is directed fourteen days before the same is returnable and shall command the Sheriff to summon not less than thirty-six men or if such issue is to be tried or such assessment of damages is to be made at a Minor Jury Sittings then the number of men to be summoned shall be not less than twelve.

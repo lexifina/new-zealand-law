@@ -1,0 +1,3 @@
+# Section 66: Jury lists for District Courts.
+
+The Sheriff of every district shall cause to be delivered to the Clerk of each District Court in his sheriff’s district a list of persons qualified and liable under the provisions hereinbefore contained to serve as jurors under this Act before the twenty-first day of May in every year each list containing only the names of persons residing within the jurisdiction of such District Court for which list the said Sheriff shall be entitled to receive out of the Consolidated Fund a fee after the rate of four pence for every folio of seventy-two words and such list shall be the jury list within the meaning of the sixty-fourth section of The District Courts Act 1858.

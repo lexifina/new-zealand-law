@@ -1,0 +1,3 @@
+# Section 5: Disqualifications.
+
+No man not being a natural-born or naturalized subject of the Queen and no man who shall have been attainted of any treason or felony or convicted of any crime that is infamous unless he shall have obtained a free pardon thereof or who shall have become bankrupt or insolvent and shall not have obtained his discharge in due course of law or who shall be of bad fame or repute shall be qualified to serve on any jury in any Court or on any occasion whatsoever and no Justice shall be summoned or impanelled as a juror to serve at any general or other Sessions of the Peace.

@@ -1,0 +1,3 @@
+# Section 42: Crown inquests not to remain untaken.
+
+In all inquests to be taken before any Court wherein the Queen is a party howsoever it be notwithstanding it be alleged by them that sue for the Queen that the jurors of those inquests or some of them be not indifferent for the Queen yet such inquests shall not remain untaken for that cause but if they that sue for the Queen will challenge any of those jurors they shall assign of their challenge a cause certain and the truth of the same challenge shall be inquired of according to the custom of the Court and it shall be proceeded to the taking of the same inquisitions as it shall be found if the challenges be true or not after the discretion of the Court.

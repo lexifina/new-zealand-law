@@ -1,0 +1,3 @@
+# Section 6: Second Schedule. Exemptions.
+
+All persons named or otherwise designated in the second Schedule of this Act shall be and are hereby absolutely freed and exempted from being summoned and from serving upon any juries whatsoever and such persons shall not be inserted in the lists to be prepared as hereinafter described Provided always that the names of such persons as are Members of a Provincial Council or are Volunteers (except such as are exempted under The Militia Act 1865) and Militiamen shall be inserted in such lists but such persons shall not be summoned when the Provincial Council is in Session or when such Volunteers or Militiamen are on actual service.
