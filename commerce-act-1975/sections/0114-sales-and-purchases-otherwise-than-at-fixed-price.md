@@ -1,0 +1,11 @@
+# Section 114: Sales and purchases otherwise than at fixed price
+
+- **((1))** While a price order or a special approval in respect of any goods or services remains in force every person who, whether as principal or agent, and whether by himself or his agent, sells or agrees or offers to sell any goods or services to which the order or approval relates for a price that is not in conformity with the order or approval commits an offence against this Act.
+
+- **((2))** While a price order or a special approval in respect of any goods or services remains in force every person who, whether as principal or agent, and whether by himself or his agent, sells any goods or services to which the order or approval relates and thereafter demands for any such goods or services a price that is not in conformity with the order or approval commits an offence against this Act.
+
+- **((3))** While a price order or a special approval in respect of any goods or services remains in force every person who, whether as buyer or seller or otherwise howsoever, is party to any device, plan, or scheme for the purchase or sale of any goods to which the order or approval relates at a price that is not in conformity with the order or approval commits an offence against this Act.
+
+- **((4))** For the purposes of this section, the price of any goods or services, shall be deemed to be not in conformity with an order or approval if there has been any variation in the nature, quality, or quantity of the goods or services (in relation to any other goods or services which the seller was selling at the maximum price so fixed or approved under this Part of this Act) or of the terms of sale of the goods or services (in relation to the terms of sale of any other goods or services which the seller was selling at the maximum price so fixed or approved under this Part of this Act), being a variation that is disadvantageous to the purchaser of the goods or services, without any proportionate reduction in price.
+
+- **((5))** The foregoing provisions of this section shall, with the necessary modifications, apply with respect to the sale or offer for sale, at a price in excess of the appropriate maximum price, of any goods and services if at the time of the sale or offer the maximum price was determined by section 84 of this Act.

@@ -1,0 +1,3 @@
+# Section 125: Failure to give evidence
+
+Every person commits an offence against this Act who, having been summoned to appear before the Commission for the purposes of any inquiry, refuses or wilfully neglects to appear before the Commission in pursuance of the summons, or to take an oath or make an affirmation as a witness, or to answer any question put to him concerning the subject-matter of the inquiry, or to produce to the Commission any book or document or other written information that he is required to produce, or deceives or attempts to deceive or knowingly misleads the Commission on any evidence given or otherwise proffered.

@@ -1,0 +1,3 @@
+# Section 112: Freight charges
+
+Where the seller of any goods has been authorised by the Secretary or the Commission, in or for the purposes of any price order or special approval, to take any freight charges into account in ascertaining the selling price or the maximum selling price of any goods, the maximum amount that may be taken into account in respect of such charges shall, in case of dispute, be provisionally fixed by the Secretary or Commission, as the case may require, and in any proceedings in which the amount of such freight charges is in issue the burden of proving that the actual freight charges exceeded the amount provisionally fixed shall be on the defendant.
