@@ -1,0 +1,3 @@
+# Section 37: Power to enter other premises
+
+Any Magistrate or Justice, or any Registrar (not being a constable), may issue a search warrant, in the form set out in the Second Schedule to this Act, if, on an application in writing made on oath, he is satisfied that there is reasonable ground for believing that any premises (other than premises in respect of which a licence is in force under this Act) are being used for the purposes of a massage parlour in contravention of section 5 of this Act; and the provisions of subsections (2) to (8) of section 198 and section 199 of the Summary Proceedings Act 1957, so far as they are applicable and subject to any necessary modifications, shall apply accordingly.
