@@ -1,0 +1,3 @@
+# Section 17: Validating certain expenditure incurred by Lower Hutt City Council
+
+The expenditure by the Lower Hutt City Council, during the financial year ended on the thirty-first day of March, nineteen hundred and sixty-six, of the sum of one thousand six hundred and twenty-nine pounds thirteen shillings and one penny, and, during the financial year ending on the thirty-first day of March, nineteen hundred and sixty-seven, of the sum of one thousand four hundred and thirty-six pounds four shillings and fourpence, in connection with the celebration of the seventy-fifth anniversary of the city, is hereby validated and declared to have been lawfully incurred.
