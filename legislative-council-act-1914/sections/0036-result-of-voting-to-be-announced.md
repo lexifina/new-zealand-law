@@ -1,0 +1,3 @@
+# Section 36: Result of voting to be announced.
+
+Immediately after ascertaining the number of first-preference votes recorded for each candidate the Deputy Returning Officer shall announce the result at the polling-booth at which he presides, and shall transmit the result by telegraph or other expeditious means to the Assistant Returning Officer of the electoral district, who, on receipt of all such returns, shall ascertain therefrom the total number of first-preference votes received by each candidate within the electoral district, and transmit the result by telegraph or other expeditious means to the Returning Officer of the electoral division.

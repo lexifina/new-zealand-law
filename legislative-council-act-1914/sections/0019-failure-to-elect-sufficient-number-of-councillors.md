@@ -1,0 +1,3 @@
+# Section 19: Failure to elect sufficient number of Councillors.
+
+If at any election under this Act the number of candidates for any electoral division does not equal the number to be elected for that division, the Council shall, within twenty-one days from the day when it is next in session after such election, choose by ballot of all the members of the Council then present such number of persons qualified to be elected members of the Council as provided by section eighteen hereof as will, with the candidates elected, make up the number required, and such persons so chosen by the Council shall be and continue members of the Council for the same period as the candidates who were declared elected at such election after nomination.
