@@ -1,0 +1,3 @@
+# Section 7: Declaration to be made only on application by a party to the contract or his duly authorized agent.
+
+The power conferred by this Act upon the Attorney-General of declaring a contract to be an enemy contract shall be exercised only on the application of a party to that contract or of his agent duly authorized in that behalf; but no declaration made by the Attorney-General under this Act shall be questioned in any Court or in any proceedings on the ground that an application therefor was not duly made in accordance with this section, and every such declaration shall for all purposes be deemed to have been made with due authority accordingly.
