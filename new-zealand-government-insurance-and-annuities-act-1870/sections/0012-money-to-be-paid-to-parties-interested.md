@@ -1,0 +1,3 @@
+# Section 12: Money to be paid to parties interested.
+
+Upon death of the person whose life is insured or upon the falling due of the payment insured the insurance money due upon the policy or contract shall be payable according to the terms of the policy or of the declaration as aforesaid as the case may be and to the extent of two thousand pounds the same shall be free from the claims of any creditor or creditors whomsoever and to be exempt from any law now or hereafter in force relating to bankruptcy This section applies only to insurances under the eighth ninth tenth and eleventh sections of this Act.

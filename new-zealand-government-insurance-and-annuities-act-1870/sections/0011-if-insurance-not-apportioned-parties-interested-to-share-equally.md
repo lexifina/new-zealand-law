@@ -1,0 +1,3 @@
+# Section 11: If insurance not apportioned parties interested to share equally.
+
+When no apportionment is made in any contract or policy or declaration as aforesaid all parties interested in the said Insurance shall be held to share equally in the same and when it is stated in such policy or declaration that the Insurance is for the benefit of the wife and children generally or of the children generally without specifying their names then the word children shall be held to mean all the children of the person whose life is insured living at the time of his death whether by any other marriage or not.
