@@ -1,0 +1,3 @@
+# Section 4: Administration of Act
+
+Subject to the control of the Minister, the Secretary for Internal Affairs is responsible for the administration of this Act.

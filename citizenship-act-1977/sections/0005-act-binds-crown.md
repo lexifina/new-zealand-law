@@ -1,0 +1,3 @@
+# Section 5: Act binds Crown
+
+This Act binds the Crown.
