@@ -1,0 +1,3 @@
+# Section 12: Representation of new beneficiaries by members of Trust Boards
+
+Pending provision by regulations under the Maori Trust Boards Act 1955 for varying the number of members of the Tuhoe-Waikaremoana Maori Trust Board and of the Wairoa-Waikaremoana Maori Trust Board and for varying the provision for the representation of the beneficiaries of those Boards to allow for the representation of the new beneficiaries added by this Act, the Governor-General may in respect of each of the Boards referred to appoint 3 persons to be additional members of the Board to represent those additional beneficiaries, and those additional members shall hold office as if they had been appointed to the Board following the last election of members of the Board.
