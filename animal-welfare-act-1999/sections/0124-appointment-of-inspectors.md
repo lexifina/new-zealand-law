@@ -1,0 +1,41 @@
+# Section 124: Appointment of inspectors
+
+- **((1))** There may from time to time be appointed under the State Sector Act 1988 suitable persons to be inspectors for the purposes of this Act.
+
+- **((2))** The Minister may from time to time, on the recommendation of an approved organisation, appoint any person to be an inspector for the purposes of this Act.
+
+- **((3))** Every inspector appointed under subsection (2)—
+
+  - **((a))** Must be appointed either—
+
+    - **((i))** For particular purposes of this Act (which particular purposes must be specified in the inspector’s instrument of appointment); or
+
+    - **((ii))** For the general purposes of this Act; and
+
+  - **((b))** Must be appointed either—
+
+    - **((i))** For a particular district or part or parts of New Zealand; or
+
+    - **((ii))** To act generally throughout New Zealand.
+
+- **((4))** The Minister may appoint a person to be an inspector under subsection (2) only where the Minister is satisfied that the person has the experience, technical competence, and other qualifications to undertake the functions of an inspector.
+
+- **((5))** Every member of the police is, by virtue of his or her office, deemed to be an inspector appointed to act generally throughout New Zealand for the general purposes of this Act.
+
+- **((6))** Every inspector appointed under subsection (2)—
+
+  - **((a))** Is appointed for such term, not exceeding 3 years, as the Minister thinks fit, and is eligible for reappointment from time to time:
+
+  - **((b))** May at any time be removed from office by the Minister for incapacity affecting performance of duty, neglect of duty, or misconduct proved to the satisfaction of the Minister:
+
+  - **((c))** May resign his or her office by giving written notice to that effect to the Minister:
+
+  - **((d))** Must on the expiration of the term of his or her appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Minister his or her instrument of appointment.
+
+- **((7))** Without limiting subsection (6)﻿(b), it is declared that where an approved organisation informs the Minister in writing that an inspector who was appointed on the recommendation of that approved organisation is no longer acting for that approved organisation or for an incorporated society affiliated to that approved organisation in that capacity or in the particular district or part or parts of New Zealand for which the inspector was appointed, the Minister may, by written notice to that inspector, invite that inspector to both resign his or her office in accordance with subsection (6)﻿(c) and surrender his or her instrument of appointment in accordance with subsection (6)﻿(d) by a date specified in the notice, and, if that inspector fails to do so by that date, the Minister may revoke that inspector’s appointment.
+
+- **((8))** No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the public service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+
+- **((9))** The Director-General may from time to time establish performance standards and technical standards for inspectors appointed under subsection (1).
+
+- **((10))** Every inspector appointed under subsection (1) or subsection (2) must, when performing his or her functions or duties under this Act or exercising his or her powers under this Act, use his or her best endeavours to comply with, and give effect to, the relevant performance standards or technical standards.
