@@ -1,0 +1,7 @@
+# Section 72: Member of Licensing Committee may sit with Commission in certain cases
+
+- **((1))** Where the Commission holds any public sitting, hearing, or meeting for the purposes of section 24, subsection (3) of section 42, section 47, subsection (2) of section 48, subsection (3) of section 49, or section 75 of this Act, the Licensing Committee for the district within which the locality or place or premises to which the proceedings before the Commission relate may appoint one of its members, other than the Chairman, to sit with the Commission.
+
+- **((2))** Every member so appointed shall, while sitting with the Commission as aforesaid, be deemed for all purposes to be a member of the Commission.
+
+- **((3))** The fact that any such member of the Licensing Committee sits with the Commission in any proceedings to which subsection (1) of this section relates shall be conclusive evidence of his authority to do so; and no acts done by him as a member of the Commission, and no acts done by the Commission while the member is acting as such, shall in any proceedings be questioned on the ground that the occasion for his appointment had not arisen or had ceased, or on the ground that he was a party to any recommendation made by the Licensing Committee to the Commission under subsection (1B) of section 58 of the Licensing Amendment Act 1948 (as inserted by subsection (2) of section 71 of this Act).

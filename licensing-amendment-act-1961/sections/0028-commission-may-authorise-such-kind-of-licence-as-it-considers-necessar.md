@@ -1,0 +1,3 @@
+# Section 28: Commission may authorise such kind of licence as it considers necessary
+
+If on the holding of an inquiry under the foregoing provisions of this Act the Commission is of opinion that the issue of a hotel, tourist house, tavern, or wholesale licence is necessary or desirable, the Commission may, in accordance with the succeeding provisions of this Act, after granting any adjournment of the inquiry that may be necessary to afford all interested persons an opportunity to give evidence or make representations, proceed to authorise the issue of such licence as it considers necessary or desirable, whether or not the licence is of a class that was the subject of the inquiry.

@@ -1,0 +1,3 @@
+# Section 31: Objections
+
+The local authority of any district, or any two or more local authorities of adjoining districts, or any fifty or more electors residing in any such district or districts as aforesaid, may, at any time within thirty days after the first publication of the notice that the Commission intends to invite applications for a hotel or tavern licence in any area in any such district or districts as aforesaid, or within such further time as is allowed by the Commission under subsection (4) of section 30 of this Act, apply in writing to the Commission for the taking of a poll for the purpose of ascertaining whether a majority of the electors residing in that area desire that the licence be not granted in that area.
