@@ -1,0 +1,8 @@
+# Agriculture (Emergency Regulations Confirmation) Act 1973
+
+- Act 1973 No 38
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Regulations confirmed](sections/0002-regulations-confirmed.md)
