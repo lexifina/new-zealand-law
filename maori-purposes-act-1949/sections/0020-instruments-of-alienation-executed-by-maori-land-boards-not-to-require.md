@@ -1,5 +1,7 @@
-# Section 20: Instruments of alienation executed by Maori Land Boards not to require confirmation.
+# Section 20: Instruments of alienation executed by Maori Land Boards not to require confirmation
 
-- **((1))** Notwithstanding anything contained in the principal Act or in any other Act, no instrument of alienation executed by a Maori Land Board, whether the instrument is executed by a Board as agent, or as trustee, or in any other capacity whatsoever, shall require confirmation by the Maori Land Court under Part XIII of the principal Act.
+*[repealed]*
 
-- **((2))** This section shall be deemed to have come into force on the ninth day of December, nineteen hundred and thirty-two.
+## History
+
+- Section 20: repealed, on 1 April 1954, by section 473(1) of the Maori Affairs Act 1953 (1953 No 94).

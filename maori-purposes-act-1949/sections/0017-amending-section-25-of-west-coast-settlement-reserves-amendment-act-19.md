@@ -1,3 +1,7 @@
-# Section 17: Amending section 25 of West Coast Settlement Reserves Amendment Act, 1948.
+# Section 17: Amending section 25 of West Coast Settlement Reserves Amendment Act 1948
 
-Section twenty-five of the West Coast Settlement Reserves Amendment Act, 1948, is hereby amended by omitting all words after the word apply, and substituting the words to the granting of any substituted lease or renewal lease or to the granting of any new lease granted after the passing of this Act.
+*[repealed]*
+
+## History
+
+- Section 17: repealed, on 1 January 1956, by section 93(1) of the Maori Reserved Land Act 1955 (1955 No 38).

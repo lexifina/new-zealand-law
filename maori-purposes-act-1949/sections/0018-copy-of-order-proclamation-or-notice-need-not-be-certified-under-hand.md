@@ -1,9 +1,7 @@
-# Section 18: Copy of Order, Proclamation, or notice need not be certified under hand of Under-Secretary if copy of *Gazette* deposited.
+# Section 18: Copy of Order, Proclamation, or notice need not be certified under hand of Under-Secretary if copy of *Gazette* deposited
 
-- **((1))** Section five hundred and forty-eight of the principal Act is hereby amended by adding the following proviso:—
+*[repealed]*
 
-  “Provided that a copy of the Order or Proclamation need not be certified under the hand of the Under-Secretary if a copy of the *Gazette* containing any such Order or Proclamation is deposited with the District Land Registrar.”
+## History
 
-- **((2))** Section four of the Maori Land Amendment Act, 1936, is hereby amended by adding to subsection three the following proviso:—
-
-  “Provided that a copy of the notice need not be certified under the hand of the Under-Secretary if a copy of the *Gazette* containing the notice is deposited with the District Land Registrar.”
+- Section 18: repealed, on 1 April 1954, by section 473(1) of the Maori Affairs Act 1953 (1953 No 94).

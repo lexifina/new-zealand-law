@@ -1,3 +1,7 @@
-# Section 10: No second review.
+# Section 10: No second review
 
-Subject to the provisions of section five of this Act relating to appeals, where any review of liabilities is made under this Part of this Act in relation to any land no application for a further review of liabilities shall be made in relation to that land.
+*[repealed]*
+
+## History
+
+- Section 10: repealed, on 1 August 1991, by section 2(1) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).

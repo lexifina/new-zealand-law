@@ -1,7 +1,7 @@
-# Section 15: Extension of powers of Maori Wardens in respect of the prevention of drunkenness.
+# Section 15: Extension of powers of Maori Wardens in respect of the prevention of drunkenness
 
-The principal Act is hereby amended as follows:—
+*[repealed]*
 
-- **((a))** By omitting from section thirty-nine the words situated in or within two miles of any Maori village, and substituting the words situated in the tribal district for which he was appointed:
+## History
 
-- **((b))** By omitting from subsection one of section forty the words situated as aforesaid, and substituting the words situated in the tribal district for which he was appointed.
+- Section 15: repealed, on 1 January 1963, by section 44 of the Maori Community Development Act 1962 (1962 No 133).
