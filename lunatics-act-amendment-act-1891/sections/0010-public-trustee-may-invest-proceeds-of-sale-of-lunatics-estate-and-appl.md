@@ -1,0 +1,5 @@
+# Section 10: Public Trustee may invest proceeds of sale of lunatic’s estate, and apply income to maintenance.
+
+Whenever the Public Trustee sells the estate of a lunatic under an order of the Court granted under section two hundred and sixty-five of the principal Act, instead of applying the proceeds of such sale to any of the purposes in the said section mentioned, he may, in his discretion, invest the said proceeds in manner as he shall think best, and apply the income arising from the said investments, from time to time, to the aforesaid purposes or any of them.
+
+But in case such income shall not be sufficient to pay all the amounts required from time to time to be paid under the aforesaid section, and the said lunatic shall remain in an asylum or hospital until his death, then the principal sum invested as aforesaid shall be liable to be charged with an amount that shall be equivalent to three-fourths of the total aforesaid amounts which shall not have been paid out of the aforesaid income.
