@@ -1,0 +1,3 @@
+# Section 360: Proceedings against third parties in respect of pollution from marine structures or operations
+
+Where the owner of a marine structure or the person in charge of any marine operations avoids liability in damages for pollution damage under section 356 or section 357 of this Act by proving any of the matters specified in paragraph (b) or paragraph (c) of section 358(1) of this Act, proceedings for pollution damage may be brought under this section against the person specified in the said paragraph (b) or the said paragraph (c) who has caused the discharge, escape, or dumping of a harmful substance or waste or other matter, as the case may be.

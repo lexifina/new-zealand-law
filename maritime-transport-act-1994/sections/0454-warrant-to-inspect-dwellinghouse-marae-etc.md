@@ -1,0 +1,3 @@
+# Section 454: Warrant to inspect dwellinghouse, marae, etc.
+
+A District Court Judge, a duly authorised Justice, or a Registrar (not being a member of the Police), who, on a written application made on oath by a person duly authorised by the Director, is satisfied that the entry is essential to enable the inspection to be carried out, may issue to the duly authorised person, unconditionally or subject to conditions, a warrant (in the prescribed form) authorising that person to enter the place on one occasion within 14 days of the issue of the warrant.

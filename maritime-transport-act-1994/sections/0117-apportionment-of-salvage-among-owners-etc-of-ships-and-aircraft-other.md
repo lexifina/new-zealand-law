@@ -1,0 +1,3 @@
+# Section 117: Apportionment of salvage among owners, etc., of ships and aircraft other than New Zealand ships or aircraft
+
+Where any dispute arises as to the apportionment of any amount of salvage among the owners, master, pilot, crew, and other persons in the service of any ship other than a New Zealand ship, or, as the case may be, among the owners, person in command, crew, and other persons in the service of any aircraft which is not registered in and does not belong to New Zealand, the amount shall be apportioned by the Court or person making the apportionment in accordance with the law of the country in which the ship or aircraft is registered or to which the ship or aircraft belongs.

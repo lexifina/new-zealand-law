@@ -1,0 +1,5 @@
+# Section 378: Time for bringing proceedings against International Oil Pollution Fund
+
+- **((1))** No action to enforce a claim against the International Oil Pollution Fund for compensation under section 372 of this Act, or for indemnification under section 376 of this Act, shall be brought in any Court, unless the proceedings are commenced, or a notice is served on the International Oil Pollution Fund in accordance with the provisions of section 380 of this Act, not later than 3 years after the claim arose; and in any case no such action shall be brought later than 6 years after the occurrence of the event or, as the case may be, the first of the events giving rise to the claim.
+
+- **((2))** Notwithstanding anything in subsection (1) of this section, the right of the owner of a CLC ship, or the owner’s insurer, to bring proceedings to enforce a claim for indemnification against the International Oil Pollution Fund under section 376 of this Act shall continue until 6 months after the date on which the owner, or the owner’s insurer, was served with the documents commencing the proceedings in respect of which the indemnification is sought.

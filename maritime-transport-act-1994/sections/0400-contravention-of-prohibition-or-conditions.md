@@ -1,0 +1,3 @@
+# Section 400: Contravention of prohibition or conditions
+
+Every person commits an offence who, without reasonable excuse, acts in contravention of or fails to comply with any prohibition or condition under section 397 of this Act.
