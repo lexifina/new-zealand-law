@@ -1,0 +1,3 @@
+# Section 2: Rights in respect of natural water
+
+Section 21 of the principal Act is hereby amended by omitting from subsection (1) the words or any other Act, and substituting the words , or as expressly authorised under the Mining Act 1926 by a mining privilege in respect of water granted after the ninth day of September, nineteen hundred and sixty-six, or as expressly authorised under any other Act by any right granted during the period commencing after the ninth day of September, nineteen hundred and sixty-six, and ending not later than the thirty-first day of December, nineteen hundred and sixty-eight, or as expressly authorised by any other Act (whether before or after the passing of this Act) in respect of any specified natural water.
