@@ -1,0 +1,5 @@
+# Section 5: Whangarei City Council: Authorising use towards building of cultural and recreational centre of proceeds from sale of abattoir
+
+- **((1))** Notwithstanding section 230 of the Local Government Act 1974, the Whangarei City Council is hereby authorised and empowered to expend all or any part of the proceeds of the sale of the land described in subsection (2) of this section (after making provision for the repayment from those proceeds of the unpaid balance of all money borrowed by the said Council, the Dargaville Borough Council, the Hikurangi Town Council, the Hobson County Council, the Otamatea County Council, and the Whangarei County Council, or any of them, in respect of the Whangarei abattoir) towards the cost of constructing a cultural and recreational centre on land owned by the said Council.
+
+- **((2))** The said land comprises all that parcel of land containing approximately 7.2438 hectares, being Section No. 1A of Block XVI of the Purua Survey District, and being all the land comprised and described in certificate of title, Volume 182, folio 242 (North Auckland Registry).

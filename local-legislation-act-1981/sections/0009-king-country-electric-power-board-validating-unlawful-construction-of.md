@@ -1,0 +1,3 @@
+# Section 9: King Country Electric Power Board: Validating unlawful construction of buildings
+
+Notwithstanding section 47 of the Electric Power Boards Act 1925, every action of the King Country Electric Power Board before the commencement of this Act relating to the building, adding to, or improvement of premises situated within the district of the Taumarunui Borough Council is hereby deemed to be as valid and effectual as if those premises were at all material times within the Board’s district; and the Board may at any time add to or extend any premises so situated built before that commencement.
