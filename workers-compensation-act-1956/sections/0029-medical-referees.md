@@ -1,0 +1,16 @@
+# Section 29: Medical referees
+
+- **((1))** The Governor-General may from time to time appoint such registered medical practitioners to be medical referees for the purposes of this Act as he thinks fit, and the remuneration of those medical referees shall, subject to regulations made under this Act, be paid out of money appropriated by Parliament for that purpose.
+
+- **((2))** The Compensation Court may submit to a medical referee, or to some other registered medical practitioner nominated by it, for report, any matter which seems material to any question arising in relation to compensation under this Act, and may, if it thinks fit, act in accordance with that report in the same manner as if it were evidence duly given before the Court.
+  Any registered medical practitioner to whom any matter is submitted for report as aforesaid shall in relation to that matter be deemed to be a medical referee appointed under this section.
+
+- **((3))** The Compensation Court may, in the course of any action or proceeding under this Act, or where it considers it desirable to do so, order any person who claims or is entitled to compensation in respect of any injury or disease to submit to medical examination by any one or more medical referees or other registered medical practitioners nominated by the Court, and in respect of any such order subsections two and three of section twenty-eight of this Act shall be applicable.
+
+- **((4))** Where any worker is required to travel to a town in which he does not reside or to a place not less than five miles from the place where he resides for the purpose of submitting to medical examination pursuant to an order under subsection three of this section, there shall be payable by his employer, in addition to the compensation (if any) otherwise payable under this Act, the reasonable expenses incurred for the transport of the worker to and from that town or place, and for meals and lodging necessarily obtained by him away from his place of residence, together with the amount of any wages lost by him by reason of his submitting to the examination:
+
+  Provided that where the employer provides any such transport or meals or lodging for the worker no expenses shall be payable to the worker in respect thereof:
+
+  Provided also that, except where the Court otherwise orders, or a registered medical practitioner certifies that no available public passenger transport service is suitable, the transport expenses so payable shall be calculated at the lowest rate at which the worker can be transported to and from the town or place by any available public passenger transport service.
+
+- **((5))** Where a worker claims compensation under this Act and a dispute exists between the worker and his employer as to the existence, nature, or cause of the injury or disease from which the worker is alleged to suffer, or as to the fitness of the worker for any kind of employment, the worker and the employer may by writing under their hands submit any such question to a medical referee, or to some other registered medical practitioner agreed on by the parties, and the written certificate of the referee or practitioner delivered in duplicate to the employer and the worker shall be conclusive evidence of the facts so certified by him.

@@ -1,0 +1,3 @@
+# Section 75: Proceedings taken outside New Zealand available as defence
+
+In any action for the recovery of compensation it shall be a good defence that proceedings for the recovery of compensation or damages in respect of the same accident have been instituted by or on behalf of the same person against the same defendant in any part of the Commonwealth other than New Zealand, or that any claim by or on behalf of the same person against the same defendant for compensation or damages in respect of the same accident under the laws of any part of the Commonwealth other than New Zealand has been settled by agreement or fully satisfied.

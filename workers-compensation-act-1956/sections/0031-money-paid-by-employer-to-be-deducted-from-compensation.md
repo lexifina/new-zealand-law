@@ -1,0 +1,3 @@
+# Section 31: Money paid by employer to be deducted from compensation
+
+Where under the provisions of any Act an employer has paid or is liable to pay any sum of money (other than damages) to or for the benefit of a worker or any dependant of a worker in respect of any accident happening to that worker, or where any sum of money has in respect of any such accident been paid or is payable to or for the benefit of the worker or any such dependant out of any fund to which the employer is by any Act bound to contribute, the amount of any money so paid or payable that is not compensation as defined in subsection one of section two of this Act shall, except as otherwise provided, be deducted from any compensation payable under this Act in respect of the same accident.

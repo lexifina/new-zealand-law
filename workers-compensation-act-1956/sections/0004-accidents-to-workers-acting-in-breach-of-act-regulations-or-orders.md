@@ -1,0 +1,3 @@
+# Section 4: Accidents to workers acting in breach of Act, regulations, or orders
+
+Without limiting the provisions of section three of this Act, it is hereby declared that where an accident happens to a worker while he is acting in contravention of any Act or of any statutory or other regulations applicable to his employment, or of any orders given by or on behalf of his employer, or while he is acting without instructions from his employer, the accident shall be deemed to arise out of and in the course of his employment if the accident would have been deemed so to have arisen had the worker not been acting in contravention as aforesaid or without instructions from his employer, as the case may be.

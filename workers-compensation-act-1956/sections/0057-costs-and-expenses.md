@@ -1,0 +1,3 @@
+# Section 57: Costs and expenses
+
+Where any compensation in respect of the death of a worker is recovered (either in an action or without any action being brought), the costs which are properly payable out of the compensation and are not otherwise recovered may be paid thereout, and the amount (if any) recovered in respect of expenses of any kind may be refunded to the person or persons who paid them or paid to the person or persons entitled to them, and the balance of the compensation may be allotted or disposed of by the Compensation Court as provided in sections fifty-eight to sixty-five of this Act.
