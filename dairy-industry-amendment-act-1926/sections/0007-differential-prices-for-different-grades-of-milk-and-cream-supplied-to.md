@@ -1,0 +1,4 @@
+# Section 7: Differential prices for different grades of milk and cream supplied to factories.
+
+The power conferred by the principal Act to make regulations is hereby extended to include power to make regulations requiring owners of dairy factories to pay different prices for different grades of milk or cream supplied to such factories for manufacture, and fixing the minimum amounts by which the prices shall vary for the different grades.
+Regulations in regard to the grading of cream may provide for a classification of cream according to the percentage of butterfat therein, and the power herein contained to require the payment of different prices according to grade and to fix the minimum variation in the prices shall extend to include a power to require the payment of different prices according to the classification of the cream, and to fix the minimum variation in such prices.
