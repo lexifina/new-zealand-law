@@ -1,0 +1,4 @@
+# Section 54: Forfeiture of shares for non-payment of calls.
+
+Any share upon which a call due thereon shall at the expiration of twenty-one days after the day upon which it shall be due be unpaid, shall thereupon be absolutely forfeited, without any resolution of directors or other proceeding, provided that no proceeding for the recovery of the call shall during fourteen days after the day on which such call shall have become due have been commenced.
+If any such proceeding shall be taken, and the amount of any judgment or order obtained thereon against the shareholder shall not within twenty-one days after such judgment or order shall be obtained be paid, or cannot within that time be levied out of any property of the shareholder, the share shall at the end of the said twenty-one days be absolutely forfeited, without any such resolution or proceeding as aforesaid.

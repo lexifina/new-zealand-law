@@ -1,0 +1,4 @@
+# Section 37: Half-yearly statements.
+
+The directors of a company shall cause half-yearly statements of such affairs and transactions to be made, and a printed copy of such half-yearly statement shall be forthwith served upon the Registrar, accompanied by a statutory declaration verifying the same.
+No book or document belonging to a company shall be liable to be seized in execution for any debt, or, except as herein provided, to be taken under any judgment decree or order of any Court out of the control of such company; and the Colonial Treasurer is hereby empowered to prescribe from time to time the form in which the books of account and half-yearly statement of every company shall be kept, and the directors shall keep such books and prepare such statement according to the form so prescribed.

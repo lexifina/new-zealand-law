@@ -1,0 +1,4 @@
+# Section 131: General rules.Seventh Schedule.
+
+The Governor in Council may from time to time, but subject to this Act, frame general rules for carrying out the provisions hereof, and for the fees to be paid to barristers and solicitors engaged in proceedings thereunder, and for the expenses to be paid to witnesses, and from time to time rescind or alter any such rule; and such rules shall be published in the *Gazette*, and from and after the time thereby fixed for the commencement of their operation shall have the same force as if herein enacted.
+In the making or altering of any such rules under this Act, a company may adopt as rules any of the articles contained in the Seventh Schedule hereto, or may so adopt any of the same modified as it shall think fit, but so as not to be inconsistent with the provisions of this Act.

@@ -1,0 +1,3 @@
+# Section 124: Until such registration, to be deemed to be incorporated under First Part.
+
+Until any company registered under The Mining Companies Limited Liability Act, 1865, shall be registered as a no-liability company, it shall from and after the time of the commencement of this Act be deemed to be registered and incorporated under Part I. of this Act; and if after that time commenced to be wound up, shall be wound up under Part II. of this Act, the provisions of which shall in such case apply to such company, but the word Registered added to the name of any such company shall be sufficient without the word Limited.

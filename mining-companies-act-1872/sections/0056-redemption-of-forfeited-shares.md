@@ -1,0 +1,3 @@
+# Section 56: Redemption of forfeited shares.
+
+Notwithstanding anything hereinbefore contained, any person, a share belonging to whom shall have been forfeited as aforesaid, shall be entitled, at any time up to or on the day previous to that upon which it is intended to sell the share, to redeem the said share, by payment to the manager of all calls due thereon, and of all expenses incurred by the company in respect of the forfeiture, and of all costs and expenses of any such proceeding as aforesaid which may have been taken; and upon such payment the manager shall re-enter the name of such person in the register of shareholders, and he shall thereupon be entitled to the share as if the forfeiture had not been incurred.

@@ -1,0 +1,3 @@
+# Section 64: Hearing of the petition.
+
+On the coming on of any such hearing or on any adjournment thereof, and on proof of such service of the said notice of hearing as the Court shall think sufficient, and on such further evidence (if any) as the Court may require and can be obtained in relation to the facts averred in the petition, the Court may make such order as it shall think right, either for a winding-up of the company or for dismissal of the petition, or may on sufficient cause therefor being shown adjourn its decision, conditionally or unconditionally, for any reasonable time, and may make such order as to costs as it shall think just.

@@ -1,0 +1,3 @@
+# Section 14: Company to have office.Service of notices &c. upon company.
+
+Every such company shall have an office which shall be accessible to the public, while the business of the company is being carried on, for not less than four hours on some days, not to be less than two in each week, to be fixed by the rules of the company, and service of any notice or legal process shall be deemed to be good service on the company if enclosed in a registered letter addressed to the manager of such company at such office, or if left thereat with any person in charge of the same, or delivered to the manager or clerk personally.

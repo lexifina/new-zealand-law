@@ -1,0 +1,4 @@
+# Section 101: Order to pay equivalent to an order of justice.
+
+The order for payment of contributions shall, as against each contributory personally liable, have the same force and effect as a judgment or order of the Court, and may after the lapse of the said ten days be enforced by the liquidator in his official capacity in the same manner and by the same process as any such judgment or order may be enforced.
+If any such contributory shall be liable in a representative capacity, the amount payable by him under the said order may be recovered by the liquidator, in the case of a real or personal representative, in any Court of competent jurisdiction; and in the case of the assignee or trustee of the estate of an insolvent or person whose estate is under any law or statute for the time being in force within the Colony relating to bankruptcy or insolvency, and obtaining thereout in due course of law such amount or such dividends thereon as can be obtained.

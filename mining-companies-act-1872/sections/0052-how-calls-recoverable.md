@@ -1,0 +1,3 @@
+# Section 52: How calls recoverable.
+
+The amount of any call which for the time being may be unpaid upon any share in a company shall, on and from the day when it shall be payable, be deemed to be a debt due from the holder of such share to the company, and shall, provided proceedings for the purpose be commenced within fourteen days from that day, be recoverable with interest thereon and costs of suit by the manager, describing himself in any proceeding therefor as manager of the company to whom the call shall be due, in any Court of competent jurisdiction; and payment of any number of calls due by a shareholder may be enforced in one and the same proceeding.

@@ -1,0 +1,3 @@
+# Section 88: Liquidator to submit to examination.
+
+The Court may, on the application to it of any such shareholder creditor or contributory, order that the liquidator shall submit to an examination on oath before the Court at any time which the Court shall appoint, by a barrister or solicitor on behalf of such shareholder creditor or contributory, touching the said accounts, and he shall then answer such questions as may be asked of him, subject to the control of the Court, and the Court shall on such examination make such order as it shall think the case requires, and also as to the costs of the examination as it shall think fit.
