@@ -1,0 +1,31 @@
+# Section 8: Additional provisions relating to vesting of airport assets and airport liabilities in company
+
+- **((1))** Nothing effected or authorised by this Act—
+
+  - **((a))** Shall be regarded as placing the Crown, the Council or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
+
+  - **((b))** Shall be regarded as giving rise to a right for any person to terminate or cancel any contract or arrangement or to accelerate the performance of any obligation; or
+
+  - **((c))** Shall be regarded as placing the Crown, the Council or any other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property or the disclosure of any information; or
+
+  - **((d))** Shall release any surety from any obligation; or
+
+  - **((e))** Shall invalidate or discharge any contract or security.
+
+- **((2))** Where an asset or liability is vested in the company under this Act—
+
+  - **((a))** The Crown, or the Council, as the case may be, shall remain liable to any third party as if the asset or liability had not been so vested; and in any such case the company shall indemnify the Crown, or the Council in respect of any liability arising under this subsection:
+
+  - **((b))** Any satisfaction or performance by the company in respect of the asset or liability shall be deemed to be also satisfaction or performance by the Crown, or the Council, as the case may be:
+
+  - **((c))** Any satisfaction or performance in respect of the asset or liability by any third party to the benefit of the company shall be deemed to be also to the benefit of the Crown, or the Council, as the case may be.
+
+- **((3))** District Land Registrars are hereby authorised and directed to make such entries in their respective registers and do everything necessary to give effect to the vesting of any land or any estate or interest in land under this Act.
+
+- **((4))** The provisions of this Act that provide for the vesting of assets or liabilities in the company shall have effect notwithstanding any enactment, rule of law or agreement and, in particular, but without limitation, the provisions of this Act that provide for the vesting of land in the company shall have effect notwithstanding any provision contained in the Land Act 1948, the Reserves Act 1977, or the Public Works Act 1981 or in any other Act relating to land.
+
+- **((5))** A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that any land described in the certificate, or described in any document on which the certificate appears, is land to which subsection (4) of this section applies, shall be sufficient evidence, in the absence of proof to the contrary, that that subsection applies to the land.
+
+- **((6))** All land that vests in the company and that is subject to the Land Act 1948 or the Reserves Act 1977 shall cease to be subject to the Land Act 1948 or the Reserves Act 1977, as the case may be, from the date on which it vests in the company.
+
+- **((7))** Where by virtue of this Act any land vests in the company the land shall vest in the company for an estate in fee simple subject to all leases, agreements to lease, and easements existing in respect of any part of that land immediately before the land vests in the company but otherwise freed and discharged from all trusts and reservations affecting it.
