@@ -1,0 +1,3 @@
+# Section 11: Authorising Otahuhu Borough Council to expend money in connection with fiftieth anniversary celebrations
+
+The Otahuhu Borough Council is hereby authorised and empowered to expend out of its General Account during the financial year ending on the thirty-first day of March, nineteen hundred and sixty-three, a sum not exceeding eight hundred pounds for the purpose of celebrating the fiftieth anniversary of the founding of the Borough of Otahuhu, and the expenditure by the Council for that purpose of any part of that sum before the passing of this Act is hereby validated and declared to have been lawfully incurred.
