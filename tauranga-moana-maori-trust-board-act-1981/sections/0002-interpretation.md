@@ -1,3 +1,3 @@
 # Section 2: Interpretation
 
-In this Act, unless the context otherwise requires, Board means the Tauranga Moana Maori Trust Board constituted by section 4 of this Act.
+In this Act, unless the context otherwise requires, **Board** means the Tauranga Moana Maori Trust Board constituted by section 4.

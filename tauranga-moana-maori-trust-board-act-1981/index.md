@@ -14,4 +14,4 @@
 
 ### Schedules
 
-- [Schedule : The Land in Respect of Which Claims are Settled](schedules/9999-the-land-in-respect-of-which-claims-are-settled.md)
+- [Schedule : The land in respect of which claims are settled](schedules/9999-the-land-in-respect-of-which-claims-are-settled.md)
