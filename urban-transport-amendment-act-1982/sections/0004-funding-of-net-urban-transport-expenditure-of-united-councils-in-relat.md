@@ -1,0 +1,3 @@
+# Section 4: Funding of net urban transport expenditure of united councils in relation to interim urban transport areas
+
+Section 9(1) of the principal Act is hereby amended by inserting, after the words urban transport area, the words or interim urban transport area.
