@@ -1,0 +1,3 @@
+# Section 2: Grant of £1,072,637 2s., and fees.
+
+The Colonial Treasurer for the time being may issue out of the Public Account, and apply towards making good the Supplies granted to Her Majesty for the services of the year ending on the thirtieth day of June, one thousand eight hundred and seventy-six, the several sums in the Schedule A hereto annexed, particularly mentioned, amounting in the whole to the sum of one million and seventy-two thousand six hundred and thirty-seven pounds two shillings (£1,072,637 2s.), together with the amount of the fees hereinafter mentioned, the said moneys being inclusive of, and not in addition to, any sums issued out of the Public Account under the authority of The Imprest Supply Act, 1875, and The Imprest Supply Act (No. 2), 1875.
