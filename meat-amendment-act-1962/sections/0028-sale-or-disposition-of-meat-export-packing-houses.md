@@ -1,0 +1,3 @@
+# Section 28: Sale or disposition of meat export packing houses
+
+The provisions of section 3 of the Meat Amendment Act 1947 shall apply with respect to meat-packing houses licensed under section 3 of the Meat Amendment Act 1957 in all respects as those provisions apply with respect to meat export slaughterhouses, and section 3 of the Meat Amendment Act 1947 shall be read and construed as if any reference therein to a meat export slaughterhouse included a reference to a meat-packing house licensed under section 3 of the Meat Amendment Act 1957 and as if any reference therein to the licensee of a meat export slaughterhouse included a reference to the licensee of a meat-packing house licensed as aforesaid.
