@@ -1,0 +1,38 @@
+# Coal-mines Amendment
+
+- Act 1937 No 16
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Penalty for breach of conditions of lease.](sections/0002-penalty-for-breach-of-conditions-of-lease.md)
+- [Section 3: Amending provisions as to surrender of coal-mining rights.](sections/0003-amending-provisions-as-to-surrender-of-coal-mining-rights.md)
+- [Section 4: Qualifications as to age of mine-managers and other officials.](sections/0004-qualifications-as-to-age-of-mine-managers-and-other-officials.md)
+- [Section 5: Section 60 of principal Act amended.](sections/0005-section-60-of-principal-act-amended.md)
+- [Section 6: Certificates of competency as underviewers or firemen-deputies to be periodically endorsed by Inspector.](sections/0006-certificates-of-competency-as-underviewers-or-firemen-deputies-to-be-p.md)
+- [Section 7: Modification of restrictions on employment of women and boys in coal-mines.](sections/0007-modification-of-restrictions-on-employment-of-women-and-boys-in-coal-m.md)
+- [Section 8: Youths under sixteen not to be employed underground.](sections/0008-youths-under-sixteen-not-to-be-employed-underground.md)
+- [Section 9: Extension of restrictions as to Sunday employment in mine.](sections/0009-extension-of-restrictions-as-to-sunday-employment-in-mine.md)
+- [Section 10: Except with consent of Minister, wages of workmen engaged in mining coal to be computed by reference to weight of coal got.](sections/0010-except-with-consent-of-minister-wages-of-workmen-engaged-in-mining-coa.md)
+- [Section 11: Extending operation of section 79 of principal Act (as to plans of coal-mines).](sections/0011-extending-operation-of-section-79-of-principal-act-as-to-plans-of-coal.md)
+- [Section 12: Particulars as to wages to be supplied to local coal-miners’ union.](sections/0012-particulars-as-to-wages-to-be-supplied-to-local-coal-miners-union.md)
+- [Section 13: Section 93 of principal Act (as to airways) amended.](sections/0013-section-93-of-principal-act-as-to-airways-amended.md)
+- [Section 14: Section 94 of principal Act amended.](sections/0014-section-94-of-principal-act-amended.md)
+- [Section 15: Section 95 of principal Act amended.](sections/0015-section-95-of-principal-act-amended.md)
+- [Section 16: Section 104 of principal Act amended.](sections/0016-section-104-of-principal-act-amended.md)
+- [Section 17: Section 107 of principal Act amended.](sections/0017-section-107-of-principal-act-amended.md)
+- [Section 18: Section 117 of principal Act amended.](sections/0018-section-117-of-principal-act-amended.md)
+- [Section 19: Section 123 of principal Act amended.](sections/0019-section-123-of-principal-act-amended.md)
+- [Section 20: Section 126 of principal Act amended.](sections/0020-section-126-of-principal-act-amended.md)
+- [Section 21: Prohibiting the underground use of certain appliances, with a view to prevention of coal-dust.](sections/0021-prohibiting-the-underground-use-of-certain-appliances-with-a-view-to-p.md)
+- [Section 22: Sections 128 and 129 of principal Act affected.](sections/0022-sections-128-and-129-of-principal-act-affected.md)
+- [Section 23: Qualifications of workmen’s inspectors.](sections/0023-qualifications-of-workmens-inspectors.md)
+- [Section 24: Section 130 of principal Act amended.](sections/0024-section-130-of-principal-act-amended.md)
+- [Section 25: Provision for appointment of workmen’s inspector by organization known as the United Mine Workers of New Zealand.](sections/0025-provision-for-appointment-of-workmens-inspector-by-organization-known.md)
+- [Section 26: Section 131 of principal Act amended.](sections/0026-section-131-of-principal-act-amended.md)
+- [Section 27: Particulars to be supplied to Inspector with respect to accidents resulting in absence from work.](sections/0027-particulars-to-be-supplied-to-inspector-with-respect-to-accidents-resu.md)
+- [Section 28: Section 150 of principal Act amended.](sections/0028-section-150-of-principal-act-amended.md)
+- [Section 29: Minister may require owners to contribute towards cost of transport of workmen to and from mines.](sections/0029-minister-may-require-owners-to-contribute-towards-cost-of-transport-of.md)
+- [Section 30: Increase of borrowing-powers in respect of State coal-mines.](sections/0030-increase-of-borrowing-powers-in-respect-of-state-coal-mines.md)
+- [Section 31: Extending power to make regulations to ensure the safety of workmen.](sections/0031-extending-power-to-make-regulations-to-ensure-the-safety-of-workmen.md)
+- [Section 32: Power to make regulations in respect of the screening of coal.](sections/0032-power-to-make-regulations-in-respect-of-the-screening-of-coal.md)
