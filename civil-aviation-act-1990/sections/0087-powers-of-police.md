@@ -1,0 +1,3 @@
+# Section 87: Powers of Police
+
+Every sworn member of the Police shall have and may exercise all or any of the powers conferred on an aviation security officer under this Act or regulations or rules made under this Act.

@@ -1,0 +1,5 @@
+# Section 68: Decision of Secretary or Director to continue in force pending appeal, etc.
+
+- **((1))** Every decision of the Secretary or the Director that is appealed against under section 66 of this Act shall continue in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of the Act or the decision on the ground that any appeal is pending.
+
+- **((2))** Notwithstanding that any appeal under section 66 of this Act may have been determined in favour of the appellant, the Secretary or the Director, as the case may be, may, subject to the same right of appeal, refuse to grant, revoke, suspend, disqualify, or otherwise deal with in accordance with the provisions of this Act any aviation document, any person to which or to whom the appeal related, or any aviation document or approval granted or restored in compliance with the decision of the District Court on the appeal, on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.

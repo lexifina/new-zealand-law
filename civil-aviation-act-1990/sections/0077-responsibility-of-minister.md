@@ -1,0 +1,3 @@
+# Section 77: Responsibility of Minister
+
+The Minister shall ensure that aviation security services are provided at all security designated aerodromes and security designated navigation installations.
