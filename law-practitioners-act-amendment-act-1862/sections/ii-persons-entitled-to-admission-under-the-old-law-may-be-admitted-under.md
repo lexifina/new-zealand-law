@@ -1,0 +1,3 @@
+# Section II: Persons entitled to admission under the old law may be admitted under this Act.
+
+Any person who at the time of the passing of the Law Practitioners Act 1861 may have been resident in the Colony and qualified according to the laws then in force to be admitted to practice as an Attorney or Solicitor in the Supreme Court of New Zealand and whether subject to or without compliance with any conditions but who by the provisions of the said Act may have been disqualified from being admitted as aforesaid may within twelve months after the passing of this Act apply to the Supreme Court or to any Judge thereof to be admitted as an Attorney or Solicitor of the Supreme Court.
