@@ -1,0 +1,9 @@
+# Section 8: Appeals from decision of Institute in certain cases.
+
+- **((1))** If the Institute refuses, on application duly made by any person, to grant a diploma under section six hereof, or a certificate or diploma under section seven hereof, or fails for a period of three months to dispose of any such application, the applicant may appeal to the Minister of Agriculture, who may, after making such inquiry into the matter as he thinks fit, decide whether or not a certificate or diploma, as the case may be, should be granted to the applicant.
+
+- **((2))** If in the opinion of the Minister the applicant is entitled to receive a certificate or diploma he shall inform the Institute accordingly, and thereupon the Institute shall reconsider the application and, having regard to the opinion expressed by the Minister, shall determine whether or not it will grant a certificate or diploma in terms of such application.
+
+- **((3))** The Institute may grant a diploma under this section to any person whom the Minister on appeal as aforesaid decides to be qualified to receive such diploma under subsection one of section six hereof, notwithstanding that the time limited by that section may have expired after the application for such diploma was received by the Institute, and whether before or after the date of the Minister’s decision.
+
+- **((4))** If on any appeal under this section the Institute refuses or fails to grant a certificate or diploma in accordance with the Minister’s decision the Minister may grant to the applicant a certificate in the prescribed form, to the effect that the holder of the certificate successfully appealed from the decision of the Institute and is, in the opinion of the Minister, possessed of the qualifications required for the grant by the Institute of a certificate or diploma, as the case may be, under this Act.
