@@ -1,0 +1,3 @@
+# Section 3: Leases of bush lands.
+
+Notwithstanding anything to the contrary in any Act other than this Act, any rural lands for the most part covered with bush, which have been reserved, or vested in, or granted to any Educational Board, School Commissioners, Trustees, or other body of persons for education purposes, or as endowments for primary or secondary education, or for any high school, may be leased for any period not exceeding thirty years, subject in all cases to the provisions of any Act authorising the leasing of education reserves; and any lease of such lands already granted may he extended for thirty years from the date when such lease was originally granted, and upon such terms as the lessors of such lands respectively shall think fair.
