@@ -1,0 +1,3 @@
+# Section 6: Trusts upon which land shall be granted.
+
+The said persons to whom the said land shall be so granted shall stand seised thereof and possessed of the net rents and profits thereof upon trust for the said James Wilson for his maintenance and education during his infancy and upon his death before attaining the age of twenty-one years upon trust for his heirs absolutely and upon his attaining the age of twenty-one years they shall convey the same to him and his heirs absolutely but subject in each case to any lease that they may have made thereof under the powers hereby conferred upon them.

@@ -1,0 +1,3 @@
+# Section 5: Persons appointed by Governor may select land for James Wilson.
+
+It shall be lawful for the said person or persons so appointed as aforesaid to select within six months from the passing of this Act free of cost in one allotment or in any number of contiguous allotments one hundred acres from any lands within the Province of Hawke’s Bay taken under The New Zealand Settlements Act 1863 and not then sold or agreed to be sold and not then reserved from sale and upon any such selection being made it shall be lawful for the Governor to execute a Crown Grant thereof without payment of any purchase money to such persons as the Governor shall think fit in trust for the said James Wilson under this Act.

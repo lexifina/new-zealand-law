@@ -1,0 +1,3 @@
+# Section 8: Land inalienable by James Wilson during his life till 1st January 1900.
+
+The said James Wilson on his attaining the age of twenty-one years shall have the same power of leasing the said land as is hereby conferred on the said trustees but he shall have no greater or other powers of alienation thereof or of any estate or interest therein either at law or in equity (except by will) until the first day of January in the year one thousand nine hundred when he and his heirs shall be absolutely entitled thereto with full powers to alienate the same subject to any lease which he may have made under the powers hereby conferred on him.
