@@ -1,0 +1,3 @@
+# Section 72: Exemption for gifts for maintenance or education of family
+
+Where the Commissioner is satisfied that any gift is made for or towards the maintenance of the wife, husband, or any relative of the donor, or for or towards the education of any such relative, and is not excessive in amount, having regard to the legal or moral obligation of the donor to provide that maintenance or means of education, the gift shall not constitute a dutiable gift.

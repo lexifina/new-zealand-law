@@ -1,0 +1,12 @@
+# FOURTH SCHEDULE: Enactments Amended
+
+*Made under Section 99*
+
+| Enactment Amended | Amendment |
+| --- | --- |
+| 1947, No. 63—The Patriotic and Canteen Funds Act 1947 (1957 Reprint, Vol. 11, p. 619) | By omitting from subsection (6) of section 10B (as inserted by section 3(1) of the Patriotic and Canteen Funds Amendment Act 1949) the words or gift duty. |
+| 1952, No. 56—The Administration Act 1952 (1957 Reprint, Vol. 1, p. 58) | By omitting from subsection (3) of section 43 (as substituted by section 2 of the Administration Amendment Act 1964) the words in this section or elsewhere. |
+| 1954, No. 67—The Land and Income Tax Act 1954 (Reprinted, 1967, Vol. 3, p. 1878) | By omitting from subsection (8b) of section 98 (as inserted by section 10 of the Land and Income Tax Amendment Act 1968) and also from subsection (10) (as substituted by section 7(4) of the Land and Income Tax Amendment Act 1966) the words In any case in which a standard value is adopted under this subsection, the amount of income tax (if any) required to be allowed as a debt under section 9 of the Estate and Gift Duties Act 1955 in respect of the income of the deceased taxpayer for the period ending with the date of his death shall be calculated in accordance with this subsection, and substituting in each case the words In any case in which a standard value is adopted under this subsection, the amount of the allowable debt for the purposes of the Estate and Gift Duties Act 1968 in respect of income tax (if any) on the income of the deceased taxpayer for the period ending with the date of his death shall be calculated in accordance with this subsection. |
+| 1964, No. 45—The Joint Family Homes Act 1964 | By omitting from subsection (1) of section 21 and also from subsection (2) of that section the words within the meaning of Part IV of the Estate and Gift Duties Act 1955, and substituting in each case the words for the purposes of the Estate and Gift Duties Act 1968. |
+| 1965, No. 118—The Forestry Encouragement Amendment Act 1965 | By omitting from subsection (3) of section 2 the words in section 75a of the Estate and Gift Duties Act 1955 (as inserted by section 17 of the Estate and Gift Duties Amendment Act 1960, and amended by section 4 of the Estate and Gift Duties Amendment Act 1962),. |
+| 1967, No. 124—The Maori Affairs Amendment Act 1967 | By omitting from subsection (2) of section 78 the words section 5 of the Estate and Gift Duties Act 1955, any gift and substituting the words section 10 of the Estate and Gift Duties Act 1968, any dutiable gift. |
