@@ -1,0 +1,3 @@
+# Section 8: Notices specifying hours of employment to be posted.
+
+Notices shall be posted in conspicuous places in each factory, and shall specify the hours between which the period of employment in such factory is, and whether children (if any be employed in such factory) are to be employed in morning and afternoon sets or shifts or on alternate days; and true copies of such notices shall be signed by the employer, and shall be forwarded to the Resident Magistrate of the city town or district within which such factory shall be situated, and shall be filed in the office of such Resident Magistrate, and a copy of such statement shall be furnished to the Inspector or Chief of Police of such city town or district.
