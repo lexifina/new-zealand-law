@@ -1,0 +1,5 @@
+# Section 7: Saving.
+
+- **((1))** Notwithstanding anything in the foregoing provisions of this Act, and without limiting the provisions of the Acts Interpretation Act 1924, if the Trust proposal is carried at the King country poll, or if the licensing proposal at that poll is not carried, the tourist-house licences then in force in respect of the licensed premises known as the Chateau Tongariro and the Hotel Waitomo, and in respect of the licensed premises at Turangi known as Bridge Lodge, shall not be affected.
+
+- **((2))** In any such case as aforesaid, those licences and those premises and the licensees thereof shall be under and subject to the jurisdiction of the Licensing Committees in whose districts the premises are situated immediately before the coming into force of the determination of the electors at the King country poll; and the provisions of the principal Act shall apply to them in all respects as if the licensing proposal had been carried and the Trust proposal had not been carried.
