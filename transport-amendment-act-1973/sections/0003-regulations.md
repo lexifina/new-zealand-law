@@ -1,0 +1,5 @@
+# Section 3: Regulations
+
+- **((1))** Section 77 of the principal Act is hereby amended by omitting from the second proviso to paragraph (u) of subsection (1) (as substituted by section 14(2) of the Transport Amendment Act 1964 and amended by section 23 of the Transport Amendment Act 1972) the words or that, in the case of any vehicle race or trial, the appropriate accident compensation levy has been paid in respect of each vehicle participating that is a vehicle of any of the classes described in section 87 or section 88 of the Accident Compensation Act 1972, and substituting the words and that, in the case of any vehicle race or trial, the only motor vehicles participating are vehicles in respect of which the accident compensation levy and the indemnity surcharge under Part VIa of this Act have been paid for the licensing year then current.
+
+- **((2))** The Third Schedule to the Transport Amendment Act 1972 is hereby consequentially amended by repealing so much thereof as relates to section 77 of the principal Act.
