@@ -1,0 +1,3 @@
+# Section 2: Governor may make regulations.
+
+Notwithstanding anything contained in The Gold Fields Act, 1866, it shall be lawful for the Governor in Council, under regulations to be made in that behalf, from time to time to grant to any occupant of land under business license in the township of Ross, in the Province of Westland, who has improved such land to the satisfaction of the Warden of the district, a lease for any term not exceeding twenty-one years of the surface of such land, at such rates of payment for rent, and under such restrictions as to the use thereof, as he may think necessary, and such lease shall entitle the holder thereof to all the rights and privileges now enjoyed by holders of business licenses.
