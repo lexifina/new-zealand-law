@@ -1,0 +1,3 @@
+# Section 12: Amendment of subsection 2 section 169 of Land Transfer Act, 1885.
+
+Subsection two of section one hundred and sixty-nine of The Land Transfer Act, 1885, shall hereafter be read as if the following words were added thereto, namely: and in the event of any such instrument being signed, executed, or acknowledged in any place where no law for taking an affidavit or declaration is in force, then such instrument shall be attested by the British Consul or Vice-Consul, who shall certify that no provision is made by the laws of such country for taking an affidavit or solemn declaration, and such certificate shall for all purposes be received as sufficient evidence thereof.
