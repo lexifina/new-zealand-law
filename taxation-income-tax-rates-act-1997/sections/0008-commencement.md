@@ -1,9 +1,7 @@
 # Section 8: Commencement
 
-- **((1))** In section 39, subsection (1) is replaced by the following:
+*[repealed]*
 
-  - **(“(1))** Sections 40 and 43 come into force on 1 July 1998.
+## History
 
-  - **(“(1a))** Sections 41, 42 and 44 to 46 of, and the Fourth Schedule to, this Act come into force on 1 July 1997.”.
-
-- **((2))** Section 39(2) is repealed.
+- Section 8: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

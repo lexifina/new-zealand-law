@@ -1,3 +1,7 @@
 # Section 7: Heading repealed
 
-The division heading immediately preceding section 39 is repealed.
+*[repealed]*
+
+## History
+
+- Section 7: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

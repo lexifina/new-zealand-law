@@ -1,5 +1,7 @@
 # Section 17: Definitions
 
-Section 52 is renumbered as section 52(1) and the following is added:
+*[repealed]*
 
-- **(“(2))** Subsection (1) of this section comes into force on 1 April 1999.”.
+## History
+
+- Section 17: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

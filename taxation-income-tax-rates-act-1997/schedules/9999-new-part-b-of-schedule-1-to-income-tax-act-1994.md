@@ -1,11 +1,7 @@
-# Schedule : NEW PART B OF SCHEDULE 1 TO INCOME TAX ACT 1994
+# Schedule : New Part B of Schedule 1 to Income Tax Act 1994
 
-*Made under Section 20(1)*
+*Made under s 20(1)*
 
-### “PART B: *Rates referred to in clause 9 of Part A*
+## History
 
-|  |  | The rate of tax for every $1 of taxable income shall be Cents |
-| --- | --- | --- |
-| On so much of the taxable income as— |  |  |
-| Does not exceed $34,200 |  | 21.5 |
-| Exceeds $34,200 |  | 33.0.” |
+- Schedule: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

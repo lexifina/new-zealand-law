@@ -1,3 +1,7 @@
 # Section 19: Income Tax Act 1994
 
-This Part amends the Income Tax Act 1994.
+*[repealed]*
+
+## History
+
+- Section 19: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

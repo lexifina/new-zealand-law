@@ -1,7 +1,7 @@
-# Section 9: Rates for interim instalments for period beginning on or after 1 July 1998
+# Section 9: Rates for interim instalments for period beginning on or after 1 July 1998
 
-- **((1))** Section KD 5B of the Income Tax Act 1994 as it is enacted by section 42 is amended in subsection (1) by replacing 1 July 1997 with 1 July 1998.
+*[repealed]*
 
-- **((2))** Section 42 is amended by adding the following subsection:
+## History
 
-  - **(“(2))** Notwithstanding section 39(1) and (1a), the Commissioner of Inland Revenue may issue, before 1 July 1998, a certificate of entitlement under the Income Tax Act 1994 for a period commencing on or after 1 July 1998 as if sections 40 to 43 had come into force on 10 May 1996.”.
+- Section 9: repealed, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
