@@ -1,0 +1,3 @@
+# Section 71: Saving of existing liability for service
+
+Where under section 26 of the National Service Registration Act 1958 any person remained a member of any Reserve immediately before the commencement of this Act, that person shall remain a member of that Reserve for the balance of the period of six years during which he would have remained a member of that Reserve if that section had continued in force; and if at any time during that period any change occurs in his name or address he shall forthwith notify the change to such person and in such manner as may be notified to him by orders issued by or under the authority of the Minister of Defence.
