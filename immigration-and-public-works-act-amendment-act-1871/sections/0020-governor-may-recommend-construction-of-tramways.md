@@ -1,0 +1,3 @@
+# Section 20: Governor may recommend construction of tramways.
+
+The Governor may recommend to the General Assembly the construction of such tramways and in such parts of New Zealand as he shall think fit and the cost of the construction thereof if authorized by the General Assembly may be defrayed out of any moneys for the time being at the credit of the Public Works Account on account of railways or out of moneys appropriated to roads and all tramways which the Governor shall under this section determine to construct shall for the purposes of the said Acts be deemed to be railways determined and authorized to be constructed under the said Act and the said amending Act.

@@ -1,0 +1,3 @@
+# Section 26: Minister may conduct all matters in and about taking land for railways.
+
+The Minister or any person or persons from time to time appointed by him for the purpose either for any district to be defined by him in the appointment or for a particular line of railway or part of a line of railway to be specified in the appointment may in the name of the Governor conduct all matters and proceedings under The Lands Clauses Consolidation Act 1863 as altered by this Act for the purposes of such railways in and about the taking of land for the purposes of railways authorized to be constructed under the said Act and this Act or either of them.

@@ -1,0 +1,3 @@
+# Section 51: Minister to consider applications and obtain reports from Chief Engineer and others.
+
+The Minister may make regulations prescribing the mode of making and the form of such application and for proceeding on such application and on receiving any such application the Minister shall consider the same and shall obtain the report of the Chief Engineer or Assistant Engineer and the best opinions available as to the value of such works and other matters relating thereto so as to enable him to form an opinion whether it would be for the public advantage that such advance should be made and whether sufficient security can be given for the advance.

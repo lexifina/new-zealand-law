@@ -1,0 +1,3 @@
+# Section 7: Provisions as to railways to apply to tramways.
+
+The provisions of the said Act and this Act and of all Acts and parts of Acts incorporated in them or either of them relating to railways and to the taking of land for the same shall so far as applicable apply to any tramways authorized hereunder or by the General Assembly to be constructed under the said Act and this Act and to the taking of land for the same Provided that it shall be lawful for the Governor from time to time by Proclamation in the *New Zealand Gazette* to declare that any provisions in the said Acts or the said incorporated Acts or parts of Acts are not and therefore the same shall not be applicable to such tramways.

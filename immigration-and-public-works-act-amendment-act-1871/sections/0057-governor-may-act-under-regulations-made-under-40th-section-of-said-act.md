@@ -1,0 +1,3 @@
+# Section 57: Governor may act under regulations made under 40th section of said Act before the same are laid before Assembly.
+
+So much of the fortieth section of the said Act as provides that no action is to be taken under the regulations made under the said section until such regulations have been laid before Parliament is hereby repealed and in lieu thereof it is enacted that any regulations made under the said section shall be laid before both Houses of the General Assembly within twenty-one days after the making thereof if the General Assembly be then in Session if not then within twenty-one days after the commencement of the then next Session of the General Assembly.

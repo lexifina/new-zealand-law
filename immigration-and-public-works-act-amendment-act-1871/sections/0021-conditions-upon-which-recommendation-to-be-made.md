@@ -1,0 +1,3 @@
+# Section 21: Conditions upon which recommendation to be made.
+
+The Governor shall not recommend the construction of any tramway unless it appear to him that the line and situation of such intended tramway are such that a railway will thereafter be required along the same line nor unless it appears to him likely that the tolls receivable for the use of such tramway will immediately on construction or within a period of not less than three years produce a sufficient sum annually to pay the annual interest on all moneys expended on the construction of such tramway in addition to the working expenses and expenses of maintenance thereof.

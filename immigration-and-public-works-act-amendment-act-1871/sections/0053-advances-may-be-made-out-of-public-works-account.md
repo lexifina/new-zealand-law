@@ -1,0 +1,3 @@
+# Section 53: Advances may be made out of Public Works Account.
+
+On such recommendation the Governor may authorize such advance to be made out of the moneys standing to the credit of the Public Works Account available for the Gold Fields waterworks and there shall be taken to and in the name of the Queen such security as in the opinion of the Minister will be sufficient to provide and secure the repayment thereof together with interest at such rate as the Governor shall fix and the advance shall be made in different amounts from time to time on the certificate of some officer appointed by the Minister that the work is properly proceeding.

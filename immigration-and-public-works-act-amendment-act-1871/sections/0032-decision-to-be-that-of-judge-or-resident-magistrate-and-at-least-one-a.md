@@ -1,0 +1,5 @@
+# Section 32: Decision to be that of Judge or Resident Magistrate and at least one Assessor.
+
+### If no agreement between Judge and one Assessor two other Assessors.
+
+If the Judge or Magistrate as the case may be and the two Assessors differ in opinion on Such question then such question may be decided by any two of them of whom the Judge or Magistrate shall be one and in the event of no agreement being come to on such question between the Judge or Magistrate as the case may be and either of the Assessors then the Assessors shall be discharged from further proceeding in the matter and the inquiry shall be adjourned until such time and place as the Judge or Magistrate shall appoint and such Judge or Magistrate shall call to his assistance such two other persons as he may think fit and proper and as may appear to him to be disinterested in the matter to sit and act with him as Assessors and at such time and place as shall be appointed by the Judge or Magistrate the question shall be reheard and the like proceedings had as if the same had not previously been heard.
