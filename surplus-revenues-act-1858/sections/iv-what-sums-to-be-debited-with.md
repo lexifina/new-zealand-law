@@ -1,0 +1,3 @@
+# Section IV: What sums to be debited with.
+
+Every Province shall be debited in such account; first, with the expenses authorised by Law of the maintenance within such Province of the several Departments, Courts, Offices, and Services of the General Government, specified in the Schedule, except as in the Schedule is excepted; secondly, with a sum which shall bear the same proportion to the aggregate amount of the other expenses authorised by Law of the General Government, and the general charges on the Revenue of the Colony, as the Ordinary Revenue of such Province shall bear to the Ordinary Revenue of the Colony; and thirdly, with all such other sums as by law are or may be made a special charge against the Ordinary Revenue of such Province.
