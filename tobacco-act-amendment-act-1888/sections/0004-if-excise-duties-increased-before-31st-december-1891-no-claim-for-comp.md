@@ -1,0 +1,3 @@
+# Section 4: If excise duties increased before 31st December, 1891, no claim for compensation to be entertained.
+
+If the excise duty on New Zealand grown and manufactured tobacco be increased before the thirty-first day of December, one thousand eight hundred and ninety-one, or if the laws or regulations respecting the manufacture of tobacco in the colony be altered or amended before that date, no claim for compensation shall be entertained or sum of money be paid out of the public moneys of the colony to any tobacco manufacturer or person in any way interested in the growth, manufacture, or sale of tobacco, in respect of such increase of duty, or alteration of laws or regulations respecting the manufacture of tobacco.
