@@ -1,0 +1,3 @@
+# Section 9: Demurrers appealed from to be treated as removed into Court of Appeal.
+
+When any demurrer shall have been transmitted to the Registrar of the Court of Appeal pursuant to section seven of this Act such demurrer and all the proceedings in the Supreme Court giving rise to the same shall be deemed to have been removed into the Court of Appeal in like manner to all intents and purposes as if the same had been removed under the provisions of section nineteen of the said Act and the same proceedings shall be had thereon in and by the said Court of Appeal as if the same had been so removed before hearing.

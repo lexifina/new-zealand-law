@@ -1,0 +1,3 @@
+# Section 3: Further power to adjudge costs.
+
+When any proceedings in the Court of Appeal either by way of appeal or in error shall be discharged by the Court of Appeal on the ground that it has no jurisdiction therein it shall nevertheless be lawful for the Court of Appeal to adjudge payment to the respondent or defendant in error as the case may be of all costs and expenses necessarily incurred by him in relation to such proceedings which costs may be recovered by the person to whom payment thereof shall be adjudged in like manner as costs adjudged by the Court of Appeal in cases within its jurisdiction.

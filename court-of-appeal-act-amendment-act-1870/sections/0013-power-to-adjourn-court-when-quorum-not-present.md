@@ -1,0 +1,3 @@
+# Section 13: Power to adjourn Court when quorum not present.
+
+Whenever by reason of the absence of all or any one or more of the Judges of the Court of Appeal at the time appointed for the sitting of the said Court or of any adjournment thereof it shall be necessary to adjourn or further to adjourn the sitting of the said Court to a future day it shall be lawful for any one or more of the Judges of the said Court present at the time appointed for such sitting or at the time of any adjournment thereof or for the Registrar of the said Court in case none of the Judges thereof shall be present to adjourn or further to adjourn such sitting to such future day and hour as such Judge or Judges or such Registrar as the case may he shall think fit.
