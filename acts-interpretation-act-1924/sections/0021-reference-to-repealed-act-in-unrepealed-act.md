@@ -1,7 +1,0 @@
-# Section 21: Reference to repealed Act in unrepealed Act.
-
-### 1908, No. 1, sec. 21
-
-- **((1.))** In every unrepealed Act in which reference is made to any repealed Act such reference shall be construed as referring to any subsequent enactment passed in substitution for such repealed Act, unless it is otherwise manifested by the context.
-
-- **((2.))** All the provisions of such subsequent enactment, and of any enactment amending the same, shall, as regards any subsequent transaction, matter, or thing, be deemed to have been applied, incorporated, or referred to in the unrepealed Act.

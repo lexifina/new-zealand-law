@@ -1,3 +1,3 @@
 # Section 1: Short Title
 
-This Act may be cited as the Acts Interpretation Act, 1924.
+- **(1)** This Act may be cited as the Acts Interpretation Act 1924.

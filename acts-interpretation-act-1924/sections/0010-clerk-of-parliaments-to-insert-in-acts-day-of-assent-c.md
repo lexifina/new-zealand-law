@@ -1,5 +1,0 @@
-# Section 10: Clerk of Parliaments to insert in Acts day of assent, &c.
-
-### Ibid., sec. 11
-
-The Clerk of Parliaments shall insert in every Act, immediately after the title thereof, the day, month, and year when the same is assented to by the Governor-General in His Majesty’s name, and where any Act is reserved by the Governor-General for the signification of His Majesty’s pleasure thereon, then the day, month, and year on which the Governor-General, by such Speech, Message, or Proclamation as aforesaid, signifies that His Majesty has assented to such Act; and every such date shall be taken to be a part of the Act, and to be the date of commencement where no other commencement is therein provided.

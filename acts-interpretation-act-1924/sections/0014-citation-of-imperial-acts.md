@@ -1,8 +1,0 @@
-# Section 14: Citation of Imperial Acts.
-
-### 1908, No. 242, sec. 5
-
-- **((1.))** In any Act, instrument, or document an Imperial Act may be referred to by its Short Title with or without the term Imperial prefixed or added thereto.
-
-- **((2.))** This section shall apply to all Imperial.
-  Acts which are in force in New Zealand whether they are in force in the United Kingdom or not, and to all Short Titles conferred by an Imperial Act whether that Act is in force in New Zealand or not.

@@ -1,5 +1,0 @@
-# Section 9: Acts reserved, when to come into operation.
-
-### Ibid., sec. 10
-
-Every Act reserved by the Governor-General for the signification of His Majesty’s pleasure thereon that does not prescribe the time from which it is intended to take effect shall come into operation on the day whereon the Governor-General signifies, by Speech, Message, or Proclamation, that His Majesty has assented to the same.
