@@ -1,0 +1,9 @@
+# Section 9: Application for registration
+
+- **((1))** Any person may apply to the Director-General to register a trade name product unless that product contains an agricultural compound that is—
+
+  - **((a))** A substance, mixture of substances, or biological compound prohibited from use as an agricultural compound or prohibited from use as an ingredient in an agricultural compound in accordance with regulations made under section 75; or
+
+  - **((b))** A substance, mixture of substances, or biological compound which is exempt from registration as an agricultural compound by regulations made under section 75.
+
+- **((2))** The registrant may apply to the Director-General to vary 1 or more of the conditions on a registered trade name product.
