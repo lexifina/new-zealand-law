@@ -1,0 +1,3 @@
+# Section 17: Resumption of payment of benefit
+
+Notwithstanding anything in section 15 of this Act, where an advance has become repayable, whether before or after the passing of this Act, the Commission may, in its discretion, at any time resume payment of the benefit to such other person or persons as the Commission determines, without releasing the beneficiary or the spouse of the beneficiary from any liability to repay the unpaid balance of the advance and any interest payable thereon or releasing the charge over the land owned by the beneficiary or the beneficiary and the spouse of the beneficiary.

@@ -1,0 +1,3 @@
+# Section 20: Calculation of unpaid balance of advance
+
+For the purposes of this Act, the amount of the unpaid balance of an advance shall be calculated in accordance with the table set out in the First Schedule to this Act, and shall be an amount equal to the capitalised value of the benefit in respect of which it was made for the number of pay periods of the advance less the number of pay periods that have elapsed since the date of the advance, calculated, as if for an advance in the first instance, from the end of the pay period during which the event occurred which results in the advance becoming repayable.
