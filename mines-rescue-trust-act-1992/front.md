@@ -2,12 +2,12 @@
 
 An Act to provide for—
 
-- **((a))** The recognition of a trust board to carry on the functions of the Coal Mining Industries Welfare Council; and
+- **(a)** the recognition of a trust board to carry on the functions of the Coal Mining Industries Welfare Council; and
 
-- **((b))** The dissolution of the Council; and
+- **(b)** the dissolution of the Council; and
 
-- **((c))** The vesting of the Council’s assets and liabilities in the trust board; and
+- **(c)** the vesting of the Council's assets and liabilities in the trust board; and
 
-- **((d))** Matters incidental thereto
+- **(d)** matters incidental thereto
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Be it enacted by the Parliament of New Zealand as follows:

@@ -11,7 +11,7 @@
 - [Section 5: Minister may define rescue areas](sections/0005-minister-may-define-rescue-areas.md)
 - [Section 6: Appointment of commissioner](sections/0006-appointment-of-commissioner.md)
 - [Section 7: Levies](sections/0007-levies.md)
-- [Section 8: Powers of entry, inspection, etc.](sections/0008-powers-of-entry-inspection-etc.md)
+- [Section 8: Powers of entry, inspection, etc](sections/0008-powers-of-entry-inspection-etc.md)
 - [Section 9: Offences](sections/0009-offences.md)
 - [Section 10: Transitional](sections/0010-transitional.md)
 - [Section 11: Validations](sections/0011-validations.md)
