@@ -1,0 +1,3 @@
+# Section 5: Act not to apply to gold.
+
+Nothing in this Act shall apply to gold or authorize the lessee to mine or dig for gold on any land demised under the powers hereinbefore contained and it shall be lawful for the Governor of New Zealand and for any delegate appointed by him in exercise of the powers given by the Gold Fields Acts for the time being in force and by such delegation respectively to constitute any of the land comprised in any such lease as may not be required by the lessee for efficiently and satisfactorily carrying on mining operations on the demised land to be a Gold Field under the said Acts Provided that provision shall be at the same time made for compensating and indemnifying the lessee from any loss or damage to be hereby occasioned.
