@@ -1,0 +1,16 @@
+# Section 3: Reduction in number of hospital districts.
+
+- **((1))** If any Commission appointed under the last preceding section so recommends, the Governor-General may by Order in Council abolish as from a date to be specified in the Order any two or more contiguous hospital districts, and constitute as from the same date a smaller number of new hospital districts, or one new hospital district, as the Commission recommends, under a name or names to be specified in the Order, and comprising the whole of the area included in the hospital districts so abolished.
+  Where two or more new hospital districts are so constituted each of them shall comprise such counties as are recommended by the Commission and specified in the Order.
+
+- **((2))** Subject to the provisions of this section, every Order in Council under this section shall have the same force and effect as an Order in Council under section ten of the principal Act, and all the provisions of that section (except subsections one to three thereof) and of section eleven of the principal Act shall, so far as applicable and with all necessary modifications, apply accordingly.
+
+- **((3))** In any case where two or more new hospital districts are constituted by an Order in Council under this section the Board of such one of those districts as is specified in that behalf in the Order shall for the purposes of sections ten and eleven of the principal Act be deemed to be the successor of the Board of any hospital district that is abolished by the Order:
+
+  Provided that in any such case the Governor-General may, by the same or any subsequent Order in Council, apportion the property, contracts, debts, and liabilities of the Board of any hospital district so abolished, in such manner and proportions and on such terms and conditions as the Governor-General determines, between the Boards of any two or more of the new hospital districts so constituted.
+
+- **((4))** Subject to the terms and conditions (if any) specified in the Order, all property so apportioned to any Board shall vest in that Board, and all contracts, debts, and liabilities so apportioned to any Board shall become the contracts, debts, and liabilities of that Board, in the same manner in all respects as if that Board were for the purposes of section eleven of the principal Act the successor of the Board to which such property, contracts, debts, and liabilities formerly belonged.
+
+- **((5))** It shall be the duty of the Boards between which any such apportionment is made to comply with the terms and conditions (if any) on which the apportionment is made, and no conveyance or instrument required in that behalf shall be subject to any duty under the Stamp Duties Act, 1923.
+
+- **((6))** If any question, whether of law or fact, arises between any Boards as to an apportionment under this section, or as to the terms and conditions on which it is made, or as to the mode of carrying the apportionment into effect or of complying with the terms and conditions, the question shall be determined by the Governor-General in Council, and not otherwise, and his decision thereon shall be final and conclusive as between the Boards, and it shall be the duty of the Boards to give effect to it accordingly.
