@@ -1,0 +1,3 @@
+# Section 8: Application of provisions of the Criminal Justice Act 1954
+
+Sections 9, 10, 12, and 13 of the Criminal Justice Act 1954 shall apply to every person on probation under this Act with all necessary modifications as if he had been released on probation on the day on which the term of his probation began, including the following specific modifications, namely, that every application under the said section 9 as applied by this section shall be made to a Magistrate’s Court or a Children’s Court, as the age of the person may require, and that the term of probation of every such person shall not be extended beyond the end of two years from the date on which the term began.
