@@ -1,0 +1,5 @@
+# Section 3: Boundaries of certain road districts and counties may be altered.
+
+It shall be lawful for the Governor in Council, on the request of the several local authorities hereinafter mentioned, to alter the boundaries of the Avon Road District, in the County of Selwyn, and of the Eyreton Road District, in the County of Ashley, by including in the said Eyreton Road District that portion of the said Avon Road District described in the Second Schedule hereto; and it shall further be lawful for the Governor in Council to make such alteration in the boundaries of the Counties of Selwyn and Ashley, and in the boundaries of the Avon Riding, in the County of Selwyn, and the Eyreton Riding, in the County of Ashley, as may be necessary in consequence of the alteration of the boundaries of the said road districts.
+
+The provisions of The Road Boards Act, 1882, and The Counties Act, 1886, respecting the apportionment of the assets and liabilities shall apply in the case of the above alterations of boundaries.
