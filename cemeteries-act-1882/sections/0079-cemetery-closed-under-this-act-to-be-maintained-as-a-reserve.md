@@ -1,0 +1,3 @@
+# Section 79: Cemetery closed under this Act to be maintained as a reserve.
+
+Every cemetery or burial-ground closed by Order in Council shall, from and after the date of such Order, be vested in any corporate body or persons to he named in such Order, and shall thenceforth be maintained in good order by the corporate body, Trustees, or other persons or body in whom or in which the same is vested, as a public reserve, open to the public under such regulations as may from time to time be made under the powers hereinbefore contained, and such reserve shall not be sold or leased, or diverted to any other purpose.

@@ -1,0 +1,3 @@
+# Section 62: Inspector may order repairs to be made or recommend cemetery to be closed.
+
+If any person appointed as aforesaid shall find any cemetery or burial-ground, or any part thereof, or the fences thereof, in a state of neglect or want of repair, he may cause all necessary repairs to be forthwith done, and the costs and expenses thereof may be recovered in a summary way from the Trustees or Managers of such cemetery or burial-ground; or else he may report the case to the Governor, who thereupon may order any such cemetery or burial-ground to be closed, or take such steps upon any such report as he may think necessary in order to prevent desecration.

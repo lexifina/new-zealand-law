@@ -1,0 +1,3 @@
+# Section 73: Governor in Council may close cemeteries or burial-grounds.
+
+The Governor, by Order in Council, to be gazetted, may, when it shall appear to him that burials in any cemetery or burial-ground whatsoever should be wholly discontinued, or should be discontinued subject to any exception or qualification, direct that, after a time to be mentioned in such order, not being less than six months from the date thereof, burials in such cemetery or burial-ground shall be discontinued, and may from time to time postpone the time mentioned in such order for the discontinuance of burials, or otherwise vary any such order, whether the time appointed for the discontinuance of burials thereunder or other operation of such order shall or shall not have arrived.

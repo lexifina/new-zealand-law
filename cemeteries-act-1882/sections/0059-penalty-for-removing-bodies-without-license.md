@@ -1,0 +1,3 @@
+# Section 59: Penalty for removing bodies without license.
+
+Any person who shall remove any such body or remains, contrary to the last foregoing enactment, or who shall neglect to observe the precautions prescribed as the condition of the license for removal, shall, on complaint made by the Trustees, Managers, or persons having the control of such cemetery or burial-ground, or by any officer or servant employed by them in the said cemetery or burial-ground, or by any person to whom the burial-place may belong, be liable for every such offence to a penalty not exceeding fifty pounds, or, at the discretion of the convicting Justices, to imprisonment for any term not exceeding three months.

@@ -1,0 +1,3 @@
+# Section 81: Saving of rights of denominational trustees.
+
+Nothing in this Act contained in relation to the closing of cemeteries or burial-grounds shall be construed to divest, alter, or affect the right, title, or interest of any trustees of any denomination, or any person or persons, in or to any places in the existing cemeteries or burial-grounds, or in or to any vault, monument, headstone, mortuary chapel, or any other place, matter, or thing therein, with free right of ingress and egress as they respectively now have in, from, and through the same, or to effect such right of control and management of the site of such burying-places as they now have therein, save as to future interments.
