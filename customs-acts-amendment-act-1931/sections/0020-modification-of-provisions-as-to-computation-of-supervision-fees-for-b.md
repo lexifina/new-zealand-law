@@ -1,0 +1,3 @@
+# Section 20: Modification of provisions as to computation of supervision fees for breweries.
+
+Section thirty-eight of the Finance Act, 1915, is hereby amended by adding, after the first proviso to subsection five thereof, the words and that where the services of an officer are found to have been required on a less average number of days per week during any year than that for which the fee was computed the Collector may refund the difference between the supervision fee paid for that year and the supervision fee which would have been payable if calculated on the basis of the average number of days per week on which an officer was actually required to visit the brewery during the year.
