@@ -1,0 +1,3 @@
+# Section 6: Penalty for refusing to give evidence. Ib. s. 5. Ib. s. 15.
+
+Every person who refuses to attend as a witness after having been required so to do in the manner hereby directed and after having had a tender made to him of the expenses (if any) to which he is entitled as aforesaid or who refuses or neglects to make any answer or to give any return or to produce any document in his possession or to make or subscribe any declaration which any such Officer of Customs or other person appointed by the Governor is hereby empowered to require as aforesaid shall for each such offence incur a penalty not exceeding twenty pounds.
