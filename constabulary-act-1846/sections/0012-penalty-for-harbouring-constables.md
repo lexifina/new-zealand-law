@@ -1,0 +1,3 @@
+# Section 12: Penalty for harbouring constables.
+
+If any victualler or licensed publican or other person shall knowingly harbour or entertain any constable belonging to the said force, or permit such constable to abide or remain in his house shop room or other place during any part of the time appointed for his being on duty elsewhere or after the hours appointed for closing public houses by The Licensing Ordinance, No. 12, Session II., unless such constable shall have entered therein for the *bonâ fide* execution of his duty and shall remain there so long only as shall be requisite in that behalf, every such victualler publican or other person shall for every such offence forfeit and pay any sum not exceeding five pounds, to be recovered in a summary way.
