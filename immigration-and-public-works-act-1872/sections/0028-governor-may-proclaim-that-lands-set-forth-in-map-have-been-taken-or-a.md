@@ -1,0 +1,3 @@
+# Section 28: Governor may proclaim that lands set forth in map have been taken or acquired, &c.
+
+It shall thereupon be lawful for the Governor from time to time, by Proclamation in the *New Zealand Gazette*, to declare that the lands set forth in such map, or any of them, have been taken or acquired for the purposes of the railway in respect of which the same shall have been taken or acquired under the said Acts or any Act authorizing the same to be taken or acquired, and in such Proclamation the lands intended to be affected shall be therein described by reference to such map so to be deposited as aforesaid.

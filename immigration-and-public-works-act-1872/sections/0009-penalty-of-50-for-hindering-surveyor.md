@@ -1,0 +1,3 @@
+# Section 9: Penalty of £50 for hindering Surveyor.
+
+If any person shall wilfully obstruct or hinder any Government Surveyor, or any servant or assistant of his, in the execution of his duty in or about ascertaining or marking out any survey lines, or in or about the fixing placing or setting up any survey mark peg or post for the purposes aforesaid, or shall in any way resist such Surveyor or other person as aforesaid in the performance of his duty as aforesaid, every person so offending shall forfeit and pay any sum not exceeding fifty pounds, to be recovered in a summary way before any two or more Justices of the Peace.

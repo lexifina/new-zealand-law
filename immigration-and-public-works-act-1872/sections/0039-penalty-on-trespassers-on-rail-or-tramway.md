@@ -1,0 +1,3 @@
+# Section 39: Penalty on trespassers on rail or tramway.
+
+If any person shall be or pass upon any railway or tramway constructed under the said Acts or either of them, and whether constructed on land acquired for the purpose or constructed wholly or partly on any public highway, except for the purpose of crossing the same at any authorized crossing, after having received warning by any of the agents officers or servants of the Governor or lessee of such railway or tramway, or any person or company which works such rail or tramway, not to go or pass thereon, every person so offending shall forfeit and pay any sum not exceeding five pounds for every such offence, to be recovered in a summary way before one or more Justices of the Peace.

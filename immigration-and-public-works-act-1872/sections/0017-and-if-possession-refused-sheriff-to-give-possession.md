@@ -1,0 +1,3 @@
+# Section 17: And if possession refused, Sheriff to give possession.
+
+If at any time after the expiration of the said period of twenty-one days the owner or occupier of any such lands, or any other person, refuse to give up possession thereof, or hinder the Governor or any person appointed by him or by the Minister from entering or taking possession of any such land, the Minister for Public Works may issue his warrant to the Sheriff of the Sheriff’s District within which the land is to deliver possession of the same to the person appointed in the warrant to receive the same, and upon the receipt of the warrant the Sheriff shall deliver possession of any such lands accordingly.

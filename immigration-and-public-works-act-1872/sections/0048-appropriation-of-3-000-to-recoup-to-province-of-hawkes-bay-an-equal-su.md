@@ -1,0 +1,3 @@
+# Section 48: Appropriation of £3,000 to recoup to Province of Hawke’s Bay an equal sum expended by it out of revenue of Province in purchase of Native lands in Auckland Province.
+
+Out of the moneys authorized to be raised under The Immigration and Public Works Loan Act, 1870, and applicable to the purchase of land in the North Island, there shall and may be issued and applied the sum of three thousand pounds for the purpose of recouping to the Province of Hawke’s Bay the sum of three thousand pounds expended by the Superintendent of Hawke’s Bay out of Provincial revenue in the purchase of Native lands in the Province of Auckland.

@@ -1,0 +1,3 @@
+# Section 36: Railways may be constructed on road lines surveyed though roads not made.
+
+In any case in which a road or right of road has been or hereafter may be reserved in any Crown grant, and in any case in which, under The Native Lands Act, 1865, or any law for the time being in force relating to the sale of Waste Lands of the Crown, or any law whatever, there is a right to take a public road through any lands, it shall be lawful, after such road shall have been surveyed, to construct under the said Acts any railway, or any part of any railway, on the roadway so surveyed, notwithstanding that such road may not have been made.

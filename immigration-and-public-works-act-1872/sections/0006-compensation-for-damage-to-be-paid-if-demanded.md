@@ -1,0 +1,3 @@
+# Section 6: Compensation for damage to be paid if demanded.
+
+Every such Government Surveyor shall do as little damage as may be in the execution of the powers granted by the preceding sections of this Act, and every such Surveyor shall make compensation, in case the same shall be demanded, to the owners or occupiers of any lands or of any garden orchard or pleasure-ground for any damages to be by them sustained in or by the execution of all or any of the powers given by the preceding sections of this Act, and in such amount as shall be authorized by the Minister and be agreed upon, and such compensation shall be paid out of any moneys at the credit of the Public Works Account.
