@@ -1,0 +1,3 @@
+# Section 37: Relationship between carriers
+
+Nothing in this Part of this Act shall prevent a carrier from entering into special contractual arrangements with another carrier, and nothing in this Part shall affect the rights and obligations of the carriers between themselves.

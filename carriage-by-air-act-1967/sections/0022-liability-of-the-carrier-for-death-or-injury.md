@@ -1,0 +1,3 @@
+# Section 22: Liability of the carrier for death or injury
+
+Subject to the provisions of this Part of this Act, a carrier shall be liable for damage sustained by reason of the death of a passenger or any personal injury suffered by a passenger resulting from an accident which took place on board an aircraft or in the course of any of the operations of embarking or disembarking.

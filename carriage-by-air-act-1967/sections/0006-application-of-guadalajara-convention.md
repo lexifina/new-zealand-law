@@ -1,0 +1,3 @@
+# Section 6: Application of Guadalajara Convention
+
+In this Part of this Act references to the amended Convention or to any Article of that Convention include, where applicable and subject to any necessary modifications, references to that Convention or Article as supplemented by the Guadalajara Convention.

@@ -1,0 +1,18 @@
+# Section 3: Application to Cook Islands, Niue, and the Tokelau Islands
+
+- **((1))** Whereas in accordance with Article 46 of the Constitution of the Cook Islands (as set out in the Second Schedule to the Cook Islands Constitution Amendment Act 1965) the Government of the Cook Islands has requested and consented to the enactment of a provision applying this Act to the Cook Islands as part of the law of the Cook Islands:
+  Be it therefore enacted as follows:
+
+  This Act shall be in force in the Cook Islands.
+
+- **((2))** This Act shall be in force in Niue and the Tokelau Islands.
+
+- **((3))** The First Schedule to the Niue Act 1966 is hereby amended by adding the following item:.
+
+  “1967 No. 151—
+
+  The Carriage by Air Act 1967
+
+  The whole Act”
+
+- **((4))** In this Act, unless the context otherwise requires, every reference to New Zealand shall be deemed to include a reference to the Cook Islands, Niue, and the Tokelau Islands.
