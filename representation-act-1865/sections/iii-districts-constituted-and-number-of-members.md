@@ -1,0 +1,3 @@
+# Section III: Districts constituted and number of Members.
+
+For the purpose of the future election of Members of the House of Representatives the heretofore electoral districts of Waimea Cheviot Kaiapoi Avon Heathcote Ellesmere Akaroa Timaru Hampden Dunedin and suburbs North Dunedin and suburbs South Bruce and Wallace are annulled and the electoral districts as the same are respectively named defined and set forth in the Schedule to this Act are hereby constituted in their stead for the purpose of such election and the number of Members to be returned by each district respectively shall be as set forth opposite the name of such district in the aforesaid Schedule.
