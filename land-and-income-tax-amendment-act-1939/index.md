@@ -1,0 +1,38 @@
+# Land and Income Tax Amendment Act 1939
+
+- Act 1939 No 34
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Application of this Act.](sections/0002-application-of-this-act.md)
+- [Section 3: Exemption from income-tax of pay of soldiers, &c., serving overseas.](sections/0003-exemption-from-income-tax-of-pay-of-soldiers-c-serving-overseas.md)
+- [Section 4: Deduction from employer’s assessable income of wages paid to employees while on naval, military, or air service.](sections/0004-deduction-from-employers-assessable-income-of-wages-paid-to-employees.md)
+- [Section 5: Section 16 of principal Act (as to amendment of assessments) amended.](sections/0005-section-16-of-principal-act-as-to-amendment-of-assessments-amended.md)
+- [Section 6: Power to assess income-tax at basic rates, subject to increase or reduction in accordance with annual taxing Act.1939, No. 4](sections/0006-power-to-assess-income-tax-at-basic-rates-subject-to-increase-or-reduc.md)
+- [Section 7: Section 74 of principal Act (as to personal exemption) amended.1936, No. 34](sections/0007-section-74-of-principal-act-as-to-personal-exemption-amended-1936-no-3.md)
+- [Section 8: Extending special exemptions in respect of wife or husband.1932–33, No. 40](sections/0008-extending-special-exemptions-in-respect-of-wife-or-husband-193233-no-4.md)
+- [Section 9: Amending provisions as to special exemption in respect of housekeepers.1933, No. 43](sections/0009-amending-provisions-as-to-special-exemption-in-respect-of-housekeepers.md)
+- [Section 10: Extending special exemption in respect of children.](sections/0010-extending-special-exemption-in-respect-of-children.md)
+- [Section 11: Special exemptions in respect of contributions to support of dependent relatives.](sections/0011-special-exemptions-in-respect-of-contributions-to-support-of-dependent.md)
+- [Section 12: Altering limit of special exemption for insurance premiums, &c.](sections/0012-altering-limit-of-special-exemption-for-insurance-premiums-c.md)
+- [Section 13: Aggregation of incomes of husband and wife.](sections/0013-aggregation-of-incomes-of-husband-and-wife.md)
+- [Section 14: Assessable income to include income derived from use or occupation of land.](sections/0014-assessable-income-to-include-income-derived-from-use-or-occupation-of.md)
+- [Section 15: Allowance may be made for expenditure incurred in borrowing money or obtaining lease.](sections/0015-allowance-may-be-made-for-expenditure-incurred-in-borrowing-money-or-o.md)
+- [Section 16: Valuation of trading stock, including live-stock.](sections/0016-valuation-of-trading-stock-including-live-stock.md)
+- [Section 17: Amounts remitted to be taken into account in computing taxpayer’s income.](sections/0017-amounts-remitted-to-be-taken-into-account-in-computing-taxpayers-incom.md)
+- [Section 18: Non-assessable income from other British dominions to be taken into account.](sections/0018-non-assessable-income-from-other-british-dominions-to-be-taken-into-ac.md)
+- [Section 19: Provisions as to carrying forward of losses by companies amended.1936, No. 34](sections/0019-provisions-as-to-carrying-forward-of-losses-by-companies-amended-1936.md)
+- [Section 20: Section 98 of principal Act (as to joint assessment of connected companies) amended.](sections/0020-section-98-of-principal-act-as-to-joint-assessment-of-connected-compan.md)
+- [Section 21: Defining when a company is under the control of any persons.](sections/0021-defining-when-a-company-is-under-the-control-of-any-persons.md)
+- [Section 22: Extending meaning of expression dividends.](sections/0022-extending-meaning-of-expression-dividends.md)
+- [Section 23: Income of proprietary company in certain cases assessable as income of shareholders.](sections/0023-income-of-proprietary-company-in-certain-cases-assessable-as-income-of.md)
+- [Section 24: Assessment of payments made to shareholders and directors of proprietary companies.](sections/0024-assessment-of-payments-made-to-shareholders-and-directors-of-proprieta.md)
+- [Section 25: Arbitrary assessment where business controlled by non-residents appears to produce insufficient taxable income.](sections/0025-arbitrary-assessment-where-business-controlled-by-non-residents-appear.md)
+- [Section 26: Appointment of special committee to consider objections to arbitrary assessments of income-tax.](sections/0026-appointment-of-special-committee-to-consider-objections-to-arbitrary-a.md)
+- [Section 27: Amending provisions relating to assessment of income derived by trustees.](sections/0027-amending-provisions-relating-to-assessment-of-income-derived-by-truste.md)
+- [Section 28: Income received by trustee after death of deceased person.](sections/0028-income-received-by-trustee-after-death-of-deceased-person.md)
+- [Section 29: Assessment of income derived in trust for Natives.](sections/0029-assessment-of-income-derived-in-trust-for-natives.md)
+- [Section 30: Application of provisions relating to income-tax to Cook Islands.](sections/0030-application-of-provisions-relating-to-income-tax-to-cook-islands.md)
+- [Section 31: Section 136 of principal Act (as to recovery of tax) amended.Ibid., p. 98](sections/0031-section-136-of-principal-act-as-to-recovery-of-tax-amended-ibid-p-98.md)
+- [Section 32: Section 80 of principal Act (as to prohibited deductions) amended.1936, No. 34](sections/0032-section-80-of-principal-act-as-to-prohibited-deductions-amended-1936-n.md)
