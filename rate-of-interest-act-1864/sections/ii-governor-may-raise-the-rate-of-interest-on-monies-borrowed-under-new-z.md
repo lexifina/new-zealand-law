@@ -1,0 +1,3 @@
+# Section II: Governor may raise the rate of interest on monies borrowed under New Zealand Loan Act 1863.
+
+The Governor may by Order in Council raise the rate of interest on monies to be hereafter borrowed under authority of The New Zealand Loan Act 1863 to a rate not exceeding 6 per cent per annum and interest at such increased rate on all sums so borrowed shall be paid in like manner as if the same had been authorised to be raised under the said Act and the powers of the said Act shall apply to bonds or debentures to be issued bearing interest at such increased rate as if they had been issued under the said Act.
