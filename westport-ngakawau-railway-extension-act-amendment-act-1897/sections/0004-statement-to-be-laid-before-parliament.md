@@ -1,0 +1,3 @@
+# Section 4: Statement to be laid before Parliament.
+
+Within ten days after any relief has been granted under this Act by the Governor the Colonial Treasurer shall lay before both Houses of Parliament, if in session, or, if not, then within ten days after the commencement of the next-ensuing session thereof, a statement setting forth the nature and extent of the relief so granted, the terms and conditions subject to which it was granted, and, in the case of relief under subsection two of section two hereof, the particulars of the arrangements made for raising sufficient capital as therein prescribed.
