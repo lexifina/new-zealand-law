@@ -5,8 +5,8 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Increasing the membership of the Queen Elizabeth Park Domain Board](sections/0002-increasing-the-membership-of-the-queen-elizabeth-park-domain-board.md)
-- [Section 3: Amending certain provisions of the Selwyn Plantation Board Act 1953](sections/0003-amending-certain-provisions-of-the-selwyn-plantation-board-act-1953.md)
+- [Section 2: Increasing the membership of the Queen Elizabeth Park Domain Board](sections/0002-increasing-the-membership-of-the-queen-elizabeth-park-domain-board.md) *(repealed)*
+- [Section 3: Amending certain provisions of the Selwyn Plantation Board Act 1953](sections/0003-amending-certain-provisions-of-the-selwyn-plantation-board-act-1953.md) *(repealed)*
 - [Section 4: Vesting certain reclaimed land in the Eastbourne Borough Corporation, subject to the reservation to the Wellington Harbour Board of the foreshore adjacent to the land](sections/0004-vesting-certain-reclaimed-land-in-the-eastbourne-borough-corporation-s.md)
 - [Section 5: Empowering the Corporation of the City of Auckland to use or let certain land in the Auckland Domain for the purposes of a public car park](sections/0005-empowering-the-corporation-of-the-city-of-auckland-to-use-or-let-certa.md)
 - [Section 6: Authorising the MacKenzie County Council to transfer funds from its Plantation Reserves Account to its General Account](sections/0006-authorising-the-mackenzie-county-council-to-transfer-funds-from-its-pl.md)
