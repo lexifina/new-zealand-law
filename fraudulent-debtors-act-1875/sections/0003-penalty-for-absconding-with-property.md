@@ -1,0 +1,3 @@
+# Section 3: Penalty for absconding with property.
+
+If any person, whose affairs are liquidated or are in course of liquidation, after the commencement of the liquidation or within four months before such commencement quits New Zealand and takes with him, or attempts or makes preparation for quitting New Zealand and for taking with him, any part of his property to the amount of twenty pounds or upwards which ought by law to be divided amongst his creditors, he shall (unless the jury is satisfied that he had no intent to defraud) be guilty of felony, punishable with imprisonment for any term not exceeding two years, with or without hard labour.

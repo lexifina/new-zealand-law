@@ -1,0 +1,3 @@
+# Section 10: Substance of offence in indictment to be sufficient.
+
+In an indictment for an offence under this Act it shall be sufficient to set forth the substance of the offence charged, in the words of this Act, specifying the offence or as near thereto as circumstances admit, without alleging or setting forth any debt, any act upon which proceedings have been or might have been taken to obtain a liquidation, the passing of a liquidation resolution under The Debtors and Creditors Act, 1875, or any proceedings in, or order warrant or document of, any Court acting under The Debtors and Creditors Act, 1875.

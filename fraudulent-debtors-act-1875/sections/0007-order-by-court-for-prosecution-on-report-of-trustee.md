@@ -1,0 +1,3 @@
+# Section 7: Order by Court for prosecution on report of trustee.
+
+Where a trustee in any liquidation reports to any Court exercising jurisdiction under The Debtors and Creditors Act, 1875, that in his opinion a debtor has been guilty of any offence under this Act, or where the Court is satisfied upon the representation of any creditor or trustee in the liquidation that there is ground to believe that the debtor has been guilty of any offence under this Act, the Court shall, if it appears to the Court there is a reasonable probability that the debtor may be convicted, order the trustee to prosecute the debtor for such offence.
