@@ -1,0 +1,3 @@
+# Section 4: Constitution of districts validated.
+
+The several districts named in the first column of the Schedule hereto, and which were proclaimed by the several Proclamations mentioned in the second column of the same Schedule, shall be and be deemed to have been districts duly constituted under the provisions of the said Act, and the persons whose names are mentioned in the third column of the said Schedule, opposite the said districts respectively, shall be and be deemed to have been, as on and from the respective dates set opposite their names in the fourth column of the said Schedule, Trustees of the said several districts, and shall hold office until the first day of March next.
