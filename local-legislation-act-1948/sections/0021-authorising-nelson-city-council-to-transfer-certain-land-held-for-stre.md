@@ -1,0 +1,3 @@
+# Section 21: Authorising Nelson City Council to transfer certain land held for street purposes
+
+The Nelson City Council is hereby empowered and authorised to transfer to Noel Watson, of Nelson, insurance agent, all that piece of land containing 1 rood 16 perches and four-tenths of a perch, being Lot 5 on Deposited Plan No 1592, and being parts of Sections 135 and 136 on the plan of the City of Nelson, and being the whole of the land comprised in certificate of title, Volume 83, folio 179, Nelson Registry, which was dedicated by and at the direction of Annie Watson, late of Nelson, to the Corporation of the City of Nelson, for the purposes of a reserve for a street, the said land being no longer required for that purpose.
