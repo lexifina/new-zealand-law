@@ -1,0 +1,5 @@
+# Section 12: Payment before enrolment.
+
+And whereas there may be persons interested in the good government of a borough and qualified to have a voice therein but who may not have property rateable under this Ordinance, and it is not fitting that any man should have (directly or indirectly) any power of taxing the inhabitants of any borough or any share in the management of the funds thereof who shall not himself contribute thereto:
+Be it enacted, That every person claiming the right of voting as aforesaid shall at the time of preferring such claim pay to the Returning Officer the sum of twenty shillings; every sum so paid shall form part of the borough fund hereinafter mentioned:
+Provided that where the person making such payment shall in the course of the ensuing year be assessed to any borough rate, such payment shall be deemed to have been made on account of such rate, and the excess of such payment, if any, over and above the amount of his borough rate for the year shall be returned accordingly.
