@@ -1,0 +1,3 @@
+# Section 16: Provision for deeds made for separate considerations.
+
+Where any conveyance assignment lease deed or instrument described in the Schedule to either of the said Acts which shall be chargeable with any *ad valorem* Stamp duty in respect of any sum of money yearly or in gross or any stock or security therein mentioned shall be made also for any further or other valuable consideration such conveyance assignment lease deed or instrument shall be chargeable (except where express provision to the contrary is or shall be made in any Act of the General Assembly) with such further Stamp duty as any separate deed or instrument made for such last-mentioned consideration alone would be chargeable with.

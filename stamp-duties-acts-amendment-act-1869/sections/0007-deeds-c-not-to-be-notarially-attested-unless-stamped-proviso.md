@@ -1,0 +1,3 @@
+# Section 7: Deeds &c. not to be notarially attested unless stamped. Proviso.
+
+If any notary-public shall knowingly and wilfully by any notarial act attest or certify the due execution of any deed or instrument liable to duty and not appearing to be stamped he shall incur a penalty of not exceeding twenty pounds Provided always that nothing in this Act shall extend to render any notary-public liable to a penalty by reason of his signing or attesting any declaration relating to the execution of a deed or instrument and made under The Powers of Attorney Act 1851 or The British Companies Act 1865 nor by reason of his attesting the execution of any deed or instrument merely as a witness and without attaching annexing or subscribing any notarial act.

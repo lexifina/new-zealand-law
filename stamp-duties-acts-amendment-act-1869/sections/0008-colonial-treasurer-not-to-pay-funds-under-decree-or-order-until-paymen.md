@@ -1,0 +1,3 @@
+# Section 8: Colonial Treasurer not to pay funds under decree or order until payment of succession or legacy duty if any payable.
+
+The Colonial Treasurer before executing any decree or order of any Court in New Zealand directing the payment or transfer of any fund or part of any fund in respect of which any legacy duty or succession duty shall be payable under any Act for the time being in force relating to such duties shall require the production of the official receipt for the duty or a certificate from the proper officer of the payment of the duty chargeable in respect of any such fund or any portion thereof respectively by any such decree or order directed to be paid or transferred.

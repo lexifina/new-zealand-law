@@ -1,0 +1,3 @@
+# Section 18: Interpretation of sea insurance and policy.
+
+In this Act and in the Schedule hereto the expression sea insurance means any insurance (including re-assurance) made upon any ship or vessel or upon the machinery tackle or furniture of any ship or vessel or upon any goods merchandise or property of any description whatever on board of any ship or vessel or upon the freight of or any other interest which may be lawfully insured in or relating to any ship or vessel and the word policy in this Act and the said Schedule and in the Acts hereby amended means any instrument whereby a contract or agreement for any sea insurance is made or entered into.

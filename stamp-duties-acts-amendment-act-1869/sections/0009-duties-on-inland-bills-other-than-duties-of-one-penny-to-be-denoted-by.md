@@ -1,0 +1,3 @@
+# Section 9: Duties on inland bills other than duties of one penny to be denoted by impressed stamps only.
+
+On and after such day as the Governor shall appoint the duties imposed upon bills of exchange drafts orders and promissory notes by The Stamp Duties Act 1866 or The Stamp Duties Act Amendment Act 1867 or this Act except the duties imposed upon bills of exchange and promissory notes drawn or purporting to be drawn out of the Colony and except the duties of one penny by the said Acts imposed upon bills of exchange drafts orders and promissory notes shall be denoted by an impressed stamp only and not by an adhesive stamp.
