@@ -2,10 +2,8 @@
 
 An Act to—
 
-- **((a))** Dissolve the Children’s Health Camps Board; and
+- **(a)** dissolve the Children's Health Camps Board; and
 
-- **((b))** Transfer its assets and liabilities to a foundation incorporated under Part II of the Charitable Trusts Act 1957; and
+- **(b)** transfer its assets and liabilities to a foundation incorporated under Part 2 of the Charitable Trusts Act 1957; and
 
-- **((c))** Provide for incidental matters
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- **(c)** provide for incidental matters

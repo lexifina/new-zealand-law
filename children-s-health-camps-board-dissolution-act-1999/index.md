@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Preliminary Provisions and Dissolution of Board and Committees
+### Part 1: Preliminary provisions and dissolution of Board and committees
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Dissolution of Board and committees](sections/0003-dissolution-of-board-and-committees.md)
@@ -18,7 +18,7 @@
 
 - [Section 7: Enactments repealed](sections/0007-enactments-repealed.md)
 
-*Consequential Amendments*
+*Consequential amendments*
 
 - [Section 8: Consequential amendments](sections/0008-consequential-amendments.md)
 - [Section 9: Amendments to Health (Retention of Health Information) Regulations 1996](sections/0009-amendments-to-health-retention-of-health-information-regulations-1996.md)
@@ -33,5 +33,5 @@
 
 ### Schedules
 
-- [Schedule 1: Enactments Repealed](schedules/0001-enactments-repealed.md)
-- [Schedule 2: Consequential Amendments](schedules/0002-consequential-amendments.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)
