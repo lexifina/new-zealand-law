@@ -1,0 +1,5 @@
+# Section 2: Governor-General may, by Order in Council, prohibit or restrict entry into New Zealand of certain classes of persons.
+
+- **((1))** In addition to the restrictions imposed by the principal Act upon immigration into New Zealand, the Governor-General, on account of any economic or financial conditions affecting trade and industry in New Zealand or any other conditions whatever which render it expedient so to do in the public interest, may from time to time, by Order in Council, make regulations prohibiting the landing in New Zealand of persons of any specified nationality or race or of any specified class or occupation, or limiting the number of any such persons that may land in New Zealand during any specified period or periods.
+
+- **((2))** Any such regulations may apply generally to all persons of the specified nationality, race, class, or occupation arriving in New Zealand, or to such persons when arriving from any particular country, port, or place, and may be made to continue in force for a specified period or until revoked.
