@@ -20,5 +20,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Repealed](schedules/0001-enactments-repealed.md)
-- [SECOND SCHEDULE: Orders in Council Revoked](schedules/0002-orders-in-council-revoked.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Orders in council revoked](schedules/0002-orders-in-council-revoked.md)
