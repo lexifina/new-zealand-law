@@ -1,0 +1,3 @@
+# Section II: Governor may appoint Commissioners.
+
+It shall be lawful for the Governor in Council from time to time to issue for and within the respective Provinces of New Zealand Commissions under the Public Seal of the Colony of New Zealand thereby authorising the persons hereinafter mentioned and who are in this Act termed The Commissioners to issue Crown Grants of such parts of the Waste Lands of the Crown in New Zealand as shall be or shall have been lawfully granted and disposed of within such Provinces respectively and such Commissions may be from time to time revoked by the Governor by Order in Council.
