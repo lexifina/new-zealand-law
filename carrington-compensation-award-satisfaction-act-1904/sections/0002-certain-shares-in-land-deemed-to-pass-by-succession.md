@@ -1,0 +1,3 @@
+# Section 2: Certain shares in land deemed to pass by succession.
+
+The one hundred undivided shares, representing the one hundred acres of land in the Ngatirangitumamao Block, held or claimed to have been held by the said Wellington Carrington under partition order dated the fifteenth day of November, one thousand eight hundred and eighty-seven, shall, from the passing of this Act, be deemed to have passed by succession from the said William Henry Ware Carrington to his next-of-kin, being aboriginal natives of New Zealand, and all succession and other orders relating thereto made by the Native Land Court, including the said partition order, shall henceforth be void and of no effect.
