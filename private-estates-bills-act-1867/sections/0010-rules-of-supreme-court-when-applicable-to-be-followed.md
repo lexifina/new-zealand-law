@@ -1,0 +1,3 @@
+# Section 10: Rules of Supreme Court when applicable to be followed.
+
+In the summoning of witnesses and in the holding of and in all proceeding relating to the inquiry and in the taking of evidence as aforesaid the practice and procedure of the Supreme Court for the time being relating to civil actions shall be followed so far as they may be found or made applicable to such proceedings and jurors and witnesses summoned upon such inquiries and parties to and parties (having notice) concerned in such inquiries shall be subject to the same liabilities (except as to costs by persons making no opposition) as jurors witnesses in and parties to and parties (having notice) concerned in the trial of an action in the Supreme Court would be subject to in like cases.

@@ -1,0 +1,3 @@
+# Section 11: No Petition for Private Estate Bill to be proceeded with.
+
+No petition for a Private Estate Act shall be proceeded with unless and until a report or certificate of a Judge of the Supreme Court in the judicial district in which the estate to be affected thereby is situated addressed as aforesaid and setting forth that the allegations contained in the petition and in the preamble of the proposed Bill other than the allegation that the objects of the proposed Bill are not attainable otherwise than by legislation have been proved before him or have been found by a jury as the case may be and certifying that the objects of the proposed Bill are not attainable otherwise than by legislation shall be filed in the Private Bill Office.
