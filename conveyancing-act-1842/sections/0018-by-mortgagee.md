@@ -1,0 +1,3 @@
+# Section 18: By mortgagee.
+
+In every such conveyance as last mentioned there shall be implied an obligation on the part of the mortgagee, his heirs executors administrators and assigns, upon payment of the principal and interest at the time and in the manner mentioned in the mortgage deed, or at any time thereafter upon payment of the principal and interest then due (six clear calendar months’ notice of an intention to pay the same having been given), at the request cost and charges of the mortgagor, his heirs or assigns, to re-convey to him or them, or as he or they shall direct, the property comprised in the mortgage free from all encumbrances by the mortgagee, his heirs executors administrators or assigns.

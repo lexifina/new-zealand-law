@@ -1,0 +1,4 @@
+# Section 46: Release of rent.
+
+The release from a rent of any part of the land out of which it shall be payable shall not be a discharge of the residue of such land from the rent:
+Provided that where the owner of the part which shall be released shall not be the owner of the residue of the land charged with the rent, the owner of such residue shall be entitled to the same contribution from the owner of the part released as he would have been entitled to if no release had been made.

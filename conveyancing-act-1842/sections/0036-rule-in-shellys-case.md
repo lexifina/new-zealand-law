@@ -1,0 +1,3 @@
+# Section 36: Rule in Shelly’s case.
+
+Whenever any deed or will shall contain a limitation to any person for life, followed mediately or immediately by a limitation to the heirs or the heirs of the body of such person, the latter limitation shall not be deemed to coalesce with the former but shall take effect as a contingent remainder.

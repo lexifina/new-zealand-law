@@ -1,0 +1,3 @@
+# Section 49: Assignment by married woman.
+
+A married woman may assign by deed any reversionary or other future interest in personal property as validly and effectually as she may dispose of the like interest in money to arise from the sale of land.

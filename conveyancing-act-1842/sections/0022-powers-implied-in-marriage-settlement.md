@@ -1,0 +1,11 @@
+# Section 22: Powers implied in marriage settlement.
+
+In every conveyance of land by way of marriage settlement there shall be implied the following powers in every tenant for life in possession of the property, or of any undivided share thereof, or in his guardian, or in the Committee of his estate; or in case there shall be no tenant for life in possession, then in the trustees of the settlement, their executors administrators and assigns, that is to say,—
+
+That he or they may demise or lease or concur in respect of such share in demising or leasing the property in settlement for any term not exceeding twenty-one years, to take effect in possession at a reasonable yearly rent, without taking any fine or premium for the making of such lease, and so that the lessee or lessees do execute a counterpart thereof.
+
+There shall also be implied in the trustees of the settlement, their executors administrators or assigns, at the request in writing of any tenant for life in possession, or his guardian or Committee, or if there be no such tenant for life then at their own discretion, the following power, that is to say,—
+
+That they may dispose of the property in settlement or any part thereof either by way of sale or in exchange for other property of the like nature and tenure situated within the Colony; or where such property shall consist of an undivided share, may concur in a partition of the entirety of such property, and may give or take any money by way of equality of exchange or partition:
+Provided that the moneys to arise from any such sale or be received for equality of exchange or partition shall with all convenient speed be laid out in the purchase of other property of like nature and tenure situate within this Colony; and moreover, any property so purchased or taken in exchange shall be settled in the same manner and subject to the same trusts powers and provisoes as the property so sold or given in exchange:
+Provided also that until the moneys received in consequence of such sale exchange or partition shall be laid out as aforesaid, the same shall be invested on real security in this Colony, and the interest thereof shall be paid to the persons entitled to the rents and profits of the property in settlement.
