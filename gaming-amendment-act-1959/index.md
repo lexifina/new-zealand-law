@@ -1,0 +1,8 @@
+# Gaming Amendment Act 1959
+
+- Act 1959 No 65
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Housie](sections/0002-housie.md)
