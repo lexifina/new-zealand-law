@@ -1,0 +1,3 @@
+# Section 5: Land comprised in certificate stating it to belong to persons guilty of such acts aforesaid to be deemed Crown lands.
+
+Any land comprised within any such certificate as aforesaid stating that the land or any part of the land comprised in any claim belonged according to Native custom to persons who have done some of the things mentioned in the said fifth section of the said Act (which certificate may be in such form as the Court shall think fit) shall from the date of such certificate be deemed to be lands of the Crown discharged of any right title or claim of or by any person other than Her Majesty her heirs and successors.
