@@ -1,0 +1,3 @@
+# Section 2: Members not disqualified.
+
+Notwithstanding anything in The Disqualification Act, 1876, contained, no member or conservator of any River Board constituted by Act of the General Assembly, or by Act or Ordinance of any Provincial Council, nominated or appointed or removable by the Governor, shall be or be deemed to have been disqualified from being a member of the Legislative Council or of the House of Representatives, or from sitting or voting in the said Council or House, in consequence of his being a member or conservator of such Board, unless after the passing of this Act such member or conservator shall receive any payment for his services, other than travelling expenses, as member or conservator of such Board.
