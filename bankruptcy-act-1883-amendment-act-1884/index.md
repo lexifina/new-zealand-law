@@ -1,0 +1,36 @@
+# Bankruptcy Act 1883 Amendment Act 1884
+
+- Act 1884 No 29
+
+## Contents
+
+- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 2: Section 117 of Bankruptcy Act, 1883, repealed.](sections/0002-section-117-of-bankruptcy-act-1883-repealed.md)
+- [Section 3: Proof where bankrupt is a member of a firm.](sections/0003-proof-where-bankrupt-is-a-member-of-a-firm.md)
+- [Section 4: Proof where joint and separate estates are being administered.](sections/0004-proof-where-joint-and-separate-estates-are-being-administered.md)
+- [Section 5: Powers of Clerks of local Courts of Bankruptcy.](sections/0005-powers-of-clerks-of-local-courts-of-bankruptcy.md)
+- [Section 6: Subsection 3 of section 41 of The Bankruptcy Act, 1883, amended.](sections/0006-subsection-3-of-section-41-of-the-bankruptcy-act-1883-amended.md)
+- [Section 7: Addition to what shall be deemed acts of bankruptcy](sections/0007-addition-to-what-shall-be-deemed-acts-of-bankruptcy.md)
+- [Section 8: Section 49 of The Bankruptcy Act, 1883, amended.](sections/0008-section-49-of-the-bankruptcy-act-1883-amended.md)
+- [Section 9: Power to appoint a successor to supervisor on death, &c.](sections/0009-power-to-appoint-a-successor-to-supervisor-on-death-c.md)
+- [Section 10: Procedure for obtaining possession of after-acquired property.](sections/0010-procedure-for-obtaining-possession-of-after-acquired-property.md)
+- [Section 11: Registrar or Clerk to act during illness of Judge for purposes, of section 93 of Act of 1883.](sections/0011-registrar-or-clerk-to-act-during-illness-of-judge-for-purposes-of-sect.md)
+- [Section 12: Sections 63, 141, 147, 149, and 179 of The Bankruptcy Act, 1883, amended.](sections/0012-sections-63-141-147-149-and-179-of-the-bankruptcy-act-1883-amended.md)
+- [Section 13: Notices. Postcards.](sections/0013-notices-postcards.md)
+- [Section 14: Sections 85 and 86 of The Bankruptcy Act, 1883, repealed.](sections/0014-sections-85-and-86-of-the-bankruptcy-act-1883-repealed.md)
+- [Section 15: Substituted provision therefor.](sections/0015-substituted-provision-therefor.md)
+- [Section 16: Section 121 of The Bankruptcy Act, 1883, amended. Landlords’ preferential claim to rent limited.](sections/0016-section-121-of-the-bankruptcy-act-1883-amended-landlords-preferential.md)
+- [Section 17: Limitation of power of distress for rent after petition filed.](sections/0017-limitation-of-power-of-distress-for-rent-after-petition-filed.md)
+- [Section 18: Section 137 of The Bankruptcy Act, 1883, amended.](sections/0018-section-137-of-the-bankruptcy-act-1883-amended.md)
+- [Section 19: Section 171 of The Bankruptcy Act, 1883, amended.](sections/0019-section-171-of-the-bankruptcy-act-1883-amended.md)
+- [Section 20: Section 229 of The Bankruptcy Act, 1883, amended.](sections/0020-section-229-of-the-bankruptcy-act-1883-amended.md)
+- [Section 21: No order of adjudication necessary on debtor’s petition to have like effect as if order made.](sections/0021-no-order-of-adjudication-necessary-on-debtors-petition-to-have-like-ef.md)
+- [Section 22: Vesting of property under orders of adjudication made under section 49 of The Bankruptcy Act, 1883.](sections/0022-vesting-of-property-under-orders-of-adjudication-made-under-section-49.md)
+- [Section 23: Auditor nominated by Court to be appointed by the Governor.](sections/0023-auditor-nominated-by-court-to-be-appointed-by-the-governor.md)
+- [Section 24: One supervisor only necessary.](sections/0024-one-supervisor-only-necessary.md)
+- [Section 25: Official Assignee may appear in Court and examine bankrupt.](sections/0025-official-assignee-may-appear-in-court-and-examine-bankrupt.md)
+- [Section 26: Sections 78 and 79 of The Bankruptcy Act, 1883, repealed.](sections/0026-sections-78-and-79-of-the-bankruptcy-act-1883-repealed.md)
+- [Section 27: Giving creditor preference fraudulent as against Official Assignee.](sections/0027-giving-creditor-preference-fraudulent-as-against-official-assignee.md)
+- [Section 28: Certain payments, &c., not invalidated.](sections/0028-certain-payments-c-not-invalidated.md)
+- [Section 29: Proceedings in bankruptcy commenced prior to 20th May, 1884, in Auckland District Court holden at Hamilton or Thames, and not concluded, may be completed in local Court of Bankruptcy.](sections/0029-proceedings-in-bankruptcy-commenced-prior-to-20th-may-1884-in-auckland.md)
+- [Section 30: Operation of Act.](sections/0030-operation-of-act.md)
