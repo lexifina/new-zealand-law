@@ -1,0 +1,3 @@
+# Section LXXXVIII: Registrar-General not personally liable, How damages, &c., to be paid.
+
+The Registrar-General, as nominal plaintiff or defendant under this Act, shall not be liable in person or property upon any judgment recovered, nor shall any writ of execution whatever issue thereon, but all damages and costs recovered against the Registrar-General, and all costs incurred by him, and all sums paid by way of compromise as aforesaid, shall be paid by the Colonial Treasurer out of the Assurance Fund, and, if such fund be insufficient for such purpose, then out of the Ordinary Revenue of the Colony.

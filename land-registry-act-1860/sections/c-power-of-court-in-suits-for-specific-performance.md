@@ -1,0 +1,3 @@
+# Section C: Power of Court in suits for specific performance.
+
+Where a suit is instituted for specific performance of a contract, relating to registered land, or a registered charge, the Court having cognizance of such suit, may by summons, or by such other mode as it deems expedient, cause all, or any of the parties, who have registered interests in such land, or have entered up notices of leases, or agreements for leases or inhibitions against such land, to appear in such suit, and show cause why such contract should not be specifically performed; and any order made by the Court in such suit shall be binding on all parties who shall be, by such order, declared to be hound.

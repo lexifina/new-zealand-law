@@ -1,0 +1,3 @@
+# Section LXI: Inhibition to be deposited with written instrument, &c., and entry made on registry.
+
+In order to register such inhibition the applicant shall deposit the same in a form to be from time to time prescribed by the Registrar General, accompanied by the original written instrument, if there be one, or a copy thereof, and if there be no such instrument, then by a memorial or other document setting forth the nature of the interest with full particulars thereof, authenticated in such manner as the District Registrar shall require, and thereupon the District Registrar shall make an entry in the register of the land or charge identifying the inhibition so deposited.

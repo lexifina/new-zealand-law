@@ -1,0 +1,3 @@
+# Section LVIII: Lessee may apply for Registry of notice of lease.
+
+Any lessee or other person entitled to or interested in a lease or agreement for a lease of registered land made subsequent to the last transfer of the land on the Register, where the term granted exceeds seven years, or where the occupation is not in accordance with such lease or agreement, may apply to the District Registrar to Register notice of such lease or agreement, and, when so registered, every registered proprietor of the land, and every person deriving title through him, excepting proprietors of charges registered prior to the registration of such notices, shall be deemed to be affected with the notice of such lease or agreement

@@ -1,0 +1,3 @@
+# Section CXV: How fixed and enforced. Security for costs may be required.
+
+The amount of costs to be paid by any party in respect of any proceedings before the Registrar-General or any District Registrar, shall be fixed by him, and an order for payment of the same made by the Registrar-General or District Registrar respectively, may be enforced in the same manner as an order made for payment of costs by a Justice of the Peace: at any time during the proceedings on any application, the applicant may be required by the Registrar-General or District Registrar to give security for payment of costs and expenses, as he may think fit.

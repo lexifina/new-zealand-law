@@ -1,0 +1,3 @@
+# Section CXIX: Certain fraudulent acts to be misdemeanours.
+
+If any person fraudulently procures, assists in fraudulently procuring, or is privy to the fraudulent procurement of any order of the Supreme Court in relation to registered land, or fraudulently procures, assists in fraudulently procuring, or is privy to the fraudulent procurement of the entry on the Register of any notice of lease or inhibition, or of the erasure from the Register or alteration on the Register of any notice of lease or inhibition, such person shall be guilty of a misdemeanour; and any order procured by fraud, and any act consequent on such order, and any entry, erasure, or alteration so made by fraud, shall be void as between all parties or privies to such fraud.

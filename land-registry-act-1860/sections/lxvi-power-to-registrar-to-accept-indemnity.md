@@ -1,0 +1,3 @@
+# Section LXVI: Power to Registrar to accept indemnity.
+
+When in any proceeding under this Act with respect to any land it shall appear to the District Registrar that the land is subject to uncertain or doubtful claims, or subject to any uncertain or doubtful incumbrances, he may, with the approval in writing of the Registrar-General, (upon such amount of money being paid as hereinafter mentioned or secured to the satisfaction of the Registrar-General as will in the opinion of the Registrar General be sufficient compensation for such claims or incumbrances and for all costs, charges and expenses, that may be incurred by the claimants or incumbrancers in recovering the monies due to them) act in respect of such land without reference to such claims and incumbrances.

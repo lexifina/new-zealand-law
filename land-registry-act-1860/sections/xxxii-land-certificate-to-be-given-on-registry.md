@@ -1,0 +1,3 @@
+# Section XXXII: Land certificate to be given on registry.
+
+On the entry of the name of the proprietor upon the Register, the District Registrar shall deliver to him a certificate hereinafter called a Land Certificate, authenticated by the seal of his office and signed by the District Registrar, stating the name, place of abode, addition of such proprietor, and containing or having endorsed thereon a description of the land, together with a plan shewing the extent, boundaries, and relative position thereof in respect of which he is registered, and referring to the incumbrances, reservations, and other matters, if any, of which notice has been entered on the Register.

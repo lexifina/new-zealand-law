@@ -1,0 +1,4 @@
+# Section CVI: Power to Registrar-General to state case for Supreme Court or direct issue to be tried.
+
+Whenever in any proceeding under this Act there arises any question of Law or fact, which in the opinion of the Registrar-General cannot be properly disposed of by the District Registrar, the Registrar-General may, if such a question is one of Law, direct a case to be stated for the opinion of the Supreme Court, or if such question is one of fact, an issue to be tried before a Judge of the Supreme Court, and a Special or Common Jury, for the purpose of determining such question of Law or fact.
+The Registrar-General may also name the parties to such case or issue, and the manner in which the proceedings in relation thereto are to be brought before the Court or Jury to which such case or issue is referred.

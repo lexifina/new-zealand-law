@@ -1,0 +1,3 @@
+# Section CXIV: Costs.
+
+All costs, charges, and expenses incurred by any District Registrar in or about any proceedings before the Supreme Court, or a Judge thereof, shall be paid by the applicant; and all other costs, charges, and expenses shall be in the discretion of the Judge, Registrar-General, or District Registrar respectively, before whom the same are incurred, regard being had to the fact that every applicant under this Act is liable *primâ facie* to pay all costs, charges, and expenses incurred by or in consequence of his application, except in cases where parties appear whose rights are sufficiently secured without their appearance, or where costs, charges, or expenses are unnecessarily or improperly incurred.
