@@ -1,0 +1,8 @@
+# Appropriation Act 1844
+
+- Act 1844 No 5
+
+## Contents
+
+- [Section 1: Certain sums to be applied to the service of the year 1844.](sections/0001-certain-sums-to-be-applied-to-the-service-of-the-year-1844.md)
+- [Section 2: Treasurer to pay moneys on order of Governor.](sections/0002-treasurer-to-pay-moneys-on-order-of-governor.md)
