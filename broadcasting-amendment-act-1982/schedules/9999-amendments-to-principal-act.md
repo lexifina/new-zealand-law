@@ -1,0 +1,16 @@
+# Schedule : Amendments to Principal Act
+
+*Made under Section 13(1)*
+
+| Section of Principal Act Amended | Amendment |
+| --- | --- |
+| Section 2 | By inserting, after the definition of the term broadcasting, the following definition:“‘Broadcasting Complaints Committee’ means the Broadcasting Complaints Committee established by section 95f of this Act:”. |
+| Section 3 | By omitting from subsection (1), and also from subsection (2), the words Committee of Private Broadcasters, and substituting in each case the words Broadcasting Complaints Committee. |
+| Section 65 | By omitting from subsection (3) the words Committee under section 89, and substituting the words Broadcasting Complaints Committee under section 95f. |
+| Section 66 | By repealing this section, and substituting the following section:“66Levy“(1)For the purpose of providing funds to enable the Tribunal to exercise its functions and powers (including the cost of any services provided by the Department of Justice for the Tribunal under section 65 of this Act) and to enable the Broadcasting Complaints Committee to exercise its functions and powers (including the cost of any services provided by the Department of Justice for the Broadcasting Complaints Committee under section 95n of this Act) the Governor-General in Council may from time to time impose, by and in accordance with regulations under this Act, a levy on broadcasting stations operating in New Zealand at a rate not exceeding that authorised in the regulations.“(2)Any levy under this section may apply to all broadcasting stations or to any particular class of broadcasting stations and the amount of the levy may vary in respect of different classes of broadcasting stations.“(3)The proceeds of any levy imposed by regulations made pursuant to this section shall be paid into the Public Account.” |
+| Section 68 | By inserting in the proviso to subsection (1), after the words in respect of, the words any particular allegation or. |
+| Section 83 | By omitting from subsection (1) the word programme. |
+| By omitting from subsection (1) the words Committee of Private Broadcasters in respect of private broadcasting stations, and substituting the words Broadcasting Complaints Committee. |  |
+| Section 96 | By omitting from subsection (1), and also from subsection (2), the words Committee of Private Broadcasters, and substituting in each case the words Broadcasting Complaints Committee. |
+| Section 98 | By repealing paragraph (d), and substituting the following paragraph:“(d)Regulating meetings and procedures of the Tribunal and the Broadcasting Complaints Committee, including the procedure at hearings conducted, under this Act, by the Tribunal or the Broadcasting Complaints Committee, and the quorum and voting rights at meetings of the Tribunal:”. |
+| By repealing paragraph (f), and substituting the following paragraph:“(f)Prescribing requirements as to the authentication of documents by the Tribunal or by the Broadcasting Complaints Committee, the furnishing by the Tribunal or the Broadcasting Complaints Committee of evidence as to its proceedings, and the issue by the Tribunal, of certificates relating to warrants, authorisations, or consents:”. |  |
