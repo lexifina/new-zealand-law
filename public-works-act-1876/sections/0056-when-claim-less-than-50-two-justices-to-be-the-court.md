@@ -1,0 +1,3 @@
+# Section 56: When claim less than £50, two Justices to be the Court.
+
+If the amount claimed be less than one hundred pounds, the case shall be heard and determined by any two Justices of the Peace having no interest in the case, without Assessors, in the Resident Magistrate’s Court nearest to the land in respect of which the claim has arisen; and such Justices shall constitute the Compensation Court for the purpose of determining such claim; and in respect of any such claim the words Supreme Court and Registrar of the Supreme Court in this Part of this Act shall be taken to mean respectively the Resident Magistrate’s Court and the Clerk of the said Court.

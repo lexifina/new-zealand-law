@@ -1,0 +1,3 @@
+# Section 22: Notice that objections to proposed works will be heard.
+
+The Minister in the case of Government works, and the County Council or Road Board in the case of County works or District works, shall cause a notice to be gazetted and to be twice publicly notified, stating the place where such plans are open for inspection, with a general description of the works proposed to be executed and of the lands required to be taken; and in such notice shall call upon all persons affected to set forth in writing any well-grounded objections to the execution of such works or to the taking of such lands, and to send such writing within forty days from the first publication of such notice to the Minister, or to the County Council or Road Board, as the case may be.

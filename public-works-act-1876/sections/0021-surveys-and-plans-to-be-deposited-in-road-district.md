@@ -1,0 +1,4 @@
+# Section 21: Surveys and plans to be deposited in road district.
+
+Whenever lands are required to be taken for public works, the Minister in the case of Government works, and the County Council or Road Board in the case of County or District works, shall cause a survey to be made and plans to be prepared, showing generally the nature of the works proposed to be executed, and the lands required to be taken for the same, together with the names of the owners and occupiers of such lands, so far as they can be ascertained; and shall cause a copy of such plans to be deposited in some place in the road district in which such lands are.
+And such plans shall be open to inspection by all persons at all reasonable hours; and any person having custody thereof and refusing or obstructing such inspection shall, for every such offence, be liable to a penalty of not more than five pounds.

@@ -1,0 +1,4 @@
+# Section 39: Respondent may make an offer; if refused, the claimant may claim Compensation Court and appoint Assessor.
+
+If the respondent does not admit the claim, he may, within the said sixty days, by notice in writing, make the claimant an offer of the sum which he is willing to pay in lieu of the amount claimed, and may file a copy of such notice in the Supreme Court.
+If the respondent makes no such offer, or if the claimant does not accept the offer so made, the claimant may file a copy of his claim in the Supreme Court, together with a notice in the form in the Third Schedule that he requires such claim to be heard by a Compensation Court; and he shall, in such notice, state the name and address of some person whom he thereby appoints to act as Assessor in such Court, and shall give notice in writing to the respondent of the appointment of such Assessor.

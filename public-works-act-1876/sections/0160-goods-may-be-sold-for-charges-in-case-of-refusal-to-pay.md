@@ -1,0 +1,3 @@
+# Section 160: Goods may be sold for charges in case of refusal to pay.
+
+If any person refuses or fails to pay the proper charges for any goods carried on a railway or received on, stored in, or delivered from any wharf, pier, jetty, shed, or yard connected therewith, or any charge for demurrage, for one month after demand of the same by any person duly authorized to collect such charges, any such goods, or in case such goods have been delivered, then any other goods on the premises of the railway belonging to the same person, may, by order of the Minister, be sold; and the proceeds of such sale shall be used, first for paying the said charges and the expenses of such sale, and the balance, if any, shall be paid over to the owner of the goods sold.
