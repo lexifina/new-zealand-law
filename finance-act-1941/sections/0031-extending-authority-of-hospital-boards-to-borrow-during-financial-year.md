@@ -1,3 +1,7 @@
-# Section 31: Extending authority of Hospital Boards to borrow during financial year ended 31st March, 1941.
+# Section 31: Extending authority of Hospital Boards to borrow during financial year ended 31 March 1941
 
-It shall be deemed to have been lawful for any Hospital Board to have borrowed by way of bank overdraft during the year ended on the thirty-first day of March, nineteen hundred and forty-one, an amount approved by the Minister of Health in that year in excess of that authorized by section sixty of the Hospitals and Charitable Institutions Act, 1926, to the extent of one-fourth of the estimated contributions payable to the Board by contributing local authorities during that year together with one-fourth of the estimated amount receivable by way of subsidy on such contributions.
+*[repealed]*
+
+## History
+
+- Section 31: repealed, on 1 April 1958, by section 158(1) of the Hospitals Act 1957 (1957 No 40).

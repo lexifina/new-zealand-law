@@ -1,3 +1,7 @@
-# Section 22: Increasing maximum rate of invalids’ benefits.
+# Section 22: Increasing maximum rate of invalids' benefits
 
-Section thirty-four of the principal Act is hereby amended by omitting from subsection four the words two hundred and eight, and substituting the words two hundred and thirty-four.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on 1 April 1965, by section 135(1) of the Social Security Act 1964 (1964 No 136).

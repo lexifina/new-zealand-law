@@ -1,5 +1,7 @@
-# Section 18: This Part to be read with Social Security Act, 1938.
+# Section 18: This Part to be read with Social Security Act 1938
 
-### 1938, No. 7
+*[repealed]*
 
-This Part of this Act shall be read together with and deemed part of the Social Security Act, 1938 (hereinafter in this Part referred to as the principal Act).
+## History
+
+- Section 18: repealed, on 1 April 1965, by section 135(1) of the Social Security Act 1964 (1964 No 136).

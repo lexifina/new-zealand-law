@@ -1,5 +1,7 @@
-# Section 13: Amending definition of foreign insurance company.
+# Section 13: Amending definition of foreign insurance company
 
-### Ibid., p. 455
+*[repealed]*
 
-Section one hundred and eighty-three of the Stamp Duties Act, 1923, is hereby amended by adding to the definition of the term foreign insurance company the words whether or not the company has a capital divided into shares or stock.
+## History
+
+- Section 13: repealed, on 1 December 1952, by section 14(1) of the Companies Amendment Act 1952 (1952 No 66).
