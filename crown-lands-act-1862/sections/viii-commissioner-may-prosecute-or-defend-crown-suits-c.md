@@ -1,0 +1,3 @@
+# Section VIII: Commissioner may prosecute or defend Crown Suits, &c.
+
+All actions suits and proceedings by or on behalf of Her Majesty respecting Crown Lands within any Province or respecting any contract relating thereto or any breach of any such contract or any trespass on such land or any damages accruing by reason of such trespass or for the recovery of any rents purchase moneys or other moneys in respect of such land or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown Lands may be commenced prosecuted and carried on by and in the name of the Commissioner on behalf of Her Majesty and the Commissioner may be Plaintiff or Defendant as the case may require in any such Action Suit or Proceedings.
