@@ -1,0 +1,5 @@
+# Section 44: Title to Sections 65 and 69, Waipa, may be reheard and rectified.
+
+The Court is hereby empowered and directed to ascertain and determine who are the persons beneficially entitled by virtue of the trust declared in a certain Crown grant dated the fourth day of February, eighteen hundred and eighty, to Wiremu Patene, and Pita Wharemama, aboriginal natives of New Zealand, in trust for the loyal Natives of the Ngatitamainu and Ngatikotara Hapus, for Lots Sixty-five and Sixty-nine, Parish of Waipa; and the Governor is hereby empowered to cancel the said Crown grant, and by warrant under his hand to authorise the issue under The Land Transfer Act, 1885, of certificates of title for the said lands in the names of the persons whom the Court shall decide to be beneficially entitled as aforesaid:
+
+Provided that nothing herein contained shall prejudice the rights of any lessee of the said lands, but the rents shall be payable to such persons and in such proportions as the Court shall direct.

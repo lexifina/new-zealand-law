@@ -1,0 +1,6 @@
+# Section 47: Order of Native Land Court as to Tamaki Block to take effect as an order of the Appellate Court as from the 10th August, 1896.
+
+In order to give effect to an order of the Native Land Court, which order was intended to embody the several decisions of the Native Appellate Court in the matter of the block of land known as Tamaki, which order has been, in accordance with law, laid before both Houses of the General Assembly during the present session of Parliament, and which order has since been found to be incorrectly dated the twenty-third day of August, one thousand eight hundred and ninety-five, whereas it should have been dated the tenth day of August, one thousand eight hundred and ninety-six, that being the date upon which the Appellate Court orders were filed with the Registrar of the Native Land Court, and which order is otherwise defective in matter of form, but not in matter of substance:
+Be it therefore enacted that the said Native Land Court order shall take effect as an order of the Appellate Court as from the said tenth day of August, one thousand eight hundred and ninety-six, and shall be deemed to be the final order of the Appellate Court made in respect of the several decisions aforesaid:
+
+Provided that nothing in this section shall affect any proceeding now pending in the Supreme Court.

@@ -1,0 +1,4 @@
+# Section 33: Titles to land held under order of Court to be issued under Land Transfer Act.Registered interests to be protected.
+
+All land which at the date of the passing of this Act is held under any order of the Court dated subsequent to the thirty-first day of March, one thousand eight hundred and seventy-one, entitling the person named in such order to a Crown grant thereof, and all land which shall hereafter become so held, shall be deemed land subject to the provisions of The Land Transfer Act, 1885, and of section twenty-one of The Native Land Laws Amendment Act, 1895:
+Provided that the District Land Registrar shall in respect of such land make all such entries on the Land Transfer Register as shall be necessary to preserve any interests registered under The Deeds Registration Act, 1868, and to give effect to such interests so far as the same are valid and effectual.

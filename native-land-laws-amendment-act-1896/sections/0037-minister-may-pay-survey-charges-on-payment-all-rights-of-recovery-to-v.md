@@ -1,0 +1,5 @@
+# Section 37: Minister may pay survey charges.On payment, all rights of recovery to vest in the Crown.
+
+The Minister may, out of any moneys available for purchase of Native lands, elect to pay any moneys due or hereafter to become due to any person for the survey of land or Native land, whether secured by charging-order or otherwise; and, upon payment or tender thereof by any person authorised by the Minister in that behalf to the person entitled to receive the same, the said debt and all securities for the same, and all rights and remedies for the recovery thereof, shall pass to and become vested in Her Majesty as if the same had been duly assigned to her by the person entitled thereto.
+
+The Registrar of Deeds or District Land Registrar for the district within which such land is situate shall, on receipt of a notice signed by the Minister to the effect that any mortgage charge, lien, or other security has been acquired by the Crown under the provisions of this section, register Her Majesty as the proprietor thereof, and no further or other evidence than such notice shall be required for the purpose of such registration.
