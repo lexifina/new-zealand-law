@@ -1,0 +1,7 @@
+# Section 22: Before purchase sufficient land to be reserved for owner’s use.
+
+- **((1.))** Before the completion of any sale and conveyance to His Majesty, the Governor shall ascertain whether any of the Maoris having shares and interests in the block or parcel of land proposed to be acquired have other land sufficient for their maintenance; and if not, then there shall be reserved for the use of such of the said Maoris who have no other land such area of the whole of the block or parcel of land as the Governor thinks sufficient; or the Governor may acquire the whole block, and, in lieu of reserving any land out of the land acquired, set apart out of Crown land such land as he thinks fit for the maintenance of such Maoris:
+
+  Provided that no land so reserved or set apart for the support and maintenance of the Maoris alienating shall be considered a sufficiency for such purpose if the quantity set apart for each man, woman, and child so alienating is less than twenty-five acres of first-class land, or fifty acres of second-class land, or one hundred acres of third-class land.
+
+- **((2.))** Any land so reserved or set apart may be vested in such Maoris, for such estate, shares, and interests therein, and subject to such restrictions, limitations, and conditions, as the Governor thinks fit; or the Governor may vest such land in any corporate body having by law the duty of administering Native reserves, to be administered by such corporate body for the benefit of such Maoris.
