@@ -1,15 +1,7 @@
 # Section 49: Interest paid in conduit financing arrangements
 
-- **((1))** Section LF 7(a)﻿(ii) is replaced by:
+*[repealed]*
 
-  - **(“(ii))** Incurs expenditure under the accrual rules,—”.
+## History
 
-- **((2))** In section LF 7(d), the portion before subparagraph (i) is replaced by:
-
-  - **(“(d))** The interest, or the consideration payable by the company giving rise to the expenditure incurred under the accrual rules, is paid, directly or indirectly and whether by one transaction or a series of transactions, to—”.
-
-- **((3))** In section LF 7(f), paragraph (ii) of item b is replaced by:
-
-  - **(“(ii))** Income derived by the company from a financial arrangement for which the interest or expenditure is incurred in any preceding income year if, in those income years, the first foreign company or the associate (as the case may be) were a party to the financial arrangement.”
-
-- **((4))** Subsections (1) to (3) apply on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 9: Holding and acquisition of interests in foreign companies
 
-- **((1))** In section CG 3(b), by the issuer is omitted.
+*[repealed]*
 
-- **((2))** In the proviso to section CG 3(b), being the holder of’ is replaced by “being a party to.
+## History
 
-- **((3))** Subsections (1) and (2) apply on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

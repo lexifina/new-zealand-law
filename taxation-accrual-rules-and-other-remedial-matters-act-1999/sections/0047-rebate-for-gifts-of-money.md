@@ -1,13 +1,7 @@
 # Section 47: Rebate for gifts of money
 
-- **((1))** After section KC 5(1)﻿(bs), the following is added:
+*[repealed]*
 
-  - **(“(bt))** Mission Without Borders (NZ), Humanitarian Aid Account:”.
+## History
 
-- **((2))** After section KC 5(1)﻿(bt) (as inserted by subsection (1)), the following is added:
-
-  - **(“(bu))** Bangladesh Flood Appeal Trust.”
-
-- **((3))** Subsection (1) applies to the 1999–2000 and subsequent income years.
-
-- **((4))** Subsection (2) applies to the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

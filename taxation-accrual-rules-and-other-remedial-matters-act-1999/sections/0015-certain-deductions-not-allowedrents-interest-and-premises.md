@@ -1,7 +1,7 @@
 # Section 15: Certain deductions not allowed—rents, interest, and premises
 
-- **((1))** In section DD 1(b), the first proviso is replaced by:
+*[repealed]*
 
-  “Provided that for the purpose of this paragraph expenditure incurred under the accrual rules is treated as interest payable:”.
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

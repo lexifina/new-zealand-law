@@ -1,9 +1,7 @@
 # Section 41: Accrual rules
 
-- **((1))** Section GD 11 is replaced by:
+*[repealed]*
 
-## “GD 11
+## History
 
-If the Commissioner is satisfied that the parties to a financial arrangement were, at the time the financial arrangement is entered into, acquired, varied, sold, or transferred, dealing with each other in a way that defeats the intention of the accrual rules, the Commissioner may deem the consideration to be that which independent parties dealing at arm’s length would give.”
-
-- **((2))** Subsection (1) applies to financial arrangements entered into on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 54: Application of NRWT rules
 
-- **((1))** Section NG 1(2)﻿(c) is replaced by:
+*[repealed]*
 
-  - **(“(c))** Income calculated under the accrual rules; or”
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

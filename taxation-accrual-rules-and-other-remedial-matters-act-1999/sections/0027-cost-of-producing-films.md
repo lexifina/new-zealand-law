@@ -1,7 +1,7 @@
 # Section 27: Cost of producing films
 
-- **((1))** Section EO 4(2) is replaced by:
+*[repealed]*
 
-  - **(“(2))** This section is subject to sections DK 1 and EO 4a.”
+## History
 
-- **((2))** Subsection (1) applies to expenditure incurred on and after 17 November 1998.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,9 +1,7 @@
 # Section 42: Taxable income to be calculated generally as if group were single company
 
-- **((1))** Section HB 2(1)﻿(a)﻿(iv) is replaced by:
+*[repealed]*
 
-  - **(“(iv))** The amount arises under section EH 47 from the disposition of a financial arrangement to which the accrual rules apply; and
+## History
 
-  - **(“(v))** The amount arises under section EH 47 from the remission of a financial arrangement to which the accrual rules apply, if the parties to the financial arrangement were not members of the consolidated group for the whole term of the arrangement; and”.
-
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

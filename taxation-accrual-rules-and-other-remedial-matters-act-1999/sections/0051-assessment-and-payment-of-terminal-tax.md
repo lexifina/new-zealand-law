@@ -1,7 +1,7 @@
 # Section 51: Assessment and payment of terminal tax
 
-- **((1))** Section MC 1(4)﻿(a) is replaced by:
+*[repealed]*
 
-  - **(“(a))** Specified in Column E, if the provisional taxpayer’s return of income giving rise to the terminal tax liability was linked to a tax agent; or”.
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

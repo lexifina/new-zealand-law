@@ -1,5 +1,7 @@
 # Section 46: Low income rebate
 
-- **((1))** In section KC 1(2), in the words before paragraph (a), an absentee is replaced by a non-resident.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+## History
+
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,11 +1,7 @@
 # Section 37: Rules for calculating New Zealand group debt percentage
 
-- **((1))** Section FG 4(2) is replaced by:
+*[repealed]*
 
-  - **(“(2))** ‘Total debt’ means the sum of the outstanding balances of all financial arrangements entered into by the taxpayer (or another group member) on the relevant date chosen under subsection (5) if—
+## History
 
-    - **(“(a))** The financial arrangement provides funds to the taxpayer (or another group member); and
-
-    - **(“(b))** The financial arrangement gives rise to an amount that would be an allowable deduction to the taxpayer (or another group member), other than an amount that arises only from movement in currency exchange rates.”
-
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

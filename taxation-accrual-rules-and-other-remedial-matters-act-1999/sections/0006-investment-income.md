@@ -1,7 +1,7 @@
 # Section 6: Investment income
 
-- **((1))** Section CE 1(1)﻿(c) is replaced by-
+*[repealed]*
 
-  - **(“(c))** Income derived under the accrual rules:”.
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,15 +1,8 @@
 # Section 59: Further definitions of associated persons
 
-- **((1))** In section OD 8(3)—
+*[repealed]*
 
-  - **((a))** In the words before paragraph (a), EL 7(3)﻿(b), is replaced by DM 1a, EH 7, EH 53, EL 7(3)﻿(b), and EO 4a,; and
+## History
 
-  - **((b))** In the words before paragraph (a), and HK 11, is replaced by and HK 11, and in paragraph (a) of the definition of ‘insurance’,.
-
-  - **((c))** In the proviso to paragraph (a), EL 7(3)﻿(b), is replaced by DM 1a, EH 7, EH 53, EL 7(3)﻿(b), and EO 4a,.
-
-  - **((d))** In the proviso to paragraph (a), and HK 11, is replaced by and HK 11, and in paragraph (a) of the definition of ‘insurance’,.
-
-- **((2))** Subsection (1)﻿(a) and (1)﻿(c) apply on and after the date this Act receives the Royal assent.
-
-- **((3))** Subsection (1)﻿(b) and (1)﻿(d) apply on and after 17 November 1998.
+- Subsection (1)(c) was repealed by section 93(3) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 20 May 1999.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

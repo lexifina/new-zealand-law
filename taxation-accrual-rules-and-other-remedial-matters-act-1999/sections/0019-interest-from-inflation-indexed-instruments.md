@@ -1,5 +1,7 @@
 # Section 19: Interest from inflation-indexed instruments
 
-- **((1))** In section EB 4(1), holder is replaced by lender.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+## History
+
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

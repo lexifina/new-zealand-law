@@ -1,7 +1,7 @@
 # Section 53: Assessment and payment of tax
 
-- **((1))** Section NC 17(2)﻿(b) is replaced by:
+*[repealed]*
 
-  - **(“(b))** 7 April in the income year following the next income year, if the taxpayer’s return of income to which the assessment relates was linked to a tax agent; or”.
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

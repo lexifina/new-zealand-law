@@ -1,5 +1,7 @@
 # Section 43: Profits of mutual associations in respect of transactions with members
 
-- **((1))** In section HF 1(2)﻿(a)﻿(i), HF 1(4), and HF 1(8) or the annual allowable deductions is inserted after annual gross income.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1997–98 and subsequent income years.
+## History
+
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

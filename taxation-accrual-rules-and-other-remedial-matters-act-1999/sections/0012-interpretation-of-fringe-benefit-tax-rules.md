@@ -1,11 +1,7 @@
 # Section 12: Interpretation of fringe benefit tax rules
 
-- **((1))** After section CI 2(6), the following is inserted:
+*[repealed]*
 
-  - **(“(6a))** In subsections (5) ana (6)—
+## History
 
-    - **(“(a))** ‘Cost’ means the GST inclusive cost of the goods to a registered person that may claim input tax for those goods; and
-
-    - **(“(b))** ‘Price’ means, in the case of a registered person that may claim input tax for goods provided to an employee, the GST inclusive price.’
-
-- **((2))** Subsection (1) applies to all benefits provided on or after 1 April 1999.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

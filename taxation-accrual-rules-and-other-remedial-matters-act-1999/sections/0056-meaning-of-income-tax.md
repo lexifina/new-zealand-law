@@ -1,11 +1,7 @@
-# Section 56: Meaning of income tax
+# Section 56: Meaning of *income tax*
 
-- **((1))** In section OB 6(1)—
+*[repealed]*
 
-  - **((a))** In paragraph (a), paragraphs (b) to (i) is replaced by paragraphs (b) to (1):
+## History
 
-  - **((b))** After paragraph (k), the following is added:
-
-    - **(“(1))** Is a tax prescribed in section 173d of the Tax Administration Act 1994.”
-
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

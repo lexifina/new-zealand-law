@@ -1,7 +1,7 @@
 # Section 44: Trustee income
 
-- **((1))** Section HH 4(2)﻿(b) is replaced by:
+*[repealed]*
 
-  - **(“(b))** To be a cash basis person, unless the trustee meets the requirements of section EH 29.”
+## History
 
-- **((2))** Subsection (1) applies on and after the date this Act receives the Royal assent.
+- Part 1 (sections 2 to 60) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
