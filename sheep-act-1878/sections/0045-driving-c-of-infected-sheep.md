@@ -1,0 +1,4 @@
+# Section 45: Driving, &c., of infected sheep.
+
+If any person shall, by himself, his agent or servant, drive, depasture, or negligently suffer to stray, any infected sheep across or upon any land not being the property of nor being rented by such person, and not being land of which fie shall have the right of pasturage, or upon or along any highway, such highway not being within the boundaries of the run occupied by the owner of such sheep, be shall, for every day during which such sheep shall be so driven, depastured, or negligently suffered to stray, be subject to a penalty of not less than five pounds nor exceeding one hundred pounds:
+Provided that no person shall be liable to any penalty under the provisions of this section for driving, depasturing, or suffering his sheep to stray upon any highway, so long as he shall do so with the written permission of the Inspector.

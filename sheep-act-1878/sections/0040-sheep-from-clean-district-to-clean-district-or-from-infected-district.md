@@ -1,0 +1,4 @@
+# Section 40: Sheep from clean district to clean district, or from infected district to infected district.
+
+It shall not be lawful for any person to introduce by land any sheep from a clean district into any other district, or from an infected district into an infected district, unless he shall hold a clean certificate for such sheep, and unless he shall have given to the Inspector of the district into which they are to be introduced at least seven days’ previous notice of his intention so to introduce them, stating in such notice the number of such sheep, and the point at which and the day on which it is intended they shall cross the boundary of the district.
+Every person offending against the provisions of this section shall be liable to a penalty of not less than ten pounds nor exceeding one hundred pounds.

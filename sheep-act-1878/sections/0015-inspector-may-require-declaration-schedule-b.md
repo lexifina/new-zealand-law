@@ -1,0 +1,3 @@
+# Section 15: Inspector may require declaration.Schedule B.
+
+It shall be lawful for any Inspector, when it shall appear to him to be necessary for the purpose of enabling him to decide satisfactorily upon the condition of any sheep, to call upon the owner of such sheep to make a declaration in the form or to the effect specified in Schedule B to this Act; and if any such owner shall refuse or neglect to make such declaration when so called upon, he shall be liable to a penalty of not less than ten pounds nor exceeding fifty pounds; and if any person shall make any such declaration, knowing the same to be false, he shall be liable to a penalty of one hundred pounds, or to be imprisoned for any term not exceeding six calendar months.

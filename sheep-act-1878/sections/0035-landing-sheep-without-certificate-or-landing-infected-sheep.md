@@ -1,0 +1,5 @@
+# Section 35: Landing sheep without certificate, or landing infected sheep.
+
+If any person shall himself, or by means of any agent or servant, land or cause to be landed in any district from any ship, boat, or other vessel any infected sheep, or shall so land any sheep whatever, unless they shall within ten days previously to such landing have been inspected by an Inspector, and unless such person shall have received from such Inspector a clean certificate for such sheep, he shall be liable to a penalty of one hundred pounds.
+
+And, for every day during which such sheep so landed in contravention of the provisions of this section shall be driven, depastured, or suffered to stray within any district, the owner thereof shall be liable to a penalty not exceeding one hundred pounds; and such clean certificate may be lodged with the Inspector of the district in which the sheep were landed, and if not so lodged shall, at any time within six months after the date thereof, be produced by the owner of such sheep to any Inspector, Justice of the Peace, constable, or sheepowner demanding the same, under a penalty of five pounds.

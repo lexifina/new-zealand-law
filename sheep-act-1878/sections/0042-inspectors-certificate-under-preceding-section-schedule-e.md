@@ -1,0 +1,7 @@
+# Section 42: Inspector’s certificate under preceding section.Schedule E.
+
+It shall not be lawful for any Inspector to grant the clean certificate mentioned in the last preceding section until the person or one of the persons for whom or on whose account the sheep are required to be introduced shall have made before such Inspector, or a Justice of the Peace, a declaration in the form or to the effect of Schedule E to this Act, and shall have produced to such Inspector satisfactory-evidence that such sheep have not within the last preceding three months been infected, nor mixed with sheep so infected, nor have undergone any dressing or dipping for the cure of scab, nor been depastured on any run whereon there were at the same time depastured any infected sheep, nor been in any yard, vessel, or truck wherein there were any infected sheep.
+For the purposes of this section, any sheep shall be deemed to be dipped or dressed for the cure of scab, unless previous to the dipping or dressing the written permission of the Inspector for such dipping or dressing shall have been given.
+
+Any person who shall make any such declaration, the same being untrue, shall be liable to a penalty of one hundred pounds, or to be imprisoned for a period not exceeding six calendar months.
+And any Inspector who shall grant any such certificate, without first obtaining such declaration and receiving such evidence as aforesaid, shall be liable to a penalty of one hundred pounds.

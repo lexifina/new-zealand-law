@@ -1,0 +1,3 @@
+# Section 16: Power of Inspector to call for evidence corroborative of declaration made.
+
+It shall be lawful for any Inspector before whom any of the declarations referred to in any section of this Act shall have been made, in any case in which he shall deem it necessary so to do, to call upon the person making such declaration to furnish to such Inspector evidence corroborative of the truth of the statements made in such declaration; and, unless such evidence shall be produced as shall be satisfactory to such Inspector, and also, unless such Inspector shall be satisfied that such sheep are not infected sheep, he shall refuse to grant a clean certificate.
