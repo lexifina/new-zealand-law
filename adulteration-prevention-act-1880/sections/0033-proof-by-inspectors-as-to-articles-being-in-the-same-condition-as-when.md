@@ -1,0 +1,3 @@
+# Section 33: Proof by Inspectors as to articles being in the same condition as when obtained.
+
+On the hearing of any complaint under the thirty-first section of this Act the purchaser, the Inspector of Nuisances, or the Inspector of Weights and Measures, as the case may be, shall prove to the satisfaction of such Justices that the article of food or drugs alleged to be adulterated was delivered to the Analysts in the same condition, as regards its purity or impurity, as it was when received from the seller, and shall further prove that upon delivery of such article the seller was informed that it was intended to forward such article to an Analyst pursuant to the provisions of this Act.
