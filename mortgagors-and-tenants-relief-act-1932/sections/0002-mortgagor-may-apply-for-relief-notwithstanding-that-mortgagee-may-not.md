@@ -1,0 +1,17 @@
+# Section 2: Mortgagor may apply for relief notwithstanding that mortgagee may not have given notice of intention to exercise powers of sale, &c.
+
+- **((1))** Notwithstanding anything to the contrary in the principal Act, a mortgagor may apply to the Court for relief although the mortgagee has not given notice, in accordance with section five of the principal Act, of an intention to do any act or exercise any power referred to in section four of that Act.
+  The mortgagor shall serve on the mortgagee a copy of any application for relief made under this section in the same manner as if the application were made in accordance with section five of the principal Act, and after such service has been effected the provisions of subsection four of the said section five shall be binding on the mortgagee to the same extent in all respects as if the proceedings were being had and taken under that section.
+  Notice of every application under this section shall be given to all persons who would be entitled, in accordance with section ten of the principal Act, as amended by section fourteen of the Mortgagors Relief Amendment Act, 1931, to receive notice of such application if it were made under the principal Act.
+
+- **((2))** On any such application the Court may make any order that it would have authority to make if application for relief had been made in accordance with the principal Act, or may, if it thinks fit, make an order authorizing the mortgagee forthwith or on or after a future date to be fixed in the order to do any act or exercise any power referred to in section four of the principal Act without complying with the provisions of section five of that Act.
+
+- **((3))** Where in any order under the last preceding subsection the Court does not expressly authorize the mortgagee to do any such act or exercise any such power as aforesaid, the mortgagee shall not thereafter do such act or exercise such power except after compliance with the provisions of section five of the principal Act.
+
+- **((4))** In any case where, before or after the passing of this Act, the mortgagee has given to the mortgagor notice under section five of the principal Act, and the mortgagor within the appropriate time limited by that section has not applied to the Court for relief, application after the expiry of that time may, by leave of the Court but not otherwise, be made by the mortgagor under this section, but the Court shall not grant such leave in any case unless in the circumstances it is of opinion that the delay of the mortgagor was excusable.
+
+- **((5))** Where at the passing of this Act any mortgagee has received from the Court authority to exercise any power or to do any act referred to in section four of the principal Act, but such power has not in fact been exercised or such act done, the mortgagor may, by leave of the Court, at any time after the right of the mortgagee has been unexercised for at least six months, make application for relief under the provisions of this section.
+
+- **((6))** Successive applications for relief may be made to the Court by any mortgagor under the foregoing provisions of this section, but no such application except the first shall be made save by leave of the Court.
+
+- **((7))** Any application for leave to apply to the Court, made under the foregoing provisions of this section, may be combined with a conditional application for relief, to be proceeded with only in the event of the application for leave being granted.
