@@ -1,0 +1,5 @@
+# Section 5: Pahiatua Licensing Committee to have jurisdiction over former Masterton no-licence district, except Trust district.
+
+- **((1))** The provisions of this section shall apply with respect to that portion of the licensing district of Pahiatua, other than the Masterton Licensing Trust district, which is situated within the boundaries of the district heretofore known as the Masterton no-licence district.
+
+- **((2))** Subject to the provisions of section six of this Act, the Licensing Committee for the time being in office for the licensing district of Pahiatua shall have in respect of that portion of its district to which this section applies the powers and functions conferred by section eleven of the Licensing Amendment Act, 1910, on Licensing Committees constituted under section ten of that Act, and the provisions of the said section eleven shall, so far as applicable and with the necessary modifications, apply accordingly as if the portion of the district to which this section applies were a licensing district.
