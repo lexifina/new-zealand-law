@@ -1,0 +1,3 @@
+# Section III: Governor empowered to carry into effect the agreement with the Company of 17th December 1863 as modified by agreement of 10th February 1865.
+
+The Governor with the advice and consent of the Executive Council may and he is hereby empowered on behalf of the Government of New Zealand to execute and carry into effect such contract with the said Company or their agent for the modification and extension of the said contract of the said seventeenth day of December one thousand eight hundred and sixty-three as by the said memorandum of agreement of the tenth day of February one thousand eight hundred and sixty-five is agreed to be made.
