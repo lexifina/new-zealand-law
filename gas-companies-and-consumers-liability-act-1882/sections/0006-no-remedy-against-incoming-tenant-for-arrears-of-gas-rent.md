@@ -1,0 +1,3 @@
+# Section 6: No remedy against incoming tenant for arrears of gas-rent.
+
+In case any consumer of gas supplied by the company leaves the premises where such gas has been supplied to him without paying the gas-rent or meter-rent due from him, the company shall not be entitled to require from the next tenant of such premises the arrears left unpaid by the former tenant, if such incoming tenant before he consumes any gas shall have given to the company twenty-four hours’ notice of his intention to consume gas, or unless such incoming tenant has undertaken with the former tenant to pay or exonerate him from the payment of such arrears.
