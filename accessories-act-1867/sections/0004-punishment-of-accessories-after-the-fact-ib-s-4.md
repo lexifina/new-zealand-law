@@ -1,0 +1,3 @@
+# Section 4: Punishment of accessories after the fact. Ib. s. 4.
+
+Every accessory after the fact to any felony (except where it is otherwise specially enacted) whether the same be a felony at common law or by virtue of any Act passed or to be passed shall be liable at the discretion of the Court to be imprisoned in any public gaol for any term not exceeding two years with or without hard labour and it shall be lawful for the Court if it shall think fit to require the offender to enter into his own recognizances and to find sureties both or either for keeping the peace in addition to such punishment Provided that no person shall be imprisoned under this clause for not finding sureties for any period exceeding one year.

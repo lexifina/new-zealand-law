@@ -1,0 +1,3 @@
+# Section 3: Accessories after the fact may be indicted as such or as substantive felons. Ib. s. 3.
+
+Whosoever shall become an accessory after the fact to any felony whether the same be a felony at common law or by virtue of any Act passed or to be passed may be indicted and convicted either as an accessory after the fact to the principal felony together with the principal felon or after the conviction of the principal felon or may be indicted and convicted of a substantive felony whether the principal felon shall or shall not have been previously convicted or shall or shall not be amenable to justice and may thereupon be punished in like manner as any accessory after the fact to the same felony if convicted as an accessory may be punished.
