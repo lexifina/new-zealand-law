@@ -1,0 +1,3 @@
+# Section III: Such Agent or Agents shall have power to raise any sums not exceeding £3,000,000.
+
+Such Agent or Agents shall have full power and authority to borrow and raise in Great Britain or elsewhere by Bonds Debentures or otherwise such sums not exceeding in the whole the sum of Three Million Pounds sterling as the Governor of the Colony shall from time to time determine and direct Provided always that if the whole or any portion of the Loan authorised to be raised under an Act of the General Assembly of New Zealand intituled The Loan Act 1862 shall be raised the amount so raised shall be deducted from the amount authorised to be raised under this Act.
