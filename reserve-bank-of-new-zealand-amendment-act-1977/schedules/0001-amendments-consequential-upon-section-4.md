@@ -1,0 +1,13 @@
+# FIRST SCHEDULE: Amendments Consequential Upon Section 4
+
+*Made under Section 5*
+
+| Enactmen | Amendment |
+| --- | --- |
+| 1948, No. 62—The Trustee Savings Banks Act 1948 (Reprinted 1973, Vol. 2, p. 1663) | By omitting from section 24(2) (as substituted by section 3 of the Trustee Savings Banks Amendment Act 1970) the words the New Zealand Loans Act 1953, and substituting the words Part VIa of the Reserve Bank of New Zealand Act 1964. |
+| 1950, No. 55—The National Provident Fund Act 1950 (1957 Reprint, Vol. 10, p. 787) | By repealing subsection (2e) of section 3c (as substituted by section 2(1) of the National Provident Fund Amendment Act 1959 and amended by section 3(1) of the National Provident Fund Amendment Act 1976), and substituting the following subsection:“(2e)In respect of any certificate of investment issued under subsection (2a) of this section the provisions of sections 45c, 45d, 45g(2), 45g(3), 45h, 45i (except subsection (1)), 45k, 45o, 45p, and 45r of the Reserve Bank of New Zealand Act 1964 shall apply, so far as they are applicable and with the necessary modifications, as if references in those provisions to the Registrar were references to the Registrar of Certificates of Investment under this section and references to stock and certificates of title to stock were references to certificates of investment.” |
+| 1956, No. 63—The Local Authorities Loans Act 1956 (Reprinted 1974, Vol. 3, p. 2301) | By adding to section 66 the words , and Part VIa of the Reserve Bank of New Zealand Act 1964 shall apply accordingly. |
+| By inserting in section 109, after subsection (2), the following subsection:“(2a)All the provisions of Part VIa of the Reserve Bank of New Zealand Act 1964 shall apply, so far as they are applicable and with the necessary modifications, to stock issued in respect of a joint special loan to which this Part of this Act applies as if references in those provisions to the principal were references to the principal local authority.” |  |
+| 1971, No. 51 — The Stamp and Cheque Duties Act 1971 | By repealing paragraph (y) of section 11(1), and substituting the following paragraph:“(y)A power of attorney for the purposes of section 45o of the Reserve Bank of New Zealand Act 1964:”. |
+| 1977, No. 20 —The Securities Transfer Act 1977 | By repealing paragraph (b) of the proviso to section 8(1), and substituting the following paragraph:“(b)Nothing in this Act shall in any way derogate from section 45o(3) of the Reserve Bank of New Zealand Act 1964.” |
+| By repealing paragraphs (c) and (d) of section 8(2), and substituting the following paragraphs:“(c)Section 45i of the Reserve Bank of New Zealand Act 1964:“(d)Section 60 of the Local Authorities Loans Act 1956:”. |  |
