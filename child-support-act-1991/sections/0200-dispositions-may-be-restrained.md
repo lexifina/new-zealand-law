@@ -1,0 +1,5 @@
+# Section 200: Dispositions may be restrained
+
+- **((1))** Where it appears to a Court that a disposition of any property is about to be made, whether for value or not, by or on behalf of or by direction of or in the interests of a liable person or any other party to proceedings under this Act in order to defeat the claim or rights of the Commissioner or any other person under this Act or in respect of costs, the Court may, on the application of the Commissioner and on such notice being given as the Court may direct, by order restrain the making of the disposition or may order any proceeds of the disposition to be paid into Court to be dealt with as the Court directs.
+
+- **((2))** A disposition made after an order of the Court under subsection (1) of this section restraining the making of the disposition has been served on or come to the notice of the person disposing of the property, or any auctioneer, agent, or solicitor acting in connection with the disposition, shall be void; and the Court may consider any claim of any person interested and may make such order as it thinks just.

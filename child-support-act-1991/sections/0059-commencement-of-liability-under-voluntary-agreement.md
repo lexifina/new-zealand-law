@@ -1,0 +1,9 @@
+# Section 59: Commencement of liability under voluntary agreement
+
+Where the Commissioner accepts a voluntary agreement, the child support or, as the case may be, the spousal maintenance, commences to be payable from whichever is the latest of—
+
+- **((a))** The day on which the application is received by the Commissioner; or
+
+- **((b))** If the application is refused under section 57(2) of this Act, the day on which the application is properly made; or
+
+- **((c))** The day on which, in accordance with the agreement, payment is to commence.

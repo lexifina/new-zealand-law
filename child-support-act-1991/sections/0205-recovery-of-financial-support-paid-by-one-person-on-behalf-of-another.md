@@ -1,0 +1,3 @@
+# Section 205: Recovery of financial support paid by one person on behalf of another
+
+Every person who in pursuance of this Act pays any financial support for or on behalf of any liable person shall be entitled to recover the amount so paid from the liable person as a debt, and to retain or deduct that amount out of or from any money which is or becomes payable by the person to the liable person; and if the person has paid the financial support as mortgagee, then, until repaid, it shall be deemed to form part of the money secured by the mortgage, and shall bear interest at the same rate accordingly.
