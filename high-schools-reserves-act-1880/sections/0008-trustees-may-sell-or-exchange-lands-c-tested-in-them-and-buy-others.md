@@ -1,0 +1,3 @@
+# Section 8: Trustees may sell or exchange lands, &c., Tested in them, and buy others.
+
+The Trustees, with the sanction of the Governor, may sell and absolutely dispose of, either together or in parcels, by public sale, all or any part of the real property vested in them in respect of which no trust shall have been created inconsistent with the exercise of this present power; or may exchange the said property, or any part thereof, for any other freehold hereditaments situate in the Colony of New Zealand; and give (out of any money in their hands applicable to such purpose) or receive any money by way of equality of exchange; and may execute all such conveyances as may be requisite for effectuating such sale or exchange.
