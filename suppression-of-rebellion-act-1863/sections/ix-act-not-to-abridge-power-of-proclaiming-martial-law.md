@@ -1,0 +1,3 @@
+# Section IX: Act not to abridge power of proclaiming Martial Law.
+
+Nothing in this Act contained shall be construed to take away abridge or diminish the acknowledged prerogative of Her Majesty for the public safety to resort to the exercise of Martial Law against open enemies or Traitors or any powers by law vested in the said Governor of this Colony with or without the advice of the Executive Council or of any other person or persons whomsoever to suppress Treason and Rebellion and to do any act warranted by law for that purpose in the same manner as if this Act had never been made but such prerogative is hereby declared to be in full force in this Colony in Her Majesty the Queen and in the Governor as Her Majesty’s Representative in that behalf.
