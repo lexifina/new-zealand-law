@@ -1,0 +1,3 @@
+# Section 31: On failure by Board to carry out Act, Governor may decree Act shall cease to be in operation.
+
+If the Chief Inspector of any sheep district within which any such part of the colony as aforesaid is included shall report to the Governor that the Board are not taking the necessary steps to secure the destruction of rabbits or the prevention of their incursion into the district, the Governor, by Order in Council, may decree that this Part of this Act shall cease to be in operation in such part of the colony as from a day to be fixed therein, and thereupon the Board shall absolutely cease to exercise any rights or powers under this Part of this Act, and the said Act shall also thereupon be revived in full operation within such part of the colony.
