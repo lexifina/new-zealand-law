@@ -1,32 +1,39 @@
-# Schedule : Enactments Amended
+# Schedule : Enactments amended
 
-*Made under Section 20*
+*Made under s 20*
 
-| Act | Amendment |
-| --- | --- |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By omitting from Part II of the First Schedule the item relating to Radio New Zealand Limited (as inserted by section 9 of the State-Owned Enterprises Amendment Act (No. 4) 1988), and substituting the following items:“Radio New Zealand Limited.“The Radio Company Limited.” |
-| 1982, No. 156—The Official Information Act 1982 (R.S. Vol. 21, p. 579) | By omitting from the First Schedule the item relating to Radio New Zealand Limited (as inserted by section 9 of the State-Owned Enterprises Amendment Act (No. 4) 1988), and substituting the following items:“Radio New Zealand Limited.“The Radio Company Limited.” |
-| 1986, No. 124—The State-Owned Enterprises Act 1986 (R.S. Vol. 33, p. 813) | By omitting from the First Schedule the item relating to Radio New Zealand Limited (as inserted by section 2(1) of the State-Owned Enterprises Amendment Act (No. 4) 1988), and substituting the following item:“The Radio Company Limited.” |
-| By omitting from the Second Schedule the item relating to Radio New Zealand Limited (as inserted by section 3(1) of the State-Owned Enterprises Amendment Act (No. 4) 1988), and substituting the following item:“The Radio Company Limited.” |  |
-| 1988, No. 162—The State-Owned Enterprises Amendment Act (No. 4) 1988 (R.S. Vol. 33, p. 877) | By repealing sections 2(1) and 3(1). |
-| By omitting from section 4(1) the words Radio New Zealand Limited and, and substituting the words The Radio Company Limited and. |  |
-| By omitting from section 4(3) the words Radio New Zealand Limited or, and substituting the words The Radio Company Limited or. |  |
-| By omitting from section 5(1) the words Radio New Zealand Limited and, and substituting the words The Radio Company Limited and. |  |
-| By omitting from section 6 (as substituted by section 145 of the Human Rights Act 1993) the words Radio New Zealand Limited or, and substituting the words The Radio Company Limited or. |  |
-| By repealing section 7 (as substituted by section 87 of the Broadcasting Act 1989), and substituting the following section:“7Ministers of the Crown not to give certain directions(1)Nothing in this Act or the principal Act authorises any Minister of the Crown to give a direction to The Radio Company Limited, or Television New Zealand Limited, or any subsidiary of The Radio Company Limited or Television New Zealand Limited, or any director or officer or employee of The Radio Company Limited or Television New Zealand Limited or any such subsidiary, in respect of—“(a)A particular programme or a particular allegation or a particular complaint; or“(b)The gathering or presentation of news or the preparation or presentation of current affairs programmes; or“(c)The responsibility of The Radio Company Limited or Television New Zealand Limited for programme standards.“(2)No director of The Radio Company Limited or Television New Zealand Limited or of any subsidiary of The Radio Company Limited or Television New Zealand Limited, may be removed for any reason relating to—“(a)A particular programme or a particular allegation or a particular complaint; or“(b)The gathering or presentation of news or the preparation or presentation of current affairs programmes; or“(c)The responsibility of The Radio Company Limited or Television New Zealand Limited for programme standards.” |  |
-| By repealing section 11. |  |
-| 1989, No. 25—The Broadcasting Act 1989 | By inserting in section 44, after subsection (1), the following subsection:“(1A)The Minister shall ensure that at all material times the Minister has, pursuant to subsection (1) of this section, notified the Commission of the Government’s policies, and provided the Commission with an appropriate direction, in respect of the funding of Radio New Zealand Limited.” |
-| By omitting from section 44(2) the words subsection (1) of. |  |
-| By omitting from section 44(3) the words subsection (1) of. |  |
-| 1989, No. 44—The Public Finance Act 1989 (R.S. Vol. 33, p. 419) | By inserting in the Fourth Schedule (as added by section 41 of the Public Finance Amendment Act 1992) in its appropriate alphabetical order, the following item:“Radio New Zealand Limited.” |
-| By inserting in the Fifth Schedule (as so added) in its appropriate alphabetical order, the following item:“Radio New Zealand Limited.” |  |
-| By inserting in the Sixth Schedule (as so added) in its appropriate alphabetical order, the following item:“Radio New Zealand Limited.” |  |
-| 1989, No. 148—The Radio Communications Act 1989 | By repealing the definition of the term Radio New Zealand in section 2, and substituting the following definition:“Radio New Zealand” means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 and to be known as Radio New Zealand Limited and includes any subsidiary of that company within the meaning of sections 158 and 158A of the Companies Act 1955, or sections 5 and 6 of the Companies Act 1993, as the case may be:”. |
-| By repealing section 176, and substituting the following section:“176Conditions to lapse if public funding ceases(1)If public funds cease to be made available for the purpose of the service known as the FM Concert Programme or the service known as National Radio, then as from the specified date,—“(a)The conditions deemed by section 175 of this Act to be incorporated in every radio apparatus licence or licence that relates to any frequency used for the purpose of the operation of the service shall lapse; and“(b)There shall be payable to the Secretary, in respect of each such licence (being a licence granted pursuant to section 174 of this Act), by the holder of the licence, the annual levy referred to in section 149(1)﻿(a) of this Act, and the provisions of sections 149, 150, and 153 of this Act shall apply, as if the licence had been granted to the right holder pursuant to section 145 of this Act.“(2)For the purposes of subsection (1) of this section, the specified date shall be either—“(a)The date specified in any contract by which public funds are made available for the purposes of the service known as the FM Concert Programme or the service known as National Radio as the date on which public funds shall cease to be made available; or“(b)Where there is no contract of the kind referred to in paragraph (a) of this subsection, the last day of the financial year during which public funds were made available for the purposes of the service known as the FM Concert Programme or the service known as National Radio during that financial year.” |  |
-| By repealing section 177(2)﻿(b). |  |
-| By omitting from section 177(3)﻿(b) the words or paragraph (b). |  |
-| By repealing section 178(2)﻿(b). |  |
-| By omitting from section 178(3)﻿(b) the words or paragraph (b). |  |
-| 1993, No. 28—The Privacy Act 1993 | By omitting from the definition of the term news medium in section 2(1) the words Radio New Zealand Limited or, and substituting the words Radio New Zealand Limited, The Radio Company Limited, or. |
-| By omitting from section 29(1)﻿(g) the words Radio New Zealand Limited or, and substituting the words Radio New Zealand Limited, The Radio Company Limited, or. |  |
-| 1994, No. 164—The Income Tax Act 1994 | By omitting from the Eighteenth Schedule the item relating to Radio New Zealand Limited, and substituting the following items:“Radio New Zealand Limited.“The Radio Company Limited.” |
+### Broadcasting Act 1989 (1989 No 25)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Income Tax Act 1994 (1994 No 164)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Official Information Act 1982 (1982 No 156) (RS Vol 21, p 579)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Privacy Act 1993 (1993 No 28)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Public Finance Act 1989 (1989 No 44) (RS Vol 33, p 419)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Radio Communications Act 1989 (1989 No 148)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### State-Owned Enterprises Act 1986 (1986 No 124) (RS Vol 33, p 813)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162) (RS Vol 33, p 877)
+
+*Amendment(s) incorporated in the Act(s)*.

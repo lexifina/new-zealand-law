@@ -1,9 +1,7 @@
 # Section 4: Authorising Crown shareholding in public radio company
 
-- **((1))** The shareholding Ministers may from time to time,—
+*[repealed]*
 
-  - **((a))** On behalf of Her Majesty the Queen, subscribe for or otherwise acquire shares in the public radio company pursuant to any appropriation by Parliament for this purpose:
+## History
 
-  - **((b))** On behalf of Her Majesty, exercise all or any of Her Majesty’s rights as the holder of any shares in the public radio company.
-
-- **((2))** Each Minister shall hold the same number of shares in the public radio company.
+- Section 4: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

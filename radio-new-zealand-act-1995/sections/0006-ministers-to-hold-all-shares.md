@@ -1,7 +1,7 @@
 # Section 6: Ministers to hold all shares
 
-No Minister who is a shareholder in the public radio company shall—
+*[repealed]*
 
-- **((a))** Sell or otherwise dispose of any shares in the public radio company held in the Minister’s name; or
+## History
 
-- **((b))** Permit shares in the public radio company to be allotted or issued to any person other than a shareholding Minister.
+- Section 6: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

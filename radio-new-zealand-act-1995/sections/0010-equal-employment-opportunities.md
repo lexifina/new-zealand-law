@@ -1,9 +1,7 @@
 # Section 10: Equal employment opportunities
 
-- **((1))** The public radio company shall—
+*[repealed]*
 
-  - **((a))** Develop and publish in each year an equal employment opportunities programme:
+## History
 
-  - **((b))** Ensure in each year that the equal employment opportunities programme for that year is complied with.
-
-- **((2))** For the purposes of subsection (1) of this section, an equal employment opportunities programme means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or groups of persons.
+- Section 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

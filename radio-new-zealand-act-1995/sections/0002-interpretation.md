@@ -2,20 +2,26 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Charter” means the Charter of the public radio company as expressed in section 7 of this Act:
+**Charter** means the Charter of the public radio company as expressed in section 7
 
-“Constitution” means the articles of association and the memorandum of association of the public radio company while the public radio company is registered under the Companies Act 1955, and the constitution of the public radio company when the public radio company is registered under the Companies Act 1993:
+**constitution** means the articles of association and the memorandum of association of the public radio company while the public radio company is registered under the Companies Act 1955, and the constitution of the public radio company when the public radio company is registered under the Companies Act 1993
 
-“Existing company” means the company that, at the commencement of this Act, is the State enterprise known as Radio New Zealand Limited:
+**Crown entity subsidiary** has the same meaning as in section 8(2) of the Crown Entities Act 2004
 
-“Governor” means any person who is appointed as a director of the public radio company in accordance with section 14 of this Act:
+**existing company** means the company that, at the commencement of this Act, is the State enterprise known as Radio New Zealand Limited
 
-“Public radio company” means the company that, at the commencement of this Act, is known as New Zealand Public Radio Limited:
+**governor** means any person who is appointed as a director of the public radio company in accordance with section 14
 
-“Registrar” means the Registrar of Companies appointed in accordance with section 357(1) of the Companies Act 1993:
+**public radio company** means the company that, at the commencement of this Act, is known as New Zealand Public Radio Limited
 
-“Responsible Minister” means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for Radio New Zealand:
+**Registrar** means the Registrar of Companies appointed in accordance with section 357(1) of the Companies Act 1993
 
-“Shareholding Ministers” means the responsible Minister and the Minister of Finance:
+**responsible Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for Radio New Zealand
 
-“Subsidiary” has the same meaning as in sections 158 and 158a of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be.
+**shareholding Ministers** has the same meaning as in section 10 of the Crown Entities Act 2004.
+
+## History
+
+- Section 2 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *shareholding Ministers*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *subsidiary*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
