@@ -1,0 +1,3 @@
+# Section 2: Share of deceased shareholder domiciled in the United Kingdom not liable to duty in New Zealand
+
+Notwithstanding anything contained in section ten of The Companies’ Branch Registers Act, 1886, the share or other interest of a deceased member, registered in a branch register under that Act, who shall have died domiciled in any part of the United Kingdom, shall, for the purposes of that Act, so far as relates to any tax or duty payable to the Crown in respect of the estate of a deceased person in New Zealand, not be deemed to be part of his estate in New Zealand for or in respect of which probate or letters of administration is or are to be granted.
