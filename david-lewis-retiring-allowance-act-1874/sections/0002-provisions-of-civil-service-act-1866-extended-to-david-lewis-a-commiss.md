@@ -1,0 +1,3 @@
+# Section 2: Provisions of Civil Service Act, 1866, extended to David Lewis, a Commissioner under New Zealand Company’s Land Claimants Ordinance.
+
+David Lewis, a Commissioner appointed under The New Zealand Company’s Land Claimants Ordinance, Session XI., No. 15, shall be deemed to be included within the provisions of The Civil Service Act, 1866, and the rights and privileges conferred by that Act on Commissioners of Crown Lands appointed under Act of the General Assembly are hereby conferred on and vested in, and shall be deemed to have been, by The Civil Service Act, 1866, conferred on and vested in the said David Lewis; subject, nevertheless, to the operation of The Civil Service Act Amendment Act, 1871.
