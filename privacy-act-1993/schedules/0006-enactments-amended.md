@@ -1,0 +1,17 @@
+# SIXTH SCHEDULE: Enactments Amended
+
+*Made under Section 129(1)*
+
+| Enactment | Amendment |
+| --- | --- |
+| 1957, No. 87—The Summary Proceedings Act 1957 (R.S. Vol. 9, p. 583) | By omitting from section 20a(9) (as inserted by section 7(1) of the Summary Proceedings Amendment Act 1973) the words , and the Wanganui Computer Centre Act 1976 (as inserted by section 17(2)﻿(a) of the Transport Amendment Act 1980). |
+| By omitting from Part II of the First Schedule the item relating to the Wanganui Computer Centre Act 1976 (as inserted by section 29(3) of the Wanganui Computer Centre Act 1976). |  |
+| 1962, No. 135—The Transport Act 1962 (R.S. Vol. 16, p. 659) | By omitting from subsection (11) of section 42a (as substituted by section 17 of the Summary Proceedings Amendment Act 1987 and amended by section 9 of the Transport Amendment Act (No. 3) 1992) the words the Wanganui computer system, and substituting the words such computer system as is for the time being maintained by any Government agency (being the Police or the Department or the Department of Justice) for the purposes of storing law enforcement information. |
+| 1969, No. 24—The New Zealand Security Intelligence Service Act 1969 (R.S. Vol. 21, p. 559) | By repealing section 4a(4) (as inserted by section 4 of the New Zealand Security Intelligence Service Amendment Act 1977). |
+| By inserting in subsection (2) of section 24 (as substituted by section 25(1) of the Official Information Amendment Act 1987), after the expression section 105a in each place where it appears, the expression or section 105b. |  |
+| 1971, No. 150—The Race Relations Act 1971 (R.S. Vol. 14, p. 479) | By inserting in subsection (1a) of section 20 (as inserted by section 50 of the Official Information Act 1982), after the expression section 105a in each place where it appears, the expression or section 105b. |
+| 1977, No. 110—The Higher Salaries Commission Act 1977 (R.S. Vol. 19, p. 623) | By omitting from the Fourth Schedule (as substituted by section 14 of the Higher Salaries Commission Amendment Act 1988) the item relating to the Privacy Commissioner established under the Privacy Commissioner Act 1991 and the item relating to the Wanganui Computer Centre Privacy Commissioner, and substituting the following item:“The Privacy Commissioner. |
+| 1978, No. 103—The Securities Act 1978 (R.S. Vol. 15, p. 533) | By inserting in subsection (5) of section 28 (as substituted by section 50 of the Official Information Act 1982), after the expression section 105a in each place where it appears, the expression or section 105b. |
+| 1983, No. 130—The Films Act 1983 | By omitting from the Schedule the item relating to the Privacy Commissioner established under the Privacy Commissioner Act 1991, and substituting the following item:“The Privacy Commissioner”. |
+| 1985, No. 141—The Goods and Services Tax Act 1985 (R.S. Vol. 27, p. 425) | By repealing paragraph (b) of the definition of the term Office of Parliament in section 2(1) (as that definition was inserted by section 2(2) of the Goods and Services Tax Amendment Act 1991). |
+| 1989, No. 44—The Public Finance Act 1989 | By omitting from section 2(1) the definition of the term Office of Parliament, and substituting the following definition:“‘Office of Parliament’ means the Parliamentary Commissioner for the Environment (and that Commissioner’s office), the Office of Ombudsmen, and the Audit Office (including the Audit Department):”. |
