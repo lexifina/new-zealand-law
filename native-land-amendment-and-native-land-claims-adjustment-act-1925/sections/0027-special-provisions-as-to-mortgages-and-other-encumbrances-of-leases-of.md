@@ -1,0 +1,7 @@
+# Section 27: Special provisions as to mortgages and other encumbrances of leases of West Coast Settlement Reserves.
+
+With respect to any encumbrance, lien, or interest duly registered against the estate or interest of any person in any land comprised in a reserve under the West Coast Settlement Reserves Act, 1892, and held by him under any lease granted under that Act, the following provisions shall apply:—
+
+- **((a.))** In any case where the lessee acquires an estate of freehold in such land the District Land Registrar, before issuing a certificate of title in respect thereof, shall make all entries necessary in order to record on such certificate every then existing encumbrance, lien, or interest, in the order of their registered priority; and such freehold estate shall be subject thereto in like manner as if they had been created in respect of such freehold estate.
+
+- **((b.))** Where the lessee surrenders his lease and, pursuant to any right, power, or authority conferred on him by any Act for the time being in force, receives in exchange therefor a new lease, or where on the expiry of his lease he receives a new lease therefor, such new lease shall be deemed to be subject to all existing encumbrances, liens, and interests (if any) registered against the original lease; and the District Land Registrar shall record on the new lease all such encumbrances, liens, and interests accordingly in the order of their registered priority.

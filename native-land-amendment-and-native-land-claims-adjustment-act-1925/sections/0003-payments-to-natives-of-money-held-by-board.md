@@ -1,0 +1,3 @@
+# Section 3: Payments to Natives of money held by Board.
+
+Where moneys have been paid to a Board under section ninety-two of the Native Land Amendment Act, 1913, and notwithstanding that the same may have been deposited with the Native Trustee or otherwise invested by the Board, the Native Minister may direct in writing under his hand that the whole or any part of the moneys so paid to a Board shall be paid over to the beneficiaries or any of them, or to any person appointed by any such beneficiary and approved of by the Native Minister, and thereupon the Board shall accordingly pay any amount so directed to be paid out of the funds in the account established by section thirty-five of the Native Land Amendment Act, 1913.

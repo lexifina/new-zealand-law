@@ -1,0 +1,3 @@
+# Section 26: Permitting appeals to be lodged in connection with the Ngaruroro-Awamate Block.
+
+Notwithstanding that the time for appealing from a decision of the Native Land Court given on the eighteenth day of February, nineteen hundred and nineteen, in respect of an application for the investigation of title to the Ngaruroro-Awamate Block has expired, an appeal from such decision may be brought by any person interested within three months after the passing of this Act, and the Appellate Court is hereby authorized to hear and determine such appeal if brought as aforesaid, and all the rules as to lodging security and otherwise shall apply accordingly
