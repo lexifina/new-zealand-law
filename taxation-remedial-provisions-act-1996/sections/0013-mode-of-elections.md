@@ -1,5 +1,7 @@
 # Section 13: Mode of elections
 
-- **((1))** In section FG 10(3), or FG 4(12)﻿(b) is replaced with , (13), (14) or (14d).
+*[repealed]*
 
-- **((2))** This section applies with respect to the tax on income derived in the 1996–97 income year and subsequent years.
+## History
+
+- Part 1 (sections 2 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

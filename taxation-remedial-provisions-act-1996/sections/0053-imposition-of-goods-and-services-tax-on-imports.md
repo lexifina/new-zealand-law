@@ -1,7 +1,7 @@
 # Section 53: Imposition of goods and services tax on imports
 
-- **((1))** In section 12(4)﻿(c)﻿(as amended by section 289(1) of the Customs and Excise Act 1996), Sections 112, 113, 114, 116, and 117 is replaced with Sections 111, 112, 113, 115, and 118.
+*[repealed]*
 
-- **((2))** In section 12(4)﻿(d)﻿(as amended by section 289(1) of the Customs and Excise Act 1996), 119 is replaced with 117.
+## History
 
-- **((3))** Subsections (1) and (2) of this section shall come into force on the day that section 289(1) of the Customs and Excise Act 1996 comes into force.
+- Part 6 (sections 50 to 54) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,3 +1,7 @@
 # Section 54: Consequentials
 
-Wherever they occur in section 30, a District Commissioner and District Commissioner are replaced by an officer of the Department.
+*[repealed]*
+
+## History
+
+- Part 6 (sections 50 to 54) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

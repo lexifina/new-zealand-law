@@ -1,9 +1,7 @@
 # Section 51: District Commissioner
 
-- **((1))** In section 2(1), the definition of District Commissioner is repealed.
+*[repealed]*
 
-- **((2))** In section 2(1), the following is added after the definition of Office of Parliament:
+## History
 
-  “‘Officer of the Department’ means an officer of the department as defined in the Tax Administration Act 1994:”.
-
-- **((3))** This section and section 54 of this Act are deemed to have come into force on 1 April 1995.
+- Part 6 (sections 50 to 54) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

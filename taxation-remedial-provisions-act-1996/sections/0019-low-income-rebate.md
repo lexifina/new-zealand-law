@@ -1,11 +1,8 @@
 # Section 19: Low income rebate
 
-- **((1))** Section KC 1(1)﻿(a) is replaced by:
+*[repealed]*
 
-  - **(“(a))** Where the net income derived in the income year by that taxpayer, being a New Zealand super annuitant or a person in receipt of a veteran’s pension, is less than $9, 500, a rebate of an amount equal to 4. 5 cents for each complete dollar of that net income:”.
+## History
 
-- **((2))** In section KC 1(1)﻿(c), subparagraph (i) of the definition of quantity x is replaced by;
-
-  - **(“(i))** $427.50, where the taxpayer is a New Zealand super annuitant or a person in receipt of a veteran’s pension:”.
-
-- **((3))** This section applies to income years commencing on or after 1 April 1998.
+- Subsection (3) was amended, as from 2 September 1996, by section 34(4) Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by substituting the expression 1999 for the expression 1998.
+- Part 1 (sections 2 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

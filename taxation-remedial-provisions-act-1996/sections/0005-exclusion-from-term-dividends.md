@@ -1,11 +1,7 @@
 # Section 5: Exclusion from term dividends
 
-- **((1))** Section CF 3(1)﻿(b)﻿(i)﻿(D) is replaced by:
+*[repealed]*
 
-  - **(“(D))** The company is an unlisted trust and the share was issued on such terms that its redemption is subject to subparagraph (iv)﻿(A); or”.
+## History
 
-- **((2))** After section CF 3(1)﻿(b)﻿(i)﻿(D), the following is added:
-
-  - **(“(E))** The relevant cancellation is not part of a prorata cancellation and the company is an unlisted trust and the share was issued on such terms that its redemption is subject to subparagraph (iv)﻿(B); and”.
-
-- **((3))** This section is deemed to have come into force on 1 April 1996.
+- Part 1 (sections 2 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
