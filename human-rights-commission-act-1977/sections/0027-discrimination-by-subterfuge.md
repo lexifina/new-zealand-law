@@ -1,0 +1,3 @@
+# Section 27: Discrimination by subterfuge
+
+Where a requirement or condition which is not apparently in contravention of any provision of this Part of this Act has the effect of giving preference to a person of a particular colour, race, ethnic or national origin, sex, marital status, or religious or ethical belief in a situation where such preference would be unlawful under any other provision of this Part of this Act, the imposition of that condition or requirement shall be unlawful under that provision unless the person imposing it establishes good reason for its imposition and shows that its imposition is not a subterfuge to avoid complying with that provision.

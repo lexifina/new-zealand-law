@@ -1,0 +1,5 @@
+# Section 41: Monetary limits on remedies that Tribunal may grant
+
+Civil proceedings under section 38 of this Act may be instituted before the Equal Opportunities Tribunal irrespective of the amount of damages claimed or the value of the property in respect of which any remedy is sought but, subject to sections 42 and 43 of this Act, the Tribunal shall not award any damages or grant any remedy in any such proceedings if the making of that award or the granting of that remedy would, by reason of the monetary limits contained in sections 29 to 34 of the Magistrates’ Courts Act 1947, be beyond the jurisdiction of a Magistrate’s Court:
+
+Provided that where civil proceedings under section 38 of this Act are brought by the Commission on behalf of more than one aggrieved person, those proceedings shall, for the purpose of applying any such monetary limit, be treated as if each aggrieved person on whose behalf those proceedings are brought were the plaintiff in a separate action against the defendant.

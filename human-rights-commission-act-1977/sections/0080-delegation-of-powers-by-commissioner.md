@@ -1,0 +1,14 @@
+# Section 80: Delegation of powers by Commissioner
+
+- **((1))** With the prior approval of the Minister, any Commissioner may from time to time, by writing under his hand, delegate to any officer or employee of the Commission any of the Commissioner’s powers under this Act, except this power of delegation and the power to make any report under this Act.
+
+- **((2))** Any delegation under this section may be made to a specified person or to the holder for the time being of a specified office or to the holders of offices of a specified class.
+
+- **((3))** Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by a Commissioner.
+
+- **((4))** Any such delegation may be made subject to such restrictions and conditions as the Commissioner thinks fit, and may be made either generally or in relation to any particular case or class of cases.
+
+- **((5))** Until any such delegation is revoked, it shall continue in force according to its tenor.
+  In the event of the Commissioner by whom it was made ceasing to hold office, it shall continue to have effect as if made by his successor.
+
+- **((6))** Any person purporting to exercise any power of a Commissioner by virtue of a delegation under this section shall, when required to do so, produce evidence of his authority to exercise the power.
