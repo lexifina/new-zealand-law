@@ -1,0 +1,4 @@
+# Section 9: Rules to be binding. A proved copy to be evidence.
+
+All rules so certified and in force and entered in such book and deposited with the Clerk to the Magistrates as aforesaid, shall be binding on the members and officers of such Society, and on all other parties having interest therein, all of whom shall be deemed and taken to have full notice thereof by such entry and deposit.
+And such entry of the rules or the copy thereof so deposited, or a copy examined with the original and proved to be a true copy, shall be received as evidence of such rules in all cases; and no *certiorari* or other legal process shall be brought or allowed to remove any such rules into any of Her Majesty’s Courts of Record, and every copy of the copy deposited with the Clerk of the Magistrates shall be made without fee or reward, except the actual expense of making such copy.
