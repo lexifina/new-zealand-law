@@ -1,0 +1,3 @@
+# Section 11: Council may with consent of Governor-General in Council fix water charges according to quantity used.
+
+Notwithstanding anything to the contrary in the principal Act, a Council may with the consent of the Governor-General in Council make and levy water rates and charges in respect both of the ordinary as well as of any extraordinary supply, according to the quantity of water consumed by any person receiving the same as measured by meter, at such rates or charges as may from time to time be fixed by any by-law of the Council in that behalf or as may be agreed on with any such person; and all water rates or charges so payable shall for all purposes be deemed to be separate rates.

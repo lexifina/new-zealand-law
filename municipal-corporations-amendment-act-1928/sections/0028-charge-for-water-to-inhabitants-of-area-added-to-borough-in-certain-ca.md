@@ -1,0 +1,3 @@
+# Section 28: Charge for water to inhabitants of area added to borough in certain cases.
+
+Where any area to which water is supplied by the Council of a borough pursuant to the authority conferred by section two hundred and forty-seven of the principal Act becomes part of the borough at a time when a water rate pursuant to section eighty-two of the principal Act in respect of the ordinary supply is not charged within the borough, the Council may, until it makes and levies such a water rate, continue to supply water to the inhabitants of such area at such rate or charges as were in force immediately before its inclusion in the borough.

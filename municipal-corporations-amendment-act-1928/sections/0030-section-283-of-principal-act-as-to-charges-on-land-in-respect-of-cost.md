@@ -1,0 +1,5 @@
+# Section 30: Section 283 of principal Act (as to charges on land in respect of cost of installing gas or electricity) modified.
+
+- **((1))** Where the total amount of any advance hereafter made to the occupier of any premises, pursuant to section two hundred and eighty-three of the principal Act, in respect of the cost of installing gas or electricity therein, together with any amount then outstanding in respect of prior advances for a like purpose, whether such prior advances were made before or after the passing of this Act, exceeds thirty pounds, the amount of such advance shall not be a charge on the land upon which the premises are situated, unless prior to such installation consent in writing is given thereto by or on behalf of the owner (if the occupier is not the owner), and, where the land is subject to any registered mortgage, is also given by or on behalf of the mortgagee or mortgagees.
+
+- **((2))** Subsection four of the said section two hundred and eighty-three, as appearing in section fifteen of the Municipal Corporations Amendment Act, 1921–22, shall be read subject to the foregoing provisions of this section.
