@@ -1,0 +1,6 @@
+# Section 12: Payment of medical practitioners for supplying information, etc.
+
+- **((1))** There shall be paid, out of money appropriated by Parliament for the purpose, to every medical practitioner who notifies the Medical Officer of Health of a maternal death under subsection (1) of section 9 of this Act, or who (not being the practitioner who so notified the Medical Officer of Health) supplies an Assessor with information under subsection (1) of section 11 of this Act, or who conducts a *post mortem* examination in accordance with arrangements entered into under subsection (2) of section 10 of this Act, such fee as the Minister, with the concurrence of the Minister of Finance, from time to time determines.
+  The Minister may, with like concurrence, determine that different fees shall be paid for different cases or classes of case and that they shall be paid subject to such conditions and exceptions as he may determine.
+
+- **((2))** There shall be paid, out of money appropriated by Parliament for the purpose, such incidental expenses in respect of *post mortem* examinations conducted under this Act as the Minister, with the concurrence of the Minister of Finance, from time to time determines.
