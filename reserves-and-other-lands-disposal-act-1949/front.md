@@ -1,5 +1,3 @@
 # Reserves and Other Lands Disposal Act 1949: long title
 
-An Act to Provide for the Sale, Reservation, and Other Disposition of Certain Reserves, Crown Lands, Endowments, and Other Lands, to Validate Certain Transactions, and to Make Provision in Respect of Certain Other Matters.
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+An Act to provide for the sale, reservation, and other disposition of certain reserves, Crown lands, endowments, and other lands, to validate certain transactions, and to make provision in respect of certain other matters

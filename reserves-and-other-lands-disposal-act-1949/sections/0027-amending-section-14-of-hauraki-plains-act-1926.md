@@ -1,3 +1,7 @@
-# Section 27: Amending section 14 of Hauraki Plains Act, 1926.
+# Section 27: Amending section 14 of Hauraki Plains Act 1926
 
-Section fourteen of the Hauraki Plains Act, 1926, is hereby amended by omitting from paragraph (b) of subsection two the words for a period of not less than five years.
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 1 December 1961, by section 14(12)﻿(c) of the Reserves and Other Lands Disposal Act 1961 (1961 No 128).
