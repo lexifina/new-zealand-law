@@ -1,0 +1,7 @@
+# Section 14: Embryo intra-fallopian transfer procedure
+
+- **((1))** A reference in section 15 or section 17 of this Act to a donor embryo intra-fallopian transfer procedure is a reference to the procedure of transferring into the fallopian tubes of a woman an embryo derived from an ovum produced by another woman, being an ovum that has been fertilised by the use of semen produced by a man other than the husband of the woman into whose fallopian tubes the embryo is transferred.
+
+- **((2))** A reference in section 15 or section 17 of this Act to an embryo (donor semen) intra-fallopian transfer procedure is a reference to the procedure of transferring into the fallopian tubes of a woman an embryo derived from an ovum produced by the woman, being an ovum that has been fertilised by the use of semen produced by a man other than the husband of the woman into whose fallopian tubes the embryo is transferred.
+
+- **((3))** A reference in section 15 or section 17 of this Act to an embryo (donor ovum) intra-fallopian transfer procedure is a reference to the procedure of transferring into the fallopian tubes of a woman an embryo derived from an ovum produced by a woman other than the woman into whose fallopian tubes the embryo is transferred, being an ovum that has been fertilised by the use of semen produced by the husband of the woman into whose fallopian tubes the embryo is transferred.
