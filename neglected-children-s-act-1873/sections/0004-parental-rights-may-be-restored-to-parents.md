@@ -1,0 +1,3 @@
+# Section 4: Parental rights may be restored to parents.
+
+If at any time subsequent to such order the parent or parents in respect of whom such rights of parental guardianship shall have been taken away shall apply to any Resident Magistrate, and shall prove to the satisfaction of such Resident Magistrate that he she or they is or are no longer of such immoral or dissolute habits, and so unfit as aforesaid, it shall be lawful for such Resident Magistrate, upon being satisfied to that effect, to order that such parental guardianship shall be restored to such parent or parents, and the same shall be restored accordingly.
