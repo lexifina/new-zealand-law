@@ -1,0 +1,3 @@
+# Section 10: Secretary to have powers of guardian.
+
+When and so long as any sum of money recoverable by the Secretary by virtue of the last preceding section remains unpaid, the Secretary for the time being shall have and may exercise, to the exclusion of any other person, the same powers and rights in respect of the child on whose behalf the said sum was paid as if the Secretary were the guardian of such child appointed by the Supreme Court under the Infants Guardianship and Contracts Act, 1887, but the powers and rights so conferred upon the Secretary shall cease when the child attains the age of fifteen years.
