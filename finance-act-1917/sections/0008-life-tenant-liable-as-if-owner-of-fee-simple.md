@@ -1,0 +1,5 @@
+# Section 8: Life tenant liable as if owner of fee-simple.
+
+- **((1.))** The owner of any life estate or of any other freehold estate less than the fee-simple shall be deemed for the purposes of this Part of this Act to be the owner of the fee-simple to the exclusion of any person entitled in reversion or remainder, and shall be assessed and liable for land-tax accordingly.
+
+- **((2.))** Notwithstanding anything in this section, if any person so entitled in reversion or remainder is also entitled in possession to any interest in the land or in the rents or profits thereof, or if the Commissioner is satisfied that any life estate or other freehold estate less than the fee-simple has been created, whether before or after the passing of this Act, for the purpose of obtaining exemption from land-tax for any person entitled in reversion or remainder, the Commissioner may, if he thinks fit, from time to time elect to treat that life estate or other freehold estate as if it was a leasehold estate, and the provisions of the last preceding section shall thereupon apply accordingly.

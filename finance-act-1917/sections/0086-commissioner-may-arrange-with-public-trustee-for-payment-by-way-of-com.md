@@ -1,0 +1,3 @@
+# Section 86: Commissioner may arrange with Public Trustee for payment, by way of composition or otherwise, of stamp duty on cheques and receipts issued or given by the Public Trustee.
+
+The Commissioner of Stamps is hereby empowered to dispense with the payment of stamp duty on cheques and receipts issued or given by the Public Trustee otherwise than on behalf of His Majesty or the Government of New Zealand, and, in lieu of duty on such cheques and receipts, to accept payment in a lump sum, by way of composition or otherwise, on such date or dates in each year as may be fixed by the Commissioner in respect of all such cheques issued and receipts given by the Public Trustee prior to the date of payment and in respect of which stamp duty has not been paid.

@@ -1,0 +1,3 @@
+# Section 78: Moneys raised under last preceding section to be paid to Discharged Soldiers Employment Account and to Public Works Fund.
+
+Of the moneys raised pursuant to the last preceding section, the Minister of Finance shall pay such amount as he thinks fit, not exceeding one million pounds, to the credit of a special account of the Public Account to be known as the Discharged Soldiers Employment Account; and the balance of the moneys so raised shall be paid into the Public Works Fund, and shall from time to time be applied to the works and purposes specified in the Sixth Schedule hereto in such amounts as are from time to time appropriated by Parliament.

@@ -1,0 +1,7 @@
+# Section 14: Joint occupiers to be liable as if joint owners.
+
+- **((1.))** When two or more persons own land in severalty but occupy it jointly, whether as partners or on joint account or otherwise, the same land-tax shall be payable by them and by each of them as if they owned the whole of the said land jointly, in the proportions which the unimproved values of the lands so severally owned bear to one another, and for the purposes of this Part of this Act they shall be deemed to be joint owners of those lands accordingly.
+
+- **((2.))** Without limiting in any way the meaning of the term joint occupation, two or more persons shall be deemed to occupy lands jointly within the meaning of this section if those lands are occupied, worked, or managed by any one or more of those persons on behalf of all of them or on a joint account, or if those lands are occupied, worked, or managed by any other person as trustee for or otherwise on behalf of all of those persons:
+
+  Provided that this subsection shall not apply in any case where the Commissioner is satisfied that the lands in question are being so occupied, worked, or managed as aforesaid solely by reason of the fact that one or more of the owners may be serving, either in New Zealand or elsewhere, with any of His Majesty’s Naval or Military Forces in connection with the present war, and such lands shall not be deemed to be in joint occupation within the meaning of this section.

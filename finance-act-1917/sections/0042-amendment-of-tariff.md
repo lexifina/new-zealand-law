@@ -1,0 +1,5 @@
+# Section 42: Amendment of Tariff.
+
+- **((1.))** The duties of Customs imposed and the exemptions from such duties provided by sections three, four, and five of the Customs Duties Act, 1908, and by section twenty-four of the Finance Act, 1915, upon the goods mentioned in the first column of the Third Schedule hereto are hereby abolished, and there shall be levied, collected, and paid to and for the use of His Majesty upon those goods the duties of Customs set forth in the second and third columns of the said Third Schedule.
+
+- **((2.))** For the purposes of this section the rate of duty in the second column of the said Third Schedule set opposite to any item shall be payable on all goods to which the item relates, and the rate of duty in the third column of the same Schedule set opposite to any item shall be payable on all goods to which the item relates, not being the produce or manufacture of some part of the British dominions, and the provisions of section six of the Customs Duties Act, 1908, shall extend thereto accordingly.
