@@ -1,0 +1,13 @@
+# Section 23: Funds and property of Council
+
+The funds and property of the Council shall consist of—
+
+- **((a))** All money paid to the Council out of money appropriated by Parliament for the purpose:
+
+- **((b))** All money paid to the Council by way of grants, subsidies, donations, gifts, fees, subscriptions, royalties, rent, and interest:
+
+- **((c))** All money derived from the sale of any property held by or on behalf of the Council:
+
+- **((d))** All other money and property lawfully received by the Council:
+
+- **((e))** All accumulations of income derived from any such property or money.
