@@ -1,5 +1,7 @@
-# Section 2: Section 18, Reserves and Other Lands Disposal Act, 1942 (special provisions with respect to a gift of land to the Crown by the late Sir Robert Anderson) amended.
+# Section 2: Section 18, Reserves and Other Lands Disposal Act 1942 (special provisions with respect to a gift of land to the Crown by the late Sir Robert Anderson) amended
 
-### 1942, No. 13
+*[repealed]*
 
-Section eighteen of the Reserves and Other Lands Disposal Act, 1942, is hereby amended by omitting from subsection one the words by way of lease, and substituting the words under that Act.
+## History
+
+- Section 2: repealed, on 19 November 1981, by section 10(1)(b) of the Reserves and Other Lands Disposal Act 1981 (1981 No 57).
