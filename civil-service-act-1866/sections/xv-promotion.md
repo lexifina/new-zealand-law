@@ -1,0 +1,3 @@
+# Section XV: Promotion.
+
+When in the Civil Service any vacancy occurs in any class except the first class the Governor shall whenever he can do so without detriment to the efficiency of the public service promote to such vacancy that officer being qualified to fill such vacancy who shall stand next in rotation on the classified list of the service and when a vacancy occurs in the first class it shall be lawful for the Governor to refer to the Board as hereinbefore constituted for a recommendation of the officers of the second class qualified to fill the same and thereon to act as he shall think fit.

@@ -1,0 +1,3 @@
+# Section XXVI: Inquiry.
+
+When any officer is accused of inefficiency offence or breach of his duty or of any conduct rendering it unfit that he should remain in the Civil Service if he deny the truth of such accusation and if the Governor in Council nevertheless think that sufficient cause has been shown for further proceedings the Governor in Council may refer the matter to the Board constituted by section ten of this Act to inquire as to the truth of such charge and such Board shall have authority to hear receive and examine evidence and shall after fully hearing the ease report to the Governor in Council their opinion thereon.

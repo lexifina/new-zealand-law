@@ -1,0 +1,3 @@
+# Section XVI: Special appointment.
+
+Whenever it is expedient to secure for the public service on the occurrence of any vacancy the services of some person of known ability and to place such person immediately in some of the higher classes of the Civil Service although such person may not have been previously engaged in the Civil Service of this Colony and if there be not in the lower classes of the service officers fully competent to perform the duties of the vacant office the Governor in Council anything in this Act to the contrary notwithstanding may provisionally appoint such person accordingly.

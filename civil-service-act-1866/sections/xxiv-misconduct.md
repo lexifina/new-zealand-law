@@ -1,0 +1,3 @@
+# Section XXIV: Misconduct.
+
+When any officer is negligent or careless in the discharge of his duties if the first class officer in charge of the department wherein such first mentioned officer is engaged be of opinion that the offence is not of so serious a nature that a report thereof should in the course of his duty be made to the Governor in Council such officer in charge may for every such case of misconduct order to be deducted by way of fine from the salary of such other officer such amount as shall be fixed by the regulations aforesaid or if not so fixed a sum not exceeding five pounds and the Responsible Minister of the department may if the officer so punished appeal to him confirm or disallow such penalty and his decision shall be final and without appeal.

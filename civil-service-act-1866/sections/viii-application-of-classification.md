@@ -1,0 +1,3 @@
+# Section VIII: Application of classification.
+
+The salary of no officer shall he reduced through the operation of this Act (except as hereinafter provided) to any amount less than he is now receiving and the annual increase shall in no case be granted except upon satisfactory proof of the efficiency and general good conduct of each officer and if at the time of the passing of this Act any officer is in receipt of a salary within the limits assigned by this Act to the class in which the Governor in Council places him but above the minimum salary of that class such officer shall continue to receive such salary and the annual increases provided for in section five of this Act until he shall have reached the maximum therein provided.

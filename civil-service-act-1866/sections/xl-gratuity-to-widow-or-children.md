@@ -1,0 +1,3 @@
+# Section XL: Gratuity to widow or children.
+
+If any officer shall die while in the public service the Governor in Council may grant to his widow or children or to such persons as the Governor may direct in trust on her and their behalf a gratuity not exceeding two months’ pay at his then rate of salary for each year of service Provided that such gratuity shall not exceed one year’s salary except in consideration of special or lengthened services rendered by any such deceased officer or of any other special circumstances but in any such special case the gratuity to be allowed shall not exceed two years’ salary Provided further that this section shall be deemed to apply to the case of any officer who shall have died since the first day of July last.

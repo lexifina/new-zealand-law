@@ -1,0 +1,3 @@
+# Section XLVI: Annual increase to salaries of messengers &c.
+
+The public servants mentioned in such Schedule to whom annual salaries are payable shall be allowed an annual increment of five pounds per centum per annum upon the amount of the original salary for each complete year of service in their respective situations from and after the commencement of the current financial year Provided always that such increment shall not be payable except on the recommendation of the Ministerial head of their respective departments and provided also that such salary with the accrued increments shall never for one year exceed double the original salary.

@@ -1,0 +1,3 @@
+# Section XIX: Officers in Provincial service on being transferred to Colonial service to be classified by Governor in Council.
+
+Whenever any department in any Provincial Civil Service in the Colony is transferred to the Colonial Civil Service it shall he lawful for the Governor in Council to direct in what class each officer in such department shall be placed and thereupon the persons at the time holding office in such department shall become subject to the provisions of this Act and the time during which they were employed in the Provincial service may be counted in respect of any superannuation allowance to which they may be entitled under this Act.

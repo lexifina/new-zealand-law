@@ -1,0 +1,5 @@
+# Section XXXVI: Forfeiture of allowance in certain cases.
+
+### Rates of salary and allowance.
+
+If the Governor in Council require any officer to resume his duties in his former office or in any other office for which he is qualified and if such officer be in such a state of health as to be able to perform such duties and if he decline to undertake such duties or neglect duly to perform the same such officer shall forfeit his right to the superannuation allowance which had been granted to him and in case any person enjoying any superannuation or retiring allowance under this Act shall be appointed to fill any office in the Civil Service every such allowance shall cease to be paid for any period subsequent to such appointment if the annual amount of the profits of the office to which he shall be appointed shall be equal to those of the office formerly held by him and in case they shall not be equal to those of his former office then no more of such superannuation allowance shall be paid to him than what with the salary of his new appointment shall be equal to that of his former office.
