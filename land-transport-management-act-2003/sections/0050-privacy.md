@@ -1,0 +1,11 @@
+# Section 50: Privacy
+
+- **((1))** This section applies to personal information held or stored for the purposes of a road tolling scheme by or on behalf of a toll operator or enforcement authority.
+
+- **((2))** The toll operator must not use any personal information to which this section applies except for the purpose of collecting tolls.
+
+- **((3))** The enforcement authority must not use any personal information to which this section applies except for the purpose of enforcing the toll offence provisions of this Act.
+
+- **((4))** The disclosure of personal information to which this section applies on any of the grounds set out in principle 11 in the Privacy Act 1993 is not prohibited by subsection (2) or subsection (3).
+
+- **((5))** The toll operator and enforcement authority must each outline their privacy policies in a document and make the document available for inspection by the public free of charge during usual working hours or for purchase at a reasonable price.
