@@ -1,0 +1,3 @@
+# Section 76: Extension of this Part to other Maori land where the owner is deceased or his whereabouts are unknown
+
+The provisions of this Part of this Act shall apply not only in respect of Maori land in multiple ownership but also in respect of any Maori land having not more than 4 owners and not being vested in any trustee or trustees if the Registrar, for the purposes of a notice under section 71 of this Act, and the Court, in any other case, is satisfied that, because any owner is dead and his interests have not been vested in successors, or because the whereabouts of any owner is unknown, the giving of notice to, and the representation of, the owners in the ordinary way is impractical.
