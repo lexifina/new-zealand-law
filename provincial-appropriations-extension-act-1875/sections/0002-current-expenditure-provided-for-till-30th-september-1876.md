@@ -1,0 +1,3 @@
+# Section 2: Current expenditure provided for till 30th September, 1876.
+
+The appropriation by each of the Appropriation Acts or Ordinances mentioned in the Schedule hereto annexed of any moneys for the payment of salaries, and of the miscellaneous and contingent current expenses in the maintenance of the Government of the province to which such Act or Ordinance relates, is hereby extended from the date of the expiration thereof until the thirtieth day of September, one thousand eight hundred and seventy-six, so that all such salaries and expenses shall be payable until the said thirtieth day of September, upon the same scale as in such Act or Ordinance set forth.

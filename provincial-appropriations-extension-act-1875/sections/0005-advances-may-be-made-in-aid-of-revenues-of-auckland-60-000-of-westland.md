@@ -1,0 +1,4 @@
+# Section 5: Advances may be made in aid of revenues. Of Auckland, £60,000. Of Westland, £32,000.
+
+In case the revenues of the Provinces of Auckland or Westland shall be insufficient to provide for the expenditure chargeable thereon respectively, by the Appropriation Act or Ordinance in force in each of the said provinces, or by this Act, the Colonial Treasurer may, at any time on or before the thirtieth day of September, one thousand eight hundred and seventy-six, make advances out of the Consolidated Fund in aid of the revenues of either of the said provinces to the extent of such deficiency:
+Provided that such advances shall not exceed in the whole the sum of sixty thousand pounds in aid of the revenues of the Province of Auckland, nor thirty-two thousand pounds in aid of the revenues of the Province of Westland.

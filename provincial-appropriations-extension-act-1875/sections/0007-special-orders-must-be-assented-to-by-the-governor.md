@@ -1,0 +1,3 @@
+# Section 7: Special orders must be assented to by the Governor.
+
+After the passing of this Act, it shall not be lawful for the Superintendent of any province under the authority of the twelfth section of The Provincial Audit Act, 1866, or under any other authority, to issue any special order directing the Provincial Auditor to certify any warrant for the issue of money in excess of or without the appropriation of the Superintendent and Provincial Council of such province, nor for the Provincial Auditor to certify any warrant in obedience to any such special order, unless such special order shall have been first assented to by the Governor, and every such special order and warrant shall without the Governor’s assent be null and void.
