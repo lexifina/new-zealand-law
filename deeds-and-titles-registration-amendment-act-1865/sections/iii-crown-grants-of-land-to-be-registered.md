@@ -1,0 +1,3 @@
+# Section III: Crown Grants of land to be registered.
+
+Every Crown Grant of land within the Colony shall before the same shall be delivered to the Grantee or other the person entitled to receive the same be registered either in the Register of Deeds or in the Land Register Office for the Province or District within which the land comprised in such Grant shall be situate at the option of such grantee And it shall be the duty of every Commissioner of Crown Lands Waste Lands Board or other officer or person charged with the delivery of Crown Grants to transmit the same for registration accordingly.
