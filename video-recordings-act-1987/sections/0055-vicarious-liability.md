@@ -1,0 +1,3 @@
+# Section 55: Vicarious liability
+
+When an indecent video recording is sold or hired, or offered for sale or hire, or exhibited contrary to the provisions of this Act, by an employee or agent in the course of that person’s employment or agency, whether with or without the authority of that person’s employer or principal, the video recording shall, for the purposes of this Act, be conclusively deemed to have been so sold, hired, offered, or exhibited, as the case may be, both by the employee or agent, and by that person’s employer or principal, and each of those persons shall be severally guilty of an offence against this Act accordingly.

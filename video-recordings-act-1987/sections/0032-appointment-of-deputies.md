@@ -1,0 +1,9 @@
+# Section 32: Appointment of deputies
+
+- **((1))** If the Chairman of the Board of Review is unable by reason of illness, absence from New Zealand, or other sufficient cause to attend any meeting of the Board of Review, or if the Chairman considers that it would not be proper or desirable for the Chairman to adjudicate on any specified matter, the Minister may appoint any other member of the Films Censorship Board of Review to act as Chairman of that meeting or for the purposes of adjudicating on that matter, upon and subject to such terms and conditions (if any) as the Minister may specify.
+
+- **((2))** Any person appointed under subsection (1) of this section shall, subject to any terms and conditions specified by the Minister, have all the powers of the Chairman for the purposes of that meeting or of adjudicating on that matter, including the power conferred by section 31(2)﻿(b) of this Act.
+
+- **((3))** If any member of the Board of Review (other than the Chairman) is unable by reason of illness, absence from New Zealand, or other sufficient cause to attend any meeting of the Board of Review, or if the Chairman or that member considers that it would not be proper or desirable for that member to adjudicate on any specified matter, the Chairman may appoint any other member of the Films Censorship Board of Review to act in the place of that member at that meeting or for the purposes of adjudicating on that matter.
+
+- **((4))** No appointment of any person under this section and no acts done by that person while acting as the Chairman or as a member of the Board of Review, and no act done by the Board of Review while any person is acting as such, shall in any proceedings be questioned on the ground that the occasion of that person’s appointment had not arisen or had ceased.
