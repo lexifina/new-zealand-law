@@ -1,0 +1,3 @@
+# Section 4: Provision for payment to Consolidated Fund of cost of administration of certain endowments by Land Board.
+
+Where any endowment or other land is administered by a Land Board on behalf of any public body or other authority and no provision is made elsewhere than by this section for payment being made to the Consolidated Fund in respect of the cost of administration there may, without further authority than this section, be deducted and paid into the Consolidated Fund, from the revenues from time to time derived from such land, such amount as the Minister may determine not exceeding in respect of the expenses of any year an amount equal to five per centum of the total amount of revenues derived from the land for that year.

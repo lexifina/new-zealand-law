@@ -1,0 +1,5 @@
+# Section 15: With approval of Land Board, moneys paid to local authority for purposes mentioned in section 357 of principal Act may be applied to recoup fund out of which local authority may have expended moneys in anticipation.
+
+- **((1))** Notwithstanding anything to the contrary in section three hundred and fifty-seven or section three hundred and fifty-eight of the principal Act, any moneys paid to a local authority pursuant to those sections (including any moneys paid in terms of section seventeen of the Finance Act, 1924) may be applied by such local authority to recoup its general fund or any other fund or account out of which the local authority, with the approval of the Land Board, has, in anticipation of the receipt of such moneys and whether before or after the passing of this Act, expended any moneys in the construction, repair, or maintenance of roads.
+
+- **((2))** In any case to which this section relates the certificate required by section three hundred and fifty-eight of the principal Act to be given by the Board shall be modified accordingly.

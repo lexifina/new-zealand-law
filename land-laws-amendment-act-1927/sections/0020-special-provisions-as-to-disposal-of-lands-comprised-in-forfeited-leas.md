@@ -1,0 +1,3 @@
+# Section 20: Special provisions as to disposal of lands comprised in forfeited leases or licenses that have been mortgaged in respect of advances made under the Discharged Soldiers Settlement Act.
+
+Where the estate or interest of a lessee or licensee in any land comprised in a lease or license from the Crown is subject to a mortgage to His Majesty under the Discharged Soldiers Settlement Act, 1915, and such estate or interest has at any time, whether before or after the passing of this Act, been determined by forfeiture or operation of law, the provisions of section twenty of the Discharged Soldiers Settlement Amendment Act; 1923, shall apply with respect to the subsequent disposal thereof and to the allocation of the revenues or proceeds of sale derived therefrom.
