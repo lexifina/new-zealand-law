@@ -1,0 +1,15 @@
+# Section 148: Presumptions relating to axle weights and dangerous goods
+
+- **((1))** This section applies in proceedings for an offence against section 43(1) (which relates to overloading offences) where the gross weight of the motor vehicle or the weight on an axle or group of axles or the total number of axles of the motor vehicle is measured at some place other than the place where the overloading offence is alleged to have been committed.
+
+- **((2))** If subsection (1) applies, it is to be presumed, in the absence of evidence to the contrary, that the gross weight of the motor vehicle or (as the case may be) the weight on that axle or group of axles or the total number of axles, at the time when and the place where the offence is alleged to have been committed, was the same as the gross weight or (as the case may be) the weight on that axle or group of axles or the total number of axles, as ascertained at the time when and the place where that weight was measured.
+
+- **((3))** In any proceedings for an offence against this Act concerning the carriage of dangerous goods, it is to be presumed, in the absence of evidence to the contrary, that,—
+
+  - **((a))** If any marks, labels, or placards on the vehicle or the load indicated the presence of dangerous goods or other material or food or food containers, then such dangerous goods or other material or food or food containers were present on the vehicle or in the load, and were—
+
+    - **((i))** Of the nature indicated by the mark, label, or placard; and
+
+    - **((ii))** Of the quantity (if any) indicated by the mark, label, or placard:
+
+  - **((b))** If the vehicle or load on the vehicle contained any dangerous goods or other material, or food or food containers, for which documentation was carried by the driver or inside or on the vehicle, then such dangerous goods or other material, or food or food containers, were of the nature indicated and were of the quantity (if any) specified in that documentation.

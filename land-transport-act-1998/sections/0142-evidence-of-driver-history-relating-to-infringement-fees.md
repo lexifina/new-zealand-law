@@ -1,0 +1,13 @@
+# Section 142: Evidence of driver history relating to infringement fees
+
+- **((1))** In proceedings against a person for an offence in connection with the driving of a motor vehicle, a certificate purporting to be signed by an employee of the Authority or a member of the Police to the effect described in subsection (2) that has annexed to it a printout of the record referred to in that subsection is, in the absence of evidence to the contrary, sufficient evidence of the matters contained in the certificate.
+
+- **((2))** The certificate referred to in subsection (1) must be to the effect that the employee or member—
+
+  - **((a))** Has checked the information stored in relation to driver history on such computer system as is for the time being maintained by the Police or the Authority or the Department for Courts for the purposes of storing law enforcement information; and
+
+  - **((b))** Either—
+
+    - **((i))** Has found a record to the effect that an infringement fee has been paid by that person in respect of an infringement offence; or
+
+    - **((ii))** Has found a record to the effect that a court has made an order in respect of an infringement offence or a minor offence.

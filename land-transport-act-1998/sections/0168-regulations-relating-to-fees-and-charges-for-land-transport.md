@@ -1,0 +1,31 @@
+# Section 168: Regulations relating to fees and charges for land transport
+
+- **((1))** Without limiting the generality of section 167(1)﻿(j), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
+
+  - **((a))** To provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Transport Act 1962, the Road User Charges Act 1977, Part I of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transport Services Licensing Act 1989, the Transit New Zealand Act 1989, this Act, or any other enactment relating to land transport:
+
+  - **((b))** To meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport.
+
+- **((2))** Different rates of fees or charges, or both, may be so prescribed or fixed in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or on any other differential basis.
+
+- **((3))** Regulations under section 167(1)﻿(j) may authorise persons carrying out statutory functions concerning land transport (such as persons issuing evidence of vehicle inspection) to charge a reasonable fee for the service or work performed.
+
+- **((4))** Any regulation under section 167(1)﻿(j) may—
+
+  - **((a))** Specify the persons by whom, and to whom, any fees or charges, or both, are payable:
+
+  - **((b))** Prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
+
+  - **((c))** Prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation, and other expenses:
+
+  - **((d))** Provide for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
+
+  - **((e))** Fix, or empower the fixing of, a date by which any fee or charge is to be paid:
+
+  - **((f))** Fix, or enable the fixing of, discounts for early payment of any fee or charge, and penalties for late payment:
+
+  - **((g))** Prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable.
+
+- **((5))** Regulations under this section may fix or provide for the fixing of charges referred to in any of sections 39f(4), 39i(2), and 39n(4) of the Transport Services Licensing Act 1989, but nothing in this section requires such charges to be fixed by or under regulations made under this section and, in the absence of such regulations, such charges are payable under those sections of that Act without further authority.
+
+- **((6))** Nothing in this section affects or limits the power under the Road User Charges Act 1977 to set rates of road user charges.
