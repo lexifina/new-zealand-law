@@ -1,0 +1,3 @@
+# Section VII: Memorial of Satisfaction may be registered.
+
+Upon payment or satisfaction of any rate or assessment for the recovery of which any Memorial may have been registered under the provisions of this Act it shall be the duty of the Collector or other Officer who may have received payment of such Rate (being the person duly authorised to receive the same) to sign a Memorial of satisfaction of such Rate in the form contained in Schedule B to this Act which Memorial of satisfaction may be registered against the Land charged by such first mentioned Memorial and upon such Memorial of satisfaction being duly registered the Land charged by the original Memorial shall be exonerated discharged and released from the charge thereby created.
