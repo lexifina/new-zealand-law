@@ -1,0 +1,3 @@
+# Section 7: Lists need not be produced.
+
+It shall not be necessary to produce any of the said lists A, B, C, or D, or any of the aforesaid books and documents, at any meeting of the proprietors or shareholders of the Colonial Bank of New Zealand called for the purpose of ratifying the said contract; and the validity of any resolution of ratification passed at such meeting shall not be affected by the fact that any such list, book, or document was not produced thereat; nor shall any such proprietor or shareholder be entitled at any time or for any purpose to require the production of any such list.

@@ -1,0 +1,3 @@
+# Section 9: Application of section 15 of The Bank of New Zealand Share Guarantee Act, 1894.
+
+With respect to the accounts mentioned in the said lists B and C respectively, it is hereby declared that the management, realisation, and adjustment thereof by the Bank of New Zealand, as provided in clause nine of the said contract, shall, for the purposes of section fifteen of The Bank of New Zealand Share Guarantee Act, 1894, be deemed to be part of the affairs and business of the Bank of New Zealand; and the provisions of that section, as also the powers and functions of the auditors of the Bank of New Zealand, shall apply and be exercisable accordingly.

@@ -1,0 +1,3 @@
+# Section 4: Bills payable at Colonial Bank to be presented at. Bank of New Zealand.
+
+From and after the date appointed by the said contract (if duly ratified as aforesaid) for the transfer of the business of the Colonial Bank of New Zealand, any cheque, bill of exchange, promissory note, or other instrument made payable at any office of that bank shall be presented for payment at the office of the Bank of New Zealand nearest thereto, and, when so presented, shall be deemed to have been duly presented for payment in like manner as if it had been originally made payable at such last-mentioned office.
