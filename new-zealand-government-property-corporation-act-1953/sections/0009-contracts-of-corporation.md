@@ -1,7 +1,7 @@
-# Section 9: Contracts of Corporation.
+# Section 9: Contracts of Corporation
 
-- **((1))** Any contract which, if made between private persons, must be by deed shall, if made by the Corporation, be in writing under the common seal of the Corporation.
+- **(1)** Any contract which, if made between private persons, must be by deed shall, if made by the Corporation, be in writing under the common seal of the Corporation.
 
-- **((2))** Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, if made by the Corporation, be either under the common seal of the Corporation or signed on behalf of the Corporation by a Minister or by any person authorized in that behalf by a Minister.
+- **(2)** Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, if made by the Corporation, be either under the common seal of the Corporation or signed on behalf of the Corporation by a Minister or by any person authorized in that behalf by a Minister.
 
-- **((3))** Any contract which, if made between private persons, may be made orally may be similarly made by or on behalf of the Corporation by any person acting under its authority, express or implied.
+- **(3)** Any contract which, if made between private persons, may be made orally may be similarly made by or on behalf of the Corporation by any person acting under its authority, express or implied.
