@@ -1,0 +1,3 @@
+# Section 6: Counties in which Act is not in force. 1908, No. 31, sec. 7.
+
+As regards each of the Counties of West Taupo, East Taupo, Sounds, and Fiord, this Act shall not apply or be in force unless both Houses of Parliament pass a resolution that it shall come into force therein; in which case the Governor-General shall, as soon as practicable after the passing of the resolution, by Proclamation declare the day on which this Act shall come into force in the county named in the resolution, and shall also make provision for the matters mentioned in section eleven hereof as if such county were a new county.

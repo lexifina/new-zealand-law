@@ -1,0 +1,3 @@
+# Section 41: Rolls of ridings. Ibid., sec. 45. 1913, No. 53, sec. 6. 1915, No 76, First Schedule.
+
+The Clerk shall, on or before the twenty-second day of January in each year in which a general election of Councillors is to be held, cause a roll to be prepared for each riding in the county, in the form in the First Schedule hereto, containing the names, arranged in alphabetical order of their surnames, of all occupiers within the meaning of the Rating Act, 1908, of rateable property in such riding, and shall enter thereon the number of votes which each elector is entitled to give at an election of a member of the Council.
