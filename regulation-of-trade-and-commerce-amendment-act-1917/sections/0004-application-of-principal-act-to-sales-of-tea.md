@@ -1,0 +1,3 @@
+# Section 4: Application of principal Act to sales of tea.
+
+The maximum price of tea as determined by the last preceding section shall for all the purposes of the principal Act be deemed to have been lawfully determined by an Order in Council under that Act, and all the provisions of the principal Act, including the penal provisions thereof, shall apply accordingly in the same manner as if such an Order in Council had been duly made and had come into operation on the first day of August, nineteen hundred and seventeen, and the rights and liabilities of all persons for all things done or suffered on or after that day shall be determined accordingly.

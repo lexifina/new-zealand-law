@@ -1,0 +1,3 @@
+# Section 5: Modification of contracts already made.
+
+When any tea imported into New Zealand on or before the first day of August, nineteen hundred and seventeen, is or has been at any time since that day (and whether before or after the commencement of this Act) delivered to a purchaser in pursuance of a contract of sale made since that day and before the commencement of this Act, the purchaser shall be entitled to obtain from the seller a refund of any sum by which the price paid for the tea so delivered exceeds the maximum price of tea as determined by this Act, and the contract of sale shall be deemed to be modified accordingly by a reduction of the agreed price, but otherwise shall remain in full force.
