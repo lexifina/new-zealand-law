@@ -1,0 +1,3 @@
+# Section 7: Justice may grant warrant to enter suspected places.
+
+It shall be lawful for any Justice of the Peace upon an information on oath that there is probable cause to suspect any breach of such regulations as aforesaid to be committed within any of the hereinbefore excepted grounds and places by warrant under his hand to empower any such officer as aforesaid to enter the said excepted premises for the purpose of detecting such offence at such time or times in the day or night as in such warrant is mentioned provided that no such warrant shall continue in force for more than fourteen days from the date thereof.
