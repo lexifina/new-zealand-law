@@ -1,0 +1,3 @@
+# Section VI: When the Justices refuse the Court may by rule order a case to be stated.
+
+When the Justice or Justices shall refuse to state a case as aforesaid, it shall be lawful for the Appellant to apply to the Court upon an affidavit of the facts for a Rule calling upon such Justice or Justices, and also upon the Respondent, to show cause why such case should not be stated, and the Court may make the same absolute or discharge it with or without payment of costs, as to the Court shall seem meet, and the Justice or Justices upon being served with such rule absolute, shall state a case accordingly upon the Appellant entering into such recognizance as is hereinbefore provided.
