@@ -1,0 +1,7 @@
+# Section 29: Trustees may convey or transfer property in accordance with scheme.
+
+### 1886, No. 5, sec. 17
+
+- **((1.))** The trustees in whom any property is vested with respect to which a scheme has been approved by a Judge under this Act shall convey, transfer, or pay over the same, with all profits or interest which may have accrued thereon, to the institution, body, or person designated to hold or receive the same under such scheme, and upon so doing shall no longer be liable in respect of any express or implied trust upon which they held such property, except for wilful negligence or misappropriation thereof.
+
+- **((2.))** Such trustees may execute all instruments and do all acts necessary for giving effect to this section.
