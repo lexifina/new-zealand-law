@@ -1,0 +1,3 @@
+# Clause 47: Court may make orders as to custody of children.
+
+In any such suit or other proceeding for obtaining a judicial separation or a decree of nullity of marriage, and on any petition for dissolving a marriage, the Court may from time to time before making its final decree make such interim orders, and may make such provision in the final decree as it may deem just and proper with respect to the custody, maintenance, and education of the children the marriage of whose parents is the subject of such suit or other proceeding, and may if it think fit direct proper proceedings to be taken for placing such children under the protection of the said Court.

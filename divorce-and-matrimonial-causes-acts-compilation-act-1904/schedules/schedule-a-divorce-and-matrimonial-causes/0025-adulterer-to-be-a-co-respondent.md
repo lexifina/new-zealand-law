@@ -1,0 +1,3 @@
+# Clause 25: Adulterer to be a co-respondent.
+
+Upon any petition presented by a husband for dissolution of marriage on the ground of adultery the petitioner shall make the alleged adulterer a co-respondent to the said petition, unless on special grounds, to be stated in such petition and allowed by the Court, he shall be excused from so doing; and on every petition presented by a wife for dissolution of marriage on such ground the Court, if it see fit, may direct that the person with whom the husband is alleged to have committed adultery be made a respondent; and the parties, or either of them, may insist on having the contested matters of fact tried by a jury as hereinafter mentioned.

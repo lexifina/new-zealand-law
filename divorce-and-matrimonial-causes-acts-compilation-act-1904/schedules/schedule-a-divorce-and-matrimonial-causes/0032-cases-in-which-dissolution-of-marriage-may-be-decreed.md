@@ -1,0 +1,3 @@
+# Clause 32: Cases in which dissolution of marriage may be decreed.
+
+In case the Court is satisfied on the evidence that the case of the petitioner has been proved, and does not find that the petitioner has been in any manner accessory to or conniving at the adultery of the other party to the marriage, or has condoned the adultery complained of, or that the petition is presented or prosecuted in collusion with the respondents or either of them, or with any person liable to be made a respondent under the provisions herein contained, the Court shall pronounce a decree declaring such marriage to be dissolved.

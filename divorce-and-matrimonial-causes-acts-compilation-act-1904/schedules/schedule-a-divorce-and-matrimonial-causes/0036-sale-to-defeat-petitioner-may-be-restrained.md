@@ -1,0 +1,4 @@
+# Clause 36: Sale to defeat petitioner may be restrained.
+
+Where it shall appear to the Court that there is reasonable ground for believing that a sale of real estate is about to be made by a respondent or co-respondent with intent to defeat a petitioner’s claim, or any decree or order in respect of damages, alimony, maintenance of children, or costs, the Court may by order restrain such sale, or order the proceeds of the sale to be paid into Court, to be dealt with as the Court shall direct.
+Any sale made after an order of the Court restraining such sale as aforesaid has been served on or come to the notice of the person selling, or any auctioneer, agent, or solicitor acting in such sale, shall be null and void; and the Court may consider any claim of any person interested, and may make such order in the premises as it may think just.
