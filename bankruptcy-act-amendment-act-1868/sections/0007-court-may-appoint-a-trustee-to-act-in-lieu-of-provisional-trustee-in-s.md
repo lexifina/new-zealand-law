@@ -1,0 +1,3 @@
+# Section 7: Court may appoint a trustee to act in lieu of provisional trustee in such cases.
+
+Upon the application of the provisional trustee in any case in which he shall become trustee by reason of the non-attendance of creditors at the meetings appointed for the election of trustee the Court may appoint any other person to be nominated in that behalf by the provisional trustee to be trustee in lieu of the provisional trustee and the trustee so to be appointed shall immediately after his appointment have all the like powers and perform all the like duties as are by this Act or by the said Act conferred or imposed upon the trustee and supervisors.
