@@ -1,0 +1,3 @@
+# Section XIII: After notification in *New Zealand* Gazette this Act may be enforced.
+
+Whenever a Notification shall have been published in the *New Zealand Gazette*, to the effect that the provisions of this Act will be enforced in respect of the Master and Seamen of the ships of any Foreign Nation or State, the same shall be enforced accordingly, from and after a day to be fixed in such notification; and any printed copy of the *New Zealand Gazette*, purporting to have been printed and published by authority of the New Zealand Government, containing such notification, shall be deemed sufficient evidence that this Act may be enforced in respect of the Master and Seamen of any ship belonging to the Nation or State to which such notification shall refer.

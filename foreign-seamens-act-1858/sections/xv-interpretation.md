@@ -1,0 +1,3 @@
+# Section XV: Interpretation.
+
+In the construction of this Act, unless there be something in the subject or context, repugnant to such construction, the word Port shall include any Roadstead, Harbour, Creek or River; and the word Ship every description of Vessel employed on the high seas; and the term Master any person for the time being in command or charge of such ship; and the word Seaman every person except the Master, employed or engaged to serve in any capacity on board any such ship; and the words Foreign Ship all ships not entitled to be deemed British ships, under an Act of the Imperial Parliament, intituled The Merchant Shipping Act, 1854; and the word Consul shall include Vice-Consul, and any other Consular Officer or Agent.

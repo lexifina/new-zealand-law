@@ -1,0 +1,4 @@
+# Section VIII: Penalty for approaching ship in boat after being duly warned.
+
+The occupier of any boat approaching any such ship without such authority as aforesaid, after being duly warned, shall forfeit and pay any sum not exceeding Ten Pounds for every such offence, and any Seaman attempting to leave any such ship without the consent of the Officer in charge thereof may be apprehended by any Constable, without warrant first obtained, and kept in safe custody, to be taken as soon as conveniently may be before some Justice of the Peace, to be dealt with according to law:
+Provided always, that if any Seaman shall make any complaint to any Constable placed as aforesaid on board any ship, a statement of such complaint shall be made by such Constable as soon as conveniently may be to the Officer having charge of the Police, who shall forthwith enquire into the ground of such complaint.
