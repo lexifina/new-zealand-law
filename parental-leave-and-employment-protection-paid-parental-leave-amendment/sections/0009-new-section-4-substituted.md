@@ -1,0 +1,27 @@
+# Section 9: New section 4 substituted
+
+The principal Act is amended by repealing section 4, and substituting the following section:
+
+## “4: Application of this Act to employees who have non-statutory rights to parental leave
+
+- **(“(1))** Parts I to V apply to all employees except employees who have rights and benefits in the nature of parental leave that are,—
+
+  - **(“(a))** in their overall effect, as favourable to that employee as, or more favourable to that employee than, the rights and benefits provided for in Parts I to V; and
+
+  - **(“(b))** provided under a comprehensive employment agreement or other arrangement (other than this Act).
+
+- **(“(2))** An employment agreement or other arrangement is *comprehensive* if it effectively addresses all of the following matters:
+
+  - **(“(a))** the conditions of eligibility for any parental leave:
+
+  - **(“(b))** the duration of parental leave:
+
+  - **(“(c))** the degree of protection provided for the employee’s position in the employment of the employer during, and subsequent to, any absence on parental leave:
+
+  - **(“(d))** the employer’s obligation or lack of an obligation to pay remuneration during the parental leave:
+
+  - **(“(e))** the procedural requirements relating to parental leave.
+
+- **(“(3))** The provisions of an employment agreement or other arrangement that is not comprehensive are of no effect in so far as the provisions relate to parental leave.
+
+- **(“(4))** Parts VI to 7A apply to all employees.”
