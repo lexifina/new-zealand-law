@@ -1,0 +1,3 @@
+# Section III: Clerks &c. to Judges qualified for admission.
+
+Any period during which any person shall have acted as Secretary Clerk Associate or Marshal to any Judge of the Supreme Court under an appointment in writing shall be computed for the purposes of qualification for admission as a Barrister or Solicitor of the said Court under the provisions of The Law Practitioners Act 1861 as if such person had been *bona fide* exclusively engaged in the study of the law as a pupil of some barrister on the roll of the said Court or as if he had duly served under a contract in writing as Clerk to a Solicitor in New Zealand for the same period under the provisions of the said Act.
