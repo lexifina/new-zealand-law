@@ -1,0 +1,3 @@
+# Section 50: Application of Act to Tokelau Islands.
+
+This Act shall be in force in the Tokelau Islands.
