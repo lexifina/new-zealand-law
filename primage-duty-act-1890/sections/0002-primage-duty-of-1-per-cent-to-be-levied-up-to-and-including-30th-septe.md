@@ -1,0 +1,3 @@
+# Section 2: Primage duty of 1 per cent. to be levied up to and including 30th September, 1890.
+
+Until and including the thirtieth day of September, one thousand eight hundred and ninety, there shall be levied, collected, and paid to and for the use of Her Majesty, on all goods, wares, and merchandise imported into the colony (with the exception of live animals and specie), at the time of making perfect entry therefor, a primage duty of one pound per centum on the true and real value thereof, as such value is defined in The Customs Laws Consolidation Act, 1882, as amended by The Customs and Excise Duties Act, 1888.
