@@ -1,0 +1,3 @@
+# Section 19: Relief in cases of serious hardship
+
+In any case where it is shown to the satisfaction of the Minister of Finance that any person who has become liable to pay a levy has suffered such loss or is in such circumstances that the exaction of the full amount of the levy would entail or has entailed serious hardship, the Minister of Finance may release the person wholly or in part from his liability to pay the levy and may take such steps as are necessary for that purpose; and the Minister of Finance may, if the levy or any part thereof has already been paid, refund the whole or any part of the amount paid.
