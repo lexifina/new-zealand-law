@@ -1,0 +1,3 @@
+# Section 5: Residue of land to be granted to Superintendent upon trusts to be set forth in grant.
+
+The residue of the land described in the said First Schedule, as such residue is described and set forth in the Third Schedule, shall as soon as conveniently may be after the passing of this Act be granted by the Governor, in the name and on behalf of Her Majesty, to the Superintendent of the Province of Auckland; and such last-mentioned land shall be held by the Superintendent upon trust for the public service of the said Province, and under and in accordance with such trusts as may be set forth therein, as hereinafter provided.
