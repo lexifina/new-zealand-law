@@ -1,0 +1,4 @@
+# Section 9: Indemnity.
+
+And whereas the Colonial Treasurer has, under the authority of section forty-five of The Public Revenues Act, 1878, issued during the twelve months ended the thirty-first day of March, one thousand eight hundred and ninety-one, in excess of or without the appropriation of Parliament, the sum of ninety thousand eight hundred and sixty pounds fifteen shillings and twopence from the Consolidated Fund, and a further sum of eight hundred and sixty-four pounds two shillings and one penny from the Government Insurance Account, and a further sum of one thousand one hundred and twenty-three pounds eight shillings and sevenpence from the Public Trust Office Expenses Account, and has caused the said sums to be applied to the several purposes and services mentioned in the Schedule E hereto annexed:
+Be it enacted that the application and discharge of the said sums are hereby sanctioned.
