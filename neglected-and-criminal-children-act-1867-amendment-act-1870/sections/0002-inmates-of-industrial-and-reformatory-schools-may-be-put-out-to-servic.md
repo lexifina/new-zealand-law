@@ -1,0 +1,3 @@
+# Section 2: Inmates of Industrial and Reformatory Schools may be put out to service for any period and at any time.
+
+Notwithstanding anything in the twenty-third section of The Neglected and Criminal Children Act 1867 to the contrary it shall be lawful for the Superintendent of any Province to grant to any inmate in any Industrial or Reformatory School established within the Province of which he is the Superintendent such a license as in the said section is mentioned for a longer term than three years but not exceeding five years and to place such inmate on trial before the expiration of one-half of the term of detention originally allotted to such inmate if he shall think fit so to do.
