@@ -1,0 +1,7 @@
+# Section 53: Grant of homestead section, Parish of Tauhoa, to Boler family.
+
+Whereas Mary Ellen Boler, Eliza Ann Boler, Edward Theophilus Boler, and Alfred Storey Boler selected on the eleventh day of November, one thousand eight hundred and seventy-five, section numbered 92 of the Parish of Tauhoa, situated in Block III., Tauhoa Survey District, Land District of Auckland, containing by admeasurement one hundred and twenty-one acres or thereabouts, under the Homestead Regulations of The Auckland Waste Lands Act, 1874, which, among other things, provide that selectors must erect a dwellinghouse and must reside personally on the land selected by them for five years from the date of selection:
+And whereas the persons hereinbefore mentioned resided with their parents on lands contiguous to that selected by them, and have not therefore erected a dwellinghouse or resided on the said land; but, as the conditions of the selection have been otherwise complied with, it is desirable to waive the conditions as to residence and the erection of a dwellinghouse on the land:
+Be it therefore enacted as follows:—
+
+The Governor may grant to Mary Ellen Boler, Eliza Ann Boler, Edward Theophilus Boler, and Alfred Storey Boler, or their legal representatives, in fee-simple, section numbered 92 of the Parish of Tauhoa, situate in Block III., Tauhoa Survey District, Land District of Auckland, containing by admeasurement one hundred and twenty-one acres or thereabouts.
