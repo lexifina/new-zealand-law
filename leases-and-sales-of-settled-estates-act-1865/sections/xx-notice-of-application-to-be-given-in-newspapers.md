@@ -1,0 +1,3 @@
+# Section XX: Notice of application to be given in newspapers.
+
+Notice of any application to the Court under this Act shall be inserted in such newspapers as the Court shall direct and any person or any body corporate whether interested in the estate or not may apply to the Court to be heard in opposition to or in support of any application which may be made to the Court under this Act and the Court is hereby authorised to allow such person or corporation to appear and be heard in opposition to or in support of any such application on such terms as to costs or otherwise and in such manner as it shall think fit.

@@ -1,0 +1,3 @@
+# Section XI: Court may authorise sales of settled estates and of timber.
+
+It shall be lawful for the Court if it shall deem it proper and consistent with a due regard for the interest of all parties entitled under the settlement and subject to the provisions and restrictions in this Act contained from time to time to authorise a sale of the whole or any part of any settled estates or of any timber (not being ornamental timber) growing upon any settled estates and every such sale shall be conducted and confirmed in the same manner as by the rules and practice of the Court for the time being is or shall be required in the sale of lands sold under a decree of the Court.

@@ -1,0 +1,3 @@
+# Section IV: Parts of settled estates may be leased.
+
+The power to authorise leases conferred by this Act shall extend to authorise leases of the whole or any parts of the settled estates and may be exercised from time to time.

@@ -1,0 +1,3 @@
+# Section XXIX: Powers to Judges &c. to make rules and orders.
+
+The Judges of the Supreme Court or any two of them of whom the Chief Justice shall be one may if they shall think fit from time to time make general rules and orders for carrying the purposes of this Act into effect and for regulating the times and form and mode of procedure and generally the practice of the Court in respect of the matters to which this Act relates and for regulating the fees and allowances to all officers and solicitors of the Court in respect of such matters and such rules and orders may from time to time be rescinded and altered by the like authority.
