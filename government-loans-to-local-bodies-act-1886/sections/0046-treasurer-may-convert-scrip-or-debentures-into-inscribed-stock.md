@@ -1,0 +1,3 @@
+# Section 46: Treasurer may convert scrip or debentures into inscribed stock.
+
+The Treasurer may cause any scrip or debentures which may be issued under this part of this Act to be converted into stock, and inscribed in the manner provided by The New Zealand Colonial Inscribed Stock Loan Act, 1882, or may, in lieu of issuing such scrip or debentures, cause an equivalent amount to be inscribed in the manner aforesaid; and all the provisions of the said last-mentioned Act, excepting those contained in the third, fourth, fifth, and sixth sections, shall apply to stock inscribed under the provisions of this section.

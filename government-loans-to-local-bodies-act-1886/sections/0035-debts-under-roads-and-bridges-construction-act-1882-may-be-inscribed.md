@@ -1,0 +1,3 @@
+# Section 35: Debts under Roads and Bridges Construction Act, 1882, may be inscribed.
+
+All debts due or which may become due from local authorities, and secured by debentures now held or which may be held by the Government under the provisions of The Roads and Bridges Construction Act, 1882, or which may be converted into a liability under this Act by virtue of the powers hereinbefore contained, may be inscribed under the provisions of this Part of this Act, and in case of any such inscription the Treasurer shall cause any such debentures to be cancelled and returned to the local authority by which the same were issued.

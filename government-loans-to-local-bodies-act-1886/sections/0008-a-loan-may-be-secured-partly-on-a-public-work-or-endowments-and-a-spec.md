@@ -1,0 +1,3 @@
+# Section 8: A loan may be secured partly on a public work or endowments and a special rate, but latter to represent not less than one-half annual liability for loan.
+
+The revenues to be derived from any public work, or from any endowments or other property of the local body, may be made a part of the security for the payment of the annual or other charges upon any loan, and such loan may be secured over such work, undertaking, or property, and the revenues derivable therefrom, in addition to a special rate to be levied for that purpose; but such special rate shall represent at least one-half of the annual liability of the local authority jn respect of the loan.
