@@ -1,0 +1,3 @@
+# Section IV: When to terminate.
+
+Provided always that if the said executors shall inform the Governor at any time hereafter that the estate of the said James Armitage is sufficient to maintain and educate the said children the said annual allowance shall cease and shall in any case terminate on the seventh day of September one thousand eight hundred and seventy- seven Provided also that if the widow of the said James Armitage shall marry or die whilst the said annual sum is payable the same shall be diminished by fifty pounds and if any of the children shall die during such period the same shall be diminished by the sum of fourteen pounds for each child so dying.
