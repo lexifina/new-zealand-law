@@ -1,0 +1,3 @@
+# Section 59: Obstruction of officers
+
+Every person commits an offence against this Act who wilfully obstructs, hinders, resists, or deceives any other person in the execution of any powers conferred on that other person by or pursuant to this Act.
