@@ -1,0 +1,3 @@
+# Section 24: Penalty for fraudulent registration.
+
+Any Registrar or other person who shall wilfully make or cause to be made any falsification in any matter relating to the Pharmaceutical Register of New Zealand, or the Pharmaceutical Register of New Zealand for any year, and any person who shall wilfully procure or attempt to procure himself to be registered under this Act by making or producing or causing to be made or produced any false or fraudulent representation or declaration, either verbally or in writing, and any one aiding or assisting therein, shall be deemed guilty of a misdemeanour punishable by fine or imprisonment, and shall on conviction be liable to a penalty not exceeding twenty pounds, or to imprisonment for any term not exceeding twelve months.

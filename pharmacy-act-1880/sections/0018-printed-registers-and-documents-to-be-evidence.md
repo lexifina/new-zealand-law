@@ -1,0 +1,3 @@
+# Section 18: Printed registers and documents to be evidence.
+
+A printed copy of such register for the time being, purporting to be printed and published with the authority of the Board as aforesaid, or a copy of the Government *Gazette* purporting to contain regulations made by the Board, shall be *primâ facie* evidence in all Courts of justice and in all legal proceedings whatsoever that the persons specified in such printed register are registered according to the provisions of this Act, or that such regulations were duly made; and the absence of the name of any person from such printed register for the time being shall be evidence until the contrary shall be made to appear that such person is not a registered pharmaceutical chemist.

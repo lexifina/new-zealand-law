@@ -1,0 +1,3 @@
+# Section 15: Notice of change of place of business or death of registered pharmaceutical chemist to be sent to the Board.
+
+Every registered pharmaceutical chemist on changing his place of business shall intimate the same to the Board, and the Registrar shall correct the entry in the register accordingly, and every Deputy-Registrar of Births and Deaths in New Zealand on receiving information of the death of any registered pharmaceutical chemist shall forthwith transmit notice thereof by post to the President of the Pharmacy Board, and on receipt of such notice the Board shall erase the name of such chemist from the Pharmaceutical Register of New Zealand.
