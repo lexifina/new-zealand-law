@@ -1,0 +1,35 @@
+# Section “9a: Regulations requiring disclosure of information by airport companies
+
+- **((1))** The Governor-General may from time to time, by Order in Council, make regulations for any or all of the following purposes:
+
+  - **(“(a))** Requiring every airport company, or every airport company of a specified class or classes (and, in particular, every specified airport company), to make publicly available information in relation to its identified airport activities or any of them, or any class or classes of its identified airport activities:
+
+  - **(“(b))** Requiring every airport company, or every airport company of a specified class or classes (and, in particular, every specified airport company), to complete, within a time prescribed by the regulations, financial statements (in this section referred to as ‘disclosure financial statements’) and financial forecasts (in this section referred to as ‘disclosure financial forecasts’), or either of them, in relation to its identified airport activities or any of them, or any class or classes of its identified airport activities:
+
+  - **(“(c))** Requiring every airport company to make publicly available, in the manner prescribed by these regulations and within the time prescribed by these regulations, any disclosure financial statements and disclosure financial forecasts, that the airport company is required to complete:
+
+  - **(“(d))** Prescribing the information and other matters that must be included in disclosure financial statements and disclosure financial forecasts:
+
+  - **(“(e))** Prescribing the certificates and reports that must be prepared in relation to the information, or any specified information, contained in disclosure financial statements and disclosure financial forecasts:
+
+  - **(“(f))** Prescribing any standard or standards that disclosure financial statements and disclosure financial forecasts must comply with:
+
+  - **(“(g))** Prescribing any methodology or methodologies that must be used in completing disclosure financial statements and disclosure financial forecasts:
+
+  - **(“(h))** Enabling the making of guidelines by a person or persons specified by the regulations in relation to the completion of, or the use of any methodology or methodologies (including, without limitation, any methodologies relating to the valuation of assets) in, disclosure financial statements and disclosure financial forecasts:
+
+  - **(“(i))** Providing that compliance with the guidelines is deemed to constitute compliance with the relevant requirements of the regulations:
+
+  - **(“(j))** Prescribing the certificates, reports, and statutory declarations that must be prepared in relation to disclosure financial statements and disclosure financial forecasts or in relation to statements, forecasts, reports, agreements, particulars and information supplied to the Secretary for Transport under section 9c:
+
+  - **(“(k))** Exempting, or providing for the exemption (in accordance with prescribed criteria and after such public notification as is prescribed) of, any person or persons, or any class or classes of persons, from all or any of the requirements of the regulations.
+
+- **(“(2))** Regulations made under subsection (1) may require or prescribe different requirements or matters in relation to—
+
+  - **(“(a))** Different classes of airport company (and, in particular, in relation to specified airport companies); and
+
+  - **(“(b))** The disclosure financial statements and disclosure financial forecasts of different classes of airport company (and, in particular, of specified airport companies).
+
+- **(“(3))** No guidelines are permitted to be made pursuant to regulations made under subsection (1)﻿(h) except after consultation with such persons, representative groups within the aviation industry or elsewhere, substantial customers of airport companies, government departments, and Crown agencies as the person or persons making the guidelines think appropriate.
+
+- **(“(4))** Any guidelines made by any person or persons pursuant to regulations made under subsection (1)﻿(h) are deemed to be regulations for the purposes of the Regulations (Disallowance) Act 1989, but are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
