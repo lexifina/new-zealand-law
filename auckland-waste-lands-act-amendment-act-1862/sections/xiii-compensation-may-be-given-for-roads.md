@@ -1,0 +1,3 @@
+# Section XIII: Compensation may be given for Roads.
+
+Whenever under any act of the Provincial Council any person shall be entitled to compensation for any land which shall have been or may be taken for the purposes of a Road or any other public work or in respect to damage done to his property by the taking of such land for such purposes and the person so entitled to compensation shall agree to take such compensation in Land It shall be lawful for the Commissioner of Waste Lands in conformity with the award which may be made under any such Act to issue to the person so entitled to compensation Scrip authorising such person to select Lands within the Province upon the terms therein set forth And the Governor may execute Crown Grants for any Lands so selected.
