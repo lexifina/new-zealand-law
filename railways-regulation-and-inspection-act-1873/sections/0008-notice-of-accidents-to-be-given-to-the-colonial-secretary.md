@@ -1,0 +1,4 @@
+# Section 8: Notice of accidents to be given to the Colonial Secretary.
+
+There shall be for every railway on which passengers are carried an officer called the General Manager, and the name and address of each such General Manager shall be registered in the office of the Colonial Secretary:
+The General Manager of every railway shall, within forty-eight hours after the occurrence upon the railway under his management of any accident attended with serious personal injury to the public using the same, give notice thereof by a telegram to the Colonial Secretary, which telegram may be sent by the officers of the Government lines of telegraph free of charge; and if any such General Manager shall wilfully omit to give such notice, he shall forfeit to Her Majesty the sum of five pounds for every day during which the omission to give the same shall continue, and every such penalty may be recovered in any Court of competent jurisdiction.

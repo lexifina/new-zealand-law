@@ -1,0 +1,3 @@
+# Section 5: Notice of intended opening of railway.
+
+No railway or portion of any railway, other than a railway constructed by the Governor under The Immigration and Public Works Act, 1870, and the Acts amending the same, shall be opened for the public conveyance of passengers until two calendar months after notice in writing of the intention of opening the same shall have been given by the proprietors of such railway to the Colonial Secretary, and until thirty days after notice in writing shall have been given by such proprietors to the Colonial Secretary of the time when the said railway or portion of railway will be, in their opinion, sufficiently completed for the safe conveyance of passengers and ready for inspection.
