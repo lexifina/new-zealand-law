@@ -1,0 +1,12 @@
+# Section 12: Search and seizure
+
+- **((1))** Where a search warrant is issued under section 198 of the Summary Proceedings Act 1957 in respect of an offence which has been or is suspected to have been committed against this Act or which is believed to be intended to be so committed, any constable executing the warrant or any of his assistants may search any person found in or on the building, aircraft, ship, carriage, vehicle, premises, or place which may be entered and searched under the authority of the warrant.
+
+- **((2))** Where any member of the Police has reasonable ground for believing that there is in or on any building, aircraft, ship, carriage, vehicle, premises, or place any narcotic to which this subsection applies and that an offence against this Act has been or is suspected of having been committed in respect of that narcotic he, and any assistants who accompany him, may enter and search the building, aircraft, ship, carriage, vehicle, premises, or place and any person found therein or thereon as if authorised to do so by a search warrant issued under section 198 of the Summary Proceedings Act 1957 and by subsection (1) of this section.
+
+- **((3))** Every member of the Police exercising the power of entry and search conferred by subsection (2) of this section shall identify himself to every person searched, and also to any person in or on the building, aircraft, ship, carriage, vehicle, premises, or place who questions his right to enter and search the same, and shall also tell those persons that the search is being made pursuant to the authority of that subsection.
+  He shall also, if not in uniform and if so required, produce evidence that he is a member of the Police.
+
+- **((4))** The Governor-General may from time to time by Order in Council specify the narcotics to which subsection (2) of this section shall apply.
+
+- **((5))** Any officer of Customs, or any officer of the Department of Health, or any member of the Police, with such assistants as he thinks necessary, may seize and destroy any prohibited plant except where it is being cultivated either in accordance with the conditions of a licence granted under this Act or in accordance with regulations made under this Act, and may also seize and destroy the seed of any prohibited plant except where that seed is in the possession of any person who is either authorised under this Act to cultivate the plant or who is permitted by regulations made under this Act to have the seed in his possession.
