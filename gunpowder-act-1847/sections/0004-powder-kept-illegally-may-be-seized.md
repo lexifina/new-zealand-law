@@ -1,0 +1,3 @@
+# Section 4: Powder kept illegally may be seized.
+
+All gunpowder found upon such search to be kept contrary to the provisions hereof, and also the barrels and packages in which the same may be contained, shall be immediately seized by the person making such search and removed to some place of safety and there detained until it shall be adjudged on a hearing before any two Justices of the Peace whether the same shall be forfeited, and the person seizing such gunpowder shall not be liable to any suit for such detention or for any loss or damage which may happen to the same other than from his own wilful act of neglect.
