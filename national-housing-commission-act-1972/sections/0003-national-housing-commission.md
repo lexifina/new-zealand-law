@@ -1,0 +1,3 @@
+# Section 3: National Housing Commission
+
+There is hereby established a Commission to be known as the National Housing Commission.
