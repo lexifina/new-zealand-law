@@ -1,0 +1,4 @@
+# Section X: Clerk to be appointed by the Governor.
+
+There shall be for every such Court a Clerk, who shall be appointed by and hold office during the pleasure of the Governor:
+Provided always that it shall be lawful for the Judge of the Court to appoint from time to time a Deputy to act for the Clerk of the Court at any time when he shall be prevented by illness, or any other cause whatever, from acting in his office; and in case of the death of the Clerk to appoint a Deputy till the Governor’s pleasure shall be known, and any such Deputy to remove at his pleasure; and every Deputy while acting under any such appointment shall have the like powers and privileges, and shall perform the same duties, and be subject to the like provisions and penalties as if he were the Clerk of the said Court for the time being.

@@ -1,0 +1,3 @@
+# Section XXVII: Probates and Administration.
+
+Whenever a Judge of the Supreme Court shall not reside within any District constituted under this Act, or shall be absent therefrom, the Judge of the Court of such District shall have the same power as the Supreme Court to grant Probates of Wills and Letters of Administration of the estates and effects of deceased persons, who shall have been at the time of their decease within such District; and such Probate and Letters of Administration shall have the same force and effect throughout the Colony as it the same had been granted by the Supreme Court, and shall for all purposes be deemed to have been granted by that Court.

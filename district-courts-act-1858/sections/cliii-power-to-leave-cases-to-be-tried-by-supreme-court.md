@@ -1,0 +1,3 @@
+# Section CLIII: Power to leave cases to be tried by Supreme Court.
+
+If it shall appear to the Judge of any District Court that any Felony, Misdemeanor, or other offence which may at any time be brought before it, ought from its nature, or magnitude, or any legal difficulty which it may present to be tried by the Supreme Court it shall be lawful for such Court to leave the case for trial before the Supreme Court, and to take Recognizances, with or without Sureties, for the appearance of the Parties and Witnesses thereat, which Recognizances shall, as soon as may be, returned to the Supreme Court.

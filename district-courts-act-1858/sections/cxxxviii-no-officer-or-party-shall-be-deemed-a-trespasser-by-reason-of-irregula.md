@@ -1,0 +1,3 @@
+# Section CXXXVIII: No Officer or Party shall be deemed a trespasser by reason of irregularity.
+
+No Officer of a District Court in executing any Warrant of a District Court, and no person at whose instance any such Warrant shall be executed, shall be deemed a trespasser by reason of any irregularity or informality in any proceeding on the validity of which such Warrant depends, or in the form of such Warrant, or in the mode of executing it, but the party aggrieved may bring an action for any special damage which he may have sustained, by reason of such irregularity or informality, against the party guilty thereof, and in such action he shall recover no costs, unless the damages awarded shall exceed forty shillings.

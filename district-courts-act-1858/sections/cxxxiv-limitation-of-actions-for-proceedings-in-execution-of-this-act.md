@@ -1,0 +1,3 @@
+# Section CXXXIV: Limitation of actions for proceedings in execution of this Act.
+
+All actions and prosecutions to be commenced against any person for anything done in pursuance of this Act, shall be commenced within three months after the fact committed, and not afterwards, and notice in writing of any such action, and of the cause thereof shall be given to the Defendant, one month at least before the commencement of the action: and no Plaintiff shall recover in any such action if tender of sufficient amends shall have been made before such action be brought, and if after action brought a sufficient sum of money shall have been paid into Court with costs by or on behalf of the Defendant.

@@ -1,0 +1,3 @@
+# Section LXXIX: Execution not to issue till after default of payment of some instalment, and then it may issue for the whole sum due.
+
+If the Judge shall have made any Order for payment of any sum of money by instalments, Execution upon such Order shall not issue against the party until after default in payment of some instalment according to such Order, and execution or successive Executions may then be issued for the whole of the said sum of money and costs then remaining unpaid, or for such portion thereof as the Judge shall order, either at the time of making the original Order or at any subsequent time, under the Seal of the Court.

@@ -1,0 +1,3 @@
+# Section LXXXI: Disposal of Securities seized by Bailiff.
+
+The Bailiff shall deliver to the Clerk of the Court all Cheques, Bills of Exchange, Promissory Notes, Bonds, Specialties, or other Securities for Money, which shall have been so seized or taken as aforesaid, as security or securities for the amount directed to be levied by such Execution, or so much thereof as shall not have been otherwise levied, or raised for the benefit of the Plaintiff; and the Plaintiff may sue in the name of the Defendant, or in the name of any person in whose name the Defendant might have sued, for the recovery of the sum or sums secured or made payable thereby, when the time of payment thereof shall have arrived.

@@ -1,0 +1,3 @@
+# Section LXXX: What Goods may be taken in execution.
+
+Every Bailiff or Officer executing any process of Execution, issuing out of a District Court against the Goods and Chattels of any person, may by virtue thereof, seize and take any of the Goods and Chattels of such person, (excepting the wearing apparel and bedding of such person or his family, and the tools and implements of his trade to the value of five pounds, which shall to that extent be protected from such seizure,) and may also seize and take any Money, or Bank Notes, and any Cheques, Bills of Exchange, Promissory Notes, Bonds, Specialties, or Securities for money, belonging to any such person against whom any Execution shall have issued as aforesaid.

@@ -1,0 +1,3 @@
+# Section XC: When such goods replevied.
+
+If any replevin be made of the goods so taken, the Bailiff shall notwithstanding, sell such portion thereof as will satisfy the costs of and incident to the sale under the Execution, and the amount for which the Warrant issued; and in any event, the overplus of the sale (if any), and the residue of the goods, shall be returned to the Defendant; and the poundage of the Bailiff for keeping possession and sale under each distress, shall be the same as would have been payable if the distress had been an Execution of the District Court, and no other Fees shall be demanded or taken in respect thereof.

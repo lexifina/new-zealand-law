@@ -1,0 +1,3 @@
+# Section CXLIV: Bankruptcy and insolvency of Plaintiff not to cause action to abate if Assignees elect to continue.
+
+The Bankruptcy or Insolvency of the Plaintiff in any action in a District Court, which the Assignees, might maintain for the benefit of the Creditors, shall not cause the action to abate if the Assignees elect to continue such action, and to give security for the costs thereof, within such reasonable time as the Judge shall order, but the hearing of the cause may be adjourned until such Election is made; and in case the Assignees do not elect to continue the action, and to give such security within the time limited by the Order, the Defendant may avail himself of the Bankruptcy or Insolvency as a defence to the action.

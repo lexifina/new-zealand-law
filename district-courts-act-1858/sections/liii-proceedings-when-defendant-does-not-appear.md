@@ -1,0 +1,4 @@
+# Section LIII: Proceedings when Defendant does not appear.
+
+If at the time and place of trial, or at any continuation or adjournment of the Court or cause, the Defendant shall not appear or sufficiently excuse his absence, or shall neglect to answer when called in Court, the Judge upon due proof of service of the Summons may proceed to the trial of the cause on the part of the Plaintiff only, and the Judgment thereupon shall be as valid as if both parties had attended:
+Provided always that the Judge in any such case at the same or any subsequent Court may set aside any Judgment so given in the absence of the Defendant, and the execution thereupon, and may grant a new trial of the cause, upon such terms (if any) as to the payment of costs, giving security for or paying into Court debt and costs, or any part thereof, or upon such other terms as he may think fit on sufficient cause shown to him for that purpose.

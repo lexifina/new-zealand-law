@@ -1,0 +1,3 @@
+# Section LX: Plaintiff’s costs, how taxed and recovered.
+
+In order to abolish the expense occasioned by the taxation of the costs, the Judge shall, when the cause is called on, if the same be not tried, or during the trial thereof if the same be tried, ascertain the amount that each person (whether Witness or Party) is entitled to receive for costs and expenses; and in case there shall be a Verdict for the Plaintiff, the amount ascertained as aforesaid, and the Fees payable to the Clerk of such Court, or so much thereof respectively as the Plaintiff shall be entitled to recover, shall be added to such Verdict, and shall therewith form the amount for which Judgment shall be entered by the Clerk.

@@ -1,0 +1,3 @@
+# Section XIX: Division of causes of action not permitted.
+
+It shall not be lawful for any Plaintiff to divide any cause of action for the purpose of bringing two or more suits in any District Court; but any Plaintiff having a cause of action for more than one hundred pounds, for which an action might be brought if not for more than one hundred pounds, may abandon the excess, and thereupon the said Plaintiff shall on proving his case, recover to an amount not exceeding one hundred pounds, and the judgment of the Court shall be in full discharge to the Defendant of all demands in respect of such cause of action.

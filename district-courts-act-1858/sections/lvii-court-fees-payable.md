@@ -1,0 +1,3 @@
+# Section LVII: Court fees payable.
+
+It shall be lawful for the Governor in Council from time to time to fix, alter, and abolish all Fees payable in respect of proceedings which are by this Act, or shall hereafter be authorised to be taken, in any District Court; and all such Fees, except such as may be payable in respect of keeping possession, or appraising, or selling goods seized, shall be paid in the first instance by the party on whose behalf any such proceeding shall be taken; and in default of the payment of any fees, payment thereof shall, by order of the Judge, be enforced by such means as might be employed to recover any debt adjudged by the Court to be paid; and a Table of all Fees shall be posted in some conspicuous place in every Clerk’s Office.

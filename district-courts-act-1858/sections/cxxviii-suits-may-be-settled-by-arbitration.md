@@ -1,0 +1,3 @@
+# Section CXXVIII: Suits may be settled by Arbitration.
+
+The Judge of any District Court may in any case, with the consent of both parties to the suit, order the same, with or without other matters in the jurisdiction of the Court in dispute between the parties to be referred to Arbitration to such persons and in such manner and on such terms as he shall think reasonable and just; and such reference shall not be revocable by either party except by consent of the Judge; and the Award of the Arbitrators or Umpire shall be entered as the Judgment in the cause, and shall be as binding and effectual to all intents as if given by the Judge.

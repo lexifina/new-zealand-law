@@ -1,0 +1,3 @@
+# Section VIII: Governor may appoint Deputy Judge.
+
+It shall be lawful for the Governor at any time to appoint any fit and proper person to be the Deputy of any Judge, to act in case of his death, illness, or unavoidable absence; and such Deputy shall, during the time he shall so act, have all the powers and privileges, and perform all the duties of the Judge for whom he shall have been appointed Deputy and shall hold office during the Governor’s pleasure; but he shall not be precluded from practising as a Solicitor or Conveyancer except as a Solicitor in the Court of which he is Deputy Judge during such time as he is acting.

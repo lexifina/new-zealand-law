@@ -1,0 +1,3 @@
+# Section XXXII: Minutes of proceedings to be kept.
+
+The Clerk of every District Court shall cause a Note of all Plaints and Summonses, and of all Orders, and of all Judgments, and Executions and Returns thereto and of all Fines, and of all other Proceedings of the Court, to be fairly entered from time to time in Books, belonging, to the Court, which shall be kept at the Office of the Court, and such entries in the said Books or copies thereof bearing the Seal of the Court, and purporting to be signed and certified as true copies by the Clerk of the Court, shall at all times be admitted in all Courts and places whatever as evidence of such entries, and of the proceedings referred to by such entries and of the regularity of such proceedings without any further proof.

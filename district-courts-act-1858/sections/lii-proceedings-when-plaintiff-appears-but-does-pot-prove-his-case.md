@@ -1,0 +1,4 @@
+# Section LII: Proceedings when Plaintiff appears, but does pot prove his case.
+
+If at the time and place of trial, or at any continuation or adjournment of the Court or cause, the Plaintiff shall appear, but not make proof of his demand to the satisfaction of the Court, it shall be lawful for the Judge to nonsuit the Plaintiff, or give Judgment for the Defendant, and if the Defendant shall appear and shall not admit the demand to adjudge to the Defendant by way of costs such sum as the Judge in his discretion shall think fit:
+Provided always that if the Plaintiff shall not appear when called upon, and the Defendant, or some one duly authorised on his behalf, shall appear and admit the cause of action to the full amount claimed and pay the fees, payable in the first instance by the Plaintiff, the Court if it shall think fit may proceed to give Judgment as if the Plaintiff had appeared.

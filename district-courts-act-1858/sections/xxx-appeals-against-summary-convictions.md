@@ -1,0 +1,4 @@
+# Section XXX: Appeals against summary Convictions.
+
+Every District Court shall have a concurrent Jurisdiction with the Supreme Court, to hear and determine Appeals upon Summary Convictions, for offences committed within the District, subject to such Regulations and Provisions, as are prescribed in an Ordinance passed by the Governor and Legislative Council of New Zealand, No. 5, Session 2, intituled An Ordinance to Regulate Summary Proceedings before Justices of the Peace, and subject to such other Regulations and Provisions, as may from time to time be in force for regulating Appeals against Summary Convictions:
+Provided always, that whenever any Judge of a District Court shall be also a Resident Magistrate or Justice of the Peace, the Supreme Court alone shall have Jurisdiction to hear and determine Appeals against Convictions by such Resident Magistrate or Justice.

@@ -1,0 +1,5 @@
+# Section LXIV: Clerk to summon twelve Jurors.
+
+Upon receiving such notice, the Clerk of the Court shall summon or cause to be summoned, twelve Jurors residing within ten miles of the place where the sittings thereof shall be held, chosen, from time to time, in alphabetical order, as their names shall appear on the Jury List:
+Provided always, that it shall not be necessary to summon more than twelve Jurors to attend any one sitting of the Court, and the Jurors summoned for the trial of any one cause shall be deemed to have been summoned for the trial of all Jury causes to be tried at the same sittings of the Court.
+Provided also that it shall be lawful for the Governor from time to time by notification in the New Zealand Gazette to appoint, in respect of any District Court, that Jurors residing at a greater or less distance than ten miles from the place where the sittings of such Court shall be held, may be summoned as Jurors to attend the sittings of such Court, and any such appointment at anytime to alter or revoke.

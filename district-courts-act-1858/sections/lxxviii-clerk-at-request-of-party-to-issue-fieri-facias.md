@@ -1,0 +1,3 @@
+# Section LXXVIII: Clerk at request of party to issue Fieri Facias.
+
+And the Clerk of the said Court, at the request of the party prosecuting such Judgment or Order, shall issue under the Seal of the Court a Writ of *Fieri Facias* as a Warrant of Execution to the Bailiff of the Court, who by such Warrant shall be empowered to levy, or cause to be levied, such sum of money as shall be Ordered or Adjudged to be paid, and also the costs of the execution, by distress and sale of the Goods and Chattels of such party, wherever the same may be found; and all Constables and other Peace Officers within their several Jurisdictions shall aid in the execution of every such Warrant.

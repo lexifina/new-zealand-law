@@ -1,0 +1,3 @@
+# Section LXXXVII: Penalty for assaulting Bailiff, or rescuing Goods taken in Execution.
+
+If any Officer or Bailiff of any Court, shall be assaulted while in the execution of his duty, or if any rescue shall be made or attempted to be made of any Goods levied under process of the Court, the person so offending shall be liable to a fine not exceeding Twenty Pounds to be recovered by order of the Court, or before a Justice of the Peace, and it shall be lawful for such Officer or Bailiff of the Courts or for any Peace Officer in any such case to take the offender into custody, (with or without Warrant) and bring him before such Court or Justice accordingly.

@@ -1,0 +1,3 @@
+# Section CVIII: Summons may issue for recovery of possession of small tenements by landlord, for non-payment of rent.
+
+When the rent of any Corporeal Hereditament where neither the value of the premises, nor the rent payable in respect thereof, exceeds Fifty Pounds by the year, shall be in arrear for three months, and the landlord shall have a right by law to re-enter for the non-payment thereof, he may, without any formal demand, or re-entry, enter a Plaint in the Court of the District in which the premises lie for the recovery thereof; and thereupon a Summons shall issue to the Tenant, the service whereof shall stand in lieu of a demand or re-entry.

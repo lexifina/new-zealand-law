@@ -1,0 +1,3 @@
+# Section LXVII: Jury when they cannot agree to a Verdict to be discharged;
+
+In every trial the Jury shall give a unanimous verdict, and Judgment shall be entered accordingly; but where the Jury shall have remained six hours in deliberation, and shall be unable to agree upon a Verdict the Court shall order them to be discharged; and in every such case, no Judgment shall be given but the action may be again tried at such Court as the Plaintiff may think fit, on his giving 10 days’ notice thereof in writing to the Defendant, either personally, or by leaving the same at his last known place of abode.

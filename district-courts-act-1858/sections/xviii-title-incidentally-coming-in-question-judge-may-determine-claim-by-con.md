@@ -1,0 +1,3 @@
+# Section XVIII: Title incidentally coming in question, Judge may determine claim by consent.
+
+In any action in any District Court, in which the title to any Corporeal or Incorporeal Hereditaments shall incidentally come in question the Judge shall have the power to decide the claim, which it is the immediate object of the action to enforce, if both parties at the hearing consent in writing, signed by them or their Solicitors, to the Judge having such power; but the judgment of the Court shall not be evidence of Title between the parties, or their privies, in any proceedings in that or any other Court, and such consent shall not prejudice or affect any right of appeal.

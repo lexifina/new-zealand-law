@@ -1,0 +1,3 @@
+# Section CXVI: Certiorari may be granted in certain cases at discretion of Supreme Court.
+
+Any Action commenced in a District Court may be removed by Writ of Certiorari into the Supreme Court, if such Court, or a Judge thereof, shall deem it desirable that the cause shall be tried in such Court, and if the party applying for such Writ shall give security, to be approved of by the Registrar of the Supreme Court, for the amount of the claim and the costs (not exceeding Fifty Pounds) of the Trial, and shall further assent to such terms, if any, as the Supreme Court or Judge shall think fit to impose.

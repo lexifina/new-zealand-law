@@ -1,0 +1,3 @@
+# Section XXXI: Judge of Supreme Court may in certain cases depute powers under Supreme Court Rules to Judge of District Court.
+
+With a view to facilitate proceedings in the Supreme Court during the absence of the Judges thereof, it shall be lawful for any Judge of the Supreme Court, from time to time, by writing under his hand to give and depute generally or in any particular case to the Judge of any District Court the powers to do and perform any of the Acts which such Judge of the Supreme Court is empowered to do or perform by any Rules which now are or at any time hereafter shall be in force for regulating the Practice and Procedure of the Supreme Court and any such deputation at any time to annul, vary, or amend.

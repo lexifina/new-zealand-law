@@ -1,0 +1,4 @@
+# Section LXVI: Jury to be reduced to four by challenge.
+
+When the Jurors shall be in attendance, if their number shall be odd, the Clerk shall strike off one, and the number being even, the Plaintiff and Defendant alternately shall each strike off one, until the number be reduced to four; and the four thus remaining shall be impanelled and sworn to give their Verdict in the cause to be brought before them, and every such Juryman shall be entitled to receive from the Clerk of the Court the sum of ten shillings, and the expenses thereby incurred shall be the costs in cause:
+Provided always that if either party shall neglect or refuse to strike the Jury as herein provided, or the Defendant shall be absent, it shall be lawful for the Clerk of the Court to strike the Jury instead of such neglecting, refusing, or absent party.

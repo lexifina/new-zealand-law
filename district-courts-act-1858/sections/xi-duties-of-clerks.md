@@ -1,0 +1,3 @@
+# Section XI: Duties of Clerks.
+
+The Clerk of each Court shall issue all Summonses, Warrants, Precepts, and Writs of Execution, and register all Orders and Judgments of the said Court, and keep an account of all proceedings of the Court, and shall take charge of and keep an account of all Court Fees and Fines, payable or paid into Court, and of all monies paid into and out of Court, and shall enter an account of all such Fees, Fines, and Monies in a Book belonging to the Court to be kept by him for that purpose; and shall do and perform all other Acts and Duties properly incident to the office of Clerk.

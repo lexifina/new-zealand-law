@@ -1,0 +1,3 @@
+# Section CXXIV: Plaintiff recovering in Supreme Court a sum not exceeding £100, when District Courts have Jurisdiction, to have no costs.
+
+If in any action commenced in the Supreme, Court for any cause of action which might have been tried in a District Court the Plaintiff shall recover a sum not exceeding £100, the Plaintiff shall have Judgment to recover such sum only and no costs, except in cases hereinafter provided, and except in the case of Judgment by Default; and it shall not be necessary to enter any suggestion on the record to deprive such Plaintiff of costs, nor shall any such Plaintiff be entitled to costs by reason of any privilege as a Solicitor or Officer of such Courts or otherwise.

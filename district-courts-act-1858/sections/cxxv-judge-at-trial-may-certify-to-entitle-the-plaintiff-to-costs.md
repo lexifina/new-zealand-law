@@ -1,0 +1,3 @@
+# Section CXXV: Judge at trial, may certify to entitle the Plaintiff to costs.
+
+Provided always that if the Plaintiff shall in any such Action recover a sum not exceeding One Hundred Pounds by Verdict, and the Judge, before whom such Verdict shall be obtained shall certify on the back of the record, that it appeared to him at the trial that the cause of action was one for which a Plaint could not have been entered in any such District Court as aforesaid, or that it appeared to him at the trial that there was a sufficient reason for bringing the said action in the Supreme Court, the Plaintiff in such case shall have the same Judgment to recover his costs that he would have had if this Act had not been passed.

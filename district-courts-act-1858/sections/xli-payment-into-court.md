@@ -1,0 +1,3 @@
+# Section XLI: Payment into Court;
+
+Any Defendant may, within such time as shall be directed by the said Rules, pay into Court such sum of money as he shall think a full satisfaction for the demand of the Plaintiff, together with the costs incurred by the Plaintiff up to the time of such payment, and the said sum of money and costs shall be paid to the Plaintiff; but if he shall elect to proceed and shall recover no further sum in the action than shall have been so paid into Court, the Plaintiff shall pay to such Defendant the costs incurred by him in the said Action after such payment and the Court shall give Judgment for the same accordingly.
