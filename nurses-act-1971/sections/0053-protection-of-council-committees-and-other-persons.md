@@ -1,0 +1,3 @@
+# Section 53: Protection of Council, committees, and other persons
+
+Neither the Council, nor any committee of the Council, nor any member or employee of any of them, shall be under any criminal or civil liability whatsoever in respect of anything done or omitted to be done or of any words spoken or written at or for the purposes of the hearing of any inquiry, investigation, appeal, or other proceedings under this Act, unless it is proved to the satisfaction of the Court before which any proceedings are taken that the Council, committee, member, or employee, as the case may be, has acted in bad faith.

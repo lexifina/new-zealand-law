@@ -1,0 +1,3 @@
+# Section 57: Certificate of registrar to be evidence of registration, etc.
+
+A certificate under the hand of the registrar to the effect that any person was or was not registered, or the holder of an annual practising certificate or of a provisional certificate or of a certificate of temporary registration, at any particular time or during any period specified in the certificate, or as to any entry in the register, or as to any act or proceeding of the Council or any committee of the Council, shall for all purposes be sufficient evidence of the matters specified in it in the absence of proof to the contrary.
