@@ -1,0 +1,7 @@
+# Otago Hundreds Regulation Act 1869: long title
+
+An Act to regulate the Declaration of Hundreds in the Province of Otago.
+
+Preamble.WHEREAS by The Otago Waste Lands Act 1866 it was provided that nothing in the said Act contained should be deemed to alter or in any way affect the power of the Governor from time to time to proclaim new Hundreds And whereas by The Gold Fields Act 1866 it was declared that except as therein provided any district proclaimed as a gold field should not be subject to the provisions of the Waste Lands Act And whereas upon the issue of pastoral leases pursuant to the provisions of the said Acts certain instruments styled Deeds of Covenant were entered into between the Superintendent of Otago and certain pastoral tenants of the Crown which instruments contained conditions on which such leases were issued And whereas the Governor was pleased recently to appoint Commissioners to inquire into the mode of administering the said Waste Lands Act in Otago and the report of such Commissioners has been duly made And whereas by reason of the various public and private rights and interests concerned it is desirable that the constitution of new Hundreds whether within or without any district proclaimed as a gold field in the Province of Otago should be regulated by law
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled and by the authority of the same as follows—

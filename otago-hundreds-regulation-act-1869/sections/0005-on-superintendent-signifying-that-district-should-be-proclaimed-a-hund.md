@@ -1,0 +1,3 @@
+# Section 5: On Superintendent signifying that district should be proclaimed a Hundred officers to be appointed to inquire into circumstances.
+
+Whenever the Superintendent of the Province of Otago shall signify in writing to the Governor that it is desirable to proclaim any district in the said Province to be a Hundred the Governor shall by warrant under his hand appoint one or more officers to make inquiries as to the character of the land included in such district the extent of land in the neighbourhood already open for selection and settlement and generally as to any circumstances which may render the proclamation of a Hundred desirable or not desirable.

@@ -1,0 +1,3 @@
+# Section 2: Hundreds may be proclaimed.
+
+Subject to the provisions hereinafter contained it shall be lawful for the Governor from time to time by Proclamation published in the *New Zealand Gazette* to constitute into a Hundred any portion of the Waste Lands of the Crown within the Province of Otago not forming part of any Hundred for the time being existing notwithstanding that such lands or any part thereof shall be comprised within any pastoral lease or license heretofore or hereafter to be granted by the Crown under any law regulating the occupation or disposal of Waste Lands of the Crown and whether or not the same shall have been included within the boundaries of any proclaimed gold field.

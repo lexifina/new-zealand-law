@@ -1,0 +1,3 @@
+# Section 11: Compensation how to be determined in case of difference.
+
+In case the amount of such compensation shall not be fixed by agreement in manner aforesaid within one month after the date of the report recommending the proclamation of such Hundred then such amount in dispute shall be settled within three months from the expiration of the first month by three Arbiters to be appointed by the Governor whose decision or the decision of the majority of them shall be final and such compensation when settled as last aforesaid shall be paid in like manner as compensation ascertained under the last preceding section and the said Arbiters may summon and examine upon oath any witness and administer an oath for that purpose.
