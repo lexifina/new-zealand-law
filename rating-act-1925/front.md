@@ -1,0 +1,5 @@
+# Rating Act 1925: long title
+
+An Act to consolidate certain Enactments of the General Assembly relating to the Making and Levying of Rates.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
