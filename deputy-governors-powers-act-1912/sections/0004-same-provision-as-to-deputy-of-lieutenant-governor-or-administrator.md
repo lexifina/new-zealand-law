@@ -1,0 +1,3 @@
+# Section 4: Same provision as to Deputy of Lieutenant-Governor or Administrator.
+
+During such time as the powers and authorities in the said Letters Patent granted to the Governor are vested in the said Lieutenant-Governor, or such other person as is appointed as aforesaid to administer the Government of New Zealand, the provisions of section three hereof shall apply to the person appointed to be the Deputy of the Lieutenant-Governor, or of such other person appointed to administer the Government as aforesaid, during his temporary absence from the seat of Government or from New Zealand, subject, nevertheless, to anything expressed in the instrument appointing such Deputy.
