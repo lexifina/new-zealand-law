@@ -1,0 +1,8 @@
+# Counties Amendment Act 1966
+
+- Act 1966 No 56
+
+## Contents
+
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Annual allowance to Chairman](sections/0002-annual-allowance-to-chairman.md)
