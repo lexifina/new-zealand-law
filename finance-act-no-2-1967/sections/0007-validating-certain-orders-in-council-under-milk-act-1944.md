@@ -1,0 +1,12 @@
+# Section 7: Validating certain Orders in Council under Milk Act 1944
+
+Whereas under the Milk Act 1944 the Governor-General is authorised, by Order in Council, to constitute, unite, alter the boundaries of, and abolish milk districts, and to constitute and alter the Milk Authority for any milk district:
+
+And whereas by section 15(3) of the Local Government Commission Act 1961 it is provided that where a request or recommendation is made under any enactment other than that Act to the Governor-General asking for or recommending that any action be taken for the purpose of or with a view to giving effect to any proposal which could be provided for in a reorganisation scheme under that Act, the request or recommendation shall be referred to the Local Government Commission and no such action shall be taken under the enactment unless the Commission so recommends, and corresponding provisions formerly appeared in section 15(2) of the Local Government Commission Act 1953 and in section 24(1) of the Local Government Commission Act 1946:
+
+And whereas many Orders in Council have been made under the Milk Act 1944 making provision for matters that could have been provided for in a reorganisation scheme, but the provisions of section 15(3) of the Local Government Commission Act 1961, or, as the case required, the said corresponding former provisions, were not complied with:
+
+And whereas doubts have arisen as to the validity of those Orders in Council and it is expedient that they should be validated:
+Be it therefore enacted as follows:
+
+Every Order in Council under the Milk Act 1944 made before the passing of this Act making provision for any matter that could have been provided for in a reorganisation scheme under the Local Government Commission Act 1961 or, as the case may require, the Local Government Commission Act 1953 or the Local Government Commission Act 1946, which would have been valid if the provisions of section 15(3) of the Local Government Commission Act 1961 or, as the case may require, section 15(2) of the Local Government Commission Act 1953 or section 24(1) of the Local Government Commission Act 1946, had been complied with and the Local Government Commission had recommended that provision for that matter be made by Order in Council under the Milk Act 1944 is hereby validated and declared to have been lawfully made on and from the date of the making thereof.
