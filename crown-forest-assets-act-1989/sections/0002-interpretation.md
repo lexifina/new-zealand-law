@@ -1,59 +1,70 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Crown” means Her Majesty the Queen in right of New Zealand:
+  **Crown** means Her Majesty the Queen in right of New Zealand
 
-  “Crown forest land” means all land that immediately before the commencement of section 32(1) of the State-Owned Enterprises Act 1986, was State forest land under the Forests Act 1949, Crown land, and other lands of the Crown, being land or lands shown as being allocated to New Zealand Forestry Corporation Limited on record plans—
+  **Crown forest land** means all land that immediately before the commencement of section 32(1) of the State-Owned Enterprises Act 1986, was State forest land under the Forests Act 1949, Crown land, and other lands of the Crown, being land or lands shown as being allocated to New Zealand Forestry Corporation Limited on record plans—
 
-  - **((a))** Lodged, whether before or after the commencement of this Act, in the office of the Chief Surveyor for the land district in which the land is situated; and
+  - **(a)** lodged, whether before or after the commencement of this Act, in the office of the Chief Surveyor for the land district in which the land is situated; and
 
-  - **((b))** Certified as correct for the purposes of this Act by that Chief Surveyor; and
+  - **(b)** certified as correct for the purposes of this Act by that Chief Surveyor; and
 
-  - **((c))** As added to, varied or modified, from time to time, with the approval of the responsible Ministers— and includes land or any interest in land acquired pursuant to section 8(d) of this Act; but does not include any land specified in the Second Schedule to this Act, being land leased or licensed to the Crown for forestry purposes:
+  - **(c)** as added to, varied or modified, from time to time, with the approval of the responsible Ministers—
 
-  “Crown forestry assets” means—
+  and includes land or any interest in land acquired pursuant to section 8(d); but does not include any land specified in Schedule 2, being land leased or licensed to the Crown for forestry purposes
 
-  - **((a))** Every forest that comprises principally exotic trees growing or standing on Crown forest land; and
+  **Crown forestry assets** means—
 
-  - **((b))** All improvements on, or associated with, Crown forest land and, without limiting the generality of the foregoing, includes:
+  - **(a)** every forest that comprises principally exotic trees growing or standing on Crown forest land; and
 
-    - **((i))** All buildings and other structures affixed to that land; and
+  - **(b)** all improvements on, or associated with, Crown forest land and, without limiting the generality of the foregoing, includes:
 
-    - **((ii))** All roads, tracks, accessways, firebreaks, bridges, culverts, irrigation works, erosion works, water-races, drainage works, water storage, and all works and services related to the prevention, detection, or fighting of fire; and
+    - **(i)** all buildings and other structures affixed to that land; and
 
-  - **((c))** All plant, equipment, vehicles, tools, logs, consumable supplies, raw materials, forest produce and stores used or associated with the management of other Crown forestry assets; and
+    - **(ii)** all roads, tracks, accessways, firebreaks, bridges, culverts, irrigation works, erosion works, water-races, drainage works, water storage, and all works and services related to the prevention, detection, or fighting of fire; and
 
-  - **((d))** The forest stand records of the Crown; and
+  - **(c)** all plant, equipment, vehicles, tools, logs, consumable supplies, raw materials, forest produce and stores used or associated with the management of other Crown forestry assets; and
 
-  - **((e))** All rights (whether vested or contingent) under leases, licences, agreements for sale and purchase, profits à prendre, easements (including easements in gross), rights to take standing timber and growing crops, and any other form of right to occupy or use land other than Crown forest land; and
+  - **(d)** the forest stand records of the Crown; and
 
-  - **((f))** All patents, trademarks, copyright, and other intellectual property rights (whether protected by registration or other formal process, or not) and all planning and other statutory consents used in connection with the management of Crown forestry assets or Crown forest land; and
+  - **(e)** all rights (whether vested or contingent) under leases, licences, agreements for sale and purchase, *profits à prendre*, easements (including easements in gross), rights to take standing timber and growing crops, and any other form of right to occupy or use land other than Crown forest land; and
 
-  - **((g))** Shares or other securities in companies holding Crown forestry assets and shares or other securities held by the Crown for forestry purposes; and
+  - **(f)** all patents, trademarks, copyright, and other intellectual property rights (whether protected by registration or other formal process, or not) and all planning and other statutory consents used in connection with the management of Crown forestry assets or Crown forest land; and
 
-  - **((h))** All contracts entered into by the Crown in respect of Crown forestry assets referred to in the preceding paragraphs of this definition or the use of Crown forest land—
+  - **(g)** shares or other securities in companies holding Crown forestry assets and shares or other securities held by the Crown for forestry purposes; and
 
-    but does not include contracts that are not capable of assignment by the Crown and the leases or licences specified in the Second Schedule to this Act:
+  - **(h)** all contracts entered into by the Crown in respect of Crown forestry assets referred to in the preceding paragraphs of this definition or the use of Crown forest land—
 
-  “Crown forestry licence” means a licence granted under section 14 of this Act:
+  but does not include contracts that are not capable of assignment by the Crown and the leases or licences specified in Schedule 2
 
-  “Land”, whether or not used as part of any other defined term, includes any interest in land, but does not include a Crown forestry licence:
+  **Crown forestry licence** means a licence granted under section 14
 
-  “Licensed land” means Crown forest land that is subject to a Crown forestry licence and includes land that was at any time Crown forest land and that is subject to a Crown forestry licence:
+  **drainage works** means all drains associated with buildings
 
-  “Licensee” means the grantee of a Crown forestry licence; and includes the executors, administrators, successors, and assignees of the grantee:
+  **erosion works** means work done for the purpose of protecting roads against erosion
 
-  “Protective covenant” means a covenant of the kind specified in section 18 of this Act:
+  **land**, whether or not used as part of any other defined term, includes any interest in land, but does not include a Crown forestry licence
 
-  “Responsible Ministers” means the Minister for State Owned Enterprises and the Minister of Finance:
+  **licensed land** means Crown forest land that is subject to a Crown forestry licence and includes land that was at any time Crown forest land and that is subject to a Crown forestry licence
 
-  “Termination period” has the meaning given to it in section 17(1) of this Act:
+  **licensee** means the grantee of a Crown forestry licence; and includes the executors, administrators, successors, and assignees of the grantee
 
-  “Transfer” includes sell, assign, grant a lease, licence, right, or interest, and dispose of in any other way; and “transfer”, used as a noun, has a corresponding meaning:
+  **protective covenant** means a covenant of the kind specified in section 18
 
-  “Tribunal” means the Waitangi Tribunal established under the Treaty of Waitangi Act 1975.
+  **responsible Ministers** means the Minister for State Owned Enterprises and the Minister of Finance
 
-- **((2))** Without limiting the definition of the term transfer in subsection (1) of this section, a reference in this Act to the word transfer or appoint includes entering into an agreement to transfer or appoint, as the case may be.
+  **termination period** has the meaning given to it in section 17(1)
 
-- **((3))** Nothing in this Act limits any powers or rights that the Crown or a Minister of the Crown has other than pursuant to this Act.
+  **transfer** includes sell, assign, grant a lease, licence, right, or interest, and dispose of in any other way; and **transfer**, used as a noun, has a corresponding meaning
+
+  **Tribunal** means the Waitangi Tribunal established under the Treaty of Waitangi Act 1975.
+
+- **(2)** Without limiting the definition of the term *transfer* in subsection (1), a reference in this Act to the word **transfer** or **appoint** includes entering into an agreement to transfer or appoint, as the case may be.
+
+- **(3)** Nothing in this Act limits any powers or rights that the Crown or a Minister of the Crown has other than pursuant to this Act.
+
+## History
+
+- Section 2(1) *drainage works*: inserted (with effect on 25 October 1989), on 19 December 1995, by section 2 of the Crown Forest Assets Amendment Act 1995 (1995 No 94).
+- Section 2(1) *erosion works*: inserted (with effect on 25 October 1989), on 19 December 1995, by section 2 of the Crown Forest Assets Amendment Act 1995 (1995 No 94).

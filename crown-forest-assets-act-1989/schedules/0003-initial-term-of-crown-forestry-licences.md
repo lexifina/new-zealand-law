@@ -1,19 +1,19 @@
-# THIRD SCHEDULE: Initial Term of Crown Forestry Licences
+# Schedule 3: Initial term of Crown forestry licences
 
-*Made under Section 17*
+*Made under s 17*
 
-| District or Forest | Initial Fixed Term |
-| --- | --- |
-| Northland | 10 |
-| Auckland | 5 |
-| Bay of Plenty | 5 |
-| East Coast | 10 |
-| Hawkes Bay | 5 |
-| Lismore forest | 5 |
-| Nelson | 5 |
-| Westland |  |
-| —North | 5 |
-| —South | 20 |
-| Aorangi | 10 |
-| Otago | 10 |
-| Southland | 10 |
+| *District or forest* | *Initial fixed term* |  |
+| --- | --- | --- |
+| Northland | 10 |  |
+| Auckland | 5 |  |
+| Bay of Plenty | 5 |  |
+| East Coast | 10 |  |
+| Hawkes Bay | 5 |  |
+| Lismore forest | 5 |  |
+| Nelson | 5 |  |
+| Westland |  |  |
+|  | —North | 5 |
+|  | —South | 20 |
+| Aorangi | 10 |  |
+| Otago | 10 |  |
+| Southland | 10 |  |

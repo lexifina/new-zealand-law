@@ -1,5 +1,7 @@
 # Section 43: Amendment to Income Tax Act 1976
 
-Section 61 of the Income Tax Act 1976 is hereby amended by adding the following paragraph:
+*[repealed]*
 
-- **(“(57))** Payments made to any person as compensation pursuant to the First Schedule (except clause 3(b)) to the Crown Forest Assets Act 1989.”
+## History
+
+- Section 43: repealed (with effect on 25 October 1989), on 19 December 1989, by section 4(5) of the Income Tax Amendment Act (No 4) 1989 (1989 No 150).
