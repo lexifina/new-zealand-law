@@ -1,0 +1,3 @@
+# Section 59: Advances to owners of freehold land
+
+Without prejudice to any provision of this Part of this Act, the General Manager may from time to time make advances to and take security from any owner or owners, whether joint owners or owners in common, of any freehold estate or interest in any land that is subject to this Part in the same manner and to the same extent as it may make advances to and take security from any lessee under this Part; and the provisions of sections 57 and 58 of this Act shall, as far as applicable and with the necessary modifications, extend and apply to any such advances and the securities taken for those advances.
