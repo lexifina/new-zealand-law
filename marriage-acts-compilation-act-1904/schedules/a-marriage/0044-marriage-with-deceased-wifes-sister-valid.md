@@ -1,0 +1,4 @@
+# Clause 44: Marriage with deceased wife’s sister valid.
+
+Every marriage between any person and his deceased wife’s sister which has heretofore been or which shall hereafter be contracted and solemnised before any minister of religion or Registrar duly authorised to solemnise marriages shall be deemed to have been and be valid and binding; and the issue born or hereafter to be born of such marriages shall be deemed to have been and to be born in lawful wedlock:
+Provided that this Act shall not render valid any such marriage in any case where either of the parties of such marriage shall thereafter before the passing of The Deceased Wife’s Sister Marriage Act, 1880, have lawfully intermarried with any other person, nor shall the passing of this Act deprive, or be held to have deprived, any person of any property which such person may have lawfully inherited prior to the coming into operation of the last-mentioned Act, or affect any *lis pendens*.

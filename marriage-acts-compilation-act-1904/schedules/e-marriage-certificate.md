@@ -1,0 +1,14 @@
+# Schedule E: MARRIAGE CERTIFICATE
+
+G. H., the Registrar of Marriages for the District of
+
+To A. B., of ______, an Officiating Minister for the District of and all other Officiating Ministers for the same district.
+
+WHEREAS C. D., of ______, has given notice to me, according to the provisions of The Marriage Act, 1904, of ______a marriage intended to be solemnised between the said C. D. ______and E. F., of [spinster]:
+And whereas the said C. D. has complied with all the requirements of the said Act:
+Now, I, G. H., the Registrar of Marriages for the District of ______, do hereby certify to you, the said A. B., and to all other Officiating Ministers for the District of ______, that the said C. D. has complied with the requirements of the said Act, and marriage may be solemnised between the said C. D. and E. F.:
+Provided that such marriage be publicly solemnised in the presence of you the said A. B., or any one of you [*or* the Registrar], and two or more witnesses, within three calendar months from the [*Here insert the date of giving notice*], in the [*Here describe the church, building, office, or place where the marriage is to be solemnised*] between the hours of eight in the forenoon and four in the afternoon.
+
+Given under my hand, this ______ day of ______, 19.
+
+G. H., Registrar.
