@@ -1,0 +1,3 @@
+# Section 6: Modification of contracts already made.
+
+When any refined mineral oil imported into New Zealand on or before the twenty-sixth day of August, nineteen hundred and fifteen, is or has been at any time since that day, and whether before or after the commencement of this Act, delivered to a purchaser in pursuance of a contract of sale made since that day and before the commencement of this Act, the purchaser shall be entitled to obtain from the seller a refund of any sum by which the price paid for the oil so delivered exceeds the maximum price of refined mineral oil as determined by this Act, and the contract of sale shall be deemed to be modified accordingly by a reduction of the agreed price, but otherwise shall remain in full force.
