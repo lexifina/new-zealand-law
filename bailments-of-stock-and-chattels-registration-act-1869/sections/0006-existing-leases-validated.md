@@ -1,0 +1,3 @@
+# Section 6: Existing leases validated.
+
+All leases or contracts of bailments made before the coming into operation of this Act and which if this Act had been in force could have been registered pursuant to the provisions thereof may be registered by filing as aforesaid with an affidavit by any person that the lease or contract was executed by the lessor or bailor on or about the date of the lease or contract in lieu of the affidavit hereby required on the filing thereof within six months after this Act shall come into operation and shall so far as regards any stock comprised therein thereafter be deemed to all intents and purposes to have been made and registered according to the provisions of this Act.
