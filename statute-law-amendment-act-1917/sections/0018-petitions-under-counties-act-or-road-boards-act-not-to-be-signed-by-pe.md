@@ -1,0 +1,7 @@
+# Section 18: Petitions under Counties Act or Road Boards Act not to be signed by persons who have made default in payment of rates.
+
+- **((1.))** Notwithstanding anything to the contrary in the Counties Act, 1908, or the Roads Boards Act, 1908, no person shall be competent to sign a petition under either of those Acts, or any amendment thereof, either as a ratepayer or as an elector by virtue of being a ratepayer, while any rates then due by him to the Council of the county or the Board of the road district to which the petition relates are unpaid and have remained unpaid for a period of not less than six months.
+
+- **((2.))** For the purpose of ascertaining whether the required proportion of ratepayers or electors, as the case may be, have signed a petition under either of the said Acts, or any amendment thereof, the total number of ratepayers or electors in the area affected by the petition shall be deemed to be the number on the ratepayers or electors roll, as the case may be, less the number whose rates are unpaid at the date on which the petition is purported to have been signed and have on that date been unpaid for a period of not less than six months.
+
+- **((3.))** Every petition under either of the said Acts shall, on presentation, be accompanied by a statutory declaration by the Clerk of the County Council or Road Board, as the case may be, to the effect that the persons signing the petition are qualified to sign such petition, and that the petition has been signed by the required proportion of ratepayers or electors.
