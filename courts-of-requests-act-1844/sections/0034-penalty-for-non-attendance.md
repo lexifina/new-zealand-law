@@ -1,0 +1,4 @@
+# Section 34: Penalty for non-attendance.
+
+Every person resident within the district of any such Court who, after lawful service of such summons and payment or tender of his expenses according to the scale in the Schedule hereto annexed, shall refuse or neglect without sufficient cause to appear or produce any books papers or writings as by such summons required, or appearing shall refuse to be sworn or make solemn affirmation (as the case may require) and give evidence, shall forfeit and pay such fine not exceeding five pounds as the Commissioner shall think fit to impose.
+The Bailiff shall thereupon proceed to recover such fine in the same manner and subject to the same provisions and limitations by distress and sale and (if need be) by imprisonment as if the amount had become payable by virtue of a judgment of any such Court.

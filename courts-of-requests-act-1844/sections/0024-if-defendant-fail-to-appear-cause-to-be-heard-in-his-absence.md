@@ -1,0 +1,5 @@
+# Section 24: If defendant fail to appear, cause to be heard in his absence.
+
+If on the day named in the summons the defendant shall not appear either in person or by agent, the Commissioner shall (after proof made upon oath of the due service of the summons) proceed to hear the cause on the part of the plaintiff only, and to give judgment thereon, whereupon execution may issue:
+Provided that in every such case it shall be lawful for the defendant to appear either in person or by agent on such next Court day, and to show that having a good defence on the merits he was prevented by inevitable accident from bringing forward the same on the day named in the summons; whereupon the Commissioner, if he shall deem the cause shown by the defendant to be sufficient, shall set aside the judgment and execution already given, and grant a rehearing of the cause upon such terms as to the Commissioner shall seem meet:
+Provided that the Bailiff shall not proceed to a sale of any of the goods and chattels seized under any such execution as aforesaid until after the defendant shall have so failed to appear at such next Court day as aforesaid.
