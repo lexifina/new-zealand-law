@@ -1,0 +1,3 @@
+# Section 34: Cattle from a foreign district not to be landed in New Zealand unless inspected at port of shipment.
+
+No cattle shipped to New Zealand from any foreign district shall be landed in New Zealand unless the owner of such cattle or his agent shall produce to the Cattle Inspector, at the port or place in New Zealand where the same shall arrive, a certificate in writing, signed by a duly-qualified veterinary surgeon, to the effect that such cattle were inspected and examined by him immediately before shipment, and that they were at the time of such examination and shipment free from any contagious or infectious disease whatever which would be likely to be propagated amongst men or animals, or any other disease.

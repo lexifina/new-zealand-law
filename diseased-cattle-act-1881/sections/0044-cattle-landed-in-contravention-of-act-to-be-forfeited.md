@@ -1,0 +1,3 @@
+# Section 44: Cattle landed in contravention of Act to be forfeited.
+
+If any person lands or attempts to land any cattle in contravention of this Act, such cattle shall be forfeited in like manner as goods the importation whereof is prohibited by the Acts relating to the Customs are liable to be forfeited, and the person so offending shall be liable to such penalties as are imposed on persons importing or attempting to import goods the importation whereof is prohibited by the Acts relating to the Customs, without prejudice to any proceeding against him under this Act, or any such order, but so that no person be punished twice for the same offence.

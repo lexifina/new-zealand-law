@@ -1,0 +1,3 @@
+# Section 39: Where disease exists in any district, Governor may prohibit removal or exportation of cattle.
+
+If it shall appear to the Board or Inspector of any district that disease exists or has broken out in some other district or part of the colony, such Board or Inspector may report the same to the Governor; or, if at any time it shall be made to appear to the Governor on other satisfactory evidence that disease has broken out in any district within the colony, the Governor may, by Order in Council, declare that such district is infected, and may prohibit the removal of cattle from any such district to any other part of the colony.

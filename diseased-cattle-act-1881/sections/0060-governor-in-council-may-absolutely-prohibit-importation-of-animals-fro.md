@@ -1,0 +1,3 @@
+# Section 60: Governor in Council may absolutely prohibit importation of animals from any place.
+
+The Governor may, by Order in Council, from time to time absolutely prohibit the introduction into New Zealand from any country or colony, or part of a country or colony, of all cattle, sheep, horses, swine, goats, or other animals of the same or any other kind or kinds whatsoever, or of meat, skins, hides, horns, hoofs, or other parts of any animal, or of hay, straw, fodder, or other articles, which he may deem likely to propagate amongst men or animals any infectious or contagious disease whatsoever.
