@@ -1,0 +1,3 @@
+# Section 127: Offences
+
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding one hundred pounds or to imprisonment for a term not exceeding twelve months, who, for the purpose of obtaining any benefit under this Act, for himself or for any other person, or for the purpose of obtaining exemption from any obligation under this Act, for himself or for any other person, or for the purpose of obtaining any payment from the Consolidated Revenue Account, for himself or any other person, makes any statement knowing it to be false in any material particular or wilfully misleads or attempts to mislead any officer concerned in the administration of this Act or any other person whomsoever.
