@@ -1,0 +1,3 @@
+# Section VII: Registration Officers to continue as such in certain districts.
+
+Immediately after the passing of this Act the Registration Officer of the several Electoral Districts of Selwyn Avon Heathcote Mount Herbert Roslyn and Port Chalmers and of the several Electoral Districts within which the townships mentioned in the third section of this Act except the Gold Field Towns District are situate as such Districts are constituted by The Representation Act 1865 shall respectively be Registration Officers for the said several Electoral Districts as altered by this Act as if appointed thereto under The Regulation of Electors Act 1858.
