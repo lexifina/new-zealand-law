@@ -1,0 +1,9 @@
+# Section 104: If defendant does not appear, Court may determine case *ex parte*.
+
+### 1908, No. 109, s. 96 1927, No. 42, s. 5
+
+- **((1))** If at the time and place of hearing, or at any continuation or adjournment of the Court or action, the defendant does not appear or sufficiently excuse his absence or neglects to answer when called, the Court, upon due proof of the service of the summons, may proceed to the hearing of the action on the part of the plaintiff only, and the judgment thereupon shall be as valid as if both parties had attended, or may give judgment for the plaintiff without requiring him to give any evidence of his claim where such claim is for a liquidated demand.
+
+- **((2))** In any case where the relief claimed by the plaintiff is payment of a liquidated demand in money and the defendant neither files notice of intention to defend within the time limited in that behalf by section seventy-five hereof, nor subsequently obtains leave to defend the action, the Court, on application by the plaintiff or his solicitor made in the prescribed form and lodged in the Court before or at the time appointed for the hearing, together with the prescribed fee, may at the time appointed for the hearing enter judgment by default, and it shall not be necessary for the plaintiff or his solicitor to be present when judgment is so entered.
+
+- **((3))** The Court may in any such case on the same or any subsequent day, on sufficient cause shown to it for that purpose, set aside any judgment so given in the absence of the defendant, and the execution thereupon, and may grant a new hearing of the action, upon such terms (if any) as to the payment of costs, giving security for or paying into Court debt and costs or any part thereof, or upon such other terms as to giving notice or otherwise as it thinks fit.
