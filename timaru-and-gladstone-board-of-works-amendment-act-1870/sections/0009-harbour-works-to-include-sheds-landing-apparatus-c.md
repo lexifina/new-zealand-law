@@ -1,0 +1,3 @@
+# Section 9: Harbour works to include sheds landing apparatus &c.
+
+In the twenty-first section of The Timaru and Gladstone Board of Works Act 1867 the term Timaru Harbour Works shall be taken and construed to include all works which the Board shall deem necessary for the protection repairs or construction of any shed store landing stage or landing apparatus now erected or hereafter to be erected for the purposes of the harbour of Timaru and the words Marine Engineer of the General Government shall be taken to mean such Engineer as may be approved of for the purpose of supervising such harbour works by the Colonial Secretary.
