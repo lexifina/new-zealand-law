@@ -1,0 +1,18 @@
+# Section 4: Exempting gift to Crown from duties
+
+Whereas by a deed made on the seventh day of September, nineteen hundred and sixty-five, James Edward FitzGerald Vogel, Esquire, of Lower Hutt, company director, and Jocelyn Vogel, his wife (in this section referred to as the donors), declared that they stood possessed of the parcel of land described in subsection (4) of this section and all buildings and improvements thereon upon trust for Her Majesty, her heirs, and successors according to law, for the purposes of the Land Act 1948:
+And whereas the donors by the same deed made a declaration of trust in favour of Her Majesty in respect of certain contents of the residence of the donors upon the said land:
+And whereas the donor, the said James Edward FitzGerald Vogel, by the same deed made a declaration of trust in favour of Her Majesty in respect of the collection of silver known as The Sir Julius Vogel Silver:
+And whereas the declarations of trust in respect of the said land and of the said contents were subject to the reservation in favour of the donors of interests for their lives and the survivor of them in the said land and contents and to other terms and conditions appearing in the deed:
+And whereas Her Majesty accepted the said trusts and agreed to endeavour to have legislation passed to grant the exemptions from duties provided for in this section:
+Be it therefore enacted as follows:
+
+- **((1))** Notwithstanding anything in the Stamp Duties Act 1954, no conveyance or other stamp duty shall be payable or shall be deemed at any time to have been payable in respect of the said deed or of any memorandum of transfer or deed of gift or deed of surrender of life interest pursuant to the said deed, and no person shall be bound to present any such document for stamping.
+
+- **((2))** Notwithstanding anything in the Estate and Gift Duties Act 1955, no gift duty shall be payable or shall be deemed at any time to have been payable in respect of any gift made or evidenced by the said deed or by any surrender of life interest thereunder, and no such gift or surrender shall be aggregated with any other gift for the purpose of determining the gift duty on the other gift, and neither the donors nor any beneficiary under the said deed shall be bound to deliver to the Commissioner of Inland Revenue any statement in respect of any gift or surrender made pursuant to or evidenced by the said deed or to include any such gift or surrender in any statement otherwise deliverable to that Commissioner.
+
+- **((3))** Notwithstanding anything in the Estate and Gift Duties Act 1955, and notwithstanding the interests in the said land or the said contents reserved to the donors by clauses 1 and 6 of the said deed, and irrespective of when die donors die or either of the donors dies, neither the said land nor the said contents nor the said silver shall be included in the dutiable estate of either of the donors for the purposes of any estate or other duties payable thereon, nor shall the value of any surrender of any life interest created by the said deed be included in the estate of either of the donors for the purposes aforesaid.
+
+- **((4))** The parcel of land to which this section relates is particularly described as follows:
+
+  All that parcel of land containing two acres one rood twenty-one perches, more or less, situate in the City of Lower Hutt, being part of Sections 21 and 25 Hutt District and accretion, and being also Lot 1 on Deposited Plan Number 22396, being all the land in certificate of title, Volume 940, folio 33 (Wellington Registry), subject to fencing covenant in transfer number 282208 and to water and incidental rights created by a transfer filed with application number 3008.
