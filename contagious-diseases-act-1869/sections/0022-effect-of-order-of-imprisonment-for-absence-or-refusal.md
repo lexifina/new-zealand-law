@@ -1,0 +1,3 @@
+# Section 22: Effect of order of imprisonment for absence or refusal.
+
+If any woman is convicted of and imprisoned for the offence of absenting herself or of refusing or neglecting to submit herself to examination as aforesaid the order subjecting her to periodical medical examination shall be in force after and notwithstanding her imprisonment unless the surgeon or other medical officer of the gaol or a visiting surgeon appointed under this Act at the time of her discharge from imprisonment certifies in writing to the effect that she is then free from a contagious disease and in that case the order subjecting her to periodical medical examination shall on her discharge from imprisonment cease to operate.

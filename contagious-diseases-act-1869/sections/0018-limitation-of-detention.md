@@ -1,0 +1,3 @@
+# Section 18: Limitation of detention.
+
+No woman shall be detained under any one certificate for a longer time than three months unless the visiting surgeon for the place in which she is detained certifies that her further detention for medical treatment is requisite (such certificate shall be in duplicate and one of the originals thereof shall be delivered to the woman) and in that case she may be further detained in the female reformatory in which she is at the expiration of the said period of three months by the visiting surgeon until discharged by him by writing under his hand Provided that no woman shall be detained under any one certificate for a longer time in the whole than six months.

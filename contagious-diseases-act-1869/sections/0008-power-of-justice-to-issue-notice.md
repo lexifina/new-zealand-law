@@ -1,0 +1,3 @@
+# Section 8: Power of Justice to issue notice.
+
+Where an information on oath is laid before a Justice by a Superintendent of Police charging to the effect that the informant has good cause to believe that a woman therein named is a common prostitute and either is resident within the limits of any district to which this Act applies or being resident within five miles of those limits has within fourteen days before the laying of the information been within those limits for the purpose of prostitution the Justice may if he thinks fit issue a notice thereof addressed to such woman which notice the Superintendent of Police shall cause to be served on her.
