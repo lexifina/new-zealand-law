@@ -1,0 +1,3 @@
+# Section 10: Notification and appointment of directors and secretary
+
+Section 200(4) of the principal Act is hereby amended by adding the words Where the return or notification notifies the appointment of the first directors or secretary, or of a new director or secretary, of the company (other than a director in respect of whom a consent has been delivered to the Registrar in accordance with section 184(1)﻿(a) of this Act), it shall have endorsed thereon, or be accompanied by, in respect of each such appointment, a written consent to act as a director or secretary (as the case may be) of the company signed by the person appointed or by his agent authorised in writing.
