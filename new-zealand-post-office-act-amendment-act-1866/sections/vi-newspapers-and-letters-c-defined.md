@@ -1,0 +1,3 @@
+# Section VI: Newspapers and letters &c. defined.
+
+Every copy of a paper containing any public news or occurrences or any remarks or observations thereon or upon any political matter or containing only or principally advertisements and printed for sale or for gratuitous distribution may be sent by post as a newspaper if it shall be periodically published in parts or numbers at intervals not exceeding one month and every such part or number shall for the purposes of the said Act and this Act be deemed to be a separate newspaper and for the purposes of this Act every packet or paper which by any regulation made under the said Act and for the time being in force is directed to be treated as a letter shall be deemed to be a letter.

@@ -1,0 +1,3 @@
+# Section VII: Penalty for putting explosive substances or other things into Post Offices or pillars.
+
+If any person shall put into any Post Office or into any pillar or box for the receipt of letters packets or newspapers to be sent by post any explosive dangerous or destructive substance or liquid or any matter or thing likely to injure any letter packet or newspaper or the person of any officer or servant of the Post Office he shall be guilty of felony and shall be liable at the discretion of the Court to penal servitude for any term not exceeding seven years or to be imprisoned for any term not exceeding three years and with or without hard labour.
