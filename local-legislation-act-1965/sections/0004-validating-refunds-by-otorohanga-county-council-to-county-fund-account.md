@@ -1,0 +1,10 @@
+# Section 4: Validating refunds by Otorohanga County Council to County Fund Account from loan money
+
+Whereas, before the Otorohanga County Council (in this section referred to as the Council) obtained authority to raise a loan of forty-seven thousand five hundred pounds to be known as the Bridges Loan 1963 (in this section referred to as the first loan), the Council expended out of its County Fund Account for certain purposes for which the first loan was to be raised money amounting in the aggregate to the sum of four thousand three hundred and four pounds ten shillings and fivepence:
+And whereas when that authority had been obtained and the first loan raised the Council refunded to its County Fund Account out of the proceeds of the first loan the sum of four thousand three hundred and four pounds ten shillings and fivepence, but had no authority to do so:
+And whereas, before the Council obtained authority to raise a loan of eighteen thousand pounds to be known as the Kawhia North Riding Road and Bridges Loan 1963 (in this section referred to as the second loan), the Council expended out of its County Fund Account for certain purposes for which the second loan was to be raised money amounting in the aggregate to the sum of eight hundred and fifty-seven pounds fifteen shillings and ninepence:
+And whereas when that authority had been obtained and the second loan raised the Council refunded to its County Fund Account out of proceeds of the second loan the sum of eight hundred and fifty-seven pounds fifteen shillings and ninepence, but had no authority to do so:
+And whereas it is desirable to validate the said refunds:
+Be it therefore enacted as follows:
+
+The action of the Council in refunding the sum of four thousand three hundred and four pounds ten shillings and fivepence and the sum of eight hundred and fifty-seven pounds fifteen shillings and ninepence to its County Fund Account out of the proceeds of the first loan and the second loan respectively, is hereby validated and declared to have been lawful.
