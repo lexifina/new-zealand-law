@@ -1,0 +1,9 @@
+# Section 21: Authorizing Morrinsville Borough Council to utilize unexpended balance of loan of £21,500.
+
+Whereas the Morrinsville Borough Council, being duly authorized by a poll of ratepayers taken on the seventeenth day of April, nineteen hundred and twenty-four, raised a loan of twenty-one thousand five hundred pounds under the Local Bodies’ Loans Act, 1913, for under taking certain works in the Borough of Morrinsville:
+And whereas such loan was specifically allocated for the formation, metalling, and binding in bitumen of certain streets; the formation and metalling of certain other streets; the construction of concrete kerbs and channels in certain streets; the construction of asphalt footpaths in certain other streets; the formation and gravelling of footpaths where required in the said borough; and including the provision of storm-water drainage where required:
+And whereas the aforesaid works were completed for less than that sum, leaving an unexpended balance of two thousand three hundred pounds sixteen shillings and fivepence:
+And whereas it is desirable to make provision in manner hereinafter appearing:
+Be it therefore enacted as follows:—
+
+Notwithstanding anything to the contrary in the Local Bodies’ Loans Act, 1926, or in any other Act, it shall be and at all times be deemed to have been lawful for the Morrinsville Borough Council to expend any surplus of the said sum of twenty-one thousand five hundred pounds not required for the purposes for which the said sum was allocated, in such portions of the said borough and in such amounts as the said Council thinks fit for all or any of the following purposes—namely, the formation, metalling, and binding in bitumen or surface sealing of streets; the construction of concrete kerbs and channels in streets; the construction of asphalt footpaths in streets; and the provision of storm-water drainage.
