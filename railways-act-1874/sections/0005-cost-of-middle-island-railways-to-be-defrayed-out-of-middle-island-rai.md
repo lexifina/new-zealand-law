@@ -1,0 +1,5 @@
+# Section 5: Cost of Middle Island Railways to be defrayed out of Middle Island Railway Fund.
+
+The said several sums authorized by this Act to be issued and applied to the construction of any railway or other work except coal field railways in any province in the Middle Island, shall and may be issued and applied out of any moneys available from the Middle Island Railway Fund in respect of such province; and so far as the moneys for the time being available from the said fund for such construction are insufficient to meet any of such costs as shall for the time being come in course of payment, then such deficiency shall and may be issued and applied out of any moneys for the time being standing to the credit of the Public Works Account on account of railways.
+
+As to such of the said railways and works as are to be constructed in the North Island, and as to such of the said railways and works as are coal field railways, the said several sums authorized by this Act to be issued and applied shall be issued and applied out of any moneys for the time being standing to the credit of the Public Works Account on account of railways.

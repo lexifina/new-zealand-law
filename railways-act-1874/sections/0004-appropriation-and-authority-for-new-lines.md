@@ -1,0 +1,5 @@
+# Section 4: Appropriation and authority for new lines.
+
+The Governor may construct and maintain, or cause to be constructed and maintained, the railways mentioned in the first column of the Second Schedule hereto, or any of them, under the provisions of the said Act and the Acts amending the same; and to meet the cost of such construction there shall and may from time to time be issued and applied, in the construction of each railway mentioned in the said first column of the said Second Schedule, any sum or sums of money not exceeding in the whole the sum set forth in the second column of the said Second Schedule, and therein set opposite the name of the railway to which the same applies; and the said sums shall, as between the colony and the province in which the work is constructed, be charged against the Land Fund of such province.
+
+Out of the moneys appropriated hereby to the construction of a railway from Foxton to Manawatu, there shall be paid to the credit of the Public Works Account on account of roads in the North Island all such sums as have been expended out of the said account in the construction of the tramway from Foxton to Manawatu.
