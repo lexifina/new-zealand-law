@@ -1,0 +1,3 @@
+# Section 9: Moneys may be paid over to local bodies for expenditure.
+
+The moneys appropriated by this Act for the construction of public roads, and such other public works as are usually constructed by or are under the control of local governing bodies, may be paid over to such local governing body or bodies as the Minister for Public Works or other Minister acting on his behalf, may determine, upon such terms and conditions as shall be agreed upon between the said Minister and any such local governing body, to be expended by such body upon any of the works or services for which the same are appropriated by this Act; and the Colonial Treasurer shall make all such payments in accordance with any such agreement.
