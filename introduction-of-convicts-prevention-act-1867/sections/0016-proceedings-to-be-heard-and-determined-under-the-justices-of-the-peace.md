@@ -1,0 +1,3 @@
+# Section 16: Proceedings to be heard and determined under The Justices of the Peace Act 1866..
+
+All proceedings for offences against this Act and all other eases under this Act which by this Act may be heard and determined by any two Justices shall be heard and determined in the manner provided by so much of The Justices of the Peace Act 1866 as relates to summary convictions and orders or of any Act hereafter to be in force relating to the duties of Justices of the Peace with respect to summary convictions and orders and all convictions and orders may be enforced as in the said Act or in such Act is mentioned.

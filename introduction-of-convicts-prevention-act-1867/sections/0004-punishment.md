@@ -1,0 +1,3 @@
+# Section 4: Punishment.
+
+Any two Justices of the Peace before whom any such suspected person shall have been brought on proof that such person has come into New Zealand contrary to the provisions of this Act may convict him thereof and at their discretion either take bail that such person shall leave the Colony within fourteen days after his conviction or may cause such person to be conveyed in custody to the Colony or possession to which he or she was transported or in which he or she was convicted or may sentence such person if a male to be imprisoned in any public gaol with hard labour for any period not exceeding three years or if a female for any period not exceeding one year.

@@ -1,0 +1,3 @@
+# Section 3: Persons suspected of having been convicted of felony may be arrested.
+
+Any Justice of the Peace or any constable at any time after the passing of this Act having reasonable cause to suspect that any person has at any time after the passing of this Act come into New Zealand contrary to the provisions of this Act may forthwith and without any warrant for such purpose cause such suspected person to be apprehended and taken before any two Justices of the Peace to be dealt with as hereinafter mentioned Provided that any Justice of the Peace may take bail for the appearance of such suspected person before such Justices in such sum and with or without such sureties as such Justice may deem expedient.
