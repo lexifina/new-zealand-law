@@ -1,3 +1,7 @@
-# Section 4: Repeal of provision requiring statement as to royalties in Controller and Auditor-General’s annual report.
+# Section 4: Repeal of provision requiring statement as to royalties in Controller and Auditor-General's annual report
 
-Section ninety-one of the Public Revenues Act, 1926, is hereby amended by repealing subsection two.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
