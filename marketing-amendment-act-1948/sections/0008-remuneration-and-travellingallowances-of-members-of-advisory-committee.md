@@ -1,0 +1,3 @@
+# Section 8: Remuneration and travellingallowances of members of Advisory Committees.
+
+Members of any Advisory Committee, not being officers of the Public Service or persons in receipt of salaries payable out of public moneys, may be paid out of the Marketing Account, in accordance with the appropriation of Parliament, such remuneration and such travelling allowances and expenses as may be prescribed by regulations made under the principal Act or, in the absence of any such regulations or so far as they do not extend, as may be fixed by the Minister of Finance either generally or in any particular case.
