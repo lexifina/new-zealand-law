@@ -1,0 +1,9 @@
+# Section 48: Investigations and inquiries under former Act
+
+- **((1))** Notwithstanding the repeal by this Act of the Local Government Commission Act 1961, that Act (including the provisions as to appeals to the Local Government Appeal Authority and the provisions as to polls) shall continue to apply, as if this Act had not been passed, with respect to every investigation or inquiry commenced by the Local Government Commission under that Act before the commencement of this Act, and the investigation or inquiry shall be continued and completed under that Act, where before the commencement of this Act a provisional scheme has been prepared and publicly notified, whether or not any subsequent steps have been taken in the investigation or inquiry:
+
+  Provided that the functions, powers, and duties in relation to any such investigation or inquiry conferred or imposed on the Local Government Commission constituted under the Local Government Commission Act 1961 shall be exercised and performed by the Local Government Commission constituted under this Act.
+
+- **((2))** Except as provided in subsection (1) of this section, in the case of any investigation or inquiry on a proposal under the Local Government Commission Act 1961 commenced by the Local Government Commission before the commencement of this Act, the Commission constituted under this Act shall, as soon as practicable after the commencement of this Act, by resolution determine whether the investigation or inquiry shall continue under this Act or shall lapse, and the determination of the Commission shall have effect according to its tenor.
+
+- **((3))** Any petition properly referred to the Local Government Commission under the Local Government Commission Act 1961 and not dealt with before the commencement of this Act, shall be dealt with in accordance with the provisions of this Act.
