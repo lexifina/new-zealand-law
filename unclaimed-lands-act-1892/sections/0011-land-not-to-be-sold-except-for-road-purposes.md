@@ -1,0 +1,4 @@
+# Section 11: Land not to be sold except for road purposes.
+
+The Public Trustee acquiring any town, suburban, or rural land under this Act, or any local authority to whom any such land is transferred under this Act, shall not at any time alienate any of such land in freehold, anything contained in any other Act notwithstanding:
+Provided that, if at any time the public convenience require it, the Public Trustee may take and dedicate any portion of any such lands for road purposes, and any land so dedicated shall be assessed at its then marketable value in fee-simple by some competent and independent valuer, and the Public Trustee shall enter in the books of his office the value so assessed, which shall be taken to be conclusive evidence of the value of the land at the aforesaid time; and, if any person proves his title to any land so taken, the value ascertained as above shall be paid by the local body of the locality within which such road is situate.
