@@ -4,22 +4,39 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Reciprocal Enforcement of Judgments
+### Part 1: Reciprocal enforcement of judgments
 
-- [Section 3: Application of this Part of Act.](sections/0003-application-of-this-part-of-act.md)
-- [Section 4: Application for, and effect of, registration of judgment.](sections/0004-application-for-and-effect-of-registration-of-judgment.md)
-- [Section 5: Rules of Court.](sections/0005-rules-of-court.md)
-- [Section 6: Cases in which registered judgments must, or may, be set aside.](sections/0006-cases-in-which-registered-judgments-must-or-may-be-set-aside.md)
-- [Section 7: Powers of Supreme Court on application to set aside registration.](sections/0007-powers-of-supreme-court-on-application-to-set-aside-registration.md)
-- [Section 8: Judgments which can be registered under this Act not to be enforceable otherwise.](sections/0008-judgments-which-can-be-registered-under-this-act-not-to-be-enforceable.md)
+- [Section 3: Application of this Part](sections/0003-application-of-this-part.md)
+- [Section 3A: Application of this Part to judgments of inferior courts](sections/0003a-application-of-this-part-to-judgments-of-inferior-courts.md)
+- [Section 3B: Application of this Part to non-money judgments](sections/0003b-application-of-this-part-to-non-money-judgments.md)
+- [Section 4: Application for, and effect of, registration of judgment](sections/0004-application-for-and-effect-of-registration-of-judgment.md)
+- [Section 5: Rules of court](sections/0005-rules-of-court.md)
+- [Section 6: Cases in which registered judgments must, or may, be set aside](sections/0006-cases-in-which-registered-judgments-must-or-may-be-set-aside.md)
+- [Section 7: Powers of High Court on application to set aside registration](sections/0007-powers-of-high-court-on-application-to-set-aside-registration.md)
+- [Section 8: Judgments which can be registered under this Act not to be enforceable otherwise](sections/0008-judgments-which-can-be-registered-under-this-act-not-to-be-enforceable.md)
 
-### Part II: Miscellaneous and General
+### Part 1A: Enforcement of judgments and orders of Federal Court of Australia
 
-- [Section 9: General effect of judgments given by superior Courts outside New Zealand.](sections/0009-general-effect-of-judgments-given-by-superior-courts-outside-new-zeala.md)
-- [Section 10: Power to make judgments unenforceable in New Zealand if no reciprocity.](sections/0010-power-to-make-judgments-unenforceable-in-new-zealand-if-no-reciprocity.md)
-- [Section 11: Issue of certificates of judgments obtained in New Zealand.](sections/0011-issue-of-certificates-of-judgments-obtained-in-new-zealand.md)
-- [Section 12: Repeal and savings.](sections/0012-repeal-and-savings.md)
-- [Section 13: Section 56 of Judicature Act, 1908, modified.](sections/0013-section-56-of-judicature-act-1908-modified.md)
+> Part 1A: inserted, on 1 July 1990, by section 2 of the Reciprocal Enforcement of Judgments Amendment Act 1990 (1990 No 45).
+
+- [Section 8A: Interpretation](sections/0008a-interpretation.md)
+- [Section 8B: Application](sections/0008b-application.md)
+- [Section 8C: Service in New Zealand](sections/0008c-service-in-new-zealand.md)
+- [Section 8D: Registration](sections/0008d-registration.md)
+- [Section 8E: Cases in which registration must be set aside](sections/0008e-cases-in-which-registration-must-be-set-aside.md)
+- [Section 8F: Variation](sections/0008f-variation.md)
+- [Section 8G: Stay of execution](sections/0008g-stay-of-execution.md)
+- [Section 8H: Application of rules of private international law](sections/0008h-application-of-rules-of-private-international-law.md)
+- [Section 8I: Rules of court](sections/0008i-rules-of-court.md)
+
+### Part 2: Miscellaneous and general
+
+- [Section 9: General effect of certain judgments](sections/0009-general-effect-of-certain-judgments.md)
+- [Section 10: Power to make judgments unenforceable in New Zealand if no reciprocity](sections/0010-power-to-make-judgments-unenforceable-in-new-zealand-if-no-reciprocity.md)
+- [Section 11: Issue of certificates of judgments obtained in New Zealand](sections/0011-issue-of-certificates-of-judgments-obtained-in-new-zealand.md)
+- [Section 11A: Orders in Council deemed to be regulations](sections/0011a-orders-in-council-deemed-to-be-regulations.md)
+- [Section 12: Repeal and savings](sections/0012-repeal-and-savings.md)
+- [Section 13: Section 56 of Judicature Act 1908 modified](sections/0013-section-56-of-judicature-act-1908-modified.md)

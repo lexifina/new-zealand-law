@@ -1,5 +1,21 @@
-# Section 11: Issue of certificates of judgments obtained in New Zealand.
+# Section 11: Issue of certificates of judgments obtained in New Zealand
 
-Where a judgment under which a sum of money is payable, not being a sum payable in respect of taxes or other charges of a like nature or in respect of a fine or other penalty, has been entered in the Supreme Court against any person and the judgment creditor is desirous of enforcing the judgment in any country to which Part I of this Act applies, the Court shall, on an application made by the judgment creditor and on payment of such fee as may be fixed by rules of Court for the purposes of this section, issue to the judgment creditor a certified copy of the judgment, together with a certificate containing such particulars with respect to the action, including the causes of action, and the rate of interest, if any, payable on the sum payable under the judgment, as may be prescribed:
+- **(1)** Subject to this section, a New Zealand court shall, on application by a judgment creditor who wishes to enforce a judgment given in that court in a country to which Part 1 extends, issue to that person—
 
-Provided that, where execution of a judgment is stayed for any period pending an appeal or for any other reason, an application shall not be made under this section with respect to the judgment until the expiration of that period.
+  - **(a)** a certified copy of the judgment; and
+
+  - **(b)** a certificate with respect to the judgment containing—
+
+    - **(i)** particulars of the causes of action to which the judgment relates; and
+
+    - **(ii)** particulars of the rate of interest, if any, payable on any amount payable under the judgment; and
+
+    - **(iii)** such other particulars as may be prescribed.
+
+- **(2)** Every application under subsection (1) must be accompanied by payment of the prescribed fee.
+
+- **(3)** No application shall be made under subsection (1) in relation to a judgment until the expiry of any period during which the enforcement of the judgment is stayed.
+
+## History
+
+- Section 11: replaced, on 13 March 1992, by section 12 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).

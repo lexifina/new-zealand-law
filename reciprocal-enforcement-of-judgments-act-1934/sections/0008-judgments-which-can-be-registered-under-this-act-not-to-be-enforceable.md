@@ -1,3 +1,3 @@
-# Section 8: Judgments which can be registered under this Act not to be enforceable otherwise.
+# Section 8: Judgments which can be registered under this Act not to be enforceable otherwise
 
-No proceedings for the recovery of a sum payable under a judgment to which this Part of this Act applies, other than proceedings by way of registration of the judgment, shall be entertained by any Court in New Zealand.
+No proceedings for the recovery of a sum payable under a judgment to which this Part applies, other than proceedings by way of registration of the judgment, shall be entertained by any court in New Zealand.
