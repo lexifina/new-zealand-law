@@ -1,0 +1,23 @@
+# Section 11: References to functions being transferred to responsible department
+
+- **((1))** Unless the context otherwise requires, in any regulation, rule, order, agreement, deed, instrument, application, notice, direction, contract, lease, or other document in force at the commencement of this Act, the references specified in subsections (2) to (4) must be read in the manner indicated in those subsections.
+
+- **((2))** Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to 1 or more of the designated units, is a reference to the chief executive of the responsible department.
+
+- **((3))** Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to his or her functions, duties, or powers under the Children, Young Persons, and Their Families Act 1989, is a reference to the chief executive of the responsible department.
+
+- **((4))** Every reference to any designated unit, where the unit is referred to in its own right and the reference does not apply to other units of the Department of Social Welfare, is a reference to the responsible department.
+
+- **((5))** Unless the context otherwise requires, when used in relation to the following enactments, every reference to the Department of Social Welfare is a reference to the responsible department:
+
+  - **((a))** The Adoption Act 1955:
+
+  - **((b))** The Guardianship Act 1968:
+
+  - **((c))** The Adult Adoption Information Act 1985:
+
+  - **((d))** The Children, Young Persons, and Their Families Act 1989:
+
+  - **((e))** The Adoption (Intercountry) Act 1997.
+
+- **((6))** Unless the context otherwise requires, every reference to a Social Worker employed in the Department of Social Welfare, when used in relation to any enactment, is a reference to a Social Worker employed by the responsible department.
