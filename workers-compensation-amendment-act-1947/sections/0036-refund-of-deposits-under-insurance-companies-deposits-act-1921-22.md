@@ -1,0 +1,17 @@
+# Section 36: Refund of deposits under Insurance Companies’ Deposits Act, 1921-22.
+
+- **((1))** Every company or other person (other than an insurer to which section five hereof applies) who has made a deposit with the Public Trustee under the Insurance Companies’ Deposits Act, 1921–22, in respect of employers’ liability insurance business shall be deemed for the purposes of section eight of that Act to have served a notice in writing on the Public Trustee on the first day of April, nineteen hundred and forty-nine, signed as required by paragraph (*a*) of subsection one of that section, stating that the company or other person has ceased to carry on that class of business in New Zealand and proposes to withdraw the deposit.
+
+- **((2))** The Public Trustee, in his discretion, may allow withdrawal, at any time or times after the first day of October, nineteen hundred and forty-nine, of any part or parts of any such deposit on being satisfied as required by paragraph (*b*) of subsection one of the said section eight, and on being satisfied that the balance of the deposit retained by the Public Trustee is sufficient to cover such of the liabilities of the company or other person in New Zealand in respect of employers’ liability insurance business as have not been fully liquidated or provided for.
+
+### Ibid., Vol. VIII, p. 922
+
+- **((3))** If any part of any such deposit is not withdrawn before the first day of April, nineteen hundred and fifty, the whole or, as the case may be, the balance of the deposit retained by the Public Trustee shall thereafter, notwithstanding anything in the Public Trust Office Act, 1908, or any regulations thereunder, bear interest at such rate as the Public Trustee shall from time to time determine being not lower than the lowest rate from time to time payable in respect of moneys invested in the Common Fund under that Act at call:
+
+  Provided that in determining such rate the Public Trustee shall have regard to the diligence with which the company or other person is liquidating or providing for the liabilities of the company or other person in New Zealand in respect of employers’ liability insurance business, and to such other matters as the Public Trustee shall consider relevant.
+
+- **((4))** Notwithstanding anything in subsection two of section eight of the Insurance Companies’ Deposits Act, 1921–22, the Public Trustee, in his discretion, may dispense with publishing any notice deemed by subsection one of this section to be given on the first day of April, nineteen hundred and forty-nine, or his decision with regard to any such proposed withdrawal, or may cause any publishing to relate to all notices and decisions or any one or more of them, and may apportion the cost as he thinks fit among the companies and persons concerned.
+
+- **((5))** The Public Trustee shall be entitled to such reasonable remuneration from any company or person as shall be agreed upon between the Public Trustee and the company or person, or, failing agreement, as shall be fixed by the Minister, for the Public Trustee’s work in satisfying himself that all the liabilities of that company or person in New Zealand in respect of employers’ liability insurance business are fully liquidated or provided for, and the Public Trustee shall be entitled to deduct such remuneration from the deposit.
+
+- **((6))** The Public Trustee shall not incur any liability to any person by reason merely of any *bona fide*exercise of any discretion conferred on him by this section.
