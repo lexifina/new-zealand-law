@@ -1,0 +1,3 @@
+# Section 2: Prisoners removed to hospital may be removed thence to gaol.
+
+Whenever any Gaoler under any order of a Judge of the Supreme Court has caused or shall have caused any prisoner whatever to be removed from any gaol to any hospital or infirmary in case of illness such prisoner shall be deemed to remain in the lawful custody of such Gaoler and such Gaoler shall have power to remove such prisoner from such hospital or infirmary to any gaol under his control and management Provided that no such removal from such hospital or infirmary shall actually take place without the leave of a Judge of the Supreme Court on application made to him for that purpose.
