@@ -1,0 +1,7 @@
+# Section 9: Transitional provisions in relation to senior officers
+
+- **((1))** Any person who at the commencement of this Act holds any position to which section 77j of the principal Act (as enacted by section 3 of this Act) applies shall be offered employment in that position by the employer as from the date of the commencement of this Act or from the date of designation, as the case may be, on terms and conditions of employment that, except where inconsistent with this Act, are no less favourable than the terms and conditions of employment that, immediately before the commencement of this Act, apply in relation to that person’s position in the Education service.
+
+- **((2))** Nothing in sections 77g and 77j of the principal Act (as enacted by section 3 of this Act) shall apply to an appointment made under this section.
+
+- **((3))** Until such time as the conditions of employment have been agreed upon, under subsection (1) of this section, between the person appointed and the employer, the person appointed shall continue to be employed on conditions of employment identical to those conditions of employment that applied in relation to that person immediately before the 1st day of October 1989 except to the extent that any such conditions of employment are specifically repealed or revoked by this Act or are inconsistent with any of the provisions of this Act in which case the provisions of this Act shall prevail.
