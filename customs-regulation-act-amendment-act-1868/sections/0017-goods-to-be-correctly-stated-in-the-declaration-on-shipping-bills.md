@@ -1,0 +1,3 @@
+# Section 17: Goods to be correctly stated in the declaration on shipping bills.
+
+In addition to the declaration upon the shipping bill or bill of entry required by the one hundred and fourth section of The Customs Regulation Act 1858 the exporter or his agent shall declare that the quantity and description of the goods mentioned in any such shipping bill delivered by him in pursuance of the said Act are correctly stated and the declaration hereby required shall be deemed and taken to be a part of such shipping bill as fully as if the same had been required by the said Act and if the same shall be false in any particular the person making the same shall forfeit any sum not exceeding twenty pounds.

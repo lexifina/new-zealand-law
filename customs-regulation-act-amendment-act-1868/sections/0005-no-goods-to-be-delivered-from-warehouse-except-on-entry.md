@@ -1,0 +1,5 @@
+# Section 5: No goods to be delivered from warehouse except on entry.
+
+### (In lieu of sec. 94 of 21 and 22 Vict. No. 40.) Quantity of goods delivered from warehouse not to be less than original parcel or than would be chargeable with £5 duty.
+
+No warehoused goods shall be taken or delivered from the warehouse except upon due entry and under the care of the proper officers for exportation or upon due entry and payment of the full duties payable thereon for home use except goods delivered into the charge of the proper officers to be shipped as stores in such quantities as the Collector shall allow subject to the directions of the Commissioner and under such regulations as he may see fit to make and no such goods shall be delivered or cleared from the warehouse for home consumption exportation or conveyance coastwise in less quantity than would be chargeable with duty amounting to five pounds or upwards except by permission of the Commissioner of Customs or unless the duty on the entire parcel or parcels of such goods originally warehoused shall not amount to five pounds.

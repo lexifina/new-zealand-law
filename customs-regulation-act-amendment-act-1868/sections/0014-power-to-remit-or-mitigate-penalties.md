@@ -1,0 +1,3 @@
+# Section 14: Power to remit or mitigate penalties.
+
+If upon consideration of the facts and circumstances out of which such dispute shall have arisen the Commissioner of Customs shall be of opinion that any penalty or forfeiture has been incurred by any such master owner merchant importer consignee shipper exporter or agent the said Commissioner may in case he shall be of opinion that the penalty ought to be remitted remit and forego the same accordingly or in case he shall be of opinion that a mitigated penalty or fine should be imposed and enforced mitigate any such penalty fine or forfeiture to such amount as he may deem a sufficient satisfaction for the breach of law or regulation complained of.

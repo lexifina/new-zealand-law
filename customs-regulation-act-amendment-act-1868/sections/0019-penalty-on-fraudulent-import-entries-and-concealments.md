@@ -1,0 +1,3 @@
+# Section 19: Penalty on fraudulent import entries and concealments.
+
+If any person shall cause to be imported goods of one denomination concealed in packages of goods of any other denomination or shall directly or indirectly cause to be imported or entered any package of goods as of one denomination but which shall afterwards be discovered either before or after delivery thereof to contain other goods subject to a higher rate or amount of duty than those of the denomination by which such package was entered such package and all goods contained therein shall be forfeited and every person shall forfeit and pay for every such offence a penalty of one hundred pounds or treble the value of the goods contained in such package at the option of the Commissioner of Customs.
