@@ -1,0 +1,3 @@
+# Section 26: Boys may be apprenticed to trades in certain cases.
+
+If at any time it shall be shown to the satisfaction of the Minister that any boy detained in a Naval Training School is not fitted for the sea service, or does not consent to go to sea as and in manner hereinbefore required, it shall be lawful for the Manager of any Naval Training School where such boy shall be detained, with the consent of the Minister, to apprentice him to some trade or calling, with such person or persons as may be thought fit and proper for that purpose, but so that no such boy shall be apprenticed under the age of twelve years nor for a term extending beyond the age of eighteen years.

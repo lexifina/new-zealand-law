@@ -1,0 +1,5 @@
+# Section 29: Assignment and re-assignment of apprentice.
+
+The person to whom any boy is so bound under the provisions of the two last preceding sections of this Act, or the executors or administrators of such person, may, by or with the consent of the Minister, assign such boy to any fit and proper person for the residue of the term mentioned in the indenture of apprenticeship, and thereupon such boy shall become the apprentice of the person to whom he is so assigned, and such person, his executors and administrators, shall be bound by all the covenants in the indenture of apprenticeship in the same manner as if he had originally been a party to it, in lieu of the person to whom the apprentice was originally bound; and such apprentice may from time to time be re-assigned to any other person in the same manner as nearly as may be as that in which he was first assigned.
+
+If any person to whom any boy is so apprenticed or assigned assigns transfers discharges or dismisses from his service any such boy, without the consent of the Minister as aforesaid, such person shall forfeit and pay a penalty not exceeding fifty pounds.

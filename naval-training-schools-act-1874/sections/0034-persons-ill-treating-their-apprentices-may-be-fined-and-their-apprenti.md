@@ -1,0 +1,5 @@
+# Section 34: Persons ill-treating their apprentices may be fined, and their apprentices may be discharged.
+
+If any person to whom any apprentice is bound fails or neglects to provide necessary food clothing lodging or medical attendance for such apprentice, or in any way ill-treats or misuses, or permits or suffers such apprentice to be ill-treated or misused, the person so offending shall forfeit and pay a penalty not exceeding fifty pounds; and an information for any offence under this section may be preferred by any person whomsoever, and the Magistrate hearing any information under this section may, by certificate under his hand, for which no fee shall be payable, absolutely discharge such apprentice from his service:
+Provided that the payment of any fine under this section may be pleaded in bar of any subsequent criminal proceeding arising out of the same cause in respect of which such fine was paid:
+Provided further, that if the Magistrate hearing any case under this section is of opinion that the case is a proper one to be proceeded against before a higher tribunal, he may refrain from imposing any penalty hereunder.

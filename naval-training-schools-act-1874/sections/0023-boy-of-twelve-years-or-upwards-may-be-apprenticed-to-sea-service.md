@@ -1,0 +1,3 @@
+# Section 23: Boy of twelve years or upwards may be apprenticed to sea service.
+
+Whenever any boy of the age of twelve years at least shall be desirous or be thought capable of being apprenticed to the sea service, the Manager of a Naval Training School may, with the consent of the Minister, apprentice such boy to the master or owner of any British ship registered at or trading with the Colony of New Zealand, and such apprenticeship shall be for such period of years as may be agreed upon, but so as that no such apprenticeship shall be made to last beyond the time when such boy will attain the age of eighteen years.

@@ -1,0 +1,3 @@
+# Section 14: Temporary detention while inquiry is being made.
+
+A Resident Magistrate, while inquiry is being made respecting a boy or respecting a school to which he may be sent, may, by order signed by him, order the boy to be taken to such place, not being a person, as such Magistrate thinks fit, the occupier whereof is willing to receive him, and to be detained therein for any time not exceeding fourteen days or until an order is sooner made for his discharge or for his being sent to a Naval Training School, and the person to whom the order is addressed is hereby empowered and required to detain him accordingly.

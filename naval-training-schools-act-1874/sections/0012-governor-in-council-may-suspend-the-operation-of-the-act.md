@@ -1,0 +1,5 @@
+# Section 12: Governor in Council may suspend the operation of the Act.
+
+The Governor in Council may from time to time suspend the operation of sections eight to eleven of this Act, both inclusive, and in and by such Order in Council may fix a time when such order shall take effect, and may fix a period for its duration; and upon the expiration of such last-mentioned period the said sections shall revive and come into operation without any further Order in Council.
+
+During the period fixed for the duration of such Order in Council as hereinbefore mentioned, the operation of the said sections from eight to eleven, both inclusive, shall be wholly suspended, and no orders for the detention of any boy in a Naval Training School shall be made during such period; and if any such order shall be so made during the period aforesaid, any boy detained thereunder shall be forthwith discharged from any detention to which he may have been subjected; but so as that no Magistrate having made any such order, and no person detaining any boy thereunder, shall be subject to any penalty or liability whatsoever for or in respect of such order or detention as the case may be.
