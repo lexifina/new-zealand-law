@@ -1,0 +1,5 @@
+# Section 28: Licensing Authority may license goods-service vehicles to carry passengers in certain cases.
+
+- **((1))** In any case where, from a comparison of the goods traffic and passenger traffic respectively and the revenue derived from each by a service for the carriage of both goods and passengers, the Licensing Authority is of opinion that such service is principally a goods-service, and if such service is carried on by vehicles designed chiefly for the carriage of goods, the Licensing Authority may issue a goods-service license in respect thereof endorsed to the effect that the vehicles authorized to be used may in the ordinary course of the goods-service operations, but subject to such conditions (if any) as are specified, carry passengers for hire or reward without a passenger-service license.
+
+- **((2))** For the purpose of enabling it to exercise the power conferred by the last preceding subsection the Licensing Authority may treat an application for a passenger-service license as an application for a goods-service license and deal with the same accordingly.

@@ -1,0 +1,3 @@
+# Section 19: Restricting right of Licensing Authority to consider application for license, &c., in certain cases.
+
+No application for a license or for the amendment of a license, the granting or making of which would be to affect in any way any determination by the Transport Co-ordination Board of an appeal under section forty-three of the principal Act, shall be dealt with by any Licensing Authority until after the expiration of six months from the date of such determination unless the Board consents thereto on the ground that there has been a material change in the conditions of the service affected since the giving of such determination.
