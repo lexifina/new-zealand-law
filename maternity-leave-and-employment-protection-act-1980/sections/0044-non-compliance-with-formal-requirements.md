@@ -1,0 +1,3 @@
+# Section 44: Non-compliance with formal requirements
+
+Where anything is omitted to be done or cannot be done at the time required by or under this Act, or is done before or after that time, or is otherwise irregularly done in matter of form, the irregularity shall not render void the proceeding or document in which or in respect of which the irregularity occurred; but the proceeding or the document may be set aside, either wholly or in part, as irregular, or amended, or otherwise dealt with in such manner or on such terms (if any) as the Arbitration Court or a complaint committee thinks just.
