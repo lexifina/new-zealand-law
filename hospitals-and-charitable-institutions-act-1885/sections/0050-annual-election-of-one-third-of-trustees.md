@@ -1,0 +1,3 @@
+# Section 50: Annual election of one-third of Trustees.
+
+On the second Thursday in the month of January, in the year one thousand eight hundred and eighty-seven, and thereafter on the same day in every year the annual meeting of contributors to the institution shall be held; and on the day of such meeting one-third part of the number of Trustees elected by the contributors shall go out of office (but may nevertheless be re-elected), and the persons who shall go out of office shall be those who have been the longest in office without re-election, or, where two or more shall have been in office for the same length of time, then those who shall go out of office shall be determined by lot.

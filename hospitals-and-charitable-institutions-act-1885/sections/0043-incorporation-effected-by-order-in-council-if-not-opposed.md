@@ -1,0 +1,5 @@
+# Section 43: Incorporation effected by Order in Council, if not opposed.
+
+The Governor in Council, on the receipt of a petition signed by not less than fifty of the said persons, praying that such institution may be incorporated, may cause the substance or prayer of such petition to be gazetted, and (if no counter petition, signed by an equal or greater number of such persons, shall have been delivered at the office of the Colonial Secretary within one month after the date of such publication, or if the District Board shall not have lodged with the Colonial Secretary within the same time an objection to such petition), the Governor in Council may declare the contributors for the time being to such institution to be, and they shall thereupon become and continue, a body politic and corporate by the style and title named in the Order in Council, and shall have perpetual succession and a common seal.
+
+A copy of every such petition as aforesaid to be presented to the Governor shall be transmitted by the petitioners to the District Board not less than fourteen days before the same is so presented.

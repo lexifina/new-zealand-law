@@ -1,0 +1,3 @@
+# Section 73: Public Trustee to contribute in certain cases.
+
+For the purposes of this Act in relation to the maintenance of persons in any institution, or receiving relief therefrom, the Public Trustee shall be deemed to be a near relative of any such persons aforesaid respectively, in the place of their actual near relative who shall have died intestate; and be is hereby authorized and shall contribute out of the estate in his hands of any such intestate person, towards the maintenance of the aforesaid persons respectively, in the same manner in all respects as the person so dying intestate would have been liable to contribute had be been alive.
