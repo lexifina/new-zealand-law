@@ -1,0 +1,3 @@
+# Section 16: Payment of balance of Land Fund.
+
+The balance of Land Fund of any district payable under section nine of The Financial Arrangements Act, 1876, in respect of the half-year ending the thirty-first day of December, one thousand eight hundred and seventy-seven, and not paid at that date, shall, notwithstanding anything in The Financial Arrangements Act 1876 Amendment Act, 1877, or this Act, be payable and shall be paid as is provided in the said Financial Arrangements Act, 1876, within ninety days of the said thirty-first day of December, one thousand eight hundred and seventy-seven.
