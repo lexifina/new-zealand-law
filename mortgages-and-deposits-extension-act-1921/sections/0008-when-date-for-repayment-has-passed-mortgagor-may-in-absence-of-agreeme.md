@@ -1,0 +1,3 @@
+# Section 8: When date for repayment has passed, mortgagor may, in absence of agreement for renewal or extension of mortgage, repay principal.
+
+Where the date appointed by any mortgage or by any renewal or extension thereof for the payment of any principal moneys secured by any mortgage has passed (whether before or after the commencement of this Act) and no agreement in writing has been made between the mortgagor and the mortgagee for a renewal or extension of the term thereof, the mortgagor shall be entitled, notwithstanding the provisions of the principal Act or of this Act, to repay to the mortgagee such principal moneys upon giving to the mortgagee three months’ previous notice in writing of his intention so to repay.
