@@ -1,0 +1,3 @@
+# Section 11: Limitation of liability of trustees. Ib. s. 8.
+
+Every trustee shall be chargeable for such rents and moneys only as he shall actually have received although he shall have joined in any receipt for rents and moneys received by any co-trustee and shall not be answerable for the act of any co-trustee or for any loss which may arise by reason of any trust moneys being deposited in the hands of any banker or agent or from the insufficiency or deficiency of any security upon which the trust moneys or any part thereof may be invested nor for any loss in the execution of the trust unless the same shall happen through his own wilful neglect or default.
