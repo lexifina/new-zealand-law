@@ -1,0 +1,3 @@
+# Section 6: Authorizing issue of certificates of title in respect of park or parts thereof.
+
+The District Land Registrar for the Land Registration District of Wellington shall, on the completion of such surveys (if any) as may be necessary and on being requested in writing so to do by the Commissioner of Crown Lands of the Wellington Land District, issue a certificate or certificates of title under the Land Transfer Act, 1915, in the name of His Majesty the King, in respect of any land for the time being comprised in the park, and is hereby directed to register under the provisions of that Act all registrable instruments issued under the authority of the principal Act upon presentation of such instruments for registration.
