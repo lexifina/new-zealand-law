@@ -1,0 +1,3 @@
+# Section 6: Appropriation of proceeds.
+
+The proceeds of such sale shall be applied by the governing body of the said Association to the purposes of purchasing a site for and building a Mechanics Institute for the said city; and if it shall appear to such Legislature that the said Association has ceased to continue or ought to be reconstituted, such proceeds may be applied to the purposes aforesaid by any other Association which may appear to the Provincial Legislature to have taken the place of or represent the said Association, or be established for purposes similar to those for which the recited grant was made.
