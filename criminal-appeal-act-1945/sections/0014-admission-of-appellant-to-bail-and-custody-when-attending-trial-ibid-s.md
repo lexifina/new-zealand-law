@@ -1,0 +1,11 @@
+# Section 14: Admission of appellant to bail, and custody when attending trial.Ibid., s. 14 (Imp.)
+
+- **((1))** An appellant who is not admitted to bail shall, pending the determination of his appeal, be treated in such manner as may be directed by regulations under the Prisons Act, 1908.
+
+- **((2))** The Court of Appeal may, if it seems fit, on the application of an appellant, admit the appellant to bail pending the determination of his appeal.
+
+- **((3))** The time during which an appellant, pending the determination of his appeal, is admitted to bail and, subject to any directions which the Court of Appeal may give to the contrary on any appeal, the time during which the appellant, if in custody, is specially treated as an appellant under this section, shall not count as part of any term of imprisonment under his sentence, and, in the case of an appeal under this Act, any imprisonment under the sentence of the appellant, whether it is the sentence passed by the Supreme Court or the sentence passed by the Court of Appeal, shall, subject to any directions which may be given by the Court of Appeal as aforesaid, be deemed to be resumed or to begin to run, as the case requires, if the appellant is in custody, as from the day on which the appeal is determined, and, if he is not in custody, as from the day on which he is received into prison under the sentence.
+
+- **((4))** Where a case is stated under section four hundred and forty-two or section four hundred and forty-three of the principal Act, this section shall apply to any person in relation to whose conviction the case is stated as it applies to an appellant.
+
+- **((5))** Provision shall he made by regulations under the Prisons Act, 1908, for the manner in which an appellant, when in custody, is to be brought to any place at which he is entitled to be present for the purposes of this Act, or to any place to which the Court of Appeal or any Judge thereof may order him to be taken for the purpose of any proceedings of that Court, and for the manner in which he is to be kept in custody while absent from prison for the purpose; and an appellant while in custody in accordance with those regulations shall be deemed to be in legal custody.
