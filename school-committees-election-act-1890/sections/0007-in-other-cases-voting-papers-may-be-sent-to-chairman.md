@@ -1,0 +1,4 @@
+# Section 7: In other cases voting-papers may be sent to Chairman.
+
+In school districts not situated within the bounds of any borough any householder may send to the Chairman of the School Committee, so that the same shall be delivered to him not later than four of the clock post meridiem of the day appointed for the election, enclosed in an envelope, marked outside Ballot for School Committee election, a voting-paper containing the name or names of the candidate or candidates, nominated as aforesaid, for whom he or she desires to vote, and such householder shall sign his or her name upon such voting-paper, or upon a separate paper attached thereto or enclosed therewith, and such signature shall be attested as hereinafter provided.
+All such envelopes shall be produced at the meeting called for holding the election, and the voting-papers therein contained shall be dealt with by the Chairman thereof in manner prescribed in the preceding section.
