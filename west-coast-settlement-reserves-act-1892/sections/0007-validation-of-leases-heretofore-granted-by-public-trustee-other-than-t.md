@@ -1,0 +1,3 @@
+# Section 7: Validation of leases heretofore granted by Public Trustee (other than those granted pursuant to awards), and reduction of rent.
+
+Leases heretofore granted by the Public Trustee (other than leases which have been granted pursuant to awards made in substitution for leases confirmed under the said Acts) are hereby validated as from the dates of such leases respectively; and all reductions heretofore made by the Public Trustee in the rental payable under any such leases shall to the extent and for the time for which such reductions were made be deemed to have been valid from the making of such reduction.

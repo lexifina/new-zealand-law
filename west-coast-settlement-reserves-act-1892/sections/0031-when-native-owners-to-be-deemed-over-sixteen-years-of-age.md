@@ -1,0 +1,3 @@
+# Section 31: When Native owners to be deemed over sixteen years of age.
+
+Where, under the provisions of this Act, any Native owner over the age of sixteen years is authorised to do any act or thing, then for the purposes of rendering such act or thing valid every Native owner doing such act or thing shall be, except in case of fraud, deemed to be over the age of sixteen years, although such Native owner shall be under that age, unless express notice in writing shall be given to the person who if it were not for the provisions of this section would be bound to inquire as to the age of such Native owner prior to the doing of such act or thing that such Native owner is not over the age of sixteen years.

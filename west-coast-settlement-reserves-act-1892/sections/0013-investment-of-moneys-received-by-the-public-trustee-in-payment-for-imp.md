@@ -1,0 +1,3 @@
+# Section 13: Investment of moneys received by the Public Trustee in payment for improvements or purchase-money.
+
+All moneys which under the authority of this Act shall come to the hands of the Public Trustee as the value of any improvements paid for by any lessee shall be invested by the Public Trustee in the like securities as he is entitled under section ten of The Public Trust Office Acts Amendment Act, 1891, to invest trust moneys upon, or upon the security of, any lease authorised to be granted under this Act; and the income thereof shall from time to time be paid to the Native owners entitled thereto.
