@@ -1,0 +1,5 @@
+# Section 9: Native Land Settlement Account abolished.
+
+The separate account referred to in section five hundred and sixteen of the principal Act, and called the Native Land Settlement Account, is hereby abolished, and all moneys standing to the credit of that account on the first day of April, nineteen hundred and thirty-three, shall, without further authority than this section, be transferred to and be deemed part of the Public Works Fund:
+
+Provided that in respect of expenditure (other than expenditure in connection with the acquisition of Native land for general settlement) to be met during the period of three months ending on the thirtieth day of June, nineteen hundred and thirty-three, there may, without further appropriation than this section, be issued and paid out of such account as the Minister of Finance may from time to time determine, such sums as he directs for the purposes for which moneys have heretofore been payable out of the separate account; but all amounts so issued and paid shall be included in the estimates and accounts for the then current financial year.
