@@ -1,0 +1,3 @@
+# Section 2: Associations of fifty persons may be incorporated.
+
+Whenever any number of persons, not being less than fifty, shall have associated themselves together into a society for any of the purposes hereinbefore recited, it shall be lawful for the Governor in Council, on the petition of not fewer than two-thirds of such persons, to incorporate the said petitioners, and the whole other persons at that time being members of the said society, and such persons as shall thereafter be admitted members thereof agreeably to the rules of the said society and the provisions of this Act, into a body corporate, by a style and title to be named in the Order in Council incorporating the same.
