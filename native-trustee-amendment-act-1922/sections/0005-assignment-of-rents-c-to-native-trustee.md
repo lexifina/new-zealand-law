@@ -1,0 +1,3 @@
+# Section 5: Assignment of rents, &c., to Native Trustee.
+
+Nothing contained in any Act relating to Native reserves, or to the Westland and Nelson Native Reserves, or to the West Coast Settlement Reserves shall prevent or invalidate any assignment, charge, or other disposition, by way of anticipation or otherwise (whether such assignment, charge, or other disposition has been made before or after the passing of this Act), in favour of the Native Trustee of any rent, purchase-money, or compensation or other money which is or may become receivable by any beneficiary in respect of his interest, whether legal or equitable, in any such reserve or in respect of any alienation thereof.
