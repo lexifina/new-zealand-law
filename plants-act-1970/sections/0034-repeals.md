@@ -1,3 +1,7 @@
 # Section 34: Repeals
 
-The enactments specified in the Schedule to this Act are hereby repealed.
+*[repealed]*
+
+## History
+
+- Section 34: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

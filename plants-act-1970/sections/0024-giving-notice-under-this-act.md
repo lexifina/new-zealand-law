@@ -1,3 +1,7 @@
 # Section 24: Giving notice under this Act
 
-Any notice or direction which may be given to any occupier of land or other person by an inspector in the performance of his duties under this Act may be given by delivering the notice or direction to the occupier or other person or by leaving it or posting it addressed to him at his usual or last known place of abode or business in New Zealand, or if he is unknown or cannot be found in New Zealand and the notice or direction relates to land, by affixing a copy of the notice or direction in some conspicuous place on the land to which the notice relates.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

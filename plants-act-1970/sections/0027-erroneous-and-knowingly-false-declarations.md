@@ -1,3 +1,7 @@
 # Section 27: Erroneous and knowingly false declarations
 
-Every person who makes any false declaration or gives any false certificate under this Act knowing the declaration or certificate to be false commits an offence against this Act.
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

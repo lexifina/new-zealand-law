@@ -1,3 +1,7 @@
 # Section 9: Duty of Post Office officers and Customs officers
 
-It shall be the duty of all officers of the Post Office and of the Customs respectively to assist in carrying out the provisions of section 8 of this Act, and to prevent the introduction into New Zealand or the bringing to any part of New Zealand of anything contrary to this Act, and for that purpose they may, in respect of anything so introduced or attempted to be introduced or brought, exercise all the powers conferred by the Post Office Act 1959 in the case of postal articles posted in breach of that Act, and by the Customs Act 1966 in the case of uncustomed or prohibited goods.
+*[repealed]*
+
+## History
+
+- Section 9: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

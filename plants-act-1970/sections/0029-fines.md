@@ -1,3 +1,7 @@
 # Section 29: Fines
 
-Every person who commits an offence against this Act is liable on summary conviction to a fine not exceeding $500.
+*[repealed]*
+
+## History
+
+- Section 29: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

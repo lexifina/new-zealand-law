@@ -1,22 +1,9 @@
-# Schedule : Enactments Repealed
+# Schedule : Enactments repealed
 
-*Made under Section 34*
+*[repealed]*
 
-1927, No. 39—The Introduction of Plants Act 1927.
-(1957 Reprint, Vol. 6, p. 667.)
+*Made under s 34*
 
-1927, No. 54—The Seeds Importation Act 1927.
-(1957 Reprint, Vol. 13, p. 751.)
+## History
 
-1928, No. 4—The Orchard and Garden Diseases Act 1928.
-(1957 Reprint, Vol. 11, p. 457.)
-
-1937, No. 38—The Statutes Amendment Act 1937:
-Section 28.
-(1957 Reprint, Vol. 11, p. 469.)
-
-1940, No. 20—The Orchard and Garden Diseases Amendment Act 1940.
-(1957 Reprint, Vol. 11, p. 470.)
-
-1950, No. 59—The Orchard and Garden Diseases Amendment Act 1950.
-(1957 Reprint, Vol. 11, p. 470.)
+- Schedule: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

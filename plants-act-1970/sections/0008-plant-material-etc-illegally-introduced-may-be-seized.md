@@ -1,3 +1,7 @@
 # Section 8: Plant material, etc., illegally introduced may be seized
 
-Anything introduced into New Zealand from abroad, or brought into any part of New Zealand from any other part of New Zealand, contrary to this Act, may, together with anything else which may thereby be infected, be seized by an inspector or an assistant of an inspector, and be disinfected, destroyed, or otherwise disposed of as the inspector or his assistant thinks fit, or may be required to be taken to a quarantine station, or be placed in isolation or under quarantine conditions, for further inspection and treatment as may be required.
+*[repealed]*
+
+## History
+
+- Section 8: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

@@ -1,3 +1,7 @@
 # Section 20: Inspector may employ assistants
 
-An inspector may, whenever necessary for the purposes of this Act, employ at such rate of remuneration as may be approved any person or persons to assist him.
+*[repealed]*
+
+## History
+
+- Section 20: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).

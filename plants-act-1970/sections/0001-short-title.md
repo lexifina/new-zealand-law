@@ -1,3 +1,7 @@
 # Section 1: Short Title
 
-This Act may be cited as the Plants Act 1970.
+*[repealed]*
+
+## History
+
+- Section 1: repealed, on 1 October 1993, by section 167(1) of the Biosecurity Act 1993 (1993 No 95).
