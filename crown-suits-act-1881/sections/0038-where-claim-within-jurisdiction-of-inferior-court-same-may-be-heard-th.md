@@ -1,0 +1,3 @@
+# Section 38: Where claim within jurisdiction of inferior Court, same may be heard there with consent of a Law Officer.
+
+Where any person has any claim or demand which is within the jurisdiction of any inferior Court, he may apply to a Law Officer for his consent to the hearing and determination of such claim and demand in any such Court to be named in the application; and, if such consent shall be so given, the claim or demand may be commenced, heard, and determined in such inferior Court, in like manner in all respects as in suits between subject and subject, and in all other respects, and so far as applicable, the provisions of this Part of this Act shall apply to such suits.
