@@ -1,0 +1,3 @@
+# Section 18: Trustees may grant remission under mortgages to facilitate assistance under this Act.
+
+Notwithstanding anything in the Trustee Act, 1908, or in any rule of law, it shall be lawful for a trustee who holds a mortgage over any land to which an application for assistance under this Act relates or any instrument by way of security over any stock or chattels of the applicant, if requested to do so by the Board for the purpose of facilitating the granting of that assistance, and if he considers it in the interests of the trust to do so, to extend the time for payment of the whole or any part of the principal sum or interest secured by the mortgage or instrument or remit any part of that principal sum or interest.
