@@ -1,0 +1,3 @@
+# Section 11: One summons may issue against several parties to a bill, &c.
+
+The holder of any bill of exchange, promissory note, or cheque may, if he thinks fit, issue one writ of summons according to this Act against all or any number of the parties in such bill resident within the judicial district in which such writ is issued, and such writ of summons shall be the commencement of an action or actions against the parties therein named respectively, and all subsequent proceedings against such respective parties shall be in like manner so far as may be as if separate writs of summons had been issued.
