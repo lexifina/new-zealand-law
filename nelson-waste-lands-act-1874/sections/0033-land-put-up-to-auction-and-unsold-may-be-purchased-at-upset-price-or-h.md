@@ -1,0 +1,4 @@
+# Section 33: Land put up to auction and unsold may be purchased at upset price or highest bidding.
+
+Any lands put up to auction, or which may have been so put up at any time within three years prior to the coming into force of this Act, and not sold, may, within three years next after such auction, unless the same shall have been previously leased, be purchased by any person who shall pay for the same, at the time of making such purchase, the original upset price in full, or where there shall have been any bidding, then the highest price bid, together with any sum which may have been lawfully added under the last preceding section:
+Provided always that nothing herein contained shall prevent such land being withdrawn, or from being again assessed advertised and put up for sale by auction; but notice of such withdrawal shall in every case be posted in the Land Office, and published in the next *Gazette*.

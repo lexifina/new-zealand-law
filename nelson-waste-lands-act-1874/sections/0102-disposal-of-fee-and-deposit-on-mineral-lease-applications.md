@@ -1,0 +1,3 @@
+# Section 102: Disposal of fee and deposit on mineral lease applications.
+
+In the event of any application for any mineral lease not being acceded to by the Board, the amount of fee and deposit paid in respect of such application shall be repaid to the applicant; but in the event of any applicant not signifying his acceptance or refusal of the terms upon which the Board shall be willing to grant such lease within three months of the notification of the willingness of the Board so to do in the Government *Gazette* of the province (a copy of which *Gazette* shall be sent to the applicant’s address when known), then the fee and deposit paid in respect of such application shall not be repaid to the applicant, but shall be absolutely forfeited.

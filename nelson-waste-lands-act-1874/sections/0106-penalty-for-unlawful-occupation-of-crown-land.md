@@ -1,0 +1,4 @@
+# Section 106: Penalty for unlawful occupation of Crown land.
+
+If any person shall occupy any Crown lands, either by residing or erecting any hut or building thereon, or by clearing enclosing or cultivating any part thereof, or shall fell or remove or sell any of the timber growing or being on any such land, or otherwise unlawfully occupy the same, without having a lease or license for any such purpose respectively, every such person shall, on conviction of any of the acts hereinbefore mentioned, and for every such offence, forfeit and pay any sum not exceeding fifty pounds, to be recovered in a summary way:
+Provided that no person shall be convicted of any of the offences aforesaid except on the information of the Commissioner, or of some person by him duly authorized in writing in that behalf.

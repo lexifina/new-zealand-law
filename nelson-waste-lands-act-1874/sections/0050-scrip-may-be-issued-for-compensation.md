@@ -1,0 +1,3 @@
+# Section 50: Scrip may be issued for compensation.
+
+Whenever any owner of land shall be entitled under any law for the time being in force in the province to compensation in respect of any land which shall have been taken from him for the purposes of a road or other public work, or in respect of damage done to his property by taking such land for such purposes, such person shall, upon satisfying the Board that such compensation is due, receive a certificate entitling him to a remission of so much of the purchase money of any land to be bought by him at auction, or taken at a fixed price after auction, or at a price to be assessed by the Board under any of the provisions of these Regulations, as shall be equal to the compensation aforesaid.

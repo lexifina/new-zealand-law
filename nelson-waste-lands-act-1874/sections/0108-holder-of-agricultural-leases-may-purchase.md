@@ -1,0 +1,3 @@
+# Section 108: Holder of agricultural leases may purchase.
+
+Any person being the holder of a lease of land in the province for agricultural purposes under the provisions of The Gold Fields Act, 1866, or any preceding Act authorizing the issue and granting of such lease upon a gold field, and who shall have planted cultivated or otherwise improved two-thirds or more of the same, shall be entitled to purchase the fee-simple thereof without competition at any time, being not more than seven years after the date of such lease, and at the upset price which at the date of such purchase shall have been fixed by law for Crown lands of the same class in the province.

@@ -1,0 +1,4 @@
+# Section 104: Disposal of forfeited leases or licenses.
+
+That whenever any lease or license shall become void or forfeited by reason of the non-payment of any fee rent or royalty payable thereunder, or non-fulfilment of conditions, it shall not be necessary to sell such lease or license by auction, but the land comprised therein shall, at the option of the Board, either be sold by auction or be declared open for selection or application, but not till after the lapse of one month from the date of the notification of such forfeiture, duly published in the Government *Gazette* of the province, and in one newspaper circulating therein:
+Provided always that it shall be lawful for the Board in case of leases to re-assess the rents or royalties to be charged in respect thereof, within the limits hereinbefore provided before such sale.

@@ -1,0 +1,5 @@
+# Section 75: Lessee to be entitled to Crown grant after certain annual payments.
+
+Any applicant for a lease of Crown land may in his application request the Board to assess the land at its value to sell, in accordance with such regulations as may at the time be in force for the sale of Crown lands in the province, and in the event of such application for a lease being acceded to, shall be entitled to a lease thereof for a term of fourteen years at an annual rental of ten pounds per centum on such assessed value for sale, payable in advance; and on the due and punctual payment of such rent for the term of fourteen years, and upon the due performance and observance of the covenants contained or implied in such lease, he shall be entitled to a Crown grant of such land:
+Provided always that no greater quantity of land than two hundred acres shall be so leased to any one person, and no greater area than ten thousand acres shall be so leased in any one year:
+Provided also that the minimum price of such land shall not be less than seven shillings per acre.

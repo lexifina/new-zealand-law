@@ -1,0 +1,3 @@
+# Section 29: Augmentation of upset price.
+
+Whenever any blocks of land shall have been temporarily withheld from sale, and the Provincial Government shall have caused roads or other public works to be constructed thereon, either out of moneys voted by the Provincial Council, or under the provisions hereinafter contained for the remission of the purchase money of land as payment for labour, it shall be lawful for the Board to increase the upset prices that would have been set upon such blocks of land respectively, by any sums so paid or remitted for works within such blocks respectively, although such upset prices should be thereby made to exceed the maximum price hereinbefore prescribed.
