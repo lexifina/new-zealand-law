@@ -1,0 +1,38 @@
+# Passports Amendment Act 2005
+
+- Act 2005 No 44
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Title amended](sections/0003-title-amended.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Part I heading amended](sections/0005-part-i-heading-amended.md)
+- [Section 6: Issue of passport](sections/0006-issue-of-passport.md)
+- [Section 7: New section inserted](sections/0007-new-section-inserted.md)
+- [Section 8: Life of passport](sections/0008-life-of-passport.md)
+- [Section 9: Renewal of passport](sections/0009-renewal-of-passport.md)
+- [Section 10: Endorsement of passport](sections/0010-endorsement-of-passport.md)
+- [Section 11: New section inserted](sections/0011-new-section-inserted.md)
+- [Section 12: Cancellation of passport on other grounds](sections/0012-cancellation-of-passport-on-other-grounds.md)
+- [Section 13: Cancellation of passport pursuant to court order](sections/0013-cancellation-of-passport-pursuant-to-court-order.md)
+- [Section 14: Endorsement of certificate of identity](sections/0014-endorsement-of-certificate-of-identity.md)
+- [Section 15: New section inserted](sections/0015-new-section-inserted.md)
+- [Section 16: Delivery of recalled certificate of identity](sections/0016-delivery-of-recalled-certificate-of-identity.md)
+- [Section 17: Issue of emergency travel document](sections/0017-issue-of-emergency-travel-document.md)
+- [Section 18: New section substituted](sections/0018-new-section-substituted.md)
+- [Section 19: New section inserted](sections/0019-new-section-inserted.md)
+- [Section 20: Delivery of recalled emergency travel document](sections/0020-delivery-of-recalled-emergency-travel-document.md)
+- [Section 21: New heading and sections inserted](sections/0021-new-heading-and-sections-inserted.md)
+- [Section 22: Appeal to High Court](sections/0022-appeal-to-high-court.md)
+- [Section 23: Appeal to Court of Appeal in certain cases](sections/0023-appeal-to-court-of-appeal-in-certain-cases.md)
+- [Section 24: New heading and sections inserted](sections/0024-new-heading-and-sections-inserted.md)
+- [Section 25: Forged and false New Zealand travel documents](sections/0025-forged-and-false-new-zealand-travel-documents.md)
+- [Section 26: Other offences](sections/0026-other-offences.md)
+- [Section 27: Court may forbid issue of passport](sections/0027-court-may-forbid-issue-of-passport.md)
+- [Section 28: Passports, etc, are property of New Zealand Government](sections/0028-passports-etc-are-property-of-new-zealand-government.md)
+- [Section 29: New section substituted](sections/0029-new-section-substituted.md)
+- [Section 30: Information that may be disclosed](sections/0030-information-that-may-be-disclosed.md)
+- [Section 31: Penalties](sections/0031-penalties.md)
+- [Section 32: Regulations](sections/0032-regulations.md)
