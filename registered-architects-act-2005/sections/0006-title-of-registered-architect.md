@@ -1,7 +1,7 @@
 # Section 6: Title of registered architect
 
-A person is a registered architect if he or she—
+A person is a **registered architect** if he or she—
 
-- **((a))** is registered; and
+- **(a)** is registered; and
 
-- **((b))** holds a current certificate of registration.
+- **(b)** holds a current certificate of registration.

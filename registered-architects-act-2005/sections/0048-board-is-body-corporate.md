@@ -2,6 +2,6 @@
 
 The Board—
 
-- **((a))** is a body corporate; and
+- **(a)** is a body corporate; and
 
-- **((b))** is accordingly a legal entity in its own right separate from its members, office holders, and the Crown.
+- **(b)** is accordingly a legal entity in its own right separate from its members, office holders, and the Crown.

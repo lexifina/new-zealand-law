@@ -2,6 +2,6 @@
 
 The register may be kept—
 
-- **((a))** as an electronic register; and
+- **(a)** as an electronic register; and
 
-- **((b))** in any other manner that the Board thinks fit.
+- **(b)** in any other manner that the Board thinks fit.

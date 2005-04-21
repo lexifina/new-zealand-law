@@ -133,7 +133,7 @@
 
 *Transitional provisions relating to existing architects*
 
-- [Section 79: Persons entitled to retain registration until 30 June 2007](sections/0079-persons-entitled-to-retain-registration-until-30-june-2007.md)
+- [Section 79: Persons entitled to retain registration until 30 June 2007](sections/0079-persons-entitled-to-retain-registration-until-30-june-2007.md)
 - [Section 80: Annual practising certificates issued under Architects Act 1963 to continue in full force](sections/0080-annual-practising-certificates-issued-under-architects-act-1963-to-con.md)
 
 *Transitional and consequential provisions relating to establishment of Board*
@@ -151,4 +151,4 @@
 
 ### Schedules
 
-- [Schedule : Further provisions applying to Board and its members](schedules/9999-further-provisions-applying-to-board-and-its-members.md)
+- [Schedule : Further provisions applying to Board and its members](schedules/9999-further-provisions-applying-to-board-and-its-members/index.md)

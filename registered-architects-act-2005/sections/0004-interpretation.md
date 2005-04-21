@@ -10,9 +10,9 @@ In this Act, unless the context otherwise requires,—
 
 **decision** includes—
 
-- **((a))** any action taken under section 26; and
+- **(a)** any action taken under section 26; and
 
-- **((b))** an order
+- **(b)** an order
 
 **disciplinary matter** means an inquiry into, or complaint about, the conduct of a registered architect or a decision on that inquiry or complaint
 

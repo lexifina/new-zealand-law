@@ -2,6 +2,6 @@
 
 The Board must—
 
-- **((a))** keep the register open for public inspection, without fee, during reasonable hours at the head office of the Board and at any other place that the Board determines to be necessary or appropriate; and
+- **(a)** keep the register open for public inspection, without fee, during reasonable hours at the head office of the Board and at any other place that the Board determines to be necessary or appropriate; and
 
-- **((b))** supply to a person copies of all or part of the register on request and on payment of a reasonable charge for the production of the copy.
+- **(b)** supply to a person copies of all or part of the register on request and on payment of a reasonable charge for the production of the copy.

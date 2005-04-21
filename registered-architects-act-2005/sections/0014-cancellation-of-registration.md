@@ -2,12 +2,12 @@
 
 The Board must cancel a person’s registration and remove the person’s name from the register—
 
-- **((a))** if the person dies; or
+- **(a)** if the person dies; or
 
-- **((b))** if the person, by written notice, requests the Board to cancel his or her registration; or
+- **(b)** if the person, by written notice, requests the Board to cancel his or her registration; or
 
-- **((c))** in accordance with section 13(2) (consequences of failure to meet applicable minimum standards for registration); or
+- **(c)** in accordance with section 13(2) (consequences of failure to meet applicable minimum standards for registration); or
 
-- **((d))** in accordance with section 26(1) (disciplinary penalties); or
+- **(d)** in accordance with section 26(1) (disciplinary penalties); or
 
-- **((e))** in accordance with section 27 (non-payment of fines or costs).
+- **(e)** in accordance with section 27 (non-payment of fines or costs).
