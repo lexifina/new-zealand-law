@@ -1,3 +1,7 @@
 # Section 50: Investment of money
 
-Any money that belongs to NZTE and that is not immediately required may be invested only in accordance with section 25 of the Public Finance Act 1989.
+*[repealed]*
+
+## History
+
+- Section 50: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

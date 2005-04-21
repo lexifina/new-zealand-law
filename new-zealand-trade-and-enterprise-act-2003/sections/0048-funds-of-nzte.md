@@ -1,9 +1,7 @@
 # Section 48: Funds of NZTE
 
-The funds of NZTE consist of—
+*[repealed]*
 
-- **((a))** all money appropriated by Parliament and paid to NZTE; and
+## History
 
-- **((b))** all other money lawfully received by NZTE for its purposes; and
-
-- **((c))** all accumulations of income derived from any of that money.
+- Section 48: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

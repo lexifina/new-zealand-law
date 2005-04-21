@@ -1,37 +1,40 @@
 # Section 9: Functions
 
-- **((1))** The functions of NZTE are to—
+- **(1)** The functions of NZTE are to—
 
-  - **((a))** contribute to a supportive environment for sustainable economic development by—
+  - **(a)** contribute to a supportive environment for sustainable economic development by—
 
-    - **((i))** fostering collaborative networks and partnerships between central government, local government, industry, trade unions, regions, education and research organisations, potential investors, and individual enterprises; and
+    - **(i)** fostering collaborative networks and partnerships between central government, local government, industry, trade unions, regions, education and research organisations, potential investors, and individual enterprises; and
 
-    - **((ii))** encouraging the development and delivery of economic development services by the private and non-government sector; and
+    - **(ii)** encouraging the development and delivery of economic development services by the private and non-government sector; and
 
-    - **((iii))** co-ordinating the delivery of government economic development assistance to industry, regions, and individual businesses:
+    - **(iii)** co-ordinating the delivery of government economic development assistance to industry, regions, and individual businesses:
 
-  - **((b))** provide a conduit for input and advice from industry, trade unions, local government, regions, education and research organisations, potential investors, and individual enterprises on programmes to implement the Government’s policies for economic, industry, and regional development:
+  - **(b)** provide a conduit for input and advice from industry, trade unions, local government, regions, education and research organisations, potential investors, and individual enterprises on programmes to implement the Government's policies for economic, industry, and regional development:
 
-  - **((c))** enhance industry and regional enterprise and entrepreneurial capabilities by—
+  - **(c)** enhance industry and regional enterprise and entrepreneurial capabilities by—
 
-    - **((i))** providing information; and
+    - **(i)** providing information; and
 
-    - **((ii))** facilitating access to skills, expertise, and resources:
+    - **(ii)** facilitating access to skills, expertise, and resources:
 
-  - **((d))** contribute to increased exports from, and investment in, New Zealand by—
+  - **(d)** contribute to increased exports from, and investment in, New Zealand by—
 
-    - **((i))** strengthening global linkages through trade and investment promotion; and
+    - **(i)** strengthening global linkages through trade and investment promotion; and
 
-    - **((ii))** providing appropriate business and market development assistance:
+    - **(ii)** providing appropriate business and market development assistance:
 
-  - **((e))** carry out any other functions and duties in relation to trade, industry, and regional development that the Minister may prescribe by notice in writing signed by the Minister and given to NZTE:
+  - **(e)** carry out any additional function in relation to trade, industry, and regional development that is added by the Minister in accordance with section 112 of the Crown Entities Act 2004.
 
-  - **((f))** carry out any functions that are incidental and related to, or consequential upon, its functions as set out in paragraphs (a) to (e).
+  - **(f)**
 
-- **((2))** In performing its functions, NZTE must give effect to the purpose of this Act.
+- **(2)**
 
-- **((3))** A prescribed notice under subsection (1)﻿(e)—
+- **(3)**
 
-  - **((a))** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989; and
+## History
 
-  - **((b))** may be amended, revoked, or replaced, at any time, in the same manner.
+- Section 9(1)﻿(e): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(1)﻿(f): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

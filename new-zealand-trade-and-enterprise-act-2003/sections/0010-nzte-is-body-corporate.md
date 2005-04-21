@@ -1,9 +1,7 @@
 # Section 10: NZTE is body corporate
 
-NZTE—
+*[repealed]*
 
-- **((a))** is a body corporate with perpetual succession; and
+## History
 
-- **((b))** is accordingly a legal entity in its own right separate from its board, members, office holders, and the Crown; and
-
-- **((c))** continues in existence until it is dissolved by an Act.
+- Section 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

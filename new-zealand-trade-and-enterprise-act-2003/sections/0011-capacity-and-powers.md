@@ -1,9 +1,7 @@
 # Section 11: Capacity and powers
 
-- **((1))** Except as provided in this Act or any other Act or rule of law, NZTE—
+*[repealed]*
 
-  - **((a))** has all the rights, powers, and privileges of a natural person of full age and capacity; and
+## History
 
-  - **((b))** has the statutory powers conferred by this Act or any other Act.
-
-- **((2))** NZTE may exercise its powers only for the purpose of performing its functions.
+- Section 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 51: NZTE not to borrow without consent of Minister of Finance
 
-Despite section 11, NZTE must not borrow or contract to borrow any money, or renew or amend the terms of any loan made to NZTE, without the prior written consent of the Minister of Finance.
+*[repealed]*
+
+## History
+
+- Section 51: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

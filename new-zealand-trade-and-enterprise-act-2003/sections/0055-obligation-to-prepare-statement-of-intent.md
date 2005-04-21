@@ -1,3 +1,7 @@
 # Section 55: Obligation to prepare statement of intent
 
-NZTE must prepare for each financial year a statement of intent that relates to at least that financial year and the 2 following financial years.
+*[repealed]*
+
+## History
+
+- Section 55: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

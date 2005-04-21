@@ -1,7 +1,7 @@
 # Section 43: Execution of documents
 
-NZTE may,—
+*[repealed]*
 
-- **((a))** in writing, authorise any 2 or more members or 1 or more attorneys appointed in accordance with section 45 to execute any deed, instrument, contract, or other document on its behalf; and
+## History
 
-- **((b))** at any time, revoke the authority in the same manner.
+- Section 43: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

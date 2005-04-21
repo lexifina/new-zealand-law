@@ -1,13 +1,7 @@
 # Section 39: Indemnity for members and employees for costs from civil and criminal proceedings
 
-NZTE may indemnify a member or employee for costs incurred in any civil or criminal proceedings against him or her if—
+*[repealed]*
 
-- **((a))** any of the following circumstances apply:
+## History
 
-  - **((i))** judgment is given in his or her favour; or
-
-  - **((ii))** he or she is acquitted; or
-
-  - **((iii))** the proceedings are discontinued; and
-
-- **((b))** the proceedings relate to an act or omission by him or her in the performance or intended performance of NZTE’s functions.
+- Section 39: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

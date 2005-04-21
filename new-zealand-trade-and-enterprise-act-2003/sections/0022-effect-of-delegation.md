@@ -1,7 +1,7 @@
 # Section 22: Effect of delegation
 
-Any person to whom any functions or powers are delegated under section 20—
+*[repealed]*
 
-- **((a))** may, unless the delegation provides otherwise, perform those functions or exercise those powers in the same manner, subject to the same restrictions, and with the same effect as if the person were the board; and
+## History
 
-- **((b))** may delegate the functions or powers only with the prior written consent of the board.
+- Section 22: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

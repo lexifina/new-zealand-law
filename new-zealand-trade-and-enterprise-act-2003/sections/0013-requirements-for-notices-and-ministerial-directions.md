@@ -1,7 +1,7 @@
 # Section 13: Requirements for notices and Ministerial directions
 
-The Minister must, as soon as practicable after prescribing a notice under section 9(1)﻿(e) or giving a Ministerial direction under section 12 (as the case may be),—
+*[repealed]*
 
-- **((a))** publish a copy of it in the *Gazette*; and
+## History
 
-- **((b))** present a copy of it to the House of Representatives.
+- Section 13: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

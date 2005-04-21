@@ -1,11 +1,7 @@
 # Section 42: Definitions for protections from liability
 
-In sections 37 to 41,—
+*[repealed]*
 
-**effect insurance** includes pay, whether directly or indirectly, the costs of insurance
+## History
 
-**employee** includes an employee of a former agency
-
-**indemnify** includes relieve or excuse from liability, whether before or after the liability arises
-
-**member** includes a member of the board of a former agency.
+- Section 42: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

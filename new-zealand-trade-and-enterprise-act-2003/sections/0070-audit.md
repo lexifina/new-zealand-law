@@ -1,5 +1,7 @@
 # Section 70: Audit
 
-- **((1))** NZTE must, within 90 days after the end of each financial year, submit to the Auditor-General for audit the statement of service performance and the annual financial statements required under section 66(1)﻿(a) to (c).
+*[repealed]*
 
-- **((2))** The Auditor-General must audit those documents, and provide an audit report on them to NZTE within 30 days after receiving them.
+## History
+
+- Section 70: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

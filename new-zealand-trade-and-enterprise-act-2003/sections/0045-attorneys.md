@@ -1,5 +1,7 @@
 # Section 45: Attorneys
 
-- **((1))** NZTE may, by an instrument in writing, appoint a person as its attorney either generally or in relation to a specified matter.
+*[repealed]*
 
-- **((2))** An act of the attorney in accordance with the instrument binds NZTE.
+## History
+
+- Section 45: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
