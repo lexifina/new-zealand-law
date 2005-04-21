@@ -10,15 +10,15 @@ In this Act, unless the context otherwise requires,—
 
 **document** means a document in any form; and includes—
 
-- **((a))** any writing on any material; and
+- **(a)** any writing on any material; and
 
-- **((b))** information recorded or stored by means of any recording device, computer, or other electronic device, or any other device, and material subsequently derived from information so recorded or stored; and
+- **(b)** information recorded or stored by means of any recording device, computer, or other electronic device, or any other device, and material subsequently derived from information so recorded or stored; and
 
-- **((c))** a book, manuscript, newspaper, periodical, pamphlet, magazine, sheet of letterpress, sheet of music, map, plan, chart, painting, picture, etching, print, table, graph, or drawing; and
+- **(c)** a book, manuscript, newspaper, periodical, pamphlet, magazine, sheet of letterpress, sheet of music, map, plan, chart, painting, picture, etching, print, table, graph, or drawing; and
 
-- **((d))** a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced; and
+- **(d)** a photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced; and
 
-- **((e))** a second or subsequent edition of any of the above
+- **(e)** a second or subsequent edition of any of the above
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and phototonic
 
@@ -32,4 +32,4 @@ In this Act, unless the context otherwise requires,—
 
 **National Library** means the department of State known as the National Library of New Zealand Te Puna Mātauranga o Aotearoa that is continued by section 6
 
-**year** means a year ending on 30 June.
+**year** means a year ending on 30 June.

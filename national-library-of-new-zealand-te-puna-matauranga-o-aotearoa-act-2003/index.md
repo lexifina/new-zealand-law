@@ -13,7 +13,7 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
-### Part 2: National Library of New Zealand Te Puna Mātauranga o Aotearoa including Alexander Turnbull Library
+### Part 2: National Library of New Zealand Te Puna Mātauranga o Aotearoa including Alexander Turnbull Library
 
 
 #### Subpart 1: National Library and National Librarian
@@ -73,7 +73,7 @@
 - [Section 40: Offence and penalty](sections/0040-offence-and-penalty.md)
 - [Section 41: Savings](sections/0041-savings.md)
 - [Section 42: Transitional provision](sections/0042-transitional-provision.md)
-- [Section 43: National Librarian’s other powers and rights not limited](sections/0043-national-librarians-other-powers-and-rights-not-limited.md)
+- [Section 43: National Librarian's other powers and rights not limited](sections/0043-national-librarian-s-other-powers-and-rights-not-limited.md)
 
 ### Part 5: Dissolution of Trustees of National Library and miscellaneous provisions
 
