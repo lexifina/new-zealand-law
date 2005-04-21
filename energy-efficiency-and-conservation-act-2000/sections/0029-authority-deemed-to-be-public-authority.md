@@ -1,5 +1,7 @@
 # Section 29: Authority deemed to be public authority
 
-- **((1))** The Authority is deemed to be a public authority for the purposes of the Inland Revenue Acts.
+*[repealed]*
 
-- **((2))** In this section, *Inland Revenue Acts* has the meaning given to it by section 3(1) of the Tax Administration Act 1994.
+## History
+
+- Section 29: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

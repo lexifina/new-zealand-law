@@ -1,3 +1,7 @@
 # Clause 16: Crown may provide services for Authority
 
-The Crown, acting through a Government department, may from time to time at the request of the Authority, execute any work or enter into any arrangements for the execution or provision by the Government department for the Authority of any work or service, or for the supply to the Authority of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+*[repealed]*
+
+## History
+
+- Schedule clause 16: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

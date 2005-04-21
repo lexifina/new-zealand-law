@@ -44,14 +44,14 @@
 - [Section 20: Energy Efficiency and Conservation Authority](sections/0020-energy-efficiency-and-conservation-authority.md)
 - [Section 21: Functions](sections/0021-functions.md)
 - [Section 22: Powers](sections/0022-powers.md)
-- [Section 23: Authority to comply with Government policy and Minister’s directions](sections/0023-authority-to-comply-with-government-policy-and-ministers-directions.md)
+- [Section 23: Authority to comply with Government policy and Minister's directions](sections/0023-authority-to-comply-with-government-policy-and-minister-s-directions.md) *(repealed)*
 - [Section 24: Membership of Authority](sections/0024-membership-of-authority.md)
 - [Section 25: Eligibility for appointment as member of Authority](sections/0025-eligibility-for-appointment-as-member-of-authority.md)
-- [Section 26: Resignation from office](sections/0026-resignation-from-office.md)
-- [Section 27: Appointment of chairperson and deputy chairperson](sections/0027-appointment-of-chairperson-and-deputy-chairperson.md)
-- [Section 28: Exercise of chairperson’s functions, powers, and duties by deputy chairperson](sections/0028-exercise-of-chairpersons-functions-powers-and-duties-by-deputy-chairpe.md)
-- [Section 29: Authority deemed to be public authority](sections/0029-authority-deemed-to-be-public-authority.md)
-- [Section 30: Annual report on performance](sections/0030-annual-report-on-performance.md)
+- [Section 26: Resignation from office](sections/0026-resignation-from-office.md) *(repealed)*
+- [Section 27: Appointment of chairperson and deputy chairperson](sections/0027-appointment-of-chairperson-and-deputy-chairperson.md) *(repealed)*
+- [Section 28: Exercise of chairperson's functions, powers, and duties by deputy chairperson](sections/0028-exercise-of-chairperson-s-functions-powers-and-duties-by-deputy-chairp.md) *(repealed)*
+- [Section 29: Authority deemed to be public authority](sections/0029-authority-deemed-to-be-public-authority.md) *(repealed)*
+- [Section 30: Annual report on performance](sections/0030-annual-report-on-performance.md) *(repealed)*
 - [Section 31: Further provisions applying to Authority](sections/0031-further-provisions-applying-to-authority.md)
 - [Section 32: Transfer of employees](sections/0032-transfer-of-employees.md)
 - [Section 33: Protection of terms and conditions of employment](sections/0033-protection-of-terms-and-conditions-of-employment.md)
@@ -67,9 +67,9 @@
 
 *Related amendments to other Acts*
 
-- [Section 40: Amendment to Ombudsmen Act 1975](sections/0040-amendment-to-ombudsmen-act-1975.md)
-- [Section 41: Amendment to Official Information Act 1982](sections/0041-amendment-to-official-information-act-1982.md)
-- [Section 42: Amendment to Public Finance Act 1989](sections/0042-amendment-to-public-finance-act-1989.md)
+- [Section 40: Amendment to Ombudsmen Act 1975](sections/0040-amendment-to-ombudsmen-act-1975.md) *(repealed)*
+- [Section 41: Amendment to Official Information Act 1982](sections/0041-amendment-to-official-information-act-1982.md) *(repealed)*
+- [Section 42: Amendment to Public Finance Act 1989](sections/0042-amendment-to-public-finance-act-1989.md) *(repealed)*
 
 ### Schedules
 

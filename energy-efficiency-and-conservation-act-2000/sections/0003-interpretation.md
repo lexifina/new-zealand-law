@@ -14,14 +14,14 @@ In this Act, unless the context otherwise requires,—
 
 **publicly notify** means publishing a notice—
 
-- **((a))** in 1 or more daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
+- **(a)** in 1 or more daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
 
-- **((b))** in the *Gazette;* and
+- **(b)** in the *Gazette*; and
 
-- **((c))** on the Internet in an electronic form that is publicly accessible;—
+- **(c)** on the Internet in an electronic form that is publicly accessible;—
 
-  and *public notification* has a corresponding meaning
+and **public notification** has a corresponding meaning
 
 **strategy** means a national energy efficiency and conservation strategy
 
-**transferred employee** means a person employed in the Ministry of Economic Development immediately before 1 July 2000 who is transferred to the Authority under section 32.
+**transferred employee** means a person employed in the Ministry of Economic Development immediately before 1 July 2000 who is transferred to the Authority under section 32.

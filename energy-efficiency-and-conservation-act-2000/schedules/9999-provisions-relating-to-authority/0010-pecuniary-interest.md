@@ -1,3 +1,7 @@
 # Clause 10: Pecuniary interest
 
-A member has a pecuniary interest if that pecuniary interest is one to which section 6 of the Local Authorities (Members’ Interests) Act 1968 would apply if he or she were a member of a local authority.
+*[repealed]*
+
+## History
+
+- Schedule clause 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

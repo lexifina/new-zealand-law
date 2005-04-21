@@ -1,5 +1,7 @@
 # Section 40: Amendment to Ombudsmen Act 1975
 
-The Ombudsmen Act 1975 is amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-Energy Efficiency and Conservation Authority.
+## History
+
+- Section 40: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

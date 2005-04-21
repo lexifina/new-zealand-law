@@ -1,3 +1,7 @@
 # Clause 33: Expenditure not otherwise authorised
 
-The Authority may, in any financial year, expend for lawful purposes not otherwise authorised by this Act or any other enactment, any sum or sums not amounting in the aggregate to more than $5,000.
+*[repealed]*
+
+## History
+
+- Schedule clause 33: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

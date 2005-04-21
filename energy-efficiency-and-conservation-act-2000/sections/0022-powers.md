@@ -1,25 +1,25 @@
 # Section 22: Powers
 
-- **((1))** Except as provided in this Act, the Authority has—
+- **(1)**
 
-  - **((a))** the rights, powers, and privileges of a natural person; and
+- **(2)** The Authority may—
 
-  - **((b))** the power to do any thing it is authorised to do by or under—
+  - **(a)**
 
-    - **((i))** this Act; or
+  - **(b)** make grants, awards, or loans of money; and
 
-    - **((ii))** any other enactment; or
+  - **(c)** enter into agreements for the administration of grants; and
 
-    - **((iii))** any rule of law.
+  - **(d)**
 
-- **((2))** Without limiting the generality of subsection (1), the Authority has the power—
+- **(3)** This section does not limit sections 16 and 17 of the Crown Entities Act 2004.
 
-  - **((a))** to receive money paid to the Authority by the Crown or by any other person or agency; and
+## History
 
-  - **((b))** to make grants, awards, or loans of money; and
-
-  - **((c))** to enter into agreements for the administration of grants; and
-
-  - **((d))** to acquire, hold, lease, dispose of, or occupy any land, buildings, or real or personal property as the Authority sees fit.
-
-- **((3))** The Authority may exercise its rights, powers, or privileges only for the purpose of performing its functions.
+- Section 22(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(d): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

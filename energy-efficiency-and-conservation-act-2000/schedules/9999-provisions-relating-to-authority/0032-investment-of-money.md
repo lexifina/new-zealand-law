@@ -1,7 +1,7 @@
 # Clause 32: Investment of money
 
-Subject to the terms of any trust or endowment, money held on behalf of the Authority and that is not immediately required for expenditure may be invested—
+*[repealed]*
 
-- **((a))** in accordance with section 25 of the Public Finance Act 1989; or
+## History
 
-- **((b))** in such other manner as the Authority, with the prior approval of the Minister, may determine.
+- Schedule clause 32: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,7 +1,7 @@
 # Clause 22: Appointment of employees
 
-- **((1))** The Authority may appoint such employees, including employees on secondment from other organisations, as it thinks necessary for the efficient performance of its functions.
+*[repealed]*
 
-- **((2))** Subject to the terms and conditions of employment, the Authority may at any time terminate or suspend the employment of any of the Authority’s employees.
+## History
 
-- **((3))** Before entering into negotiations for a collective employment contract under the Employment Contracts Act 1991, the Authority must consult with the State Services Commissioner about the conditions of employment to be included in the collective employment contract.
+- Schedule clause 22: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

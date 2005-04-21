@@ -1,3 +1,7 @@
 # Clause 31: Power to borrow
 
-The Authority may borrow money subject to the approval of the Minister of Finance.
+*[repealed]*
+
+## History
+
+- Schedule clause 31: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

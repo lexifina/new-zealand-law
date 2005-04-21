@@ -1,3 +1,7 @@
 # Clause 1: Remuneration and expenses of members
 
-The members of the Authority are to be paid, out of the funds of the Authority, such remuneration by way of fees, salary, or allowances, and such travelling allowances and travelling expenses, as are from time to time determined by the Minister.
+*[repealed]*
+
+## History
+
+- Schedule clause 1: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

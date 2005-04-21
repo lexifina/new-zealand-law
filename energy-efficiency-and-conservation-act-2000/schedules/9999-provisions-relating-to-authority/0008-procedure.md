@@ -1,3 +1,7 @@
 # Clause 8: Procedure
 
-Subject to this Act, the Authority may regulate its procedure in such manner as it thinks fit.
+*[repealed]*
+
+## History
+
+- Schedule clause 8: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

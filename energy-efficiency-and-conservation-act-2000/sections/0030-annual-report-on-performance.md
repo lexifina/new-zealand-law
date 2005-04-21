@@ -1,5 +1,7 @@
 # Section 30: Annual report on performance
 
-- **((1))** The Authority must, as soon as practicable after the end of each financial year, furnish to the Minister a report on its operations during that financial year.
+*[repealed]*
 
-- **((2))** The Minister must present a copy of the report to the House of Representatives under section 44A of the Public Finance Act 1989.
+## History
+
+- Section 30: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

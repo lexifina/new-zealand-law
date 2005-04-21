@@ -1,5 +1,7 @@
 # Section 41: Amendment to Official Information Act 1982
 
-The Official Information Act 1982 is amended by inserting in the First Schedule, in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-Energy Efficiency and Conservation Authority.
+## History
+
+- Section 41: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

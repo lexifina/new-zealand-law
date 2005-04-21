@@ -1,7 +1,7 @@
 # Clause 12: Disclosure to meeting
 
-After becoming required to disclose the nature of an interest under clause 9, the member—
+*[repealed]*
 
-- **((a))** must, at a meeting of the Authority at which any deliberation or decision relating to the matter occurs or is made, disclose to the members present that he or she has an interest in the matter; and
+## History
 
-- **((b))** may not take part in the deliberation or decision.
+- Schedule clause 12: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

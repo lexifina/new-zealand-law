@@ -1,9 +1,7 @@
 # Clause 9: Obligation to disclose pecuniary interest
 
-A member who, otherwise than as a member, has, directly or indirectly, a pecuniary interest in—
+*[repealed]*
 
-- **((a))** the Authority’s performance of a function or exercise of a power; or
+## History
 
-- **((b))** an arrangement, agreement, or contract, made or entered into, or proposed to be made or entered into, by the Authority,—
-
-  must, as soon as practicable after the relevant facts have come to the member’s notice, disclose the nature of the interest in accordance with clause 11.
+- Schedule clause 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

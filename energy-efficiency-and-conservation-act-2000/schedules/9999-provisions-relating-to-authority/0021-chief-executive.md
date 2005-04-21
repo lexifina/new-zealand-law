@@ -1,13 +1,14 @@
 # Clause 21: Chief executive
 
-- **((1))** The Authority must appoint a chief executive to be responsible for the efficient and effective administration of the affairs of the Authority.
+- **(1)** The Authority must appoint a chief executive to be responsible for the efficient and effective administration of the affairs of the Authority.
 
-- **((2))** The chief executive must not be a member of the Authority.
+- **(2)** The chief executive must not be a member of the Authority.
 
-- **((3))** The chief executive is to be appointed on such terms and conditions as are determined by the Authority.
+- **(3)** Section 117 of the Crown Entities Act 2004 applies to the appointment of a chief executive under this clause.
 
-- **((4))** The Authority must not determine any terms and conditions of employment for the chief executive without—
+- **(4)**
 
-  - **((a))** consulting the State Services Commissioner; and
+## History
 
-  - **((b))** having regard to all recommendations made by the State Services Commissioner about those terms and conditions within a reasonable time of being consulted.
+- Schedule clause 21(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule clause 21(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
