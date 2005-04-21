@@ -8,12 +8,12 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 
-### Part 1: Intercountry Adoption
+### Part 1: Intercountry adoption
 
 - [Section 4: Convention to have force of law](sections/0004-convention-to-have-force-of-law.md)
 - [Section 5: New Zealand Central Authority](sections/0005-new-zealand-central-authority.md)
 - [Section 6: Delegation of functions](sections/0006-delegation-of-functions.md)
-- [Section 7: Director-General must offer choice of report-writing service](sections/0007-director-general-must-offer-choice-of-report-writing-service.md)
+- [Section 7: Chief executive must offer choice of report-writing service](sections/0007-chief-executive-must-offer-choice-of-report-writing-service.md)
 - [Section 8: Authority for New Zealand accredited bodies to act overseas](sections/0008-authority-for-new-zealand-accredited-bodies-to-act-overseas.md)
 - [Section 9: Authority for overseas accredited bodies to act in New Zealand](sections/0009-authority-for-overseas-accredited-bodies-to-act-in-new-zealand.md)
 - [Section 10: Approval of placement](sections/0010-approval-of-placement.md)
@@ -22,7 +22,7 @@
 - [Section 13: Access to information](sections/0013-access-to-information.md)
 - [Section 14: Certificate of Secretary of Foreign Affairs and Trade](sections/0014-certificate-of-secretary-of-foreign-affairs-and-trade.md)
 
-### Part 2: New Zealand Accredited Bodies
+### Part 2: New Zealand accredited bodies
 
 - [Section 15: New Zealand accredited bodies](sections/0015-new-zealand-accredited-bodies.md)
 - [Section 16: Application for accreditation](sections/0016-application-for-accreditation.md)
@@ -34,7 +34,7 @@
 - [Section 22: Assessment of accredited bodies](sections/0022-assessment-of-accredited-bodies.md)
 - [Section 23: Change of principal officer to be notified](sections/0023-change-of-principal-officer-to-be-notified.md)
 
-### Part 3: Miscellaneous Provisions
+### Part 3: Miscellaneous provisions
 
 - [Section 24: Regulations](sections/0024-regulations.md)
 
@@ -49,7 +49,7 @@
 
 - [Section 29: Special provisions relating to parentage](sections/0029-special-provisions-relating-to-parentage.md)
 
-*Amendment to Births, Deaths, and Marriages Registration Act 1995*
+*Amendment to Births, Deaths, And Marriages Registration Act 1995*
 
 - [Section 30: Registration of overseas adoptions](sections/0030-registration-of-overseas-adoptions.md)
 
