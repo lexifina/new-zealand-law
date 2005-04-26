@@ -1,13 +1,7 @@
 # Section 24: Ability to delegate
 
-The board may delegate any of the powers or functions of the Commission or of the board, either generally or specifically, to any of the following persons by resolution and written notice to the person or persons:
+*[repealed]*
 
-- **((a))** any of its members:
+## History
 
-- **((b))** a committee appointed by resolution of the board that includes at least 1 member of the board:
-
-- **((c))** the chief executive:
-
-- **((d))** any employee or employees of the Commission:
-
-- **((e))** any other person or persons approved by the Minister.
+- Section 24: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

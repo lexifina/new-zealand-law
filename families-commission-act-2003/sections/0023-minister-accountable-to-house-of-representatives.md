@@ -1,3 +1,7 @@
 # Section 23: Minister accountable to House of Representatives
 
-The Minister is responsible, in accordance with this Act, to the House of Representatives for the exercise and performance of the powers and functions given to him or her in relation to the Commission.
+*[repealed]*
+
+## History
+
+- Section 23: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

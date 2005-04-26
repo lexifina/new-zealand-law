@@ -1,11 +1,7 @@
 # Section 41: Insurance for members and employees
 
-The Commission may effect insurance cover for a member or employee of the Commission in relation to—
+*[repealed]*
 
-- **((a))** liability and costs incurred in any civil proceedings against him or her if the proceedings relate to an act or omission by him or her in the performance or intended performance of the Commission’s functions; and
+## History
 
-- **((b))** costs incurred in any criminal proceedings against him or her if—
-
-  - **((i))** he or she is acquitted or the proceedings are discontinued; and
-
-  - **((ii))** the proceedings relate to an act or omission by him or her in the performance or intended performance of the Commission’s functions.
+- Section 41: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,5 +1,7 @@
 # Section 58: Power to request information in connection with review
 
-- **((1))** The Commission must supply to the Minister any information reasonably required by the Minister, and requested by the Minister, in connection with the exercise of his or her powers under section 57.
+*[repealed]*
 
-- **((2))** This section is subject to section 59, and does not limit section 45B of the Public Finance Act 1989.
+## History
+
+- Section 58: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

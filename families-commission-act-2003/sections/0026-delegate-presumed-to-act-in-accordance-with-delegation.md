@@ -1,3 +1,7 @@
 # Section 26: Delegate presumed to act in accordance with delegation
 
-A person who appears to act under a delegation under section 24 is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+*[repealed]*
+
+## History
+
+- Section 26: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

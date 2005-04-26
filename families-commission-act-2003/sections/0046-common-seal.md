@@ -1,5 +1,7 @@
 # Section 46: Common seal
 
-- **((1))** The Commission may have a common seal if the board adopts one.
+*[repealed]*
 
-- **((2))** The common seal of the Commission (if it has one) must be judicially noticed in all courts and for all purposes.
+## History
+
+- Section 46: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

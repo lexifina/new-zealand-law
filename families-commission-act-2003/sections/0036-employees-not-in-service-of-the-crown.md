@@ -1,3 +1,7 @@
 # Section 36: Employees not in service of the Crown
 
-No person is, just because of the person’s appointment as a member or employment by the Commission, to be treated as an employee of the Crown, or as an employee in any part of the State Services, for the purposes of the State Sector Act 1988.
+*[repealed]*
+
+## History
+
+- Section 36: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

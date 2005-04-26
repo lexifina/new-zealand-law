@@ -1,11 +1,7 @@
 # Section 27: Other matters relating to delegation
 
-A delegation under section 24—
+*[repealed]*
 
-- **((a))** is revocable at will, but the revocation does not take effect until it is communicated, in writing, to the delegate; and
+## History
 
-- **((b))** continues in force according to its terms until it is revoked, despite any change in the membership of the board; and
-
-- **((c))** does not prevent the exercise or performance of a power or function by the board; and
-
-- **((d))** does not affect the responsibility of the board for the actions of any person acting under delegation.
+- Section 27: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

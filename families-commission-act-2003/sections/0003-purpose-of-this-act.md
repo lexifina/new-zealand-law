@@ -2,16 +2,16 @@
 
 The purpose of this Act is to—
 
-- **((a))** establish the Commission—
+- **(a)** establish the Commission as a Crown entity for the purposes of section 7 of the Crown Entities Act 2004:
 
-  - **((i))** as a body corporate under this Act; and
+- **(b)** state the Commission's functions and powers:
 
-  - **((ii))** as a Crown entity for the purposes of the Public Finance Act 1989:
+- **(c)** require the Commission—
 
-- **((b))** state the Commission’s functions and powers:
+  - **(i)** to have regard to certain matters; and
 
-- **((c))** require the Commission—
+  - **(ii)** to comply with certain other obligations.
 
-  - **((i))** to have regard to certain matters; and
+## History
 
-  - **((ii))** to comply with certain other obligations.
+- Section 3(a): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 42: Saving of judicial protections from liability
 
-A Judge who is appointed as a member has the same immunities and limitations and other protections from liability when acting as a member as he or she would have as a Judge.
+*[repealed]*
+
+## History
+
+- Section 42: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

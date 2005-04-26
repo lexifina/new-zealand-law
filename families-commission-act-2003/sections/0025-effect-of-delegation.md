@@ -1,7 +1,7 @@
 # Section 25: Effect of delegation
 
-Any person to whom any powers or functions are delegated under section 24,—
+*[repealed]*
 
-- **((a))** may, unless the delegation provides otherwise, exercise or perform those powers or functions in the same manner, subject to the same restrictions, and with the same effect as if the person were the Commission or the board; and
+## History
 
-- **((b))** may delegate the powers or functions only with the prior written consent of the board.
+- Section 25: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

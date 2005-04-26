@@ -1,9 +1,7 @@
 # Section 15: Commission is body corporate
 
-The Commission—
+*[repealed]*
 
-- **((a))** is a body corporate; and
+## History
 
-- **((b))** is accordingly a legal entity separate from the board, Commissioners, and the Crown; and
-
-- **((c))** continues in existence until it is dissolved by an Act.
+- Section 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 35: Establishment of superannuation schemes
 
-The Commission may establish superannuation schemes in accordance with sections 84A to 84D of the State Sector Act 1988.
+*[repealed]*
+
+## History
+
+- Section 35: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

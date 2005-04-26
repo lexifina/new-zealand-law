@@ -1,7 +1,7 @@
 # Section 52: Restrictions on borrowing
 
-The Commission may do any of the following only with the prior written consent of the Minister of Finance:
+*[repealed]*
 
-- **((a))** borrow (or contract to borrow) any money:
+## History
 
-- **((b))** renew or amend the terms of any loan made to the Commission.
+- Section 52: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

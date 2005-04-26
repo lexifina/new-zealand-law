@@ -1,11 +1,7 @@
 # Section 44: Definitions for protections from liability
 
-In sections 38 to 43,—
+*[repealed]*
 
-**effect insurance** includes pay, whether directly or indirectly, the costs of insurance
+## History
 
-**employee** includes a person who was an employee at any time after the commencement of this Act but who is no longer an employee
-
-**indemnify** includes relieve or excuse from liability, whether before or after the liability arises
-
-**member** includes a person who was a member at any time after the commencement of this Act but who is no longer a member.
+- Section 44: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

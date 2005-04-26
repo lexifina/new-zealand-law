@@ -1,7 +1,7 @@
 # Section 37: Members and employees are officials
 
-Members and employees are officials for the purposes of the following sections of the Crimes Act 1961:
+*[repealed]*
 
-- **((a))** section 105 (which relates to corruption and bribery of officials):
+## History
 
-- **((b))** section 105A (which relates to corrupt use of official information).
+- Section 37: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
