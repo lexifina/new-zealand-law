@@ -1,0 +1,8 @@
+# Section 15: Registered proprietor bound to execute new instruments where originals destroyed
+
+- **(1)** Every proprietor whose estate or interest is subject to an encumbrance, lien, or interest acquired under or by virtue of an instrument that was destroyed, upon being requested so to do by the person who was on the said date the proprietor of such encumbrance, lien, or interest, or by the successor in title of such person, shall be bound, in the same manner as if he had contracted so to do, but without cost to himself, to execute an appropriate instrument having as nearly as possible the same effect, after registration, as the destroyed instrument had.
+
+- **(2)** No instrument so executed by any such person shall, unless therein expressed or necessarily implied to the contrary as regards the person executing the same, have any greater effect as against any person or any estate or interest than the destroyed instrument had, and no such instrument shall, unless therein expressed or necessarily implied to the contrary, operate so as to relieve any person, other than any party to it, from the obligation to perform any covenant that may have been expressed or implied in any destroyed instrument.
+
+- **(3)** Notwithstanding anything to the contrary in the principal Act, every new instrument executed and registered to replace a destroyed instrument shall have the same priority over any other instrument as the destroyed instrument had, notwithstanding that such new instrument may be registered subsequently to the registration of such other instrument.
+  Where a new instrument has such priority the Registrar shall add to the memorial of such new instrument a memorandum indicating the priority.
