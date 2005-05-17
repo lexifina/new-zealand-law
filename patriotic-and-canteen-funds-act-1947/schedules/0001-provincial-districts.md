@@ -1,6 +1,6 @@
-# FIRST SCHEDULE
+# Schedule 1: Provincial districts
 
-*Made under Section 11*
+*Made under s 11*
 
 | Northland | Wellington |
 | --- | --- |
@@ -8,5 +8,5 @@
 | Waikato | Nelson |
 | Bay of Plenty | Westland |
 | East Coast | Canterbury |
-| Hawke’s Bay | Otago |
-| Taranaki | Southland. |
+| Hawke's Bay | Otago |
+| Taranaki | Southland |

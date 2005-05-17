@@ -1,5 +1,7 @@
-# Section 27: Chairman and Deputy Chairman.
+# Section 27: Chairman and Deputy Chairman
 
-- **((1))** At the first meeting of the Board held after the commencement of this Act, and at the first meeting of the Board held after the first day of October in the year nineteen hundred and forty-eight, and in each succeeding financial year the Board shall appoint a Chairman and a Deputy Chairman.
+*[repealed]*
 
-- **((2))** Any person appointed as the Chairman or Deputy Chairman shall hold office, while he continues to be a member of the Board, until the appointment of his successor in accordance with this section, and may be reappointed.
+## History
+
+- Section 27: repealed, on 1 October 1987, by section 5(4) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).

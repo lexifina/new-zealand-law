@@ -1,0 +1,3 @@
+# Section 48: Saving existing functions of ex-servicemen's organisations
+
+Nothing contained in sections 46 and 47 shall operate in any way to limit the New Zealand Returned Services Association or any provincial Returned Services Association, or the New Zealand Homeservicemen's Association, or the Second New Zealand Expeditionary Force Association, or the Air Force Association, or the Ex-Royal Naval Men's Association, or the Merchant Service Guild in the powers, duties, and functions of those Associations or of that Guild or to render unlawful any appeal for funds or collection of money or goods by any such Association or Guild for any of its purposes or functions.

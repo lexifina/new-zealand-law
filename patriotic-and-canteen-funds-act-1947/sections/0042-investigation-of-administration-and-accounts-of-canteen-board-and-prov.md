@@ -1,8 +1,0 @@
-# Section 42: Investigation of administration and accounts of Canteen Board and Provincial Councils.
-
-- **((1))** The Minister may at any time cause an investigation of the administration and accounts of the Canteen Board, or of any Council, or of any Welfare Committee, or of any agent of the Board or Council appointed under section thirty-eight of this Act, or of the Canteen Fund, or of any Provincial Fund to be made by any person appointed by the Minister for that purpose.
-
-- **((2))** When any such investigation has been directed by the Minister it shall be the duty of all persons affected to afford to the person so appointed full information on all matters relating to the investigation, and to produce to him all such books, papers, accounts, and other documents as may be necessary for him to make the investigation; and every person who makes default in so doing, or who in any manner obstructs the investigation, or deceives, or attempts to deceive the person so appointed commits an offence against this Act.
-
-- **((3))** If, on considering the report of the investigation, the Minister is of the opinion that any person has been guilty of a breach of trust or negligence or other culpability, he may apply to a Stipendiary Magistrate for an order directing that the costs and expenses of the investigation, according to the scale for the time being in force for the audit of local authorities’ accounts under the Public Revenues Act, 1926, or any part of such costs and expenses, be paid by that person to the Minister, and any order made on any such application shall be enforceable as a judgment of the Magistrate’s Court.
-  Any such order may be made against two or more persons so as to impose a joint and several liability upon them.

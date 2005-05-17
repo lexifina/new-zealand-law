@@ -1,8 +1,7 @@
-# Section 26: Membership of the Board.
+# Section 26: Membership of the Board
 
-- **((1))** The Board shall consist of those persons for the time being appointed as members of the New Zealand Patriotic Fund Board to represent the discharged servicemen’s organizations specified in section four of this Act.
-  Those persons shall be members of the Canteen Fund Board without any further appointment.
+*[repealed]*
 
-- **((2))** Every member of the Canteen Fund Board shall hold office only while he is a member of the New Zealand Patriotic Fund Board as representing one of the said organizations.
+## History
 
-- **((3))** The first members of the Board shall come into office at the commencement of this Act or on the date of appointment as members of the New Zealand Patriotic Fund Board whichever is the later.
+- Section 26: repealed, on 1 October 1987, by section 5(4) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
