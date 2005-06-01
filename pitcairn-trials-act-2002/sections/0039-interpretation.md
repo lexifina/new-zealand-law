@@ -6,10 +6,10 @@ In this section and sections 40 to 45,—
 
 **Pitcairn Court bail order** includes an instrument (however described) by which a Pitcairn Court—
 
-- **((a))** grants bail to a Pitcairn accused; or
+- **(a)** grants bail to a Pitcairn accused; or
 
-- **((b))** admits a Pitcairn accused to bail; or
+- **(b)** admits a Pitcairn accused to bail; or
 
-- **((c))** releases a Pitcairn accused on bail; or
+- **(c)** releases a Pitcairn accused on bail; or
 
-- **((d))** orders the admission of a Pitcairn accused to bail.
+- **(d)** orders the admission of a Pitcairn accused to bail.

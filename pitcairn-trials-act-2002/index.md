@@ -23,8 +23,8 @@
 *Entry to and removal from New Zealand*
 
 - [Section 10: Limited purpose visas or limited purpose permits under Immigration Act 1987 for certain participants in trials](sections/0010-limited-purpose-visas-or-limited-purpose-permits-under-immigration-act.md)
-- [Section 11: Persons referred to in section 10(2)﻿(a)](sections/0011-persons-referred-to-in-section-10-2-a.md)
-- [Section 12: Purposes referred to in section 10(2)﻿(d)](sections/0012-purposes-referred-to-in-section-10-2-d.md)
+- [Section 11: Persons referred to in section 10(2)(a)](sections/0011-persons-referred-to-in-section-10-2-a.md)
+- [Section 12: Purposes referred to in section 10(2)(d)](sections/0012-purposes-referred-to-in-section-10-2-d.md)
 - [Section 13: Expiry or revocation of limited purpose permits may be effective immediately upon giving or service of notice](sections/0013-expiry-or-revocation-of-limited-purpose-permits-may-be-effective-immed.md)
 
 *Relationship with certain Acts*
@@ -48,11 +48,11 @@
 
 *Premises in New Zealand of Pitcairn Courts*
 
-- [Section 21: Pitcairn Court’s premises under control of Pitcairn Court](sections/0021-pitcairn-courts-premises-under-control-of-pitcairn-court.md)
-- [Section 22: Inviolability of Pitcairn Court’s premises and records](sections/0022-inviolability-of-pitcairn-courts-premises-and-records.md)
+- [Section 21: Pitcairn Court's premises under control of Pitcairn Court](sections/0021-pitcairn-court-s-premises-under-control-of-pitcairn-court.md)
+- [Section 22: Inviolability of Pitcairn Court's premises and records](sections/0022-inviolability-of-pitcairn-court-s-premises-and-records.md)
 - [Section 23: Assistance from New Zealand authorities](sections/0023-assistance-from-new-zealand-authorities.md)
 - [Section 24: Emergencies requiring prompt protective action](sections/0024-emergencies-requiring-prompt-protective-action.md)
-- [Section 25: New Zealand law generally applicable to Pitcairn Court’s premises](sections/0025-new-zealand-law-generally-applicable-to-pitcairn-courts-premises.md)
+- [Section 25: New Zealand law generally applicable to Pitcairn Court's premises](sections/0025-new-zealand-law-generally-applicable-to-pitcairn-court-s-premises.md)
 
 *Immunities and exemptions of Pitcairn Courts*
 
@@ -67,19 +67,19 @@
 
 *Transfer and detention of overseas Pitcairn accused*
 
-- [Section 31: Request for transfer of overseas Pitcairn accused to Pitcairn Court’s premises](sections/0031-request-for-transfer-of-overseas-pitcairn-accused-to-pitcairn-courts-p.md)
-- [Section 32: Procedure for transfer of overseas Pitcairn accused to Pitcairn Court’s premises](sections/0032-procedure-for-transfer-of-overseas-pitcairn-accused-to-pitcairn-courts.md)
+- [Section 31: Request for transfer of overseas Pitcairn accused to Pitcairn Court's premises](sections/0031-request-for-transfer-of-overseas-pitcairn-accused-to-pitcairn-court-s.md)
+- [Section 32: Procedure for transfer of overseas Pitcairn accused to Pitcairn Court's premises](sections/0032-procedure-for-transfer-of-overseas-pitcairn-accused-to-pitcairn-court.md)
 - [Section 33: Delay in bringing Pitcairn accused before Pitcairn Court](sections/0033-delay-in-bringing-pitcairn-accused-before-pitcairn-court.md)
 - [Section 34: Protection for overseas Pitcairn accused](sections/0034-protection-for-overseas-pitcairn-accused.md)
 
 *Surrender of Pitcairn accused in New Zealand*
 
 - [Section 35: Surrender of Pitcairn accused in New Zealand](sections/0035-surrender-of-pitcairn-accused-in-new-zealand.md)
-- [Section 36: Transfer to Pitcairn Court’s premises of Pitcairn accused who is to be surrendered by New Zealand](sections/0036-transfer-to-pitcairn-courts-premises-of-pitcairn-accused-who-is-to-be.md)
+- [Section 36: Transfer to Pitcairn Court's premises of Pitcairn accused who is to be surrendered by New Zealand](sections/0036-transfer-to-pitcairn-court-s-premises-of-pitcairn-accused-who-is-to-be.md)
 
-*Detention in Court’s premises and remand in custody in prison*
+*Detention in Court's premises and remand in custody in prison*
 
-- [Section 37: Detention in Pitcairn Court’s premises](sections/0037-detention-in-pitcairn-courts-premises.md)
+- [Section 37: Detention in Pitcairn Court's premises](sections/0037-detention-in-pitcairn-court-s-premises.md)
 - [Section 38: Remand in custody in prison of Pitcairn accused and Pitcairn offenders](sections/0038-remand-in-custody-in-prison-of-pitcairn-accused-and-pitcairn-offenders.md)
 
 *Pitcairn Court bail*
@@ -103,7 +103,7 @@
 - [Section 49: Request for transfer and detention of foreign prisoners](sections/0049-request-for-transfer-and-detention-of-foreign-prisoners.md)
 - [Section 50: Custody of foreign prisoner](sections/0050-custody-of-foreign-prisoner.md)
 - [Section 51: Protections for overseas Pitcairn witnesses](sections/0051-protections-for-overseas-pitcairn-witnesses.md)
-- [Section 52: Request for person in New Zealand to attend at Pitcairn Court’s premises and give evidence](sections/0052-request-for-person-in-new-zealand-to-attend-at-pitcairn-courts-premise.md)
+- [Section 52: Request for person in New Zealand to attend at Pitcairn Court's premises and give evidence](sections/0052-request-for-person-in-new-zealand-to-attend-at-pitcairn-court-s-premis.md)
 
 *Other assistance in relation to Pitcairn trial*
 
