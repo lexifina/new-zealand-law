@@ -1,18 +1,39 @@
-# Schedule 2: Consequential Amendments to Other Acts
+# Schedule 2: Consequential amendments to other Acts
 
-*Made under Section 8(1)*
+*Made under s 8(1)*
 
-| Enactment Amended | Amendment |
-| --- | --- |
-| 1956, No. 65—The Health Act 1956 (R.S. Vol. 31, p. 467) | By repealing paragraph (h) of section 22C (2), and substituting the following paragraph:“(h)Any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the Animal Products Act 1999:”. |
-| 1974, No. 66—The Local Government Act 1974 (R.S. Vol. 25, p. 1) | By omitting from section 684(1)﻿(12) the words the Meat Act 1981 and to any regulations in force in that Act, and substituting the words the Meat Act 1981 or the Animal Products Act 1999 and any regulations in force under those Acts. |
-| 1981, No. 45—The Food Act 1981 | By inserting, after section 8A, the following section:“8AARelationship between this Part and Animal Products Act 1999(1)The following persons are exempt from the requirements of the Food Hygiene Regulations 1974, and therefore from the application of this Part, in respect of any operations carried out under a risk, management programme registered under Part 2 of the Animal Products Act 1999:“(a)Primary processors of animal material, dual operator butchers, and other persons required by that Act to operate under a registered risk management programme:“(b)Secondary processors of animal products that are food who have elected, by registering a risk management programme as provided in section 32 of that Act, to be subject to the provisions of that Act rather than the Food Act regime:“(c)Subject to subsection (2), secondary processors of animal products that are food who have, in accordance with section 34 of the Animal Products Act 1999, registered a food safety programme as a risk management programme for the purpose of operating under the 2 programmes alternatively or intermittently.“(2)A person who is subject to any regulated control scheme under the Animal Products Act 1999 is also exempt from the requirements of the Food Hygiene Regulations 1974, and therefore from the application of this Part, in respect of any operations that are covered by the regulated control scheme, unless the regulated control scheme specifically states that such operations are not to be treated as exempt from the Food Act regime.“(3)The exemption from the requirements of this Part or of the Food Hygiene Regulations 1974 of secondary processors referred to in subsection (1)﻿(c) relates only to operations carried out under the registered risk management programme in accordance with the terms and conditions of its registration.“(4)Any food safety programme that is so registered as a risk management programme is to be subject to whichever audit or verification regime is specified for it under section 34(3) of the Animal Products Act 1999.“(5)The terms ‘primary processor’ and ‘secondary processor’ have the meanings given by section 4 of the Animal Products Act 1999.” |
-| 1983, No. 14—The Fisheries Act 1983 (R.S. Vol. 27, p. 137) | By adding to section 66(1)﻿(e) the following subparagraph:“(iv)The operators of risk management programmes registered under Part 2 of the Animal Products Act 1999, or persons subject to regulated control schemes under Part 3 of that Act.” |
-| By inserting in section 89(1)﻿(h), after the words Meat Act 1981, the words , or of risk management programmes registered under Part 2 of the Animal Products Act 1999 or relevant elements of regulated control schemes imposed under Part 3 of that Act,. |  |
-| 1993, No. 28—The Privacy Act 1993 | By adding to Part I of the Second Schedule the following item:“Animal Products Sections 18, 52, 73, Act 1999 and 112”. |
-| 1996, No. 88—The Fisheries Act 1996 | By inserting in section 89(2), after paragraph (h), the following paragraph:“(ha)Samples of fish, aquatic life, or seaweed under the authority of Part 7 of the Animal Products Act 1999 by an animal product officer or official assessor as defined in that Act, or by a person assisting such an officer or assessor; or”. |
-| 1997, No. 87—The Agricultural Compounds and Veterinary Medicines Act 1997 | By inserting in section 55(3), after the words Meat Act 1981,, the words the Animal Products Act 1999,. |
-| By omitting from section 79 the word or. |  |
-| By inserting in section 79, after the words New Organisms Act 1996, the words , or the Animal Products Act 1999. |  |
-| 1997, No. 105—The Meat Board Act 1997 | By omitting from section 2(1) the definitions of licensed export slaughterhouse and licensed premises, and substituting the following definitions:“‘Licensed export slaughterhouse’, or ‘export slaughterhouse’ means—“(a)A licensed export slaughterhouse within the meaning of the Meat Act 1981:“(b)The premises of any animal product business within the meaning of the Animal Products Act 1999 in which livestock are slaughtered to produce export product under a risk management programme registered under Part 2 of the Animal Products Act 1999 or a regulated control scheme made under Part 3 of that Act:“‘Licensed premises’ means—“(a)A licensed abattoir or licensed export slaughterhouse (within the meaning of the Meat Act 1981):“(b)The premises of any animal product business within the meaning of the Animal Products Act 1999 in which live-stock are slaughtered under a risk management programme registered under Part 2 of that Act or a regulated control scheme made under Part 3 of that Act:“‘Licensee’, in relation to premises of a kind referred to in paragraph (b) of the definition of ‘licensed premises’, means the operator of the animal product business concerned:”. |
-| 1997, No. 106—The Pork Industry Board Act 1997 | By omitting from section 2 the definition of licensed premises, and substituting the following definitions:“‘Licensed premises’ means—“(a)A licensed abattoir or licensed export slaughterhouse (within the meaning of the Meat Act 1981):“(b)The premises of any animal product business within the meaning of the Animal Products Act 1999 in which pigs are slaughtered under a risk management programme registered under Part 2 of the Animal Products Act 1999 or a regulated control scheme made under Part 3 of that Act:“‘Licensee’, in relation to premises of a kind referred to in paragraph (b) of the definition of licensed premises’, means the operator of the animal product business concerned:”. |
+### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Fisheries Act 1983 (1983 No 14) (RS Vol 27, p 137)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Fisheries Act 1996 (1996 No 88)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Food Act 1981 (1981 No 45)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Meat Board Act 1997 (1997 No 105)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Pork Industry Board Act 1997 (1997 No 106)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Privacy Act 1993 (1993 No 28)
+
+*Amendment(s) incorporated in the Act(s).*
