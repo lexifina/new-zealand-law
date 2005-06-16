@@ -1,0 +1,15 @@
+# Imprest Supply (First for 2005-06) Act 2005
+
+- Act 2005 No 76
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Expiry](sections/0003-expiry.md)
+- [Section 4: Purposes](sections/0004-purposes.md)
+- [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 6: Authority to incur expenses](sections/0006-authority-to-incur-expenses.md)
+- [Section 7: Authority to incur capital expenditure](sections/0007-authority-to-incur-capital-expenditure.md)
+- [Section 8: Appropriation required](sections/0008-appropriation-required.md)
+- [Section 9: Authority in advance of confirmation of net assets](sections/0009-authority-in-advance-of-confirmation-of-net-assets.md)
