@@ -1,0 +1,33 @@
+# Clause : What land is sensitive
+
+Land is *sensitive* under this Act if—
+
+- **((a))** the land is or includes land of a type listed in Table 1 and the area of that type of land exceeds the corresponding area threshold (either alone or together with any associated land of that type), if any; or
+
+- **((b))** the land (*land A*) adjoins land of a type listed in Table 2 and the area of land A exceeds the corresponding area threshold (either alone or together with any associated land), if any.
+
+| *Table 1* |  |
+| --- | --- |
+| *Land is sensitive if it is or includes this type of land* | *...and that type exceeds this area threshold (if any)* |
+| non-urban land | 5 hectares |
+| land on islands specified in Part 2 of this schedule | 0.4 hectares |
+| land on other islands (other than North or South Island, but including the islands adjacent to the North or South Island) | — |
+| foreshore or seabed | — |
+| bed of a lake | 0.4 hectares |
+| land held for conservation purposes under the Conservation Act 1987 | 0.4 hectares |
+| land that a district plan or proposed district plan under the Resource Management Act 1991 provides is to be used as a reserve, as a public park, for recreation purposes, or as open space | 0.4 hectares |
+| land subject to a heritage order, or a requirement for a heritage order, under the Resource Management Act 1991 or by the Historic Places Trust under the Historic Places Act 1993 | 0.4 hectares |
+| a historic place, historic area, wahi tapu, or wahi tapu area that is registered or for which there is an application or proposal for registration under the Historic Places Act 1993 | 0.4 hectares |
+
+| *Table 2* |  |
+| --- | --- |
+| *Land A is sensitive if it adjoins land of this type* | *.. and land A exceeds this area threshold (if any)* |
+| foreshore | 0.2 hectares |
+| bed of a lake | 0.4 hectares |
+| land held for conservation purposes under the Conservation Act 1987 (if that conservation land exceeds 0.4 hectares in area) | 0.4 hectares |
+| any scientific, scenic, historic, or nature reserve under the Reserves Act 1977 that is administered by the Department of Conservation and that exceeds 0.4 hectares in area | 0.4 hectares |
+| any regional park created under the Local Government Act 1974 | 0.4 hectares |
+| land that is listed, or in a class listed, as a reserve, a public park, or other sensitive area by the regulator under section 37 | 0.4 hectares |
+| land that adjoins the sea or a lake and exceeds 0.4 hectares and is 1 of the following types of land:an esplanade reserve or esplanade strip (within the meaning of section 2(1) of the Resource Management Act 1991); ora recreation reserve under the Reserves Act 1977; ora road (as defined in section 315(1) of the Local Government Act 1974); ora Maori reservation to which section 340 of Te Ture Whenua Maori Act 1993 applies | 0.4 hectares |
+| land over 0.4 hectares that is subject to a heritage order, or a requirement for a heritage order, under the Resource Management Act 1991 or by the Historic Places Trust under the Historic Places Act 1993 | 0.4 hectares |
+| land over 0.4 hectares that includes a historic place, historic area, wahi tapu, or wahi tapu area that is registered or for which there is an application or proposal for registration under the Historic Places Act 1993 | 0.4 hectares |
