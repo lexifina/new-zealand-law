@@ -29,7 +29,7 @@
 - [Section 20: Cost of timber](sections/0020-cost-of-timber.md)
 - [Section 21: Heading to subpart DQ](sections/0021-heading-to-subpart-dq.md)
 - [Section 22: New section DQ 4 added](sections/0022-new-section-dq-4-added.md)
-- [Section 23: Enhancements to land unamortised at end of 2004–05 year](sections/0023-enhancements-to-land-unamortised-at-end-of-200405-year.md)
+- [Section 23: Enhancements to land unamortised at end of 2004-05 year](sections/0023-enhancements-to-land-unamortised-at-end-of-2004-05-year.md)
 - [Section 24: Section EC 4 repealed](sections/0024-section-ec-4-repealed.md)
 - [Section 25: Depreciation methods](sections/0025-depreciation-methods.md)
 - [Section 26: Calculation rule: income year in which item disposed of](sections/0026-calculation-rule-income-year-in-which-item-disposed-of.md)
@@ -114,7 +114,7 @@
 - [Section 102: Apportionment of interest deductions](sections/0102-apportionment-of-interest-deductions.md)
 - [Section 103: New sections FG 8B to FG 8J inserted](sections/0103-new-sections-fg-8b-to-fg-8j-inserted.md)
 - [Section 104: Circumstances in which group excess interest allocation required](sections/0104-circumstances-in-which-group-excess-interest-allocation-required.md)
-- [Section 105: Imputation—arrangement to obtain tax advantage](sections/0105-imputationarrangement-to-obtain-tax-advantage.md)
+- [Section 105: Imputation-arrangement to obtain tax advantage](sections/0105-imputation-arrangement-to-obtain-tax-advantage.md)
 - [Section 106: Resident withholding tax deductions to be credited against income tax assessed](sections/0106-resident-withholding-tax-deductions-to-be-credited-against-income-tax.md)
 - [Section 107: Section MB 6 replaced](sections/0107-section-mb-6-replaced.md)
 - [Section 108: Credits arising to imputation credit account](sections/0108-credits-arising-to-imputation-credit-account.md)
@@ -195,4 +195,3 @@
 ### Schedules
 
 - [Schedule : New schedule 6B inserted in Income Tax Act 2004](schedules/9999-new-schedule-6b-inserted-in-income-tax-act-2004.md)
-- [Schedule 6B: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant](schedules/0006b-expenditure-in-avoiding-remedying-or-mitigating-detrimental-effects-of/index.md)

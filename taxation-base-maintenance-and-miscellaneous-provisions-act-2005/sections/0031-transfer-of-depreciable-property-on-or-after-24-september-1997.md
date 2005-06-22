@@ -2,6 +2,6 @@
 
 After section EE 34(5), the following is inserted:
 
-### “Link with subpart FI
+### Link with subpart FI
 
-- **(“(6))** If a disposal of property to which subpart FI applies is at market value, this section does not apply to the bequest of property.”
+- **(6)** If a disposal of property to which subpart FI applies is at market value, this section does not apply to the bequest of property.

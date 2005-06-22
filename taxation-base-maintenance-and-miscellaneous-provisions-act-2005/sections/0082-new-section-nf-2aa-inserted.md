@@ -2,34 +2,34 @@
 
 After section NF 2, the following is inserted:
 
-## “NF 2AA: Election to be RWT proxy
+## NF 2AA: Election to be RWT proxy
 
-- **(“(1))** A person is an *RWT proxy* for a payer of resident withholding income and a payment that is or includes the resident withholding income if—
+- **(1)** A person is an **RWT proxy** for a payer of resident withholding income and a payment that is or includes the resident withholding income if—
 
-  - **(“(a))** the person gives to the Commissioner a notice of election under subsection (2); and
+  - **(a)** the person gives to the Commissioner a notice of election under subsection (2); and
 
-  - **(“(b))** the payer is a unit trust who is a non-resident; and
+  - **(b)** the payer is a unit trust who is a non-resident; and
 
-  - **(“(c))** the recipient is a natural person or a trustee of a qualifying trust; and
+  - **(c)** the recipient is a natural person or a trustee of a qualifying trust; and
 
-  - **(“(d))** the recipient has requested the person to act as an RWT proxy in relation to the payer and the resident withholding income; and
+  - **(d)** the recipient has requested the person to act as an RWT proxy in relation to the payer and the resident withholding income; and
 
-  - **(“(db))** the person has agreed to act as an RWT proxy in relation to the recipient; and
+  - **(db)** the person has agreed to act as an RWT proxy in relation to the recipient; and
 
-  - **(“(e))** the resident withholding income is a dividend; and
+  - **(e)** the resident withholding income is a dividend; and
 
-  - **(“(f))** the payment is made while the election in the notice is effective.
+  - **(f)** the payment is made while the election in the notice is effective.
 
-- **(“(2))** A notice of election must be in writing and contain—
+- **(2)** A notice of election must be in writing and contain—
 
-  - **(“(a))** an election by the person to be an RWT proxy for dividends distributed by the payer; and
+  - **(a)** an election by the person to be an RWT proxy for dividends distributed by the payer; and
 
-  - **(“(b))** the name and postal address of the payer; and
+  - **(b)** the name and postal address of the payer; and
 
-  - **(“(c))** the date from which the election is effective.
+  - **(c)** the date from which the election is effective.
 
-- **(“(3))** An election by a person to be an RWT proxy is effective from the date nominated in the notice of election until the later of the following:
+- **(3)** An election by a person to be an RWT proxy is effective from the date nominated in the notice of election until the later of the following:
 
-  - **(“(a))** the date nominated in a written notice of cancellation of the election that the Commissioner receives from the person:
+  - **(a)** the date nominated in a written notice of cancellation of the election that the Commissioner receives from the person:
 
-  - **(“(b))** the date on which the Commissioner receives from the person a written notice of cancellation of the election.”
+  - **(b)** the date on which the Commissioner receives from the person a written notice of cancellation of the election.

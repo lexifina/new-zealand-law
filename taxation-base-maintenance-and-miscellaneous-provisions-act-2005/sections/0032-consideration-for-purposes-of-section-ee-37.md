@@ -2,6 +2,6 @@
 
 After section EE 38(2), the following is inserted:
 
-### “Link with subpart FI
+### Link with subpart FI
 
-- **(“(2B))** Subsection (2) does not apply to a disposal of property to which any of sections FI 4 and FI 5 applies.”
+- **(2B)** Subsection (2) does not apply to a disposal of property to which any of sections FI 4 and FI 5 applies.
