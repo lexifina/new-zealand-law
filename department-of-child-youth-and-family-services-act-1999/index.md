@@ -7,14 +7,14 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Maori name of Department of Child, Youth and Family Services](sections/0002-maori-name-of-department-of-child-youth-and-family-services.md)
 
-### Part 1: Preliminary Provisions and Transfer of Employees
+### Part 1: Preliminary provisions and transfer of employees
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Application of employment contracts](sections/0004-application-of-employment-contracts.md)
 - [Section 5: Employment to be continuous](sections/0005-employment-to-be-continuous.md)
 - [Section 6: Transfer not sufficient to entitle employee to redundancy or severance payment](sections/0006-transfer-not-sufficient-to-entitle-employee-to-redundancy-or-severance.md)
 
-### Part 2: Transfer of Obligations and Functions, and Other Matters
+### Part 2: Transfer of obligations and functions, and other matters
 
 - [Section 7: Transfers of contracts or leases not to give rise to claims](sections/0007-transfers-of-contracts-or-leases-not-to-give-rise-to-claims.md)
 - [Section 8: Continuation of existing proceedings](sections/0008-continuation-of-existing-proceedings.md)
@@ -27,4 +27,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Amended](schedules/9999-enactments-amended/index.md)
+- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)
