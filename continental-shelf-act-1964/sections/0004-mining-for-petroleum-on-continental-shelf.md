@@ -1,13 +1,21 @@
 # Section 4: Mining for petroleum on continental shelf
 
-- **((1))** Subject to the provisions of subsection (2) of this section, the provisions of the Petroleum Act 1937 (except section 3) and of any regulations made under that Act, as far as they are applicable and with any necessary modifications, shall apply with respect to petroleum (as defined in that Act) in the seabed and subsoil of the continental shelf, as if—
+- **(1)** Subject to the provisions of subsection (2), the provisions of the Crown Minerals Act 1991 (except section 10) and of any regulations made under that Act, as far as they are applicable and with any necessary modifications, shall apply with respect to petroleum (as defined in that Act) in the seabed and subsoil of the continental shelf, as if—
 
-  - **((a))** Every reference in that Act or those regulations to land included a reference to the seabed (including, where necessary, the subsoil) of the continental shelf; and
+  - **(a)** every reference in that Act or those regulations to land included a reference to the seabed (including, where necessary, the subsoil) of the continental shelf; and
 
-  - **((b))** Every reference in that Act or in those regulations to New Zealand included a reference to the continental shelf; and
+  - **(b)** every reference in that Act or in those regulations to New Zealand included a reference to the continental shelf; and
 
-  - **((c))** The Minister of Marine were the appropriate Minister for the purposes of section 20; and
+  - **(c)** the Minister of Transport were the appropriate Minister for the purposes of section 2(2) of that Act; and
 
-  - **((d))** The references in subsection (6) of section 33 and in section 34 of that Act to a district were references to the district in New Zealand nearest to the petroleum works or mining operations concerned.
+  - **(d)**
 
-- **((2))** The Governor-General may from time to time, by Order in Council, modify or exclude any of the provisions of the Petroleum Act 1937 to such extent as may be necessary for the purpose of giving full effect to the provisions of this section.
+- **(2)** The Governor-General may from time to time, by Order in Council, modify or exclude any of the provisions of the Crown Minerals Act 1991 to such extent as may be necessary for the purpose of giving full effect to the provisions of this section.
+
+## History
+
+- Section 4(1): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 4(1)(c): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 4(1)(c): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 4(1)(d): repealed, on 1 October 1975, by section 9 of the Petroleum Amendment Act 1975 (1975 No 43).
+- Section 4(2): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
