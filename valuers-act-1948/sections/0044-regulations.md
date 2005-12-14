@@ -1,25 +1,34 @@
-# Section 44: Regulations.
+# Section 44: Regulations
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+- **(1)** The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
 
-- **((2))** Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:—
+- **(2)** Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:
 
-  - **((a))** Prescribing the form of and the method of keeping the Register of Valuers, and providing for the issue of annual practising certificates:
+  - **(a)** prescribing the form of and the method of keeping the Register of Valuers, and providing for the issue of annual practising certificates:
 
-  - **((b))** Prescribing the forms of applications, certificates, and other documents required under this Act:
+  - **(b)** prescribing the forms of applications, certificates, and other documents required under this Act:
 
-  - **((c))** Prescribing the fees payable in respect of examinations and of registration under this Act and in respect of the restoration of names after their removal from the register and in respect of any other alteration of or addition to the register; and also prescribing fees for the issue of certificates of registration, annual practising certificates, and other certificates, and for copies of certificates, and for inspections of the register:
+  - **(c)** prescribing the fees payable in respect of examinations and of registration under this Act and in respect of the restoration of names after their removal from the register and in respect of any other alteration of or addition to the register; and also prescribing fees for the issue of certificates of registration, annual practising certificates, and other certificates, and for copies of certificates, and for inspections of the register:
 
-  - **((d))** Prescribing the subject-matter of examinations to be conducted by or on behalf of the Board, the standards required to be attained by successful candidates, and the times when examinations will be held:
+  - **(ca)** prescribing the annual registration fee payable under section 36A, including different fees for different classes of registered valuer; and exempting any class or classes of registered valuer from liability to pay any such fee:
 
-  - **((e))** Regulating the procedure of the Board:
+  - **(d)** prescribing the subject matter of examinations to be conducted by or on behalf of the Board, the standards required to be attained by successful candidates, and the times when examinations will be held:
 
-  - **((f))** Providing such other matters as may be necessary for the efficient discharge by the Board of its duties and functions under this Act:
+  - **(e)** regulating the procedure of the Board:
 
-  - **((g))** Providing for the appointment of assessors and regulating the conduct of appeals under section thirty-four of this Act:
+  - **(f)** providing such other matters as may be necessary for the efficient discharge by the Board of its duties and functions under this Act:
 
-  - **((h))** Providing for the taxation or review by the Council or a committee thereof or by a Magistrate of charges made by valuers for work as such:
+  - **(g)** providing for the appointment of assessors and regulating the conduct of appeals under section 34:
 
-  - **((i))** Prescribing fines, not exceeding fifty pounds, for the breach of any regulation made under this section.
+  - **(h)** providing for the taxation or review by the Council or a committee thereof or by a District Court Judge of charges made by valuers for work as such:
 
-- **((3))** All regulations made under this section shall be laid before both Houses of Parliament within twenty-eight days after the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the commencement of the next ensuing session.
+  - **(i)** prescribing fines, not exceeding $500, for the breach of any regulation made under this section.
+
+- **(3)**
+
+## History
+
+- Section 44(2)(ca): inserted, on 8 August 1991, by section 5 of the Valuers Amendment Act 1991 (1991 No 88).
+- Section 44(2)(h): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 44(2)(i): amended, on 23 December 1977, by section 3(c) of the Valuers Amendment Act 1977 (1977 No 181).
+- Section 44(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

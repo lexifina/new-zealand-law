@@ -1,7 +1,7 @@
-# Section 20: Valuers to be classified as rural valuers or urban valuers.
+# Section 20: Valuers to be classified as rural valuers or urban valuers
 
-- **((1))** Every person entitled to be registered as a valuer under this Act whom the Board considers competent to value farm land only shall be registered as a rural valuer.
+*[repealed]*
 
-- **((2))** Every person so entitled whom the Board considers competent to value only land other than farm land shall be registered as an urban valuer.
+## History
 
-- **((3))** Every person so entitled whom the Board considers competent to value both farm land and other land shall be entitled to be registered as both a rural valuer and an urban valuer.
+- Section 20: repealed, on 13 December 1968, by section 2(1)(c) of the Valuers Amendment Act 1968 (1968 No 115).
