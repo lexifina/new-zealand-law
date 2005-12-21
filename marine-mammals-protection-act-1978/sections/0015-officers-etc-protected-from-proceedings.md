@@ -1,3 +1,3 @@
-# Section 15: Officers, etc., protected from proceedings
+# Section 15: Officers, etc, protected from proceedings
 
-No action or proceedings shall be brought against the Crown, or any Officer, or any person acting under the instructions of an Officer, in respect of any thing done or undertaken for the purpose of carrying out the provisions of this Act or any regulations made under it where the Crown or those persons have acted in good faith and with reasonable care.
+No action or proceedings shall be brought against the Crown, or any officer, or any person acting under the instructions of an officer, in respect of any thing done or undertaken for the purpose of carrying out the provisions of this Act or any regulations made under it where the Crown or those persons have acted in good faith and with reasonable care.
