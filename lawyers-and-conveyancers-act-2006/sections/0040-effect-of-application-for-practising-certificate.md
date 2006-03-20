@@ -1,0 +1,3 @@
+# Section 40: Effect of application for practising certificate
+
+If a person who holds a practising certificate applies for a practising certificate for a further period and pays the prescribed fees and levies, and is otherwise entitled under this Act to the issue of the practising certificate applied for, that person is, until the certificate applied for is received by that person, or that person receives written notice that his or her application for a practising certificate has been refused, whichever first occurs, to be treated, for the purposes of this Act, as if that person were the holder of the practising certificate applied for.

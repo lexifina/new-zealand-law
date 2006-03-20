@@ -1,0 +1,27 @@
+# Clause 7: Personnel policy
+
+- **((1))** The Council must operate a personnel policy that complies with the principle of being a good employer.
+
+- **((2))** For the purposes of this clause, a *good employer* is an employer that operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+
+  - **((a))** good and safe working conditions; and
+
+  - **((b))** an equal employment opportunities programme; and
+
+  - **((c))** the impartial selection of suitably qualified people for appointment; and
+
+  - **((d))** recognition of—
+
+    - **((i))** the aims and aspirations of Māori; and
+
+    - **((ii))** the employment requirements of Māori; and
+
+    - **((iii))** the need for involvement of Māori as employees of the employer operating the policy; and
+
+  - **((e))** opportunities for the enhancement of the abilities of individual employees; and
+
+  - **((f))** recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
+
+  - **((g))** recognition of the employment requirements of women; and
+
+  - **((h))** recognition of the employment requirements of people with disabilities.
