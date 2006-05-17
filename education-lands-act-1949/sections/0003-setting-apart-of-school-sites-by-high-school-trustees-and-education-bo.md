@@ -1,3 +1,7 @@
-# Section 3: Setting apart of school sites by high school Trustees and Education Boards.
+# Section 3: Setting apart of school sites by high school trustees and Education Boards
 
-The Trustees of any high school and, with the consent of the Minister, every Education Board may from time to time, by resolution gazetted, set apart as a site for a public school any part of the high school reserves or land vested in the Trustees or in the Education Board, as the case may be.
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 17 May 2006, by section 61(2) of the Education Amendment Act 2006 (2006 No 19).
