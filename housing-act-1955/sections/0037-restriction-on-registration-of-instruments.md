@@ -1,0 +1,15 @@
+# Section 37: Restriction on registration of instruments
+
+No District Land Registrar shall register any instrument that purports to transfer, lease, or in any other way dispose in whole or in part of the purchaser's interest in any agreement registered under section 18 or under the provisions of any corresponding former enactment, unless—
+
+- **(a)** the instrument is in favour of the Crown or the Corporation, or the Crown or the Corporation is a party to the instrument; or
+
+- **(b)** the instrument is an application to register the settlement of the land as a joint family home under the Joint Family Homes Act 1964; or
+
+- **(c)** the instrument is a disposition by way of mortgage; or
+
+- **(d)** the consent of the Corporation is endorsed on the instrument.
+
+## History
+
+- Section 37: replaced, on 8 December 1971, by section 3(1) of the Housing Amendment Act 1971 (1971 No 101).

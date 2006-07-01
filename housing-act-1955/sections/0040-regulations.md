@@ -1,23 +1,25 @@
-# Section 40: Regulations.
+# Section 40: Regulations
 
-### 1919, No. 32, s. 34
+- **(1)** The Governor-General may from time to time, by Order in Council, make all such regulations as in his opinion may be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make all such regulations as in his opinion may be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+- **(2)** Without limiting the general power hereinbefore conferred, regulations may be made under this section for all or any of the following purposes:
 
-- **((2))** Without limiting the general power hereinbefore conferred, regulations may be made under this section for all or any of the following purposes:
+  - **(a)** prescribing the terms and conditions of agreements for sale of State housing land, including conditions for the rescission of any such agreement:
 
-  - **((a))** Prescribing the terms and conditions of agreements for sale of State housing land, including conditions for the rescission of any such agreement:
+  - **(b)** prescribing the conditions subject to which State housing land or buildings thereon may be let or leased:
 
-  - **((b))** Prescribing the conditions subject to which State housing land or buildings thereon may be let or leased:
+  - **(c)** prescribing fees payable on applications for land or buildings under Part 1:
 
-  - **((c))** Prescribing fees payable on applications for land or buildings under Part I of this Act:
+  - **(d)** prescribing or regulating the mode of registration of instruments under section 18:
 
-  - **((d))** Prescribing or regulating the mode of registration of instruments under section eighteen of this Act:
+  - **(e)** empowering the Crown to acquire or construct dwellings for the employees of any Pest Destruction Board constituted under the Agricultural Pest Destruction Act 1967; and prescribing the terms upon which the Crown may sell or lease the dwellings to Pest Destruction Boards, and the terms upon which the provisions of section 17 of the Public Works Amendment Act 1948 may be applied in respect of any such dwelling, and in what circumstances that dwelling may not become a fixture or pass with the land but remain the property of the owner thereof:
 
-### 1955, No. 28 1948, No. 39
+  - **(f)** generally for giving effect to the provisions of this Act.
 
-  - **((e))** Empowering the Crown to acquire or construct dwellings for the employees of any Rabbit Board constituted under the Rabbits Act 1955; and prescribing the terms upon which the Crown may sell or lease the dwellings to Rabbit Boards, and the terms upon which the provisions of section seventeen of the Public Works Amendment Act 1948 may be applied in respect of any such dwelling, and in what circumstances that dwelling may not become a fixture or pass with the land but remain the property of the owner thereof:
+- **(3)**
 
-  - **((f))** Generally for giving effect to the provisions of this Act.
+## History
 
-- **((3))** All regulations made under this section shall be laid before Parliament within twenty-eight days after the date of the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the date of the commencement of the next ensuing session.
+- Section 40(2)(e): amended, on 1 April 1968, pursuant to section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(2)(e): amended, on 1 April 1968, pursuant to section 126(6) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

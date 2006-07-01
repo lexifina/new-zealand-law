@@ -1,5 +1,5 @@
 # Housing Act 1955: long title
 
-An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the General Assembly relating to State housing.
+An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the Parliament of New Zealand relating to State housing
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+> Title: amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).

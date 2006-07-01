@@ -1,105 +1,69 @@
-# SECOND SCHEDULE: Enactments Repealed
+# Schedule 2: Enactments repealed
 
-*Made under Section 42(1)*
+*Made under s 42(1)*
 
-1919, No. 32—
+### Finance Act 1937 (1937 No 17)
 
-The Housing Act 1919.
-(Reprint of Statutes, Vol.
-III, p. 798.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1920, No. 49—
+### Finance Act (No 3) 1943 (1943 No 15)
 
-The Housing Amendment Act 1920.
-(Reprint of Statutes, Vol.
-III, p. 814;
-Vol.
-IV, p. 1046.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1921–22, No. 60—
+### Finance Act (No 2) 1946 (1946 No 41)
 
-The Housing Amendment Act 1921–22.
-(Reprint of Statutes, Vol.
-III, p. 818;
-Vol.
-IV, p. 1048.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1925, No. 7—
+### Finance Act 1948 (1948 No 35)
 
-The Housing Amendment Act 1925.
-(Reprint of Statutes, Vol.
-III, p. 820.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1936, No. 12—
+### Finance Act 1950 (1950 No 93)
 
-The State Advances Corporation Act 1936:
-Part IV.
+*Amendment(s) incorporated in the Act(s)*.
 
-1936, No. 58—
+### Finance Act (No 2) 1953 (1953 No 115)
 
-The Statutes Amendment Act 1936:
-Section 32.
+*Amendment(s) incorporated in the Act(s)*.
 
-1937, No. 17—
+### Harbours Amendment Act 1952 (1952 No 78)
 
-The Finance Act 1937:
-So much of the First Schedule as relates to the Housing Act 1919.
+*Amendment(s) incorporated in the Act(s)*.
 
-1937, No. 20—
+### Housing Act 1919 (1919 No 32)
 
-The State Advances Corporation Amendment Act 1937:
-Sections 4 to 7 and the Schedule.
+### Housing Amendment Act 1920 (1920 No 49)
 
-1940, No. 14—
+### Housing Amendment Act 1921–22 (1921–22 No 60)
 
-The Housing Amendment Act 1940.
+### Housing Amendment Act 1925 (1925 No 7)
 
-1943, No. 15—
+### Housing Amendment Act 1940 (1940 No 14)
 
-The Finance Act (No. 3) 1943:
-Section 14(3).
+### Land Amendment Act 1954 (1954 No 37)
 
-1946, No. 41—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Finance Act (No. 2) 1946:
-Sections 11 and 33.
+### New Zealand Loans Act 1953 (1953 No 74)
 
-1947, No. 60—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Statutes Amendment Act 1947:
-Section 23.
+### Stamp Duties Amendment Act 1953 (1953 No 54)
 
-1948, No. 35—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Finance Act 1948:
-So much of the Schedule as relates to the State Advances Corporation Act 1936.
+### State Advances Corporation Act 1936 (1936 No 12)
 
-1950, No. 93—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Finance Act 1950:
-Part II.
+### State Advances Corporation Amendment Act 1937 (1937 No 20)
 
-1952, No. 78—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Harbours Amendment Act 1952:
-Section 11(3).
+### Statutes Amendment Act 1936 (1936 No 58)
 
-1953, No. 54—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Stamp Duties Amendment Act 1953:
-So much of the Schedule as relates to the Housing Act 1919.
+### Statutes Amendment Act 1947 (1947 No 60)
 
-1953, No. 74—
-
-The New Zealand Loans Act 1953:
-So much of the Schedule as relates to the Housing Act 1919 and the State Advances Corporation Act 1936.
-
-1953, No. 115—
-
-The Finance Act (No. 2) 1953:
-Part II.
-
-1954, No. 37—
-
-The Land Amendment Act 1954:
-Section 2(3).
+*Amendment(s) incorporated in the Act(s)*.

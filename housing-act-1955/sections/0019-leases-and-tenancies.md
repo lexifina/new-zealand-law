@@ -1,15 +1,7 @@
-# Section 19: Leases and tenancies.
+# Section 19: Leases and tenancies
 
-### 1919, No. 32, s. 24 1920, No. 49, s. 3
+Subject to the Residential Tenancies Act 1986 and to any general directions of the Minister, every lease or tenancy granted by the Corporation of State housing land shall be on such terms, at such rent, and otherwise as the Corporation may stipulate.
 
-- **((1))** Any lease or tenancy granted by the Board of any State housing land may be on such terms, at such rent, and otherwise as the Board (subject to the general direction of the Minister) thinks fit.
+## History
 
-- **((2))** Every lease or tenancy granted by the Board shall be in writing, and shall have no effect unless it is in writing.
-
-### 1955, No. 50
-
-- **((3))** The provisions of section forty-four of the Tenancy Act 1955 shall not apply in respect of State housing land or dwellings thereon.
-
-- **((4))** Notwithstanding anything to the contrary in the Rating Act 1925 or any other Act, the tenant of a dwelling and the land appurtenant thereto let under this Part of this Act shall be deemed not to be an occupier thereof for the purposes of the Rating Act 1925.
-
-### See Reprint of Statutes, Vol. VII, p. 977
+- Section 19: replaced, on 1 February 1987, by section 144(3) of the Residential Tenancies Act 1986 (1986 No 120).
