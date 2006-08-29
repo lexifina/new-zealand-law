@@ -1,0 +1,11 @@
+# Section 114: Removal
+
+- **((1))** The Governor-General may, if he or she thinks fit, remove a coroner from office for inability or misbehaviour.
+
+- **((2))** Subsection (1) is subject to sections 33(2) and 34 of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004, which prevent removal unless—
+
+  - **((a))** a Judicial Conduct Panel has reported to the Attorney-General that it is of the opinion that consideration of the removal of the coroner is justified; or
+
+  - **((b))** the coroner has been convicted of a criminal offence punishable by imprisonment for 2 or more years and the Attorney-General takes steps independently of that Act to initiate the removal of the coroner.
+
+- **((3))** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
