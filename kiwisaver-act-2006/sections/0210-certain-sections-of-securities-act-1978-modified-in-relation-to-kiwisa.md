@@ -1,0 +1,25 @@
+# Section 210: Certain sections of Securities Act 1978 modified in relation to KiwiSaver scheme
+
+- **((1))** This section applies if an interest in a KiwiSaver scheme is allotted in contravention of—
+
+  - **((a))** section 37 of the Securities Act 1978 (which relates to void irregular allotments of securities); or
+
+  - **((b))** section 37A of the Securities Act 1978 (which relates to voidable irregular allotments of securities); or
+
+  - **((c))** section 38F(9)﻿(b) of the Securities Act 1978 (which relates to the distribution of an investment statement); or
+
+  - **((d))** section 44(6)﻿(b) of the Securities Act 1978 (which relates to the cancellation of the registration of a registered prospectus).
+
+- **((2))** If this section applies,—
+
+  - **((a))** any resulting duty of the trustees (as issuer) or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(6), 37A(7), 38F(9)﻿(b), 38F(13), 44(6)﻿(b), or 44(7) of the Securities Act 1978 does not apply; but
+
+  - **((b))** the trustees must instead provide the Commissioner with a notice of—
+
+    - **((i))** the application of the relevant section or sections of the Securities Act 1978 in respect of the allotment of securities to that member; and
+
+    - **((ii))** if all or part of the consideration for the allotment of securities to that member was the transfer of the member’s interest from another KiwiSaver scheme, the name of that scheme from which the member’s interest was transferred; and
+
+    - **((iii))** the name, address, and tax file number of the member.
+
+- **((3))** If subsection (2) applies, a process for a person to be allocated to a new scheme *(see* sections 50 to 52, and section 211) and a process for a person to be transferred to a new scheme *(see* section 57) both apply.

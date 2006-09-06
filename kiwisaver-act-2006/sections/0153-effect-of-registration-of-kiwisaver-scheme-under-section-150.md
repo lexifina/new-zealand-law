@@ -1,0 +1,15 @@
+# Section 153: Effect of registration of KiwiSaver scheme under section 150
+
+On the registration of a KiwiSaver scheme under section 150 taking effect,—
+
+- **((a))** there is an umbrella trust that governs by one trust deed and the same trustees, as separate schemes,—
+
+  - **((i))** the superannuation scheme registered under the Superannuation Schemes Act 1989; and
+
+  - **((ii))** the KiwiSaver scheme registered under this Act:
+
+- **((b))** no person who is a member of the registered superannuation scheme becomes a member of the KiwiSaver scheme:
+
+- **((c))** no assets or liabilities are removed from the registered superannuation scheme by reason only that the KiwiSaver scheme has been registered:
+
+- **((d))** the umbrella trust, the registered superannuation scheme, and the KiwiSaver scheme must be treated as the same person for the purposes of the Income Tax Act 2004 and the Tax Administration Act 1994.
