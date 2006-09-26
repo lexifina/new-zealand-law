@@ -1,0 +1,3 @@
+# Section 82: Sections 125 and 128 of Public Works Act 1928 (relating to roads), not to apply to sale or subdivision of land situate within Ohinemutu Pa
+
+Sections 125 and 128 of the Public Works Act 1928 (relating to roads), shall not apply to the sale or subdivision of any portion of the land situate within what is generally known as the Ohinemutu Pa or Village, bounded as follows: towards the east by Lake Rotorua; towards the north by the Utuhina Stream; towards the west and south-west by the main Tauranga–Rotorua road, commencing where the said road crosses the Utuhina Stream, and continuing past the Lake House to where the road passes down to the public wharf at Rotorua; and thence on the south by the last-mentioned road to Lake Rotorua.

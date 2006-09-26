@@ -1,0 +1,4 @@
+# Section 36: Commissioner may execute mortgages for general and special liabilities
+
+The Commissioner shall have full power and discretion to raise moneys for any purposes of the whole or any part of the trust estates vested in him and to mortgage or charge all such trust estates together, or any 1 or more of such trust estates, for the purpose of securing moneys advanced or to be advanced to the Commissioner for the purposes of the general trust or for the purposes of any special trust, whether such special trust relates or not to the lands mortgaged or charged.
+In the Commissioner's accounts each separate trust estate shall be charged only with such part of such moneys so raised as have been or are intended to be applied for the benefit of such estate in addition to a due proportion of the general charges of administration.
