@@ -1,5 +1,7 @@
 # Section 20: Accounts
 
-- **((1))** The Council shall keep full and correct accounts of all money received and expended by it, and the accounts shall be audited by the Audit Office, which for that purpose shall have and may exercise all the powers that it has under the Public Revenues Act 1953 in respect of public money and the audit of the accounts of local authorities.
+*[repealed]*
 
-- **((2))** The Council shall, as soon as practicable after the end of each financial year ending with the 31st day of March, cause to be prepared a balance sheet and full and true statements and accounts of all of its income and expenditure in that year.
+## History
+
+- Section 20: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

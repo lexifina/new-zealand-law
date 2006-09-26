@@ -1,5 +1,5 @@
 # Testing Laboratory Registration Act 1972: long title
 
-An Act to make provision for the registration of testing laboratories and for that purpose to provide for the establishment of a Testing Laboratory Registration Council and to define the powers and functions of the Council.
+Title
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+> Title: repealed, on 26 September 2006, by section 4 of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).

@@ -1,5 +1,7 @@
 # Section 26: Annual report
 
-- **((1))** The Council shall furnish to the Minister a report of its proceedings and operations for each financial year, together with a copy of its audited accounts for that year, as soon as practicable after those accounts have been audited by the Audit Office.
+*[repealed]*
 
-- **((2))** A copy of the report and the audited accounts shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+## History
+
+- Section 26: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

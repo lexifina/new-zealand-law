@@ -1,3 +1,7 @@
 # Section 17: Investment of funds
 
-Subject to the terms of any trust or endowment, any money belonging to the Council and available for investment may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+*[repealed]*
+
+## History
+
+- Section 17: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

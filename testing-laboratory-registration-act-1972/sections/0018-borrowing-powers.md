@@ -1,3 +1,7 @@
 # Section 18: Borrowing powers
 
-With the prior consent in writing of the Minister of Finance, the Council may borrow money from the Crown or any corporation or person; and (for the purpose of securing any money so borrowed) may mortgage, charge, or pledge any right, title, estate, or interest in any of its property.
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

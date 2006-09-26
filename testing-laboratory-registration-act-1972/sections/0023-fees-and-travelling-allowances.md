@@ -1,5 +1,7 @@
 # Section 23: Fees and travelling allowances
 
-- **((1))** The Council is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+*[repealed]*
 
-- **((2))** There may be paid to members of the Council and of any committee appointed by the Council, out of the funds of the Council, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+## History
+
+- Section 23: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
