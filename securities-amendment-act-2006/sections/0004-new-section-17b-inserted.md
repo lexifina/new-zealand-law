@@ -1,0 +1,15 @@
+# Section 4: New section 17B inserted
+
+The following section is inserted after section 17A:
+
+## “17B: Sharing of information with Commerce Commission
+
+- **(“(1))** The Commission may communicate to the Commerce Commission any information that the Commission—
+
+  - **(“(a))** holds in relation to the exercise of the Commission’s powers, or the performance of its functions and duties; and
+
+  - **(“(b))** considers may assist the Commerce Commission in the exercise of the Commerce Commission’s powers, or the performance of its functions and duties, in respect of the Fair Trading Act 1986.
+
+- **(“(2))** The Commission may use any information communicated to it by the Commerce Commission under section 48A of the Fair Trading Act 1986 in the Commission’s exercise of its powers, or the performance of its functions and duties.
+
+- **(“(3))** This section applies despite anything to the contrary in any enactment, contract, deed, or document.”
