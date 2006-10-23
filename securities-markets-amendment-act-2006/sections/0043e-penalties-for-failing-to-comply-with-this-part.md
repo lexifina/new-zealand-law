@@ -1,0 +1,23 @@
+# Section “43E: Penalties for failing to comply with this Part
+
+- **(“(1))** An individual who commits an offence against either of the following sections is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
+
+  - **(“(a))** section 43H (offence of contravening management banning order):
+
+  - **(“(b))** section 43I (persons automatically banned from management).
+
+- **(“(2))** A person who commits an offence against any of the sections set out in subsection (3) is liable on conviction on indictment,—
+
+  - **(“(a))** in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
+
+  - **(“(b))** in the case of a body corporate, to a fine not exceeding $300,000.
+
+- **(“(3))** The sections are—
+
+  - **(“(a))** section 43M (offence of contravening investment adviser or broker banning order):
+
+  - **(“(b))** section 43N (persons automatically banned from investment adviser or broker activities):
+
+  - **(“(c))** section 43T (offence of contravening orders to preserve assets to satisfy claims).
+
+- **(“(4))** A person who commits an offence against section 42J (offence of failing to comply with Commission’s orders) is liable on summary conviction to a fine not exceeding $30,000.

@@ -1,0 +1,19 @@
+# Section “43B: Penalties for failing to comply with Part 2B
+
+- **(“(1))** A person who commits an offence against section 36ZX (offence for failing to comply with monitoring of securities exchange provisions) is liable on summary conviction to a fine not exceeding $30,000.
+
+- **(“(2))** A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
+
+  - **(“(a))** section 36A(1) (no holding out as securities exchange unless registered):
+
+  - **(“(b))** section 36B(1) (no operation of securities markets unless registered (if restriction applies)):
+
+  - **(“(c))** section 36G(1) (registered exchange must operate securities markets with conduct rules that include required matters and have effect):
+
+  - **(“(d))** section 36P(1) (registered exchange must not operate new securities market if proposed conduct rules or changes not approved):
+
+  - **(“(e))** section 36Z (offence for breach of terms or conditions of authorisation).
+
+- **(“(3))** A person who commits an offence against section 36Q(1) (conduct rules must be available for public inspection) is liable on summary conviction to a fine not exceeding $5,000.
+
+- **(“(4))** A person who commits an offence against section 36U(1)﻿(a) (effect of exceeding control limit) is liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the contravention occurs.

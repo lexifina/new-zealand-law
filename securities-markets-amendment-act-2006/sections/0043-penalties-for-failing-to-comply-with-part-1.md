@@ -1,0 +1,15 @@
+# Section “43: Penalties for failing to comply with Part 1
+
+- **(“(1))** A person who commits an offence against any of the sections set out in subsection (2) is liable on conviction on indictment to—
+
+  - **(“(a))** in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or to both:
+
+  - **(“(b))** in the case of a body corporate, a fine not exceeding $1,000,000.
+
+- **(“(2))** The sections are—
+
+  - **(“(a))** section 8F (criminal liability for insider conduct):
+
+  - **(“(b))** section 11A (criminal liability for false or misleading statement or information):
+
+  - **(“(c))** section 11D (criminal liability for false or misleading appearance of trading, etc).

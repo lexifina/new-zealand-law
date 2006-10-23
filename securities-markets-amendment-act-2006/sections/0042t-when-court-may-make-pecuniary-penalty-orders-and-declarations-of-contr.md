@@ -1,0 +1,23 @@
+# Section “42T: When Court may make pecuniary penalty orders and declarations of contravention
+
+- **(“(1))** If the Commission applies for a pecuniary penalty order against a person under this Act, the Court—
+
+  - **(“(a))** must determine whether the person has contravened a civil remedy provision; and
+
+  - **(“(b))** must make a declaration of contravention (*see* sections 42U and 42V) if satisfied that the person has contravened a civil remedy provision; and
+
+  - **(“(c))** may order the person to pay a pecuniary penalty that the Court considers appropriate to the Crown *(see* sections 42W to 42Y) if satisfied that the person has contravened a civil remedy provision and that the contravention—
+
+    - **(“(i))** materially prejudices the interests of acquirers or disposers of the securities or relevant interests involved; or
+
+    - **(“(ii))** materially prejudices the public issuer or, if the public issuer is a body corporate, its members; or
+
+    - **(“(iii))** is likely to materially damage the integrity or reputation of any of New Zealand’s securities markets; or
+
+    - **(“(iv))** is otherwise serious.
+
+- **(“(2))** However, the Court must not make a declaration of contravention or a pecuniary penalty order under this section for a contravention of—
+
+  - **(“(a))** section 13 (general dealing misconduct prohibition); or
+
+  - **(“(b))** an investment advisers’ or broker’s disclosure obligation or exemption.
