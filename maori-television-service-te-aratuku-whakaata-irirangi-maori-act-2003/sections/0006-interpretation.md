@@ -10,13 +10,13 @@ In this Act, unless the context otherwise requires,—
 
 **director** means a director of the board of the Service
 
-**financial year** means the 12 months ending on the close of 30 June or another date that the board determines
+**financial year** means the 12 months ending on the close of 30 June or another date that the board determines
 
 **ngā tikanga Māori**, for the purposes of this Act, means Māori customary values and practices
 
 **output agreement** means the accountability document, the purpose of which is stated in section 37
 
-**prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with section 29(1)﻿(g)), as having the largest number of viewers for its particular target audiences
+**prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with section 29(1)(g)), as having the largest number of viewers for its particular target audiences
 
 **related entity** means an entity referred to in section 45
 
@@ -32,8 +32,8 @@ In this Act, unless the context otherwise requires,—
 
 **te reo Māori** means the Māori language
 
-**UHF right** means an ultra high frequency management right (including any successive management right) that is recorded in the Register of Radio Frequencies under the Radiocommunications Act 1989-
+**UHF right** means an ultra high frequency management right (including any successive management right) that is recorded in the Register of Radio Frequencies under the Radiocommunications Act 1989—
 
-- **((a))** for a 32 MHz range of frequencies within the limits of 494 and 806 MHz; and
+- **(a)** for a 32 MHz range of frequencies within the limits of 494 and 806 MHz; and
 
-- **((b))** for an overall period of 10 years from the date when that right is transferred to the Service under section 21.
+- **(b)** for an overall period of 10 years from the date when that right is transferred to the Service under section 21.

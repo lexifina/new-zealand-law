@@ -16,12 +16,12 @@ In this subpart, unless the context otherwise requires,—
 
 **outputs** means—
 
-- **((a))** the goods and services provided or to be provided by the Service in fulfilment of its functions under this Act; but
+- **(a)** the goods and services provided or to be provided by the Service in fulfilment of its functions under this Act; but
 
-- **((b))** does not include services produced for purchase or consumption solely within the Service
+- **(b)** does not include services produced for purchase or consumption solely within the Service
 
-**statement of output objectives** means part of the statement of intent referred to in section 29(1)﻿(h)
+**statement of output objectives** means part of the statement of intent referred to in section 29(1)(h)
 
 **statement of responsibility** means the accountability document described in section 42
 
-**statement of service performance** means part of the annual report referred to in section 41(1)﻿(c).
+**statement of service performance** means part of the annual report referred to in section 41(1)(c).

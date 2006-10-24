@@ -1,45 +1,45 @@
 # Section 5: Outline of Act
 
-- **((1))** This section is a guide to the general scheme and effect of this Act.
+- **(1)** This section is a guide to the general scheme and effect of this Act.
 
-- **((2))** Part 1 has 3 subparts, as follows:
+- **(2)** Part 1 has 3 subparts, as follows:
 
-  - **((a))** subpart 1 contains the preliminary provisions for the commencement of the Act, states its purpose, and defines certain terms:
+  - **(a)** subpart 1 contains the preliminary provisions for the commencement of the Act, states its purpose, and defines certain terms:
 
-  - **((b))** subpart 2 contains key provisions about the establishment of the Service, its governing body, and its functions and powers, and provides for its independence in certain respects, and for the protection of certain names:
+  - **(b)** subpart 2 contains key provisions about the establishment of the Service, its governing body, and its functions and powers, and provides for its independence in certain respects, and for the protection of certain names:
 
-  - **((c))** subpart 3 contains provisions that establish Te Pūtahi Paoho, provide for its membership, functions, and powers, for the joint responsibilities of the chairperson of Te Pūtahi Paoho and the responsible Ministers, and for the resolution of disputes between Te Pūtahi Paoho and the responsible Ministers.
+  - **(c)** subpart 3 contains provisions that establish Te Pūtahi Paoho, provide for its membership, functions, and powers, for the joint responsibilities of the chairperson of Te Pūtahi Paoho and the responsible Ministers, and for the resolution of disputes between Te Pūtahi Paoho and the responsible Ministers.
 
-- **((3))** Part 2 has 4 subparts, as follows:
+- **(3)** Part 2 has 4 subparts, as follows:
 
-  - **((a))** subpart 1 provides for the appointment of the governing body of the Service and the board of directors, sets out the duties of directors, and provides for the transfer of the UHF right to the Service:
+  - **(a)** subpart 1 provides for the appointment of the governing body of the Service and the board of directors, sets out the duties of directors, and provides for the transfer of the UHF right to the Service:
 
-  - **((b))** subpart 2 sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori if specified circumstances arise:
+  - **(b)** subpart 2 sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori if specified circumstances arise:
 
-  - **((c))** subpart 3 sets out the accountability framework for the Service:
+  - **(c)** subpart 3 sets out the accountability framework for the Service:
 
-  - **((d))** subpart 4 provides the basis on which the Service may form, or acquire an interest in, a related entity.
+  - **(d)** subpart 4 provides the basis on which the Service may form, or acquire an interest in, a related entity.
 
-- **((4))** Part 3 has 4 subparts, as follows:
+- **(4)** Part 3 has 4 subparts, as follows:
 
-  - **((a))** subpart 1 provides for the termination of Te Reo Māori Television Trust (Te Awhiorangi):
+  - **(a)** subpart 1 provides for the termination of Te Reo Māori Television Trust (Te Awhiorangi):
 
-  - **((b))** subpart 2 provides for decisions made and actions taken in relation to establishment arrangements in the transition period to be treated as though made or taken under this Act:
+  - **(b)** subpart 2 provides for decisions made and actions taken in relation to establishment arrangements in the transition period to be treated as though made or taken under this Act:
 
-  - **((c))** subpart 3 provides for the review of this Act by the Minister of Māori Affairs:
+  - **(c)** subpart 3 provides for the review of this Act by the Minister of Māori Affairs:
 
-  - **((d))** subpart 4 sets out amendments to the Ombudsmen Act 1975, the Official Information Act 1982, the Broadcasting Act 1989, and the Public Audit Act 2001.
+  - **(d)** subpart 4 sets out amendments to the Ombudsmen Act 1975, the Official Information Act 1982, the Broadcasting Act 1989, and the Public Audit Act 2001.
 
-- **((5))** There are 2 schedules, as follows:
+- **(5)** There are 2 schedules, as follows:
 
-  - **((a))** Schedule 1 lists the organisations that may appoint representatives to Te Pūtahi Paoho, sets out certain procedures for Te Pūtahi Paoho, and provides procedures for dispute resolution:
+  - **(a)** Schedule 1 lists the organisations that may appoint representatives to Te Pūtahi Paoho, sets out certain procedures for Te Pūtahi Paoho, and provides procedures for dispute resolution:
 
-  - **((b))** Schedule 2 sets out provisions for,—
+  - **(b)** Schedule 2 sets out provisions for,—
 
-    - **((i))** in Part 1, the criteria to be taken into account in appointing the directors of the Service:
+    - **(i)** in Part 1, the criteria to be taken into account in appointing the directors of the Service:
 
-    - **((ii))** in Part 2, the qualification and term of office of directors and the method of their appointment, disclosure of directors’ conflicts of interest, removal of directors from office or their resignation, procedure for board meetings, directors’ remuneration, immunity of directors, delegations by directors and the chief executive, and provisions relating to information:
+    - **(ii)** in Part 2, the qualification and term of office of directors and the method of their appointment, disclosure of directors' conflicts of interest, removal of directors from office or their resignation, procedure for board meetings, directors' remuneration, immunity of directors, delegations by directors and the chief executive, and provisions relating to information:
 
-    - **((iii))** in Part 3, provisions on aspects of the Service’s financial governance and its power to contract:
+    - **(iii)** in Part 3, provisions on aspects of the Service's financial governance and its power to contract:
 
-    - **((iv))** in Part 4, the appointment of the chief executive and the employment of staff.
+    - **(iv)** in Part 4, the appointment of the chief executive and the employment of staff.

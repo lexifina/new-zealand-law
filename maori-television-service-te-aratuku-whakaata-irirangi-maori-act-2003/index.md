@@ -1,4 +1,4 @@
-# Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
+# Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
 - Act 2003 No 21
 
@@ -79,7 +79,7 @@
 
 - [Section 26: Overview of accountability responsibilities](sections/0026-overview-of-accountability-responsibilities.md)
 
-*Key document of accountability: statement of intent*
+*Key document of accountability: Statement of intent*
 
 - [Section 27: Purpose of statement of intent](sections/0027-purpose-of-statement-of-intent.md)
 - [Section 28: Obligation to prepare statement of intent](sections/0028-obligation-to-prepare-statement-of-intent.md)
@@ -101,14 +101,14 @@
 - [Section 35: Amendments must be presented to House of Representatives](sections/0035-amendments-must-be-presented-to-house-of-representatives.md)
 - [Section 36: Effective date of amendments](sections/0036-effective-date-of-amendments.md)
 
-*Key document of accountability: output agreement*
+*Key document of accountability: Output agreement*
 
 - [Section 37: Purpose of output agreement](sections/0037-purpose-of-output-agreement.md)
 - [Section 38: Preparation of output agreement](sections/0038-preparation-of-output-agreement.md)
 - [Section 39: Contents of output agreement](sections/0039-contents-of-output-agreement.md)
 - [Section 40: Formal requirements for output agreement](sections/0040-formal-requirements-for-output-agreement.md)
 
-*Key document of accountability: annual report*
+*Key document of accountability: Annual report*
 
 - [Section 41: Contents of annual report](sections/0041-contents-of-annual-report.md)
 
@@ -124,7 +124,7 @@
 - [Section 46: Limits to functions and powers of subsidiary](sections/0046-limits-to-functions-and-powers-of-subsidiary.md)
 - [Section 47: Remuneration and allowances](sections/0047-remuneration-and-allowances.md)
 
-### Part 3: Provisions for termination of Te Reo Māori Television Trust (Te Awhiorangi), transitional arrangements for establishment Service, etc, provision for review of Act, and amendments to other Acts
+### Part 3: Provisions for termination of Te Reo Māori Television Trust (Te Awhiorangi), transitional arrangements for establishment Service, etc, provision for review of Act, and amendments to other Acts
 
 - [Section 48: Interpretation](sections/0048-interpretation.md)
 
@@ -157,5 +157,5 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to Te Pūtahi Paoho](schedules/0001-provisions-relating-to-te-putahi-paoho/index.md)
-- [Schedule 2: Provisions relating to appointment of directors and terms of holding office on board](schedules/0002-provisions-relating-to-appointment-of-directors-and-terms-of-holding-o/index.md)
+- [Schedule 1: Provisions relating to Te Pūtahi Paoho](schedules/0001-provisions-relating-to-te-putahi-paoho.md)
+- [Schedule 2: Provisions relating to appointment of directors and terms of holding office on board](schedules/0002-provisions-relating-to-appointment-of-directors-and-terms-of-holding-o.md)
