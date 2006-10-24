@@ -16,9 +16,9 @@ In this Act, unless the context otherwise requires,—
 
 **decision authority** means—
 
-- **((a))** the Registration Authority:
+- **(a)** the Registration Authority:
 
-- **((b))** the Council
+- **(b)** the Council
 
 **disciplinary matter** means an inquiry into, or complaint about, the conduct of a chartered professional engineer or a decision on that inquiry or complaint
 

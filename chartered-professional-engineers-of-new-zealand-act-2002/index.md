@@ -58,7 +58,7 @@
 - [Section 28: District Court may authorise Registration Authority or Council to summon witnesses on disciplinary matters](sections/0028-district-court-may-authorise-registration-authority-or-council-to-summ.md)
 - [Section 29: Issuing of summons by Registration Authority or Council](sections/0029-issuing-of-summons-by-registration-authority-or-council.md)
 - [Section 30: Serving of summons](sections/0030-serving-of-summons.md)
-- [Section 31: Witnesses’ fees, allowances, and expenses](sections/0031-witnesses-fees-allowances-and-expenses.md)
+- [Section 31: Witnesses' fees, allowances, and expenses](sections/0031-witnesses-fees-allowances-and-expenses.md)
 - [Section 32: Failure to comply with summons](sections/0032-failure-to-comply-with-summons.md)
 - [Section 33: Protection for members of decision authorities and others for disciplinary matters](sections/0033-protection-for-members-of-decision-authorities-and-others-for-discipli.md)
 - [Section 34: Enforcement of orders](sections/0034-enforcement-of-orders.md)
@@ -90,7 +90,7 @@
 - [Section 48: Members and their role](sections/0048-members-and-their-role.md)
 - [Section 49: Composition of board](sections/0049-composition-of-board.md)
 - [Section 50: Criteria for appointment](sections/0050-criteria-for-appointment.md)
-- [Section 51: Further provisions as to Council and its board in Schedule 1](sections/0051-further-provisions-as-to-council-and-its-board-in-schedule-1.md)
+- [Section 51: Further provisions as to Council and its board in Schedule 1](sections/0051-further-provisions-as-to-council-and-its-board-in-schedule-1.md)
 
 *Reporting by Registration Authority and Council*
 
@@ -127,7 +127,7 @@
 
 *Transitional and consequential provisions relating to establishment of register of chartered professional engineers*
 
-- [Section 70: Rules must be made and provided to Council before 1 November 2002](sections/0070-rules-must-be-made-and-provided-to-council-before-1-november-2002.md)
+- [Section 70: Rules must be made and provided to Council before 1 November 2002](sections/0070-rules-must-be-made-and-provided-to-council-before-1-november-2002.md)
 - [Section 71: Registration Authority not to register persons for 6-month establishment period](sections/0071-registration-authority-not-to-register-persons-for-6-month-establishme.md)
 - [Section 72: Related amendment to Privacy Act 1993 at end of establishment period](sections/0072-related-amendment-to-privacy-act-1993-at-end-of-establishment-period.md)
 

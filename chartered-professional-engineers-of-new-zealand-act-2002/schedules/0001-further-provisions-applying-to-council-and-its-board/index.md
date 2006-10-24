@@ -1,6 +1,6 @@
 # Schedule 1: Further provisions applying to Council and its board
 
-*Made under s 51*
+*Made under s 51*
 
 ## Contents
 
@@ -38,9 +38,9 @@
 
 - [Clause 18: Liability of Council and others](0018-liability-of-council-and-others.md)
 
-*Members’ remuneration and allowances*
+*Members' remuneration and allowances*
 
-- [Clause 19: Members’ remuneration and allowances](0019-members-remuneration-and-allowances.md)
+- [Clause 19: Members' remuneration and allowances](0019-members-remuneration-and-allowances.md)
 
 *Chairperson and deputy chairperson*
 
@@ -48,7 +48,7 @@
 - [Clause 21: Term of appointment](0021-term-of-appointment.md)
 - [Clause 22: Resignation](0022-resignation.md)
 - [Clause 23: Removal](0023-removal.md)
-- [Clause 24: Exercise of chairperson’s functions, duties, and powers during vacancy](0024-exercise-of-chairpersons-functions-duties-and-powers-during-vacancy.md)
+- [Clause 24: Exercise of chairperson's functions, duties, and powers during vacancy](0024-exercise-of-chairperson-s-functions-duties-and-powers-during-vacancy.md)
 
 *Procedures of board*
 
