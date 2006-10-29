@@ -1,0 +1,21 @@
+# Section 8: New section 121A inserted
+
+The following section is inserted after section 121:
+
+## “121A: Statutory manager to avoid actions likely to have detrimental effect
+
+- **(“(1))** A statutory manager who has reasonable cause to believe that an action he or she proposes to take is an action that is likely to have a detrimental effect on financial system stability in Australia must—
+
+  - **(“(a))** notify the Bank as soon as practicable; and
+
+  - **(“(b))** obtain the Bank’s written consent before taking that action.
+
+- **(“(2))** The statutory manager is not required to comply with subsection (1) if the statutory manager is satisfied that it is not reasonably practicable to do so in the circumstances, having regard to urgency or other similar constraint.
+
+- **(“(3))** Where the Bank receives a notification under subsection (1), it must provide details of the notification to every prescribed Australian financial authority it considers to be relevant in the circumstances before granting written consent to the statutory manager.
+
+- **(“(4))** The Bank is not required to comply with subsection (3) if the Bank is satisfied that it is not reasonably practicable to do so in the circumstances, having regard to urgency or other similar constraint.
+
+- **(“(5))** No performance of a function or duty or exercise of a power is invalid by reason only of a failure to comply with the provisions of this section.
+
+- **(“(6))** A statutory manager may consult a prescribed Australian financial authority about whether an action the statutory manager proposes to take is likely to have a detrimental effect on financial system stability in Australia.”
