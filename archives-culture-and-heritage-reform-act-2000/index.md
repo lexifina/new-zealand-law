@@ -26,4 +26,4 @@
 
 ### Schedules
 
-- [Schedule : Acts amended](schedules/9999-acts-amended.md)
+- [Schedule: Acts Amended](schedules/schedule-acts-amended.md)
