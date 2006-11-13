@@ -1,7 +1,0 @@
-# Section 16: Authorizing remission of rates by Gisborne Borough Council.
-
-Whereas the Gisborne Borough Council (hereinafter called the Council) is desirous of obtaining authority to remit arrears of rates amounting to forty pounds three shillings and sevenpence, being the rates for the year ended on the thirty-first day of March, nineteen hundred and thirty-six, and rates amounting to forty pounds seven shillings and tenpence for the year ended on the thirty-first day of March, nineteen hundred and thirty-seven, and also rates amounting to thirty-eight pounds eight shillings and fourpence for the current year ending on the thirty-first day of March, nineteen hundred and thirty-eight (hereinafter collectively referred to as the said rates), the said rates being levied by the Council and due and payable by the Gisborne and East Coast Young Men’s Christian Association, Incorporated, in respect of that piece of land situated in the Borough of Gisborne, containing one rood thirty-six perches, being 1 of 1 of 130 of 6a Fitzherbert Street, situated in the Borough of Gisborne:
-And whereas the Council has no legal authority to make such remission:
-Be it therefore enacted as follows:—
-
-The Council is hereby authorized to remit the sum of one hundred and eighteen pounds nineteen shillings and ninepence, being the total amount of the said rates, and to absolve the said Association and the said lands from liability in respect thereof.

@@ -1,3 +1,0 @@
-# Section 28: Authorizing Auckland City Council to remit or refund drainage and water rates in certain cases.
-
-The Auckland City Council may refund or remit the drainage rates and any part of the water rates made and levied by it during the period commencing on the first day of June, nineteen hundred and thirty-three, and ending on the thirty-first day of May, nineteen hundred and thirty-eight, and paid or payable by any ratepayer in respect of any property situate in the City of Auckland that is distant more than one hundred feet from a public drain or from the sea or which the Council decides cannot be conveniently connected with the drainage system of the city.
