@@ -1,7 +1,7 @@
 # Section 6: Vacation of office
 
-- **((1))** Any member of the Council may at any time be removed from office by the Minister for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Minister.
+*[repealed]*
 
-- **((2))** Any member of the Council may at any time resign from office by writing addressed to the Minister.
+## History
 
-- **((3))** The powers of the Council shall not be affected by any vacancy in its membership.
+- Section 6: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

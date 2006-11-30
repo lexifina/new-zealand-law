@@ -1,7 +1,7 @@
-# Section 29: Consequential Amendment to Local Authorities (Members’ Interests) Act 1968
+# Section 29: Consequential amendment to Local Authorities (Members' Interests) Act 1968
 
-Part II of the First Schedule to the Local Authorities (Members’ Interests) Act 1968 is hereby amended by omitting the item relating to the Standards Council, and substituting the following item:
+*[repealed]*
 
-“The Standards Council
+## History
 
-1988, No. 5—The Standards Act 1988.”
+- Section 29: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

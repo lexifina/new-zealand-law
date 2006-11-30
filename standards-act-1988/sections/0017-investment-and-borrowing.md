@@ -1,5 +1,7 @@
 # Section 17: Investment and borrowing
 
-- **((1))** The Council may invest any of its money not immediately required by it for its operations.
+*[repealed]*
 
-- **((2))** The Council may borrow money and mortgage or charge any of its real or personal property.
+## History
+
+- Section 17: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
