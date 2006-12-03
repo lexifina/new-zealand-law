@@ -1,0 +1,19 @@
+# Section 52: Board may grant exemptions from registration and licence requirements and conditions
+
+- **((1))** The Board may,—
+
+  - **((a))** by written notice to a person, exempt the person from compliance with—
+
+    - **((i))** the minimum standards for registration that the person must meet in order to be registered as a registered person or issued with a practising licence or to obtain a renewal of a practising licence; and
+
+    - **((ii))** any terms and conditions imposed by notices published under section 30 that must be complied with by the person; and
+
+  - **((b))** by notice in the *Gazette*, exempt any class of persons from compliance with—
+
+    - **((i))** the minimum standards for registration that those persons must meet in order to be registered as registered persons or issued with practising licences or to obtain renewals of practising licences; and
+
+    - **((ii))** the terms and conditions imposed by notices published under section 30 that must be complied with by those persons.
+
+- **((2))** The Board may grant an exemption subject to any terms and conditions that it thinks fit.
+
+- **((3))** Each notice published in the *Gazette* under this section is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.

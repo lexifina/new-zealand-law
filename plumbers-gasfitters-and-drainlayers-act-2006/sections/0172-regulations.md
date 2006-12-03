@@ -1,0 +1,51 @@
+# Section 172: Regulations
+
+- **((1))** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+  - **((a))** prescribing, for the purposes of subpart 2 of Part 2, requirements in relation to the system of operation to be maintained by employer licence holders:
+
+  - **((b))** designating a person or a class of persons as approved persons for the purposes of section 62:
+
+  - **((c))** prescribing the manner in which approved persons may certify a system of operation for the purposes of section 62:
+
+  - **((d))** prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register, including matters that relate to—
+
+    - **((i))** the operation of the register:
+
+    - **((ii))** the form of the register:
+
+    - **((iii))** the information to be contained in the register:
+
+    - **((iv))** access to the register:
+
+    - **((v))** the location of, and hours of access to, the register:
+
+    - **((vi))** search criteria for the register:
+
+  - **((e))** prescribing the limits or scope of work which any registered persons or any person to whom any of the provisions of sections 12 to 25 applies may do or assist in doing:
+
+  - **((f))** restricting and regulating the performance of particular kinds of sanitary plumbing, gasfitting, or drainlaying, whether by reference to the nature of the work or by reference to the kind of premises, operations, equipment, materials, or substances involved, or otherwise:
+
+  - **((g))** prohibiting or restricting persons (whether or not they are registered persons), or any specified class of persons, or persons not possessing specified qualifications or not belonging to a specified class, from performing any specified kinds of sanitary plumbing, gasfitting, or drainlaying work:
+
+  - **((h))** regulating the procedure of the Board:
+
+  - **((i))** prescribing infringement offences:
+
+  - **((j))** setting the infringement fee for each infringement offence, which,—
+
+    - **((i))** in the case of an individual, must not exceed $1,000; or
+
+    - **((ii))** in the case of a body corporate, must not exceed $3,000:
+
+  - **((k))** prescribing information to be included in infringement notices and reminder notices:
+
+  - **((l))** prescribing transitional or savings provisions relating to the coming into force of this Act:
+
+  - **((m))** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+- **((2))** Any regulation made under subsection (1) may make different provisions in respect of different classes of persons.
+
+- **((3))** Any transitional or savings provisions prescribed in regulations made under subsection (1)﻿(l) are in addition to the provisions of sections 173 to 184.
+
+- **((4))** All regulations made under subsection (1)﻿(l) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
