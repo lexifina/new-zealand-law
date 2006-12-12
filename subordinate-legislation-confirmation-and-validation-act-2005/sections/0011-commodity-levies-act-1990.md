@@ -2,6 +2,6 @@
 
 The following orders are confirmed:
 
-- **((a))** Commodity Levies (Green-lipped Mussels) Amendment Order 2004 (SR 2004/442):
+- **(a)** Commodity Levies (Green-lipped Mussels) Amendment Order 2004 (SR 2004/442):
 
-- **((b))** Commodity Levies (Eggs) Order 2004 (SR 2004/469).
+- **(b)** Commodity Levies (Eggs) Order 2004 (SR 2004/469).

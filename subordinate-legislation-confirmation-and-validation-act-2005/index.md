@@ -22,7 +22,7 @@
 - [Section 10: Civil Aviation Act 1990](sections/0010-civil-aviation-act-1990.md)
 - [Section 11: Commodity Levies Act 1990](sections/0011-commodity-levies-act-1990.md)
 - [Section 12: Customs and Excise Act 1996](sections/0012-customs-and-excise-act-1996.md)
-- [Section 13: New Zealand Superannuation and Retirement Income Act 2001 and Social Security Act 1964](sections/0013-new-zealand-superannuation-and-retirement-income-act-2001-and-social-s.md)
+- [Section 13: New Zealand Superannuation and and Retirement Income Act Act 2001 and Social Security Act 1964](sections/0013-new-zealand-superannuation-and-and-retirement-income-act-act-2001-and.md)
 - [Section 14: Road User Charges Act 1977](sections/0014-road-user-charges-act-1977.md)
 - [Section 15: Tariff Act 1988](sections/0015-tariff-act-1988.md)
 - [Section 16: War Pensions Act 1954](sections/0016-war-pensions-act-1954.md)
