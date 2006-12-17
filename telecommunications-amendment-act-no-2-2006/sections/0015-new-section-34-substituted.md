@@ -1,0 +1,13 @@
+# Section 15: New section 34 substituted
+
+Section 34 is repealed and the following section substituted:
+
+## “34: Commission must notify parties
+
+On initiating the process for a designated multinetwork service determination under section 31AA or on receiving an application made in accordance with section 33, the Commission must—
+
+- **(“(a))** notify all the parties to the determination in writing that it has initiated that process or received the application, as the case may be; and
+
+- **(“(b))** for an application made in accordance with section 33, provide a copy of the application to all access providers of the service; and
+
+- **(“(c))** request all the parties to the determination to comment on the matter by written notice to the Commission not later than 10 working days after receipt of the notice from the Commission.”
