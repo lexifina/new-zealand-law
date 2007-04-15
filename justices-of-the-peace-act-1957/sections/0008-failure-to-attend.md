@@ -1,9 +1,15 @@
 # Section 8: Failure to attend
 
-- **((1))** Where any Justice fails to attend on two successive occasions when so summoned,—
+- **(1)** If a Justice fails to attend a District Court on 2 successive occasions when summoned under section 6(2),—
 
-  - **((a))** The Registrar shall notify that fact to the Secretary for Justice; and
+  - **(a)** the Registrar concerned must notify the Secretary of the second failure; and
 
-  - **((b))** The Justice shall, unless within one month from the date of the second absence he satisfies the Governor-General that he had reasonable cause for that absence, and notwithstanding anything in any other Act, cease to be a Justice as from a date to be fixed for that purpose by the Minister of Justice and notified in the *Gazette*.
+  - **(b)** unless within 20 working days after the date of the second failure the Justice (or some other person on the Justice's behalf) satisfies the Minister that the Justice had reasonable cause for the failures, the Justice ceases to be a Justice on a date fixed for the purpose by the Minister and notified in the *Gazette*.
 
-- **((2))** Where any person who holds office as a Justice by virtue of his holding some other office ceases to be a Justice under subsection one of this section and is re-elected to that other office at any succeeding election, then, subject to the provisions of section five of this Act, that person shall as from the date of his re-election be a Justice during the time he holds that other office.
+- **(2)** Section 5B(2) applies, with any necessary modifications, to a person who ceases to be a Justice by the operation of subsection (1)(b).
+
+- **(3)** In this section, **fail** includes refuse.
+
+## History
+
+- Section 8: replaced, on 15 April 2007, by section 8 of the Justices of the Peace Amendment Act 2007 (2007 No 14).
