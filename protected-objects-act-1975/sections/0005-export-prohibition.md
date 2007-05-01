@@ -1,0 +1,27 @@
+# Section 5: Export prohibition
+
+- **(1)** A person may not export, or attempt to export, a protected New Zealand object from New Zealand—
+
+  - **(a)** unless—
+
+    - **(i)** that person has submitted to the chief executive an application for permission to export that object; and
+
+    - **(ii)** the chief executive has—
+
+      - **(A)** granted the application for permission to export; and
+
+      - **(B)** provided that person with a certificate of permission under section 7H to export that object; and
+
+    - **(iii)** the export conforms with any terms and conditions imposed by that authorisation; or
+
+  - **(b)** unless the chief executive, by notice in the *Gazette*, exempts any category or categories of protected New Zealand objects from the provisions of this section if he or she is satisfied that sufficient examples of that category or those categories are held in public ownership in New Zealand.
+
+- **(2)** Every person who exports, or attempts to export, a protected New Zealand object, other than in accordance with subsection (1) or without reasonable excuse in the circumstances, commits an offence and is liable on summary conviction,—
+
+  - **(a)** in the case of an individual, to a fine not exceeding $100,000 or a term of imprisonment not exceeding 5 years, or to both:
+
+  - **(b)** in the case of a body corporate, to a fine not exceeding $200,000.
+
+## History
+
+- Section 5: substituted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
