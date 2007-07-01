@@ -1,3 +1,3 @@
-# Schedule 1: Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel
+# Schedule 1: Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel
 
-*Made under s 3*
+*Made under s 3*

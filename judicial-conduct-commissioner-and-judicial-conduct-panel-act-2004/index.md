@@ -29,9 +29,9 @@
 - [Section 14: Commissioner must acknowledge complaint and deal with it promptly](sections/0014-commissioner-must-acknowledge-complaint-and-deal-with-it-promptly.md)
 - [Section 15: Commissioner must conduct preliminary examination](sections/0015-commissioner-must-conduct-preliminary-examination.md)
 - [Section 16: Commissioner must dismiss complaints that fail to meet required threshold](sections/0016-commissioner-must-dismiss-complaints-that-fail-to-meet-required-thresh.md)
-- [Section 17: Commissioner’s power to refer complaints to Head of Bench](sections/0017-commissioners-power-to-refer-complaints-to-head-of-bench.md)
-- [Section 18: Commissioner’s power to recommend that Attorney-General appoint Judicial Conduct Panel](sections/0018-commissioners-power-to-recommend-that-attorney-general-appoint-judicia.md)
-- [Section 19: Commissioner’s duty of confidentiality](sections/0019-commissioners-duty-of-confidentiality.md)
+- [Section 17: Commissioner's power to refer complaints to Head of Bench](sections/0017-commissioner-s-power-to-refer-complaints-to-head-of-bench.md)
+- [Section 18: Commissioner's power to recommend that Attorney-General appoint Judicial Conduct Panel](sections/0018-commissioner-s-power-to-recommend-that-attorney-general-appoint-judici.md)
+- [Section 19: Commissioner's duty of confidentiality](sections/0019-commissioner-s-duty-of-confidentiality.md)
 - [Section 20: Commissioner must make files available to Attorney-General and special counsel](sections/0020-commissioner-must-make-files-available-to-attorney-general-and-special.md)
 
 *Judicial Conduct Panel*
@@ -49,10 +49,10 @@
 - [Section 31: Appeal to Court of Appeal](sections/0031-appeal-to-court-of-appeal.md)
 - [Section 32: Report by Panel](sections/0032-report-by-panel.md)
 - [Section 33: Attorney-General has discretion to initiate removal of Judge on receipt of report](sections/0033-attorney-general-has-discretion-to-initiate-removal-of-judge-on-receip.md)
-- [Section 34: Attorney-General’s power to take steps independently of this Act if Judge convicted of serious offence](sections/0034-attorney-generals-power-to-take-steps-independently-of-this-act-if-jud.md)
+- [Section 34: Attorney-General's power to take steps independently of this Act if Judge convicted of serious offence](sections/0034-attorney-general-s-power-to-take-steps-independently-of-this-act-if-ju.md)
 - [Section 35: Official Information Act 1982 amended](sections/0035-official-information-act-1982-amended.md)
 
 ### Schedules
 
-- [Schedule 1: Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel](schedules/0001-overview-of-process-for-judicial-conduct-commissioner-and-judicial-con.md)
+- [Schedule 1: Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel](schedules/0001-overview-of-process-for-judicial-conduct-commissioner-and-judicial-con.md)
 - [Schedule 2: Provisions relating to Judicial Conduct Commissioner and members of Judicial Conduct Panel](schedules/0002-provisions-relating-to-judicial-conduct-commissioner-and-members-of-ju/index.md)
