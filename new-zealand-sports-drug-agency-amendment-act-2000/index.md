@@ -27,4 +27,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
+- [Schedule: Consequential Amendments to Principal Act](schedules/schedule-consequential-amendments-to-principal-act.md)
