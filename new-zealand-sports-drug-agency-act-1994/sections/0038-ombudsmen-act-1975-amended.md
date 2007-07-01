@@ -1,5 +1,7 @@
 # Section 38: Ombudsmen Act 1975 amended
 
-Part II of the First Schedule to the Ombudsmen Act 1975 is hereby amended by inserting, after the item relating to the New Zealand Railways Corporation, the following item:
+*[repealed]*
 
-“The New Zealand Sports Drug Agency.”
+## History
+
+- Sections 38 and 39 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
