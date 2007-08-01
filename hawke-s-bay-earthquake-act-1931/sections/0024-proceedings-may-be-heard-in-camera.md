@@ -1,0 +1,3 @@
+# Section 24: Proceedings may be heard in camera
+
+The court may at its discretion with or without application by or hearing any party, and shall if all the parties to the proceeding so request, hear and try any proceeding in chambers; and may at all times in any proceeding, whether heard and tried in chambers or in open court, make an order forbidding the publication of any report or account of the evidence or other proceedings therein, either as to the whole or any portion thereof; and the breach of any such order, or any colourable or attempted evasion thereof, may be dealt with as contempt of court.
