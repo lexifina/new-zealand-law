@@ -1,61 +1,61 @@
-# SECOND SCHEDULE: Enactments Repealed
+# Schedule 2: Enactments repealed
 
-*Made under Section 6(2)*
+*Made under s 6(2)*
 
-1908, No. 56—The Evidence Act 1908:
-Section 44b.
-(Reprinted 1965, Vol. 3, p. 1387.)
+### Evidence Act 1908 (1908 No 56) (Reprinted 1965, Vol 3, p 1387)
 
-1950, No. 13—The Republic of Ireland Act 1950.
-(Reprinted 1957, Vol. 13, p. 271.)
+*Amendment(s) incorporated in the Act(s).*
 
-1950, No. 14—The Republic of India Act 1950.
-(Reprinted 1957, Vol. 13, p. 269.)
+### Evidence Amendment Act 1976 (1976 No 89)
 
-1960, No. 6—The Republic of Ghana Act 1960.
+### Lesotho Act 1967 (1967 No 13)
 
-1961, No. 14—The Republic of Cyprus Act 1961.
+### Malaysia Act 1963 (1963 No 59)
 
-1961, No. 68—The Western Samoa Act 1961:
-Section 5.
+### Republic of Bangladesh Act 1972 (1972 No 13)
 
-1963, No. 58—The Republic of Nigeria Act 1963.
+### Republic of Botswana Act 1967 (1967 No 14)
 
-1963, No. 59—The Malaysia Act 1963.
+### Republic of Cyprus Act 1961 (1961 No 14)
 
-1964, No. 21—The Uganda Act 1964.
+### Republic of Ghana Act 1960 (1960 No 6)
 
-1965, No. 50—The Republic of Zambia Act 1965.
+### Republic of Guyana Act 1970 (1970 No 5)
 
-1965, No. 51—The Republic of Kenya Act 1965.
+### Republic of India Act 1950 (1950 No 14) (Reprinted 1957, Vol 13, p 269)
 
-1966, No. 3—The Republic of Tanzania Act 1966.
+### Republic of Ireland Act 1950 (1950 No 13) (Reprinted 1957, Vol 13, p 271)
 
-1966, No. 4—The Republic of Singapore Act 1966.
+### Republic of Kenya Act 1965 (1965 No 51)
 
-1966, No. 16—The Republic of Malawi Act 1966.
+### Republic of Malawi Act 1966 (1966 No 16)
 
-1967, No. 14—The Republic of Botswana Act 1967.
+### Republic of Nauru Act 1969 (1969 No 2)
 
-1967, No. 13—The Lesotho Act 1967.
+### Republic of Nigeria Act 1963 (1963 No 58)
 
-1968, No. 47—The Swaziland Act 1968.
+### Republic of Sierra Leone Act 1971 (1971 No 30)
 
-1969, No. 2—The Republic of Nauru Act 1969.
+### Republic of Singapore Act 1966 (1966 No 4)
 
-1970, No. 5—The Republic of Guyana Act 1970.
+### Republic of Sri Lanka Act 1972 (1972 No 14)
 
-1970, No. 6—The Republic of The Gambia Act 1970.
+### Republic of Tanzania Act 1966 (1966 No 3)
 
-1970, No. 16—The Tonga Act 1970.
+### Republic of The Gambia Act 1970 (1970 No 6)
 
-1970, No. 123—The Western Samoa Amendment Act 1970:
-Section 2.
+### Republic of Zambia Act 1965 (1965 No 50)
 
-1971, No. 30—The Republic of Sierra Leone Act 1971.
+### Swaziland Act 1968 (1968 No 47)
 
-1972, No. 13—The Republic of Bangladesh Act 1972.
+### Tonga Act 1970 (1970 No 16)
 
-1972, No. 14—The Republic of Sri Lanka Act 1972.
+### Uganda Act 1964 (1964 No 21)
 
-1976, No. 89—The Evidence Amendment Act 1976.
+### Western Samoa Act 1961 (1961 No 68)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Western Samoa Amendment Act 1970 (1970 No 123)
+
+*Amendment(s) incorporated in the Act(s).*

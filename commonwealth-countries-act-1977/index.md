@@ -13,5 +13,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Commonwealth Countries](schedules/0001-commonwealth-countries.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 1: Commonwealth countries](schedules/0001-commonwealth-countries.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
