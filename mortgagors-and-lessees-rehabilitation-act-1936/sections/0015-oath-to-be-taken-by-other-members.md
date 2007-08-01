@@ -1,3 +1,3 @@
-# Section 15: Oath to be taken by other members.
+# Section 15: Oath to be taken by other members
 
-Before entering on the exercise of the duties of their office, the members of the Court other than the Judge shall take and subscribe an oath before the Judge that they will faithfully and impartially perform the duties of their office.
+Before entering on the exercise of the duties of their office, the members of the court other than the Judge shall take and subscribe an oath before the Judge that they will faithfully and impartially perform the duties of their office.

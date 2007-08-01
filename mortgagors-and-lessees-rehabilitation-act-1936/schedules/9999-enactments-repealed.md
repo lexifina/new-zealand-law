@@ -1,10 +1,13 @@
 # Schedule : Enactments repealed
 
-1933, No. 34.—The Mortgagors and Tenants Relief Act, 1933.
+*Made under s 86(1)*
 
-1934, No. 31.—The Finance Act (No. 3), 1934:
-Section 20.
+### Finance Act (No 3) 1934 (1934 No 31)
 
-1934–35, No. 50.—The Rural Mortgagors Final Adjustment Act, 1934–35.
+*Amendment(s) incorporated in the Act(s).*
 
-1935, No. 35.—The Rural Mortgagors Final Adjustment Amendment Act, 1935.
+### Mortgagors and Tenants Relief Act 1933 (1933 No 34)
+
+### Rural Mortgagors Final Adjustment Act 1934–35 (1934–35 No 50)
+
+### Rural Mortgagors Final Adjustment Amendment Act 1935 (1935 No 35)

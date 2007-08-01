@@ -1,6 +1,6 @@
-# Section 19: Quorum of Court.
+# Section 19: Quorum of court
 
-- **((1))** The presence of the Judge and of at least one other member shall be necessary to constitute a sitting of the Court.
+- **(1)** The presence of the Judge and of at least 1 other member shall be necessary to constitute a sitting of the court.
 
-- **((2))** The decision of a majority (one of whom shall be the Judge) of the members present at a sitting of the Court shall be the decision of the Court.
-  If the members present are unable to agree the decision of the Judge shall be the decision of the Court.
+- **(2)** The decision of a majority (one of whom shall be the Judge) of the members present at a sitting of the court shall be the decision of the court.
+  If the members present are unable to agree the decision of the Judge shall be the decision of the court.

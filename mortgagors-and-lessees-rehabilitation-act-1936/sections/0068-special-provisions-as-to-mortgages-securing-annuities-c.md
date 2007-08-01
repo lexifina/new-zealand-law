@@ -1,3 +1,0 @@
-# Section 68: Special provisions as to mortgages securing annuities, &c.
-
-Where by reason of the fact that the security secures an annuity or a rent-charge, or is in an unusual form or contains unusual provisions, or for any other reason, the application of any of the provisions of this Act with respect to any adjustable security would not, in the opinion of the Adjustment Commission, give effect to the intent and purpose of this Act, the Adjustment Commission may make such orders as it thinks fit for the determination of the amount that shall be deemed to be secured by the security, or for the reduction of the amount secured thereby, or generally for giving effect as far as possible to the intent and purpose of this Act in relation to the security.
