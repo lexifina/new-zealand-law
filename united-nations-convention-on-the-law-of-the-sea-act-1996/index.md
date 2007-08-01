@@ -6,13 +6,13 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Meaning of State Party](sections/0003-meaning-of-state-party.md)
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
 
-### Part II: The Area
+### Part 2: The Area
 
 - [Section 5: Purpose](sections/0005-purpose.md)
 - [Section 6: Persons to have licences to carry out activities in Area](sections/0006-persons-to-have-licences-to-carry-out-activities-in-area.md)
@@ -22,13 +22,13 @@
 - [Section 10: Liability of principal for acts of agents](sections/0010-liability-of-principal-for-acts-of-agents.md)
 - [Section 11: Limitation of proceedings](sections/0011-limitation-of-proceedings.md)
 
-### Part III: Decisions of International Courts or Tribunals
+### Part 3: Decisions of international courts or tribunals
 
 - [Section 12: Prompt release of vessels and crews](sections/0012-prompt-release-of-vessels-and-crews.md)
 - [Section 13: Applicable law](sections/0013-applicable-law.md)
 - [Section 14: Enforcement of decisions of chamber](sections/0014-enforcement-of-decisions-of-chamber.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 15: Evidence of decision](sections/0015-evidence-of-decision.md)
 - [Section 16: Rules of court](sections/0016-rules-of-court.md)
