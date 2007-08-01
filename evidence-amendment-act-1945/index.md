@@ -4,33 +4,40 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement.](sections/0001-short-title-and-commencement.md)
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Documentary Evidence
+### Part 1: Documentary evidence
 
-- [Section 2: Interpretation and savings.](sections/0002-interpretation-and-savings.md)
-- [Section 3: Admissibility of documentary evidence as to facts in issue.](sections/0003-admissibility-of-documentary-evidence-as-to-facts-in-issue.md)
-- [Section 4: Weight to be attached to evidence.](sections/0004-weight-to-be-attached-to-evidence.md)
-- [Section 5: Proof of instrument to validity of which attestation is necessary.Ibid., s. 3 (Imp.)](sections/0005-proof-of-instrument-to-validity-of-which-attestation-is-necessary-ibid.md)
-- [Section 6: Presumption as to documents twenty years old.Ibid., s. 4 (Imp.)](sections/0006-presumption-as-to-documents-twenty-years-old-ibid-s-4-imp.md)
+> This Act was repealed, as from 1 August 2007, pursuant to section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
 
-### Part II: Affidavits and Documents of Servicemen Overseas
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3](sections/0003.md) *(repealed)*
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5: Proof of instrument to validity of which attestation is necessary](sections/0005-proof-of-instrument-to-validity-of-which-attestation-is-necessary.md)
+- [Section 6: Presumption as to documents 20 years old](sections/0006-presumption-as-to-documents-20-years-old.md)
 
-- [Section 7: Interpretation.](sections/0007-interpretation.md)
-- [Section 8: Certain officers may administer oaths to servicemen outside New Zealand.](sections/0008-certain-officers-may-administer-oaths-to-servicemen-outside-new-zealan.md)
-- [Section 9: Verification of documents executed by servicemen outside New Zealand.](sections/0009-verification-of-documents-executed-by-servicemen-outside-new-zealand.md)
-- [Section 10: Revocation of Evidence Emergency Regulations 1941.Serial numbers 1941/114, 1943/157, 1944/165](sections/0010-revocation-of-evidence-emergency-regulations-1941-serial-numbers-1941.md)
+### Part 2: Affidavits and documents of servicemen overseas
 
-### Part III: Miscellaneous
+> This Act was repealed, as from 1 August 2007, pursuant to section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+
+- [Section 7: Interpretation](sections/0007-interpretation.md)
+- [Section 8](sections/0008.md) *(repealed)*
+- [Section 9: Verification of documents executed by servicemen outside New Zealand](sections/0009-verification-of-documents-executed-by-servicemen-outside-new-zealand.md)
+- [Section 10: Revocation of Evidence Emergency Regulations 1941](sections/0010-revocation-of-evidence-emergency-regulations-1941.md)
+
+### Part 3: Miscellaneous
+
+> This Act was repealed, as from 1 August 2007, pursuant to section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
 
 
-*Proof of Official Documents, &c.*
+*Proof of official documents, etc*
 
-- [Section 11: Judicial notice of signatures of Governor-General, Ministers, Judges, &c.](sections/0011-judicial-notice-of-signatures-of-governor-general-ministers-judges-c.md)
-- [Section 12: Evidence of official documents.](sections/0012-evidence-of-official-documents.md)
-- [Section 13: *Gazette* notice to be evidence of official act.](sections/0013-gazette-notice-to-be-evidence-of-official-act.md)
-- [Section 14: Evidence of Royal Proclamations, Orders of the Privy Council, &c.](sections/0014-evidence-of-royal-proclamations-orders-of-the-privy-council-c.md)
+- [Section 11: Judicial notice of signatures of Governor-General, Ministers, Judges, etc](sections/0011-judicial-notice-of-signatures-of-governor-general-ministers-judges-etc.md)
+- [Section 11A: Judicial notice of signature of Speaker](sections/0011a-judicial-notice-of-signature-of-speaker.md)
+- [Section 12: Evidence of official documents](sections/0012-evidence-of-official-documents.md)
+- [Section 13](sections/0013.md)
+- [Section 14](sections/0014.md)
 
-*Evidence by Husband or Wife*
+*Evidence by husband or wife*
 
-- [Section 15: Evidence of non-access.](sections/0015-evidence-of-non-access.md)
+- [Section 15](sections/0015.md) *(repealed)*

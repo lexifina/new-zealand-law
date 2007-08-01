@@ -1,5 +1,0 @@
-# Section 15: Evidence of non-access.
-
-- **((1))** In any proceedings, whether civil or criminal, either of two spouses may give evidence proving or tending to prove that the spouses did not have sexual relations with each other at any particular time, notwithstanding that the evidence would tend to show that any child born to the wife during marriage was illegitimate.
-
-- **((2))** Nothing in this section shall affect the operation of section six or section seven of the principal Act.

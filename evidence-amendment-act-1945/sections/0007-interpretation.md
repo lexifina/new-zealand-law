@@ -1,11 +1,23 @@
-# Section 7: Interpretation.
+# Section 7: Interpretation
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“Affidavit” includes an affirmation and a statutory or other declaration:
+**Affidavit**
 
-“Member”, in relation to any of His Majesty’s Naval, Military, or Air Forces, includes any person who by the law of the country to which the Force belongs is subject to the naval, military, or air force law thereof:
+> affidavit: this definition was repealed by section 32(1) Oaths and Declarations Act 1957.
 
-“Oath” includes an affirmation and a declaration; and also includes, as well as evidentiary oaths, any promissory oath, including, in particular, any oath of allegiance (whether required for the purposes of the British Nationality and Status of Aliens (in New Zealand) Act, 1928, or of any other enactment or for any other purpose):
+**Member**, in relation to any of Her Majesty's naval, military, or air forces, includes any person who by the law of the country to which the force belongs is subject to the naval, military, or air force law thereof.
 
-“Swear” includes affirm and declare.
+> Member: In the definition of this term, the reference to Her Majesty has been updated from a reference to His Majesty.
+
+**Oath**
+
+> oath: this definition was repealed by section 32(1) Oaths and Declarations Act 1957.
+
+**Swear**
+
+> swear: this definition was repealed by section 32(1) Oaths and Declarations Act 1957.
+
+## History
+
+- This Act was repealed, as from 1 August 2007, pursuant to section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
