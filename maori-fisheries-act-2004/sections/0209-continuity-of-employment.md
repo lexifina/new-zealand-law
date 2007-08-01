@@ -1,0 +1,3 @@
+# Section 209: Continuity of employment
+
+For the purposes of every enactment, law, determination, contract, and agreement relating to the employment of a transferred employee, the transfer of the employee from the Treaty of Waitangi Fisheries Commission to Te Ohu Kai Moana Trustee Limited or Aotearoa Fisheries Limited, as the case may be, does not, of itself, break the employment of that person, or the period of his or her employment by the Treaty of Waitangi Fisheries Commission as having been a period of service with Te Ohu Kai Moana Trustee Limited or Aotearoa Fisheries Limited, as the case may be.
