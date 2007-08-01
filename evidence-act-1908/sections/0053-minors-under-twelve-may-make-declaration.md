@@ -1,6 +1,7 @@
-# Section 53: Minors under twelve may make declaration.
+# Section 53: Minors under twelve may make declaration
 
-### Ibid, sec. 52
+*[repealed]*
 
-All witnesses under the age of twelve years may be examined without oath; but any such witness shall be required, before being so examined, to make the following declaration:
-I promise to speak the truth, the whole truth, and nothing but the truth; and such declaration shall be of the same force and effect as if such witness had taken an oath.
+## History
+
+- Sections 49 to 53 were repealed, as from 1 April 1958, by section 32(1) Oaths and Declarations Act 1957 (1957 No 88).

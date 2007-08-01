@@ -1,7 +1,0 @@
-# Section 4: Evidence of party, or of wife or husband of party, in civil cases.
-
-### Ibid, sec. 4
-
-In any civil proceeding the parties thereto and the persons on whose behalf such proceeding is brought or defended, and the husbands and wives of such parties or persons respectively, shall, subject to the provisions of this Act, be competent and compellable to give evidence on behalf of either or any of the parties to such proceeding:
-
-Provided that nothing herein shall render any person compellable to answer any question tending to criminate himself.

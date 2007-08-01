@@ -1,5 +1,7 @@
-# Section 26: Judicial notice of the Public Seal of New Zealand.
+# Section 26: Judicial notice of the Public Seal of New Zealand
 
-### Ibid, sec. 26
+*[repealed]*
 
-Judicial notice shall be taken by all Courts, Judges, Justices, Commissioners, and other persons acting judicially, of the impression of the Public Seal of New Zealand, without evidence of such seal having been impressed or any other evidence relating thereto.
+## History
+
+- Section 26 was repealed, as from 28 February 1977, by section 8 Seal of New Zealand Act 1977 (1977 No 1).

@@ -1,5 +1,7 @@
-# Section 51: Who may administer oaths.
+# Section 51: Who may administer oaths
 
-### Ibid, sec. 50
+*[repealed]*
 
-All Courts, Judges, Justices, officers, commissioners, arbitrators, and other persons acting judicially are hereby empowered to administer an oath to all such witnesses as are lawfully called or voluntarily come before them respectively, or to take the affirmation of any such witness in lieu of such oath.
+## History
+
+- Sections 49 to 53 were repealed, as from 1 April 1958, by section 32(1) Oaths and Declarations Act 1957 (1957 No 88).

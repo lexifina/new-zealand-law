@@ -1,5 +1,7 @@
-# Section 25: Expenses of bringing up prisoner.
+# Section 25: Expenses of bringing up prisoner
 
-### Ibid, sec. 25
+*[repealed]*
 
-In every civil proceeding the Judge shall, and in every other proceeding he may, before making such order, require the applicant to deposit a sum sufficient to pay the expense of bringing up the prisoner, maintaining him while out of prison, and returning him thither, including the expense of his custody from the time he leaves until the time he returns to the prison.
+## History
+
+- Sections 24 and 25 were repealed, as from 1 January 1955, by section 49(1) Penal Institutions Act 1954 (1954 No 51).

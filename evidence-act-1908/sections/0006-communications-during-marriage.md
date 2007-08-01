@@ -1,5 +1,7 @@
-# Section 6: Communications during marriage.
+# Section 6: Communications during marriage
 
-### Ibid, sec. 6
+*[repealed]*
 
-A husband shall not be compellable in any proceeding to disclose any communication made to him by his wife during the marriage, and a wife shall not be compellable in any proceeding to disclose any communication made to her by her husband during the marriage.
+## History
+
+- Section 6 was repealed, as from 1 January 1981, by section 36(1)(a) Evidence Amendment Act (No 2) 1980 (1980 No 27).
