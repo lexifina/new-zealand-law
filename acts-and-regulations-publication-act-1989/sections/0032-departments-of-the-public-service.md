@@ -1,5 +1,7 @@
 # Section 32: Departments of the Public Service
 
-- **((1))** The State Sector Act 1988 is hereby amended by omitting from the First Schedule the words Government Printing Office.
+*[repealed]*
 
-- **((2))** This section shall come into force on a date to be appointed by the Governor-General by Order in Council.
+## History
+
+- Section 32: repealed, on 1 January 2000, by section 5(1) of the Acts and Regulations Publication Amendment Act 1999 (1999 No 111).

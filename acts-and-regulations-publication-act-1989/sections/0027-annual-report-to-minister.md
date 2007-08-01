@@ -1,5 +1,7 @@
 # Section 27: Annual report to Minister
 
-Section 23 of the Medical Research Council Act 1950 is hereby amended by repealing subsection (2), and substituting the following subsection:
+*[repealed]*
 
-- **(“(2))** A copy of the report and of the accounts so certified shall be laid before the House of Representatives within 28 days after the receipt thereof by the Minister if Parliament is then in session, and, if not, shall be laid before the House of Representatives within 28 days after the commencement of the next ensuing session.”
+## History
+
+- Section 27: repealed, on 1 January 2000, by section 5(1) of the Acts and Regulations Publication Amendment Act 1999 (1999 No 111).

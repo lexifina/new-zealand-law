@@ -1,7 +1,7 @@
 # Section 24: Repeals
 
-The following enactments are hereby consequentially repealed:
+*[repealed]*
 
-- **((a))** Section 2 of the Evidence Amendment Act 1972:
+## History
 
-- **((b))** Section 3 of the Evidence Amendment Act 1988.
+- Section 24: repealed, on 1 January 2000, by section 5(1) of the Acts and Regulations Publication Amendment Act 1999 (1999 No 111).

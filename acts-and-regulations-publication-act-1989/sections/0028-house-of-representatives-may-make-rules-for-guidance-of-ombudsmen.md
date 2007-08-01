@@ -1,3 +1,7 @@
 # Section 28: House of Representatives may make rules for guidance of Ombudsmen
 
-Section 15(3) of the Ombudsmen Act 1975 is hereby amended by omitting the words Regulations Act 1936, and substituting the words Acts and Regulations Publication Act 1989.
+*[repealed]*
+
+## History
+
+- Section 28: repealed, on 1 January 2000, by section 5(1) of the Acts and Regulations Publication Amendment Act 1999 (1999 No 111).

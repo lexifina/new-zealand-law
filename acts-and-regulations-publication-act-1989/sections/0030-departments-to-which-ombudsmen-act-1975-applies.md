@@ -1,5 +1,7 @@
 # Section 30: Departments to which Ombudsmen Act 1975 applies
 
-- **((1))** The Ombudsmen Act 1975 is hereby amended by omitting from Part I of the First Schedule the words The Government Printing Office.
+*[repealed]*
 
-- **((2))** This section shall come into force on a date to be appointed by the Governor-General by Order in Council.
+## History
+
+- Section 30: repealed, on 1 January 2000, by section 5(1) of the Acts and Regulations Publication Amendment Act 1999 (1999 No 111).

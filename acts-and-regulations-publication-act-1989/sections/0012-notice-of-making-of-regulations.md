@@ -1,15 +1,15 @@
 # Section 12: Notice of making of regulations
 
-The Chief Parliamentary Counsel shall, on each occasion on which copies of regulations are printed and published under section 4 of this Act, arrange for the publication in the *Gazette* of a notice showing—
+The Chief Parliamentary Counsel shall, on each occasion on which copies of regulations are printed and published under section 4, arrange for the publication in the *Gazette* of a notice showing—
 
-- **((a))** The title of the regulations:
+- **(a)** the title of the regulations:
 
-- **((b))** The date on which the regulations were made:
+- **(b)** the date on which the regulations were made:
 
-- **((c))** The Act or other authority pursuant to which the regulations were made:
+- **(c)** the Act or other authority pursuant to which the regulations were made:
 
-- **((d))** The number allocated to the regulations under section 11 of this Act:
+- **(d)** the number allocated to the regulations under section 11:
 
-- **((e))** A place at which copies of the regulations may be purchased:
+- **(e)** a place at which copies of the regulations may be purchased:
 
-- **((f))** Such other information as the Chief Parliamentary Counsel considers appropriate.
+- **(f)** such other information as the Chief Parliamentary Counsel considers appropriate.

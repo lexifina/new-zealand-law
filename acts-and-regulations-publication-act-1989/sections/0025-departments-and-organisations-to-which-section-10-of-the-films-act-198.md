@@ -1,5 +1,7 @@
 # Section 25: Departments and organisations to which section 10 of the Films Act 1983 applies
 
-- **((1))** The Films Act 1983 is hereby amended by omitting from Part I of the Schedule the words The Government Printing Office.
+*[repealed]*
 
-- **((2))** This section shall come into force on a date to be appointed by the Governor-General by Order in Council.
+## History
+
+- Section 25: repealed, on 1 October 1994, by section 150(2) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).

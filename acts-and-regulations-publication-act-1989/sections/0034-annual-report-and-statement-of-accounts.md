@@ -1,3 +1,7 @@
 # Section 34: Annual report and statement of accounts
 
-Section 30(2) of the Veterinary Services Act 1946 is hereby amended by omitting the word Parliament, and substituting the words the House of Representatives.
+*[repealed]*
+
+## History
+
+- Section 34: repealed, on 1 January 1995, by section 75(1) of the Veterinarians Act 1994 (1994 No 107).
