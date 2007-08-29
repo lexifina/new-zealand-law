@@ -1,15 +1,16 @@
-# FOURTH SCHEDULE: Enactments Consequentially Amended
+# Schedule 4: Enactments consequentially amended
 
 *Made under Section 27(1)*
 
 | Enactment | Amendment |
 | --- | --- |
-| 1952, No. 49—The Shiping and Seamen Act 1952 | By repealing subsection (1) of section 5, and substituting the following subsection:“(1)The New Zealand Ensign shall be the New Zealand Flag as depicted in the First Schedule to the Flags, Emblems, and Names Protection Act 1981.” |
-| By repealing section 5(2). |  |
-| By repealing section 5(4). |  |
-| 1953, No. 64—The Patents Act 1953 | By repealing section 107, and substituting the following section:“107Protection of Royal Arms, etc.The grant of a patent under this Act shall not in itself authorise the patentee to use or place on any patented article any representation specified in sections 12 to 15 of the Flags, Emblems, and Names Protection Act 1981.” |
-| 1953, No. 66—The Trade Marks Act 1953 | By repealing paragraphs (a) to (i) of section 21(1), and substituting the following paragraph:“(a)Any representation or word referred to in any of sections 12 to 15 of the Flags, Emblems, and Names Protection Act 1981:”. |
-| 1955, No. 63—The Companies Act 1955 | By repealing subsection (1)﻿(d) of section 31. |
-| By repealing subsection (2) of that section, and substituting the following subsection:“(2)Except with the consent of the Governor-General in Council or as expressly provided in any Act other than this Act, no company shall be registered by a name which contains any word referred to in any of sections 12 to 15 and 20 of the Flags, Emblems, and Names Protection Act 1981.” |  |
-| 1957, No. 13—The Archives Act 1957 | By inserting, after section 23, the following section:“23AProtection of name“(1)Except with the consent of the Governor-General in Council, no association of persons, whether a body corporate or not, shall exercise the functions for which it is formed under a name that contains the words ‘National Archives’.“(2)Where any Act provides for the registration of any association of persons, the registering authority may refuse registration if in its opinion the use of the name by which the association desires to be registered is prohibited by subsection (1) of this section.“(3)The provisions of this section shall, with the necessary modifications, apply to a person carrying on business under any name or style other than his own.“(4)Any association that, or person who, does any act in contravention of the provisions of this section commits an offence and is liable on summary conviction to a fine not exceeding $500.” |
-| 1972, No. 11—The National Art Gallery, Museum, and War Memorial Act 1972 | By inserting, after section 30, the following section:“30AProtection of names“(1)Except with the consent of the Governor-General in Council, no association of persons, whether corporate or not, shall exercise the functions for which it is formed under a name that contains the words ‘National Art Gallery’, ‘National Museum’, or ‘National War Memorial’.“(2)Where any Act provides for the registration of any association of persons, the registering authority may refuse registration if in its opinion the use of the name by which the association desires to be registered is prohibited by subsection (1) of this section.“(3)The provisions of this section shall, with the necessary modifications, apply to a person carrying on business under any name or style other than his own.“(4)Any association that, or person who, does any act in contravention of the provisions of this section commits an offence and is liable on summary conviction to a fine not exceeding $500.” |
+|  |  |
+| 1953, No 64—The Patents Act 1953 | By repealing section 107, and substituting the following section:107Protection of Royal Arms, etc.The grant of a patent under this Act shall not in itself authorise the patentee to use or place on any patented article any representation specified in sections 12 to 15 of the Flags, Emblems, and Names Protection Act 1981. |
+| 1953, No 66—The Trade Marks Act 1953 | By repeating paragraphs (a) to (i) of section 21(1), and substituting the following paragraph:aAny representation or word referred to in any of sections 12 to 15 of the Flags, Emblems, and Names Protection Act 1981:. |
+| 1957, No 13—The Archives Act 1957 |  |
+
+## History
+
+- Schedule 4 was amended, as from 1 February 1995, by section 202 Maritime Transport Act 1994 (1994 No 104) by omitting the item relating to the Shipping and Seamen Act 1952 (1952 No 49). *See* clause 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272). Note: this item had previously been repealed, as from 29 October 1992, by section 88(2) Ship Registration Act 1992 (1992 No 89).
+- Schedule 4 was amended, as from 1 July 1992, by section 33(2) Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19) by omitting so much as relates to the National Art Gallery, Museum, and War Memorial Act 1972.
+- Schedule 4 was amended, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40) by repealing so much as relates to the Archives Act 1957.
