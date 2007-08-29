@@ -44,20 +44,20 @@
 *Authorising and making decisions on claim under section 19 or 20*
 
 - [Section 22: How authority to bring representative claims in respect of dwellinghouses in multi-unit complexes to be obtained](sections/0022-how-authority-to-bring-representative-claims-in-respect-of-dwellinghou.md)
-- [Section 23: How administrative decisions relating to Representative claims in respect of multi-unit complexes to be made](sections/0023-how-administrative-decisions-relating-to-representative-claims-in-resp.md)
+- [Section 23: How administrative decisions relating to representative claims in respect of multi-unit complexes to be made](sections/0023-how-administrative-decisions-relating-to-representative-claims-in-resp.md)
 - [Section 24: Act does not generally limit or affect certain matters](sections/0024-act-does-not-generally-limit-or-affect-certain-matters.md)
 - [Section 25: Voting provisions not to affect validity of unit title rules](sections/0025-voting-provisions-not-to-affect-validity-of-unit-title-rules.md)
 
 *Changes in owners involved in claim under section 19 or 21*
 
-- [Section 26: Adding further owners to Representative claims in respect of multi-unit complexes or stand-alone complexes](sections/0026-adding-further-owners-to-representative-claims-in-respect-of-multi-uni.md)
+- [Section 26: Adding further owners to representative claims in respect of multi-unit complexes or stand-alone complexes](sections/0026-adding-further-owners-to-representative-claims-in-respect-of-multi-uni.md)
 - [Section 27: How addition under section 26(1) or (2) effected](sections/0027-how-addition-under-section-26-1-or-2-effected.md)
 - [Section 28: Withdrawal of authority](sections/0028-withdrawal-of-authority.md)
 - [Section 29: Notifying changes of ownership after claim brought in respect of dwellinghouses in multi-unit complex or stand-alone complex](sections/0029-notifying-changes-of-ownership-after-claim-brought-in-respect-of-dwell.md)
 
 *How Act applies to claims under section 19, 20, or 21*
 
-- [Section 30: Application of Act to Representative claims in respect of multi-unit complexes or stand-alone complexes](sections/0030-application-of-act-to-representative-claims-in-respect-of-multi-unit-c.md)
+- [Section 30: Application of Act to representative claims in respect of multi-unit complexes or stand-alone complexes](sections/0030-application-of-act-to-representative-claims-in-respect-of-multi-unit-c.md)
 
 #### Subpart 4: Assessment and evaluation of claims, remedies, lower-value claims, and termination of claims
 
@@ -65,24 +65,24 @@
 *Assessment and evaluation of claims*
 
 - [Section 31: Assessors](sections/0031-assessors.md)
-- [Section 32: Application for assessor’s report](sections/0032-application-for-assessors-report.md)
-- [Section 33: Restriction if assessor’s report prepared for claim brought in respect of dwellinghouse by former owner](sections/0033-restriction-if-assessors-report-prepared-for-claim-brought-in-respect.md)
-- [Section 34: Requirements for application under section 32(1)﻿(a)](sections/0034-requirements-for-application-under-section-32-1-a.md)
-- [Section 35: Requirements for application under section 32(1)﻿(b)](sections/0035-requirements-for-application-under-section-32-1-b.md)
+- [Section 32: Application for assessor's report](sections/0032-application-for-assessor-s-report.md)
+- [Section 33: Restriction if assessor's report prepared for claim brought in respect of dwellinghouse by former owner](sections/0033-restriction-if-assessor-s-report-prepared-for-claim-brought-in-respect.md)
+- [Section 34: Requirements for application under section 32(1)(a)](sections/0034-requirements-for-application-under-section-32-1-a.md)
+- [Section 35: Requirements for application under section 32(1)(b)](sections/0035-requirements-for-application-under-section-32-1-b.md)
 - [Section 36: Statutory declarations required](sections/0036-statutory-declarations-required.md)
-- [Section 37: Application of Limitation Act 1950 to applications for assessor’s report, etc](sections/0037-application-of-limitation-act-1950-to-applications-for-assessors-repor.md)
-- [Section 38: Assessor’s reports are eligibility reports or full reports](sections/0038-assessors-reports-are-eligibility-reports-or-full-reports.md)
-- [Section 39: Assessor’s reports not to be done in certain cases](sections/0039-assessors-reports-not-to-be-done-in-certain-cases.md)
+- [Section 37: Application of Limitation Act 1950 to applications for assessor's report, etc](sections/0037-application-of-limitation-act-1950-to-applications-for-assessor-s-repo.md)
+- [Section 38: Assessor's reports are eligibility reports or full reports](sections/0038-assessor-s-reports-are-eligibility-reports-or-full-reports.md)
+- [Section 39: Assessor's reports not to be done in certain cases](sections/0039-assessor-s-reports-not-to-be-done-in-certain-cases.md)
 - [Section 40: Eligibility report does not generally prevent claimant applying for and obtaining full report on same claim](sections/0040-eligibility-report-does-not-generally-prevent-claimant-applying-for-an.md)
-- [Section 41: Eligibility assessor’s report](sections/0041-eligibility-assessors-report.md)
-- [Section 42: Full assessor’s report](sections/0042-full-assessors-report.md)
+- [Section 41: Eligibility assessor's report](sections/0041-eligibility-assessor-s-report.md)
+- [Section 42: Full assessor's report](sections/0042-full-assessor-s-report.md)
 - [Section 43: Full report does not cover eligibility of claim if eligibility report obtained states that claim is eligible](sections/0043-full-report-does-not-cover-eligibility-of-claim-if-eligibility-report.md)
-- [Section 44: Copy of assessor’s report must be given to claimant](sections/0044-copy-of-assessors-report-must-be-given-to-claimant.md)
-- [Section 45: Claimant may make submission on assessor’s report stating that claim does not meet eligibility criteria](sections/0045-claimant-may-make-submission-on-assessors-report-stating-that-claim-do.md)
+- [Section 44: Copy of assessor's report must be given to claimant](sections/0044-copy-of-assessor-s-report-must-be-given-to-claimant.md)
+- [Section 45: Claimant may make submission on assessor's report stating that claim does not meet eligibility criteria](sections/0045-claimant-may-make-submission-on-assessor-s-report-stating-that-claim-d.md)
 - [Section 46: Assessor who suspects claim must be terminated must advise chief executive and cease preparing report](sections/0046-assessor-who-suspects-claim-must-be-terminated-must-advise-chief-execu.md)
 - [Section 47: Assessment may be abandoned if inspection and testing not possible](sections/0047-assessment-may-be-abandoned-if-inspection-and-testing-not-possible.md)
-- [Section 48: Chief executive to evaluate assessor’s reports](sections/0048-chief-executive-to-evaluate-assessors-reports.md)
-- [Section 49: Reconsideration of chief executive’s decision](sections/0049-reconsideration-of-chief-executives-decision.md)
+- [Section 48: Chief executive to evaluate assessor's reports](sections/0048-chief-executive-to-evaluate-assessor-s-reports.md)
+- [Section 49: Reconsideration of chief executive's decision](sections/0049-reconsideration-of-chief-executive-s-decision.md)
 
 *Remedies that may be sought by claimants*
 
@@ -131,8 +131,8 @@
 - [Section 71: Privileges and immunities of counsel](sections/0071-privileges-and-immunities-of-counsel.md)
 - [Section 72: Matters tribunal may determine in adjudicating claim](sections/0072-matters-tribunal-may-determine-in-adjudicating-claim.md)
 - [Section 73: Powers of tribunal in adjudication proceedings](sections/0073-powers-of-tribunal-in-adjudication-proceedings.md)
-- [Section 74: Parties’ failures to act do not affect tribunal’s powers to determine claim](sections/0074-parties-failures-to-act-do-not-affect-tribunals-powers-to-determine-cl.md)
-- [Section 75: Tribunal may draw inferences from parties’ failures to act and determine claim based on available information](sections/0075-tribunal-may-draw-inferences-from-parties-failures-to-act-and-determin.md)
+- [Section 74: Parties' failures to act do not affect tribunal's powers to determine claim](sections/0074-parties-failures-to-act-do-not-affect-tribunal-s-powers-to-determine-c.md)
+- [Section 75: Tribunal may draw inferences from parties' failures to act and determine claim based on available information](sections/0075-tribunal-may-draw-inferences-from-parties-failures-to-act-and-determin.md)
 - [Section 76: Further provisions in Part 2 of Schedule 3](sections/0076-further-provisions-in-part-2-of-schedule-3.md)
 
 #### Subpart 6: Mediation of claims
@@ -153,24 +153,24 @@
 #### Subpart 7: Determination of claims in adjudication proceedings
 
 
-*Tribunal’s determination*
+*Tribunal's determination*
 
-- [Section 89: Tribunal’s determination: timing](sections/0089-tribunals-determination-timing.md)
-- [Section 90: Tribunal’s determination: substance](sections/0090-tribunals-determination-substance.md)
+- [Section 89: Tribunal's determination: timing](sections/0089-tribunal-s-determination-timing.md)
+- [Section 90: Tribunal's determination: substance](sections/0090-tribunal-s-determination-substance.md)
 - [Section 91: Costs of adjudication proceedings](sections/0091-costs-of-adjudication-proceedings.md)
-- [Section 92: Tribunal’s determination: form](sections/0092-tribunals-determination-form.md)
+- [Section 92: Tribunal's determination: form](sections/0092-tribunal-s-determination-form.md)
 
-*Appeal from tribunal’s determination*
+*Appeal from tribunal's determination*
 
 - [Section 93: Right of appeal](sections/0093-right-of-appeal.md)
 - [Section 94: Procedure for commencing appeal](sections/0094-procedure-for-commencing-appeal.md)
 - [Section 95: Determination of appeal](sections/0095-determination-of-appeal.md)
-- [Section 96: Effect of appeal on tribunal’s determination](sections/0096-effect-of-appeal-on-tribunals-determination.md)
+- [Section 96: Effect of appeal on tribunal's determination](sections/0096-effect-of-appeal-on-tribunal-s-determination.md)
 
 *Enforcement of tribunal's determination*
 
-- [Section 97: Duty to comply with tribunal’s determination](sections/0097-duty-to-comply-with-tribunals-determination.md)
-- [Section 98: Enforcement of tribunal’s determination](sections/0098-enforcement-of-tribunals-determination.md)
+- [Section 97: Duty to comply with tribunal's determination](sections/0097-duty-to-comply-with-tribunal-s-determination.md)
+- [Section 98: Enforcement of tribunal's determination](sections/0098-enforcement-of-tribunal-s-determination.md)
 - [Section 99: Records of adjudication](sections/0099-records-of-adjudication.md)
 - [Section 100: Adjudication determinations to be made available](sections/0100-adjudication-determinations-to-be-made-available.md)
 
@@ -188,7 +188,7 @@
 - [Section 107: Chair may delegate duties](sections/0107-chair-may-delegate-duties.md)
 - [Section 108: Registrar and other staff of tribunal](sections/0108-registrar-and-other-staff-of-tribunal.md)
 
-*Tribunal’s powers, etc, relating to adjudication proceedings*
+*Tribunal's powers, etc, relating to adjudication proceedings*
 
 - [Section 109: Termination of proceedings by tribunal](sections/0109-termination-of-proceedings-by-tribunal.md)
 - [Section 110: Consolidation of adjudication proceedings](sections/0110-consolidation-of-adjudication-proceedings.md)
@@ -240,7 +240,7 @@
 - [Section 135: How Part 1 applies to claim](sections/0135-how-part-1-applies-to-claim.md)
 - [Section 136: Mediation fee paid may be applied to adjudication fee](sections/0136-mediation-fee-paid-may-be-applied-to-adjudication-fee.md)
 - [Section 137: Lower-value claims provisions do not apply to claim](sections/0137-lower-value-claims-provisions-do-not-apply-to-claim.md)
-- [Section 138: Consolidation of adjudication of claims relating to multiunit complexes](sections/0138-consolidation-of-adjudication-of-claims-relating-to-multiunit-complexe.md)
+- [Section 138: Consolidation of adjudication of claims relating to multi-unit complexes](sections/0138-consolidation-of-adjudication-of-claims-relating-to-multi-unit-complex.md)
 - [Section 139: Availability of wider remedies in adjudication](sections/0139-availability-of-wider-remedies-in-adjudication.md)
 - [Section 140: Claim history must be notified to territorial authorities for land information memorandum purposes](sections/0140-claim-history-must-be-notified-to-territorial-authorities-for-land-inf.md)
 - [Section 141: New claim in respect of same dwellinghouse, etc, in multi-unit complex](sections/0141-new-claim-in-respect-of-same-dwellinghouse-etc-in-multi-unit-complex.md)
@@ -249,7 +249,7 @@
 
 - [Section 142: Claims to which this subpart applies](sections/0142-claims-to-which-this-subpart-applies.md)
 - [Section 143: How Part 1 applies to claim](sections/0143-how-part-1-applies-to-claim.md)
-- [Section 144: Consolidation of mediation of claims relating to multiunit complexes](sections/0144-consolidation-of-mediation-of-claims-relating-to-multiunit-complexes.md)
+- [Section 144: Consolidation of mediation of claims relating to multi-unit complexes](sections/0144-consolidation-of-mediation-of-claims-relating-to-multi-unit-complexes.md)
 - [Section 145: Availability of wider remedies in mediation](sections/0145-availability-of-wider-remedies-in-mediation.md)
 - [Section 146: Sections 136 to 141 apply to claim](sections/0146-sections-136-to-141-apply-to-claim.md)
 
@@ -260,6 +260,7 @@
 
 - [Section 147: Claims to which this subpart applies](sections/0147-claims-to-which-this-subpart-applies.md)
 - [Section 148: Claim may continue under former Act or be withdrawn](sections/0148-claim-may-continue-under-former-act-or-be-withdrawn.md)
+- [Section 148A: How former Act modified for section 148(1)](sections/0148a-how-former-act-modified-for-section-148-1.md)
 - [Section 149: Who deals with claims to which section 148 applies](sections/0149-who-deals-with-claims-to-which-section-148-applies.md)
 
 *How matters may proceed if claim under former Act withdrawn*
@@ -274,7 +275,7 @@
 #### Subpart 7: Transitional provisions relating to appointments, etc
 
 - [Section 156: Chief adjudicator to be taken to have been appointed as chair on day after assent](sections/0156-chief-adjudicator-to-be-taken-to-have-been-appointed-as-chair-on-day-a.md)
-- [Section 157: Chair’s role before transition date](sections/0157-chairs-role-before-transition-date.md)
+- [Section 157: Chair's role before transition date](sections/0157-chair-s-role-before-transition-date.md)
 - [Section 158: Chief adjudicator before and after transition](sections/0158-chief-adjudicator-before-and-after-transition.md)
 - [Section 159: Powers of appointment not limited or affected](sections/0159-powers-of-appointment-not-limited-or-affected.md)
 - [Section 160: Appointment of tribunal members and officers, etc, after enactment but before transition date](sections/0160-appointment-of-tribunal-members-and-officers-etc-after-enactment-but-b.md)
@@ -283,4 +284,5 @@
 
 - [Schedule 1: Overview of types of claims by owners of dwellinghouses](schedules/0001-overview-of-types-of-claims-by-owners-of-dwellinghouses.md)
 - [Schedule 2: Overview of types of claims by representatives of multi-unit complexes](schedules/0002-overview-of-types-of-claims-by-representatives-of-multi-unit-complexes.md)
-- [Schedule 3: Members and adjudications](schedules/0003-members-and-adjudications/index.md)
+- [Schedule 3: Members and adjudications](schedules/0003-members-and-adjudications.md)
+- [Schedule 4: Modifications to former Act for section 148(1)](schedules/0004-modifications-to-former-act-for-section-148-1.md)

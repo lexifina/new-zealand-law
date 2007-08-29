@@ -1,23 +1,25 @@
 # Section 50: What remedies may be claimed
 
-- **((1))** As long as it is an eligible claim, a claim under this Act may be for any remedy that could be claimed in a court of law for, or in relation to,—
+- **(1)** As long as it is an eligible claim, a claim under this Act may be for any remedy that could be claimed in a court of law in relation to, or for consequences of, all or any of the following:
 
-  - **((a))** the penetration of water into the building concerned; or
+  - **(a)** deficiencies that enabled the penetration of water into the building concerned:
 
-  - **((b))** damage or loss of value caused by the penetration of water into the building concerned; or
+  - **(b)** the penetration of water into the building concerned:
 
-  - **((c))** loss of value caused by the fact that the building concerned is not weathertight; or
+  - **(c)** damage or loss of value caused by the penetration of water into the building concerned:
 
-  - **((d))** making the building concerned weathertight, whether—
+  - **(d)** loss of value caused by the fact that there are deficiencies in the building concerned:
 
-    - **((i))** in relation to the deficiencies that enabled the penetration of water into the building concerned; or
+  - **(e)** deficiencies that are likely in future to enable the penetration of water into the building concerned.
 
-    - **((ii))** in relation to deficiencies that are likely in future to enable the penetration of water into the building concerned.
+- **(2)** **Remedy**, in subsection (1), includes (without limitation) general damages (for example, for relevant mental distress).
 
-- **((2))** Paragraphs (c) and (d) of subsection (1) apply to the extent only that the building concerned is not weathertight because of some aspect of the design, construction, or alteration of the building, or materials used in its construction or alteration.
+- **(3)** Subsections (1) and (2)—
 
-- **((3))** Subsection (1)—
+  - **(a)** are not limited or affected by subsection (2)(d), (3)(d), or (4)(d) of section 42; but
 
-  - **((a))** is not limited or affected by subsection (2)﻿(d), (3)﻿(d), or (4)﻿(d) of section 42; but
+  - **(b)** are subject to section 91 (which relates to costs of adjudication proceedings).
 
-  - **((b))** is subject to section 91 (under which parties must meet their own costs and expenses unless the tribunal determines that a party must meet costs and expenses the party caused to be incurred unnecessarily by bad faith on the part of, or allegations or objections without substantial merit raised by, that party).
+## History
+
+- Section 50: substituted, on 29 August 2007, by section 7 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).

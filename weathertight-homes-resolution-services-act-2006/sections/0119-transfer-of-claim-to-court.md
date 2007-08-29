@@ -1,9 +1,9 @@
 # Section 119: Transfer of claim to court
 
-The tribunal may order a claim to be transferred to a District Court or the High Court in its ordinary civil jurisdiction if, in the tribunal’s view, it is more appropriate for a court to determine the claim for all or any of the following reasons:
+The tribunal may order a claim to be transferred to a District Court or the High Court in its ordinary civil jurisdiction if, in the tribunal's view, it is more appropriate for a court to determine the claim for all or any of the following reasons:
 
-- **((a))** the claim presents undue complexity:
+- **(a)** the claim presents undue complexity:
 
-- **((b))** the claim presents a novel claim:
+- **(b)** the claim presents a novel claim:
 
-- **((c))** the subject matter of the claim is related to the subject matter of proceedings that are already before the court.
+- **(c)** the subject matter of the claim is related to the subject matter of proceedings that are already before the court.
