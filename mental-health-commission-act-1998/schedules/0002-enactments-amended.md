@@ -1,8 +1,11 @@
-# Schedule 2: Enactments Amended
+# Schedule 2: Enactments amended
 
-*Made under Section 14*
+*Made under s 14*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1982, No. 156—The Official Information Act 1982 (R.S. Vol. 21, p. 579) | By inserting in the First Schedule, in its appropriate alphabetical order, the following item:“Mental Health Commission”. |
-| 1989, No. 44—The Public Finance Act 1989 (R.S. Vol. 33, p. 419) | By inserting in the Fourth and Fifth Schedules (as added by section 41 of the Public Finance Amendment Act 1992), in its appropriate alphabetical order, the following item:“Mental Health Commission”. |
+### Official Information Act 1982 (1982 No 156) (RS Vol 21 p 579)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Finance Act 1989 (1989 No 44) (RS Vol 33, p 419)
+
+*Amendment(s) incorporated in the Act(s)*.

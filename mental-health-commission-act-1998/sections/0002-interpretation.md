@@ -1,39 +1,50 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Commission” means the Mental Health Commission established by section 5:
+  **Commission** means the Mental Health Commission established by section 5
 
-  “Family” includes whanau, hapu, iwi, and family group:
+  **district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
 
-  “Minister” means the Minister of Health:
+  **family** includes whanau, hapu, iwi, and family group
 
-  “Ministry” means the Ministry of Health:
+  **Minister** means the Minister of Health
 
-  “National mental health strategy”—
+  **Ministry** means the Ministry of Health
 
-  - **((a))** Means the strategic directions for the mental health services of New Zealand described in—
+  **national mental health strategy**—
 
-    - **((i))** The document entitled Looking Forward—Strategic Directions for the Mental Health Services published by the Ministry in June 1994; and
+  - **(a)** means the strategic directions for the mental health services of New Zealand described in—
 
-    - **((ii))** The document entitled Moving Forward—The National Mental Health Plan for More and Better Services published by the Ministry in July 1997; and
+    - **(i)** the document entitled Looking Forward—Strategic Directions for the Mental Health Services published by the Ministry in June 1994; and
 
-  - **((b))** Includes every variation of, or addition to, those strategic directions approved by the Minister and published under section 3(1)﻿(b):
+    - **(ii)** the document entitled Moving Forward—The National Mental Health Plan for More and Better Services published by the Ministry in July 1997; and
 
-  “Provider” means a provider of services that affect people with mental illness:
+  - **(b)** includes every variation of, or addition to, those strategic directions approved by the Minister and published under section 3(1)(b)
 
-  “Regional health authority” has the meaning given to it by section 2 of the Health and Disability Services Act 1993:
+  **provider** means a provider of services that affect people with mental illness
 
-  “Year” means a period of 12 months commencing on 1 July and ending with 30 June.
+  **stakeholder** includes—
 
-- **((2))** In section 6(1)﻿(c), the reference to all those involved in the care and treatment of people with mental illness and their families and caregivers includes (without limitation)—
+  - **(a)** the Ministry; and
 
-  - **((a))** The Ministry; and
+  - **(b)** district health boards; and
 
-  - **((b))** Regional health authorities; and
+  - **(c)** mental health service funders; and
 
-  - **((c))** Providers; and
+  - **(d)** providers; and
 
-  - **((d))** People with mental illness and their families and caregivers; and
+  - **(e)** people with mental illnesses, and their families and caregivers; and
 
-  - **((e))** Groups representing the interests of people with mental illness and their families and caregivers.
+  - **(f)** groups representing the interests of people with mental illness and their families and caregivers
+
+  **year** means a period of 12 months commencing on 1 July and ending with 30 June.
+
+- **(2)**
+
+## History
+
+- Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *Health Funding Authority*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *stakeholder*: inserted, on 30 August 2007, by section 5(1) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+- Section 2(2): repealed, on 30 August 2007, by section 5(2) of the Mental Health Commission Amendment Act 2007 (2007 No 30).

@@ -1,5 +1,7 @@
 # Section 7: Annual report
 
-- **((1))** The Commission must, as soon as practicable after the end of each year, furnish to the Minister a report on its performance of its functions in that year.
+*[repealed]*
 
-- **((2))** The Minister must present a copy of each such report to the House of Representatives in accordance with section 44a of the Public Finance Act 1989.
+## History
+
+- Section 7: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

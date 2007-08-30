@@ -1,5 +1,10 @@
 # Section 9: Membership of Commission
 
-- **((1))** The Commission consists of 3 members, who are appointed by the Minister, and of whom one must be appointed as Chairperson.
+- **(1)** The Commission consists of 3 members.
 
-- **((2))** Any person appointed as a member of the Commission or as its Chairperson may hold that office concurrently with any other office, subject to the Minister being satisfied that holding offices concurrently will not involve the person in a conflict of interest.
+- **(2)** Members of the Commission are the board for the purposes of the Crown Entities Act 2004.
+
+## History
+
+- Section 9(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

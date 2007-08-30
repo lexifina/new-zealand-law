@@ -1,65 +1,35 @@
 # Section 6: Functions of Commission
 
-- **((1))** The functions of the Commission are—
+The functions of the Commission are—
 
-  - **((a))** To report to the Minister, from time to time or at intervals agreed between the Minister and the Commission, on the implementation of the national mental health strategy; and
+- **(a)** to act as an advocate for the interests of people with mental illness and their families generally (rather than for individuals or groups), while taking into account the interests of other stakeholders; and
 
-  - **((b))** To report to and advise the Minister, when requested by the Minister, on any matter relating to the implementation of the national mental health strategy specified by the Minister in the request; and
+- **(b)** to promote and facilitate collaboration and communication about mental health issues among—
 
-  - **((c))** To work with all those involved in the care and treatment of people with mental illness and their families and caregivers—
+  - **(i)** stakeholders and representatives in the mental health, government, academic, and community sectors; and
 
-    - **((i))** To promote better understanding, by the community, of mental illness; and
+  - **(ii)** members of the general public; and
 
-    - **((ii))** To reduce the stigma associated with mental illness and the prejudice shown to people with mental illness and their families and caregivers; and
+- **(c)** to work, independently and with others,—
 
-    - **((iii))** To eliminate discrimination on the ground of mental illness against people with mental illness and their families and caregivers; and
+  - **(i)** to promote better understanding of mental illness by the community; and
 
-  - **((d))** To promote employment in the mental health field as a desirable career choice; and
+  - **(ii)** to reduce the stigma associated with mental illness and prejudice shown towards people with mental illness and their families and caregivers; and
 
-  - **((e))** To work with all those involved in training for employment in the mental health field—
+  - **(iii)** to eliminate inappropriate discrimination on the ground of mental illness against people with mental illness and their families and caregivers; and
 
-    - **((i))** To promote the provision of training opportunities of an appropriate range and quality; and
+- **(d)** to monitor, and to report to and advise the Minister on, any matter relating to the implementation of the national mental health strategy—
 
-    - **((ii))** To promote the obtaining and maintaining, by people employed in the mental health field, of skills of an appropriate range and quality.
+  - **(i)** at intervals agreed between the Minister and the Commission; and
 
-- **((2))** The Commission must ensure—
+  - **(ii)** when otherwise requested by the Minister; and
 
-  - **((a))** That each report under subsection (1)﻿(a) covers one, some, or all of the matters described in subsection (3); and
+  - **(iii)** from time to time, as the Commission thinks fit; and
 
-  - **((b))** That every year it presents at least one report under subsection (1)﻿(a) on each of the matters described in subsection (3).
+- **(e)** to stimulate and support policy-makers and the funders and providers of mental health services in developing integrated, effective, and efficient methods or systems of providing care that meet the needs of their communities; and
 
-- **((3))** The matters referred to in subsection (2) are—
+- **(f)** to stimulate and undertake research into any matter relevant to mental illness.
 
-  - **((a))** The extent to which—
+## History
 
-    - **((i))** The Ministry has exercised leadership in the implementation of the national mental health strategy by way of its performance of the tasks described in paragraphs (b) to (g):
-
-    - **((ii))** Regional health authorities have exercised leadership in the implementation of the national mental health strategy by way of their performance of the tasks described in paragraphs (e) to (g):
-
-  - **((b))** The extent to which the Ministry has established, through negotiations with regional health authorities, specific targets and milestones for each of the strategic directions in the national mental health strategy:
-
-  - **((c))** The Ministry’s performance in—
-
-    - **((i))** Measuring delivery by regional health authorities, with respect to each of the strategic directions in the national mental health strategy, against the targets and milestones; and
-
-    - **((ii))** Responding to any failures by regional health authorities to meet the targets and milestones:
-
-  - **((d))** The Ministry’s performance in measuring progress by regional health authorities towards clearly communicating to providers, people with mental illness and their families and caregivers, and communities—
-
-    - **((i))** The changes needed in order to implement the national mental health strategy; and
-
-    - **((ii))** The roles to be played and the responsibilities to be undertaken by those providers, people with mental illness and their families and caregivers, and communities:
-
-  - **((e))** The progress made by the Ministry and regional health authorities in promoting co-ordination and collaboration among providers to ensure that services that affect people with mental illness are provided consistently and effectively:
-
-  - **((f))** The extent to which the Ministry, every regional health authority, and every other government agency that has responsibilities in relation to the delivery of services that affect people with mental illness and their families and caregivers is implementing the national mental health strategy—
-
-    - **((i))** Through the provision of services directly by it; or
-
-    - **((ii))** Through the standards it sets for the provision of services by parties which it funds to provide those services or from which it purchases services:
-
-  - **((g))** The effectiveness of systems put in place by the Ministry and regional health authorities to ensure—
-
-    - **((i))** That Government funding for mental health services is not diverted to other purposes; and
-
-    - **((ii))** That Government expenditure on mental health services has demonstrable effects.
+- Section 6: substituted, on 30 August 2007, by section 6 of the Mental Health Commission Amendment Act 2007 (2007 No 30).
