@@ -1,9 +1,7 @@
 # Section 34: Annual subsidies from Government
 
-Section 95 of the principal Act is hereby amended by repealing subsection (4), and substituting the following subsection:
+*[repealed]*
 
-- **(“(4))** For the purposes of this section the term retiring allowance shall be deemed to include—
+## History
 
-  - **(“(a))** Any payment made out of the Fund under section 91 of this Act:
-
-  - **(“(b))** Any payments made in respect of employer’s contributions in connection with making refunds of contributions or providing transfer values under section 35 of the Government Superannuation Fund Act 1976.”
+- Section 34 was impliedly repealed, as from 20 November 1979, by section 20(2) Government Superannuation Fund Amendment Act 1979 (1979 No 46).

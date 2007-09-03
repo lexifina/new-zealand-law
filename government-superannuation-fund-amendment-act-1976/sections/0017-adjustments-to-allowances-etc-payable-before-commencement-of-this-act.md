@@ -1,4 +1,4 @@
-# Section 17: Adjustments to allowances, etc., payable before commencement of this Act
+# Section 17: Adjustments to allowances, etc, payable before commencement of this Act
 
 The adjustments to any retiring allowance, annual allowance, or annuity payable before the commencement of this section shall be made as if this Act had commenced on the 31st day of March 1956:
 
