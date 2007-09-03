@@ -1,8 +1,8 @@
-# Schedule : Consequential amendments to principal Act
+# Schedule: Consequential amendments to principal Act
 
 *Made under s 5*
 
-### Section 6(2)﻿(e)
+### Section 6(2)(e)
 
 Omit the word Ministers and substitute the word Minister.
 
@@ -10,7 +10,7 @@ Omit the word Ministers and substitute the word Minister.
 
 Omit the word Ministers in both places where it occurs and substitute in each case the word Minister.
 
-### Section 11(3)﻿(c)
+### Section 11(3)(c)
 
 Omit the word Ministers and substitute the word Minister.
 
@@ -34,11 +34,11 @@ Omit the word Ministers in both places where it occurs and substitute in each ca
 
 Omit the word Ministers in both places where it occurs and substitute in each case the word Minister.
 
-### Section 23A(6)﻿(a)
+### Section 23A(6)(a)
 
 Omit the word have and substitute the word has.
 
-### Section 23A(6)﻿(b)
+### Section 23A(6)(b)
 
 Omit the words are satisfied that they and substitute the words is satisfied that he or she.
 
@@ -54,7 +54,7 @@ Omit the word Ministers in both places where it occurs and substitute in each ca
 
 Omit the word Ministers and substitute the word Minister.
 
-### Section 23A(12)﻿(a)
+### Section 23A(12)(a)
 
 Omit the word Ministers in each place where it occurs and substitute in each case the word Minister.
 
@@ -62,23 +62,23 @@ Omit the word Ministers in each place where it occurs and substitute in each cas
 
 Omit the word Ministers and substitute the word Minister.
 
-### Section 25(1)﻿(a)
+### Section 25(1)(a)
 
 Omit the word Ministers and substitute the word Minister.
 
-### Section 25(1)﻿(b)
+### Section 25(1)(b)
 
 Omit the words Ministers are and substitute the words Minister is.
 
-### Section 25(1)﻿(c)
+### Section 25(1)(c)
 
 Omit the words Ministers are and substitute the words Minister is.
 
-### Section 25(1)﻿(c)﻿(ii)
+### Section 25(1)(c)(ii)
 
 Omit the word Ministers and substitute the word Minister.
 
-### Section 25(1)﻿(d)
+### Section 25(1)(d)
 
 Omit the words Ministers are and substitute the words Minister is.
 
@@ -90,7 +90,7 @@ Omit the word Ministers and substitute the word Minister.
 
 Omit the word Ministers in both places where it occurs and substitute in each case the word Minister.
 
-### Section 30(1)﻿(b)
+### Section 30(1)(b)
 
 Omit the word Ministers and substitute the word Minister.
 
@@ -110,7 +110,7 @@ Omit the word Ministers and substitute the word Minister.
 
 Omit the word Ministers and substitute the word Minister.
 
-### Section 32(2)﻿(b)
+### Section 32(2)(b)
 
 Omit the words Ministers, after consultation with the Authority, the recognised product group, and such other persons as the Ministers thinks fit, are and substitute the words Minister, after consultation with the Authority, the recognised product group, and any other persons that the Minister thinks fit, is.
 
@@ -118,7 +118,7 @@ Omit the words Ministers, after consultation with the Authority, the recognised 
 
 Omit the word Ministers and substitute the word Minister.
 
-### Section 32(3)﻿(b)
+### Section 32(3)(b)
 
 Omit the words Ministers, having regard to the matters specified in section 25(3) of this Act, consider and substitute the words Minister, having regard to the matters specified in section 25(3), considers.
 
