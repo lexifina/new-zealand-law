@@ -1,6 +1,7 @@
-# Section 20: Validating payment of interest by Queenstown Borough Council on certain overdue accounts.
+# Section 20: Validating payment of interest by Queenstown Borough Council on certain overdue accounts
 
-Whereas the Queenstown Borough Council being indebted to certain persons and firms in connection with its hydro-electric scheme was charged with, and duly paid, during the year ended the thirty-first day of March, nineteen hundred and twenty-six, interest on the several amounts owing by it, and it is desired to validate such payments:
-Be it therefore enacted as follows:—
+Whereas the Queenstown Borough Council being indebted to certain persons and firms in connection with its hydro-electric scheme was charged with, and duly paid, during the year ended 31 March 1926, interest on the several amounts owing by it, and it is desired to validate such payments:
 
-The payments by the Queenstown Borough Council to Arthur Peachy Aldridge of an amount of eight pounds nine shillings and elevenpence, to Turnbull and Jones (Limited) of an amount of ninety-four pounds thirteen shillings and sixpence, to Cossens and Black (Limited) of an amount of thirteen pounds seventeen shillings and fourpence, and to the National Electrical and Engineering Company (Limited) of an amount of five pounds eleven shillings and sixpence, making in all the sum of one hundred and twenty-two pounds twelve shillings and threepence, in respect of interest on overdue accounts, are hereby validated and declared to have been lawfully made.
+Be it therefore enacted as follows:
+
+The payments by the Queenstown Borough Council to Arthur Peachy Aldridge of an amount of 8 pounds 9 shillings, and 11 pence, to Turnbull and Jones (Limited) of an amount of 94 pounds 13 shillings and 6 pence, to Cossens and Black (Limited) of an amount of 13 pounds 17 shillings and 4 pence, and to the National Electrical and Engineering Company (Limited) of an amount of 5 pounds 11 shillings and 6 pence, making in all the sum of 122 pounds 12 shillings and 3 pence, in respect of interest on overdue accounts, are hereby validated and declared to have been lawfully made.

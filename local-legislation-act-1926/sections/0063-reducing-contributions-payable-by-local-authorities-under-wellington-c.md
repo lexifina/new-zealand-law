@@ -1,5 +1,7 @@
-# Section 63: Reducing contributions payable by local authorities under Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924.
+# Section 63: Reducing contributions payable by local authorities under Wellington City and Suburban Highways Construction and Hutt Road Amendment Act 1924
 
-- **((1.))** While any of the roads or streets or any parts thereof to which subsection twelve of section seven of the Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924, applies are main highways within the meaning of the Main Highways Act, 1922, and contributions in respect of the maintenance thereof are being paid by the Main Highways Board, the contributions payable by the various local authorities pursuant to the said subsection twelve of the said section seven, and as set out in the Second Schedule to the Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924, shall be reduced by fifty pounds per annum for each lineal mile of such roads or streets or parts thereof.
+*[repealed]*
 
-- **((2.))** This section shall be deemed to have been in force as from the date of the commencement of the Wellington City and Suburban Highways Construction and Hutt Road Amendment Act, 1924, and shall continue in force until the thirty-first day of March, nineteen hundred and twenty-eight, but no longer.
+## History
+
+- Section 63: repealed, on 24 November 1927, by section 6 of the Wellington City and Suburban Highways Construction and Hutt Road Amendment Act 1927 (1927 No 16 (L)).

@@ -1,7 +1,7 @@
-# Section 29: Authorizing Wanganui City Council to grant a lease to Wanganui Technical School Board.
+# Section 29: Authorizing Wanganui City Council to grant a lease to Wanganui Technical School Board
 
-- **((1.))** Notwithstanding anything contained in the Municipal Corporations Act, 1920, or any other Act, the Wanganui City Council is hereby empowered to grant a lease in perpetuity to the Wanganui Technical School Board of the area of land hereinafter described, at such rent and price, and upon such terms and conditions, as shall be mutually agreed upon.
+*[repealed]*
 
-- **((2.))** The land to which this section relates is particularly described as follows:—
+## History
 
-  All that piece or parcel of land, containing by admeasurement six acres and eight and one-tenth perches, being part of Blocks XVIII, XIX, and XX of the Town Belt Reserve, City of Wanganui, and bounded as follows: commencing at a point on the southern boundary of Purnell Street, 800·4 links west of the intersection of the said southern boundary of Purnell Street and the north-western boundary of Jackson Street; thence south-westerly by a straight line having a true bearing of 214° 37′ for a distance of 1162·67 links; thence westerly by a straight line having a bearing of 264° 49′ for a distance of 54·5 links; thence south-westerly by a straight line having a bearing of 214° 37′ for a distance of 305·1 links; thence north-westerly by a straight line having a bearing of 315° 2′ for a distance of 426·31 links; thence north-easterly by a straight line having a bearing of 34° 32′ for a distance of 1168·98 links to a point on the said southern boundary of Purnell Street; thence along the southern boundary for a distance of 528·81 links to the starting-point.
+- Section 29: repealed, on 5 December 1927, by section 17(5) of the Local Legislation Act 1927 (1927 No 58).
