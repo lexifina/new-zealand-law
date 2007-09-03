@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 
-*County Councils*
+### Part : County councils
 
 - [Section 2: Validating refunds by Otamatea County Council to County Fund Account from loan money](sections/0002-validating-refunds-by-otamatea-county-council-to-county-fund-account-f.md)
 - [Section 3: Validating refunds by Whakatane County Council to County Fund Account from loan money](sections/0003-validating-refunds-by-whakatane-county-council-to-county-fund-account.md)
@@ -19,9 +19,9 @@
 - [Section 10: Authorising Taranaki County Council to refund to County Fund Account from loan money](sections/0010-authorising-taranaki-county-council-to-refund-to-county-fund-account-f.md)
 - [Section 11: Authorising Rodney County Council to raise special loan](sections/0011-authorising-rodney-county-council-to-raise-special-loan.md)
 - [Section 12: Authorising Hauraki Plains County Council to adopt classification of land fixed by Hauraki Catchment Board](sections/0012-authorising-hauraki-plains-county-council-to-adopt-classification-of-l.md)
-- [Section 13: Authorising Featherston Country Council to incur expenditure in respect of Lake Ferry Hotel](sections/0013-authorising-featherston-country-council-to-incur-expenditure-in-respec.md)
+- [Section 13: Authorising Featherston County Council to incur expenditure in respect of Lake Ferry Hotel](sections/0013-authorising-featherston-county-council-to-incur-expenditure-in-respect.md)
 
-*City and Borough Councils*
+### Part : City and borough councils
 
 - [Section 14: Providing for expenditure by Alexandra Borough Council in respect of 1967 centennial celebrations](sections/0014-providing-for-expenditure-by-alexandra-borough-council-in-respect-of-1.md)
 - [Section 15: Authorising Thames Borough Council to raise special loan](sections/0015-authorising-thames-borough-council-to-raise-special-loan.md)
@@ -42,13 +42,13 @@
 - [Section 30: Authorising Putaruru Borough Council to raise special loan](sections/0030-authorising-putaruru-borough-council-to-raise-special-loan.md)
 - [Section 31: Authorising Birkenhead Borough Council to raise special loan](sections/0031-authorising-birkenhead-borough-council-to-raise-special-loan.md)
 
-*Harbour Boards*
+### Part : Harbour boards
 
 - [Section 32: Validating certain expenditure incurred by Half-moon and Horseshoe Bays Harbour Board](sections/0032-validating-certain-expenditure-incurred-by-half-moon-and-horseshoe-bay.md)
 - [Section 33: Amending Lyttelton Harbour Board Loan and Empowering Act 1962 and authorising Lyttelton Harbour Board to refund to Harbour Fund Account from loan money](sections/0033-amending-lyttelton-harbour-board-loan-and-empowering-act-1962-and-auth.md)
 - [Section 34: Validating certain expenditure incurred by Northland Harbour Board](sections/0034-validating-certain-expenditure-incurred-by-northland-harbour-board.md)
 
-*Miscellaneous Provisions*
+### Part : Miscellaneous provisions
 
 - [Section 35: Authorising Bay of Plenty Electric Power Board to refund to Power Fund Account from loan money](sections/0035-authorising-bay-of-plenty-electric-power-board-to-refund-to-power-fund.md)
 - [Section 36: Authorising Ohai Railway Board to donate two locomotives](sections/0036-authorising-ohai-railway-board-to-donate-two-locomotives.md)

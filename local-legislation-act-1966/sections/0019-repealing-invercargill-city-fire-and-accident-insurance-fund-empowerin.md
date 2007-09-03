@@ -4,10 +4,10 @@ Whereas pursuant to the powers in that behalf conferred on it by the Invercargil
 And whereas the need for the said Fund no longer exists and it is expedient that provision be made for the disposal of all sums of money now standing to the credit of the said Fund:
 Be it therefore enacted as follows:
 
-- **((1))** The following enactments are hereby repealed:
+- **(1)** The following enactments are hereby repealed:
 
-  - **((a))** The Invercargill City Fire and Accident Insurance Fund Empowering Act 1930:
+  - **(a)** The Invercargill City Fire and Accident Insurance Fund Empowering Act 1930:
 
-  - **((b))** The Invercargill City Fire and Accident Insurance Fund Empowering Amendment Act 1952.
+  - **(b)** The Invercargill City Fire and Accident Insurance Fund Empowering Amendment Act 1952.
 
-- **((2))** The Council shall pay into its Civic Administration Building Fund Account all money held by it in the said Fund at the passing of this Act, and shall apply the same in or towards the erection of a civic administration building for the purposes of the Council.
+- **(2)** The Council shall pay into its Civic Administration Building Fund Account all money held by it in the said Fund at the passing of this Act, and shall apply the same in or towards the erection of a civic administration building for the purposes of the Council.

@@ -10,8 +10,12 @@ And whereas the Board has no power to enter into the said agreements or to compe
 And whereas it is desirable that the said agreements should be validated:
 Be it therefore enacted as follows:
 
-- **((1))** Notwithstanding anything to the contrary in the Soil Conservation and Rivers Control Act 1941, the said agreements are hereby validated and confirmed, and the Board shall be deemed to have been at all times authorised and empowered to enter into and execute the said agreements, which shall be binding on the parties thereto and shall for all purposes, without further authority than this section, be effective according to their tenor.
+- **(1)** Notwithstanding anything to the contrary in the Soil Conservation and Rivers Control Act 1941, the said agreements are hereby validated and confirmed, and the Board shall be deemed to have been at all times authorised and empowered to enter into and execute the said agreements, which shall be binding on the parties thereto and shall for all purposes, without further authority than this section, be effective according to their tenor.
 
-- **((2))** The contributions payable under the said agreements by the owners shall be paid to the Board, and shall be applied by the Board in the carrying out of the works under the Scheme.
+- **(2)** The contributions payable under the said agreements by the owners shall be paid to the Board, and shall be applied by the Board in the carrying out of the works under the Scheme.
 
-- **((3))** Subject to the provisions of the Rating Act 1925, the Board from time to time may in any Court of competent jurisdiction recover the amount of those contributions from the owners of the lands affected by the said agreements for the time being as debts due by the respective owners to the Board, in the same manner as if the payment due were a rate levied under the provisions of the Rating Act 1925.
+- **(3)** Subject to the provisions of the Rating Powers Act 1988, the Board from time to time may in any Court of competent jurisdiction recover the amount of those contributions from the owners of the lands affected by the said agreements for the time being as debts due by the respective owners to the Board, in the same manner as if the payment due were a rate levied under the provisions of the Rating Powers Act 1988.
+
+## History
+
+- The Rating Act 1925 (1925 No 30) was substituted, as from 1 April 1968, by a reference to the Rating Act 1967 pursuant to section 177(1) Rating Act 1967 (1967 No 123). That reference was in turn substituted, as from 28 June 1988, by a reference to the Rating Powers Act 1988 pursuant to section 209(1) Rating Powers Act 1988 (1988 No 97).
