@@ -1,23 +1,23 @@
 # Section 48: Applications for registration as exporter
 
-- **((1))** A person who intends to export any wine (other than wine to which export eligibility requirements apply, or wine exempted under section 39 or by regulations under this Act) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
+- **(1)** A person who intends to export any wine (other than wine to which export eligibility requirements apply, or wine exempted under section 39 or by regulations under this Act) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
 
-- **((2))** On receipt of a properly made application accompanied by the prescribed fee (if any), the Director-General must register the applicant as an exporter unless the Director-General considers that—
+- **(2)** On receipt of a properly made application accompanied by the prescribed fee (if any), the Director-General must register the applicant as an exporter unless the Director-General considers that—
 
-  - **((a))** the applicant is not a fit and proper person to be registered as an exporter, having regard to any conviction of the applicant or any director or manager of the applicant, whether in New Zealand or overseas, for any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of wine businesses (whether in New Zealand or elsewhere); or
+  - **(a)** the applicant is not a fit and proper person to be registered as an exporter, having regard to any conviction of the applicant or any director or manager of the applicant, whether in New Zealand or overseas, for any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of wine businesses (whether in New Zealand or elsewhere); or
 
-  - **((b))** there has in the past been a serious or repeated failure by the applicant to comply with duties of the type specified in section 40; or
+  - **(b)** there has in the past been a serious or repeated failure by the applicant to comply with duties of the type specified in section 40; or
 
-  - **((c))** there are other good grounds for considering that the applicant is likely in the future to fail to comply with the duties specified in section 40; or
+  - **(c)** there are other good grounds for considering that the applicant is likely in the future to fail to comply with the duties specified in section 40; or
 
-  - **((d))** subsection (3) applies to disqualify the person.
+  - **(d)** subsection (3) applies to disqualify the person.
 
-- **((3))** No person may be registered as an exporter unless—
+- **(3)** No person may be registered as an exporter unless—
 
-  - **((a))** they are a New Zealand resident within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994; or
+  - **(a)** they area New Zealand resident within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994; or
 
-  - **((b))** they have an agent who is a New Zealand resident within the meaning of those sections.
+  - **(b)** they have an agent who is a New Zealand resident within the meaning of those sections.
 
-- **((4))** For the purpose of assessing the matters specified in subsection (2), the Director-General may require an applicant to supply information additional to that contained in the application.
+- **(4)** For the purpose of assessing the matters specified in subsection (2), the Director-General may require an applicant to supply information additional to that contained in the application.
 
-- **((5))** If the applicant fails to supply the information within 3 months after the request, or within such further time as the Director-General may allow, the application lapses.
+- **(5)** If the applicant fails to supply the information within 3 months after the request, or within such further time as the Director-General may allow, the application lapses.

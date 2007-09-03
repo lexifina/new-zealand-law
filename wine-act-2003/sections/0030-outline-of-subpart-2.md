@@ -2,6 +2,6 @@
 
 This subpart provides for—
 
-- **((a))** the setting of standards that must be met by any wine intended for trade or export; and
+- **(a)** the setting of standards that must be met by any wine intended for trade or export; and
 
-- **((b))** the setting of specifications that may be necessary or desirable to enable those standards to be met.
+- **(b)** the setting of specifications that may be necessary or desirable to enable those standards to be met.
