@@ -1,4 +1,4 @@
-# Schedule : Regulations Revoked
+# Schedule: Regulations revoked
 
 *Made under Section 50(2)*
 

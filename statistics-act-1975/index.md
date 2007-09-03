@@ -7,7 +7,7 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Official Statistics
+### Part 1: Official statistics
 
 - [Section 3: Official statistics and co-ordination](sections/0003-official-statistics-and-co-ordination.md)
 - [Section 4: Classes of official statistics](sections/0004-classes-of-official-statistics.md)
@@ -17,22 +17,25 @@
 - [Section 8: Sampling](sections/0008-sampling.md)
 - [Section 9: Joint collections](sections/0009-joint-collections.md)
 - [Section 10: Meetings of statisticians and users of statistics](sections/0010-meetings-of-statisticians-and-users-of-statistics.md)
-- [Section 11: Duty on all collectors and compilers of official statistics](sections/0011-duty-on-all-collectors-and-compilers-of-official-statistics.md)
+- [Section 11: Duty of all collectors and compilers of official statistics](sections/0011-duty-of-all-collectors-and-compilers-of-official-statistics.md)
 
-### Part II: Department of Statistics and Government Statistician
+### Part 2: Department and Government Statistician
 
-- [Section 12: Department of Statistics](sections/0012-department-of-statistics.md)
+> Section 12, and the preceding heading DEPARTMENT OF STATISTICS AND GOVERNMENT STATISTICIAN, were substituted, as from 15 December 1994, by section 2(3) Statistics Amendment Act 1994 (1994 No 159).
+
+- [Section 12: Department](sections/0012-department.md)
 - [Section 13: Office of Government Statistician](sections/0013-office-of-government-statistician.md)
 - [Section 14: Duties of Government Statistician](sections/0014-duties-of-government-statistician.md)
 - [Section 15: Independence of Government Statistician](sections/0015-independence-of-government-statistician.md)
 - [Section 16: Annual report](sections/0016-annual-report.md)
-- [Section 17: Office of Deputy Government Statistician](sections/0017-office-of-deputy-government-statistician.md)
+- [Section 17: Deputy Government Statisticians](sections/0017-deputy-government-statisticians.md)
 - [Section 18: Appointment of other employees](sections/0018-appointment-of-other-employees.md)
-- [Section 19: Enumerators, sub-enumerators, agents, etc.](sections/0019-enumerators-sub-enumerators-agents-etc.md)
+- [Section 19: Employment of persons for collection of statistics](sections/0019-employment-of-persons-for-collection-of-statistics.md)
 - [Section 20: Evidence of appointment](sections/0020-evidence-of-appointment.md)
+- [Section 20A: Proof of signature of statistician and certain other persons](sections/0020a-proof-of-signature-of-statistician-and-certain-other-persons.md)
 - [Section 21: Declaration of secrecy](sections/0021-declaration-of-secrecy.md)
 
-### Part III: Census of Population and Dwellings
+### Part 3: Census of population and dwellings
 
 - [Section 22: Provisions to apply to census of population and dwellings](sections/0022-provisions-to-apply-to-census-of-population-and-dwellings.md)
 - [Section 23: Census of population and dwellings](sections/0023-census-of-population-and-dwellings.md)
@@ -41,7 +44,7 @@
 - [Section 26: Duty of occupier and other persons abiding in dwelling](sections/0026-duty-of-occupier-and-other-persons-abiding-in-dwelling.md)
 - [Section 27: Particulars of persons not abiding in any dwelling](sections/0027-particulars-of-persons-not-abiding-in-any-dwelling.md)
 
-### Part IV: Collection of Statistics by the Department
+### Part 4: Collection of statistics by the Department
 
 - [Section 28: Provisions to apply to collections made by Statistician](sections/0028-provisions-to-apply-to-collections-made-by-statistician.md)
 - [Section 29: Forms](sections/0029-forms.md)
@@ -53,11 +56,18 @@
 - [Section 35: Right of entry](sections/0035-right-of-entry.md)
 - [Section 36: Test purchases](sections/0036-test-purchases.md)
 - [Section 37: Security of information](sections/0037-security-of-information.md)
+- [Section 37A: Statistician authorised to disclose certain information](sections/0037a-statistician-authorised-to-disclose-certain-information.md)
+- [Section 37B: Disclosure of information collected jointly](sections/0037b-disclosure-of-information-collected-jointly.md)
+- [Section 37C: Disclosure of individual schedules to other Government Departments for bona fide research or statistical purposes](sections/0037c-disclosure-of-individual-schedules-to-other-government-departments-for.md)
+- [Section 37D: Disclosure of historical documents](sections/0037d-disclosure-of-historical-documents.md)
+- [Section 37DA: Disclosure of individual schedules for statistical purposes](sections/0037da-disclosure-of-individual-schedules-for-statistical-purposes.md)
+- [Section 37E: Security of recorded information](sections/0037e-security-of-recorded-information.md)
+- [Section 37F: Power of Statistician to release information to New Zealand Meat Producers Board](sections/0037f-power-of-statistician-to-release-information-to-new-zealand-meat-produ.md)
 - [Section 38: Information is privileged](sections/0038-information-is-privileged.md)
 
-### Part V: Offences and Penalties
+### Part 5: Offences and penalties
 
-- [Section 39: Failure by enumerator, sub-enumerator, or agent to carry out duties](sections/0039-failure-by-enumerator-sub-enumerator-or-agent-to-carry-out-duties.md)
+- [Section 39: Failure by enumerator, sub-enumerator, or agent to carry out duties](sections/0039-failure-by-enumerator-sub-enumerator-or-agent-to-carry-out-duties.md) *(repealed)*
 - [Section 40: Omission to carry out duty, false declaration, unlawful information, and improper divulging of information](sections/0040-omission-to-carry-out-duty-false-declaration-unlawful-information-and.md)
 - [Section 41: Obstruction of employees of Department](sections/0041-obstruction-of-employees-of-department.md)
 - [Section 42: Impersonation of employees of the Department](sections/0042-impersonation-of-employees-of-the-department.md)
@@ -65,9 +75,10 @@
 - [Section 44: False statement](sections/0044-false-statement.md)
 - [Section 45: Mutilation or defacement of schedules](sections/0045-mutilation-or-defacement-of-schedules.md)
 - [Section 46: Other offences](sections/0046-other-offences.md)
+- [Section 46A: Evidence in proceedings for offences](sections/0046a-evidence-in-proceedings-for-offences.md)
 - [Section 47: General penalty](sections/0047-general-penalty.md)
 
-### Part VI: Miscellaneous Provisions
+### Part 6: Miscellaneous provisions
 
 - [Section 48: Time within which information may be laid](sections/0048-time-within-which-information-may-be-laid.md)
 - [Section 49: Regulations and Orders in Council](sections/0049-regulations-and-orders-in-council.md)
@@ -75,4 +86,4 @@
 
 ### Schedules
 
-- [Schedule : Regulations Revoked](schedules/9999-regulations-revoked.md)
+- [Schedule: Regulations revoked](schedules/schedule-regulations-revoked.md)
