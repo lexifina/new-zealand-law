@@ -1,0 +1,4 @@
+# Schedule
+
+ALL that parcel of land in the Province of Otago, in the Colony of New Zealand, situate in the Beaumont District, being Sections numbered respectively 1, 2, 6, 7, 11, and 23, Block I, on the map of the said district, containing by admeasurement 504 acres 2 roods 5 perches, more or less.
+Bounded towards the North by Section number 5, 2880 links, also by Section number 3, 3370 links; towards the East by Block II, 4678 links and 2982 links; towards the South by Section number 10, Block I, 4755 links; towards the North-west by a road line, 1654 links; again towards the South by Section number 8, Block I, 4951 links; again towards the North-west by a road line, 3584 links; and towards the West by Section number 22, Block I, 4105 links; and intersected by three road lines each 100 links wide; also by railway reserve.
