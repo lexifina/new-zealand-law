@@ -6,76 +6,76 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Part of reserve, Otamatea Survey District, declared Crown land](sections/0002-part-of-reserve-otamatea-survey-district-declared-crown-land.md)
-- [Section 3: School-site, Parish of Mata.](sections/0003-school-site-parish-of-mata.md)
-- [Section 4: Borough of Grey Lynn boundaries extended.](sections/0004-borough-of-grey-lynn-boundaries-extended.md)
-- [Section 5: Reservation of school-site, Parish of Waipipi, cancelled.](sections/0005-reservation-of-school-site-parish-of-waipipi-cancelled.md)
-- [Section 6: Power to sell part of road reserve to John Kelly, Awakino.](sections/0006-power-to-sell-part-of-road-reserve-to-john-kelly-awakino.md)
-- [Section 7: Power to John Elliot to obtain fresh lease of land, Awakino.](sections/0007-power-to-john-elliot-to-obtain-fresh-lease-of-land-awakino.md)
-- [Section 8: Site for Wesleyan Methodist Church, Paeroa.](sections/0008-site-for-wesleyan-methodist-church-paeroa.md)
-- [Section 9: Authorising the issue of a title to Jonathan Swarbrick for land in Te Puke Block.](sections/0009-authorising-the-issue-of-a-title-to-jonathan-swarbrick-for-land-in-te.md)
-- [Section 10: Power to grant land to W. M. de Rune Barclay in lieu of that selected in Te Puke Block.](sections/0010-power-to-grant-land-to-w-m-de-rune-barclay-in-lieu-of-that-selected-in.md)
-- [Section 11: Site for Anglican Church, Town of Richmond.](sections/0011-site-for-anglican-church-town-of-richmond.md)
-- [Section 12: Transfer of the Agricultural College and Model Farm, Waikato, from the county to the Crown.](sections/0012-transfer-of-the-agricultural-college-and-model-farm-waikato-from-the-c.md)
-- [Section 13: Power to sell agricultural and pastoral society’s show-ground at Pukekohe.](sections/0013-power-to-sell-agricultural-and-pastoral-societys-show-ground-at-pukeko.md)
-- [Section 14: Power to extend leases in the thermal-springs districts.](sections/0014-power-to-extend-leases-in-the-thermal-springs-districts.md)
-- [Section 15: Power to lease right to take water from mineral springs.](sections/0015-power-to-lease-right-to-take-water-from-mineral-springs.md)
-- [Section 16: Site for Gisborne Harbour Board offices.](sections/0016-site-for-gisborne-harbour-board-offices.md)
-- [Section 17: Transfer of mechanics’ institute and library site at Waitara to the Waitara Town Board](sections/0017-transfer-of-mechanics-institute-and-library-site-at-waitara-to-the-wai.md)
-- [Section 18: E. Newing and D. J. Hughes, of Manaia, may obtain renewal of their leases of educational lands.](sections/0018-e-newing-and-d-j-hughes-of-manaia-may-obtain-renewal-of-their-leases-o.md)
-- [Section 19: Land, Paritutu Survey District, may be taken for scenery-preservation.](sections/0019-land-paritutu-survey-district-may-be-taken-for-scenery-preservation.md)
-- [Section 20: Rotokari Lake reserved for scenery-preservation.](sections/0020-rotokari-lake-reserved-for-scenery-preservation.md)
-- [Section 21: Historic reserve vested in Hawera Borough.](sections/0021-historic-reserve-vested-in-hawera-borough.md)
-- [Section 22: Reserve at Pihama changed to a Town Hall site, and may be granted to trustees or a local body.](sections/0022-reserve-at-pihama-changed-to-a-town-hall-site-and-may-be-granted-to-tr.md)
-- [Section 23: Power to sell rifle range, Wanganui, and purchase fresh one.](sections/0023-power-to-sell-rifle-range-wanganui-and-purchase-fresh-one.md)
-- [Section 24: Reserve for Borough of Dannevirke.](sections/0024-reserve-for-borough-of-dannevirke.md)
-- [Section 25: Exchange of sections between Borough of Dannevirke and Education Board.](sections/0025-exchange-of-sections-between-borough-of-dannevirke-and-education-board.md)
-- [Section 26: Site for public library, Mangaweka.](sections/0026-site-for-public-library-mangaweka.md)
-- [Section 27: Exchange of sites for post-office and mechanics’ institute, Shannon.](sections/0027-exchange-of-sites-for-post-office-and-mechanics-institute-shannon.md)
-- [Section 28: Power to lease site to Waione Co-operative Dairy Company.](sections/0028-power-to-lease-site-to-waione-co-operative-dairy-company.md)
-- [Section 29: Site for a teacher’s residence, Denniston.](sections/0029-site-for-a-teachers-residence-denniston.md)
-- [Section 30: Power to grant land selected under Immigrants Land Act to John Brazil.](sections/0030-power-to-grant-land-selected-under-immigrants-land-act-to-john-brazil.md)
-- [Section 31: Land in Blenheim declared a municipal endowment.](sections/0031-land-in-blenheim-declared-a-municipal-endowment.md)
-- [Section 32: Warden may reduce rents, Town of Ross.](sections/0032-warden-may-reduce-rents-town-of-ross.md)
-- [Section 33: Site for Anglican Church, Rimu.](sections/0033-site-for-anglican-church-rimu.md)
-- [Section 34: Reserve for recreation, Sumner.](sections/0034-reserve-for-recreation-sumner.md)
-- [Section 35: Reserves granted to South Rakaia Road Board.](sections/0035-reserves-granted-to-south-rakaia-road-board.md)
-- [Section 36: Water-race vested in Selwyn County.](sections/0036-water-race-vested-in-selwyn-county.md)
-- [Section 37: School-site, Orari, may be conveyed by Mount Peel Road Board.](sections/0037-school-site-orari-may-be-conveyed-by-mount-peel-road-board.md)
-- [Section 38: Reserve at Rakaia changed from a gravel-pit to a public domain.](sections/0038-reserve-at-rakaia-changed-from-a-gravel-pit-to-a-public-domain.md)
-- [Section 39: Purpose of Reserve No. 120, Canterbury, changed from a domain to nightsoil-depot and gravel-pit.](sections/0039-purpose-of-reserve-no-120-canterbury-changed-from-a-domain-to-nightsoi.md)
-- [Section 40: Endowment for Oamaru Borough.](sections/0040-endowment-for-oamaru-borough.md)
-- [Section 41: Power to lease part of Maheno Domain to Taieri and Peninsula Milk-supply Company.](sections/0041-power-to-lease-part-of-maheno-domain-to-taieri-and-peninsula-milk-supp.md)
-- [Section 42: School-site, Waiareka, revested in Governors of Waitaki Boys’ and Girls’ High Schools.](sections/0042-school-site-waiareka-revested-in-governors-of-waitaki-boys-and-girls-h.md)
-- [Section 43: Hospital Reserve at Arrow transferred to Arrow Hospital Trustees in trust.](sections/0043-hospital-reserve-at-arrow-transferred-to-arrow-hospital-trustees-in-tr.md)
-- [Section 44: Hospital Reserve at Cromwell to be granted to Cromwell District Hospital Trustees.](sections/0044-hospital-reserve-at-cromwell-to-be-granted-to-cromwell-district-hospit.md)
-- [Section 45: Grant to Port Chalmers Borough Corporation of land in Port Chalmers.](sections/0045-grant-to-port-chalmers-borough-corporation-of-land-in-port-chalmers.md)
-- [Section 46: Endowment for Winton Athenæum.](sections/0046-endowment-for-winton-athenum.md)
-- [Section 47: Wallace County Council quarry reserve.](sections/0047-wallace-county-council-quarry-reserve.md)
-- [Section 48: Validation Court may inquire into and validate certain dealings.](sections/0048-validation-court-may-inquire-into-and-validate-certain-dealings.md)
-- [Section 49: Show-ground for agricultural and pastoral purposes, Auckland.](sections/0049-show-ground-for-agricultural-and-pastoral-purposes-auckland.md)
-- [Section 50: Certificate of title may be issued to George Taylor for Lot 48, Small Farms, Panmure.](sections/0050-certificate-of-title-may-be-issued-to-george-taylor-for-lot-48-small-f.md)
-- [Section 51: Site for Presbyterian church, Village of Torea.](sections/0051-site-for-presbyterian-church-village-of-torea.md)
-- [Section 52: Extended powers of the Auckland Grammar School Board.](sections/0052-extended-powers-of-the-auckland-grammar-school-board.md)
-- [Section 53: Grant of homestead section, Parish of Tauhoa, to Boler family.](sections/0053-grant-of-homestead-section-parish-of-tauhoa-to-boler-family.md)
-- [Section 54: Grants to issue to G. Boritt and T. J. Pearce on certain conditions.](sections/0054-grants-to-issue-to-g-boritt-and-t-j-pearce-on-certain-conditions.md)
-- [Section 55: Recreation-ground, Lyttelton.](sections/0055-recreation-ground-lyttelton.md)
-- [Section 56: Application of domain rents, Napier.](sections/0056-application-of-domain-rents-napier.md)
-- [Section 57: Public buildings reserve at Carterton changed to a municipal reserve.](sections/0057-public-buildings-reserve-at-carterton-changed-to-a-municipal-reserve.md)
-- [Section 58: Relief to the late Harry Slade’s family.](sections/0058-relief-to-the-late-harry-slades-family.md)
-- [Section 59: Allotments Nos. 16, 17, and 18, Block VI., Aohanga Survey District.](sections/0059-allotments-nos-16-17-and-18-block-vi-aohanga-survey-district.md)
-- [Section 60: Execution of deeds to give effect to Act.](sections/0060-execution-of-deeds-to-give-effect-to-act.md)
+- [Section 3: School-site, Parish of Mata](sections/0003-school-site-parish-of-mata.md)
+- [Section 4: Borough of Grey Lynn boundaries extended](sections/0004-borough-of-grey-lynn-boundaries-extended.md)
+- [Section 5: Reservation of school-site, Parish of Waipipi, cancelled](sections/0005-reservation-of-school-site-parish-of-waipipi-cancelled.md)
+- [Section 6: Power to sell part of road reserve to John Kelly, Awakino](sections/0006-power-to-sell-part-of-road-reserve-to-john-kelly-awakino.md)
+- [Section 7: Power to John Elliot to obtain fresh lease of land, Awakino](sections/0007-power-to-john-elliot-to-obtain-fresh-lease-of-land-awakino.md)
+- [Section 8: Site for Wesleyan Methodist Church, Paeroa](sections/0008-site-for-wesleyan-methodist-church-paeroa.md)
+- [Section 9: Authorising the issue of a title to Jonathan Swarbrick for land in Te Puke Block](sections/0009-authorising-the-issue-of-a-title-to-jonathan-swarbrick-for-land-in-te.md)
+- [Section 10: Power to grant land to WM de Rune Barclay in lieu of that selected in Te Puke Block](sections/0010-power-to-grant-land-to-wm-de-rune-barclay-in-lieu-of-that-selected-in.md) *(repealed)*
+- [Section 11: Site for Anglican Church, Town of Richmond](sections/0011-site-for-anglican-church-town-of-richmond.md) *(repealed)*
+- [Section 12: Transfer of the Agricultural College and Model Farm, Waikato, from the country to the Crown](sections/0012-transfer-of-the-agricultural-college-and-model-farm-waikato-from-the-c.md) *(repealed)*
+- [Section 13: Power to sell agricultural and pastoral society's show-ground at Pukekohe](sections/0013-power-to-sell-agricultural-and-pastoral-society-s-show-ground-at-pukek.md)
+- [Section 14: Power to extend leases in the thermal-springs districts](sections/0014-power-to-extend-leases-in-the-thermal-springs-districts.md) *(repealed)*
+- [Section 15: Power to lease right to take water from mineral springs](sections/0015-power-to-lease-right-to-take-water-from-mineral-springs.md) *(repealed)*
+- [Section 16: Site for Gisborne Harbour Board offices](sections/0016-site-for-gisborne-harbour-board-offices.md) *(repealed)*
+- [Section 17: Transfer of mechanics' institute and library site at Waitara to the Waitara Town Board](sections/0017-transfer-of-mechanics-institute-and-library-site-at-waitara-to-the-wai.md) *(repealed)*
+- [Section 18: E Newing and DJ Hughes, of Manaia, may obtain renewal of their leases of educational lands](sections/0018-e-newing-and-dj-hughes-of-manaia-may-obtain-renewal-of-their-leases-of.md) *(repealed)*
+- [Section 19: Land, Paritutu Survey District, may be taken for scenery-preservation](sections/0019-land-paritutu-survey-district-may-be-taken-for-scenery-preservation.md)
+- [Section 20: Rotokari Lake reserved for scenery-preservation](sections/0020-rotokari-lake-reserved-for-scenery-preservation.md) *(repealed)*
+- [Section 21: Historic reserve vested in Hawera Borough](sections/0021-historic-reserve-vested-in-hawera-borough.md) *(repealed)*
+- [Section 22: Reserve at Pihama changed to a Town Hall site, and may be granted to trustees or a local body](sections/0022-reserve-at-pihama-changed-to-a-town-hall-site-and-may-be-granted-to-tr.md) *(repealed)*
+- [Section 23: Power to sell rifle range, Wanganui, and purchase fresh one](sections/0023-power-to-sell-rifle-range-wanganui-and-purchase-fresh-one.md)
+- [Section 24: Reserve for Borough of Dannevirke](sections/0024-reserve-for-borough-of-dannevirke.md)
+- [Section 25: Exchange of sections between Borough of Dannevirke and Education Board](sections/0025-exchange-of-sections-between-borough-of-dannevirke-and-education-board.md)
+- [Section 26: Site for public library, Mangaweka](sections/0026-site-for-public-library-mangaweka.md) *(repealed)*
+- [Section 27: Exchange of sites for post-office and mechanics' institute, Shannon](sections/0027-exchange-of-sites-for-post-office-and-mechanics-institute-shannon.md)
+- [Section 28: Power to lease site to Waione Cooperative Dairy Company](sections/0028-power-to-lease-site-to-waione-cooperative-dairy-company.md) *(repealed)*
+- [Section 29: Site for a teacher's residence, Denniston](sections/0029-site-for-a-teacher-s-residence-denniston.md) *(repealed)*
+- [Section 30: Power to grant land selected under Immigrants Land Act to John Brazil](sections/0030-power-to-grant-land-selected-under-immigrants-land-act-to-john-brazil.md) *(repealed)*
+- [Section 31: Land in Blenheim declared a municipal endowment](sections/0031-land-in-blenheim-declared-a-municipal-endowment.md)
+- [Section 32: Warden may reduce rents, Town of Ross](sections/0032-warden-may-reduce-rents-town-of-ross.md)
+- [Section 33: Site for Anglican Church, Rimu](sections/0033-site-for-anglican-church-rimu.md)
+- [Section 34: Reserve for recreation, Sumner](sections/0034-reserve-for-recreation-sumner.md)
+- [Section 35: Reserves granted to South Rakaia Road Board](sections/0035-reserves-granted-to-south-rakaia-road-board.md) *(repealed)*
+- [Section 36: Water-race vested in Selwyn County](sections/0036-water-race-vested-in-selwyn-county.md)
+- [Section 37: School-site, Orari, may be conveyed by Mount Peel Road Board](sections/0037-school-site-orari-may-be-conveyed-by-mount-peel-road-board.md)
+- [Section 38: Reserve at Rakaia changed from a gravel-pit to a public domain](sections/0038-reserve-at-rakaia-changed-from-a-gravel-pit-to-a-public-domain.md)
+- [Section 39: Purpose of Reserve No 120, Canterbury, changed from a domain to night-soil-depot and gravel-pit](sections/0039-purpose-of-reserve-no-120-canterbury-changed-from-a-domain-to-night-so.md)
+- [Section 40: Endowment for Oamaru Borough](sections/0040-endowment-for-oamaru-borough.md) *(repealed)*
+- [Section 41: Power to lease part of Maheno Domain to Taieri and Peninsula Milk-supply Company](sections/0041-power-to-lease-part-of-maheno-domain-to-taieri-and-peninsula-milk-supp.md)
+- [Section 42: School-site, Waiareka, revested in Governors of Waitaki Boys' and Girls' High Schools](sections/0042-school-site-waiareka-revested-in-governors-of-waitaki-boys-and-girls-h.md)
+- [Section 43: Hospital Reserve at Arrow transferred to Arrow Hospital Trustees in trust](sections/0043-hospital-reserve-at-arrow-transferred-to-arrow-hospital-trustees-in-tr.md)
+- [Section 44: Hospital Reserve at Cromwell to be granted to Cromwell District Hospital Trustees](sections/0044-hospital-reserve-at-cromwell-to-be-granted-to-cromwell-district-hospit.md)
+- [Section 45: Grant to Port Chalmers Borough Corporation of land in Port Chalmers](sections/0045-grant-to-port-chalmers-borough-corporation-of-land-in-port-chalmers.md)
+- [Section 46: Endowment for Winton Athenaeum](sections/0046-endowment-for-winton-athenaeum.md)
+- [Section 47: Wallace County Council quarry reserve](sections/0047-wallace-county-council-quarry-reserve.md) *(repealed)*
+- [Section 48: Validation Court may inquire into and validate certain dealings](sections/0048-validation-court-may-inquire-into-and-validate-certain-dealings.md) *(repealed)*
+- [Section 49: Show-ground for agricultural and pastoral purposes, Auckland](sections/0049-show-ground-for-agricultural-and-pastoral-purposes-auckland.md) *(repealed)*
+- [Section 50: Certificate of title may be issued to George Taylor for Lot 48, Small Farms, Panmure](sections/0050-certificate-of-title-may-be-issued-to-george-taylor-for-lot-48-small-f.md) *(repealed)*
+- [Section 51: Site for Presbyterian church, Village of Torea](sections/0051-site-for-presbyterian-church-village-of-torea.md) *(repealed)*
+- [Section 52: Extended powers of the Auckland Grammar School Board](sections/0052-extended-powers-of-the-auckland-grammar-school-board.md)
+- [Section 53: Grant of homestead section, Parish of Tauhoa, to Boler family](sections/0053-grant-of-homestead-section-parish-of-tauhoa-to-boler-family.md) *(repealed)*
+- [Section 54: Grants to issue to G Boritt and T J Pearce on certain conditions](sections/0054-grants-to-issue-to-g-boritt-and-t-j-pearce-on-certain-conditions.md) *(repealed)*
+- [Section 55: Recreation-ground, Lyttelton](sections/0055-recreation-ground-lyttelton.md) *(repealed)*
+- [Section 56: Application of domain rents, Napier](sections/0056-application-of-domain-rents-napier.md)
+- [Section 57: Public buildings reserve at Carterton changed to a municipal reserve](sections/0057-public-buildings-reserve-at-carterton-changed-to-a-municipal-reserve.md) *(repealed)*
+- [Section 58: Relief to the late Harry Slade's family](sections/0058-relief-to-the-late-harry-slade-s-family.md) *(repealed)*
+- [Section 59: Allotments Nos 16, 17, and 18, Block VI, Aohanga Survey District](sections/0059-allotments-nos-16-17-and-18-block-vi-aohanga-survey-district.md)
+- [Section 60: Execution of deeds to give effect to Act](sections/0060-execution-of-deeds-to-give-effect-to-act.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Model Farm at Kirikiriroa.](schedules/0001-model-farm-at-kirikiriroa.md)
-- [SECOND SCHEDULE: Site for Harbour Board Offices, Gisborne.](schedules/0002-site-for-harbour-board-offices-gisborne.md)
-- [THIRD SCHEDULE: Reserve for Scenery-preservation and Recreation, Paritutu Survey District.](schedules/0003-reserve-for-scenery-preservation-and-recreation-paritutu-survey-distri.md)
-- [FOURTH SCHEDULE](schedules/0004.md)
-- [FIFTH SCHEDULE: Wanganui Rifle Range.](schedules/0005-wanganui-rifle-range.md)
-- [SIXTH SCHEDULE: Site for Waione Co-Operative Dairy Factory.](schedules/0006-site-for-waione-co-operative-dairy-factory.md)
-- [SEVENTH SCHEDULE: Church of England Site, Rimu.](schedules/0007-church-of-england-site-rimu.md)
-- [EIGHTH SCHEDULE: Recreation Reserve, Sumner.](schedules/0008-recreation-reserve-sumner.md)
-- [NINTH SCHEDULE: Public-school Site, Waiareka.](schedules/0009-public-school-site-waiareka.md)
-- [TENTH SCHEDULE: Land for Domain, Port Chalmers.](schedules/0010-land-for-domain-port-chalmers.md)
-- [ELEVENTH SCHEDULE: Lands in Respect of which the Validation Court is empowered to inquire into and Validate Dealings.](schedules/0011-lands-in-respect-of-which-the-validation-court-is-empowered-to-inquire.md)
-- [TWELFTH SCHEDULE: Auckland Agricultural and Pastoral Society’S Show-grounds.](schedules/0012-auckland-agricultural-and-pastoral-societys-show-grounds.md)
+- [Schedule 1: Model farm at Kirikiriroa](schedules/0001-model-farm-at-kirikiriroa.md)
+- [Schedule 2: Site for Harbour Board offices, Gisborne](schedules/0002-site-for-harbour-board-offices-gisborne.md)
+- [Schedule 3: Reserve for scenery-preservation and recreation, Paritutu Survey District](schedules/0003-reserve-for-scenery-preservation-and-recreation-paritutu-survey-distri.md)
+- [Schedule 4](schedules/0004.md)
+- [Schedule 5: Wanganui rifle range](schedules/0005-wanganui-rifle-range.md)
+- [Schedule 6: Site for Waione Co-operative dairy factory](schedules/0006-site-for-waione-co-operative-dairy-factory.md)
+- [Schedule 7: Church of England site, Rimu](schedules/0007-church-of-england-site-rimu.md)
+- [Schedule 8: Recreation reserve, Sumner](schedules/0008-recreation-reserve-sumner.md)
+- [Schedule 9: Public-School site, Waiareka](schedules/0009-public-school-site-waiareka.md)
+- [Schedule 10: Land for domain, Port Chalmers](schedules/0010-land-for-domain-port-chalmers.md)
+- [Schedule 11](schedules/0011.md) *(repealed)*
+- [Schedule 12: Auckland Agricultural and Pastoral Society's show-grounds](schedules/0012-auckland-agricultural-and-pastoral-society-s-show-grounds.md)

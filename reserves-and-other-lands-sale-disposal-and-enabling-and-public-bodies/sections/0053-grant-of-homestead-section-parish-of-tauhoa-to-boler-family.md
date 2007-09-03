@@ -1,7 +1,8 @@
-# Section 53: Grant of homestead section, Parish of Tauhoa, to Boler family.
+# Section 53: Grant of homestead section, Parish of Tauhoa, to Boler family
 
-Whereas Mary Ellen Boler, Eliza Ann Boler, Edward Theophilus Boler, and Alfred Storey Boler selected on the eleventh day of November, one thousand eight hundred and seventy-five, section numbered 92 of the Parish of Tauhoa, situated in Block III., Tauhoa Survey District, Land District of Auckland, containing by admeasurement one hundred and twenty-one acres or thereabouts, under the Homestead Regulations of The Auckland Waste Lands Act, 1874, which, among other things, provide that selectors must erect a dwellinghouse and must reside personally on the land selected by them for five years from the date of selection:
-And whereas the persons hereinbefore mentioned resided with their parents on lands contiguous to that selected by them, and have not therefore erected a dwellinghouse or resided on the said land; but, as the conditions of the selection have been otherwise complied with, it is desirable to waive the conditions as to residence and the erection of a dwellinghouse on the land:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-The Governor may grant to Mary Ellen Boler, Eliza Ann Boler, Edward Theophilus Boler, and Alfred Storey Boler, or their legal representatives, in fee-simple, section numbered 92 of the Parish of Tauhoa, situate in Block III., Tauhoa Survey District, Land District of Auckland, containing by admeasurement one hundred and twenty-one acres or thereabouts.
+## History
+
+- Sections 53 to 55 were repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).
+- The Public Bodies Powers Act 1887 was repealed, as from 4 August 1908, by section 1(2) Public Bodies Leasing-powers Act 1908 (1908 No 153). That Act was in turn repealed, as from 1 January 1909, by section 14(1) Public Bodies Leases Act 1908 (1908 No 240). That Act was in turn repealed, as from 1 January 1970, by section 28(a) Public Bodies Leases Act 1969 (1969 No 141).

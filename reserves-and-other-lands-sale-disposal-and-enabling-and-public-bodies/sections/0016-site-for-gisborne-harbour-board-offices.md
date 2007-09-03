@@ -1,6 +1,7 @@
-# Section 16: Site for Gisborne Harbour Board offices.
+# Section 16: Site for Gisborne Harbour Board offices
 
-Whereas the land described in the Second Schedule hereto is at present occupied by the Gisborne Harbour Board, who have erected offices thereon, and it is desirable that the land should be vested in the Board:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-The Governor may grant to the Gisborne Harbour Board the land described in the Second Schedule hereto for an estate in fee-simple in trust as a site for offices for the Board.
+## History
+
+- Sections 16 to 18 were repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

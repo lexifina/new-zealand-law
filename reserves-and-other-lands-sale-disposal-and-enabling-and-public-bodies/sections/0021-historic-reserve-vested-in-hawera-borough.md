@@ -1,6 +1,7 @@
-# Section 21: Historic reserve vested in Hawera Borough.
+# Section 21: Historic reserve vested in Hawera Borough
 
-Whereas section numbered 329, Patea District (known as the Turuturu-Mokai Reserve), situate in Block VI., Hawera Survey District, Land District of Taranaki, containing by admeasurement three acres and four perches or thereabouts, is a reserve for a blockhouse and is the site of a battle; and, as a block-house is no longer required there, it is desirable that the land should be placed under the control of the Borough Council of Hawera, so that the fortifications standing thereon may be preserved, and the land utilised for recreation purposes:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-Section numbered 329, Patea District, situate in Block VI., Hawera Survey District, Land District of Taranaki, containing by admeasurement three acres and four perches or thereabouts, is hereby vested in the Corporation of the Borough of Hawera, for an estate in fee-simple, in trust, without power of sale or lease, for the purpose of preserving the fortifications at present standing thereon as an historic monument; and, subject to such purposes, to be available as a recreation-ground for the general public upon such terms as the Borough Council of Hawera by regulation from time to time provides, provided that no charge shall be made for admission thereto.
+## History
+
+- Sections 20 to 22 were repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

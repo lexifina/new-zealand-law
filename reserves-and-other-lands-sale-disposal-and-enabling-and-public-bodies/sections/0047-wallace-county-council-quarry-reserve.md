@@ -1,6 +1,7 @@
-# Section 47: Wallace County Council quarry reserve.
+# Section 47: Wallace County Council quarry reserve
 
-Whereas Section No. 93, Taringatura Survey District, Land District of Southland, containing by admeasurement two acres, more or less, is a quarry reserve, but it is not required for such purpose, and, as the Wallace County Council desires to deviate the road giving access to such reserve, it is desirable that power to lease such land should be granted:
-Be it therefore enacted,—
+*[repealed]*
 
-The reservation of Section No. 93, Taringatura Survey District, Southland Land District, as a quarry reserve, is hereby cancelled, and the said section may be leased.
+## History
+
+- Section 47 was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).
