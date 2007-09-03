@@ -2,6 +2,6 @@
 
 The Special Fund consists of—
 
-- **((a))** all sums paid to, or on account of, the Special Fund by banks in accordance with section 302; and
+- **(a)** all sums paid to, or on account of, the Special Fund by banks in accordance with section 302; and
 
-- **((b))** any interest earned on any money from time to time in the Special Fund pending its application in accordance with this Part.
+- **(b)** any interest earned on any money from time to time in the Special Fund pending its application in accordance with this Part.

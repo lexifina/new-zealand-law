@@ -187,11 +187,11 @@
 - [Section 115: Regulations relating to trust accounts](sections/0115-regulations-relating-to-trust-accounts.md)
 - [Section 116: Provisions relating to regulations relating to trust accounts](sections/0116-provisions-relating-to-regulations-relating-to-trust-accounts.md)
 
-*Barristers, Senior Counsel, and Queen’s Counsel*
+*Barristers, Senior Counsel, and Queen's Counsel*
 
 - [Section 117: Status of barristers](sections/0117-status-of-barristers.md)
-- [Section 118: Office of Queen’s Counsel to be known as Senior Counsel](sections/0118-office-of-queens-counsel-to-be-known-as-senior-counsel.md)
-- [Section 119: Power to make regulations in relation to Senior Counsel and Queen’s Counsel](sections/0119-power-to-make-regulations-in-relation-to-senior-counsel-and-queens-cou.md)
+- [Section 118: Office of Queen's Counsel to be known as Senior Counsel](sections/0118-office-of-queen-s-counsel-to-be-known-as-senior-counsel.md)
+- [Section 119: Power to make regulations in relation to Senior Counsel and Queen's Counsel](sections/0119-power-to-make-regulations-in-relation-to-senior-counsel-and-queen-s-co.md)
 
 ### Part 7: Complaints and discipline
 
@@ -389,7 +389,7 @@
 
 *Jurisdiction of High Court and Court of Appeal*
 
-- [Section 266: Lawyer’s name may be struck off on application to High Court](sections/0266-lawyers-name-may-be-struck-off-on-application-to-high-court.md)
+- [Section 266: Lawyer's name may be struck off on application to High Court](sections/0266-lawyer-s-name-may-be-struck-off-on-application-to-high-court.md)
 - [Section 267: High Court may dismiss application, or reserve case for Court of Appeal](sections/0267-high-court-may-dismiss-application-or-reserve-case-for-court-of-appeal.md)
 - [Section 268: Inherent jurisdiction of High Court](sections/0268-inherent-jurisdiction-of-high-court.md)
 - [Section 269: Notice of order for striking off or suspension to be published in *Gazette*](sections/0269-notice-of-order-for-striking-off-or-suspension-to-be-published-in-gaze.md)
@@ -444,19 +444,19 @@
 - [Section 306: Claim event](sections/0306-claim-event.md)
 - [Section 307: Lawyers to whom, and incorporated law firms to which, this Part applies](sections/0307-lawyers-to-whom-and-incorporated-law-firms-to-which-this-part-applies.md)
 - [Section 308: Conveyancing practitioners to whom, and incorporated conveyancing firms to which, this Part applies](sections/0308-conveyancing-practitioners-to-whom-and-incorporated-conveyancing-firms.md)
-- [Section 309: Lawyers’ Fidelity Fund](sections/0309-lawyers-fidelity-fund.md)
-- [Section 310: Conveyancing Practitioners’ Fidelity Fund](sections/0310-conveyancing-practitioners-fidelity-fund.md)
+- [Section 309: Lawyers' Fidelity Fund](sections/0309-lawyers-fidelity-fund.md)
+- [Section 310: Conveyancing Practitioners' Fidelity Fund](sections/0310-conveyancing-practitioners-fidelity-fund.md)
 - [Section 311: Rules](sections/0311-rules.md)
-- [Section 312: Contributions to Lawyers’ Fidelity Fund](sections/0312-contributions-to-lawyers-fidelity-fund.md)
-- [Section 313: Contributions to Conveyancing Practitioners’ Fidelity Fund](sections/0313-contributions-to-conveyancing-practitioners-fidelity-fund.md)
+- [Section 312: Contributions to Lawyers' Fidelity Fund](sections/0312-contributions-to-lawyers-fidelity-fund.md)
+- [Section 313: Contributions to Conveyancing Practitioners' Fidelity Fund](sections/0313-contributions-to-conveyancing-practitioners-fidelity-fund.md)
 - [Section 314: Power of New Zealand Law Society to impose extraordinary levy](sections/0314-power-of-new-zealand-law-society-to-impose-extraordinary-levy.md)
 - [Section 315: Power of New Zealand Society of Conveyancers to impose extraordinary levy](sections/0315-power-of-new-zealand-society-of-conveyancers-to-impose-extraordinary-l.md)
 - [Section 316: Contributions and levies](sections/0316-contributions-and-levies.md)
 - [Section 317: Election not to receive money or other valuable property in trust](sections/0317-election-not-to-receive-money-or-other-valuable-property-in-trust.md)
 - [Section 318: Making, expiration, and revocation of election under section 317](sections/0318-making-expiration-and-revocation-of-election-under-section-317.md)
 - [Section 319: Offence](sections/0319-offence.md)
-- [Section 320: Application of Lawyers’ Fidelity Fund](sections/0320-application-of-lawyers-fidelity-fund.md)
-- [Section 321: Application of Conveyancing Practitioners’ Fidelity Fund](sections/0321-application-of-conveyancing-practitioners-fidelity-fund.md)
+- [Section 320: Application of Lawyers' Fidelity Fund](sections/0320-application-of-lawyers-fidelity-fund.md)
+- [Section 321: Application of Conveyancing Practitioners' Fidelity Fund](sections/0321-application-of-conveyancing-practitioners-fidelity-fund.md)
 - [Section 322: No compensation in respect of money instructed to be invested](sections/0322-no-compensation-in-respect-of-money-instructed-to-be-invested.md)
 - [Section 323: Advances from fidelity fund for purposes of this Part](sections/0323-advances-from-fidelity-fund-for-purposes-of-this-part.md)
 - [Section 324: Claims against fidelity fund](sections/0324-claims-against-fidelity-fund.md)
@@ -529,22 +529,22 @@
 - [Section 358: Exercise by New Zealand Lawyers and Conveyancers Disciplinary Tribunal of role of New Zealand Law Practitioners Disciplinary Tribunal](sections/0358-exercise-by-new-zealand-lawyers-and-conveyancers-disciplinary-tribunal.md)
 - [Section 359: Appeal from decision of District Disciplinary Tribunal or Lawyers Standards Committee exercising powers of District Disciplinary Tribunal](sections/0359-appeal-from-decision-of-district-disciplinary-tribunal-or-lawyers-stan.md)
 - [Section 360: Appeal from decision of New Zealand Law Practitioners Disciplinary Tribunal or New Zealand Lawyers and Conveyancers Disciplinary Tribunal](sections/0360-appeal-from-decision-of-new-zealand-law-practitioners-disciplinary-tri.md)
-- [Section 361: Revision of practitioner’s bill of costs](sections/0361-revision-of-practitioners-bill-of-costs.md)
+- [Section 361: Revision of practitioner's bill of costs](sections/0361-revision-of-practitioner-s-bill-of-costs.md)
 
 *Transitional provision relating to Law Society inspectorate*
 
 - [Section 362: Law Society inspectorate](sections/0362-law-society-inspectorate.md)
 
-*Transitional provisions relating to Solicitors’ Fidelity Guarantee Fund*
+*Transitional provisions relating to Solicitors' Fidelity Guarantee Fund*
 
-- [Section 363: Continuation of Part IX of Law Practitioners Act 1982](sections/0363-continuation-of-part-ix-of-law-practitioners-act-1982.md)
-- [Section 364: Money payable into Solicitors’ Fidelity Guarantee Fund](sections/0364-money-payable-into-solicitors-fidelity-guarantee-fund.md)
-- [Section 365: Claims in relation to Solicitors’ Fidelity Guarantee Fund](sections/0365-claims-in-relation-to-solicitors-fidelity-guarantee-fund.md)
+- [Section 363: Continuation of Part 9 of Law Practitioners Act 1982](sections/0363-continuation-of-part-9-of-law-practitioners-act-1982.md)
+- [Section 364: Money payable into Solicitors' Fidelity Guarantee Fund](sections/0364-money-payable-into-solicitors-fidelity-guarantee-fund.md)
+- [Section 365: Claims in relation to Solicitors' Fidelity Guarantee Fund](sections/0365-claims-in-relation-to-solicitors-fidelity-guarantee-fund.md)
 - [Section 366: Public notice of last day for making claims](sections/0366-public-notice-of-last-day-for-making-claims.md)
-- [Section 367: Winding up of Solicitors’ Fidelity Guarantee Fund](sections/0367-winding-up-of-solicitors-fidelity-guarantee-fund.md)
+- [Section 367: Winding up of Solicitors' Fidelity Guarantee Fund](sections/0367-winding-up-of-solicitors-fidelity-guarantee-fund.md)
 - [Section 368: Completion of determination of claim](sections/0368-completion-of-determination-of-claim.md)
-- [Section 369: Application of Solicitors’ Fidelity Guarantee Fund on winding up](sections/0369-application-of-solicitors-fidelity-guarantee-fund-on-winding-up.md)
-- [Section 370: Repeal of provisions relating to Solicitors’ Fidelity Guarantee Fund](sections/0370-repeal-of-provisions-relating-to-solicitors-fidelity-guarantee-fund.md)
+- [Section 369: Application of Solicitors' Fidelity Guarantee Fund on winding up](sections/0369-application-of-solicitors-fidelity-guarantee-fund-on-winding-up.md)
+- [Section 370: Repeal of provisions relating to Solicitors' Fidelity Guarantee Fund](sections/0370-repeal-of-provisions-relating-to-solicitors-fidelity-guarantee-fund.md)
 
 *Transitional provisions relating to barristers and solicitors*
 
@@ -560,8 +560,8 @@
 - [Section 377: Members to have no right to property on dissolution of incorporated society](sections/0377-members-to-have-no-right-to-property-on-dissolution-of-incorporated-so.md)
 - [Section 378: Consequential provisions in relation to assets, money, and property](sections/0378-consequential-provisions-in-relation-to-assets-money-and-property.md)
 - [Section 379: Records relating to regulatory activities](sections/0379-records-relating-to-regulatory-activities.md)
-- [Section 380: Administration of solicitor’s trust account](sections/0380-administration-of-solicitors-trust-account.md)
-- [Section 381: Solicitor’s records and documents](sections/0381-solicitors-records-and-documents.md)
+- [Section 380: Administration of solicitor's trust account](sections/0380-administration-of-solicitor-s-trust-account.md)
+- [Section 381: Solicitor's records and documents](sections/0381-solicitor-s-records-and-documents.md)
 - [Section 382: Certain matters not affected by transfer of assets and liabilities](sections/0382-certain-matters-not-affected-by-transfer-of-assets-and-liabilities.md)
 - [Section 383: Employees](sections/0383-employees.md)
 - [Section 384: Final accounts of District Law Societies](sections/0384-final-accounts-of-district-law-societies.md)
@@ -589,10 +589,10 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions requiring appointment of agent to conduct sole practice or act as board of incorporated firm](schedules/0001-provisions-requiring-appointment-of-agent-to-conduct-sole-practice-or/index.md)
-- [Schedule 2: Provisions applying in relation to investigations under section 109](schedules/0002-provisions-applying-in-relation-to-investigations-under-section-109/index.md)
-- [Schedule 3: Provisions applying in relation to Legal Complaints Review Officer](schedules/0003-provisions-applying-in-relation-to-legal-complaints-review-officer/index.md)
-- [Schedule 4: Provisions applying in relation to Disciplinary Tribunal](schedules/0004-provisions-applying-in-relation-to-disciplinary-tribunal/index.md)
-- [Schedule 5: Provisions applying in relation to New Zealand Council of Legal Education](schedules/0005-provisions-applying-in-relation-to-new-zealand-council-of-legal-educat/index.md)
+- [Schedule 1: Provisions requiring appointment of agent to conduct sole practice or act as board of incorporated firm](schedules/0001-provisions-requiring-appointment-of-agent-to-conduct-sole-practice-or.md)
+- [Schedule 2: Provisions applying in relation to investigations under section 109](schedules/0002-provisions-applying-in-relation-to-investigations-under-section-109.md)
+- [Schedule 3: Provisions applying in relation to Legal Complaints Review Officer](schedules/0003-provisions-applying-in-relation-to-legal-complaints-review-officer.md)
+- [Schedule 4: Provisions applying in relation to Disciplinary Tribunal](schedules/0004-provisions-applying-in-relation-to-disciplinary-tribunal.md)
+- [Schedule 5: Provisions applying in relation to New Zealand Council of Legal Education](schedules/0005-provisions-applying-in-relation-to-new-zealand-council-of-legal-educat.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)

@@ -1,13 +1,13 @@
 # Section 59: Removal from roll if deemed registration ceases in some circumstances
 
-- **((1))** The Registrar must remove from the roll the name of a barrister and solicitor who—
+- **(1)** The Registrar must remove from the roll the name of a barrister and solicitor who—
 
-  - **((a))** was admitted under section 52(4); and
+  - **(a)** was admitted under section 52(4); and
 
-  - **((b))** had deemed registration under the Trans-Tasman Mutual Recognition Act 1997 at the time he or she was admitted,—
+  - **(b)** had deemed registration under the Trans-Tasman Mutual Recognition Act 1997 at the time he or she was admitted,—
 
-  if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section 28(1)﻿(a) or section 28(1)﻿(c) to (e) of that Act.
+  if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section 28(1)(a) or section 28(1)(c) to (e) of that Act.
 
-- **((2))** The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
+- **(2)** The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
 
-- **((3))** The expenses incurred in publishing the notice must be paid by the person whose name is removed.
+- **(3)** The expenses incurred in publishing the notice must be paid by the person whose name is removed.
