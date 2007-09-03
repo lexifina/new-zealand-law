@@ -1,5 +1,7 @@
 # Section 2: Interpretation
 
-Section 2(2) of the principal Act is hereby amended by inserting, after the definition of the term matrimonial home allowance (as inserted by section 2 of the Estate and Gift Duties Amendment Act 1976), the following definition:
+*[repealed]*
 
-“‘Matrimonial property’ means any matrimonial property as defined in section 2(1) of the Matrimonial Property Act 1976:”.
+## History
+
+- Section 2 was repealed, as from 1 February 2002, by section 64(3) Property (Relationships) Amendment Act 2001 (2001 No 5).
