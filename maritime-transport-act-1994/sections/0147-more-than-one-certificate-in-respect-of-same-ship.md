@@ -1,13 +1,7 @@
 # Section 147: More than one certificate in respect of same ship
 
-- **((1))** More than one certificate, each having effect in different circumstances, may be issued under this Part of this Act in respect of any ship.
+*[repealed]*
 
-- **((2))** Where 2 or more certificates of survey are in force in respect of any ship, the master shall, before proceeding on any voyage,—
+## History
 
-  - **((a))** Enter in the official logbook a statement; or
-
-  - **((b))** If no official logbook is carried on the ship, make a written record—
-
-  of the certificate of survey under which the ship is to operate on the voyage.
-
-- **((3))** Every master commits an offence who fails to comply with subsection (2) of this section.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

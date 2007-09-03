@@ -1,11 +1,7 @@
 # Section 158: Application of this Part
 
-- **((1))** Except as provided in subsections (2) and (3) of this section, this Part of this Act applies to the following ships:
+*[repealed]*
 
-  - **((a))** Every New Zealand ship:
+## History
 
-  - **((b))** Every other ship while operating in New Zealand waters.
-
-- **((2))** This Part of this Act does not apply to fishing ships or pleasure craft.
-
-- **((3))** With the exception of section 167 of this Act, this Part of this Act does not apply to submersion line ships.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

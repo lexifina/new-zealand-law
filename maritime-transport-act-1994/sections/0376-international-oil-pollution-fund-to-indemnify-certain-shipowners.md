@@ -1,9 +1,7 @@
 # Section 376: International Oil Pollution Fund to indemnify certain shipowners
 
-- **((1))** This section applies only to Convention ships carrying persistent hydrocarbon mineral oil in bulk as cargo.
+*[repealed]*
 
-- **((2))** Subject to the provisions in section 375 of this Act, the International Oil Pollution Fund shall indemnify the owner of a CLC ship, and the owner’s insurer, against liability for pollution damage under section 345 of this Act to the extent that the amount of liability under that section, including expenses reasonably incurred and sacrifices reasonably made voluntarily by the owner to prevent or reduce pollution damage,—
+## History
 
-  - **((a))** Exceeds an amount fixed for the purpose by the Governor-General by Order in Council or (if an amount is not so fixed) an amount equivalent to 100 units of account for each ton of the ship’s tonnage or an amount of 8,333,000 units of account, whichever is the less; and
-
-  - **((b))** Does not exceed an amount fixed for the purpose by the Governor-General by Order in Council or (if an amount is not so fixed) an amount equivalent to 133 units of account for each ton of the ship’s tonnage or an amount of 14,000,000 units of account, whichever is the less.
+- Sections 376 and 377 were repealed, as from 25 June 1999, by section 11 Maritime Transport Amendment Act 1998 (1998 No 53). See clause 2 Maritime Transport Amendment Act 1998 Commencement Order 1999 (SR 1999/137). See section 2 of that Act as to the transitional provision relating to the application of that Act.

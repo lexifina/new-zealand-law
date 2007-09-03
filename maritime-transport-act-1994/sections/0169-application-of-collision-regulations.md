@@ -1,11 +1,7 @@
 # Section 169: Application of Collision Regulations
 
-- **((1))** The Collision Regulations shall apply to—
+*[repealed]*
 
-  - **((a))** New Zealand ships:
+## History
 
-  - **((b))** All ships, and seaplanes while they are on the surface of the water, within New Zealand waters:
-
-  - **((c))** All ships, and seaplanes while they are on the surface of the water, used by or set aside for the New Zealand Defence Force or the defence force of any other country while in New Zealand waters.
-
-- **((2))** For the purposes of this section, a seaplane that is taking off from, or alighting on, the water shall be deemed to be on the surface of the water while it is in contact with the surface.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

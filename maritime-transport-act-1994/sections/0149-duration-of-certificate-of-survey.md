@@ -1,9 +1,7 @@
 # Section 149: Duration of certificate of survey
 
-The maximum period for which a certificate of survey may be issued under section 143 of this Act shall be—
+*[repealed]*
 
-- **((a))** Four years, in the case of a fishing ship or a restricted-limit ship:
+## History
 
-- **((b))** Such period (if any) as may be specified for the purpose by the Minister by notice published in the *Gazette*, in the case of any other class of ships:
-
-- **((c))** One year, in the case of any class of ships (other than fishing ships and restricted-limit ships) for which no period is prescribed under paragraph (b) of this section.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

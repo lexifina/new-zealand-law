@@ -1,3 +1,7 @@
 # Section 142: Safety Convention certificates
 
-If, on receipt from a surveyor of a declaration of survey to the effect that a Safety Convention certificate in respect of a Safety Convention ship can be issued, the Director is satisfied that the declaration is in order, the Director shall issue to the owner of the ship a Safety Convention certificate in the form set out in the Safety Convention.
+*[repealed]*
+
+## History
+
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

@@ -1,11 +1,7 @@
 # Section 165: Director may exempt certain ships from Load Line Regulations
 
-- **((1))** The Director may, on the application of the owner of any load line ship that does not ply on international voyages, grant an exemption certificate in respect of that ship if the Director is satisfied that, having regard to the nature and conditions of the voyages to be undertaken by that ship, the application of the provisions of the Load Line Regulations to that ship would be unreasonable or impracticable.
+*[repealed]*
 
-- **((2))** The Director may, on the application of the owner of any New Zealand registered load line ship that does not usually ply on international voyages but is, in exceptional circumstances, required to undertake an international voyage, grant an exemption certificate in respect of that ship for that voyage.
+## History
 
-- **((3))** The Director may, on the application of the owner of a New Zealand registered load line ship, grant an exemption certificate in respect of that ship if, in the Director’s opinion, the ship embodies features of a novel but desirable kind such that, if the ship were required to comply in all respects with this Part of this Act and the Load Line Regulations, the development of those features and their incorporation in other ships may be seriously impeded.
-
-- **((4))** Every exemption certificate granted under this section shall be in the form prescribed in the Load Line Regulations, and shall have the effect of exempting the ship to which it relates from all the requirements of the Load Line Regulations, or such of those requirements as are specified in the certificate.
-
-- **((5))** The Director may grant an exemption certificate under this section subject to any conditions that the Director thinks fit.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

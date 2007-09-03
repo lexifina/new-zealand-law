@@ -1,7 +1,7 @@
 # Section 179: Medical certificates required in respect of seafarers under 18 years of age
 
-- **((1))** Except as provided in subsection (2) of this section, no person under the age of 18 years may be employed on a New Zealand ship or engaged in New Zealand for employment on any ship unless a current medical certificate signed by a duly qualified medical practitioner certifying fitness for that employment has been delivered to the master of that ship.
+*[repealed]*
 
-- **((2))** The Director may, on the grounds of urgency, authorise any person to be employed until arrival at the first port at which the ship calls notwithstanding that subsection (1) of this section has not been complied with.
+## History
 
-- **((3))** A certificate of the kind referred to in subsection (1) of this section shall remain in force for 12 months from the date on which it was issued, or, where the certificate would otherwise expire in the course of the voyage of the ship, until the end of that voyage.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

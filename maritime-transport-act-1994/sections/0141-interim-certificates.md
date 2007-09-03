@@ -1,13 +1,7 @@
 # Section 141: Interim certificates
 
-- **((1))** Every interim certificate of survey shall be in a form approved by the Director, and shall state—
+*[repealed]*
 
-  - **((a))** The use, trade, or type of voyage for which the ship may be used; and
+## History
 
-  - **((b))** The number of passengers (if any) that the ship is authorised to carry; and
-
-  - **((c))** Any restrictions, conditions, or variations (not otherwise provided for in this Act) to which the use, trade, or voyages of the ship, or the carriage of passengers by the ship, is or are subject, either generally or in any specified circumstances; and
-
-  - **((d))** The period for which the certificate is to remain in force, being such period, not exceeding 2 months, as the surveyor thinks fit.
-
-- **((2))** While an interim certificate of survey remains in force, it shall have effect as if it were a certificate of survey.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

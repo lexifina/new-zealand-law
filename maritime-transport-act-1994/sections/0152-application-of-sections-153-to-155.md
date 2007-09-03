@@ -1,11 +1,7 @@
 # Section 152: Application of sections 153 to 155
 
-- **((1))** Subject to the provisions of any notice made under subsection (2) or subsection (3) of this section, sections 153 to 155 of this Act—
+*[repealed]*
 
-  - **((a))** Apply to every barge of 24 metres or more in length, other than a barge that is required to be surveyed under section 133 of this Act:
+## History
 
-  - **((b))** Do not apply to any barge of less than 24 metres in length.
-
-- **((2))** The Director may, by notice to the owner of a barge of 24 metres or more in length, exempt that barge from all or any of the provisions of sections 153 to 155 of this Act.
-
-- **((3))** The Director may, by notice to the owner of a barge of less than 24 metres in length, direct that all or any of the provisions of sections 153 to 155 of this Act shall apply to the barge.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

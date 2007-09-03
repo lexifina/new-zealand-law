@@ -1,5 +1,7 @@
 # Section 130: Surveyors
 
-- **((1))** The Director may from time to time recognise any suitably qualified person as a surveyor of ships or a radio surveyor for the purposes of this Act, either generally or for a specified purpose or for a specified occasion.
+*[repealed]*
 
-- **((2))** Every surveyor shall have and may exercise the functions, duties, and powers prescribed by this Act or by any maritime rules or regulations made under this Act, and such other functions, duties, and powers as may be necessary to carry into effect the provisions of this Act and of all such rules and regulations.
+## History
+
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

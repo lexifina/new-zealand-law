@@ -2,8 +2,8 @@
 
 Any person who—
 
-- **((a))** Is liable to pay a payment in respect of a salvage operation; and
+- **(a)** Is liable to pay a payment in respect of a salvage operation; and
 
-- **((b))** Is indemnified against that liability—
+- **(b)** Is indemnified against that liability—
 
 shall take action to enforce that indemnity within 2 years of the liability arising and, in the event of failure to do so, that right of enforcement shall no longer be available to that person.

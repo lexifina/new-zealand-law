@@ -2,38 +2,64 @@
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“Controlled offshore installation” means any offshore installation that is—
+**Controlled offshore installation** means any offshore installation that is—
 
-- **((a))** In the waters of the exclusive economic zone of New Zealand; or
+- **(a)** In the waters of the exclusive economic zone of New Zealand; or
 
-- **((b))** In the waters beyond the outer limits of the exclusive economic zone of New Zealand, but over the continental shelf of New Zealand:
+- **(b)** In the waters beyond the outer limits of the exclusive economic zone of New Zealand, but over the continental shelf of New Zealand:
 
-“Convention State” means a State that is a party to the London Convention:
+**Convention State** means a State that is a party to the London Convention
 
-“Dumping” means,—
+**Dumping**—
 
-- **((a))** In relation to waste or other matter, its deliberate disposal; and
+- **(a)** Means—
 
-- **((b))** In relation to a ship, an aircraft, or an offshore installation, its deliberate disposal or abandonment;—
+  - **(i)** Any deliberate disposal into the sea of wastes or other matter from vessels, aircraft, platforms, or other structures (other than natural structures) at sea; and
 
-but does not include the disposal of waste or other matter incidental to, or derived from, the normal operations of a ship, aircraft, or offshore installation, if the purpose of those operations does not include the disposal, or the treatment or transportation for disposal, of that waste or other matter; and to dump and dumped have corresponding meanings:
+  - **(ii)** Any deliberate disposal into the sea of vessels, aircraft, platforms, or other structures (other than natural structures) at sea; and
 
-“Incineration”, in relation to waste or other matter, means its deliberate combustion for the purpose of its thermal destruction; and to incinerate and incinerated have corresponding meanings:
+  - **(iii)** Any storage of wastes or other matter in the seabed and the subsoil of the seabed from vessels, aircraft, platforms, or other structures (other than natural structures) at sea; and
 
-“London Convention” means the Convention on the Prevention of Marine Pollution by Dumping of Wastes and other Matter, 1972; and includes any subsequent amendment or protocol to, or revision of, that convention accepted or ratified by New Zealand:
+  - **(iv)** Any abandonment or toppling at site of platforms or other structures (other than natural structures) at sea, for the sole purpose of deliberate disposal; but
 
-“Marine incineration facility” means a ship or an offshore installation that incinerates waste or other matter at sea:
+- **(b)** Does not include—
 
-“New Zealand marine incineration facility” means a marine incineration facility that is owned or managed by—
+  - **(i)** The disposal into the sea of wastes or other matter incidental to, or derived from, the normal operations of vessels, aircraft, platforms, or other structures (other than natural structures) at sea and their equipment, other than wastes or other matter transported by or to vessels, aircraft, platforms, or other structures (other than natural structures) at sea, operating for the purpose of disposal of such matter or derived from the treatment of such wastes or other matter on such vessels, aircraft, platforms, or other structures; or
 
-- **((a))** A New Zealand citizen; or
+  - **(ii)** Placement of matter for a purpose other than the mere disposal of them, provided that such placement is not contrary to the aims of the 1996 Protocol to the London Convention; or
 
-- **((b))** A person who is ordinarily resident in New Zealand; or
+  - **(iii)** Abandonment in the sea of matter (for example cables, pipelines, and marine research devices) placed for a purpose other than the mere disposal of them; and
 
-- **((c))** A company registered under the Companies Act 1955 or the Companies Act 1993:
+- **(c)** Does not include the disposal or storage of wastes or other matter directly arising from, or related to, the exploration, exploitation, and associated off-shore processing of seabed mineral resources:
 
-“Radioactive waste or other radioactive matter” means any waste or other matter containing any radioactive material within the meaning of the Radiation Protection Act 1965:
+> Dumping: this definition was substituted, as from 9 June 1999, by section 27 Maritime Transport Amendment Act 1999 (1999 No 68).
 
-“Toxic or hazardous waste” means any waste or other matter specified as toxic or hazardous waste for the purposes of this definition by the marine protection rules:
+**Incinerated at sea**—
 
-“Waste or other matter” means material and substances of any kind, form, or description.
+- **(a)** Means the deliberate disposal of waste or other matter by thermal destruction on board a ship, platform, or other artificial structure at sea; but
+
+- **(b)** Does not include the incineration on board a ship, platform, or other artificial structure at sea of waste or other matter generated during the normal operation of that ship, platform, or other structure at sea:
+
+> Incinerated at sea: this definition was inserted, as from 9 June 1999, by section 27 Maritime Transport Amendment Act 1999 (1999 No 68).
+
+**Incineration**
+
+> Incineration: this definition was repealed, as from 9 June 1999, by section 27 Maritime Transport Amendment Act 1999 (1999 No 68).
+
+**London Convention** means the Convention on the Prevention of Marine Pollution by Dumping of Wastes and other Matter, 1972; and includes any subsequent amendment or protocol to, or revision of, that convention accepted or ratified by New Zealand
+
+**Marine incineration facility** means a ship or an offshore installation that incinerates waste or other matter at sea
+
+**New Zealand marine incineration facility** means a marine incineration facility that is owned or managed by—
+
+- **(a)** A New Zealand citizen; or
+
+- **(b)** A person who is ordinarily resident in New Zealand; or
+
+- **(c)** A company registered under the Companies Act 1955 or the Companies Act 1993:
+
+**Radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of the Radiation Protection Act 1965
+
+**Toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste for the purposes of this definition by the marine protection rules
+
+**Waste or other matter** means material and substances of any kind, form, or description.

@@ -1,9 +1,7 @@
 # Section 114: Salvage of cargo or wreck
 
-Where—
+*[repealed]*
 
-- **((a))** Any ship or aircraft is wrecked, stranded, or in distress on or over or near the coasts of New Zealand or any tidal water within the limits of New Zealand or in any river or lake or other inland water, and services are rendered by any person in assisting that ship or aircraft, or in saving the cargo or equipment thereof or any part thereof; or
+## History
 
-- **((b))** Services are rendered by any person other than a Receiver in saving any wreck,—
-
-there shall be payable to the salvor by the owners of the ship or aircraft or cargo or wreck a reasonable amount of salvage, to be determined in case of dispute in the manner hereinafter mentioned.
+- Section 114 was repealed, as from 16 October 2003, by section 20(1)(l) Maritime Transport Amendment Act 1999 (1999 No 68). *See* clause 2 Maritime Transport Act Commencement Order 2003 (SR 2003/259).

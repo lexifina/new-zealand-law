@@ -1,9 +1,7 @@
-# Section 184: Offence in respect of official logbook, etc.
+# Section 184: Offence in respect of official logbook, etc
 
-- **((1))** Every person commits an offence who wilfully—
+*[repealed]*
 
-  - **((a))** Destroys or mutilates or renders illegible any entry in any official logbook, engine room logbook, or separate telegraphic movements book; or
+## History
 
-  - **((b))** Makes, procures to be made, or assists in making a false or fraudulent entry in or omission from any official logbook, engine room logbook, or separate telegraphic movements book.
-
-- **((2))** Every person commits an offence who wilfully destroys or mutilates or renders illegible any record taken from an automatic telegraphic recorder.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

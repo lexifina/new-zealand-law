@@ -1,17 +1,7 @@
 # Section 163: Offences in relation to markings
 
-- **((1))** Every person commits an offence who, being the owner or the master of a load line ship that is marked in accordance with the Load Line Regulations, fails without reasonable cause to keep the ship so marked.
+*[repealed]*
 
-- **((2))** Every person commits an offence who conceals, removes, alters, defaces, or obliterates, or permits any other person under his or her control to conceal, remove, alter, deface, or obliterate, any mark with which a load line ship is marked in accordance with the Load Line Regulations, except where the concealment, removal, alteration, defacing, or obliteration is authorised by or under those regulations.
+## History
 
-- **((3))** Every person who commits an offence against subsection (1) of this section is liable,—
-
-  - **((a))** In the case of an individual, to a fine not exceeding $5,000:
-
-  - **((b))** In the case of a body corporate, to a fine not exceeding $30,000.
-
-- **((4))** Every person who commits an offence against subsection (2) of this section is liable,—
-
-  - **((a))** In the case of an individual, to a fine not exceeding $10,000:
-
-  - **((b))** In the case of a body corporate, to a fine not exceeding $50,000.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

@@ -1,17 +1,7 @@
 # Section 182: Matters to be entered in logbook
 
-The master shall enter or cause to be entered in the official logbook the following matters:
+*[repealed]*
 
-- **((a))** Every conviction by a legal tribunal of a member of the crew, and the punishment inflicted:
+## History
 
-- **((b))** Every offence committed by a member of the crew for which it is intended to discipline or dismiss that crew member:
-
-- **((c))** Every case of illness or injury happening to a member of the crew, with the nature thereof, and the medical treatment adopted (if any):
-
-- **((d))** Every birth, marriage, or death taking place on board, with the names and ages of the parties:
-
-- **((e))** The name of every seafarer who ceases to be a member of the crew otherwise than by death, with the place, time, manner, and cause thereof:
-
-- **((f))** Every accident, incident, or mishap:
-
-- **((g))** Any other matter directed by this Act or any rules or regulations made under this Act to be entered.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

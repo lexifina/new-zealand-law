@@ -1,5 +1,8 @@
 # Section 112: Receiver may seize concealed wreck
 
-- **((1))** Where a Receiver suspects or receives information that any wreck is secreted or in the possession of some person who is not the owner thereof, or that any wreck is otherwise improperly dealt with, he or she may apply to any Justice for a search warrant, and that Justice shall have power to grant such a warrant, and the Receiver, by virtue thereof, may enter any house or other place, wherever situate, and also any ship, and search for, seize, and detain any such wreck there found.
+*[repealed]*
 
-- **((2))** If any such seizure of wreck is made in consequence of information given by any person to the Receiver, on a warrant being issued under this section, the informant shall be entitled by way of salvage to such sum, not exceeding in any case $1,000, as the Receiver allows.
+## History
+
+- Subsection (1) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words or Community Magistrate.
+- Section 112 was repealed, as from 9 June 1999, by section 20(1)(j) Maritime Transport Amendment Act 1999 (1999 No 68).

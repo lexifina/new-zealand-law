@@ -1,7 +1,7 @@
 # Section 16: Duties of seafarers
 
-Every seafarer on a New Zealand ship shall take all practicable steps to ensure—
+*[repealed]*
 
-- **((a))** The seafarer’s safety while on the ship; and
+## History
 
-- **((b))** That no action or inaction of the seafarer while on the ship causes harm to any other person.
+- Part 2 (comprising sections 6 to 16) was repealed, as from 5 May 2003, by section 35(1)(c) Health and Safety in Employment Amendment Act 2002 (2002 No 86).

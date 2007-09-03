@@ -1,13 +1,7 @@
 # Section 171: Radio messages
 
-- **((1))** Every person who is in charge of any radio apparatus capable of effecting radio communications by transmission or reception shall, whenever required to do so by the Director, transmit and receive messages relating to safety at sea in general and in particular to—
+*[repealed]*
 
-  - **((a))** Dangers to navigation; and
+## History
 
-  - **((b))** Meteorological forecasts and warnings; and
-
-  - **((c))** Search and rescue operations; and
-
-  - **((d))** Medical advice to ships.
-
-- **((2))** Every person commits an offence who fails without reasonable excuse to comply with any requirement of subsection (1) of this section or any regulations made under this Act.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

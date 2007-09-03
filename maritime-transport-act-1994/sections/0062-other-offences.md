@@ -1,9 +1,7 @@
 # Section 62: Other offences
 
-- **((1))** Every person commits an offence who fails to comply with any provision of Part II of this Act (other than section 14).
+*[repealed]*
 
-- **((2))** Every person who commits an offence against subsection (1) of this section is liable to—
+## History
 
-  - **((a))** A fine not exceeding $50,000, if the failure caused any person serious harm:
-
-  - **((b))** A fine not exceeding $25,000, in any other case.
+- Sections 61 to 63 were repealed, as from 5 May 2003, by section 35(1)(d) Health and Safety in Employment Amendment Act 2002 (2002 No 86).

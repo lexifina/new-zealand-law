@@ -1,35 +1,41 @@
 # Section 423: Infringement notices
 
-- **((1))** Where the Director, or any person duly authorised by the Director, observes a person committing an infringement offence or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be issued to that person by the Director or the authorised person.
+- **(1)** Where the Director, or any person duly authorised by the Director, observes a person committing an infringement offence or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be issued to that person by the Director or the authorised person.
 
-- **((2))** An infringement notice may be served—
+- **(1A)** An infringement notice for an infringement offence against section 200B may be issued by the Director, a person duly authorised by the Director, a member of the Police, or a person duly authorised by the regional council or other local authority in whose region or district the offence was committed.
 
-  - **((a))** By delivering it personally to the person who appears to have committed the infringement offence; or
+- **(2)** An infringement notice may be served—
 
-  - **((b))** By sending it by post addressed to him or her at his or her last known place of residence or business; or
+  - **(a)** By delivering it personally to the person who appears to have committed the infringement offence; or
 
-  - **((c))** Where the person is a holder of a maritime document or marine protection document, by serving it by post on that person at his or her last address for service provided under section 35 or section 269 of this Act.
+  - **(b)** By sending it by post addressed to him or her at his or her last known place of residence or business; or
 
-- **((3))** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) of this section shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+  - **(c)** Where the person is a holder of a maritime document or marine protection document, by serving it by post on that person at his or her last address for service provided under section 35 or section 269 of this Act.
 
-- **((4))** Every infringement notice shall be in the prescribed form and shall contain the following particulars:
+- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) of this section shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
-  - **((a))** Such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence:
+- **(4)** Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
-  - **((b))** The amount of the infringement fee for that offence:
+  - **(a)** Such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence:
 
-  - **((c))** The address at which the infringement fee may be paid:
+  - **(b)** The amount of the infringement fee for that offence:
 
-  - **((d))** The time within which the infringement fee shall be paid:
+  - **(c)** The address at which the infringement fee may be paid:
 
-  - **((e))** A summary of the provisions of section 21(10) of the Summary Proceedings Act 1957:
+  - **(d)** The time within which the infringement fee shall be paid:
 
-  - **((f))** A statement of the right of the person served with the notice to request a hearing:
+  - **(e)** A summary of the provisions of section 21(10) of the Summary Proceedings Act 1957:
 
-  - **((g))** A statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing:
+  - **(f)** A statement of the right of the person served with the notice to request a hearing:
 
-  - **((h))** Such other particulars as are prescribed in regulations made under this Act.
+  - **(g)** A statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing:
 
-- **((5))** Different forms of infringement notices may be prescribed in regulations made under this Act in respect of different kinds of infringement offences.
+  - **(h)** Such other particulars as are prescribed in regulations made under this Act.
 
-- **((6))** Where an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957, and in that case the provisions of that section shall, with the necessary modifications, apply.
+- **(5)** Different forms of infringement notices may be prescribed in regulations made under this Act in respect of different kinds of infringement offences.
+
+- **(6)** Where an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957, and in that case the provisions of that section shall, with the necessary modifications, apply.
+
+## History
+
+- Subsection (1A) was inserted, as from 19 December 1998, by section 6 Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).

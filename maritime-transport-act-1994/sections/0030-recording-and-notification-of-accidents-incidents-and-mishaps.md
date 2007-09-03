@@ -2,6 +2,6 @@
 
 Every employer of seafarers on a New Zealand ship shall maintain (in a form approved by the Director) a register of accidents, incidents, and mishaps; and shall record in the register particulars relating to—
 
-- **((a))** Every accident or incident; and
+- **(a)** Every accident or incident; and
 
-- **((b))** Every mishap.
+- **(b)** Every mishap.

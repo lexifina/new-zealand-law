@@ -1,13 +1,7 @@
 # Section 176: Grain
 
-- **((1))** In this section, the term grain means wheat, maize (corn), oats, rye, barley, rice, and pulses; and includes any seeds or processed forms of wheat, maize (corn), oats, rye, barley, rice, or pulses whose behaviour while being so carried or stored in a ship is similar to that of grain in its natural state.
+*[repealed]*
 
-- **((2))** Every person who is the owner or master of—
+## History
 
-  - **((a))** Any New Zealand ship that loads any grain; or
-
-  - **((b))** Any ship that loads any grain at, or for carriage to, a New Zealand port,—
-
-  shall load or carry the grain in accordance with the requirements of Chapter VI of the International Convention for the Safety of Life at Sea 1974.
-
-- **((3))** Every owner and every master commits an offence who fails to comply to the satisfaction of the Director with the requirements referred to in subsection (2) of this section.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

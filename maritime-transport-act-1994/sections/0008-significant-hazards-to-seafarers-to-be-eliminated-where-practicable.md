@@ -1,3 +1,7 @@
 # Section 8: Significant hazards to seafarers to be eliminated where practicable
 
-Where there is a significant hazard to seafarers on a New Zealand ship, the employer shall take all practicable steps to eliminate it.
+*[repealed]*
+
+## History
+
+- Part 2 (comprising sections 6 to 16) was repealed, as from 5 May 2003, by section 35(1)(c) Health and Safety in Employment Amendment Act 2002 (2002 No 86).

@@ -1,3 +1,7 @@
 # Section 151: Offence in respect of display of certificates
 
-If any certificate or other document referred to in section 150 of this Act is not displayed in the manner required by that section, the owner and the master of the ship each commits an offence.
+*[repealed]*
+
+## History
+
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

@@ -1,3 +1,3 @@
-# Section 194: Power of agent of ship, etc., to retain marine safety charges out of other money
+# Section 194: Power of agent of ship, etc, to retain marine safety charges out of other money
 
-Any agent who by any regulations made under this Act is liable for the payment of marine safety charges in respect of any ship may, out of the money received by the agent on account of that ship or belonging to the owner thereof, retain the amount of all such charges paid by the agent, together with any reasonable expenses incurred by reason of the payment of the charges or the agent’s liability to pay the charges.
+Any agent who by any regulations made under this Act is liable for the payment of marine safety charges in respect of any ship may, out of the money received by the agent on account of that ship or belonging to the owner thereof, retain the amount of all such charges paid by the agent, together with any reasonable expenses incurred by reason of the payment of the charges or the agent's liability to pay the charges.

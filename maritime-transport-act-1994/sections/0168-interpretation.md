@@ -1,17 +1,7 @@
 # Section 168: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-“Certificate” means a certificate of survey, or a Safety Convention certificate, or an interim certificate of survey, as the case may be; and includes any document issued with any such certificate and expressed, or deemed by any provision of this Act, to form part of that certificate:
+## History
 
-“Collision Regulations” means regulations made under this Act for the purpose of the prevention of collisions:
-
-“Crew accommodation” means accommodation on a ship for seafarers engaged on the ship:
-
-“Load Line Convention” means the International Convention on Load Lines 1966; and includes the Regulations annexed to that Convention and any amendments of those Regulations:
-
-“Load line ship” has the meaning assigned to that term in section 159(1) of this Act:
-
-“Restricted-limit ship” has the meaning given to it by section 128 of this Act:
-
-“Surveyor” has the meaning given to it by section 128 of this Act.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

@@ -1,5 +1,7 @@
 # Section 146: Conditions in respect of certificates
 
-- **((1))** The Director may, on issuing any certificate of survey, impose such restrictions, conditions, and limitations as the Director thinks fit relating to the use, equipment, and passenger-carrying and cargo-carrying capacity of the ship to which the certificate relates.
+*[repealed]*
 
-- **((2))** Every person commits an offence who contravenes or fails to comply with any restriction, condition, or limitation imposed under subsection (1) of this section.
+## History
+
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

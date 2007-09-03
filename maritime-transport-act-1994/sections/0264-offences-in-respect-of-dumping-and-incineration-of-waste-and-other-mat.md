@@ -1,41 +1,43 @@
 # Section 264: Offences in respect of dumping and incineration of waste and other matter
 
-- **((1))** The master and the owner of a ship each commits an offence if waste or other matter is—
+- **(1)** The master and the owner of a ship each commits an offence if waste or other matter is—
 
-  - **((a))** Taken on board the ship in breach of section 261(2) of this Act; or
+  - **(a)** Taken on board the ship in breach of section 261(2); or
 
-  - **((b))** Dumped from the ship in breach of section 261(1)﻿(a) of this Act; or
+  - **(b)** Dumped from the ship in breach of section 261(1); or
 
-  - **((c))** Dumped from the ship (being a New Zealand ship) in breach of section 261(3)﻿(a) of this Act.
+  - **(c)** Dumped from the ship (being a New Zealand ship) in breach of section 261(3).
 
-- **((2))** The master and the owner of a ship each commits an offence if—
+- **(2)** The master and the owner of a ship each commits an offence if—
 
-  - **((a))** The ship is dumped in breach of section 261(4) of this Act; or
+  - **(a)** The ship is dumped in breach of section 261(4); or
 
-  - **((b))** The ship (being a New Zealand ship) is dumped in breach of section 261(6) of this Act.
+  - **(b)** The ship (being a New Zealand ship) is dumped in breach of section 261(6).
 
-- **((3))** The person in possession of, and the owner of, an aircraft each commits an offence if waste or other matter is—
+- **(3)** A person in possession, and the owner, of an aircraft each commits an offence if waste or other matter is—
 
-  - **((a))** Taken on board the aircraft in breach of section 261(2) of this Act; or
+  - **(a)** Taken on board the aircraft in breach of section 261(2); or
 
-  - **((b))** Dumped from the aircraft in breach of section 261(1)﻿(a) of this Act; or
+  - **(b)** Dumped from the aircraft in breach of section 261(1); or
 
-  - **((c))** Dumped from the aircraft (being a New Zealand aircraft) in breach of section 261(3)﻿(a) of this Act.
+  - **(c)** Dumped from the aircraft (being a New Zealand aircraft) in breach of section 261(3).
 
-- **((4))** The person in possession of, and the owner of, an aircraft each commits an offence if—
+- **(4)** A person in possession, and the owner, of an aircraft each commits an offence if—
 
-  - **((a))** The aircraft is dumped in breach of section 261(4) of this Act; or
+  - **(a)** The aircraft is dumped in breach of section 261(4); or
 
-  - **((b))** The aircraft (being a New Zealand aircraft) is dumped in breach of section 261(6) of this Act.
+  - **(b)** The aircraft (being a New Zealand aircraft) is dumped in breach of section 261(6).
 
-- **((5))** The owner of a controlled offshore installation commits an offence if—
+- **(5)** An owner of a controlled offshore installation commits an offence if—
 
-  - **((a))** Waste or other matter is dumped from the offshore installation in breach of section 261(1)﻿(a) of this Act; or
+  - **(a)** Waste or other matter is dumped from the offshore installation in breach of section 261(1); or
 
-  - **((b))** Any controlled offshore installation is dumped in breach of section 261(5) of this Act.
+  - **(b)** The controlled offshore installation is dumped in breach of section 261(5).
 
-- **((6))** The owner, and the person having control of a marine incineration facility and (if it is a ship) its master, each commits an offence if waste or other matter is incinerated—
+- **(6)** The owner and master of a ship, and the owner of a platform or other artificial structure, each commits an offence if waste or other matter is incinerated on it in breach of section 261(6A)(a).
 
-  - **((a))** In that marine incineration facility in breach of section 261(1)﻿(b) of this Act; or
+- **(7)** A person commits an offence if the person exports waste or other matter in breach of section 261(6A)(b).
 
-  - **((b))** In that marine incineration facility (being a New Zealand marine incineration facility) in breach of section 261(3)﻿(b) of this Act.
+## History
+
+- Section 264 was substituted, as from 9 June 1999, by section 30 Maritime Transport Amendment Act 1999 (1999 No 68).

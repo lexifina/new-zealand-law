@@ -1,13 +1,7 @@
 # Section 155: Offence to proceed on voyage in certain circumstances
 
-- **((1))** No barge to which this section applies shall proceed on a voyage—
+*[repealed]*
 
-  - **((a))** In contravention of section 153 of this Act; or
+## History
 
-  - **((b))** Beyond any limits prescribed in its certificate of completion; or
-
-  - **((c))** Unless its markings have been properly maintained, and conform with those specified in the certificate of completion; or
-
-  - **((d))** While it is unseaworthy or otherwise unsafe.
-
-- **((2))** If any barge proceeds on a voyage in contravention of any of the provisions of subsection (1) of this section, the owner of the barge, and the master of any vessel that is propelling the barge, each commits an offence.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

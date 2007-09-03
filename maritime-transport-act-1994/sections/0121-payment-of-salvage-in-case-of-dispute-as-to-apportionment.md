@@ -1,9 +1,7 @@
 # Section 121: Payment of salvage in case of dispute as to apportionment
 
-- **((1))** Where the aggregate amount of salvage payable in respect of salvage services rendered has been finally determined, either by a District Court or by agreement, and does not exceed $2,000, but a dispute arises as to the apportionment thereof among several claimants, the person liable to pay the amount may apply to the Receiver for liberty to pay the same to him or her.
+*[repealed]*
 
-- **((2))** The Receiver may, if he or she thinks fit, receive the same accordingly, and shall grant to the person paying the amount a certificate of the amount paid and of the services in respect of which it is paid, and that certificate shall be a full discharge and indemnity to the person by whom the money is paid, and to that person’s ship or aircraft and cargo, equipment, and effects, against the claims of all persons in respect of the services mentioned in the certificate.
+## History
 
-- **((3))** The Receiver shall with all convenient speed distribute any amount received by him or her under this section among the persons entitled to the same, on such evidence, and in such shares and proportions, as he or she thinks fit (and shall, in determining those shares and proportions, have regard to section 117 of this Act in any case where that section is applicable), and may retain any money which appears to him or her to be payable to any person who is absent.
-
-- **((4))** A distribution made by a Receiver in pursuance of this section shall be final and conclusive as against all persons claiming to be entitled to any portion of the amount distributed.
+- Sections 115 to 124 were repealed, as from 16 October 2003, by section 20(2) Maritime Transport Amendment Act 1999 (1999 No 68). *See* clause 2 Maritime Transport Act Commencement Order 2003 (SR 2003/259).

@@ -1,3 +1,7 @@
 # Section 153: Certificates of completion required for certain barges
 
-No barge to which this section applies shall proceed on any voyage unless there is in force in respect of that barge a certificate of completion issued under section 154 of this Act or under section 242 of the Shipping and Seamen Act 1952 or under section 245A of that Act (as repealed by section 11(1) of the Shipping and Seamen Amendment Act 1987).
+*[repealed]*
+
+## History
+
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

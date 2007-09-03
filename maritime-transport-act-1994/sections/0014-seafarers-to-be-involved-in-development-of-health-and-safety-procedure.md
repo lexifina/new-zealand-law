@@ -1,7 +1,7 @@
 # Section 14: Seafarers to be involved in development of health and safety procedures
 
-Every employer of seafarers on a New Zealand ship shall ensure that all seafarers employed by that employer have the opportunity to be fully involved in the development of procedures developed for the purposes of—
+*[repealed]*
 
-- **((a))** Complying with sections 7 to 10 of this Act; or
+## History
 
-- **((b))** Dealing with or reacting to emergencies or imminent dangers.
+- Part 2 (comprising sections 6 to 16) was repealed, as from 5 May 2003, by section 35(1)(c) Health and Safety in Employment Amendment Act 2002 (2002 No 86).

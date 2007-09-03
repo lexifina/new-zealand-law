@@ -1,25 +1,7 @@
 # Section 81: Strict liability and defences
 
-- **((1))** In any prosecution for an offence of contravening or permitting a contravention of section 62 of this Act, it is not necessary to prove that the defendant intended to commit the offence.
+*[repealed]*
 
-- **((2))** Subject to subsection (3) of this section, it is a defence to prosecution of the kind referred to in subsection (1) of this section, if the defendant proves—
+## History
 
-  - **((a))** That—
-
-    - **((i))** The action or event to which the prosecution relates was necessary for the purposes of saving or protecting life or health, or preventing serious damage to property; and
-
-    - **((ii))** The conduct of the defendant was reasonable in the circumstances; and
-
-    - **((iii))** The effects of the action or event were adequately mitigated or remedied by the defendant after it occurred; or
-
-  - **((b))** That the action or event to which the prosecution relates was due to an event beyond the control of the defendant, including natural disaster, mechanical failure, or sabotage, and in each case either—
-
-    - **((i))** The action or event could not reasonably have been foreseen or been provided against by the defendant; and
-
-    - **((ii))** The effects of the action or event were adequately mitigated or remedied by the defendant after it occurred.
-
-- **((3))** Except with the leave of the Court, subsection (2) of this section does not apply unless, within 7 days after the service of the summons or within such further time as the Court may allow, the defendant delivers to the prosecutor a written notice—
-
-  - **((a))** Stating that he or she intends to rely on subsection (2) of this section; and
-
-  - **((b))** Specifying the facts that support his or her reliance on subsection (2) of this section.
+- Sections 80 and 81 were repealed, as from 5 May 2003, by section 35(1)(f) Health and Safety in Employment Amendment Act 2002 (2002 No 86).

@@ -1,19 +1,7 @@
 # Section 161: Duty to comply with Load Line Regulations
 
-- **((1))** Subject to any exemption granted under section 165 of this Act, no master of a load line ship shall take or attempt to take the ship on a voyage unless—
+*[repealed]*
 
-  - **((a))** The ship has either—
+## History
 
-    - **((i))** In the case of a New Zealand ship, a load line certificate or a load line exemption certificate issued in accordance with section 160 of this Act; or
-
-    - **((ii))** In the case of any other ship operating in New Zealand waters, a load line certificate or a load line exemption certificate recognised under section 41 or accepted under section 42 of this Act; and
-
-  - **((b))** The ship is clearly marked with a deck line and with load lines in accordance with the Load Line Regulations; and
-
-  - **((c))** The ship complies with the conditions of assignment of the freeboard; and
-
-  - **((d))** Any information for the guidance of the master of a ship to which a freeboard has been assigned under the Load Line Regulations relating to the stability, loading, and ballasting of the ship has been supplied to the master of the ship in accordance with those regulations.
-
-- **((2))** If a master takes or attempts to take the ship on a voyage in contravention of subsection (1) of this section, the master and the owner of the ship each commits an offence.
-
-- **((3))** Any load line ship that is not marked in the manner specified in subsection (1)﻿(b) of this section may be detained until it is so marked.
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.

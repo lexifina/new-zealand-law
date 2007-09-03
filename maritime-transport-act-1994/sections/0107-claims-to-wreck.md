@@ -1,9 +1,7 @@
 # Section 107: Claims to wreck
 
-- **((1))** Where a Receiver takes possession of any wreck, the Receiver shall within 48 hours cause to be posted in the Customhouse nearest to the place where the wreck was found or was seized by the Receiver a description thereof and of any marks by which it is distinguished.
+*[repealed]*
 
-- **((2))** The owner of any wreck in the possession of the Receiver, upon establishing the owner’s claim to the same to the satisfaction of the Receiver within one year from the time at which the wreck came into the possession of the Receiver, shall, upon paying the salvage, fees, and expenses due, be entitled to have the wreck or the proceeds delivered to him or her.
+## History
 
-- **((3))** Where any ship other than a New Zealand ship, or any aircraft which is not registered in and does not belong to New Zealand, is wrecked, stranded, or abandoned on or near the coasts of New Zealand or any tidal water within the limits of New Zealand or in any river or lake or other inland water, a consular representative of the foreign country in which that ship or aircraft may have been registered or to which that ship or aircraft may have belonged, shall, if the Director so directs, be deemed in the absence of the owner and of the master of the ship or other agent of the owner or, as the case may be, in the absence of the owner and of the person in command of the aircraft or other agent of the owner, to be the agent of the owner, as far as relates to the custody and disposal of that ship or aircraft.
-
-- **((4))** Where any wreck, whether or not belonging to or separated from any ship or aircraft to which the last preceding subsection applies, is found within the limits of New Zealand or is brought within those limits, and it does not appear that that wreck belongs to persons resident in New Zealand, a consular representative of the foreign country to which the owners of the wreck may belong shall, if the Director so directs, be deemed, in the absence of the owners and of any other agent of the owners, to be the agent of the owners, as far as relates to the custody and disposal of the wreck.
+- Section 107 was repealed, as from 9 June 1999, by section 20(1)(f) Maritime Transport Amendment Act 1999 (1999 No 68).

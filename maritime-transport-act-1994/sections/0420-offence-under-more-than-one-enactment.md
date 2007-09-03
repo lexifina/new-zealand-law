@@ -1,5 +1,5 @@
 # Section 420: Offence under more than one enactment
 
-- **((1))** Where an act or omission constitutes an offence under this Act and under any other Act, the offender may be prosecuted and punished either under this Act or under that other Act.
+- **(1)** Where an act or omission constitutes an offence under this Act and under any other Act, the offender may be prosecuted and punished either under this Act or under that other Act.
 
-- **((2))** Where an act or omission constitutes an offence under 2 or more provisions of this Act, the offender may be prosecuted and punished under any of those provisions.
+- **(2)** Where an act or omission constitutes an offence under 2 or more provisions of this Act, the offender may be prosecuted and punished under any of those provisions.

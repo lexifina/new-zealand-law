@@ -1,5 +1,7 @@
 # Section 135: Initial, intermediate, and periodical surveys
 
-- **((1))** Every ship that is required by section 133 of this Act to be surveyed shall undergo an initial survey, and such intermediate surveys and periodical surveys as may be prescribed.
+*[repealed]*
 
-- **((2))** Every initial survey, and intermediate survey, and every periodical survey of a ship shall be of such extent as will enable the surveyor to determine whether or not the relevant requirements of this Act and of any rules and regulations made under this Act are being complied with, and as to whether or not the ship is in all respects satisfactory for the service for which the ship is intended to be used having regard to the period for which the issue or endorsement of any certificate in respect of the ship is sought.
+## History
+
+- Section 187 of this Act states that Parts 10 to 12 (comprising sections 128 to 184) shall expire with the close of the period of 3 years beginning on the date of commencement of this Act, and on the day after the day on which that period closes those Parts of this Act shall be deemed to be repealed. Different provisions of this Act came into force on different dates. Parts 10 to 12 came into force as from 1 February 1995, and were deemed to be repealed as from 2 February 1998.
