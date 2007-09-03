@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-*Building Research Levy*
+### Part : Building research levy
 
 - [Section 4: Minister may prescribe rates of levy](sections/0004-minister-may-prescribe-rates-of-levy.md)
 - [Section 5: Payment of levies by builders](sections/0005-payment-of-levies-by-builders.md)
@@ -17,18 +17,18 @@
 - [Section 8: Expenditure of levies](sections/0008-expenditure-of-levies.md)
 - [Section 9: Power to appoint agents to collect levies](sections/0009-power-to-appoint-agents-to-collect-levies.md)
 
-*Association Membership*
+### Part : Association membership
 
 - [Section 10: Membership of the association](sections/0010-membership-of-the-association.md)
 
-*Financial Provisions*
+### Part : Financial provisions
 
-- [Section 11: Annual accounts, etc.](sections/0011-annual-accounts-etc.md)
+- [Section 11: Annual accounts, etc](sections/0011-annual-accounts-etc.md)
 - [Section 12: Auditors and auditing of accounts](sections/0012-auditors-and-auditing-of-accounts.md)
 - [Section 13: Copy of balance sheet to be sent to Minister and members](sections/0013-copy-of-balance-sheet-to-be-sent-to-minister-and-members.md)
 - [Section 14: Copy of rules to be sent to Minister](sections/0014-copy-of-rules-to-be-sent-to-minister.md)
-- [Section 15: Financial provisions to apply notwithstanding anything to the contrary in association’s rules](sections/0015-financial-provisions-to-apply-notwithstanding-anything-to-the-contrary.md)
+- [Section 15: Financial provisions to apply notwithstanding anything to the contrary in association's rules](sections/0015-financial-provisions-to-apply-notwithstanding-anything-to-the-contrary.md)
 
-*Miscellaneous Provision*
+### Part : Miscellaneous provision
 
 - [Section 16: Offences by officers of the association](sections/0016-offences-by-officers-of-the-association.md)
