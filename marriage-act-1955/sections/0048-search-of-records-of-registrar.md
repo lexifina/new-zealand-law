@@ -1,3 +1,0 @@
-# Section 48: Search of records of Registrar.
-
-Every Registrar who has in his custody any notice of marriage or any register book shall, upon the request of any person, cause a search of any such notice or register book to be made, and shall permit that person to inspect any such notice or entry in the register book and to have a copy of any such entry certified under the hand of the Registrar.

@@ -1,5 +1,7 @@
-# Section 6: Fact of deputies acting conclusive evidence of authority to do so.
+# Section 6: Fact of deputies acting conclusive evidence of authority to do so
 
-### 1915, No. 25, s. 2(3)
+*[repealed]*
 
-The fact that the Deputy Registrar-General or any Deputy Registrar or Acting Registrar exercises any power, duty, or function under this Act shall be conclusive evidence of his authority to do so, and no person shall be concerned to inquire whether the occasion has arisen requiring or authorizing him to do so.
+## History
+
+- Section 6 was amended by section 2(3) Marriage Amendment Act 1982 (1982 No 81) by omitting the words or Acting Registrar, and was repealed, as from 1 September 1995, by section 96 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).

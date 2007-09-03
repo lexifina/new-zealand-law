@@ -1,7 +1,17 @@
-# Section 64: Regulations.
+# Section 64: Regulations
 
-### 1908, No. 113, s. 8
+- **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- **((1))** The Governor-General from time to time, by Order in Council, may make regulations for any purpose for which regulations are contemplated or required by this Act, and may make all such other regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+  - **(a)** Prescribing fees for the doing of any act under this Act:
 
-- **((2))** All regulations under this Act shall be laid before Parliament within twenty-eight days of the date of the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the date of the commencement of the next ensuing session.
+  - **(b)** Prescribing forms to be used for the purposes of this Act and the matters to be specified in such forms:
+
+  - **(c)** Providing for such other matters as are contemplated by or necessary to give full effect to the provisions of this Act and its due administration.
+
+- **(2)** Where the Registrar-General or any Registrar is empowered by this Act to do any act for which a fee is payable he may refuse to do the act until the fee is paid.
+
+- **(3)** Notwithstanding the provisions of any regulations under this Act, the Registrar-General may dispense with the payment of any fee payable under this Act.
+
+## History
+
+- This section was substituted, as from 1 January 1977, by section 10 Marriage Amendment Act 1976 (1976 No 8).

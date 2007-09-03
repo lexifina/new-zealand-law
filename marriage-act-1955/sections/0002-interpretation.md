@@ -1,23 +1,33 @@
-# Section 2: Interpretation.
+# Section 2: Interpretation
 
-### 1951, No. 22 1943, No. 5
+- **(1)** In this section, unless the context otherwise requires,—
 
-In this Act, unless the context otherwise requires,—
+  **Commonwealth country** includes a territory for whose international relations the Government of a Commonwealth country is responsible
 
-“Commonwealth country” means a country that is a member of the British Commonwealth of Nations; and includes every territory for whose international relations the Government of that country is responsible:
+  **Marriage celebrant** means a person authorised to act as a marriage celebrant under this Act
 
-“Deputy Registrar-General” means the person for the time being holding office as Deputy Registrar-General under the Births and Deaths Registration Act 1951:
+  **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
 
-“Member of the forces” means a person who is a member of Her Majesty’s forces raised in New Zealand:
+> Minister: this definition was inserted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
-“New Zealand representative” means an overseas representative within the meaning of the External Affairs Act 1943; and includes any officer appointed under subsection one of section eight of that Act to assist an overseas representative:
+  **minor** means a person under the age of 18 years
 
-“Officiating minister” means a person authorized to act as an officiating minister under this Act:
+> minor: this definition was inserted, as from 26 April 2005, by section 3 Marriage Amendment Act 2005 (2005 No 15). *See* also section 4(2) Age of Majority Act 1970 (1970 No 137).
 
-“Register book” means a Marriage Register Book compiled in accordance with Part VI of this Act:
+  **New Zealand representative** means a person who is for the time being a head of mission or head of post (within the meaning of section 2 of the Foreign Affairs Act 1988) or a person assigned or reassigned to service overseas under section 6 of that Act
 
-“Registrar” means a Registrar of Marriages appointed under this Act:
+  **Service marriage** means a marriage solemnised outside New Zealand at a time when the person who solemnised it, and at least one party to it, is a member of a naval, military, or air force raised in New Zealand, and the person who solemnised it—
 
-“Registrar-General” means the person for the time being holding office as Registrar-General under the Births and Deaths Registration Act 1951:
+  - **(a)** Is both a chaplain and a marriage celebrant; or
 
-“Service marriage” means a marriage between parties one or both of whom are members of the forces.
+  - **(b)** In the case only of a marriage solemnised before the commencement of the Births, Deaths, and Marriages Registration Act 1995, is a person duly authorised to solemnise it.
+
+- **(2)** In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by section 2 of the Births, Deaths, and Marriages Registration Act 1995.
+
+## History
+
+- Commonwealth country: this definition in the original section 2 was substituted, as from 8 March 1985, by section 2 Marriage Amendment Act 1985 (1985 No 27).
+- New Zealand representative: the original definition in the original section 2 was amended, as from 1 March 1970, pursuant to section 2(1)(b) Foreign Affairs Amendment Act 1969, by substituting the words the Foreign Affairs Act 1943 for the words the External Affairs Act 1943.
+- New Zealand representative: this definition in the original section 2 was substituted, as from 8 March 1985, by section 2 Marriage Amendment Act 1985 (1985 No 27).
+- Registrar: this definition in the original section 2 was amended by section 2(2) Marriage Amendment Act 1982 (1982 No 81) by inserting the words ; and except in section 5 of this Act, includes a Deputy Registrar appointed under this Act
+- Section 2 was substituted, as from 1 September 1995, by section 92 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).

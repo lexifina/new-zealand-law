@@ -1,0 +1,3 @@
+# Section 58: Offence to solemnise marriage contrary to provisions of this Act
+
+Every Registrar who knowingly and wilfully issues any marriage licence or solemnises any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, and every marriage celebrant who knowingly and wilfully solemnises any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $600, or to both.

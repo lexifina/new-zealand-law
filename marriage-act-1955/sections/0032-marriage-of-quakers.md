@@ -1,17 +1,21 @@
-# Section 32: Marriage of Quakers.
+# Section 32: Marriage of Quakers
 
-### 1940, No. 18, s. 30
+- **(1)** The provisions of this Part of this Act relating to the solemnisation of marriages in the presence of a marriage celebrant shall not extend, and shall be deemed not to have extended, to any marriage solemnised (whether before or after the commencement of this Act) in accordance with the marriage regulations of the religious Society of Friends, commonly called Quakers, or in accordance with those regulations except so far as the regulations may require that marriages be solemnised at a place where public meetings for worship are regularly held:
 
-- **((1))** The provisions of this Part of this Act relating to the solemnization of marriages in the presence of an officiating minister shall not extend, and shall be deemed not to have extended, to any marriage solemnized (whether before or after the commencement of this Act) in accordance with the marriage regulations of the religious Society of Friends, commonly called Quakers, or in accordance with those regulations except so far as the regulations may require that marriages be solemnized at a place where public meetings for worship are regularly held:
+  Provided that no such marriage shall be solemnised unless a marriage licence has been issued:
 
-  Provided that no such marriage shall be solemnized unless a marriage licence has been issued:
+  Provided also that every such marriage shall be solemnised at a place stated in the marriage licence.
 
-  Provided also that every such marriage shall be solemnized with open doors at the place stated in the marriage licence.
+- **(2)** Every marriage to which this section applies shall be as valid as if solemnised under this Act before a marriage celebrant, and accordingly shall, for the purposes of this Act, wherever necessary be deemed to have been so solemnised.
 
-- **((2))** Every marriage to which this section applies shall be as valid as if solemnized under this Act before an officiating minister, and accordingly shall, for the purposes of this Act, wherever necessary be deemed to have been so solemnized.
+- **(3)**
 
-- **((3))** A certificate of every such marriage duly signed by both parties to the marriage and by two persons witnessing the marriage shall, within one month next following the solemnization thereof, be transmitted to the Registrar-General by the registering officer of the Society of Friends duly appointed to register the marriage, or by one of the parties to the marriage, stating the date and place of the marriage, the name, designation, and usual residence of each of the parties, and such other particulars as may be required by the Registrar-General.
+- **(4)**
 
-- **((4))** If a certificate is not transmitted as required by subsection three of this section, the registering officer of the Society of Friends and the husband commit an offence and shall each be liable on summary conviction to a fine not exceeding twenty pounds.
+- **(5)** Nothing in this section shall be construed to limit in any way the provisions of section 22 of this Act as to the validity of marriages.
 
-- **((5))** Nothing in this section shall be construed to limit in any way the provisions of section twenty-two of this Act as to the validity of marriages.
+## History
+
+- The second proviso to subsection (1) was substituted, as from 1 January 1977, by section 5(2) Marriage Amendment Act 1976 (1976 No 8).
+- The second proviso to subsection (1) was amended, as from 15 December 1994, by section 2(2) Marriage Amendment Act 1994 (1994 No 153) by omitting the words with open doors.
+- Subsections (3) and (4) were repealed, as from 1 September 1995, by section 96 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).

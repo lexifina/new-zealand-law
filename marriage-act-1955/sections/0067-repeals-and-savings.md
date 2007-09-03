@@ -1,9 +1,9 @@
-# Section 67: Repeals and savings.
+# Section 67: Repeals and savings
 
-- **((1))** The enactments specified in the Third Schedule to this Act are hereby repealed.
+- **(1)** The enactments specified in Schedule 3 to this Act are hereby repealed.
 
-- **((2))** The enactments specified in the Fourth Schedule to this Act shall, at the commencement of this Act, cease to have effect as part of the law of New Zealand.
+- **(2)** The enactments specified in Schedule 4 to this Act shall, at the commencement of this Act, cease to have effect as part of the law of New Zealand.
 
-- **((3))** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
+- **(3)** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
 
-- **((4))** It is hereby declared that the provisions of sections twenty and twenty-one of the Acts Interpretation Act 1924 shall apply to the enactments to which subsection two of this section applies as if those enactments were Acts of the General Assembly of New Zealand.
+- **(4)** It is hereby declared that the provisions of sections 20 and 21 of the Acts Interpretation Act 1924 shall apply to the enactments to which subsection (2) of this section applies as if those enactments were Acts of the General Assembly of New Zealand.
