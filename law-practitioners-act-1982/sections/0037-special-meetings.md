@@ -1,5 +1,5 @@
 # Section 37: Special meetings
 
-- **((1))** The Chairman of the Council shall call a special meeting of the Council on the requisition in writing of any 3 members.
+- **(1)** The Chairman of the Council shall call a special meeting of the Council on the requisition in writing of any 3 members.
 
-- **((2))** Notice of the meeting shall be posted to each member at his usual address at least 7 clear days before the date of the meeting.
+- **(2)** Notice of the meeting shall be posted to each member at his usual address at least 7 clear days before the date of the meeting.

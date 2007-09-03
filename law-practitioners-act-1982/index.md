@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: The Law Societies
+### Part 1: The Law Societies
 
 
 *The New Zealand Law Society*
@@ -22,7 +22,7 @@
 - [Section 10: President and other officers of Society](sections/0010-president-and-other-officers-of-society.md)
 - [Section 11: Council](sections/0011-council.md)
 - [Section 12: Management of Society by Council](sections/0012-management-of-society-by-council.md)
-- [Section 13: Power of Council to deal with property](sections/0013-power-of-council-to-deal-with-property.md)
+- [Section 13: Powers of Council to deal with property and to invest money](sections/0013-powers-of-council-to-deal-with-property-and-to-invest-money.md)
 - [Section 14: Power of Council to borrow money](sections/0014-power-of-council-to-borrow-money.md)
 - [Section 15: Committees and other bodies](sections/0015-committees-and-other-bodies.md)
 - [Section 16: Power of Council to elect honorary or associate members](sections/0016-power-of-council-to-elect-honorary-or-associate-members.md)
@@ -34,6 +34,7 @@
 - [Section 19: Formation of new District Law Societies](sections/0019-formation-of-new-district-law-societies.md)
 - [Section 20: Alteration of districts](sections/0020-alteration-of-districts.md)
 - [Section 21: Amalgamation of districts](sections/0021-amalgamation-of-districts.md)
+- [Section 21A: Change of name of District Law Society](sections/0021a-change-of-name-of-district-law-society.md)
 - [Section 22: District Law Societies to be bodies corporate](sections/0022-district-law-societies-to-be-bodies-corporate.md)
 - [Section 23: Membership of District Law Societies](sections/0023-membership-of-district-law-societies.md)
 - [Section 24: District Council may exempt person from membership on conscientious grounds](sections/0024-district-council-may-exempt-person-from-membership-on-conscientious-gr.md)
@@ -44,22 +45,35 @@
 - [Section 29: Powers of District Council](sections/0029-powers-of-district-council.md)
 - [Section 30: Appeals from District Law Societies](sections/0030-appeals-from-district-law-societies.md)
 
-### Part II: The Council of Legal Education
+### Part 2: The Council of Legal Education
 
 - [Section 31: Constitution of Council of Legal Education](sections/0031-constitution-of-council-of-legal-education.md)
+- [Section 31A: Council to have powers of natural person](sections/0031a-council-to-have-powers-of-natural-person.md)
+- [Section 31B: Personal liability](sections/0031b-personal-liability.md)
 - [Section 32: Terms of office](sections/0032-terms-of-office.md)
 - [Section 33: Casual vacancies](sections/0033-casual-vacancies.md)
-- [Section 34: Proceedings not affected by vacancies, etc.](sections/0034-proceedings-not-affected-by-vacancies-etc.md)
+- [Section 34: Proceedings not affected by vacancies, etc](sections/0034-proceedings-not-affected-by-vacancies-etc.md)
 - [Section 35: Appointment of Chairman](sections/0035-appointment-of-chairman.md)
 - [Section 36: Meetings](sections/0036-meetings.md)
 - [Section 37: Special meetings](sections/0037-special-meetings.md)
 - [Section 38: Functions and powers](sections/0038-functions-and-powers.md)
 - [Section 39: Regulations](sections/0039-regulations.md)
 - [Section 40: Power to appoint committees](sections/0040-power-to-appoint-committees.md)
-- [Section 41: Fees and travelling allowances](sections/0041-fees-and-travelling-allowances.md)
-- [Section 42: Provision of teaching by Universities](sections/0042-provision-of-teaching-by-universities.md)
+- [Section 41: Remuneration and travelling allowances](sections/0041-remuneration-and-travelling-allowances.md)
+- [Section 42: Employees](sections/0042-employees.md)
+- [Section 42A: Personnel policy](sections/0042a-personnel-policy.md)
+- [Section 42B: Equal employment opportunities programme](sections/0042b-equal-employment-opportunities-programme.md)
+- [Section 42C: Superannuation or retiring allowances](sections/0042c-superannuation-or-retiring-allowances.md)
+- [Section 42D: Crown may provide services for Council](sections/0042d-crown-may-provide-services-for-council.md)
+- [Section 42E: Application of certain Acts to members and employees](sections/0042e-application-of-certain-acts-to-members-and-employees.md)
+- [Section 42F: Funds of Council](sections/0042f-funds-of-council.md)
+- [Section 42G: Bank accounts](sections/0042g-bank-accounts.md)
+- [Section 42H: Investment of money](sections/0042h-investment-of-money.md)
+- [Section 42I: Seal](sections/0042i-seal.md)
+- [Section 42J: Exemption from income tax](sections/0042j-exemption-from-income-tax.md)
+- [Section 42K: Annual report](sections/0042k-annual-report.md)
 
-### Part III: Admission and Enrolment
+### Part 3: Admission and Enrolment
 
 
 *Admission of Practitioners*
@@ -76,13 +90,14 @@
 - [Section 49: Registrar to keep roll of barristers and solicitors](sections/0049-registrar-to-keep-roll-of-barristers-and-solicitors.md)
 - [Section 50: Enrolment](sections/0050-enrolment.md)
 - [Section 51: Striking off and restoration of names by order of Court or Tribunal](sections/0051-striking-off-and-restoration-of-names-by-order-of-court-or-tribunal.md)
+- [Section 51A: Removal from roll if deemed registration ceases in some circumstances](sections/0051a-removal-from-roll-if-deemed-registration-ceases-in-some-circumstances.md)
 - [Section 52: Voluntary removal of name from roll, and restoration](sections/0052-voluntary-removal-of-name-from-roll-and-restoration.md)
 
 *Fees*
 
 - [Section 53: Admission and restoration fees](sections/0053-admission-and-restoration-fees.md)
 
-### Part IV: Practice in the Legal Profession
+### Part 4: Practice in the Legal Profession
 
 
 *Commencement of Practice*
@@ -104,7 +119,7 @@
 *Barristers*
 
 - [Section 61: Status of barristers](sections/0061-status-of-barristers.md)
-- [Section 62: Regulations as to Queen’s Counsel](sections/0062-regulations-as-to-queens-counsel.md)
+- [Section 62: Regulations as to Queen's Counsel](sections/0062-regulations-as-to-queen-s-counsel.md)
 
 *Solicitors*
 
@@ -113,55 +128,82 @@
 - [Section 65: Qualified persons only to act as conveyancers](sections/0065-qualified-persons-only-to-act-as-conveyancers.md)
 - [Section 66: Unqualified persons not to act through agency of solicitors](sections/0066-unqualified-persons-not-to-act-through-agency-of-solicitors.md)
 - [Section 67: Solicitors not to act as agents for unqualified persons](sections/0067-solicitors-not-to-act-as-agents-for-unqualified-persons.md)
-- [Section 68: Solicitor not to commence or defend action if inmate of penal institution](sections/0068-solicitor-not-to-commence-or-defend-action-if-inmate-of-penal-institut.md)
+- [Section 68: Solicitor not to commence or defend action if prisoner](sections/0068-solicitor-not-to-commence-or-defend-action-if-prisoner.md)
 
-*Appointment of Agent to Conduct Sole Solicitor’s Practice*
+*Appointment of Agent to Conduct Sole Solicitor's Practice*
 
 - [Section 69: Interpretation](sections/0069-interpretation.md)
-- [Section 70: Agent to be appointed to conduct sole solicitor’s practice](sections/0070-agent-to-be-appointed-to-conduct-sole-solicitors-practice.md)
+- [Section 70: Agent to be appointed to conduct sole solicitor's practice](sections/0070-agent-to-be-appointed-to-conduct-sole-solicitor-s-practice.md)
 - [Section 71: Powers of manager or administrator of estate of mentally disordered or deceased solicitor](sections/0071-powers-of-manager-or-administrator-of-estate-of-mentally-disordered-or.md)
 - [Section 72: Notice of giving of power of attorney](sections/0072-notice-of-giving-of-power-of-attorney.md)
 - [Section 73: Conditions affecting donee of power of attorney](sections/0073-conditions-affecting-donee-of-power-of-attorney.md)
 - [Section 74: Termination of agency](sections/0074-termination-of-agency.md)
 - [Section 75: Bank to notify closing of trust account](sections/0075-bank-to-notify-closing-of-trust-account.md)
 - [Section 76: Agent to be authorised to appoint substitute](sections/0076-agent-to-be-authorised-to-appoint-substitute.md)
-- [Section 77: Practising certificates, etc.](sections/0077-practising-certificates-etc.md)
+- [Section 77: Practising certificates, etc](sections/0077-practising-certificates-etc.md)
 - [Section 78: Offences](sections/0078-offences.md)
 - [Section 79: Powers of Council or District Council not affected](sections/0079-powers-of-council-or-district-council-not-affected.md)
 
-### Part V: Intervention in Solicitor’s Practice
+### Part 5: Intervention in Solicitor's Practice
 
 - [Section 80: Interpretation](sections/0080-interpretation.md)
 
 *Trust Accounts, Records, and Documents*
 
 - [Section 81: Application of sections 82 to 84](sections/0081-application-of-sections-82-to-84.md)
-- [Section 82: Administration of solicitor’s trust account by District Council](sections/0082-administration-of-solicitors-trust-account-by-district-council.md)
-- [Section 83: Council or District Council may take possession of solicitor’s records and documents](sections/0083-council-or-district-council-may-take-possession-of-solicitors-records.md)
+- [Section 82: Administration of solicitor's trust account by District Council](sections/0082-administration-of-solicitor-s-trust-account-by-district-council.md)
+- [Section 83: Council or District Council may take possession of solicitor's records and documents](sections/0083-council-or-district-council-may-take-possession-of-solicitor-s-records.md)
 - [Section 84: Notice to be given to solicitor and his partners](sections/0084-notice-to-be-given-to-solicitor-and-his-partners.md)
 
 *Investigations*
 
-- [Section 85: Investigation of solicitor’s affairs](sections/0085-investigation-of-solicitors-affairs.md)
+- [Section 85: Investigation of solicitor's affairs](sections/0085-investigation-of-solicitor-s-affairs.md)
 
 *General Provisions*
 
 - [Section 86: Expenses of Council or District Council in investigating or conducting affairs of solicitor](sections/0086-expenses-of-council-or-district-council-in-investigating-or-conducting.md)
 - [Section 87: Offences](sections/0087-offences.md)
 
-### Part VI: Solicitors’ Trust Accounts
+### Part 6: Solicitors' Trust Accounts
 
 - [Section 88: Joint Audit Board](sections/0088-joint-audit-board.md)
-- [Section 89: Solicitor to pay client’s money into trust account at bank](sections/0089-solicitor-to-pay-clients-money-into-trust-account-at-bank.md)
+- [Section 88A: Law Society inspectorate](sections/0088a-law-society-inspectorate.md)
+- [Section 89: Solicitor to pay client's money into trust account at bank](sections/0089-solicitor-to-pay-client-s-money-into-trust-account-at-bank.md)
+- [Section 89A: Solicitor's duty to ensure that client's funds earn interest](sections/0089a-solicitor-s-duty-to-ensure-that-client-s-funds-earn-interest.md)
 - [Section 90: Unclaimed money in trust account](sections/0090-unclaimed-money-in-trust-account.md)
-- [Section 91: Regulations for audit of trust accounts](sections/0091-regulations-for-audit-of-trust-accounts.md)
+- [Section 91: Regulations relating to trust accounts](sections/0091-regulations-relating-to-trust-accounts.md)
 
-### Part VII: Discipline Within the Legal Profession
+### Part 6A: Interest on Solicitors' Trust Accounts
+
+> Part 6A (comprising sections 91A-91N) was inserted, as from 1 October 1991, by section 4 Law Practitioners Amendment Act 1991 (1991 No 72).
+
+
+*New Zealand Law Society Special Fund*
+
+- [Section 91A: Interpretation](sections/0091a-interpretation.md)
+- [Section 91B: New Zealand Law Society Special Fund](sections/0091b-new-zealand-law-society-special-fund.md)
+- [Section 91C: Fund to be kept in separate bank account](sections/0091c-fund-to-be-kept-in-separate-bank-account.md)
+- [Section 91D: Money payable into Fund](sections/0091d-money-payable-into-fund.md)
+- [Section 91E: Investment of money](sections/0091e-investment-of-money.md)
+- [Section 91F: Distribution of Fund](sections/0091f-distribution-of-fund.md)
+- [Section 91G: Audit of accounts](sections/0091g-audit-of-accounts.md)
+- [Section 91H: Council to administer Fund](sections/0091h-council-to-administer-fund.md)
+- [Section 91I: Management Committee](sections/0091i-management-committee.md)
+
+*Nominated Trust Accounts*
+
+- [Section 91J: Nominated trust accounts](sections/0091j-nominated-trust-accounts.md)
+- [Section 91K: Money required to be held in nominated trust account](sections/0091k-money-required-to-be-held-in-nominated-trust-account.md)
+- [Section 91L: Interest to be payable on nominated trust account](sections/0091l-interest-to-be-payable-on-nominated-trust-account.md)
+- [Section 91M: Banks to pay interest on nominated trust accounts to Fund](sections/0091m-banks-to-pay-interest-on-nominated-trust-accounts-to-fund.md)
+- [Section 91N: Solicitors and banks not liable to account to client for interest payable on nominated trust account](sections/0091n-solicitors-and-banks-not-liable-to-account-to-client-for-interest-paya.md)
+
+### Part 7: Discipline Within the Legal Profession
 
 
 *Jurisdiction of the High Court and Court of Appeal*
 
-- [Section 92: Practitioner’s name may be struck off roll on application to Court](sections/0092-practitioners-name-may-be-struck-off-roll-on-application-to-court.md)
+- [Section 92: Practitioner's name may be struck off roll on application to Court](sections/0092-practitioner-s-name-may-be-struck-off-roll-on-application-to-court.md)
 - [Section 93: Court may dismiss application, or reserve case for Court of Appeal](sections/0093-court-may-dismiss-application-or-reserve-case-for-court-of-appeal.md)
 - [Section 94: Summary suspension from practice](sections/0094-summary-suspension-from-practice.md)
 - [Section 95: Notice of order for striking off or suspension to be published in *Gazette*](sections/0095-notice-of-order-for-striking-off-or-suspension-to-be-published-in-gaze.md)
@@ -170,6 +212,7 @@
 
 - [Section 96: Lay Observers](sections/0096-lay-observers.md)
 - [Section 97: Functions of Lay Observers](sections/0097-functions-of-lay-observers.md)
+- [Section 97A: Power of complainant to request review by New Zealand Law Society](sections/0097a-power-of-complainant-to-request-review-by-new-zealand-law-society.md)
 
 *Complaints*
 
@@ -212,23 +255,23 @@
 - [Section 125: Representation of District Council or complaints committee in proceedings](sections/0125-representation-of-district-council-or-complaints-committee-in-proceedi.md)
 - [Section 126: Evidence](sections/0126-evidence.md)
 - [Section 127: Immunity of witnesses and counsel](sections/0127-immunity-of-witnesses-and-counsel.md)
-- [Section 128: Witnesses’ expenses](sections/0128-witnesses-expenses.md)
+- [Section 128: Witnesses' expenses](sections/0128-witnesses-expenses.md)
 - [Section 129: Tribunal may order payment of costs](sections/0129-tribunal-may-order-payment-of-costs.md)
 - [Section 130: Rules of procedure](sections/0130-rules-of-procedure.md)
 - [Section 131: Form and proof of order of Tribunal](sections/0131-form-and-proof-of-order-of-tribunal.md)
 - [Section 132: Enforcement of order of Tribunal](sections/0132-enforcement-of-order-of-tribunal.md)
-- [Section 133: Power of High Court or Court of Appeal to prohibit publication of person’s name or affairs](sections/0133-power-of-high-court-or-court-of-appeal-to-prohibit-publication-of-pers.md)
+- [Section 133: Power of High Court or Court of Appeal to prohibit publication of person's name or affairs](sections/0133-power-of-high-court-or-court-of-appeal-to-prohibit-publication-of-pers.md)
 - [Section 134: Tribunals may make recommendations to Councils as to publication of names](sections/0134-tribunals-may-make-recommendations-to-councils-as-to-publication-of-na.md)
 - [Section 135: Publication by Councils of reports of decisions of Tribunals](sections/0135-publication-by-councils-of-reports-of-decisions-of-tribunals.md)
 - [Section 136: Trusteeships held by practitioner suspended or struck off](sections/0136-trusteeships-held-by-practitioner-suspended-or-struck-off.md)
 - [Section 137: Protection of Law Societies and other persons](sections/0137-protection-of-law-societies-and-other-persons.md)
 - [Section 138: Jurisdiction of Court not limited](sections/0138-jurisdiction-of-court-not-limited.md)
 
-### Part VIII: Practitioners’ Costs
+### Part 8: Practitioners' Costs
 
 - [Section 139: Interpretation](sections/0139-interpretation.md)
-- [Section 140: Recovery of barrister’s fees by solicitor](sections/0140-recovery-of-barristers-fees-by-solicitor.md)
-- [Section 141: Order for practitioner to render bill and to deliver deeds, etc.](sections/0141-order-for-practitioner-to-render-bill-and-to-deliver-deeds-etc.md)
+- [Section 140: Recovery of barrister's fees by solicitor](sections/0140-recovery-of-barrister-s-fees-by-solicitor.md)
+- [Section 141: Order for practitioner to render bill and to deliver deeds, etc](sections/0141-order-for-practitioner-to-render-bill-and-to-deliver-deeds-etc.md)
 - [Section 142: Bill subject to revision notwithstanding agreement as to costs](sections/0142-bill-subject-to-revision-notwithstanding-agreement-as-to-costs.md)
 
 *Revision of Bill by District Council*
@@ -240,7 +283,7 @@
 *Revision by Order of Court*
 
 - [Section 146: Order of Court for reference of bill for revision](sections/0146-order-of-court-for-reference-of-bill-for-revision.md)
-- [Section 147: Revision on application of beneficiary under trust, etc.](sections/0147-revision-on-application-of-beneficiary-under-trust-etc.md)
+- [Section 147: Revision on application of beneficiary under trust, etc](sections/0147-revision-on-application-of-beneficiary-under-trust-etc.md)
 
 *Appeals*
 
@@ -256,22 +299,25 @@
 - [Section 154: Secretary to certify amount due](sections/0154-secretary-to-certify-amount-due.md)
 - [Section 155: Stay of action for costs pending completion of revision proceedings](sections/0155-stay-of-action-for-costs-pending-completion-of-revision-proceedings.md)
 
-### Part IX: The Solicitors’ Fidelity Guarantee Fund
+### Part 9: The Solicitors' Fidelity Guarantee Fund
 
 - [Section 156: Interpretation](sections/0156-interpretation.md)
 - [Section 157: Application of this Part](sections/0157-application-of-this-part.md)
-- [Section 158: Solicitors’ Fidelity Guarantee Fund](sections/0158-solicitors-fidelity-guarantee-fund.md)
+- [Section 158: Solicitors' Fidelity Guarantee Fund](sections/0158-solicitors-fidelity-guarantee-fund.md)
 - [Section 159: Fund to be kept in separate bank account](sections/0159-fund-to-be-kept-in-separate-bank-account.md)
 - [Section 160: Money payable into fund](sections/0160-money-payable-into-fund.md)
 - [Section 161: Expenditure from fund](sections/0161-expenditure-from-fund.md)
 - [Section 162: Audit of accounts](sections/0162-audit-of-accounts.md)
 - [Section 163: Council to administer fund](sections/0163-council-to-administer-fund.md)
 - [Section 164: Management Committee](sections/0164-management-committee.md)
-- [Section 165: Solicitors in practice to pay prescribed fees into fund](sections/0165-solicitors-in-practice-to-pay-prescribed-fees-into-fund.md)
+- [Section 165: Solicitors in practice to pay fees into fund](sections/0165-solicitors-in-practice-to-pay-fees-into-fund.md)
 - [Section 166: Reduced fees while fund exceeds a determined amount](sections/0166-reduced-fees-while-fund-exceeds-a-determined-amount.md)
 - [Section 167: Solicitors may be required to pay levy](sections/0167-solicitors-may-be-required-to-pay-levy.md)
+- [Section 167A: Practitioners not liable for more than $5,000 for claims incurred after 30 April 1993](sections/0167a-practitioners-not-liable-for-more-than-5-000-for-claims-incurred-after.md)
 - [Section 168: Investment of fund](sections/0168-investment-of-fund.md)
 - [Section 169: Application of fund](sections/0169-application-of-fund.md)
+- [Section 169A: No reimbursement of money instructed to be invested](sections/0169a-no-reimbursement-of-money-instructed-to-be-invested.md)
+- [Section 169B: Transitional provisions relating to liability for investment](sections/0169b-transitional-provisions-relating-to-liability-for-investment.md)
 - [Section 170: Advances from fund for purposes of this Part](sections/0170-advances-from-fund-for-purposes-of-this-part.md)
 - [Section 171: Claims against fund](sections/0171-claims-against-fund.md)
 - [Section 172: Defences to claims against fund](sections/0172-defences-to-claims-against-fund.md)
@@ -281,7 +327,7 @@
 - [Section 176: Application of insurance money](sections/0176-application-of-insurance-money.md)
 - [Section 177: Rules for purposes of this Part](sections/0177-rules-for-purposes-of-this-part.md)
 
-### Part X: The Partners Protection Fund
+### Part 10: The Partners Protection Fund
 
 - [Section 178: Interpretation](sections/0178-interpretation.md)
 - [Section 179: Application of this Part](sections/0179-application-of-this-part.md)
@@ -295,9 +341,10 @@
 - [Section 187: Claims against fund](sections/0187-claims-against-fund.md)
 - [Section 188: Rules for purposes of this Part](sections/0188-rules-for-purposes-of-this-part.md)
 
-### Part PART XI: Miscellaneous Provisions
+### Part 11: Miscellaneous Provisions
 
 - [Section 189: Protection of Councils of New Zealand and District Law Societies](sections/0189-protection-of-councils-of-new-zealand-and-district-law-societies.md)
+- [Section 189A](sections/0189a.md) *(repealed)*
 - [Section 190: General penalty for offences](sections/0190-general-penalty-for-offences.md)
 - [Section 191: Summary conviction](sections/0191-summary-conviction.md)
 - [Section 192: Transitional provisions](sections/0192-transitional-provisions.md)
@@ -305,4 +352,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Repealed](schedules/9999-enactments-repealed.md)
+- [Schedule: Enactments Repealed](schedules/schedule-enactments-repealed.md)

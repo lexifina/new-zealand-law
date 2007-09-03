@@ -1,15 +1,15 @@
 # Section 93: Court may dismiss application, or reserve case for Court of Appeal
 
-- **((1))** When an application is made to the Court for an order that the name of a practitioner be struck off the roll,—
+- **(1)** When an application is made to the Court for an order that the name of a practitioner be struck off the roll,—
 
-  - **((a))** The Court may if it thinks fit dismiss the application; or
+  - **(a)** The Court may if it thinks fit dismiss the application; or
 
-  - **((b))** If the Court is of the opinion that the application ought to be granted, or that it is doubtful whether the application ought to be dismissed or granted, the Court shall reserve the case for the consideration of the Court of Appeal.
+  - **(b)** If the Court is of the opinion that the application ought to be granted, or that it is doubtful whether the application ought to be dismissed or granted, the Court shall reserve the case for the consideration of the Court of Appeal.
 
-- **((2))** If the Court reserves the case under subsection (1)﻿(b) of this section, the Court—
+- **(2)** If the Court reserves the case under subsection (1)(b) of this section, the Court—
 
-  - **((a))** Shall cause the application and all affidavits made in support of the application, and all other proceedings, to be sent forthwith to the Registrar of the Court of Appeal; and
+  - **(a)** Shall cause the application and all affidavits made in support of the application, and all other proceedings, to be sent forthwith to the Registrar of the Court of Appeal; and
 
-  - **((b))** May order that the practitioner be suspended from practice as a barrister or as a solicitor or as both until the decision of the Court of Appeal on the application is given.
+  - **(b)** May order that the practitioner be suspended from practice as a barrister or as a solicitor or as both until the decision of the Court of Appeal on the application is given.
 
-- **((3))** When a case is reserved for the consideration of the Court of Appeal, that Court shall, as soon as practicable, consider the application and grant or dismiss it, and may make such other order in respect of the application as it thinks fit.
+- **(3)** When a case is reserved for the consideration of the Court of Appeal, that Court shall, as soon as practicable, consider the application and grant or dismiss it, and may make such other order in respect of the application as it thinks fit.
