@@ -1,7 +1,7 @@
 # Section 10: Deputies of members
 
-- **((1))** If any member of the Board is unable to attend a meeting of the Board, he may, by writing addressed to the Chairman, nominate a person to attend the meeting in his place.
+*[repealed]*
 
-- **((2))** While a person is attending a meeting of the Board pursuant to subsection (1) of this section, he shall be deemed for all purposes to be a member of the Board.
+## History
 
-- **((3))** The fact that any such person so attends any meeting shall be sufficient evidence of his authority to do so in the absence of proof to the contrary.
+- Sections 7 to 10 were repealed, as from 21 October 1999, by section 4 Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138).

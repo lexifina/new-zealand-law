@@ -1,3 +1,0 @@
-# Section 62: Protection of Board, committees, and other persons
-
-Neither the Board nor any committee of the Board, nor any member of the Board or of any such committee, nor any other person who does any act in pursuance of any of the functions conferred on him by or under this Act, shall in any way be liable in respect of anything done or omitted to be done or of any words spoken or written at or for the purposes of the determination of any application or the hearing of any inquiry, investigation, or other proceedings under this Act, unless it is proved to the satisfaction of the Court before which any proceedings are taken that the Board, committee, member, or other person, as the case may be, has acted in bad faith.
