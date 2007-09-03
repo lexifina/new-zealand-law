@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-The Short Title of this Act shall be The City of Dunedin Gasworks Act, 1874.
+The Short Title of this Act shall be The City of Dunedin Gasworks Act 1874.
