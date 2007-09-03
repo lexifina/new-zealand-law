@@ -2,7 +2,7 @@
 
 *Made under s 95*
 
-### Section 9(3)﻿(b)
+### Section 9(3)(b)
 
 Omit the expression 20 and substitute the expression 20A.
 
@@ -14,7 +14,7 @@ Omit the expression 20 and substitute the expression 20A.
 
 Omit the expression 20 and substitute the expression 20A.
 
-### Section 13(2)﻿(d)
+### Section 13(2)(d)
 
 Omit the expression 20 and substitute the expression 20A.
 
@@ -30,11 +30,11 @@ Omit the expression 20 and substitute the expression 20A.
 
 Omit the expression 20 and substitute the expression 20A.
 
-### Section 42(6)﻿(b)
+### Section 42(6)(b)
 
 Insert, after the expression section 34, the words or section 34A.
 
-### Section 81(1)﻿(b)
+### Section 81(1)(b)
 
 Omit the words (changes to plans which will allow activities).
 
@@ -48,7 +48,7 @@ Omit the words (whether or not it is required to be notified in accordance with 
 
 ### Section 109(1)
 
-Omit the expression 108(2)﻿(b) and substitute the expression 108A.
+Omit the expression 108(2)(b) and substitute the expression 108A.
 
 ### Section 117(3)
 
@@ -58,7 +58,7 @@ Omit the words in accordance with sections 93 and 95, and section 94 shall not a
 
 Repeal paragraph (a) and substitute:
 
-- **(“(a))** every prescribed person; and”.
+- **(a)** every prescribed person; and.
 
 ### Section 139(1)
 
@@ -82,29 +82,29 @@ Omit the expression 108(6) and substitute the expression 108A.
 
 ### Section 289(b)
 
-Omit the expression 271 A and substitute the expression 274.
+Omit the expression 271A and substitute the expression 274.
 
 ### Section 310(d)
 
 Omit the expression 20 and substitute the expression 20A.
 
-### Section 314(1)﻿(a)﻿(i)
+### Section 314(1)(a)(i)
 
 Omit the expression 20 and substitute the expression 20A.
 
-### Section 332(1)﻿(a)
+Section 332(1)(a)
 
 Omit the expression 20 and substitute the expression 20A.
 
-### Section 390C(1)﻿(a)
+### Section 390C(1)(a)
 
 Insert, after the expression section 93, the words or notice of the application served in accordance with section 94.
 
-### Section 391A(2)﻿(a)
+### Section 391A(2)(a)
 
 Insert, after the expression section 93, the words or notice of the application served in accordance with section 94.
 
-### Section 393(1)﻿(e)
+### Section 393(1)(e)
 
 Insert, after the expression section 93, the words or notice of the application served in accordance with section 94.
 
@@ -112,15 +112,15 @@ Insert, after the expression section 93, the words or notice of the application 
 
 Insert, after the word controlled,, the words restricted discretionary,.
 
-### Section 397(3)﻿(b)
+### Section 397(3)(b)
 
 Insert, after the expression section 93, the words or notice of the application served in accordance with section 94.
 
-### Section 397(3)﻿(b)﻿(ii)
+### Section 397(3)(b)(ii)
 
 Insert, after the expression section 93, the words or notice of the application served in accordance with section 94.
 
-### Section 418(6)﻿(e)
+### Section 418(6)(e)
 
 Insert, after the words controlled activity,, the words a restricted discretionary activity,.
 

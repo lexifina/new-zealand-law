@@ -10,14 +10,14 @@
 ### Part 1: Amendments to principal Act
 
 
-#### Subpart 1: Interpretation and application
+#### Subpart I: Interpretation and application
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 
 #### Subpart 2: Purpose and principles
 
-- [Section : Matters of national importance](sections/9999-matters-of-national-importance.md)
-- [Section : Other matters](sections/9999-other-matters.md)
+- [Section 4: Matters of national importance](sections/0004-matters-of-national-importance.md)
+- [Section 5: Other matters](sections/0005-other-matters.md)
 
 #### Subpart 3: Duties and restrictions under this Act
 
@@ -51,7 +51,7 @@
 - [Section 27: Matters to be considered by regional council](sections/0027-matters-to-be-considered-by-regional-council.md)
 - [Section 28: New section 67 substituted](sections/0028-new-section-67-substituted.md)
 - [Section 29: Regional rules](sections/0029-regional-rules.md)
-- [Section 30: Aquaculture activities](sections/0030-aquaculture-activities.md)
+- [Section 30: Aquaculture activities](sections/0030-aquaculture-activities.md) *(repealed)*
 - [Section 31: Matters to be considered by territorial authority](sections/0031-matters-to-be-considered-by-territorial-authority.md)
 - [Section 32: New section 75 substituted](sections/0032-new-section-75-substituted.md)
 - [Section 33: District rules](sections/0033-district-rules.md)
@@ -81,8 +81,8 @@
 - [Section 54: Circumstances when consent conditions can be reviewed](sections/0054-circumstances-when-consent-conditions-can-be-reviewed.md)
 - [Section 55: Notice of review](sections/0055-notice-of-review.md)
 - [Section 56: Public notification, submissions, and hearing, etc](sections/0056-public-notification-submissions-and-hearing-etc.md)
-- [Section 57: Form and effect of Minister’s direction](sections/0057-form-and-effect-of-ministers-direction.md)
-- [Section 58: Consent authority’s obligations](sections/0058-consent-authoritys-obligations.md)
+- [Section 57: Form and effect of Minister's direction](sections/0057-form-and-effect-of-minister-s-direction.md)
+- [Section 58: Consent authority's obligations](sections/0058-consent-authority-s-obligations.md)
 
 #### Subpart 7: Coastal tendering
 
@@ -140,9 +140,9 @@
 
 #### Subpart 14: Schedules of principal Act
 
-- [Section 92: First Schedule amended](sections/0092-first-schedule-amended.md)
-- [Section 93: Second Schedule repealed](sections/0093-second-schedule-repealed.md)
-- [Section 94: Fourth Schedule amended](sections/0094-fourth-schedule-amended.md)
+- [Section 92: Schedule 1 amended](sections/0092-schedule-1-amended.md)
+- [Section 93: Schedule 2 repealed](sections/0093-schedule-2-repealed.md)
+- [Section 94: Schedule 4 amended](sections/0094-schedule-4-amended.md)
 - [Section 95: Consequential amendments to principal Act](sections/0095-consequential-amendments-to-principal-act.md)
 
 ### Part 2: Amendments and repeals of other enactments, transitional provisions, and savings
@@ -162,7 +162,7 @@
 - [Section 102: Amendments to Historic Places Act 1993](sections/0102-amendments-to-historic-places-act-1993.md)
 - [Section 103: Amendment to Hazardous Substances and New Organisms Act 1996](sections/0103-amendment-to-hazardous-substances-and-new-organisms-act-1996.md)
 - [Section 104: Amendment to Resource Management Amendment Act 1997](sections/0104-amendment-to-resource-management-amendment-act-1997.md)
-- [Section 105: Amendments to Ngāi Tahu Claims Settlement Act 1998](sections/0105-amendments-to-ngai-tahu-claims-settlement-act-1998.md)
+- [Section 105: Amendments to Ngai Tahu Claims Settlement Act 1998](sections/0105-amendments-to-ngai-tahu-claims-settlement-act-1998.md)
 - [Section 106: Amendments to Pouakani Claims Settlement Act 2000](sections/0106-amendments-to-pouakani-claims-settlement-act-2000.md)
 - [Section 107: Amendments to Te Uri o Hau Claims Settlement Act 2002](sections/0107-amendments-to-te-uri-o-hau-claims-settlement-act-2002.md)
 - [Section 108: Amendments to Ngati Ruanui Claims Settlement Act 2003](sections/0108-amendments-to-ngati-ruanui-claims-settlement-act-2003.md)

@@ -8,9 +8,9 @@ Section 4(1).
 
 ### Historic Places Act 1993 (1993 No 38)
 
-The item in the Second Schedule relating to section 93 of the principal Act.
+The item in Schedule 2 relating to section 93 of the principal Act.
 
-### Ngāi Tahu Claims Settlement Act 1998 (1998 No 97)
+### Ngai Tahu Claims Settlement Act 1998 (1998 No 97)
 
 Sections 223 and 224.
 

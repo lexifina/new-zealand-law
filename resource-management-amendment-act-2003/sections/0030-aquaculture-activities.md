@@ -1,9 +1,7 @@
 # Section 30: Aquaculture activities
 
-Section 68A of the principal Act is amended by adding the following subsection:
+*[repealed]*
 
-- **(“(3))** To avoid doubt, subsection (2)—
+## History
 
-  - **(“(a))** does not apply to a proposed regional coastal plan notified under clause 5 of the First Schedule before 26 March 2002; but
-
-  - **(“(b))** does apply to a variation to a proposed regional coastal plan referred to in paragraph (a) if the variation is notified on or after 26 March 2002.”
+- Section 30 was repealed, as from 1 January 2005, by section 11(2) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
