@@ -1,9 +1,7 @@
 # Section 7: Other exempt income
 
-- **((1))** This section amends section CB 9 as it was before the enactment of section 15 of the Taxation (Core Provisions) Act 1996.
+*[repealed]*
 
-- **((2))** After section CB 9(c), the following is inserted:
+## History
 
-  - **(“(ca))** stakes, being prize money for a horse race, trotting race or dog race held outside New Zealand:”.
-
-- **((3))** Subsection (2) applies to the 1995-96 and 1996-97 income years.
+- Part 1 (sections 3 to 42) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
