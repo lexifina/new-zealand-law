@@ -2,6 +2,6 @@
 
 The principal Act is amended by inserting, after section 18, the following section:
 
-## “18a
+## 18A
 
-The provisions set out in the Schedule apply to the Board and its proceedings.”
+The provisions set out in the Schedule apply to the Board and its proceedings.

@@ -22,4 +22,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule Added to Plumbers, Gasfitters, and Drainlayers Act 1976](schedules/9999-new-schedule-added-to-plumbers-gasfitters-and-drainlayers-act-1976.md)
+- [Schedule: New Schedule added to Plumbers, Gasfitters, and Drainlayers Act 1976](schedules/schedule-new-schedule-added-to-plumbers-gasfitters-and-drainlayers-act-1976.md)
