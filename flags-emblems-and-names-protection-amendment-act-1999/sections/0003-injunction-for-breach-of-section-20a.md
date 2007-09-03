@@ -1,3 +1,3 @@
-# Section 3: Injunction for breach of section 20a
+# Section 3: Injunction for breach of section 20A
 
-Section 20b(1) of the principal Act is amended by omitting the words or any person.
+This section amended s 20B(1) of the principal Act.
