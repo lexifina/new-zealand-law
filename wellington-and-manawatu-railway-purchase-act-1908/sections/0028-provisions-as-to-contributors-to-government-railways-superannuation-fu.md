@@ -1,5 +1,7 @@
-# Section 28: Provisions as to contributors to Government Railways Superannuation Fund who become officers of Government Railways Department.
+# Section 28: Provisions as to contributors to Government Railways Superannuation Fund who become officers of Government Railways Department
 
-- **((1.))** Every person so appointed who was on the sixth day of December, nineteen hundred and eight, a contributor to the Government Railways Superannuation Fund under the provisions of section ninety-six of the Government Railways Act, 1908, shall continue and be deemed to have continued to be a contributor to that fund, and shall contribute thereto the same proportion of his salary as that which was theretofore contributed by him while in the service of the Company, and shall at all times thereafter be entitled to count for the purpose of all benefits receivable by him from the fund the same period of service with the Company prior to the seventh day of December, nineteen hundred and eight, as he would have been entitled to count had he ceased to be a contributor on that day.
+*[repealed]*
 
-- **((2.))** Notwithstanding anything contained in section seventy-three of the Government Railways Act, 1908, no person who is appointed to the service of the Government Railways Department in pursuance of the last preceding section, and who was not on the sixth day of December, nineteen hundred and eight, a contributor to the said fund, shall be bound to become a contributor thereto as a condition of his appointment to the said service.
+## History
+
+- Section 28 was repealed, as from 9 September 1926, by section 128 Government Railways Act 1926 (1926 No 17).

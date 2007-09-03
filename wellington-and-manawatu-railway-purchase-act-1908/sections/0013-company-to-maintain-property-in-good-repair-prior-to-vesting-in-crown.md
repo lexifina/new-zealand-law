@@ -1,3 +1,3 @@
-# Section 13: Company to maintain property in good repair prior to vesting in Crown.
+# Section 13: Company to maintain property in good repair prior to vesting in Crown
 
 The Company shall at all times after the passing of this Act and before the seventh day of December, nineteen hundred and eight, maintain all the land, rolling-stock, stores, and other property referred to in the Schedule hereto, and all buildings, fences, and other structures on the said land, in the same good order and condition in which they are at the passing of this Act, fair wear-and-tear only excepted, and will not remove, consume, destroy, or dispose of any such property save in the ordinary course of the management of the railway.
