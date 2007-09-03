@@ -1,5 +1,8 @@
-# Section 68: Annual report.
+# Section 68: Annual report
 
-### 1921–22, No. 43, s. 64
+*[repealed]*
 
-The Director shall in the month of April in each year, or as soon thereafter as practicable, cause to be prepared a report of all operations under this Act for the year ending on the preceding thirty-first day of March, and a copy thereof shall be laid before both Houses of Parliament within twenty-eight days after the receipt of the same by the Minister, if Parliament is then in session, and, if not, shall be laid before both Houses of Parliament within twenty-eight days after the commencement of the next ensuing session.
+## History
+
+- The references to the House of Representatives were substituted for references to both Houses of Parliament by section 2(4) Legislative Council Abolition Act 1950.
+- Section 68 was repealed, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).

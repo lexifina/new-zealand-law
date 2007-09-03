@@ -1,7 +1,0 @@
-# Section 38: Boundaries to be kept clear.
-
-- **((1))** Where any person is authorized to cut and remove trees or other forest produce from any specified area of State forest land any boundaries of which have been cleared and defined, he shall at all times keep those boundaries clear of fallen trees, debris from logging or cutting operations, and young growth, so that those boundaries remain clear and defined.
-
-- **((2))** Where different persons have been authorized to cut and remove trees or other forest produce from specified adjoining areas of State forest land any common boundaries of which have been cleared and defined, each of those persons shall be liable to keep only one-half of the length of those common boundaries clear as aforesaid, and if any question arises as to which portion each person shall keep clear it may be decided by any Conservator in whose conservancy any portion of either of the areas is situated.
-
-- **((3))** If any person who is liable under this section to keep any boundary or any portion of any boundary of any such area clear as aforesaid fails to do so to the satisfaction of any Conservator in whose conservancy any part of the area is situated within fourteen days after the receipt by him of a notice from that Conservator requiring him to clear that boundary or portion, the Conservator may cause the boundary or portion to be cleared as aforesaid at the expense of that person, and if the amount is not paid on demand it shall be recoverable in any Court of competent jurisdiction as a debt due to the Crown.
