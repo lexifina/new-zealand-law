@@ -1,17 +1,39 @@
 # Section 13: Further assessment and treatment for 14 days
 
-- **((1))** If the responsible clinician’s finding is of the kind described in section 12(1)﻿(b)﻿(ii) of this Act, that clinician shall, by notice in writing to the patient, require the patient to undergo further assessment and treatment in accordance with the terms of the notice and the succeeding provisions of this section throughout the second period of assessment and treatment, being a period commencing with the date on which the patient receives the notice and ending with the close of the 14th day after that date.
+- **(1)** If the responsible clinician records a finding under section 12(1)(b)(ii), the clinician must require the patient to undergo further assessment and treatment throughout the second period.
+  The responsible clinician must give the patient written notice of this requirement.
 
-- **((2))** Subject to subsection (3) of this section, in the notice the responsible clinician shall require the patient to attend at the patient’s place of residence, or at some other place nominated in the notice, for the purposes of assessment and treatment throughout the second period of assessment and treatment.
+- **(2)** In the notice, the responsible clinician must—
 
-- **((3))** If the responsible clinician considers that the patient cannot be further assessed and treated adequately as an outpatient, that clinician shall, in the notice, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the second period of assessment and treatment.
+  - **(a)** Require the patient to attend at the patient's place of residence, or at some other place nominated in the notice, for the purposes of assessment and treatment throughout the second period; or
 
-- **((4))** Notwithstanding anything in subsection (2) of this section, if, at any time during the second period of assessment and treatment, the responsible clinician considers that the patient cannot continue to be assessed and treated adequately as an outpatient, that clinician may, by notice in writing, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment for the remainder of the second period of assessment and treatment.
+  - **(b)** If the responsible clinician considers that the patient cannot be further assessed and treated adequately as an outpatient, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the second period.
 
-- **((5))** Notwithstanding anything in subsection (3) of this section, if, at any time during the second period of assessment and treatment, the responsible clinician considers that the patient can continue to be assessed and treated adequately as an outpatient, that clinician shall, by notice in writing,—
+- **(3)** If, at any time during the second period, the responsible clinician considers that a patient who is an outpatient cannot continue to be assessed and treated adequately as an outpatient, the clinician may give a written notice—
 
-  - **((a))** Direct that the patient be discharged from the hospital; and
+  - **(a)** Directing the patient to present himself or herself at a specified hospital to be admitted and detained for the purposes of assessment and treatment during the remainder of the second period; and
 
-  - **((b))** Direct the patient to attend at the patient’s place of residence, or at some other place nominated in the notice, for the purposes of assessment and treatment during the remainder of the second period of assessment and treatment.
+  - **(b)** Directing the person in charge of the hospital to admit and detain the patient for the purposes of assessment and treatment during the remainder of the second period.
 
-- **((6))** If, at any time during the second period of assessment and treatment, the responsible clinician considers that the patient is fit to be released from compulsory status, that clinician shall direct that the patient be released from that status forthwith.
+- **(4)** If, at any time during the second period, the responsible clinician considers that a patient who is an inpatient can continue to be assessed and treated adequately as an outpatient, the clinician must give a written notice—
+
+  - **(a)** Directing the person in charge of the hospital to discharge the patient; and
+
+  - **(b)** Directing the patient to attend at the patient's place of residence, or at some other place nominated in the notice, for the purposes of assessment and treatment during the remainder of the second period.
+
+- **(5)** If, at any time during the second period, the responsible clinician considers that a patient who is an inpatient is fit to be granted leave of absence from the hospital, the clinician may grant the patient leave on such terms and conditions as the clinician thinks fit.
+  The clinician must ensure that the following records are made:
+
+  - **(a)** If the leave is for a period of up to 8 hours on 1 day between 8 am and 10 pm, the grant of leave, and its terms and conditions, must be recorded in the patient's clinical records:
+
+  - **(b)** If the leave is other than as described in paragraph (a), the grant of leave, and its terms and conditions, must be recorded—
+
+    - **(i)** In the patient's clinical records; and
+
+    - **(ii)** In a written notice given to the patient and to the person in charge of the hospital.
+
+- **(6)** If, at any time during the second period, the responsible clinician considers that a patient is fit to be released from compulsory status, the clinician must give a written notice to the patient and, if necessary, to the person in charge of the hospital directing that the patient be released from that status immediately.
+
+## History
+
+- Section 13 was substituted, as from 1 April 2000, by section 13 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

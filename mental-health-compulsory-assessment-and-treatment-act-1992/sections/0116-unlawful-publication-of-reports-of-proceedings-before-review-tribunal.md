@@ -1,7 +1,7 @@
 # Section 116: Unlawful publication of reports of proceedings before Review Tribunal
 
-Every person who contravenes clause 8(1) of the First Schedule to this Act commits an offence and is liable,—
+A person who contravenes clause 8(1) of Schedule 1 commits an offence against this Act and is liable to a fine not exceeding $10,000.
 
-- **((a))** In the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $1,000; or
+## History
 
-- **((b))** In the case of a body corporate, to a fine not exceeding $2,500.
+- Section 116 were substituted, as from 1 April 2000, by section 66 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

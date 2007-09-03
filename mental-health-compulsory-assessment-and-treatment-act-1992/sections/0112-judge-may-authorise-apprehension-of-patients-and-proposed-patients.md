@@ -1,5 +1,7 @@
 # Section 112: Judge may authorise apprehension of patients and proposed patients
 
-- **((1))** If any District Court Judge or (if no Judge is available) a Registrar is satisfied, on an application by the Director of Area Mental Health Services, that any person is refusing to attend at any place in accordance with a notice given to that person under section 9 or section 11 or section 13 of this Act, the Judge or Registrar may issue a warrant in the prescribed form authorising any member of the Police to apprehend that person and take that person to the hospital or other place specified in the warrant for the purpose of an assessment examination or (as the case may require) assessment and treatment.
+*[repealed]*
 
-- **((2))** If any District Court Judge or (if no Judge is available) a Registrar is satisfied, on an application by the Director of Area Mental Health Services, that any person is refusing to attend at any hospital or other place in accordance with any compulsory treatment order made in respect of that person, the Judge or Registrar may issue a warrant in the prescribed form authorising any member of the Police to apprehend that person and take that person to the hospital or other place specified in the warrant for the purpose of treatment in accordance with the order.
+## History
+
+- Section 112 was repealed, as from 1 April 2000, by section 62 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -1,7 +1,43 @@
 # Section 29: Community treatment orders
 
-- **((1))** A community treatment order shall require the patient to attend at the patient’s place of residence, or at some other place specified in the order, for treatment by employees of the specified institution or service, and to accept that treatment.
+- **(1)** A community treatment order shall require the patient to attend at the patient's place of residence, or at some other place specified in the order, for treatment by employees of the specified service, and to accept that treatment.
 
-- **((2))** Every employee of the institution or service specified in the order who is duly authorised to treat the patient may, at all reasonable times, enter the patient’s place of residence or other place so specified for the purpose of treating the patient.
+- **(2)** Every employee of the service specified in the order who is duly authorised to treat the patient may, at all reasonable times, enter the patient's place of residence or other place so specified for the purpose of treating the patient.
 
-- **((3))** If, at any time during the currency of the community treatment order, the responsible clinician considers that the patient cannot continue to be treated adequately as an outpatient, the responsible clinician may direct that the patient be re assessed in accordance with sections 11 and 12 of this Act, and the provisions of those sections, and sections 13 to 27 of this Act shall apply with any necessary modifications.
+- **(3)** If, at any time during the currency of the community treatment order, the responsible clinician considers that the patient cannot continue to be treated adequately as an outpatient, the responsible clinician may direct that the patient—
+
+  - **(a)** Be treated as an inpatient for a period of up to 14 days; or
+
+  - **(b)** Be re-assessed in accordance with sections 13 and 14.
+
+- **(4)** The following provisions apply when a responsible clinician gives such a direction:
+
+  - **(a)** When the direction is given under subsection (3)(a), the community treatment order does not cease to have effect:
+
+  - **(b)** When the direction is given under subsection (3)(b),—
+
+    - **(i)** The community treatment order ceases to have effect; and
+
+    - **(ii)** Sections 13 to 15 and 17 to 27 apply, with any necessary modifications, to the re-assessment:
+
+  - **(c)** When the direction is given under subsection (3)(a) or (b), the patient, or a person specified in section 10(4)(a)(ii) to (v), may apply to the Court to have the patient's condition reviewed under section 16.
+
+- **(5)** The responsible clinician may not give a direction under subsection (3)(a) in respect of any patient more than twice in any 6-month period.
+
+- **(6)** As soon as practicable after giving a direction under subsection (3), the responsible clinician must notify the following:
+
+  - **(a)** Any welfare guardian of the patient:
+
+  - **(b)** The patient's principal caregiver:
+
+  - **(c)** The medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
+
+  - **(d)** A district inspector:
+
+  - **(e)** An official visitor.
+
+## History
+
+- Subsection (1) was amended, as from 1 April 2000, by section 22(1) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by omitting the words institution or.
+- Subsection (2) was amended, as from 1 April 2000, by section 22(2) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140) by omitting the words institution or.
+- Subsection (3) was substituted, and subsections (4) to (6) were inserted, as from 1 April 2000, by section 22(2) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -1,17 +1,53 @@
 # Section 41: Police assistance
 
-- **((1))** Any duly authorised officer who is intending or attempting to do any thing specified in section 38(2)﻿(b) or section 40(2) of this Act may call to his or her assistance any member of the Police.
+- **(1)** A duly authorised officer who is intending or attempting to do any thing specified in section 38(4)(b) or (d) or section 40(2) may call to his or her assistance a member of the police.
 
-- **((2))** Any member of the Police called to the assistance of a duly authorised officer for the purposes described in section 38(2)﻿(b) of this Act may—
+- **(2)** A member of the police called to the assistance of a duly authorised officer for the purposes described in section 38(4)(b) or (d) or section 40(2)—
 
-  - **((a))** Filter the premises where the person is (by force if necessary), but, if that member is not in uniform, he or she shall produce to any person in actual occupation of the premises his or her badge or other evidence that he or she is a member of the Police; and
+  - **(a)** May enter the premises where the person or proposed patient or patient is; and
 
-  - **((b))** Either—
+  - **(b)** Must, if that member is not in uniform, produce to a person in actual occupation of the premises his or her badge or other evidence that he or she is a member of the police.
 
-    - **((i))** Detain the person in those premises until the assessment examination has been conducted; or
+- **(3)** A member of the police who enters premises under subsection (2) may, for the purposes of section 38(4)(b), detain the person where he or she is for the shorter of—
 
-    - **((ii))** Take the person to some other place nominated by the duly authorised officer for the purpose of an assessment examination, and detain the person at that other place until the assessment examination has been conducted.
+  - **(a)** 6 hours; and
 
-- **((3))** Any member of the Police called to the assistance of a duly authorised officer for the purposes described in section 40(2) of this Act may (by force if necessary) take the patient to the place where the patient is required to attend for assessment or treatment, or (as the case may require) to return the patient to the hospital.
+  - **(b)** The time it takes to conduct the medical examination.
 
-- **((4))** No person shall be detained under subsection (2)﻿(b)﻿(i) of this section for more than 24 hours.
+- **(4)** A member of the police who enters premises under subsection (2) may, for the purposes of section 38(4)(d),—
+
+  - **(a)** Take the person to the place at which he or she is to have a medical examination; and
+
+  - **(b)** Detain the person at the place for the shorter of—
+
+    - **(i)** 6 hours; and
+
+    - **(ii)** The time it takes to conduct the medical examination.
+
+- **(5)** A member of the police who enters premises under subsection (2) may, for the purposes of section 40(2)(a),—
+
+  - **(a)** Take the proposed patient or patient to the place at which he or she is required to attend; and
+
+  - **(b)** Detain the proposed patient or patient at the place for the shorter of—
+
+    - **(i)** 6 hours; and
+
+    - **(ii)** The time it takes to conduct whichever of the following the proposed patient or patient was refusing to attend for:
+
+      - **(A)** An assessment examination under section 9; or
+
+      - **(B)** An assessment to which a notice given under section 11 or section 13 relates; or
+
+      - **(C)** An examination to which a notice given under section 14A(3)(b) relates; or
+
+      - **(D)** A review to which a notice given under section 76(1A) relates; or
+
+      - **(E)** Treatment in accordance with a community treatment order.
+
+- **(6)** A member of the police who enters premises under subsection (2) may, for the purposes of section 40(2)(b), take the patient back to the hospital.
+
+- **(7)** The member of the police must not exercise the power in subsection (2) without a warrant, if it would be reasonably practicable to obtain a warrant.
+
+## History
+
+- Section 41 was substituted, as from 1 April 2000, by section 30 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -2,6 +2,6 @@
 
 The Director-General of Health may from time to time issue—
 
-- **((a))** Guidelines for the purposes of this Act; and
+- **(a)** Guidelines for the purposes of this Act; and
 
-- **((b))** Standards of care and treatment of patients.
+- **(b)** Standards of care and treatment of patients.

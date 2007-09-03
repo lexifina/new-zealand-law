@@ -1,5 +1,11 @@
 # Section 108: Fees and travelling allowances
 
-- **((1))** Every Review Tribunal is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+- **(1)** Every Review Tribunal is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
 
-- **((2))** There shall be paid out of public money appropriated by Parliament for the purpose to the members of each Review Tribunal remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- **(2)** The members of Review Tribunals are paid remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, under the Fees and Travelling Allowances Act 1951, and that Act applies accordingly.
+
+- **(3)** The remuneration referred to in subsection (2) is met from any appropriation by Parliament for the purpose.
+
+## History
+
+- Subsection (2) was substituted, and subsection (3) was inserted, as from 1 April 2000, by section 57 Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
