@@ -1,11 +1,7 @@
 # Section 64: Public notification of inquiry
 
-- **((1))** As soon as practicable after its appointment, a board of inquiry shall ensure that public notice of the inquiry is given in such manner as the Minister considers appropriate having regard to the nature and distribution of the organism concerned and the persons likely to have an interest in the proposal.
+*[repealed]*
 
-- **((2))** Every notice for the purposes of this section shall—
+## History
 
-  - **((a))** Describe the proposed strategy; and
-
-  - **((b))** State that submissions on it may be made in writing by any person; and
-
-  - **((c))** Specify a closing date for submissions (which shall be not earlier than 20 working days after public notification of the inquiry).
+- Sections 64 and 65 were repealed, as from 26 November 1997, by section 37(3) Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies. *See* section 120 of that Act as to the transition for specified notified pest management strategies. *See* section 121 of that Act as to the transition for approved pest management strategies.

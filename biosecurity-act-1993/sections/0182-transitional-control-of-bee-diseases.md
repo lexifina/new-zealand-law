@@ -1,5 +1,8 @@
 # Section 182: Transitional control of bee diseases
 
-- **((1))** Notwithstanding the repeal of the Apiaries Act 1969 by section 167(1) of this Act but subject to subsection (2) of this section, that Act shall continue in full effect to the extent necessary for the proper administration of sections 4, 5, 6, 10 to 16, and 18 to 20 of that Act; and shall have effect and may be enforced in all respects as if those sections had not been repealed.
+*[expired]*
 
-- **((2))** When a pest management strategy comes into effect under this Act in relation to any bee disease, the sections continued in force by subsection (1) of this section shall cease to apply in relation to any disease to which the strategy applies in that part of New Zealand to which that strategy applies.
+## History
+
+- Section 182 expired, as from 30 September 1998, pursuant to regulation 5(1) Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).
+- Section 182 was repealed, as from 1 November 1999, by section 60(a) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).

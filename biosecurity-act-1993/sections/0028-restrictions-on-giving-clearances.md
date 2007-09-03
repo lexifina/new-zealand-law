@@ -1,25 +1,17 @@
 # Section 28: Restrictions on giving clearances
 
-- **((1))** An inspector shall not give a biosecurity clearance for goods that are or contain—
+- **(1)** An inspector must not give a biosecurity clearance for goods that are or contain an organism specified in Schedule 2 of the Hazardous Substances and New Organisms Act 1996 or for a new organism.
 
-  - **((a))** An animal of a kind specified in section 14 of the Animals Act 1967 immediately before the commencement of this Act; or
+- **(2)** Where any new organism is an organism for which—
 
-  - **((b))** A reproductive cell or developmental stage of such an animal; or
+  - **(a)** The Authority has given approval for importation into containment in accordance with sections 42 or 45 of the Hazardous Substances and New Organisms Act 1996: and
 
-  - **((c))** A plant of a kind specified in the Second Schedule to the Introduction and Quarantine of Plants Regulations 1973 immediately before the commencement of this Act; or
+  - **(b)** There is in existence a containment facility approved as meeting the standard set by the Authority; and
 
-  - **((d))** A reproductive cell or developmental stage of such a plant.
+  - **(c)** The organism is able to go to that facility,—
 
-- **((2))** An inspector shall not give a biosecurity clearance for goods that are or contain an animal not established in New Zealand, or a reproductive cell or developmental stage of such an animal, unless there is in force in respect of those goods a permit under section 13 of the Animals Act 1967.
+  any inspector may authorise that organism to go to that containment facility.
 
-- **((3))** An inspector shall not give a biosecurity clearance for goods that are or contain a plant not established in New Zealand, or a reproductive cell or developmental stage of such a plant, unless the Director-General has approved the clearance of such goods (or goods of a kind or description that includes such goods).
+## History
 
-- **((4))** Subsections (1A) and (1B) of section 13 of the Animals Act 1967 shall apply to the approval by the Director-General of the clearance of goods for the purposes of subsection (3) of this section as if—
-
-  - **((a))** Every reference in those subsections to an import permit is a reference to such an approval; and
-
-  - **((b))** Every reference in those subsections to the Minister is a reference to the Director-General; and
-
-  - **((c))** Every reference in those subsections to animal health is a reference to animal and plant health; and
-
-  - **((d))** Subject to paragraph (c) of this subsection, every reference in those subsections to an animal or animals is a reference to the plant or plants concerned.
+- Section 28 was substituted, and section 28A was inserted, as from 29 July 1998, with application to new organisms, by section 130 Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.

@@ -1,13 +1,7 @@
 # Section 65: Submissions to the board of inquiry
 
-- **((1))** Any person may make a submission to the board of inquiry about a proposed national pest management strategy notified in accordance with section 64 of this Act.
+*[repealed]*
 
-- **((2))** Every submission shall—
+## History
 
-  - **((a))** Be in writing; and
-
-  - **((b))** Be given to the board of inquiry; and
-
-  - **((c))** State whether the person making the submission wishes to be heard in respect of the submission; and
-
-  - **((d))** State any other matter prescribed for the purpose.
+- Sections 64 and 65 were repealed, as from 26 November 1997, by section 37(3) Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies. *See* section 120 of that Act as to the transition for specified notified pest management strategies. *See* section 121 of that Act as to the transition for approved pest management strategies.

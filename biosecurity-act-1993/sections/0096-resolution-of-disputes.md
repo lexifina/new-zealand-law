@@ -1,19 +1,23 @@
 # Section 96: Resolution of disputes
 
-Every pest management strategy that provides for the imposition of a levy shall provide for—
+Every Order under section 90 that provides for the imposition of a levy shall provide for—
 
-- **((a))** The appointment of mediators to resolve disputes as to—
+- **(a)** The appointment of arbitrators to resolve disputes as to—
 
-  - **((i))** Whether or not any person is required to pay the levy; or
+  - **(i)** Whether or not any person is required to pay the levy; or
 
-  - **((ii))** The amount of levy any person is required to pay; and
+  - **(ii)** The amount of levy any person is required to pay; and
 
-- **((b))** The procedures to be followed by mediators; and
+- **(b)** The procedures to be followed by arbitrators; and
 
-- **((c))** Remuneration of mediators; and
+- **(c)** Remuneration of arbitrators; and
 
-- **((d))** The payment of mediation costs; and
+- **(d)** The payment of arbitration costs; and
 
-- **((e))** A right of appeal to a District Court Judge against decisions of mediators; and
+- **(e)** A right of appeal to a District Court Judge against decisions of arbitrators; and
 
-- **((f))** Any other matters relating to the resolution of such disputes.
+- **(f)** Any other matters relating to the resolution of such disputes.
+
+## History
+
+- Section 96 was amended, as from 26 November 1997, by section 63(1) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words Order under section 90 for the words pest management strategy. Section 96 was further amended by section 63(2) of that Act by substituting the words arbitrators for the word mediators. Paragraph (d) of section 96 was amended by section 63(3) of that section by section 63(3) of that Act by substituting the word arbitration for the word mediation. *See* section 119 of that Act as to the transition for notified pest management strategies, section 120 of that Act as to the transition for specified notified pest management strategies, and section 121 of that Act as to the transition for approved pest management strategies.

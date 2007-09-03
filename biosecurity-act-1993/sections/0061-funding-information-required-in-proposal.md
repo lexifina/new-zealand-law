@@ -1,17 +1,19 @@
 # Section 61: Funding information required in proposal
 
-- **((1))** A proposal for a national pest management strategy shall specify, in relation to the organism concerned, the following matters:
+A proposal for a national pest management strategy must specify, in relation to each organism to which the strategy would apply, or in relation to each class or description of organism to which the strategy would apply, the following matters:
 
-  - **((a))** The extent to which the kinds and descriptions of persons likely to be beneficiaries of the strategy are identifiable:
+- **(a)** The extent to which any persons, or persons of any class, kind, or description are likely to benefit from the strategy:
 
-  - **((b))** The extent (if any) to which any persons by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
+- **(b)** The extent (if any) to which any persons, or persons of any class, kind, or description by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
 
-  - **((c))** The process of negotiation concerning, and the rationale for, the proposed allocation of the costs of funding the strategy among the parties involved:
+- **(c)** The rationale for the proposed allocation of costs, including, where it is proposed that the strategy should be funded by a levy in accordance with sections 90 to 96,—
 
-  - **((d))** Whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
+  - **(i)** The matters required to be specified in accordance with section 93(1); and
 
-- **((2))** A Minister shall not include in a proposed national pest management strategy funding proposals that require persons to meet directly any of the costs of implementing the strategy unless the Minister is satisfied that—
+  - **(ii)** How the proposed levy will comply with section 92(1)(d), (e), (f), and (g):
 
-  - **((a))** The benefits which will accrue to those persons will outweigh any costs; or
+- **(d)** Whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
 
-  - **((b))** The continued presence of pests on or in places occupied by those persons (whether at large or on or in pest agents) would have significant effects on other persons.
+## History
+
+- Section 61 was substituted, as from 26 November 1997, by section 36 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies. See section 120 of that Act as to the transition for specified notified pest management strategies. See section 121 of that Act as to the transition for approved pest management strategies.

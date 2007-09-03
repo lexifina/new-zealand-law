@@ -1,25 +1,29 @@
 # Section 144: Declaration of biosecurity emergency
 
-- **((1))** On the recommendation of the Minister, the Governor-General may, by Proclamation, declare a biosecurity emergency if satisfied on reasonable grounds after having regard to all available information that—
+- **(1)** On the recommendation of a Minister, the Governor-General may, by Proclamation, declare a biosecurity emergency if satisfied on reasonable grounds after having regard to all available information that—
 
-  - **((a))** It is likely that—
+  - **(a)** It is likely that—
 
-    - **((i))** There has been an outbreak or occurrence in New Zealand of an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in New Zealand; or
+    - **(i)** There has been an outbreak or occurrence in New Zealand of an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in New Zealand; or
 
-    - **((ii))** There is established in part of New Zealand an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in other parts of New Zealand; or
+    - **(ii)** There is established in part of New Zealand an organism (being an organism not previously known to be established in New Zealand) that has the potential to cause significant economic loss, significant environmental loss, or both, if it becomes established in other parts of New Zealand; or
 
-    - **((iii))** An organism previously thought to be of restricted distribution or abundance (or both) in New Zealand is becoming or has become so distributed and abundant in New Zealand or any part of New Zealand that it has the potential to cause significant economic loss, significant environmental loss, or both; or
+    - **(iii)** An organism previously thought to be of restricted distribution or abundance (or both) in New Zealand is becoming or has become so distributed and abundant in New Zealand or any part of New Zealand that it has the potential to cause significant economic loss, significant environmental loss, or both; or
 
-    - **((iv))** A pest is, or threatens to be, beyond control by the application of the national pest management strategy for that pest; and
+    - **(iv)** A pest is, or threatens to be, beyond control by the application of the national pest management strategy for that pest; and
 
-  - **((b))** It is in the public interest that action be taken immediately to prevent, manage, or eradicate the organism and sufficient powers are not otherwise available to enable the organism to be effectively prevented, managed, or eradicated.
+  - **(b)** It is in the public interest that action be taken immediately to manage, or eradicate the organism and sufficient powers are not otherwise available to enable the organism to be effectively managed, or eradicated.
 
-- **((2))** The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests involved in the emergency before recommending that the Governor-General declare a biosecurity emergency.
+- **(2)** The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests involved in the emergency before recommending that the Governor-General declare a biosecurity emergency.
 
-- **((3))** A declaration of a biosecurity emergency shall state the area or areas to which it applies and specify the nature of the emergency.
+- **(3)** A declaration of a biosecurity emergency shall state the area or areas to which it applies and specify the nature of the emergency.
 
-- **((4))** A declaration of a biosecurity emergency comes into force when it is declared or at any later time stipulated in the Proclamation declaring it.
+- **(4)** A declaration of a biosecurity emergency comes into force when it is declared or at any later time stipulated in the Proclamation declaring it.
 
-- **((5))** The Minister shall publish notice of the declaration not later than 24 hours after it is made by such means as the Minister considers practical and appropriate and shall cause the Proclamation to be published in the *Gazette* without delay.
+- **(5)** The Minister shall publish notice of the declaration not later than 24 hours after it is made by such means as the Minister considers practical and appropriate and shall cause the Proclamation to be published in the *Gazette* without delay.
 
-- **((6))** On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5) of this section.
+- **(6)** On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5) of this section.
+
+## History
+
+- Subsection (1) was amended, as from 26 November 1997, by section 97(1) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words a Minister for the words the Minister. Subsection (1)(b) was amended by section 97(2) of that Act by omitting the word prevent, and the word prevented,.

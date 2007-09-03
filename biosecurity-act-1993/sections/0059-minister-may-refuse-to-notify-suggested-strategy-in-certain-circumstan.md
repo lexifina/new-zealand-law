@@ -2,22 +2,22 @@
 
 The Minister may refuse to notify a proposal under section 62 of this Act, if satisfied on reasonable grounds that—
 
-- **((a))** It does not comply with this Part of this Act; or
+- **(a)** It does not comply with this Part of this Act; or
 
-- **((b))** It has not been described clearly enough to be readily understood; or
+- **(b)** It has not been described clearly enough to be readily understood; or
 
-- **((c))** It is inconsistent with—
+- **(c)**
 
-  - **((i))** An existing pest management strategy; or
+- **(d)** Both—
 
-  - **((ii))** A proposed pest management strategy already notified under section 62 of this Act; or
+  - **(i)** At a time within the 3 years before the proposal was submitted to the Minister, a board of inquiry completed an inquiry under this Part of this Act into a proposal whose substance was broadly the same as its substance; and
 
-- **((d))** Both—
+  - **(ii)** There is not available any significant evidence relating to it that was not available at that time; or
 
-  - **((i))** At a time within the 3 years before the proposal was submitted to the Minister, a board of inquiry completed an inquiry under this Part of this Act into a proposal whose substance was broadly the same as its substance; and
+- **(e)** It has little or no merit in relation to the management or eradication of the organism to which it relates; or
 
-  - **((ii))** There is not available any significant evidence relating to it that was not available at that time; or
+- **(f)** It is frivolous or vexatious.
 
-- **((e))** It has little or no merit in relation to the management or eradication of the organism to which it relates; or
+## History
 
-- **((f))** It is frivolous or vexatious.
+- Paragraph 59(c) was repealed, as from 26 November 1997, by section 34 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies. See section 120 of that Act as to the transition for specified notified pest management strategies. See section 121 of that Act as to the transition for approved pest management strategies.

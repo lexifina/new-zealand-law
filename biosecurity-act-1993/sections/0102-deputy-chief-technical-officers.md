@@ -1,5 +1,15 @@
 # Section 102: Deputy chief technical officers
 
-- **((1))** The Director-General may appoint in respect of any chief technical officer appointed by the Director-General one or more deputy chief technical officers who shall in each case be a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the chief executive to that person.
+- **(1)** The Director-General and the chief executive of any other department may appoint, in respect of any chief technical officer appointed by the Director-General or that chief executive, 1 or more deputy chief technical officers who must in each case be a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the chief executive to that person.
 
-- **((2))** Subject to the direction of the chief technical officer concerned, a deputy chief technical officer shall have and may exercise all of the powers, duties, and functions of a chief technical officer under this Act.
+- **(lA)** A person appointed as a deputy chief technical officer must be employed under the State Sector Act 1988.
+
+- **(2)** Subject to the direction of the chief technical officer concerned, a deputy chief technical officer shall have and may exercise all of the powers, duties, and functions of a chief technical officer under this Act.
+
+- **(3)** The chief executive (including the Director-General) may not delegate to any person the power to appoint deputy chief technical officers.
+
+## History
+
+- Subsection (1) was substituted, as from 26 November 1997, by section 67 Biosecurity Amendment Act 1997 (1997 No 89).
+- Subsection (1A) was inserted, as from 8 July 2003, by section 12 Biosecurity Amendment Act 2003 (2003 No 38).
+- Subsection (3) was inserted, as from 15 December 2005, by section 4 Biosecurity Amendment Act 2005 (2005 No 91).

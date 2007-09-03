@@ -1,8 +1,8 @@
-# EIGHTH SCHEDULE: Approved Places of First Arrival in New Zealand
+# Schedule 8: Approved places of first arrival in New Zealand
 
 *Made under Section 184*
 
-### *Airports*
+### Airports
 
 Auckland International Airport
 
@@ -14,14 +14,15 @@ Wellington International Airport
 
 Christchurch International Airport
 
-| *Other Ports* |  |
-| --- | --- |
+### Other ports
+
 | Whangarei | Picton |
+| --- | --- |
 | Opua | Nelson |
 | Auckland | Lyttelton |
 | Onehunga | Westport |
-| Taharoa |  |
-| Gisborne | Timaru |
-| Napier | Dunedin |
-| New Plymouth | Port Chalmers |
-| Wellington | Bluff |
+| Taharoa | Timaru |
+| Gisborne | Dunedin |
+| Napier | Port Chalmers |
+| New Plymouth | Bluff |
+| Wellington |  |

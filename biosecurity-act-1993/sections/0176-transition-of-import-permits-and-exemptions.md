@@ -1,3 +1,8 @@
 # Section 176: Transition of import permits and exemptions
 
-Every import permit issued or exemption given under section 13 of the Animals Act 1967 and having effect at the close of the 30th day of June 1993 shall be deemed to be an import health permit or an exemption notice issued or granted under this Act and to be subject in all respects to this Act accordingly.
+*[repealed]*
+
+## History
+
+- Section 176 was amended, as from 1 October 1993, by section 3 Biosecurity Amendment Act 1993 (1993 No 129) by substituting the word September for the word June.
+- Section 176 was repealed, as from 26 November 1997, by section 115(2) Biosecurity Amendment Act 1997 (1997 No 89).

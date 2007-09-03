@@ -1,25 +1,21 @@
 # Section 77: Funding information required in proposal
 
-A proposal for a regional pest management strategy shall specify, in relation to the organism concerned, the following matters:
+A proposal for a regional pest management strategy must specify, in relation to each organism or in relation to each class or description of organism to which the strategy would apply, the following matters:
 
-- **((a))** The extent to which the beneficiaries of the strategy are identifiable:
+- **(a)** The extent to which any persons or persons of any class, kind, or description are likely to benefit from the strategy:
 
-- **((b))** The extent (if any) to which any persons by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the strategy:
+- **(b)** The extent (if any) to which any persons or persons of any class, kind, or description by their activities or inaction contribute to the creation, continuance, or exacerbation of the problems proposed to be resolved by the pest management strategy:
 
-- **((c))** The rationale for the proposed allocation of costs, including—
+- **(c)** The rationale for the proposed allocation of costs, including, where it is proposed that the strategy should be funded by a levy in accordance with sections 90 to 96,—
 
-  - **((i))** Where it is proposed that the strategy should be funded by rates in accordance with sections 97 to 99 of this Act, how the proposed rate will comply with paragraphs (e) and (f) of section 98 of this Act; or
+  - **(i)** The matters required to be specified in accordance with section 93(1); and
 
-  - **((ii))** Where it is proposed that the strategy should be funded by a levy in accordance with sections 90 to 96 of this Act, how the proposed levy will comply with paragraphs (c), (d), and (e) of section 97 of this Act:
+  - **(ii)** How the proposed levy will comply with section 92(1)(d), (e), (f), and (g):
 
-- **((d))** Where it is proposed that the strategy be funded by a differential rate as provided in section 98(c) of this Act,—
+- **(d)** Whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons who are to be required to pay.
 
-  - **((i))** The proposed types of groups of property for the differential rate; and
+## History
 
-  - **((ii))** That any person upon inquiry, either in person at the public office of the regional council concerned or in writing addressed to the principal administrative officer, is entitled to be advised of the type or group of property to which a particular property is proposed to be allocated; and
-
-  - **((iii))** That any ratepayer may, at any time after the adoption of the strategy, object to the regional authority in accordance with section 116 of the Rating Powers Act 1988 against the allocation of a property to a particular type or group of property:
-
-- **((e))** Whether any unusual administrative problems or costs are expected in recovering the costs to any of the persons who are required to pay:
-
-- **((f))** Whether the continued presence of pests on or in places occupied by the persons required to pay (whether at large or on or in pest agents) would have significant effects on other persons.
+- Paragraph (c)(i) of the original section 77 was repealed, as from 1 July 1996, by section 3(c) Biosecurity Amendment Act 1996 (1996 No 23). *See* section 6 of that Act as to the savings provisions.
+- Paragraph (d) of the original section 77 was repealed, as from 1 July 1996, by section 3(c) Biosecurity Amendment Act 1996 (1996 No 23). *See* section 6 of that Act as to the savings provisions.
+- Section 77 was substituted, as from 26 November 1997, by section 48 Biosecurity Amendment Act 1997 (1997 No 89). *See* section 119 of that Act as to the transition for notified pest management strategies, section 120 of that Act as to the transition for specified notified pest management strategies, and section 121 of that Act as to the transition for approved pest management strategies.

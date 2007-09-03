@@ -1,261 +1,369 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Approved” means approved by the Director-General:
+  **Approved** means approved by the Director-General
 
-  “Approved identification” means any method of identifying animals or animal products approved under section 50 of this Act or prescribed under this Act:
+  **Approved identification** means any method of identifying animals or animal products approved under section 50 of this Act or prescribed under this Act
 
-  “Arrive in New Zealand”,—
+  **Arrive in New Zealand**,—
 
-  - **((a))** In relation to an aircraft, means to land (whether or not on land) in New Zealand territory after a flight originating outside New Zealand territory:
+  - **(a)** In relation to an aircraft, means to land (whether or not on land) in New Zealand territory after a flight originating outside New Zealand territory:
 
-  - **((b))** In relation to any other craft, means to anchor, berth, or come ashore in New Zealand territory after a voyage originating outside New Zealand territory:
+  - **(b)** In relation to any other craft, means to anchor, berth, or come ashore in New Zealand territory after a voyage originating outside New Zealand territory:
 
-  - **((c))** In relation to a person, means to reach land within New Zealand territory after a flight or voyage originating outside New Zealand territory:
+  - **(c)** In relation to a person, means to reach land within New Zealand territory after a flight or voyage originating outside New Zealand territory:
 
-  “Authorised person” means a person for the time being appointed an authorised person under section 103 of this Act:
+  **Authorised person** means a person for the time being appointed an authorised person under section 103 of this Act
 
-  “Biosecurity clearance” means a clearance under section 26 of this Act for the entry of goods into New Zealand:
+  **Authority** means the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996
 
-  “Biosecurity control area” means a place that is—
+> Authority: this definition was inserted, as from 29 July 1998, with application to new organisms, by section 128(2) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
 
-  - **((a))** Part of a designated port of entry; and
+  **Biosecurity clearance** means a clearance under section 26 of this Act for the entry of goods into New Zealand
 
-  - **((b))** By written agreement with the port’s operator, under the control of the Director-General for the purposes of this Act:
+  **Biosecurity control area** means a place that is—
 
-  “Chief executive” means the head of a Department; and includes a chief executive appointed under the State Sector Act 1988:
+  - **(a)** Part of a port approved as a place of first arrival in accordance with section 37(1); and
 
-  “Chief technical officer” means a person appointed a chief technical officer under section 101 of this Act:
+  - **(b)** By written agreement with the port's operator, under the control of the Director-General for the purposes of this Act:
 
-  “Confine” means to hold in a quarantine facility:
+> Biosecurity control area: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Consultation” includes actions taken before the enactment of this Act in anticipation of its enactment; and consult has a corresponding meaning:
+> Biosecurity control area: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Containment condition that is still operative”, at any time, means a condition of a kind authorised by section 13(2)﻿(ab)﻿(i) of the Animals Act 1967—
+  **Chief executive** means the head of a Department; and includes a chief executive appointed under the State Sector Act 1988
 
-  - **((a))** In the case of a condition requiring an organism to be held indefinitely, where the condition has not before that time been revoked; and
+  **Chief technical officer** means a person appointed a chief technical officer under section 101 of this Act
 
-  - **((b))** In the case of a condition requiring an organism to be held for a specified period, where the period has not before that time expired; and
+  **Confine**
 
-  - **((c))** In the case of a condition requiring an organism to be held until the happening of a specified event, where the event has not before that time happened:
+> Confine: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Containment facility” means a place so designated under section 39 of this Act:
+  **Consultation** includes actions taken before the enactment of this Act in anticipation of its enactment; and **consult** has a corresponding meaning
 
-  “Controlled area” means an area for the time being declared under subsection (2) of section 131 of this Act to be an area that is controlled for the purposes of that section:
+  **Containment condition that is still operative**, at any time, means a condition of a kind authorised by section 13(2)(ab)(i) of the Animals Act 1967—
 
-  “Conveyance” includes any craft, truck, cargo container, horse-box, wagon, cart, dray, cage, kennel, or vehicle that is or has been used for the conveyance of, or has come into contact with, any organism or organic material:
+  - **(a)** In the case of a condition requiring an organism to be held indefinitely, where the condition has not before that time been revoked; and
 
-  “Costs and benefits” includes costs and benefits of any kind, whether monetary or non-monetary:
+  - **(b)** In the case of a condition requiring an organism to be held for a specified period, where the period has not before that time expired; and
 
-  “Craft” includes any aircraft, ship, boat, or other machine or vessel used or able to be used for the transportation of people or goods, or both, by air or sea:
+  - **(c)** In the case of a condition requiring an organism to be held until the happening of a specified event, where the event has not before that time happened:
 
-  “Department” has the same meaning as in the State Sector Act 1988:
+  **Containment facility** means a place approved in accordance with section 39 for holding organisms that should not, whether for the time being or ever, become established in New Zealand
 
-  “Designated port of entry” means a port that is for the time being designated under section 37(1) of this Act an approved place of first arrival for craft arriving in New Zealand:
+> Containment facility: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Director-General” means the chief executive of the Ministry:
+> Containment facility: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Environment” includes—
+  **Controlled area** means an area for the time being declared under subsection (2) of section 131 of this Act to be an area that is controlled for the purposes of that section
 
-  - **((a))** Ecosystems and their constituent parts, including people and their communities; and
+  **Conveyance** includes any craft, truck, cargo container, horse-box, wagon, cart, dray, cage, kennel, or vehicle that is or has been used for the conveyance of, or has come into contact with, any organism or organic material
 
-  - **((b))** All natural and physical resources; and
+  **Costs and benefits** includes costs and benefits of any kind, whether monetary or non-monetary
 
-  - **((c))** Amenity values; and
+  **Craft** includes any aircraft, ship, boat, or other machine or vessel used or able to be used for the transportation of people or goods, or both, by air or sea
 
-  - **((d))** The aesthetic, cultural, economic, and social conditions that affect or are affected by any matter referred to in paragraphs (a) to (c) of this definition:
+  **Department** has the same meaning as in the State Sector Act 1988
 
-  “Exclusive economic zone” means the zone of that name described in section 9 of the Territorial Sea and Exclusive Economic Zone Act 1977:
+  **Designated port of entry**
 
-  “Goods” means all kinds of moveable personal property:
+> Designated port of entry: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Import”, subject to section 4 of this Act, means bring within New Zealand territory from outside that territory; and imported has a corresponding meaning:
+  **Director-General** means the chief executive of the Ministry
 
-  “Import health permit” means a permit under section 20(1) of this Act; and, in relation to any risk goods, means an import health permit issued in respect of those goods, or in respect of risk goods of a kind or description to which those goods belong:
+  **Environment** includes—
 
-  “Import health standard” means a statement approved under section 22(1) of this Act by a chief technical officer of the conditions that must, if an import is to be made, be met in the country of origin or export, during transit, during importation and quarantine, and after introduction:
+  - **(a)** Ecosystems and their constituent parts, including people and their communities; and
 
-  “Inspector” means a person who is appointed an inspector under section 103 of this Act:
+  - **(b)** All natural and physical resources; and
 
-  “Local authority” means a regional council or territorial authority:
+  - **(c)** Amenity values; and
 
-  “Management agency” means the Department, authority, or body corporate specified in a pest management strategy as the agency given the task of implementing the strategy:
+  - **(d)** The aesthetic, cultural, economic, and social conditions that affect or are affected by any matter referred to in paragraphs (a) to (c) of this definition:
 
-  “Marae” includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated:
+  **Exclusive economic zone** means the zone of that name described in section 9 of the Territorial Sea and Exclusive Economic Zone Act 1977
 
-  “Minister” means a Minister of the Crown; and,—
+  **Goods** means all kinds of moveable personal property
 
-  - **((a))** In relation to a national pest management strategy, means the Minister who recommended the making of the order under section 68 of this Act approving it; and
+  **Import**, subject to section 4 of this Act, means bring within New Zealand territory from outside that territory; and **imported** has a corresponding meaning
 
-  - **((b))** In relation to a proposed national pest management strategy, means the Minister who, as the case requires, is proposing it or has been asked or required to notify it:
+  **Import health permit**
 
-  “Ministry” means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+> Import health permit: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Natural resources” means—
+  **Import health standard** means a document issued under section 22
 
-  - **((a))** Organisms of all kinds; and
+> Import health standard: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  - **((b))** The air, water, and soil in or on which any organism lives or may live; and
+> Import health standard: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  - **((c))** Landscape and land form; and
+  **Inspector** means a person who is appointed an inspector under section 103 of this Act
 
-  - **((d))** Geological features; and
+  **Local authority** means a regional council or territorial authority
 
-  - **((e))** Systems of interacting living organisms and their environment:
+  **Management agency** means the Department, authority, or body corporate specified in a pest management strategy as the agency given the task of implementing the strategy
 
-  “New Zealand territory” means the territory enclosed by the outer limits of the territorial sea (as described in section 3 of the Territorial Sea and Exclusive Economic Zone Act 1977):
+  **Marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
 
-  “Occupier”,—
+  **Minister** means a Minister of the Crown; and
 
-  - **((a))** In relation to any place physically occupied by any person, means that person; and
+  - **(a)** In relation to a national pest management strategy, means the Minister who recommended the making of the order under section 68 making the strategy; and
 
-  - **((b))** In relation to any other place, means the owner of the place; and
+  - **(b)** In relation to a proposal for a national pest management strategy that has been notified, means the Minister who notified the proposal:
 
-  - **((c))** In relation to any place, includes any agent, employee, or other person, acting or apparently acting in the general management or control of the place:
+> Minister: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Organic material”, subject to subsection (2) of this section, means any material that is or contains—
+> Minister: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  - **((a))** Material derived from an organism; or
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  - **((b))** An excretion or secretion of an organism,—
+  **Natural resources**
 
-  (whether or not it also contains material derived from a human being or contains the secretions of a human being):
+> Natural resources: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Organism”—
+  **Natural and physical resources** means—
 
-  - **((a))** Does not include a human being or a genetic structure derived from a human being:
+  - **(a)** Organisms of all kinds; and
 
-  - **((b))** Includes a micro-organism:
+  - **(b)** The air, water, and soil in or on which any organism lives or may live; and
 
-  - **((c))** Subject to paragraph (a) of this definition, includes a genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity):
+  - **(c)** Landscape and land form; and
 
-  - **((d))** Includes an entity (other than a human being) declared by the Governor-General by Order in Council to be an organism for the purposes of this Act:
+  - **(d)** Geological features; and
 
-  - **((e))** Includes a reproductive cell or developmental stage of an organism:
+  - **(e)** Structures of all kinds; and
 
-  “Other department” means a department of State other than the Ministry:
+  - **(f)** Systems of interacting living organisms and their environment:
 
-  “Other Minister” means a Minister other than the responsible Minister:
+> Natural and physical resources: this definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Person” includes the Crown, a corporation sole, and a body of persons (whether corporate or unincorporate):
+  **New organism** has the same meaning as in section 2 of the Hazardous Substances and New Organisms Act 1996
 
-  “Pest” means an organism specified as a pest in a pest management strategy:
+> New organism: this definition was inserted, as from 29 July 1998, with application to new organisms, by section 128(2) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
 
-  “Pest agent”, in relation to any pest, means any organism capable of—
+  **New Zealand territory** means the land and the waters enclosed by the outer limits of the territorial sea (as described in section 3 of the Territorial Sea and Exclusive Economic Zone Act 1977)
 
-  - **((a))** Helping the pest replicate, spread, or survive; or
+> New Zealand territory: this definition was amended, as from 26 November 1997, by section 2(3) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the words land and the waters for the word territory.
 
-  - **((b))** Interfering with the management of the pest:
+  **Occupier**,—
 
-  “Pest management strategy” and strategy mean a strategy, approved under Part V of this Act, for the management or eradication of a particular pest or pests:
+  - **(a)** In relation to any place physically occupied by any person, means that person; and
 
-  “Place” includes any building, conveyance, craft, land, or structure, and the bed and waters of the sea and any canal, lake, pond, river, or stream:
+  - **(b)** In relation to any other place, means the owner of the place; and
 
-  “Port” includes an airport, anchorage, harbour, and wharf:
+  - **(c)** In relation to any place, includes any agent, employee, or other person, acting or apparently acting in the general management or control of the place:
 
-  “Prescribed” means prescribed by regulations made under this Act:
+  **Organic material**, subject to subsection (2) of this section, means any material that is or contains—
 
-  “Principal officer” means the principal administrative officer of a regional council; and—
+  - **(a)** Material derived from an organism; or
 
-  - **((a))** In relation to a regional council, means the principal officer of that council; and
+  - **(b)** An excretion or secretion of an organism,—
 
-  - **((b))** In relation to a region, means the principal officer of the region’s regional council;—
+  (whether or not it also contains material derived from a human being or contains the secretions of a human being)
 
-  and includes an acting principal officer:
+  **Organism**—
 
-  “Quarantine area” means a place so designated under section 41 of this Act:
+  - **(a)** Does not include a human being or a genetic structure derived from a human being:
 
-  “Quarantine facility” means a place so designated under section 39 of this Act:
+  - **(b)** Includes a micro-organism:
 
-  “Reasonable charge” means a charge calculated by the Director-General having regard to the direct and indirect costs of performing the activity concerned:
+  - **(c)** Subject to paragraph (a) of this definition, includes a genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity):
 
-  “Region”, in relation to a unitary authority, means the region in respect of which it has the functions, duties, and powers of a regional council:
+  - **(d)** Includes an entity (other than a human being) declared by the Governor-General by Order in Council to be an organism for the purposes of this Act:
 
-  “Regional council” includes the Chatham Islands County Council and a unitary authority:
+  - **(e)** Includes a reproductive cell or developmental stage of an organism:
 
-  “Regulations” means regulations made under this Act:
+  - **(f)** Includes any particle that is a prion:
 
-  “Responsible Minister” means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+> Organism: paragraph (f) of this definition was inserted, as from 26 November 1997, by section 2(3) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Restricted organism” means an organism (not being uncleared goods) for which a permit under section 13 of the Animals Act 1967 has been issued subject to a containment condition that is still operative; and includes—
+  **Other department** means a department of State other than the Ministry
 
-  - **((a))** Any organism that is the progeny, of any generation, of any restricted organism (whether or not the restricted organism from which the progeny is descended is still living); and
+  **Other Minister** means a Minister other than the responsible Minister
 
-  - **((b))** A reproductive cell or developmental stage of a restricted organism:
+  **Person** includes the Crown, a corporation sole, and a body of persons (whether corporate or unincorporate)
 
-  “Restricted place” means any premises that an inspector or an authorised person has declared to be a restricted place under section 130 of this Act:
+  **Pest** means an organism specified as a pest in a pest management strategy
 
-  “Risk goods” means any organism, organic material, or other thing or substance, that (by reason of its nature or origin) it is reasonable to suspect to constitute, contain, or otherwise pose a risk that its presence in New Zealand will result in—
+  **Pest agent**, in relation to any pest, means any organism capable of—
 
-  - **((a))** Exposure of organisms in New Zealand to damage, disease, loss, or harm; or
+  - **(a)** Helping the pest replicate, spread, or survive; or
 
-  - **((b))** Interference with the diagnosis, management, or treatment, in New Zealand, of pests or unwanted organisms:
+  - **(b)** Interfering with the management of the pest:
 
-  “Territorial authority” has the same meaning as in section 2(1) of the Local Government Act 1974:
+  **Pest management strategy** and **strategy** mean a strategy, made under Part 5 of this Act, for the management or eradication of a particular pest or pests
 
-  “Transitional facility” means a place—
+> Pest management strategy: this definition was amended, as from 26 November 1997, by section 2(4) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word made for the word approved.
 
-  - **((a))** That is a biosecurity control area; or
+  **Place** includes any building, conveyance, craft, land, or structure, and the bed and waters of the sea and any canal, lake, pond, river, or stream
 
-  - **((b))** That is a quarantine facility or quarantine area; or
+  **Port** includes an airport, anchorage, harbour, and wharf
 
-  - **((c))** That is under the control of New Zealand Post Limited, and (by agreement between an inspector and that company) used, for the purposes of this Act, for opening and examining the contents of mail that has arrived in New Zealand from outside New Zealand; or
+  **Prescribed** means prescribed by regulations made under this Act
 
-  - **((d))** In relation to any uncleared goods, that is a place to which an inspector has authorised those goods to proceed—
+  **principal officer** means,—
 
-    - **((i))** For processing; or
+  - **(a)** in relation to a regional council, its chief executive; and
 
-    - **((ii))** For holding pending processing; or
+  - **(b)** in relation to a region, the chief executive of the region's regional council;
 
-    - **((iii))** For holding pending clearance; or
+  and includes an acting chief executive
 
-  - **((e))** Where approved means of destroying or treating risk goods are situated:
+> Principal officer: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act for the savings and transitional provisions.
 
-  “Treatment” means the application to any thing of any approved method, or approved combination of methods, intended to reduce to an approved extent the risk of introduction or spread of any pest or unwanted organism suspected to be present in the thing:
+  **Quarantine** means confinement of organisms or organic material that may be harbouring pests or unwanted organisms
 
-  “Unauthorised goods” means any goods that are—
+> Quarantine: this definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89)
 
-  - **((a))** Uncleared goods in a place that is not a transitional facility (other than goods that, with the authority of an inspector, are—
+  **Quarantine area** means a place so designated under section 41 of this Act
 
-    - **((i))** Proceeding from one transitional facility to another; or
+  **Quarantine facility**
 
-    - **((ii))** Being exported from New Zealand); or
+> Quarantine facility: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  - **((b))** Uncleared goods that are in a transitional facility to which those goods proceeded, without the authority of an inspector, from some other transitional facility, and have not later received the authority of an inspector to remain there; or
+  **Reasonable charge** means a charge calculated by the Director-General having regard to the direct and indirect costs of performing the activity concerned
 
-  - **((c))** A restricted organism in a place that is not a containment facility (other than an organism that—
+  **Region**, in relation to a unitary authority, means the region in respect of which it has the functions, duties, and powers of a regional council
 
-    - **((i))** With the authority of an inspector, is proceeding, from the transitional facility where a biosecurity clearance was given for it, to its containment facility or another transitional facility; or
+  **Regional council** includes the Chatham Islands Council and a unitary authority
 
-    - **((ii))** With the authority of an inspector, is proceeding, from that facility or a transitional facility to which it has proceeded with the authority of an inspector, to a place that is a transitional facility, that containment facility, or a new containment facility; or
+> Regional Council: this definition was amended, as from 1 November 1995, by section 36 Chatham Islands Council Act 1995 (1995 No 41) by omitting the word County.
 
-    - **((iii))** Is in a transitional facility to which it has proceeded with the authority of an inspector; or
+  **Regulations** means regulations made under this Act
 
-    - **((iv))** With the authority of an inspector, is being exported from New Zealand); or
+  **Responsible Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  - **((d))** A restricted organism that is in a containment facility to which it proceeded without the authority of an inspector, and has not later received the authority of an inspector to remain there:
+  **Restricted organism** means any organism for which a containment approval has been granted in accordance with the Hazardous Substances and New Organisms Act 1996 (including any approval deemed to have been granted under sections 254(1), 254(3), 254(8)(a), 255(1), 255(2), 256, 258(1), and 258(3))
 
-  “Uncleared goods” means imported goods for which no biosecurity clearance has been given:
+> Restricted organism: this definition was repealed, as from 29 July 1998 with application to new organisms, by section 128(1)(a) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  “Unitary authority” means a territorial authority that, by virtue of section 37N(1) of the Local Government Act 1974, has the functions, duties, and powers of a regional council in respect of a region under its control:
+> Restricted organism: a new definition was inserted, as from 29 July 1998, with application to new organisms, by section 128(2) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
 
-  “Unwanted organism” means any organism that a chief technical officer believes is capable or potentially capable of causing unwanted harm to any natural resources:
+  **Restricted place** means any place that an inspector or an authorised person has declared to be a restricted place under section 130 of this Act
 
-  “Working day” means any day except—
+> Restricted place: this definition was amended, as from 26 November 1997, by section 2(5) Biosecurity Amendment Act 1997 (1997 No 89) by substituting the word place for the word premises.
 
-  - **((a))** A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+  **Risk goods** means any organism, organic material, or other thing, or substance, that (by reason of its nature, origin, or other relevant factors) it is reasonable to suspect constitutes, harbours, or contains an organism that may—
 
-  - **((b))** A day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
+  - **(a)** Cause unwanted harm to natural and physical resources or human health in New Zealand; or
 
-- **((2))** No goods are an organic material by virtue only of being or containing cardboard, coal, paper, petroleum oil, or a substance derived from coal or petroleum oil.
+  - **(b)** Interfere with the diagnosis, management, or treatment, in New Zealand, of pests or unwanted organisms:
 
-- **((3))** For the purposes of this Act any organism may be specified, whether in a pest management strategy or for any other purpose, by reference to—
+> Risk goods: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  - **((a))** Its scientific name; or
+> Risk goods: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-  - **((b))** The name of a disease it causes; or
+  **Road** includes all bridges, culverts, and fords forming part of any road
 
-  - **((c))** Both.
+> Road: this definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
-- **((4))** Parts IV to VI of this Act shall apply to pest agents as if they are pests.
+  **Rule** means a rule included in a pest management strategy in accordance with section 69B or section 80B
+
+> Rule: this definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+  **Small-scale management programme** means a small-scale management programme declared under section 100
+
+> Small-scale management programme: this definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+  **Threatened species** includes any species within the meaning given to the terms *extinct in the wild*, *critically endangered*, *endangered*, and *vulnerable* by the International Union for Conservation of Nature and Natural Resources
+
+> Threatened species: this definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+  **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
+
+> Territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act for the savings and transitional provisions.
+
+  **Transitional facility** means
+
+  - **(a)** Any place approved as a transitional facility in accordance with section 39 for the purpose of inspection, storage, treatment, quarantine, holding, or destruction of uncleared goods; or
+
+  - **(b)** A part of a port declared to be a transitional facility in accordance with section 39:
+
+> Transitional facility: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
+
+> Transitional facility: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+  **Treatment**
+
+> Treatment: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
+
+  **Unauthorised goods** means any goods that are—
+
+  - **(a)** Uncleared goods in a place that is not a transitional facility or a biosecurity control area (other than goods that, in accordance with the authority of an inspector, are—
+
+    - **(i)** Proceeding from a transitional facility or a biosecurity control area to a transitional facility, biosecurity control area, or a containment facility; or
+
+    - **(ii)** Being exported from New Zealand); or
+
+  - **(b)** Uncleared goods that are in a transitional facility or a biosecurity control area to which those goods proceeded, other than in accordance with the authority of an inspector, from some other transitional facility, or biosecurity control area, and have not later received the authority of an inspector to remain there; or
+
+  - **(c)** Goods which have been given a biosecurity clearance by an inspector following receipt by that inspector of false, incomplete, or misleading information concerning the goods; or
+
+  - **(d)** A restricted organism in a place that is not a containment facility (other than an organism that,—
+
+    - **(i)** In accordance with the authority of an inspector, is proceeding from a transitional facility, biosecurity control area, or a containment facility to another transitional facility, biosecurity control area, or containment facility; or
+
+    - **(ii)** Is in a transitional facility or biosecurity control area to which it has proceeded in accordance with the authority of an inspector; or
+
+    - **(iii)** In accordance with the authority of an inspector, is being exported from New Zealand); or
+
+  - **(e)** A restricted organism that is in a containment facility to which it proceeded other than in accordance with the authority of an inspector, and has not later received the authority of an inspector to remain there:
+
+> Unauthorised goods: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
+
+> Unauthorised goods: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+  **Uncleared goods** means imported goods for which no biosecurity clearance has been given
+
+  **unitary authority** has the meaning given to it by section 5(1) of the Local Government Act 2002
+
+> unitary authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act for the savings and transitional provisions.
+
+  **Unwanted organism** means any organism that a chief technical officer believes is capable or potentially capable of causing unwanted harm to any natural and physical resources or human health; and
+
+  - **(a)** Includes—
+
+    - **(i)** Any new organism, if the Authority has declined approval to import that organism; and
+
+    - **(ii)** Any organism specified in Schedule 2 of the Hazardous Substances and New Organisms Act 1996; but
+
+  - **(b)** Does not include any organism approved for importation under the Hazardous Substances and New Organisms Act 1996, unless—
+
+    - **(i)** The organism is an organism which has escaped from a containment facility; or
+
+    - **(ii)** A chief technical officer, after consulting the Authority and taking into account any comments made by the Authority concerning the organism, believes that the organism is capable or potentially capable of causing unwanted harm to any natural and physical resources or human health:
+
+> Unwanted organism: this definition was repealed, as from 26 November 1997, by section 2(1) Biosecurity Amendment Act 1997 (1997 No 89).
+
+> Unwanted organism: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+> Unwanted organism: this definition was repealed, as from 29 July 1998, with application to new organisms, by section 128(1)(b) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
+
+> Unwanted organism: a new definition was inserted, as from 29 July 1998 with application to new organisms, by section 128(2) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause 2 Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220) which brought part of Schedule 4 of the Hazardous Substances and New Organisms Act 1996 into force.
+
+  **Working day** means any day except—
+
+  - **(a)** A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+
+  - **(ab)** The day observed in the region of a regional council as the anniversary day of the province of which the region forms part; and
+
+  - **(b)** A day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
+
+> Working day: paragraph (ab) of this definition was inserted, as from 26 November 1997, by section 2(6) Biosecurity Amendment Act 1997 (1997 No 89).
+
+- **(2)** No goods are an organic material by virtue only of being or containing cardboard, coal, paper, petroleum oil, or a substance derived from coal or petroleum oil.
+
+- **(3)** For the purposes of this Act any organism may be specified, whether in a pest management strategy or for any other purpose, by reference to—
+
+  - **(a)** Its scientific name; or
+
+  - **(b)** The name of a disease it causes; or
+
+  - **(c)** Both.
+
+- **(4)**
+
+## History
+
+- Subsection (4) was repealed, as from 8 July 2003, by section 3 Biosecurity Amendment Act 2003 (2003 No 38).
