@@ -2,18 +2,12 @@
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“The Cook Islands” means all the islands and territories situate within the boundary lines specified in the First Schedule to the principal Act; but does not include the Island of Niue:
+**The Cook Islands** means all the islands and territories situate within the boundary lines specified in Schedule 1 to the principal Act; but does not include the Island of Niue
 
-“Cook Islands Public Service” has the meaning assigned thereto by section seventy-six of this Act:
+**Cook Islands Public Service** has the meaning assigned thereto by section 76 of this Act
 
-“Defence” means the defence of the Cook Islands and the defence of New Zealand:
+References to a Minister are references to a Minister of the Government of the Cook Islands.
 
-“Executive Committee” means the Executive Committee of the Cook Islands established under this Part of this Act:
+## History
 
-“External affairs” includes relations with other countries, and with international organisations, and the representation of other countries in the Cook Islands:
-
-“Legislative Assembly” means the Legislative Assembly of the Cook Islands established under this Part of this Act:
-
-“Ordinance” means an Ordinance made by the Legislative Assembly under the authority of this Part of this Act:
-
-“Resident Commissioner” means the Resident Commissioner of the Cook Islands appointed under this Part of this Act.
+- This section was substituted, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1).

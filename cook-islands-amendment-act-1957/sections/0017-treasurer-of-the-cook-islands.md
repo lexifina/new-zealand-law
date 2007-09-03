@@ -1,3 +1,0 @@
-# Section 17: Treasurer of the Cook Islands
-
-There shall be appointed under the provisions of Part III of this Act a Treasurer of the Cook Islands, who shall be financial adviser to the Government of the Cook Islands, and shall have such functions, powers, and duties in relation to the collection, receipt, custody, banking, issue, expenditure, and management of the money in the Cook Islands Assembly Account and the Cook Islands Supplementary Account as may from time to time be prescribed by regulations made under this Part of this Act or, where there are no such regulations or so far as the regulations do not extend, by Ordinance.
