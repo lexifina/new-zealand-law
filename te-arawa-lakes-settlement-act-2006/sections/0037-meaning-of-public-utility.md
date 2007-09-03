@@ -1,0 +1,19 @@
+# Section 37: Meaning of public utility
+
+- **(1)** In sections 38 to 40 and 45, **public utility** means a structure or thing made, or an activity carried on, for the purposes of public utility, and includes—
+
+  - **(a)** a network utility operation as defined in section 166 of the Resource Management Act 1991; and
+
+  - **(b)** any project or works relating to electricity generation; and
+
+  - **(c)** harbourmaster functions carried out, and harbour works made, under the Local Government Act 1974; and
+
+  - **(d)** navigation aids and any activity of or on behalf of the Crown, a local authority, or a statutory body that is necessary for the purpose of assisting or improving the navigation of vessels over the Te Arawa lakebeds; and
+
+  - **(e)** public works, including reclamations, carried out by or on behalf of the Crown or a local authority; and
+
+  - **(f)** structures made, or activities or works carried on, by or on behalf of a local authority for the control of water levels and the avoidance and control of flooding; and
+
+  - **(g)** structures and activities of the Department of Conservation, the Institute of Geological and Nuclear Sciences Limited, and the National Institute of Water and Atmospheric Research Limited.
+
+- **(2)** In sections 38, 39, and 46, **public utility authority** means a person that places, installs, or performs a public utility in or on a Te Arawa lakebed.

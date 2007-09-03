@@ -1,0 +1,5 @@
+# Section 63: Environment Court must have regard to statutory acknowledgement
+
+- **(1)** From the effective date, the Environment Court must have regard to the statutory acknowledgement in determining under section 274 of the Resource Management Act 1991 whether the Trustees of the Te Arawa Lakes Trust are persons having an interest in the proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
+
+- **(2)** Subsection (1) does not limit the obligations of the Environment Court under Part 2 of the Resource Management Act 1991.
