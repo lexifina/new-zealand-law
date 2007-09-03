@@ -1,5 +1,0 @@
-# Section 24: Validation and authorisation of payments for paediatric services provided under special arrangement
-
-- **((1))** Every payment of money made by the Department of Health on or before the 1st day of July 1985 to any medical practitioner for the provision of paediatric services in accordance with the special arrangement made by the Minister of Health for fees for general medical services provided as paediatric services published in the *Gazette* of the 7th day of March 1985, at page 1100, or in accordance with the special arrangement made by the Minister of Health for such fees made on the 17th day of December 1984, is hereby validated and declared to have been lawfully made.
-
-- **((2))** The Department of Health is hereby authorised to make payments of money to any medical practitioner, in accordance with the special arrangements referred to in subsection (1) of this section, for the provision by the medical practitioner, on or before the 1st day of July 1985, of paediatric services under either of those special arrangements.
