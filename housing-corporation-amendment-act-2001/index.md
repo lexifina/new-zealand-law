@@ -26,7 +26,7 @@
 - [Section 17: Annual report](sections/0017-annual-report.md)
 - [Section 18: Protection of name of Corporation](sections/0018-protection-of-name-of-corporation.md)
 - [Section 19: Procuration fees](sections/0019-procuration-fees.md)
-- [Section 20: Corporation’s liability for taxes and rates](sections/0020-corporations-liability-for-taxes-and-rates.md)
+- [Section 20: Corporation's liability for taxes and rates](sections/0020-corporation-s-liability-for-taxes-and-rates.md)
 - [Section 21: New section 49A inserted](sections/0021-new-section-49a-inserted.md)
 
 ### Part 2: New Parts 6 and 7 of principal Act
@@ -43,5 +43,5 @@
 
 - [Schedule 1: New Schedule 1A of principal Act](schedules/0001-new-schedule-1a-of-principal-act.md)
 - [Schedule 2: Consequential amendments coming into force on 1 July 2001](schedules/0002-consequential-amendments-coming-into-force-on-1-july-2001.md)
-- [Schedule 3: Consequential amendments to Housing Restructuring Act 1992 coming into force on vesting day](schedules/0003-consequential-amendments-to-housing-restructuring-act-1992-coming-into.md)
+- [Schedule 3: Consequential amendments to Housing Restructuring and Tenancy Matters Act 1992 coming into force on vesting day](schedules/0003-consequential-amendments-to-housing-restructuring-and-tenancy-matters.md)
 - [Schedule 4: Consequential repeals](schedules/0004-consequential-repeals.md)

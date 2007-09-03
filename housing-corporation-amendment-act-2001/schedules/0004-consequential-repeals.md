@@ -1,6 +1,6 @@
 # Schedule 4: Consequential repeals
 
-*Made under s 25(1)﻿(c)*
+*Made under s 25(1)(c)*
 
 ### Housing Corporation Amendment Act 1989 (1989 No 54)
 
@@ -12,8 +12,8 @@ Sections 4 to 6, and 8 to 21.
 
 ### Public Finance Amendment Act 1992 (1992 No 142)
 
-So much of the Second Schedule as relates to section 41A of the principal Act.
+So much of Schedule 2 as relates to section 41A of the principal Act.
 
 ### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
-So much of the First Schedule as relates to the principal Act.
+So much of Schedule 1 as relates to the principal Act.
