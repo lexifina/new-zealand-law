@@ -6,10 +6,10 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act Coming into Force on Specific Dates
+### Part 1: Amendments to principal Act coming into force on specific dates
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of term evidence of age document](sections/0003-meaning-of-term-evidence-of-age-document.md)
+- [Section 3: Meaning of term *evidence of age document*](sections/0003-meaning-of-term-evidence-of-age-document.md)
 - [Section 4: Application of Act](sections/0004-application-of-act.md)
 - [Section 5: Exemption for homestays](sections/0005-exemption-for-homestays.md)
 - [Section 6: On-licences](sections/0006-on-licences.md)
@@ -76,7 +76,7 @@
 - [Section 67: Manager to be on duty at all times](sections/0067-manager-to-be-on-duty-at-all-times.md)
 - [Section 68: Reports](sections/0068-reports.md)
 - [Section 69: Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority](sections/0069-unopposed-applications-may-be-granted-by-district-licensing-agency-opp.md)
-- [Section 70: Criteria for managers’ certificates](sections/0070-criteria-for-managers-certificates.md)
+- [Section 70: Criteria for managers' certificates](sections/0070-criteria-for-managers-certificates.md)
 - [Section 71: Reports and applications for renewals](sections/0071-reports-and-applications-for-renewals.md)
 - [Section 72: Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority](sections/0072-unopposed-applications-to-be-granted-opposed-applications-to-be-forwar.md)
 - [Section 73: Criteria for renewal](sections/0073-criteria-for-renewal.md)
@@ -93,11 +93,11 @@
 - [Section 84: Exemptions in respect of restricted areas](sections/0084-exemptions-in-respect-of-restricted-areas.md)
 - [Section 85: Exemptions in respect of other parts of licensed premises](sections/0085-exemptions-in-respect-of-other-parts-of-licensed-premises.md)
 - [Section 86: Further exemptions in respect of supervised areas](sections/0086-further-exemptions-in-respect-of-supervised-areas.md)
-- [Section 87: Further exemptions in respect of licensee’s or manager’s family or lodger’s spouse](sections/0087-further-exemptions-in-respect-of-licensees-or-managers-family-or-lodge.md)
+- [Section 87: Further exemptions in respect of licensee's or manager's family or lodger's spouse](sections/0087-further-exemptions-in-respect-of-licensee-s-or-manager-s-family-or-lod.md)
 - [Section 88: Purchasing liquor for minors](sections/0088-purchasing-liquor-for-minors.md)
 - [Section 89: Employment of minors](sections/0089-employment-of-minors.md)
 - [Section 90: Purchasing of liquor by minors](sections/0090-purchasing-of-liquor-by-minors.md)
-- [Section 91: New sections 162a to 162d inserted](sections/0091-new-sections-162a-to-162d-inserted.md)
+- [Section 91: New sections 162A to 162D inserted](sections/0091-new-sections-162a-to-162d-inserted.md)
 - [Section 92: Minors in restricted areas or supervised areas](sections/0092-minors-in-restricted-areas-or-supervised-areas.md)
 - [Section 93: Permitting minors to be in restricted areas or supervised areas](sections/0093-permitting-minors-to-be-in-restricted-areas-or-supervised-areas.md)
 - [Section 94: Unauthorised sale or supply](sections/0094-unauthorised-sale-or-supply.md)
@@ -108,7 +108,7 @@
 - [Section 99: Being on licensed premises outside licensing hours](sections/0099-being-on-licensed-premises-outside-licensing-hours.md)
 - [Section 100: Allowing person on licensed premises outside licensing hours](sections/0100-allowing-person-on-licensed-premises-outside-licensing-hours.md)
 - [Section 101: Making false representations to licensees, etc](sections/0101-making-false-representations-to-licensees-etc.md)
-- [Section 102: Licensee’s offences in respect of manager](sections/0102-licensees-offences-in-respect-of-manager.md)
+- [Section 102: Licensee's offences in respect of manager](sections/0102-licensee-s-offences-in-respect-of-manager.md)
 - [Section 103: Closure of licensed premises in case of riot](sections/0103-closure-of-licensed-premises-in-case-of-riot.md)
 - [Section 104: Closure of premises in case of fighting, etc](sections/0104-closure-of-premises-in-case-of-fighting-etc.md)
 - [Section 105: Powers of entry on licensed premises](sections/0105-powers-of-entry-on-licensed-premises.md)
@@ -122,25 +122,25 @@
 - [Section 113: Surrender of licence](sections/0113-surrender-of-licence.md)
 - [Section 114: Regulations](sections/0114-regulations.md)
 - [Section 115: Present conditions of sale to continue](sections/0115-present-conditions-of-sale-to-continue.md)
-- [Section 116: Certain managers’ certificates deemed to be club managers’ certificates](sections/0116-certain-managers-certificates-deemed-to-be-club-managers-certificates.md)
+- [Section 116: Certain managers' certificates deemed to be club managers' certificates](sections/0116-certain-managers-certificates-deemed-to-be-club-managers-certificates.md)
 - [Section 117: Conditions of licences varied](sections/0117-conditions-of-licences-varied.md)
 - [Section 118: Repeals](sections/0118-repeals.md)
 - [Section 119: Amendments to other Acts](sections/0119-amendments-to-other-acts.md)
 
-### Part 2: Amendments to Principal Act Coming into Force on Dateto be Appointed by Order in Council
+### Part 2: Amendments to principal Act coming into force on date to be appointed by Order in Council
 
 - [Section 120: Manager to be on duty at all times and responsible for compliance](sections/0120-manager-to-be-on-duty-at-all-times-and-responsible-for-compliance.md)
 - [Section 121: New sections substituted](sections/0121-new-sections-substituted.md)
-- [Section 122: Criteria for general managers’ certificates](sections/0122-criteria-for-general-managers-certificates.md)
-- [Section 123: Regulations](sections/0123-regulations.md)
+- [Section 122: Criteria for general managers' certificates](sections/0122-criteria-for-general-managers-certificates.md)
+- [Section 123: Regulations](sections/0123-regulations.md) *(repealed)*
 
-### Part 3: Conditions in Certain Off-Licences
+### Part 3: Conditions in certain off-licences
 
 - [Section 124: Certain off-licences to be treated as permitting sale or supply of liquor during early hours of Sunday morning](sections/0124-certain-off-licences-to-be-treated-as-permitting-sale-or-supply-of-liq.md)
 
 ### Part 4: Amendment to Privacy Act 1993
 
-- [Section 125: Second Schedule of Privacy Act 1993 amended](sections/0125-second-schedule-of-privacy-act-1993-amended.md)
+- [Section 125: Schedule 2 of Privacy Act 1993 amended](sections/0125-schedule-2-of-privacy-act-1993-amended.md)
 
 ### Part 5: Amendment to Summary Offences Act 1981
 
@@ -148,5 +148,5 @@
 
 ### Schedules
 
-- [SCHEDULE 1: Enactments Repealed](schedules/schedule-0001-enactments-repealed.md)
-- [SCHEDULE 2: Amendments to Other Acts](schedules/schedule-0002-amendments-to-other-acts.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Amendments to other Acts](schedules/0002-amendments-to-other-acts.md)

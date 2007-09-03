@@ -1,5 +1,7 @@
 # Section 123: Regulations
 
-Section 229 of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
+*[repealed]*
 
-- **(“(aa))** Prescribing the qualification to be held by a person before the person is entitled to hold a general manager’s certificate:”.
+## History
+
+- Section 123 was repealed, as from 6 April 2004, by section 27(3) Sale of Liquor Amendment Act 2004 (2004 No 21).
