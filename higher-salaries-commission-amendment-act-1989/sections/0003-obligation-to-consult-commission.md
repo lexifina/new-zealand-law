@@ -1,7 +1,7 @@
 # Section 3: Obligation to consult Commission
 
-- **((1))** Where any local authority proposes to determine the remuneration of any person in respect of whom the Commission would have had jurisdiction if section 2 of this Act had not been enacted, the local authority shall first consult the Commission.
+*[repealed]*
 
-- **((2))** In this section, remuneration has the meaning given to it by section 2 of the principal Act.
+## History
 
-- **((3))** This section shall not apply in respect of any remuneration that is to be payable in respect of any period commencing on or after the 1st day of November 1990.
+- Section 3 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
