@@ -1,7 +1,8 @@
 # Section 5: Extraordinary vacancies
 
-- **((1))** Any member of the Commission may at any time be removed from office by the Governor-General in Council for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General in Council, or may at any time resign his office by writing addressed to the Minister.
+*[repealed]*
 
-- **((2))** If any member of the Commission dies, or resigns, or is removed from office, his office shall become vacant, and the vacancy shall be deemed to be an extraordinary vacancy.
+## History
 
-- **((3))** In the case of any extraordinary vacancy the Governor-General in Council may appoint some person to be a member of the Commission for the residue of the term for which the vacating member was appointed.
+- Part 1, comprising sections 3 to 37I, was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 2) 1977 (1977 No 109).
+- Part 1 (comprising sections 3 to 14) was repealed, as from 1 April 1990, by section 4(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).

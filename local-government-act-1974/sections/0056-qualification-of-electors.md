@@ -1,7 +1,0 @@
-# Section 56: Qualification of electors
-
-- **((1))** Every person of or over the age 18 years shall for the purposes of this Part of this Act be an elector of a region that is under the jurisdiction of a regional council, if he has a residential qualification under section 29(1)﻿(b) of the Municipal Corporations Act 1954 or under section 50 of the Counties Act 1956 in respect of a constituent district forming part of the region.
-
-- **((2))** The Clerk of each such constituent district which is a borough or town district shall ascertain whether any person whose name appears in the district electors list prepared under section 29 of the Municipal Corporations Act 1954 as possessing a rating qualification also possesses a residential qualification under subsection (1)﻿(b) of that section, and, if so, shall place against the name of that person in the list a mark indicating that that person also possesses such a residential qualification.
-
-- **((3))** The Clerk of each such constituent district which is a county shall ascertain whether any person whose name appears in any roll of electors prepared under section 52 of the Counties Act 1956 as possessing a rate-payer's qualification under section 48 of that Act also possesses a residential qualification under section 50 of that Act, and, if so, shall place against the name of that person in the roll a mark indicating that that person also possesses a residential qualification in respect of an address in the riding to which the roll relates.

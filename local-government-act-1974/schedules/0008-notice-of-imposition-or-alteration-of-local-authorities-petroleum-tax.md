@@ -1,0 +1,19 @@
+# Schedule 8: Notice of imposition or alteration of local authorities petroleum tax
+
+*Made under Sections 185, 187*
+
+In accordance with a decision made under section 185 (*or* section 187) of the Local Government Act 1974, a local authorities petroleum tax will be levied on the following scale with effect on and after [*State effective date*] and within the tax area consisting of [*State name of component districts within the tax area*].
+
+| Scale | Motor Spirits Per Litre | Diesel Fuel Per Litre |
+| --- | --- | --- |
+| A | 0.66 cent | 0.33 cent |
+| B | 0.44 cent | 0.22 cent |
+| C | 0.22 cent | 0.11 cent |
+
+Dated this ______ day of ______ 19 ______ .
+
+Principal Administrative Officer of [*Name of taxing authority*], distribution authority of tax area.
+
+## History
+
+- Schedule 8 was inserted, as from 1 April 1978, by section 7(1)(b) Local Government Amendment Act (No 3) 1977 (1977 No 122).

@@ -1,7 +1,9 @@
 # Section 4: Term of office of members
 
-- **((1))** Except as otherwise provided in this Act, every member of the Commission shall be appointed for such term, not exceeding 5 years, as is specified in his appointment, but may from time to time be reappointed:
+*[repealed]*
 
-  Provided that every member of the Commission established under the Local Government Commission Act 1967 who was appointed under that Act for a term expiring after the commencement of this Act shall be a member of the Commission established under this Act, and, unless he sooner vacates office pursuant to section 5 of this Act, shall hold office until the expiration of his term of appointment under the Local Government Commission Act 1967, but shall be eligible for reappointment under this Act.
+## History
 
-- **((2))** Before entering upon the exercise of the duties of his office, each member of the Commission appointed after the passing of this Act shall take and subscribe an oath before a Judge of the Supreme Court that he will faithfully and impartially perform the duties of his office.
+- Part 1, comprising sections 3 to 37I, was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 2) 1977 (1977 No 109).
+- Section 4 was substituted, as from 30 March 1985, by section 4 Local Government Amendment Act 1985 (1985 No 60).
+- Part 1 (comprising sections 3 to 14) was repealed, as from 1 April 1990, by section 4(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).

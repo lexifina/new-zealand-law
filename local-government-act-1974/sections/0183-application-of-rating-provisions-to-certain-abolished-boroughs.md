@@ -1,3 +1,0 @@
-# Section 183: Application of rating provisions to certain abolished boroughs
-
-Where a final scheme makes provision for the abolition of any borough and its inclusion in a district that in the opinion of the Commission is predominantly rural in nature, and under the scheme the former borough is to become a community that is under the jurisdiction of a community council, provision may be made in the scheme that section 151(4) and sections 152 to 157 of this Act shall apply with respect to that community as if it were under the jurisdiction of a district community council, and as if every reference therein to a ward or riding comprising a community included a reference to a ward or riding of which a community forms part.

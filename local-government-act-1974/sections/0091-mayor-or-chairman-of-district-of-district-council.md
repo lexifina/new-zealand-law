@@ -1,0 +1,9 @@
+# Section 91: Mayor or Chairman of district of district council
+
+*[repealed]*
+
+## History
+
+- Part 2 was substituted, and Parts 3 to 17 were inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Subsection (1) was substituted, as from 14 January 1983, by section 4 Local Government Amendment Act (No 2) 1982 (1982 No 166), by new subsections (1), (1A), (1B), and (1C).
+- Part 4, comprising sections 90 to 101, was repealed, as from 1 November 1989, by section 12(2) Local Government Amendment Act (No 2) 1989 (1989 No 29).

@@ -1,5 +1,9 @@
 # Section 6: Deputies of members
 
-- **((1))** If the Governor-General is satisfied that any member of the Commission is incapacitated or prevented by illness, absence, or other sufficient cause from performing the duties of his office, the Governor-General may, by Order in Council, appoint a person qualified for appointment to be a deputy to act for that member while he is so incapacitated or prevented as aforesaid, and any such deputy shall, while he acts as such, be deemed to be a member of the Commission and, if he is the deputy of the Chairman and notwithstanding that there is a Deputy Chairman of the Commission under section 7 of this Act, to be the Chairman of the Commission.
+*[repealed]*
 
-- **((2))** No such appointment of a deputy and no acts done by a deputy as such shall in any proceedings be questioned on the ground that the occasion for his appointment had not arisen or had ceased.
+## History
+
+- Part 1, comprising sections 3 to 37I, was substituted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 2) 1977 (1977 No 109).
+- Section 6 was substituted, as from 30 March 1985, by section 5 Local Government Amendment Act 1985 (1985 No 60).
+- Part 1 (comprising sections 3 to 14) was repealed, as from 1 April 1990, by section 4(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).

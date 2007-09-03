@@ -1,3 +1,0 @@
-# Section 53: Initial membership to be provided in scheme
-
-Subject to section 46(1) of this Act, every Order in Council giving effect to a final scheme constituting a region that is to be under the jurisdiction of a regional council, or altering the boundaries of such a region, or transferring a region or part of a region from the jurisdiction of a united council to the jurisdiction of a regional council, shall make provision for the number of members of the regional council to be elected by the electors of each of the constituent districts or combined districts or ridings, wards, or other electoral subdivisions within the region.

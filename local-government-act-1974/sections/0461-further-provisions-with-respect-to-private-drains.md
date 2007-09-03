@@ -1,0 +1,30 @@
+# Section 461: Further provisions with respect to private drains
+
+- **(1)** Where any private drain constructed with the consent of the owners of all the lands affected or constructed by the council pursuant to section 460 of this Act passes through or serves separately owned premises, there shall be attached to each and all of the lands served by that private drain the following rights, namely:
+
+  - **(a)** A right to the free and uninterrupted use of that private drain; and
+
+  - **(b)** A right for the occupiers or any of them to enter upon all lands served by that drain, or through which it passes, for the purpose of relaying or effecting necessary repairs to the drain; and
+
+  - **(c)** A right to contribution from the owners or occupiers of other lands so served by that drain towards the cost of executing, providing, and doing all or any of the things required in respect of the drain by this Part of this Act or any bylaw; and
+
+  - **(d)** A right to contribution from the owners or occupiers of those other lands towards the cost of all necessary relaying of or repairs to the drain; and
+
+  - **(e)** A right to the recovery from the owners or occupiers of other lands through which that drain passes but which are not served by the drain of the cost of any repairs to the drain necessitated by any wilful or negligent act of those owners or occupiers,—
+
+  and those rights, upon a certificate being furnished by the principal administrative officer that any of the lands is actually served by that drain, together with such plans (if any) as the District Land Registrar requires, shall be registered by the District Land Registrar against the titles to all the other lands so served by the drain, and also, in the case of the right to free and uninterrupted use of the drain and the right to enter upon land to effect necessary relaying or repairs, or to recover under paragraph (e) of this subsection the cost of any repairs to the drain, against the titles to the lands through which the drain passes.
+
+- **(2)** The District Land Registrar, on the receipt by him of a certificate signed by the principal administrative officer that any of the said lands is actually served by that private drain, shall enter on the register and upon the outstanding duplicate certificate of title for that land, which certificate of title shall be produced to him for that purpose,—
+
+  - **(a)** Particulars of the certificate given by the principal administrative officer; and
+
+  - **(b)** A memorandum that there are attached to the land the rights specified in subsection (1) of this section.
+
+- **(3)** If any question arises as to the liability of any owner or occupier under any provision of subsection (1) of this section, a District Court shall have jurisdiction to hear and determine the question, and the decision of the Court shall be final.
+
+## History
+
+- Part 26 (comprising sections 440 to 469) was inserted, as from 12 December 1979, by section 2 Local Government Amendment Act 1979 (1979 No 59).
+- Subsection (1) was amended, as from 1 April 1980, by section 39 Local Government Amendment Act 1980 (1980 No 82) by substituting the expression paragraph (e) for the expression paragraph (c).
+- The words principal administrative officer were substituted for the words principal officer, as from 19 January 1981, pursuant to section 2(2) Local Government Amendment Act 1980 (1980 No 82).
+- The words District Court were substituted for the words Magistrate's Court, as from 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125).

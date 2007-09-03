@@ -1,0 +1,34 @@
+# Section 319: General powers of councils in respect of roads
+
+The council shall have power in respect of roads to do the following things:
+
+- **(a)** To construct, upgrade, and repair all roads with such materials and in such manner as the council thinks fit:
+
+- **(b)**
+
+- **(c)** To lay out new roads:
+
+- **(d)** To divert or alter the course of any road:
+
+- **(e)** To increase or diminish the width of any road subject to and in accordance with the provisions of the district plan, if any, and to this Act and any other Act:
+
+- **(f)** To determine what part of a road shall be a carriageway, and what part a footpath or cycle track only:
+
+- **(g)** To alter the level of any road or any part of any road:
+
+- **(h)** To stop or close any road or part thereof in the manner and upon the conditions set out in section 342 and Schedule 10 to this Act:
+
+- **(i)** To make and use a temporary road upon any unoccupied land while any road adjacent thereto is being constructed or repaired:
+
+- **(j)** To name and to alter the name of any road and to place on any building or erection on or abutting on any road a plate bearing the name of the road:
+
+- **(k)** To sell the surplus spoil of roads:
+
+- **(l)** For the purpose of providing access from one road to another, or from one part of a road to another part of the same road, to construct on any road, or on land adjacent to any road, elevators, moving platforms, machinery, and overhead bridges for passengers or other traffic, and such subways, tunnels, shafts, and approaches as are required in connection therewith.
+
+## History
+
+- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
+- Paragraph (a) was amended, as from 30 March 1985, by section 39(1) Local Government Amendment Act 1985 (1985 No 60) by inserting the word upgrade.
+- Paragraph (b) was repealed, as from 29 April 1985, by section 39(1) Local Government Amendment Act 1985 (1985 No 60).
+- Paragraph (e) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words district plan for the words district scheme.
