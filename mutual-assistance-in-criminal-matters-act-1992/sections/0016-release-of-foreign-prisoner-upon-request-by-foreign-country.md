@@ -2,8 +2,8 @@
 
 Where—
 
-- **((a))** A foreign prisoner is being held in custody in accordance with a direction of the Minister under section 15 of this Act; and
+- **(a)** A foreign prisoner is being held in custody in accordance with a direction of the Minister under section 15 of this Act; and
 
-- **((b))** The foreign country from which the person has been brought requests the release of the person from custody,—
+- **(b)** The foreign country from which the person has been brought requests the release of the person from custody,—
 
 the Minister shall direct that the person be released from custody.
