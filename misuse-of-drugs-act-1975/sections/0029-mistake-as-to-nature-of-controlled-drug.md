@@ -1,3 +1,0 @@
-# Section 29: Mistake as to nature of controlled drug
-
-Where, in any proceedings for an offence against any of the provisions of section 6 or section 7 of this Act, it is necessary, if the defendant is to be convicted of the offence charged, for the prosecution to prove that some substance, preparation, mixture, or article involved in the alleged offence was the controlled drug which the prosecution alleges it to have been, and it is proved that the substance, preparation, mixture, or article was that controlled drug, the defendant shall not be acquitted of the offence charged by reason only of the fact that he did not know or may not have known that the substance, preparation, mixture, or article in question was the particular controlled drug alleged.
