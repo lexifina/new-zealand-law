@@ -7,4 +7,4 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Meaning of director](sections/0003-meaning-of-director.md)
-- [Section 4: Seventh Schedule amended](sections/0004-seventh-schedule-amended.md)
+- [Section 4: Schedule 7 amended](sections/0004-schedule-7-amended.md)
