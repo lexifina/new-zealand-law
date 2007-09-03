@@ -1,13 +1,11 @@
-# Section 2: Fees to be prescribed by regulations.
+# Section 2: Fees to be prescribed by regulations
 
-- **((1))** Section thirty-three of the principal Act is hereby amended by repealing subsection three, and substituting the following subsection:
+- **(1)** *This subsection substituted a new subsection (3) of s 33 of the principal Act.*
 
-  - **(“(3))** There shall be paid to the Registrar such fees as may be prescribed by regulations in respect of such matters as may be so prescribed.”
+- **(2)**
 
-- **((2))** The principal Act is hereby consequentially amended as follows:
+  - **(a)** *This paragraph repealed Schedule 2 to the principal Act.*
 
-  - **((a))** By repealing the Second Schedule (as substituted by section five of the Incorporated Societies Amendment Act 1922):
+  - **(b)** *This paragraph amended s 7(b) of the principal Act.*
 
-  - **((b))** By omitting from paragraph (*b*) of section seven the words fee prescribed in the Second Schedule hereto, and substituting the words prescribed fee.
-
-- **((3))** Section five of the Incorporated Societies Amendment Act 1922 and the Schedule to that Act are hereby consequentially repealed.
+- **(3)** Section 5 of the Incorporated Societies Amendment Act 1922 and the Schedule to that Act are hereby consequentially repealed.
