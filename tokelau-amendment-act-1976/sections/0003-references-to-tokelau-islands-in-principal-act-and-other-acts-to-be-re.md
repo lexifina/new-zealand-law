@@ -1,45 +1,39 @@
 # Section 3: References to Tokelau Islands in principal Act and other Acts to be read as references to Tokelau
 
-- **((1))** The principal Act is hereby further amended by omitting from—
+- **(1)**
 
-  - **((a))** The Title; and
+- **(2)** The Act heretofore known as the Tokelau Islands Amendment Act 1967 is hereby amended by—
 
-  - **((b))** Section 2(1) and the definitions of the terms Administrator and Tokelauan in section 2(3) (as added by the Act heretofore known as the Tokelau Islands Amendment Act 1971); and
+  - **(a)** Omitting the word Islands from—
 
-  - **((c))** Sections 3, 4, 4a (as inserted by section 3 of the Act heretofore known as the Tokelau Islands Amendment Act 1969), 5, 5a (as inserted by section 4 of the last-mentioned Act), 6, 7, 7a (as inserted by section 15 of the Act heretofore known as the Tokelau Islands Amendment Act 1970), and section 8—
+    - **(a)** Omitting the word Islands from—
 
-  the words the Tokelau Islands wherever they occur, and substituting in each case the word Tokelau.
+      - **(i)**
 
-- **((2))** The Act heretofore known as the Tokelau Islands Amendment Act 1967 is hereby amended by—
+      - **(ii)**
 
-  - **((a))** Omitting the word Islands from—
+      - **(iii)** The definition of the term *public purposes* in section 18(1), and section 24(4).
 
-    - **((i))** The heading to Part I; and
+- **(3)**
 
-    - **((ii))** The definitions of the terms employee and Tokelau Islands Public Service in section 3 (except in paragraph (b) of that last-mentioned definition); and
+- **(4)** The said Tokelau Islands Amendment Act 1967 is hereby further amended by omitting the words the Tokelau Islands from—
 
-    - **((iii))** Sections 4, 5, 6, 7, 8 (except where it last occurs in subsection (3)), 9, 10, 12, 13, subsections (2), (3), and (4) of section 14, the definition of the term public purposes in section 18(1), and 24(4).
+  - **(a)**
 
-- **((3))** Section 14(1) of the last-mentioned Act is hereby amended—
-
-  - **((a))** By omitting the words the Tokelau Islands Public Service wherever they occur, and substituting in each case the words the Tokelau Public Service:
-
-  - **((b))** By omitting from the proviso the words service in the Tokelau Islands, and substituting the words service in Tokelau:
-
-  - **((c))** By omitting from the proviso the words residence in the Tokelau Islands, and substituting the words residence in Tokelau.
-
-- **((4))** The said Tokelau Islands Amendment Act 1967 is hereby further amended by omitting the words the Tokelau Islands from—
-
-  - **((a))** Paragraph (b) of the definition of the term Tokelau Islands Public Service in section 3; and
-
-  - **((b))** Sections 8(3), 14(5)﻿(a), 18 (except in the definition of the term public purposes in subsection (1)), 19, 20, 21, 22, 24 (except in subsection (4)), 25, and 26(1),—
+  - **(b)** Sections 18 (except in the definition of the term *public purposes* in subsection (1)), 19, 20, 21, 22, 24 (except in subsection (4)), 25 and 26(1),—
 
   and substituting in each case the word Tokelau.
 
-- **((5))** The Act heretofore known as the Tokelau Islands Amendment Act 1970 is hereby amended by omitting the words the Tokelau Islands from sections 4, 5, 6, 7, 8, 9 (except where they first occur in subsection (5)), 10(4), and 12(1), and substituting in each case the word Tokelau.
+- **(5)** The Act heretofore known as the Tokelau Islands Amendment Act 1970 is hereby amended by omitting the words the Tokelau Islands from sections 4, 5, 6, 7, 8, 9 (except where they first occur in subsection (5)), 10(4), and 12(1), and substituting in each case the word Tokelau.
 
-- **((6))** Section 9(5) of the said Tokelau Islands Amendment Act 1970 is hereby further amended by omitting the word Islands where it first occurs.
+- **(6)** Section 9(5) of the said Tokelau Islands Amendment Act 1970 is hereby further amended by omitting the word Islands where it first occurs.
 
-- **((7))** Section 2(3) of the Act heretofore known as the Tokelau Islands Amendment Act 1974 is hereby amended by omitting the words the Tokelau Islands in both places where they occur, and substituting in each case the word Tokelau.
+- **(7)** Section 2(3) of the Act heretofore known as the Tokelau Islands Amendment Act 1974 is hereby amended by omitting the words the Tokelau Islands in both places where they occur, and substituting in each case the word Tokelau.
 
-- **((8))** Every reference to the Tokelau Islands in every enactment not referred to in the foregoing provisions of this section in force at the passing of this Act or in any rule, regulation, order, or other document of any kind whatsoever in force at the passing of this Act shall after the passing of this Act be read as a reference to Tokelau.
+- **(8)** Every reference to the Tokelau Islands in every enactment not referred to in the foregoing provisions of this section in force at the passing of this Act or in any rule, regulation, order, or other document of any kind whatsoever in force at the passing of this Act shall after the passing of this Act be read as a reference to Tokelau.
+
+## History
+
+- Subsection (2)(i) and (ii) were repealed, and (2)(iii) was substituted, as from 1 July 2001, by section 3(2) Tokelau Amendment Act 1999 (1999 No 49). *See* section 3(4) and (5) of that Act as to the savings provisions. *See* the Tokelau (Employer for Tokelau Public Service) Order 2001 (SR 2001/98), which had the effect of bringing sections 3 to 5 of the Amendment Act into force.
+- Subsections (3) and (4)(a) were repealed, as from 1 July 2001, by section 3(1)(c) Tokelau Amendment Act 1999 (1999 No 49). *See* section 3(4) and (5) of that Act as to the savings provisions. *See* the Tokelau (Employer for Tokelau Public Service) Order 2001 (SR 2001/98), which had the effect of bringing sections 3 to 5 of the Amendment Act into force.
+- Subsection (4)(b) was amended, as from 1 July 2001, by section 3(3) Tokelau Amendment Act 1999 (1999 No 49) by omitting the expression 8(3), 14(5)(a),. *See* section 3(4) and (5) of that Act as to the savings provisions. *See* the Tokelau (Employer for Tokelau Public Service) Order 2001 (SR 2001/98), which had the effect of bringing sections 3 to 5 of the Amendment Act into force.
