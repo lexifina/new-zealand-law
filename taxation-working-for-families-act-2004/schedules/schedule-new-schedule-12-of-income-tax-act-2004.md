@@ -1,4 +1,8 @@
-# Schedule 12: Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount
+# Schedule: New Schedule 12 of Income Tax Act 2004
+
+*Made under s 20*
+
+### 12: Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount
 
 *Made under s KD 5(6)*
 
