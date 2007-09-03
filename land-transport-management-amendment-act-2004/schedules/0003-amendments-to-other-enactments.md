@@ -2,7 +2,7 @@
 
 *Made under s 19*
 
-### Part 1: Amendments to Acts
+### 1: Amendments to Acts
 
 ### Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
 
@@ -14,9 +14,9 @@ Omit from section 294(b) the word Safety.
 
 ### Electoral Act 1993 (1993 No 87)
 
-Omit from section 263B(3)﻿(c) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
+Omit from section 263B(3)(c) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
 
-Omit from section 263B(4)﻿(c) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
+Omit from section 263B(4)(c) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
@@ -30,16 +30,15 @@ Omit from section 97(f) the word Safety and substitute the word Transport.
 
 ### Health Act 1956 (1956 No 65)
 
-Omit from section 22C(2)﻿(i) the words the Land Transport Safety Authority of and substitute the words Land Transport.
+Omit from section 22C(2)(i) the words the Land Transport Safety Authority of and substitute the words Land Transport.
 
 ### Health and Safety in Employment Act 1992 (1992 No 96)
 
-Omit from section 54(3) the words the Land Transport Safety Authority and substitute the words Land.
-Transport New Zealand.
+Omit from section 54(3) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
 
 ### Immigration Act 1987 (1987 No 74)
 
-Omit from the First Schedule the words Land Transport Safety Authority and substitute the words Land Transport New Zealand.
+Omit from Schedule 1 the words Land Transport Safety Authority and substitute the words Land Transport New Zealand.
 
 ### Local Government Act 1974 (1974 No 66)
 
@@ -47,11 +46,11 @@ Omit from section 331(2) the word Safety.
 
 ### Motor Vehicle Sales Act 2003 (2003 No 12)
 
-Omit from the definition of *motor cycle* in section 6(1) the word Safety.
+Omit from the definition of motor cycle in section 6(1) the word Safety.
 
 ### Oaths and Declarations Act 1957 (1957 No 88)
 
-Omit from section 9(1)﻿(i) the words the Land Safety Authority of and substitute the words Land Transport.
+Omit from section 9(1)(i) the words the Land Safety Authority of and substitute the words Land Transport.
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
@@ -67,31 +66,33 @@ Land Transport New Zealand
 
 ### Privacy Act 1993 (1993 No 28)
 
-Repeal paragraph (gb) of the definition of *specified agency* in section 97 and substitute:
+Repeal paragraph (gb) of the definition of specified agency in section 97 and substitute:
 
-- **(“(gb))** Land Transport New Zealand:”.
+- **(gb)** Land Transport New Zealand:
+
+.
 
 Omit from column 3 of Schedule 5 the words Safety Authority of wherever they appear.
 
-Omit from column 3 of Schedule 5, under the heading *Police Records* opposite the item relating to offender identity, the words or the Land Transport Safety Authority of New Zealand in both places where they appear.
+Omit from column 3 of Schedule 5, under the heading Police Records opposite the item relating to offender identity, the words or the Land Transport Safety Authority of New Zealand in both places where they appear.
 
-Omit the words *Safety Authority* from the heading before the item relating to the driver licence register in Schedule 5, and substitute the words *New Zealand*.
+Omit the words Safety Authority from the heading before the item relating to the driver licence register in Schedule 5, and substitute the words New Zealand.
 
 ### Public Finance Act 1989 (1989 No 44)
 
-Omit from the Fourth, Fifth, and Sixth Schedules the following items:
+Omit from Schedules 4, 5, and 6 the following items:
 
 Land Transport Safety Authority of New Zealand
 
 Transfund New Zealand
 
-Insert in the Fourth, Fifth, and Sixth Schedules, in its appropriate alphabetical order, the following item:
+Insert in Schedules 4, 5, and 6, in its appropriate alphabetical order, the following item:
 
 Land Transport New Zealand
 
 ### Road User Charges Act 1977 (1977 No 124)
 
-Omit from section 23B(2)﻿(a) the words the Land Transport Safety Authority of and substitute the words Land Transport.
+Omit from section 23B(2)(a) the words the Land Transport Safety Authority of and substitute the words Land Transport.
 
 ### Sentencing Act 2002 (2002 No 9)
 
@@ -101,27 +102,29 @@ Omit from section 126(f) the word Safety.
 
 Repeal the definitions of *Director of Land Transport Safety* and *Land Transport Safety Authority* in section 2(1) and substitute in their appropriate alphabetical order:
 
-“**Director of Land Transport** means the person appointed under section 186 of the Land Transport Act 1998
+**Director of Land Transport** means the person appointed under section 186 of the Land Transport Act 1998
 
-“**Land Transport Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Land Transport Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003.
 
 Omit from section 48(5) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
 
 Omit from section 50(4) the words the Land Transport Safety Authority and substitute the words Land Transport New Zealand.
 
-Omit from section 53(2)﻿(a) the word Safety.
+Omit from section 53(2)(a) the word Safety.
 
 ### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 Repeal the definition of *Land Transport Authority* in section 2 and substitute in its appropriate alphabetical order:
 
-“**Land Transport Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Land Transport Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
 
-Omit from section 8(2)﻿(f) the words the Land Transport Authority and substitute the words Land Transport New Zealand.
+.
 
-Omit from section 9(1)﻿(b) the words The Land Transport Authority and substitute the words Land Transport New Zealand.
+Omit from section 8(2)(f) the words the Land Transport Authority and substitute the words Land Transport New Zealand.
 
-Omit from section 9(1)﻿(c) the word Safety and substitute the word Transport.
+Omit from section 9(1)(b) the words The Land Transport Authority and substitute the words Land Transport New Zealand.
+
+Omit from section 9(1)(c) the word Safety and substitute the word Transport.
 
 Omit from section 10 the words the Land Transport Authority and substitute the words Land Transport New Zealand.
 
@@ -133,7 +136,9 @@ Omit from section 14(3) the words the Land Transport Authority and substitute th
 
 Repeal the definition of *Authority* in section 2(1) and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
+
+.
 
 Omit from the definition of *Director* in section 2(1) the word Safety.
 
@@ -141,7 +146,9 @@ Omit from the definition of *Director* in section 2(1) the word Safety.
 
 Repeal the definition of *Authority* in section 2(1) and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
+
+.
 
 Omit from the definition of *Director* in section 2(1) the word Safety.
 
@@ -149,11 +156,13 @@ Omit from the definition of *Director* in section 2(1) the word Safety.
 
 Repeal the definition of *Authority* in section 2(1) and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
+
+.
 
 Omit from the definition of *Director* in section 2(1) the word Safety.
 
-### Part 2: Amendments to regulations
+### 2: Amendments to regulations
 
 ### Explosives Regulations 1959 (SR 1959/126)
 
@@ -163,7 +172,9 @@ Omit from regulation 56(3) the words the Land Transport Safety Authority of and 
 
 Revoke the definition of *Authority* in regulation 1(4) and substitute:
 
-“**Authority** means the Land Transport Authority of New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means the Land Transport Authority of New Zealand established by section 66 of the Land Transport Management Act 2003
+
+.
 
 Omit from the definition of *Director* in regulation 1(4) the word Safety.
 
@@ -175,19 +186,23 @@ Omit from regulation 51(1) the word Safety.
 
 Revoke the definition of *Authority* in regulation 2(1) and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
+
+.
 
 Omit from the definition of *Director* in regulation 2(1) the word Safety.
 
 ### Injury Prevention, Rehabilitation, and Compensation (Refund of Fuel Levy) Regulations 2003 (SR 2003/213)
 
-Omit from the definition of *Corporation’s agent* in regulation 3 the words the Land Transport Safety Authority of and substitute the words Land Transport.
+Omit from the definition of *Corporation's agent* in regulation 3 the words the Land Transport Safety Authority of and substitute the words Land Transport.
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
 Revoke the definition of *Authority* in rule 2(1) and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
+
+.
 
 Omit from the definition of *Director* in rule 2(1) the word Safety.
 
@@ -203,7 +218,7 @@ Omit from clause 10 of Part 2 of Schedule 3 the word Safety.
 
 ### Land Transport (Ordering a Vehicle off the Road) Notice 1999 (SR 1999/33)
 
-Omit from the definitions of *authorised vehicle inspection agent* and *vehicle inspector* in clause 2 the word Safety.
+Omit from the definitions of *authorised vehicle inspection agent* and vehicle inspector in clause 2 the word Safety.
 
 Omit from clause 8 of the Notice for Defective Vehicle in Schedule 1 the word Safety.
 
@@ -215,9 +230,11 @@ Omit from clause 5 of the Notice to Driver or Owner of Vehicle in Schedule 3 the
 
 Revoke the definition of *Authority* in regulation 2(1) and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
 
-Omit from the definition of *Director* in regulation 2(1) the word Safety.
+.
+
+Omit from the definition of Director in regulation 2(1) the word Safety.
 
 ### Road User Charges Regulations 1978 (SR 1978/30)
 
@@ -227,7 +244,7 @@ Omit from the definition of *Director* in regulation 2 the word Safety.
 
 Revoke the definition of *Authority* in regulation 2 and substitute:
 
-“**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003”.
+**Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
 
 Omit from the definitions of *Director* and *traffic officer* in regulation 2 the word Safety.
 
