@@ -1,3 +1,0 @@
-# Section 18: Provisions as to certain applications for adoption.
-
-Notwithstanding anything in paragraph (*a*) *of* section four hundred and sixty-one of the principal Act, but subject in each case to the provisions of paragraphs (*b*), (*c*), and *(d) of* that section, the Native Land Court may make an order of adoption on any application for adoption which has been filed with the Registrar at Niue at any time before the passing of this Act but not disposed of at the passing of this Act, or which is filed with the said Registrar before the expiration of six months after the passing of this Act, if the Court is satisfied that at the time when the application was filed the child to be adopted was under the age of fifteen years.
