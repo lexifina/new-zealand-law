@@ -1,3 +1,3 @@
-# Section 23: Further provision as to application of sinking fund.
+# Section 23: Further provision as to application of sinking fund
 
 On the tenth day of January in every subsequent year, a sum equal to one per centum on the total amount for which debentures have then been issued, with the addition of a sum equal to the interest on all debentures already paid off, shall be applied in taking up so many debentures, to be determined by lot as aforesaid, as such two sums with any balance from the preceding year and interest thereon added together will cover, and the balance (if any) shall be deposited at interest in some bank, and added together with the interest thereon to the amount to be set apart for the same purpose in the next succeeding year.

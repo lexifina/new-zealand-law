@@ -1,3 +1,3 @@
-# Section 28: Application of money.
+# Section 28: Application of money
 
 The money so received shall be applied, first, in payment of the expenses incurred in the execution of the powers hereby vested in the Receiver; secondly, in or towards payment rateably amongst the several debenture-holders of arrears of interest and future interest from time to time accruing; thirdly, in discharge of any sums due and accruing in respect of the sinking fund; and if there be any surplus, the same may be expended in improving any portion of the property held in security; and the balance, if any, shall be temporarily deposited at interest at some bank in New Zealand, so as to be available when required for any of the purposes aforesaid.

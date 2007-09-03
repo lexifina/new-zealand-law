@@ -1,3 +1,7 @@
-# Section 5: Governor may cause railway to be constructed north of Custom House Street.
+# Section 5: Governor may cause railway to be constructed north of Custom House Street
 
-It shall be lawful for the Governor to cause a railway to be constructed over the piece of land situate on the north side of Custom House Street marked Railway and coloured blue on the said plan, and to use the said piece of land for all purposes for which the same may be required in connection with the said railway, and the said piece of land is hereby vested in Her Majesty.
+*[repealed]*
+
+## History
+
+- Sections 4 and 5 were repealed, as from 13 September 1882, by section 2 Auckland Railway-station Act 1882 (1882 No 4(L)).
