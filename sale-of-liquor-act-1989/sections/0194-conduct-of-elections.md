@@ -1,15 +1,15 @@
 # Section 194: Conduct of elections
 
-- **((1))** Subject to the provisions of this Part of this Act and of any regulations made under this Act, every election of members of a licensing trust shall be governed by the Local Elections and Polls Act 1976.
+- **(1)** Subject to this Part and any regulations made under this Act, every election of the members of a licensing trust must be conducted under the Local Electoral Act 2001.
 
-- **((2))** If a trust district is situated wholly within the district of any local authority, the roll of electors for that local authority’s district shall be the roll of electors for elections of members of the licensing trust.
+- **(2)** If a trust district is situated wholly within the district of any territorial authority, the electoral roll in respect of residential electors for that territorial authority is the roll of electors for elections of members of the licensing trust.
 
-- **((3))** In any other case, the rolls of electors for the districts that are situated wholly or partly within the trust district, or within any ward of a divided trust district, shall be the rolls of electors for elections of members of the licensing trust.
+- **(3)** In any other case, the electoral rolls in respect of the residential electors for the districts of the territorial authorities that are situated wholly or partly within the trust district, or within any ward of a divided trust district, are the rolls of electors for elections of members of the licensing trust.
 
-- **((4))** It shall be the duty of the principal administrative officer of the local authority of the district within which the trust district is situated, or the principal administrative officer of the local authority of every district situated wholly or partly within the trust district, to indicate on the roll of electors for the district of that local authority, by appropriate words, abbreviations, or marks, the names of the persons entitled to vote at elections of members of the licensing trust; and, if the trust district is divided into wards, the ward in respect of which every person is entitled to vote shall also be shown.
+- **(4)** It is the duty of the electoral officer of each territorial authority within which the trust district is situated, or the electoral officer of the territorial authority situated wholly or partially within the trust district, to indicate on the electoral roll in respect of the residential electors of that territorial authority by appropriate words, abbreviations, or marks, the names of the persons entitled to vote at elections of members of the licensing trust.
+  If the trust is divided into wards the electoral rolls must also show the ward in respect of which every person is entitled to vote.
 
-- **((5))** The election shall be conducted within the district of the local authority, or of each local authority, by the Returning Officer for the local authority on behalf of the Returning Officer for the licensing trust.
+## History
 
-- **((6))** After determining the total number of votes recorded in the district for each candidate, the Returning Officer for the local authority shall send the particulars to the Returning Officer for the licensing trust, who shall make up the total number of votes received by each candidate and declare the result of the election.
-
-- **((7))** For the purposes of this section, the term local authority does not include a regional council or a united council.
+- Subsections (2), (3), and (4) were substituted, as from 1 July 1991, by section 2 Sale of Liquor Amendment Act 1991 (1991 No 52).
+- Section 194 was substituted, as from 2 July 2001, by section 151 Local Electoral Act 2001 (2001 No 35). *See* sections 153 to 157 of that Act as to the transitional provisions. *See* clause 2 Local Electoral Act Commencement Order 2001 (SR 2001/144).

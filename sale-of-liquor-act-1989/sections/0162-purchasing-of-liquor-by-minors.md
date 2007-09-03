@@ -1,29 +1,18 @@
 # Section 162: Purchasing of liquor by minors
 
-- **((1))** Every person commits an offence and is liable to a fine not exceeding $1,000 who, being under the age of 20 years, purchases any liquor on or from any licensed premises.
+- **(1)** Every person commits an offence and is liable to a fine not exceeding $2,000 who, being under the age of 18 years, purchases any liquor on or from any licensed premises.
 
-- **((2))** Subsection (1) of this section does not apply to any person who—
+- **(2)**
 
-  - **((a))** Is of or over the age of 18 years; and
+- **(3)**
 
-  - **((b))** Is accompanied by his or her spouse (being a person of or over the age of 20 years) or his or her parent or guardian.
+- **(4)**
 
-- **((3))** Subsection (1) of this section does not apply to the purchase of liquor by any person in any part of the premises other than a restricted area if—
+- **(5)** Subsection (1) does not apply to a person who purchases liquor on or from licensed premises at the request of a member of the police acting in the course of his or her duties.
 
-  - **((a))** That person—
+## History
 
-    - **((i))** Is of or over the age of 18 years; and
-
-    - **((ii))** Is accompanied by his or her spouse (being a person of or over the age of 20 years) or his or her parent or guardian; or
-
-  - **((b))** The liquor is purchased for consumption by that person on the premises (otherwise than in a restricted area) as part of a meal and that person—
-
-    - **((i))** Is of or over the age of 18 years; or
-
-    - **((ii))** Is accompanied by his or her spouse (being a person of or over the age of 20 years) or his or her parent or guardian.
-
-- **((4))** Subsection (1) of this section does not apply to the purchase of liquor by any person who—
-
-  - **((a))** Is the spouse, or a member of the family, of the licensee or manager; or
-
-  - **((b))** Is the spouse of a lodger, if the lodger is of or over the age of 20 years.
+- Subsection (1) was amended, as from 1 December 1999, by section 90(1) Sale of Liquor Amendment Act 1999 (1999 No 92) by substituting the expression 18 for the expression 20.
+- Subsection (1) was amended by section 90(2) of that Act by substituting the expression $2,000 for the expression $1,000.
+- Subsections (2) to (4) were repealed, as from 1 December 1999, by section 90(3) Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Subsection (5) was inserted, as from 6 April 2004, by section 25 Sale of Liquor Amendment Act 2004 (2004 No 21).

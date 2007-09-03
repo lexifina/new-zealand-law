@@ -1,17 +1,23 @@
 # Section 78: Reports
 
-- **((1))** On receiving an application for a special licence, the Secretary shall send a copy of it, and of each document filed with it, to—
+- **(1)** On receiving an application for a special licence, the Secretary shall send a copy of it, and of each document filed with it, to—
 
-  - **((a))** The member of the Police in charge of the police station nearest to—
+  - **(a)** The member of the Police in charge of the police station nearest to—
 
-    - **((i))** The premises in respect of which the licence is sought; or
+    - **(i)** The premises in respect of which the licence is sought; or
 
-    - **((ii))** The Secretary’s office, where the licence is sought in respect of a conveyance; and
+    - **(ii)** The Secretary's office, where the licence is sought in respect of a conveyance; and
 
-  - **((b))** An inspector.
+  - **(b)** An inspector.
 
-- **((2))** The Police and the inspector shall each inquire into and file with the District Licensing Agency a report upon the application.
+- **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
-- **((3))** It shall not be necessary for the Police or an inspector to inquire into and report upon any application that relates to a private social gathering.
+- **(3)** The Police must inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
 
-- **((4))** The Secretary shall send a copy of each report to the applicant.
+- **(4)** The District Licensing Agency may assume that, if no report is received from the Police within 20 working days after sending the application to them, the Police have no matters in opposition to the application.
+
+- **(5)** The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
+
+## History
+
+- Subsections (2) to (4) were substituted, and subsection (5) was inserted, as from 1 April 2000, by section 57 Sale of Liquor Amendment Act 1999 (1999 No 92).

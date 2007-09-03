@@ -1,31 +1,32 @@
 # Section 163: Minors in restricted areas or supervised areas
 
-- **((1))** Every person commits an offence and is liable to a fine not exceeding $500 who, being under the age of 20 years, is found in any restricted area on any licensed premises unless that person—
+- **(1)** Every person commits an offence and is liable to a fine not exceeding $1,000 who, being under the age of 18 years, is found in any restricted area on any licensed premises.
 
-  - **((a))** Is of or over the age of 18 years; and
+- **(2)** Every person commits an offence and is liable to a fine not exceeding $1,000 who, being under the age of 18 years, is found in any supervised area on any licensed premises unless that person is accompanied by his or her parent or guardian.
 
-  - **((b))** Is accompanied by his or her spouse (being a person of or over the age of 20 years) or his or her parent or guardian.
+- **(3)** Subsections (1) and (2) of this section do not apply to any person—
 
-- **((2))** Every person commits an offence and is liable to a fine not exceeding $500 who, being under the age of 20 years, is found in any supervised area on any licensed premises unless that person—
+  - **(a)** Who is an employee or agent of the licensee, or a person acting under any contract with the licensee or a manager, and who is in the restricted area or supervised area for the purpose of—
 
-  - **((a))** Is accompanied by his or her spouse (being a person of or over the age of 20 years) or his or her parent or guardian; or
+    - **(i)** Cleaning, repairing, maintaining, altering, or restocking the area or any equipment in the area; or
 
-  - **((b))** Is accompanied by and in the charge of any other adult member of his or her family who is properly responsible for him or her; or
+    - **(ii)** Removing or replacing any such equipment; or
 
-  - **((c))** Is of or over the age of 18 years and is in the supervised area for the purpose of having a meal.
+    - **(iii)** Stocktaking; or
 
-- **((3))** Subsections (1) and (2) of this section do not apply to any person—
+    - **(iv)** Checking or removing cash; or
 
-  - **((a))** Who is an employee or agent of the licensee, or a person acting under any contract with the licensee or a manager, and who is in the restricted area or supervised area for the purpose of—
+  - **(b)** Who is in the restricted area or supervised area for the purpose of preparing or serving any meal; or
 
-    - **((i))** Cleaning, repairing, maintaining, altering, or restocking the area or any equipment in the area; or
+  - **(c)**
 
-    - **((ii))** Removing or replacing any such equipment; or
+  - **(d)** Who is in the supervised area for the purpose of selling or supplying liquor.
 
-    - **((iii))** Stocktaking; or
+- **(4)** Subsections (1) and (2) do not apply to a person who is in a restricted area or supervised area on licensed premises at the request of a member of the police acting in the course of his or her duties.
 
-    - **((iv))** Checking or removing cash; or
+## History
 
-  - **((b))** Who is in the restricted area or supervised area for the purpose of preparing or serving any meal; or
-
-  - **((c))** Who has attained the age of 18 years and who is in the restricted area or supervised area for the purpose of taking part as a performer in any entertainment.
+- Subsections (1) and (2) were substituted, as from 1 December 1999, by section 92(1) Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Subsection (3)(c) was repealed, as from 1 December 1999, by section 92(2) Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Subsection (3)(d) was inserted, as from 1 December 1999, by section 92(3) Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Subsection (4) was inserted, as from 6 April 2004, by section 26 Sale of Liquor Amendment Act 2004 (2004 No 21).

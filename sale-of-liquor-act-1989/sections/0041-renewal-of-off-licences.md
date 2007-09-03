@@ -1,17 +1,32 @@
 # Section 41: Renewal of off-licences
 
-- **((1))** The holder of an off-licence, or the holder of a temporary authority issued in respect of an off-licence, may apply in accordance with this section for the renewal of the licence.
+- **(1)** The holder of an off-licence, or the holder of a temporary authority issued in respect of an off-licence, may apply in accordance with this section for the renewal of the licence.
 
-- **((2))** Every application for the renewal of an off-licence shall—
+- **(2)** Every application for the renewal of an off-licence shall—
 
-  - **((a))** Be filed with the District Licensing Agency with which the application for the licence was filed; and
+  - **(a)** Be filed with the District Licensing Agency with which the application for the licence was filed; and
 
-  - **((b))** Be made no later than 20 working days before the expiry of the licence, or by such later date (not being later than the date of the expiry of the licence) as the District Licensing Agency may allow; and
+  - **(b)** Be made no later than 20 working days before the expiry of the licence, or by such later date (not being later than the date of the expiry of the licence) as the District Licensing Agency may allow; and
 
-  - **((c))** Be made in the prescribed form and manner; and
+  - **(c)** Be made in the prescribed form and manner; and
 
-  - **((d))** Contain the prescribed particulars; and
+  - **(d)** Contain the prescribed particulars; and
 
-  - **((e))** Be accompanied by the prescribed fee.
+  - **(da)** Where the application relates to any premises, be accompanied by a statement by the applicant that—
 
-- **((3))** Within 10 working days after filing the application, the applicant shall give public notice of the application in the prescribed form.
+    - **(i)** The building in which the premises are situated has an evacuation scheme for public safety which meets the requirements of section 21A of the Fire Service Act 1975; or
+
+    - **(ii)** The building, by reason of its current use, does not require such a scheme, or that the building is exempt from having to meet the requirements for such a scheme; and
+
+  - **(e)** Be accompanied by the prescribed fee.
+
+- **(3)** Within 10 working days after filing the application, the applicant shall give public notice of the application in the prescribed form.
+
+- **(4)** Within 10 working days after filing the application, the applicant must ensure that notice of the application in the prescribed form is attached in a conspicuous place on or adjacent to the site to which the application relates.
+
+- **(5)** The applicant is not required to ensure that notice of the application is attached in accordance with subsection (4), if the Secretary of the District Licensing Agency agrees that it is impracticable or unreasonable to do so.
+
+## History
+
+- Subsection (2)(da) was inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Subsections (4) and (5) were inserted, as from 1 April 2000, by section 32 Sale of Liquor Amendment Act 1999 (1999 No 92).

@@ -1,3 +1,7 @@
 # Section 50: Annual returns
 
-Every holder of an off-licence shall file annual returns in accordance with section 224 of this Act.
+*[repealed]*
+
+## History
+
+- Section 50 was repealed, as from 1 April 2000, by section 37 Sale of Liquor Amendment Act 1999 (1999 No 92).

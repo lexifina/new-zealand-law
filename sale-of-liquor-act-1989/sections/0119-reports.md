@@ -1,17 +1,25 @@
 # Section 119: Reports
 
-- **((1))** On receiving an application for a manager’s certificate, the Secretary shall send a copy of it, and of each document filed with it, to—
+- **(1)** On receiving an application for a manager's certificate, the Secretary shall send a copy of it, and of each document filed with it, to—
 
-  - **((a))** The member of the Police in charge of the police station nearest to—
+  - **(a)** The member of the Police in charge of the police station nearest to—
 
-    - **((i))** The premises, where the applicant intends to be the manager of any particular premises; or
+    - **(i)** The premises, where the applicant intends to be the manager of any particular premises; or
 
-    - **((ii))** The Secretary’s office, where the applicant intends to be the manager of any particular conveyance; or
+    - **(ii)** The Secretary's office, where the applicant intends to be the manager of any particular conveyance; or
 
-    - **((iii))** The applicant’s place of residence in any other case; and
+    - **(iii)** The applicant's place of residence in any other case; and
 
-  - **((b))** An inspector.
+  - **(b)** An inspector.
 
-- **((2))** The Police and the inspector shall inquire into and file with the District Licensing Agency a report upon the application.
+- **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
-- **((3))** The Secretary shall send a copy of each such report to the applicant.
+- **(3)** The Police must inquire into and, if they have any matters in opposition, file a report on the application within 15 working days after receiving the application.
+
+- **(4)** The District Licensing Agency may assume that, if no report is received from the Police within 20 working days after the application is referred to the Police, they have no matters in opposition to the application.
+
+- **(5)** The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
+
+## History
+
+- Subsections (2) and (3) were substituted, and subsections (4) and (5) were inserted, as from 1 April 2000, by section 68 Sale of Liquor Amendment Act 1999 (1999 No 92).

@@ -1,13 +1,11 @@
 # Section 7: On-licences
 
-- **((1))** An on-licence shall authorise the holder of the licence to sell and supply liquor, on the premises or conveyance described in the licence, for consumption on the premises or conveyance, to—
+An on-licence authorises the holder of the licence—
 
-  - **((a))** Any person who is for the time being living on the premises or conveyance, whether as a lodger or an employee of the holder, or otherwise; or
+- **(a)** To sell and supply liquor, to any person present on the premises or conveyance described in the licence, for consumption on the premises or conveyance; and
 
-  - **((b))** Any person who is present on the premises or conveyance for the purpose of dining; or
+- **(b)** To allow the consumption of liquor on the premises or conveyance described in the licence.
 
-  - **((c))** Any person who is present on the premises or conveyance for the purpose of attending any function or entertainment (whether live or not); or
+## History
 
-  - **((d))** Any other person who is present on the premises or conveyance.
-
-- **((2))** An on-licence shall also authorise the holder of the licence to allow the consumption of liquor on the premises or conveyance described in the licence by any person described in subsection (1) of this section.
+- Section 7 was substituted, as from 1 April 2000, by section 6 Sale of Liquor Amendment Act 1999 (1999 No 92).
