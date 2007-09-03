@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Public notice](sections/0003-public-notice.md)
 
-### Part I: Rating of Insurance Companies
+### Part 1: Rating of insurance companies
 
 - [Section 4: Application](sections/0004-application.md)
 - [Section 5: Insurers to have current rating](sections/0005-insurers-to-have-current-rating.md)
@@ -30,21 +30,21 @@
 - [Section 21: Registers](sections/0021-registers.md)
 - [Section 22: Defences](sections/0022-defences.md)
 - [Section 23: No contracting out](sections/0023-no-contracting-out.md)
-- [Section 24: Review of this Part and Insurance Companies’ Deposits Act 1953](sections/0024-review-of-this-part-and-insurance-companies-deposits-act-1953.md)
+- [Section 24: Review of this Part and Insurance Companies' Deposits Act 1953](sections/0024-review-of-this-part-and-insurance-companies-deposits-act-1953.md)
 - [Section 25: Regulations](sections/0025-regulations.md)
 
-### Part II: Inspection of Insurance Companies
+### Part 2: Inspection of insurance companies
 
-- [Section 26: Registrar’s powers of inspection](sections/0026-registrars-powers-of-inspection.md)
+- [Section 26: Registrar's powers of inspection](sections/0026-registrar-s-powers-of-inspection.md)
 - [Section 27: Disclosure of information and reports](sections/0027-disclosure-of-information-and-reports.md)
 - [Section 28: Application of Official Information Act 1982 and Privacy Act 1993](sections/0028-application-of-official-information-act-1982-and-privacy-act-1993.md)
 - [Section 29: Appeals from decisions under section 28](sections/0029-appeals-from-decisions-under-section-28.md)
-- [Section 30: Inspector’s report admissible in liquidation proceedings](sections/0030-inspectors-report-admissible-in-liquidation-proceedings.md)
+- [Section 30: Inspector's report admissible in liquidation proceedings](sections/0030-inspector-s-report-admissible-in-liquidation-proceedings.md)
 - [Section 31: Appeals against exercise of powers under section 26](sections/0031-appeals-against-exercise-of-powers-under-section-26.md)
 - [Section 32: Exercise of powers under section 26 not affected by appeal](sections/0032-exercise-of-powers-under-section-26-not-affected-by-appeal.md)
 
-### Part III: Miscellaneous
+### Part 3: Miscellaneous
 
 - [Section 33: Application for shares in, or membership of, company not to be contained in proposal for insurance](sections/0033-application-for-shares-in-or-membership-of-company-not-to-be-contained.md)
-- [Section 34: Part XIII of Companies Act 1955 repealed](sections/0034-part-xiii-of-companies-act-1955-repealed.md)
+- [Section 34: Part 13 of Companies Act 1955 repealed](sections/0034-part-13-of-companies-act-1955-repealed.md)
 - [Section 35: Transitional provisions](sections/0035-transitional-provisions.md)
