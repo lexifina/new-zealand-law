@@ -1,3 +1,0 @@
-# Section 73: Securities over chattels given for purposes of this Act may, with the consent of parties, take priority over existing securities.
-
-Notwithstanding anything to the contrary in section twenty-two of the Chattels Transfer Act, 1924, any instrument by way of security over chattels given for the purpose of securing a loan granted by the Board or by any association under this Act shall have priority over any previously registered instrument, comprising in whole or in part any of the same chattels, as regards the title to or right to the possession of such chattels, if the grantee under the previously registered instrument joins in the instrument given for the purposes of this Act, and therein agrees that such instrument shall have priority as aforesaid.

@@ -1,3 +1,3 @@
-# Section 78: Repeal.
+# Section 78: Repeal
 
-The Rural Credit Associations Act, 1922, is hereby repealed.
+The Rural Credit Associations Act 1922 is hereby repealed.
