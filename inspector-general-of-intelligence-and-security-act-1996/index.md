@@ -9,7 +9,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Object](sections/0004-object.md)
 
-*Inspector-General of Intelligence and Security*
+### Part : Inspector-General of Intelligence and Security
 
 - [Section 5: Inspector-General of Intelligence and Security](sections/0005-inspector-general-of-intelligence-and-security.md)
 - [Section 6: Term of office](sections/0006-term-of-office.md)
@@ -18,7 +18,7 @@
 - [Section 9: Disclosure of interests](sections/0009-disclosure-of-interests.md)
 - [Section 10: Staff](sections/0010-staff.md)
 
-*Functions of Inspector-General*
+### Part : Functions of Inspector-General
 
 - [Section 11: Functions of Inspector-General](sections/0011-functions-of-inspector-general.md)
 - [Section 12: Consultation](sections/0012-consultation.md)
@@ -26,13 +26,13 @@
 - [Section 14: Matters occurring before commencement of Act](sections/0014-matters-occurring-before-commencement-of-act.md)
 - [Section 15: Jurisdiction of Courts and other agencies not affected](sections/0015-jurisdiction-of-courts-and-other-agencies-not-affected.md)
 
-*Complaints*
+### Part : Complaints
 
 - [Section 16: Mode of complaint](sections/0016-mode-of-complaint.md)
 - [Section 17: Power of Inspector-General to refuse to inquire into complaint](sections/0017-power-of-inspector-general-to-refuse-to-inquire-into-complaint.md)
 - [Section 18: Disclosures to Inspector-General by employees of intelligence and security agencies](sections/0018-disclosures-to-inspector-general-by-employees-of-intelligence-and-secu.md)
 
-*Procedure*
+### Part : Procedure
 
 - [Section 19: Proceedings of Inspector-General](sections/0019-proceedings-of-inspector-general.md)
 - [Section 20: Powers in relation to security records](sections/0020-powers-in-relation-to-security-records.md)
@@ -46,12 +46,12 @@
 - [Section 28: Secrecy](sections/0028-secrecy.md)
 - [Section 29: Publication](sections/0029-publication.md)
 
-*Amendments to Ombudsmen Act 1975*
+### Part : Amendments to Ombudsmen Act 1975
 
 - [Section 30: Referral of complaint to Inspector-General of Intelligence and Security](sections/0030-referral-of-complaint-to-inspector-general-of-intelligence-and-securit.md)
 - [Section 31: Consultation with Inspector-General of Intelligence and Security](sections/0031-consultation-with-inspector-general-of-intelligence-and-security.md)
 
-*Amendments to Privacy Act 1993*
+### Part : Amendments to Privacy Act 1993
 
 - [Section 32: Referral of complaint to Inspector-General of Intelligence and Security](sections/0032-referral-of-complaint-to-inspector-general-of-intelligence-and-securit.md)
 - [Section 33: Consultation with Inspector-General of Intelligence and Security](sections/0033-consultation-with-inspector-general-of-intelligence-and-security.md)
