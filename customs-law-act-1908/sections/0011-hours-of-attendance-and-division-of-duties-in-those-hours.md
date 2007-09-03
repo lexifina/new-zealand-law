@@ -1,5 +1,0 @@
-# Section 11: Hours of attendance and division of duties in those hours.
-
-### Ibid, sec. 9
-
-The Governor may from time to time appoint the hours of general attendance of the officers of Customs and of other persons in the Customs service at their proper offices and places of employment; and the Minister may appoint the times during such hours at which any particular duties of any such officers and other persons shall be performed, and at which all or any of the offices, sheds, and warehouses shall be opened and closed.

@@ -1,7 +1,0 @@
-# Section 274: Penalties joint and several may be sued for by joint and several information.
-
-### 1882, No. 55, sec. 253
-
-- **((1.))** Where by the Customs Acts a fine is jointly and severally incurred by any number of persons, such persons may be proceeded against either jointly by one information or severally by separate informations, as the Minister thinks fit; and, in case of a proceeding against such several persons by joint information for recovery of the fine so severally incurred by each, the fine adjudged to be paid by each shall be recoverable from each, notwithstanding that any one or other of the defendants so jointly proceeded against allows judgment to go by confession or default, or that the fine imposed on one such defendant differs in amount from the fine imposed on another such defendant, or that any one or other of such defendants is acquitted.
-
-- **((2.))** No judgment on any such information shall be reversed or avoided on the ground that such judgment was obtained by confession or default of any of the defendants, or on account of any difference in the amount of the fines in which any one or more of such defendants may respectively be convicted, or on account of the acquittal of any one or other of such defendants; but every such judgment shall be valid and effectual against any or all of the said defendants for the full amount of the fines in which they were severally or respectively convicted.

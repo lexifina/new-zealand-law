@@ -1,5 +1,0 @@
-# Section 94: Ships arriving to come quickly to place of unlading, and bring to at the stations for boarding officers.
-
-### 1882, No. 55, sec. 69 Accommodation of officers on board.
-
-If any ship arriving at any port or place in New Zealand is not brought up to the proper place of mooring or unlading as quickly as the nature of the port or place will admit, without touching at any other place, and in proceeding to such proper place is not brought to at the stations appointed by the Minister for the boarding of ships, or if after arrival at such proper place such ship is removed therefrom, except directly to some other proper place of mooring or unlading, and with the knowledge of the proper officer; or if the master of any ship on board of which any officer is stationed neglects or refuses to provide such officer with sufficient room and accommodation under the deck, in some part of the cabin or steerage or passenger-deck, for his bed or hammock, the master of the ship shall be liable for every such offence to a fine not exceeding twenty pounds.

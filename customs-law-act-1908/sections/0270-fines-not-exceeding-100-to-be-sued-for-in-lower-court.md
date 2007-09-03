@@ -1,7 +1,0 @@
-# Section 270: Fines not exceeding £100 to be sued for in lower Court.
-
-### Ibid, sec. 248 Removal of proceedings into Supreme Court.
-
-Where the amount of any duties or fines claimed by the Crown does not exceed the sum of one hundred pounds, such duties or fines shall not be sued for or enforced in the Supreme Court, but by information before a Justice, or by information or other proceeding in any inferior Court of civil jurisdiction, in the name of the Minister or some officer of Customs, for which purposes any such Court shall have jurisdiction in such cases, with the like power to enforce or mitigate any fine sought to be recovered as is hereinafter conferred upon Justices:
-
-Provided that if, on consideration of the facts and circumstances of or the questions of law involved in any case so excepted from the jurisdiction of the Supreme Court, it appears to the Minister desirable that such case should be tried in the Supreme Court, he shall certify such his opinion to the Governor, who may thereupon make and issue an order to the Minister authorising him to bring the case before such Court; and there shall be indorsed on any process issued in that case out of such Court at the suit or prosecution of the Crown the words By order of the Governor, this case appearing to be a fit case to be tried in the Supreme Court, or words to the like effect, and the same shall confer jurisdiction on such Court to try the case.

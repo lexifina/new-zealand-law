@@ -1,5 +1,0 @@
-# Section 135: Warehoused goods to be deposited in packages of which account is taken.
-
-### Ibid, sec. 111 Goods altered or removed without sanction of officers forfeited.
-
-All goods warehoused shall be deposited in the packages in which the same were imported, except such goods as are permitted to be skipped on the quay, or bulked, sorted, lotted, packed, or repacked in the warehouse after the landing thereof, in which case they shall be deposited in the packages in which they are contained at the time when the account is taken by the proper officer; and if such goods are not so deposited, or if any alteration is afterwards made in the goods or packages so deposited, or in the packing thereof in the warehouse, or in the marks and numbers of such packages, or if the same are removed from the room in the warehouse in which they are deposited without the presence or sanction of the proper officers, except for delivery under the proper warrant, order, or authority for that purpose, such goods and packages shall be forfeited.
