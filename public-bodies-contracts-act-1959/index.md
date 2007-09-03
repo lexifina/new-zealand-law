@@ -12,6 +12,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Public Bodies to Which This Act Applies](schedules/0001-public-bodies-to-which-this-act-applies.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended.md)
-- [THIRD SCHEDULE: Enactments Repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 1: Public Bodies to which this Act applies](schedules/0001-public-bodies-to-which-this-act-applies.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
