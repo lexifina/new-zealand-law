@@ -2,10 +2,10 @@
 
 The principal Act is amended by inserting, after section 39, the following section:
 
-## “39A: Accreditation
+## 39A: Accreditation
 
 The Minister must—
 
-- **(“(a))** approve a qualification or qualifications establishing a person’s accreditation; and
+- **(a)** approve a qualification or qualifications establishing a person's accreditation; and
 
-- **(“(b))** notify each qualification in the *Gazette*.”
+- **(b)** notify each qualification in the *Gazette*.

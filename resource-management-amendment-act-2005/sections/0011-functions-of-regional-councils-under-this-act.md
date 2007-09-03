@@ -1,47 +1,53 @@
 # Section 11: Functions of regional councils under this Act
 
-- **((1))** Section 30(1) of the principal Act is amended by inserting, after paragraph (c), the following paragraph:
+- **(1)** Section 30(1) of the principal Act is amended by inserting, after paragraph (c), the following paragraph:
 
-  - **(“(ca))** the investigation of land for the purposes of identifying and monitoring contaminated land:”.
+  - **(ca)** the investigation of land for the purposes of identifying and monitoring contaminated land:
 
-- **((2))** Section 30(1) of the principal Act is amended by inserting, after paragraph (f), the following paragraphs:
+  .
 
-  - **(“(fa))** if appropriate, the establishment of rules in a regional plan to allocate any of the following:
+- **(2)** Section 30(1) of the principal Act is amended by inserting, after paragraph (f), the following paragraphs:
 
-    - **(“(i))** the taking or use of water (other than open coastal water):
+  - **(fa)** if appropriate, the establishment of rules in a regional plan to allocate any of the following:
 
-    - **(“(ii))** the taking or use of heat or energy from water (other than open coastal water):
+    - **(i)** the taking or use of water (other than open coastal water):
 
-    - **(“(iii))** the taking or use of heat or energy from the material surrounding geothermal water:
+    - **(ii)** the taking or use of heat or energy from water (other than open coastal water):
 
-    - **(“(iv))** the capacity of air or water to assimilate a discharge of a contaminant:
+    - **(iii)** the taking or use of heat or energy from the material surrounding geothermal water:
 
-  - **(“(fb))** if appropriate, and in conjunction with the Minister of Conservation,—
+    - **(iv)** the capacity of air or water to assimilate a discharge of a contaminant:
 
-    - **(“(i))** the establishment of rules in a regional coastal plan to allocate the taking or use of heat or energy from open coastal water:
+  - **(fb)** if appropriate, and in conjunction with the Minister of Conservation,—
 
-    - **(“(ii))** the establishment of a rule in a regional coastal plan to allocate space in a coastal marine area under Part 7A:”.
+    - **(i)** the establishment of rules in a regional coastal plan to allocate the taking or use of heat or energy from open coastal water:
 
-- **((3))** Section 30(1) of the principal Act is amended by inserting, after paragraph (ga), the following paragraph:
+    - **(ii)** the establishment of a rule in a regional coastal plan to allocate space in a coastal marine area under Part 7A:
 
-  - **(“(gb))** the strategic integration of infrastructure with land use through objectives, policies, and methods:”.
+  .
 
-- **((4))** Section 30 of the principal Act is amended by adding the following subsection:
+- **(3)** Section 30(1) of the principal Act is amended by inserting, after paragraph (ga), the following paragraph:
 
-  - **(“(4))** A rule to allocate a natural resource established by a regional council in a plan under subsection (1)﻿(fa) or (fb) may allocate the resource in any way, subject to the following:
+  - **(gb)** the strategic integration of infrastructure with land use through objectives, policies, and methods:
 
-    - **(“(a))** the rule may not, during the term of an existing resource consent, allocate the amount of a resource that has already been allocated to the consent; and
+  .
 
-    - **(“(b))** nothing in paragraph (a) affects section 68(7); and
+- **(4)** Section 30 of the principal Act is amended by adding the following subsection:
 
-    - **(“(c))** the rule may allocate the resource in anticipation of the expiry of existing consents; and
+  - **(4)** A rule to allocate a natural resource established by a regional council in a plan under subsection (1)(fa) or (fb) may allocate the resource in any way, subject to the following:
 
-    - **(“(d))** in allocating the resource in anticipation of the expiry of existing consents, the rule may—
+    - **(a)** the rule may not, during the term of an existing resource consent, allocate the amount of a resource that has already been allocated to the consent; and
 
-      - **(“(i))** allocate all of the resource used for an activity to the same type of activity; or
+    - **(b)** nothing in paragraph (a) affects section 68(7); and
 
-      - **(“(ii))** allocate some of the resource used for an activity to the same type of activity and the rest of the resource to any other type of activity or no type of activity; and
+    - **(c)** the rule may allocate the resource in anticipation of the expiry of existing consents; and
 
-    - **(“(e))** the rule may allocate the resource among competing types of activities; and
+    - **(d)** in allocating the resource in anticipation of the expiry of existing consents, the rule may—
 
-    - **(“(f))** the rule may allocate water, or heat or energy from water, as long as the allocation does not affect the activities authorised by section 14(3)﻿(b) to (e).”
+      - **(i)** allocate all of the resource used for an activity to the same type of activity; or
+
+      - **(ii)** allocate some of the resource used for an activity to the same type of activity and the rest of the resource to any other type of activity or no type of activity; and
+
+    - **(e)** the rule may allocate the resource among competing types of activities; and
+
+    - **(f)** the rule may allocate water, or heat or energy from water, as long as the allocation does not affect the activities authorised by section 14(3)(b) to (e).

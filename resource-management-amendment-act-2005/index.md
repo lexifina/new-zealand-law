@@ -142,6 +142,5 @@
 
 ### Schedules
 
-- [Schedule 1: Amendments to Schedule 1 of principal Act](schedules/0001-amendments-to-schedule-1-of-principal-act/index.md)
+- [Schedule 1: Amendments to Schedule 1 of principal Act](schedules/0001-amendments-to-schedule-1-of-principal-act.md)
 - [Schedule 2: New Schedule 1AA inserted in principal Act](schedules/0002-new-schedule-1aa-inserted-in-principal-act.md)
-- [Schedule 1AA: Incorporation of documents by reference in national environmental standards, national policy statements, and New Zealand coastal policy statements](schedules/0001aa-incorporation-of-documents-by-reference-in-national-environmental-stan.md)
