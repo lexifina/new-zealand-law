@@ -1,7 +1,8 @@
-# Section 12: Audit of accounts.
+# Section 12: Audit of accounts
 
-- **((1))** The accounts of the Board shall be audited by the Audit Office as if the Board were a local authority within the meaning of Part XIV of the Public Revenues Act, 1926.
+*[repealed]*
 
-- **((2))** Within twenty-eight days after the close of each financial year ending on the thirty-first day of March, the Board shall cause to be prepared and submitted to the Audit Office for audit a statement of accounts showing the receipts and disbursements of the Board for the year.
+## History
 
-- **((3))** A copy of the said statement of accounts, duly audited by the Audit Office, shall be laid before Parliament by the Minister of Lands.
+- Sections 3(a), 7(3), and 12(3) were amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65), by substituting the word Conservation for the word Lands in each case.
+- Sections 2-6 and 12 were repealed, as from 14 July 1988, by section 2(5)(b) Canterbury Provincial Buildings Vesting Amendment Act 1988 (1988 No 106).

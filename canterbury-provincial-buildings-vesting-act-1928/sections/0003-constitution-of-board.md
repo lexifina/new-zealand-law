@@ -1,9 +1,8 @@
-# Section 3: Constitution of Board.
+# Section 3: Constitution of Board
 
-The Board shall consist of—
+*[repealed]*
 
-- **((a))** The Minister of Lands for the time being, who shall be the Chairman of the Board:
+## History
 
-- **((b))** Every member for the time being of the House of Representatives representing any electoral district situated wholly or in part within the Provincial District of Canterbury or the Provincial District of Westland:
-
-- **((c))** Every member for the time being of the Legislative Council who is permanently resident in the Provincial District of Canterbury or in the Provincial District of Westland.
+- Sections 3(a), 7(3), and 12(3) were amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65), by substituting the word Conservation for the word Lands in each case.
+- Sections 2-6 and 12 were repealed, as from 14 July 1988, by section 2(5)(b) Canterbury Provincial Buildings Vesting Amendment Act 1988 (1988 No 106).

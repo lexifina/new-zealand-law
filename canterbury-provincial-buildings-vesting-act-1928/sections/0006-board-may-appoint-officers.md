@@ -1,5 +1,7 @@
-# Section 6: Board may appoint officers.
+# Section 6: Board may appoint officers
 
-- **((1))** The Board may, from time to time, as required, appoint a person to be the Secretary and Treasurer of the Board, and may also appoint such other officers or servants as it thinks fit.
+*[repealed]*
 
-- **((2))** All persons so appointed shall be paid out of the funds of the Board such salaries or other remuneration as the Board from time to time determines.
+## History
+
+- Sections 2-6 and 12 were repealed, as from 14 July 1988, by section 2(5)(b) Canterbury Provincial Buildings Vesting Amendment Act 1988 (1988 No 106).
