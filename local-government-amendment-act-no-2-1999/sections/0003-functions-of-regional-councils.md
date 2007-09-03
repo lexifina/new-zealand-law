@@ -1,9 +1,7 @@
 # Section 3: Functions of regional councils
 
-Section 37s of the principal Act is amended by repealing paragraph (e), and substituting the following paragraph:
+*[repealed]*
 
-- **(“(e))** The following functions, duties, and powers in relation to waters within its region or within such area or areas of its region as it may specify for the purpose by bylaws made under this Act, namely,—
+## History
 
-  - **(“(i))** The regulation and control of navigation safety:
-
-  - **(“(ii))** The functions, duties, and powers set out in Part 39a:”.
+- Section 3 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

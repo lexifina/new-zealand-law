@@ -1,3 +1,7 @@
 # Section 5: Construction or maintenance of boat haven
 
-Section 616 of the principal Act is amended by omitting the words to the authority having control of any harbour (as defined in the Harbours Act 1950).
+*[repealed]*
+
+## History
+
+- Section 5 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
