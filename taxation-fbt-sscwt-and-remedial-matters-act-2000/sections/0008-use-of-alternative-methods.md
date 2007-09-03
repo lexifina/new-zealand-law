@@ -1,5 +1,7 @@
 # Section 8: Use of alternative methods
 
-- **((1))** In section CG 17(3)﻿(b) and CG 17(9)﻿(b)﻿(iii)﻿(A), $100,000 is replaced by $250,000.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+## History
+
+- Part 1 ( sections 3 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

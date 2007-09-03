@@ -1,9 +1,7 @@
 # Section 21: Value of motor vehicle acquired from associated person
 
-- **((1))** In section GC 16
+*[repealed]*
 
-  - **((a))** Schedule 2 is replaced by Schedule 2, Part A:
+## History
 
-  - **((b))** section ND 4 is replaced by section ND 14.
-
-- **((2))** Subsection (1) applies on and after 1 April 2000.
+- Part 1 ( sections 3 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

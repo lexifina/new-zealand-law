@@ -1,5 +1,7 @@
-# Section 11: Meaning of fringe benefit
+# Section 11: Meaning of *fringe benefit*
 
-- **((1))** In section CI 1, section ND 4 is replaced by section ND 14 in all places where it occurs.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after 1 April 2000.
+## History
+
+- Part 1 ( sections 3 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

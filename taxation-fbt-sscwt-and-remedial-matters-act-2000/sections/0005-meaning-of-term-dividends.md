@@ -1,5 +1,7 @@
-# Section 5: Meaning of term dividends
+# Section 5: Meaning of term *dividends*
 
-- **((1))** In section CF 2(1 l)﻿(b)﻿(ii), section ND 4 is replaced by section ND 14.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after 1 April 2000.
+## History
+
+- Part 1 ( sections 3 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

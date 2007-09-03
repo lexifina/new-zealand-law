@@ -1,7 +1,7 @@
 # Section 6: Interpretation
 
-- **((1))** After section CG 14(1)﻿(c), the following is inserted:
+*[repealed]*
 
-  - **(“(ca))** if the property is an interest in an entity that becomes a foreign entity after the date on which the interest is acquired, the cost or expenditure incurred in acquiring the interest is the market value of the property at the end of the business day on which the entity became a foreign entity; and”.
+## History
 
-- **((2))** Subsection (1) applies to the 1999–2000 and subsequent income years.
+- Part 1 ( sections 3 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,5 +1,7 @@
 # Section 27: Tax deemed for certain purposes to have been received by superannuation fund
 
-- **((1))** In section NE 6, SSCWT rules is replaced by SSCWT rules or the amount of any PAYE payable by an employer in respect of any specified superannuation contribution in accordance with the PAYE rules as a result of an employee’s election under section NE 2A.
+*[repealed]*
 
-- **((2))** Subsection (1) applies on and after 26 November 1998.
+## History
+
+- Part 1 ( sections 3 to 32) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
