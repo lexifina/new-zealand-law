@@ -1,15 +1,7 @@
 # Section 16: Contents of district plan
 
-Section 75 of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
+*[repealed]*
 
-- **(“(2))** A district plan must not—
+## History
 
-  - **(“(a))** Be inconsistent with any national policy statement or New Zealand coastal policy statement; or
-
-  - **(“(b))** Be inconsistent with any water conservation order; or
-
-  - **(“(c))** Be inconsistent with—
-
-    - **(“(i))** The regional policy statement; or
-
-    - **(“(ii))** Any regional plan of its region in regard to any matter of regional significance or for which the regional council has primary responsibility under Part IV.”
+- Section 16 was repealed, as from 1 August 2003, by section 96 Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.

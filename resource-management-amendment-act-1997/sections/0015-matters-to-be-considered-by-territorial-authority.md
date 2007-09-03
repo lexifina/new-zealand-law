@@ -1,13 +1,5 @@
 # Section 15: Matters to be considered by territorial authority
 
-- **((1))** Section 74(2) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
+- **(1)** This subsection substituted s 74(2)(a) of the principal Act.
 
-  - **(“(a))** Any—
-
-    - **(“(i))** Proposed regional policy statement; or
-
-    - **(“(ii))** Proposed regional plan of its region in regard to any matter of regional significance or for which the regional council has primary responsibility under Part IV; and”.
-
-- **((2))** Section 74 of the principal Act is amended by adding the following subsection:
-
-- **(“(3))** In preparing or changing any district plan, a territorial authority must not have regard to trade competition.”
+- **(2)** This subsection inserted s 74(3) of the principal Act.
