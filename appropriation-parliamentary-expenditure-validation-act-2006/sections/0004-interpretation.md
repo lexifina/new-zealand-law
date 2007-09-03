@@ -6,6 +6,6 @@ In sections 3 to 5, unless the context otherwise requires,—
 
 **expenditure**—
 
-- **((a))** includes the spending of public money and the incurring of any expense or cost; but
+- **(a)** includes the spending of public money and the incurring of any expense or cost; but
 
-- **((b))** excludes any expenses incurred on or after the day on which this Act comes into force.
+- **(b)** excludes any expenses incurred on or after the day on which this Act comes into force.
