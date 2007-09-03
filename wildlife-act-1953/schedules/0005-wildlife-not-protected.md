@@ -1,4 +1,4 @@
-# FIFTH SCHEDULE: Wildlife Not Protected
+# Schedule 5: Wildlife not protected
 
 *Made under Section 7(3)*
 
@@ -10,35 +10,42 @@ Cattle (*Bos*).
 
 Dog (*Canis*).
 
-Ferret (family Mustelidæ).
+Ferret (family Mustelidae).
 
 Hedgehog (*Erinaceus europaeus*).
 
 Horse (*Equus*).
 
-Mouse (family Muridæ).
+Mouse (family Muridae).
 
-Polecat (family Mustelidæ).
+Polecat (family Mustelidae).
 
-Rat (family Muridæ).
+Rat (family Muridae).
 
 Sheep (*Ovis*).
 
-Stoat (family Mustelidæ).
+Stoat (family Mustelidae).
 
-Weasel (family Mustelidæ).
+Weasel (family Mustelidae).
 
 Birds—
 
 Blackbird (*Turdus merula*).
 
+Bulbul:
+Red-vented bulbul (*Pycononotus cafer*).
+
 Bunting—
 
 Cirl bunting (*Emberiza cirlus*).
 
+Cape Barren goose (*Cereopsis novaehollandiae*).
+
 Dove—
 
 Indian (or Malayan) dove (*Streptopelia*).
+
+Feral goose (*Anser*).
 
 Finch—
 
@@ -48,41 +55,39 @@ Goldfinch (*Carduelis carduelis*).
 
 Greenfinch (*Chloris chloris*).
 
+Guinea fowl (*Numida*).
+
+Gull—
+
+Black-backed gull (*Larus dominicanus*).
+
 Hawk—
-
-Harrier hawk (*Circus approximans*).
-
-Kea (*Nestor notabilis*).
 
 Kookaburra (*Dacelo*).
 
 Magpie (Australian)—
 
-Black backed magpie (*Gymnorhina tibicen*).
+Black backed magpie (*Gymnorhina tibecen*).
 
-White backed magpie (*Gymnorhina teuconota*).
+White backed magpie (*Gymnorhina leuconota*).
 
 Mynah (*Acridotheres tristis*).
-
-Owl—
-
-Little owl (*Athene noctua*).
 
 Parrot—
 
 Budgerigar (*Melopsittacus undulatus*).
 
-Galah (*Kakatoë roseicapilla)*.
+Galah (*Kakatoë roseicapilla*).
 
 Rosella (*Platycercus eximius*).
 
 White (or sulphur crested) cockatoo (*Kakatoë galerita*).
 
-Peafowl (*Pavo cristatus*).
-
 Pigeon—
 
 Rock pigeon (*Columba livia*).
+
+Rainbow lorikeet (*Trichoglossus haematodus*).
 
 Redpoll—
 
@@ -91,8 +96,6 @@ Lesser redpoll (*Carduelis flammea*).
 Rook (*Corvus frugilegus*).
 
 Shag—
-
-Black shag (*Phalacrocorax carbo*).
 
 Skylark (*Alauda arvensis*).
 
@@ -122,6 +125,42 @@ Reptiles—
 
 Lizards—
 
-Skink (family Scincidæ).
+> SCHEDULE 5 REFER: to the enactments listed for the following amendments:—
 
-Gecko lizard (family Geckonidæ)
+> Add (in item relating to Birds):
+
+> Feral goose (Anser): R 3 of Regulations 1986/7.
+
+> Omit (from item relating to Mammals):
+
+> Horse (Equus): (as from 17/9/81) R 2(1) of Regulations 1981/239.
+
+> Insert (from item relating to Mammals):
+
+> Horse (Equus): (as from 10 May 1996) by clause 2(2) Wildlife Order 1996 (SR 1996/95).
+
+> Omit (from item relating to Birds) and transfer to Schedule 2:
+
+> Harrier hawk (Circus approximans): R 4 of Regulations 1986/7.
+
+> Black shag (Phalacrocorax carbo): R 4 of Regulations 1986/7.
+
+> Bulbul: Red-vented bulbul (Pycononotus cafer): This bird was inserted by Order in Council dated 15 March 1955 (*Gazette*, 1955, Vol I, p 431)
+
+> Cape Barren goose (Cereopsis novaehollandiae): This bird was included in this Schedule by regulation 3 of SR 1973/210
+
+> Guinea Fowl (Numida): This bird was omitted from Schedule 1 and included in this Schedule by regulation 3 of SR 1970/208
+
+> Gull—
+
+> Black-backed gull (Larus dominicanus): This bird was omitted from Schedule 2 and included in this Schedule by regulation 5 of SR 1970/124.
+
+> Kea (Nestor notabilis), Little owl (Athene noctua): These birds were omitted from this Schedule and included in Schedule 2 by regulation 4 of SR 1970/124.
+
+> Peafowl (Pavo cristatus): This bird was omitted from this Schedule and included in Schedule 3 by regulation 2 of SR. 1960/199
+
+> Rainbow lorikeet (*Trichoglossus haematodus*): this item was inserted, as from 1 October 2001, by clause 3 Wildlife (Rainbow Lorikeet) Order 2001 (SR 2001/213).
+
+> Reptiles: The items in square brackets were substituted for items relating to Skink and Gecko by regulation 2 of SR. 1981/48.
+
+> This Schedule was further amended, as from 17 October 1996, by clause 2(1) Wildlife Order (No 2) 1996 (SR 1996/258) by omitting items relating to Skinks and Geckos.

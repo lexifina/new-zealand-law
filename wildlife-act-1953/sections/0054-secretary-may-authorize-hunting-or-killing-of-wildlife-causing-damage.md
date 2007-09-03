@@ -1,5 +1,0 @@
-# Section 54: Secretary may authorize hunting or killing of wildlife causing damage.
-
-- **((1))** The Secretary, on being satisfied that injury or damage to any person or to any land or to any stock or crops or to any chattel or to other wildlife has arisen or is likely to arise through the presence on any land of any wildlife (whether absolutely protected or not), and whether or not the land is a wildlife refuge or a closed game area, may authorize in writing the occupier of the land, or any person in the employ of or acting with the written authority of the occupier, or the society for the district in which the land is situated, or any officer or servant of the Department, or any other person, to hunt or kill, or cause to be hunted or killed, or to catch alive for any specified purpose any such wildlife, or to take or destroy the eggs of any such wildlife, subject to such conditions and during such period as may be specified in the authority.
-
-- **((2))** The provisions of subsections four and five of section fifty-three of this Act shall apply with respect to any authority granted under this section.

@@ -1,3 +1,7 @@
-# Section 32: Societies may undertake research.
+# Section 32: Societies may undertake research
 
-Every society may, with the approval of the Minister given subject to such conditions as he thinks fit, undertake research for all or any of the purposes of this Act, either solely or jointly with any other society or societies.
+*[repealed]*
+
+## History
+
+- Sections 25 to 36 were repealed, as from 31 May 1990, pursuant to section 74(2) Conservation Law Reform Act 1990 (1990 No 31).

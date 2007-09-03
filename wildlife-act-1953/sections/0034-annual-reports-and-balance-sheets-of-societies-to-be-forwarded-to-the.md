@@ -1,6 +1,10 @@
-# Section 34: Annual reports and balance sheets of societies to be forwarded to the Minister.
+# Section 34: Annual reports and balance sheets of societies to be forwarded to the Minister
 
-- **((1))** Every society shall, not later than three months after the close of any financial year, forward to the Secretary for Internal Affairs and also to the Secretary for Marine a report in triplicate of its proceedings during that financial year, together with a statement of accounts showing in detail the several receipts and items of expenditure of the society and a balance sheet duly audited, which statement of accounts and balance sheet shall be in a form prescribed by regulations under this Act.
-  The report of proceedings and statement of accounts and balance sheet shall be printed by direction of and at the expense of the society, and a copy thereof shall be posted to each member of the society.
+*[repealed]*
 
-- **((2))** Where the Secretary considers that any item in the annual report or statement of accounts or balance sheet requires further explanation, he may require the society to explain the item or supply further information in relation thereto, and the society shall, within one month of being required so to do, comply with that requirement.
+## History
+
+- Subsection (1) was amended, as from 1 April 1987, by section 11(1) & (2) Wildlife Amendment Act 1987 (1987 No 117), by omitting the words and to the Director-General of Agriculture and Fisheries.
+- Subsection (1) was amended, as from 6 December 1983, by section 8 Wildlife Amendment Act 1983 (1983 No 48), by omitting the words not later than 3 months after the close of any financial year, forward to the Secretary for Internal Affairs and also to [the Secretary for Transport] a report in triplicate of its proceedings during that financial year, and substituting the words together with.
+- Subsection (1) was amended, by section 6(2)(c) Ministry of Transport Amendment Act 1962, by substituting a reference to the Secretary of Transport for a reference to the Secretary for Marine.
+- Sections 25 to 36 were repealed, as from 31 May 1990, pursuant to section 74(2) Conservation Law Reform Act 1990 (1990 No 31).
