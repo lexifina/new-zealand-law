@@ -12,4 +12,4 @@
 - [Section 6: New section 17B inserted](sections/0006-new-section-17b-inserted.md)
 - [Section 7: Section 18 replaced](sections/0007-section-18-replaced.md)
 - [Section 8: PAYE rules of Income Tax Act 1994 to apply to repayment deductions](sections/0008-paye-rules-of-income-tax-act-1994-to-apply-to-repayment-deductions.md)
-- [Section 9](sections/0009.md)
+- [Section 9: Underestimation penalty where interim repayments underestimated as at final instalment date](sections/0009-underestimation-penalty-where-interim-repayments-underestimated-as-at.md)
