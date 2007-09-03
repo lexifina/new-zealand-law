@@ -2,6 +2,6 @@
 
 Section 157 is repealed and the following section substituted:
 
-## “157: Further provisions applying to Board
+## 157: Further provisions applying to Board
 
-The provisions set out in Schedule 2 apply to the Board.”
+The provisions set out in Schedule 2 apply to the Board.

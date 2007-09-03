@@ -1,4 +1,4 @@
-# Schedule : Consequential amendments arising from Electricity Act 1992 amendments
+# Schedule: Consequential amendments arising from Electricity Act 1992 amendments
 
 *Made under s 43*
 
@@ -13,4 +13,6 @@ Part 1 of Schedule 2: add:
 
 The definition of *infringement notice* in section 2(1): insert after paragraph (f):
 
-- **(“(fa))** section 165B of the Electricity Act 1992; or”.
+- **(fa)** section 165B of the Electricity Act 1992; or
+
+.

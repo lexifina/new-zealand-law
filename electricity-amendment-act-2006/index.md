@@ -8,7 +8,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Principal Act amended](sections/0003-principal-act-amended.md)
 - [Section 4: Title repealed](sections/0004-title-repealed.md)
-- [Section 5: New section 1A inserted](sections/0005-new-section-1a-inserted.md)
+- [Section 5: New section lA inserted](sections/0005-new-section-la-inserted.md)
 - [Section 6: Interpretation](sections/0006-interpretation.md)
 - [Section 7: Functions of Secretary](sections/0007-functions-of-secretary.md)
 - [Section 8: Special powers of Secretary](sections/0008-special-powers-of-secretary.md)
@@ -33,7 +33,7 @@
 - [Section 27: New sections 169A and 169B inserted](sections/0027-new-sections-169a-and-169b-inserted.md)
 - [Section 28: Schedule 2 amended](sections/0028-schedule-2-amended.md)
 
-*Transitional provisions*
+### Part : Transitional provisions
 
 - [Section 29: Exercise of power to prescribe registration and licensing matters before commencement of certain provisions](sections/0029-exercise-of-power-to-prescribe-registration-and-licensing-matters-befo.md)
 - [Section 30: Board must consider designating classes of registration that replace or correspond to former types of registration](sections/0030-board-must-consider-designating-classes-of-registration-that-replace-o.md)
@@ -53,4 +53,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments arising from Electricity Act 1992 amendments](schedules/9999-consequential-amendments-arising-from-electricity-act-1992-amendments.md)
+- [Schedule: Consequential amendments arising from Electricity Act 1992 amendments](schedules/schedule-consequential-amendments-arising-from-electricity-act-1992-amendments.md)
