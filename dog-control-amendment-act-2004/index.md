@@ -34,5 +34,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 1 substituted in Dog Control Act 1996](schedules/9999-new-schedule-1-substituted-in-dog-control-act-1996.md)
-- [Schedule 1: Infringement offences and fees](schedules/0001-infringement-offences-and-fees.md)
+- [Schedule: New Schedule 1 substituted in Dog Control Act 1996](schedules/schedule-new-schedule-1-substituted-in-dog-control-act-1996.md)

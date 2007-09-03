@@ -1,8 +1,12 @@
-# Schedule 1: Infringement offences and fees
+# Schedule: New Schedule 1 substituted in Dog Control Act 1996
+
+*Made under s 26*
+
+### 1: Infringement offences and fees
 
 *Made under s 65(1)*
 
-| Section | Brief description of offence | Infringement fee($) |
+| Section | Brief description of offence | Infringement fee ($) |
 | --- | --- | --- |
 | 18 | Wilful obstruction of dog control officer or ranger | 750 |
 | 19(2) | Failure or refusal to supply information or wilfully providing false particulars | 750 |
@@ -10,7 +14,7 @@
 | 20(5) | Failure to comply with any bylaw authorised by the section | 300 |
 | 28(5) | Failure to comply with effects of disqualification | 750 |
 | 32(2) | Failure to comply with effects of classification of dog as dangerous dog | 300 |
-| 32(4) | Fraudulent sale or transfer of dangerous dog | 500 |
+| 32(4) | Fraudulent sale or transfer, of dangerous dog | 500 |
 | 33E(2) | Failure to comply with effects of classification of dog as menacing dog | 300 |
 | 36A(6) | Failure to implant microchip transponder in dog | 300 |
 | 41 | False statement relating to dog registration | 750 |
