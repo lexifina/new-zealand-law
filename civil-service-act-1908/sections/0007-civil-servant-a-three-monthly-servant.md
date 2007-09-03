@@ -1,9 +1,7 @@
-# Section 7: Civil servant a three-monthly servant.
+# Section 7: Civil servant a three-monthly servant
 
-### Ibid, sec. 13
+*[repealed]*
 
-- **((1.))** Every Civil servant appointed on or after the seventeenth day of August, one thousand eight hundred and eighty-six (being the date of the coming into operation of The Civil Service Reform Act, 1886), shall be deemed a three-monthly servant, and removable at any time after three months’ notice.
+## History
 
-### 1887, No. 21, sec. 2(1)
-
-- **((2.))** This section does not apply to warders of lunatic asylums or prison officers, who shall be deemed to be monthly servants, and shall not be required to undergo any competitive examination prescribed under this Act; but in other respects this Act shall apply to such warders and officers.
+- Part 1, comprising sections 4 to 11, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

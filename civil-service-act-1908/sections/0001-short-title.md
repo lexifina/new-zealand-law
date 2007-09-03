@@ -1,27 +1,23 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-- **((1.))** The Short Title of this Act is The Civil Service Act, 1908.
+- **(1)** The Short Title of this Act is The Civil Service Act 1908.
 
-### Enactments consolidated.
+- **(2)** This Act is a consolidation of the enactments mentioned in Schedule 1 hereto, and with respect to those enactments the following provisions shall apply:—
 
-- **((2.))** This Act is a consolidation of the enactments mentioned in the First Schedule hereto, and with respect to those enactments the following provisions shall apply:—
+  - **(a)** All Orders in Council, orders, regulations, warrants, instruments, and generally all acts of authority which originated under any of the said enactments, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
 
-### Savings.
+  - **(b)** All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
-  - **((a.))** All Orders in Council, orders, regulations, warrants, instruments, and generally all acts of authority which originated under any of the said enactments, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
+- **(3)** This Act is divided into Parts, as follows:—
 
-  - **((b.))** All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+  PART 1—Appointments.
+  (Sections 4 to 11)
 
-- **((3.))** This Act is divided into Parts, as follows:—
+  PART 2—Discipline.
+  (Sections 12 to 21)
 
-  Part I.—Appointments.
-  (Sections 4 to 11.)
+  PART 3—Officers' Guarantee.
+  (Sections 22 to 27)
 
-  Part II.—Discipline.
-  (Sections 12 to 21.)
-
-  Part III.—Officers’ Guarantee.
-  (Sections 22 to 27.)
-
-  Part IV.—Miscellaneous and Saving Provisions.
-  (Sections 28 to 31.)
+  PART 4—Miscellaneous and Saving Provisions.
+  (Sections 28 to 31)

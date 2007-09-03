@@ -1,5 +1,7 @@
-# Section 25: Operation of regulations.
+# Section 25: Operation of regulations
 
-### 1893, No. 21, sec. 4
+*[repealed]*
 
-All such regulations shall operate and have the force of law as effectually as if they had been enacted in this Act.
+## History
+
+- Part 3, comprising sections 22 to 27, was repealed, as from 14 August 1914, by section 2 Civil Service Officers' Guarantee Repeal Act 1914 (1914 No 10).

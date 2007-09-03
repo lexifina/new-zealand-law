@@ -1,9 +1,7 @@
-# Section 6: Competitive examination.
+# Section 6: Competitive examination
 
-### Ibid, sec. 9
+*[repealed]*
 
-- **((1.))** Except as provided by this Act, all appointments to the Civil Service shall be by competitive examination, which shall be held periodically in the chief centres of population, and from the most successful competitors in the order of their merit shall be selected candidates to fill all vacant cadetships in the Civil Service.
+## History
 
-### Subjects of examination. Selection of candidates standing in equal order of merit. Ibid, sec. 10
-
-- **((2.))** The competitive examination aforesaid shall include such subjects as the Governor in Council from time to time appoints, and where any two or more candidates stand in equal order of merit, and there are not sufficient vacancies for all of them to receive appointments, the selection of the candidates to be appointed shall be determined by lot, to be conducted under the direction of the Minister of Internal Affairs.
+- Part 1, comprising sections 4 to 11, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

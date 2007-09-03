@@ -1,5 +1,7 @@
-# Section 20: Furlough.
+# Section 20: Furlough
 
-### Ibid, sec. 28
+*[repealed]*
 
-The Governor may grant to any officer in the Civil Service of at least ten years’ continuous service twelve months’ leave of absence, and to any officer of lesser period of service any time not exceeding six months’ leave of absence, on half salary.
+## History
+
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

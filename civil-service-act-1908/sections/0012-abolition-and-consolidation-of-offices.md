@@ -1,5 +1,7 @@
-# Section 12: Abolition and consolidation of offices.
+# Section 12: Abolition and consolidation of offices
 
-### 1866. No. 59, sec. 11
+*[repealed]*
 
-It shall be lawful for the Governor from time to time to abolish or consolidate any offices and alter the distribution of the officers in the Civil Service in each Department as circumstances may require.
+## History
+
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

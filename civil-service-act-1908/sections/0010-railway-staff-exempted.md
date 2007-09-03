@@ -1,5 +1,7 @@
-# Section 10: Railway staff exempted.
+# Section 10: Railway staff exempted
 
-### 1886, No. 33. sec. 16
+*[repealed]*
 
-Nothing in this Part of this Act shall apply to the working-railway staff of the Government railways.
+## History
+
+- Part 1, comprising sections 4 to 11, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

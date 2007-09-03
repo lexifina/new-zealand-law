@@ -1,5 +1,7 @@
-# Section 26: Acts providing for security not to operate when officer guaranteed under this Act.
+# Section 26: Acts providing for security not to operate when officer guaranteed under this Act
 
-### Ibid, sec. 5
+*[repealed]*
 
-So long as the fidelity of any such officer is guaranteed under the system so established, no enactment whereby such officer is bound to give security by bond, or the guarantee of any society, or otherwise than under this Part of this Act, shall apply to such officer.
+## History
+
+- Part 3, comprising sections 22 to 27, was repealed, as from 14 August 1914, by section 2 Civil Service Officers' Guarantee Repeal Act 1914 (1914 No 10).

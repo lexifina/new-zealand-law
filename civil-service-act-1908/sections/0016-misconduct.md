@@ -1,7 +1,7 @@
-# Section 16: Misconduct.
+# Section 16: Misconduct
 
-### Ibid, sec. 24
+*[repealed]*
 
-- **((1.))** Where an officer is negligent or careless in the discharge of his duties, if the officer in charge of the Department wherein such first-mentioned officer is engaged is of opinion that the offence is not of so serious a nature that a report thereof should in the course of his duty be made to the Governor in Council, such officer in charge may, for every such case of misconduct, order to be deducted by way of fine from the salary of such other officer such amount as is fixed by the regulations aforesaid, or, if not so fixed, a sum not exceeding five pounds.
+## History
 
-- **((2.))** The responsible Minister of the Department may, if the officer so punished appeals to him, confirm or disallow such fine, and his decision shall be final and without appeal.
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

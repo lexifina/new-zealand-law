@@ -1,5 +1,7 @@
-# Section 17: Deduction of fines.
+# Section 17: Deduction of fines
 
-### Ibid, sec. 25
+*[repealed]*
 
-The Minister of Finance, on receiving notice of any fine imposed under the authority of this Act, shall deduct the amount thereof from the salary or next payment made by him on account of salary to the officer incurring the fine.
+## History
+
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

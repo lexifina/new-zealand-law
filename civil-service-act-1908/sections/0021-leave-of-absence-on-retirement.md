@@ -1,5 +1,7 @@
-# Section 21: Leave of absence on retirement.
+# Section 21: Leave of absence on retirement
 
-### 1886, No. 33, sec. 14
+*[repealed]*
 
-No Civil servant shall on his retirement, or immediately preceding his retirement, receive more than three months’ leave of absence.
+## History
+
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

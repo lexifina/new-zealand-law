@@ -1,7 +1,7 @@
-# Section 3: Persons may be employed temporarily.
+# Section 3: Persons may be employed temporarily
 
-### 1887, No. 21, sec. 4
+*[repealed]*
 
-- **((1.))** Nothing in this Act shall be deemed to prevent the employment of any person for any temporary service, at such rate of pay or other remuneration as the Minister in charge of the Department in which such service is to be performed from time to time determines.
+## History
 
-- **((2.))** No person so employed shall be deemed to be in the Civil Service within the meaning of this Act or any other Act.
+- Section 3 was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

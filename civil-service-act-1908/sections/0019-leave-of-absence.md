@@ -1,5 +1,7 @@
-# Section 19: Leave of absence.
+# Section 19: Leave of absence
 
-### 1866, No. 59, sec. 27
+*[repealed]*
 
-The responsible Minister of every Department may, at such times as may be convenient, grant to every officer leave of absence for recreation for any period or periods not exceeding in the whole four weeks in each year, and in cases of illness or other pressing necessity may grant such extended leave not exceeding twelve months and on such terms as he thinks fit.
+## History
+
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

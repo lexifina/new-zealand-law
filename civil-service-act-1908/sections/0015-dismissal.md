@@ -1,5 +1,7 @@
-# Section 15: Dismissal.
+# Section 15: Dismissal
 
-### Ibid, sec. 23
+*[repealed]*
 
-Where an officer is guilty of conduct which in the opinion of the Governor in Council renders him unfit to continue in the Civil Service, such officer, upon proof thereof as hereinafter directed, may be dismissed from the Service.
+## History
+
+- Part 2, comprising sections 12 to 21, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).

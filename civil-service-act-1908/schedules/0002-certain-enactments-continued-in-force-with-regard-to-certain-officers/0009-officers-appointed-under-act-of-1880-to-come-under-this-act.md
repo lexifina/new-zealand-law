@@ -1,4 +1,0 @@
-# Clause 9: Officers appointed under Act of 1880 to come under this Act
-
-Every officer who before the commencement of this Act, has been appointed to the Civil Service under the said Act may at his option, and within such period and subject to such conditions as shall be determined by regulations, be brought under the provisions of the last-preceding section, and shall then be entitled to the benefit and advantage thereof accordingly, and the amount standing to his credit under the said Act shall be paid by the Public Trustee to the Government Insurance Commissioner, who shall apply the same for or towards an increase of the annuity provided by the policy effected on his life under section eight.
-In any such case the provisions of sections eleven and twelve of the said Act shall cease to be applicable to any such officer.
