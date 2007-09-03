@@ -6,4 +6,4 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Offences](sections/0002-offences.md)
-- [Section 3: First Schedule amended](sections/0003-first-schedule-amended.md)
+- [Section 3: Schedule 1 amended](sections/0003-schedule-1-amended.md)
