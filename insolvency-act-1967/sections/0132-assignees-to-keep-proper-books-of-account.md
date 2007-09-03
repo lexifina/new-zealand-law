@@ -1,11 +1,17 @@
 # Section 132: Assignees to keep proper books of account
 
-- **((1))** Every Assignee under this Act shall keep proper books of account, in the prescribed form, and shall, whenever required by the Court, verify the same by statutory declaration.
+- **(1)** Every Assignee under this Act shall keep proper books of account, in the prescribed form, and shall, whenever required by the Court, verify the same by statutory declaration.
 
-- **((2))** The accounts of every Assignee or agent of an Assignee, and of all estates coming into his hands, shall be audited by the Audit Office, which for that purpose shall have and may exercise all such powers as it has under the Public Revenues Act 1953 in respect of public money and stores and persons dealing therewith.
+- **(2)** The accounts of the Assignee in respect of any bankruptcy shall be open to the inspection of any creditor or of any person who has an interest in the bankruptcy.
 
-- **((3))** As soon as practicable after the notice of the distribution of a final dividend in any estate is advertised, or when the whole of the estate is realised if it is insufficient to pay a dividend, the Assignee shall prepare a statement of accounts in respect of the estate and submit it to the Audit Office; and that Office shall prepare a report on the statement of accounts, and file the report and statement in the Court, and give notice to the Assignee of the filing.
+- **(3)** As soon as practicable after the notice of the distribution of a final dividend in any estate is advertised, or when the whole of the estate is realised if it is insufficient to pay a dividend, the Assignee shall prepare a statement of accounts and statement of financial position, showing in detail the receipts and payments in respect of the estate.
+  The statement of accounts and statement of financial position shall be filed in the Court.
 
-- **((4))** Every statement of accounts so submitted shall be verified by a statutory declaration of the Assignee, and with the report of the Audit Office shall, when filed as aforesaid, be open to inspection without fee by the bankrupt, or by any creditor, or by any person interested.
+- **(4)** Every statement of accounts and statement of financial position shall be verified by a statutory declaration and shall, when filed, be open to inspection without fee by any creditor or by any person who has an interest in the bankruptcy.
 
-- **((5))** If the Assignee is dissatisfied with any decision or finding of the Controller and Auditor-General, the Assignee may, within two months thereafter, appeal to the Court, which shall give such decision thereon as it thinks proper.
+- **(5)** Notice of the filing of every such statement of accounts and statement of financial position shall be advertised by the Assignee in one or more newspapers circulating in the locality in which the bankruptcy has been conducted.
+
+## History
+
+- Section 132 was substituted, as from 19 March 1990, by section 5(1) Insolvency Amendment Act 1990 (1990 No 7).
+- The words statement of financial position, in subsections (3) to (5), were substituted, as from 1 October 1997, for the words balance sheet pursuant to 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).

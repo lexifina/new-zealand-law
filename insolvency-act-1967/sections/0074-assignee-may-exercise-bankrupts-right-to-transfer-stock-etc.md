@@ -1,9 +1,0 @@
-# Section 74: Assignee may exercise bankrupt’s right to transfer stock, etc.
-
-- **((1))** When any part of the property of the bankrupt consists of securities in any company, securities of the Government of New Zealand, securities issued by any local authority within the meaning of Part I of the Local Authorities Loans Act 1956, shares in ships, or any other property transferable in the books of any company, office, or person, standing in his name in his own right, the Assignee may exercise the right to transfer the property to the same extent as the bankrupt might have exercised it if he had not become bankrupt; and all persons whose acts or consents are necessary shall, at the request of the Assignee, do whatever is necessary to enable the transfer to be completed.
-
-- **((2))** Where consent is required to the transfer of any such securities of a company, then, not withstanding anything expressed to the contrary in the articles of association of the company, that consent shall not be unreasonably withheld.
-
-- **((3))** Where in accordance with the articles of association of a company any such securities must be offered for sale to a member of the company, the member shall, if he agrees to purchase, pay a reasonable price therefor.
-
-- **((4))** Where, in accordance with section 3 of the Land and Income Tax Act 1954, a company is deemed to be under the control of the bankrupt and any one or more of the following persons, namely, the bankrupt’s wife or husband, a lineal ancestor or descendant of the bankrupt, the wife or husband of such an ancestor or descendant, a brother of the bankrupt, the wife of such a brother, a sister of the bankrupt, and the husband of such a sister, the Court may, on application by the Assignee, authorise the Assignee or a person appointed by him to examine the books and papers of the company and to examine on oath any member of the company about the affairs of the company.

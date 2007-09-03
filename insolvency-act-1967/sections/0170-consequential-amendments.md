@@ -1,17 +1,9 @@
 # Section 170: Consequential amendments
 
-- **((1))** The Summary Proceedings Act 1957 is hereby amended by repealing so much of Part II of the First Schedule as relates to the Bankruptcy Act 1908, and substituting the following words:
+- **(1)** This subsection amended Part 2 of Schedule 1 to the Summary Proceedings Act 1957 (reprinted 1982, RS Vol 9, p 583).
 
-  “The Insolvency Act 1967
+- **(2)**
 
-  126, 127(2)
+## History
 
-  Crimes by bankrupt.”
-
-- **((2))** The Extradition Act 1965 is hereby amended by repealing so much of Part II of the First Schedule as relates to the Bankruptcy Act 1908, and substituting the following words:
-
-  “The Insolvency Act 1967
-
-  126, 127(2)
-
-  Crimes by bankrupt.”
+- Subsection (2) was repealed, as from 23 October 1969, by section 4(3) Extradition Amendment Act 1969 (1969 No 76).

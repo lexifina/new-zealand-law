@@ -1,9 +1,7 @@
 # Section 165: Documents exempt from duty
 
-No stamp duty or any other duty shall be payable on—
+*[repealed]*
 
-- **((a))** Any instrument for effecting a composition with or a proposal to creditors under this Act; or
+## History
 
-- **((b))** Any deed, conveyance, assignment, surrender, or other assurance relating solely to freehold or leasehold property, or to any mortgage, charge, or other encumbrance on any property, or to any estate, right, or interest in any property, part of the estate of any bankrupt or of any insolvent person to whom Part XV of this Act applies, which after the execution of the deed, conveyance, assignment, surrender, or assurance is or remains, either at law or in equity, the estate of the bankrupt or of the Assignee under the bankruptcy or, as the case may be, affected by a proposal under Part XV of this Act; or
-
-- **((c))** Any power of attorney, proxy, order, certificate, bond, or other instrument or writing relating solely to the estate of any bankrupt or to any bankruptcy under this Act.
+- Section 165 was repealed, as from 1 January 1972, by section 101(1) Stamp and Cheque Duties Act 1971 (1971 No 51).

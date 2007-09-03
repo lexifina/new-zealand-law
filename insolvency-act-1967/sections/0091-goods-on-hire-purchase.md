@@ -1,15 +1,29 @@
 # Section 91: Goods on hire purchase
 
-- **((1))** In this section the terms goods, hire purchase agreement, purchaser, and vendor have the meanings specified in subsection (1) of section 2 of the Hire Purchase Agreements Act 1939.
+- **(1)** In this section,—
 
-- **((2))** Where the purchaser of any goods comprised in a hire purchase agreement is adjudged bankrupt,—
+  - **(a)** **cash price**, **creditor**, **debtor**, and **goods** have the same meanings as in section 2 of the Credit (Repossession) Act 1997
 
-  - **((a))** If the vendor has taken possession of the goods within twenty-one days before the adjudication and he has not, before the adjudication, sold or disposed of the goods pursuant to a consent given by the purchaser in accordance with subsection (1) of section 6 of the Hire Purchase Agreements Act 1939, the vendor shall not sell or dispose of the goods, or part with possession thereof, until after the expiration of one month from the date on which the vendor serves on the Assignee the statement required to be served on purchasers under section 5 of the Hire Purchase Agreements Act 1939:
+  - **(b)** **hire purchase agreement** has the same meaning as in section 2(1) of the Administration Act 1969 (except that an agreement made otherwise than at retail is not a hire purchase agreement for the purposes of this Act)
 
-  - **((b))** If at the time of the adjudication of the purchaser the vendor has not taken possession of the goods, he shall (notwithstanding any provision in the hire purchase agreement to the contrary) not take possession thereof until after the expiration of one month from the date on which the vendor serves on the Assignee notice of his intention to do so, which notice shall specify the purchase price of the goods, the price at which the purchaser at the date of the agreement might have purchased the goods for cash, and the total amount of the money paid and the value of any other consideration provided by the purchaser and any other person on behalf of the purchaser.
+  - **(c)** **purchaser** means the person to whom goods are disposed of under a hire purchase agreement, and, if the rights of that person are transferred by assignment or by operation of law, includes the person for the time being entitled to those rights.
 
-- **((3))** The Assignee may, at any time before the expiration of one month from the date of the service on him of any notice pursuant to subsection (2) of this section, on payment or tender to the vendor of the unpaid balance of the purchase money, take possession of the goods to which the notice relates as if they were the property of the purchaser and were not comprised in a hire purchase agreement.
+- **(2)** Subsection (3) applies where a debtor who is the purchaser of any goods comprised in a hire purchase agreement is adjudged bankrupt and the creditor has taken possession of the goods within 21 days before the adjudication and the creditor has not sold or disposed of the goods before adjudication or if the creditor takes possession of the goods after adjudication.
 
-- **((4))** If a vendor has, either before or after the adjudication of the purchaser, taken possession of any goods comprised in a hire purchase agreement and the Assignee has not exercised, in relation to the goods, the powers conferred on him by subsection (3) of this section, the vendor may prove in the bankruptcy for the amount which (having regard to the provisions of section 4 of the Hire Purchase Agreements Act 1939) he might have recovered from the purchaser, and in any such event he shall lodge with his proof of debt the statement specified by section 5 of the Hire Purchase Agreements Act 1939, and the Assignee shall have the rights conferred on purchasers by sections 3 and 8 of the Hire Purchase Agreements Act 1939.
+- **(3)** The creditor must not, without the consent in writing of the Assignee, sell or dispose of the goods or part with possession of the goods (except for the purposes of storage or repair) until after the expiration of 1 month from the date on which the creditor serves on the Assignee the notice required to be served on debtors under section 20 of the Credit (Repossession Act) 1997.
 
-- **((5))** If at the time of the adjudication of the purchaser of any goods comprised in a hire purchase agreement the vendor has not taken possession of the goods, or has taken possession thereof and not sold or disposed of or parted with possession of them, the vendor may assign the goods to the Assignee, and in that event he shall be entitled to prove for any difference between the total amount paid and the purchase price plus interest payable in accordance with section 94 of this Act and other amounts due under the agreement and costs.
+- **(4)** Notwithstanding anything in the Credit (Repossession) Act 1997, the Assignee may,—
+
+  - **(a)** At any time within 1 month from the date of the service on the Assignee of the notice mentioned in subsection (3), exercise the right to introduce a buyer conferred by section 30 of that Act; or
+
+  - **(b)** At any time before the creditor sells or agrees to sell the goods pursuant to section 25 of that Act, settle the obligations of the debtor in accordance with section 31 of that Act.
+
+- **(5)** If a creditor has, either before or after the adjudication of the debtor, taken possession of any goods comprised in a hire purchase agreement and the Assignee has not exercised, in relation to the goods, the powers conferred on the Assignee by subsection (4), the creditor may prove in bankruptcy for the amount which (having regard to the provisions of section 35 of the Credit (Repossession) Act 1997) the creditor might have recovered from the debtor, and in any such event the creditor must lodge with the creditor's proof of debt the post-possession notice mentioned in section 20 and the statement of account mentioned in section 33 of that Act, and the Assignee has the rights conferred on debtors by sections 20 to 36 of that Act.
+
+- **(6)** The creditor may assign the goods to the Assignee if, at the time of the adjudication of a debtor who is the purchaser of any goods comprised in a hire purchase agreement, the creditor has not taken possession of the goods, or has taken possession of the goods and not sold or disposed of or parted with possession of them, and in that event the creditor is entitled to prove for the net balance due to the creditor under the agreement.
+
+## History
+
+- Section 91 was substituted, as from 1 August 1972, by section 54(1) Hire Purchase Act 1971 (1971 No 147).
+- Section 91 was substituted, as from 1 July 1998, by section 46 Credit (Repossession) Act 1997 (1997 No 85).
+- Subsection (1) was substituted, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.

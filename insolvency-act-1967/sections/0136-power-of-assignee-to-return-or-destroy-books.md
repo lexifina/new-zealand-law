@@ -1,3 +1,3 @@
 # Section 136: Power of Assignee to return or destroy books
 
-The Assignee may, after two years from the date of the order of release in each case of bankruptcy, deliver up to the bankrupt, or his personal representative, at his request all books of accounts deposited with him as Assignee, or destroy or otherwise dispose of them.
+The Assignee may, after 2 years from the date of the order of release in each case of bankruptcy, deliver up to the bankrupt, or his personal representative, at his request all books of accounts deposited with him as Assignee, or destroy or otherwise dispose of them.
