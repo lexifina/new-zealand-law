@@ -1,7 +1,7 @@
-# Section 18: Moneys owing to a Fire Authority to be recoverable as a debt.
+# Section 18: Moneys owing to a Fire Authority to be recoverable as a debt
 
-### 1947, No. 34
+*[repealed]*
 
-Section forty of the Forest and Rural Fires Act, 1947, is hereby amended by adding the following subsection as subsection two:—
+## History
 
-- **(“(2))** If any person makes default in the payment of any moneys payable by him to a Fire Authority under this Act, the amount thereof shall be recoverable from that person as a debt due to the Fire Authority.”
+- Sections 18 and 19 were repealed, as from 20 October 1955, by section 62(1) Forest and Rural Fires Act 1955 (1955 No 44).

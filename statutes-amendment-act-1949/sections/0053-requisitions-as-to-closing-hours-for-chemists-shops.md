@@ -1,5 +1,7 @@
-# Section 53: Requisitions as to closing-hours for chemists’ shops.
+# Section 53: Requisitions as to closing-hours for chemists' shops
 
-Section thirty-five of the Shops and Offices Act, 1921–22, is hereby amended by inserting, after subsection two, the following subsection:—
+*[repealed]*
 
-- **(“(2a))** Any requisition providing for an exemption in accordance with this section may, in the case of a combined district, apply either to the whole of the combined district or to any one or more of the constituent districts of the combined district.”
+## History
+
+- Sections 53 and 54 were repealed, as from 5 February 1956, by section 50(1) Shops and Offices Act 1955 (1955 No 32).

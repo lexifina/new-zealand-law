@@ -1,5 +1,8 @@
-# Section 28: Extending power to make rules conferring specified jurisdiction and powers on Registrars or Deputy Registrars.
+# Section 28: Extending power to make rules conferring specified jurisdiction and powers on Registrars or Deputy Registrars
 
-### 1947, No. 60
+*[repealed]*
 
-Section twenty-eight of the Statutes Amendment Act, 1947, is hereby amended by inserting in subsection two, after the words section three of the Judicature Amendment Act, 1930, the words and the power to make rules of procedure in relation to proceedings in the Supreme Court or the Court of Appeal conferred by the Acts mentioned in the Schedule to that Act or by any other Act.
+## History
+
+- Section 28 was repealed, as from 1 January 1986, by section 12 Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- The reference to the High Court was substituted, as from 1 April 1980, for a reference to the Supreme Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).

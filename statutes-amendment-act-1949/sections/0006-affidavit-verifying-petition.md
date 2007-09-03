@@ -1,3 +1,7 @@
-# Section 6: Affidavit verifying petition.
+# Section 6: Affidavit verifying petition
 
-Section forty-five of the Divorce and Matrimonial Causes Act, 1928, is hereby amended by omitting the words file together with, and substituting the words append to.
+*[repealed]*
+
+## History
+
+- Section 6 was repealed, as from 1 January 1965, by section 90 Matrimonial Proceedings Act (1963 No 71).

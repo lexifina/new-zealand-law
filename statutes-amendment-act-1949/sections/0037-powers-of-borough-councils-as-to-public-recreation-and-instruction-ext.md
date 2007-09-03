@@ -1,5 +1,7 @@
-# Section 37: Powers of Borough Councils (as to public recreation and instruction) extended.
+# Section 37: Powers of Borough Councils (as to public recreation and instruction) extended
 
-### 1933, No. 30
+*[repealed]*
 
-Section three hundred and eight of the Municipal Corporations Act, 1933, is hereby amended by adding to paragraph (*f*) of subsection one the words and purchase publications containing photographic views of the borough.
+## History
+
+- Section 37 was repealed, as from 1 December 1950, by section 4(2) Municipal Corporations Amendment Act 1950 (1950 No 60).

@@ -1,15 +1,8 @@
-# Section 43: Regulations for preventing persons being on ships for unauthorized or improper purposes.
+# Section 43: Regulations for preventing persons being on ships for unauthorized or improper purposes
 
-The Police Offences Act, 1927, is hereby amended by inserting, after section fifty-four, the following new section:—
+*[repealed]*
 
-## “54a
+## History
 
-The Governor-General may from time to time, by Order in Council, make such regulations as he thinks necessary for any of the following purposes:—
-
-- **(“(a))** For preventing persons from boarding or being or remaining in ships or other vessels in harbours or at wharves without authority or for any unauthorized or improper purpose:
-
-- **(“(b))** For requiring any person who is in a ship or other vessel as aforesaid to leave the same when directed to do so:
-
-- **(“(c))** For prescribing penalties for offences against the regulations, not exceeding a fine of twenty pounds or imprisonment for a term of three months:
-
-- **(“(d))** Generally for making such provisions as he thinks necessary in order to give full effect to the purpose of the regulations.”
+- Section 43 was repealed, as from 1 December 1950, by section 2(4) Police Offences Amendment Act 1950 (1950 No 95).
+- The reference to forty dollars was substituted, as from 10 July 1967, for a reference to twenty pounds pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).

@@ -1,9 +1,8 @@
-# Section 46: Unauthorized expenditure of Board.
+# Section 46: Unauthorized expenditure of Board
 
-### 1933, No. 20
+*[repealed]*
 
-The Poultry-runs Registration Act, 1933, is hereby amended by inserting, after section twelve, the following section:—
+## History
 
-## “12a
-
-The Board may in any registration year expend out of its funds for purposes not authorized by any Act or law for the time being in force any sum or sums not exceeding in the aggregate fifty pounds.”
+- Section 46 was repealed, as from 1 July 1977, by section 32 Poultry Board Act 1976 (1976 No 136).
+- The reference to one hundred dollars was substituted, as from 10 July 1967, for a reference to fifty pounds pursuant to section 7(1)Decimal Currency Act 1964 (1964 No 27).

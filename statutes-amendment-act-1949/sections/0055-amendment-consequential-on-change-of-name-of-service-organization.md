@@ -1,5 +1,7 @@
-# Section 55: Amendment consequential on change of name of service organization.
+# Section 55: Amendment consequential on change of name of service organization
 
-### 1947, No. 57
+*[repealed]*
 
-Section three of the Superannuation Act, 1947, is hereby amended by omitting from paragraph (*d*) of subsection three the words New Zealand Post and Telegraph Employees’ Association and Officers’ Guild, Incorporated, and substituting the words New Zealand Post and Telegraph Association (Incorporated).
+## History
+
+- Section 55 was repealed, as from 1 April 1957, by section 99(1) Superannuation Act 1955 (1955 No 47).

@@ -1,9 +1,7 @@
-# Section 3: Section 4 of Auckland University College Amendment Act, 1923 (as to Principal being member of Council), amended.
+# Section 3: Section 4 of Auckland University College Amendment Act 1923 (as to Principal being member of Council), amended
 
-### 1923, No. 8
+*[repealed]*
 
-Section four of the Auckland University College Amendment Act, 1923, is hereby amended as follows:—
+## History
 
-- **((a))** By omitting from subsection one all words after the words a member of the Council:
-
-- **((b))** By repealing subsection two.
+- Section 3 was repealed, as from 1 January 1955, by section 39(1) University of Auckland Act 1954 (1954 No 74).

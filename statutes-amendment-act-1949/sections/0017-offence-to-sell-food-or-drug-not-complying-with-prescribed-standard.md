@@ -1,7 +1,7 @@
-# Section 17: Offence to sell food or drug not complying with prescribed standard.
+# Section 17: Offence to sell food or drug not complying with prescribed standard
 
-### 1947, No. 7
+*[repealed]*
 
-Section six of the Food and Drugs Act, 1947, is hereby amended by inserting, after subsection two, the following subsection:—
+## History
 
-- **(“(2a))** Every person commits an offence who sells any food or drug which does not comply with the standard prescribed therefor by regulations under this Act.”
+- Sections 16 and 17 were repealed, as from 1 April 1970, by section 48 Food and Drug Act 1969 (1969 No 7).

@@ -1,9 +1,7 @@
-# Section 40: Section 34 of New Zealand Society of Accountants Act, 1908 (as to keeping of list oí members), amended.
+# Section 40: Section 34 of New Zealand Society of Accountants Act 1908 (as to keeping of list of members), amended
 
-The New Zealand Society of Accountants Act, 1908, is hereby amended by repealing section thirty-four, and substituting the following section:—
+*[repealed]*
 
-## “34
+## History
 
-- **(“(1))** The Council shall keep at its registered office a complete list of the names and addresses of all members of the Society, and the list shall at all reasonable times remain open to public inspection without fee.
-
-- **(“(2))** Whenever any new member is admitted, and whenever any member ceases by reason of his resignation, removal, or expulsion to be a member, the Council shall within seven days thereafter make an entry accordingly in the aforesaid list of members.”
+- Section 40 was repealed, as from 1 December 1958, by section 35 New Zealand Society of Accountants Act 1958 (1958 No 42).

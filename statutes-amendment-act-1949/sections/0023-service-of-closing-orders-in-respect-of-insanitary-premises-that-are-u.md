@@ -1,5 +1,7 @@
-# Section 23: Service of closing-orders in respect of insanitary premises that are unoccupied.
+# Section 23: Service of closing-orders in respect of insanitary premises that are unoccupied
 
-### 1940, No. 17
+*[repealed]*
 
-Section forty of the Health Act, 1920, as amended by section six of the Health Amendment Act, 1940, is hereby further amended by adding to subsection one the words If the premises are unoccupied, the order shall be served on the owner or his agent.
+## History
+
+- Section 23 was repealed, as from 1 January 1957, by section 140(1) Health Act 1956 (1956 No 65).

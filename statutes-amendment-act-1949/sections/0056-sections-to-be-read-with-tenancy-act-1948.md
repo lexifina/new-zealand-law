@@ -1,5 +1,7 @@
-# Section 56: Sections to be read with Tenancy Act, 1948.
+# Section 56: Sections to be read with Tenancy Act 1948
 
-### 1948, No. 76
+*[repealed]*
 
-This section and the next two succeeding sections shall be read together with and deemed part of the Tenancy Act, 1948 (in those sections referred to as the principal Act).
+## History
+
+- Sections 56-58 were repealed, as from 21 October 1955, by section 59(1) Tenancy Act 1955 (1955 No 50).
