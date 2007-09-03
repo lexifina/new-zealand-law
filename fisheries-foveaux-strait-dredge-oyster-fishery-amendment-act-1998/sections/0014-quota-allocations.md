@@ -1,5 +1,5 @@
 # Section 14: Quota allocations
 
-- **((1))** The Ninth Schedule of the principal Act is amended by omitting from the schedule heading the expression NELSON-MARLBOROUGH.
+- **(1)** This subsection amended Schedule 9 of the principal Act.
 
-- **((2))** The Ninth Schedule of the principal Act is amended by adding the new Part V set out in Schedule 2 of this Act.
+- **(2)** This subsection inserted Part 5 of Schedule 9 of the principal Act.

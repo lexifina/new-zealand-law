@@ -18,7 +18,7 @@
 - [Section 9: Penalties](sections/0009-penalties.md)
 - [Section 10: Foveaux Strait dredge oyster fishery subject to quota system](sections/0010-foveaux-strait-dredge-oyster-fishery-subject-to-quota-system.md)
 - [Section 11: Quota management area defined](sections/0011-quota-management-area-defined.md)
-- [Section 12: Fourth Schedule amended](sections/0012-fourth-schedule-amended.md)
+- [Section 12: Schedule 4 amended](sections/0012-schedule-4-amended.md)
 - [Section 13: Foveaux Strait dredge oysters subject to monthly balancing regime](sections/0013-foveaux-strait-dredge-oysters-subject-to-monthly-balancing-regime.md)
 - [Section 14: Quota allocations](sections/0014-quota-allocations.md)
 
@@ -32,7 +32,7 @@
 - [Section 20: Foveaux Strait dredge oysters excluded from under and overfishing provisions](sections/0020-foveaux-strait-dredge-oysters-excluded-from-under-and-overfishing-prov.md)
 - [Section 21: Restriction on amount of quota that may be held by any one person](sections/0021-restriction-on-amount-of-quota-that-may-be-held-by-any-one-person.md)
 - [Section 22: Wharf sales, etc](sections/0022-wharf-sales-etc.md)
-- [Section 23: Schedule 1a (35% aggregation limit) amended](sections/0023-schedule-1a-35-aggregation-limit-amended.md)
+- [Section 23: Schedule 1A (35% aggregation limit) amended](sections/0023-schedule-1a-35-aggregation-limit-amended.md)
 - [Section 24: Oyster numbers to be entered on returns, etc, as if kilogrammes](sections/0024-oyster-numbers-to-be-entered-on-returns-etc-as-if-kilogrammes.md)
 
 ### Part 3: Amendments to Fisheries Regulations
@@ -45,5 +45,5 @@
 
 ### Schedules
 
-- [Schedule 1: NEW ITEM INSERTED IN PART III OF FIRST SCHEDULE OF FISHERIES ACT 1996](schedules/0001-new-item-inserted-in-part-iii-of-first-schedule-of-fisheries-act-1996.md)
-- [Schedule 2: NEW PART V ADDED TO NINTH SCHEDULE OF FISHERIES ACT 1996](schedules/0002-new-part-v-added-to-ninth-schedule-of-fisheries-act-1996.md)
+- [Schedule 1: New item inserted in Part 3 of Schedule 1 of Fisheries Act 1996](schedules/0001-new-item-inserted-in-part-3-of-schedule-1-of-fisheries-act-1996.md)
+- [Schedule 2: New Part 5 Added to Schedule 9 of Fisheries Act 1996](schedules/0002-new-part-5-added-to-schedule-9-of-fisheries-act-1996.md)
