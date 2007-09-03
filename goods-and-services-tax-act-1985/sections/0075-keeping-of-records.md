@@ -1,21 +1,36 @@
 # Section 75: Keeping of records
 
-- **((1))** For the purposes of this section, the term records includes books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure, and also includes vouchers, bank statements, invoices, tax invoices, credit notes, debit notes, receipts, and such other documents as are necessary to verify the entries in any such books of account.
+- **(1)** For the purposes of this section, the term **records** includes books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure, and also includes vouchers, bank statements, invoices, tax invoices, credit notes, debit notes, receipts, and such other documents as are necessary to verify the entries in any such books of account.
 
-- **((2))** Without limiting the generality of subsection (1) of this section, the records required to be kept and retained, pursuant to subsection (3) of this section, shall contain—
+- **(2)** Without limiting the generality of subsection (1) of this section, the records required to be kept and retained, pursuant to subsection (3) of this section, shall contain—
 
-  - **((a))** A record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
+  - **(a)** A record of all goods and services supplied by or to that registered person showing the goods and services, and the suppliers or their agents, in sufficient detail to enable the goods and services, the suppliers, or the agents to be readily identified by the Commissioner, and all invoices, tax invoices, credit notes, and debit notes relating thereto; and
 
-  - **((b))** The charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
+  - **(b)** The charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
 
-  - **((c))** Any list required to be prepared in accordance with section 19(10) of this Act.
+  - **(c)** Any list required to be prepared in accordance with section 19B(3) or section 78B(7) of this Act.
 
-- **((3))** Subject to subsection (4) of this section, every registered person who supplies in New Zealand goods and services shall keep in New Zealand sufficient records in the English language to enable ready ascertainment by the Commissioner or any officer authorised by the Commissioner in that behalf, of that person’s liability to tax and shall retain in New Zealand all such records for a period of at least 10 years after the end of the taxable period to which they relate:
+- **(3)** Subject to subsections (4) and (5) of this section, every registered person who supplies in New Zealand goods and services shall keep in New Zealand copies of records issued by that registered person, and sufficient records in the English language to enable ready ascertainment by the Commissioner or any officer authorised by the Commissioner in that behalf, of that person's liability to tax and shall retain in New Zealand all such records for a period of at least 7 years after the end of the taxable period to which they relate:
 
-  Provided that the Commissioner may, in the Commissioner’s discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
+  Provided that the Commissioner may, in the Commissioner's discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
 
-- **((4))** This section shall not require the retention of any records—
+- **(4)** This section shall not require the retention of any records—
 
-  - **((a))** In respect of which the Commissioner has given notice in writing that retention is not required:
+  - **(a)** In respect of which the Commissioner has given notice in writing that retention is not required:
 
-  - **((b))** Of a company which has been wound-up and finally dissolved.
+  - **(b)** Of a company which has been liquidated.
+
+- **(5)** The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3) of this section, require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
+
+  - **(a)** The affairs of the registered person are or have been under audit or investigation by the Commissioner; or
+
+  - **(b)** The Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
+
+## History
+
+- Subsection (2)(c) was amended, as from 1 April 1991, by section 5(9) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the expression section 19B(3) for the expression section 19(10)..
+- Subsection (2)(c) was amended, as from 28 July 1988, by section 4(2) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125) by inserting the expression or section 78B(7).
+- Subsection (3) was amended, as from 1 April 1992, by section 10(1)(a) and (b) respectively Goods and Services Tax Amendment Act 1992 (1992 No 2) by substituting the expression subsections (4) and (5) for the expression subsection (4) and by substituting the expression 7 years for the expression 10 years.
+- Subsection (3) was amended, as from 19 December 1989, by section 15 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words copies of records issued by that registered person, and
+- Subsection (4)(b) was amended, as from 1 July 1994, by section 9 Goods and Services Amendment Act 1994 (1994 No 77) by substituting the word liquidated for the words wound up and finally dissolved.
+- Subsection (5) was inserted, as from 1 April 1992, by section 10(2) Goods and Services Tax Amendment Act 1992 (1992 No 2).

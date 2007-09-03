@@ -1,11 +1,7 @@
 # Section 63: Officers and employees of corporate bodies
 
-- **((1))** For the purposes of this section, unless the context otherwise requires, officer, in relation to a corporate body, includes—
+*[repealed]*
 
-  - **((a))** A director or secretary or other statutory officer of the corporate body:
+## History
 
-  - **((b))** A receiver or a manager of any property of the corporate body, or a person having powers or responsibilities, similar to those of such a receiver or manager, in relation to the corporate body:
-
-  - **((c))** A liquidator of the corporate body.
-
-- **((2))** Every person commits an offence against this Act who, being an officer or an employee of a corporate body, is, by reason of that office or, as the case may be, that employment, responsible (whether pursuant to any statute or rule of law, or any instructions of the corporate body or for any other reason) for furnishing to the Commissioner any information or any statement or any return pursuant to this Act or pursuant to any notice, order, or requirement issued, made, or notified pursuant to this Act, and who fails to furnish that information or that statement or that return, as the case may be, to the Commissioner within the time specified for the furnishing thereof.
+- Part 10 (comprising sections 62 to 74) was repealed by section 19(1) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 19(2) of that Act as to the transitional provisions. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

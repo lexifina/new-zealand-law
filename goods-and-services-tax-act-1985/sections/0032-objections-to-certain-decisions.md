@@ -1,33 +1,16 @@
 # Section 32: Objections to certain decisions
 
-- **((1))** For the purposes of this section, the term decision means anything that is left to the discretion, judgment, direction, opinion, approval, consent, or determination of the Commissioner under any of the following sections of this Act:
+*[repealed]*
 
-  - **((a))** Section 15(2), (3), or (4):
+## History
 
-  - **((b))** Section 19:
-
-  - **((c))** Section 24:
-
-  - **((d))** Section 51:
-
-  - **((e))** Section 52:
-
-  - **((f))** Section 55:
-
-  - **((g))** Section 56;—
-
-  but does not include any discretion, judgment, direction, opinion, approval, consent, or determination which, apart from this section, is subject to objection under section 33 of this Act.
-
-- **((2))** The Commissioner shall give notice in writing of any decision to the person affected thereby.
-
-- **((3))** Where, in respect of any person, the Commissioner has made a decision, and that person is dissatisfied with that decision, that person may object to that decision by delivering or posting to the Commissioner, within 28 days after the date on which the notice of that decision was given by or on behalf of the Commissioner, a written notice of objection stating shortly the grounds of objection.
-
-- **((4))** A notice of objection given after the time specified in subsection (3) of this section shall not be of any force or effect unless the Commissioner, in the Commissioner’s discretion, accepts the same and gives notice to the objector accordingly.
-
-- **((5))** The Commissioner shall consider every objection made under this section and may alter the decision pursuant thereto.
-
-- **((6))** If an objection is not wholly allowed by the Commissioner, the objector may, within 2 months after the date on which the notice of disallowance is given to the objector by or on behalf of the Commissioner, by notice in writing to the Commissioner, require that the objection be referred to a Taxation Review Authority, and in that event the objection shall be heard and determined by an Authority, and the provisions of Part II of the Inland Revenue Department Act 1974 shall apply in respect of the institution, hearing, and determination of the proceedings on the objection.
-
-- **((7))** For the purposes of this section, sections 35, 36, and 39 of this Act shall, in relation to any objection under this section, apply with any necessary modifications in the same manner and to the same extent that they would apply if the said objection were an objection made under section 33 of this Act.
-
-- **((8))** A Taxation Review Authority shall consider every objection referred to that Authority by the Commissioner pursuant to subsection (6) of this section and may in each case confirm or cancel or vary the decision, or make any decision which the Commissioner was empowered to make at the time the Commissioner made the decision to which the objection relates, or direct the Commissioner to make such a decision, in which case a decision shall be made by the Commissioner so as to conform to that direction.
+- In subsection (1) the word satisfaction, was inserted, as from 1 August 1990, in 2 places by section 10 Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Subsection (1)(a) to (k) were substituted, as from 3 December 1985, for the original paragraphs (a) to (g) by section 22 Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Subsection (1)(a) and (aa) were substituted, as from 1 August 1990, for the former subsection (1)(a) by section 4(6) Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Subsection (1)(b) and (ba) were substituted, as from 17 March 1988, for the former paragraphs (b) and (ba) (by section 2(8) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Subsection (1)(b) was substituted, and subsection (1)(ba) was inserted, as from 24 March 1988 by section 14 Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Subsection (1)(ba) was substituted, as from 8 August 1990, by section 8(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93)
+- Subsection (1)(ca) was inserted, as from 1 April 1991, by section 5(1) Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Subsection (3) was amended by section 7(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the expression 2 months for the expression 28 days, with application to decisions notified on or after 1 December 1982.
+- Subsection (6) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words the Taxation Review Authorities Act 1994 for the words Part 2 of the Inland Revenue Department Act 1974.
+- Part 5 (comprising sections 32 to 40) was repealed, as from 1 October 1996, by section 8(1) Goods and Services Tax Amendment Act 1996 (1996 No 59). *See* section 8(2) to (4) of that Act as to the savings provisions. See also section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

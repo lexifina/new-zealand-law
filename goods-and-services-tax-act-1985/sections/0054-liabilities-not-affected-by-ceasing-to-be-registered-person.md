@@ -1,3 +1,3 @@
 # Section 54: Liabilities not affected by ceasing to be registered person
 
-The obligations and liabilities under this Act of any person in respect of anything done, or omitted to be done, by that person while that person is a registered person shall not be affected by the fact that that person ceases to be a registered person, or by the fact that, being a registered person, the Commissioner cancels that person’s registration.
+The obligations and liabilities under this Act of any person in respect of anything done, or omitted to be done, by that person while that person is a registered person shall not be affected by the fact that that person ceases to be a registered person, or by the fact that, being a registered person, the Commissioner cancels that person's registration.

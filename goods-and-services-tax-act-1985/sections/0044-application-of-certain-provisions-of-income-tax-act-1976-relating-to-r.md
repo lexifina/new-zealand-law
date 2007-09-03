@@ -1,9 +1,10 @@
 # Section 44: Application of certain provisions of Income Tax Act 1976 relating to recovery procedures
 
-Sections 399 and 401 to 408 of the Income Tax Act 1976, as far as they are applicable and with any necessary modifications, shall apply for the purposes of this Act, as if—
+*[repealed]*
 
-- **((a))** Every reference in those provisions to tax were a reference to goods and services tax; and
+## History
 
-- **((b))** The reference to an assessment in the said section 405 were a reference to an assessment made under Part IV of this Act; and
-
-- **((c))** Every reference to this Act in the said sections 407 and 408 were a reference to this Act.
+- Section 44 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Sections 156 and 158 to 165 of the Tax Administration Act 1994 for the words Sections 399 and 401 to 408 of the Income Tax Act 1976.
+- Paragraph (b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the expression section 162 for the expression section 405.
+- Paragraph (c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words sections 164 and 165 for the words sections 407 and 408.
+- Section 44 was repealed by section 11 Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

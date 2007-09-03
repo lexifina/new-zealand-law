@@ -1,0 +1,32 @@
+# Section 48A: Relief from tax where new start grant made
+
+- **(1)** In this section, **new start grant** has the meaning given to the term by section OB 1 of the Income Tax Act 1994.
+
+- **(2)** Where, in respect of a taxable activity, a registered person—
+
+  - **(a)** Has received a new start grant; and
+
+  - **(b)** Has furnished all returns required under this Act; and
+
+  - **(c)** Is liable for tax in respect of—
+
+    - **(i)** The new start grant; or
+
+    - **(ii)** The taxable activity, including its ending, whether premature or otherwise,—
+
+  the Commissioner may remit, in whole or in part, any amount of tax payable by that registered person that relates to that new start grant and that taxable activity.
+
+- **(3)**
+
+## History
+
+- Section 48A was inserted, as from 4 November 1988, by section 9(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- The heading to section 48A was amended, as from 1 February 2004, by section 156(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words in respect of drought relief with application as from the 2003–04 income year.
+- Subsection (1) was amended, as from 4 November 1988, by section 13(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words or, as the case may be, extreme rainfall relief.
+- Subsection (1) was substituted, as from 1 February 2004, by section 156(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2003–04 income year.
+- Subsection (2) was amended, as from 4 November 1988, by section 13(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words may remit, in whole or in part, for the words shall remit.
+- Subsection (2)(c)(ii) was amended by section 108(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words , including its ending, whether premature or otherwise for the words (including its termination), with application as from 10 October 2000.
+- Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section EZ 9(3) of the Income Tax Act 1994 for the words section 64FB(3) of the Income Tax Act 1976.
+- Subsection (3)(b)(i) was amended by section 108(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words , including its ending, whether premature or otherwise for the words (including its termination), with application as from 10 October 2000.
+- Subsection (3) was amended, as from 1 February 2004, by section 156(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section EZ 9(3) and (4) for the words section EZ 9(3) with application as from the 2003–04 income year.
+- Subsection (3) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

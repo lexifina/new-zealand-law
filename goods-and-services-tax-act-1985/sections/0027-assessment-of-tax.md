@@ -1,27 +1,31 @@
 # Section 27: Assessment of tax
 
-- **((1))** Where—
+*[repealed]*
 
-  - **((a))** Any person makes default in furnishing any return required under this Act; or
+## History
 
-  - **((b))** Any person is not satisfied with any return furnished by that person in respect of any taxable period and requests the Commissioner, in writing, to make any alteration or addition to that return; or
-
-  - **((c))** The Commissioner is not satisfied with the return made by any person; or
-
-  - **((d))** Any person, not being a registered person, supplies goods and services an represents that tax is charged on that supply,—
-
-  the Commissioner shall make an assessment of the amount which, in the Commissioner’s judgment, is the tax payable pursuant to this Act, and that person shall be liable to pay the tax so assessed, except in so far as that person establishes on objection that the assessment is excessive, or that tax is not payable.
-
-- **((2))** Subject to section 31 of this Act, the Commissioner may from time to time and at any time make all such alterations in or additions to an assessment made under this section as the Commissioner thinks necessary to ensure the correctness thereof, notwithstanding that tax already assessed may have been paid.
-
-- **((3))** After an assessment or amended assessment is made under this section, the Commissioner shall cause notice of the assessment or amended assessment to be given to the person liable to pay the tax.
-
-- **((4))** In any case in which an assessment is not made until after the due date of the tax payable, or is increased after the due date, and the Commissioner is satisfied that the person has not been guilty of wilful neglect or default in making due and complete returns for the purposes of that tax, the Commissioner shall fix a new due date, being one month after the date of the assessment, for the payment of the tax payable or, as the case may be, of the increase in the tax payable, and the date so fixed shall be deemed to be the due date of the tax or increase in tax for the purposes of this Act.
-
-- **((5))** The omission to give any notice under subsection (3) of this section shall not invalidate the assessment or in any manner affect the operation thereof.
-
-- **((6))** For the purposes of this Part, Part III, Part VI, and Part X of this Act, in any case where subsection (1)﻿(d) of this section applies—
-
-  - **((a))** That person shall be deemed to be a registered person; and
-
-  - **((b))** Any tax represented to be charged on that supply by that person shall be tax payable by that person.
+- Subsection (1) was substituted, as from 14 December 1992, by section 6(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Subsection (1)(ca) was inserted, as from 1 August 1990, by section 9(1) Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Subsection (1) was amended, as from 1 October 1996, by section 5(1)(a) and (b) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the expression sections 108A and 108B and Part 4A of the Tax Administration Act 1994 for the expression section 31 of this Act, and by inserting, after the words pursuant to this Act, the words and the Tax Administration Act 1994. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (1) was amended, as from 1 October 1996, by section 5(1)(d) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting the words or by proceedings on a challenge. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (1) was amended by section 5(2) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting the words or by proceedings on a challenge with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act. Note that section 5(1)(d) of that Act had already made this amendment as from 1 October 1996.
+- Subsection (1)(ca) was inserted by section 113(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997.
+- Subsection (1)(ea) was inserted by section 5(1)(c) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (1)(ea) was repealed by section 105(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
+- Subsections (1A) and (1B) were inserted, as from 22 June 1987, by section 7(1) Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Subsection (1A) was substituted, as from 14 December 1992, by section 6(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Subsection (1B) was inserted, as from 22 June 1987, by section 7(1) Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Subsection (1B) was repealed, as from 14 December 1992, by section 6(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Subsection (2) was amended by section 5(3) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the words sections 108A and 108C and Part 4A of the Tax Administration Act 1994 for the words section 31 of this Act with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (2) was substituted by section 113(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or alter 1 April 1997.
+- Subsection (3) was substituted, as from 22 June 1987, by section 7(2) Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Subsection (3) was substituted, as from 14 December 1992, by section 6(2) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Subsection (3) was amended by section 5(4) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting the words or the Tax Administration Act 1994 with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- In subsection (4) the word wilful was omitted, as from 1 August 1990, by section 9(2) Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Subsection (4) was repealed by section 5(5) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (5A) (as inserted, as from 1 August 1990, by section 9(3) Goods and Services Tax Amendment Act 1990 (1990 No 64)) was amended, as from 14 December 1992, by section 6(3) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the expression subsection (1)(c) for the expression subsection (1)(ca).
+- Subsection (5A) was amended by section 5(6) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the expression and VI of this Act, and Part 9 of the Tax Administration Act 1994, for the expression VI and X of this Act with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (6) was substituted, as from 14 December 1992, by section 6(4) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Subsection (6) was amended from 22 June 1987 by section 7(3) Goods and Services Tax Amendment Act 1987 (1987 No 103) and from 24 March 1988 section 13(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Subsection (6) was amended by section 5(7) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the expression and VI of this Act, and Part 9 of the Tax Administration Act 1994, for the expression VI and X of this Act with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Part 4 (comprising sections 27 to 31) was substituted, as from 21 December 2004, by section 154(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.

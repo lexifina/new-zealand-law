@@ -1,29 +1,7 @@
 # Section 67: Penal tax in case of evasion
 
-Where—
+*[repealed]*
 
-- **((a))** Any registered person—
+## History
 
-  - **((i))** Evades; or
-
-  - **((ii))** Attempts to evade; or
-
-  - **((iii))** Does any act with intent to evade; or
-
-  - **((iv))** Makes default in the performance of any duty imposed upon that person by this Act or regulations made under this Act with intent to evade—
-
-  the payment of any amount of tax payable (which amount is hereafter referred to as the deficient tax); or
-
-- **((b))** Any registered person—
-
-  - **((i))** Causes; or
-
-  - **((ii))** Attempts to cause; or
-
-  - **((iii))** Does any act with intent to cause; or
-
-  - **((iv))** Makes default in the performance of any duty imposed upon that person by this Act or regulations made under this Act with intent to cause,—
-
-  the refund to that person by the Commissioner of any amount (which amount is hereafter also referred to as the deficient tax), pursuant to section 20(5) of this Act, in excess of the amount properly so refundable to that person,—
-
-that person shall be chargeable, by way of penalty for that offence, with additional tax (hereafter called penal tax) not exceeding an amount equal to treble the amount of the deficient tax.
+- Part 10 (comprising sections 62 to 74) was repealed by section 19(1) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 19(2) of that Act as to the transitional provisions. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

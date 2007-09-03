@@ -1,3 +1,7 @@
 # Section 66: Information may be laid within 10 years
 
-Notwithstanding anything in the Summary Proceedings Act 1957 or in any other Act, any information in respect of any offence against this Act or against any regulations made thereunder may be laid at any time within 10 years after the end of the taxable period in which the offence was committed.
+*[repealed]*
+
+## History
+
+- Part 10 (comprising sections 62 to 74) was repealed by section 19(1) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 19(2) of that Act as to the transitional provisions. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

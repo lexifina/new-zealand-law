@@ -1,7 +1,7 @@
 # Section 65: Information may charge several offences
 
-- **((1))** Any information may charge the defendant with any number of offences against this Act if those offences are founded on the same set of facts, or form or are part of a series of offences of the same or similar character.
+*[repealed]*
 
-- **((2))** Where any information charges more than one such offence, particulars of each offence charged shall be set out separately in the information.
+## History
 
-- **((3))** All such charges shall be heard together, unless the Court, either before or at any time during the hearing, considers it just that any charge should be heard separately and makes an order to that effect.
+- Part 10 (comprising sections 62 to 74) was repealed by section 19(1) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 19(2) of that Act as to the transitional provisions. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

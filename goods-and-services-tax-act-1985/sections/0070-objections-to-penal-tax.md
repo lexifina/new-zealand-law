@@ -1,11 +1,8 @@
 # Section 70: Objections to penal tax
 
-- **((1))** Any assessment of penal tax shall be subject, in the same manner as any other assessment of tax, to objection on the ground that the person so assessed is not chargeable with penal tax, or on the ground that the amount so assessed is excessive having regard to the nature and degree of the offence or to the reason for the imposition of the penal tax, and notwithstanding that the amount so assessed is not in excess of treble the amount of the deficient tax:
+*[repealed]*
 
-  Provided that, where the person so assessed is chargeable with penal tax, the amount of penal tax assessed by the Commissioner shall not be reduced by a Taxation Review Authority or any Court below the smaller of the following amounts:
+## History
 
-  - **((a))** The amount of penal tax so assessed:
-
-  - **((b))** An amount calculated, in respect of the period commencing with the last day of the taxable period for which the deficient tax is payable and ending with the day on which the assessment of the penal tax is made by the Commissioner, at the rate of 10 percent per annum of the amount of the deficient tax.
-
-- **((2))** Subject to subsection (1) of this section, the provisions of section 33 of this Act as to objections shall apply to an objection to an assessment of penal tax, save that the burden of proving the offence in respect of which penal tax is chargeable shall lie upon the Commissioner.
+- In subsection (2) the words of section 33 were omitted, as from 3 December 1985, by section 16(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Part 10 (comprising sections 62 to 74) was repealed by section 19(1) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 19(2) of that Act as to the transitional provisions. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.

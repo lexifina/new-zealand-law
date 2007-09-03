@@ -1,9 +1,7 @@
 # Section 48: Power of Commissioner in respect of small amounts
 
-Notwithstanding anything in this Act, the Commissioner may refrain from collecting or refunding tax in any case where, as the case may be,—
+*[repealed]*
 
-- **((a))** The amount of any tax payable calculated in accordance with this Act, or the balance of any such tax payable remaining unpaid, does not exceed $5; or
+## History
 
-- **((b))** The amount to be refunded in accordance with section 19 or section 20 or section 45 of this Act, or the balance of any such amount that remains to be refunded, does not exceed $5:
-
-Provided that any such amount shall be refunded to a registered person upon written request being provided to the Commissioner by that registered person within 6 months of the date on which the return in respect of which the refund was due has been furnished.
+- Section 48 was repealed by section 15 Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
