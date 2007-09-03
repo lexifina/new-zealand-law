@@ -11,5 +11,4 @@
 
 ### Schedules
 
-- [Schedule : Schedule added to principal Act](schedules/9999-schedule-added-to-principal-act.md)
-- [Schedule : Hague Convention abolishing the requirement of legalisation for foreign public documents](schedules/9999-hague-convention-abolishing-the-requirement-of-legalisation-for-foreig.md)
+- [Schedule: Schedule added to principal Act](schedules/schedule-schedule-added-to-principal-act.md)
