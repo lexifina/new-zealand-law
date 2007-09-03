@@ -10,10 +10,10 @@
 ### Part 1: General provisions
 
 - [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
-- [Section 4: Coroner’s role](sections/0004-coroners-role.md)
+- [Section 4: Coroner's role](sections/0004-coroner-s-role.md)
 - [Section 5: Coroners must perform their duties without delay](sections/0005-coroners-must-perform-their-duties-without-delay.md)
 - [Section 6: Coroners must have regard to relevant practice notes](sections/0006-coroners-must-have-regard-to-relevant-practice-notes.md)
-- [Section 7: Chief coroner’s functions](sections/0007-chief-coroners-functions.md)
+- [Section 7: Chief coroner's functions](sections/0007-chief-coroner-s-functions.md)
 - [Section 8: Overview of this Act](sections/0008-overview-of-this-act.md)
 - [Section 9: Interpretation](sections/0009-interpretation.md)
 - [Section 10: Coroner defined](sections/0010-coroner-defined.md)
@@ -43,9 +43,9 @@
 - [Section 22: Representative for liaison with immediate family](sections/0022-representative-for-liaison-with-immediate-family.md)
 - [Section 23: Coroner must give family representative, immediate family, and certain others notice of significant matters](sections/0023-coroner-must-give-family-representative-immediate-family-and-certain-o.md)
 - [Section 24: Significant matters referred to in section 23(1)](sections/0024-significant-matters-referred-to-in-section-23-1.md)
-- [Section 25: Viewing, touching, or remaining with or near body in coroner’s custody](sections/0025-viewing-touching-or-remaining-with-or-near-body-in-coroners-custody.md)
+- [Section 25: Viewing, touching, or remaining with or near body in coroner's custody](sections/0025-viewing-touching-or-remaining-with-or-near-body-in-coroner-s-custody.md)
 - [Section 26: Matters to be taken into account under section 25(3)](sections/0026-matters-to-be-taken-into-account-under-section-25-3.md)
-- [Section 27: Family may request pathologist’s report on post-mortem](sections/0027-family-may-request-pathologists-report-on-post-mortem.md)
+- [Section 27: Family may request pathologist's report on post-mortem](sections/0027-family-may-request-pathologist-s-report-on-post-mortem.md)
 - [Section 28: Any person may access specified certificates and notices](sections/0028-any-person-may-access-specified-certificates-and-notices.md)
 - [Section 29: Access to other documents given to Secretary](sections/0029-access-to-other-documents-given-to-secretary.md)
 - [Section 30: Charges for copies under section 28 or 29](sections/0030-charges-for-copies-under-section-28-or-29.md)
@@ -61,7 +61,7 @@
 - [Section 37: Post-mortem may be performed early in some cases](sections/0037-post-mortem-may-be-performed-early-in-some-cases.md)
 - [Section 38: Who may attend post-mortem](sections/0038-who-may-attend-post-mortem.md)
 - [Section 39: Definitions for section 38](sections/0039-definitions-for-section-38.md)
-- [Section 40: Coroner may require person’s doctor to report](sections/0040-coroner-may-require-persons-doctor-to-report.md)
+- [Section 40: Coroner may require person's doctor to report](sections/0040-coroner-may-require-person-s-doctor-to-report.md)
 - [Section 41: High Court may order post-mortem in certain circumstances](sections/0041-high-court-may-order-post-mortem-in-certain-circumstances.md)
 
 *Release of bodies, and retention and return of body parts and bodily samples*
@@ -73,9 +73,9 @@
 - [Section 46: Costs of transporting body moved for post-mortem, etc](sections/0046-costs-of-transporting-body-moved-for-post-mortem-etc.md)
 - [Section 47: Receipt, removal, and taking of parts and samples](sections/0047-receipt-removal-and-taking-of-parts-and-samples.md)
 - [Section 48: Retention of parts and samples on release of body](sections/0048-retention-of-parts-and-samples-on-release-of-body.md)
-- [Section 49: Coroner’s authorisation under section 48(2)﻿(b)](sections/0049-coroners-authorisation-under-section-48-2-b.md)
+- [Section 49: Coroner's authorisation under section 48(2)(b)](sections/0049-coroner-s-authorisation-under-section-48-2-b.md)
 - [Section 50: Coroner must notify family, etc, of retention, and of right to request return, of retained parts and samples](sections/0050-coroner-must-notify-family-etc-of-retention-and-of-right-to-request-re.md)
-- [Section 51: Pathologists proposing to retain parts or samples under section 48(2)﻿(c) must advise of right to request return](sections/0051-pathologists-proposing-to-retain-parts-or-samples-under-section-48-2-c.md)
+- [Section 51: Pathologists proposing to retain parts or samples under section 48(2)(c) must advise of right to request return](sections/0051-pathologists-proposing-to-retain-parts-or-samples-under-section-48-2-c.md)
 - [Section 52: Requests for return of retained parts and samples](sections/0052-requests-for-return-of-retained-parts-and-samples.md)
 - [Section 53: Parts and samples whose retention is not permitted must generally be returned when body released](sections/0053-parts-and-samples-whose-retention-is-not-permitted-must-generally-be-r.md)
 - [Section 54: Restrictions on return and disposal](sections/0054-restrictions-on-return-and-disposal.md)
@@ -105,7 +105,7 @@
 - [Section 72: Permission referred to in section 71(2)](sections/0072-permission-referred-to-in-section-71-2.md)
 - [Section 73: Definitions for sections 71 and 74](sections/0073-definitions-for-sections-71-and-74.md)
 - [Section 74: Coroner may prohibit making public of evidence given at any part of inquiry proceedings](sections/0074-coroner-may-prohibit-making-public-of-evidence-given-at-any-part-of-in.md)
-- [Section 75: Review of coroner’s decision as to making public of details, evidence, etc](sections/0075-review-of-coroners-decision-as-to-making-public-of-details-evidence-et.md)
+- [Section 75: Review of coroner's decision as to making public of details, evidence, etc](sections/0075-review-of-coroner-s-decision-as-to-making-public-of-details-evidence-e.md)
 - [Section 76: People from whom evidence generally to be heard](sections/0076-people-from-whom-evidence-generally-to-be-heard.md)
 - [Section 77: Hearings on papers and chambers findings](sections/0077-hearings-on-papers-and-chambers-findings.md)
 - [Section 78: Protection for witnesses and counsel](sections/0078-protection-for-witnesses-and-counsel.md)
@@ -163,12 +163,12 @@
 
 *Administration*
 
-- [Section 115: Police to help coroners’ investigations](sections/0115-police-to-help-coroners-investigations.md)
+- [Section 115: Police to help coroners' investigations](sections/0115-police-to-help-coroners-investigations.md)
 - [Section 116: Responsible department to provide administrative support](sections/0116-responsible-department-to-provide-administrative-support.md)
 
 *Powers*
 
-- [Section 117: Coroners’ powers and immunities generally](sections/0117-coroners-powers-and-immunities-generally.md)
+- [Section 117: Coroners' powers and immunities generally](sections/0117-coroners-powers-and-immunities-generally.md)
 - [Section 118: Coroner may call for investigations or examinations or commission reports](sections/0118-coroner-may-call-for-investigations-or-examinations-or-commission-repo.md)
 - [Section 119: Coroner may refer death to other investigating authorities](sections/0119-coroner-may-refer-death-to-other-investigating-authorities.md)
 - [Section 120: Coroner may by written notice require person to supply information or documents or other things](sections/0120-coroner-may-by-written-notice-require-person-to-supply-information-or.md)
@@ -188,7 +188,7 @@
 
 *Offences and penalties*
 
-- [Section 134: Failure to supply information or documents or other things as required by coroner’s notice under section 120](sections/0134-failure-to-supply-information-or-documents-or-other-things-as-required.md)
+- [Section 134: Failure to supply information or documents or other things as required by coroner's notice under section 120](sections/0134-failure-to-supply-information-or-documents-or-other-things-as-required.md)
 - [Section 135: False or misleading statements and omissions in certain documents](sections/0135-false-or-misleading-statements-and-omissions-in-certain-documents.md)
 - [Section 136: Non-compliance with direction about removal of body](sections/0136-non-compliance-with-direction-about-removal-of-body.md)
 - [Section 137: Failure or refusal to give report required](sections/0137-failure-or-refusal-to-give-report-required.md)

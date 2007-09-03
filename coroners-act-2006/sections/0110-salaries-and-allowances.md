@@ -1,19 +1,19 @@
 # Section 110: Salaries and allowances
 
-- **((1))** There must be paid to coroners (including the chief coroner and any relief coroners), out of public money, without further authority than this section,—
+- **(1)** There must be paid to coroners (including the chief coroner and any relief coroners), out of public money, without further authority than this section,—
 
-  - **((a))** salaries at the rates from time to time determined by the Remuneration Authority; and
+  - **(a)** salaries at the rates from time to time determined by the Remuneration Authority; and
 
-  - **((b))** the allowances from time to time determined by the Remuneration Authority; and
+  - **(b)** the allowances from time to time determined by the Remuneration Authority; and
 
-  - **((c))** the additional allowances (if any), being travelling allowances or incidental or minor allowances, from time to time determined by the Governor-General.
+  - **(c)** the additional allowances (if any), being travelling allowances or incidental or minor allowances, from time to time determined by the Governor-General.
 
-- **((2))** A coroner’s salary must not be diminished during the continuance of the coroner’s appointment.
+- **(2)** A coroner's salary must not be diminished during the continuance of the coroner's appointment.
 
-- **((3))** The salary and allowances payable for a period during which a coroner acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances of a full-time equivalent position.
+- **(3)** The salary and allowances payable for a period during which a coroner acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances of a full-time equivalent position.
 
-- **((4))** If the chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the chief coroner.
+- **(4)** If the chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the chief coroner.
 
-- **((5))** For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) is not a diminution in salary.
+- **(5)** For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) is not a diminution in salary.
 
-- **((6))** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
+- **(6)** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.

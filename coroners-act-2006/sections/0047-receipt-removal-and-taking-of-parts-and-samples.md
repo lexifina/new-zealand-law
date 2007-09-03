@@ -1,9 +1,9 @@
 # Section 47: Receipt, removal, and taking of parts and samples
 
-- **((1))** A pathologist may, with no further authority than this section, receive or remove a body part, take a bodily sample, or both, if the pathologist believes on reasonable grounds that the receipt, removal, or taking concerned is necessary for the purposes of a post-mortem of a body directed by a coroner under section 31.
+- **(1)** A pathologist may, with no further authority than this section, receive or remove a body part, take a bodily sample, or both, if the pathologist believes on reasonable grounds that the receipt, removal, or taking concerned is necessary for the purposes of a post-mortem of a body directed by a coroner under section 31.
 
-- **((2))** A body part removed, or bodily sample taken, by a pathologist for the purposes of the post-mortem must be as small as possible for the kind of analysis or examination for which the part is removed or the sample is taken.
+- **(2)** A body part removed, or bodily sample taken, by a pathologist for the purposes of the post-mortem must be as small as possible for the kind of analysis or examination for which the part is removed or the sample is taken.
 
-- **((3))** The number of body parts received or removed, bodily samples taken, or both, must be no greater than is necessary for the purposes of the post-mortem.
+- **(3)** The number of body parts received or removed, bodily samples taken, or both, must be no greater than is necessary for the purposes of the post-mortem.
 
-- **((4))** Nothing in this section prevents any other receipt, removal, or taking of a part or sample authorised by law.
+- **(4)** Nothing in this section prevents any other receipt, removal, or taking of a part or sample authorised by law.

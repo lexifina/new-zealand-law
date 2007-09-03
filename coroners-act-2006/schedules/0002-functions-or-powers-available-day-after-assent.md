@@ -10,4 +10,4 @@
 
 - **(4)** The power to appoint an acting chief coroner under section 106.
 
-- **(5)** The chief coroner’s functions under section 7.
+- **(5)** The chief coroner's functions under section 7.
