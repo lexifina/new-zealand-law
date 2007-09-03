@@ -6,7 +6,9 @@ In this Act, unless the context otherwise requires,—
 
 **exempt body** means a body that is exempt from the requirements of this Act relating to the solemnisation of civil unions by virtue of an exemption granted under Schedule 1
 
-**guardian** has the meaning given in section 3 of the Guardianship Act 1968
+**guardian** has the meaning given in section 15 of the Care of Children Act 2004
+
+> guardian: this definition was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words section 15 of the Care of Children Act 2004 for the words section 3 of the Guardianship Act 1968.
 
 **licence** means a civil union licence issued under section 12
 

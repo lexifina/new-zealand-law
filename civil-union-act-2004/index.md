@@ -107,5 +107,5 @@
 - [Schedule 1: Exempt bodies](schedules/0001-exempt-bodies.md)
 - [Schedule 2: Prohibited degrees of civil union](schedules/0002-prohibited-degrees-of-civil-union.md)
 - [Schedule 3: Amendments to Family Proceedings Act 1980](schedules/0003-amendments-to-family-proceedings-act-1980.md)
-- [Schedule 4: New Schedule 2 inserted in Care of Children Act 2004](schedules/0004-new-schedule-2-inserted-in-care-of-children-act-2004/index.md)
+- [Schedule 4: New Schedule 2 inserted in Care of Children Act 2004](schedules/0004-new-schedule-2-inserted-in-care-of-children-act-2004.md)
 - [Schedule 5: Consequential amendments to other enactments](schedules/0005-consequential-amendments-to-other-enactments.md)
