@@ -10,7 +10,7 @@ Omit from section 23(1) the words of Agriculture and Forestry.
 
 Insert in section 2, before the definition of *fruit wine*:
 
-“**designated officer** means the officer (within the meaning of the Food Act 1981) designated under the Food Act 1981 to enforce this Act in the locality concerned”.
+**designated officer** means the officer (within the meaning of the Food Act 1981) designated under the Food Act 1981 to enforce this Act in the locality concerned.
 
 Omit from section 8(4) the words Medical Officer of Health and substitute the words designated officer.
 
@@ -24,6 +24,6 @@ Omit from section 14(3) the words Medical Officer of Health and substitute the w
 
 Omit from section 14(4) the words Medical Officer of Health and substitute the words designated officer.
 
-Omit from section 25(2)﻿(b) the words of Justice.
+Omit from section 25(2)(b) the words of Justice.
 
 Omit from section 31(2) the words of Justice.
