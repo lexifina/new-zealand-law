@@ -15,6 +15,6 @@
 - [Section 9: Assets to remain subject to trusts](sections/0009-assets-to-remain-subject-to-trusts.md)
 - [Section 10: New sections 11A to 11H inserted](sections/0010-new-sections-11a-to-11h-inserted.md)
 - [Section 11: Repeal of sections 16 to 22 of principal Act](sections/0011-repeal-of-sections-16-to-22-of-principal-act.md)
-- [Section 12: Amendment to First Schedule of principal Act](sections/0012-amendment-to-first-schedule-of-principal-act.md)
+- [Section 12: Amendment to Schedule 1 of principal Act](sections/0012-amendment-to-schedule-1-of-principal-act.md)
 - [Section 13: Validation of use of public work land for purposes not related to health](sections/0013-validation-of-use-of-public-work-land-for-purposes-not-related-to-heal.md)
 - [Section 14: Orders in Council transferring assets or liabilities in December 2000](sections/0014-orders-in-council-transferring-assets-or-liabilities-in-december-2000.md)
