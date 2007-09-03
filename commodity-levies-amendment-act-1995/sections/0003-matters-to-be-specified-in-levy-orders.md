@@ -1,21 +1,13 @@
 # Section 3: Matters to be specified in levy orders
 
-- **((1))** Section 6(1) of the principal Act is hereby amended by repealing paragraph (f), and substituting the following paragraph:
+- **(1)** This subsection substituted s 6(1)(f) of the principal Act.
 
-  - **(“(f))** That—
+- **(2)** This subsection amended s 6(1)(g) of the principal Act.
 
-    - **(“(i))** In all cases the levy is to be paid by the persons primarily responsible for paying it; or
+- **(3)** Every levy order made before the commencement of this Act, and every support referendum held before that commencement, is hereby declared to be as valid and effectual as if subsections (1) and (2) of this section had come into force on the commencement of the principal Act.
 
-    - **(“(ii))** In all cases the levy is to be paid by persons other than those primarily responsible for paying it, but recoverable by them from those primarily responsible; or
+- **(4)** The following orders are hereby confirmed:
 
-    - **(“(iii))** In some cases the levy is to be paid by the persons primarily responsible for paying it; and in some cases the levy is to be paid by persons other than those primarily responsible for paying it, but recoverable by them from those primarily responsible; and”.
+  - **(a)** The Commodity Levies (Arable Commodities) Order 1994:
 
-- **((2))** Section 6(1)﻿(g) of the principal Act is hereby consequentially amended by omitting the words If the levy is to be paid by persons not primarily responsible for paying it and recovered by them from the persons primarily responsible, and substituting the words To the extent that the levy is to be paid by persons other than those primarily responsible for paying it, but recoverable by them from those primarily responsible.
-
-- **((3))** Every levy order made before the commencement of this Act, and every support referendum held before that commencement, is hereby declared to be as valid and effectual as if subsections (1) and (2) of this section had come into force on the commencement of the principal Act.
-
-- **((4))** The following orders are hereby confirmed:
-
-  - **((a))** The Commodity Levies (Arable Commodities) Order 1994:
-
-  - **((b))** The Commodity Levies (Blueberries) Order 1995.
+  - **(b)** The Commodity Levies (Blueberries) Order 1995.
