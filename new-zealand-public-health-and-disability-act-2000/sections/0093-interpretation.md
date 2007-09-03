@@ -4,15 +4,15 @@ In this Part, unless the context otherwise requires,—
 
 **assets** has the same meaning as in section 2(1) of the Health Sector (Transfers) Act 1993
 
-**dissolved entity** means any of the following:
+**dissolved entity** means any of the following
 
-- **((a))** the Health Funding Authority:
+- **(a)** the Health Funding Authority:
 
-- **((b))** any hospital and health service:
+- **(b)** any hospital and health service:
 
-- **((c))** New Zealand Blood Service Limited:
+- **(c)** New Zealand Blood Service Limited:
 
-- **((d))** Pharmaceutical Management Agency Limited
+- **(d)** Pharmaceutical Management Agency Limited
 
 **Health Funding Authority** means the authority continued by section 32(1) (as in force immediately before the commencement of this section) of the Health and Disability Services Act 1993
 

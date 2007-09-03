@@ -1,11 +1,12 @@
 # Section 56: Membership of board
 
-- **((1))** The board of NZBS consists of up to 7 members appointed by the Minister by notice in the *Gazette*.
+- **(1)** The board of NZBS consists of up to 7 members appointed under section 28 of the Crown Entities Act 2004.
 
-- **((2))** Before the Minister appoints a person to the board of NZBS the person must give the Minister a statement completed by the person in good faith that—
+- **(2)**
 
-  - **((a))** discloses any conflicts of interest that the person has with NZBS as at the date on which the statement is completed, or states that the person has no such conflicts of interest as at that date; and
+- **(3)**
 
-  - **((b))** discloses any such conflicts of interest that the person believes are likely to arise in future, or states that the person does not believe that any such conflicts are likely to arise in future.
+## History
 
-- **((3))** In making appointments to the board of NZBS, the Minister must ensure that the board has a reasonable mix of expertise in the subject matters to which the functions of NZBS relate.
+- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words appointed under section 28 of the Crown Entities Act 2004 for the words appointed by the Minister by notice in the *Gazette*.
+- Subsections (2) and (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

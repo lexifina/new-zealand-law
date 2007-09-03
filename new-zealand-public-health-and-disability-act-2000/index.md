@@ -29,11 +29,11 @@
 - [Section 17: National health epidemiology and quality assurance advisory committee](sections/0017-national-health-epidemiology-and-quality-assurance-advisory-committee.md)
 - [Section 18: Mortality review committees](sections/0018-mortality-review-committees.md)
 
-### Part 3: Part 3 District Health Boards
+### Part 3: District health boards
 
 - [Section 19: Establishment of DHBs](sections/0019-establishment-of-dhbs.md)
 - [Section 20: Process for restructuring geographical areas of DHBs](sections/0020-process-for-restructuring-geographical-areas-of-dhbs.md)
-- [Section 21: Body corporate status and powers](sections/0021-body-corporate-status-and-powers.md)
+- [Section 21: Application of Crown Entities Act 2004 to DHBs](sections/0021-application-of-crown-entities-act-2004-to-dhbs.md)
 - [Section 22: Objectives of DHBs](sections/0022-objectives-of-dhbs.md)
 - [Section 23: Functions of DHBs](sections/0023-functions-of-dhbs.md)
 - [Section 24: Co-operative agreements and arrangements](sections/0024-co-operative-agreements-and-arrangements.md)
@@ -42,12 +42,12 @@
 *Boards of DHBs*
 
 - [Section 26: Role of board](sections/0026-role-of-board.md)
-- [Section 27: Duties of board members](sections/0027-duties-of-board-members.md)
+- [Section 27: Duties of board](sections/0027-duties-of-board.md)
 - [Section 28: Shares in bodies corporate or interests in associations](sections/0028-shares-in-bodies-corporate-or-interests-in-associations.md)
 - [Section 29: Membership of boards](sections/0029-membership-of-boards.md)
 - [Section 30: Crown monitors to sit on boards](sections/0030-crown-monitors-to-sit-on-boards.md)
 - [Section 31: Replacement of board by commissioner](sections/0031-replacement-of-board-by-commissioner.md)
-- [Section 32: Minister may give directions](sections/0032-minister-may-give-directions.md)
+- [Section 32: Ministerial directions](sections/0032-ministerial-directions.md)
 - [Section 33: Minister may require provision of services](sections/0033-minister-may-require-provision-of-services.md)
 
 *Committees*
@@ -58,7 +58,7 @@
 
 *Accountability of DHBs*
 
-- [Section 37: Responsibility of board](sections/0037-responsibility-of-board.md)
+- [Section 37: Responsibility of board](sections/0037-responsibility-of-board.md) *(repealed)*
 - [Section 38: District strategic plans](sections/0038-district-strategic-plans.md)
 - [Section 39: District annual plans](sections/0039-district-annual-plans.md)
 - [Section 40: Consultation on proposed changes to annual plan](sections/0040-consultation-on-proposed-changes-to-annual-plan.md)
@@ -66,8 +66,8 @@
 *Financial provisions*
 
 - [Section 41: DHBs to operate in financially responsible manner](sections/0041-dhbs-to-operate-in-financially-responsible-manner.md)
-- [Section 42: Application of Public Finance Act 1989](sections/0042-application-of-public-finance-act-1989.md)
-- [Section 43: Auditor](sections/0043-auditor.md)
+- [Section 42: Accountability documents under Crown Entities Act 2004](sections/0042-accountability-documents-under-crown-entities-act-2004.md)
+- [Section 43: Auditor](sections/0043-auditor.md) *(repealed)*
 
 *Miscellaneous*
 
@@ -75,6 +75,8 @@
 - [Section 45: Other provisions in schedules](sections/0045-other-provisions-in-schedules.md)
 
 ### Part 4: Other publicly-owned health and disability organisations
+
+> This heading was substituted, as from 17 May 2005, by section 3 New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63). It previously read Residual Health Management Unit.
 
 
 *Pharmaceutical Management Agency*
@@ -86,7 +88,7 @@
 - [Section 50: Board of Pharmac to establish advisory committees](sections/0050-board-of-pharmac-to-establish-advisory-committees.md)
 - [Section 51: Publication of notices](sections/0051-publication-of-notices.md)
 - [Section 52: Membership of board](sections/0052-membership-of-board.md)
-- [Section 53: Exemption from Part II of Commerce Act 1986](sections/0053-exemption-from-part-ii-of-commerce-act-1986.md)
+- [Section 53: Exemption from Part 2 of Commerce Act 1986](sections/0053-exemption-from-part-2-of-commerce-act-1986.md)
 
 *New Zealand Blood Service*
 
@@ -94,23 +96,23 @@
 - [Section 55: Functions of NZBS](sections/0055-functions-of-nzbs.md)
 - [Section 56: Membership of board](sections/0056-membership-of-board.md)
 
-*Residual Health Management Unit*
+*Crown Health Financing Agency*
 
-- [Section 57: RHMU](sections/0057-rhmu.md)
-- [Section 58: Functions of RHMU](sections/0058-functions-of-rhmu.md)
+- [Section 57: CHFA](sections/0057-chfa.md)
+- [Section 58: Functions of CHFA](sections/0058-functions-of-chfa.md)
 - [Section 59: Membership of board](sections/0059-membership-of-board.md)
 
 *Other provisions*
 
 - [Section 60: Interpretation](sections/0060-interpretation.md)
-- [Section 61: Role of board](sections/0061-role-of-board.md)
-- [Section 62: Duties of board members](sections/0062-duties-of-board-members.md)
-- [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md)
-- [Section 64: Annual plans](sections/0064-annual-plans.md)
-- [Section 65: Minister may give directions](sections/0065-minister-may-give-directions.md)
-- [Section 66: Pharmac, NZBS, and RHMU to operate in financially responsible manner](sections/0066-pharmac-nzbs-and-rhmu-to-operate-in-financially-responsible-manner.md)
-- [Section 67: Application of Public Finance Act 1989](sections/0067-application-of-public-finance-act-1989.md)
-- [Section 68: Auditor](sections/0068-auditor.md)
+- [Section 61: Role of Board](sections/0061-role-of-board.md)
+- [Section 62: Duties of board members](sections/0062-duties-of-board-members.md) *(repealed)*
+- [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md) *(repealed)*
+- [Section 64: Annual plans](sections/0064-annual-plans.md) *(repealed)*
+- [Section 65: Restrictions on directions by Minister](sections/0065-restrictions-on-directions-by-minister.md)
+- [Section 66: Pharmac, NZBS, and CHFA to operate in financially responsible manner](sections/0066-pharmac-nzbs-and-chfa-to-operate-in-financially-responsible-manner.md)
+- [Section 67: Accountability documents under Crown Entities Act 2004](sections/0067-accountability-documents-under-crown-entities-act-2004.md)
+- [Section 68: Auditor](sections/0068-auditor.md) *(repealed)*
 - [Section 69: Provision of information](sections/0069-provision-of-information.md)
 - [Section 70: Further provisions](sections/0070-further-provisions.md)
 
@@ -197,11 +199,11 @@
 ### Schedules
 
 - [Schedule 1: DHBs and their geographical areas](schedules/0001-dhbs-and-their-geographical-areas.md)
-- [Schedule 2: Membership of boards: Election and appointment of members, and effect of boundary changes on membership](schedules/0002-membership-of-boards-election-and-appointment-of-members-and-effect-of.md)
+- [Schedule 2: Membership of boards: election and appointment of members, and effect of boundary changes on membership](schedules/0002-membership-of-boards-election-and-appointment-of-members-and-effect-of.md)
 - [Schedule 3: Provisions applying to DHBs and their boards](schedules/0003-provisions-applying-to-dhbs-and-their-boards.md)
 - [Schedule 4: Provisions applying to community and public health advisory committees, disability support advisory committees, and hospital advisory committees](schedules/0004-provisions-applying-to-community-and-public-health-advisory-committees.md)
 - [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees.md)
-- [Schedule 6: Further provisions applying to Pharmac, NZBS, and RHMU](schedules/0006-further-provisions-applying-to-pharmac-nzbs-and-rhmu.md)
+- [Schedule 6: Further provisions applying to Pharmac, NZBS, and CHFA](schedules/0006-further-provisions-applying-to-pharmac-nzbs-and-chfa.md)
 - [Schedule 7: Vesting of assets and liabilities of hospital and health services in DHBs](schedules/0007-vesting-of-assets-and-liabilities-of-hospital-and-health-services-in-d.md)
 - [Schedule 8: Consequential revocations of instruments](schedules/0008-consequential-revocations-of-instruments.md)
 - [Schedule 9: Consequential amendments to Acts](schedules/0009-consequential-amendments-to-acts.md)

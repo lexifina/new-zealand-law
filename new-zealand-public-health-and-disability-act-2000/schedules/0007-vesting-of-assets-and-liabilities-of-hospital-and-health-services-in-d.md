@@ -2,7 +2,7 @@
 
 *Made under s 95(3)*
 
-| Hospital and health service whose assets and liabilities are vested | DHB in whom assets and liabilities vested |
+| *Hospital and health service whose assets and liabilities are vested* | *DHB in whom assets and liabilities vested* |
 | --- | --- |
 | Northland Health Limited | Northland DHB |
 | Waitemata Health Limited | Waitemata DHB |
@@ -13,7 +13,7 @@
 | Pacific Health Limited | Bay of Plenty DHB |
 | Tairawhiti Healthcare Limited | Tairawhiti DHB |
 | Taranaki Healthcare Limited | Taranaki DHB |
-| Healthcare Hawke’s Bay Limited | Hawke’s Bay DHB |
+| Healthcare Hawke's Bay Limited | Hawke's Bay DHB |
 | Good Health Wanganui Limited | Whanganui DHB |
 | MidCentral Health Limited | MidCentral DHB |
 | Hutt Valley Health Corporation Limited | Hutt DHB |

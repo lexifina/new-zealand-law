@@ -1,3 +1,8 @@
 # Section 68: Auditor
 
-The Audit Office is the auditor of each organisation and of each subsidiary of an organisation, and, in relation to each organisation and each such subsidiary, has and may exercise all the functions, duties, and powers that the Audit Office has under the Public Finance Act 1977 in respect of money, stores, and resources of a local authority.
+*[repealed]*
+
+## History
+
+- Section 68 was substituted, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
+- Ssection 68 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

@@ -1,9 +1,7 @@
-# Section 61: Role of board
+# Section 61: Role of Board
 
-- **((1))** All decisions relating to the operation of an organisation are to be made by or under the authority of its board.
+The board of an organisation has the role set out in section 25 of the Crown Entities Act 2004.
 
-- **((2))** The board of an organisation has all powers necessary for the governance and management of the organisation.
+## History
 
-- **((3))** The board of an organisation must delegate to the chief executive of the organisation, under clause 24 of Schedule 6, the power to make decisions on management matters relating to the organisation, but any such delegation may be made on such terms and conditions as the board thinks fit.
-
-- **((4))** This section does not limit clause 29 of Schedule 6.
+- Subsections (1) to (4) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
