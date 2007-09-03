@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-*Access to Information*
+### Part : Access to information
 
 - [Section 3: Birth parent may restrict access to identifying information](sections/0003-birth-parent-may-restrict-access-to-identifying-information.md)
 - [Section 4: Adult adopted person may apply for original birth certificate](sections/0004-adult-adopted-person-may-apply-for-original-birth-certificate.md)
@@ -19,11 +19,12 @@
 - [Section 10: Departmental assistance in approaching parent or child](sections/0010-departmental-assistance-in-approaching-parent-or-child.md)
 - [Section 11: Access to information on medical grounds](sections/0011-access-to-information-on-medical-grounds.md)
 
-*Approved Persons and Organisations*
+### Part : Approved persons and organisations
 
 - [Section 12: Minister may approve persons and organisations for purposes of Act](sections/0012-minister-may-approve-persons-and-organisations-for-purposes-of-act.md)
+- [Section 12A: Fees](sections/0012a-fees.md)
 
-*General*
+### Part : General
 
 - [Section 13: Regulations](sections/0013-regulations.md)
 - [Section 14: Act not to affect disclosure of non-identifying information](sections/0014-act-not-to-affect-disclosure-of-non-identifying-information.md)
