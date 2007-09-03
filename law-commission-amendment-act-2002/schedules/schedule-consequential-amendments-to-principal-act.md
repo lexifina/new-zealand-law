@@ -1,8 +1,8 @@
-# Schedule : Consequential amendments to principal Act
+# Schedule: Consequential amendments to principal Act
 
 *Made under s 4*
 
-### Section 5(1)﻿(d)
+### Section 5(1)(d)
 
 Insert, after the words Minister of Justice, the words and the responsible Minister.
 
