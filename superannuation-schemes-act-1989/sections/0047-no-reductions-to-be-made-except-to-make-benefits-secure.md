@@ -1,7 +1,7 @@
 # Section 47: No reductions to be made except to make benefits secure
 
-Any provision proposed in accordance with section 46 of this Act shall provide that no reductions in benefits shall be made until—
+*[repealed]*
 
-- **((a))** The Government Actuary has been provided with a copy of an opinion of an actuary confirming that the reductions are no more than are necessary to make the benefits of the scheme secure, and the Government Actuary has confirmed in writing to the trustees that he or she agrees with that opinion; and
+## History
 
-- **((b))** The Government Actuary has confirmed in writing to the trustees that he or she is satisfied that the reductions in benefits are equitable as between all members and other beneficiaries.
+- Sections 46 and 47 were repealed, as from 1 October 1992, by section 3(1) Superannuation Schemes Amendment Act 1992 (1992 No 131).

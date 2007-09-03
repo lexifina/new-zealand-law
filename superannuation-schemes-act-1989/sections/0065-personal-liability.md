@@ -1,3 +1,7 @@
 # Section 65: Personal liability
 
-Neither the Government Actuary, nor any person in the service of the Government Actuary, shall be personally liable for any act done or omitted to be done by the Government Actuary or any such person in good faith in pursuance or intended pursuance of the functions or powers of the Government Actuary under this Part of this Act.
+*[repealed]*
+
+## History
+
+- Sections 64-67 were repealed, as from 1 October 1992 by section 3(1) Superannuation Schemes Amendment Act 1992 (1992 No 131).

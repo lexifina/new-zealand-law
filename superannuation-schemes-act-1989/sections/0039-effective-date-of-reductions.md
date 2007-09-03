@@ -1,7 +1,7 @@
 # Section 39: Effective date of reductions
 
-An amendment to an approved New Zealand scheme under this Part of this Act shall be unlawful to the extent that it provides—
+*[repealed]*
 
-- **((a))** That the reductions in the levels of periodic pensions being paid from the scheme as at the date the amendment is made are to take effect at any date other than the first pension payment date after the 31st day of March 1990; or
+## History
 
-- **((b))** That the reductions in the levels of benefits other than pensions being paid from the scheme as at the date the amendment is made are to take effect before that date.
+- Sections 34–45 were repealed, as from 1 October 1992, by section 3(1) Superannuation Schemes Amendment Act 1992 (1992 No 131).

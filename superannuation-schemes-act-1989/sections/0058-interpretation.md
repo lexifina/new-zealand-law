@@ -1,7 +1,7 @@
 # Section 58: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-“Actuary” means a person who is a Fellow of the New Zealand Society of Actuaries:
+## History
 
-“Government Actuary” includes any person for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary.
+- Sections 58-62 were repealed, as from 1 October 1992 by section 3(1) Superannuation Schemes Amendment Act 1992 (1992 No 131).

@@ -1,0 +1,25 @@
+# Section 9BAA: When Government Actuary may approve transfers without consent of members and beneficiaries
+
+- **(1)** The requirement in section 9B to obtain the written consent of all the members and beneficiaries of a scheme does not apply if the Government Actuary approves the transfer under this section.
+
+- **(2)** The Government Actuary may approve the transfer if, and only if, the Government Actuary is satisfied that—
+
+  - **(a)** the terms and conditions of the scheme to which the members or beneficiaries are to be transferred (**new scheme**) are no less favourable to members or beneficiaries than the terms and conditions of the scheme from which they are being transferred (**old scheme**); and
+
+  - **(b)** the transfer is otherwise reasonable in all the circumstances (including having regard to the value of the assets transferred from the old scheme to the new scheme); and
+
+  - **(c)** the procedure in section 9BAB has been followed.
+
+- **(3)** The Government Actuary may decline to approve a transfer if the Government Actuary considers that the transfer would adversely affect the interests of all or any of the members and beneficiaries of the old scheme in any material way.
+
+- **(4)** In determining whether subsection (2) or (3) applies, the Government Actuary may—
+
+  - **(a)** have regard to the likely effect of the new scheme on benefits to members and beneficiaries as a whole; and
+
+  - **(b)** have regard to any other matter that the Government Actuary considers relevant.
+
+- **(5)** The Government Actuary may publish, in any form that the Government Actuary considers fit, guidance as to matters that the Government Actuary considers relevant under this section (including principles that the Government Actuary may use to decide whether to approve the transfer).
+
+## History
+
+- Sections 9BAA and 9BAB were inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).

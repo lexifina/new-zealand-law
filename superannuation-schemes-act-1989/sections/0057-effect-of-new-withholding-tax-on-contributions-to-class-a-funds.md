@@ -1,9 +1,7 @@
-# Section 57: Effect of new withholding tax on contributions to Class A funds
+# Section 57: Effect of new withholding tax on contributions to Class a funds
 
-- **((1))** This section applies to any scheme—
+*[repealed]*
 
-  - **((a))** That was, as at the 1st day of April 1989, classified by the Government Actuary as an employee lump sum superannuation scheme; and
+## History
 
-  - **((b))** That has a Class A fund (as defined in section 2a of the Superannuation Schemes Act 1976).
-
-- **((2))** The amount of contributions that have been identified by the Government Actuary as contributions that will form the Class A fund of any such scheme shall not be affected by the liability to pay withholding tax on employer contributions after the 1st day of April 1989; and the same net of tax amount may continue to be paid to the Class A fund after that date.
+- Section 57 was repealed, as from 1 October 1992 by section 3(1) Superannuation Schemes Amendment Act 1992 (1992 No 131).
