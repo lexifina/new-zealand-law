@@ -1,0 +1,37 @@
+# Section 11H: Part 4A of Conservation Act 1987
+
+- **(1)** Subject to subsections (2) to (5), the provisions of Part 4A of the Conservation Act 1987 apply, with all necessary modifications, in relation to every sale or other disposition of land by a transferee as if that disposition of land were a sale or other disposition of land by the Crown.
+
+- **(2)** The provisions of Part 4A of the Conservation Act 1987 do not apply in relation to any sale or other disposition of land by a transferee if the land sold or otherwise disposed of—
+
+  - **(a)** is land that,—
+
+    - **(i)** before being transferred to, or vested in, the transferee under this Act or the New Zealand Public Health and Disability Act 2000, had been given to the Crown, a DHB, or any predecessors in title of a DHB; and
+
+    - **(ii)** is being sold or disposed of to the donor of the land or to the successor of the donor of the land (being the person who would have been entitled to the land under the will or intestacy of the donor had the donor owned the land at the date of the donor's death); or
+
+  - **(b)** is land acquired by the transferee other than land acquired by virtue of—
+
+    - **(i)** the operation of section 95 of the New Zealand Public Health and Disability Act 2000; or
+
+    - **(ii)** a transfer under this Act; or
+
+  - **(c)** is land being transferred to or vested in the Crown.
+
+- **(3)** Despite subsection (1), the Registrar-General of Land is not obliged to take any action under section 24D of the Conservation Act 1987 upon the registration of any disposition by a transferee of any land under the Land Transfer Act 1952 unless a certificate complying with subsection (4) is lodged with the instrument by which the disposition is being effected.
+
+- **(4)** The certificate required by subsection (3) must—
+
+  - **(a)** be signed by the chief executive of the transferee by which the disposition is being effected; and
+
+  - **(b)** certify that the disposition is one to which Part 4A of the Conservation Act 1987 applies; and
+
+  - **(c)** state the action that the Registrar-General of Land is required to take under section 24D of the Conservation Act 1987 upon the registration of that disposition; and
+
+  - **(d)** specify the certificate of title upon which the Registrar-General of Land is to record the statements required by section 24D of the Conservation Act 1987.
+
+- **(5)** Nothing in this section limits the provisions of clause 6 of Schedule 1.
+
+## History
+
+- Sections 11A to 11H were inserted, as from 1 January 2001, by section 10 Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
