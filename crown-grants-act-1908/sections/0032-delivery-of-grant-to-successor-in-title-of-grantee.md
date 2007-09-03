@@ -1,9 +1,12 @@
-# Section 32: Delivery of grant to successor in title of grantee.
+# Section 32: Delivery of grant to successor in title of grantee
 
-### 1883, No. 31, sec. 40
+- **(1)** In any case under the last preceding section, and in any case where the land comprised in any Crown grant has been transferred before the delivery of the grant, the Chief Surveyor or other person charged with the delivery of Crown grants may, at his discretion, transmit the grant to the District Land Registrar of the district, who shall ascertain the person to whom the grant should be delivered as representative of the grantee, and shall deliver the same to such person accordingly.
 
-- **((1.))** In any case under the last preceding section, and in any case where the land comprised in any Crown grant has been transferred before the delivery of the grant, the Commissioner or other person charged with the delivery of Crown grants may, at his discretion, transmit the grant to the District Land Registrar of the district, who shall ascertain the person to whom the grant should be delivered as representative of the grantee, and shall deliver the same to such person accordingly.
+- **(2)** The District Land Registrar shall not be liable to any action or other proceeding for or in respect of the delivery of any such grant, if such delivery be made in the *bona fide* exercise or supposed exercise of his duty under this Act.
 
-- **((2.))** The District Land Registrar shall not be liable to any action or other proceeding for or in respect of the delivery of any such grant, if such delivery be made in the *bona fide* exercise or supposed exercise of his duty under this Act.
+- **(3)** No certificate of title under the Land Transfer Act 1952 shall be issued in lieu of any such grant until all the fees on the grant have been paid.
 
-- **((3.))** No certificate of title under The Land Transfer Act, 1908, shall be issued in lieu of any such grant until all the fees on the grant have been paid.
+## History
+
+- Section 32(1) was amended by section 81(1) of 1986 No 123.
+- The Land Transfer Act 1952 has been substituted for the repealed Land Transfer Act 1908.
