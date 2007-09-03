@@ -12,4 +12,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments relating to minimum rate of child support](schedules/9999-amendments-relating-to-minimum-rate-of-child-support.md)
+- [Schedule: Amendments relating to minimum rate of child support](schedules/schedule-amendments-relating-to-minimum-rate-of-child-support.md)
