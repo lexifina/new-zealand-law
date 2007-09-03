@@ -1,3 +1,7 @@
 # Section 75: Unauthorised expenditure
 
-The Trust may, in any financial year, expend out of its funds for purposes not authorised by this or any other enactment any sum or sums not amounting in the whole to more than $10,000.
+*[repealed]*
+
+## History
+
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

@@ -1,5 +1,7 @@
 # Section 79: Accounts
 
-- **((1))** The Trust shall keep full and correct accounts of all money received and expended by it.
+*[repealed]*
 
-- **((2))** Part V of the Public Finance Act 1989 shall apply to the Trust as if it were a Crown entity named in the Fourth and Fifth Schedules to that Act.
+## History
+
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

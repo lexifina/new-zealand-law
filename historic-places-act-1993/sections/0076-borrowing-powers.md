@@ -1,3 +1,7 @@
 # Section 76: Borrowing powers
 
-The Trust may borrow by way of mortgage, debentures, bonds, overdraft, or otherwise, and may mortgage or charge any of its real or personal property, whether present or future, in such manner as it thinks fit.
+*[repealed]*
+
+## History
+
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

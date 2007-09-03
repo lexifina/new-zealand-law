@@ -1,7 +1,7 @@
 # Section 48: Extraordinary vacancies
 
-- **((1))** If any member dies or resigns his or her office or is removed from office, the vacancy thereby occurring shall be deemed to be an extraordinary vacancy.
+*[repealed]*
 
-- **((2))** Every extraordinary vacancy shall be filled in the same manner as that of the person whose office has become vacant.
+## History
 
-- **((3))** Every person who fills an extraordinary vacancy shall hold office for the remainder of the term for which his or her predecessor was to hold office.
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

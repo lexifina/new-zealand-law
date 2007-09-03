@@ -1,3 +1,7 @@
 # Section 52: Proceedings not affected by certain irregularities
 
-No act or proceeding of the Board or of any person acting as a member of the Board, shall be invalidated by reason of a vacancy in the membership of the Board at the time of the act or proceeding, or because of the subsequent discovery that there was some defect in the appointment of any person so acting, or that he or she was incapable of being a member or had ceased to be a member.
+*[repealed]*
+
+## History
+
+- Sections 52 and 53 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

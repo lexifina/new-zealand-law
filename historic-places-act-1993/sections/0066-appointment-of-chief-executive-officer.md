@@ -1,11 +1,7 @@
 # Section 66: Appointment of chief executive officer
 
-- **((1))** The Trust may from time to time appoint a chief executive officer.
+*[repealed]*
 
-- **((2))** The conditions of employment of the chief executive officer shall be determined from time to time by the Trust.
+## History
 
-- **((3))** The Trust shall not, in determining terms and conditions under subsection (2) of this section, agree to any conditions of employment for a chief executive officer of the Trust without—
-
-  - **((a))** Consulting the State Services Commissioner; and
-
-  - **((b))** Having regard to all recommendations the Commissioner makes to the Trust about them within a reasonable time of being consulted.
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

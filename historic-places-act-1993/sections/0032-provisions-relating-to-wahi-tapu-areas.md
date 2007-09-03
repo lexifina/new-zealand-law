@@ -1,17 +1,52 @@
 # Section 32: Provisions relating to wahi tapu areas
 
-- **((1))** Any person may propose to the Maori Heritage Council that any wahi tapu area be entered on the Register.
+- **(1)** Any person may propose to the Maori Heritage Council that any wahi tapu area be entered on the Register.
 
-- **((2))** Every proposal for registration shall contain a legal description of the general area of land affected and specify the general nature of the wahi tapu included in the area.
+- **(2)** Every proposal for registration shall contain a legal description of the general area of land affected and specify the general nature of the wahi tapu included in the area.
 
-- **((3))** If, after making such enquiries as it considers appropriate, the Council is satisfied that the proposal is supported by sufficient evidence, the Council may register the wahi tapu area.
+- **(3)** If satisfied that the proposal is supported by sufficient evidence, the Council must—
 
-- **((4))** In respect of any registered wahi tapu area, the Council—
+  - **(a)** publicly notify the proposal for registration in the manner that the Council considers appropriate; and
 
-  - **((a))** Shall give written notice of the registration to the territorial authority or regional council in whose area the wahi tapu area is located; and
+  - **(b)** give notice in writing of the proposal to—
 
-  - **((b))** May make specific recommendations to that territorial authority or regional council as to appropriate measures the authority or council should take to assist in the conservation and protection of the wahi tapu area.
+    - **(i)** any person that—
 
-- **((5))** Any territorial authority or regional council receiving a recommendation pursuant to subsection (4)﻿(b) of this section shall have particular regard to the Council’s recommendations.
+      - **(A)** is an owner of the wahi tapu area or part of the wahi tapu area; or
 
-- **((6))** The Council may from time to time, after such consultation as it considers appropriate, vary or remove the registration of any wahi tapu area contained in the Register and, as soon as practicable after making that variation or removal, the Council shall notify in writing the appropriate territorial authority or regional council in whose area the wahi tapu area is located.
+      - **(B)** has a registered interest in the wahi tapu area or part of the wahi tapu area; and
+
+    - **(ii)** the relevant territorial authority and regional council; and
+
+    - **(iii)** the appropriate iwi
+
+- **(4)** Despite subsection (3)(b), the Council is not required to give notice under subsection (3)(b)(i) if—
+
+  - **(a)** the person is both—
+
+    - **(i)** unknown to the Council; and
+
+    - **(ii)** unidentifiable by the Council from publicly available records; or
+
+  - **(b)** the person's address is both—
+
+    - **(i)** unknown to the Council; and
+
+    - **(ii)** unidentifiable by the Council from publicly available records.
+
+- **(5)** An owner of a wahi tapu area or part of a wahi tapu area who receives a notice under subsection (3)(b)(i)(A) must give notice in writing of the proposal to any occupiers of the wahi tapu area or part of the wahi tapu area owned by the owner.
+
+- **(6)** Failure to give notice under subsection (5) does not invalidate the registration process.
+
+- **(7)** In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the Court records.
+
+- **(8)** For the purposes of this section, **address** means usual or last known place of—
+
+  - **(a)** residence; or
+
+  - **(b)** business.
+
+## History
+
+- Subsections (3) to (6) were substituted, as from 1 August 2006, by section 13 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Subsections (7) and (8) were inserted, as from 1 August 2006, by section 13 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.

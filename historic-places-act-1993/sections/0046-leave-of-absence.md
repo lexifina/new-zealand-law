@@ -1,5 +1,7 @@
 # Section 46: Leave of absence
 
-- **((1))** The Board may give leave of absence to any member.
+*[repealed]*
 
-- **((2))** A member shall be deemed to have vacated his or her office if he or she is absent from 3 consecutive meetings of the Board without its leave.
+## History
+
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

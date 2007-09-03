@@ -1,5 +1,7 @@
 # Section 49: Powers of Board not affected by vacancies
 
-The powers of the Board shall not be affected by any vacancy in the membership of the Board.
+*[repealed]*
 
-Cf. 1980, No. 16, s. 9(10)
+## History
+
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

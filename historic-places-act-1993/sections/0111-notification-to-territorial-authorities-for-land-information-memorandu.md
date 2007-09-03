@@ -1,7 +1,7 @@
 # Section 111: Notification to territorial authorities for land information memorandum and project information memorandum purposes
 
-The Trust may, in its discretion, notify any territorial authority of the particulars of any registered historic place and any registered historic area in that territorial authority’s district with sufficient detail to enable those particulars to be included in—
+*[repealed]*
 
-- **((a))** Any land information memorandum issued by the territorial authority under section 44a of the Local Government Official Information and Meetings Act 1987; and
+## History
 
-- **((b))** Any project information memorandum issued by the territorial authority under the Building Act 1991.
+- Section 111 was repealed, as from 3 June 1998, by section 4 Historic Places Amendment Act 1998 (1998 No 49).

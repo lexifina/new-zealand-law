@@ -1,17 +1,27 @@
 # Section 60: Rules of Trust
 
-- **((1))** The Board may, by resolution, make rules that are not inconsistent with this Act for all or any of the following purposes:
+- **(1)** The Board may, by resolution, make rules that are not inconsistent with this Act or the Crown Entities Act 2004 for all or any of the following purposes:
 
-  - **((a))** Regulating the proceedings of the Board and the conduct of its meetings:
+  - **(a)** Regulating the proceedings of the Board and the conduct of its meetings:
 
-  - **((b))** Providing for the custody of the property of the Trust and the custody and use of the common seal of the Trust:
+  - **(b)** Providing for the custody of the property of the Trust and the custody and use of the common seal of the Trust:
 
-  - **((c))** Providing for members, prescribing different classes of members and the subscriptions (if any) payable by members of different classes, and prescribing the manner of keeping a register of members:
+  - **(c)** Providing for members, prescribing different classes of members and the subscriptions (if any) payable by members of different classes, and prescribing the manner of keeping a register of members:
 
-  - **((d))** Providing for the establishment, functions, and powers of local branches for the furthering of the work of the Trust; and prescribing such other matters as may be necessary for the efficient functioning of the local branches:
+  - **(d)** Providing for the establishment, disestablishment, functions, and powers of local branches for the furthering of the work of the Trust; and prescribing such other matters as may be necessary for the efficient functioning of the local branches:
 
-  - **((e))** Providing for the appointment and removal of members of Board committees and branch committees:
+  - **(e)** Providing for the appointment and removal of members of Board committees:
 
-  - **((f))** Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Trust.
+  - **(ea)** providing for the election and removal of members of branch committees:
 
-- **((2))** Notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Board for the time being in New Zealand not less than 10 working days before the day fixed for the meeting.
+  - **(f)** Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Trust.
+
+- **(2)**
+
+## History
+
+- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words or the Crown Entities Act 2004 after the words this Act.
+- Subsection (1)(d) was amended, as from 1 August 2006, by section 23(1) Historic Places Amendment Act 2006 (2006 No 33) by inserting the expression disestablishment, after the expression establishment,. *See* section 26 of that Act as to the transitional provisions.
+- Subsection (1)(e) was amended, as from 1 August 2006, by section 23(2) Historic Places Amendment Act 2006 (2006 No 33) by omitting the words and branch committees. *See* section 26 of that Act as to the transitional provisions.
+- Subsection (1)(ea) was inserted, as from 1 August 2006, by section 23(3) Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

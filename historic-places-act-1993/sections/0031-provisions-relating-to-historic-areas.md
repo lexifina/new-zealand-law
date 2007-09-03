@@ -1,17 +1,50 @@
 # Section 31: Provisions relating to historic areas
 
-- **((1))** The Trust or any other person may propose registration of any historic area.
+- **(1)** The Trust or any other person may propose registration of any historic area.
 
-- **((2))** Every proposal for registration shall describe the historic area to which it relates in such a way as to sufficiently identify it.
+- **(2)** Every proposal for registration shall describe the historic area to which it relates in such a way as to sufficiently identify it.
 
-- **((3))** If the Trust is satisfied that the proposal is supported by sufficient evidence, the Trust may register the historic area.
+- **(3)** If satisfied that the proposal is supported by sufficient evidence, the Trust must—
 
-- **((4))** In respect of any registered historic area, the Trust—
+  - **(a)** publicly notify the proposal for registration in the manner that the Trust considers appropriate; and
 
-  - **((a))** Shall give written notice of the registration to the appropriate territorial authority or regional council in whose area the historic area is located; and
+  - **(b)** give notice in writing of the proposal to—
 
-  - **((b))** May make specific recommendations to that territorial authority or regional council as to the appropriate measures the authority or council should take to assist in the conservation and protection of the historic area.
+    - **(i)** any person that—
 
-- **((5))** Any territorial authority or regional council receiving a recommendation under subsection (4)﻿(b) of this section shall have particular regard to the Trust’s recommendations.
+      - **(A)** is an owner of the historic area or part of the historic area; or
 
-- **((6))** The Trust may from time to time, after making such enquiries as it considers appropriate, vary or remove the registration of any historic area contained in the Register and, as soon as practicable after making that variation or removal, the Trust shall notify in writing the appropriate territorial authority in whose area the historic area is located.
+      - **(B)** has a registered interest in the historic area or part of the historic area; and
+
+    - **(ii)** the relevant territorial authority and regional council.
+
+- **(4)** Despite subsection (3)(b), the Trust is not required to give notice under subsection (3)(b)(i) if—
+
+  - **(a)** the person is both—
+
+    - **(i)** unknown to the Trust; and
+
+    - **(ii)** unidentifiable by the Trust from publicly available records; or
+
+  - **(b)** the person's address is both—
+
+    - **(i)** unknown to the Trust; and
+
+    - **(ii)** unidentifiable by the Trust from publicly available records.
+
+- **(5)** An owner of an historic area or part of an historic area who receives a notice under subsection (3)(b)(i)(A) must give notice in writing of the proposal to any occupiers of the historic area or part of the historic area owned by the owner.
+
+- **(6)** Failure to give notice under subsection (5) does not invalidate the registration process.
+
+- **(7)** In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the Court records.
+
+- **(8)** For the purposes of this section, **address** means usual or last known place of—
+
+  - **(a)** residence; or
+
+  - **(b)** business.
+
+## History
+
+- Subsections (3) to (6) were substituted, as from 1 August 2006, by section 12 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Subsections (7) and (8) were inserted, as from 1 August 2006, by section 12 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.

@@ -1,7 +1,8 @@
 # Section 118: Repeals and amendments
 
-- **((1))** The enactments specified in the First Schedule to this Act are hereby repealed.
+*[repealed]*
 
-- **((2))** The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+## History
 
-- **((3))** The reference in Part I of the Eighth Schedule to the Resource Management Act 1991 to section 25e(1) of the Valuation of Land Act 1951 is hereby deemed to be, and always to have been, a reference to section 25f(1) of that Act (as inserted by section 16 of the Valuation of Land Amendment Act 1988).
+- Subsection (3) was amended, as from 23 July 1993, by section 2 Historic Places Amendment Act 1993 (1993 No 81) by inserting the word second.
+- Sections 117 and 118 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

@@ -1,3 +1,7 @@
 # Section 29: Final registration may be confirmed by agreement
 
-Where notice of a proposal has been given in accordance with section 24(3)﻿(b) or section 25(3)﻿(b) of this Act, the Trust or the Maori Heritage Council, as the case may be, with the agreement of the owner of the place or wahi tapu and of every person holding a registered interest in the place or wahi tapu, may confirm the registration of the place or wahi tapu at any time after the requirements of those provisions have been complied with.
+*[repealed]*
+
+## History
+
+- Sections 29 and 30 were repealed, as from 1 August 2006, by section 11 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.

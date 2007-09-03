@@ -1,3 +1,7 @@
 # Section 77: Liability for debts of Trust
 
-The Crown shall not be liable to contribute towards the payment of any debts or liabilities of the Trust other than any sum the Crown is liable to contribute under any guarantee or indemnity given by the Minister of Finance under section 59 of the Public Finance Act 1989.
+*[repealed]*
+
+## History
+
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

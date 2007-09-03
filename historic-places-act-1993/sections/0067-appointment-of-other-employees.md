@@ -1,9 +1,8 @@
 # Section 67: Appointment of other employees
 
-- **((1))** The chief executive officer may appoint such employees, including employees on secondment from other organisations, as he or she thinks necessary for the efficient performance of the Trust’s functions, and, subject to subsections (3) and (4) of this section, may negotiate the terms and conditions of employment of such employees.
+*[repealed]*
 
-- **((2))** Subject to the terms and conditions of employment, the chief executive officer may at any time terminate or suspend the employment of any of the Trust’s employees.
+## History
 
-- **((3))** Before entering into any collective employment contract under the Employment Contracts Act 1991, the Trust shall consult with the State Services Commissioner about the conditions of employment to be included in the collective employment contract.
-
-- **((4))** Where there is no collective employment contract, the Trust shall consult with the State Services Commissioner from time to time about the conditions of employment applying generally to the employees of the Trust.
+- Subsections (3) and (4) were substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
