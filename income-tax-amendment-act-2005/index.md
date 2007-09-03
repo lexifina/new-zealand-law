@@ -10,4 +10,4 @@
 
 ### Schedules
 
-- [Schedule : Schedule Amendments to principal Act](schedules/9999-schedule-amendments-to-principal-act.md)
+- [Schedule: Amendments to principal Act](schedules/schedule-amendments-to-principal-act.md)
