@@ -4,6 +4,6 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Section 15 of principal Act amended.](sections/0002-section-15-of-principal-act-amended.md)
-- [Section 3: Trustees may obtain loans under principal Act.](sections/0003-trustees-may-obtain-loans-under-principal-act.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2](sections/0002.md) *(repealed)*
+- [Section 3: Trustees may obtain loans under principal Act](sections/0003-trustees-may-obtain-loans-under-principal-act.md)
