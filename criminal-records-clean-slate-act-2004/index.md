@@ -22,7 +22,7 @@
 - [Section 10: Individual may apply to District Court for order that rehabilitation period need not be completed or conviction be disregarded](sections/0010-individual-may-apply-to-district-court-for-order-that-rehabilitation-p.md)
 - [Section 11: Further application](sections/0011-further-application.md)
 - [Section 12: Right of appeal](sections/0012-right-of-appeal.md)
-- [Section 13: Prohibition against publication of applicant’s or appellant’s name](sections/0013-prohibition-against-publication-of-applicants-or-appellants-name.md)
+- [Section 13: Prohibition against publication of applicant's or appellant's name](sections/0013-prohibition-against-publication-of-applicant-s-or-appellant-s-name.md)
 
 *Effect of clean slate scheme on eligible individual*
 
@@ -44,7 +44,7 @@
 
 *Limits on use of criminal records*
 
-- [Section 20: Limits on use of eligible individuals’ criminal records](sections/0020-limits-on-use-of-eligible-individuals-criminal-records.md)
+- [Section 20: Limits on use of eligible individuals' criminal records](sections/0020-limits-on-use-of-eligible-individuals-criminal-records.md)
 
 *Relationship to other provisions*
 
