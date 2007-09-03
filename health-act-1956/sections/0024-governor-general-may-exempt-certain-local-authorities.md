@@ -1,13 +1,15 @@
 # Section 24: Governor-General may exempt certain local authorities
 
-- **((1))** The Governor-General may, by Order in Council, exempt any local authority other than a Borough Council from any or all of the duties imposed on local authorities by this Part of this Act, and in any such case may limit the powers conferred on local authorities by this Part of this Act to such extent as may be specified in the Order.
+*[repealed]*
 
-- **((2))** Any such Order in Council may be at any time in like manner revoked.
+## History
 
-- **((3))** While any such Order in Council remains in force the local authority to which it relates shall not be required to perform the duties imposed on local authorities by this Part of this Act, or such of those duties as may be specified in the Order, and the powers of the local authority shall be limited in the manner and to the extent specified in the Order.
-
-- **((4))** An Order in Council shall not be issued under this section except on the recommendation of the Board of Health on the ground that the local authority is unable to make adequate provision for the promotion and conservation of the public health within its district.
-
-- **((5))** While an Order in Council under this section remains in force with respect to any local authority it shall be the duty of the Department of Health to do all such things as it considers necessary, having regard to the provisions of the Order in Council, for the promotion and conservation of the public health within the district of the local authority.
-
-- **((6))** All expenses incurred by the Department in the exercise of its powers under this section in the district of any local authority shall be recoverable from that local authority as a debt due to the Crown.
+- Subsection (1) amended was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or a District Council.
+- Subsection (4) was substituted, as from 23 March 1987, by section 7(1) Health Amendment Act 1987 (1987 No 10).
+- Subsection (4) was amended, as from 22 January 1996, by section 3(3) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words improvement, promotion, and protection of for the words promotion and conservation of the. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Subsection (5) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
+- Subsection (5) was substituted, as from 1 July 1993, by section 11 Health Amendment Act 1993 (1993 No 24).
+- Subsection (5) was amended, as from 22 January 1996, by section 3(3) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words improvement, promotion, and protection of for the words promotion and conservation of the. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Subsection (6) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
+- Subsection (6) was substituted, as from 1 July 1993, by section 11 Health Amendment Act 1993 (1993 No 24).
+- Section 24 was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

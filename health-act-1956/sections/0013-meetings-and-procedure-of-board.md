@@ -1,16 +1,10 @@
 # Section 13: Meetings and procedure of Board
 
-- **((1))** Meetings of the Board shall be held at such times and places as the Chairman or the Director-General or the Board may appoint from time to time.
+*[repealed]*
 
-- **((2))** At every meeting of the Board six members shall form a quorum.
+## History
 
-- **((3))** The Chairman, or in his absence the Deputy Chairman, shall preside at every meeting of the Board at which he is present.
-  In the absence of the Chairman and the Deputy Chairman from any meeting, the members present shall select one of their number to be the Chairman for the purposes of that meeting.
-
-- **((4))** At any meeting the Chairman shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
-
-- **((5))** At any meeting the decision of a majority of the members present shall be the decision of the Board.
-
-- **((6))** In the absence of the Director-General from any meeting, an officer of the Department of Health authorised in that behalf by the Director-General may attend instead of the Director-General, and while so attending shall be deemed to be a member of the Board for all purposes.
-
-- **((7))** Subject to the provisions of this Act, the Board may regulate its own procedure.
+- Subsection (2) was amended by section 3(3) Health Amendment Act 1960, by substituting the figure 7 for the figure 6.
+- Subsections (3) and (3A) were substituted for the original subsection (3), as from 3 December 1982, by section 7(1) Health Amendment Act (No 2) 1982 (1982 No 35).
+- Subsection 6 was amended as from 3 December 1982, by section 7(2) Health Amendment Act (No 2) 1982 (1982 No 35).
+- Sections 12 to 18 were repealed, as from 1 October 1988, by section 4(2) Health Amendment Act (1988 No 99).

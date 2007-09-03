@@ -1,36 +1,153 @@
-# FIRST SCHEDULE: Infectious Diseases
+# Schedule 1: Infectious diseases
 
 *Made under Section 2*
 
-### *Part I*: *Notifiable Infectious Diseases*
+### 1: Notifiable infectious diseases
 
-| Anthrax. | Pneumonic influenza. |
-| --- | --- |
-| Cerebro-spinal fever (cerebrospinal meningitis). | Poliomyelitis. |
-| Cholera. | Puerperal fever involving any form of septicaemia, sepsis, or sapraemia. |
-| Diphtheria. |  |
-| Dysentery (amoebic and bacillary). | Relapsing fever. |
-| Encephalitis lethargica. | Salmonella infections. |
-| Enteric fever (typhoid fever, paratyphoid fever). | Septicaemia, sepsis, or sapraemia, in any form, following abortion or miscarriage. |
-| Erysipelas. |  |
-| Fulminant influenza. | Septicaemic influenza. |
-| Infective hepatitis. | Smallpox (variola, including varioloid and alastrim). |
-| Leprosy. |  |
-| Leptospiral infections. | Trachoma (granular conjunctivitis, granular ophthalmia, granular eyelids). |
-| Ophthalmia neonatorum. |  |
-| Ornithosis (psittacosis). |  |
-| Pemphigus neonatorum, impetigo, or pustular lesions of the skin of the newborn infant. | Typhus. |
-| Undulant fever. |  |
-| Yellow fever. |  |
-| Plague (bubonic or pneumonic). |  |
+### Section A—Infectious diseases notifiable to Medical Officer of Health and local authority
 
-### *Part II*: *Other Infectious Diseases*
+Acute gastroenteritis.
 
-| Chickenpox (varicella). | Pneumonia (acute primary). |
-| --- | --- |
-| Gonorrhoea. | Ringworm of the scalp (tinea tonsurans). |
-| Impetigo contagiosa. |  |
-| Influenza. | Scabies (itch). |
-| Measles (morbilli), and German measles (rubella). | Streptococcal sore throat, including scarlet fever. |
-| Mumps (epidemic parotitis). | Syphilis, and soft chancre. |
-| Pediculosis. | Whooping cough (pertussis). |
+Campylobacteriosis.
+
+Cholera.
+
+Cryptosporidiosis.
+
+Giardiasis.
+
+Hepatitis A.
+
+Legionellosis.
+
+Listeriosis
+
+Meningoencephalitis—primary amoebic.
+
+Salmonellosis.
+
+Shigellosis.
+
+Typhoid and paratyphoid fever.
+
+Yersiniosis.
+
+### Section B—Infectious diseases notifiable to Medical Officer of Health
+
+Acquired Immune Deficiency Syndrome
+
+Anthrax.
+
+Arboviral diseases.
+
+Brucellosis.
+
+Creutzfeldt Jakob Disease and other spongiform encephalopathies.
+
+Diphtheria.
+
+Enterobacter sakazakii invasive disease
+
+Haemophilus influenza b.
+
+Hepatitis B.
+
+Hepatitis C.
+
+Hepatitis (viral) not otherwise specified.
+
+Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
+
+Hydatid disease.
+
+Leprosy.
+
+Leptospirosis.
+
+Malaria.
+
+Measles.
+
+Mumps.
+
+Neisseria meningitidis invasive disease.
+
+Pertussis.
+
+Plague.
+
+Poliomyelitis.
+
+Rabies.
+
+Rheumatic fever.
+
+Rickettsial diseases.
+
+Rubella.
+
+Severe Acute Respiratory Syndrome.
+
+Tetanus.
+
+Viral heamorrhagic fevers.
+
+Yellow fever.
+
+> This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
+
+> Section A of Part 1 was amended, as from 6 June 1996, by clause 2 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words Acquired Immune Deficiency Syndrome.
+
+> Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words Rheumatic fever.
+
+> Section B of Part 1 was amended, as from 6 June 1996, by clause 3 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Section B of Part 1 was amended, as from 1 April 2003, by clause 3 Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words Severe Acute Respiratory Syndrome.
+
+> Section B of Part 1 was amended, as from 12 February 2004, by clause 3 Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
+
+> Section B of Part 1 was amended, as from 21 July 2005, by clause 3 Infectious and Notifiable Disease (Enterobacter sakazakii Invasive Disease) Order 2005 (SR 2005/168), by inserting the words Enterobacter sakazakii invasive disease.
+
+### 2: Other infectious diseases
+
+Chancroid.
+
+Gonorrhoeal infection.
+
+Herpes simplex.
+
+Impetigo contagiosa.
+
+Influenza.
+
+Non-specific urethritis.
+
+Pediculosis.
+
+Scabies.
+
+Streptococcal infection Group A.
+
+Syphilis.
+
+Varicella-zoster infection.
+
+Venereal granuloma.
+
+> This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
+
+> Part 2 was amended, as from 6 June 1996, by clause 4 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+### 3: Quarantinable infectious diseases
+
+- **(1)** avian influenza (capable of being transmitted between human beings)
+
+- **(2)** cholera
+
+- **(3)** plague
+
+- **(4)** yellow fever.
+
+> Part 3 was inserted, as from 19 December 2006, by section 4(3) Health Amendment Act 2006 (2006 No 86).

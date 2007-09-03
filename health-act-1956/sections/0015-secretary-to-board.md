@@ -1,3 +1,7 @@
 # Section 15: Secretary to Board
 
-There may from time to time be appointed, under the Public Service Act 1912, a Secretary to the Board.
+*[repealed]*
+
+## History
+
+- Sections 12 to 18 were repealed, as from 1 October 1988, by section 4(2) Health Amendment Act (1988 No 99).

@@ -1,21 +1,11 @@
 # Section 4: Department of Health
 
-- **((1))** There shall continue to be a Department of State to be known as the Department of Health, which, under the control of the Minister, shall be charged with the administration of this Act and shall have the functions conferred on it by this Act and such other functions as may from time to time be lawfully conferred on it.
+*[repealed]*
 
-- **((2))** The Department shall comprise the following Divisions, namely:
+## History
 
-  - **((a))** The Division of Public Hygiene:
-
-  - **((b))** The Division of Mental Hygiene:
-
-  - **((c))** The Division of Hospitals:
-
-  - **((d))** The Division of Nursing:
-
-  - **((e))** The Division of Dental Hygiene:
-
-  - **((f))** Such other Divisions as may from time to time be established with the approval of the Minister.
-
-- **((3))** The Division of Mental Hygiene shall, under the control of the Minister, be charged with the administration of the Mental Health Act 1911.
-
-- **((4))** Every Division of the Department of Health existing at the commencement of this Act shall, until it is abolished, be deemed to have been established under this Act.
+- Subsection (2)(a), (b), and (e) were amended, by section 2(3) Health Amendment Act 1960 by substituting the word Health for the word Hygiene.
+- Subsection (3) was amended, by section 2(3) Health Amendment Act 1960 by substituting the word Health for the word Hygiene.
+- In subsection (3) the Mental Health Act 1969 has been substituted for the repealed Mental Health Act 1911.
+- Subsections (2) to (4) were repealed, as from 23 March 1987, by section 2(1) Health Amendment Act 1987 (1987 No 10)
+- Section 4 was repealed, as from 1 July 1993, by section 3(1)(a) Health Amendment Act 1993 (1993 No 24).

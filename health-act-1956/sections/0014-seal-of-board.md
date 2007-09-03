@@ -1,4 +1,7 @@
 # Section 14: Seal of Board
 
-The Board shall have an official seal for the authentication of documents executed or issued by or on behalf of the Board.
-Every document to which the seal is affixed shall be signed by a member of the Board and the Secretary, or by two members of the Board.
+*[repealed]*
+
+## History
+
+- Sections 12 to 18 were repealed, as from 1 October 1988, by section 4(2) Health Amendment Act (1988 No 99).
