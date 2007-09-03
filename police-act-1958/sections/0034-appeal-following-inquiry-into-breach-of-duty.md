@@ -1,9 +1,12 @@
 # Section 34: Appeal following inquiry into breach of duty
 
-- **((1))** Any member of the Police (other than a constable on probation, or a temporary member who has served in the Police for less than two years, or a cadet) into whose conduct any inquiry under section thirty-three of this Act has been held, including a member dealt with pursuant to subsection four of that section, may, if he is dissatisfied with the result of the inquiry or with any penalty imposed, appeal to the Appeal Board.
+*[repealed]*
 
-- **((2))** Every appeal shall be commenced by a notice of appeal delivered to the Commissioner within seven days after the date on which the result of the inquiry is communicated to the appellant.
+## History
 
-- **((3))** Pending the hearing of the appeal any dismissal of the appellant shall remain in abeyance and the member shall be suspended from duty without pay.
-
-- **((4))** The Appeal Board shall after full inquiry report thereon to the Minister, in the case of an appeal by a commissioned officer, and in any other case to the Commissioner, making such recommendations as it thinks fit, whether as to the allowing or dismissal of the appeal, the dismissal of the offender from the Police, the penalty to be imposed on the offender, the granting or refusal of pay during any period of suspension resulting from the charge, or otherwise, and the Minister or, as the case may be, the Commissioner, may thereupon make such order in the matter as he thinks fit, except that he shall not in any case inflict a penalty more severe than that recommended by the Board.
+- Subsection (1) was amended, as from 13 December 1968, by section 3 Police Amendment Act 1968 (1968 No 100), by omitting the words a constable on probation, or a temporary member who has served in the Police for less than 2 years, or
+- Subsection (1) was amended, as from 7 April 1988, by section 7(1) Police Amendment Act 1988 (1988 No 3) by inserting the words or a recruit.
+- Subsection (3) was substituted, as from 14 December 1976, by section 6(1) Police Amendment Act 1976 (1976 No 154).
+- Subsection (3) was substituted, as from 22 October 1981, by section 3(2) Police Amendment Act 1981 (1981 No 86).
+- Subsection (4) was substituted, as from 7 April 1988, by section 7(2) Police Amendment Act 1988 (1988 No 3).
+- Section 34 was repealed, as from 19 December 1989, by section 10(2) Police Amendment Act 1989 (1989 No 138).

@@ -1,47 +1,19 @@
 # Section 33: Inquiries as to breaches of duty
 
-- **((1))** Where misconduct or neglect of duty is alleged against any commissioned officer below the rank of Chief Superintendent, and the officer does not admit the allegation, the following provisions shall apply:
+*[repealed]*
 
-  - **((a))** The Minister, if in his opinion an inquiry under this section should be held, may appoint two or more persons, of whom only one shall be a member of the Police, to inquire into the charge and to report to him as to whether or not the charge has been proved:
+## History
 
-  - **((b))** If the persons so appointed report that the charge has been proved, the Minister may dismiss the offender from the Police or impose any one or more of the following penalties—
-
-    - **((i))** Reduction to any rank, whether commissioned or otherwise:
-
-    - **((ii))** Reduction in seniority by any specified number of years:
-
-    - **((iii))** Reduction in pay to any specified step in the pay scale for a specified period:
-
-    - **((iv))** A fine not exceeding fifty pounds.
-
-- **((2))** Where misconduct or neglect of duty is alleged against a non-commissioned officer, and he does not admit the allegation, the following provisions shall apply:
-
-  - **((a))** The Commissioner, if in his opinion an inquiry under this section should be held, may appoint any person (whether a member of the Police or not) to inquire into the charge and to report to him as to whether or not the charge has been proved:
-
-  - **((b))** If the person so appointed reports that the charge has been proved, the Commissioner may dismiss the offender from the Police or impose any one or more of the following penalties—
-
-    - **((i))** Reduction to any rank, whether non-commissioned or otherwise:
-
-    - **((ii))** Reduction in seniority by any specified number of years:
-
-    - **((iii))** Reduction in pay to any specified step in the pay scale for a specified period:
-
-    - **((iv))** A fine not exceeding twenty-five pounds.
-
-- **((3))** Where misconduct or neglect of duty is alleged against a constable and he does not admit the allegation, the following provisions shall apply:
-
-  - **((a))** Any commissioned officer, or any person not a member of the Police appointed in that behalf by the Commissioner, may inquire into the charge and report to the Commissioner as to whether or not the charge has been proved, or, if the charge has been established at the inquiry, may, if he thinks it just to do so, discharge the offender without penalty or direct that the charge be dismissed and a direction that the charge be dismissed shall have the same effect as if the charge had not been proved:
-
-  - **((b))** If any such officer or person reports that the charge has been proved, the Commisioner may dismiss the offender from the Police or impose any one or more of the following penalties—
-
-    - **((i))** Reduction in seniority by any specified number of years:
-
-    - **((ii))** Reduction in pay to any specified step in the pay scale for a specified period:
-
-    - **((iii))** A fine not exceeding twenty pounds.
-
-- **((4))** Where misconduct or neglect of duty is alleged against a member of the Police below the rank of Chief Superintendent and he admits the charge, he shall be dealt with in the same manner as if he had denied the charge and the charge had been proved in accordance with the foregoing provisions of this section.
-
-- **((5))** Where any charge has been established in accordance with any of the foregoing provisions of this section, the Minister, or, as the case may be, the Commissioner, may if he thinks it just so to do discharge the offender without penalty or direct that the charge be dismissed and a direction that the charge be dismissed shall have the same effect as if the charge had not been proved.
-
-- **((6))** The provisions of subsections one to five of section forty-eight of this Act, as far as they are applicable and with the necessary modifications, shall apply to any person or persons holding an inquiry under this section, as if that person or those persons were an Appeal Board.
+- Subsection (1)(a) was amended, as from 14 December 1976, by section 5(1) Police Amendment Act 1976 (1976 No 154), by inserting the words and of whom one shall be appointed at act as a Chairman at the inquiry.
+- Subsection (1)(a) and (b) was amended, as from 7 April 1988, by section 6(1) Police Amendment Act 1988 (1988 No 3) by substituting the word Commissioner for the word Minister.
+- Subsection (1)(b)(iv) was amended, as from 16 December 1983, by section 3(1)(a) Police Amendment Act 1983 (1983 No 133), by substituting the expression $500 for the expression $400.
+- Subsection (2)(b)(iv) was amended, as from 16 December 1983, by section 3(1)(b) Police Amendment Act 1983 (1983 No 133), by substituting the expression $500 for the expression $250.
+- Subsection (3) was amended, as from 7 April 1988, by section 6(2) Police Amendment Act 1988 (1988 No 3) by inserting the words or a cadet or a recruit.
+- Subsection (3)(a) was amended, as from 20 October 1972, by section 4(1) Police Amendment Act 1972 (1972 No 32), by substituting the words on payment of such sum as he thinks just and reasonable towards the costs of the inquiry, or discharge the offender without penalty, for the words without penalty.
+- Subsection (3)(b)(iii) was amended, as from 16 December 1983, by section 3(1)(c) Police Amendment Act 1983 (1983 No 133), by substituting the expression $500 for the expression $175.
+- Subsection (3A) was inserted, as from 14 December 1976, by section 5(2) Police Amendment Act 1976 (1976 No 154).
+- Subsection (5) was amended, as from 20 October 1973, by section 4(2) Police Amendment Act 1972 (1972 No 32), by substituting the words on payment of such sum as he thinks just and reasonable towards the costs of the inquiry, or discharge the offender without penalty, for the words without penalty.
+- Subsection (5) was amended, as from 7 April 1988, by section 6(3) Police Amendment Act 1988 (1988 No 3) by substituting the words the Commissioner for the words the Minister or, as the the case may require, the Commissioner,
+- Subsection (5A) was inserted, as from 20 October 1972, by section 4(3) Police Amendment Act 1972 (1972 No 32).
+- Subsection (6) was amended, as from 20 October 1972, by section 4(4) Police Amendment Act 1972) (1972 No 32, by inserting the words and subsection (10).
+- Section 33 was repealed, as from 19 December 1989, by section 9 Police Amendment Act 1989 (1989 No 138).

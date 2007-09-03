@@ -1,3 +1,7 @@
 # Section 19: Rates of contribution
 
-The contribution to be made by a member of the Police shall be in accordance with the scale set out in the First Schedule to this Act and shall be deducted from his salary as the salary becomes payable from time to time.
+*[repealed]*
+
+## History
+
+- Section 19 was repealed, as from 14 December 1962, by section 27(1) Government Superannuation Fund Amendment Act 1962 (1962 No 130).

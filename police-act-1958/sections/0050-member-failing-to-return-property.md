@@ -1,7 +1,9 @@
 # Section 50: Member failing to return property
 
-- **((1))** If any person who has ceased to hold and exercise his office as a member of the Police does not forthwith deliver over everything whatsoever which may have been supplied to him for the execution of his office, or which may be in his custody by virtue thereof, to the member of the Police in charge of the station to which he was last attached, he commits an offence and shall be liable on summary conviction to a fine not exceeding one hundred pounds.
+*[repealed]*
 
-- **((2))** Any Justice may issue his warrant to any member of the Police to search for and seize to the use of Her Majesty, every such thing whatsoever which has not been so delivered over.
+## History
 
-- **((3))** For the purposes of this section, a member shall be deemed to have ceased to hold and exercise his office during any period when he is on leave if, at the expiration of that leave, he will not return to duty in the Police.
+- Subsection (1) was substituted, as from 20 October 1972, by section 5 Police Amendment Act 1972 (1972 No 32).
+- Subsection (2) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words or Community Magistrate.
+- Section 50 was repealed, as from 22 October 2003, by section 5 Police Amendment Act 2003 (2003 No 93).

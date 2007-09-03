@@ -1,3 +1,7 @@
 # Section 24: No election to contribute in respect of certain employment
 
-A member of the Police contributing to the Fund under this Part of this Act may not, without the consent of the Commissioner and except on such terms and conditions as may be prescribed by the Minister of Finance, elect to contribute in respect of any training or service referred to in subsection two of section two of the Superannuation Act 1956.
+*[repealed]*
+
+## History
+
+- Section 24 was repealed, as from 14 December 1962, by section 27(1) Government Superannuation Fund Amendment Act 1962 (1962 No 130).
