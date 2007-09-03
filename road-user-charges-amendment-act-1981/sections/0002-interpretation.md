@@ -1,15 +1,11 @@
 # Section 2: Interpretation
 
-- **((1))** Section 2(1) of the principal Act is hereby amended by repealing the definition of the expression petrol (as substituted by section 4(2) of the Road User Charges Amendment Act 1979), and substituting the following definition:
+- **(1)**
 
-  “‘Petrol’ means—
+- **(2)** *This subsection amended the proviso to the definition of the term *gross laden weight* in section 2(1) of the principal Act*.
 
-  - **((a))** Petrol or any other motor spirits on which motor spirits duty is imposed; and
+- **(3)** The Road User Charges Amendment Act 1979 is hereby consequentially amended by repealing section 4(2).
 
-  - **((b))** Compressed natural gas, being natural gas on which sales tax is imposed,—
+## History
 
-    but does not include diesel, liquefied petroleum gas, or electricity:”.
-
-- **((2))** Section 2(1) of the principal Act is hereby further amended by omitting from the proviso to the definition of the expression gross laden weight the words no such weight has been specified as aforesaid, and substituting the words no evidence of any such weight has been adduced.
-
-- **((3))** The Road User Charges Amendment Act 1979 is hereby consequentially amended by repealing section 4(2).
+- Subsection 2(1) was repealed, as from 1 October 1982, by section 4(2) Transport Amendment Act (No 2) 1982 (1982 No 10).
