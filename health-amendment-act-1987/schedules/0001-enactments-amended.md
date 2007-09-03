@@ -1,18 +1,7 @@
-# FIRST SCHEDULE: Enactments Amended
+# Schedule 1: Enactments amended
 
 *Made under Section 6*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1957, No. 40—The Hospitals Act 1957 (R.S. Vol. 2, p. 757) | By repealing section 6(2). |
-| By repealing section 148(3). |  |
-| 1962, No. 132—The State Services Act 1962 (R.S. Vol. 14, p. 601) | By omitting from the Third Schedule (as substituted by section 10(1) of the State Services Amendment Act 1978), in the list of offices or positions in the Department of Health, the following items:“Deputy Director-General (Administrative).”“Deputy Director-General (Public Health).” |
-| 1969, No. 16—The Mental Health Act 1969 | By omitting from section 2 the definition of the terms Director and Deputy Director, and substituting the following definitions:“‘Director’, and ‘Deputy Director’, mean respectively the Director and Deputy Director of Mental Health in the Department of Health appointed under section 3 of this Act:”. |
-| By repealing subsections (1) and (2) of section 3, and substituting the following subsection:“(1)There shall from time to time be appointed under the State Services Act 1962 the following officers in the Department of Health:“(a)A Director of Mental Health, who shall be a medical practitioner and who shall have the general administration of this Act under the direction of the Minister and of the Director-General of Health under the Health Act 1956:“(b)A Deputy Director of Mental Health, who shall, under the control of the Director, perform such general official duties as the Director may from time to time require.” |  |
-| By repealing subsection (6) of that section, and substituting the following subsections:“(6)Every person who holds the office of Director-General of Health, and every person who holds the office of Deputy Director-General of Health, may, if that person is a medical practitioner, exercise all or any of the powers and discretions conferred on the Director by this Act.“(7)If neither the person who holds the office of Director-General of Health nor the person who holds the office of Deputy Director-General of Health is a medical practitioner, the Director-General of Health shall designate a medical practitioner or medical practitioners to exercise all or any of the powers and discretions conferred on the Director by this Act.” |  |
-| 1972, No. 31— The Clean Air Act 1972 | By omitting from clause 1(b) of the Third Schedule the words having special qualifications in public health, and substituting the words suitably experienced and qualified in community medicine. |
-| 1979, No. 27—The Toxic Substances Act 1979 | By omitting from section 2(1) the definition of the term Director, and substituting the following definition:“‘Director’ means the person for the time being designated as Director under section 8a of this Act:”. |
-| By inserting, after section 8, the following section:“8aDesignation of DirectorThere shall from time to time be designated by the Director-General a person, being an officer of the Department of Health, to hold the office of Director under this Act.” |  |
-| 1981, No. 45—The Food Act 1981 | By omitting from section 2 the definition of the term Director, and substituting the following definition:“‘Director’ means the person for the time being designated as Director under section 7a of this Act:”. |
-| By inserting, after section 7, the following section:“7aDesignation of DirectorThere shall from time to time be designated by the Director-General a person, being an officer of the Department of Health, to hold the office of Director under this Act.” |  |
-| 1981, No. 125—The Wine Makers Act 1981 | By omitting from section 25(5) the definition of the term Director, and substituting the following definition:“‘Director’ means the officer of the Department of Health who is for the time being designated as Director under section 7a of the Food Act 1981:”. |
+## History
+
+- An item relating to the Toxic Substances Act 1979 was omitted, as from 2 July 2001, by section 150(1) Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* Parts 11 to 16 of that Act (comprising sections 151 to 259) as to the transitional provisions. *See* clause 2 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
