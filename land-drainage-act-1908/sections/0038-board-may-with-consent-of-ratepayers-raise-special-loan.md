@@ -1,7 +1,8 @@
-# Section 38: Board may, with consent of ratepayers, raise special loan.
+# Section 38: Board may, with consent of ratepayers, raise special loan
 
-### Ibid, sec. 38
+*[repealed]*
 
-- **((1.))** The Board may, in the manner prescribed by and subject to the provisions of The Local Bodies’ Loans Act, 1908, from time to time raise a special loan for the purpose of exercising within any district or any subdivision thereof any of the powers conferred on the Board by this Act.
+## History
 
-- **((2.))** The aggregate amount of all loans to be raised for such purposes shall not exceed in any district or subdivision a sum equal to one-fourth the value of the fee-simple of all the land in the district or subdivision as appearing in the valuation roll for the time being in force.
+- Section 38 was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- The Local Bodies Loans Act 1908 (1908 No 106) was repealed, as from 11 December 1913, by section 115(1) Local Bodies Loans Act 1913 (1913 No 30). That Act was in turn repealed, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14). That Act was in turn repealed, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).

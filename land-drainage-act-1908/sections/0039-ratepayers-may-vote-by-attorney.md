@@ -1,5 +1,7 @@
-# Section 39: Ratepayers may vote by attorney.
+# Section 39: Ratepayers may vote by attorney
 
-### Ibid, sec. 39
+*[repealed]*
 
-At any poll taken for the purpose of any special loan it shall be lawful for the attorney of any ratepayer absent from the district or subdivision in which the poll is being taken to vote in the name and on behalf of such ratepayer; and every vote so given by any such attorney shall be as effectual as if the ratepayer had voted in person.
+## History
+
+- Section 39 was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

@@ -1,7 +1,7 @@
-# Section 42: Board may borrow by overdraft.
+# Section 42: Board may borrow by overdraft
 
-### Ibid, sec. 42
+*[repealed]*
 
-- **((1.))** The Board may, in anticipation of its current revenue, from time to time borrow moneys from the bank by way of overdraft, but the amount of such overdraft shall not at any time exceed the total amount of the ordinary income of the Board for the year ending the thirty-first day of March previous.
+## History
 
-- **((2.))** For the purposes of this section ordinary income includes all moneys properly credited to the General Account (hereinafter mentioned) other than grants of public moneys and moneys credited in repayment of advances made to any other account.
+- Section 42 was repealed, as from 30 January 1922, by section 10 Local Bodies Finance Act 1921-22 (1921 No 36).

@@ -1,5 +1,7 @@
-# Section 36: Invalidity of rate no bar to its recovery.
+# Section 36: Invalidity of rate no bar to its recovery
 
-### Ibid, sec. 36
+*[repealed]*
 
-The invalidity of any rate or assessment as a whole shall not avail to prevent the recovery of the rate, except on the ground that such rate is of a greater amount than the Board is empowered to levy.
+## History
+
+- Sections 31 to 36 were repealed, as from 1 April 1989, by section 209(1) Rating Powers Act 1988 (1988 No 97).

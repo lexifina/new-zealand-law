@@ -1,7 +1,7 @@
-# Section 58: Interpretation.
+# Section 58: Interpretation
 
-### Ibid, sec. 58
+*[repealed]*
 
-In this Part of this Act—
+## History
 
-“Water-race” means the land occupied by any channel, natural or artificial, for the supply of water, and all branch races taken or made through private lands, and includes all dams, sluices, or reservoirs.
+- Part 2 (comprising sections 58 and 59) was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
