@@ -6,7 +6,7 @@
 
 - **(3)** In this section, **final report** means—
 
-  - **(a)** a report setting out the information specified in section 41I of the Public Finance Act 1989 on the operations of the New Zealand Symphony Orchestra Limited for the period beginning on 1 July 2003 and ending with the close of the day immediately before the commencement day; and
+  - **(a)** a report setting out the information specified in section 41I of the Public Finance Act 1989 on the operations of the New Zealand Symphony Orchestra Limited for the period beginning on 1 July 2003 and ending with the close of the day immediately before the commencement day; and
 
   - **(b)** the financial statements of the New Zealand Symphony Orchestra Limited for that period—
 

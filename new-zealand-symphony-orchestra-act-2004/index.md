@@ -18,8 +18,6 @@
 
 #### Subpart 1: Key provisions about establishment of Orchestra
 
-> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-
 
 *Establishment of Orchestra*
 
@@ -52,16 +50,6 @@
 
 #### Subpart 3: Key provisions about operation of board
 
-> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-
-> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-
-> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-
-> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-
-> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-
 
 *Collective duties of board members*
 
@@ -91,13 +79,11 @@
 
 #### Subpart 4: Provisions relating to interests in other bodies and subsidiaries of Orchestra
 
-> Subpart 4 heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> This heading was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> This heading was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-
-> Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> This heading was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
 
 *Limits on power of Orchestra to hold shares or other interests in other bodies or associations*
@@ -135,5 +121,5 @@
 
 ### Schedules
 
-- [Schedule 1: Administrative provisions applying to board and further transitional provisions](schedules/0001-administrative-provisions-applying-to-board-and-further-transitional-p/index.md)
+- [Schedule 1: Administrative provisions applying to board and further transitional provisions](schedules/0001-administrative-provisions-applying-to-board-and-further-transitional-p.md)
 - [Schedule 2: Amendments to other enactments](schedules/0002-amendments-to-other-enactments.md)
