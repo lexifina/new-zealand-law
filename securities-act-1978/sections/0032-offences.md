@@ -1,11 +1,11 @@
 # Section 32: Offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+*[repealed]*
 
-- **((a))** Having been summoned to appear before the Commission for the purposes of any matter, refuses or wilfully neglects to appear before the Commission in pursuance of the summons, or to take an oath or make an affirmation as a witness, or to answer any question put to him concerning the matter, or to produce to the Commission any book or paper that he is required to produce; or
+## History
 
-- **((b))** Deceives or attempts to deceive or knowingly misleads the Commission on any evidence given or otherwise proffered to it; or
-
-- **((c))** Acts in contravention of any order made by the Commission under paragraph (b) or paragraph (c) of section 19(5) of this Act; or
-
-- **((d))** Acts in contravention of section 24(2) of this Act.
+- Paragraph (a) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
+- Paragraph (a) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25), by inserting after the word him the words or her.
+- Paragraph (c) was amended, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8) by omitting the words or paragraph (c).
+- Paragraph (d) was repealed, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
+- Section 32 was repealed, as from 1 December 2002, by section 14 Securities Amendment Act 2002 (2002 No 43).

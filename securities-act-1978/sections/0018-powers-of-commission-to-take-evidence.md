@@ -1,12 +1,10 @@
 # Section 18: Powers of Commission to take evidence
 
-- **((1))** At any meeting of the Commission it may receive in evidence any statement, document, information, or matter that may in its opinion assist it to deal effectively with the matter before it, whether or not the same would be otherwise admissible in a Court of law.
+*[repealed]*
 
-- **((2))** The Commission may take evidence on oath and for that purpose a member of the Commission or an officer or employee thereof may administer an oath.
+## History
 
-- **((3))** A member of the Commission may by order under the seal of the Commission served on the person, summon any person to appear before the Commission to give evidence as to the matter before it, and require any witness to produce to the Commission all or any books or papers in his possession or control relative to the matter.
-  Every summons under this section shall be served either by delivering the same to the person summoned or by leaving the same at his usual place of abode at least 24 hours before his attendance is required.
-
-- **((4))** The Commission may permit a person appearing as a witness before the Commission to give evidence by tendering and, if the Commission thinks fit, verifying by oath, a written statement.
-
-- **((5))** Where any person has appeared as a witness before the Commission pursuant to a summons in that behalf, or has given evidence before the Commission, whether pursuant to a summons or not, the Commission may, if it thinks fit, order any sum to be paid to that witness on account of his expenses, not exceeding the amount that would be payable to him if his attendance had been as a witness for the Crown in a criminal case in accordance with the regulations for the time being in force for the payment of witnesses for the Crown in criminal cases.
+- Subsection (3) was amended, as from 16 December 1982, by section 7 Securities Amendment Act 1982 (1982 No 147) by inserting the words or business.
+- Subsections (3) and (5) were amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25) by inserting, after each occurrence of the word his, the words or her.
+- Subsection (5) was amended, as from 3 May 2001, pursuant to section 5(e) Securities Amendment Act 2001 (2001 No 25) by inserting, after the word him, the words or her.
+- Sections 18 to 19 were repealed, as from 1 December 2002, by section 12 Securities Amendment Act 2002 (2002 No 43).

@@ -1,31 +1,39 @@
 # Section 53: Issuers to keep proper accounting records
 
-- **((1))** Every issuer of securities offered to the public (other than securities that have been redeemed) shall at all times keep, in such manner as will enable the audit thereof to be conveniently and properly carried out, accounting records that—
+- **(1)** Every issuer of securities offered to the public (other than securities that have been redeemed) shall ensure that there are kept at all times accounting records that—
 
-  - **((a))** Correctly record and explain the transactions of the issuer (in the case of equity securities or debt securities) or the arrangement or scheme to which the securities relate (in the case of participatory securities); and
+  - **(a)** Correctly record and explain the transactions,—
 
-  - **((b))** Will at any time enable the financial position of the issuer or the arrangement or scheme, as the case may be, to be ascertained.
+    - **(i)** In the case of an issuer of equity securities, debt securities, or life insurance policies, of the issuer; and
 
-- **((2))** Without limiting the generality of subsection (1) of this section, accounting records kept pursuant to that subsection shall contain all information required to be contained therein by regulations made under this Act.
+    - **(ii)** In the case of an issuer of participatory securities, units in a unit trust, or interests in a superannuation scheme, of the scheme; and
 
-- **((3))** Accounting records kept under this section, or copies thereof, shall be retained by the issuer for a period of at least 5 years after the date they are made or the date of completion of the transaction to which they relate, whichever is the later:
+  - **(b)** Will at any time enable the financial position of the issuer or scheme, as the case may be, to be determined with reasonable accuracy; and
 
-  Provided that nothing in this subsection shall derogate from any other requirement to keep accounting records for a particular time.
+  - **(c)** Will enable the issuer to ensure that the financial statements of the issuer or scheme, as the case may be, comply with the Financial Reporting Act 1993 and any applicable regulations made under this Act; and
 
-- **((4))** All accounting records kept under this section shall be open to inspection at all reasonable times by the trustee or statutory supervisor, as the case may be.
+  - **(d)** Will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
 
-- **((5))** Every issuer of equity securities or debt securities offered to the public (other than securities that have been redeemed) shall ensure that its accounting records are audited at least once a year by a qualified auditor.
+- **(2)** The accounting records referred to in subsection (1) of this section must be kept in a manner that will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
 
-- **((6))** Every issuer of participatory securities offered to the public shall ensure that, if the statutory supervisor so requires, the accounting records relating to the arrangement or scheme to which the securities relate are audited at least once a year by a qualified auditor.
+- **(3)** Without limiting subsection (1) of this section, accounting records kept under that subsection shall contain, in respect of the issuer or scheme concerned,—
 
-- **((7))** Every issuer of securities offered to the public shall supply, on demand and without charge, to every security holder who so requests,—
+  - **(a)** Entries of money received and spent each day and the matters to which those entries relate:
 
-  - **((a))** In the case of equity securities or debt securities, a copy of the last audited balance sheet (including every document required by law to be attached thereto) of the issuer of the securities; or
+  - **(b)** A record of the assets and liabilities of the issuer or scheme:
 
-  - **((b))** In the case of participatory securities, a copy of the last audited balance sheet (including every document required by law to be attached thereto) relating to the arrangement or scheme to which the securities relate or, where there is no such balance sheet, a summary of the accounting records relating to the arrangement or scheme that correctly sets out the financial position thereof at the time:
+  - **(c)** If the business of the issuer or scheme involves dealing in goods,—
 
-  Provided that no security holder shall be entitled to more than one copy of each balance sheet or summary:
+    - **(i)** A record of goods bought or sold, except goods sold for cash in the ordinary course of carrying on a retail business, that identifies the goods and buyers and sellers and relevant invoices; and
 
-  Provided also that, where an issuer of securities is a company forming part of a group of companies, the last audited balance sheet thereof need not be supplied if the last audited balance sheet of the group is supplied in its place.
+    - **(ii)** A record of stock held at the end of the financial year together with records of any stocktakings during the year:
 
-- **((8))** Nothing in this section shall in any way derogate from any provision of the Companies Act 1955 or any other enactment.
+  - **(d)** If the business of the issuer or scheme involves providing services, a record of services provided and relevant invoices.
+
+## History
+
+- Section 53 was substituted, as from 1 September 1983, by section 25 Securities Amendment Act 1982 (1982 No 147).
+- Subsection (2A) of the previous section 53 was substituted, and subsection (2AB) was inserted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsection (2B) of the previous section 53 was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the expression (2A) for the expression (2AB).
+- Subsection (8) of the previous section 53 was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the Companies Act 1993.
+- Sections 51 to 53 were substituted, as from 1 October 1997, by section 24 Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
