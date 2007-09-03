@@ -1,3 +1,3 @@
 # Section 83: Consequential amendment
 
-Section 40 of the Trustee Act 1956 is hereby amended by omitting from subsection (3) the words four percent per annum, and substituting the words that for the time being prescribed by or under section 39 of the Administration Act 1969.
+This section amended s 40(3) Trustee Act 1956.

@@ -1,3 +1,7 @@
 # Section 16: Proceedings if condition of bond broken
 
-The Court may, on being satisfied that the condition of any such bond or security has been broken, order the Registrar to assign the bond or security to some person to be named in the order; and that person or his administrator may thereupon sue upon the bond or security in his own name as if the bond or security had been originally given to him, and shall be entitled to recover thereon as trustee for all persons interested the full amount recoverable in respect of any breach of the condition of the bond or security.
+*[repealed]*
+
+## History
+
+- Sections 15 and 16 were repealed, as from 1 January 1980, by section 4(1) Administration Amendment Act 1979 (1979 No 38). *See* section 4(2) of that Act.

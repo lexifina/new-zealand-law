@@ -1,11 +1,7 @@
 # Section 14: Notice to be sent to Public Trustee of applications for administration
 
-- **((1))** Forthwith upon the filing in the office of the Supreme Court of an application by any applicant other than the Public Trustee for administration of the estate of a deceased person or of an election to administer any such estate, it shall be the duty of the Registrar to give to the Public Trustee at Wellington a notice stating—
+*[repealed]*
 
-  - **((a))** The date of the filing, and the date (if any) of the hearing:
+## History
 
-  - **((b))** The full name of the deceased:
-
-  - **((c))** Whether the deceased person died testate or intestate, and, if testate, the date of the will.
-
-- **((2))** Without restricting the manner in which any such notice may be given, it is hereby declared that any such notice shall be sufficient if it is given by telegram.
+- Section 14 was repealed, as from 21 November 1973, by section 2 Administration Amendment Act 1973 (1973 No 47).

@@ -1,15 +1,15 @@
 # Section 63: Administration not to be granted to companies other than trustee companies
 
-- **((1))** No grant of probate of the will of any deceased person or letters of administration of the estate of a deceased person, either with or without a will annexed, shall be made to any company unless the company is expressly authorised by an Act of Parliament to apply for and obtain the grant.
+- **(1)** No grant of probate of the will of any deceased person or letters of administration of the estate of a deceased person, either with or without a will annexed, shall be made to any company unless the company is expressly authorised by an Act of Parliament to apply for and obtain the grant.
 
-- **((2))** For the purposes of this section a grant of probate or letters of administration to a syndic of a company shall be deemed to be a grant to that company; and where a power is granted to a company or to the directors of a company by will to nominate any person as executor of the will, a grant to a person so nominated shall be deemed to be a grant to the company.
+- **(2)** For the purposes of this section a grant of probate or letters of administration to a syndic of a company shall be deemed to be a grant to that company; and where a power is granted to a company or to the directors of a company by will to nominate any person as executor of the will, a grant to a person so nominated shall be deemed to be a grant to the company.
 
-- **((3))** Nothing in this section shall—
+- **(3)** Nothing in this section shall—
 
-  - **((a))** Prevent the grant of probate of the will of any deceased person to any company or to a syndic of the company in any case where the company is appointed as executor of the will and the actual document providing for the appointment was made before the first day of January, nineteen hundred and sixty-three:
+  - **(a)** Prevent the grant of probate of the will of any deceased person to any company or to a syndic of the company in any case where the company is appointed as executor of the will and the actual document providing for the appointment was made before the 1st day of January 1963:
 
-  - **((b))** Prevent the grant of probate of the will of any deceased person to any person nominated as executor of the will by a company or the directors of a company pursuant to a power granted by any testamentary instrument, if the actual document granting the power was made before the first day of January, nineteen hundred and sixty-three:
+  - **(b)** Prevent the grant of probate of the will of any deceased person to any person nominated as executor of the will by a company or the directors of a company pursuant to a power granted by any testamentary instrument, if the actual document granting the power was made before the 1st day of January 1963:
 
-  - **((c))** Prevent the resealing in New Zealand of probate or letters of administration granted to a company in any other country:
+  - **(c)** Prevent the resealing in New Zealand of probate or letters of administration granted to a company in any other country:
 
-  - **((d))** Affect any grant of probate or letters of administration subsisting at the date of the commencement of this section.
+  - **(d)** Affect any grant of probate or letters of administration subsisting at the date of the commencement of this section.

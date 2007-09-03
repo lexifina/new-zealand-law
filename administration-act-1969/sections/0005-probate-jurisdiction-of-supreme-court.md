@@ -1,5 +1,0 @@
-# Section 5: Probate jurisdiction of Supreme Court
-
-- **((1))** The Court shall continue to have jurisdiction and authority in relation to the granting and revoking of probate of wills and letters of administration with or without a will annexed of the estates of deceased persons, and in regard to the hearing and determining of proceedings relating to testamentary matters and matters relating to the estates of deceased persons.
-
-- **((2))** Without restricting subsection (1) of this section or any other enactment, the Court shall have jurisdiction to make a grant of probate or letters of administration in respect of a deceased person, whether or not the deceased person left any estate in New Zealand or elsewhere, and whether or not the person to whom the grant is made is in New Zealand.

@@ -1,13 +1,7 @@
 # Section 15: Administration bond
 
-- **((1))** Every person to whom a grant of administration (other than the probate of a will) is made shall, previously to the issue thereof, execute a bond to the Registrar of the Supreme Court to enure for the benefit of the Registrar for the time being, with two sureties approved of by the Court, conditioned for duly collecting, getting in, and administering the estate, of the deceased, which bond shall be in such form as may be prescribed by rules:
+*[repealed]*
 
-  Provided that it shall not be necessary for any trustee corporation or any person obtaining administration to the use or for the benefit of Her Majesty, to execute any such bond; and in any case in which the Court is willing to dispense with sureties under subsection (2) of this section it may if it thinks fit dispense with the bond.
+## History
 
-- **((2))** In every case in which a bond is required under subsection (1) of this section, the bond shall be in a penalty equal to the amount under which the estate of the deceased is sworn, if that amount does not exceed twenty thousand dollars, and shall be in a penalty of twenty thousand dollars where the amount exceeds that sum; but the Court may in any case dispense with one or both of the sureties, or direct that the penalty be reduced in amount, and may also if it thinks fit direct that more bonds than one be given, so as to limit the liability of any surety to such amount as the Court thinks reasonable.
-
-- **((3))** The bond required as aforesaid shall relate to both real and personal estate.
-
-- **((4))** The Court may, in any case if it thinks fit, in place of a bond, accept a security in favour of the Registrar of any corporation or guarantee society approved by the Governor-General in Council or the security of the State Insurance General Manager.
-
-- **((5))** Every such security shall be in such form and under such regulations as the rules direct.
+- Sections 15 and 16 were repealed, as from 1 January 1980, by section 4(1) Administration Amendment Act 1979 (1979 No 38). *See* section 4(2) of that Act.

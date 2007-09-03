@@ -2,10 +2,10 @@
 
 Notwithstanding any rule of law to the contrary, in any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust—
 
-- **((a))** Any person may exercise the remedies (if any) given to him by subsection (1) of section 49 of this Act and all other rights and remedies available to him (including all rights which he may have to follow assets and any money or property into which they have been converted) without first exercising the rights and remedies (if any) available to him against the administrator or the trustee in consequence of the making of the distribution:
+- **(a)** Any person may exercise the remedies (if any) given to him by subsection (1) of section 49 of this Act and all other rights and remedies available to him (including all rights which he may have to follow assets and any money or property into which they have been converted) without first exercising the rights and remedies (if any) available to him against the administrator or the trustee in consequence of the making of the distribution:
 
-- **((b))** If any person exercises any right or remedy available against the administrator or the trustee in consequence of the distribution of any such assets, the administrator or trustee may—
+- **(b)** If any person exercises any right or remedy available against the administrator or the trustee in consequence of the distribution of any such assets, the administrator or trustee may—
 
-  - **((i))** Apply to the Court for any order which may be made under subsection (1) of section 49 of this Act:
+  - **(i)** Apply to the Court for any order which may be made under subsection (1) of section 49 of this Act:
 
-  - **((ii))** In any proceedings against him in respect of the exercise of any such right or remedy, by leave of the Court and in accordance with the rules of Court relating to such notices, issue a third party notice against any person against whom he may apply for an order under subparagraph (i) of this paragraph.
+  - **(ii)** In any proceedings against him in respect of the exercise of any such right or remedy, by leave of the Court and in accordance with the rules of Court relating to such notices, issue a third party notice against any person against whom he may apply for an order under subparagraph (i) of this paragraph.
