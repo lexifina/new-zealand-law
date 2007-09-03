@@ -1,9 +1,7 @@
 # Section 32: Consequential amendment to Income Tax Act 1994
 
-Section GD8(4)﻿(c)﻿(iii) of the Income Tax Act 1994 is consequentially amended by—
+*[repealed]*
 
-- **((a))** Omitting the word and at the end of subsubparagraph (B), and substituting the word or; and
+## History
 
-- **((b))** Adding the following:
-
-  - **(“(C))** The National Provident Fund Restructuring Amendment Act 1997 for the purpose of providing benefits to persons (and relatives, dependants, and nominated beneficiaries of persons) who, immediately prior to becoming members of that superannuation fund, were members of a superannuation fund which satisfied the requirements of either subparagraph (ii) or subsubparagraph (iii) (B); and”.
+- Section 32 was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
