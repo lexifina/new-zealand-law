@@ -1,38 +1,40 @@
-# Schedule : Enactments amended
+# Schedule: Enactments amended
 
 *Made under s 11*
 
-### Part 1: Technical amendments to principal Act
+### 1: Technical amendments to the principal Act
 
 ### Section 2(1)
 
 Repeal the definition of *Authority* and substitute:
 
-“**Authority** means the authority continued by section 429”.
+**Authority** means the authority continued by section 429.
 
-Omit from the definition of *Director* the words Maritime Safety and substitute the words Maritime New Zealand.
+Omit from the definition of Director the words Maritime Safety and substitute the words Maritime New Zealand.
 
-### Part V heading
+### Part 5 heading
 
-Omit the words *Maritime Safety* and substitute the words *Maritime New Zealand*.
+Omit the words Maritime Safety and substitute the words Maritime New Zealand.
 
 ### Section 282
 
-Repeal subsection (3)﻿(g) and substitute:
+Repeal subsection (3)(g) and substitute:
 
-- **(“(g))** Maritime New Zealand:”.
+- **(g)** Maritime New Zealand:
+
+.
 
 ### Section 319
 
 Omit from subsection (3) the words Maritime Safety.
 
-### Part XXIX heading
+### Part 29 heading
 
-Omit the words *Safety Authority of*.
+Omit the words Safety Authority or.
 
 ### Heading to section 429
 
-Omit the words *Safety Authority of*.
+Omit the words Safety Authority or.
 
 ### Section 429
 
@@ -40,7 +42,7 @@ Omit from subsection (1) the words Safety Authority of.
 
 ### Heading to section 438
 
-Insert, after the words *Maritime Safety Authority*, the words *and Maritime New Zealand*.
+Insert, after the words Maritime Safety Authority, the words and Maritime New Zealand.
 
 ### Section 438(1)
 
@@ -48,7 +50,7 @@ Insert, after the words Maritime Safety Authority, the words or Maritime New Zea
 
 ### Heading to section 439
 
-Omit the words *Maritime Safety* and substitute the words *Maritime New Zealand*.
+Omit the words Maritime Safety and substitute the words Maritime New Zealand.
 
 ### Section 439(1)
 
@@ -56,17 +58,17 @@ Omit the word Safety and substitute the words New Zealand.
 
 ### Heading to section 440
 
-Omit the word *Safety* and substitute the words *New Zealand*.
+Omit the word Safety and substitute the words New Zealand.
 
-### Heading to First Schedule
+### Heading to Schedule 1
 
-Omit the words *Safety Authority of*.
+Omit the words Safety Authority of.
 
-### Second Schedule
+### Schedule 2
 
 Omit from clause 17 the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
-### Part 2: Amendments to Acts
+### 2: Amendments to Acts
 
 ### Civil Aviation Act 1990 (1990 No 98)
 
@@ -80,11 +82,11 @@ Omit from section 54(3) the words the Maritime Safety Authority and substitute t
 
 Repeal the definition of *Director of Maritime Safety* in section 2(1) and substitute:
 
-“**Director of Maritime New Zealand** means the person for the time being holding the office of Director of Maritime New Zealand under section 439 of the Maritime Transport Act 1994”.
+**Director of Maritime New Zealand** means the person for the time being holding the office of Director of Maritime New Zealand under section 439 of the Maritime Transport Act 1994
 
 Repeal the definition of *Maritime Safety Authority* in section 2(1) and substitute:
 
-“**Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994”.
+**Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994.
 
 Omit from section 650H the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
@@ -100,27 +102,27 @@ Insert in Part 2 of Schedule 1, in its appropriate alphabetical order, the item 
 
 ### Public Finance Act 1989 (1989 No 44)
 
-Omit from the Fourth, Fifth, and Sixth Schedules the item Maritime Safety Authority of New Zealand.
+Omit from Schedules 4, 5, and 6, the item Maritime Safety Authority of New Zealand.
 
-Insert in the Fourth, Fifth, and Sixth Schedules, in its appropriate alphabetical order, the item Maritime New Zealand.
+Insert in Schedules 4, 5, and 6, in its appropriate alphabetical order, the item Maritime New Zealand.
 
 ### Resource Management Act 1991 (1991 No 69)
 
 Repeal the definition of *Director of Maritime Safety* or *Director* in section 2(1) and substitute:
 
-“**Director of Maritime New Zealand** or **Director** means the person for the time being holding the office of Director of Maritime New Zealand under section 439 of the Maritime Transport Act 1994”.
+**Director of Maritime New Zealand** or **Director** means the person for the time being holding the office of Director of Maritime New Zealand under section 439 of the Maritime Transport Act 1994
 
 Repeal the definition of *Maritime Safety Authority of New Zealand* in section 2(1) and substitute:
 
-“**Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994”.
+**Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994
 
-Omit from section 38(1)﻿(b) the words the Maritime Safety Authority of New Zealand and substitute the words Maritime New Zealand.
+Omit from section 38(1)(b) the words the Maritime Safety Authority of New Zealand and substitute the words Maritime New Zealand.
 
 Omit from section 138A(6) the words Maritime Safety and substitute the words Maritime New Zealand.
 
-Omit from section 325B(1)﻿(a) and (2) the words Maritime Safety and substitute in each case the words Maritime New Zealand.
+Omit from section 325B(1)(a) and (2) the words Maritime Safety and substitute in each case the words Maritime New Zealand.
 
-Omit from section 360(1)﻿(he) the words Maritime Safety and substitute the words Maritime New Zealand.
+Omit from section 360(1)(he) the words Maritime Safety and substitute the words Maritime New Zealand.
 
 ### Ship Registration Act 1992 (1992 No 89)
 
@@ -128,17 +130,17 @@ Omit from the definition of *Director* in section 2(1) the words Maritime Safety
 
 ### Submarine Cables and Pipelines Protection Act 1996 (1996 No 22)
 
-Omit from the definition of *Director* in section 2 the words Maritime Safety and substitute the words Maritime New Zealand.
+Omit from the definition of *Director* in section 2 the words Maritime Safety and substitute the words Maritime NewZealand
 
 ### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 Repeal the definition of *Maritime Safety Authority* in section 2 and substitute in its appropriate alphabetical order:
 
-“**Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994”.
+**Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994
 
-Omit from section 8(2)﻿(f) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
+Omit from section 8(2)(f) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
-Omit from section 9(1)﻿(c) the words The Maritime Safety Authority and substitute the words Maritime New Zealand.
+Omit from section 9(1)(c) the words The Maritime Safety Authority and substitute the words Maritime New Zealand.
 
 Omit from section 10 the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
@@ -146,7 +148,7 @@ Omit from section 13(7) the words the Maritime Safety Authority and substitute t
 
 Omit from section 14(3) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
-### Part 3: Amendments to regulations
+### 3: Amendments to regulations
 
 ### Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253)
 
@@ -154,9 +156,9 @@ Omit from the definition of *New Zealand authorities* in regulation 3 the words 
 
 ### Health and Safety in Employment (Prescribed Matters) Regulations 2003 (SR 2003/90)
 
-Omit from regulation 5(2)﻿(b)﻿(i) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
+Omit from regulation 5(2)(b)(i) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
-Omit from regulation 8(4)﻿(a) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
+Omit from regulation 8(4)(a) the words the Maritime Safety Authority and substitute the words Maritime New Zealand.
 
 ### Marine Protection (Offences) Regulations 1998 (SR 1998/205)
 
@@ -168,7 +170,7 @@ Omit from the Marine Protection Infringement Offence Notice in Schedule 2 the wo
 
 ### Marine Safety Charges Regulations 2000 (SR 2000/268)
 
-Omit from the definition of *Director* in regulation 3 the words Maritime Safety and substitute the words Maritime New Zealand.
+Omit from the definition of Director in regulation 3 the words Maritime Safety and substitute the words Maritime New Zealand.
 
 ### Maritime (Offences) Regulations 1998 (1998 No 444)
 
@@ -192,7 +194,7 @@ Omit from the Maritime Transport Infringement Offence Notice in the Schedule the
 
 ### Oil Pollution Levies Order 1998 (SR 1998/356)
 
-Omit from the definition of *Director* in clause 2(1) the words Maritime Safety and substitute the words Maritime New Zealand.
+Omit from the definition of Director in clause 2(1) the words Maritime Safety and substitute the words Maritime New Zealand.
 
 ### Resource Management (Marine Pollution) Regulations 1998 (SR 1998/208)
 
@@ -200,13 +202,13 @@ Omit from regulation 7(2) the words Maritime Safety and substitute the words Mar
 
 ### Ship Registration (Fees) Regulations 1992 (SR 1992/298)
 
-Omit from the definition of *Director* in regulation 2 the words Maritime Safety and substitute the words Maritime New Zealand.
+Omit from the definition of Director in regulation 2 the words Maritime Safety and substitute the words Maritime New Zealand.
 
 ### Shipping (Charges) Regulations 2000 (SR 2000/269)
 
 Revoke the definition of *Authority* in regulation 3 and substitute:
 
-“**Authority** means Maritime New Zealand”.
+**Authority** means Maritime New Zealand.
 
 Omit from the definition of *Director* in regulation 3 the words Maritime Safety and substitute the words Maritime New Zealand.
 
