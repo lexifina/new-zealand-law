@@ -1,3 +1,0 @@
-# Section 50: Increased pensions while member undergoing medical treatment. 1943, No. 22, s. 39(2)
-
-If, for the purpose of undergoing any medical, surgical, or curative treatment, it is necessary, in the opinion of a War Pensions Board, that a partially disabled member of the forces should be obliged to live away from home or be absent from work for one or more days in any week, the Board may increase the rates of the pensions payable to that member and his dependants or any of them in respect of the period of that treatment, but so that the total amount payable shall not in any case exceed the amount that would be payable in the case of the total disablement of the member.

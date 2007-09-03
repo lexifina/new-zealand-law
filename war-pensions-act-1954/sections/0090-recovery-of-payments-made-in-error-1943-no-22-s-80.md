@@ -1,3 +1,0 @@
-# Section 90: Recovery of payments made in error. 1943, No. 22, s. 80
-
-If any pension or allowance under this Act is granted to any person not entitled thereto or if any instalment of any such pension or allowance is paid to any person not entitled to receive the same or is paid in excess of the proper rate, any amount so paid in error may be recovered at the suit of the Secretary, as a debt due to the Crown by the person to whom it was so paid, or the Secretary may make any necessary adjustments in any instalment or instalments of that or any other pension or allowance thereafter becoming payable.

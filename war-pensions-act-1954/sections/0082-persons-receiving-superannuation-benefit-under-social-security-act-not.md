@@ -1,3 +1,9 @@
-# Section 82: Persons receiving superannuation benefit under Social Security Act not to receive certain war pensions and allowances. 1951, No. 23, s. 19 1951, No. 24, s. 3 1938, No. 7; reprinted 1948, Vol. II, p. 1251
+# Section 82: Persons receiving superannuation benefit under Social Security Act not to receive certain war pensions and allowances
 
-No person shall be entitled, while in receipt of a superannuation benefit under the Social Security Act 1938, to receive under this Act a pension as the wife of a disabled person or an economic pension or a war veteran’s allowance (including an allowance under section seventy-four of this Act).
+*[repealed]*
+
+## History
+
+- The words national superannuation were substituted for the words a superannuation benefit, as from 1 November 1976, by section 4(1) of the War Pensions Amendment Act 1976 (1976 No 41). *See* section 4(2) of that Act.
+- The words in the third set of square brackets were inserted by section 14 of the War Pensions Amendment Act (No 2) 1970. *See* section 1(2) of that Act.
+- Section 82 was repealed, as from 1 April 1990, by section 15(4) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

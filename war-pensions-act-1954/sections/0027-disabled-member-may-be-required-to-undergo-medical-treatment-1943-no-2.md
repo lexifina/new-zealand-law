@@ -1,3 +1,0 @@
-# Section 27: Disabled member may be required to undergo medical treatment. 1943, No. 22, s. 39(1)
-
-If a War Pensions Board is satisfied, on the advice of not less than two medical practitioners having special experience in like cases, that any member of the forces who is in receipt of or is entitled to a pension under this Part of this Act should, in his own interests, undergo medical or curative treatment, whether in a hospital or elsewhere, it may reduce by not more than one-half thereof the amount of the pension to which the member would be otherwise entitled if and so long as the member, without good and sufficient cause, refuses or wilfully fails to undergo such treatment.

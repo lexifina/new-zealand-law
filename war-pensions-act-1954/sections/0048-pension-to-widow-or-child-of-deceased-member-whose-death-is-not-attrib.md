@@ -1,3 +1,0 @@
-# Section 48: Pension to widow or child of deceased member whose death is not attributable to his service. 1943, No. 22, s. 42 1947, No. 26, s. 6
-
-Where any member of the forces, while in receipt of a permanent pension under this Part of this Act at a rate not less than seventy per cent of the maximum rate of pension that would be payable in respect of his total disablement, has died, whether before or after the commencement of this Act, from any cause not attributable to his service as a member of the forces, a War Pensions Board may, in its discretion, grant a pension to or on behalf of the widow or any dependent child or dependent children of the member, in all respects as if the death of the member were attributable to his service.

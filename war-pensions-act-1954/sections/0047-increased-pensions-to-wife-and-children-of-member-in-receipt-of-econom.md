@@ -1,3 +1,0 @@
-# Section 47: Increased pensions to wife and children of member in receipt of economic pension. 1943, No. 22, s. 53
-
-Notwithstanding anything to the contrary in this Part of this Act, where, pursuant to Part III of this Act, an economic pension is granted to any member of the forces who is in receipt of a pension under this Part of this Act in respect of his partial disablement, a War Pensions Board may, in its discretion, increase the rate of the pension payable under this Part of this Act to the wife or to any child or children of the member to a rate not exceeding the maximum rate of pension that could be granted to the claimant in respect of the total disablement of the member.
