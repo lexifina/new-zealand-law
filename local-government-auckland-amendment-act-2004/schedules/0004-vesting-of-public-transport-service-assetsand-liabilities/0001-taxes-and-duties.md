@@ -1,3 +1,0 @@
-# Clause 1: Taxes and duties
-
-For the purposes of the Inland Revenue Acts (as defined in clause 4(3) of Schedule 3) and any other Act that imposes or provides for the collection of a tax, duty, levy, or other charge, ARC and ARTA are, in relation to all public transport service assets and liabilities that, by section 31, become assets and liabilities of ARTA, to be treated as the same person; and all transactions entered into by, and all acts of, ARC before the date of vesting referred to in that section, in relation to all those public transport service assets and liabilities, are to be treated as having been entered into or performed by ARTA on the date on which they were entered into or performed by ARC.

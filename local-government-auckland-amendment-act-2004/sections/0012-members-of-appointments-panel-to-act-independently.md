@@ -2,6 +2,6 @@
 
 A member of the appointments panel—
 
-- **((a))** must act independently; and
+- **(a)** must act independently; and
 
-- **((b))** is not responsible to the person who appointed the member or whom the member represents.
+- **(b)** is not responsible to the person who appointed the member or whom the member represents.

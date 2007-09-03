@@ -29,7 +29,7 @@
 - [Section 14: Temporary directors](sections/0014-temporary-directors.md)
 - [Section 15: ARTA is council-controlled organisation](sections/0015-arta-is-council-controlled-organisation.md)
 - [Section 16: Modifications of statement of intent](sections/0016-modifications-of-statement-of-intent.md)
-- [Section 17: ARTA’s responsibilities in relation to administration costs](sections/0017-artas-responsibilities-in-relation-to-administration-costs.md)
+- [Section 17: ARTA's responsibilities in relation to administration costs](sections/0017-arta-s-responsibilities-in-relation-to-administration-costs.md)
 
 *Auckland Regional Holdings*
 
@@ -37,12 +37,12 @@
 - [Section 19: Objective and principles of ARH](sections/0019-objective-and-principles-of-arh.md)
 - [Section 20: Functions of ARH](sections/0020-functions-of-arh.md)
 - [Section 21: Long-term funding plan](sections/0021-long-term-funding-plan.md)
-- [Section 22: Long-term funding plan for 2004–05](sections/0022-long-term-funding-plan-for-200405.md)
+- [Section 22: Long-term funding plan for 2004-05](sections/0022-long-term-funding-plan-for-2004-05.md)
 - [Section 23: Board of ARH](sections/0023-board-of-arh.md)
 - [Section 24: Appointment of directors and chairperson and deputy chairperson of ARH](sections/0024-appointment-of-directors-and-chairperson-and-deputy-chairperson-of-arh.md)
 - [Section 25: ARH is council-controlled organisation](sections/0025-arh-is-council-controlled-organisation.md)
 - [Section 26: Modifications of statement of intent](sections/0026-modifications-of-statement-of-intent.md)
-- [Section 27: ARH’s responsibilities in relation to administration costs](sections/0027-arhs-responsibilities-in-relation-to-administration-costs.md)
+- [Section 27: ARH's responsibilities in relation to administration costs](sections/0027-arh-s-responsibilities-in-relation-to-administration-costs.md)
 - [Section 28: Restrictions on disposal of shares in Ports of Auckland Limited](sections/0028-restrictions-on-disposal-of-shares-in-ports-of-auckland-limited.md)
 
 *Infrastructure Auckland*
@@ -55,9 +55,9 @@
 
 *Changes to land transport role of Auckland local authorities*
 
-- [Section 31: Vesting of ARC’s public transport service assets and liabilities](sections/0031-vesting-of-arcs-public-transport-service-assets-and-liabilities.md)
-- [Section 32: Delivery of ARC’S land transport activities](sections/0032-delivery-of-arcs-land-transport-activities.md)
-- [Section 33: ARC to monitor ARTA’s and ARH’s administration costs](sections/0033-arc-to-monitor-artas-and-arhs-administration-costs.md)
+- [Section 31: Vesting of ARC's public transport service assets and liabilities](sections/0031-vesting-of-arc-s-public-transport-service-assets-and-liabilities.md)
+- [Section 32: Delivery of ARC's land transport activities](sections/0032-delivery-of-arc-s-land-transport-activities.md)
+- [Section 33: ARC to monitor ARTA's and ARH's administration costs](sections/0033-arc-to-monitor-arta-s-and-arh-s-administration-costs.md)
 - [Section 34: Application of funds by ARC](sections/0034-application-of-funds-by-arc.md)
 - [Section 35: ARC to fund liabilities for transport grants vested in ARTA](sections/0035-arc-to-fund-liabilities-for-transport-grants-vested-in-arta.md)
 - [Section 36: Auckland regional land transport strategy](sections/0036-auckland-regional-land-transport-strategy.md)
@@ -85,10 +85,10 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to ARTA and ARH](schedules/0001-provisions-relating-to-arta-and-arh/index.md)
-- [Schedule 2: Appointments panel](schedules/0002-appointments-panel/index.md)
-- [Schedule 3: Dissolution of Infrastructure Auckland](schedules/0003-dissolution-of-infrastructure-auckland/index.md)
-- [Schedule 4: Vesting of public transport service assetsand liabilities](schedules/0004-vesting-of-public-transport-service-assetsand-liabilities/index.md)
+- [Schedule 1: Provisions relating to ARTA and ARH](schedules/0001-provisions-relating-to-arta-and-arh.md)
+- [Schedule 2: Appointments panel](schedules/0002-appointments-panel.md)
+- [Schedule 3: Dissolution of Infrastructure Auckland](schedules/0003-dissolution-of-infrastructure-auckland.md)
+- [Schedule 4: Vesting of public transport service assets and liabilities](schedules/0004-vesting-of-public-transport-service-assets-and-liabilities.md)
 - [Schedule 5: Land transport and land use changes](schedules/0005-land-transport-and-land-use-changes.md)
 - [Schedule 6: Amendments to Land Transport Management Act 2003](schedules/0006-amendments-to-land-transport-management-act-2003.md)
 - [Schedule 7: Amendments to other Acts](schedules/0007-amendments-to-other-acts.md)
