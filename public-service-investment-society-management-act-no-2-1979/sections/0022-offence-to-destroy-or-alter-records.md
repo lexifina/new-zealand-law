@@ -1,19 +1,16 @@
 # Section 22: Offence to destroy or alter records
 
-- **((1))** If any director, officer, servant, or agent of any body corporate to which this Act applies, or any other person,—
+- **(1)** If any director, officer, servant, or agent of any body corporate to which this Act applies, or any other person,—
 
-  - **((a))** With intent to defeat the purposes of this Act, destroys or alters any book, document, or record of any such body corporate, or sends or attempts to send out of New Zealand any such book, document, or record, or any property of any description belonging to or in the disposition or under the control of any such body corporate; or
+  - **(a)** With intent to defeat the purposes of this Act, destroys or alters any book, document, or record of any such body corporate, or sends or attempts to send out of New Zealand any such book, document, or record, or any property of any description belonging to or in the disposition or under the control of any such body corporate; or
 
-  - **((b))** Fails or refuses to answer to the best of his knowledge and ability any question which he may be asked by the manager in relation to any such book or document or record or property, or wilfully gives a false answer to any such question,—
+  - **(b)** Fails or refuses to answer to the best of his knowledge and ability any question which he may be asked by the manager in relation to any such book or document or record or property, or wilfully gives a false answer to any such question,—
 
   he commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $5,000.
 
-- **((2))** If in any prosecution for an offence alleged to have been committed against this section it is proved that the person charged with the offence has destroyed or altered any book, document, or record as aforesaid, or has sent or attempted to send out of New Zealand any such book, document, or record, or any other thing, the onus of proving that in so doing he had not acted in contravention of this section shall lie on him.
+- **(2)** If in any prosecution for an offence alleged to have been committed against this section it is proved that the person charged with the offence has destroyed or altered any book, document, or record as aforesaid, or has sent or attempted to send out of New Zealand any such book, document, or record, or any other thing, the onus of proving that in so doing he had not acted in contravention of this section shall lie on him.
 
-- **((3))** The First Schedule to the Summary Proceedings Act 1957 is hereby amended by omitting, from Part II, so much thereof as relates to the Public Service Investment Society Management Act 1979, and substituting the following item:
+- **(3)** Schedule 1 to the Summary Proceedings Act 1957 is hereby amended by omitting, from Part 2, so much thereof as relates to the Public Service Investment Society Management Act 1979, and substituting the following item:
 
-  “The Public Service Investment Society Management Act (No. 2) 1979
-
-  22
-
-  Destroying or altering records.”
+| The Public Service Investment Society Management Act (No 2) 1979 | 22 | Destroying or altering records. |
+| --- | --- | --- |
