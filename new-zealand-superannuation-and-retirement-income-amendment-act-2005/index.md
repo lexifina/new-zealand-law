@@ -24,6 +24,5 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 6 of principal Act](schedules/0001-new-schedule-6-of-principal-act.md)
-- [Schedule 6: Provisions applying to Retirement Commissioner](schedules/0006-provisions-applying-to-retirement-commissioner/index.md)
 - [Schedule 2: Amendments to other Acts](schedules/0002-amendments-to-other-acts.md)
 - [Schedule 3: Amendments to regulations](schedules/0003-amendments-to-regulations.md)

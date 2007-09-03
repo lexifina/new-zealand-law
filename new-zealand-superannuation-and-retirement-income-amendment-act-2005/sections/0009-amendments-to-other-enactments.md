@@ -1,5 +1,5 @@
 # Section 9: Amendments to other enactments
 
-- **((1))** The Acts set out in Schedule 2 are amended in the manner set out in that schedule.
+- **(1)** The Acts set out in Schedule 2 are amended in the manner set out in that schedule.
 
-- **((2))** The regulations set out in Schedule 3 are amended in the manner set out in that schedule.
+- **(2)** The regulations set out in Schedule 3 are amended in the manner set out in that schedule.
