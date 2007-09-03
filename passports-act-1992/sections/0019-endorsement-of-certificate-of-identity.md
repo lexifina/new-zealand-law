@@ -1,3 +1,7 @@
 # Section 19: Endorsement of certificate of identity
 
-Where the Minister is satisfied that the particulars recorded in a certificate of identity do not accurately state the identity or status of the holder or dependants of the holder, the Minister may endorse on the certificate such alterations or additions as may be necessary to render the particulars accurate.
+*[repealed]*
+
+## History
+
+- Section 19 was repealed, as from 21 April 2005, by section 14 Passports Amendment Act 2005 (2005 No 44).

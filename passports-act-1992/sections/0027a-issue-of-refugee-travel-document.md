@@ -1,0 +1,31 @@
+# Section 27A: Issue of refugee travel document
+
+- **(1)** Subject to this section and section 27B, the Minister must issue a New Zealand refugee travel document to a refugee living in New Zealand who applies in that behalf in the form provided by the Secretary.
+
+- **(2)** The Minister may refuse to issue a New Zealand refugee travel document to an applicant if—
+
+  - **(a)** the applicant is a New Zealand citizen; or
+
+  - **(b)** the applicant already has a valid New Zealand refugee travel document; or
+
+  - **(c)** there is in force a warrant issued in New Zealand for the applicant's arrest; or
+
+  - **(d)** the applicant is—
+
+    - **(i)** on bail; or
+
+    - **(ii)** subject to a community-based sentence under the Sentencing Act 2002; or
+
+    - **(iii)** released under subpart 2 of Part 1 of the Parole Act 2002; or
+
+    - **(iv)**
+
+  - **(e)** the applicant is subject to—
+
+    - **(i)** an order made by a New Zealand court that requires the applicant to remain in New Zealand, or the effect of which requires the applicant to remain in New Zealand; or
+
+    - **(ii)** a sentence imposed by a New Zealand court, the effect of which requires the applicant to remain in New Zealand.
+
+## History
+
+- Sections 27A to 27G were inserted, as from 21 April 2005, by section 21 Passports Amendment Act 2005 (2005 No 44).

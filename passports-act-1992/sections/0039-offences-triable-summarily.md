@@ -1,7 +1,7 @@
 # Section 39: Offences triable summarily
 
-Part II of the First Schedule to the Summary Proceedings Act 1957 is hereby amended by omitting the item relating to the Passports Act 1980, and substituting the following item:
+*[repealed]*
 
-| “The Passports Act 1992 | 30 Possession of unauthorized material |
-| --- | --- |
-| 31 Other offences”. |  |
+## History
+
+- Section 39 was repealed, as from 18 June 2002, by section 12(2) Passports Amendment Act 2002 (2002 No 24).
