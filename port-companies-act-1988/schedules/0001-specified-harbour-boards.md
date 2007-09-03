@@ -1,4 +1,4 @@
-# FIRST SCHEDULE: Specified Harbour Boards
+# Schedule 1: Specified Harbour Boards
 
 *Made under Section 2*
 
@@ -6,7 +6,7 @@ Auckland Harbour Board.
 
 Bay of Plenty Harbour Board.
 
-Hawke’s Bay Harbour Board.
+Hawke's Bay Harbour Board.
 
 Lyttelton Harbour Board.
 
