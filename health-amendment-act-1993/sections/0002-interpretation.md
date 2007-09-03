@@ -1,31 +1,24 @@
 # Section 2: Interpretation
 
-- **((1))** Section 2(1) of the principal Act is hereby amended by repealing the definition of the term Director-General, and substituting the following definition:
+- **(1)**
 
-  “‘Director-General’ means the chief executive under the State Sector Act 1988 of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function:”.
+- **(2)**
 
-- **((2))** The said section 2(1) is hereby further amended by repealing the definition of the term Environmental Health Officer (as inserted by section 2(1) of the Health Amendment Act 1988), and substituting the following definition:
+- **(3)**
 
-  “‘Environmental Health Officer’ means an Environmental Health Officer appointed under section 28 of this Act or a Health Protection Officer:”.
+- **(4)**
 
-- **((3))** The said section 2(1) is hereby further amended by repealing the definition of the term Health Protection Officer (as inserted by section 2(2) of the Health Amendment Act 1988), and substituting the following definition:
+- **(5)**
 
-  “‘Health Protection Officer’ means a person designated by the Director-General as a Health Protection Officer under this Act:”.
+- **(6)**
 
-- **((4))** The said section 2(1) is hereby further amended by repealing the definition of the term hospital (as amended by section 98 of the Area Health Boards Act 1983), and substituting the following definition:
+- **(7)**
 
-  “‘Hospital’ means a licensed hospital within the meaning of the Hospitals Act 1957:”.
+- **(8)** The Local Government Amendment Act 1979 is hereby consequentially amended by repealing so much of Part 3 of Schedule 3 as relates to section 2(1) of the Health Act 1956.
 
-- **((5))** The said section 2(1) is hereby further amended by repealing the definition of the term local authority (as amended by section 8(3) of the Local Government Amendment Act 1979), and substituting the following definition:
+- **(9)** Section 2 of the Health Amendment Act 1988 is hereby consequentially amended by repealing subsections (1) and (2).
 
-  “‘Local authority’ means a territorial authority as defined in section 2 of the Local Government Act 1974:”.
+## History
 
-- **((6))** The said section 2(1) is hereby further amended by omitting from the definition of the term Medical Officer of Health (as amended by section 98 of the Area Health Boards Act 1983 and section 2(a) of the Health Amendment Act 1982) the words or appointed under the Area Health Boards Act 1983 by an area health board.
-
-- **((7))** The said section 2(1) is hereby further amended by inserting, in its appropriate alphabetical order, the following definition:
-
-  “‘Ministry of Health’ means the department of the Public Service referred to by that name; and ‘Ministry’ has a corresponding meaning:”.
-
-- **((8))** The Local Government Amendment Act 1979 is hereby consequentially amended by repealing so much of Part III of the Third Schedule as relates to section 2(1) of the Health Act 1956.
-
-- **((9))** Section 2 of the Health Amendment Act 1988 is hereby consequentially amended by repealing subsections (1) and (2).
+- Subsection (4) was repealed, as from 1 October 2004, by section 59(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
+- Subsection (5) was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
