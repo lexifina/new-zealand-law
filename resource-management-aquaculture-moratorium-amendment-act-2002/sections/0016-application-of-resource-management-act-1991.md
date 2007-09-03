@@ -1,5 +1,7 @@
 # Section 16: Application of Resource Management Act 1991
 
-Section 6 of the Fisheries Act 1996 is amended by adding the following subsection:
+*[repealed]*
 
-- **(“(4))** However, in relation to section 68A of the Resource Management Act 1991, the definition of fishing sector applies as if paragraph (d) were repealed.”
+## History
+
+- Section 16 was repealed, as from 1 January 2005, by section 5(4) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
