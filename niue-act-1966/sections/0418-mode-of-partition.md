@@ -1,3 +1,0 @@
-# Section 418: Mode of partition
-
-The Court may partition land either into parcels held by single owners in severalty or into parcels held by any number of owners or tenants in common in such shares as may be expressed in the partition order, or may partition the land partly in one manner and partly in the other.

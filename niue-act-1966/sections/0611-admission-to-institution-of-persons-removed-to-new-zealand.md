@@ -1,7 +1,0 @@
-# Section 611: Admission to institution of persons removed to New Zealand
-
-- **((1))** Where any person in respect of whom a warrant for removal to New Zealand is made under section 608 of this Act arrives in New Zealand pursuant to the warrant, then, on the delivery to the Superintendent of an institution within the meaning of the Mental Health Act 1911 of copies, under the seal of the High Court, of that warrant, the order of medical custody made in respect of that person under section 602 of this Act, the application to the High Court for the last-mentioned order, and the certificate produced to the High Court pursuant to section 601 of this Act in respect of that application, the Superintendent shall receive that person and may detain him in the institution in accordance with the provisions of this section.
-
-- **((2))** Where any person is received into an institution pursuant to this section, the order and warrant made or issued in respect of him under sections 602 and 608 of this Act shall be sufficient authority for his detention in the institution for a period of seven days.
-
-- **((3))** At any time before the expiration of that period, the Superintendent of the institution may apply for a reception order under the Mental Health Act 1911 in respect of the person so received into the institution; and the fact that such an application has been made shall be sufficient authority for the Superintendent to detain that person until the application is finally determined.

@@ -1,3 +1,0 @@
-# Section 457: Reservations inalienable
-
-Land included in a Niuean reservation shall be inalienable, whether to the Crown or to any other person, and whether by will or otherwise; and no freehold order, partition order, or order of exchange shall be made in respect thereof.

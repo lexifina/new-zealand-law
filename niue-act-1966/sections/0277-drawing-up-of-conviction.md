@@ -1,5 +1,5 @@
 # Section 277: Drawing up of conviction
 
-- **((1))** On the conviction of any person of any offence before the High Court, a minute or memorandum of the conviction shall thereupon be drawn up and preserved as a record of the Court, and a formal conviction under the seal of the Court may be drawn up at any time afterwards when it becomes necessary.
+- **(1)** On the conviction of any person of any offence before the High Court, a minute or memorandum of the conviction shall thereupon be drawn up and preserved as a record of the Court, and a formal conviction under the seal of the Court may be drawn up at any time afterwards when it becomes necessary.
 
-- **((2))** In the meantime the conviction and sentence may be carried into execution, and shall have the same force and effect in every respect as if the conviction had been formally drawn up under the seal of the Court.
+- **(2)** In the meantime the conviction and sentence may be carried into execution, and shall have the same force and effect in every respect as if the conviction had been formally drawn up under the seal of the Court.

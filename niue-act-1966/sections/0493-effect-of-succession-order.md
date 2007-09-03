@@ -1,3 +1,0 @@
-# Section 493: Effect of succession order
-
-A succession order shall, while it remains in force, be conclusive proof of the title of the successor therein named to succeed to the interest therein named if and so far as that interest formed part of the estate of the deceased.

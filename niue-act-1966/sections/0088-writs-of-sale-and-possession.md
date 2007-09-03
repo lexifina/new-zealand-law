@@ -1,5 +1,5 @@
 # Section 88: Writs of sale and possession
 
-- **((1))** Where by any judgment of the High Court in its civil jurisdiction any person is ordered to pay any sum of money, the party to whom the money is payable may cause a writ of sale to be issued.
+- **(1)** Where by any judgment of the High Court in its civil jurisdiction any person is ordered to pay any sum of money, the party to whom the money is payable may cause a writ of sale to be issued.
 
-- **((2))** Where by any judgment of the High Court any person is ordered to deliver possession of land or chattels, the party to whom the land or chattels are ordered to be delivered may cause a writ of possession to be issued.
+- **(2)** Where by any judgment of the High Court any person is ordered to deliver possession of land or chattels, the party to whom the land or chattels are ordered to be delivered may cause a writ of possession to be issued.

@@ -1,19 +1,23 @@
 # Section 78: Affidavits in Niue
 
-- **((1))** Affidavits in the High Court may be sworn in Niue before—
+- **(1)** Affidavits in the High Court may be sworn in Niue before—
 
-  - **((a))** A Commissioner of the High Court:
+  - **(a)** A Commissioner of the High Court:
 
-  - **((b))** A solicitor of the Supreme Court of New Zealand:
+  - **(b)** A Solicitor of the High Court of New Zealand:
 
-  - **((c))** The Registrar of the High Court:
+  - **(c)** The Registrar of the High Court:
 
-  - **((d))** A Postmaster:
+  - **(d)** A Postmaster:
 
-  - **((e))** The Comptroller of Customs:
+  - **(e)** The Comptroller of Customs:
 
-  - **((f))** The Resident Commissioner:
+  - **(f)**
 
-  - **((g))** A Medical Officer.
+  - **(g)** A Medical Officer.
 
-- **((2))** The making of such affidavits shall be governed by the same rules as are in force for the time being with respect to affidavits in the Supreme Court of New Zealand.
+- **(2)** The making of such affidavits shall be governed by the same rules as are in force for the time being with respect to affidavits in the High Court of New Zealand.
+
+## History
+
+- Subsection (1)(f) was repealed by section 2(1) Niue Amendment Act 1974.

@@ -1,5 +1,5 @@
 # Section 132: Killing of a child
 
-- **((1))** A child becomes a human being within the meaning of this Act when it has completely proceeded in a living state from the body of its mother, whether it has breathed or not, whether it has an independent circulation or not, and whether the navel string is severed or not.
+- **(1)** A child becomes a human being within the meaning of this Act when it has completely proceeded in a living state from the body of its mother, whether it has breathed or not, whether it has an independent circulation or not, and whether the navel string is severed or not.
 
-- **((2))** The killing of such a child is homicide if it dies in consequence of injuries received before, during, or after birth.
+- **(2)** The killing of such a child is homicide if it dies in consequence of injuries received before, during, or after birth.

@@ -1,3 +1,0 @@
-# Section 358: Costs may be charged on land
-
-When in any proceedings any order is made by the Land Court affecting or relating to the title to Niuean land or any interest in Niuean land, the Court may, in addition to or instead of making an order for the payment of the costs of the proceedings or of any proceedings or matters incidental or preliminary thereto by any party thereto, make an order charging the whole or any part of those costs upon the said land or upon the said interest therein, as the case may be, and every such charge shall be enforceable in manner hereinafter provided with respect to the enforcement of charges imposed upon Niuean land by the Court.

@@ -1,7 +1,0 @@
-# Section 487: Succession to interest under vesting order
-
-The persons entitled on the death of a Niuean to succeed to any interest acquired under a vesting order in any land shall be the same persons who would, under Niuean custom, be entitled to succeed to any interest owned by the deceased in the same land before the making of the vesting order:
-
-Provided that, where the Land Court is satisfied that the land or interest in land could be more conveniently or economically held by one or more owners, the Court may, with the consent of the majority of the persons beneficially entitled to the interest owned by the deceased, make an order vesting the interest of the deceased in one or more of the persons beneficially entitled thereto:
-
-Provided also that, if the person to whom any land is transferred under a vesting order did not at the time the vesting order was made have any beneficial interest therein, the Land Court shall determine the succession to that land in the manner prescribed by section 490 of this Act.

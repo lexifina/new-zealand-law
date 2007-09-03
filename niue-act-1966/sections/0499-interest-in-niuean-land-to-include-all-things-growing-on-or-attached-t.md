@@ -1,3 +1,0 @@
-# Section 499: Interest in Niuean land to include all things growing on or attached to land
-
-For the purposes of this Act the interest of any person in Niuean land shall be deemed to include his interest in all timber and other things growing on the land (including industrial crops) and in all things which are so attached to the land as to form part thereof as between the heir and the executor of a deceased freeholder at common law.

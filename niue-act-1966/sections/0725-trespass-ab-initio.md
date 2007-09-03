@@ -1,3 +1,3 @@
-# Section 725: Trespass ab initio
+# Section 725: Trespass *ab initio*
 
 No lawful entry, seizure, arrest, or other act shall by reason of any unlawful act subsequent thereto be deemed to have been a trespass *ab initio*.

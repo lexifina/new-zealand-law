@@ -1,7 +1,12 @@
 # Section 52: Validity and disallowance of bylaws
 
-- **((1))** Any bylaw which is in any respect repugnant to the provisions of any Ordinance or to any Act or regulations or law in force in Niue (whether made before or after the bylaw) shall be read subject to the Ordinance or Act or regulations or law, and shall to the extent of that repugnancy and not otherwise, be and remain absolutely void and inoperative:
+- **(1)** Any bylaw which is in any respect repugnant to the provisions of any Act of the Niue Assembly or to any Act of the Parliament of New Zealand or regulations or law in force in Niue (whether made before or after the bylaw) shall be read subject to the Act of the Niue Assembly or Act of the Parliament of New Zealand or regulations or law, and shall to the extent of that repugnancy and not otherwise, be and remain absolutely void and inoperative:
 
-  Provided that, except to the extent to which it is inconsistent with the provisions of any Ordinance or of any Act or regulations in force in Niue, no bylaw and no provision of any bylaw shall be deemed to be repugnant for the purposes of this subsection solely on the ground that it deals with a matter already dealt with by any Ordinance or by any such Act or regulations or is repugnant to the law of England as established in Niue by section 672 of this Act.
+  Provided that, except to the extent to which it is inconsistent with the provisions of any Act of the Niue Assembly or of any Act of the Parliament of New Zealand or regulations in force in Niue, no bylaw and no provision of any bylaw shall be deemed to be repugnant for the purposes of this subsection solely on the ground that it deals with a matter already dealt with by any Act of the Niue Assembly or by any such Act of the Parliament of New Zealand or regulations or is repugnant to the law of England as established in Niue by section 672 of this Act.
 
-- **((2))** No bylaw made by a Village Council under this section shall become law until it has been assented to by the Resident Commissioner, who, in relation to any such bylaw presented to him for his assent, shall have the same powers as are conferred on him by section 41 of this Act in relation to Bills passed by the Island Assembly, and the provisions of that section and of sections 42 to 46 of this Act, as far as they are applicable and with the necessary modifications, shall apply as if references in those sections to a Bill or to an Ordinance were references to a bylaw, and as if references in those sections to the Island Assembly were references to a Village Council.
+- **(2)** No bylaw made by a Village Council under this section shall become law until it has been assented to by the Cabinet.
+
+## History
+
+- In subsection (1) the references to an Act of the Niue Assembly, wherever they occur, were substituted for references to an Ordinance by section 2(2)(e) of the Niue Amendment Act 1974, and the words of the Parliament of New Zealand, wherever they occur, were inserted by section 2(1) of that Act.
+- Subsection (2) was substituted by section 2(1) Niue Amendment Act 1974.

@@ -1,7 +1,0 @@
-# Section 408: For certain purposes customary land to be deemed Crown land
-
-- **((1))** For the purpose of recovering possession of customary land from any person in wrongful occupation thereof, and for the purpose of preventing any trespass or other injury thereto, or for recovering damages for any such trespass or injury, all such land shall be deemed to be Crown land.
-
-- **((2))** No action or other proceeding other than a proceeding by or on behalf of the Crown under subsection (1) of this section shall be brought in any Court by any person for recovery of the possession of customary land, or for damages or an injunction in respect of any trespass or injury to any such land.
-
-- **((3))** Nothing in this section shall be so construed as to take away or affect any jurisdiction conferred upon the Land Court by this Act.

@@ -1,7 +1,0 @@
-# Section 447: Orders of confirmation
-
-- **((1))** Confirmation shall be granted by an order of confirmation endorsed or otherwise written on each duplicate of the instrument of alienation, signed by a Judge of the Court, and sealed with the seal of the Court.
-
-- **((2))** One of those duplicates shall thereupon be retained as a record of the Court, and the other shall be delivered to the party entitled thereto.
-
-- **((3))** There shall be no appeal from any such order of confirmation or from any refusal thereof.
