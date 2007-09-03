@@ -10,7 +10,7 @@
 - [Section 4: Non-distinctive trade mark not registrable](sections/0004-non-distinctive-trade-mark-not-registrable.md)
 - [Section 5: Registrability of identical or similar trade mark](sections/0005-registrability-of-identical-or-similar-trade-mark.md)
 - [Section 6: Application: how made](sections/0006-application-how-made.md)
-- [Section 7: Commissioner’s requirements in relation to applications without priority](sections/0007-commissioners-requirements-in-relation-to-applications-without-priorit.md)
+- [Section 7: Commissioner's requirements in relation to applications without priority](sections/0007-commissioner-s-requirements-in-relation-to-applications-without-priori.md)
 - [Section 8: Withdrawal, etc, of application](sections/0008-withdrawal-etc-of-application.md)
 - [Section 9: Onus of proof for revocation of registration of trade mark for non-use](sections/0009-onus-of-proof-for-revocation-of-registration-of-trade-mark-for-non-use.md)
 - [Section 10: Presumption of validity of registration of trade mark](sections/0010-presumption-of-validity-of-registration-of-trade-mark.md)
