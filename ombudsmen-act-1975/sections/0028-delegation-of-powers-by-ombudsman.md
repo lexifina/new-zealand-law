@@ -1,14 +1,18 @@
 # Section 28: Delegation of powers by Ombudsman
 
-- **((1))** With the prior approval of the Prime Minister, any Ombudsman may from time to time, by writing under his hand, delegate to any person holding any office under him any of his powers under this Act, except this power of delegation and the power to make any report under this Act.
+- **(1)** Any Ombudsman may from time to time, by writing under his hand, delegate to any person holding any office under him any of his powers under this Act, except this power of delegation and the power to make any report under this Act.
 
-- **((2))** Any delegation under this section may be made to a specified person or to the holder for the time being of a specified office or to the holders of offices of a specified class.
+- **(2)** Any delegation under this section may be made to a specified person or to the holder for the time being of a specified office or to the holders of offices of a specified class.
 
-- **((3))** Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by an Ombudsman.
+- **(3)** Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by an Ombudsman.
 
-- **((4))** Any such delegation may be made subject to such restrictions and conditions as the Ombudsman thinks fit, and may be made either generally or in relation to any particular case or class of cases.
+- **(4)** Any such delegation may be made subject to such restrictions and conditions as the Ombudsman thinks fit, and may be made either generally or in relation to any particular case or class of cases.
 
-- **((5))** Until any such delegation is revoked, it shall continue in force according to its tenor.
+- **(5)** Until any such delegation is revoked, it shall continue in force according to its tenor.
   In the event of the Ombudsman by whom it was made ceasing to hold office, it shall continue to have effect as if made by his successor.
 
-- **((6))** Any person purporting to exercise any power of an Ombudsman by virtue of a delegation under this section shall, when required to do so, produce evidence of his authority to exercise the power.
+- **(6)** Any person purporting to exercise any power of an Ombudsman by virtue of a delegation under this section shall, when required to do so, produce evidence of his authority to exercise the power.
+
+## History
+
+- Subsection (1) was amended, as from 2 September 1996, by section 3 Ombudsmen Act 1996 (1996 No 137) by omitting the words With the prior approval of the Prime Minister,.
