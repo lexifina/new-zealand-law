@@ -1,0 +1,3 @@
+# Section 5: Athenaeum not to make any building etc on blocks specified
+
+It shall not be lawful for the Invercargill Athenaeum to make any building or erection on the block of land situate on the east side, of the piece of land described in Schedule 3 hereto, and having a frontage of twenty feet on Esk Street, and a depth of sixty-seven feet; nor to make any building or erection on the block of land situate on the west side of the land described in Schedule 4 hereto and being part thereof, having a frontage of twenty-one feet on the Crescent, and a depth of fifty-two feet on the west end, and a depth of fifty-eight feet on the east end of the said block; but each of the said two blocks of land shall be used by the Invercargill Athenaeum as a yard or passage only.

@@ -4,16 +4,16 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Land in First Schedule to be vested in Her Majesty.](sections/0002-land-in-first-schedule-to-be-vested-in-her-majesty.md)
-- [Section 3: Power to Invercargill Athenæum to exchange land in Third Schedule for land in Fourth.](sections/0003-power-to-invercargill-athenum-to-exchange-land-in-third-schedule-for-l.md)
-- [Section 4: Purposes for which lands in Third and Fourth Schedules to be held.](sections/0004-purposes-for-which-lands-in-third-and-fourth-schedules-to-be-held.md)
-- [Section 5: Athenæum not to make any building &c. on blocks specified.](sections/0005-athenum-not-to-make-any-building-c-on-blocks-specified.md)
-- [Section 6: Athenæum not to make any building on land in Fourth Schedule, except in accordance with approved designs.](sections/0006-athenum-not-to-make-any-building-on-land-in-fourth-schedule-except-in.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Land in Schedule 1 to be vested in Her Majesty](sections/0002-land-in-schedule-1-to-be-vested-in-her-majesty.md)
+- [Section 3: Power to Invercargill Athenaeum to exchange land in Schedule 3 for land in Schedule 4](sections/0003-power-to-invercargill-athenaeum-to-exchange-land-in-schedule-3-for-lan.md)
+- [Section 4: Purposes for which lands in Schedules 3 and 4 to be held](sections/0004-purposes-for-which-lands-in-schedules-3-and-4-to-be-held.md)
+- [Section 5: Athenaeum not to make any building etc on blocks specified](sections/0005-athenaeum-not-to-make-any-building-etc-on-blocks-specified.md)
+- [Section 6: Athenaeum not to make any building on land in Schedule 4, except in accordance with approved designs](sections/0006-athenaeum-not-to-make-any-building-on-land-in-schedule-4-except-in-acc.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE](schedules/0001.md)
-- [SECOND SCHEDULE](schedules/0002.md)
-- [THIRD SCHEDULE](schedules/0003.md)
-- [FOURTH SCHEDULE](schedules/0004.md)
+- [Schedule 1](schedules/0001.md)
+- [Schedule 2](schedules/0002.md)
+- [Schedule 3](schedules/0003.md)
+- [Schedule 4](schedules/0004.md)

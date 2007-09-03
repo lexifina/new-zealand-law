@@ -1,3 +1,0 @@
-# Section 4: Purposes for which lands in Third and Fourth Schedules to be held.
-
-The piece of land described in the Third Schedule hereto shall be held by Her Majesty for the same purposes as are declared in the second section of this Act with respect to the land described in the First Schedule hereto, with the exception of the, land described in the Second Schedule hereto: and the piece of land described in the Fourth Schedule shall be held by the Invercargill Athenæum upon the same trusts and for the same purposes as the piece of land described in the Third Schedule was, prior to such conveyance or transfer, held by it.
