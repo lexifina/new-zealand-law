@@ -1,9 +1,13 @@
-# Section 36: Borrowing of money.
+# Section 36: Borrowing of money
 
-### 1908, No. 125, s. 30
+- **(1)** The association may borrow money for such period and upon such conditions as may be agreed upon, and may give security for any money so borrowed over the whole or any part of its assets, including premium notes.
 
-- **((1))** The association may borrow money for such period and upon such conditions as may be agreed upon, and may give security for any money so borrowed over the whole or any part of its assets, including premium notes.
-
-- **((2))** Money shall not be so borrowed except for the purpose of paying ascertained liabilities under policies or contracts of insurance and the ordinary expenses incidental to the running of the association’s business or for the purpose of purchasing land or of erecting or altering or improving a building, being land or a building on or in which the association intends to have an office for the transaction of its business; and the amount for the time being owing by an association in respect of money borrowed by it for purposes other than purchasing any such land or erecting or altering or improving any such building shall not exceed half of the amount remaining unpaid upon the premium notes of the association:
+- **(2)** Money shall not be so borrowed except for the purpose of paying ascertained liabilities under policies or contracts of insurance and the ordinary expenses incidental to the running of the association's business or for the purpose, either solely or jointly with any other person or association, of acquiring land or any interest in land or of erecting or altering or improving a building or structure or part of a building or structure, or for the purpose of purchasing, taking up, subscribing for, or otherwise acquiring shares which the association is empowered to hold pursuant to section 11B of this Act; and the amount for the time being owing by an association in respect of money borrowed by it for purposes other than acquiring such land or any interest in such land or erecting or altering or improving any such building or structure or any part thereof as aforesaid or purchasing, taking up, subscribing for, or otherwise acquiring any such shares, shall not exceed half of the amount remaining unpaid upon the premium notes of the association:
 
   Provided that no person from whom the association proposes to borrow money shall be concerned to see that the provisions of this subsection are complied with, and the rights of any person lending money to the association without actual notice of any infringement of those provisions shall be determined without regard to those provisions.
+
+## History
+
+- The original subsection (2) was amended, as from 23 October 1963, by section 2(3) Mutual Insurance Amendment Act 1963 (1963 No 103) by inserting the words or the association and any tenant in common with it intend to have offices for the transaction of their respective businesses, by inserting the words or any estate or interest therein as tenant in common, and by inserting the words as aforesaid.
+- The original subsection (2) was further amended, as from 13 December 1968, by section 3(3) Mutual Insurance Amendment Act 1968 (1968 No 96) by inserting the words or for the purpose of purchasing, taking up, subscribing for, or otherwise acquiring shares which the association is empowered to hold pursuant to section 11B of this Act, and by inserting the words or purchasing, taking up, subscribing for, or otherwise acquiring any such shares.
+- Subsection (2) was substituted, as from 21 October 1982, by section 14 Mutual Insurance Amendment Act 1982 (1982 No 30).
