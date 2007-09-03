@@ -2,4 +2,4 @@
 
 An Act to amend the Transport Act 1962
 
-Be it enacted by the Parliament of New Zealand as follows:
+BE IT ENACTED by the Parliament of New Zealand as follows:
