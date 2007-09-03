@@ -1,3 +1,7 @@
 # Section 4: General discretion to impose fines
 
-Section 26(3) of the principal Act is amended by adding the words or one or more Community Magistrates.
+*[repealed]*
+
+## History
+
+- Sections 2 to 4 were repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
