@@ -13,4 +13,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 2a of Principal Act](schedules/9999-new-schedule-2a-of-principal-act/index.md)
+- [Schedule: New Schedule 2A of principal Act](schedules/schedule-new-schedule-2a-of-principal-act.md)
