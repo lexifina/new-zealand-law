@@ -1,4 +1,4 @@
-# Section 10: Text of apology in Maori Ko Te Whakapaha a te Karauna
+# Section 10: Text of apology in Maori/Ko Te Whakapaha a te Karauna
 
 E rarangi iho nei te whakapaha a te Karauna ki a Ngati Ruanui (apiti atu ko Tangahoe me Pakakohi), ki o ratou tupuna, ki o ratou uri, ki nga uri o nga hapu o Ngati Ruanui e takoto nei ki te whakaaetanga o nga whakataunga:
 

@@ -2,23 +2,23 @@
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol** means a protocol issued under section 26 by the Minister for Arts, Culture and Heritage that—
+**antiquities protocol**
 
-- **((a))** sets out how the Ministry for Culture and Heritage will interact with the governance entity in relation to the matters specified in that protocol; and
+> antiquities protocol: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
 
-- **((b))** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+**antiquities protocol area**
 
-**antiquities protocol area** means the area shown on the map attached to the antiquities protocol, together with the adjacent waters
+> antiquities protocol area: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
 
 **archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
 
-- **((b))** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
-- **((c))** the days observed as the anniversaries of the provinces of Wellington and Taranaki
+- **(c)** the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
 **chief executive** means the chief executive of Land Information New Zealand
 
@@ -44,27 +44,27 @@ In this Act, unless the context otherwise requires,—
 
 **deed of recognition** means a deed of recognition entered into by the Crown and the governance entity under section 96
 
-**deed of settlement** and **deed—**
+**deed of settlement** and **deed**—
 
-- **((a))** mean the deed of settlement dated 12 May 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Patrick John Heremaia, Hoani Rangiira Heremaia, Spencer Waemura Carr, and Simon Haimoana Maruera, for Ngati Ruanui; and
+- **(a)** mean the deed of settlement dated 12 May 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Patrick John Heremaia, Hoani Rangiira Heremaia, Spencer Waemura Carr, and Simon Haimoana Maruera, for Ngati Ruanui; and
 
-- **((b))** include—
+- **(b)** include—
 
-  - **((i))** the Schedules of the deed; and
+  - **(i)** the Schedules of the deed; and
 
-  - **((ii))** amendments to the deed or to its Schedules
+  - **(ii)** amendments to the deed or to its Schedules
 
 **Director-General** has the meaning given to it in section 2(1) of the Conservation Act 1987
 
 **DOC protocol** means a protocol issued under section 26 by the Minister of Conservation that—
 
-- **((a))** sets out how the Department of Conservation will, on a continuing basis, interact with the governance entity in relation to the matters specified in that protocol; and
+- **(a)** sets out how the Department of Conservation will, on a continuing basis, interact with the governance entity in relation to the matters specified in that protocol; and
 
-- **((b))** provides for Ngati Ruanui’s input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
+- **(b)** provides for Ngati Ruanui's input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
 
-- **((c))** includes provisions in relation to the management by the Department of Conservation of the indigenous species; and
+- **(c)** includes provisions in relation to the management by the Department of Conservation of the indigenous species; and
 
-- **((d))** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+- **(d)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -72,23 +72,23 @@ In this Act, unless the context otherwise requires,—
 
 **encumbrance** means,—
 
-- **((a))** in respect of a commercial redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Part 1 of Schedule 1 of the deed of settlement; and
+- **(a)** in respect of a commercial redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Part 1 of Schedule 1 of the deed of settlement; and
 
-- **((b))** in respect of a cultural redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Schedule 1
+- **(b)** in respect of a cultural redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Schedule 1
 
 **fisheries legislation** means—
 
-- **((a))** the Fisheries Act 1983:
+- **(a)** the Fisheries Act 1983:
 
-- **((b))** the Fisheries Act 1996:
+- **(b)** the Fisheries Act 1996:
 
-- **((c))** all regulations made under either or both of those Acts
+- **(c)** all regulations made under either or both of those Acts
 
 **fisheries protocol** means a protocol issued under section 26 by the Minister of Fisheries that—
 
-- **((a))** sets out how the Ministry of Fisheries will interact with the governance entity in a way that will enable Ngati Ruanui to provide input into the processes of that Ministry in relation to the matters specified in that protocol; and
+- **(a)** sets out how the Ministry of Fisheries will interact with the governance entity in a way that will enable Ngati Ruanui to provide input into the processes of that Ministry in relation to the matters specified in that protocol; and
 
-- **((b))** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
@@ -100,15 +100,15 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
-**MED protocol** means a protocol issued under section 26 by the Minister of Energy that
+**MED protocol** means a protocol issued under section 26 by the Minister of Energy that—
 
-- **((a))** sets out how the Ministry of Economic Development will interact with the governance entity in relation to the matters specified in that protocol; and
+- **(a)** sets out how the Ministry of Economic Development will interact with the governance entity in relation to the matters specified in that protocol; and
 
-- **((b))** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
 
-**MED protocol** area means the area shown on the map attached to the MED protocol, together with the adjacent waters
+**MED protocol area** means the area shown on the map attached to the MED protocol, together with the adjacent waters
 
-**member of Ngati Ruanui** means every individual referred to in section 13(1)﻿(b)
+**member of Ngati Ruanui** means every individual referred to in section 13(1)(b)
 
 **national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
@@ -124,6 +124,18 @@ In this Act, unless the context otherwise requires,—
 
 **Ngati Ruanui values** means, in relation to the Taki Poipoia o Ngati Ruanui, the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Taki Poipoia o Ngati Ruanui, the text of which is set out in Schedule 3
 
+**protected New Zealand objects protocol** means a protocol issued under section 26 by the Minister for Arts, Culture and Heritage that—
+
+- **(a)** sets out how the Ministry for Culture and Heritage will interact with the governance entity in relation to the matters specified in that protocol; and
+
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+
+> protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
+
+**protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
+
+> protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
+
 **protection principles** means the principles agreed under section 75
 
 **protocol** means a protocol entered into in accordance with the provisions of subpart 1 of Part 5
@@ -132,29 +144,29 @@ In this Act, unless the context otherwise requires,—
 
 **resource consent** has the meaning given to it in section 87 of the Resource Management Act 1991
 
-**responsible Minister,** in subpart 1 of Part 5, means 1 of the following Ministers:
+**responsible Minister**, in subpart 1 of Part 5, means 1 of the following Ministers
 
-- **((a))** the Minister of Conservation:
+- **(a)** the Minister of Conservation:
 
-- **((b))** the Minister of Fisheries:
+- **(b)** the Minister of Fisheries:
 
-- **((c))** the Minister of Energy:
+- **(c)** the Minister of Energy:
 
-- **((d))** the Minister for Arts, Culture and Heritage:
+- **(d)** the Minister for Arts, Culture and Heritage:
 
-- **((e))** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
+- **(e)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
 
-**responsible Ministry,** in subpart 1 of Part 5, means 1 of the following departments of State:
+**responsible Ministry**, in subpart 1 of Part 5, means 1 of the following departments of State
 
-- **((a))** the Department of Conservation:
+- **(a)** the Department of Conservation:
 
-- **((b))** the Ministry of Fisheries:
+- **(b)** the Ministry of Fisheries:
 
-- **((c))** the Ministry of Economic Development:
+- **(c)** the Ministry of Economic Development:
 
-- **((d))** the Ministry for Culture and Heritage:
+- **(d)** the Ministry for Culture and Heritage:
 
-- **((e))** any other department of State authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
+- **(e)** any other department of State authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
 
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
@@ -166,22 +178,22 @@ In this Act, unless the context otherwise requires,—
 
 **Ukaipo entitlement** means an entitlement, including a renewal of an entitlement under section 46, granted to the governance entity—
 
-- **((a))** under subpart 3 of Part 5; and
+- **(a)** under subpart 3 of Part 5; and
 
-- **((b))** over those sites described in Schedule 2, or a site that is granted as a replacement site under section 63 or section 64; and
+- **(b)** over those sites described in Schedule 2, or a site that is granted as a replacement site under section 63 or section 64; and
 
-- **((c))** in the form provided for under section 46(3)
+- **(c)** in the form provided for under section 46(3)
 
 **Ukaipo site** means a site—
 
-- **((a))** described in Schedule 2; or
+- **(a)** described in Schedule 2; or
 
-- **((b))** granted as a replacement site under section 63 or section 64
+- **(b)** granted as a replacement site under section 63 or section 64
 
 **waterway** means—
 
-- **((a))** a lake, being a body of fresh water that is entirely or nearly surrounded by land, or a river, being a continuously or intermittently flowing body of fresh water; and includes a stream and modified water course; and
+- **(a)** a lake, being a body of fresh water that is entirely or nearly surrounded by land, or a river, being a continuously or intermittently flowing body of fresh water; and includes a stream and modified water course; and
 
-- **((b))** coastal waters, including harbours; but
+- **(b)** coastal waters, including harbours; but
 
-- **((c))** does not include an artificial water course such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, and farm drainage canal.
+- **(c)** does not include an artificial water course such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, and farm drainage canal.

@@ -2,15 +2,15 @@
 
 *Made under ss 12, 72*
 
-### *Description of area*
+### Description of area
 
 The area over which the Taki Poipoia o Ngati Ruanui is created is the area known as Wai-Ariki (part of the Waitotara conservation area), as shown marked A on SO 14735.
 
-### *Preamble*
+### Preamble
 
-Under section 73, the Crown acknowledges Ngati Ruanui’s statement of their cultural, spiritual, historical, and traditional values relating to Wai-Ariki, as set out below.
+Under section 73, the Crown acknowledges Ngati Ruanui's statement of their cultural, spiritual, historical, and traditional values relating to Wai-Ariki, as set out below.
 
-### *Ngati Ruanui’s statement of Ngati Ruanui values relating to Wai-Ariki*
+### Ngati Ruanui's statement of Ngati Ruanui values relating to Wai-Ariki
 
 Wai-Ariki is the name of the spring that is the source of the Whenuakura River.
 It was between the Whenuakura and Patea nui a Turi rivers that Turi Ariki settled with his family and named the 2 rivers.
@@ -20,6 +20,6 @@ The spring Wai-Ariki was so named because of the spiritual significance it had i
 
 To the people of Ngati Hine, the names have the following meanings:
 
-| Whenuakura: | *the land belonging to those of high rank; and* |
-| --- | --- |
-| Wai-Ariki: | *the waters of nga Ariki*. |
+| Whenuakura: |  | *the land belonging to those of high rank; and* |
+| --- | --- | --- |
+| Wai-Ariki: |  | *the waters of nga Ariki.* |

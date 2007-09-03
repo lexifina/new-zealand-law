@@ -27,9 +27,9 @@ Legend has it that purangi was formed from the spittle of Ruakapanga that fell w
 Ngati Ruanui used to gather food and natural resources, such as purangi, from that particular region.
 
 Purangi is the only known local argillite within the Taranaki region.
-Although argillite comes in many colours, the only other known source of this green-coloured argillite is on D’Urville Island (known by Ngati Ruanui as Ngamotu o Raumano).
-Purangi is a hard, finegrained, and distinctly green-coloured kohatu.
+Although argillite comes in many colours, the only other known source of this green-coloured argillite is on D'Urville Island (known by Ngati Ruanui as Ngamotu o Raumano).
+Purangi is a hard, fine-grained, and distinctly green-coloured kohatu.
 
 Purangi is one of the rock types that was taken from a steep valley in the inland region (near Mangaehu) and made into adzes by Ngati Ruanui.
 The discovery of a significant percentage of adzes in the coastal belt of Taranaki that could have been made from rocks common in the inland Taranaki region has led historians to infer that there were strong cultural ties between inland and coastal Maori.
-A common saying within many hapu of Ngati Ruanui is Ngati Ruanui ki Uta, Ngati Ruanui ki Tai, Ngati Ruanui ki Tai, Ngati Ruanui ki Uta, orite— *Ngati Ruanui extends from the inland areas to the sea, from the sea to the inland areas*.
+A common saying within many hapu of Ngati Ruanui is Ngati Ruanui ki Uta, Ngati Ruanui ki Tai, Ngati Ruanui ki Tai, Ngati Ruanui ki Uta, orite —Ngati Ruanui extends from the inland areas to the sea, from the sea to the inland areas.
