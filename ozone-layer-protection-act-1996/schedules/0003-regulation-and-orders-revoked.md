@@ -1,4 +1,4 @@
-# THIRD SCHEDULE: Regulation and Orders Revoked
+# Schedule 3: Regulation and orders revoked
 
 *Made under Section 31(2)*
 
