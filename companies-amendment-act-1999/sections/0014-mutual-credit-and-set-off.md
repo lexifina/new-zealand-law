@@ -1,21 +1,17 @@
 # Section 14: Mutual credit and set-off
 
-- **((1))** Section 310(6) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
+- **(1)** This subsection substituted s 310(6)(a) of the principal Act.
 
-  - **(“(a))** The period of 6 months before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and”.
+- **(2)** Section 310(6) of the principal Act is amended—
 
-- **((2))** Section 310(6) of the principal Act is amended—
+  - **(a)** This paragraph amended s 310(6)(b) of the principal Act.
 
-  - **((a))** By inserting in paragraph (b), after the word which, the words , and at the time at which,:
+  - **(b)** This paragraph amended s 310(6)(c) of the principal Act.
 
-  - **((b))** By inserting in paragraph (c), after the word date in the second place where it appears, the words and at the time.
+- **(3)** This subsection substituted s 310(7)(a) of the principal Act.
 
-- **((3))** Section 310(7) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
+- **(4)**
 
-  - **(“(a))** The period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and”.
+  - **(a)** This paragraph amended s 310(7)(b) of the principal Act.
 
-- **((4))** Section 310(7) of the principal Act is amended—
-
-  - **((a))** By inserting in paragraph (b), after the word which, the words , and at the time at which,:
-
-  - **((b))** By inserting in paragraph (c), after the word date in the second place where it appears, the words and at the time.
+  - **(b)** This paragraph amended s 310(7)(c) of the principal Act.

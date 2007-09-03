@@ -1,11 +1,9 @@
 # Section 10: Transactions at undervalue
 
-- **((1))** Section 297(3)﻿(b) of the principal Act is amended by repealing subparagraph (i), and substituting the following subparagraph:
+- **(1)** This subsection substituted s 297(3)(b)(i) of the principal Act.
 
-  - **(“(i))** The period of a year before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and”.
+- **(2)** Section 297(3)(b) of the principal Act is amended—
 
-- **((2))** Section 297(3)﻿(b) of the principal Act is amended—
+  - **(a)** This paragraph amended s 297(3)(b)(ii) of the principal Act.
 
-  - **((a))** By inserting in subparagraph (ii), after the word which, the words , and at the time at which,:
-
-  - **((b))** By inserting in subparagraph (iii), after the word date in the second place where it appears, the words and at the time.
+  - **(b)** This paragraph amended 297(3)(b)(iii) of the principal Act.

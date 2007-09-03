@@ -20,6 +20,6 @@
 - [Section 14: Mutual credit and set-off](sections/0014-mutual-credit-and-set-off.md)
 - [Section 15: New sections inserted](sections/0015-new-sections-inserted.md)
 - [Section 16: Interest on claims](sections/0016-interest-on-claims.md)
-- [Section 17: Seventh Schedule amended](sections/0017-seventh-schedule-amended.md)
+- [Section 17: Schedule 7 amended](sections/0017-schedule-7-amended.md) *(repealed)*
 - [Section 18: Volunteers Employment Protection Act 1973 amended](sections/0018-volunteers-employment-protection-act-1973-amended.md)
 - [Section 19: Customs and Excise Act 1996 amended](sections/0019-customs-and-excise-act-1996-amended.md)
