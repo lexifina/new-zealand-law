@@ -8,7 +8,7 @@ Omit the words and every Deputy Returning Officer.
 
 ### Section 61
 
-Omit from subsection (1)﻿(f) the words Deputy Returning Officer and substitute the words issuing officer.
+Omit from subsection (1)(f) the words Deputy Returning Officer and substitute the words issuing officer.
 
 ### Section 64
 
@@ -36,7 +36,7 @@ Omit from subsections (1), (3), and (4) the words Deputy Returning Officer and s
 
 ### Heading to section 165
 
-Omit from the heading to this section the word *booth* and substitute the words *polling place*.
+Omit from the heading to this section the word booth and substitute the words polling place.
 
 Omit from subsection (1) the word booth and substitute the word place.
 
@@ -84,13 +84,13 @@ Omit from subsection (3) the words a Deputy Returning Officer and substitute the
 
 Omit from subsection (1) the words certificates required by section 179(4) and substitute the words information required by section 179(1).
 
-Omit from subsection (2) the words the certificates and substitute the words the information given under section 179(1)﻿(a).
+Omit from subsection (2) the words the certificates and substitute the words the information given under section 179(1)(a).
 
 Omit from subsections (4) and (8) the words a writ and substitute in each case the words the writ.
 
 ### Section 192
 
-Omit from subsection (2)﻿(a) the words a writ and substitute the words the writ.
+Omit from subsection (2)(a) the words a writ and substitute the words the writ.
 
 ### Section 193
 
@@ -102,33 +102,33 @@ Omit from subsection (1) the word Deputy.
 
 ### Section 197
 
-Omit from subsection (1)﻿(a) the word booth in both places where it appears and substitute in each case the word place.
+Omit from subsection (1)(a) the word booth in both places where it appears and substitute in each case the word place.
 
-Omit from subsection (1)﻿(i) the word booth and substitute the word place.
+Omit from subsection (1)(i) the word booth and substitute the word place.
 
-Omit from subsection (2)﻿(b) the words Deputy Returning Officer and substitute the words manager of the polling place.
+Omit from subsection (2)(b) the words Deputy Returning Officer and substitute the words manager of the polling place.
 
 ### Section 201
 
-Omit from subsection (1)﻿(d) the word booth and substitute the word place.
+Omit from subsection (1)(d) the word booth and substitute the word place.
 
-Repeal subsection (2)﻿(a) and substitute:
+Repeal subsection (2)(a) and substitute:
 
-- **(“(a))** if a Returning Officer or a polling place official in attendance at a polling place, to imprisonment for a term not exceeding 2 years:”.
+- **(a)** if a Returning Officer or a polling place official in attendance at a polling place, to imprisonment for a term not exceeding 2 years:.
 
 ### Section 203
 
 Omit from subsection (1) the words official, clerk, scrutineer, interpreter and substitute the words electoral official, polling place official, scrutineer.
 
-Repeal subsection (2)﻿(b) and (c) and substitute:
+Repeal subsection (2)(b) and (c) and substitute:
 
-- **(“(b))** attempt to obtain in a polling place information as to the candidate for whom or the party for which a voter in the polling place is about to vote or has voted:
+- **(b)** attempt to obtain in a polling place information as to the candidate for whom or the party for which a voter in the polling place is about to vote or has voted:
 
-- **(“(c))** communicate at any time to any person any information obtained in a polling place as to the candidate for whom or the party for which any voter at the polling place is about to vote or has voted, or as to the consecutive number on the ballot paper given to any voter at the polling place.”
+- **(c)** communicate at any time to any person any information obtained in a polling place as to the candidate for whom or the party for which any voter at the polling place is about to vote or has voted, or as to the consecutive number on the ballot paper given to any voter at the polling place.
 
 ### Section 214L
 
-Omit from paragraph (b) the expression section 212(1)﻿(b) and substitute the expression section 211(3)﻿(a)﻿(ii).
+Omit from paragraph (b) the expression section 212(1)(b) and substitute the expression section 211(3)(a)(ii).
 
 ### Section 231
 

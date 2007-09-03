@@ -38,8 +38,8 @@
 - [Section 26: Registration of mentally incapable persons](sections/0026-registration-of-mentally-incapable-persons.md)
 - [Section 27: New section 89 substituted](sections/0027-new-section-89-substituted.md)
 - [Section 28: New sections 92 to 94A substituted](sections/0028-new-sections-92-to-94a-substituted.md)
-- [Section 29: Notice of elector’s objection](sections/0029-notice-of-electors-objection.md)
-- [Section 30: Registrar’s objection](sections/0030-registrars-objection.md)
+- [Section 29: Notice of elector's objection](sections/0029-notice-of-elector-s-objection.md)
+- [Section 30: Registrar's objection](sections/0030-registrar-s-objection.md)
 - [Section 31: Removal of names from roll by Registrar](sections/0031-removal-of-names-from-roll-by-registrar.md)
 - [Section 32: Electoral rolls](sections/0032-electoral-rolls.md)
 - [Section 33: Rolls where Parliament dissolved after change of boundaries and before new rolls completed](sections/0033-rolls-where-parliament-dissolved-after-change-of-boundaries-and-before.md)
@@ -102,11 +102,11 @@
 - [Section 87: New section 211 substituted](sections/0087-new-section-211-substituted.md)
 - [Section 88: Maximum amount of election expenses](sections/0088-maximum-amount-of-election-expenses.md)
 - [Section 89: Advertisements for party lists](sections/0089-advertisements-for-party-lists.md)
-- [Section 90: Maximum amount of parties’ election expenses](sections/0090-maximum-amount-of-parties-election-expenses.md)
+- [Section 90: Maximum amount of parties' election expenses](sections/0090-maximum-amount-of-parties-election-expenses.md)
 - [Section 91: New sections 214BA to 214BD inserted](sections/0091-new-sections-214ba-to-214bd-inserted.md)
 - [Section 92: Return of election expenses](sections/0092-return-of-election-expenses.md)
 - [Section 93: Appointment of auditors](sections/0093-appointment-of-auditors.md)
-- [Section 94: Auditor’s report](sections/0094-auditors-report.md)
+- [Section 94: Auditor's report](sections/0094-auditor-s-report.md)
 - [Section 95: New sections 214F to 214L substituted](sections/0095-new-sections-214f-to-214l-substituted.md)
 - [Section 96: Punishment for corrupt or illegal practice](sections/0096-punishment-for-corrupt-or-illegal-practice.md)
 
@@ -117,8 +117,8 @@
 
 ### Part 5: Miscellaneous provisions
 
-- [Section 99: First Schedule of principal Act amended](sections/0099-first-schedule-of-principal-act-amended.md)
-- [Section 100: Second Schedule of principal Act amended](sections/0100-second-schedule-of-principal-act-amended.md)
+- [Section 99: Schedule 1 of principal Act amended](sections/0099-schedule-1-of-principal-act-amended.md)
+- [Section 100: Schedule 2 of principal Act amended](sections/0100-schedule-2-of-principal-act-amended.md)
 - [Section 101: Consequential amendments and repeals](sections/0101-consequential-amendments-and-repeals.md)
 - [Section 102: Consequential amendment to Goods and Services Tax Act 1985](sections/0102-consequential-amendment-to-goods-and-services-tax-act-1985.md)
 - [Section 103: Transitional provision relating to pending applications for registration of political parties and party logos](sections/0103-transitional-provision-relating-to-pending-applications-for-registrati.md)
@@ -129,6 +129,4 @@
 - [Schedule 1: New forms 1, 3, and 6](schedules/0001-new-forms-1-3-and-6.md)
 - [Schedule 2: Consequential amendments to principal Act](schedules/0002-consequential-amendments-to-principal-act.md)
 - [Schedule 3: Consequential amendments to Citizens Initiated Referenda Act 1993](schedules/0003-consequential-amendments-to-citizens-initiated-referenda-act-1993.md)
-- [Schedule](schedules/9999.md)
-- [Schedule](schedules/9999-2.md)
 - [Schedule 4: Amendments to other enactments](schedules/0004-amendments-to-other-enactments.md)
