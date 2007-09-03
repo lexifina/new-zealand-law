@@ -7,7 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 
-*Amendments to principal Act*
+### Part : Amendments to principal Act
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: New section 24A substituted](sections/0004-new-section-24a-substituted.md)
@@ -25,11 +25,10 @@
 - [Section 16: Schedule amended to refer to Protocol on the Smuggling of Migrants by Land, Sea and Air](sections/0016-schedule-amended-to-refer-to-protocol-on-the-smuggling-of-migrants-by.md)
 - [Section 17: Schedule amended to refer to Protocol on the Trafficking of Persons, especially Women and Children](sections/0017-schedule-amended-to-refer-to-protocol-on-the-trafficking-of-persons-es.md)
 
-*Amendments to Parole Act 2002*
+### Part : Amendments to Parole Act 2002
 
 - [Section 18: Amendments to Parole Act 2002](sections/0018-amendments-to-parole-act-2002.md)
 
 ### Schedules
 
-- [Schedule : New Schedule of principal Act substituted](schedules/9999-new-schedule-of-principal-act-substituted.md)
-- [Schedule : Limitations on requests by convention countries](schedules/9999-limitations-on-requests-by-convention-countries.md)
+- [Schedule: New schedule of principal Act substituted](schedules/schedule-new-schedule-of-principal-act-substituted.md)
