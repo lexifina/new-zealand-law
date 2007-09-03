@@ -1,15 +1,21 @@
 # Section 111: Right to new permits
 
-- **((1))** Where, after the date of commencement of this Act, a holder of an existing privilege makes an application in respect of Crown owned minerals to which any of the enactments specified in subsection (2) would have applied if this Act had not been enacted, then, notwithstanding section 107,—
+- **(1)** If, after 5 pm on 19 September 2002, a holder of an existing privilege makes an application to which any of the enactments specified in subsection (2) would have applied if this Act or the Crown Minerals Amendment Act 2003 had not been enacted, then, despite section 107,—
 
-  - **((a))** The Acts specified in subsection (2) shall not apply in respect of the application; but
+  - **(a)** the Acts specified in subsection (2) do not apply in respect of the application; but
 
-  - **((b))** This Act (including, in particular, section 32) shall apply in respect of the application as if the existing privilege was a minerals permit of the appropriate kind.
+  - **(b)** this Act (including, in particular, section 32) applies in respect of the application for Crown owned minerals as if the existing privilege were a minerals permit of the appropriate kind.
 
-- **((2))** The enactments for the purposes of subsection (1) are—
+- **(2)** The enactments for the purposes of subsection (1) are
 
-  - **((a))** Section 57A and section 68 of the Mining Act 1971:
+  - **(a)** sections 57A, 68, and 77 of the Mining Act 1971:
 
-  - **((b))** Section 40 of the Coal Mines Act 1979:
+  - **(b)** sections 40 and 48 of the Coal Mines Act 1979:
 
-  - **((c))** Section 11 of the Petroleum Act 1937.
+  - **(c)** section 11 of the Petroleum Act 1937.
+
+- **(3)** The rights of any person who has made an application referred to in this section before 5 pm on 19 September 2002 must be determined under the final judgment, decision, or order given or made (including any appeal) in the proceedings *Glenharrow Holdings Limited v The Attorney-General and Te Runanga O Ngai Tahu* (filed in the High Court of New Zealand at Wellington under CP 242/00).
+
+## History
+
+- Section 111 was substituted, as from 21 August 2003, by section 22 Crown Minerals Amendment Act 2003 (2003 No 45).
