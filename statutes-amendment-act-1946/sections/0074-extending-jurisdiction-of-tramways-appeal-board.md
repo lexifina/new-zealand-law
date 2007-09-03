@@ -1,5 +1,7 @@
-# Section 74: Extending jurisdiction of Tramways Appeal Board.
+# Section 74: Extending jurisdiction of Tramways Appeal Board
 
-Section six of the Tramways Amendment Act, 1910, is hereby amended by adding the following new subsection:—
+*[repealed]*
 
-- **(“(4))** For the purposes of this section, and of any regulations under this Act relating to the Appeal Board, the expression tramway employee shall be deemed to include every person who is employed in or in connection with the public transport undertaking of the promoters of any tramway, notwithstanding that his employment may be in respect of a vehicle or type of vehicle that is not a tramway carriage within the meaning of the principal Act or of this Act.”
+## History
+
+- Sections 73 to 75 and the preceding heading were repealed, as from 1 April 1993, by section 28(1) Railway Safety and Corridor Management Act 1992 (1992 No 111).

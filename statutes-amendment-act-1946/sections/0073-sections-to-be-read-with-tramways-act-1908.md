@@ -1,3 +1,7 @@
-# Section 73: Sections to be read with Tramways Act, 1908.
+# Section 73: Sections to be read with Tramways Act, 1908
 
-This section and the next two succeeding sections shall be read together with and deemed part of the Tramways Act, 1908 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 73 to 75 and the preceding heading were repealed, as from 1 April 1993, by section 28(1) Railway Safety and Corridor Management Act 1992 (1992 No 111).
