@@ -13,7 +13,7 @@
 - [Section 7: Registrar may prohibit publication of names](sections/0007-registrar-may-prohibit-publication-of-names.md)
 - [Section 8: Variation of conditions of bail](sections/0008-variation-of-conditions-of-bail.md)
 - [Section 9: Powers of Registrar to adjourn hearing or issue warrant to arrest defendant](sections/0009-powers-of-registrar-to-adjourn-hearing-or-issue-warrant-to-arrest-defe.md)
-- [Section 10: Defendant’s right to elect trial by jury where offence punishable by more than 3 months’ imprisonment](sections/0010-defendants-right-to-elect-trial-by-jury-where-offence-punishable-by-mo.md)
+- [Section 10: Defendant's right to elect trial by jury where offence punishable by more than 3 months' imprisonment](sections/0010-defendant-s-right-to-elect-trial-by-jury-where-offence-punishable-by-m.md)
 - [Section 11: Registrar may receive elections](sections/0011-registrar-may-receive-elections.md)
 - [Section 12: Conduct of hearing](sections/0012-conduct-of-hearing.md)
 - [Section 13: District Court Judge or Justice or Registrar may grant a rehearing](sections/0013-district-court-judge-or-justice-or-registrar-may-grant-a-rehearing.md)
@@ -37,4 +37,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments to Other Enactments](schedules/9999-amendments-to-other-enactments.md)
+- [Schedule: Amendments to Other Enactments](schedules/schedule-amendments-to-other-enactments.md)
