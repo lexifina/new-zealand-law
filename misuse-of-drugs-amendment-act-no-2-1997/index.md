@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Meaning of Amendment Act](sections/0002-meaning-of-amendment-act.md)
+- [Section 2: Meaning of *Amendment Act*](sections/0002-meaning-of-amendment-act.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: New heading substituted](sections/0004-new-heading-substituted.md)
 - [Section 5: Matters on which Judge must be satisfied in respect of applications](sections/0005-matters-on-which-judge-must-be-satisfied-in-respect-of-applications.md)
@@ -20,4 +20,4 @@
 - [Section 14: Inadmissibility of evidence of private communications lawfully intercepted](sections/0014-inadmissibility-of-evidence-of-private-communications-lawfully-interce.md)
 - [Section 15: Privileged evidence](sections/0015-privileged-evidence.md)
 - [Section 16: Commissioner of Police to give information to Parliament](sections/0016-commissioner-of-police-to-give-information-to-parliament.md)
-- [Section 17: First Schedule repealed](sections/0017-first-schedule-repealed.md)
+- [Section 17: Schedule 1 repealed](sections/0017-schedule-1-repealed.md)

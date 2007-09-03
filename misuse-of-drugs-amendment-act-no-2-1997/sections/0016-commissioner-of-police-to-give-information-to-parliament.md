@@ -2,30 +2,32 @@
 
 The Amendment Act is amended by repealing section 29, and substituting the following section:
 
-- **(“29.)** The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section 65 of the Police Act 1958 the following information in respect of the period under review:
+## 29
 
-  - **(“(a))** The number of applications for warrants made under section 14; and
+The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section 65 of the Police Act 1958 the following information in respect of the period under review:
 
-  - **(“(b))** The number of applications for warrants made under section 15a; and
+- **(a)** The number of applications for warrants made under section 14; and
 
-  - **(“(c))** The number of applications for renewals of warrants made under section 18; and
+- **(b)** The number of applications for warrants made under section 15A; and
 
-  - **(“(d))** The number of applications for emergency permits made under section 19; and
+- **(c)** The number of applications for renewals of warrants made under section 18; and
 
-  - **(“(e))** The number of applications referred to in each of paragraphs (a) to (d) that were granted, and the number that were refused; and
+- **(d)** The number of applications for emergency permits made under section 19; and
 
-  - **(“(f))** In relation to each of the types of warrant referred to in paragraphs (a) and (b) that were issued,—
+- **(e)** The number of applications referred to in each of paragraphs (a) to (d) that were granted, and the number that were refused; and
 
-    - **(“(i))** The number of warrants that authorised the use of a listening device to intercept the private communications of a named individual:
+- **(f)** In relation to each of the types of warrant referred to in paragraphs (a) and (b) that were issued,—
 
-    - **(“(ii))** The number of warrants that authorised the use of a listening device to intercept private communications at specified premises or a specified place:
+  - **(i)** The number of warrants that authorised the use of a listening device to intercept the private communications of a named individual:
 
-    - **(“(iii))** The number of warrants that authorised entry onto private premises; and
+  - **(ii)** The number of warrants that authorised the use of a listening device to intercept private communications at specified premises or a specified place:
 
-  - **(“(g))** The number of occasions on which telephonic communications were intercepted under an emergency permit granted under section 19; and
+  - **(iii)** The number of warrants that authorised entry onto private premises; and
 
-  - **(“(h))** The average duration of warrants (including renewals); and
+- **(g)** The number of occasions on which telephonic communications were intercepted under an emergency permit granted under section 19; and
 
-  - **(“(i))** The number of prosecutions that have been instituted in which evidence obtained directly or indirectly from an interception carried out pursuant to a warrant or permit has been adduced, and the result of those prosecutions; and
+- **(h)** The average duration of warrants (including renewals); and
 
-  - **(“(j))** The number of prosecutions that have been instituted against members of the Police (including former members of the Police where the prosecution relates to behaviour occurring while they were members of the Police) for offences against section 23(prohibition on disclosure of private communications lawfully intercepted).”
+- **(i)** The number of prosecutions that have been instituted in which evidence obtained directly or indirectly from an interception carried out pursuant to a warrant or permit has been adduced, and the result of those prosecutions; and
+
+- **(j)** The number of prosecutions that have been instituted against members of the Police (including former members of the Police where the prosecution relates to behaviour occurring while they were members of the Police) for offences against section 23 (prohibition on disclosure of private communications lawfully intercepted).

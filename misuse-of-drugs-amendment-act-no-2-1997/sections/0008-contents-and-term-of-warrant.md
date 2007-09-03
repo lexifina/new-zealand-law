@@ -1,11 +1,13 @@
 # Section 8: Contents and term of warrant
 
-- **((1))** Section 16(1) of the Amendment Act is amended by omitting the words form set out in the Schedule to this Act, and substituting the words prescribed form.
+- **(1)** Section 16(1) of the Amendment Act is amended by omitting the words form set out in the Schedule to this Act, and substituting the words prescribed form.
 
-- **((2))** Section 16 of the Amendment Act is amended by repealing subsection (1)﻿(b), and substituting the following paragraph:
+- **(2)** Section 16 of the Amendment Act is amended by repealing subsection (1)(b), and substituting the following paragraph:
 
-  - **(“(b))** State,—
+  - **(b)** State,—
 
-    - **(“(i))** In the case of a warrant granted under section 15, the name and address of the suspect, if known, whose private communications may be intercepted, or, where the suspect’s name and address are not known, the premises or place in respect of which private communications may be intercepted, being premises or a place believed to be used for any purpose by any person involved in the drug dealing offence; or
+    - **(i)** In the case of a warrant granted under section 15, the name and address of the suspect, if known, whose private communications may be intercepted, or, where the suspect's name and address are not known, the premises or place in respect of which private communications may be intercepted, being premises or a place believed to be used for any purpose by any person involved in the drug dealing offence; or
 
-    - **(“(ii))** In the case of a warrant granted under section 15b, the name and address of the suspect, if known, whose private communications may be intercepted, or, where the suspect’s name and address are not known, the premises or place in respect of which private communications may be intercepted, being premises or a place believed to be used for any purpose by any member of the organised criminal enterprise; and”.
+    - **(ii)** In the case of a warrant granted under section 15B, the name and address of the suspect, if known, whose private communications may be intercepted, or, where the suspect's name and address are not known, the premises or place in respect of which private communications may be intercepted, being premises or a place believed to be used or any purpose by any member of the organised criminal enterprise; and
+
+  .

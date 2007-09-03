@@ -2,24 +2,24 @@
 
 Section 25 of the Amendment Act is amended by repealing subsection (2), and substituting the following subsection:
 
-- **(“(2))** Even though certain evidence is inadmissible in criminal proceedings by virtue of subsection (1), a Court may admit that evidence if the following conditions are satisfied:
+- **(2)** Even though certain evidence is inadmissible in criminal proceedings by virtue of subsection (1), a Court may admit that evidence if the following conditions are satisfied:
 
-  - **(“(a))** The proceedings are for—
+  - **(a)** The proceedings are for—
 
-    - **(“(i))** A drug dealing offence; or
+    - **(i)** A drug dealing offence; or
 
-    - **(“(ii))** A prescribed cannabis offence; and
+    - **(ii)** A prescribed cannabis offence; and
 
-  - **(“(b))** The evidence is relevant; and
+  - **(b)** The evidence is relevant; and
 
-  - **(“(c))** The evidence is inadmissible by virtue of subsection (1) merely because of a defect in form, or an irregularity in procedure, in—
+  - **(c)** The evidence is inadmissible by virtue of subsection (1) merely because of a defect in form, or an irregularity in procedure, in—
 
-    - **(“(i))** The application for or the granting of the interception warrant or emergency permit; or
+    - **(i)** The application for or the granting of the interception warrant or emergency permit; or
 
-    - **(“(ii))** The manner in which the evidence was obtained; and
+    - **(ii)** The manner in which the evidence was obtained; and
 
-  - **(“(d))** The defect in form or irregularity in procedure—
+  - **(d)** The defect in form or irregularity in procedure—
 
-    - **(“(i))** Was not substantive; and
+    - **(i)** Was not substantive; and
 
-    - **(“(ii))** Was not the result of bad faith.”
+    - **(ii)** Was not the result of bad faith.
