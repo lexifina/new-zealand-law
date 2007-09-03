@@ -1,0 +1,3 @@
+# Section 32: Notices to policyholders
+
+Any notice which is required by this Part of this Act to be sent to any policyholder may be addressed and sent to the person to whom notices respecting such policy are usually sent; and any notice so addressed and sent shall be deemed and taken to be notice to the holder of such policy.

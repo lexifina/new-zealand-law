@@ -1,0 +1,3 @@
+# Section 5: Income from deposits
+
+Whether such deposit as aforesaid is compulsory or voluntary, the company shall be entitled to receive the income therefrom.
