@@ -1,133 +1,153 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires, —
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Cash”—
+  **Cash**—
 
-  - **((a))** Means any coin or paper money that is designated as legal tender in the country of issue; and
+  - **(a)** Means any coin or paper money that is designated as legal tender in the country of issue; and
 
-  - **((b))** Except in Part V of this Act, includes—
+  - **(b)** Except in Part 5 of this Act, includes—
 
-    - **((i))** Bearer bonds:
+    - **(i)** Bearer bonds:
 
-    - **((ii))** Travellers cheques:
+    - **(ii)** Travellers cheques:
 
-    - **((iii))** Postal notes:
+    - **(iii)** Postal notes:
 
-    - **((iv))** Money orders:
+    - **(iv)** Money orders:
 
-  “Cash report” means a report made pursuant to section 37 of this Act:
+  **Cash report** means a report made pursuant to section 37 of this Act
 
-  “Collector” has the same meaning as it has in section 2(1) of the Customs Act 1966:
+  **Collector**
 
-  “Commissioner” means the Commissioner of Police:
+> Collector: this definition was repealed, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
 
-  “Control of the Customs” has the same meaning as it has in section 16 of the Customs Act 1966, except that, for the purposes of this Act, references in that section to goods shall be read as if they were references to cash:
+  **Commissioner** means the Commissioner of Police
 
-  “Document” has the same meaning as it has in section 2(1) of the Official Information Act 1982:
+  **Control of the Customs** has the same meaning as it has in section 20 of the Customs and Excise Act 1996, except that, for the purposes of this Act, references in that section to goods shall be read as if they were references to cash
 
-  “Facility”, subject to any regulations made under this Act, —
+> Control of the Customs: this definition was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words section 20 of the Customs and Excise Act 1996 for the words section 16 of the Customs Act 1966.
 
-  - **((a))** Means any account or arrangement—
+  **conveyancing practitioner**
 
-    - **((i))** That is provided by a financial institution; and
+  **Customs officer** has the same meaning as it has in section 2(1) of the Customs and Excise Act 1996
 
-    - **((ii))** Through which a facility holder may conduct 2 or more transactions; and
+> Customs officer: this definition was inserted, in substitution for Officer of Customs, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
 
-  - **((b))** Without limiting the generality of the foregoing, includes—
+  **Document** has the same meaning as it has in section 2(1) of the Official Information Act 1982
 
-    - **((i))** A life insurance policy:
+  **Facility**, subject to any regulations made under this Act,—
 
-    - **((ii))** Membership of a superannuation scheme:
+  - **(a)** Means any account or arrangement—
 
-    - **((iii))** The provision, by a financial institution, of facilities for safe custody, including (without limitation) a safety deposit box:
+    - **(i)** That is provided by a financial institution; and
 
-  “Facility holder”, in relation to a facility,—
+    - **(ii)** Through which a facility holder may conduct 2 or more transactions; and
 
-  - **((a))** Means the person in whose name the facility is established; and
+  - **(b)** Without limiting the generality of the foregoing, includes—
 
-  - **((b))** Without limiting the generality of the foregoing, includes—
+    - **(i)** A life insurance policy:
 
-    - **((i))** Any person to whom the facility is assigned; and
+    - **(ii)** Membership of a superannuation scheme:
 
-    - **((ii))** Any person who is authorised to conduct transactions through the facility; and
+    - **(iii)** The provision, by a financial institution, of facilities for safe custody, including (without limitation) a safety deposit box:
 
-  - **((c))** In relation to a facility that is a life insurance policy, means any person who for the time being is the legal holder of that policy; and
+  **Facility holder**, in relation to a facility,—
 
-  - **((d))** In relation to a facility that consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of section 2(1) of the Superannuation Schemes Act 1989:
+  - **(a)** Means the person in whose name the facility is established; and
 
-  “Financial institution” has the meaning given to it by section 3 of this Act:
+  - **(b)** Without limiting the generality of the foregoing, includes—
 
-  “Industry organisation” means any organisation the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of financial institution:
+    - **(i)** Any person to whom the facility is assigned; and
 
-  “Lawyer” means a practitioner within the meaning of section 2 of the Law Practitioners Act 1982:
+    - **(ii)** Any person who is authorised to conduct transactions through the facility; and
 
-  “Life insurance policy” means a policy within the meaning of section 2 of the Life Insurance Act 1908:
+  - **(c)** In relation to a facility that is a life insurance policy, means any person who for the time being is the legal holder of that policy; and
 
-  “Money laundering offence” means an offence against section 257a of the Crimes Act 1961:
+  - **(d)** In relation to a facility that consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of section 2(1) of the Superannuation Schemes Act 1989:
 
-  “Occasional transaction”, subject to any regulations made under this Act, means any transaction—
+  **Financial institution** has the meaning given to it by section 3 of this Act
 
-  - **((a))** That involves the deposit, withdrawal, exchange, or transfer of cash; and
+  **incorporated conveyancing firm**
 
-  - **((b))** That is conducted by any person otherwise than through a facility in respect of which that person is a facility holder:
+  **incorporated law firm**
 
-  “Officer of Customs” has the same meaning as it has in section 2(1) of the Customs Act 1966:
+  **Industry organisation** means any organisation the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of financial institution
 
-  “Prescribed amount”, —
+  **Lawyer** means a practitioner within the meaning of section 2 of the Law Practitioners Act 1982
 
-  - **((a))** In relation to Part II of this Act, means such amount as is for the time being prescribed for the purposes of that Part of this Act by regulations made under section 56 of this Act:
+  **Life insurance policy** means a policy within the meaning of section 2 of the Life Insurance Act 1908
 
-  - **((b))** In relation to Part V of this Act, means such amount as is for the time being prescribed for the purposes of that Part of this Act by regulations made under section 56 of this Act:
+  **Money laundering offence** means an offence against section 243 of the Crimes Act 1961
 
-  “Principal facility holder”, in relation to a facility provided by a financial institution, means the facility holder or facility holders whom that financial institution reasonably regards, for the time being, as principally responsible for the administration of that facility:
+> Money laundering offence: this definition was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the expression section 243 for the expression section 257A.
 
-  “Real estate agent” has the same meaning as it has in section 3 of the Real Estate Agents Act 1976:
+  **Occasional transaction**, subject to any regulations made under this Act, means any transaction—
 
-  “Real estate transaction” means any matter that involves any work that, by virtue of section 65 of the Law Practitioners Act 1982, may be done only—
+  - **(a)** That involves the deposit, withdrawal, exchange, or transfer of cash; and
 
-  - **((a))** By or under the supervision of a lawyer who holds a current practising certificate; or
+  - **(b)** That is conducted by any person otherwise than through a facility in respect of which that person is a facility holder:
 
-  - **((b))** By a real estate agent who holds a licence in force under the Real Estate Agents Act 1976:
+  **Officer of Customs**
 
-  “Search warrant” means a warrant issued under section 44 of this Act:
+> Officer of Customs: this definition was repealed, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
 
-  “Superannuation scheme” means a superannuation scheme within the meaning of the Superannuation Schemes Act 1989; but does not include—
+  **Prescribed amount**,—
 
-  - **((a))** Any superannuation scheme established principally for the purpose of providing retirement benefits to employees (within the meaning of that Act), where—
+  - **(a)** In relation to Part 2 of this Act, means such amount as is for the time being prescribed for the purposes of that Part of this Act by regulations made under section 56 of this Act:
 
-    - **((i))** Contributions to the scheme by employees are made only by way of deduction from the salary or wages of those employees; and
+  - **(b)** In relation to Part 5 of this Act, means such amount as is for the time being prescribed for the purposes of that Part of this Act by regulations made under section 56 of this Act:
 
-    - **((ii))** The trust deed governing the scheme (or, as the case requires, the statute under which the scheme is constituted) does not permit a member to assign his or her interest in the scheme to any other person; or
+  **Principal facility holder**, in relation to a facility provided by a financial institution, means the facility holder or facility holders whom that financial institution reasonably regards, for the time being, as principally responsible for the administration of that facility
 
-  - **((b))** Any superannuation scheme—
+  **Real estate agent** has the same meaning as it has in section 3 of the Real Estate Agents Act 1976
 
-    - **((i))** That has no more than 7 members; and
+  **Real estate transaction** means any matter that involves any work that, by virtue of section 65 of the Law Practitioners Act 1982, may be done only—
 
-    - **((ii))** In respect of which no advertisement has been published inviting the public or any section of the public to become contributors to the scheme:
+  - **(a)** By or under the supervision of a lawyer who holds a current practising certificate; or
 
-  “Suspicious transaction guideline” means any guideline for the time being in force pursuant to section 24 of this Act:
+  - **(b)** By a real estate agent who holds a licence in force under the Real Estate Agents Act 1976:
 
-  “Suspicious transaction report” means a report made pursuant to section 15(1) of this Act:
+  **Search warrant** means a warrant issued under section 44 of this Act
 
-  “Transaction”—
+  **Superannuation scheme** means a superannuation scheme within the meaning of the Superannuation Schemes Act 1989; but does not include—
 
-  - **((a))** Means any deposit, withdrawal, exchange, or transfer of funds (in whatever currency denominated), whether—
+  - **(a)** Any superannuation scheme established principally for the purpose of providing retirement benefits to employees (within the meaning of that Act), where—
 
-    - **((i))** In cash; or
+    - **(i)** Contributions to the scheme by employees are made only by way of deduction from the salary or wages of those employees; and
 
-    - **((ii))** By cheque, payment order, or other instrument; or
+    - **(ii)** The trust deed governing the scheme (or, as the case requires, the statute under which the scheme is constituted) does not permit a member to assign his or her interest in the scheme to any other person; or
 
-    - **((iii))** By electronic or other non-physical means; and
+  - **(b)** Any superannuation scheme—
 
-  - **((b))** Without limiting the generality of the foregoing, includes any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; but
+    - **(i)** That has no more than 7 members; and
 
-  - **((c))** Does not include any of the following:
+    - **(ii)** In respect of which no advertisement has been published inviting the public or any section of the public to become contributors to the scheme:
 
-    - **((i))** The placing of any bet:
+  **Suspicious transaction guideline** means any guideline for the time being in force pursuant to section 24 of this Act
 
-    - **((ii))** Participation in any game of chance, New Zealand instant game, New Zealand lottery, or New Zealand prize competition, as those terms are defined in the Gaming and Lotteries Act 1977:
+  **Suspicious transaction report** means a report made pursuant to section 15(1) of this Act
 
-    - **((iii))** Any transaction that is exempted from the provisions of this Act by or under regulations made under section 56 of this Act.
+  **Transaction**—
 
-- **((2))** For the purposes of this Act, a person becomes a facility holder in relation to a facility when that person is first able to use the facility to conduct transactions.
+  - **(a)** Means any deposit, withdrawal, exchange, or transfer of funds (in whatever currency denominated), whether—
+
+    - **(i)** In cash; or
+
+    - **(ii)** By cheque, payment order, or other instrument; or
+
+    - **(iii)** By electronic or other non-physical means; and
+
+  - **(b)** Without limiting the generality of the foregoing, includes any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; but
+
+  - **(c)** Does not include any of the following:
+
+    - **(i)** The placing of any bet:
+
+    - **(ii)** participation in gambling as defined in section 4(1) of the Gambling Act 2003:
+
+    - **(iii)** Any transaction that is exempted from the provisions of this Act by or under regulations made under section 56 of this Act.
+
+> Transaction: paragraph (c)(ii) was substituted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
+
+- **(2)** For the purposes of this Act, a person becomes a facility holder in relation to a facility when that person is first able to use the facility to conduct transactions.

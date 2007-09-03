@@ -1,31 +1,39 @@
 # Section 15: Financial institutions to report suspicious transactions
 
-- **((1))** Notwithstanding any other enactment or any rule of law, but subject to section 19 of this Act, where—
+- **(1)** Notwithstanding any other enactment or any rule of law, but subject to section 19 of this Act and to section 44(4) of the Terrorism Suppression Act 2002, where—
 
-  - **((a))** Any person conducts or seeks to conduct any transaction through a financial institution (whether or not the transaction or proposed transaction involves cash); and
+  - **(a)** Any person conducts or seeks to conduct any transaction through a financial institution (whether or not the transaction or proposed transaction involves cash); and
 
-  - **((b))** The financial institution has reasonable grounds to suspect—
+  - **(b)** The financial institution has reasonable grounds to suspect—
 
-    - **((i))** That the transaction or proposed transaction is or may be relevant to the investigation or prosecution of any person for a money laundering offence; or
+    - **(i)** That the transaction or proposed transaction is or may be relevant to the investigation or prosecution of any person for a money laundering offence; or
 
-    - **((ii))** That the transaction or proposed transaction is or may be relevant to the enforcement of the Proceeds of Crime Act 1991,—
+    - **(ii)** That the transaction or proposed transaction is or may be relevant to the enforcement of the Proceeds of Crime Act 1991,—
 
   the financial institution shall, as soon as practicable after forming that suspicion, report that transaction or proposed transaction to the Commissioner.
 
-- **((2))** Subject to subsection (3) of this section, every suspicious transaction report shall—
+- **(2)** Subject to subsection (3) of this section, every suspicious transaction report shall—
 
-  - **((a))** Be in the prescribed form (if any); and
+  - **(a)** Be in the prescribed form (if any); and
 
-  - **((b))** Contain the details specified in the Schedule to this Act; and
+  - **(b)** Contain the details specified in the Schedule to this Act; and
 
-  - **((c))** Contain a statement of the grounds on which the financial institution holds the suspicion referred to in subsection (1)﻿(b) of this section; and
+  - **(c)** Contain a statement of the grounds on which the financial institution holds the suspicion referred to in subsection (1)(b) of this section; and
 
-  - **((d))** Be forwarded, in writing, to the Commissioner at Police National Headquarters at Wellington—
+  - **(ca)** Be signed by a person authorised by the financial institution to sign suspicious transaction reports (except where the suspicious transaction report is forwarded by electronic mail or other similar means of communication); and
 
-    - **((i))** By way of facsimile transmission; or
+  - **(d)** Be forwarded, in writing, to the Commissioner at Police National Headquarters at Wellington—
 
-    - **((ii))** By such other means (including, without limitation, electronic mail or other similar means of communication) as may be agreed from time to time between the Commissioner and the financial institution concerned.
+    - **(i)** By way of facsimile transmission; or
 
-- **((3))** Notwithstanding paragraph (a) or paragraph (d) of subsection (2) of this section, where the urgency of the situation requires, a suspicious transaction report may be made orally to any member of the Police authorised for the purpose by the Commissioner, but in any such case the financial institution shall, as soon as practicable, forward to the Commissioner a suspicious transaction report that complies with the requirements of subsection (2) of this section.
+    - **(ii)** By such other means (including, without limitation, electronic mail or other similar means of communication) as may be agreed from time to time between the Commissioner and the financial institution concerned.
 
-- **((4))** The Commissioner may confer the authority to receive a suspicious transaction report under subsection (3) of this section on any specified member of the Police or on members of the Police of any specified rank or class, or on any member or members of the Police for the time being holding any specified office or specified class of offices.
+- **(3)** Notwithstanding paragraph (a) or paragraph (ca) or paragraph (d) of subsection (2) of this section, where the urgency of the situation requires, a suspicious transaction report may be made orally to any member of the Police authorised for the purpose by the Commissioner, but in any such case the financial institution shall, as soon as practicable, forward to the Commissioner a suspicious transaction report that complies with the requirements of subsection (2) of this section.
+
+- **(4)** The Commissioner may confer the authority to receive a suspicious transaction report under subsection (3) of this section on any specified member of the Police or on members of the Police of any specified rank or class, or on any member or members of the Police for the time being holding any specified office or specified class of offices.
+
+## History
+
+- Subsection (1) was amended, as from 18 October 2002, by section 77 Terrorism Suppression Act 2002 (2002 No 34) by inserting the words and to section 44(4) of the Terrorism Suppression Act 2002 after the words section 19 of this Act.
+- Subsection (2)(ca) was inserted, as from 3 June 1998, by section 2(1) Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Subsection (3) was amended, as from 3 June 1998, by section 2(2) Financial Transactions Reporting Amendment Act 1998 (1998 No 46) by inserting the words or paragraph (ca).
