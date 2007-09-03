@@ -10,4 +10,4 @@
 - [Section 4: New sections substituted](sections/0004-new-sections-substituted.md)
 - [Section 5: Implied provisions in trust deed](sections/0005-implied-provisions-in-trust-deed.md)
 - [Section 6: Duty of manager with respect to subscriptions](sections/0006-duty-of-manager-with-respect-to-subscriptions.md)
-- [Section 7: Subscriptions, etc, to become subject to trusts](sections/0007-subscriptions-etc-to-become-subject-to-trusts.md)
+- [Section 7: Subscriptions, etc to become subject to trusts](sections/0007-subscriptions-etc-to-become-subject-to-trusts.md)
