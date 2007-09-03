@@ -21,6 +21,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedules 2 and 3 of principal Act](schedules/0001-new-schedules-2-and-3-of-principal-act.md)
-- [Schedule 2: Prescribed elements of calculation mechanism](schedules/0002-prescribed-elements-of-calculation-mechanism/index.md)
-- [Schedule 3: Transitional matters](schedules/0003-transitional-matters.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
