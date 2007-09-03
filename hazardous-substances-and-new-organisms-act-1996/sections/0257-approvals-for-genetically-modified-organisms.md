@@ -1,17 +1,8 @@
 # Section 257: Approvals for genetically modified organisms
 
-- **((1))** Where, before the date of commencement of this Act, a genetically modified organism was approved by either—
+*[expired]*
 
-  - **((a))** The Advisory Committee on Novel Genetic Techniques; or
+## History
 
-  - **((b))** The Minister for the Environment on the recommendation of the Interim Assessment Group,—
-
-  the Governor-General may, by Order in Council, deem that organism to be approved under section 45 of this Act.
-
-- **((2))** Where an Order in Council is made under subsection (1) of this section, that order shall specify—
-
-  - **((a))** The name of the organism; and
-
-  - **((b))** The name and affiliation of the person who holds the approval; and
-
-  - **((c))** The conditions which are deemed to be imposed on the approval, being conditions equivalent to the conditions on which the approval was originally made.
+- Subsection (1) was amended, as from 7 May 1999, by section 14 Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35) by inserting the words and that organism is then a new organism.
+- Part 16 (comprising sections 254-259) expired, as from 29 July 2001, pursuant to section 152(1) of this Act. Section 152(1) states that Parts 11 to 16 (comprising sections 151 to 259) and Schedule 7 expire on the later of the following dates: (a) the date that is 3 years after the commencement of those Parts; or (b) the date specified in the most recent Order in Council (if any) made under section 152(1A).

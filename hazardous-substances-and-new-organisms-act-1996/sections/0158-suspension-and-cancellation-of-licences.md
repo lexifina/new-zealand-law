@@ -1,13 +1,8 @@
 # Section 158: Suspension and cancellation of licences
 
-- **((1))** Where—
+*[expired]*
 
-  - **((a))** A prosecution for an offence under section 156 of this Act is commenced against the holder of any permission (as defined in section 155(10) of this Act) granted under Parts XI to XVI of this Act; or
+## History
 
-  - **((b))** Any holder of a permission fails to comply with any lawful requirement of the Authority,—
-
-  the Authority may, if it thinks fit, suspend the permission until the prosecution has been disposed of or the requirement has been met.
-
-- **((2))** Where the holder of any such permission granted under Parts XI to XVI of this Act is convicted of an offence against this Act or against any regulations, the Authority, if it thinks fit, may cancel the permission.
-
-- **((3))** The holder of a permission may appeal against the decision of the Authority to suspend or cancel the permission under this section to the District Court; and Part VIII of this Act shall apply to any such appeal, with all necessary modifications, as if the appeal were an appeal under section 126 of this Act.
+- Subsection (3) was amended, as from 7 May 1999, by section 15(h) Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35) by omitting the expression section 126 of.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

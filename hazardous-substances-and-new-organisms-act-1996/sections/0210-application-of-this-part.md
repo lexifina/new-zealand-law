@@ -1,9 +1,8 @@
 # Section 210: Application of this Part
 
-- **((1))** Subject to subsections (2) and (3) of this section, this Part of this Act shall apply to dangerous goods, being all those substances included in Part C of the Seventh Schedule to this Act.
+*[expired]*
 
-- **((2))** This Part of this Act shall not apply to any substance included in regulations made under section 160(1)﻿(a) or (c) of this Act.
+## History
 
-- **((3))** This Part of this Act shall not apply to any substance listed in Class 2(a), (b), or (d), or Class 3, or Class 5 of Part C of the Seventh Schedule to this Act that was not lawfully present in New Zealand on the date of commencement of this Act.
-
-- **((4))** For the avoidance of doubt, the substances referred to in subsection (3) of this section shall be hazardous substances; and the provisions of Parts V to X of this Act shall apply accordingly.
+- Subsection (2) was amended, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7) by substituting the words section 160(1)(c) or section 160A for the words section 160(1)(a) or (c) of this Act.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

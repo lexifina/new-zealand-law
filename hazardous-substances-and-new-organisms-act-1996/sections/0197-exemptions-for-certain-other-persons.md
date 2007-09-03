@@ -1,3 +1,7 @@
 # Section 197: Exemptions for certain other persons
 
-Subject to sections 187 and 189 of this Act, any person acting in the course of his or her official duties on behalf of the Authority may sell any deadly poison or any dangerous poison.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

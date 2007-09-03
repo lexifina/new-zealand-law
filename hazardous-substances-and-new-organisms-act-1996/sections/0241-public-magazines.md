@@ -1,3 +1,7 @@
 # Section 241: Public magazines
 
-The Authority may appoint any place, building, cave, or any hulk or other floating vessel to be a public magazine for the storage of explosives of any specified class or division of explosive, subject to such terms and conditions as may be prescribed by regulations 20 to 27 of the Explosives Regulations 1959.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

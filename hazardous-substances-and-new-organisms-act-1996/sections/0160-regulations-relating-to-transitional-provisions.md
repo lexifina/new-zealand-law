@@ -1,31 +1,13 @@
 # Section 160: Regulations relating to transitional provisions
 
-- **((1))** Without limiting the provisions of section 140 of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+*[expired]*
 
-  - **((a))** Providing that a certain substance or group of substances which are lawfully used for any purpose or purposes—
+## History
 
-    - **((i))** Are no longer subject to the provisions of Parts XI to XVI of this Act; and
-
-    - **((ii))** Are deemed to have been assessed and approved by the Authority under section 29 of this Act for that purpose or purposes; and
-
-    - **((iii))** Are deemed to have been given one or more hazard classifications by the Authority under section 77 of this Act:
-
-  - **((b))** Amending or revoking any of the regulations, orders, or notices referred to in sections 173, 174, 208, 219(1) and (4), 221, 253, and 255(3) of this Act:
-
-  - **((c))** Providing that a substance or group of substances, the use, importation, or manufacture of which is prohibited under any enactment or regulation made under any enactment repealed by this Act, shall be deemed to have been assessed and declined an approval for importation or manufacture under section 29 of this Act and also providing for the disposal of that substance and any other matters related to that disposal:
-
-  - **((d))** Providing that an organism or organisms whose importation or introduction is prohibited under any enactment or regulation made under any enactment repealed by this Act shall be deemed to be a prohibited organism under section 50 of this Act:
-
-  - **((e))** Prescribing courses of study or examinations for qualification to apply for a licence as an approved operator for the purposes of section 177(b)﻿(1) of this Act.
-
-- **((2))** Any regulations made under subsection (1)﻿(a) of this section shall provide a hazard classification whose controls under sections 75 and 76 of this Act take into account the statutory requirements—
-
-  - **((a))** Which applied under any enactment repealed by this Act; or
-
-  - **((b))** Which applied under any regulations made under any such enactment; or
-
-  - **((c))** Under the Transport Act 1972; or
-
-  - **((d))** Under the Animal Remedies Act 1967,—
-
-  and all the controls relating to that hazard classification shall apply to that substance or group of substances.
+- Subsection (1)(a)(iii) was amended, as from 2 July 2001, by section 37(1) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89) by omitting the words under section 77 of this Act.
+- Subsection (1)(a) was repealed, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Subsection (2) was substituted, as from 2 July 2001, by section 37(2) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Subsection (2) was repealed, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Subsection (3) was inserted, as from 2 July 2001, by section 37(2) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Subsection (3) was repealed, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

@@ -1,3 +1,7 @@
 # Section 223: Classification of explosives
 
-For the purposes of this Part of this Act and of any regulations referred to in sections 227(3), 231(3), (4), 236(2), 241, 247(1), 249(2), 250(2), and 253 of this Act, explosives are hereby divided into the several classes and divisions specified in Part D of the Seventh Schedule to this Act, and references in this Part of this Act or those regulations to any specified class of explosive or any specified division of any class shall be deemed to be references to that class of explosive or that division according to the classification in that Part of that Schedule.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

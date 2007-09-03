@@ -1,11 +1,8 @@
 # Section 180: Duration of licences
 
-- **((1))** Every licence granted for the purposes of section 178 of this Act shall, unless—
+*[expired]*
 
-  - **((a))** Cancelled or surrendered under this Part or Part XI of this Act; or
+## History
 
-  - **((b))** The substance to which the licence relates is specified in regulations made under section 160(1)﻿(a) or (c) of this Act,—
-
-  remain in force.
-
-- **((2))** For the purposes of subsection (1) of this section, a licence to which section 178(5) of this Act applies shall be deemed to have been granted on the date of commencement of this Act.
+- Subsection (1)(b) was amended, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7) by substituting the words section 160(1)(c) or section 160A for the words section 160(1)(a) or (c) of this Act.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

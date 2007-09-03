@@ -1,9 +1,7 @@
 # Section 172: Pesticide register
 
-- **((1))** For the purpose of administering this Part of this Act, the Authority shall keep a register containing details of all persons who have obtained registration of pesticides.
+*[expired]*
 
-- **((2))** The Authority may incorporate such part or parts of the register kept under subsection (1) of this section into the register kept under section 20 of this Act as it thinks fit.
+## History
 
-- **((3))** The register kept under subsection (1) of this section shall include all the information contained in the register maintained under section 33 of the Pesticides Act 1979 before the date of commencement of this Act.
-
-- **((4))** Every person shall have the right to inspect the register during the ordinary office hours of the Authority.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

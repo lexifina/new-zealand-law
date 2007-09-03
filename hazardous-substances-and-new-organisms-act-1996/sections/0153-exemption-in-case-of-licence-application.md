@@ -1,7 +1,7 @@
 # Section 153: Exemption in case of licence application
 
-An application for any licence or permit under this Part of this Act may be granted by the Authority notwithstanding any non-compliance or contravention of any regulation or regulations which apply to any substance or organism under this Part of this Act, where the applicant satisfies the Authority that—
+*[expired]*
 
-- **((a))** The licence or permit will conform with the performance standards under this Act in respect of that substance or organism; and
+## History
 
-- **((b))** Those performance standards manage the adverse effect or effects which that regulation or those regulations is or are intended to guard against.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

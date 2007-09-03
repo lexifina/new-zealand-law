@@ -1,13 +1,8 @@
 # Section 164: Application of this Part
 
-- **((1))** Subject to subsections (2) and (3) of this section, this Part of this Act shall apply to those pesticides which, before the date of commencement of this Act, were—
+*[expired]*
 
-  - **((a))** Registered pesticides under section 21 of the Pesticides Act 1979; or
+## History
 
-  - **((b))** Pesticides subject to an experimental use permit under section 25 of the Pesticides Act 1979; or
-
-  - **((c))** Pesticides subject to Ministerial exemption under section 8 of the Pesticides Act 1979.
-
-- **((2))** Where, before the date of commencement of this Act, any pesticide was subject to Ministerial exemption under section 8 of the Pesticides Act 1979, it shall be exempt only from such of the provisions of this Part of this Act as are equivalent to those provisions of the Pesticides Act 1979 from which it was exempted under the notice of Ministerial exemption.
-
-- **((3))** This Part of this Act shall not apply to any pesticide included in any regulations made under section 160(1)﻿(a) or (c) of this Act.
+- Subsection (3) was amended, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7) by substituting the words section 160(1)(c) or section 160A for the words section 160(1)(a) or (c) of this Act.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

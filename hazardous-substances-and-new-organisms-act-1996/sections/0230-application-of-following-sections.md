@@ -1,7 +1,7 @@
 # Section 230: Application of following sections
 
-Nothing in sections 231, 233 to 237, 239, or 241 to 250 of this Act shall apply in respect of the following explosives:
+*[expired]*
 
-- **((a))** Explosives of the first division of the sixth (ammunition) class; or
+## History
 
-- **((b))** Explosives of the third division of the seventh (firework) class.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

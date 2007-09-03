@@ -1,17 +1,7 @@
 # Section 176: Restrictions on use of controlled pesticides
 
-- **((1))** No person shall apply or in any other way use any controlled pesticide unless—
+*[expired]*
 
-  - **((a))** That person is an approved operator in respect of that pesticide; or
+## History
 
-  - **((b))** In doing so, that person acts under the supervision and control of a person who is an approved operator in respect of that pesticide; or
-
-  - **((c))** That person does so with the prior approval of the Authority, and subject to such conditions as the Authority may prescribe.
-
-- **((2))** No approved operator shall—
-
-  - **((a))** Apply or in any other way use any controlled pesticide; or
-
-  - **((b))** Permit any person under his or her supervision or control to apply or in any other way use any controlled pesticide—
-
-  otherwise than in accordance with the terms and conditions of the approved operator’s licence or the Authority’s approval.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

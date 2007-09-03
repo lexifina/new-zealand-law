@@ -1,5 +1,7 @@
 # Section 248: Employment of young persons in danger buildings
 
-- **((1))** No person under the age of 18 years shall be employed in or be permitted to enter a danger building, except in the presence and under the supervision of a person aged 20 years or more.
+*[expired]*
 
-- **((2))** Where any person is employed in or permitted to enter a danger building in breach of the provisions of this section, the occupier of the danger building commits an offence against this Act.
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

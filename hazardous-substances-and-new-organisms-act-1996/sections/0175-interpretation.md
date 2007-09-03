@@ -1,7 +1,7 @@
 # Section 175: Interpretation
 
-In sections 176 to 182 of this Act, unless the context otherwise requires, approved operator means,—
+*[expired]*
 
-- **((a))** In relation to a specified controlled pesticide, a person who is licensed under section 178 of this Act to use that controlled pesticide:
+## History
 
-- **((b))** In relation to any controlled pesticide that is applied from an aircraft, a pilot who holds a Chemical Rating pursuant to the Civil Aviation Regulations 1953.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

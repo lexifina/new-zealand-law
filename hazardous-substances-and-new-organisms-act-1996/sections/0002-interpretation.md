@@ -1,283 +1,463 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Advertisement” means any publication to the community or to any section of the community of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any hazardous substance; and to advertise has a corresponding meaning:
+  **Advertisement** means any publication to the community or to any section of the community of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any hazardous substance; and **to advertise** has a corresponding meaning
 
-  “Aerodrome” has the same meaning as in section 2 of the Civil Aviation Act 1990:
+  **Aerodrome** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
-  “Aircraft” has the same meaning as in section 2 of the Civil Aviation Act 1990:
+  **Aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
-  “Amenity values” means those natural or physical qualities and characteristics of an area that contribute to people’s appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes:
+  **Amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
-  “Authority” means the Environmental Risk Management Authority established under section 14 of this Act:
+  **approved form** means a form approved by the Authority under section 11(fa)
 
-  “Bioaccumulation” means accumulation within the tissues of living organisms:
+> Approved form: this definition was inserted, as from 31 December 2000, by section 3(1) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267).
 
-  “Building” has the same meaning as in section 3 of the Building Act 1991:
+  **Authority** means the Environmental Risk Management Authority established under section 14 of this Act
 
-  “By-product” means an incidental or secondary product made in the manufacture of another product:
+  **Bioaccumulation** means accumulation within the tissues of living organisms
 
-  “Carrier”, in relation to a craft, means the owner or charterer of the craft; and, where the owner or charterer is not in New Zealand, includes the agent in New Zealand of the owner or charterer or, if there is no such agent in New Zealand, the person in charge:
+  **Building** has the same meaning as in section 3 of the Building Act 1991
 
-  “Code of practice” means any document issued or approved in accordance with section 78 of this Act:
+  **By-product** means an incidental or secondary product made in the manufacture of another product
 
-  “Compound” means any chemical combination of chemical elements:
+  **Carrier**, in relation to a craft, means the owner or charterer of the craft; and, where the owner or charterer is not in New Zealand, includes the agent in New Zealand of the owner or charterer or, if there is no such agent in New Zealand, the person in charge
 
-  “Container” means any vessel or structure, whether moveable or fixed, in which hazardous substances may be cased, covered, enclosed, contained, or packed; and—
+  **Code of practice** means any document issued or approved in accordance with section 78 of this Act
 
-  - **((a))** Includes,—
+  **Compound** means any chemical combination of chemical elements
 
-    - **((i))** Any vessel (other than part of a vehicle’s fuel system) which forms an integral part of any vehicle; and
+  **conditional release approval** means an approval under section 38C
 
-    - **((ii))** Any stationary container; and
+> conditional release approval: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-    - **((iii))** Any package;
+  **conditionally released new organism** means a new organism that is subject to a conditional release approval
 
-  - **((b))** Does not include any landfill:
+> conditionally released new organism: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-  “Containment” means restricting an organism or substance to a secure location or facility to prevent escape; and includes, in respect of genetically modified organisms, field testing and large scale fermentation:
+  **Container** means any vessel or structure, whether moveable or fixed, in which hazardous substances may be cased, covered, enclosed, contained, or packed; and—
 
-  “Containment facility” means,—
+  - **(a)** Includes,—
 
-  - **((a))** In relation to new organisms (other than genetically modified organisms), a facility registered as a containment facility under the Biosecurity Act 1993:
+    - **(i)** Any vessel (other than part of a vehicle's fuel system) which forms an integral part of any vehicle; and
 
-  - **((b))** In relation to genetically modified organisms, a facility which complies with the controls imposed by an approval granted under section 42 or 45 of this Act:
+    - **(ii)** Any stationary container; and
 
-  “Controller” means the person for the time being in charge of a location or facility:
+    - **(iii)** Any package;
 
-  “Controls” means any obligations or restrictions imposed on any hazardous substance or new organism, or on any person in relation to any hazardous substance or new organism, by this or any other Act or any regulations, rules, codes, or other documents made in accordance with the provisions of this or any other Act for the purposes of controlling the adverse effects of that substance or organism on people or the environment:
+  - **(b)** Does not include any landfill:
 
-  “Customs officer” means any person holding office as an officer of Customs under the Customs Act 1966:
+  **Containment** means restricting an organism or substance to a secure location or facility to prevent escape; and includes, in respect of genetically modified organisms, field testing and large scale fermentation
 
-  “Craft” means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any substance to or from New Zealand from or to any country outside New Zealand:
+  **Containment facility** means,—
 
-  “Develop”, in relation to organisms, means genetic modification of any organism; but does not include field testing:
+  - **(a)** In relation to new organisms (other than genetically modified organisms), a facility registered as a containment facility under the Biosecurity Act 1993:
 
-  “Disposal” means,—
+  - **(b)** In relation to genetically modified organisms, a facility which complies with the controls imposed by an approval granted under any of sections 42, 42A, 42B, or 45:
 
-  - **((a))** In relation to a hazardous substance,—
+> Containment facility: this definition was amended, as from 30 October 2003, by section 4(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the words any of sections 42, 42A, 42B, or 45 for the words section 42 or 45 of this Act.
 
-    - **((i))** Treating the substance in such a way that it is no longer a hazardous substance; or
+  **containment structure** means a containment facility that is a vehicle, room, building, or other structure, set aside and equipped for the development of genetically modified organisms
 
-    - **((ii))** Discharging the substance into the environment as waste; or
+> containment structure: this definition was inserted, as from 28 May 2002, by section 5 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13). *See* section 10 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) for the transitional provision.
 
-    - **((iii))** Exporting the substance as waste from New Zealand:
+  **Controller** means the person for the time being in charge of a location or facility
 
-  - **((b))** In relation to a new organism,—
+  **Controls** means any obligations or restrictions imposed on any hazardous substance or new organism, or on any person in relation to any hazardous substance or new organism, by this or any other Act or any regulations, rules, codes, or other documents made in accordance with the provisions of this or any other Act for the purposes of controlling the adverse effects of that substance or organism on people or the environment
 
-    - **((i))** Rendering the organism biologically inactive in such a manner as to prevent the occurrence of any future biological activity; or
+  **Customs officer** means any person holding office as an officer of Customs under the Customs Act 1966
 
-    - **((ii))** Exporting the organism from New Zealand:
+  **Craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any substance to or from New Zealand from or to any country outside New Zealand
 
-  “Distribution system” has the same meaning as in section 2 of the Gas Act 1992:
+  **Crown entity** —
 
-  “Ecotoxic” means capable of causing ill health, injury, or death to any living organism:
+  - **(a)** has the same meaning as in section 7(1) of the Crown Entities Act 2004; and
 
-  “Effect” includes—
+  - **(b)** includes an organisation named or described in Schedule 4 of the Public Finance Act 1989.
 
-  - **((a))** Any potential or probable effect; and
+> Crown entity: this definition was inserted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
 
-  - **((b))** Any positive or adverse effect; and
+  **develop**, in relation to organisms,—
 
-  - **((c))** Any temporary or permanent effect; and
+  - **(a)** means—
 
-  - **((d))** Any past, present, or future effects; and
+    - **(i)** genetic modification of an organism:
 
-  - **((e))** Any acute or chronic effect; and
+    - **(ii)** regeneration of a new organism from biological material of the organism that cannot, without human intervention, be used to reproduce the organism:
 
-  - **((f))** Any cumulative effect which arises over time or in combination with other effects:
+    - **(iii)** fermentation of a micro-organism that is a new organism; but
 
-  “Enforcement officer” means an enforcement officer appointed under section 98 or section 99(3) of this Act:
+  - **(b)** does not include field testing
 
-  “Environment” includes—
+> develop: this definition was substituted, as from 30 October 2003, by section 4(3) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-  - **((a))** Ecosystems and their constituent parts, including people and communities; and
+  **Disposal** means,—
 
-  - **((b))** All natural and physical resources; and
+  - **(a)** In relation to a hazardous substance,—
 
-  - **((c))** Amenity values; and
+    - **(i)** Treating the substance in such a way that it is no longer a hazardous substance; or
 
-  - **((d))** The social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) of this definition or which are affected by those matters:
+    - **(ii)** Discharging the substance into the environment as waste; or
 
-  “Environmental user charge” means an amount of money payable per unit mass of a hazardous substance:
+    - **(iii)** Exporting the substance as waste from New Zealand:
 
-  “Explosive” means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
+  - **(b)** In relation to a new organism,—
 
-  - **((a))** Deflagration; or
+    - **(i)** Rendering the organism biologically inactive in such a manner as to prevent the occurrence of any future biological activity; or
 
-  - **((b))** Pyrotechnic effects,—
+    - **(ii)** Exporting the organism from New Zealand:
 
-  and explosion has a corresponding meaning:
+  **Distribution system** has the same meaning as in section 2 of the Gas Act 1992
 
-  “Exportation” has the same meaning as in section 2 of the Customs Act 1966; and to export has a corresponding meaning:
+  **Ecotoxic** means capable of causing ill health, injury, or death to any living organism
 
-  “Field test’ means, in relation to an organism, the carrying on of trials on the effects of the organism under conditions similar to those of the environment into which the organism is likely to be released, but from which the organism, or any heritable material arising from it, could be retrieved or destroyed at the end of the trials; and includes large-scale fermentation of microorganisms:
+  **Effect** includes—
 
-  “Firework” means an object containing small quantities of hazardous substances with explosive properties enclosed in a case of paper or similar material of such a strength, construction, and character that the ignition or explosion of one such firework will not cause the explosion en masse of similar fireworks kept or carried with it, and whose sole or principal effect is not percussive or vertical or horizontal flight:
+  - **(a)** Any potential or probable effect; and
 
-  “Gas appliance” has the same meaning as in section 2 of the Gas Act 1992:
+  - **(b)** Any positive or adverse effect; and
 
-  “Gas installation” has the same meaning as in section 2 of the Gas Act 1992:
+  - **(c)** Any temporary or permanent effect; and
 
-  “Genetically modified organism” means, unless expressly provided otherwise by regulations, any organism in which any of the genes or other genetic material—
+  - **(d)** Any past, present, or future effects; and
 
-  - **((a))** Have been modified by *in vitro* techniques; or
+  - **(e)** Any acute or chronic effect; and
 
-  - **((b))** Are inherited or otherwise derived, through any number of replications, from any genes or other genetic material which has been modified by *in vitro* techniques:
+  - **(f)** Any cumulative effect which arises over time or in combination with other effects:
 
-  “Hazard classification” means a combination of the hazardous property of a substance and the level or type of hazard related to that property prescribed in accordance with section 74 of this Act:
+  **Enforcement officer** means an enforcement officer appointed under section 98 or section 99(3) of this Act
 
-  “Hazardous substance” means, unless expressly provided otherwise by regulations, any substance—
+  **Environment** includes—
 
-  - **((a))** With one or more of the following intrinsic properties:
+  - **(a)** Ecosystems and their constituent parts, including people and communities; and
 
-    - **((i))** Explosiveness:
+  - **(b)** All natural and physical resources; and
 
-    - **((ii))** Flammability:
+  - **(c)** Amenity values; and
 
-    - **((iii))** A capacity to oxidise:
+  - **(d)** The social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) of this definition or which are affected by those matters:
 
-    - **((iv))** Corrosiveness:
+  **environmental medium**,—
 
-    - **((v))** Toxicity (including chronic toxicity):
+  - **(a)** in relation to class 6 substances, means—
 
-    - **((vi))** Ecotoxicity, with or without bioaccumulation; or
+    - **(i)** air, water, and soil; or
 
-  - **((b))** Which on contact with air or water (other than air or water where the temperature or pressure has been artificially increased or decreased) generates a substance with any one or more of the properties specified in paragraph (a) of this definition:
+    - **(ii)** a surface that a hazardous substance may be deposited onto:
 
-  “Identification” means the provision of any information about a substance or organism which—
+  - **(b)** in relation to class 9 substances, means water, soil, or sediment where these are in the natural environment, or a surface that a hazardous substance may be deposited onto
 
-  - **((a))** Clearly identifies the chemical or biological nature of the substance or organism:
+> environmental medium: this definition was inserted, as from 22 December 2005, by section 3(1) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
-  - **((b))** Specifies the nature and degree or type of hazard intrinsic to the substance or organism:
+  **Environmental user charge** means an amount of money payable per unit mass of a hazardous substance
 
-  - **((c))** Describes precautions to be taken by persons managing hazardous substances to avoid injury to people or environmental damage:
+  **environmentally sound disposal**, in relation to a substance that is a persistent organic pollutant, means disposal in accordance with directions given by the Authority by notice in the *Gazette*, being directions that are not inconsistent with Article 6 of the Stockholm Convention
 
-  - **((d))** Directly or indirectly aids in managing any hazardous effect of a hazardous substance:
+> environmentally sound disposal: this definition was inserted, as from 23 December 2004, by section 4 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37). *See* clause 2 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act Commencement Order 2004 (SR 2004/386).
 
-  - **((e))** Identifies and specifies the means of contacting any person knowledgeable in the management of the substance:
+  **Explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
 
-  “Import”, in relation to new organisms, has the same meaning as in section 2(1) of the Biosecurity Act 1993:
+  - **(a)** Deflagration; or
 
-  “Importation”, in relation to hazardous substances, has the same meaning as in section 47 of the Customs Act 1966; and to import, in relation to those substances, has a corresponding meaning:
+  - **(b)** Pyrotechnic effects,—
 
-  “Inseparable organism” means any organism which is unable to be separated from any other organism:
+  and **explosion** has a corresponding meaning
 
-  “Intrinsic values”, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
+  **Exportation** has the same meaning as in section 2 of the Customs Act 1966; and **to export** has a corresponding meaning
 
-  - **((a))** Their biological and genetic diversity; and
+  **exposure limit** means an environmental exposure limit, a tolerable exposure limit, or a workplace exposure standard (as these terms are defined in section 77B(6))
 
-  - **((b))** The essential characteristics that determine an ecosystem’s integrity, form, functioning, and resilience:
+> exposure limit: this definition was inserted, as from 22 December 2005, by section 3(1) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
-  “Landfill” means any premises used for the lawful deposit or disposal of waste materials into or onto land:
+  **Field test** means, in relation to an organism, the carrying on of trials on the effects of the organism under conditions similar to those of the environment into which the organism is likely to be released, but from which the organism, or any heritable material arising from it, could be retrieved or destroyed at the end of the trials
 
-  “Lifecycle”, in relation to a substance, means the time for which the substance is in existence from (and including) its manufacture or importation to its disposal:
+> Field test: this definition was amended, as from 30 October 2003, by section 4(4) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by omitting the words ; and includes large-scale fermentation of microorganisms.
 
-  “Manufacture”, in relation to a hazardous substance, includes the mining or extraction of any hazardous substance:
+  **Firework** means an object containing small quantities of hazardous substances with explosive properties enclosed in a case of paper or similar material of such a strength, construction, and character that the ignition or explosion of one such firework will not cause the explosion en masse of similar fireworks kept or carried with it, and whose sole or principal effect is not percussive or vertical or horizontal flight
 
-  “Member” means a member of the Authority:
+  **Gas appliance** has the same meaning as in section 2 of the Gas Act 1992
 
-  “Minister” means the Minister for the Environment:
+  **Gas installation** has the same meaning as in section 2 of the Gas Act 1992
 
-  “Motor vehicle” has the same meaning as in section 2(1) of the Transport Act 1962:
+  **genetic element**, in relation to a new organism, means—
 
-  “Natural and physical resources” has the same meaning as in section 2(1) of the Resource Management Act 1991:
+  - **(a)** heritable material; and
 
-  “New organism” means—
+  - **(b)** any genes, nucleic acids, or other molecules from the organism that can, without human intervention, replicate in a biological system and transfer a character or trait to another organism or to subsequent generations of the organism
 
-  - **((a))** A species of any organism which was not present in New Zealand on the date of commencement of this Act; and
+> genetic element: this definition was inserted, as from 28 May 2002, by section 5 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13). *See* section 10 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) for the transitional provision.
 
-  - **((b))** An organism which is in containment; or
+  **Genetically modified organism** means, unless expressly provided otherwise by regulations, any organism in which any of the genes or other genetic material—
 
-  - **((c))** A genetically modified organism which has not previously been approved by the Authority for release in New Zealand; or
+  - **(a)** Have been modified by *in vitro* techniques; or
 
-  - **((d))** A species of any organism which has not been approved for importation for release or release from containment in accordance with section 38 of this Act; or
+  - **(b)** Are inherited or otherwise derived, through any number of replications, from any genes or other genetic material which has been modified by *in vitro* techniques:
 
-  - **((e))** An organism which has been eradicated from New Zealand; or
+  **Hazard classification** means a combination of the hazardous property of a substance and the level or type of hazard related to that property prescribed in accordance with section 74 of this Act
 
-  - **((f))** Where any species has been prescribed as a risk species in accordance with section 140(h) of this Act; any subspecies, infrasubspecies, variety, strain or cultivar of that species where that subspecies, infrasubspecies, variety, strain or cultivar that:
+  **Hazardous substance** means, unless expressly provided otherwise by regulations, any substance—
 
-    - **((i))** Was not present in New Zealand at the date of promulgation of the relevant regulation under section 140(h) of this Act; and
+  - **(a)** With one or more of the following intrinsic properties:
 
-    - **((ii))** Has not been subsequently approved for importation for release or release from containment in accordance with section 38 of this Act:
+    - **(i)** Explosiveness:
 
-  “Organism”—
+    - **(ii)** Flammability:
 
-  - **((a))** Does not include a human being or a genetic structure derived from a human being:
+    - **(iii)** A capacity to oxidise:
 
-  - **((b))** Includes a micro-organism:
+    - **(iv)** Corrosiveness:
 
-  - **((c))** Includes a genetic structure, other than a genetic structure derived from a human being, that is capable of replicating itself, whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity:
+    - **(v)** Toxicity (including chronic toxicity):
 
-  - **((d))** Includes an entity (other than a human being) declared to be an organism for the purposes of the Biosecurity Act 1993:
+    - **(vi)** Ecotoxicity, with or without bioaccumulation; or
 
-  - **((e))** Includes a reproductive cell or developmental stage of an organism:
+  - **(b)** Which on contact with air or water (other than air or water where the temperature or pressure has been artificially increased or decreased) generates a substance with any one or more of the properties specified in paragraph (a) of this definition:
 
-  “Person” includes the Crown:
+  **heritable material**, in relation to a new organism, means viable biological material, including gametes and spores, arising from the organism that can, without human intervention, regenerate the organism or reproduce a new generation of the same species of the organism
 
-  “Place of work” has the same meaning as in section 2(1) of the Health and Safety in Employment Act 1992:
+> heritable material: this definition was inserted, as from 28 May 2002, by section 5 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13). *See* section 10 Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13) for the transitional provision.
 
-  “Port of entry” has the same meaning as in the Customs Act 1966:
+  **host organism** means an organism that is the subject of a genetic modification procedure
 
-  “Premises” means any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place; but does not include any dwelling:
+> host organism: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-  “Public health” has the same meaning as in section 2 of the Health and Disability Services Act 1993:
+  **human cells** —
 
-  “Public notice” means a notice published in one or more daily newspapers circulating in the main metropolitan areas together with such other public notice (if any) as the Authority or Minister thinks fit; and publicly notify and public notification have a corresponding meaning:
+  - **(a)** means human cells, human cell lines, or human tissues that are being grown or maintained outside the human body; and
 
-  “Rail service vehicle” and “light rail vehicle” have the same meanings as in section 2(1) of the Transport Services Licensing Act 1989:
+  - **(b)** includes human reproductive cells or human embryonic cells that are being grown or maintained outside the human body
 
-  “Railway line” has the same meaning as in section 2(1) of the Transport Services Licensing Act 1989:
+> human cells: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
-  “Regulations” means regulations in force under this Act:
+  **Identification** means the provision of any information about a substance or organism which—
 
-  “Release”, in relation to new organisms, means to allow the organism to move within New Zealand free of any restrictions other than those imposed in accordance with the Biosecurity Act 1993 or the Conservation Act 1987:
+  - **(a)** Clearly identifies the chemical or biological nature of the substance or organism:
 
-  “Risk species” means any species, subspecies, infrasubspedes, variety, strain, or cultivar prescribed as a risk species under section 140 of this Act:
+  - **(b)** Specifies the nature and degree or type of hazard intrinsic to the substance or organism:
 
-  “Road” has the same meaning as in section 2(1) of the Transport Act 1962:
+  - **(c)** Describes precautions to be taken by persons managing hazardous substances to avoid injury to people or environmental damage:
 
-  “Serious harm” has the same meaning as in the First Schedule to the Health and Safety in Employment Act 1992:
+  - **(d)** Directly or indirectly aids in managing any hazardous effect of a hazardous substance:
 
-  “Serious environmental damage” means any environmental damage prescribed under section 140 of this Act:
+  - **(e)** Identifies and specifies the means of contacting any person knowledgeable in the management of the substance:
 
-  “Ship” has the same meaning as in section 2(1) of the Maritime Transport Act 1994:
+  **Import**, in relation to new organisms, has the same meaning as in section 2(1) of the Biosecurity Act 1993
 
-  “Stationary container” means any building or part of a building, or vessel supported by or incorporated in any building, which is expressly designed to contain any hazardous substance:
+  **Importation**, in relation to hazardous substances, has the same meaning as in section 47 of the Customs Act 1966; and **to import**, in relation to those substances, has a corresponding meaning
 
-  “Substance” means—
+  **Inseparable organism** means any organism which is unable to be separated from any other organism
 
-  - **((a))** Any element, defined mixture of elements, compounds, or defined mixture of compounds, either naturally occurring or produced synthetically, or any mixtures thereof:
+  **Intrinsic values**, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
 
-  - **((b))** Any isotope, allotrope, isomer, congener, radical, or ion of an element or compound which has been declared by the Authority, by notice in the *Gazette*, to be a different substance from that element or compound:
+  - **(a)** Their biological and genetic diversity; and
 
-  - **((c))** Any mixtures or combinations of any of the above:
+  - **(b)** The essential characteristics that determine an ecosystem's integrity, form, functioning, and resilience:
 
-  - **((d))** Any manufactured article containing, incorporating, or including any hazardous substance with explosive properties:
+  **laboratory** means a vehicle, room, building, or any other structure set aside and equipped for scientific experiments or research, for teaching science, or for the development of chemical or medicinal products
 
-  “Territorial authority” has the same meaning as in section 2(1) of the Local Government Act 1974:
+> Laboratory: this definition was inserted, as from 31 December 2000, by section 3(1) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267).
 
-  “Test certificate” means any certificate issued by a test certifier in accordance with section 82 of this Act which certifies that a requirement specified in regulations has been met:
+  **Landfill** means any premises used for the lawful deposit or disposal of waste materials into or onto land
 
-  “Toxic” means capable of causing ill-health in, or injury to, human beings:
+  **Lifecycle**, in relation to a substance, means the time for which the substance is in existence from (and including) its manufacture or importation to its disposal
 
-  “Tracking system” means a system established under regulations made under section 76 of this Act:
+  **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
-  “Transferable permit” means any permit to import or manufacture a hazardous substance issued in accordance with a transferable permit scheme:
+> light rail vehicle: this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
-  “Transferable permit scheme” means any scheme established in accordance with section 87 of this Act:
+  **local authority** means a territorial authority or a regional council
 
-  “Transhipment” means the importation into New Zealand of a hazardous substance or new organism solely for the purpose of export within 20 working days to another destination outside New Zealand:
+> local authority: this definition was inserted, as from 22 December 2005, by section 3(1) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
-  “Treaty of Waitangi (Te Tiriti o Waitangi)” has the same meaning as the word Treaty as defined in section 2 of the Treaty of Waitangi Act 1975:
+  **Manufacture**, in relation to a hazardous substance, includes the mining or extraction of any hazardous substance
 
-  “Weapons system” means any ammunition, explosive, or propellant; and includes any platform designed to carry any combination thereof:
+  **Member** means a member of the Authority
 
-  “Working day” means any day except—
+  **Minister** means the Minister for the Environment
 
-  - **((a))** A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+  **Motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  - **((b))** A day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
+> Motor vehicle: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words the Land Transport Act 1998 for the words the Transport Act 1962.
 
-- **((2))** For the purposes of paragraph (a) of the definition of the term substance in section 2(1) of this Act, the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
+  **Natural and physical resources** has the same meaning as in section 2(1) of the Resource Management Act 1991
+
+  **New organism** has the meaning given to it by section 2A
+
+> New Organism: this definition was substituted, as from 7 May 1999, by section 2(1) Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+
+  **Organism**—
+
+  - **(a)** does not include a human being:
+
+  - **(ab)** includes a human cell:
+
+  - **(b)** Includes a micro-organism:
+
+  - **(c)** Includes a genetic structure, other than a human cell, that is capable of replicating itself, whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity:
+
+  - **(d)** Includes an entity (other than a human being) declared to be an organism for the purposes of the Biosecurity Act 1993:
+
+  - **(e)** Includes a reproductive cell or developmental stage of an organism:
+
+> Organism: paragraph (a) of this definition was substituted, as from 30 October 2003, by section 4(5) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+> Organism: paragraph (ab) of this definition was inserted, as from 30 October 2003, by section 4(5) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+> Organism: paragraph (c) of this definition was amended, as from 30 October 2003, by section 4(6) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the words other than a human cell for the words other than a genetic structure derived from a human being.
+
+  **persistent organic pollutant**—
+
+  - **(a)** means a substance listed in Schedule 2A; and
+
+  - **(b)** includes a substance containing 1 or more of those substances; but
+
+  - **(c)** does not include a substance occurring in quantities as unintentional trace contaminants in products and articles
+
+> persistent organic pollutant: this definition was inserted, as from 23 December 2004, by section 4 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37). *See* clause 2 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act Commencement Order 2004 (SR 2004/386).
+
+  **Person** includes the Crown
+
+  **Place of work** has the same meaning as in section 2(1) and (3) of the Health and Safety in Employment Act 1992
+
+> Place of work: this definition was amended, as from 5 May 2003, by section 34 Health and Safety in Employment Amendment Act 2002 (2002 No 86) by inserting the expression and (2A) after the expression 2(1).
+
+> Place of work: this definition was amended, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7) by substituting the expression (3) for the expression (2A).
+
+  **Port of entry** has the same meaning as in the Customs Act 1966
+
+  **premises** includes a dwelling, building, aircraft, ship, carriage, vehicle, box, receptacle, and place
+
+> Premises: this definition was substituted, as from 31 December 2000, by section 3(2) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267).
+
+  **prescribed** means prescribed by regulations made under this Act
+
+> prescribed: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+  **Public health** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000
+
+> Public health: this definition was substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+  **public notice** means—
+
+  - **(a)** a method determined by the Authority under section 53A; or
+
+  - **(b)** if section 53A does not apply or no method has been determined under that section, a notice published in 1 or more daily newspapers circulating in the main metropolitan areas together with such other public notice (if any) as the Authority or Minister thinks fit
+
+> Public notice: this definition was substituted, as from 31 December 2000, by section 3(3) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267).
+
+  **qualifying medicine** means a medicine or new medicine (as defined in section 3 of the Medicines Act 1981) that—
+
+  - **(a)** is or contains a new organism; and
+
+  - **(b)** meets the criteria set out in section 38I(3)
+
+> qualifying medicine: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+  **qualifying organism** means a new organism that is or is contained in a qualifying medicine or qualifying veterinary medicine
+
+> qualifying organism: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+  **qualifying veterinary medicine** means a veterinary medicine (as defined in section 2(1) of the Agricultural Compounds and Veterinary Medicines Act 1997) that—
+
+  - **(a)** is or contains a new organism; and
+
+  - **(b)** meets the criteria set out in section 38I(3)
+
+> qualifying veterinary medicine: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+  **rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
+
+> Rail service vehicle and light rail vehicle: these definitions were substituted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
+
+  **Railway line** has the same meaning as in section 4(1) of the Railways Act 2005
+
+> Railway line: this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words section 4(1) of the Railways Act 2005 for the words section 2(1) of the Transport Services Licensing Act 1989. *See* sections 105 to 111 of that Act as to the transitional provisions.
+
+  **regional council** means a regional council within the meaning of the Local Government Act 2002
+
+> regional council: this definition was inserted, as from 22 December 2005, by section 3(1) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+
+  **Regulations** means regulations in force under this Act
+
+  **Release**, in relation to new organisms, means to allow the organism to move within New Zealand free of any restrictions other than those imposed in accordance with the Biosecurity Act 1993 or the Conservation Act 1987
+
+  **research and development**
+
+> Research and development: this definition was inserted, as from 31 December 2000, by section 3(1) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267).
+
+> Research and development: this definition was repealed, as from 22 December 2005, by section 3(2) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+
+  **research and development**, in relation to a hazardous substance, means systematic investigation or experimentation activities that involve the hazardous substance
+
+> research and development, in relation to a hazardous substance: this definition was inserted, as from 22 December 2005, by section 3(2) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+
+  **responsible chief executive** means the chief executive of the Authority and the chief executive of the department for the time being responsible for the administration of the Medicines Act 1981 or the Agricultural Compounds and Veterinary Medicines Act 1997, as the case may be
+
+> responsible chief executive: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+  **Risk species** means any species, subspecies, infrasubspecies, variety, strain, or cultivar prescribed as a risk species under section 140 of this Act
+
+  **Road** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
+> Road: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words the Land Transport Act 1998 for the words the Transport Act 1962.
+
+  **Serious harm** has the same meaning as in Schedule 1 to the Health and Safety in Employment Act 1992
+
+  **Serious environmental damage** means any environmental damage prescribed under section 140 of this Act
+
+  **Ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
+
+  **Stationary container** means any building or part of a building, or vessel supported by or incorporated in any building, which is expressly designed to contain any hazardous substance
+
+  **Stockholm Convention**—
+
+  - **(a)** means the Convention on Persistent Organic Pollutants done at Stockholm on 23 May 2001 and the Annexes to the Convention, a copy of the English text of which is set out in Schedule 1AA; and
+
+  - **(b)** includes any amendments to, or substitutions of, the Convention or the Annexes that are, or will become, binding on New Zealand.
+
+> Stockholm Convention: this definition was inserted, as from 23 December 2004, by section 4 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37). *See* clause 2 Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act Commencement Order 2004 (SR 2004/386).
+
+  **Substance** means—
+
+  - **(a)** Any element, defined mixture of elements, compounds, or defined mixture of compounds, either naturally occurring or produced synthetically, or any mixtures thereof:
+
+  - **(b)** Any isotope, allotrope, isomer, congener, radical, or ion of an element or compound which has been declared by the Authority, by notice in the *Gazette*, to be a different substance from that element or compound:
+
+  - **(c)** Any mixtures or combinations of any of the above:
+
+  - **(d)** Any manufactured article containing, incorporating, or including any hazardous substance with explosive properties:
+
+  **taxonomic classification**, in relation to an organism, means the genus, species, subspecies, infrasubspecies, variety, strain, cultivar, or other appropriate classification that the organism belongs to
+
+> taxonomic classification: this definition was inserted, as from 30 October 2003, by section 4(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+
+  **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
+
+> Territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+
+  **Test certificate** means a certificate issued by a test certifier in accordance with section 82
+
+> Test certificate: this definition was substituted, as from 7 May 1999, by section 2(1) Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+
+  **Toxic** means capable of causing ill-health in, or injury to, human beings
+
+  **Tracking system** means a system established under regulations made under section 76 of this Act
+
+  **Transferable permit** means any permit to import or manufacture a hazardous substance issued in accordance with a transferable permit scheme
+
+  **Transferable permit scheme** means any scheme established in accordance with section 87 of this Act
+
+  **Transhipment** means the importation into New Zealand of a hazardous substance or new organism solely for the purpose of export within 20 working days to another destination outside New Zealand
+
+  **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word *Treaty* as defined in section 2 of the Treaty of Waitangi Act 1975
+
+  **Weapons system** means any ammunition, explosive, or propellant; and includes any platform designed to carry any combination thereof
+
+  **Working day** means any day except—
+
+  - **(a)** A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+
+  - **(b)** A day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
+
+- **(2)** For the purposes of paragraph (a) of the definition of the term *substance* in section 2(1) of this Act, the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.

@@ -1,5 +1,7 @@
 # Section 206: Packing of imported toxic substances
 
-- **((1))** Every toxic substance imported into New Zealand shall be strongly and securely packed in the manner prescribed by or under regulations 15, 16, 36, 37, 38, 39, 40, and 41 of the Toxic Substances Regulations 1983, and those regulations shall continue to apply, with all necessary modifications.
+*[expired]*
 
-- **((2))** The obligation to comply with the requirements of this section shall lie on the person importing the toxic substance or causing it to be imported.
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

@@ -1,3 +1,7 @@
 # Section 189: Custody of poisons and harmful substances
 
-No person shall have any poison or harmful substance in his or her possession or charge (whether for the purposes of sale or any other purpose) otherwise than in a container conforming with the relevant requirements of section 188 of this Act and the Toxic Substances Regulations 1983.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

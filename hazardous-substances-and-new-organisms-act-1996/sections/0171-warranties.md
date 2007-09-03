@@ -1,7 +1,7 @@
 # Section 171: Warranties
 
-- **((1))** In every sale of contract for the sale of any pesticide there shall be implied a warranty by the proprietor (whether or not the proprietor is otherwise a party to the sale or contract) to the purchaser that at the time of the sale the composition of the pesticide is in accordance with the particulars set forth in the label relating to that pesticide.
+*[expired]*
 
-- **((2))** In every sale or contract of sale of any pesticide prescribed by the Authority by notice in the *Gazette* there shall be implied a warranty by the proprietor (whether or not the proprietor is otherwise a party to the sale or contract) to the purchaser that at the time of the sale the ingredients of which the pesticide is composed are evenly distributed throughout the product.
+## History
 
-- **((3))** The fact that a pesticide is registered, or that a label has been accepted by the Authority, in accordance with any of sections 165, 166, and 170 of this Act shall not be deemed to imply a warranty by the Government or by the Authority that the pesticide is reasonably fit for the purpose for which it is sold or that any statement contained in any such label is correct.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

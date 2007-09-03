@@ -1,15 +1,7 @@
 # Section 167: Advertisements
 
-- **((1))** Subject to subsection (2) of this section, no reference shall be made in any advertisement of a pesticide to the registration of the pesticide except a statement that it had,—
+*[expired]*
 
-  - **((a))** Before the date of commencement of this Act, been registered under the Pesticides Act 1979; or
+## History
 
-  - **((b))** Been registered under section 165(7) of this Act.
-
-- **((2))** Where a pesticide had been registered for restricted uses under section 24 of the Pesticides Act 1979, every advertisement of that pesticide shall contain a statement to that effect and such other statement as the Authority may direct.
-
-- **((3))** No advertisement shall be made for a pesticide—
-
-  - **((a))** That is not registered under this Part of this Act; or
-
-  - **((b))** The use of which is, for the time being, subject to an experimental use permit.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

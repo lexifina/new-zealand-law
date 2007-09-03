@@ -1,3 +1,7 @@
 # Section 238: Firework displays
 
-No person shall discharge any firework of the second division of the seventh (firework) class for the purpose of a firework display, except pursuant to a permit granted to the organiser of that display by the Authority and subject to such terms and conditions in the permit as the Authority imposes, having regard to the interests of the public safety and of the safety of any person.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

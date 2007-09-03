@@ -1,7 +1,8 @@
 # Section 205: Interpretation
 
-For the purposes of sections 206 and 207 of this Act, unless the context otherwise requires, proper authority, in relation to a New Zealand port, means—
+*[expired]*
 
-- **((a))** The harbourmaster appointed under the Harbours Act 1950 in respect of that port, or any person authorised by the harbourmaster to perform any of the functions of the harbourmaster under this Act; or
+## History
 
-- **((b))** Where there is no harbourmaster, the local authority responsible for the powers, functions, or duties specified in the Harbours Act 1950.
+- Section 205 was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

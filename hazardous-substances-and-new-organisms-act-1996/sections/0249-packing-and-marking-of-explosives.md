@@ -1,7 +1,7 @@
 # Section 249: Packing and marking of explosives
 
-- **((1))** No person shall deliver any explosives to any person for carriage or storage or shall carry or store any explosives, unless the explosives are packed and labelled, branded, or marked in accordance with the regulations specified in subsection (2) of this section.
+*[expired]*
 
-- **((2))** Regulations 64 to 67 of the Explosives Regulations 1959 shall apply, with the necessary modifications, to the packaging of explosives under this Part of this Act.
+## History
 
-- **((3))** The Authority may grant an exemption from any requirement under subsection (2) of this section, either by way of complete exemption or by way of modification of the particular requirement or requirements, subject to any alternative conditions it may impose.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

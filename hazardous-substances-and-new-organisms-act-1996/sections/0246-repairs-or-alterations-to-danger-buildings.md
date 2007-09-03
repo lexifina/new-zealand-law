@@ -1,3 +1,7 @@
 # Section 246: Repairs or alterations to danger buildings
 
-No person shall make or cause to be made any repairs or alterations to or in any room or part of a danger building unless the room or part has been cleared of all explosives, partly manufactured explosives, and wholly or partially mixed ingredients of explosives, and has been thoroughly decontaminated in a manner approved by the Authority.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

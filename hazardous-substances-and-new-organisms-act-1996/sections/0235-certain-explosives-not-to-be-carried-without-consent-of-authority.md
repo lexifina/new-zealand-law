@@ -1,5 +1,7 @@
 # Section 235: Certain explosives not to be carried without consent of Authority
 
-- **((1))** No person shall carry or cause to be carried on any vehicle or in any vessel an explosive of the fifth (fulminate) class, unless that person is authorised in writing to do so by the Authority.
+*[expired]*
 
-- **((2))** Nothing in this section shall apply with respect to the carriage in any vessel arriving in New Zealand from any other country of any explosive intended for importation pursuant to an entry permit granted for the purposes of section 225 of this Act.
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

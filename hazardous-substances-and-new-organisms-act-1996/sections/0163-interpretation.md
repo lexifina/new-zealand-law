@@ -1,17 +1,7 @@
 # Section 163: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+*[expired]*
 
-“Controlled pesticide” means a pesticide specified in Part A of the Seventh Schedule to this Act:
+## History
 
-“Livestock” means cattle, sheep, horses, swine, goats, deer, poultry, bees, fish, and other animals kept for commercial or domestic purposes:
-
-“Manufacturer”, in relation to a pesticide means the person who, as owner, packs the pesticide, or causes it to be packed, for sale; and to manufacture has a corresponding meaning:
-
-“Pesticide” means any substance to which this Part of this Act applies:
-
-“Proprietor” means,—
-
-- **((a))** In relation to a pesticide manufactured in New Zealand, the manufacturer of the pesticide; and
-
-- **((b))** In relation to a pesticide manufactured elsewhere, the importer of the pesticide.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

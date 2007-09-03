@@ -1,9 +1,10 @@
 # Section 152: Expiry of transitional provisions
 
-- **((1))** Parts XI to XVI of and the Seventh Schedule to this Act shall expire on 1 January 2000 unless an Order in Council has sooner been made extending the date of expiry of those Parts and that Schedule for a period of not more than 1 year from 1 January 2000.
+*[expired]*
 
-- **((2))** Upon the expiry of Parts XI to XVI of and the Seventh Schedule to this Act, any substance or group of substances or any organism, to which those Parts or Schedule apply, shall no longer be imported, manufactured, developed, field tested, or released except in accordance with an approval given by the Authority under Part V of this Act.
+## History
 
-- **((3))** Any regulations made under section 160 of this Act shall continue in force following the expiry of Parts XI to XVI of this Act and the Seventh Schedule to this Act.
-
-- **((4))** The regulations referred to in section 161 of this Act shall be deemed to have been revoked on 1 January 2000 or such other date as may be specified in the Order in Council made pursuant to subsection (1) of this section.
+- Subsection (1) was substituted, and subsection (1A) was inserted, as from 31 December 2000, by section 36(1) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267). This substitution was brought into general effect as from 2 July 2001. See clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
+- Subsections (3A) and (3B) was inserted, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Subsection (4) was substituted, as from 31 December 2000, by section 36(2) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 2(a) Hazardous Substances and New Organisms Amendment Act Commencement Order 2000 (SR 2000/267). This substitution was brought into general effect as from 2 July 2001. See clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

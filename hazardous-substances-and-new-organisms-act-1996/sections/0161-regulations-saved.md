@@ -1,3 +1,7 @@
 # Section 161: Regulations saved
 
-Regulations referred to in sections 173, 174, 208, 219(1) and (4), 221, 253, and 255(3) of this Act; and which have not been revoked by this Act may be amended or revoked by regulations made under section 160(1)﻿(b) of this Act; but until so revoked shall continue in force as if the enactments under which they were made had not been repealed by this Act.
+*[expired]*
+
+## History
+
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

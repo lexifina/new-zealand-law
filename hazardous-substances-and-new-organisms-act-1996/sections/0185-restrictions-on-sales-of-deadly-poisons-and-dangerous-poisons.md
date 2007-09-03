@@ -1,19 +1,8 @@
 # Section 185: Restrictions on sales of deadly poisons and dangerous poisons
 
-No person shall sell any deadly poison or any dangerous poison except to a person who is—
+*[expired]*
 
-- **((a))** Authorised by or under this Part of this Act to sell that poison; or
+## History
 
-- **((b))** The employer of a person who is authorised by or under this Part of this Act to sell that poison and who takes delivery of the poison; or
-
-- **((c))** A commercial user; or
-
-- **((d))** A person who requires the poison for administration to an animal, where the poison is sold by a veterinary surgeon or pursuant to a prescription of a veterinary surgeon; or
-
-- **((e))** An officer designated by the Director-General of Health acting in the course of his or her official duties; or
-
-- **((f))** A person employed in any scientific, educational, or commercial laboratory who requires the poison for the purposes of teaching, research, or investigation; or
-
-- **((g))** A person who is authorised by the Toxic Substances Regulations 1983 to use or otherwise to be in possession of that poison; or
-
-- **((h))** A person who is authorised by the Authority to be in possession of that poison.
+- Paragraph (d) was amended, as from 22 December 2005, by section 105 Veterinarians Act 2005 (2005 No 126) by substituting the word veterinarian for the words veterinary surgeon in both places they appear.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

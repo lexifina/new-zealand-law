@@ -1,19 +1,7 @@
 # Section 255: Zoological gardens
 
-- **((1))** Subject to subsection (3) of this section, where, before the date of commencement of this Act, any place was lawfully registered under regulation 5 of the Zoological Garden Regulations 1977,—
+*[expired]*
 
-  - **((a))** Those animals lawfully kept in that place pursuant to that registration shall be deemed to be new organisms, and that registration shall be deemed to be an approval to import those organisms into containment granted by the Authority under section 45 of this Act; and
+## History
 
-  - **((b))** Every such registration shall be deemed to be subject to a condition under clause 3(b) of Part II of the Third Schedule to this Act requiring the animals to remain at that place; and
-
-  - **((c))** The provisions of this Act shall apply accordingly.
-
-- **((2))** Subject to subsection (3) of this section, where, before the date of commencement of this Act, any circus was lawfully registered under regulation 22 of the Zoological Garden Regulations 1977,—
-
-  - **((a))** Those animals lawfully kept in that circus pursuant to that registration shall be deemed to be new organisms, and that registration shall be deemed to be an approval to import those organisms into containment granted by the Authority under section 45 of this Act; and
-
-  - **((b))** Every such registration shall be deemed to be subject to a condition under clause 3(b) of Part II of the Third Schedule to this Act requiring the animals to remain in that circus; and
-
-  - **((c))** The provisions of this Act shall apply accordingly.
-
-- **((3))** The provisions of the Zoological Garden Regulations 1977 shall apply, with the necessary modifications, to the keeping of any animal in any zoo or circus under this section.
+- Part 16 (comprising sections 254-259) expired, as from 29 July 2001, pursuant to section 152(1) of this Act. Section 152(1) states that Parts 11 to 16 (comprising sections 151 to 259) and Schedule 7 expire on the later of the following dates: (a) the date that is 3 years after the commencement of those Parts; or (b) the date specified in the most recent Order in Council (if any) made under section 152(1A).

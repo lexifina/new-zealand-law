@@ -1,13 +1,7 @@
 # Section 240: Conditions of licence
 
-Every licence to manufacture explosives may contain such terms and conditions as the Authority thinks fit, and may also specify such of the following matters as the Authority thinks fit:
+*[expired]*
 
-- **((a))** The factory location:
+## History
 
-- **((b))** The factory construction:
-
-- **((c))** The maximum amount of explosives and ingredients thereof permitted in the factory:
-
-- **((d))** The names and compositions of explosives to be manufactured:
-
-- **((e))** Such other terms as the Authority thinks fit by reason of any circumstances connected with the locality, the situation or construction of any buildings or works, or otherwise having regard to the safety of the public.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).

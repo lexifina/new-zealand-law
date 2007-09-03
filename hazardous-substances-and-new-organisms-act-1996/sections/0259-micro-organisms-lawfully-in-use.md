@@ -1,3 +1,7 @@
 # Section 259: Micro-organisms lawfully in use
 
-Where, in respect of any culture of micro-organisms that was lawfully present in New Zealand before the date of commencement of this Act, no permit was held that could be deemed to be an approval under section 254(1) or (3) of this Act, the holder of the culture may apply to the Authority for an approval under Part V of this Act within one year of the date of commencement of this Act, and the provisions of section 25 of this Act shall not apply to that culture until that year has expired.
+*[expired]*
+
+## History
+
+- Part 16 (comprising sections 254-259) expired, as from 29 July 2001, pursuant to section 152(1) of this Act. Section 152(1) states that Parts 11 to 16 (comprising sections 151 to 259) and Schedule 7 expire on the later of the following dates: (a) the date that is 3 years after the commencement of those Parts; or (b) the date specified in the most recent Order in Council (if any) made under section 152(1A).

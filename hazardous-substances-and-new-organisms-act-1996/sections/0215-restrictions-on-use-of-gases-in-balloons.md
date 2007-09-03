@@ -1,11 +1,7 @@
 # Section 215: Restrictions on use of gases in balloons
 
-- **((1))** No person shall—
+*[expired]*
 
-  - **((a))** Fill for the purpose of sale to the public; or
+## History
 
-  - **((b))** Sell or offer for sale or expose for sale to the public—
-
-  any balloon or similar container containing any flammable or poisonous or anaesthetic gas.
-
-- **((2))** No person shall, without the prior consent in writing of the Authority, make available to any member of the public any balloon or similar container containing any flammable or poisonous or anaesthetic gas.
+- Parts 11 to 15 (comprising sections 151 to 253) expired, as from the close of 1 July 2006, pursuant to section 152(1)(b) of this Act. *See* clause 3 Hazardous Substances and New Organisms (Extension of Transitional Provisions) Order 2004 (SR 2004/41).
