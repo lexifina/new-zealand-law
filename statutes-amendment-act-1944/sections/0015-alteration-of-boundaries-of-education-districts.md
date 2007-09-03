@@ -1,6 +1,0 @@
-# Section 15: Alteration of boundaries of education districts.
-
-- **((1))** The Governor-General, on the recommendation of the Minister, may by Order in Council alter the boundaries of any two contiguous education districts by the exclusion of any defined area from one such district and its inclusion in the other district.
-
-- **((2))** On the coming into force of any Order in Council under this section, all school-sites situated within any area that by virtue of the Order in Council has been excluded from any district, and any other real or personal property vested in the Board of the district from which that area has been so excluded and held by it for the purposes of any school within that area, shall, without conveyance, transfer, or assignment, vest in the Board of the district within which the area has been included for the estate or interest therein of the Board in which the property was theretofore vested.
-  On application by the Board in which any land or any estate or interest in land is vested pursuant to this section the District Land Registrar, on being satisfied as to the title of that Board, shall, without payment of any fee, make such entries in the Register-books and in any outstanding documents of title as may be necessary to give effect to the provisions of this section.

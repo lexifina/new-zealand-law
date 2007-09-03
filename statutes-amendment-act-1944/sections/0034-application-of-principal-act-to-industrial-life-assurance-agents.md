@@ -1,3 +1,0 @@
-# Section 34: Application of principal Act to industrial life assurance agents.
-
-For the purposes of the principal Act, every person who is wholly or mainly engaged in procuring proposals or contracts of industrial life assurance or in collecting industrial life assurance premiums for any person, firm, company, society, association, or corporation carrying on industrial life assurance business and is remunerated wholly or partly by fees or commission shall be deemed to be a worker employed by that person, firm, company, society, association, or corporation, whether or not the relation between them is that of master and servant.

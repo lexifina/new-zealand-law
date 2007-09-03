@@ -1,3 +1,0 @@
-# Section 59: European land may be declared Native land.
-
-When any Court of competent jurisdiction has declared that any European land held by a Samoan shall be held in accordance with the customs and usages of the Samoan race and the Administrator is satisfied that the land is not subject to any lease or to any other right, title, estate, or interest vested in any person other than a Samoan, he may, upon the surrender and cancellation of the Crown grant, if any, and of all other outstanding documents of title, by Warrant under his hand and the Seal of Samoa, declare that the land shall be Native land within the meaning of Part IX of the principal Act.

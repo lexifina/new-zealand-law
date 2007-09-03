@@ -1,5 +1,0 @@
-# Section 65: Cost of installation of electrical appliances and equipment to be charged on land.
-
-Where in exercise of the powers conferred on him by the last preceding section the Minister has installed any electric lines or electrical appliances, fittings, machinery, materials, or equipment on any land or in any building on any land, the cost thereof (including the cost of installation) or any rent payable for the use thereof shall be a charge on the land to which electric power is supplied, and may be recovered as rates are recovered under the Rating Act, 1925, and the provisions of that Act as to the recovery of rates shall apply accordingly:
-
-Provided that in any case where the cost exceeds thirty pounds, the foregoing provisions of this section shall not apply to the amount payable to the Minister in respect of that cost or as rent, unless before the installation consent in writing is given thereto by or on behalf of the owner of the land and, where the land is subject to any duly registered mortgage, is also given by or on behalf of the mortgagee or mortgagees.

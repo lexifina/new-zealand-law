@@ -1,3 +1,0 @@
-# Section 46: Extending availability of Taranaki Scholarships.
-
-Section seventeen of the New Zealand University Amendment Act, 1914, is hereby amended by omitting from paragraph (*c*) the words who have resided and attended a school within the district for not less than two years-(such residence and attendance to have continued to within six months of the date of the award), and substituting the words who have resided within the district for not less than two years and during that time have either attended a school within the district or been enrolled as full-time pupils at a correspondence school established by the Minister of Education (such residence and attendance or enrolment to have continued to within six months of the date of the award).
