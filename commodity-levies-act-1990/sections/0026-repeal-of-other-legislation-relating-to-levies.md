@@ -1,51 +1,68 @@
 # Section 26: Repeal of other legislation relating to levies
 
-- **((1))** Subject to subsection (2) of this section, the enactments specified in subsection (3) of this section are hereby repealed, with effect on the 1st day of January 1996.
+- **(1)** Subject to subsection (2), the enactments specified in subsection (3) are hereby repealed, with effect on 1 January 1996.
 
-- **((2))** A levy order imposing on a commodity a levy payable to an industry organisation may, with effect on a day earlier than the 1st day of January 1996, repeal any enactment specified in subsection (3) of this section that relates to the imposition on or in respect of the commodity (or a related commodity) of a levy payable to the organisation (or a predecessor of the organisation).
+- **(2)** A levy order imposing on a commodity a levy payable to an industry organisation may, with effect on a day earlier than 1 January 1996, repeal any enactment specified in subsection (3) that relates to the imposition on or in respect of the commodity (or a related commodity) of a levy payable to the organisation (or a predecessor of the organisation).
 
-- **((3))** The enactments concerned are—
+- **(3)** The enactments concerned are—
 
-  - **((a))** The Orchard Levy Act 1953:
+  - **(a)** the Orchard Levy Act 1953:
 
-  - **((b))** The Vegetables Levy Act 1957:
+  - **(b)** the Vegetables Levy Act 1957:
 
-  - **((c))** The Vegetables Levy Amendment Act 1960:
+  - **(c)** the Vegetables Levy Amendment Act 1960:
 
-  - **((d))** The Berryfruit Levy Act 1967:
+  - **(d)** the Berryfruit Levy Act 1967:
 
-  - **((e))** The Vegetables Levy Amendment Act 1972:
+  - **(e)** the Vegetables Levy Amendment Act 1972:
 
-  - **((f))** The Orchard Levy Amendment Act 1972:
+  - **(f)** the Orchard Levy Amendment Act 1972:
 
-  - **((g))** The Vegetables Levy Amendment Act 1975:
+  - **(g)** the Vegetables Levy Amendment Act 1975:
 
-  - **((h))** The Vegetables Levy Amendment Act 1978:
+  - **(h)** the Vegetables Levy Amendment Act 1978:
 
-  - **((i))** The Hive Levy Act 1978:
+  - **(i)**
 
-  - **((j))** The Vegetables Levy Amendment Act 1980:
+  - **(j)** the Vegetables Levy Amendment Act 1980:
 
-  - **((k))** The Vegetables Levy Amendment Act 1981:
+  - **(k)** the Vegetables Levy Amendment Act 1981:
 
-  - **((l))** Section 44(1) of the Meat Act 1981:
+  - **(l)**
 
-  - **((m))** Section 44(2) of the Meat Act 1981:
+  - **(m)** section 44(2) of the Meat Act 1981:
 
-  - **((n))** The Hive Levy Amendment Act 1982:
+  - **(ma)**
 
-  - **((o))** The Orchard Levy Amendment Act 1982:
+  - **(mb)**
 
-  - **((p))** The Berryfruit Levy Amendment Act 1983:
+  - **(mc)**
 
-  - **((q))** The Orchard Levy Amendment Act 1985:
+  - **(n)**
 
-  - **((r))** The Orchard Levy Amendment Act 1987:
+  - **(o)** the Orchard Levy Amendment Act 1982:
 
-  - **((s))** The Wheat Producers Levy Act 1987:
+  - **(p)** the Berryfruit Levy Amendment Act 1983:
 
-  - **((t))** The Berryfruit Levy Amendment Act 1988:
+  - **(q)** the Orchard Levy Amendment Act 1985:
 
-  - **((u))** The Orchard Levy Amendment Act 1988.
+  - **(r)** the Orchard Levy Amendment Act 1987:
 
-- **((4))** When an enactment specified in subsection (3) of this section (other than section 44(1) or section 44(2) of the Meat Act 1981) is repealed by or under subsection (1) or subsection (2) of this section, so much of the Schedule to the Regulations (Disallowance) Act 1989 as relates to that Act shall then be deemed to have been repealed.
+  - **(s)**
+
+  - **(t)** the Berryfruit Levy Amendment Act 1988:
+
+  - **(u)** the Orchard Levy Amendment Act 1988.
+
+- **(4)** When an enactment specified in subsection (3) is repealed by or under subsection (1) or subsection (2), so much of the Schedule of the Regulations (Disallowance) Act 1989 as relates to that Act shall then be deemed to have been repealed.
+
+## History
+
+- Section 26(3)(i): repealed, on 15 December 1995, by section 6(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)(l): repealed, on 15 December 1995, by section 5(2)(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)(ma): repealed, on 15 December 1995, by section 5(2)(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)(mb): repealed, on 15 December 1995, by section 5(2)(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)(mc): repealed, on 15 December 1995, by section 5(2)(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)(n): repealed, on 15 December 1995, by section 6(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)(s): repealed, on 15 December 1995, by section 7(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(4): amended, on 15 December 1995, by section 5(2)(b) of the Commodity Levies Amendment Act 1995 (1995 No 85).

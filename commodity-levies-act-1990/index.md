@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 
-### Part I: Levy Orders
+### Part 1: Levy orders
 
 - [Section 4: Governor-General may impose levy](sections/0004-governor-general-may-impose-levy.md)
 - [Section 5: Restrictions on making of orders](sections/0005-restrictions-on-making-of-orders.md)
@@ -21,7 +21,7 @@
 - [Section 12: Orders to be confirmed](sections/0012-orders-to-be-confirmed.md)
 - [Section 13: Levy orders to expire after 6 years](sections/0013-levy-orders-to-expire-after-6-years.md)
 
-### Part II: Miscellaneous Provisions
+### Part 2: Miscellaneous provisions
 
 - [Section 14: Levy orders to provide for records to be kept](sections/0014-levy-orders-to-provide-for-records-to-be-kept.md)
 - [Section 15: Compliance audits](sections/0015-compliance-audits.md)
@@ -39,4 +39,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/9999.md)
+- [Schedule: Form of search warrant](schedules/schedule-form-of-search-warrant.md)
