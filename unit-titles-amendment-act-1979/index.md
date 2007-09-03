@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 
-### Part I: Staged Development
+### Part 1: Staged development
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Subdivision of land into units in stages](sections/0003-subdivision-of-land-into-units-in-stages.md)
@@ -17,30 +17,30 @@
 - [Section 8: Future development units](sections/0008-future-development-units.md)
 - [Section 9: Application of principal Act](sections/0009-application-of-principal-act.md)
 
-### Part II: Miscellaneous Amendments of Principal Act
+### Part 2: Miscellaneous amendments of principal Act
 
-- [Section 10: Interpretation](sections/0010-interpretation.md)
-- [Section 11: Subdivision of land into units](sections/0011-subdivision-of-land-into-units.md)
-- [Section 12: Subdivision effected when plan deposited](sections/0012-subdivision-effected-when-plan-deposited.md)
-- [Section 13: Restrictions on deposit of plan](sections/0013-restrictions-on-deposit-of-plan.md)
-- [Section 14: Further provisions relating to principal officer’s certificate](sections/0014-further-provisions-relating-to-principal-officers-certificate.md)
-- [Section 15: Issue of certificate of title in respect of unit](sections/0015-issue-of-certificate-of-title-in-respect-of-unit.md)
-- [Section 16: Duties of body corporate](sections/0016-duties-of-body-corporate.md)
-- [Section 17: Dealings affecting the common property](sections/0017-dealings-affecting-the-common-property.md)
-- [Section 18: Registration of transfers of common property](sections/0018-registration-of-transfers-of-common-property.md)
-- [Section 19: Additions to common property](sections/0019-additions-to-common-property.md)
-- [Section 20: Interest on money owing to body corporate](sections/0020-interest-on-money-owing-to-body-corporate.md)
-- [Section 21: Provisions relating to insurance](sections/0021-provisions-relating-to-insurance.md)
-- [Section 22: Further provisions relating to insurance](sections/0022-further-provisions-relating-to-insurance.md)
-- [Section 23: Redevelopment](sections/0023-redevelopment.md)
-- [Section 24: Cancellation of plan on application of proprietors](sections/0024-cancellation-of-plan-on-application-of-proprietors.md)
-- [Section 25: Application and interpretation of Part IV](sections/0025-application-and-interpretation-of-part-iv.md)
-- [Section 26: Notice of resolution or order](sections/0026-notice-of-resolution-or-order.md)
-- [Section 27: Rules](sections/0027-rules.md)
-- [Section 28: New Fourth Schedule](sections/0028-new-fourth-schedule.md)
-- [Section 29: Stratum estate as trustee investment](sections/0029-stratum-estate-as-trustee-investment.md)
+- [Section 10](sections/0010.md)
+- [Section 11](sections/0011.md)
+- [Section 12](sections/0012.md)
+- [Section 13](sections/0013.md)
+- [Section 14](sections/0014.md)
+- [Section 15](sections/0015.md)
+- [Section 16](sections/0016.md)
+- [Section 17](sections/0017.md)
+- [Section 18](sections/0018.md)
+- [Section 19](sections/0019.md)
+- [Section 20](sections/0020.md)
+- [Section 21](sections/0021.md)
+- [Section 22](sections/0022.md)
+- [Section 23](sections/0023.md)
+- [Section 24](sections/0024.md)
+- [Section 25](sections/0025.md)
+- [Section 26](sections/0026.md)
+- [Section 27](sections/0027.md)
+- [Section 28](sections/0028.md)
+- [Section 29](sections/0029.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Principal Officer’s Certificate for Proposed Development Plan](schedules/0001-principal-officers-certificate-for-proposed-development-plan.md)
-- [SECOND SCHEDULE: New Fourth Schedule Added to Principal Act](schedules/0002-new-fourth-schedule-added-to-principal-act.md)
+- [Schedule 1: Principal administrative officer's certificate for proposed development plan](schedules/0001-principal-administrative-officer-s-certificate-for-proposed-developmen.md) *(repealed)*
+- [Schedule 2: New Schedule 4 added to principal Act](schedules/0002-new-schedule-4-added-to-principal-act.md)
