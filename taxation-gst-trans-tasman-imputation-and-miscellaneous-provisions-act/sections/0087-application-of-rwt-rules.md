@@ -1,5 +1,7 @@
 # Section 87: Application of RWT rules
 
-After section NF 1(2)﻿(a)﻿(ix), the following is added:
+*[repealed]*
 
-- **(“(x))** interest paid under section MBB 5(5) to an intermediary by the Commissioner.”
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

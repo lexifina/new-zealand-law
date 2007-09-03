@@ -1,13 +1,7 @@
 # Section 97: Modifications to measurement of voting and market value of interests in case of continuity provisions
 
-In section OD 5(3)—
+*[repealed]*
 
-- **((a))** in paragraph (b), That trustee is replaced by the trustee:
+## History
 
-- **((b))** in paragraph (c), in both places where it occurs, company is omitted:
-
-- **((c))** in the words after paragraph (c) and before paragraph (d)—
-
-  - **((i))** that trustee is replaced by the trustee:
-
-  - **((ii))** the trustee company is replaced by the trustee.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

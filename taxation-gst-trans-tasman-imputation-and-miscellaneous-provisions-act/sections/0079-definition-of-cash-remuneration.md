@@ -1,7 +1,7 @@
 # Section 79: Definition of cash remuneration
 
-In section ND 7(4)—
+*[repealed]*
 
-- **((a))** in paragraph (d), Withholding payments; and is replaced by withholding payments.:
+## History
 
-- **((b))** paragraph (e) is repealed.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

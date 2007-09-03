@@ -1,9 +1,7 @@
 # Section 57: Application of policyholder credit account provisions to consolidated group, etc
 
-Section ME 28(3) is replaced by the following:
+*[repealed]*
 
-- **(“(3))** The nominated company for a consolidated group that is a consolidated imputation group, or the members of which are members of an imputation group, may—
+## History
 
-  - **(“(a))** elect that all or any part of a credit balance in the policyholder credit account of the consolidated group at the time of the election be a credit balance in the imputation credit account of the consolidated group or imputation group; and
-
-  - **(“(b))** record the election by recording the amount affected by the election as a debit in the policyholder credit account of the consolidated group.”
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

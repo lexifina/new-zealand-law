@@ -1,5 +1,7 @@
 # Section 93: Payment and recovery of dividend withholding payment, etc
 
-- **((1))** In section NH 3(7), additional tax is replaced by late payment penalty.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to late payment penalties that arise with respect to the 1997–98 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 32: Tax deductions to be credited against tax assessed
 
-- **((1))** In section LD 1(2A), in the words preceding paragraph (a), closed company is replaced by close company.
+*[repealed]*
 
-- **((2))** In section LD 1(6), in the words following paragraph (b), the year to which the tax deductions were made is replaced by the year in which the tax deductions were made.
+## History
 
-- **((3))** Subsections (1) and (2) apply to tax deductions from source deduction payments made on and after 1 April 1999.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

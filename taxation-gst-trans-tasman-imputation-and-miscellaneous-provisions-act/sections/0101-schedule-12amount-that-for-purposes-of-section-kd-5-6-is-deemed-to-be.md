@@ -1,5 +1,7 @@
 # Section 101: Schedule 12—Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount
 
-- **((1))** In Schedule 12, wherever it appears, $20,000 is replaced by $20,356.
+*[repealed]*
 
-- **((2))** Subsection (1) applies for the 2004–05 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

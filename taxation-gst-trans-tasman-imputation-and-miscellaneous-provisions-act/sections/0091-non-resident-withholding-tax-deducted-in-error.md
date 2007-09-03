@@ -1,11 +1,7 @@
 # Section 91: Non-resident withholding tax deducted in error
 
-- **((1))** Section NG 16(4) is replaced by the following:
+*[repealed]*
 
-  - **(“(4))** If, but for this subsection, a person would be entitled to an amount as a refund under this section, the Commissioner may apply the amount, in accordance with a request under section 173T of the Tax Administration Act 1994 or in the absence of such a request in such order or manner as the Commissioner may determine, in payment of—
+## History
 
-    - **(“(a))** an amount that is payable by the person under this Act:
-
-    - **(“(b))** an amount that is payable by the person under the Tax Administration Act 1994.”
-
-- **((2))** Subsection (1) applies for the 2002–03 and subsequent income years.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

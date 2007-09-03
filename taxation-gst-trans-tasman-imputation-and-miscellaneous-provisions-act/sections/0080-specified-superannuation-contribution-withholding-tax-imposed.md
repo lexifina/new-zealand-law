@@ -1,3 +1,7 @@
 # Section 80: Specified superannuation contribution withholding tax imposed
 
-In section NE 2(1), either section NE 2AA(2) or NE 2A(2) is replaced by section NE 2AA(2), NE 2AB or NE 2A(2).
+*[repealed]*
+
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

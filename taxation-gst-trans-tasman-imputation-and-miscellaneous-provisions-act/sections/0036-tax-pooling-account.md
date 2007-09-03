@@ -1,3 +1,7 @@
 # Section 36: Tax pooling account
 
-In section MBB 4(3), at the time of the payment, give notice to the taxpayer that the payment is replaced by at or before the time of the payment, give notice to the taxpayer that a payment.
+*[repealed]*
+
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

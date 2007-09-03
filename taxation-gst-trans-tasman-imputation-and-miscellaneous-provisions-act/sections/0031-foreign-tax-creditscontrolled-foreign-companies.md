@@ -1,3 +1,7 @@
 # Section 31: Foreign tax credits—controlled foreign companies
 
-In section LC 4(11)﻿(e), notice of the assessment is replaced by notice of assessment.
+*[repealed]*
+
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,3 +1,7 @@
-# Section 96: Meaning of source deduction payment—shareholder-employees of close companies
+# Section 96: Meaning of source deduction payment—shareholder employees of close companies
 
-In section OB 2(1), a payment made to a specified office holder in respect of the activities of a specified office, is omitted.
+*[repealed]*
+
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

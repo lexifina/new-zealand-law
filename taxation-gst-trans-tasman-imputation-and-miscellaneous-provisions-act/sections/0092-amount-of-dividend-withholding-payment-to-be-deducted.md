@@ -1,9 +1,7 @@
 # Section 92: Amount of dividend withholding payment to be deducted
 
-In section NH 2(1), the definition of item c is replaced by the following:
+*[repealed]*
 
-“c is the amount of—
+## History
 
-- **((a))** underlying foreign tax credit calculated with respect to the dividend under section LF 2, if that credit is not zero:
-
-- **((b))** any imputation credit attached to the dividend, otherwise; and”.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

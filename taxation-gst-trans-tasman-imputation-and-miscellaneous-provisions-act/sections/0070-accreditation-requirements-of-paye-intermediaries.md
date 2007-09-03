@@ -1,9 +1,7 @@
 # Section 70: Accreditation requirements of PAYE intermediaries
 
-- **((1))** After section NBB 2(2)﻿(a), the following is inserted:
+*[repealed]*
 
-  - **(“(ab))** the applicant will comply with the SSCWT rules if the applicant assumes an employer’s obligations under the SSCWT rules; and”.
+## History
 
-- **((2))** After section NBB 2(4)﻿(a), the following is inserted:
-
-  - **(“(ab))** the person fails to comply with the SSCWT rules, if the person assumes an employer’s obligations under the SSCWT rules:”.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 7: Exclusions from term dividends
 
-- **((1))** Section CF 3(1)﻿(ga) is repealed.
+*[repealed]*
 
-- **((2))** In section CF 3(9), subsection (11) is replaced by subsection (12).
+## History
 
-- **((3))** Subsection (1) applies for the 2004–05 and subsequent income years.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

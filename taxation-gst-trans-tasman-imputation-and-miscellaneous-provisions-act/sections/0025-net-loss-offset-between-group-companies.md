@@ -1,7 +1,7 @@
 # Section 25: Net loss offset between group companies
 
-In section IG 2(11)﻿(b)﻿(i)—
+*[repealed]*
 
-- **((a))** an agreement is replaced by a double tax agreement:
+## History
 
-- **((b))** the agreement is replaced by the double tax agreement.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

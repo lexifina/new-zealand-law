@@ -1,7 +1,7 @@
 # Section 17: Cost of producing films
 
-- **((1))** After section EO 4(1), the following is inserted:
+*[repealed]*
 
-  - **(“(1B))** Nothing in this section applies to a film in respect of which a large budget screen production grant is made.”
+## History
 
-- **((2))** Subsection (1) applies for the 2003–04 and subsequent income years.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

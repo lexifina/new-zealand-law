@@ -1,5 +1,7 @@
 # Section 22: Trustee income
 
-- **((1))** In section HH 4(1), , DI 3 and DI 3A is replaced by and DI 3.
+*[repealed]*
 
-- **((2))** Subsection (1) applies for the 2004–05 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

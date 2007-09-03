@@ -1,3 +1,7 @@
 # Section 23: Consequences of change in entity status for purpose of Maori authority rules
 
-In row 5 and row 6 of table HI 8, HI 7 is replaced by HI 9.
+*[repealed]*
+
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

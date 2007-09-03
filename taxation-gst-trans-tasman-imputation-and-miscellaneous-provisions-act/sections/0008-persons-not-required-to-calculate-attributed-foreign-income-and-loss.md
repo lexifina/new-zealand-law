@@ -1,7 +1,7 @@
 # Section 8: Persons not required to calculate attributed foreign income and loss
 
-- **((1))** After section CG 6(1)﻿(b), the following is added:
+*[repealed]*
 
-  - **(“(c))** section CG 7B applies.”
+## History
 
-- **((2))** Subsection (1) applies for the 2001–02 to 2005–06 income years.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

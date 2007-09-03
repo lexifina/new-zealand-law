@@ -1,9 +1,7 @@
 # Section 88: Deduction of resident withholding tax
 
-Section NF 2(3)﻿(b) is replaced by the following:
+*[repealed]*
 
-- **(“(b))** for the purposes of this Act and the Tax Administration Act 1994, in calculating in relation to the first person the amount of resident withholding tax deduction required to be paid to the Commissioner, the amount of resident withholding tax deduction made by the first person is converted into New Zealand currency at—
+## History
 
-  - **(“(i))** the close of trading spot exchange rate on the first working day of the month succeeding the month in which the resident withholding tax deduction is made, unless subparagraph (ii) applies; or
-
-  - **(“(ii))** the conversion rate applicable under section ME 1C to the resident withholding income, if the resident withholding income is a dividend and the first person is an Australian imputation credit account company that chooses to use the rate referred to in that section.”
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

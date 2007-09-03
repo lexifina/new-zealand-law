@@ -1,3 +1,7 @@
 # Section 35: Payments to be set off within wholly-owned group
 
-In section MB 9(1), This section is replaced by Subject to section MD 2, this section.
+*[repealed]*
+
+## History
+
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

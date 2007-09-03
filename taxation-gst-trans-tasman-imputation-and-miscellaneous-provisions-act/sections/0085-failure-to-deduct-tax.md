@@ -1,9 +1,7 @@
 # Section 85: Failure to deduct tax
 
-- **((1))** In section NE 5, or PAYE intermediary is inserted after an employer.
+*[repealed]*
 
-- **((2))** In section NE 5(b), or PAYE intermediary is inserted after by the employer.
+## History
 
-- **((3))** In section NE 5(b)﻿(iii), or PAYE intermediary is inserted after where the employer.
-
-- **((4))** Subsections (1) to (3) apply for pay periods beginning on and after 1 April 2004.
+- Part 1 (sections 3 to 101) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
