@@ -1,3 +1,13 @@
 # Section 13: Functions of an Authority
 
-The functions of an Authority shall be to sit as a judicial authority for hearing and determining such objections to assessments of tax or duty or to decisions or determinations of the Commissioner as are authorised by the Inland Revenue Acts.
+The functions of an Authority are to sit as a judicial authority for hearing and determining objections and challenges—
+
+- **(a)** To assessments of tax; and
+
+- **(b)** To other decisions or determinations of the Commissioner—
+
+authorised by the Inland Revenue Acts.
+
+## History
+
+- Section 13 was substituted, by section 3 Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996.
