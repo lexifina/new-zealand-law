@@ -1,17 +1,9 @@
 # Section 74: Effect of election
 
-- **((1))** On receipt of an application under section 73 of this Act in respect of a liable person, the Commissioner shall exempt the person from the payment of financial support under this Act if satisfied—
+*[repealed]*
 
-  - **((a))** That the application complies with that section; and
+## History
 
-  - **((b))** That the estimates made are fair and reasonable.
-
-- **((2))** The period of exemption shall commence on whichever is the later of—
-
-  - **((a))** The day on which the application is so received; or
-
-  - **((b))** The beginning of the child support year; or
-
-  - **((c))** The day on which the person becomes a prison inmate or hospital patient.
-
-- **((3))** The Commissioner shall, as soon as practicable after granting an exemption, take such action as is necessary to give effect to the exemption (whether by revoking any assessment or otherwise).
+- Subsection (2) was substituted, as from 24 July 1999, by section 20 Child Support Amendment Act 1999 (1999 No 81).
+- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoner for the words prison inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Sections 73 to 76 were repealed, as from 26 September 2006, by section 15 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.

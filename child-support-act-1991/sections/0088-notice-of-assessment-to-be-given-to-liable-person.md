@@ -1,27 +1,23 @@
 # Section 88: Notice of assessment to be given to liable person
 
-- **((1))** The Commissioner shall, as soon as practicable after making an assessment, give written notice of the assessment to the person who is required to make payments under the assessment.
+- **(1)** The Commissioner must give written notice of an assessment to a person who is required to make payments under the assessment as soon as practicable—
 
-- **((2))** A notice of assessment of child support must specify at least the following matters:
+  - **(a)** After making the 1st assessment of financial support payable by the person in respect of a child support year; and
 
-  - **((a))** The annual and monthly rate of child support or spousal maintenance payable (which monthly rate shall be calculated by dividing the annual rate by 12 and rounding the converted rate to the nearest 5 cents):
+  - **(b)** After making an assessment that changes the amount of financial support payable by the person.
 
-  - **((b))** The child support percentage applied:
+- **(2)** A notice of assessment must contain sufficient information regarding the assessment to enable the liable person to exercise his or her right to object to the assessment under section 91.
 
-  - **((c))** The name and date of birth of each child taken into account in ascertaining the child support percentage:
+- **(3)** The notice must also include, or be accompanied by, statements of the following kinds:
 
-  - **((d))** The liable parent’s child support income amount:
+  - **(a)** A statement that specifically draws the attention of the person required to make payments under the assessment to the right to object to the assessment under section 91 if he or she is aggrieved by any of the particulars of the assessment; and
 
-  - **((e))** The liable parent’s living allowance:
+  - **(b)** In relation to a notice of assessment of child support assessed under a formula assessment, a statement that specifically draws the attention of the liable parent to the right to apply—
 
-  - **((f))** If there is one liable parent in relation to 2 or more children being cared for by 2 or more qualifying custodians,—
+    - **(i)** To the Commissioner under Part 6A; and
 
-    - **((i))** In the case of the liable parent, the name and date of birth of each child in relation to whom the parent is a liable parent; and
+    - **(ii)** To a Family Court under Part 7.
 
-    - **((ii))** In the case of each qualifying custodian, the number of children in relation to whom the liable parent is a liable parent.
+## History
 
-- **((3))** The notice must also include, or be accompanied by, statements of the following kinds:
-
-  - **((a))** A statement that specifically draws the attention of the person required to make payments under the assessment to the right to object to the assessment under section 91 of this Act if he or she is aggrieved by any of the particulars of the assessment; and
-
-  - **((b))** In relation to a notice of assessment of child support assessed under a formula assessment, a statement that specifically draws the attention of the liable parent to the right to apply, under section 104 of this Act, to a Family Court for an order that all or some of the provisions of this Act relating to the formula assessment of child support be departed from in relation to a child in the special circumstances of the case.
+- Section 88 was substituted, as from 24 July 1999, by section 22 Child Support Amendment Act 1999 (1999 No 81).

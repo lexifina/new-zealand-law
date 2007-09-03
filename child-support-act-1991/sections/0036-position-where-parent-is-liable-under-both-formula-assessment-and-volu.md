@@ -2,17 +2,17 @@
 
 Where—
 
-- **((a))** A parent is liable to pay child support in respect of one or more children under a formula assessment; and
+- **(a)** A parent is liable to pay child support in respect of one or more children under a formula assessment; and
 
-- **((b))** The parent is also liable to pay child support in respect of another child or other children under a voluntary agreement,—
+- **(b)** The parent is also liable to pay child support in respect of another child or other children under a voluntary agreement,—
 
-  the annual rate of child support payable by the liable parent under a formula assessment shall be calculated as if—
+the annual rate of child support payable by the liable parent under a formula assessment shall be calculated as if—
 
-- **((c))** The formula set out in section 29 of this Act were replaced by the following formula:
+- **(c)** The formula set out in section 29 of this Act were replaced by the following formula:
 
   where—
 
-  - **(a)** is the liable parent’s child support income amount for the child support year:
+  - **(a)** is the liable parent's child support income amount for the child support year:
 
   - **(b)** is the amount of the living allowance to which the liable parent is entitled for the child support year:
 
@@ -22,4 +22,4 @@ Where—
 
   - **(e)** is the number of children for whom child support is payable under this Act under a formula assessment or a qualifying voluntary agreement (with the number attributed to each shared custody child of the liable parent and any eligible custodian taken to be 0.5); and
 
-- **((d))** The child support percentage for the parent differed with the number of children for whom child support is payable under this Act under a formula assessment or a qualifying voluntary agreement (with the number of children attributed to each shared custody child of the liable parent and any eligible custodian taken to be 0.5).
+- **(d)** The child support percentage for the parent differed with the number of children for whom child support is payable under this Act under a formula assessment or a qualifying voluntary agreement (with the number of children attributed to each shared custody child of the liable parent and any eligible custodian taken to be 0.5).

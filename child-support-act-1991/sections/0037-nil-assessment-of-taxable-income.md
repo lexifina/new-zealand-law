@@ -1,9 +1,9 @@
 # Section 37: Nil assessment of taxable income
 
-Where, in respect of any income year, the Commissioner determines, in accordance with the provisions of the Income Tax Act 1976, that a person has—
+*[repealed]*
 
-- **((a))** Incurred a loss; or
+## History
 
-- **((b))** Neither derived assessable income nor incurred a loss,—
-
-and the Commissioner has notified the person to that effect in a notice issued in accordance with the provisions of that Act, the Commissioner shall, for the purposes of this Act, but subject to this section, be deemed to have assessed the taxable income derived by that person in that income year as nil.
+- Section 37 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting the words or the Tax Administration Act 1994.
+- Section 37 was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 37 was repealed, by section 260(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) with application as from the 2002-03 income year.

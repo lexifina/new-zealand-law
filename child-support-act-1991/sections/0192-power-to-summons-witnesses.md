@@ -1,15 +1,15 @@
 # Section 192: Power to summons witnesses
 
-- **((1))** Where the Registrar believes in relation to any examination to be held under section 190 of this Act that any person (other than the liable person)—
+- **(1)** Where the Registrar believes in relation to any examination to be held under section 190 of this Act that any person (other than the liable person)—
 
-  - **((a))** Has possession of any book, paper, or document relating to the affairs or property of the liable person; or
+  - **(a)** Has possession of any book, paper, or document relating to the affairs or property of the liable person; or
 
-  - **((b))** Is capable of giving information concerning the liable person’s income from any sources or concerning the person’s expenditure,—
+  - **(b)** Is capable of giving information concerning the liable person's income from any sources or concerning the person's expenditure,—
 
   the Registrar may issue a summons in the prescribed form requiring that person to appear before the District Court or Family Court as a witness at the time and place appointed in the summons.
 
-- **((2))** Any person so summoned may be required to produce any book, paper, or document relating to the affairs, finances, or property of the liable person.
+- **(2)** Any person so summoned may be required to produce any book, paper, or document relating to the affairs, finances, or property of the liable person.
 
-- **((3))** No person who is required by a summons issued under subsection (1) of this section to travel more than 20 kilometres to attend the examination shall be bound to attend unless expenses in accordance with the scale prescribed by regulations made under the Summary Proceedings Act 1957 are tendered to that person.
+- **(3)** No person who is required by a summons issued under subsection (1) of this section to travel more than 20 kilometres to attend the examination shall be bound to attend unless expenses in accordance with the scale prescribed by regulations made under the Summary Proceedings Act 1957 are tendered to that person.
 
-- **((4))** On the failure of any person to appear before the Court in answer to a summons under subsection (1) of this section, a District Court or Family Court Judge may issue a warrant to arrest that person and bring that person before the Court as soon as possible.
+- **(4)** On the failure of any person to appear before the Court in answer to a summons under subsection (1) of this section, a District Court or Family Court Judge may issue a warrant to arrest that person and bring that person before the Court as soon as possible.

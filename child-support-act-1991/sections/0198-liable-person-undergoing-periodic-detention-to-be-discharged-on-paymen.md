@@ -1,3 +1,0 @@
-# Section 198: Liable person undergoing periodic detention to be discharged on payment
-
-Where a liable person is undergoing periodic detention pursuant to an order under section 196(1) of this Act, the person may pay or cause to be paid the amount due under this Act, and the warden of the periodic detention centre at which the person is required to report shall, on being notified by the Commissioner of the payment of that sum, thereupon notify the person that he or she is no longer required to report unless there is some other reason for the person being required to report to that work centre.

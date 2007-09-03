@@ -1,19 +1,16 @@
 # Section 75: End of exemption
 
-- **((1))** Any person who the Commissioner has, in accordance with section 74 of this Act, exempted from the payment of financial support under this Act shall cease to be eligible for the exemption on the day that ends with whichever is the earlier of—
+*[repealed]*
 
-  - **((a))** The day on which the person ceases to be a prison inmate or hospital patient; or
+## History
 
-  - **((b))** The day on which the person receives any assessable income for the year corresponding with that child support year other than from investments; or
-
-  - **((c))** The day on which the person receives more than $520 in income from investments for the year corresponding with that child support year; or
-
-  - **((d))** The end of the child support year.
-
-- **((2))** Any person to whom an exemption has been granted in respect of a child support year and who—
-
-  - **((a))** Receives any assessable income for the year corresponding with that child support year other than from investments; or
-
-  - **((b))** Receives more than $520 in income from investments for the year corresponding with that child support year,—
-
-  shall be liable for the payment of financial support for the whole of the child support year, and the Commissioner shall issue an assessment accordingly.
+- Subsection (1)(b) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word gross for the word assessable with application as from 1 April 1997.
+- Subsection (1)(c) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by inserting the word gross with application as from 1 April 1997.
+- Section 75 was substituted, as from 24 July 1999, by section 21 Child Support Amendment Act 1999 (1999 No 81).
+- Subsection (1)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoner for the words prison inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
+- Subsection (1)(c) was amended by section 5(2) Child Support Amendment Act 2001 (2001 No 90) by substituting the words amount per week in a child support year that is equal to the relevant minimum annual rate of financial support, divided by 52 for the words of $10 per week in a child support year, with application to child support payable as from the child support year commencing on 1 April 2002.
+- Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
+- Subsection (2)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word gross for the word assessable with application as from 1 April 1997.
+- Subsection (2)(b) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by inserting the word gross with application as from 1 April 1997.
+- Sections 73 to 76 were repealed, as from 26 September 2006, by section 15 Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
