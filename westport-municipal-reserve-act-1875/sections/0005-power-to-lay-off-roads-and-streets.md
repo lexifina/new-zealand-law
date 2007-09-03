@@ -1,3 +1,7 @@
-# Section 5: Power to lay off roads and streets.
+# Section 5: Power to lay off roads and streets
 
-The Council of the Borough of Westport may lay off the said land into sections, and lay out roads or streets through and over the same, and such roads or streets when declared by resolution of the Council to be public roads, shall be public roads or streets of the colony.
+*[repealed]*
+
+## History
+
+- The Preamble (part) and section 5, were repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).
