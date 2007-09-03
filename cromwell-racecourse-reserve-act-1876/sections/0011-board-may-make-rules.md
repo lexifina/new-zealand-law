@@ -1,3 +1,3 @@
-# Section 11: Board may make rules.
+# Section 11: Board may make rules
 
 It shall be lawful for the Board, and they are hereby authorized and empowered, from time to time to make and alter rules for regulating their own proceedings, for prescribing the conditions on which the public shall be permitted to have access to the said racecourse upon any day when the same shall be used for racing purposes, and for regulating the price for admission on such occasions, for excluding the public from such parts of the said parcel of land as it may be found necessary or desirable to improve or lay down in artificial grasses, for regulating the charges that may be made for the occupation of the said racecourse for the erection of booths or stalls for the sale of refreshments merchandise goods or chattels, and for the admission of horses and vehicles to the said racecourse.
