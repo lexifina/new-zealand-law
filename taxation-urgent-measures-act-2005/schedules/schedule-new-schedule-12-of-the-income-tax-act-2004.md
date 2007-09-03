@@ -1,10 +1,14 @@
-# Schedule 12: Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount
+# Schedule: New schedule 12 of the Income Tax Act 2004
+
+*Made under s 7*
+
+### 12: Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount
 
 *Made under s KD 5(6)*
 
 | *Column 1* | *Column 2* |
 | --- | --- |
-| Amount that, in relation to any application for a certificate of entitlement to a credit of tax, is the annual amount | Amount that, for purposes of section KD 5, is treated as being equivalent to the annual amount |
+| *Amount that, in relation to any application for a certificate of entitlement to a credit of tax, is the annual amount* | *Amount that, for purposes of section KD 5, is treated as being equivalent to the annual amount* |
 |  | $ |
 | Amount does not exceed $35,000 | 35,000 |
 | Amount exceeds $35,000 but does not exceed $36,500 | 36,500 |

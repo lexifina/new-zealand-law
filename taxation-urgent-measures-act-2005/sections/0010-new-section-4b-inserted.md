@@ -2,16 +2,16 @@
 
 After section 4A, the following is inserted:
 
-## “4B: Application of Act in relation to Australian wine producer rebate
+## 4B: Application of Act in relation to Australian wine producer rebate
 
-- **(“(1))** This section governs the application of this Act in relation to the rights and obligations of a person under a regulation made under section CV 4 of the Income Tax Act 2004, which relates to Australian wine producer rebates.
+- **(1)** This section governs the application of this Act in relation to the rights and obligations of a person under a regulation made under section CV 4 of the Income Tax Act 2004, which relates to Australian wine producer rebates.
 
-- **(“(2))** This Act applies to the rights and obligations as if—
+- **(2)** This Act applies to the rights and obligations as if—
 
-  - **(“(a))** a person’s claim for approval in respect of an Australian wine producer rebate were an application made by the person to the Commissioner for registration in respect of the administration of a tax imposed by an Inland Revenue Act:
+  - **(a)** a person's claim for approval in respect of an Australian wine producer rebate were an application made by the person to the Commissioner for registration in respect of the administration of a tax imposed by an Inland Revenue Act:
 
-  - **(“(b))** a person’s claim for a payment of an Australian wine producer rebate were an application by the person to the Commissioner for a refund of a tax imposed by an Inland Revenue Act:
+  - **(b)** a person's claim for a payment of an Australian wine producer rebate were an application by the person to the Commissioner for a refund of a tax imposed by an Inland Revenue Act:
 
-  - **(“(c))** a decision concerning an entitlement of the person to a payment of an Australian wine producer rebate were a decision by the Federal Commissioner of Taxation for Australia concerning an entitlement of the person to a refund of a tax imposed by the Commonwealth of Australia:
+  - **(c)** a decision concerning an entitlement of the person to a payment of an Australian wine producer rebate were a decision by the Federal Commissioner of Taxation for Australia concerning an entitlement of the person to a refund of a tax imposed by the Commonwealth of Australia:
 
-  - **(“(d))** a payment to the person of an Australian wine producer rebate were a refund by the Federal Commissioner of Taxation for Australia of a tax imposed by the Commonwealth of Australia.”
+  - **(d)** a payment to the person of an Australian wine producer rebate were a refund by the Federal Commissioner of Taxation for Australia of a tax imposed by the Commonwealth of Australia.

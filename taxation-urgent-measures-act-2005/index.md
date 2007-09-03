@@ -24,5 +24,4 @@
 
 ### Schedules
 
-- [Schedule : New schedule 12 of the Income Tax Act 2004](schedules/9999-new-schedule-12-of-the-income-tax-act-2004.md)
-- [Schedule 12: Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount](schedules/0012-amount-that-for-purposes-of-section-kd-5-6-is-deemed-to-be-equivalent.md)
+- [Schedule: New schedule 12 of the Income Tax Act 2004](schedules/schedule-new-schedule-12-of-the-income-tax-act-2004.md)
