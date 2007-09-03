@@ -2,22 +2,62 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Board”, in relation to a Crown Research Institute, means the board of directors of the Crown Research Institute:
+**board**, in relation to a Crown Research Institute or a Crown entity subsidiary of a Crown Research Institute, has the same meaning as in section 127 of the Companies Act 1993
 
-“Crown Research Institute” means a company formed and registered by the shareholding Ministers in accordance with section 11 of this Act:
+> Board: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-“Research” means scientific research; and includes scientific development and related services:
+**constitution**, in relation to a Crown Research Institute, means the constitution of the Crown Research Institute under section 29 of the Companies Act 1993.
 
-“Responsible Minister” means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+> constitution: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-“Rules”, in relation to a Crown Research Institute, means the memorandum of association and articles of association of the Crown Research Institute:
+**Crown entity subsidiary** has the same meaning as in section 8(2) of the Crown Entities Act 2004.
 
-“Science” includes the physical sciences, the biological sciences, and the social sciences; and also includes technology; and scientific has a corresponding meaning:
+> Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-“Shareholding Ministers” means the Minister of Finance and the responsible Minister:
+**Crown Research Institute** means a company established as a Crown Research Institute under section 11.
 
-“Sitting day” means a sitting day of the House of Representatives:
+> Crown Research Institute: this definition was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words ; and includes a company formed and registered in accordance with that section (as in force before the commencement of the Company Law Reform (Transitional Provisions) Act 1994).
 
-“Statement of corporate intent”, in relation to a Crown Research Institute, means the current statement of corporate intent for the Crown Research Institute prepared pursuant to section 16 of this Act:
+> Crown Research Institute: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-“Subsidiary” has the same meaning as in section 158 of the Companies Act 1955.
+**multi-parent subsidiary** has the same meaning as in section 10 of the Crown Entities Act 2004
+
+> multi-parent subsidiary: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**parent Crown Research Institute** has the same meaning as in section 8(1) of the Crown Entities Act 2004, with any necessary modifications.
+
+> parent Crown Research Institute: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**Research** means scientific research; and includes scientific development and related services
+
+**responsible Minister** means,—
+
+- **(a)** in relation to a Crown Research Institute, the Minister of Finance and the other shareholding Minister or Ministers:
+
+- **(b)** in relation to a Crown entity subsidiary of a Crown Research Institute, a responsible Minister of the parent Crown Research Institute.
+
+> responsible Minister: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**Rules**
+
+> Rules: amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the constitution, as the case may be,.
+
+> Rules: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**Science** includes the physical sciences, the biological sciences, and the social sciences; and also includes technology; and **scientific** has a corresponding meaning
+
+**shareholding Ministers** has the same meaning as in section 10 of the Crown Entities Act 2004.
+
+> shareholding Ministers: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**Sitting day**
+
+> Sitting day: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**Statement of corporate intent**, in relation to a Crown Research Institute, means the current statement of corporate intent for the Crown Research Institute prepared pursuant to section 16 of this Act
+
+**Subsidiary**
+
+> Subsidiary: substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+> Subsidiary: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
