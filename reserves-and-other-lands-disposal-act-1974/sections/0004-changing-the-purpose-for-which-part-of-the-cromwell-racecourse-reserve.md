@@ -10,8 +10,12 @@ And whereas the Corporation is desirous that it be empowered again to use the la
 And whereas to that end it is desirable to change the purpose for which the land to which this section relates is set aside from a reserve for racecourse purposes to a reserve for aerodrome purposes:
 Be it therefore enacted as follows:
 
-- **((1))** Notwithstanding anything in the Cromwell Racecourse Reserve Act 1876, the purpose for which the land to which this section relates is set aside is hereby changed from a reserve for racecourse purposes to a reserve for aerodrome purposes, subject to the Reserves and Domains Act 1953.
+- **(1)** Notwithstanding anything in the Cromwell Racecourse Reserve Act 1876, the purpose for which the land to which this section relates is set aside is hereby changed from a reserve for racecourse purposes to a reserve for aerodrome purposes, subject to the Reserves and Domains Act 1953.
 
-- **((2))** This section relates to the following land:
+- **(2)** This section relates to the following land:
 
-  All that parcel of land situated in the Otago Land District, Vincent County, containing 41.116 hectares, more or less, being part of Section 91 (formerly Part Section 17) Block III, Cromwell Survey District, as more particularly shown on S.O. Plan 17957 lodged in the office of the Chief Surveyor at Dunedin and thereon delineated in bold black lines, and being part of the land comprised and described in certificate of title, Volume 57, folio 79 (Otago Registry).
+  All that parcel of land situated in the Otago Land District, Vincent County, containing 41.116 hectares, more or less, being the whole of Section 91 (formerly Part Section 17) Block III, Cromwell Survey District, as more particularly shown on SO Plan 17959 lodged in the office of the Chief Surveyor at Dunedin and thereon delineated in bold black lines, and being part of the land comprised and described in certificate of title, Volume 57, folio 79 (Otago Registry).
+
+## History
+
+- Subsection (2) was further amended, as from 21 December 1977, by section 6(2) Reserves and Other Lands Disposal Act 1977 (1977 No 104) by substituting the words SO Plan 17959 for the words SO Plan 17957.

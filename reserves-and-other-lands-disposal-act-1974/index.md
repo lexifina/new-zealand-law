@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Vesting of certain land in Crown subject to enjoyment of certain rights by New Zealand Broadcasting Corporation](sections/0002-vesting-of-certain-land-in-crown-subject-to-enjoyment-of-certain-right.md)
+- [Section 2: Vesting of certain land in Crown subject to enjoyment of certain rights by New Zealand Broadcasting Corporation](sections/0002-vesting-of-certain-land-in-crown-subject-to-enjoyment-of-certain-right.md) *(repealed)*
 - [Section 3: Vesting certain land in the Crown as a reserve for cemetery purposes](sections/0003-vesting-certain-land-in-the-crown-as-a-reserve-for-cemetery-purposes.md)
 - [Section 4: Changing the purpose for which part of the Cromwell Racecourse Reserve is held from the purposes of a racecourse to the purposes of an aerodrome](sections/0004-changing-the-purpose-for-which-part-of-the-cromwell-racecourse-reserve.md)
 - [Section 5: Vesting the site of the Kohuwhera Pa and its fortifications in the Crown](sections/0005-vesting-the-site-of-the-kohuwhera-pa-and-its-fortifications-in-the-cro.md)
