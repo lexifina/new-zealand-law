@@ -1,3 +1,3 @@
-# Section 6: Giving false receipt, invoice, &c., to agent an offence.
+# Section 6: Giving false receipt, invoice, etc, to agent an offence
 
 Every person is guilty of an offence who, with intent to deceive the principal, gives to any agent, or signs or otherwise authenticates for the use of any agent, any receipt, invoice, account, or other document of any nature whatsoever in relation to the affairs or business of the agent or his principal which contains any statement which is false, defective, or misleading in any material particular, or which omits to state explicitly and fully the fact of any commission, percentage, bonus, discount, rebate, repayment, gratuity, or deduction having been made, given, or allowed, or agreed to be made, given, or allowed, in relation to the matters referred to in that document.
