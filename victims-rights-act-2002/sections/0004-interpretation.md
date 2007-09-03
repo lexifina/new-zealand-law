@@ -2,27 +2,43 @@
 
 In this Act, unless the context otherwise requires,—
 
-**accused** or *person accused of the offence*, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
+**accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
 **child** means a boy or girl under the age of 14 years
 
+**facility** has the same meaning as in section 9 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and includes a secure facility within the meaning of that section
+
+> facility: this definition was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+
 **hospital** has the same meaning as in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-**immediate family**. in relation to a victim,—
+**immediate family**, in relation to a victim,—
 
-- **((a))** means a member of the victim’s family, whanau, or other culturally recognised family group, who is in a close relationship with the victim at the time of the offence; and
+- **(a)** means a member of the victim's family, whanau, or other culturally recognised family group, who is in a close relationship with the victim at the time of the offence; and
 
-- **((b))** for the avoidance of doubt, includes persons whose relationship to the victim at that time is close through a relationship that is, or 1 or more relationships that are, that of spouse or de facto partner (whether the partner and victim are of the same sex or different sexes), child or step-child, brother or step-brother, sister or step-sister, parent or step-parent, and grandparent
+- **(b)** to avoid doubt, includes a person who is—
+
+  - **(i)** the victim's spouse, civil union partner, or de facto partner; or
+
+  - **(ii)** the victim's child or step-child; or
+
+  - **(iii)** the victim's brother or sister or step-brother or step-sister; or
+
+  - **(iv)** a parent or step-parent of the victim; or
+
+  - **(v)** a grandparent of the victim.
+
+> immediate family: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
 
 **incapable**, in relation to a person,—
 
-- **((a))** means that the person—
+- **(a)** means that the person—
 
-  - **((i))** lacks, wholly or partly, the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his or her personal care and welfare; or
+  - **(i)** lacks, wholly or partly, the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his or her personal care and welfare; or
 
-  - **((ii))** has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his or her personal care and welfare, but wholly lacks the capacity to communicate decisions in respect of matters of that kind; and
+  - **(ii)** has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his or her personal care and welfare, but wholly lacks the capacity to communicate decisions in respect of matters of that kind; and
 
-- **((b))** includes the person being in a state of continuing unconsciousness
+- **(b)** includes the person being in a state of continuing unconsciousness
 
 **judicial officer** means a Judge, or other person who holds a judicial office (for example, a Justice of the Peace or Community Magistrate), exercising jurisdiction in criminal cases and, in relation to proceedings in court, means the judicial officer presiding over the proceedings
 
@@ -30,64 +46,74 @@ In this Act, unless the context otherwise requires,—
 
 **offence**, in relation to a victim,—
 
-- **((a))** means an offence against an enactment—
+- **(a)** means an offence against an enactment—
 
-  - **((i))** committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian); or
+  - **(i)** committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian); or
 
-  - **((ii))** through which, or by means of which, the victim (or a child or young person of whom the victim is a parent or legal guardian) suffered physical injury or emotional harm, or loss of, or damage to, property; or
+  - **(ii)** through which, or by means of which, the victim (or a child or young person of whom the victim is a parent or legal guardian) suffered physical injury or emotional harm, or loss of, or damage to, property; or
 
-  - **((iii))** that resulted in the death of a member of the victim’s immediate family, or in a member of the victim’s immediate family being incapable; and
+  - **(iii)** that resulted in the death of a member of the victim's immediate family, or in a member of the victim's immediate family being incapable; and
 
-- **((b))** includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)﻿(ii) or (iii)
+- **(b)** includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)(ii) or (iii)
 
 **offender**, in relation to a victim,—
 
-- **((a))** means a person convicted of the crime or offence that affected the victim; and
+- **(a)** means a person convicted of the crime or offence that affected the victim; and
 
-- **((b))** in sections 17 to 27 (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
+- **(b)** in sections 17 to 27 (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
 
-**support person,** in relation to a victim, means—
+**support person**, in relation to a victim, means—
 
-- **((a))** a spouse of the victim, or de facto partner of the victim (whether the partner and victim are of the same sex or different sexes):
+- **(a)** a spouse, civil union partner, or de facto partner of the victim:
 
-- **((b))** a parent or another close relative or a legal guardian of the victim:
+- **(b)** a parent or another close relative or a legal guardian of the victim:
 
-- **((c))** a Social Worker (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) if—
+- **(c)** a Social Worker (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) if—
 
-  - **((i))** the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
+  - **(i)** the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
 
-  - **((ii))** the victim is an unmarried child placed under the guardianship of the Court by an order under section 10B(1)﻿(a) of the Guardianship Act 1968, and the Social Worker is appointed the agent of the Court by an order under section 10B(1)﻿(b) or section 10D(1)﻿(c)﻿(ii) of that Act:
+  - **(ii)** the victim is a child who is not married or in a civil union and who is placed under the guardianship of the Court by an order under section 31(1)(a) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the Court by an order under section 31(1)(b) or section 33(1)(c)(ii) of that Act:
 
-- **((d))** a welfare guardian of the victim, or manager of the property of the victim, appointed under the Protection of Personal and Property Rights Act 1988:
+- **(d)** a welfare guardian of the victim, or manager of the property of the victim, appointed under the Protection of Personal and Property Rights Act 1988:
 
-- **((e))** an attorney appointed by the victim under a power of attorney described in section 95 of the Protection of Personal and Property Rights Act 1988 if—
+- **(e)** an attorney appointed by the victim under a power of attorney described in section 95 of the Protection of Personal and Property Rights Act 1988 if—
 
-  - **((i))** the matter is one relating to the personal care and welfare of the victim in relation to which the attorney is authorised to act under the power of attorney; and
+  - **(i)** the matter is one relating to the personal care and welfare of the victim in relation to which the attorney is authorised to act under the power of attorney; and
 
-  - **((ii))** the occasion for the attorney to act has arisen under section 98(3) of that Act
+  - **(ii)** the occasion for the attorney to act has arisen under section 98(3) of that Act
 
-**victim**—
+> support person: paragraph (a) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
 
-- **((a))** means—
+> support person: paragraph (c)(ii) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words a child who is not married or in a civil union and who is for the words an unmarried child.
 
-  - **((i))** a person against whom an offence is committed by another person; and
+> support person: paragraph (c)(ii) of this definition was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words section 31(1)(a) of the Care of Children Act 2004 for the words section 10B(1)(a) of the Guardianship Act 1968.
 
-  - **((ii))** a person who, through, or by means of, an offence committed by another person, suffers physical injury, or loss of, or damage to, property; and
+> support person: paragraph (c)(ii) of this definition was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words section 31(1)(b) or section 33(1)(c)(ii) for the words section 10B(1)(b) or section 10D(1)(c)(ii).
 
-  - **((iii))** a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i) or subparagraph (ii), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
+**victim** —
 
-  - **((iv))** a member of the immediate family of a person who, as a result of an offence committed by another person, dies or is incapable, unless that member is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
+- **(a)** means—
 
-- **((b))** for the purposes only of sections 7 and 8, includes—
+  - **(i)** a person against whom an offence is committed by another person; and
 
-  - **((i))** a person who, through, or by means of, an offence committed by another person, suffers any form of emotional harm; and
+  - **(ii)** a person who, through, or by means of, an offence committed by another person, suffers physical injury, or loss of, or damage to, property; and
 
-  - **((ii))** a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
+  - **(iii)** a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i) or subparagraph (ii), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
 
-- **((c))** despite paragraphs (a) and (b), if an offence is committed by a person, does not include another person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of, or convicted or found guilty of, or who pleads guilty to,—
+  - **(iv)** a member of the immediate family of a person who, as a result of an offence committed by another person, dies or is incapable, unless that member is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
 
-  - **((i))** that offence; or
+- **(b)** for the purposes only of sections 7 and 8, includes—
 
-  - **((ii))** an offence relating to the same incident or series of incidents as that crime or offence
+  - **(i)** a person who, through, or by means of, an offence committed by another person, suffers any form of emotional harm; and
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married.
+  - **(ii)** a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
+
+- **(c)** despite paragraphs (a) and (b), if an offence is committed by a person, does not include another person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of, or convicted or found guilty of, or who pleads guilty to,—
+
+  - **(i)** that offence; or
+
+  - **(ii)** an offence relating to the same incident or series of incidents as that crime or offence
+
+**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
+
+> young person: this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by adding the words or in a civil union.
