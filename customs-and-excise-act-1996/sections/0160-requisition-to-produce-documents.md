@@ -1,15 +1,15 @@
 # Section 160: Requisition to produce documents
 
-- **((1))** Where—
+- **(1)** Where—
 
-  - **((a))** A Customs officer has reasonable cause to suspect that goods have been unlawfully imported, exported, manufactured, undervalued, entered, removed, or otherwise unlawfully dealt with by any person contrary to this Act or that any person intends to so import, export, manufacture, undervalue, enter, remove, or otherwise deal with any goods; or
+  - **(a)** A Customs officer has reasonable cause to suspect that goods have been unlawfully imported, exported, manufactured, undervalued, entered, removed, or otherwise unlawfully dealt with by any person contrary to this Act or that any person intends to so import, export, manufacture, undervalue, enter, remove, or otherwise deal with any goods; or
 
-  - **((b))** Goods have been seized under this Act,—
+  - **(b)** Goods have been seized under this Act,—
 
-  the Chief Executive may, by notice in writing, require that person or any person whom the officer suspects to be or to nave been the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to that officer or any other specified Customs officer all books of account, invoice-books, or other books, records, or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, manufacture, cost, or value of, or payment for, the goods and any other goods so imported or exported or manufactured or otherwise dealt with within a period of 7 years preceding the date of the notice.
+  the Chief Executive may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to that officer or any other specified Customs officer all books of account, invoice-books, or other books, records, or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, manufacture, cost, or value of, or payment for, the goods and any other goods so imported or exported or manufactured or otherwise dealt with within a period of 7 years preceding the date of the notice.
 
-- **((2))** In addition to the requirements of subsection (1) of this section, the Chief Executive may require the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to—
+- **(2)** In addition to the requirements of subsection (1) of this section, the Chief Executive may require the owner or importer or exporter or manufacturer of those goods, or agent thereof, as the case may be, as and when required, to—
 
-  - **((a))** Produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in that subsection; and
+  - **(a)** Produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in that subsection; and
 
-  - **((b))** Answer any question concerning those documents, books, or records.
+  - **(b)** Answer any question concerning those documents, books, or records.

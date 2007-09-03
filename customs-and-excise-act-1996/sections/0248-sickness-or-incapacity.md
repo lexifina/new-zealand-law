@@ -1,5 +1,5 @@
 # Section 248: Sickness or incapacity
 
-- **((1))** In the event of the sickness or other incapacity of an Authority, the Minister of Customs and the Minister of Justice, jointly, may appoint any person who is qualified to be appointed as an Authority to act in the place of that person during the incapacity.
+- **(1)** In the event of the sickness or other incapacity of an Authority, the Minister of Customs and the Minister of Justice, jointly, may appoint any person who is qualified to be appointed as an Authority to act in the place of that person during the incapacity.
 
-- **((2))** Any person so appointed has authority to act on behalf of the Authority, and while so acting, is deemed to be an Authority.
+- **(2)** Any person so appointed has authority to act on behalf of the Authority, and while so acting, is deemed to be an Authority.

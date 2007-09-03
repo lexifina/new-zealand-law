@@ -1,0 +1,7 @@
+# Section 208: Provisions relating to offences against sections 203 to 207
+
+For the purposes of this Act,—
+
+- **(a)** Every declaration, invoice, certificate, written statement, or other document required or authorised by or under this Act to be made or produced by a person making an entry is deemed to form part of that entry:
+
+- **(b)** Every amendment of an entry is deemed to form part of that entry, but an amendment to an entry does not relieve a person from liability to the imposition of a penalty or liability to seizure of goods or criminal liability incurred in respect of the entry before its amendment.

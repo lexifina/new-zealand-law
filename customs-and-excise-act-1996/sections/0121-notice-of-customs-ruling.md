@@ -2,6 +2,6 @@
 
 The Chief Executive shall promptly give notice in writing to the applicant of—
 
-- **((a))** A Customs ruling, together with the reasons for the ruling, and the conditions (if any) to which it is subject; or
+- **(a)** A Customs ruling, together with the reasons for the ruling, and the conditions (if any) to which it is subject; or
 
-- **((b))** A decision to decline to make a Customs ruling, together with the reasons for that decision.
+- **(b)** A decision to decline to make a Customs ruling, together with the reasons for that decision.

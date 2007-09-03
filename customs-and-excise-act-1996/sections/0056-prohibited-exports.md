@@ -1,37 +1,113 @@
 # Section 56: Prohibited exports
 
-- **((1))** It is unlawful to export from New Zealand goods the exportation of which is prohibited by an Order in Council made under subsection (2) of this section.
+- **(1)** It is unlawful to export from New Zealand—
 
-- **((2))** The Governor-General may from time to time, by Order in Council, prohibit the exportation from New Zealand of—
+  - **(a)** all publications as defined in section 2 of the Films, Videos, and Publications Classification Act 1993 that are objectionable within the meaning of that Act in the hands of all persons and for all purposes; and
 
-  - **((a))** Any specified goods; or
+  - **(b)** goods or electronic publications the exportation of which is prohibited by an order under subsection (2)(a) or (b); and
 
-  - **((b))** Goods of a specified class or classes,—
+  - **(c)** goods or electronic publications the exportation of which the Secretary has determined is prohibited under an order under subsection (2)(c).
 
-  if, in the opinion of the Governor-General, the prohibition is necessary in the public interest.
+- **(1A)** Electronic publications the exportation of which is prohibited by subsection (1) must be treated as if they were goods for the purposes of this Act (except for section 12 of the Goods and Services Tax Act 1985 which is deemed by section 1(3) of that Act to be part of this Act).
 
-- **((3))** A prohibition imposed under this section—
+- **(2)** If the Governor-General considers prohibition is necessary in the public interest, the Governor-General may by Order in Council prohibit the exportation from New Zealand of any or all of the following:
 
-  - **((a))** May be general; or
+  - **(a)** any specified—
 
-  - **((b))** May be limited to the export of goods to a specified place or by or to a specified person or class of persons; or
+    - **(i)** electronic publications that have or may have a strategic use; or
 
-  - **((c))** May, whether general or limited, be absolute or conditional.
+    - **(ii)** goods; or
 
-- **((4))** A conditional prohibition may allow the exportation of goods—
+  - **(b)** a specified class or classes of—
 
-  - **((a))** Under the authority of a licence, permit, or consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
+    - **(i)** electronic publications that have or may have a strategic use; or
 
-  - **((b))** On or subject to any other prescribed conditions.
+    - **(ii)** goods; or
 
-- **((5))** An Order in Council made under subsection (2) of this section shall,—
+  - **(c)** goods or electronic publications described by any use to which—
 
-  - **((a))** If made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+    - **(i)** they may be put; or
 
-  - **((b))** If made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+    - **(ii)** any information recorded on them may be put; or
 
-- **((6))** The expiry of an Order in Council under subsection (5) of this section shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+    - **(iii)** any information capable of being derived from them may be put.
 
-- **((7))** No prohibition under this section applies to goods that are already loaded into the exporting craft at the time when the prohibition comes into force.
+- **(2A)** For the purposes of this section,—
 
-- **((8))** Unless otherwise specified in the order, an Order in Council under this section prohibiting the exportation of goods extends to and applies to the shipment of the goods for use as stores by a craft.
+  **military** includes any armed force, paramilitary force, police force, or militia
+
+  **Secretary** means the Secretary of Foreign Affairs and Trade
+
+  **software** is, depending on its form, either goods or an electronic publication
+
+  **strategic use**, in relation to goods or an electronic publication, means use of the goods or electronic publication for any or all of the following
+
+  - **(a)** the development, production, or deployment of nuclear explosive devices (as defined in section 2 of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987) and their means of delivery:
+
+  - **(b)** the development, production, or deployment of biological weapons (as defined in section 2 of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987) and their means of delivery:
+
+  - **(c)** the development, production, or deployment of chemical weapons (as defined in the Schedule of the Chemical Weapons (Prohibition) Act 1996) and their means of delivery:
+
+  - **(d)** military use or applications; or the development, production, or deployment of military goods or other goods that have a civilian use but that are intended for military use or that may have military applications.
+
+- **(2B)** An order under subsection (2)(c) must describe goods or electronic publications by reference only to uses that relate (directly or indirectly) to either or both of the following:
+
+  - **(a)** where contrary to New Zealand's interests, strategic uses:
+
+  - **(b)** terrorist acts (as defined in section 5 of the Terrorism Suppression Act 2002).
+
+- **(2C)** The Secretary may determine that any goods or electronic publications are goods or electronic publications described by an order under subsection (2)(c).
+
+- **(2D)** As soon as practicable after making a determination under subsection (2C), the Secretary must give notice in writing (which includes, without limitation, by facsimile or electronic means) of the determination to the Chief Executive and to each relevant exporter.
+
+- **(2E)** The relevant exporter is deemed to have received the Secretary's notice under subsection (2D) in accordance with section 285.
+
+- **(2F)** If any person is aware or should reasonably be aware that any goods or electronic publications the person wishes to export are intended for or may have any of the uses described in an order made under subsection (2)(c), the person must, before exporting the goods or electronic publications, inform the Secretary.
+
+- **(2G)** The Secretary must maintain an up-to-date list of all goods, classes of goods, electronic publications, and classes of electronic publications that are prohibited under subsection (2)(a) and (b) because they have or may have a strategic use.
+
+- **(2H)** The Secretary must make the list maintained under subsection (2G) available by—
+
+  - **(a)** notifying the Chief Executive of it; and
+
+  - **(b)** publishing it on the Internet (at all reasonable times) on a website maintained by, or on behalf of, the Secretary.
+
+- **(2I)** Any failure to publish a list under subsection (2H) does not invalidate the prohibition of goods or electronic publications mentioned in the list.
+
+- **(3)** A prohibition imposed under this section—
+
+  - **(a)** May be general; or
+
+  - **(b)** May be limited to the export of goods or electronic publications to a specified place or by or to a specified person or class of persons; or
+
+  - **(c)** May, whether general or limited, be absolute or conditional.
+
+- **(4)** A conditional prohibition may allow the exportation of goods or electronic publications—
+
+  - **(a)** Under the authority of a licence, permit, or consent, to be granted by the Chief Executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the Chief Executive or other person granting the licence, permit, or consent; or
+
+  - **(b)** On or subject to any other prescribed conditions.
+
+- **(5)** An Order in Council made under subsection (2) of this section shall,—
+
+  - **(a)** If made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+
+  - **(b)** If made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+
+- **(6)** The expiry of an Order in Council under subsection (5) of this section shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+
+- **(7)** No prohibition under this section applies to goods that are already loaded into the exporting craft at the time when the prohibition comes into force.
+
+- **(8)** Unless otherwise specified in the order, an Order in Council under this section prohibiting the exportation of goods extends to and applies to the shipment of the goods for use as stores by a craft.
+
+## History
+
+- Subsection (1) was substituted, as from 22 February 2005, by section 41 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (1)(b) was substituted, as from 6 March 2007, by section 8(1) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Subsection (1)(c) was inserted, as from 6 March 2007, by section 8(1) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Subsection (1A) was inserted, as from 22 February 2005, by section 41 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (1A) was amended, as from 6 March 2007, by section 8(2) Customs and Excise Amendment Act 2007 (2007 No 9) by substituting subsection (1) for subsection (1)(a).
+- Subsection (2) was substituted, as from 6 March 2007, by section 8(3) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Subsections (2A) to (2I) were inserted, as from 6 March 2007, by section 8(3) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Subsection (3)(b) was amended, as from 6 March 2007, by section 8(4) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting or electronic publications after goods.
+- Subsection (4) was amended, as from 6 March 2007, by section 8(5) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting or electronic publications after goods.

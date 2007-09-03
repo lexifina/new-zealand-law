@@ -1,5 +1,5 @@
 # Section 199: Unloading goods without authorisation
 
-- **((1))** Every person who acts in contravention of section 43 of this Act commits an offence.
+- **(1)** Every person who acts in contravention of section 43 of this Act commits an offence.
 
-- **((2))** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
+- **(2)** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.

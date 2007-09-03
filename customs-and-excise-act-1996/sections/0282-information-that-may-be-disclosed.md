@@ -1,29 +1,33 @@
 # Section 282: Information that may be disclosed
 
-- **((1))** The information that may be disclosed under section 281 of this Act is as follows:
+- **(1)** The information that may be disclosed under section 281 is—
 
-  - **((a))** Airline passenger and crew lists:
+  - **(a)** airline passenger and crew lists:
 
-  - **((b))** Craft movements, including passenger and crew lists:
+  - **(b)** craft movements (which may include passenger and crew lists):
 
-  - **((c))** Past travel movements of specified persons:
+  - **(c)** past travel movements of specified people:
 
-  - **((d))** Previous convictions of specified persons:
+  - **(d)** previous convictions of specified people:
 
-  - **((e))** General history of specified persons including associates and networks:
+  - **(e)** general history of specified people (which may include associates and networks):
 
-  - **((f))** Modus operandi of specified persons:
+  - **(f)** modus operandi of specified people:
 
-  - **((g))** Known currency and other financial transactions of relevant interest, including involvement in money laundering:
+  - **(g)** known currency and other financial transactions of relevant interest, including involvement in money laundering:
 
-  - **((h))** Intelligence analysis assessments and reports:
+  - **(h)** intelligence analysis assessments and reports:—
 
-  - **((i))** Details of mail interceptions:
+  - **(i)** details of mail interceptions:
 
-  - **((j))** Personal identification details including photograph, distinguishing features, and passport details:
+  - **(j)** personal identification details (which may include photographs, distinguishing features, and details of identity or travel documents):
 
-  - **((k))** Names and details of customs personnel and transport and freight forwarding personnel:
+  - **(k)** names and details of Customs personnel, freight forwarding and transport personnel, and personnel in the trade and travel business:
 
-  - **((l))** Details of known or suspected involvement of persons in illicit activities.
+  - **(l)** details of known or suspected involvement of persons in illicit activities.
 
-- **((2))** Nothing in section 281 of this Act shall prevent or limit any other disclosure of the information which may be otherwise required or authorised by or under law or pursuant to any treaty, agreement, or arrangement concluded by the Government of New Zealand.
+- **(2)** Section 281 does not prevent or limit any disclosure of information otherwise than under that section that may be required or authorised by or under law, or any treaty, agreement, or arrangement concluded by the Government of New Zealand.
+
+## History
+
+- Sections 281 and 282 were substituted, as from 2 July 2004, by section 43 Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -2,6 +2,6 @@
 
 For the purposes of this Act,—
 
-- **((a))** Compressed natural gas is deemed to have been manufactured by a licensee of a manufacturing area when natural gas supplied by the licensee to a compressed natural gas fuelling facility is compressed for use as a motor vehicle fuel:
+- **(a)** Compressed natural gas is deemed to have been manufactured by a licensee of a manufacturing area when natural gas supplied by the licensee to a compressed natural gas fuelling facility is compressed for use as a motor vehicle fuel:
 
-- **((b))** Goods on which work has been done by a contractor shall be deemed to have been manufactured by the contractor.
+- **(b)** Goods on which work has been done by a contractor shall be deemed to have been manufactured by the contractor.

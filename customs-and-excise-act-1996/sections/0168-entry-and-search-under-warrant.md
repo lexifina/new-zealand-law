@@ -1,31 +1,63 @@
 # Section 168: Entry and search under warrant
 
-- **((1))** Every search warrant shall authorise the Customs officer executing the warrant—
+- **(1)** Every search warrant shall authorise the Customs officer executing the warrant—
 
-  - **((a))** To enter and search the place or thing on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under section 167(4) of this Act; and
+  - **(a)** To enter and search the place or thing on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under section 167(4) of this Act; and
 
-  - **((b))** To use such assistance as is reasonable in the circumstances; and
+  - **(b)** To use such assistance as is reasonable in the circumstances; and
 
-  - **((c))** To use such force for making entry (whether by breaking open doors or otherwise) and for breaking open any thing as is reasonable in the circumstances and for preventing the removal from the premises of any thing as is reasonable in the circumstances.
+  - **(c)** To use such force for making entry (whether by breaking open doors or otherwise) and for breaking open any thing as is reasonable in the circumstances and for preventing the removal from the premises of any thing as is reasonable in the circumstances.
 
-- **((2))** Every search warrant shall authorise the officer executing the warrant to search for and seize any thing referred to in section 167(1) of this Act and, while on the premises pursuant to the warrant, to seize any other thing that the officer finds and has reasonable cause to suspect may be evidence of the commission of an offence in respect of which that officer could have obtained a warrant.
+- **(2)** Every search warrant authorises the officer executing the warrant to search for and seize any thing referred to in section 167(1) and, while on the premises in accordance with the warrant, to seize either or both of the following:
 
-- **((3))** Every search warrant shall authorise the officer executing the warrant to search any person at the place being searched if the person executing the warrant has reasonable cause to believe that the thing referred to in the warrant may be on that person’s body.
+  - **(a)** any other thing that the officer finds and has reasonable cause to suspect may be evidence of the commission of an offence in respect of which that officer could have obtained a warrant under section 167(1); or
 
-- **((4))** Reasonable force may be used if it is necessary to search a person.
+  - **(b)** any dangerous item in the circumstances described in section 168A(2).
 
-- **((5))** A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace.
+- **(3)** Every search warrant authorises the officer executing it—
 
-- **((6))** Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace in accordance with subsection (5) of this section, the Customs officer or member of the Police, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace, as the case may be.
+  - **(a)** to detain a person who is at the place referred to in the warrant when the officer arrives at that place, or who arrives at that place when the officer is executing the warrant, until the officer is satisfied that the person is not connected with the thing referred to in the warrant; and
 
-- **((7))** The nominated officer or Justice of the Peace before whom the person is taken may,—
+  - **(b)** to search a person who is at the place referred to in the warrant when the officer arrives at that place, or who arrives at that place while the officer is executing the warrant if, at any time while executing the warrant, the officer reasonably believes that the thing referred to in the warrant may be on the person's body.
 
-  - **((a))** If it appears to that nominated officer or Justice of the Peace that there is reasonable cause to believe that the thing referred to in the warrant may be on that person’s body, direct that the person be searched; or
+- **(3A)** A person who is at the place referred to in the warrant when the officer executing the warrant arrives at that place, or who arrives at that place while the officer is executing the warrant, must remain at that place until the earlier of the following events:
 
-  - **((b))** If it does not appear to that nominated officer or Justice of the Peace that there is reasonable cause to believe that the thing referred to in the warrant may be on that person’s body, direct that the person not be searched.
+  - **(a)** the search of that place is completed; or
 
-- **((8))** Where there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
+  - **(b)** the officer, being satisfied that the person is not connected with the thing referred to in the warrant, permits the person to leave.
 
-- **((9))** A Customs officer or member of the Police may seize any thing found in carrying out the search of the person that the Customs officer or member of the Police has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
+- **(3B)** A person who is being searched under subsection (3)(b) must remain at the place where he or she is being searched until the search is completed.
 
-- **((10))** Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)﻿(c) and (2) of this section.
+- **(3C)** A Customs officer or member of the police who has reasonable grounds to suspect that a person has refused or failed to comply with subsection (3A) or subsection (3B) may arrest that person without warrant under section 174(1).
+
+- **(3D)** No person may be detained under subsection (3)(a) or (b) for a period of time that is unreasonable.
+
+- **(4)** Reasonable force may be used if it is necessary for either or both of the following purposes:
+
+  - **(a)** to detain a person under subsection (3)(a):
+
+  - **(b)** to search a person under subsection (3)(b).
+
+- **(5)** A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the Chief Executive, or before a Justice of the Peace or Community Magistrate.
+
+- **(6)** Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5) of this section, the Customs officer or member of the Police, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
+
+- **(7)** The nominated officer or Justice of the Peace or Community Magistrate before whom the person is taken may,—
+
+  - **(a)** If it appears to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person be searched; or
+
+  - **(b)** If it does not appear to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person not be searched.
+
+- **(8)** Where there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
+
+- **(9)** A Customs officer or member of the Police may seize any thing found in carrying out the search of the person that the Customs officer or member of the Police has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
+
+- **(10)** Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2) of this section.
+
+## History
+
+- Subsection (2) was substituted, as from 6 March 2007, by section 14 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Subsection (3) was substituted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Subsections 3A to 3D were inserted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Subsection (4) was substituted, as from 8 January 2003, by section 15 Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Subsections (5) to (7) were amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76) by inserting or Community Magistrate.

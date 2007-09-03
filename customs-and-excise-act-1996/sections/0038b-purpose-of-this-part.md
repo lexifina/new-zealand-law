@@ -1,0 +1,27 @@
+# Section 38B: Purpose of this Part
+
+- **(1)** The purpose of this Part is to facilitate—
+
+  - **(a)** the exercise or performance of powers, functions, or duties under this Act:
+
+  - **(b)** the prevention, detection, investigation, prosecution, and punishment of offences that are, or that if committed in New Zealand would be,—
+
+    - **(i)** customs offences of any kind; or
+
+    - **(ii)** other offences punishable by imprisonment:
+
+  - **(c)** the processing of international passengers at the border by public authorities:
+
+  - **(d)** the protection of border security:
+
+  - **(e)** the protection of the health and safety of members of the public.
+
+- **(2)** To that end, this Part—
+
+  - **(a)** requires certain persons concerned in the movement of goods, persons, or craft to give the Customs access to certain information about border-crossing goods, persons, and craft; and
+
+  - **(b)** controls the use of that information by the Customs.
+
+## History
+
+- Part 3A (sections 38A to 38Q) was inserted, as from 1 October 2004, by section 15 Customs and Excise Amendment Act 2004 (2004 No 55).

@@ -1,23 +1,23 @@
 # Section 239: Burden of proof
 
-- **((1))** In any proceedings under this Act instituted by or on behalf of or against the Crown (other than a prosecution for an indictable offence) every allegation made on behalf of the Crown in any statement of claim, statement of defence, plea, or information, that relates to—
+- **(1)** In any proceedings under this Act instituted by or on behalf of or against the Crown (other than a prosecution for an indictable offence) every allegation made on behalf of the Crown in any statement of claim, statement of defence, plea, or information, that relates to—
 
-  - **((a))** The identity or nature of any goods; or
+  - **(a)** The identity or nature of any goods; or
 
-  - **((b))** The value of any goods for duty; or
+  - **(b)** The value of any goods for duty; or
 
-  - **((c))** The country or time of exportation of any goods; or
+  - **(c)** The country or time of exportation of any goods; or
 
-  - **((d))** The fact or time of the importation of any goods; or
+  - **(d)** The fact or time of the importation of any goods; or
 
-  - **((e))** The place of manufacture, production, or origin of any goods; or
+  - **(e)** The place of manufacture, production, or origin of any goods; or
 
-  - **((f))** The payment of any duty on goods,—
+  - **(f)** The payment of any duty on goods,—
 
   shall be presumed to be true unless the contrary is proved.
 
-- **((2))** The presumption in subsection (1) of this section shall not be excluded by the fact that evidence is produced on behalf of the Crown in support of any such allegation.
+- **(2)** The presumption in subsection (1) of this section shall not be excluded by the fact that evidence is produced on behalf of the Crown in support of any such allegation.
 
-- **((3))** The provisions of this section shall extend and apply to proceedings in which the existence of an intent to defraud the revenue of the Customs is in issue.
+- **(3)** The provisions of this section shall extend and apply to proceedings in which the existence of an intent to defraud the revenue of the Customs is in issue.
 
-- **((4))** Notwithstanding the foregoing provisions of this section, in any proceedings for an offence against this Act where it is alleged that the defendant intended to commit the offence, the prosecution has the burden of proving that intent beyond reasonable doubt.
+- **(4)** Notwithstanding the foregoing provisions of this section, in any proceedings for an offence against this Act where it is alleged that the defendant intended to commit the offence, the prosecution has the burden of proving that intent beyond reasonable doubt.
