@@ -2,4 +2,6 @@
 
 Section 107 of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
-- **(“(ba))** had participated in a strike lawfully; or”.
+- **(ba)** had participated in a strike lawfully; or
+
+.

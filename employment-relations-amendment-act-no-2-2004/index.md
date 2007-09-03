@@ -24,7 +24,7 @@
 - [Section 18: New heading and sections 59A to 59C inserted](sections/0018-new-heading-and-sections-59a-to-59c-inserted.md)
 - [Section 19: Object of this Part](sections/0019-object-of-this-part.md)
 - [Section 20: New section 60A inserted](sections/0020-new-section-60a-inserted.md)
-- [Section 21: Employer’s obligations in respect of new employee who is not member of union](sections/0021-employers-obligations-in-respect-of-new-employee-who-is-not-member-of.md)
+- [Section 21: Employer's obligations in respect of new employee who is not member of union](sections/0021-employer-s-obligations-in-respect-of-new-employee-who-is-not-member-of.md)
 - [Section 22: Terms and conditions of employment of new employee who is not member of union](sections/0022-terms-and-conditions-of-employment-of-new-employee-who-is-not-member-o.md)
 - [Section 23: New section 63A inserted](sections/0023-new-section-63a-inserted.md)
 - [Section 24: Section 64 repealed](sections/0024-section-64-repealed.md)
@@ -81,6 +81,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedules 1A and 1B inserted in principal Act](schedules/0001-new-schedules-1a-and-1b-inserted-in-principal-act.md)
-- [Schedule 1A: Employees to whom subpart 1 of Part 6A applies](schedules/0001a-employees-to-whom-subpart-1-of-part-6a-applies.md)
-- [Schedule 1B: Code of good faith for public health sector](schedules/0001b-code-of-good-faith-for-public-health-sector/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
