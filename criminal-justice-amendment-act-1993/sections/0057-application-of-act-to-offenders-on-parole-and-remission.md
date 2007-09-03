@@ -1,17 +1,7 @@
 # Section 57: Application of Act to offenders on parole and remission
 
-Every offender who—
+*[repealed]*
 
-- **((a))** Was sentenced to imprisonment before the date of commencement of this Act; and
+## History
 
-- **((b))** Was, before the date of commencement of this Act,—
-
-  - **((i))** Released on parole; or
-
-  - **((ii))** Released early pursuant to section 91 of the principal Act; or
-
-  - **((iii))** Released on remission; and
-
-- **((c))** Was still on parole, subject to section 91 of the principal Act or on remission, immediately before the commencement of this Act,—
-
-shall continue to be on parole, subject to section 91 of the principal Act (as it read immediately before the commencement of this Act) or on remission, as the case may be, on the same conditions and for the same period as if this Act had not been passed.
+- Sections 56 to 62 were repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

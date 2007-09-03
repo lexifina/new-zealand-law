@@ -1,3 +1,7 @@
-# Section 60: Application to section 107a offenders
+# Section 60: Application to section 107A offenders
 
-An offender who was, immediately before the commencement of this Act, subject to an order under section 107a of the principal Act, shall be released in accordance with section 90(2) of the principal Act (as substituted by section 43 of this Act) on a date not later than 3 months before the sentence expiry date on conditions determined in accordance with section 99 of the principal Act (as so substituted).
+*[repealed]*
+
+## History
+
+- Sections 56 to 62 were repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

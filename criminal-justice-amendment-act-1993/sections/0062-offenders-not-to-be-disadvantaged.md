@@ -1,5 +1,7 @@
 # Section 62: Offenders not to be disadvantaged
 
-- **((1))** Except as otherwise provided in this Act, a Parole Board or District Prisons Board, as the case may be, shall not apply the provisions of this Act to any offender referred to in section 58(1) of this Act in a way that places the offender in a position of disadvantage in comparison with the position that would have applied to that offender had this Act not been passed, and, to the extent that the provisions of the principal Act (as it read immediately before the commencement of this Act) conferred entitlements that are removed or reduced by the provisions of this Act, the Board shall apply the provisions of the principal Act as it read immediately before the commencement of this Act.
+*[repealed]*
 
-- **((2))** Any decision made by any such Board, so far as it relates to the interpretation or application of subsection (1) of this section, shall be final and conclusive.
+## History
+
+- Sections 56 to 62 were repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

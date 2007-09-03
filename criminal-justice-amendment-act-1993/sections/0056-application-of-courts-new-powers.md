@@ -1,11 +1,7 @@
-# Section 56: Application of courts’ new powers
+# Section 56: Application of courts' new powers
 
-- **((1))** No court shall, on the conviction of an offender for any offence, impose on that offender—
+*[repealed]*
 
-  - **((a))** Any sentence or combination of sentences; or
+## History
 
-  - **((b))** A minimum period of imprisonment,—
-
-  that it could not have imposed on the offender at the time of the commission of the offence.
-
-- **((2))** Subsection (1) of this section shall also apply in respect of any sentence substituted for a sentence imposed before the commencement of this Act.
+- Sections 56 to 62 were repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

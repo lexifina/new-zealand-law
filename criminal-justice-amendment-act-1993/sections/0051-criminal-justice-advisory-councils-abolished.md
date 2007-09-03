@@ -1,7 +1,7 @@
 # Section 51: Criminal Justice Advisory Councils abolished
 
-- **((1))** Every Criminal Justice Advisory Council established under section 134 of the principal Act and in existence immediately before the commencement of this Act is hereby abolished.
+*[repealed]*
 
-- **((2))** Sections 134 and 135 of the principal Act are hereby consequentially repealed.
+## History
 
-- **((3))** Section 4 of the Criminal Justice Amendment Act 1986 is hereby consequentially repealed.
+- Section 51 was repealed, as from 30 June 2002, by section 187 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
