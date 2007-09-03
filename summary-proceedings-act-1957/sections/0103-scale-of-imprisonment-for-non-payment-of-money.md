@@ -1,3 +1,0 @@
-# Section 103: Scale of imprisonment for non-payment of money
-
-The period of imprisonment imposed under this Act or under any other Act in respect of the non-payment of any sum adjudged to be paid by a conviction or in respect of the default of sufficient distress to satisfy any such sum shall be such period as, in the opinion of the Court or Magistrate fixing the period, will satisfy the justice of the case, not exceeding in any case a period of one day for each pound or part thereof of the amount due, including fees for the issue of warrants, at the time of the issue of the warrant of commitment or a period of ninety days, whichever is the less.

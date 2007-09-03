@@ -1,3 +1,7 @@
 # Section 122: Power to clear Court and forbid report of proceedings
 
-On any general appeal the Supreme Court shall have the powers conferred on the Magistrate’s Court by section thirty-five of this Act to exclude persons from the Court and to forbid the publication of any report or account of the whole or any part of the evidence, and the provisions of that section, with the necessary modifications, shall apply accordingly.
+*[repealed]*
+
+## History
+
+- Section 122 was repealed, as from 17 December 1985, by section 3 Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).

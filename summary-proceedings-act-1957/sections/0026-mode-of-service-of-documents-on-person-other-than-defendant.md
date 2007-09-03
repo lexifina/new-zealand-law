@@ -1,3 +1,3 @@
 # Section 26: Mode of service of documents on person other than defendant
 
-Every summons calling on any person to appear as a witness, and every other document which is required to be served on any person other than the defendant, shall be served on that person in accordance with the provisions of section twenty-four of this Act as if references in that section to the defendant were references to the person required to be served.
+Every summons calling on any person to appear as a witness, and every other document which is required to be served on any person other than the defendant, shall be served on that person in accordance with the provisions of section 24 of this Act as if references in that section to the defendant were references to the person required to be served.

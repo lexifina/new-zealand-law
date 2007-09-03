@@ -1,12 +1,13 @@
 # Section 125: Granting of bail to appellant who is in custody
 
-- **((1))** An appellant who is in custody under the conviction to which the appeal relates shall be bailable, at any time before the hearing of the appeal, at the discretion of the Magistrate or Justice or Justices who presided over the Court whose determination is appealed against, or, if that Magistrate or Justice or Justices are not available, at the discretion of some other Magistrate or Justice.
+*[repealed]*
 
-- **((2))** Where an appellant is granted bail, he shall, if he is in custody only under the conviction to which the appeal relates, be released from custody on entering into a bond before a Magistrate or Justice or Registrar in such sum or sums and with or without a surety or sureties as the Magistrate or Justice or Justices granting bail direct, subject to the condition that he attend personally at the Supreme Court on the day on which the appeal is to be heard and on any day to which the hearing may be from time to time adjourned.
+## History
 
-- **((3))** Where an appellant is granted bail under the provisions of this section, the provisions of subsection one of section forty-nine of this Act and of sections fifty (except the proviso to subsection three) and fifty-four of this Act, as far as they are applicable and with the necessary modificacations, shall apply as if he were a defendant remanded in custody who had been granted bail.
-
-- **((4))** An appellant who is in custody under the conviction to which the appeal relates may at any time apply to a Judge of the Supreme Court to review any decision of a Magistrate or Justice or Justices granting or refusing bail under this section.
-  On any such application the Judge may in his discretion confirm, modify, or reverse the decision.
-
-- **((5))** For the purposes of this Part of this Act, an appellant shall not be deemed to be in custody only under the conviction to which the appeal relates if a direction has been given under section twenty-eight of the Criminal Justice Act 1954 that another sentence or term of imprisonment is to follow the sentence imposed on that conviction, and he has not appealed against the conviction in respect of which that other sentence or term was imposed.
+- Subsection (1) was amended, as from 16 October 1978, by section 2(2) Summary Proceedings Amendment Act 1978 (1978 No 68) by inserting the words Subject to section 30 of the Misuse of Drugs Amendment Act 1978.
+- Subsection (1) was amended, as from 1 December 1991, by section 14(1) Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105) by inserting the words and to section 318 of the Crimes Act 1961,.
+- The original subsection (3) was amended, as from 23 November 1973, by section 16 Summary Proceedings Amendment Act 1973 (1973 No 117) by substituting the words sections 49A, 50 for the words sections 50.
+- Subsections (2) and (3) were substituted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Subsection (4) was substituted, as from 1 December 1991, by section 14(2) Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
+- Subsection (5) was amended, as from 1 October 1985, by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting the words section 73 of the Criminal Justice Act 1985 for the words section 28 of the Criminal Justice Act 1954.
+- Section 125 was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.

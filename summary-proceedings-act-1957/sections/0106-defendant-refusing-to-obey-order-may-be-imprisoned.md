@@ -1,4 +1,0 @@
-# Section 106: Defendant refusing to obey order may be imprisoned
-
-Where an order of the Court is not for the payment of money but for the doing of some other act, and the Court orders that in the case of the defendant’s neglect or refusal to do that act he shall be imprisoned, and the defendant neglects or refuses to do that act, any Magistrate or any Registrar (not being a constable) may issue a warrant of commitment in the prescribed form.
-A warrant of commitment under this section shall require that the defendant be imprisoned in some prison for such time as the Court at the hearing may have ordered or as the Magistrate issuing the warrant thinks reasonable, not exceeding in either case the maximum period (if any) prescribed in that behalf by the Act on which the order is founded, or, where no such maximum is prescribed, a period of two months.

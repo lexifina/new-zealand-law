@@ -1,0 +1,28 @@
+# Section 115A: Informant's right of appeal against sentence
+
+- **(1)** Where on the determination by a District Court of any information the defendant is convicted and sentenced, the informant may appeal to the High Court against the sentence passed on the conviction, unless the sentence is one fixed by law.
+
+- **(2)** No appeal shall be brought under this section unless the consent of the Solicitor-General has first been obtained and is lodged with the notice of appeal:
+
+  Provided that any document evidencing the Solicitor-General's consent may be signed on his behalf by a person purporting to be a Crown Counsel.
+
+- **(2A)** If the defendant is the Crown Law Office,—
+
+  - **(a)** subsection (2) does not apply:
+
+  - **(b)** no appeal may be brought under this section unless the consent of the Attorney-General has been obtained and is lodged with the notice of appeal:
+
+  - **(c)** any decision to give consent under paragraph (b) must be made by the Attorney-General personally.
+
+- **(3)** Every appeal under this section against a sentence of detention which is not heard before the date on which the defendant is released from detention under that sentence, whether that sentence has expired or not, shall lapse on that date and thereupon the appeal shall be deemed to have been dismissed by the High Court for non-prosecution.
+  The manager of any prison from which the defendant is released shall, if he has knowledge of the appeal under this section, notify the Registrar of the High Court that the defendant has been released.
+
+- **(4)** For the purposes of an appeal under this section, the term **sentence** shall include any method of disposing of a case following conviction.
+
+## History
+
+- Section 115A was inserted by section 5(1) Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Subsection (2) proviso was inserted by section 13 Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Subsection (2A) was inserted, as from 18 October 2002, by section 32 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).

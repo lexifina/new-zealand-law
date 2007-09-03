@@ -1,3 +1,7 @@
 # Section 10: Jurisdiction in respect of fugitive offenders
 
-A Court presided over by a Magistrate shall have the jurisdiction conferred under Part I of the Fugitive Offenders Act 1881 of the United Kingdom Parliament to hear a case and commit a fugitive to a prison to await his return in the manner prescribed by that Act.
+*[repealed]*
+
+## History
+
+- Section 10 was repealed, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55).

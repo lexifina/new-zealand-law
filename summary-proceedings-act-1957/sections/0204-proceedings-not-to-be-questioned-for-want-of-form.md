@@ -1,3 +1,3 @@
 # Section 204: Proceedings not to be questioned for want of form
 
-No information, complaint, summons, conviction, sentence, order, bond, warrant, or other document, and no process or proceeding shall be quashed, set aside, or held invalid by any Magistrate’s Court or by any other Court by reason only of any defect, irregularity, omission, or want of form unless the Court is satisfied that there has been a miscarriage of justice.
+No information, complaint, summons, conviction, sentence, order, bond, warrant, or other document, and no process or proceeding shall be quashed, set aside, or held invalid by any District Court or by any other Court by reason only of any defect, irregularity, omission, or want of form unless the Court is satisfied that there has been a miscarriage of justice.

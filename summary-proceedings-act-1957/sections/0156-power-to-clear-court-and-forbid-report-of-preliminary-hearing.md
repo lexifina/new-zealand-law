@@ -1,11 +1,11 @@
 # Section 156: Power to clear Court and forbid report of preliminary hearing
 
-- **((1))** The room or building in which any preliminary hearing takes place shall not be deemed to be an open Court; and, where the Court is of opinion that the interests of justice or of public morality or of the reputation of any victim of any alleged sexual offence or offence of extortion require that all or any persons should be excluded from the Court, the Court may direct that those persons be excluded accordingly:
+*[repealed]*
 
-  Provided that the power conferred by this subsection shall not be exercised for the purpose of excluding the informant or the defendant, or any barrister or solicitor, or any accredited newspaper reporter.
+## History
 
-- **((2))** In any case in which, in the interests of public morality or of the reputation of the victim of an alleged sexual offence or offence of extortion, the Court may give any direction under subsection one of this section, and whether or not it gives such a direction, the Court may make an order forbidding the publication of any report or account of the whole or any part of the evidence adduced.
-
-- **((3))** Nothing in subsection two of this section shall limit the powers of the Court under section forty-six of the Criminal Justice Act 1954 to prohibit the publication of any name.
-
-- **((4))** Every person commits an offence and is liable on summary conviction to a fine not exceeding fifty pounds who commits a breach of any order under subsection two of this section or evades or attempts to evade any such order.
+- The original subsection (1) proviso was amended, as from 17 December 1976, by section 5(2) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the words new media for the word newspaper.
+- The original subsection (2) was amended, as from 23 November 1973, by section 20 Summary Proceedings Amendment Act 1973 (1973 No 117) by inserting, after the words interests of, the words justice or of
+- The original subsection (4) was amended, as from 1 May 1981, by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression $500 for the expression $100.
+- The original section 156 was substituted, as from 1 July 1983, by section 3 Summary Proceedings Amendment Act (No 3) 1982 (1982 No 158).
+- Section 156 was repealed, as from 1 October 1985, by section 150(1) Criminal Justice Act 1985 (1985 No 120).

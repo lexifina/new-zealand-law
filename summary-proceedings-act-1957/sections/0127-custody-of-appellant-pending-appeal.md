@@ -1,7 +1,10 @@
 # Section 127: Custody of appellant pending appeal
 
-- **((1))** An inmate of a penal institution who to the knowledge of the Superintendent of the institution has appealed under this Act against a conviction and who is in custody only under the conviction appealed against shall, pending the determination of his appeal, be treated in such manner as may be directed by regulations under the Penal Institutions Act 1954.
+*[repealed]*
 
-- **((2))** Where any such inmate as aforesaid has appealed only against the sentence imposed, that inmate shall, pending the determination of the appeal, be treated in the manner required by the sentence.
+## History
 
-- **((3))** The time during which an appellant, pending the determination of the appeal, is released on bail, and, subject to any directions which the Supreme Court may give to the contrary on the appeal, the time during which an appellant if in custody is specially treated as an inmate before trial under any regulations made under the Penal Institutions Act 1954, shall not count as part of any term of detention under his sentence; and any detention under his sentence, whether it is the sentence passed by the Magistrate’s Court or the sentence passed or varied by the Supreme Court, shall, subject to any directions which may be given by the Supreme Court as aforesaid, be deemed to be resumed or to begin to run, as the case requires, if the appellant is in custody, as from the day on which the appeal is determined, and, if he is not in custody, as from the day on which he is received into custody following the determination of the appeal.
+- Subsection (2) of the original section 127 was substituted, as from 1 January 1970, by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words or the informant has appealed only against the sentence imposed on the inmate, the for the words has appealed only against the sentence imposed that.
+- Subsection (4) of the original section 127 was inserted, as from 23 November 1973, by section 17 Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 127 was substituted by section 150(1) Criminal Justice Act 1985 (1985 No 120).
+- Section 127 was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.

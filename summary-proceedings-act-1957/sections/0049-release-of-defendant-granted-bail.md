@@ -1,5 +1,0 @@
-# Section 49: Release of defendant granted bail
-
-- **((1))** Whenever a defendant is granted bail (whether he is bailable as of right or not) the Court or Justice granting bail may, if that Court or Justice thinks fit, impose as a condition of his release that the defendant report to the police at such time or times and at such place or places as the Court or Justice orders.
-
-- **((2))** Where a defendant who has been remanded in custody is granted bail, he shall, if he is in custody only under the warrant issued in pursuance of the remand, be released from custody on entering, with or without surety or sureties at the discretion of the Court or Justice granting bail, into a bail bond in such sum or sums as that Court or Justice fixes, subject to the condition that he attend personally at the time and place to which the hearing is adjourned or, at the discretion of the Court or Justice, that he attend personally at every time and place to which during the course of the proceedings the hearing may be from time to time adjourned, and subject also, in any case where the condition authorised by subsection one of this section is imposed, to that condition.

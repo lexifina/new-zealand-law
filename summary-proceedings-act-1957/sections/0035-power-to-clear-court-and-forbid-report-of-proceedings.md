@@ -1,13 +1,10 @@
 # Section 35: Power to clear Court and forbid report of proceedings
 
-- **((1))** Subject to the provisions of subsections two and three of this section and of any other enactment, every sitting of the Court hearing any charge shall be open to the public.
+*[repealed]*
 
-- **((2))** Where the Court is of opinion that the interests of public morality or of the reputation of any victim of any alleged sexual offence or offence of extortion require that all or any persons should be excluded from the Court, the Court may direct that those persons be excluded accordingly:
+## History
 
-  Provided that the power conferred by this subsection shall not be exercised for the purpose of excluding the informant or the defendant, or any barrister or solicitor, or any accredited newspaper reporter.
-
-- **((3))** In any case in which the Court may give any direction under subsection two of this section, and whether or not it gives such a direction, the Court may make an order forbidding the publication of any report or account of the whole or any part of the evidence adduced.
-
-- **((4))** Nothing in subsection three of this section shall limit the powers of the Court under section forty-six of the Criminal Justice Act 1954 to prohibit the publication of any name.
-
-- **((5))** Every person commits an offence and is liable on summary conviction to a fine not exceeding fifty pounds who commits a breach of any order made under subsection three of this section or evades or attempts to evade any such order.
+- The original subsection (2) proviso was amended, as from 17 December 1976, by section 5(1) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the words new media for the word newspaper.
+- The original subsection (5) was amended, as from 1 May 1981, by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression $500 for the expression $100.
+- The original section 35 was substituted, as from 1 July 1983, by section 2 Summary Proceedings Amendment Act (No 3) 1982 (1982 No 158).
+- Section 35 was repealed, as from 1 October 1985, by section 150(1) Criminal Justice Act 1985 (1985 No 120).

@@ -1,16 +1,16 @@
 # Section 187: Making of order for bond
 
-- **((1))** If on the hearing of any such complaint the Court considers that there is good ground to do so, it may order the defendant to enter, with or without a surety or sureties, as the Court thinks fit, into a bond in such sum or sums as the Court thinks sufficient, subject to the condition that the defendant keep the peace towards the complainant and refrain from doing the act feared or from repeating the conduct complained of or from doing the act threatened, as the case may be, for such time, not exceeding one year, from the date of the bond as is fixed by the order.
+- **(1)** If on the hearing of any such complaint the Court considers that there is good ground to do so, it may order the defendant to enter, with or without a surety or sureties, as the Court thinks fit, into a bond in such sum or sums as the Court thinks sufficient, subject to the condition that the defendant keep the peace towards the complainant and refrain from doing the act feared or from repeating the conduct complained of or from doing the act threatened, as the case may be, for such time, not exceeding one year, from the date of the bond as is fixed by the order.
 
-- **((2))** No order shall be made under this section, unless—
+- **(2)** No order shall be made under this section, unless—
 
-  - **((a))** In the case of a complaint under paragraph (a) of section one hundred and eighty-six of this Act, the Court is satisfied that the complainant has just cause for his fear; or
+  - **(a)** In the case of a complaint under paragraph (a) of section 186 of this Act, the Court is satisfied that the complainant has just cause for his fear; or
 
-  - **((b))** In the case of a complaint under paragraph (b) of that section, the Court is of opinion that the conduct complained of is likely to be repeated and may tend to provoke a breach of the peace; or
+  - **(b)** In the case of a complaint under paragraph (b) of that section, the Court is of opinion that the conduct complained of is likely to be repeated and may tend to provoke a breach of the peace; or
 
-  - **((c))** In the case of a complaint under paragraph (c) of that section, the Court is satisfied that there is just cause for fear that the defendant will, if not prevented, carry the threats into execution.
+  - **(c)** In the case of a complaint under paragraph (c) of that section, the Court is satisfied that there is just cause for fear that the defendant will, if not prevented, carry the threats into execution.
 
-- **((3))** A bond under this section shall be in the prescribed form, and may be entered into by any of the parties to it before any Magistrate or Justice or Registrar, and it shall not be necessary for all the parties to the bond to be present at the same time or at the same place, and more than one form of bond may be signed.
+- **(3)** A bond under this section shall be in the prescribed form, and may be entered into by any of the parties to it before any District Court Judge or Justice or Registrar, and it shall not be necessary for all the parties to the bond to be present at the same time or at the same place, and more than one form of bond may be signed.
   The person before whom any bond is entered into shall give to each of the persons entering into it before him a notice in the prescribed form.
 
-- **((4))** In any case where a surety or sureties are required, the Court may at any time, if it is satisfied that the defendant is unable to obtain the surety or sureties, order that the surety or, as the case may be, any or all of the sureties be dispensed with.
+- **(4)** In any case where a surety or sureties are required, the Court may at any time, if it is satisfied that the defendant is unable to obtain the surety or sureties, order that the surety or, as the case may be, any or all of the sureties be dispensed with.
