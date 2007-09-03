@@ -1,5 +1,3 @@
-# Section 51: Auction sales.
+# Section 51: Auction sales
 
-### Ibid., s. 59
-
-The provisions of section fifty-nine of the Sale of Goods Act 1908 shall, with all necessary modifications, apply to sales by auction of every kind of property.
+The provisions of section 59 of the Sale of Goods Act 1908 shall, with all necessary modifications, apply to sales by auction of every kind of property.

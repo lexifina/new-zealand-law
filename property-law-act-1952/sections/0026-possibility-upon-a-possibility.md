@@ -1,9 +1,7 @@
-# Section 26: Possibility upon a possibility.
+# Section 26: Possibility upon a possibility
 
-### 1908, No. 152, s. 8; 1951, No. 84, s. 5(1) (*c*), (*d*)
+- **(1)** The rule of law prohibiting the limitation, after a life interest to an unborn person, of an interest in land to the unborn child or other issue of an unborn person is abolished, but without prejudice to any other rule relating to perpetuities.
 
-- **((1))** The rule of law prohibiting the limitation, after a life interest to an unborn person, of an interest in land to the unborn child or other issue of an unborn person is abolished, but without prejudice to any other rule relating to perpetuities.
+- **(2)** Whereas section 8 of the Property Law Act 1908 made provision in the words following—namely, No estate shall be void on account of its being made to depend on a possibility upon a possibility:
 
-- **((2))** Whereas section eight of the Property Law Act 1908 made provision in the words following, namely, No estate shall be void on account of its being made to depend on a possibility upon a possibility:
-
-  Now, therefore, to prevent doubt being made as to the effect of the said section, it is hereby declared that the said section in its true meaning and effect extended at all times until the repeal thereof to establish the law as expressed in subsection one of this section and to abolish the rule thereby expressed to be abolished.
+  Now, therefore, to prevent doubt being made as to the effect of the said section, it is hereby declared that the said section in its true meaning and effect extended at all times until the repeal thereof to establish the law as expressed in subsection (1) of this section and to abolish the rule thereby expressed to be abolished.

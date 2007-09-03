@@ -1,7 +1,5 @@
-# Section 63: Benefit of covenants relating to land.
+# Section 63: Benefit of covenants relating to land
 
-### Ibid., s. 47; 1951, No. 84, s. 9
+- **(1)** A covenant, whether express or implied under this or any other Act, relating to any land of the covenantee shall, unless a contrary intention is expressed, be deemed to be made with the covenantee and his successors in title and the persons deriving title under him or them, and, subject as aforesaid, shall have effect as if those successors and other persons were expressed.
 
-- **((1))** A covenant, whether express or implied under this or any other Act, relating to any land of the covenantee shall, unless a contrary intention is expressed, be deemed to be made with the covenantee and his successors in title and the persons deriving title under him or them, and, subject as aforesaid, shall have effect as if those successors and other persons were expressed.
-
-- **((2))** For the purposes of this section in connection with covenants restrictive of the user of land, the expression successors in title shall be deemed to include the owners and occupiers for the time being of the land of the covenantee intended to be benefited.
+- **(2)** For the purposes of this section in connection with covenants restrictive of the user of land, the expression **successors in title** shall be deemed to include the owners and occupiers for the time being of the land of the covenantee intended to be benefited.

@@ -1,5 +1,3 @@
-# Section 9: Exercise of powers.
-
-### Ibid., s. 33
+# Section 9: Exercise of powers
 
 Where a power of appointment by deed or writing, otherwise than by will, is exercised by deed executed in the manner required by this Act, the deed shall be deemed to be a valid exercise of the power, notwithstanding that by the instrument creating the power some additional or other form of execution is required.

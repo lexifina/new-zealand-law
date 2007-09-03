@@ -1,0 +1,3 @@
+# Section 10: Partitions, exchanges, etc
+
+No partition, exchange, lease, assignment, or surrender (otherwise than by operation of law) of any land shall be valid at law unless the same is made by deed, except a lease for a term not exceeding a tenancy of one year, which lease may be made either by writing or by parol.

@@ -1,5 +1,3 @@
-# Section 62: Purchase in good faith of reversion not to be set aside for undervalue only.
-
-### 1908, No. 152, s. 31
+# Section 62: Purchase in good faith of reversion not to be set aside for undervalue only
 
 No purchase of any reversionary interest in real or personal estate made in good faith and without fraud or unfair dealing shall hereafter be opened or set aside merely on the ground of undervalue.

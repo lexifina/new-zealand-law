@@ -1,5 +1,3 @@
-# Section 138: Conveyance under power of attorney from person not in New Zealand.
-
-### 1908, No. 152, s. 103
+# Section 138: Conveyance under power of attorney from person not in New Zealand
 
 No person shall be entitled to object to the execution or proposed execution of a conveyance solely on the ground that the execution is under a power of attorney from a person not in New Zealand.

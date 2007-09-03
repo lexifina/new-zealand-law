@@ -1,7 +1,5 @@
-# Section 20: When contingent remainders capable of taking effect.
+# Section 20: When contingent remainders capable of taking effect
 
-### Ibid., s. 6
+- **(1)** A contingent remainder shall be capable of taking effect notwithstanding the destruction or determination by any means of the particular estate immediately preceding, and notwithstanding that it may have been created expectant on the termination of a term of years.
 
-- **((1))** A contingent remainder shall be capable of taking effect notwithstanding the destruction or determination by any means of the particular estate immediately preceding, and notwithstanding that it may have been created expectant on the termination of a term of years.
-
-- **((2))** A contingent remainder or a contingent interest lying between two estates vested in the same person shall prevent the merger of those two estates.
+- **(2)** A contingent remainder or a contingent interest lying between 2 estates vested in the same person shall prevent the merger of those 2 estates.

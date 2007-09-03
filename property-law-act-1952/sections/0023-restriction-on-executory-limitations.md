@@ -1,7 +1,9 @@
-# Section 23: Restriction on executory limitations.
+# Section 23: Restriction on executory limitations
 
-### 1908, No. 152, s. 14
+- **(1)** Where there is a person entitled to land for an estate in fee, or for a term of years absolute, or determinable on life, or for term of life, with an executory limitation over on default or failure of all or any of his issue, whether within or at any specified period or time or not, that executory limitation shall be or become void and incapable of taking effect if and as soon as there is living any issue that has attained the age of 20 years, of the class on default or failure whereof the limitation over was to take effect.
 
-- **((1))** Where there is a person entitled to land for an estate in fee, or for a term of years absolute, or determinable on life, or for term of life, with an executory limitation over on default or failure of all or any of his issue, whether within or at any specified period or time or not, that executory limitation shall be or become void and incapable of taking effect if and as soon as there is living any issue that has attained the age of twenty-one years, of the class on default or failure whereof the limitation over was to take effect.
+- **(2)** This section applies only where the executory limitation is contained in an instrument coming into operation on or after the 1st day of January 1906 (being the date of the commencement of the Property Law Act 1905).
 
-- **((2))** This section applies only where the executory limitation is contained in an instrument coming into operation on or after the first day of January, nineteen hundred and six (being the date of the commencement of the Property Law Act 1905).
+## History
+
+- Subsection (1) was amended, as from 1 January 1971, by section 6 Age of Majority Act 1970 (1970 No 137) by substituting the expression 20 for the expression 21.

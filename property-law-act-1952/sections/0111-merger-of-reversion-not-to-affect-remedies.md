@@ -1,5 +1,3 @@
-# Section 111: Merger of reversion not to affect remedies.
-
-### 1908, No. 152, s. 86
+# Section 111: Merger of reversion not to affect remedies
 
 Where the reversion of land subject to a lease is merged in any remainder or other reversion, or future estate, the person entitled to the estate into which the reversion has merged, and his executors or administrators, shall have the same remedy for non-performance or non-observance of the conditions or covenants expressed or implied in the lease as the person who would for the time being have been entitled to the mesne reversion so merged would have had.

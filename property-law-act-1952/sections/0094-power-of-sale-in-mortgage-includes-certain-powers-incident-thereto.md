@@ -1,15 +1,13 @@
-# Section 94: Power of sale in mortgage includes certain powers incident thereto.
+# Section 94: Power of sale in mortgage includes certain powers incident thereto
 
-### Ibid., s. 5
+Subject to the provisions of section 96 of this Act, every power of sale expressed or implied in a mortgage of land shall include the following powers as incident thereto, namely:
 
-Subject to the provisions of section ninety-six of this Act, every power of sale expressed or implied in a mortgage of land shall include the following powers as incident thereto, namely: —
+- **(a)** A power to impose or reserve or make binding, as far as the law permits, by covenant, condition, or otherwise, on the unsold part of the mortgaged land or any part thereof, or on the purchaser and any land sold, any restriction or reservation with respect to building on or other user of land, or with respect to mines and minerals, or for the purpose of the more beneficial working thereof, or with respect to any other thing:
 
-- **((a))** A power to impose or reserve or make binding, as far as the law permits, by covenant, condition, or otherwise, on the unsold part of the mortgaged land or any part thereof, or on the purchaser and any land sold, any restriction or reservation with respect to building on or other user of land, or with respect to mines and minerals, or for the purpose of the more beneficial working thereof, or with respect to any other thing:
+- **(b)** A power to sell the mortgaged land, or any part thereof, or all or any mines and minerals apart from the surface,—
 
-- **((b))** A power to sell the mortgaged land, or any part thereof, or all or any mines and minerals apart from the surface, —
+  - **(i)** With or without a grant or reservation of rights of way, rights of water, easements, rights, and privileges for or connected with building or other purposes in relation to the land remaining subject to the mortgage or any part thereof, or to any land sold; and
 
-  - **((i))** With or without a grant or reservation of rights of way, rights of water, easements, rights, and privileges for or connected with building or other purposes in relation to the land remaining subject to the mortgage or any part thereof, or to any land sold; and
+  - **(ii)** With or without an exception or reservation of all or any of the mines and minerals in or under the mortgaged land, and with or without a grant or reservation of powers of working, wayleaves, or rights of way, rights of water and drainage, and other powers, easements, rights, and privileges for or connected with mining purposes in relation to the land remaining unsold, or any part thereof, or to any land sold; and
 
-  - **((ii))** With or without an exception or reservation of all or any of the mines and minerals in or under the mortgaged land, and with or without a grant or reservation of powers of working, wayleaves, or rights of way, rights of water and drainage, and other powers, easements, rights, and privileges for or connected with mining purposes in relation to the land remaining unsold, or any part thereof, or to any land sold; and
-
-  - **((iii))** With or without covenants by the purchaser to expend money on the land sold.
+  - **(iii)** With or without covenants by the purchaser to expend money on the land sold.

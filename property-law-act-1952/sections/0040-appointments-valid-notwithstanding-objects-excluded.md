@@ -1,7 +1,5 @@
-# Section 40: Appointments valid notwithstanding objects excluded.
+# Section 40: Appointments valid notwithstanding objects excluded
 
-### 1908, No. 152, s. 30
+- **(1)** An appointment in exercise of any power to appoint any property amongst several objects shall be valid and effectual notwithstanding that any one or more of the objects do not by the appointment or in default of appointment take a share or shares of the property.
 
-- **((1))** An appointment in exercise of any power to appoint any property amongst several objects shall be valid and effectual notwithstanding that any one or more of the objects do not by the appointment or in default of appointment take a share or shares of the property.
-
-- **((2))** Nothing in this section shall prejudice or affect any provision in any instrument creating any power which declares the amount of the share or shares from which no object of the power shall be excluded, or some one or more object or objects shall not be excluded.
+- **(2)** Nothing in this section shall prejudice or affect any provision in any instrument creating any power which declares the amount of the share or shares from which no object of the power shall be excluded, or some one or more object or objects shall not be excluded.

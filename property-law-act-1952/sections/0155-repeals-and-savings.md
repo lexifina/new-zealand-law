@@ -1,29 +1,27 @@
-# Section 155: Repeals and savings.
+# Section 155: Repeals and savings
 
-- **((1))** The enactments specified in the Sixth Schedule to this Act shall at the commencement of this Act cease to have effect in New Zealand.
+- **(1)** The enactments specified in Schedule 6 to this Act shall at the commencement of this Act cease to have effect in New Zealand.
 
-- **((2))** The enactments specified in the Seventh Schedule to this Act are hereby repealed.
+- **(2)** The enactments specified in Schedule 7 to this Act are hereby repealed.
 
-- **((3))** All matters and proceedings commenced under any of the said enactments and pending or in progress at the commencement of this Act may be continued, completed, and enforced under this Act.
+- **(3)** All matters and proceedings commenced under any of the said enactments and pending or in progress at the commencement of this Act may be continued, completed, and enforced under this Act.
 
-- **((4))** All instruments, acts of authority, and acts of parties, and all periods of time, which originated or were subsisting under any of the said enactments, or under any enactment theretofore in force, and are subsisting or in force on the commencement of this Act, shall enure for the purposes of this Act as if they had originated under this Act, and accordingly shall, where necessary, be deemed to have so originated, but not so as to extend any period of time that began to run before the commencement of this Act.
+- **(4)** All instruments, acts of authority, and acts of parties, and all periods of time, which originated or were subsisting under any of the said enactments, or under any enactment theretofore in force, and are subsisting or in force on the commencement of this Act, shall enure for the purposes of this Act as if they had originated under this Act, and accordingly shall, where necessary, be deemed to have so originated, but not so as to extend any period of time that began to run before the commencement of this Act.
 
-- **((5))** Neither the repeal of the enactments specified in the said Seventh Schedule nor the repeal effected by any of those enactments of an enactment theretofore in force shall affect—
+- **(5)** Neither the repeal of the enactments specified in the said Schedule 7 nor the repeal effected by any of those enactments of an enactment theretofore in force shall affect—
 
-  - **((a))** Any deed or instrument made, signed, or acknowledged, or any proceeding taken or pending, or anything done or suffered, or any estate, right, title, interest, or benefit created, conferred, or acquired under or by virtue of any such enactment; or
+  - **(a)** Any deed or instrument made, signed, or acknowledged, or any proceeding taken or pending, or anything done or suffered, or any estate, right, title, interest, or benefit created, conferred, or acquired under or by virtue of any such enactment; or
 
-  - **((b))** Any obligation or duty undertaken or imposed, or any forfeiture incurred, expressly or by implication, under or by virtue of any deed or instrument as aforesaid or under any such enactment.
+  - **(b)** Any obligation or duty undertaken or imposed, or any forfeiture incurred, expressly or by implication, under or by virtue of any deed or instrument as aforesaid or under any such enactment.
 
-- **((6))** In particular the repeal of sections seven, eight, twenty-one, twenty-two, twenty-three, and fifty of the Property Law Act 1908 and of the proviso to section thirty-five of that Act shall not revive anything not in force or existing when the repeal takes effect.
+- **(6)** In particular the repeal of sections 7, 8, 21, 22, 23, and 50 of the Property Law Act 1908 and of the proviso to section 35 of that Act shall not revive anything not in force or existing when the repeal takes effect.
 
-- **((7))** Any alteration made in the law by this Act, whether by the repeal of an enactment or otherwise, shall not, unless otherwise expressly provided by this Act, affect—
+- **(7)** Any alteration made in the law by this Act, whether by the repeal of an enactment or otherwise, shall not, unless otherwise expressly provided by this Act, affect—
 
-  - **((a))** Any right accrued, or obligation incurred, before the commencement of this Act under the law so altered; or
+  - **(a)** Any right accrued, or obligation incurred, before the commencement of this Act under the law so altered; or
 
-  - **((b))** The validity or invalidity, or any operation, effect, or consequence, of any instrument executed or made, or of anything done or suffered before the commencement of this Act, —
+  - **(b)** The validity or invalidity, or any operation, effect, or consequence, of any instrument executed or made, or of anything done or suffered before the commencement of this Act,—
 
-and, unless as aforesaid, the law existing before such commencement shall remain in full force and effect for the purpose of governing and construing all instruments executed before its commencement and such instruments as aforesaid shall be read and construed and have only the effect and consequences given to them under that law.
+  and, unless as aforesaid, the law existing before such commencement shall remain in full force and effect for the purpose of governing and construing all instruments executed before its commencement and such instruments as aforesaid shall be read and construed and have only the effect and consequences given to them under that law.
 
-### Ibid., Vol. VI, p. 103
-
-- **((8))** Any provision of the Maori Land Act 1931 or any other enactment relating to property that prevailed over the provisions of any enactment hereby repealed shall in like manner prevail over the provisions of this Act.
+- **(8)** Any provision of Te Ture Whenua Maori Act 1993 or any other enactment relating to property that prevailed over the provisions of any enactment hereby repealed shall in like manner prevail over the provisions of this Act.

@@ -1,7 +1,9 @@
-# Section 131: Implied powers in tenants for life.
+# Section 131: Implied powers in tenants for life
 
-### Ibid., s. 97
+In every conveyance of land by way of settlement on marriage there shall be implied the following powers in the trustees of the settlement, that is to say,—
 
-In every conveyance of land by way of settlement on marriage there shall be implied the following powers in every tenant for life in possession of the property or of any undivided share thereof, or in his guardian, or in the committee of his estate, or, where there is no tenant for life in possession, then in the trustees of the settlement, that is to say, —
+That they may lease, or concur in respect of the said share in leasing, the land comprised in the settlement for any term not exceeding 21 years, to take effect in possession or within 6 months from the making of the lease, at a reasonable yearly rent, without taking any fine or premium for the making of the lease, and so that the lessee or lessees do execute a counterpart thereof.
 
-That he or they may lease, or concur in respect of the said share in leasing, the land comprised in the settlement for any term not exceeding twenty-one years, to take effect in possession or within six months from the making of the lease, at a reasonable yearly rent, without taking any fine or premium for the making of the lease, and so that the lessee or lessees do execute a counterpart thereof.
+## History
+
+- Section 131 was amended, as from 1 January 1957, by section 89(2) Trustee Act 1956 (1956 No 61) by omitting the words in every tenant for life in possession of the property or of any undivided share thereof; or in his guardian, or in the committee of his estate, or, where there is no tenant for life in possession, then, and the words he or.

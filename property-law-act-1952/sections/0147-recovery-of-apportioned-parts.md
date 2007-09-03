@@ -1,6 +1,4 @@
-# Section 147: Recovery of apportioned parts.
-
-### Ibid., s. 108(4)
+# Section 147: Recovery of apportioned parts
 
 All persons and their respective executors, administrators, and assigns, and also the executors, administrators, and assigns respectively of persons whose interests determined with their own death, shall have such or the same remedies, legal and equitable, for recovering such apportioned parts as aforesaid when payable (allowing for a proportionate part of all just allowance) as they respectively would have had for recovering such entire portions as aforesaid if entitled thereto respectively:
 

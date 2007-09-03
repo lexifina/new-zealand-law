@@ -1,5 +1,3 @@
-# Section 44: Form of conveyance.
+# Section 44: Form of conveyance
 
-### Ibid., s. 38
-
-A deed according to the form in the Second Schedule to this Act, or to the effect thereof, shall be effectual to pass any land and the possession thereof.
+A deed according to the form in Schedule 2 to this Act, or to the effect thereof, shall be effectual to pass any land and the possession thereof.

@@ -1,6 +1,4 @@
-# Section 31: Release of part of land charged not to be extinguishment of rent.
-
-### 1908, No. 152, s. 12
+# Section 31: Release of part of land charged not to be extinguishment of rent
 
 The release from a rent of any part of the land out of which it is payable shall not be a discharge of the residue of the land from the rent:
 

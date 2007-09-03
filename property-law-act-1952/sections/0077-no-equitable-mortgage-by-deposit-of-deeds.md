@@ -1,5 +1,3 @@
-# Section 77: No equitable mortgage by deposit of deeds.
-
-### 1908, No. 152, s. 63
+# Section 77: No equitable mortgage by deposit of deeds
 
 No land shall be charged or affected, by way of equitable mortgage or otherwise, by reason only of any deposit of title deeds relating thereto, whether or not the deposit is accompanied by a written memorandum of the intent with which the deposit has been made.

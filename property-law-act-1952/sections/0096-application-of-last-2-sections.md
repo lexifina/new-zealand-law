@@ -1,0 +1,5 @@
+# Section 96: Application of last 2 sections
+
+- **(1)** Subject to the provisions of this section, the last 2 preceding sections shall apply only to mortgages of land executed on or after the 8th day of September 1939 (being the date of the passing of the Property Law Amendment Act 1939).
+
+- **(2)** The said sections apply only if and as far as a contrary intention is not expressed in the mortgage, and shall have effect subject to the terms of the mortgage and to the provisions therein contained.

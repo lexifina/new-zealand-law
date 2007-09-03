@@ -1,9 +1,7 @@
-# Section 60: Alienation with intent to defraud creditors.
+# Section 60: Alienation with intent to defraud creditors
 
-### 1908, No. 152, s. 123; 1951, No. 84. s. 43
+- **(1)** Save as provided by this section, every alienation of property with intent to defraud creditors shall be voidable at the instance of the person thereby prejudiced.
 
-- **((1))** Save as provided by this section, every alienation of property with intent to defraud creditors shall be voidable at the instance of the person thereby prejudiced.
+- **(2)** This section does not affect the law of bankruptcy for the time being in force.
 
-- **((2))** This section does not affect the law of bankruptcy for the time being in force.
-
-- **((3))** This section does not extend to any estate or interest in property alienated to a purchaser in good faith not having, at the time of the alienation notice of the intention to defraud creditors.
+- **(3)** This section does not extend to any estate or interest in property alienated to a purchaser in good faith not having, at the time of the alienation, notice of the intention to defraud creditors.

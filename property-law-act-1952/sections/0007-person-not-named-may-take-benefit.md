@@ -1,5 +1,7 @@
-# Section 7: Person not named may take benefit.
+# Section 7: Person not named may take benefit
 
-### Ibid., s. 44
+*[repealed]*
 
-Any person may take an immediate benefit under a deed, although not named as a party thereto.
+## History
+
+- Section 7 was repealed, as from 1 April 1982, by section 13 Contracts (Privity) Act 1982 (1982 No 132).

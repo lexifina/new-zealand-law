@@ -1,13 +1,11 @@
-# Section 141: Proceeds of sale, how applied.
+# Section 141: Proceeds of sale, how applied
 
-### 1908, No. 152, s. 106
+- **(1)** All money received under any such sale may, if the Court thinks fit, be paid to trustees appointed by the Court, and applied, as the Court from time to time directs,—
 
-- **((1))** All money received under any such sale may, if the Court thinks fit, be paid to trustees appointed by the Court, and applied, as the Court from time to time directs, —
+  - **(a)** In the discharge of any encumbrance affecting the land directed to be sold; and, subject thereto,
 
-  - **((a))** In the discharge of any encumbrance affecting the land directed to be sold; and, subject thereto,
+  - **(b)** In the payment of the residue to the parties interested.
 
-  - **((b))** In payment of the residue to the parties interested.
+- **(2)** Where the Court so directs, the trustees (if any) may in their discretion apply the money in manner aforesaid; and where no such direction is given any party interested may apply to the Court for an order that the money be so applied.
 
-- **((2))** Where the Court so directs, the trustees (if any) may in their discretion apply the money in manner aforesaid; and where no such direction is given any party interested may apply to the Court for an order that the money be so applied.
-
-- **((3))** Until the money can be applied as aforesaid it shall be from time to time invested in such securities as the Court may approve, and the interest and dividends thereof shall be paid to the parties interested.
+- **(3)** Until the money can be applied as aforesaid it shall be from time to time invested in such securities as the Court may approve, and the interest and dividends thereof shall be paid to the parties interested.

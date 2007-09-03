@@ -1,7 +1,5 @@
-# Section 148: Exceptions and application.
+# Section 148: Exceptions and application
 
-### 1908, No. 152, s. 108(5), (6), (7)
+- **(1)** Nothing in this Part of this Act shall render apportionable any annual sums payable under policies of assurance of any description.
 
-- **((1))** Nothing in this Part of this Act shall render apportionable any annual sums payable under policies of assurance of any description.
-
-- **((2))** This Part of this Act does not extend to any case in which it is expressly stipulated that apportionment shall not take place.
+- **(2)** This Part of this Act does not extend to any case in which it is expressly stipulated that apportionment shall not take place.

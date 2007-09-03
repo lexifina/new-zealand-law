@@ -1,5 +1,3 @@
-# Section 46: Conveyance subject to trust.
-
-### 1908, No. 152, s. 40
+# Section 46: Conveyance subject to trust
 
 Where any land is so conveyed to any person in trust for any other person, the whole legal ownership of that land shall vest in the person to whom the same is so directly and immediately conveyed, subject, however, to a trust for the benefit of the other person.
