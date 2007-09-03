@@ -1,5 +1,7 @@
 # Section 2: Marriage celebrant
 
-- **((1))** The principal Act is hereby amended by omitting, wherever it appears, the expression, officiating minister, and substituting in each case the expression marriage celebrant.
+*[repealed]*
 
-- **((2))** Every person who was, immediately before the commencement of this Act, an officiating minister is hereby declared to be a marriage celebrant.
+## History
+
+- This section was repealed, as from 1 September 1995, by section 96 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
