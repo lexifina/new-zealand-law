@@ -1,17 +1,20 @@
 # Section 40: Declaration of result
 
-- **((1))** As soon as conveniently may be after the return of the writs, the Clerk of the Writs shall ascertain the total number of valid votes recorded for each of the two answers to the precise question.
+- **(1)** This section applies when the Governor-General makes an Order in Council, under section 22(2)(a) or section 22AA(7), appointing the date on which an indicative referendum is to be held under this Act.
 
-- **((2))** The Clerk of the Writs—
+- **(2)** The Chief Electoral Officer—
 
-  - **((a))** Shall notify in the Gazette—
+  - **(a)** must notify in the *Gazette*—
 
-    - **((i))** The total number of valid votes recorded for each of the two answers to the precise question; and
+    - **(i)** the total number of valid votes recorded for each of the 2 answers to the precise question; and
 
-    - **((ii))** In respect of each electoral district, the total number of valid votes recorded for each of the two answers to the precise question; and
+    - **(ii)** the total number of valid votes recorded in each electoral district for each of the 2 answers to the precise question; and
 
-  - **((b))** Shall give to the Minister of Justice written notice of the numbers notified in the Gazette under paragraph (a) of this subsection.
+  - **(b)** must give to the Minister of Justice written notice of the numbers notified in the *Gazette* under paragraph (a).
 
-- **((3))** The Minister of Justice shall, as soon as practicable, lay before the House of Representatives a copy of the notice given to the Minister of Justice under subsection (2)﻿(b) of this section.
+- **(3)** The Minister of Justice must, as soon as practicable, present to the House of Representatives a copy of the notice given to the Minister of Justice under subsection (2)(b).
 
-- **((4))** The Clerk of the Writs shall forward to the Clerk of the House of Representatives the writs that have been returned.
+## History
+
+- Section 40 was substituted, and section 40AA inserted, as from 15 November 2000, by section 90 Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Sections 39 and 40 were substituted, as from 28 February 2002, by section 101(2) Electoral Amendment Act 2002 (2002 No 1).
