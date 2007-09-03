@@ -1,15 +1,18 @@
-# Section 8: Provisions as to term of office of appointed members.
+# Section 8: Provisions as to term of office of appointed members
 
-- **((1))** With respect to the five members first appointed by the Council of the New Zealand Law Society, pursuant to section six hereof, the following provisions shall apply:—
+- **(1)**
 
-  - **((a))** One such member, to be selected by lot at a meeting of the Council of the New Zealand Law Society, shall be due to retire on the first Monday in March, nineteen hundred and forty:
+- **(1A)** Every member appointed by the Chief Justice shall be appointed for such term, not exceeding 3 years, as the Chief Justice may from time to time determine.
 
-  - **((b))** Two of the remaining members, to be selected by lot as aforesaid, shall be due to retire on the first Monday in March, nineteen hundred and forty-one:
+- **(2)** Every member appointed by the Council of the New Zealand Law Society shall be appointed for such term, not exceeding 4 years, as that Council may from time to time determine.
 
-  - **((c))** The remaining two members shall be due to retire on the first Monday in March, nineteen hundred and forty-two.
+- **(3)** Any member who retires from office on the expiration of the term of his appointment may be reappointed.
 
-- **((2))** Except as provided in the last preceding subsection, members shall be appointed for such term, not exceeding four years, as the Council of the New Zealand Law Society may from time to time determine.
+- **(4)** Notwithstanding anything in the foregoing provisions of this section, every appointed member of the Council, unless he sooner vacates his office in accordance with section 8A or section 9 of this Act, shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
 
-- **((3))** Any member who retires from office on the expiration of the term of his appointment may be reappointed.
+## History
 
-- **((4))** Notwithstanding anything in the foregoing provisions of this section, every appointed member of the Council, unless he sooner vacates his office in accordance with the next succeeding section, shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
+- Subsection (1) was repealed by section 3(1) of the New Zealand Council of Law Reporting Amendment Act 1964.
+- Subsection (1A) was inserted by section 3(1) of the New Zealand Council of Law Reporting Amendment Act 1964.
+- Subsection (2) were substituted by section 3(1) of the New Zealand Council of Law Reporting Amendment Act 1964.
+- In subsection (4) the words section 8A or section 9 of this Act were substituted for the words the next succeeding section by section 3(2) of the New Zealand Council of Law Reporting Amendment Act 1964.
