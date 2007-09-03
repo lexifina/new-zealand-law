@@ -68,4 +68,4 @@
 
 ### Psychologists Act Commencement Order 1984 (SR 1984/234)
 
-### Psychologists Amendment Act Commencement Order 1996 (SR 1996/121)
+### Psychologists Amendment Act Commencement Order 1996) (SR 1996/121

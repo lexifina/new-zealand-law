@@ -63,7 +63,7 @@
 
 - [Section 34: Notification that practice below required standard of competence](sections/0034-notification-that-practice-below-required-standard-of-competence.md)
 - [Section 35: Authority must notify certain persons of risk of harm to public](sections/0035-authority-must-notify-certain-persons-of-risk-of-harm-to-public.md)
-- [Section 36: When authority may review health practitioner’s competence](sections/0036-when-authority-may-review-health-practitioners-competence.md)
+- [Section 36: When authority may review health practitioner's competence](sections/0036-when-authority-may-review-health-practitioner-s-competence.md)
 - [Section 37: Matters to be observed in reviewing competence](sections/0037-matters-to-be-observed-in-reviewing-competence.md)
 - [Section 38: Orders concerning competence](sections/0038-orders-concerning-competence.md)
 - [Section 39: Interim suspension of practising certificate or inclusion of conditions in scope of practice pending review or assessment](sections/0039-interim-suspension-of-practising-certificate-or-inclusion-of-condition.md)
@@ -121,7 +121,7 @@
 - [Section 76: Professional conduct committees may receive evidence](sections/0076-professional-conduct-committees-may-receive-evidence.md)
 - [Section 77: Powers to call for information or documents](sections/0077-powers-to-call-for-information-or-documents.md)
 - [Section 78: Compliance with requirement to provide information or document](sections/0078-compliance-with-requirement-to-provide-information-or-document.md)
-- [Section 79: Professional conduct committee may recommend suspension of practitioner’s practising certificate if public at risk](sections/0079-professional-conduct-committee-may-recommend-suspension-of-practitione.md)
+- [Section 79: Professional conduct committee may recommend suspension of practitioner's practising certificate if public at risk](sections/0079-professional-conduct-committee-may-recommend-suspension-of-practitione.md)
 - [Section 80: Recommendations and determinations of professional conduct committee](sections/0080-recommendations-and-determinations-of-professional-conduct-committee.md)
 - [Section 81: Procedure after committee makes recommendation or determination](sections/0081-procedure-after-committee-makes-recommendation-or-determination.md)
 - [Section 82: Settlement of complaint by conciliation](sections/0082-settlement-of-complaint-by-conciliation.md)
@@ -164,7 +164,7 @@
 - [Section 107: Notice of right of appeal](sections/0107-notice-of-right-of-appeal.md)
 - [Section 108: Orders to have effect pending determination of appeal](sections/0108-orders-to-have-effect-pending-determination-of-appeal.md)
 - [Section 109: Procedure on appeal](sections/0109-procedure-on-appeal.md)
-- [Section 110: Court’s decision final](sections/0110-courts-decision-final.md)
+- [Section 110: Court's decision final](sections/0110-court-s-decision-final.md)
 - [Section 111: Court may refer matter back for reconsideration](sections/0111-court-may-refer-matter-back-for-reconsideration.md)
 - [Section 112: Orders as to publication of names or particulars](sections/0112-orders-as-to-publication-of-names-or-particulars.md)
 - [Section 113: Appeal on question of law](sections/0113-appeal-on-question-of-law.md)
@@ -224,7 +224,7 @@
 - [Section 143: Entry to be cancelled on death of health practitioner](sections/0143-entry-to-be-cancelled-on-death-of-health-practitioner.md)
 - [Section 144: Revision of register](sections/0144-revision-of-register.md)
 - [Section 145: Restoration of entries](sections/0145-restoration-of-entries.md)
-- [Section 146: Cancellation of registration on authority’s direction](sections/0146-cancellation-of-registration-on-authoritys-direction.md)
+- [Section 146: Cancellation of registration on authority's direction](sections/0146-cancellation-of-registration-on-authority-s-direction.md)
 - [Section 147: Removal of qualifications, or cancellation of registration, overseas](sections/0147-removal-of-qualifications-or-cancellation-of-registration-overseas.md)
 - [Section 148: Cancellation or suspension not to affect existing liabilities](sections/0148-cancellation-or-suspension-not-to-affect-existing-liabilities.md)
 - [Section 149: Authorities to publish register](sections/0149-authorities-to-publish-register.md)
@@ -233,7 +233,7 @@
 *Registrars*
 
 - [Section 151: Authorities must appoint Registrars](sections/0151-authorities-must-appoint-registrars.md)
-- [Section 152: Registrar must carry out authority’s decisions and comply with directions of authority and Tribunal](sections/0152-registrar-must-carry-out-authoritys-decisions-and-comply-with-directio.md)
+- [Section 152: Registrar must carry out authority's decisions and comply with directions of authority and Tribunal](sections/0152-registrar-must-carry-out-authority-s-decisions-and-comply-with-directi.md)
 
 ### Part 7: Miscellaneous provisions, consequential amendments and repeals, and transitional provisions
 
@@ -274,9 +274,9 @@
 
 - [Section 176: Continuation of exemptions under Medical Auxiliaries Act 1966](sections/0176-continuation-of-exemptions-under-medical-auxiliaries-act-1966.md)
 
-*Repeal of Part VI of Medical Practitioners Act 1995 and savings*
+*Repeal of Part 6 of Medical Practitioners Act 1995 and savings*
 
-- [Section 177: Repeal of Part VI of Medical Practitioners Act 1995 and savings for existing quality assurance notices](sections/0177-repeal-of-part-vi-of-medical-practitioners-act-1995-and-savings-for-ex.md)
+- [Section 177: Repeal of Part 6 of Medical Practitioners Act 1995 and savings for existing quality assurance notices](sections/0177-repeal-of-part-6-of-medical-practitioners-act-1995-and-savings-for-exi.md)
 
 #### Subpart 2: Transitional provisions
 
@@ -285,7 +285,7 @@
 
 - [Section 178: Interpretation](sections/0178-interpretation.md)
 
-**Persons registered under former registration Acts deemed to be registered under this Act**
+*Persons registered under former registration Acts deemed to be registered under this Act*
 
 - [Section 179: Persons registered under Chiropractors Act 1982 deemed to be registered under this Act](sections/0179-persons-registered-under-chiropractors-act-1982-deemed-to-be-registere.md)
 - [Section 180: Persons registered under Dental Act 1988 deemed to be registered under this Act](sections/0180-persons-registered-under-dental-act-1988-deemed-to-be-registered-under.md)
@@ -372,9 +372,9 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to Health Practitioners Disciplinary Tribunal](schedules/0001-provisions-applying-to-health-practitioners-disciplinary-tribunal/index.md)
+- [Schedule 1: Provisions applying to Health Practitioners Disciplinary Tribunal](schedules/0001-provisions-applying-to-health-practitioners-disciplinary-tribunal.md)
 - [Schedule 2: Bodies continued in existence and appointed as authorities in respect of health professions](schedules/0002-bodies-continued-in-existence-and-appointed-as-authorities-in-respect.md)
-- [Schedule 3: Provisions applying to authorities](schedules/0003-provisions-applying-to-authorities/index.md)
+- [Schedule 3: Provisions applying to authorities](schedules/0003-provisions-applying-to-authorities.md)
 - [Schedule 4: Acts amended](schedules/0004-acts-amended.md)
 - [Schedule 5: Amendments to Accident Insurance Act 1998 for transitional purposes](schedules/0005-amendments-to-accident-insurance-act-1998-for-transitional-purposes.md)
 - [Schedule 6: Regulations amended](schedules/0006-regulations-amended.md)
