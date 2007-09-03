@@ -1,5 +1,8 @@
 # Section 15: Provision for walking frames
 
-- **((1))** Where, in the opinion of a medical practitioner, a disabled person requires a walking frame or other similar prosthetic appliance, or aid which is not available free of charge from a Hospital Board or other institution, the Director-General may, in his discretion, arrange after consultation with a Hospital Board specialist for the device to be made available free of charge to the disabled person.
+*[repealed]*
 
-- **((2))** The cost of any walking frame or other similar appliance, made available to a disabled person under subsection (1) of this section, shall be met by the Director-General.
+## History
+
+- Subsection (1) (as amended by section 98 Area Health Boards Act 1983 (1983 No 134)) was substituted, as from 1 July 1993, by section 26(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Part 2 (other than sections 18 to 22A), was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).

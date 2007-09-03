@@ -1,17 +1,8 @@
 # Section 13: Expenses and other costs
 
-- **((1))** Where a disabled person is required to undertake a course of medical treatment approved by a Hospital Board specialist, or is required to be interviewed by an officer of the Department or attend for medical examination or other educational or vocational or psychological assessment, the Director-General may authorise the payment to that person of the whole, or such part as the Director-General considers reasonable, of the cost of fares, meals, and lodging necessarily incurred by that person in connection with or in relation to that treatment or attendance, as the case may be.
+*[repealed]*
 
-- **((2))** Where—
+## History
 
-  - **((a))** A person acts as an attendant to a disabled person who is receiving medical treatment from a medical practitioner, or is undertaking a course or training under Part III of this Act, or is required to be interviewed by an officer of the Department or attend for medical examination; and
-
-  - **((b))** A registered medical practitioner certifies that an attendant is necessary,—
-
-  the Director-General may authorise the payment to the attendant of the whole, or such part as the Director-General considers reasonable, of the cost of fares, meals, and lodging necessarily incurred by the attendant in, or in connection with, so acting.
-
-- **((3))** A payment made under this section shall be deemed not to be income for the purposes of—
-
-  - **((a))** Part I of the Social Security Act 1964; or
-
-  - **((b))** All pensions and allowances payable under the War Pensions Act 1954 that are subject to a test as to income.
+- Subsection (1) (as amended by section 98 Area Health Boards Act 1983 (1983 No 134)) was further amended, as from 1 July 1993, by section 26(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by substituting the words an approved specialist for the words an area health board specialist or a Hospital Board specialist.
+- Part 2 (other than sections 18 to 22A), was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).

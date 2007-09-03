@@ -1,7 +1,7 @@
 # Section 11: Family care
 
-In seeking to promote the welfare in the community of disabled persons, the Director-General may—
+*[repealed]*
 
-- **((a))** Provide and promote such supportive care and counselling services as may be necessary to ensure that families and members of families may obtain advice and guidance to assist them to overcome social and other problems associated with caring for a disabled person:
+## History
 
-- **((b))** Provide for such counselling and guidance of disabled persons as may be necessary to ensure as far as possible that such persons are able to realise and enjoy their potential.
+- Part 2 (other than sections 18 to 22A), was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).

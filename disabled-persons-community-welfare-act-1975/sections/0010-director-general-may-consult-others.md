@@ -1,3 +1,7 @@
 # Section 10: Director-General may consult others
 
-In seeking to assist families and persons under any of the provisions of this Part of this Act, the Director-General may, for the purpose of assessing whether the supportive care, counselling services, treatment, training, or financial assistance, as the case may be, is necessary, consult with any persons or organisations (including Departments of State and other agencies of the Crown) concerned with the health, education, residential care, welfare, and employment of disabled persons.
+*[repealed]*
+
+## History
+
+- Part 2 (other than sections 18 to 22A), was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).

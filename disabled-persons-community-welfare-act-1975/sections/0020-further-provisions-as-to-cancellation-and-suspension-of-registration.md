@@ -1,7 +1,8 @@
 # Section 20: Further provisions as to cancellation and suspension of registration
 
-- **((1))** If at any time it appears to the Director-General for any other reason that satisfactory provision is not being made for the welfare of any persons maintained in a home, or that the conduct of the home is in any way unsatisfactory, he may, if he is satisfied that it is in the public interest to do so, after giving to the controlling authority not less than 60 days’ notice in writing of his intention to do so, cancel the registration of the home, and it shall not thereafter be lawful to use the premises as a home as defined in section 2 of this Act.
+*[repealed]*
 
-- **((2))** Where any registration is cancelled in accordance with this section the notice of cancellation shall specify the reasons for the cancellation and the terms and conditions upon which registration will be reinstated.
+## History
 
-- **((3))** Notwithstanding anything in subsection (1) of this section the Director-General may suspend the registration of a home forthwith if he is satisfied that there are special circumstances justifying that action.
+- Part 2 (other than sections 18 to 22A), comprising sections 10 to 25, was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).
+- Sections 18 to 22A were repealed, as from 1 October 2004, by section 59(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.

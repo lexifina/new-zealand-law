@@ -1,5 +1,7 @@
 # Section 32: Repeal and amendment
 
-- **((1))** Part VI of the Mental Health Act 1969 is hereby consequentially repealed.
+*[repealed]*
 
-- **((2))** Section 110 of the Mental Health Act 1969 is hereby amended by inserting in subsection (1), after the words this Act, the words or the Disabled Persons Community Welfare Act 1975.
+## History
+
+- Section 32 was repealed, as from 1 November 1992, by section 137(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).

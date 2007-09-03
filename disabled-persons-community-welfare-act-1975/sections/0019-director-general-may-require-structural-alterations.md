@@ -1,5 +1,8 @@
 # Section 19: Director-General may require structural alterations
 
-- **((1))** If the Director-General is satisfied that for the safety or otherwise in the interests of the persons maintained in any home which is registered or required to be registered any alterations or improvements are required in any of the buildings used for the purposes of the home he may, by written notice, require the controlling authority of the home to effect such alterations, repairs, improvements, or additions as may be specified in the notice, within a time to be therein specified.
+*[repealed]*
 
-- **((2))** If within the time specified in any notice under subsection (1) of this section or within such extended time as the Director-General may allow, the notice is not complied with to the satisfaction of the Director-General, he may, after giving to the controlling authority not less than 60 days’ notice in writing of his intention to do so, cancel the registration of the home, and it shall not thereafter be lawful to use the premises as a home as defined in section 2 of this Act.
+## History
+
+- Part 2 (other than sections 18 to 22A), comprising sections 10 to 25, was repealed, as from 1 November 1997, by section 26(2) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23). *See* regulation 2 Health Reforms (Transitional Provisions) Act Commencement Order 1997 (SR 1997/272).
+- Sections 18 to 22A were repealed, as from 1 October 2004, by section 59(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
