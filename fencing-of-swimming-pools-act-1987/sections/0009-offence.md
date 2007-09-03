@@ -1,11 +1,11 @@
 # Section 9: Offence
 
-- **((1))** Every person who, without reasonable cause, fails to comply with any obligation imposed by section 7 or section 8 of this Act commits an offence and is liable on summary conviction to a fine not exceeding $500 and, where the failure is a continuing one, to a further fine not exceeding $50 for every day on which the failure has continued.
+- **(1)** Every person who, without reasonable cause, fails to comply with any obligation imposed by section 7 or section 8 of this Act commits an offence and is liable on summary conviction to a fine not exceeding $500 and, where the failure is a continuing one, to a further fine not exceeding $50 for every day on which the failure has continued.
 
-- **((2))** Where the owner or person entitled to possession or control of a pool to which this Act applies is not entitled to possession of the property on which me pool is situated or the immediate pool area (whether because of any tenancy agreement, agreement to occupy a hotel room, motel, or camping ground, or otherwise) it shall be a defence to any proceedings for any offence described in subsection (1) of this section in relation to section 8 of this Act if the Court is satisfied that the owner took all reasonable steps—
+- **(2)** Where the owner or person entitled to possession or control of a pool to which this Act applies is not entitled to possession of the property on which the pool is situated or the immediate pool area (whether because of any tenancy agreement, agreement to occupy a hotel room, motel, or camping ground, or otherwise) it shall be a defence to any proceedings for any offence described in subsection (1) of this section in relation to section 8 of this Act if the Court is satisfied that the owner took all reasonable steps—
 
-  - **((a))** To ensure that the obligation was complied with; and
+  - **(a)** To ensure that the obligation was complied with; and
 
-  - **((b))** To ensure that the persons in possession of the property or entitled or likely to be in the immediate pool area are made aware of the existence of the pool.
+  - **(b)** To ensure that the persons in possession of the property or entitled or likely to be in the immediate pool area are made aware of the existence of the pool.
 
-- **((3))** Where any person is convicted of the offence described in subsection (1) of this section in relation to section 8 of this Act the Court may order that the pool be drained of water and be kept empty until the pool is fenced in a manner that complies with this Act or any condition imposed under section 6(2) of this Act is met, as the case may require.
+- **(3)** Where any person is convicted of the offence described in subsection (1) of this section in relation to section 8 of this Act the Court may order that the pool be drained of water and be kept empty until the pool is fenced in a manner that complies with this Act or any condition imposed under section 6(2) of this Act is met, as the case may require.
