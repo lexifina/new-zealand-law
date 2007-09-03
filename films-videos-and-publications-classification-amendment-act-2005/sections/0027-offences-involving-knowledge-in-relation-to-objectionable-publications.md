@@ -2,8 +2,8 @@
 
 Section 124 of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
-- **(“(2))** Every person who commits an offence against subsection (1) is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable,—
 
-  - **(“(a))** in the case of an individual, to imprisonment for a term not exceeding 10 years:
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 10 years:
 
-  - **(“(b))** in the case of a body corporate, to a fine not exceeding $200,000.”
+  - **(b)** in the case of a body corporate, to a fine not exceeding $200,000.

@@ -19,7 +19,7 @@
 - [Section 10: New section 19 substituted](sections/0010-new-section-19-substituted.md)
 - [Section 11: Examination and classification](sections/0011-examination-and-classification.md)
 - [Section 12: Conditions relating to display of restricted publications](sections/0012-conditions-relating-to-display-of-restricted-publications.md)
-- [Section 13: New section 36a inserted](sections/0013-new-section-36a-inserted.md)
+- [Section 13: New section 36A inserted](sections/0013-new-section-36a-inserted.md)
 - [Section 14: Decisions of Classification Office](sections/0014-decisions-of-classification-office.md)
 - [Section 15: Decisions to be conclusive evidence](sections/0015-decisions-to-be-conclusive-evidence.md)
 - [Section 16: Reconsideration of publications](sections/0016-reconsideration-of-publications.md)
@@ -37,10 +37,10 @@
 - [Section 28: New section 124A inserted](sections/0028-new-section-124a-inserted.md)
 - [Section 29: Exhibition to persons under 18](sections/0029-exhibition-to-persons-under-18.md)
 - [Section 30: Offences in public place](sections/0030-offences-in-public-place.md)
-- [Section 31: New section 131a inserted](sections/0031-new-section-131a-inserted.md)
-- [Section 32: New section 132a inserted](sections/0032-new-section-132a-inserted.md)
+- [Section 31: New section 131A inserted](sections/0031-new-section-131a-inserted.md)
+- [Section 32: New section 132A inserted](sections/0032-new-section-132a-inserted.md)
 - [Section 33: New section 141A inserted](sections/0033-new-section-141a-inserted.md)
-- [Section 34: New sections 145a to 145c inserted](sections/0034-new-sections-145a-to-145c-inserted.md)
+- [Section 34: New sections 145A to 145C inserted](sections/0034-new-sections-145a-to-145c-inserted.md)
 - [Section 35: Regulations](sections/0035-regulations.md)
 - [Section 36: Decisions under Indecent Publications Act 1963](sections/0036-decisions-under-indecent-publications-act-1963.md)
 - [Section 37: Classification decisions under Video Recordings Act 1987](sections/0037-classification-decisions-under-video-recordings-act-1987.md)
@@ -56,7 +56,7 @@
 - [Section 41: Prohibited exports](sections/0041-prohibited-exports.md)
 - [Section 42: Offences in relation to importation or exportation of prohibited goods](sections/0042-offences-in-relation-to-importation-or-exportation-of-prohibited-goods.md)
 - [Section 43: Publications imported in course of official duties](sections/0043-publications-imported-in-course-of-official-duties.md)
-- [Section 44: First Schedule amended](sections/0044-first-schedule-amended.md)
+- [Section 44: Schedule 1 amended](sections/0044-schedule-1-amended.md)
 
 *Amendment to Mutual Assistance in Criminal Matters Act 1992*
 
@@ -64,4 +64,4 @@
 
 *Amendments to Summary Proceedings Act 1957*
 
-- [Section 46: Part II of First Schedule amended](sections/0046-part-ii-of-first-schedule-amended.md)
+- [Section 46: Part 2 of Schedule 1 amended](sections/0046-part-2-of-schedule-1-amended.md)

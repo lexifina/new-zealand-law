@@ -2,4 +2,6 @@
 
 Section 13(1) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
-- **(“(ab))** the Commissioner of Police:”.
+- **(ab)** the Commissioner of Police:
+
+.
