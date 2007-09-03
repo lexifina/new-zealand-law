@@ -1,7 +1,14 @@
 # Section 22: Establishment of Accounting Standards Review Board
 
-- **((1))** There is hereby established a Board to be called the Accounting Standards Review Board.
+- **(1)** There is hereby established a Board to be called the Accounting Standards Review Board.
 
-- **((2))** The Board shall be a body corporate with perpetual succession and a common seal and shall be capable of acquiring, holding, and disposing of real and personal property, of entering into contracts, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer.
+- **(2)** The Accounting Standards Review Board is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
 
-- **((3))** The Board shall be a Crown entity for the purposes of the Public Finance Act 1989.
+- **(3)** The Crown Entities Act 2004 applies to the Accounting Standards Review Board except to the extent that this Act expressly provides otherwise.
+
+- **(4)** Members of the Accounting Standards Review Board are the board for the purposes of the Crown Entities Act 2004.
+
+## History
+
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

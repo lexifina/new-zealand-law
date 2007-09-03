@@ -1,5 +1,7 @@
 # Section 35: Amendment to Official Information Act 1982
 
-The First Schedule to the Official Information Act 1982 (as substituted by section 23(1) of the Official Information Amendment Act 1987) is hereby amended by inserting, in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-“Accounting Standards Review Board”.
+## History
+
+- Section 35 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
