@@ -52,7 +52,7 @@
 
 *Death of members of visiting forces*
 
-- [Section 19: Inquests relating to members of visiting forces](sections/0019-inquests-relating-to-members-of-visiting-forces.md)
+- [Section 19: Inquiries relating to members of visiting forces](sections/0019-inquiries-relating-to-members-of-visiting-forces.md)
 - [Section 20: Witnesses at inquest or inquiry](sections/0020-witnesses-at-inquest-or-inquiry.md)
 
 *Claims*
