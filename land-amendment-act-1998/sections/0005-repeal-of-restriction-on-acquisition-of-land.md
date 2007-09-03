@@ -2,6 +2,6 @@
 
 The following provisions are repealed:
 
-- **((a))** Section 175 of the principal Act:
+- **(a)** Section 175 of the principal Act:
 
-- **((b))** Section 4 of the Land Amendment Act 1952.
+- **(b)** Section 4 of The Land Amendment Act 1952.
