@@ -14,7 +14,7 @@
 - [Section 8: Expenditure of Commission](sections/0008-expenditure-of-commission.md)
 - [Section 9: Commission to submit financial forecasts and estimates to Minister](sections/0009-commission-to-submit-financial-forecasts-and-estimates-to-minister.md)
 - [Section 10: Levy](sections/0010-levy.md)
-- [Section 11: Liability for levy where agents of owners of property negotiate contracts of fire insurance with insurance company not carrying on business in New Zealand Section 49(2) of the principal Act is amended by inserting, after the words a return, the words in the prescribed form.](sections/0011-liability-for-levy-where-agents-of-owners-of-property-negotiate-contra.md)
+- [Section 11: Liability for levy where agents of owners of property negotiate contracts of fire insurance with insurance company not carrying on business in New Zealand](sections/0011-liability-for-levy-where-agents-of-owners-of-property-negotiate-contra.md)
 - [Section 12: Liability for levy where owners of property negotiate contracts of fire insurance with insurance company not carrying on business in New Zealand](sections/0012-liability-for-levy-where-owners-of-property-negotiate-contracts-of-fir.md)
 - [Section 13: Liability for levy by owner of property where cover for risk including fire is provided by any company, corporation, partnership, or person associated with owner of property](sections/0013-liability-for-levy-by-owner-of-property-where-cover-for-risk-including.md)
 - [Section 14: Payment of levy](sections/0014-payment-of-levy.md)
