@@ -1,3 +1,3 @@
-# Section 53: Authorizing certain local bodies in the Wairarapa District to contribute towards Wairarapa Progress League.
+# Section 53: Authorizing certain local bodies in the Wairarapa District to contribute towards Wairarapa Progress League
 
 It shall be lawful for any local authority the district of which is within or partly within the Wairarapa District (meaning thereby that part of the North Island extending from Palliser Bay in the south to the southern boundary of the Woodville and Weber Counties in the north, and from the Pacific Ocean on the east to the Tararua Range on the west) to contribute out of its general funds or account such a sum in any year ending not later than the thirty-first day of March, nineteen hundred and thirty-four, as the local authority may think fit as a subscription to the funds of the Wairarapa Progress League.

@@ -1,9 +1,9 @@
-# Section 35: Providing for constitution of road districts in Sounds County.
+# Section 35: Providing for constitution of road districts in Sounds County
 
-- **((1))** The Governor-General may by Order in Council constitute any area or areas in the Sounds County a road district or road districts, and may assign a name to any such road district, and fix the number of members of the Board thereof.
+*[repealed]*
 
-- **((2))** The Governor-General may make such appointments and arrangements as may be necessary for the holding of the first election of members of a Road Board for any road district so constituted, and generally do all things necessary to bring this section into operation in the road district.
+## History
 
-- **((3))** The Road Board of a road district constituted under this section shall have and may exercise within its district all the powers and duties of the Road Board of a road district constituted under the Road Boards Act, 1908, and shall for all purposes be deemed to be the Road Board of a road district within a county in which the Counties Act, 1920, is suspended:
-
-  Provided that section thirty-three of the Road Boards Act, 1908, shall not apply to the Road Board of any road district constituted under this section.
+- Subsection (2A) was inserted, as from 6 October 1939, by section 28 Local Legislation Act 1939 (1939 No 25).
+- The proviso to subsection (3) was repealed, as from 2 April 1935, by section 8 Local Election and Polls Amendment Act 1934 (1934 No 43). The proviso read as follows: Provided that section thirty-three of the Road Boards Act 1908, shall not apply to the Road Board of any road district constituted under this section.
+- Section 35 was repealed, as from 1 April 1957, by section 453(1) Counties Act 1956 (1956 No 64).

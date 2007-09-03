@@ -1,8 +1,8 @@
-# Section 6: Authorizing Hutt County Council to sell area of land by private treaty.
+# Section 6: Authorizing Hutt County Council to sell area of land by private treaty
 
 Whereas a parcel of land situated in the Hutt County, containing two roods sixteen and three-tenths perches, more or less, being Lot 3 on a plan deposited in the Land Transfer Office at Wellington as Number 7015, and being part of Sections 28 and 31, Harbour District, situated in the Town of Mahina Bay, Block XVI, Belmont Survey District, and being portion of the land comprised in certificate of title, Volume 324, folio 195, is vested in fee-simple in the Corporation of the County of Hutt:
-And whereas Ernest Eraser Jones, of Wellington, printer, in the year nineteen hundred and nineteen made separate applications to the Hutt County Council (hereinafter called the Council) for (*a*) a lease of the said parcel of land, (*b*) a permit to erect a dwelling on the said parcel of land:
-And whereas the Council agreed to grant both requests and has permitted the said Ernest Eraser Jones to use and occupy the said land for the past ten years, during which period the said Ernest Fraser Jones has at his own expense effected certain improvements thereon:
+And whereas Ernest Fraser Jones, of Wellington, printer, in the year nineteen hundred and nineteen made separate applications to the Hutt County Council (hereinafter called the Council) for (a) a lease of the said parcel of land, (b) a permit to erect a dwelling on the said parcel of land:
+And whereas the Council agreed to grant both requests and has permitted the said Ernest Fraser Jones to use and occupy the said land for the past ten years, during which period the said Ernest Fraser Jones has at his own expense effected certain improvements thereon:
 And whereas the said Ernest Fraser Jones has recently requested the said Council to sell to him the fee-simple of the said land:
 And whereas the said Council desires to sell the said land to the said Ernest Fraser Jones at a price to be agreed upon, being not less than the present unimproved value of the said land as determined by the Valuer-General by special valuation:
 And whereas the Council of the said County has no legal authority to lease or sell the said land by private treaty to the said Ernest Fraser Jones:
