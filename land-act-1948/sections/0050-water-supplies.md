@@ -1,28 +1,16 @@
-# Section 50: Water-supplies.
+# Section 50: Water supplies
 
-- **((1))** The Board, with the approval of the Minister, may construct such waterworks as it thinks necessary for the supply of water, or may purchase any existing waterworks, and may supply water therefrom, for farming, industrial, commercial, or domestic purposes to any land held on any tenure under this Act or any former Land Act, to any land of the Crown being developed or to be developed for farming purposes, and to any other land which by reason of its proximity to any waterworks constructed or acquired pursuant to this section may be conveniently supplied with water.
+*[repealed]*
 
-- **((2))** For the purposes of this section the term waterworks shall be deemed to include reservoirs, wells, bores, dams, tanks, water-mains, buildings, machinery, and appliances of every kind for collecting, holding, conveying, or regulating the supply of water, and shall also be deemed to include land acquired for catchment areas or for any other purpose connected with the construction or maintenance of waterworks.
+## History
 
-- **((3))** For the purpose of enabling the Board to construct or purchase waterworks under this section and to supply water therefrom the Board shall have and may exercise all the powers conferred on the Minister of Works by section fourteen of the Public Works Act, 1928, for the purpose of supplying water for any public work, and the provisions of that section shall, with the necessary modifications, apply accordingly.
-
-- **((4))** Each person to whom water is supplied under this section shall pay for the water such amounts as the Board may from time to time levy.
-  Any levy so made shall be recoverable as a debt in any Court of competent jurisdiction, but without prejudice to any other remedy which may be available under any lease or licence under which the person liable for the levy holds the land to which the water has been supplied.
-  Levies shall be due and payable either yearly or half-yearly, on such day or days as the Board determines.
-
-- **((5))** The levies shall be of such amounts as appear to the Board to make adequate provision for meeting repayment of the capital outlay, or so much thereof as the Board thinks fit, together with interest thereon, running-expenses, and the cost of maintenance of the waterworks.
-  In fixing the amounts of any levies the Board may have regard to the stock-carrying capacity of the land to which water is supplied, the amount of water actually supplied, and any other relevant factor which will enable it to fix equitable and reasonable amounts.
-
-### Ibid., p. 1143
-
-- **((6))** The Board may from time to time by notice published in the *Gazette* define any land to which water is supplied under this section, and the land so defined may from time to time be added to or reduced by an amending notice.
-  Where any land referred to in a notice under this subsection is subject to the Land Transfer Act, 1915, or to the Deeds Registration Act, 1908, or is held on lease or licence registered in the Land Transfer Office, the Commissioner may cause a copy of the notice to be forwarded to the District Land Registrar or to the Registrar of Deeds, as the case may be, and he shall, without fee, register it against the land or against the lease or licence, as the case may be.
-  If the holder of the land under any tenure under this Act or any former Land Act acquires an estate in fee-simple or receives a new lease or licence, the fee-simple or the new lease or licence, as the case may be, shall be subject to the notice, and the Registrar shall make the necessary entries accordingly.
-
-- **((7))** Any waterworks constructed or purchased under subsection one of this section may be disposed of by the Board on the payment of such amount and subject to such conditions as the Board in each case determines.
-  Any disposal under this subsection shall, in the discretion of the Board, be to any local authority or Department of State or to all the owners, lessees, and licensees for the time being of the lands defined as provided in the last preceding subsection, either as joint tenants or as tenants in common, or to any incorporated society or association comprised of or acting on behalf of all such owners, lessees, and licensees.
-
-- **((8))** Any local authority, Department of State, person, incorporated society, or association to whom any waterworks are disposed of under the last preceding subsection or under any subsequent disposal, shall have the same power to make and recover levies for the supply of water as the Board has under subsections four and five of this section, and all the provisions of those subsections shall, with the necessary modifications, apply accordingly to any waterworks so disposed of.
-
-- **((9))** Notwithstanding anything to the contrary in any Act or rule of law, any waterworks constructed or purchased by the Board under this section shall remain the property of the Crown or, as the case may be, of the local authority, Department of State, body corporate, or persons for the time being entitled thereto under any disposal thereof under subsection seven of this section or under any subsequent disposal, and may be at any time removed by the Board or other owner without liability for payment of compensation to the owner of the land on which the waterworks are erected or to any other person, notwithstanding that those waterworks may have been so attached to the land as to form part thereof.
-  The ownership of any such waterworks shall be deemed to be an interest in land for the purposes of section one hundred and forty-five of the Land Transfer Act, 1915, but for no other purpose.
+- Subsection (2A) was inserted, as from 26 November 1953, by section 2(1) Land Amendment Act 1953 (1953 No 67).
+- The words Minister of Works and Development in subsection (3) were substituted, as from 21 November 1973, for the words Minister of Works pursuant to section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44).
+- Subsection (4) was amended, as from 26 November 1953, by section 2(2)(a) Land Amendment Act 1953 (1953 No 67) by substituting the words The occupier of any land in a water area declared pursuant to subsection (6) of this section shall pay in respect of the waterworks constructed or purchased for the supply of water to that area such amounts by way of levy as the Board determines from time to time for the words Each person to whom water is supplied under this section shall pay for the water such amounts as the Board may from time to time levy.
+- Subsection (4) was amended, as from 26 November 1953, by section 2(2)(b) Land Amendment Act 1953 (1953 No 67) by omitting the words to which the water has been supplied.
+- Subsection (5) was amended, as from 26 November 1953, by section 2(2)(c) Land Amendment Act 1953 (1953 No 67) by omitting the words to which water is supplied.
+- Subsection (6) was amended, as from 26 November 1953, by section 2(2)(d) Land Amendment Act 1953 (1953 No 67) by substituting the words declare any land to be a water area for the purposes of this section (being land on which waterworks are erected or are intended to be erected for the supply of water to that land), and the area so declared for the words define any land to which water is supplied under this section, and the land so defined.
+- Subsection (6A) was inserted, as from 26 November 1953, by section 2(3) Land Amendment Act 1953 (1953 No 67)
+- Subsection (8) was amended, as from 26 November 1953, by section 2(2)(e) Land Amendment Act 1953 (1953 No 67) by omitting the words for the supply of water.
+- Subsection (9) was amended, as from 26 November 1953, by section 2(4) Land Amendment Act 1953 (1953 No 67) by substituting the words section 137 of the Land Transfer Act 1952 for the words section 145 of the Land Transfer Act 1915.
+- Section 50 was repealed, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).

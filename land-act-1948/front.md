@@ -1,5 +1,7 @@
 # Land Act 1948: long title
 
-An Act to Consolidate and Amend Certain Enactments of the General Assembly Relating to the Lands of the Crown in New Zealand.
+An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the lands of the Crown in New Zealand
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+> The reference to the Parliament of New Zealand was substituted for a reference to the General Assembly by section 29(2) Constitution Act 1986.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament, and by the authority of the same, as follows:

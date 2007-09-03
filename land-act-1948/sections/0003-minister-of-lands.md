@@ -1,3 +1,7 @@
-# Section 3: Minister of Lands.
+# Section 3: Minister of Lands
 
-There shall be a Minister of Lands, to be appointed from time to time by the Governor-General, and that Minister shall be charged with the administration of this Act.
+*[repealed]*
+
+## History
+
+- Sections 3 and 3A were repealed, as from 1 February 1990, by section 8(a) Survey Amendment Act (No 3) 1989 (1989 No 139).

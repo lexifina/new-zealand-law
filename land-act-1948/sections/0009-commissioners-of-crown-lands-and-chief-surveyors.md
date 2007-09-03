@@ -1,3 +1,8 @@
-# Section 9: Commissioners of Crown Lands and Chief Surveyors.
+# Section 9: Commissioners of Crown Lands and Chief Surveyors
 
-There shall from time to time be appointed as officers of the Public Service for each land district a Commissioner of Crown Lands and a Chief Surveyor.
+*[repealed]*
+
+## History
+
+- Sections 5 to 11 were substituted, as from 14 October 1981, by section 2(1) Land Amendment Act 1981 (1981 No 44).
+- Sections 4 to 11 were repealed, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124).

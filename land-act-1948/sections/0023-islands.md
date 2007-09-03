@@ -1,5 +1,7 @@
-# Section 23: Islands.
+# Section 23: Islands
 
-- **((1))** Unless and until otherwise determined by the Governor-General pursuant to the last preceding section, the Kermadec Group of islands shall be deemed to be included within the North Auckland Land District, the Chatham Islands within the Wellington Land District, and Solander Island and Ruapuke Island, in Foveaux Strait, the Snares Islets, the Auckland Islands, Enderby Islands, Campbell Island, the Antipodes Islands, the Bounty Islands, and all other islands or islets within the limits of New Zealand which lie south of the forty-seventh parallel of south latitude within the Southland Land District.
+- **(1)** Unless and until otherwise determined by the Governor-General pursuant to the last preceding section, the Kermadec Group of islands shall be deemed to be included within the North Auckland Land District, the Chatham Islands within the Wellington Land District, and Solander Island and Ruapuke Island, in Foveaux Strait, the Snares Islets, the Auckland Islands, Enderby Islands, Campbell Island, the Antipodes Islands, the Bounty Islands, and all other islands or islets within the limits of New Zealand which lie south of the forty-seventh parallel of south latitude within the Southland Land District.
 
-- **((2))** The Governor-General from time to time, in fulfilment of the conditions of the deed of cession of Stewart Island dated the twenty-ninth day of June, eighteen hundred and sixty-four, may, after consultation with the Maori owners, make special regulations for securing to the Maoris the Titi Islands and other islands adjacent to Stewart Island mentioned in the said deed, and for protecting those islands from trespassers, and the birds frequenting them from destruction.
+- **(2)**
+
+> Subsection (2) was repealed by section 65(1) Conservation Act 1987.

@@ -1,15 +1,8 @@
-# Section 59: Minerals reserved to the Crown.
+# Section 59: Minerals reserved to the Crown
 
-- **((1))** On every sale, grant, lease, licence, or other disposition of Crown land under this Act, the purchaser, grantee, lessee, licensee, or other person entitled shall have no right, title, or claim whatsoever to any minerals on or under the surface of the soil, and all such minerals shall be deemed to be reserved to His Majesty.
+*[repealed]*
 
-- **((2))** In every such disposition of Crown land there shall be deemed to be reserved a free right of way over the land in favour of the Commissioner, or of any person authorized by him, and of all persons lawfully engaged in the working, extraction, or removal of any mineral on or under the surface of the land, or any other adjacent land of the Crown, subject to payment to the owner, grantee, lessee, licensee, or other person entitled to the land disposed of of compensation, for all damage done to improvements belonging to him in the working, extraction, or removal of any such minerals.
+## History
 
-- **((3))** Nothing contained in the last preceding subsection shall be deemed to confer any right of way over, or right to work, extract, or remove any mineral from any land which is for the time being comprised in any one or more of the following classes, namely:—
-
-  - **((a))** Land for the time being under crop or any land used as or situated within fifty yards of a yard, garden, orchard, vineyard, nursery, or plantation:
-
-  - **((b))** Land situated within a borough or town district, or within a road district situated in the Eden County, and not more than half an acre in area:
-
-  - **((c))** Land that is the site of or is situated within one hundred yards of any building.
-
-- **((4))** Notwithstanding the foregoing provisions of this section, it shall be lawful with the prior consent in writing of the Commissioner, given subject to such conditions as he thinks fit, for the owner, grantee, lessee, licensee, or other person entitled to the land to use any such minerals for any agricultural, pastoral, household, roadmaking, or building purpose on that land, but not otherwise.
+- Subsection (3)(a) and (c) was amended, as from 1 December 1950, by section 6 Land Amendment Act 1950 (1950 No 96), by substituting the words one hundred feet for the words fifty yards, and by substituting the words one hundred feet of any dwellinghouse for the words one hundred yards of any building.
+- Section 59 was repealed, as from 1 April 1973, by section 245 Mining Act 1971 (1971 No 25). *See* clause 2 Mining Act Commencement Order 1973 (SR 1973/80).

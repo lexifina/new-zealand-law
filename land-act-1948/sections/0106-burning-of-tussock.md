@@ -1,9 +1,8 @@
-# Section 106: Burning of tussock.
+# Section 106: Burning of tussock
 
-### 1946, No. 2
+*[repealed]*
 
-- **((1))** Except for the purpose of complying with any of the provisions of the Nassella Tussock Act, 1946, a lessee or licensee of pastoral land shall not burn any tussock, scrub, fern, or grass on the land comprised in his lease or licence nor permit any tussock, scrub, fern, or grass thereon to be burned without in either case the prior consent in writing of the Commissioner, which consent may be given subject to such conditions, restrictions, and directions as the Commissioner may deem necessary.
+## History
 
-- **((2))** Any lessee or licensee who commits a breach of this section commits an offence against this Act.
-
-- **((3))** Any lessee or licensee who commits a breach of this section also commits a breach of his lease or licence, entitling the Board to declare the lease or licence to be forfeit under the provisions of this Act.
+- In subsection (1), Part 2 of the Noxious Plants Act 1978, being the corresponding enactment in force, has been substituted for the repealed Nassella Tussock Act 1946, and the proviso was inserted, as from 1 April 1979, by section 69(1) Forest and Rural Fires Act 1977 (1977 No 52).
+- Sections 106 to 110 were repealed, as from 23 June 1998, by section 104 Crown Pastoral Land Act 1998 (1998 No 65).

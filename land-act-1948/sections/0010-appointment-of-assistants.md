@@ -1,4 +1,8 @@
-# Section 10: Appointment of Assistants.
+# Section 10: Appointment of assistants
 
-There may from time to time be appointed as officers of the Public Service fit persons to be Assistant Surveyor-General, Assistant Fields Director, Assistant Commissioner of Crown Lands for any district, or Assistant Chief Surveyor for any district.
-Any officer so appointed shall in all respects act under and conform to the directions of, and, subject thereto, shall have and may exercise all the powers, duties, and functions of, and shall, without further appointment, be for the purposes of the next succeeding section the deputy of the officer whose assistant he is.
+*[repealed]*
+
+## History
+
+- Sections 5 to 11 were substituted, as from 14 October 1981, by section 2(1) Land Amendment Act 1981 (1981 No 44).
+- Sections 4 to 11 were repealed, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124).
