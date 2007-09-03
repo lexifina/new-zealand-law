@@ -1,9 +1,3 @@
 # Section 12: Property of former Maori Tribal Committees and Maori Tribal Executive Committees
 
-The Maori Welfare Act 1962 is hereby amended by inserting after section 40 the following section:
-
-## “40a.
-
-- **(“(1))** All the real and personal property which was on the first day of January 1963 vested in any Maori Tribal Committee or in any Maori Tribal Executive Committee shall as from that date, without the necessity of any instrument of transfer or other assurance, be transferred to and vest in the corresponding Maori Committee or Maori Executive Committee under this Act.
-
-- **(“(2))** Where any property transferred as aforesaid consists of land or any interest in land, or of any mortgage or encumbrance of land, any security over stock or chattels, any lien, bonds, stocks, shares, debentures, or any like security, it shall be the duty of every Registrar of Deeds, District Land Registrar, Registrar of the Supreme Court, or other person charged with the duty of keeping any register, on the application of the Maori Association in which such property is so vested, and without the payment of any fee, to register that Maori Association in the appropriate register or registers as the owner, mortgagee, encumbrancer, or grantee as the case may require and to do all such other things as may be necessary to give effect to this section.”
+This section inserted section 40A of the Maori Community Development Act 1962.

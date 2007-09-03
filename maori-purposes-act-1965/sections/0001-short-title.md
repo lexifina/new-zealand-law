@@ -1,3 +1,3 @@
 # Section 1: Short Title
 
-This Act may be cited as the Maori Purposes Act 1965.
+This Act may be cited as the Maori Purposes Act 1964.
