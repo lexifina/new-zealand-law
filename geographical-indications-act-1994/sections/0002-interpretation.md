@@ -1,71 +1,73 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Board” and “New Zealand Geographic Board” mean the New Zealand Geographic Board established under section 3 of the New Zealand Geographic Board Act
+  **Board** and **New Zealand Geographic Board** mean the New Zealand Geographic Board established under section 3 of the New Zealand Geographic Board Act 1946
 
-  “Committee” means a geographical indications committee appointed under section 14 of this Act:
+  **Committee** means a geographical indications committee appointed under section 14 of this Act
 
-  “Geographical indication”, in relation to goods, means a description or presentation used to indicate the geographical origin of the goods:
+  **Geographical indication**, in relation to goods, means a description or presentation used to indicate the geographical origin of the goods
 
-  “Geographical origin” means a country, region, locality, or linear feature:
+  **Geographical origin** means a country, region, locality, or linear feature
 
-  “Goods” means all kinds of movable property:
+  **Goods** means all kinds of movable property
 
-  “International agreement” means any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a party, and any arrangement between New Zealand and any other country, concerning the protection of geographical indications:
+  **International agreement** means any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a party, and any arrangement between New Zealand and any other country, concerning the protection of geographical indications
 
-  “Linear feature” means a road, river, or other similar geographical feature:
+  **Linear feature** means a road, river, or other similar geographical feature
 
-  “Locality”, in relation to New Zealand, means an identifiable area within a region:
+  **Locality**, in relation to New Zealand, means an identifiable area within a region
 
-  “Ministry” means the Ministry or Department of State for which the Minister responsible for the administration of this Act is responsible:
+  **Ministry** means the Ministry or Department of State for which the Minister responsible for the administration of this Act is responsible
 
-  “Person” includes a corporation sole, an incorporated or unincorporated body of persons, and any association or combination of individual persons or incorporated or unincorporated bodies:
+  **Person** includes a corporation sole, an incorporated or unincorporated body of persons, and any association or combination of individual persons or incorporated or unincorporated bodies
 
-  “Prescribed” means prescribed by regulations made under section 20 of this Act:
+  **Prescribed** means prescribed by regulations made under section 20 of this Act
 
-  “Protected geographical indication” means a geographical indication that is entered on the Register:
+  **Protected geographical indication** means a geographical indication that is entered on the Register
 
-  “Region”, in relation to New Zealand, has the same meaning as in the Local Government Act 1974:
+  **region**, in relation to New Zealand, has the same meaning as in the Local Government Act 2002
 
-  “Register” means the Register of Protected Geographical Indications established under section 8 of this Act:
+> Region: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  “Registrar” means the Registrar of Protected Geographical Indications referred to in section 7 of this Act:
+  **Register** means the Register of Protected Geographical Indications established under section 8 of this Act
 
-  “Registration” means entry on the Register in accordance with this Act:
+  **Registrar** means the Registrar of Protected Geographical Indications referred to in section 7 of this Act
 
-  “Specified goods” has the meaning set out in section 3 of this Act:
+  **Registration** means entry on the Register in accordance with this Act
 
-  “Surveyor-General” means the Surveyor-General appointed in accordance with section 7 of the Survey Act 1986:
+  **Specified goods** has the meaning set out in section 3 of this Act
 
-  “Trade” means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods:
+  **Surveyor-General** means the Surveyor-General appointed in accordance with section 7 of the Survey Act 1986
 
-  “Use” means use in any way, including without limitation, use as part of, or in connection with,—
+  **Trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods
 
-  - **((a))** Any transaction, including a purchase, sale, gift, or exchange; or
+  **Use** means use in any way, including without limitation, use as part of, or in connection with,—
 
-  - **((b))** Any importing or exporting; or
+  - **(a)** Any transaction, including a purchase, sale, gift, or exchange; or
 
-  - **((c))** Any advertisement; or
+  - **(b)** Any importing or exporting; or
 
-  - **((d))** Any other activity:
+  - **(c)** Any advertisement; or
 
-  “Working day” means a day of the week other than—
+  - **(d)** Any other activity:
 
-  - **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+  **Working day** means a day of the week other than—
 
-  - **((b))** A day in the period commencing with the 25th day of December in any year and ending with the 2nd day of January in the following year; and
+  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
 
-  - **((c))** If the 1st day of January in any year falls on a Friday, the following Monday; and
+  - **(b)** A day in the period commencing with the 25th day of December in any year and ending with the 2nd day of January in the following year; and
 
-  - **((d))** If the 1st day of January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
+  - **(c)** If the 1st day of January in any year falls on a Friday, the following Monday; and
 
-- **((2))** In this Act, a reference to the description or presentation of goods includes a reference to any name, address, place, sign, design, trade mark, or other matter used in relation to the goods, whether or not it appears—
+  - **(d)** If the 1st day of January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
 
-  - **((a))** On any container, wrapping, or label, or on the goods themselves; or
+- **(2)** In this Act, a reference to the description or presentation of goods includes a reference to any name, address, place, sign, design, trade mark, or other matter used in relation to the goods, whether or not it appears—
 
-  - **((b))** On any document relating to the use, or any transaction involving the transport, of the goods; or
+  - **(a)** On any container, wrapping, or label, or on the goods themselves; or
 
-  - **((c))** In any advertisement relating to the goods.
+  - **(b)** On any document relating to the use, or any transaction involving the transport, of the goods; or
 
-- **((3))** A geographical indication may be entered on the Register under this Act even though it relates to a geographical origin, or part of a geographical origin, to which another protected geographical indication relates.
+  - **(c)** In any advertisement relating to the goods.
+
+- **(3)** A geographical indication may be entered on the Register under this Act even though it relates to a geographical origin, or part of a geographical origin, to which another protected geographical indication relates.
