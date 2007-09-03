@@ -1,9 +1,9 @@
 # Section 114: Presumptions
 
-For the purposes of section 113 of this Act,—
+- **(1)** For the purposes of section 113, any person who erects, constructs, establishes, maintains, or is in possession of any radio transmitter is presumed to have used the radio transmitter unless and until the contrary is proved.
 
-- **((a))** The occupier of any premises on which is situated any radio apparatus capable of transmitting radiocommunications shall be presumed to have erected, constructed, established, maintained, used, and to be in possession of the radio apparatus unless and until the contrary is proved:
+- **(2)** Where a radio transmitter is temporarily inoperative or has been partially dismantled, that radio transmitter is deemed to be, and to remain, capable of transmitting radiocommunications unless the Secretary is satisfied that the transmitter has been rendered inoperative.
 
-- **((b))** The occupier of any premises on which is situated any radio apparatus capable of receiving radiocommunications shall be presumed to be in possession of the apparatus unless and until the contrary is proved:
+## History
 
-- **((c))** Any radio apparatus shall be deemed to be, and to remain, capable of transmitting or, as the case may be, receiving radiocommunications, notwithstanding that, without having been completely dismantled, or rendered inoperative to the satisfaction of the Secretary, it may be temporarily incapable of doing so.
+- Section 114 was substituted, as from 12 October 2001, by section 40 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).

@@ -1,9 +1,7 @@
 # Section 105: Interference to receivers
 
-For the purposes of any action in tort, it is hereby declared that where—
+For the purposes of any action in tort, it is declared that where a receiver is tuned to receive emissions from a transmitter operated by a rightholder in accordance with the rightholder's spectrum licence or by the holder of a radio licence in accordance with that radio licence, and that receiver is situated on land within the protection area of that licence, any harmful interference to the reception, by that receiver, of radio waves constitutes an interference with the enjoyment of land on which the receiver is situated.
 
-- **((a))** A receiver is tuned to receive emissions from a transmitter operated by a rightholder pursuant to the rightholder’s licence; and
+## History
 
-- **((b))** That receiver is situated at the receive coverage location or locations or within the receive coverage area applying to the rightholder’s licence,—
-
-any interference to the reception, by that receiver, of radio waves constitutes an interference with the enjoyment of the land on which the receiver is situated.
+- Section 105 was substituted, as from 12 October 2001, by section 34 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).

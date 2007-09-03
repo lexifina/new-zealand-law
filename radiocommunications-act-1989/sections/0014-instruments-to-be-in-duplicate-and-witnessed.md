@@ -1,7 +1,7 @@
 # Section 14: Instruments to be in duplicate and witnessed
 
-Every instrument presented for registration under this Act—
+*[repealed]*
 
-- **((a))** Shall be in duplicate; and
+## History
 
-- **((b))** Shall be attested by a witness.
+- Section 14 was repealed, as from 15 December 2005, by section 6 Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).

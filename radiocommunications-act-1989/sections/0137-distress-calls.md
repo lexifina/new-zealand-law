@@ -1,3 +1,3 @@
 # Section 137: Distress calls
 
-Nothing in this Act shall prohibit any person in distress from using any means at that person’s disposal to attract attention, indicate the person’s position, and obtain assistance.
+Nothing in this Act shall prohibit any person in distress from using any means at that person's disposal to attract attention, indicate the person's position, and obtain assistance.

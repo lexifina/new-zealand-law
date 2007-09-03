@@ -1,7 +1,7 @@
 # Section 87: Person claiming under operation of law may apply to have interest registered
 
-- **((1))** Any person claiming to be entitled by operation of law to be registered as manager or rightholder in relation to any radio frequencies may make application to the Registrar in the prescribed form to have the person registered as manager or rightholder.
+- **(1)** Any person claiming to be entitled by operation of law to be registered as manager or rightholder in relation to any radio frequencies may make application to the Registrar in the prescribed form to have the person registered as manager or rightholder.
 
-- **((2))** Every application under subsection (1) of this section shall be accompanied by such evidence in support of the application as may be necessary to establish the applicant’s entitlement to be registered as manager or rightholder.
+- **(2)** Every application under subsection (1) of this section shall be accompanied by such evidence in support of the application as may be necessary to establish the applicant's entitlement to be registered as manager or rightholder.
 
-- **((3))** No application may be made under subsection (1) of this section in respect of any entitlement arising or claimed to have arisen before the commencement of this Act.
+- **(3)** No application may be made under subsection (1) of this section in respect of any entitlement arising or claimed to have arisen before the commencement of this Act.

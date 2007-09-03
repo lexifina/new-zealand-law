@@ -1,0 +1,23 @@
+# Section 55A: Transmissions in accordance with general user spectrum licences
+
+- **(1)** This section applies to every spectrum licence created under section 48(1)(b) that is specified as a general user spectrum licence in accordance with section 48(3).
+
+- **(2)** A general user spectrum licence grants to every person permission to transmit radio waves on the frequency band specified in the general user spectrum licence if that person complies with—
+
+  - **(a)** any conditions specified in the record of management rights in relation to which the general user spectrum licence is registered; and
+
+  - **(b)** any conditions specified in the spectrum licence under section 49(1)(j); and
+
+  - **(c)** Schedule 1.
+
+- **(3)** No person transmitting radio waves in accordance with a general user spectrum licence may transmit unwanted emissions on any frequency within the range of frequencies to which the unwanted emission limit specified in the general user spectrum licence applies, at a level greater than is specified in that general user spectrum licence as the unwanted emission limit applying to that frequency.
+
+- **(4)** No person transmitting radio waves in accordance with a general user spectrum licence may transmit unwanted emissions on any frequency that is not within the frequency band or the range of frequencies to which any unwanted emission limit specified in the general user spectrum licence applies, at a level greater than the power floor applying to that frequency in accordance with the record of management rights relating to that frequency at the time the general user spectrum licence was registered.
+
+- **(5)** Every person who transmits radio waves on a frequency specified in a general user spectrum licence and who fails to comply with subsections (2), (3), or (4) commits an offence against this Act.
+
+- **(6)** A person transmitting in accordance with a general user spectrum licence is not a rightholder and that person does not, by transmitting in accordance with a general user spectrum licence, acquire rights or obligations under sections 99, 101, or 102.
+
+## History
+
+- Sections 55 to 57 were substituted, and sections 55A and 57A to 57D were inserted, as from 12 October 2001, by section 25 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).

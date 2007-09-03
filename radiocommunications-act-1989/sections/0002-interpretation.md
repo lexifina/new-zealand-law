@@ -1,145 +1,187 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Adjacent frequencies emission limit”, in relation to a record of management rights, means a limit specifying the maximum power of emissions permitted on a range of frequencies being—
+  **adjacent frequencies emission limit**, in relation to a record of management rights, means a limit specifying the maximum power of emissions permitted on a range of frequencies, being—
 
-  - **((a))** Frequencies other than frequencies within the range of frequencies to which the record relates; and
+  - **(a)** frequencies other than frequencies within the range of frequencies to which the record relates; and
 
-  - **((b))** Frequencies within a range that has as its upper or lower limit a frequency that constitutes a boundary of the range of frequencies to which the record of management rights relates:
+  - **(b)** frequencies within a range that has as its upper or lower limit a frequency that constitutes a boundary of the range of frequencies to which the record of management rights relates
 
-  “Adjacent manager”, in relation to any adjacent frequencies emission limit or any proposed adjacent frequencies emission limit, means a manager whose record of management rights relates to a range of frequencies that include frequencies to which the adjacent frequencies emission limit or proposed adjacent frequencies emission limit applies or is proposed to apply:
+  **adjacent manager**, in relation to any adjacent frequencies emission limit or any proposed adjacent frequencies emission limit, means a manager whose record of management rights relates to a range of frequencies that include frequencies to which the adjacent frequencies emission limit or proposed adjacent frequencies emission limit applies or is proposed to apply
 
-  “Advertising programme” has the meaning given to that term by section 2 of the Broadcasting Act 1989:
+  **advertising programme** has the meaning given to that term by section 2 of the Broadcasting Act 1989
 
-  “Approved radio engineer” means a person for the time being approved by the Secretary pursuant to section 130 of this Act:
+  **approved radio engineer** means a person for the time being approved by the Secretary under section 130
 
-  “Auditor” means a person who is qualified for appointment as auditor of a company under the Companies Act 1955:
+  **auditor** means a person who is qualified for appointment as auditor of a company under the Companies Act 1993
 
-  “Bandwidth” means the range of frequencies on which a rightholder is permitted to transmit under a licence, being a range expressed as an amount that emissions may be above and an amount that emissions may be below the frequency to which the licence relates:
+  **boundary**, in relation to the range of frequencies to which a record of management rights relates, means a frequency specified in that record of management rights as the upper or lower limit of that range
 
-  “Boundary”, in relation to the range of frequencies to which a record of management rights relates, means a frequency specified in that record of management rights as the upper or lower limit of that range:
+  **broadcast** has the meaning given to that term by section 2 of the Broadcasting Act 1989
 
-  “Broadcast” has the meaning given to that term by section 2 of the Broadcasting Act 1989:
+  **co-channel emissions** means emissions (other than unwanted emissions) produced by 2 or more radio transmitters transmitting, in part or in whole, on frequencies in the same frequency band
 
-  “CCIR reports and recommendations” means the reports and recommendations of the International Radio Consultative Committee (CCIR) of the International Telecommunication Union (ITU), being the reports and recommendations adopted at the XVIth Plenary Assembly at Dubrovnik in 1986; and includes—
+> co-channel emissions: this definition was amended, as from 15 December 2005, by section 3 Radiocommunications Amendment Act (No 2) 2005 (2005 No 111) by inserting the words (other than unwanted emissions) after the words means emissions.
 
-  - **((a))** Any amendments to any such reports or recommendations; and
+  **Convention on International Civil Aviation** means the Convention on International Civil Aviation signed on behalf of the Government of New Zealand in Chicago on 7 December 1944; and includes—
 
-  - **((b))** Any reports or recommendations adopted in substitution for any such reports or recommendations:
+  - **(a)** any amendment to the Convention which has entered into force under Article 94(a) of the Convention and has been ratified by New Zealand; and
 
-  “Channel” means a pair of frequencies that are designated to be used together for the purposes of a service of the type known as Land Mobile:
+  - **(b)** any Annex or amendment to the Convention accepted under Article 90 of the Convention to the extent adopted by New Zealand; and
 
-  “Convention on International Civil Aviation” means the Convention on International Civil Aviation signed on behalf of the Government of New Zealand in Chicago on the 7th day of December 1944:
+  - **(c)** the international standards and recommended practices from time to time accepted and amended by the International Civil Aviation organisation under Article 37 of the Convention, to the extent adopted by New Zealand
 
-  “Court Registrar” means the Registrar of a Court; and includes any Deputy Registrar of a Court:
+  **Court Registrar** means the Registrar of a court; and includes any Deputy Registrar of a court
 
-  “E.i.r.p.” means equivalent isotropically radiated power, being the power supplied to an antenna multiplied by the antenna gain of the antenna in a given direction relative to an isotropic antenna:
+  **current management rights** has the meaning given to it by section 47A(1)
 
-  “Emission” means radiation produced, or the production of radiation, by a radio transmitter:
+> current management rights: this definition was inserted, as from 31 October 2006, by section 5(1) Radiocommunications Amendment Act 2006 (2006 No 54).
 
-  “Financial year” means the period of 12 months ending on the 30th day of June:
+  **eirp** means equivalent isotropically radiated power, being the power supplied to an antenna by a radio transmitter multiplied by the antenna gain of the antenna in a given direction relative to an isotropic antenna
 
-  “Induction” means the process by which one electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct contact with that other electrical conductor:
+  **emission** means radiation produced, or the production of radiation, by a radio transmitter
 
-  “Instrument” means an instrument in any of the forms prescribed by regulations made under this Act for the purposes of any of the provisions of Parts II to X of this Act:
+  **financial year** means the period of 12 months ending on 30 June
 
-  “Interference”—
+  **harmful interference** means interference which endangers the functioning of a radionavigation service, or of other safety services, or seriously degrades, obstructs, or repeatedly interrupts radiocommunications
 
-  - **((a))** Means the effect of unwanted energy (being energy due to one or more emissions, radiations, or inductions, or any combination of one or more of those things) on the reception of radiocommunications, being an effect manifested by—
+  **inappropriate receiver** means a receiver prescribed as an inappropriate receiver by regulations made under section 134(1B)
 
-    - **((i))** Performance degradation; or
+> inappropriate receiver: this definition was inserted, as from 31 October 2006, by section 5(2) Radiocommunications Amendment Act 2006 (2006 No 54).
 
-    - **((ii))** Misinterpretation; or
+  **induction** means the process by which 1 electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct conduct with that other electrical conductor
 
-    - **((iii))** Loss of information that could be extracted in the absence of the unwanted energy; but
+  **infringement fee**, in relation to an infringement offence, means the amount fixed by regulations made under section 134(1)(jb) as the infringement fee for the offence
 
-  - **((b))** Does not include interference caused by interfering equipment that complies with the requirements of any regulations made under section 134(1)﻿(g) of this Act:
+  **infringement offence** means—
 
-  “Interfering equipment” means any apparatus or equipment of any kind (whether radio apparatus or not) that may generate electromagnetic waves (being radio frequency energy) likely to interfere with radiocommunications; and includes an electric line within the meaning of the Electricity Act 1968:
+  - **(a)** an offence under section 24A:
 
-  “International Convention for the Safety of Life at Sea” means the International Convention for the Safety of Life at Sea, done at London on the 1st day of November 1974; and includes—
+  - **(b)** an offence prescribed as an infringement offence in regulations made under section 134(1)(ja)
 
-  - **((a))** The Annex to that Convention; and
+> infringement offence: this definition was substituted, as from 31 October 2006, by section 5(3) Radiocommunications Amendment Act 2006 (2006 No 54).
 
-  - **((b))** All amendments of that Convention; and
+  **instrument** means an instrument in any of the forms prescribed by regulations made under this Act for the purposes of any of the provisions of Parts 2 to 10
 
-  - **((c))** All protocols to that Convention:
+  **interference**—
 
-  “International Radio Regulations” means the Radio Regulations annexed to the International Telecommunication Convention, done at Nairobi in 1982, and includes any revisions of, or any regulations made in amendment to, or substitution for, such regulations:
+  - **(a)** means the effect of radio waves owing to 1 or more emissions, radiations, or inductions, or any combination of 1 or more of those things, on the reception of radiocommunications; but
 
-  “Licence” means a licence created under Part VI of this Act:
+  - **(b)** does not include any effect on the reception of radiocommunications by inappropriate receivers
 
-  “Manager”—
+> interference: this definition was substituted, as from 31 October 2006, by section 5(4) Radiocommunications Amendment Act 2006 (2006 No 54).
 
-  - **((a))** Means a person named in a record of management rights as the manager of the range of frequencies to which the record of management rights relates; and
+  **interfering equipment** means any electrical conductor, or electrical or electronic apparatus or equipment of any kind, that is reasonably likely to cause or causes interference to radiocommunications; and includes any radio transmitter other than a radio transmitter operating in accordance with a spectrum licence or a radio licence issued under this Act, or in accordance with regulations made under this Act exempting radio transmitters from the need to obtain a radio licence
 
-  - **((b))** Includes—
+  **International Convention for the Safety of Life at Sea** means the International Convention for the Safety of Life at Sea, done at London on 1 November 1974; and includes—
 
-    - **((i))** In relation to the transfer of management rights, a mortgagee who, in right of a mortgage of management rights, is entitled to exercise the power referred to in section 78(a) of this Act:
+  - **(a)** the Annex to that Convention; and
 
-    - **((ii))** In relation to the granting of licences under section 48 of this Act, a mortgagee who, in right of a mortgage of management rights, is entitled to exercise the power referred to in section 78(b) of this Act:
+  - **(b)** all amendments of that Convention; and
 
-  “Programme” has the meaning given to that term by section 2 of the Broadcasting Act 1989:
+  - **(c)** all protocols to that Convention
 
-  “Protection limit”, in relation to a record of management rights, means the limit specified in that record of management rights as the limit that no adjacent frequencies emission limit on any other record of management rights may exceed in relation to any frequency within the range of frequencies to which the first-mentioned record of management rights relates:
+  **International Radio Regulations** means the Radio Regulations annexed to the International Telecommunications Convention, done at Geneva in 1992; and includes any revisions of, or any regulations made in amendment to, or substitution for, such regulations
 
-  “Radiation” means the outward flow of energy from any source in the form of radio waves:
+  **ITU-R reports and recommendations** means the reports and recommendations of the Radiocommunication Sector of the International Telecommunication Union as adopted from time to time by the study groups or assemblies of the Sector; and includes, to the extent adopted by New Zealand,—
 
-  “Radio apparatus” means any apparatus intended for the purpose of effecting radiocommunication, whether by transmission or reception, or both:
+  - **(a)** any amendments or additions to any such reports or recommendations; and
 
-  “Radio apparatus licence” means a licence granted, or deemed to have been granted, under Part XIII of this Act:
+  - **(b)** any reports or recommendations adopted in substitution for any such reports or recommendations
 
-  “Radiocommunication” means any transmission, emission, or reception of signs, signals, writing, images, sounds, or intelligence of any nature by radio waves:
+  **manager**—
 
-  “Radio New Zealand” means Radio New Zealand Limited; and includes any subsidiary of Radio New Zealand within the meaning of section 158 of the Companies Act 1955:
+  - **(a)** means a person named in a record of management rights as the manager of the range of frequencies to which the record of management rights relates; and
 
-  “Radio waves” means electromagnetic waves of frequencies between 9 kilohertz and 3000 gigahertz, propagated in space without artificial guide:
+  - **(b)** includes,—
 
-  “Record of management rights” means a record of management rights constituted under section 10(2) of this Act; and includes a record of management rights created under section 45 or section 47 of this Act:
+    - **(i)** in relation to the transfer of management rights, a mortgagee who, in right of a mortgage of management rights, is entitled to exercise the power referred to in section 78(a):
 
-  “Reference standard” means a standard or specification issued pursuant to section 133 of this Act:
+    - **(ii)** in relation to the granting of spectrum licences under section 48, a mortgagee who, in right of a mortgage of management rights, is entitled to exercise the power referred to in section 78(b)
 
-  “Register”—
+  **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  - **((a))** When used as a noun, means the Register of Radio Frequencies established under section 5 of this Act:
+  **power floor** means the minimum level of emissions, expressed in terms of eirp, specified in a record of management rights
 
-  - **((b))** When used as a verb, means to record on the Register:
+  **programme** has the meaning given to that term by section 2 of the Broadcasting Act 1989
 
-  “Registrar” means the Registrar of Radio Frequencies appointed pursuant to section 4 of this Act; and includes the Deputy Registrar of Radio Frequencies appointed pursuant to that section:
+  **protection area** means the area or location described in a radio licence or a spectrum licence where the rightholder or holder of a radio licence has the right to have no harmful interference
 
-  “Rightholder”—
+  **protection limit**, in relation to a record of management rights, means the limit specified in that record of management rights as the limit that no adjacent frequencies emission limit on any other record of management rights may exceed in relation to any frequency within the range of frequencies to which the first-mentioned record of management rights relates
 
-  - **((a))** Means—
+  **radiation** means the outward flow of radio waves from any source
 
-    - **((i))** A manager exercising rights under a licence to which section 48(a) of this Act applies; or
+  **radio apparatus** means any apparatus intended for the purpose of radiocommunications, being a radio transmitter or a radio receiver, or any combination of them
 
-    - **((ii))** A person exercising rights under a licence to which section 48(b) or (c) of this Act applies; or
+  **radiocommunications** means any transmission or reception of signs, signals, writing, images, sounds, or intelligence of any nature by radio waves
 
-    - **((iii))** A person who holds a licence to which section 48(d) of this Act applies; and
+  **radio licence** means a licence granted or deemed to have been granted under Part 13
 
-  - **((b))** Includes a mortgagee who, in right of a mortgage of a licence, is entitled to exercise or enjoy the rights of the rightholder under the licence:
+  **Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with section 19 of that Act; and includes any subsidiary of that company within the meaning of sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
 
-  “Secretary” means the Secretary of Commerce:
+  **radio receiver** means apparatus designed to receive radio waves for the purpose of radiocommunications
 
-  “Supply” means supply in the course of business; and includes supply (or resupply) by way of sale, exchange, lease, hire, or hire purchase:
+  **radio transmitter** means apparatus designed to produce radio waves for the purpose of radiocommunications
 
-  “Unwanted emission”, in relation to a licence, means an emission outside the bandwidth specified in the licence:
+  **radio waves** means electromagnetic waves of frequencies lower than 3000 gigahertz, propagated in space without artificial guide
 
-  “Unwanted emission limit”, in relation to a licence,—
+  **record of management rights**—
 
-  - **((a))** Means a limit specified in the licence as the maximum power of emissions permitted on certain frequencies, being—
+  - **(a)** means a record of management rights constituted under section 10(2); and
 
-    - **((i))** Frequencies that are within a range of frequencies specified, at the time when the licence was created, in the record of management rights of the manager who created the licence; and
+  - **(b)** includes a record of management rights created under section 45, 47, or 47B
 
-    - **((ii))** Frequencies that are not within the bandwidth applying to the licence; and
+> record of management rights: this definition was substituted, as from 31 October 2006, by section 5(5) Radiocommunications Amendment Act 2006 (2006 No 54).
 
-  - **((b))** Includes the adjacent frequencies emission limit applying, at the time when the licence was created, to the record of management rights of the manager who created the licence:
+  **reference standard** means a standard or specification issued under section 133
 
-  “Working day” means any day of the week other than—
+  **Register**—
 
-  - **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+  - **(a)** when used as a noun, means the Register of Radio Frequencies established under section 5:
 
-  - **((b))** A day in the period beginning with the 25th day of December in any year and ending with the 15th day of January in the following year.
+  - **(b)** when used as a verb, means to record on the Register:
 
-- **((2))** For the purposes of this Act, information is deemed to be recorded in the Register when it has been entered and recorded in the computer (including ancillary devices used for the purpose of recording information in electronic form) for the time being used for the purpose of keeping the Register.
+  **Registrar** means the Registrar of Radio Frequencies appointed under section 4; and includes the Deputy Registrar of Radio Frequencies appointed under that section
+
+  **rightholder**—
+
+  - **(a)** means the holder for the time being of a spectrum licence; and
+
+  - **(b)** includes a mortgagee who, in right of a mortgage of a spectrum licence, is entitled to enjoy or exercise the rights of the rightholder
+
+  **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+> Secretary: this definition was substituted, as from 31 October 2006, by section 5(6) Radiocommunications Amendment Act 2006 (2006 No 54).
+
+  **spectrum licence** means a licence created under Part 6
+
+  **successive management rights** has the meaning given to it by section 47A(1)
+
+> successive management rights: this definition was inserted, as from 31 October 2006, by section 5(7) Radiocommunications Amendment Act 2006 (2006 No 54).
+
+  **supply** means supply in the course of business; and includes supply (or resupply) by way of sale, exchange, lease, hire, or hire purchase
+
+  **susceptible equipment** means any electrical conductor, electrical or electronic apparatus, or equipment of any kind that is reasonably likely to malfunction in the presence of radio waves owing to 1 or more emissions, radiations, or inductions, or any combinations of 1 or more of those things
+
+  **unwanted emission**, in relation to a spectrum licence, means an emission outside the frequency band specified in the spectrum licence
+
+  **unwanted emission limit**, in relation to a spectrum licence, means a limit specified in the spectrum licence as the maximum power of emissions permitted on frequencies, being—
+
+  - **(a)** frequencies that are within a range of frequencies—
+
+    - **(i)** specified in the record of management rights to which a spectrum licence relates; or
+
+    - **(ii)** subject to the adjacent frequencies emission limit specified in the record of management rights to which the spectrum licence relates; and
+
+  - **(b)** frequencies that are not within the frequency band specified in the spectrum licence.
+
+- **(2)** For the purposes of this Act, information is deemed to be recorded in the Register when it has been entered and recorded in the computer (including ancillary devices used for the purpose of recording information in electronic form) for the time being used for the purpose of keeping the Register.
+
+## History
+
+- Auditor: this definition was, in the original subsection (1), amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words Companies Act 1993 for the words Companies Act 1955.
+- Interfering equipment: this definition was, in the original subsection (1), amended, as from 1 April 1993, by section 173(2) Electricity Act 1992 (1992 No 122).
+- Mobile transmitter: this definition was, in the original subsection (1), inserted, as from 31 August 1990, by section 2 Radiocommunications Amendment Act 1990 (1990 No 104).
+- Radio New Zealand: this definition was, in the original subsection (1), substituted, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52). *See* clause 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
+- Subsection (1) was substituted, as from 12 October 2001, by section 3 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).

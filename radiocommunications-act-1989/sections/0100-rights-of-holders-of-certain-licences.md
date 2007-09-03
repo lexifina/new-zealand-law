@@ -1,11 +1,7 @@
 # Section 100: Rights of holders of certain licences
 
-Every rightholder who has a licence to which section 48(a) or (b) or (d) of this Act applies shall have the right not to have any person transmit radio waves on any frequency specified in the licence, where those radio waves—
+*[repealed]*
 
-- **((a))** May be received—
+## History
 
-  - **((i))** At the location or locations specified in the licence as the receive coverage location or locations; or
-
-  - **((ii))** Within the area specified in the licence as the receive coverage area; and
-
-- **((b))** Are transmitted at greater than the power specified in the licence as the maximum permitted interfering signal.
+- Section 100 was repealed, as from 12 October 2001, by section 29 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).

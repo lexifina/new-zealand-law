@@ -1,9 +1,11 @@
 # Section 113: Offences
 
-- **((1))** In this section, the term restricted radio apparatus means radio apparatus of any class or classes of radio apparatus the installation, operation, or use of which is, pursuant to regulations made under this Part of this Act, prohibited except pursuant to a licence or licences granted under this Part of this Act.
+Every person commits an offence under this Act who transmits radio waves, otherwise than—
 
-- **((2))** Every person commits an offence against this Act who, otherwise than pursuant to, or in conformity with, the terms and conditions of a licence issued under section 111 of this Act,—
+- **(a)** under, or in conformity with, the terms and conditions of a radio licence issued under section 111; or
 
-  - **((a))** Erects, constructs, establishes, maintains, uses, or is in possession of restricted radio apparatus capable of transmitting radiocommunications; or
+- **(b)** in accordance with regulations made under section 116(1)(c) exempting the transmission of radio waves from the need to obtain a radio licence.
 
-  - **((b))** Is in possession of restricted radio apparatus capable of receiving radiocommunications.
+## History
+
+- Section 113 was substituted, as from 12 October 2001, by section 39 Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).

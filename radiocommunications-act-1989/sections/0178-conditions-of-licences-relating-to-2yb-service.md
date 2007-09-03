@@ -1,23 +1,29 @@
 # Section 178: Conditions of licences relating to 2YB service
 
-- **((1))** This section applies to every licence that is granted, pursuant to section 174 of this Act, to Radio New Zealand in relation to the frequencies used for the purposes of the operation of the service known as 2YB.
+- **(1)** This section applies to every spectrum licence that is granted, pursuant to section 174 of this Act, to Radio New Zealand in relation to the frequencies used for the purposes of the operation of the service known as 2YB.
 
-- **((2))** The following conditions shall be deemed to be incorporated into every licence to which this section applies:
+- **(2)** The following conditions shall be deemed to be incorporated into every spectrum licence to which this section applies:
 
-  - **((a))** That in relation to the service known as Wellington Access Radio, provision will be made for that service on the frequency to which the licence relates, being provision that, taken overall, is no less favourable than the provision afforded to that service on that frequency in the year 1989:
+  - **(a)** That in relation to the service known as Wellington Access Radio, provision will be made for that service on the frequency to which the spectrum licence relates, being provision that, taken overall, is no less favourable than the provision afforded to that service on that frequency in the year 1989:
 
-  - **((b))** That when the frequency to which the licence relates is not being used for the purposes of the service referred to in paragraph (a) of this subsection, the first priority for the use of the frequency shall be the broadcasting of programmes that promote Maori language and Maori culture:
+  - **(b)**
 
-  - **((c))** That the rightholder shall pay to the Secretary an annual levy calculated in accordance with subsection (3) of this section, which levy is in addition to any fees payable in respect of the licence under any regulations made under section 135 of this Act.
+  - **(c)** That the rightholder shall pay to the Secretary an annual levy calculated in accordance with subsection (3) of this section, which levy is in addition to any fees payable in respect of the spectrum licence under any regulations made under section 135 of this Act.
 
-- **((3))** The annual levy payable pursuant to subsection (2)﻿(c) of this section by the rightholder—
+- **(3)** The annual levy payable pursuant to subsection (2)(c) of this section by the rightholder—
 
-  - **((a))** Shall be payable in respect of each financial year during which the rightholder holds any licence to which this section applies; and
+  - **(a)** Shall be payable in respect of each financial year during which the rightholder holds any spectrum licence to which this section applies; and
 
-  - **((b))** Shall be an amount equal to 1.5 percent of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) or paragraph (b) of subsection (2) of this section); and
+  - **(b)** Shall be an amount equal to 1.5 percent of the gross income of the rightholder in the financial year in respect of which the levy is payable, being gross income derived from the provision of all services involving the exercise of the rights conferred by any spectrum licence to which this section applies (other than income derived from the provision of any service referred to in paragraph (a) of subsection (2) of this section); and
 
-  - **((c))** Shall be paid not later than 6 months after the end of the financial year to which it relates.
+  - **(c)** Shall be paid not later than 6 months after the end of the financial year to which it relates.
 
-- **((4))** Subsections (2) to (4) of section 150 of this Act shall, with all necessary modifications, apply in respect of the levy payable pursuant to subsection (2)﻿(c) of this section as if the levy were payable pursuant to section 149(1)﻿(a) of this Act.
+- **(4)** Subsections (2) to (4) of section 150 of this Act shall, with all necessary modifications, apply in respect of the levy payable pursuant to subsection (2)(c) of this section as if the levy were payable pursuant to section 149(1)(a) of this Act.
 
-- **((5))** For the purposes of subsection (3)﻿(b) of this section, the term gross income has the meaning given to that term by section 144 of this Act.
+- **(5)** For the purposes of subsection (3)(b) of this section, the term **gross income** has the meaning given to that term by section 144 of this Act.
+
+## History
+
+- Section 178 was amended, as from 12 October 2001, by section 54 Radiocommunications Amendment Act 2000 (2000 No 8) by inserting, before the word licence wherever it appears, the word spectrum. *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Subsection 2(b) was repealed, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52). *See* clause 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
+- Subsection (3)(b) was amended, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52) by omitting the words or paragraph (b). *See* clause 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).

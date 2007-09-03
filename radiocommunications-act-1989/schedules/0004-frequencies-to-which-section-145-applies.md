@@ -1,4 +1,4 @@
-# FOURTH SCHEDULE: Frequencies to Which Section 145 Applies
+# Schedule 4: Frequencies to which section 145 applies
 
 *Made under Section 145*
 

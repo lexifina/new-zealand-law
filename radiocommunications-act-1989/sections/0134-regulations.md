@@ -1,31 +1,66 @@
 # Section 134: Regulations
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **((a))** Prohibiting the supply of radio apparatus of any class or classes except pursuant to a licence or licences granted under section 131 of this Act:
+  - **(a)** Prohibiting the supply of radio apparatus of any class or classes except pursuant to a licence or licences granted under section 131 of this Act:
 
-  - **((b))** Providing for the exemption of certain radio apparatus, as determined by the Secretary, from the requirement that the supply of that radio apparatus be licensed, where the Secretary is satisfied that a licence for the supply of that radio apparatus is not required for the efficient and effective management of the radio frequency spectrum:
+  - **(b)** Providing for the exemption of certain radio apparatus, as determined by the Secretary, from the requirement that the supply of that radio apparatus be licensed, where the Secretary is satisfied that a licence for the supply of that radio apparatus is not required for the efficient and effective management of the radio frequency spectrum:
 
-  - **((c))** Providing for the granting of licences for the supply of radio apparatus to which regulations made under paragraph (a) of this subsection apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
+  - **(c)** Providing for the granting of licences for the supply of radio apparatus to which regulations made under paragraph (a) of this subsection apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
 
-  - **((d))** Restricting or prohibiting, for the purpose of protecting the privacy of radiocommunications, in such manner as the Governor-General thinks fit, the use, publication, or repetition of information received as the result of the use of radio apparatus:
+  - **(d)**
 
-  - **((e))** Prescribing examinations to determine the competence of persons wishing to operate radio apparatus, providing for the conduct of such examinations and for the authorisation by the Secretary of persons to conduct such examinations, providing for the issue, revocation, or suspension of certificates of competency in respect of any such operations, and prescribing fees in respect of any such examinations:
+  - **(e)** providing for examinations to determine the competence of persons wishing to operate radio apparatus and prescribing fees in respect of those examinations; and providing for the issue, revocation, or suspension of certificates of competency in respect of any operations, and for the authorisation by the Secretary of—
 
-  - **((f))** Prohibiting the operation of radio apparatus of any class or classes except pursuant to a certificate of competency issued under this Act:
+    - **(i)** persons to conduct the examinations; and
 
-  - **((g))** Providing for the prohibition or control of the installation, use, sale, or manufacture of interfering equipment:
+    - **(ii)** persons to issue certificates; and
 
-  - **((h))** Prescribing forms for the purposes of this Act:
+    - **(iii)** the content of the examinations; and
 
-  - **((i))** Prescribing requirements for the standardisation of—
+    - **(iv)** the conduct of the examinations:
 
-    - **((i))** Technical systems for radiocommunications:
+  - **(f)** Prohibiting the operation of radio apparatus of any class or classes except pursuant to a certificate of competency issued under this Act:
 
-    - **((ii))** Technical formats for radiocommunications:
+  - **(g)** providing for the prohibition or control of the installation, use, sale, distribution, or manufacture of interfering equipment or susceptible equipment, and for the compulsory recall by a supplier of such equipment or any equipment that does not comply with regulations made under this Act:
 
-  - **((j))** Prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this section, and the amount of the fine that may be imposed in respect of any such offence, which fine shall be an amount not exceeding $10,000 and, where the offence is a continuing one, a further amount not exceeding $100 for every day or part of a day during which the offence has continued:
+  - **(ga)** prescribing search references for access to the Register:
 
-  - **((k))** Such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+  - **(gb)** prescribing the persons or class of persons to whom information on the Register may be disclosed and the purposes for which the information may be disclosed:
 
-- **((2))** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+  - **(gc)** prescribing the matters to which an arbitral tribunal must have regard under section 109A:
+
+  - **(gd)** prescribing the classes of persons who may intercept radiocommunications under section 133A:
+
+  - **(h)** Prescribing forms for the purposes of this Act:
+
+  - **(i)** Prescribing requirements for the standardisation of—
+
+    - **(i)** Technical systems for radiocommunications:
+
+    - **(ii)** Technical formats for radiocommunications:
+
+  - **(j)** prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this section:
+
+  - **(ja)** prescribing those breaches of regulations made under paragraph (g) that constitute infringement offences against this Act:
+
+  - **(jb)** prescribing the infringement fee (not exceeding $2,000) for each infringement offence:
+
+  - **(k)** Such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+- **(1A)** Different fees and different forms may be prescribed for different infringement offences.
+
+- **(1B)** The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, make regulations declaring receivers of any kind to be inappropriate receivers for the purposes of this Act.
+
+- **(1C)** The Minister may only make a recommendation under subsection (1B) if the Minister is satisfied that the type of receiver concerned will or may compromise the optimal utilisation of the radio frequency spectrum.
+
+- **(2)** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+
+## History
+
+- Subsection (1)(d) was repealed, as from 12 October 2001, by section 47(1) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Subsection (1)(e) was substituted, as from 31 October 2006, by section 30(1) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Subsection (1)(g) was substituted, and subsection (1)(ga) to (gd) was inserted, as from 12 October 2001, by section 47(2) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Subsection (1)(j) was substituted, and subsection (1)(ja) and (jb) was inserted, as from 12 October 2001, by section 47(3) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
+- Subsection (1)(jb) was substituted, as from 31 October 2006, by section 30(2) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Subsections (1A) to (1C) were inserted, as from 31 October 2006, by section 30(3) Radiocommunications Amendment Act 2006 (2006 No 54).

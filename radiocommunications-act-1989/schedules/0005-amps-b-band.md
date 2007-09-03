@@ -1,4 +1,4 @@
-# FIFTH SCHEDULE: AMPS B Band
+# Schedule 5: AMPS B band
 
 *Made under Section 155*
 
