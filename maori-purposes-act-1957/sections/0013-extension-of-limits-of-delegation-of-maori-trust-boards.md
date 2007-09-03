@@ -1,3 +1,7 @@
 # Section 13: Extension of limits of delegation of Maori Trust Boards
 
-Subsection three of section twenty of the Maori Trust Boards Act 1955 is hereby amended by omitting the words twenty-five pounds wherever they occur in that subsection, and substituting in each case the words one hundred pounds.
+*[repealed]*
+
+## History
+
+- Section 13 was repealed, as from 24 June 1996, by section 2(2) Maori Trust Boards Amendment Act 1996 (1996 No 36).
