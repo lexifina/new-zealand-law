@@ -1,14 +1,19 @@
 # Section 21: Appointment of inspectors
 
-- **((1))** One or more inspectors to investigate and report on the affairs of any unit trust and its manager may be appointed by—
+- **(1)** One or more inspectors to investigate and report on the affairs of any unit trust and its manager may be appointed by—
 
-  - **((a))** The Minister; or
+  - **(a)** The Minister; or
 
-  - **((b))** The Supreme Court on application made either by one-tenth in number of the unit holders of the unit trust or by a unit holder or unit holders holding at the date of the application not less than one-tenth of the value of the interests in the unit trust then held by unit holders.
+  - **(b)** The High Court on application made either by one-tenth in number of the unit holders of the unit trust or by a unit holder or unit holders holding at the date of the application not less than one-tenth of the value of the interests in the unit trust then held by unit holders.
 
-- **((2))** Every such inspector shall have in relation to the unit trust and its manager and affairs all the powers conferred on an inspector in relation to a company and its affairs by section 171 of the Companies Act 1955 (except subsection (3) of that section); and those provisions, so far as they are applicable and with the necessary modifications, shall apply accordingly.
-  The report of every such inspector who is appointed by the Minister shall be made to the Minister; and the report of every such inspector who is appointed by the Supreme Court shall be made to that Court.
+- **(2)** Every such inspector shall have in relation to the unit trust and its manager and affairs all the powers conferred on an inspector in relation to a company and its affairs by section 171 of the Companies Act 1955 (except subsection (3) of that section); and those provisions, so far as they are applicable and with the necessary modifications, shall apply accordingly.
+  The report of every such inspector who is appointed by the Minister shall be made to the Minister; and the report of every such inspector who is appointed by the High Court shall be made to that Court.
 
-- **((3))** If any officer or agent of a company that is manager of a unit trust in respect of which an inspector has been appointed under this section refuses to produce to the inspector any book or paper which it is his duty under this section so to produce, or refuses to answer any question which is put to him by the inspector with respect to the affairs of the company or unit trust, that officer or agent commits an offence and is liable on summary conviction to imprisonment for a term not exceeding three months or to a fine not exceeding one hundred pounds.
+- **(3)** If any officer or agent of a company that is manager of a unit trust in respect of which an inspector has been appointed under this section refuses to produce to the inspector any book or paper which it is his duty under this section so to produce, or refuses to answer any question which is put to him by the inspector with respect to the affairs of the company or unit trust, that officer or agent commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200.
 
-- **((4))** No such officer or agent shall be excused from answering any question put to him by an inspector with respect to the affairs of the company or unit trust on the ground that the answer may incriminate or tend to incriminate him, but no statement made by him in answer to any such question shall be admissible against him in criminal proceedings, except proceedings under the Crimes Act 1908 for making a false statement upon oath.
+- **(4)** No such officer or agent shall be excused from answering any question put to him by an inspector with respect to the affairs of the company or unit trust on the ground that the answer may incriminate or tend to incriminate him, but no statement made by him in answer to any such question shall be admissible against him in criminal proceedings, except proceedings under the Crimes Act 1961 for making a false statement upon oath.
+
+## History
+
+- The words the High Court were substituted for the words the Supreme Court, as from 1 April 1980, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- In subsection (4) the Crimes Act 1961 has been substituted, being the corresponding enactment in force, for the repealed Crimes Act 1908.

@@ -1,5 +1,5 @@
 # Section 16: Trust deed to state conditions for buying back interests
 
-- **((1))** The trust deed in respect of each unit trust shall state whether the manager has an obligation to buy back interests in the unit trust if requested to do so.
+- **(1)** The trust deed in respect of each unit trust shall state whether the manager has an obligation to buy back interests in the unit trust if requested to do so.
 
-- **((2))** Where the manager has such an obligation, the trust deed shall also state the manner in which and the conditions on which such interests are to be bought back, including the method of calculating the minimum price at which interests are to be bought back.
+- **(2)** Where the manager has such an obligation, the trust deed shall also state the manner in which and the conditions on which such interests are to be bought back, including the method of calculating the minimum price at which interests are to be bought back.

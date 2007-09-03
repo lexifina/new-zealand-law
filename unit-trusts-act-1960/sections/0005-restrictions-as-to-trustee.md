@@ -1,7 +1,7 @@
 # Section 5: Restrictions as to trustee
 
-Every trustee of a unit trust all be—
+Every trustee of a unit trust shall be—
 
-- **((a))** A trustee corporation within the meaning of the Trustee Act 1956; or
+- **(a)** A trustee corporation within the meaning of the Trustee Act 1956; or
 
-- **((b))** A company or bank approved for that purpose by the Minister either generally or in respect of a particular unit trust.
+- **(b)** A company or bank approved for that purpose by the Minister either generally or in respect of a particular unit trust.
