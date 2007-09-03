@@ -2,8 +2,8 @@
 
 This Act shall apply to the following companies:
 
-- **((a))** Chateau Commodore (Blenheim) Limited:
+- **(a)** Chateau Commodore (Blenheim) Limited:
 
-- **((b))** Chateau Hotels Limited:
+- **(b)** Chateau Hotels Limited:
 
-- **((c))** Chateau Commodore (Timaru) Limited.
+- **(c)** Chateau Commodore (Timaru) Limited.

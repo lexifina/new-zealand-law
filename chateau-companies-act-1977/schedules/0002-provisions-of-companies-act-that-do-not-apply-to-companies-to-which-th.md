@@ -1,4 +1,4 @@
-# SECOND SCHEDULE: Provisions of Companies Act that do not Apply to Companies to Which this Act Applies
+# Schedule 2: Provisions of Companies Act that do not apply to companies to which this Act applies
 
 *Made under Section 23(2)*
 
