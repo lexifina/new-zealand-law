@@ -8,27 +8,27 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 
-### Part 1: Pastoral Leases and Occupation Licences
+### Part 1: Pastoral leases and occupation licences
 
 
-*Pastoral Leases*
+*Pastoral leases*
 
 - [Section 4: Tenure](sections/0004-tenure.md)
 - [Section 5: Term](sections/0005-term.md)
-- [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 80 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
+- [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
 - [Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979](sections/0007-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
 - [Section 8: Calculation of rent payable under pastoral leases after first 11 years](sections/0008-calculation-of-rent-payable-under-pastoral-leases-after-first-11-years.md)
 - [Section 9: Stock limitations](sections/0009-stock-limitations.md)
 - [Section 10: Renewal of lease after expiry](sections/0010-renewal-of-lease-after-expiry.md)
 - [Section 11: Belated exchange of pastoral leases for renewable leases](sections/0011-belated-exchange-of-pastoral-leases-for-renewable-leases.md)
 
-*Occupation Licences*
+*Occupation licences*
 
 - [Section 12: Tenure](sections/0012-tenure.md)
 - [Section 13: Term and expiry](sections/0013-term-and-expiry.md)
 - [Section 14: Limited grant of further occupation licence](sections/0014-limited-grant-of-further-occupation-licence.md)
 
-*Pastoral Land Generally*
+*Pastoral land generally*
 
 - [Section 15: Burning of vegetation](sections/0015-burning-of-vegetation.md)
 - [Section 16: Activities affecting or disturbing soil](sections/0016-activities-affecting-or-disturbing-soil.md)
@@ -41,9 +41,9 @@
 
 *Application of Land Act 1948*
 
-- [Section 28: Application of Land Act 1948](sections/0028-application-of-land-act-1948.md)
+- [Section 23: Application of Land Act 1948](sections/0023-application-of-land-act-1948.md)
 
-### Part 2: Tenure Reviews
+### Part 2: Tenure reviews
 
 
 *General*
@@ -52,7 +52,7 @@
 - [Section 25: Matters to be taken into account by Commissioner](sections/0025-matters-to-be-taken-into-account-by-commissioner.md)
 - [Section 26: Consultation](sections/0026-consultation.md)
 
-*Tenure Reviews*
+*Tenure reviews*
 
 - [Section 27: Commissioner may undertake reviews of land held under pastoral lease](sections/0027-commissioner-may-undertake-reviews-of-land-held-under-pastoral-lease.md)
 - [Section 28: Inclusion of land held under occupation licence](sections/0028-inclusion-of-land-held-under-occupation-licence.md)
@@ -62,7 +62,7 @@
 - [Section 32: Administration of reviews](sections/0032-administration-of-reviews.md)
 - [Section 33: Discontinuance of reviews](sections/0033-discontinuance-of-reviews.md)
 
-*Preliminary Proposals*
+*Preliminary proposals*
 
 - [Section 34: Preliminary proposals may be put to holders](sections/0034-preliminary-proposals-may-be-put-to-holders.md)
 - [Section 35: Designation of land held under reviewable instrument, freehold land, and unused Crown land](sections/0035-designation-of-land-held-under-reviewable-instrument-freehold-land-and.md)
@@ -77,12 +77,12 @@
 - [Section 44: Consultation with iwi authority](sections/0044-consultation-with-iwi-authority.md)
 - [Section 45: Information to be given to Minister of Conservation](sections/0045-information-to-be-given-to-minister-of-conservation.md)
 
-*Substantive Proposals*
+*Substantive proposals*
 
 - [Section 46: Substantive proposals may be put to holders](sections/0046-substantive-proposals-may-be-put-to-holders.md)
 - [Section 47: Commissioner to consider submissions](sections/0047-commissioner-to-consider-submissions.md)
 
-*Duties of Minister of Conservation in Relation to Proposed Concessions*
+*Duties of Minister of Conservation in relation to proposed concessions*
 
 - [Section 48: Consent of Minister of Conservation needed for proposed concessions](sections/0048-consent-of-minister-of-conservation-needed-for-proposed-concessions.md)
 - [Section 49: No consent to easement if other concession more appropriate](sections/0049-no-consent-to-easement-if-other-concession-more-appropriate.md)
@@ -93,23 +93,23 @@
 - [Section 54: Rents, fees, and royalties](sections/0054-rents-fees-and-royalties.md)
 - [Section 55: Term](sections/0055-term.md)
 
-*Duty of Minister of Conservation in Relation to Proposed Exchanges of Conservation Area*
+*Duty of Minister of Conservation in relation to proposed exchanges of conservation area*
 
 - [Section 56: Consent of Minister of Conservation needed for proposed exchanges of conservation area](sections/0056-consent-of-minister-of-conservation-needed-for-proposed-exchanges-of-c.md)
 
-*Proposal to Appoint Manager of Marginal Strip*
+*Proposal to appoint manager of marginal strip*
 
 - [Section 57: Consent of Minister of Conservation needed for proposed appointment of manager of marginal strip](sections/0057-consent-of-minister-of-conservation-needed-for-proposed-appointment-of.md)
 
-*Powers and Duties of Minister of Conservation in Relation to Proposed Disposal of Reserves*
+*Powers and duties of Minister of Conservation in relation to proposed disposal of reserves*
 
 - [Section 58: Proposed disposal of reserve otherwise than by concession](sections/0058-proposed-disposal-of-reserve-otherwise-than-by-concession.md)
 
-*Powers of Minister of Conservation in Relation to Proposed Creation of Certain Easements and Covenants*
+*Powers of Minister of Conservation in relation to proposed creation of certain easements and covenants*
 
 - [Section 59: Consent of Minister of Conservation needed for some designations](sections/0059-consent-of-minister-of-conservation-needed-for-some-designations.md)
 
-*Acceptance of Substantive Proposals, and Consequences of Acceptance*
+*Acceptance of substantive proposals, and consequences of acceptance*
 
 - [Section 60: Acceptances](sections/0060-acceptances.md)
 - [Section 61: Notice of proposal may be registered against title to protect acceptance](sections/0061-notice-of-proposal-may-be-registered-against-title-to-protect-acceptan.md)
@@ -135,12 +135,12 @@
 - [Section 81: Effect of registration of approved plan in relation to freehold land designated to be restored to Crown ownership](sections/0081-effect-of-registration-of-approved-plan-in-relation-to-freehold-land-d.md)
 - [Section 82: Payments to the Crown](sections/0082-payments-to-the-crown.md)
 
-### Part 3: Reviews of Other Crown Land
+### Part 3: Reviews of other Crown land
 
 
 *General*
 
-- [Section 88: Objects of Part 3](sections/0088-objects-of-part-3.md)
+- [Section 83: Objects of Part 3](sections/0083-objects-of-part-3.md)
 - [Section 84: Matters to be taken into account by Commissioner](sections/0084-matters-to-be-taken-into-account-by-commissioner.md)
 - [Section 85: Consultation](sections/0085-consultation.md)
 
@@ -153,13 +153,13 @@
 - [Section 90: Certain provisions of Part 2 relating to substantive proposals to apply](sections/0090-certain-provisions-of-part-2-relating-to-substantive-proposals-to-appl.md)
 - [Section 91: Consent of Minister of Conservation needed for some designations](sections/0091-consent-of-minister-of-conservation-needed-for-some-designations.md)
 
-*Effect of Substantive Proposals*
+*Effect of substantive proposals*
 
 - [Section 92: Effect of registration of approved plan in relation to land designated to be retained in Crown ownership](sections/0092-effect-of-registration-of-approved-plan-in-relation-to-land-designated.md)
 - [Section 93: Creation of protective mechanisms](sections/0093-creation-of-protective-mechanisms.md)
 - [Section 94: Disposal](sections/0094-disposal.md)
 
-### Part 4: Provisions Applicable to All Reviews
+### Part 4: Provisions applicable to all reviews
 
 - [Section 95: Improvements on land held under occupation licence](sections/0095-improvements-on-land-held-under-occupation-licence.md)
 - [Section 96: Implementation not subdivision](sections/0096-implementation-not-subdivision.md)
@@ -168,7 +168,7 @@
 - [Section 99: Commissioner to meet certain official costs](sections/0099-commissioner-to-meet-certain-official-costs.md)
 - [Section 100: Application of sections 17 and 18 of Land Act 1948](sections/0100-application-of-sections-17-and-18-of-land-act-1948.md)
 
-### Part 5: Savings, and Consequential Amendments and Repeals
+### Part 5: Savings, and consequential amendments and repeals
 
 - [Section 101: Savings](sections/0101-savings.md)
 - [Section 102: Consequential amendments to Land Act 1948](sections/0102-consequential-amendments-to-land-act-1948.md)
