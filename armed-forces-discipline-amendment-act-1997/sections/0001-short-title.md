@@ -1,3 +1,3 @@
 # Section 1: Short Title
 
-This Act may be cited as the Armed Forces Discipline Amendment Act 1997, and is part of the Armed Forces Discipline Act 1971 (the principal Act).
+This Act may be cited as the Armed Forces Discipline Amendment Act 1997 and is part of The Armed Forces Discipline Act 1971 (the principal Act).
