@@ -1,5 +1,3 @@
-# Section 78: Crossing to be deemed a material part of cheque.
-
-### Ibid, sec. 78
+# Section 78: Crossing to be deemed a material part of cheque
 
 A crossing authorised by this Act is a material part of the cheque, and no person may obliterate or, except as authorised by this Act, add to or alter the crossing.

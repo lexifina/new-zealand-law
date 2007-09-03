@@ -1,12 +1,7 @@
-# Section 93: Computation of time.
+# Section 93: Computation of time
 
-### Ibid, sec. 92
+Where by this Act the time limited for doing any act or thing is less than 3 days, in reckoning time non-business days are excluded.
 
-Where by this Act the time limited for doing any act or thing is less than three days, in reckoning time non-business days are excluded.
-Non-business days, for the purposes of this Act, means—
+## History
 
-- **((a.))** Sunday:
-
-- **((b.))** Good Friday, Christmas Day, and every other bank holiday under The Banking Act, 1908.
-
-Any other day is a business day.
+- Words defining non-business days and business days were omitted from this section by section 12(2) Statutes Amendment Act 1946.

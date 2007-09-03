@@ -1,20 +1,18 @@
-# Section 19: General and qualified acceptances.
+# Section 19: General and qualified acceptances
 
-### Ibid, sec. 19
+- **(1)** An acceptance is either (a) general, or (b) qualified.
 
-- **((1.))** An acceptance is either (*a*) general, or (*b*) qualified.
+- **(2)** A general acceptance assents without qualification to the order of the drawer: a qualified acceptance in express terms varies the effect of the bill as drawn.
 
-- **((2.))** A general acceptance assents without qualification to the order of the drawer: a qualified acceptance in express terms varies the effect of the bill as drawn.
+- **(3)** In particular, an acceptance is qualified which is—
 
-- **((3.))** In particular, an acceptance is qualified which is—
+  - **(a)** Conditional—that is to say, which makes payment by the acceptor dependent on the fulfilment of a condition therein stated:
 
-  - **((a.))** Conditional—that is to say, which makes payment by the acceptor dependent on the fulfilment of a condition therein stated:
+  - **(b)** Partial—that is to say, an acceptance to pay part only of the amount for which the bill is drawn:
 
-  - **((b.))** Partial—that is to say, an acceptance to pay part only of the amount for which the bill is drawn:
-
-  - **((c.))** Local—that is to say, an acceptance to pay only at a particular specified place.
+  - **(c)** Local—that is to say, an acceptance to pay only at a particular specified place.
     An acceptance to pay at a particular place is a general acceptance, unless it expressly states that the bill is to be paid there only and not elsewhere:
 
-  - **((d.))** Qualified as to time:
+  - **(d)** Qualified as to time:
 
-  - **((e.))** The acceptance of some one or more of the drawees, but not of all.
+  - **(e)** The acceptance of some one or more of the drawees, but not of all.

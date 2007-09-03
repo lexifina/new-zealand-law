@@ -1,0 +1,19 @@
+# Section 1: Short Title, etc
+
+- **(1)** The Short Title of this Act is the Bills of Exchange Act 1908.
+
+- **(2)** This Act is a consolidation of the enactments mentioned in Schedule 1 hereto.
+
+- **(3)** This Act is divided into Parts, as follows:
+
+  PART 1—Bills of Exchange.
+  (Sections 3 to 72.)
+
+  PART 2—Cheques on a Bank.
+  (Sections 73 to 83.)
+
+  PART 3—Promissory Notes.
+  (Sections 84 to 90.)
+
+  PART 4—Miscellaneous.
+  (Sections 91 to 98.)

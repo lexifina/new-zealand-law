@@ -1,11 +1,9 @@
-# Section 47: Dishonour by non-payment.
+# Section 47: Dishonour by non-payment
 
-### 1883, No. 8, sec. 47
+- **(1)** A bill is dishonoured by non-payment—
 
-- **((1.))** A bill is dishonoured, by non-payment—
+  - **(a)** Where it is duly presented for payment and payment is refused, or cannot be obtained; or
 
-  - **((a.))** Where it is duly presented for payment and payment is refused, or cannot be obtained; or
+  - **(b)** Where presentment is excused and the bill is overdue and unpaid.
 
-  - **((b.))** Where presentment is excused and the bill is overdue and unpaid.
-
-- **((2.))** Subject to the provisions of this Act, where a bill is dishonoured by non-payment an immediate right of recourse against the drawers or indorsers accrues to the holder.
+- **(2)** Subject to the provisions of this Act, where a bill is dishonoured by non-payment an immediate right of recourse against the drawers or indorsers accrues to the holder.

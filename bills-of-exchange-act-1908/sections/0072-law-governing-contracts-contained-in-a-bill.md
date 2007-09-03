@@ -1,22 +1,21 @@
-# Section 72: Law governing contracts contained in a bill.
+# Section 72: Law governing contracts contained in a bill
 
-### 1883, No. 8, sec. 72
+Where a bill drawn in one country is negotiated, accepted, or payable in another, the rights, duties, and liabilities of the parties thereto are determined as follows:
 
-Where a bill drawn in one country is negotiated, accepted, or payable in another, the rights, duties, and liabilities of the parties thereto are determined as follows:—
+- **(a)** The validity of a bill as regards requisites in form is determined by the law of the place of issue, and the validity as regards requisites in form of the supervening contracts, such as acceptance, or indorsement, or acceptance supra protest, is in each case determined by the law of the place where the contract was made:
 
-- **((a.))** The validity of a bill as regards requisites in form is determined by the law of the place of issue, and the validity as regards requisites in form of the supervening contracts, such as acceptance, or indorsement, or acceptance *suprà* protest, is in each case determined by the law of the place where the contract was made:
   Provided that—
 
-  - **((i.))** Where a bill is issued out of New Zealand it is not invalid by reason only that it is not stamped in accordance with the law of the place of issue:
+  - **(i)** Where a bill is issued out of New Zealand it is not invalid by reason only that it is not stamped in accordance with the law of the place of issue:
 
-  - **((ii.))** Where a bill issued out of New Zealand conforms, as regards requisites in form, to the law of New Zealand, it may, for the purpose of enforcing payment thereof, be treated as valid as between all persons who negotiate, hold, or become parties to it in New Zealand.
+  - **(ii)** Where a bill issued out of New Zealand conforms, as regards requisites in form, to the law of New Zealand, it may, for the purpose of enforcing payment thereof, be treated as valid as between all persons who negotiate, hold, or become parties to it in New Zealand:
 
-- **((b.))** Subject to the provisions of this Act, the interpretation of the drawing, indorsement, acceptance, or acceptance *suprà* protest of a bill is determined by the law of the place where such contract was made:
+- **(b)** Subject to the provisions of this Act, the interpretation of the drawing, indorsement, acceptance, or acceptance *supra* protest of a bill is determined by the law of the place where such contract was made:
 
-  Provided that where an inland bill is indorsed in a foreign country the indorsement shall, as regards the payer, be interpreted according to the law of New Zealand.
+  Provided that where an inland bill is indorsed in a foreign country the indorsement shall, as regards the payer, be interpreted according to the law of New Zealand:
 
-- **((c.))** The duties of the holder with respect to presentment for acceptance or payment and the necessity for or sufficiency of a protest or notice of dishonour, or otherwise, are determined by the law of the place where the act is done or the bill is dishonoured.
+- **(c)** The duties of the holder with respect to presentment for acceptance or payment and the necessity for or sufficiency of a protest or notice of dishonour, or otherwise, are determined by the law of the place where the act is done or the bill is dishonoured:
 
-- **((d.))** Where a bill is drawn out of but is payable in New Zealand and the sum payable is not expressed in the currency of New Zealand, the amount shall, in the absence of some express stipulation, be calculated according to the rate of exchange for sight drafts at the place of payment on the day the bill is payable.
+- **(d)** Where a bill is drawn out of but is payable in New Zealand and the sum payable is not expressed in the currency of New Zealand, the amount shall, in the absence of some express stipulation, be calculated according to the rate of exchange for sight drafts at the place of payment on the day the bill is payable:
 
-- **((e.))** Where a bill is drawn in one country and is payable in another, the due date thereof is determined according to the law of the place where it is payable.
+- **(e)** Where a bill is drawn in one country and is payable in another, the due date thereof is determined according to the law of the place where it is payable.

@@ -1,10 +1,13 @@
 # Section 48: Notice of dishonour
 
-### Ibid, sec. 48
+Subject to the provisions of this Act, where a bill has been dishonoured by non-acceptance or by non-payment, notice of dishonour must be given to the drawer and each indorser, and any drawer or indorser to whom such notice is not given is discharged to the extent that he is prejudiced by the omission:
 
-Subject to the provisions of this Act, where a bill has been dishonoured by non-acceptance or by non-payment, notice of dishonour must be given to the drawer and each indorser, and any drawer or indorser to whom such notice is not given is discharged:
 Provided that—
 
-- **((a.))** Where a bill is dishonoured by non-acceptance, and notice of dishonour is not given, the rights of a holder in due course subsequent to the omission shall not be prejudiced by the omission:
+- **(a)** Where a bill is dishonoured by non-acceptance, and notice of dishonour is not given, the rights of a holder in due course subsequent to the omission shall not be prejudiced by the omission:
 
-- **((b.))** Where a bill is dishonoured by non-acceptance, and due notice of dishonour is given, it shall not be necessary to give notice of a subsequent dishonour by non-payment unless the bill has in the meantime been accepted.
+- **(b)** Where a bill is dishonoured by non-acceptance, and due notice of dishonour is given, it shall not be necessary to give notice of a subsequent dishonour by non-payment unless the bill has in the meantime been accepted.
+
+## History
+
+- This section was amended, as from 1 January 1980, by section 4(4) Bills of Exchange Amendment Act 1979 (1979 No 3) by inserting the words to the extent that he is prejudiced by the omission.

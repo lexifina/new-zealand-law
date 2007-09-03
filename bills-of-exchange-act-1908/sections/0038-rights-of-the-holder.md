@@ -1,15 +1,13 @@
-# Section 38: Rights of the holder.
+# Section 38: Rights of the holder
 
-### Ibid, sec. 38
+The rights and powers of the holder of a bill are as follow:
 
-The rights and powers of the holder of a bill are as follow:—
+- **(a)** He may sue on the bill in his own name:
 
-- **((a.))** He may sue on the bill in his own name:
+- **(b)** Where he is a holder in due course, he holds the bill free from any defect of title of prior parties, as well as from mere personal defences available to prior parties among themselves, and may enforce payment against all parties liable on the bill:
 
-- **((b.))** Where he is a holder in due course, he holds the bill free from any defect of title of prior parties, as well as from mere personal defences available to prior parties among themselves, and may enforce payment against all parties liable on the bill:
+- **(c)** Where his title is defective,—
 
-- **((c.))** Where his title is defective,—
+  - **(i)** If he negotiates the bill to a holder in due course, that holder obtains a good and complete title to the bill; and
 
-  - **((i.))** If he negotiates the bill to a holder in due course, that holder obtains a good and complete title to the bill; and
-
-  - **((ii.))** If he obtains payment of the bill, the person who pays him in due course gets a valid discharge for the bill.
+  - **(ii)** If he obtains payment of the bill, the person who pays him in due course gets a valid discharge for the bill.

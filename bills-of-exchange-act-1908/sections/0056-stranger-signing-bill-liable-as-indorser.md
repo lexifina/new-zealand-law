@@ -1,5 +1,3 @@
-# Section 56: Stranger signing bill liable as indorser.
-
-### 1883, No. 8, sec. 56
+# Section 56: Stranger signing bill liable as indorser
 
 Where a person signs a bill otherwise than as drawer or acceptor, he thereby incurs the liabilities of an indorser to a holder in due course.

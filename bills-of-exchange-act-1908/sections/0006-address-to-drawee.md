@@ -1,7 +1,5 @@
-# Section 6: Address to drawee.
+# Section 6: Address to drawee
 
-### Ibid, sec. 6
+- **(1)** The drawee must be named or otherwise indicated in a bill with reasonable certainty.
 
-- **((1.))** The drawee must be named or otherwise indicated in a bill with reasonable certainty.
-
-- **((2.))** A bill may be addressed to two or more drawees, whether they are partners or not; but an order addressed to two drawees in the alternative, or to two or more drawees in succession, is not a bill of exchange.
+- **(2)** A bill may be addressed to 2 or more drawees, whether they are partners or not; but an order addressed to 2 drawees in the alternative, or to 2 or more drawees in succession, is not a bill of exchange.

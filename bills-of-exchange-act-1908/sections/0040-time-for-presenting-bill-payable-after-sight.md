@@ -1,9 +1,11 @@
-# Section 40: Time for presenting bill payable after sight.
+# Section 40: Time for presenting bill payable after sight
 
-### Ibid, sec. 40
+- **(1)** Subject to the provisions of this Act, where a bill payable after sight is negotiated, the holder must either present it for acceptance or negotiate it within a reasonable time.
 
-- **((1.))** Subject to the provisions of this Act, where a bill payable after sight is negotiated, the holder must either present it for acceptance or negotiate it within a reasonable time.
+- **(2)** If he does not do so, the drawer and all indorsers prior to that holder are discharged to the extent that they are prejudiced by the omission.
 
-- **((2.))** If he does not do so, the drawer and all indorsers prior to that holder are discharged.
+- **(3)** In determining what is a reasonable time within the meaning of this section, regard shall be had to the nature of the bill, the usage of trade with respect to similar bills, and the facts of the particular case.
 
-- **((3.))** In determining what is a reasonable time within the meaning of this section, regard shall be had to the nature of the bill, the usage of trade with respect to similar bills, and the facts of the particular case.
+## History
+
+- Subsection (2) was substituted, as from 1 January 1980, by section 4(1) Bills of Exchange Amendment Act 1979 (1979 No 3).

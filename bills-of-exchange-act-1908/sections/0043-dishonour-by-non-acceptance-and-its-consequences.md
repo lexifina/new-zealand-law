@@ -1,11 +1,9 @@
-# Section 43: Dishonour by non- acceptance, and its consequences.
+# Section 43: Dishonour by non-acceptance, and its consequences
 
-### Ibid, sec. 43
+- **(1)** A bill is dishonoured by non-acceptance—
 
-- **((1.))** A bill is dishonoured by non-acceptance-
+  - **(a)** Where it is duly presented for acceptance, and such an acceptance as is prescribed by this Act is refused, or cannot be obtained; or
 
-  - **((a.))** Where it is duly presented for acceptance, and such an acceptance as is prescribed by this Act is refused, or cannot be obtained; or
+  - **(b)** Where presentment for acceptance is excused and the bill is not accepted.
 
-  - **((b.))** Where presentment for acceptance is excused and the bill is not accepted.
-
-- **((2.))** Subject to the provisions of this Act, when a bill is dishonoured by non-acceptance an immediate right of recourse against the drawer and indorsers accrues to the holder, and no presentment for payment is necessary.
+- **(2)** Subject to the provisions of this Act, when a bill is dishonoured by non-acceptance an immediate right of recourse against the drawer and indorsers accrues to the holder, and no presentment for payment is necessary.

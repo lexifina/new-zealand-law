@@ -1,7 +1,9 @@
-# FIRST SCHEDULE: Enactments consolidated
+# Schedule 1: Enactments consolidated
 
-1883, No. 8.—The Bills of Exchange Act, 1883.
+*Made under Section 1(2)*
 
-1884, No. 28.—The Bills of Exchange Act 1883 Amendment Act, 1884.
+1883, No 8—The Bills of Exchange Act 1883.
 
-1905, No. 40.—The Bills of Exchange Act Amendment Act, 1905.
+1884, No 28—The Bills of Exchange Act 1883 Amendment Act 1884.
+
+1905, No 40—The Bills of Exchange Act Amendment Act 1905.

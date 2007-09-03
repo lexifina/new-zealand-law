@@ -1,5 +1,3 @@
-# Section 91: Good faith.
-
-### Ibid, sec. 90
+# Section 91: Good faith
 
 A thing is deemed to be done in good faith within the meaning of this Act where it is in fact done honestly, whether it is done negligently or not.
