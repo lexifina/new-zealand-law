@@ -16,9 +16,9 @@
 - [Section 7: New headings and sections 14 to 19B substituted](sections/0007-new-headings-and-sections-14-to-19b-substituted.md)
 - [Section 8: New section 19F substituted](sections/0008-new-section-19f-substituted.md)
 - [Section 9: Repeal of section 19G](sections/0009-repeal-of-section-19g.md)
-- [Section 10: Right to cease to be contributor under Part II](sections/0010-right-to-cease-to-be-contributor-under-part-ii.md)
+- [Section 10: Right to cease to be contributor under Part 2](sections/0010-right-to-cease-to-be-contributor-under-part-2.md)
 - [Section 11: Refund of contributions on retiring before entitled to retiring allowance](sections/0011-refund-of-contributions-on-retiring-before-entitled-to-retiring-allowa.md)
-- [Section 12: Contributors under Part II may become contributors under Part IIA](sections/0012-contributors-under-part-ii-may-become-contributors-under-part-iia.md)
+- [Section 12: Contributors under Part 2 may become contributors under Part 2A](sections/0012-contributors-under-part-2-may-become-contributors-under-part-2a.md)
 - [Section 13: Computation of retiring allowance](sections/0013-computation-of-retiring-allowance.md)
 - [Section 14: Right to cease to be contributor](sections/0014-right-to-cease-to-be-contributor.md)
 - [Section 15: Benefits where contributor leaves regular forces and is not entitled to retiring allowance](sections/0015-benefits-where-contributor-leaves-regular-forces-and-is-not-entitled-t.md)
@@ -60,7 +60,7 @@
 - [Section 36: Amendment to Ombudsmen Act 1975](sections/0036-amendment-to-ombudsmen-act-1975.md)
 - [Section 37: Amendments to Public Finance Act 1989](sections/0037-amendments-to-public-finance-act-1989.md)
 - [Section 38: Amendments to National Provident Fund Restructuring Act 1990](sections/0038-amendments-to-national-provident-fund-restructuring-act-1990.md)
-- [Section 39: Amendment to Income Tax Act 1994](sections/0039-amendment-to-income-tax-act-1994.md)
+- [Section 39: Amendment to Income Tax Act 1994](sections/0039-amendment-to-income-tax-act-1994.md) *(repealed)*
 - [Section 40: Consequential amendments to other Acts](sections/0040-consequential-amendments-to-other-acts.md)
 
 *Amendments and revocations of regulations and orders*
@@ -71,6 +71,5 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 4 added to principal Act](schedules/0001-new-schedule-4-added-to-principal-act.md)
-- [Schedule 4: Further provisions relating to board of Government Superannuation Fund Authority](schedules/0004-further-provisions-relating-to-board-of-government-superannuation-fund/index.md)
 - [Schedule 2: Consequential amendments to other Acts](schedules/0002-consequential-amendments-to-other-acts.md)
 - [Schedule 3: Orders revoked](schedules/0003-orders-revoked.md)

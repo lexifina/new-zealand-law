@@ -1,7 +1,7 @@
 # Section 39: Amendment to Income Tax Act 1994
 
-The Income Tax Act 1994 is amended by repealing section HJ 1, and substituting the following section:
+*[repealed]*
 
-## “HJ 1: Government Superannuation Fund
+## History
 
-The Government Superannuation Fund Authority is liable for income tax in the same manner in all respects as if the Fund were a superannuation scheme that is a trust and the Government Superannuation Fund Authority were the trustee of that scheme.”
+- Section 39 was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

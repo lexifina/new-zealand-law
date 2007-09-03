@@ -8,11 +8,11 @@ Omit from the definition of the term *trustees of a superannuation fund* in sect
 
 ### Child Support Act 1991 (1991 No 142)
 
-Omit from section 186(1)﻿(b)﻿(i) the words the Superintendent and substitute the expression the Government Superannuation Fund Authority.
+Omit from section 186(1)(b)(i) the words the Superintendent and substitute the expression the Government Superannuation Fund Authority.
 
 ### Cook Islands Act 1915 (1915 No 40)
 
-Omit from section 84B(1)﻿(b) the words the Superintendent of the Fund and substitute the expression the Government Superannuation Fund Authority.
+Omit from section 84B(1)(b) the words the Superintendent of the Fund and substitute the expression the Government Superannuation Fund Authority.
 
 Omit from section 84B(4) the words Government Superannuation Board, elect to contribute to the Fund, at such rate as that Board and substitute the words the Government Superannuation Fund Authority, elect to contribute to the Fund, at such rate as that Authority.
 
@@ -40,13 +40,13 @@ Omit from section 670(5) the words the Superintendent of the Government Superann
 
 ### Police Act 1958 (1958 No 109)
 
-Omit from section 28(5A)﻿(a) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
+Omit from section 28(5A)(a) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
 
 Omit from section 28A(1) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
 
-Omit from section 28C(1A)﻿(a) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
+Omit from section 28C(1A)(a) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
 
-Omit from section 28D(1A)﻿(a) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
+Omit from section 28D(1A)(a) the words the Superintendent of the Government Superannuation Fund and substitute the expression the Government Superannuation Fund Authority.
 
 ### Summary Proceedings Act 1957 (1957 No 87)
 
