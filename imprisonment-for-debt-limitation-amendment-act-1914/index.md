@@ -4,5 +4,5 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Power to rehear.](sections/0002-power-to-rehear.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Power to rehear](sections/0002-power-to-rehear.md)
