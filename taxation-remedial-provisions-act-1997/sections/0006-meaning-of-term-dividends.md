@@ -1,5 +1,7 @@
-# Section 6: Meaning of term dividends
+# Section 6: Meaning of term *dividends*
 
-After section CF 2(1), the following is inserted:
+*[repealed]*
 
-- **(“(1A))** In this Act, the term ‘dividends’, includes a payment, distribution, or transaction of any of the kinds in section CF 2(1)﻿(b) to (k) that is made to or with a non-executive director shareholder, solely in that person’s capacity as a non-executive director.”.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

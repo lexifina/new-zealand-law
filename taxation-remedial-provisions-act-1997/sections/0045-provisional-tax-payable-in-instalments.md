@@ -1,13 +1,7 @@
 # Section 45: Provisional tax payable in instalments
 
-- **((1))** Section MB 4(3)﻿(b) is repealed.
+*[repealed]*
 
-- **((2))** After section MB 4(3), the following is added:
+## History
 
-  - **(“(4))** In a transitional year—
-
-    - **(“(a))** Provisional tax shall be payable in the number of instalments specified in Schedule 13 Part B, second column; and
-
-    - **(“(b))** Instalments of provisional tax must be calculated and due and payable in accordance with section MB 5A.”.
-
-- **((3))** Subsections (1) and (2) apply to the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

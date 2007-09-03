@@ -1,5 +1,7 @@
 # Section 124: Income Tax Act 1994
 
-- **((1))** Sections 125 to 142 amend the Income Tax Act 1994.
+*[repealed]*
 
-- **((2))** Sections 125 to 140 are deemed to apply with respect to the tax on taxable income for the 1997–98 and subsequent income years.
+## History
+
+- Sections 124 to 142 were repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

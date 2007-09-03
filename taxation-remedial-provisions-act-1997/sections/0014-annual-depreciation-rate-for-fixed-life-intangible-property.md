@@ -1,9 +1,7 @@
 # Section 14: Annual depreciation rate for fixed life intangible property
 
-In section EG 8, the portion after the formula is replaced by:
+*[repealed]*
 
-“where ‘legal life’ means:
+## History
 
-- **(“(a))** Where section EG 2(3) does not apply, the remaining legal life of the property from the time at which it was acquired by the taxpayer; and
-
-- **(“(b))** Where section EG 2(3) applies, the remaining legal life of the property from the beginning of the income year in which the additional costs referred to in that section are incurred.”.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

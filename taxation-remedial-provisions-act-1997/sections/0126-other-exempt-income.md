@@ -1,7 +1,7 @@
 # Section 126: Other exempt income
 
-- **((1))** Section CB 9(e) is replaced by:
+*[repealed]*
 
-  - **(“(e))** An amount expressly exempted from income tax by any other Act, to the extent of the exemption so provided:”.
+## History
 
-- **((2))** In section 423(9) of the Taxation (Core Provisions) Act 1996, CB 9(e) is omitted.
+- Sections 124 to 142 were repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

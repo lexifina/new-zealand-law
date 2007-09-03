@@ -1,11 +1,7 @@
 # Section 47: Assessment and payment of terminal tax
 
-- **((1))** Section MC 1(2) is replaced by:
+*[repealed]*
 
-  - **(“(2))** Notwithstanding section NC 17(2), terminal tax payable for an income year of a provisional taxpayer shall be due and payable on—
+## History
 
-    - **(“(a))** The 7 th day of the month specified in Schedule 13 Part A for payment of terminal tax for that income year, unless January is specified; and
-
-  - **(“(b))** The 15th day of January, if January is specified in Schedule 13 Part A for payment of terminal tax for that income year.”.
-
-- **((2))** Subsection (1) applies to the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

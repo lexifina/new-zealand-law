@@ -1,5 +1,7 @@
 # Section 57: Meaning of qualifying company
 
-Section OB 3(1)﻿(c)﻿(ii) is replaced by:
+*[repealed]*
 
-- **(“(ii))** A trustee of a trust in respect of which all dividends, that are not non-cash dividends other than taxable bonus issues, derived by the trustee from the company during the income year are beneficiary income of beneficiaries who are not trustees or companies other than qualifying companies; or”.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

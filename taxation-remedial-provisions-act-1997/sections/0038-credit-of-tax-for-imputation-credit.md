@@ -1,7 +1,7 @@
 # Section 38: Credit of tax for imputation credit
 
-- **((1))** In section LB 2(3), paragraph (iv) of item ‘b’ is replaced by:
+*[repealed]*
 
-  - **(“(iv))** In any other case, 21.75%.”.
+## History
 
-- **((2))** Subsection (1) applies to the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

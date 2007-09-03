@@ -1,5 +1,7 @@
 # Section 20: Sums received from sale of patent rights
 
-Section EN 2(3)﻿(c) is replaced by:
+*[repealed]*
 
-- **(“(c))** Where the taxpayer acquired the patent rights on or after 1 April 1993, the total cost of the patent rights to the taxpayer less the aggregate of amounts allowed to the taxpayer as depreciation deductions in respect of the patent rights under this Act or under the Income Tax Act 1976.”.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

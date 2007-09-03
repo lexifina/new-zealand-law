@@ -1,5 +1,7 @@
 # Section 58: Modifications to measurement of voting and market interests
 
-In section OD 5(10), in the definition of limited attribution foreign company, paragraph (a)﻿(ii) is replaced by:
+*[repealed]*
 
-- **(“(ii))** A company resident in New Zealand which, under a double tax agreement, is treated as not being resident in New Zealand for the purposes of the double tax agreement; and”.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

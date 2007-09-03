@@ -1,7 +1,7 @@
 # Section 12: Formula for calculating depreciation deduction
 
-In section EG 2(1)﻿(e), subparagraphs (i) and (ii) are replaced by:
+*[repealed]*
 
-- **(“(i))** The property is, at any time during the income year, not wholly used or available for use by the taxpayer in deriving gross income or in carrying on a business for the purpose of deriving gross income; and
+## History
 
-- **(“(ii))** Any use other than in deriving gross income or in carrying on a business for the purpose of deriving gross income is not subject to fringe benefit tax under this Act; and”.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

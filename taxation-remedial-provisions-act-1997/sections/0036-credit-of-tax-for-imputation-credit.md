@@ -1,7 +1,7 @@
 # Section 36: Credit of tax for imputation credit
 
-- **((1))** In section LB 2(3), paragraph (iii) of item ‘b’ is replaced by:
+*[repealed]*
 
-  - **(“(iii))** In any other case, 25%.”.
+## History
 
-- **((2))** Subsection (1) is deemed to apply to the 1996–97 income year.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

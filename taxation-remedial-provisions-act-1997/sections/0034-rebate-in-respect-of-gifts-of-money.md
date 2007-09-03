@@ -1,7 +1,7 @@
 # Section 34: Rebate in respect of gifts of money
 
-- **((1))** After section KC 5(1)﻿(bq), the following is added:
+*[repealed]*
 
-  - **(“(br))** African Enterprise (New Zealand) Aid and Development Fund:”.
+## History
 
-- **((2))** This section applies with respect to the tax on taxable income for the 1998–99 and subsequent income years.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

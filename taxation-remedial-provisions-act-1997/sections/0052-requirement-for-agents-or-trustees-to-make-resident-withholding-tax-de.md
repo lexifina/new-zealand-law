@@ -1,5 +1,7 @@
 # Section 52: Requirement for agents or trustees to make resident withholding tax deductions on receipt of payments
 
-- **((1))** In section NF 3(1), 14th is replaced by 20th.
+*[repealed]*
 
-- **((2))** Subsection (1) is deemed to have come into force on 1 April 1997.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

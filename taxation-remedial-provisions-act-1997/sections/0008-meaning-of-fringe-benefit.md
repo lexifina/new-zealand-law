@@ -1,5 +1,7 @@
-# Section 8: Meaning of fringe benefit
+# Section 8: Meaning of *fringe benefit*
 
-After section CI 1(n), the following is added:
+*[repealed]*
 
-- **(“(na))** Any benefit to which section CF 2(1A) applies.”.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

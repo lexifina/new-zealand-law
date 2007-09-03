@@ -1,5 +1,7 @@
 # Section 40: Dividend paid without deduction in full of foreign tax
 
-Section LC 7(1)﻿(b) is replaced by:
+*[repealed]*
 
-- **(“(b))** Under the law of the territory in relation to which the double tax agreement referred to in that section has been made, the company paying the dividend to which the notice of election relates was authorised to deduct from the dividend an amount in respect of foreign tax; and”.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,5 +1,7 @@
 # Section 127: Exempt income—dividends
 
-Section CB 10(2)﻿(b) is replaced by:
+*[repealed]*
 
-- **(“(b))** Is so derived from a company that is neither a foreign company nor a company that is capable of deriving only exempt income (in this subsection and subsection (3) referred to as the ‘payer’)—”.
+## History
+
+- Sections 124 to 142 were repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

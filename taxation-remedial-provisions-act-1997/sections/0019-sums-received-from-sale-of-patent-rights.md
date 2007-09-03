@@ -1,3 +1,7 @@
 # Section 19: Sums received from sale of patent rights
 
-In section EN 2(1), in the proviso, before the date on which section 18 of the Taxation (Remedial Provisions) Act 1997 comes into force, is inserted after Commissioner may,.
+*[repealed]*
+
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

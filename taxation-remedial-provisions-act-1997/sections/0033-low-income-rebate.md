@@ -1,5 +1,7 @@
 # Section 33: Low income rebate
 
-- **((1))** In section KC 1(1)﻿(a), New Zealand superannuitant is replaced by New Zealand superannuitant or a person in receipt of a veteran’s pension.
+*[repealed]*
 
-- **((2))** Subsection (1) is deemed to apply to the 1997–98 income year.
+## History
+
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

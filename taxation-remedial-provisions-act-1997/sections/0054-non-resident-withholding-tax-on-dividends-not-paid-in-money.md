@@ -1,7 +1,7 @@
 # Section 54: Non-resident withholding tax on dividends not paid in money
 
-- **((1))** In section NG 9(1)﻿(b), the portion of the definition of item f before subparagraph (i) is replaced by:
+*[repealed]*
 
-  - **(“f)** is the amount of the dividends calculated under section CF 2(6) together with the amount of any dividend withholding payment credit attached to the dividends—”.
+## History
 
-- **((2))** Subsection (1) applies with respect to dividends paid on or after the date on which this Act receives the Royal assent.
+- Part 1 (sections 2 to 64) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
