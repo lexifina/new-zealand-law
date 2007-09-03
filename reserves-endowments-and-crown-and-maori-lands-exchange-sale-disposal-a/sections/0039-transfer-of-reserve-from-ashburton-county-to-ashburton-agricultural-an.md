@@ -1,7 +1,7 @@
-# Section 39: Transfer of reserve from Ashburton County to Ashburton Agricultural and Pastoral Association.
+# Section 39: Transfer of reserve from Ashburton County to Ashburton Agricultural and Pastoral Association
 
-Whereas reserve numbered 2644 (in red), in the Land District of Canterbury, containing by admeasurement twenty-eight acres one rood twenty-four perches, was by an Order in Council dated the twenty-second day of November, one thousand eight hundred and eighty-four, vested in the Corporation of the Ashburton County as a site for a cattle-market, and the said Council of that county has applied to the Government to transfer the land to the Ashburton Agricultural and Pastoral Association as a site for a showground, but there is no power so to do:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-The aforesaid Order in Council is hereby revoked, and the said land is hereby granted for an estate in fee-simple, but without power of sale, to the Ashburton Agricultural and Pastoral Association, in trust, as a site for a show-ground, subject to and with the full benefit and advantage of any existing lease granted by the Ashburton County Council:
-Provided, however, that (subject to any such lease as aforesaid) there is hereby reserved to the Governor the right to at any time revoke such grant without payment of compensation, if he is satisfied that the land is not used for the purpose intended, or if the association should at any time cease to exist; and in such case the land may, as the Governor thinks fit, be either revested in the aforesaid Corporation or be declared to be Crown land.
+## History
+
+- Section 39 was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

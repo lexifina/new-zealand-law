@@ -1,3 +1,7 @@
-# Section 53: Execution of deeds to give effect to Act.
+# Section 53: Execution of deeds to give effect to Act
 
-All deeds and instruments of assurance necessary for the purpose of giving effect to the exchanges and other dispositions of land authorised or declared by this Act may be executed by the bodies or persons respectively concerned.
+*[repealed]*
+
+## History
+
+- Section 53 was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

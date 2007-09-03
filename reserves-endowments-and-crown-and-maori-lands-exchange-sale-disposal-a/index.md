@@ -1,83 +1,83 @@
-# Reserves, Endowments, and Crown and Native Lands Exchange, Sale, Disposal, and Enabling Act 1898
+# Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898
 
 - Act 1898 No 39
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Change of reserves in Karioi District.](sections/0002-change-of-reserves-in-karioi-district.md)
-- [Section 3: Power to exchange reserve with Whangarei Harbour Board.](sections/0003-power-to-exchange-reserve-with-whangarei-harbour-board.md)
-- [Section 4: Reserve for Borough of Whangarei.](sections/0004-reserve-for-borough-of-whangarei.md)
-- [Section 5: Amendment as to land wrongly included in road, Kohukohu.](sections/0005-amendment-as-to-land-wrongly-included-in-road-kohukohu.md)
-- [Section 6: Public hall and library site, Omaha, may be vested in trustees.](sections/0006-public-hall-and-library-site-omaha-may-be-vested-in-trustees.md)
-- [Section 7: Renewals of leases under The Auckland Hospital Reserves Act, 1883.](sections/0007-renewals-of-leases-under-the-auckland-hospital-reserves-act-1883.md)
-- [Section 8: Lot 89, Suburbs of Auckland, declared a public domain.](sections/0008-lot-89-suburbs-of-auckland-declared-a-public-domain.md)
-- [Section 9: Lot 4, Parish of Opaheke, Auckland, granted to trustees Wesleyan Methodist Church, Papakura.](sections/0009-lot-4-parish-of-opaheke-auckland-granted-to-trustees-wesleyan-methodis.md)
-- [Section 10: Power to exchange education and cemetery sections, Te Arai.](sections/0010-power-to-exchange-education-and-cemetery-sections-te-arai.md)
-- [Section 11: Providing for disposal of proceeds of endowments of Auckland Girls’ High School until separate high school established.](sections/0011-providing-for-disposal-of-proceeds-of-endowments-of-auckland-girls-hig.md)
-- [Section 12: Endowment for Waikato Hospital and Charitable Aid Board.](sections/0012-endowment-for-waikato-hospital-and-charitable-aid-board.md)
-- [Section 13: Endowment to Borough of Thames.](sections/0013-endowment-to-borough-of-thames.md)
-- [Section 14: Claims of Mrs. Douglas to Okauia and Waiharakeke Blocks to be investigated.](sections/0014-claims-of-mrs-douglas-to-okauia-and-waiharakeke-blocks-to-be-investiga.md)
-- [Section 15: Validation of decree concerning Whangara C Block.](sections/0015-validation-of-decree-concerning-whangara-c-block.md)
-- [Section 16: Borough of Hastings empowered to acquire certain part of Tomoana Estate.](sections/0016-borough-of-hastings-empowered-to-acquire-certain-part-of-tomoana-estat.md)
-- [Section 17: Reserve for harbour purposes, New Plymouth.](sections/0017-reserve-for-harbour-purposes-new-plymouth.md)
-- [Section 18: Reserve for stock and agricultural purposes, Hawera.](sections/0018-reserve-for-stock-and-agricultural-purposes-hawera.md)
-- [Section 19: Change of reserve at Hawera.](sections/0019-change-of-reserve-at-hawera.md)
-- [Section 20: Amendment as to lessees under section 7, The West Coast Settlement Reserves Act, 1892.](sections/0020-amendment-as-to-lessees-under-section-7-the-west-coast-settlement-rese.md)
-- [Section 21: Grant to Native claimants of reserves at Berewakaitu and Waipuna.](sections/0021-grant-to-native-claimants-of-reserves-at-berewakaitu-and-waipuna.md)
-- [Section 22: Setting apart certain lands for purchase by Native owners out of proceeds of sale of Oruatamore Block.](sections/0022-setting-apart-certain-lands-for-purchase-by-native-owners-out-of-proce.md)
-- [Section 23: Chief Judge to settle in whose name titles to issue.](sections/0023-chief-judge-to-settle-in-whose-name-titles-to-issue.md)
-- [Section 24: Public-school site at Turakina may be sold.](sections/0024-public-school-site-at-turakina-may-be-sold.md)
-- [Section 25: Reservation of school-site, Kaitawa, cancelled.](sections/0025-reservation-of-school-site-kaitawa-cancelled.md)
-- [Section 26: Reserve for acclimatisation purposes, Akatarawa Survey District.](sections/0026-reserve-for-acclimatisation-purposes-akatarawa-survey-district.md)
-- [Section 27: Grant of certain lands to Nelson Institute.](sections/0027-grant-of-certain-lands-to-nelson-institute.md)
-- [Section 28: Reserve vested in Havelock Town Board.](sections/0028-reserve-vested-in-havelock-town-board.md)
-- [Section 29: Power to exchange bridge reserve for other land, Picton Suburban.](sections/0029-power-to-exchange-bridge-reserve-for-other-land-picton-suburban.md)
-- [Section 30: Lease of lands under The Omaka Recreation Reserve Sale Act, 1890.](sections/0030-lease-of-lands-under-the-omaka-recreation-reserve-sale-act-1890.md)
-- [Section 31: Reserve for road and harbour purposes vested in Kaikoura County.](sections/0031-reserve-for-road-and-harbour-purposes-vested-in-kaikoura-county.md)
-- [Section 32: Exchange of Native reserve in Town of Kaikoura.](sections/0032-exchange-of-native-reserve-in-town-of-kaikoura.md)
-- [Section 33: Exchange of land for widening street, Kaiapoi, authorised.](sections/0033-exchange-of-land-for-widening-street-kaiapoi-authorised.md)
-- [Section 34: Governor may declare Kaiapoi Pa a reserve for, benefit of Natives.](sections/0034-governor-may-declare-kaiapoi-pa-a-reserve-for-benefit-of-natives.md)
-- [Section 35: Certain land, Christchurch, may be part sold, and part reserved for gravel-pit.](sections/0035-certain-land-christchurch-may-be-part-sold-and-part-reserved-for-grave.md)
-- [Section 36: Additional land for Rawhiti Domain.](sections/0036-additional-land-for-rawhiti-domain.md)
-- [Section 37: Sale of Reserve 297, Canterbury.](sections/0037-sale-of-reserve-297-canterbury.md)
-- [Section 38: Sale of further part of Reserve 297, Canterbury.](sections/0038-sale-of-further-part-of-reserve-297-canterbury.md)
-- [Section 39: Transfer of reserve from Ashburton County to Ashburton Agricultural and Pastoral Association.](sections/0039-transfer-of-reserve-from-ashburton-county-to-ashburton-agricultural-an.md)
-- [Section 40: Exchange of reserves, Geraldine.](sections/0040-exchange-of-reserves-geraldine.md)
-- [Section 41: Otago Dock Trust declared a leasing authority.](sections/0041-otago-dock-trust-declared-a-leasing-authority.md)
-- [Section 42: Validating title of Otago Education Board to certain section, Green Island Bush District.](sections/0042-validating-title-of-otago-education-board-to-certain-section-green-isl.md)
-- [Section 43: Crown grant to issue to John Falconer for section, Waikari Survey District.](sections/0043-crown-grant-to-issue-to-john-falconer-for-section-waikari-survey-distr.md)
-- [Section 44: Reserve for public library, Kyeburn.](sections/0044-reserve-for-public-library-kyeburn.md)
-- [Section 45: Reserve for acclimatisation purposes, Borough of Queenstown.](sections/0045-reserve-for-acclimatisation-purposes-borough-of-queenstown.md)
-- [Section 46: Grant of reserve to Town o Gore.](sections/0046-grant-of-reserve-to-town-o-gore.md)
-- [Section 47: Reserve in Winton Hundred cancelled.](sections/0047-reserve-in-winton-hundred-cancelled.md)
-- [Section 48: Section vested in Borough of Invercargill.](sections/0048-section-vested-in-borough-of-invercargill.md)
-- [Section 49: Certain agricultural lessees, Otago, to be entitled to Crown grants.](sections/0049-certain-agricultural-lessees-otago-to-be-entitled-to-crown-grants.md)
-- [Section 50: Exchange of land in Caroline State Forest.](sections/0050-exchange-of-land-in-caroline-state-forest.md)
-- [Section 51: Public reserve to be available for Invercargill Exhibition.](sections/0051-public-reserve-to-be-available-for-invercargill-exhibition.md)
-- [Section 52: Power to issue scrip in lieu of lost landorder of William Abbey.](sections/0052-power-to-issue-scrip-in-lieu-of-lost-landorder-of-william-abbey.md)
-- [Section 53: Execution of deeds to give effect to Act.](sections/0053-execution-of-deeds-to-give-effect-to-act.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Change of reserves in Karioi District](sections/0002-change-of-reserves-in-karioi-district.md)
+- [Section 3: Power to exchange reserve with Whangarei Harbour Board](sections/0003-power-to-exchange-reserve-with-whangarei-harbour-board.md)
+- [Section 4: Reserve for Borough of Whangarei](sections/0004-reserve-for-borough-of-whangarei.md)
+- [Section 5: Amendment as to land wrongly included in road, Kohukohu](sections/0005-amendment-as-to-land-wrongly-included-in-road-kohukohu.md)
+- [Section 6: Public hall and library site, Omaha, may be vested in trustees](sections/0006-public-hall-and-library-site-omaha-may-be-vested-in-trustees.md) *(repealed)*
+- [Section 7: Renewals of leases under The Auckland Hospital Reserves Act 1883](sections/0007-renewals-of-leases-under-the-auckland-hospital-reserves-act-1883.md)
+- [Section 8: Lot 89, Suburbs of Auckland, declared a public domain](sections/0008-lot-89-suburbs-of-auckland-declared-a-public-domain.md)
+- [Section 9: Lot 4 Parish of Opaheke, Auckland, granted to trustees Wesleyan Methodist Church, Papakura](sections/0009-lot-4-parish-of-opaheke-auckland-granted-to-trustees-wesleyan-methodis.md) *(repealed)*
+- [Section 10: Power to exchange education and cemetery sections, Te Arai](sections/0010-power-to-exchange-education-and-cemetery-sections-te-arai.md)
+- [Section 11: Providing for disposal of proceeds of endowments of Auckland Girls' High School until separate high school established](sections/0011-providing-for-disposal-of-proceeds-of-endowments-of-auckland-girls-hig.md)
+- [Section 12: Endowment for Waikato Hospital and Charitable Aid Board](sections/0012-endowment-for-waikato-hospital-and-charitable-aid-board.md) *(repealed)*
+- [Section 13: Endowment to Borough of Thames](sections/0013-endowment-to-borough-of-thames.md)
+- [Section 14: Claims of Mrs Douglas to Okauia and Waiharakeke Blocks to be investigated](sections/0014-claims-of-mrs-douglas-to-okauia-and-waiharakeke-blocks-to-be-investiga.md) *(repealed)*
+- [Section 15: Validation of decree concerning Whangara C Block](sections/0015-validation-of-decree-concerning-whangara-c-block.md) *(repealed)*
+- [Section 16: Borough of Hastings empowered to acquire certain part of Tomoana Estate](sections/0016-borough-of-hastings-empowered-to-acquire-certain-part-of-tomoana-estat.md) *(repealed)*
+- [Section 17: Reserve for harbour purposes, New Plymouth](sections/0017-reserve-for-harbour-purposes-new-plymouth.md) *(repealed)*
+- [Section 18: Reserve for stock and agricultural purposes, Hawera](sections/0018-reserve-for-stock-and-agricultural-purposes-hawera.md) *(repealed)*
+- [Section 19: Change of reserve at Hawera](sections/0019-change-of-reserve-at-hawera.md) *(repealed)*
+- [Section 20: Amendment as to lessees under section 7, The West Coast Settlement Reserves Act 1892](sections/0020-amendment-as-to-lessees-under-section-7-the-west-coast-settlement-rese.md) *(repealed)*
+- [Section 21: Grant to Native claimants of reserves at Rerewakaitu and Waipuna](sections/0021-grant-to-native-claimants-of-reserves-at-rerewakaitu-and-waipuna.md) *(repealed)*
+- [Section 22: Setting apart certain lands for purchase by Native owners out of proceeds of sale of Oruatamore Block](sections/0022-setting-apart-certain-lands-for-purchase-by-native-owners-out-of-proce.md) *(repealed)*
+- [Section 23: Chief Judge to settle in whose name titles to issue](sections/0023-chief-judge-to-settle-in-whose-name-titles-to-issue.md) *(repealed)*
+- [Section 24: Public-school site at Turakina may be sold](sections/0024-public-school-site-at-turakina-may-be-sold.md)
+- [Section 25: Reservation of school-site, Kaitawa, cancelled](sections/0025-reservation-of-school-site-kaitawa-cancelled.md) *(repealed)*
+- [Section 26: Reserve for acclimatisation purposes, Akatarawa Survey District](sections/0026-reserve-for-acclimatisation-purposes-akatarawa-survey-district.md) *(repealed)*
+- [Section 27: Grant of certain lands to Nelson Institute](sections/0027-grant-of-certain-lands-to-nelson-institute.md) *(repealed)*
+- [Section 28: Reserve vested in Havelock Town Board](sections/0028-reserve-vested-in-havelock-town-board.md) *(repealed)*
+- [Section 29: Power to exchange bridge reserve for other land, Picton Suburban](sections/0029-power-to-exchange-bridge-reserve-for-other-land-picton-suburban.md) *(repealed)*
+- [Section 30: Lease of lands under The Omaka Recreation Reserve Sale Act 1890](sections/0030-lease-of-lands-under-the-omaka-recreation-reserve-sale-act-1890.md)
+- [Section 31: Reserve for road and harbour purposes vested in Kaikoura Country](sections/0031-reserve-for-road-and-harbour-purposes-vested-in-kaikoura-country.md) *(repealed)*
+- [Section 32: Exchange of Native reserve in Town of Kaikoura](sections/0032-exchange-of-native-reserve-in-town-of-kaikoura.md) *(repealed)*
+- [Section 33: Exchange of land for widening street, Kaiapoi, authorised](sections/0033-exchange-of-land-for-widening-street-kaiapoi-authorised.md) *(repealed)*
+- [Section 34: Governor may declare Kaiapoi Pa a reserve for benefit of Native](sections/0034-governor-may-declare-kaiapoi-pa-a-reserve-for-benefit-of-native.md) *(repealed)*
+- [Section 35: Certain land, Christchurch, may be part sold, and part reserved for gravel-pit](sections/0035-certain-land-christchurch-may-be-part-sold-and-part-reserved-for-grave.md)
+- [Section 36: Additional land for Rawhiti Domain](sections/0036-additional-land-for-rawhiti-domain.md)
+- [Section 37: Sale of Reserve 297, Canterbury](sections/0037-sale-of-reserve-297-canterbury.md)
+- [Section 38: Sale of further part of Reserve 297, Canterbury](sections/0038-sale-of-further-part-of-reserve-297-canterbury.md)
+- [Section 39: Transfer of reserve from Ashburton County to Ashburton Agricultural and Pastoral Association](sections/0039-transfer-of-reserve-from-ashburton-county-to-ashburton-agricultural-an.md) *(repealed)*
+- [Section 40: Exchange of reserves, Geraldine](sections/0040-exchange-of-reserves-geraldine.md) *(repealed)*
+- [Section 41: Otago Dock Trust declared a leasing authority](sections/0041-otago-dock-trust-declared-a-leasing-authority.md) *(repealed)*
+- [Section 42: Validating title of Otago Education Board to certain section, Green Island Bush District](sections/0042-validating-title-of-otago-education-board-to-certain-section-green-isl.md) *(repealed)*
+- [Section 43: Crown grant to issue to John Falconer for section, Waikari Survey District](sections/0043-crown-grant-to-issue-to-john-falconer-for-section-waikari-survey-distr.md) *(repealed)*
+- [Section 44: Reserve for public library, Kyeburn](sections/0044-reserve-for-public-library-kyeburn.md)
+- [Section 45: Reserve for acclimatisation purposes, Borough of Queenstown](sections/0045-reserve-for-acclimatisation-purposes-borough-of-queenstown.md) *(repealed)*
+- [Section 46: Grant of reserve to Town of Gore](sections/0046-grant-of-reserve-to-town-of-gore.md) *(repealed)*
+- [Section 47: Reserve in Winton Hundred cancelled](sections/0047-reserve-in-winton-hundred-cancelled.md) *(repealed)*
+- [Section 48: Section vested in Borough of Invercargill](sections/0048-section-vested-in-borough-of-invercargill.md) *(repealed)*
+- [Section 49: Certain agricultural lessees, Otago, to be entitled to Crown grants](sections/0049-certain-agricultural-lessees-otago-to-be-entitled-to-crown-grants.md) *(repealed)*
+- [Section 50: Exchange of land in Caroline State Forest](sections/0050-exchange-of-land-in-caroline-state-forest.md)
+- [Section 51: Public reserve to be available for Invercargill Exhibition](sections/0051-public-reserve-to-be-available-for-invercargill-exhibition.md)
+- [Section 52: Power to issue scrip in lieu of lost land-order of William Abbey](sections/0052-power-to-issue-scrip-in-lieu-of-lost-land-order-of-william-abbey.md) *(repealed)*
+- [Section 53: Execution of deeds to give effect to Act](sections/0053-execution-of-deeds-to-give-effect-to-act.md) *(repealed)*
 
 ### Schedules
 
-- [FIRST SCHEDULE: Reservation for Water-supply, Whangarei](schedules/0001-reservation-for-water-supply-whangarei.md)
-- [SECOND SCHEDULE: Road at Kohukohu](schedules/0002-road-at-kohukohu.md)
-- [THIRD SCHEDULE: Te Arai Cemetery](schedules/0003-te-arai-cemetery.md)
-- [FOURTH SCHEDULE: Further Endowment for Borough of Thames](schedules/0004-further-endowment-for-borough-of-thames.md)
-- [FIFTH SCHEDULE: Hastings Drain](schedules/0005-hastings-drain.md)
-- [SIXTH SCHEDULE: Reserve for Harbour Purposes, New Plymouth](schedules/0006-reserve-for-harbour-purposes-new-plymouth.md)
-- [SEVENTH SCHEDULE](schedules/0007.md)
-- [EIGHTH SCHEDULE: School-site, Turakina](schedules/0008-school-site-turakina.md)
-- [NINTH SCHEDULE: Nelson Institute Endowment](schedules/0009-nelson-institute-endowment.md)
-- [TENTH SCHEDULE: Exchange of Bridge Reserve, Marlborough](schedules/0010-exchange-of-bridge-reserve-marlborough.md)
-- [ELEVENTH SCHEDULE: Recreation-ground, Kaikoura](schedules/0011-recreation-ground-kaikoura.md)
-- [TWELFTH SCHEDULE: Exchange of Land for widening Road at Kaiapoi](schedules/0012-exchange-of-land-for-widening-road-at-kaiapoi.md)
-- [THIRTEENTH SCHEDULE](schedules/0013.md)
-- [FOURTEENTH SCHEDULE: Additional Land for Rawhiti Domain](schedules/0014-additional-land-for-rawhiti-domain.md)
-- [FIFTEENTH SCHEDULE: Sale of Part of Reserve 297, Canterbury](schedules/0015-sale-of-part-of-reserve-297-canterbury.md)
-- [SIXTEENTH SCHEDULE: Sale of Further Part of Reserve 297, Canterbury](schedules/sixteenth-schedule-sale-of-further-part-of-reserve-297-canterbury.md)
-- [SEVENTEENTH SCHEDULE: Exchange of Pound Site, Geraldine](schedules/seventeenth-schedule-exchange-of-pound-site-geraldine.md)
-- [EIGHTEENTH SCHEDULE: Kyeburn Public Library Endowment](schedules/eighteenth-schedule-kyeburn-public-library-endowment.md)
-- [NINETEENTH SCHEDULE: Site foe Municipal Buildings, Invercargill](schedules/nineteenth-schedule-site-foe-municipal-buildings-invercargill.md)
-- [TWENTIETH SCHEDULE: Exchange of Land, Caroline State Forest](schedules/twentieth-schedule-exchange-of-land-caroline-state-forest.md)
-- [TWENTY-FIRST SCHEDULE](schedules/twenty-first-schedule.md)
+- [Schedule 1: Reservation for water-supply, Whangarei](schedules/0001-reservation-for-water-supply-whangarei.md)
+- [Schedule 2: Road at Kohukohu](schedules/0002-road-at-kohukohu.md)
+- [Schedule 3: Te arai Cemetery](schedules/0003-te-arai-cemetery.md)
+- [Schedule 4: Further endowment for Borough of Thames](schedules/0004-further-endowment-for-borough-of-thames.md)
+- [Schedule 5: Hastings drain](schedules/0005-hastings-drain.md)
+- [Schedule 6: Reserve for harbour purposes, New Plymouth](schedules/0006-reserve-for-harbour-purposes-new-plymouth.md)
+- [Schedule 7](schedules/0007.md)
+- [Schedule 8: School-site, Turakina](schedules/0008-school-site-turakina.md)
+- [Schedule 9: Nelson institute endowment](schedules/0009-nelson-institute-endowment.md)
+- [Schedule 10: Exchange of bridge reserve, Marlborough](schedules/0010-exchange-of-bridge-reserve-marlborough.md)
+- [Schedule 11: Recreation-ground, Kaikoura](schedules/0011-recreation-ground-kaikoura.md)
+- [Schedule 12: Exchange of land for widening road at Kaiapoi](schedules/0012-exchange-of-land-for-widening-road-at-kaiapoi.md)
+- [Schedule 13](schedules/0013.md)
+- [Schedule 14: Additional land for Rawhiti Domain](schedules/0014-additional-land-for-rawhiti-domain.md)
+- [Schedule 15: Sale of part of reserve 297, Canterbury](schedules/0015-sale-of-part-of-reserve-297-canterbury.md)
+- [Schedule 16: Sale of further part of reserve 297, Canterbury](schedules/0016-sale-of-further-part-of-reserve-297-canterbury.md)
+- [Schedule 17: Exchange of pound site, Geraldine](schedules/0017-exchange-of-pound-site-geraldine.md)
+- [Schedule 18: Kyeburn public library endowment](schedules/0018-kyeburn-public-library-endowment.md)
+- [Schedule 19: Site for municipal buildings, Invercargill](schedules/0019-site-for-municipal-buildings-invercargill.md)
+- [Schedule 20: Exchange of land, Caroline State Forest](schedules/0020-exchange-of-land-caroline-state-forest.md)
+- [Schedule 21](schedules/0021.md)

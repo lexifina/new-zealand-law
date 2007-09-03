@@ -1,18 +1,7 @@
-# Section 22: Setting apart certain lands for purchase by Native owners out of proceeds of sale of Oruatamore Block.
+# Section 22: Setting apart certain lands for purchase by Native owners out of proceeds of sale of Oruatamore Block
 
-Whereas in July, in the year one thousand eight hundred and eighty-eight, the Native owners of the Oruatamore Block, Wairarapa District, Land District of Wellington, containing three hundred and ninety-three acres, more or less, entered into an agreement with certain persons for the sale to them of the said block:
-And whereas the Governor, on the application of the Native owners, caused the restrictions against the sale of the said block to be removed for the purpose of such sale, on the understanding that the principal part of the purchase-money was to be paid to the Public Trustee for the purpose of being expended in the purchase of other land, to be vested in the Native owners of the said block:
-And whereas an area of seven hundred and fifty acres, more or less, being portions of sections numbered 1, 2, and 3 of Block XII., and section numbered 274 of Block VIII., Wainuiouru Survey District, Land District of Wellington, was set apart out of which the purchase could be made, and the purchasers of the Oruatamore Block and the Natives entered into possession of the lands so sold and set apart, but, owing to legal difficulties, it has been found impossible to give effect to the intention so far as vesting the land in the Native owners is concerned:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1.))** As soon as the purchasers of the Oruatamore Block have paid to the Public Trustee the sum of seven hundred and fifty pounds, and to the Native owners of that block, or to any duly authorised person on their behalf, the sum of fifty pounds, and as soon as the Native owners of that block have conveyed the land to such purchasers, the Public Trustee and the Commissioner of Crown Lands at Wellington shall, on behalf of the Native owners of that block, select land to the value of seven hundred and fifty pounds (less interest as hereinafter mentioned) from the residue of sections numbered 1, 2, and 3 of Block XII., and section numbered 274 of Block VIII., Wainuiouru Survey District, Land District of Wellington, and from other available Crown lands in the Land District of Wellington, if such residue is insufficient.
+## History
 
-- **((2.))** Upon receipt of the aforesaid sum of seven hundred and fifty pounds the Public Trustee shall pay the same to the Receiver of Land Revenue; and thereupon the Governor shall grant to the Native owners of the Oruatamore Block a title in fee-simple to the land so selected.
-
-- **((3.))** Such title shall contain a proviso that the said land shall be absolutely inalienable except by lease for a period not exceeding twenty-one years.
-
-- **((4.))** There shall be deducted from the value of the land to be selected as aforesaid a sum equal to one per centum per annum on the value of the seven hundred and fifty acres occupied by the Native owners, from the time they obtained possession thereof until the land is selected by the Public Trustee and Commissioner of Crown Lands, and such deduction shall be in satisfaction of all claims in respect of the use and occupation of such land.
-
-- **((5.))** Should any difference arise between the Public Trustee and the Commissioner of Crown Lands as to the value, area, or position of the land so selected, the matter shall be referred to the Minister of Lands, whose decision shall be final and conclusive.
-
-- **((6.))** The fees and expenses charged by the Public Trustee for carrying out the provisions of this section shall be paid by the purchasers and the Native owners in equal moieties, and shall be recoverable by him as a debt due to the Crown.
+- Section 22 was repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).

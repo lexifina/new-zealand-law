@@ -1,3 +1,3 @@
-# NINTH SCHEDULE: Nelson Institute Endowment
+# Schedule 9: Nelson institute endowment
 
-All that area in the Nelson Land District, containing by admeasurement 690 acres> more or less, being Reserve B, situated in Block X., Gordon Survey District, which is more particularly delineated on plan marked S.G. 20935, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured red.
+ALL that area in the Nelson Land District, containing by admeasurement 690 acres, more or less, being Reserve B, situated in Block X, Gordon Survey District, which is more particularly delineated on plan marked SG 20935, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured red.

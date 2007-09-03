@@ -1,3 +1,7 @@
-# Section 12: Endowment for Waikato Hospital and Charitable Aid Board.
+# Section 12: Endowment for Waikato Hospital and Charitable Aid Board
 
-The Governor is hereby authorised to grant, as an endowment to the Waikato Hospital and Charitable Aid Board, for an estate in fee-simple, but without power of sale, allotment numbered 183 of the Parish of Kirikiriroa, Auckland Land District, containing twenty-two acres, more or less, which was reserved as an endowment for a hospital for the sick by a Proclamation of the thirteenth day of July, one thousand eight hundred and sixty-eight, published in the *Gazette* No. 48 of the twelfth day of August, one thousand eight hundred and sixty-eight.
+*[repealed]*
+
+## History
+
+- Section 12 was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).
