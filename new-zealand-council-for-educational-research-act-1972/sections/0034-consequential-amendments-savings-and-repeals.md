@@ -1,31 +1,24 @@
 # Section 34: Consequential amendments, savings, and repeals
 
-- **((1))** Part II of the First Schedule to the Public Bodies Contracts Act 1959 is hereby amended by inserting in its appropriate alphabetical order the following item:
+- **(1)** Part 2 of Schedule 1 to the Public Bodies Contracts Act 1959 is hereby amended by inserting in its appropriate alphabetical order the following item:
 
-  “The New Zealand Council for Educational Research
+| The New Zealand Council for Educational Research | 1972, No 35–The New Zealand Council For Educational Research Act 1972. |
+| --- | --- |
 
-  1972, No. 35—
+- **(2)** Part 2 of Schedule 1 to the Local Authorities (Member's Interests) Act 1968 is hereby amended by omitting so much of that Part as relates to the New Zealand Council for Educational Research, and substituting the following item:
 
-  The New Zealand Council for Educational Research Act 1972.”
+| The New Zealand Council for Educational Research | 1972, No 35–The New Zealand Council For Educational Research Act 1972. |
+| --- | --- |
 
-- **((2))** Part II of the First Schedule to the Local Authorities (Members’ Interests) Act 1968 is hereby amended by omitting so much of that Part as relates to the New Zealand Council for Educational Research, and substituting the following item:
+- **(3)**
 
-  “The New Zealand Council for Educational Research
+- **(4)**
 
-  1972, No. 35—
+- **(5)**
 
-  The New Zealand Council for Educational Research Act 1972.”
+- **(6)** The New Zealand Council for Educational Research Act 1945 is hereby repealed.
 
-- **((3))** Section 73 of the Estate and Gift Duties Act 1968 (as amended by section 6(1) of the Estate and Gift Duties Amendment Act 1971) is hereby further amended by adding to subsection (2) the following paragraph:
+## History
 
-  - **(“(h))** Any gift to the New Zealand Council for Educational Research for the purposes of the New Zealand Council for Educational Research Act 1972.”
-
-- **((4))** Section 13 of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting in subsection (1), after paragraph (c), the following paragraph:
-
-  - **(“(ca))** The New Zealand Council for Educational Research for the purposes of the New Zealand Council for Educational Research Act 1972; or”
-
-- **((5))** Section 14 of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting in subsection (1), after paragraph (c), the following paragraph:
-
-  - **(“(ca))** The New Zealand Council for Educational Research for the purposes of the New Zealand Council for Educational Research Act 1972; or”
-
-- **((6))** The New Zealand Council for Educational Research Act 1945 is hereby repealed.
+- Subsection (3) was repealed, as from 24 May 1999, by section 17 Estate Duty Repeal Act 1999 (1999 No 64).
+- Subsections (4) and (5) were repealed, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61).
