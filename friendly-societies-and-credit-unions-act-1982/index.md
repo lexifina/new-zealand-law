@@ -1,4 +1,4 @@
-# Friendly Societies and Credit Unions Act 1982
+# Friendly Societies And Credit Unions Act 1982
 
 - Act 1982 No 118
 
@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Registrar and Officers
+### Part 1: Registrar and officers
 
 - [Section 3: Registrar of Friendly Societies and Credit Unions](sections/0003-registrar-of-friendly-societies-and-credit-unions.md)
 - [Section 4: Deputy Registrar of Friendly Societies and Credit Unions](sections/0004-deputy-registrar-of-friendly-societies-and-credit-unions.md)
@@ -15,10 +15,10 @@
 - [Section 6: Appointment of officers and employees](sections/0006-appointment-of-officers-and-employees.md)
 - [Section 7: Functions of Registrar and Government Actuary](sections/0007-functions-of-registrar-and-government-actuary.md)
 - [Section 8: Powers of inspection of records by Registrar](sections/0008-powers-of-inspection-of-records-by-registrar.md)
-- [Section 9: Registrar may publish statements, etc.](sections/0009-registrar-may-publish-statements-etc.md)
+- [Section 9: Registrar may publish statements, etc](sections/0009-registrar-may-publish-statements-etc.md)
 - [Section 10: Annual report](sections/0010-annual-report.md)
 
-### Part I: Friendly and Other Societies
+### Part 2: Friendly and other societies
 
 
 *Registration*
@@ -44,7 +44,7 @@
 - [Section 26: Amendment of rules by Registrar](sections/0026-amendment-of-rules-by-registrar.md)
 - [Section 27: Society or branch to supply copy of rules](sections/0027-society-or-branch-to-supply-copy-of-rules.md)
 
-*Trustees and Officers*
+*Trustees and officers*
 
 - [Section 28: Appointment of trustees](sections/0028-appointment-of-trustees.md)
 - [Section 29: Property to vest in trustees](sections/0029-property-to-vest-in-trustees.md)
@@ -54,12 +54,12 @@
 - [Section 33: Dealing with land under Land Transfer Act](sections/0033-dealing-with-land-under-land-transfer-act.md)
 - [Section 34: Officers required to give security](sections/0034-officers-required-to-give-security.md)
 - [Section 35: Duty of officers to account](sections/0035-duty-of-officers-to-account.md)
-- [Section 36: Priority on death, bankruptcy, etc., of officer](sections/0036-priority-on-death-bankruptcy-etc-of-officer.md)
+- [Section 36: Priority on death, bankruptcy, etc, of officer](sections/0036-priority-on-death-bankruptcy-etc-of-officer.md)
 
-*Membership and Rights of Members*
+*Membership and rights of members*
 
 - [Section 37: Members generally to have one vote only](sections/0037-members-generally-to-have-one-vote-only.md)
-- [Section 38: Members’ subscriptions not generally recoverable](sections/0038-members-subscriptions-not-generally-recoverable.md)
+- [Section 38: Members' subscriptions not generally recoverable](sections/0038-members-subscriptions-not-generally-recoverable.md)
 - [Section 39: Membership of minors](sections/0039-membership-of-minors.md)
 - [Section 40: Register of members](sections/0040-register-of-members.md)
 - [Section 41: Inspection of books and accounts of society](sections/0041-inspection-of-books-and-accounts-of-society.md)
@@ -70,43 +70,43 @@
 - [Section 43: Member may nominate person to receive money on death](sections/0043-member-may-nominate-person-to-receive-money-on-death.md)
 - [Section 44: Payment on death of nominator](sections/0044-payment-on-death-of-nominator.md)
 - [Section 45: Evidence of death](sections/0045-evidence-of-death.md)
-- [Section 46: Restriction of payments on account of death of children](sections/0046-restriction-of-payments-on-account-of-death-of-children.md)
+- [Section 46: Restriction on payments on account of death of minors](sections/0046-restriction-on-payments-on-account-of-death-of-minors.md)
 - [Section 47: Power to make loans against surrender value of policies](sections/0047-power-to-make-loans-against-surrender-value-of-policies.md)
 - [Section 48: Money payable by friendly societies to their members protected](sections/0048-money-payable-by-friendly-societies-to-their-members-protected.md)
 
-*Investment, Funds, and Property*
+*Investment, funds, and property*
 
 - [Section 49: Duties of trustees in relation to investments](sections/0049-duties-of-trustees-in-relation-to-investments.md)
-- [Section 50: Trustees of society may make investments for branch, etc.](sections/0050-trustees-of-society-may-make-investments-for-branch-etc.md)
+- [Section 50: Trustees of society may make investments for branch, etc](sections/0050-trustees-of-society-may-make-investments-for-branch-etc.md)
 - [Section 51: Borrowing powers, overdrafts](sections/0051-borrowing-powers-overdrafts.md)
-- [Section 52: General investment provisions](sections/0052-general-investment-provisions.md)
+- [Section 52: Investment powers](sections/0052-investment-powers.md)
 - [Section 53: Society providing medical or surgical requisites may issue debentures and invest in certain shares](sections/0053-society-providing-medical-or-surgical-requisites-may-issue-debentures.md)
 - [Section 54: Subscriptions to hospitals or other institutions](sections/0054-subscriptions-to-hospitals-or-other-institutions.md)
 - [Section 55: Donations for charitable or other purposes](sections/0055-donations-for-charitable-or-other-purposes.md)
 - [Section 56: Participation in government of other society or branch or contribution to its funds](sections/0056-participation-in-government-of-other-society-or-branch-or-contribution.md)
 - [Section 57: Powers of society or branch with respect to land](sections/0057-powers-of-society-or-branch-with-respect-to-land.md)
-- [Section 58: Public Trustee or trustee company may hold securities and invest funds for societies](sections/0058-public-trustee-or-trustee-company-may-hold-securities-and-invest-funds.md)
+- [Section 58: Public Trust or trustee company may hold securities and invest funds for societies](sections/0058-public-trust-or-trustee-company-may-hold-securities-and-invest-funds-f.md)
 
-*Accounts, Audit, and Auditors*
+*Accounts, audit, and auditors*
 
 - [Section 59: Financial year](sections/0059-financial-year.md)
 - [Section 60: Accounting records to be kept](sections/0060-accounting-records-to-be-kept.md)
-- [Section 61: General provisions relating to accounts and balance sheet](sections/0061-general-provisions-relating-to-accounts-and-balance-sheet.md)
+- [Section 61: General provisions relating to accounts and statement of financial position](sections/0061-general-provisions-relating-to-accounts-and-statement-of-financial-pos.md)
 - [Section 62: Obligation to appoint auditors](sections/0062-obligation-to-appoint-auditors.md)
 - [Section 63: Qualifications for appointment as auditor](sections/0063-qualifications-for-appointment-as-auditor.md)
 - [Section 64: Audit of exempt societies and branches](sections/0064-audit-of-exempt-societies-and-branches.md)
 - [Section 65: Reappointment and removal of auditors](sections/0065-reappointment-and-removal-of-auditors.md)
 - [Section 66: Notice of resolution relating to appointment and removal of auditors](sections/0066-notice-of-resolution-relating-to-appointment-and-removal-of-auditors.md)
 - [Section 67: Proceedings subsequent to notice of intention to move resolution](sections/0067-proceedings-subsequent-to-notice-of-intention-to-move-resolution.md)
-- [Section 68: Auditors’ report](sections/0068-auditors-report.md)
-- [Section 69: Auditors’ rights of access](sections/0069-auditors-rights-of-access.md)
+- [Section 68: Auditors' report](sections/0068-auditors-report.md)
+- [Section 69: Auditors' rights of access](sections/0069-auditors-rights-of-access.md)
 
-*Annual Returns and Valuations*
+*Annual returns and valuations*
 
 - [Section 70: Annual return](sections/0070-annual-return.md)
-- [Section 71: Annual return by society under dissolution, etc.](sections/0071-annual-return-by-society-under-dissolution-etc.md)
+- [Section 71: Annual return by society under dissolution, etc](sections/0071-annual-return-by-society-under-dissolution-etc.md)
 - [Section 72: Annual return to be supplied to members](sections/0072-annual-return-to-be-supplied-to-members.md)
-- [Section 73: Balance sheet and valuation to be available](sections/0073-balance-sheet-and-valuation-to-be-available.md)
+- [Section 73: Accounts and statement of financial position to be available](sections/0073-accounts-and-statement-of-financial-position-to-be-available.md)
 - [Section 74: Actuarial valuation and report](sections/0074-actuarial-valuation-and-report.md)
 - [Section 75: Obligation on branches to supply particulars for annual return or actuarial valuation and report](sections/0075-obligation-on-branches-to-supply-particulars-for-annual-return-or-actu.md)
 - [Section 76: Appropriation and transfer of surplus funds](sections/0076-appropriation-and-transfer-of-surplus-funds.md)
@@ -116,29 +116,30 @@
 
 - [Section 78: Settlement of disputes generally](sections/0078-settlement-of-disputes-generally.md)
 - [Section 79: Reference of dispute to Registrar](sections/0079-reference-of-dispute-to-registrar.md)
-- [Section 80: Statement of case, etc., in settlement of dispute](sections/0080-statement-of-case-etc-in-settlement-of-dispute.md)
+- [Section 80: Statement of case, etc, in settlement of dispute](sections/0080-statement-of-case-etc-in-settlement-of-dispute.md)
 - [Section 81: Reference of disputes to Court otherwise than under rules](sections/0081-reference-of-disputes-to-court-otherwise-than-under-rules.md)
 
-*Special Resolutions*
+*Special resolutions*
 
 - [Section 82: Special resolutions](sections/0082-special-resolutions.md)
 
-*Amalgamations, Transfers of Engagements, and Conversions*
+*Amalgamations, transfers of engagements, and conversions*
 
 - [Section 83: Amalgamation of societies and transfer of engagements](sections/0083-amalgamation-of-societies-and-transfer-of-engagements.md)
-- [Section 84: Society may convert to company](sections/0084-society-may-convert-to-company.md)
+- [Section 84: Society may apply to be registered as company](sections/0084-society-may-apply-to-be-registered-as-company.md)
 - [Section 85: Objections to amalgamations and transfers of engagements](sections/0085-objections-to-amalgamations-and-transfers-of-engagements.md)
 - [Section 86: Registrar may approve amalgamations, transfers, and conversions](sections/0086-registrar-may-approve-amalgamations-transfers-and-conversions.md)
 - [Section 87: Branches amalgamating, transferring engagements, or converting to company](sections/0087-branches-amalgamating-transferring-engagements-or-converting-to-compan.md)
 - [Section 88: Conversion of society into branch](sections/0088-conversion-of-society-into-branch.md)
 
-*Inspection, Winding Up, and Suspension of Business*
+*Inspection, winding up, and suspension of business*
 
 - [Section 89: Registrar may appoint inspectors or call special meeting](sections/0089-registrar-may-appoint-inspectors-or-call-special-meeting.md)
-- [Section 90: Registrar may apply for winding up of society](sections/0090-registrar-may-apply-for-winding-up-of-society.md)
+- [Section 90: Registrar may apply to put society into liquidation](sections/0090-registrar-may-apply-to-put-society-into-liquidation.md)
+- [Section 90A: Transitional provisions applying to liquidation of societies](sections/0090a-transitional-provisions-applying-to-liquidation-of-societies.md)
 - [Section 91: Registrar may forbid new business or the accepting of new members of society](sections/0091-registrar-may-forbid-new-business-or-the-accepting-of-new-members-of-s.md)
 
-*Cancellation and Suspension of Registration, and Dissolution*
+*Cancellation and suspension of registration, and dissolution*
 
 - [Section 92: Registrar may cancel or suspend registration](sections/0092-registrar-may-cancel-or-suspend-registration.md)
 - [Section 93: Dissolution of societies and branches](sections/0093-dissolution-of-societies-and-branches.md)
@@ -147,7 +148,9 @@
 - [Section 96: Notice to Registrar of proceedings to oppose dissolution](sections/0096-notice-to-registrar-of-proceedings-to-oppose-dissolution.md)
 - [Section 97: Property to be transferred before final dissolution](sections/0097-property-to-be-transferred-before-final-dissolution.md)
 
-### Part III: Credit Unions
+### Part 3: Credit unions
+
+> This heading was substituted for the previous heading Inspection, winding up, and suspension of business, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 
 *Registration*
@@ -157,85 +160,87 @@
 - [Section 100: Society may register as credit union](sections/0100-society-may-register-as-credit-union.md)
 - [Section 101: Objects of credit union](sections/0101-objects-of-credit-union.md)
 - [Section 102: Qualifications for admission to membership of credit union](sections/0102-qualifications-for-admission-to-membership-of-credit-union.md)
-- [Section 103: Name to contain words credit union](sections/0103-name-to-contain-words-credit-union.md)
+- [Section 103: Name to contain words *credit union*](sections/0103-name-to-contain-words-credit-union.md)
 - [Section 104: Registration and rules of credit union](sections/0104-registration-and-rules-of-credit-union.md)
 - [Section 105: Effect of rules on members of credit union](sections/0105-effect-of-rules-on-members-of-credit-union.md)
 - [Section 106: Membership of credit union, voting rights](sections/0106-membership-of-credit-union-voting-rights.md)
 
-*Operation of Credit Union*
+*Operation of credit union*
 
 - [Section 107: Credit union to have shares](sections/0107-credit-union-to-have-shares.md)
 - [Section 108: General prohibition on taking deposits](sections/0108-general-prohibition-on-taking-deposits.md)
 - [Section 109: Power of credit union to borrow money](sections/0109-power-of-credit-union-to-borrow-money.md)
+- [Section 109A: Power of credit union to appoint trustee for debt securities](sections/0109a-power-of-credit-union-to-appoint-trustee-for-debt-securities.md)
 - [Section 110: Credit union may make loans to members](sections/0110-credit-union-may-make-loans-to-members.md)
 - [Section 111: Minister may fix maximum amount of loans to members](sections/0111-minister-may-fix-maximum-amount-of-loans-to-members.md)
 - [Section 112: Credit union property to vest in trustees](sections/0112-credit-union-property-to-vest-in-trustees.md)
 - [Section 113: Credit union may hold land for limited purposes](sections/0113-credit-union-may-hold-land-for-limited-purposes.md)
 - [Section 114: Officers of credit union to give security](sections/0114-officers-of-credit-union-to-give-security.md)
 - [Section 115: Duty of officers of credit union to account](sections/0115-duty-of-officers-of-credit-union-to-account.md)
-- [Section 116: Priority on death, bankruptcy, etc., of officer](sections/0116-priority-on-death-bankruptcy-etc-of-officer.md)
+- [Section 116: Priority on death, bankruptcy, etc, of officer](sections/0116-priority-on-death-bankruptcy-etc-of-officer.md)
 - [Section 117: Investment of surplus funds](sections/0117-investment-of-surplus-funds.md)
 
 *Disputes*
 
 - [Section 118: Disputes in relation to credit unions](sections/0118-disputes-in-relation-to-credit-unions.md)
 
-*Accounts, Audit, and Auditors*
+*Accounts, audit, and auditors*
 
 - [Section 119: Credit union to maintain general reserves](sections/0119-credit-union-to-maintain-general-reserves.md)
 - [Section 120: Financial year of credit union](sections/0120-financial-year-of-credit-union.md)
-- [Section 121: Accounting records and balance sheet](sections/0121-accounting-records-and-balance-sheet.md)
+- [Section 121: Accounting records and statement of financial position](sections/0121-accounting-records-and-statement-of-financial-position.md)
 - [Section 122: Credit union to be audited](sections/0122-credit-union-to-be-audited.md)
 - [Section 123: Qualifications for appointment as auditor](sections/0123-qualifications-for-appointment-as-auditor.md)
 - [Section 124: Audit of certain exempt credit unions](sections/0124-audit-of-certain-exempt-credit-unions.md)
-- [Section 125: General matters relating to auditors, the auditors’ report, and auditors’ rights of access](sections/0125-general-matters-relating-to-auditors-the-auditors-report-and-auditors.md)
+- [Section 125: General matters relating to auditors, the auditors' report, and auditors' rights of access](sections/0125-general-matters-relating-to-auditors-the-auditors-report-and-auditors.md)
 - [Section 126: Registrar may advise credit union on financial position](sections/0126-registrar-may-advise-credit-union-on-financial-position.md)
 
-*Annual Returns*
+*Annual returns*
 
 - [Section 127: Annual return](sections/0127-annual-return.md)
 - [Section 128: Annual return by credit union under dissolution](sections/0128-annual-return-by-credit-union-under-dissolution.md)
 - [Section 129: Annual return to be supplied to members](sections/0129-annual-return-to-be-supplied-to-members.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 130: Register of members of credit union](sections/0130-register-of-members-of-credit-union.md)
 - [Section 131: Inspection of books and accounts of credit union](sections/0131-inspection-of-books-and-accounts-of-credit-union.md)
-- [Section 132: Balance sheet to be available](sections/0132-balance-sheet-to-be-available.md)
+- [Section 132: Accounts and statement of financial position to be available](sections/0132-accounts-and-statement-of-financial-position-to-be-available.md)
 - [Section 133: Credit union to be insured against fraud or other dishonesty](sections/0133-credit-union-to-be-insured-against-fraud-or-other-dishonesty.md)
 - [Section 134: Guarantee funds](sections/0134-guarantee-funds.md)
 - [Section 135: Amalgamation of credit unions and transfer of engagements](sections/0135-amalgamation-of-credit-unions-and-transfer-of-engagements.md)
 - [Section 136: Registrar may approve amalgamations or transfers of engagements of credit unions](sections/0136-registrar-may-approve-amalgamations-or-transfers-of-engagements-of-cre.md)
 
-*Inspection, Winding Up, and Suspension of Business*
+*Inspection, liquidation, and suspension of business*
 
 - [Section 137: Registrar may appoint inspectors or call special meeting](sections/0137-registrar-may-appoint-inspectors-or-call-special-meeting.md)
-- [Section 138: Registrar may apply for winding up of credit union](sections/0138-registrar-may-apply-for-winding-up-of-credit-union.md)
+- [Section 138: Registrar may apply to put credit union into liquidation](sections/0138-registrar-may-apply-to-put-credit-union-into-liquidation.md)
+- [Section 138A: Transitional provisions applying to liquidation of credit unions](sections/0138a-transitional-provisions-applying-to-liquidation-of-credit-unions.md)
 - [Section 139: Registrar may suspend business of credit union](sections/0139-registrar-may-suspend-business-of-credit-union.md)
 - [Section 140: Cancellation or suspension of registration, and dissolution of credit union](sections/0140-cancellation-or-suspension-of-registration-and-dissolution-of-credit-u.md)
 - [Section 141: Liability of members on winding up](sections/0141-liability-of-members-on-winding-up.md)
 
-*Nomination of Shares*
+*Nomination of shares*
 
 - [Section 142: Nomination of shares in credit union](sections/0142-nomination-of-shares-in-credit-union.md)
 
-*Associations of Credit Unions*
+*Associations of credit unions*
 
 - [Section 143: Associations of credit unions to be registered](sections/0143-associations-of-credit-unions-to-be-registered.md)
 - [Section 144: Membership of Association](sections/0144-membership-of-association.md)
 - [Section 145: Application for registration of Association](sections/0145-application-for-registration-of-association.md)
 - [Section 146: Registration of Association](sections/0146-registration-of-association.md)
 
-### Part IV: Miscellaneous Provisions
+### Part 4: Miscellaneous provisions
 
 - [Section 147: Changes of name](sections/0147-changes-of-name.md)
 - [Section 148: Exemptions from customs duty](sections/0148-exemptions-from-customs-duty.md)
-- [Section 149: Recovery of costs, etc., awarded by Registrar](sections/0149-recovery-of-costs-etc-awarded-by-registrar.md)
+- [Section 149: Recovery of costs, etc, awarded by Registrar](sections/0149-recovery-of-costs-etc-awarded-by-registrar.md)
 - [Section 150: Certain persons prohibited from managing societies or credit unions](sections/0150-certain-persons-prohibited-from-managing-societies-or-credit-unions.md)
 - [Section 151: Appeals](sections/0151-appeals.md)
 - [Section 152: Regulations](sections/0152-regulations.md)
 - [Section 153: Offences and penalties](sections/0153-offences-and-penalties.md)
-- [Section 154: Recovery of fines, etc., imposed on society, branch, or credit union](sections/0154-recovery-of-fines-etc-imposed-on-society-branch-or-credit-union.md)
+- [Section 154: Recovery of fines, etc, imposed on society, branch, or credit union](sections/0154-recovery-of-fines-etc-imposed-on-society-branch-or-credit-union.md)
 - [Section 155: Status of trustees and officers for purposes of Crimes Act 1961](sections/0155-status-of-trustees-and-officers-for-purposes-of-crimes-act-1961.md)
 - [Section 156: Liability of officers and of members of committee on commission of offence](sections/0156-liability-of-officers-and-of-members-of-committee-on-commission-of-off.md)
 - [Section 157: Institution of legal proceedings by or against society or branch or credit union](sections/0157-institution-of-legal-proceedings-by-or-against-society-or-branch-or-cr.md)
@@ -246,10 +251,10 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Purposes For Which Friendly Societies May be Established](schedules/0001-purposes-for-which-friendly-societies-may-be-established.md)
-- [SECOND SCHEDULE: Matters to be Provided for by the Rules of Societies Registered Under Part II of this Act](schedules/0002-matters-to-be-provided-for-by-the-rules-of-societies-registered-under.md)
-- [THIRD SCHEDULE: Matters to be Provided for by the Rules of or for Branches Registered Under Part II of this Act](schedules/0003-matters-to-be-provided-for-by-the-rules-of-or-for-branches-registered.md)
-- [FOURTH SCHEDULE: Matters to be Provided for in Rules of Credit Unions](schedules/0004-matters-to-be-provided-for-in-rules-of-credit-unions.md)
-- [FIFTH SCHEDULE: Persons, Societies, or Bodies of Persons Exempt From Registration as a Credit Union](schedules/0005-persons-societies-or-bodies-of-persons-exempt-from-registration-as-a-c.md)
-- [SIXTH SCHEDULE: Enactments Amended](schedules/0006-enactments-amended.md)
-- [SEVENTH SCHEDULE: Enactments Repealed](schedules/0007-enactments-repealed.md)
+- [Schedule 1: Purposes for which friendly societies may be established](schedules/0001-purposes-for-which-friendly-societies-may-be-established.md)
+- [Schedule 2: Matters to be provided for by the rules of societies registered under Part 2 of this Act](schedules/0002-matters-to-be-provided-for-by-the-rules-of-societies-registered-under.md)
+- [Schedule 3: Matters to be provided for by the rules of or for branches registered under Part 2 of this Act](schedules/0003-matters-to-be-provided-for-by-the-rules-of-or-for-branches-registered.md)
+- [Schedule 4: Matters to be provided for in rules of credit unions](schedules/0004-matters-to-be-provided-for-in-rules-of-credit-unions.md)
+- [Schedule 5: Persons, societies, or bodies of persons exempt from registration as a credit union](schedules/0005-persons-societies-or-bodies-of-persons-exempt-from-registration-as-a-c.md)
+- [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)
+- [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)

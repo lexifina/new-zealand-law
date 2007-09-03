@@ -1,21 +1,21 @@
 # Section 11: Societies which may be registered
 
-- **((1))** Subject to this Act, the following societies may be registered under this Part of this Act—
+- **(1)** Subject to this Act, the following societies may be registered under this Part of this Act—
 
-  - **((a))** Societies (in this Act called friendly societies) established to provide by voluntary subscriptions of the members, with or without the aid of donations, for any of the purposes specified in the First Schedule to this Act:
+  - **(a)** Societies (in this Act called friendly societies) established to provide by voluntary subscriptions of the members, with or without the aid of donations, for any of the purposes specified in Schedule 1 to this Act:
 
-  - **((b))** Societies (in this Act called benevolent societies) established for any benevolent or charitable purpose:
+  - **(b)** Societies (in this Act called benevolent societies) established for any benevolent or charitable purpose:
 
-  - **((c))** Societies (in this Act called working men’s clubs) established for the purposes of social intercourse, mutual helpfulness, and recreation:
+  - **(c)** Societies (in this Act called working men's clubs) established for the purposes of social intercourse, mutual helpfulness, and recreation:
 
-  - **((d))** Societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice in the *Gazette*, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
+  - **(d)** Societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice in the *Gazette*, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
 
-- **((2))** No society or branch shall first be registered under this Part of this Act unless it consists of at least 7 adults.
+- **(2)** No society or branch shall first be registered under this Part of this Act unless it consists of at least 7 adults.
 
-- **((3))** No society or branch shall be registered under this Act which contracts with any person for the assurance of a gross sum or of an annuity in excess of the limits specified in section 42 of this Act.
+- **(3)** No society or branch shall be registered under this Act which contracts with any person for the assurance of a gross sum or of an annuity in excess of the limits specified in section 42 of this Act.
 
-- **((4))** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)﻿(d) of this section—
+- **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d) of this section—
 
-  - **((a))** The rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
+  - **(a)** The rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
 
-  - **((b))** All money payable by a member to the society or to a registered branch shall be deemed to be a debt due from such member to the society or registered branch, and shall be recoverable as such.
+  - **(b)** All money payable by a member to the society or to a registered branch shall be deemed to be a debt due from such member to the society or registered branch, and shall be recoverable as such.

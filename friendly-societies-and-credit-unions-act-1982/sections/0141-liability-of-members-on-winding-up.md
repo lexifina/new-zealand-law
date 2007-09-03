@@ -2,12 +2,12 @@
 
 Where a credit union is wound up pursuant to section 138 of this Act, the liability of a present or past member of the credit union to contribute for payment of the debts and liabilities of the credit union, the expenses of winding up, and the adjustment of the rights of contributories amongst themselves, shall be qualified as follows:
 
-- **((a))** No person who ceased to be a member not less than one year before the beginning of the winding up shall be liable to contribute:
+- **(a)** No person who ceased to be a member not less than one year before the beginning of the winding up shall be liable to contribute:
 
-- **((b))** No person shall be liable to contribute in respect of any debt or liability contracted after he ceased to be a member:
+- **(b)** No person shall be liable to contribute in respect of any debt or liability contracted after he ceased to be a member:
 
-- **((c))** No person who is not a member shall be liable to contribute unless it appears to the Court that the contributions of the existing members are insufficient to satisfy the just demands on the credit union:
+- **(c)** No person who is not a member shall be liable to contribute unless it appears to the Court that the contributions of the existing members are insufficient to satisfy the just demands on the credit union:
 
-- **((d))** No contribution shall be required from any person exceeding the amount, if any, unpaid on the shares in respect of which he is liable as a past or present member, together with any fees or charges or levies payable as such by a member to the credit union as specified in the rules and any money owing by the member to the credit union:
+- **(d)** No contribution shall be required from any person exceeding the amount, if any, unpaid on the shares in respect of which he is liable as a past or present member, together with any fees or charges or levies payable as such by a member to the credit union as specified in the rules and any money owing by the member to the credit union:
 
-- **((e))** In the case of a withdrawable share which has been withdrawn, a person shall be taken to have ceased to be a member in respect of that share as from the date of the notice or application for withdrawal.
+- **(e)** In the case of a withdrawable share which has been withdrawn, a person shall be taken to have ceased to be a member in respect of that share as from the date of the notice or application for withdrawal.

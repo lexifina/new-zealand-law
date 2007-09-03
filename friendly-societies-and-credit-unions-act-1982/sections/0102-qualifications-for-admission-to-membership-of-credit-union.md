@@ -1,33 +1,40 @@
 # Section 102: Qualifications for admission to membership of credit union
 
-- **((1))** For the purposes of section 100(d) of this Act, the qualifications for admission to membership which are appropriate to a credit union are—
+- **(1)** For the purposes of this Act, a credit union has a **common bond** if the qualification for membership is—
 
-  - **((a))** Following a particular occupation:
+  - **(a)** following a particular occupation or particular occupations:
 
-  - **((b))** Residing in a particular locality:
+  - **(b)** residing in a particular locality or particular localities:
 
-  - **((c))** Being employed in a particular locality:
+  - **(c)** being employed in a particular locality or particular localities:
 
-  - **((d))** Being employed by a particular employer:
+  - **(d)** being employed by a particular employer or particular employers:
 
-  - **((e))** Being a member of a bona fide organisation or being otherwise associated with members of the organisation for a purpose other than that of forming a society to be registered as a credit union:
+  - **(e)** being a member of a bona fide organisation or bona fide organisations or being otherwise associated with members of the organisation or organisations for a purpose other than that of forming a society to be registered as a credit union:
 
-  - **((f))** Such admixture of any such qualifications as may be approved by the Registrar in any particular case,—
+  - **(f)** any other qualification that can be objectively determined:
 
-  and such other qualifications as are for the time being approved by the Registrar.
+  - **(g)** a mixture of any qualifications in paragraphs (a) to (f).
 
-- **((2))** In ascertaining whether a common bond exists between the members of a society, the Registrar—
+- **(2)** For the purposes of subsection (1), a qualification can be objectively determined if it—
 
-  - **((a))** Shall have regard to the nature of the qualification for admission to membership of the society; and
+  - **(a)** includes every person who fulfills the qualification; and
 
-  - **((b))** If he considers it proper in the circumstances of the case, may treat the fact that admission to membership is restricted as mentioned in section 100(d) of this Act as sufficient evidence of the existence of a common bond.
+  - **(b)** is able to be determined by a person who is not a member of the credit union; and
 
-- **((3))** For the purposes of this Act, if the rules of a credit union so provide, a person shall be treated as fulfilling a qualification for admission to membership stated in those rules if he is a member of the same household as, and is a relative of, another person who is a member of the credit union and fulfils that qualification directly.
+  - **(c)** does not depend on any person's subjective judgement.
 
-- **((4))** In subsection (3) of this section, the term relative, in relation to any person, means—
+- **(3)** For the purposes of this Act, if the rules of a credit union so provide, a person shall be treated as fulfilling a qualification for admission to membership stated in those rules if he is a member of the same household as, and is a relative of, another person who is a member of the credit union and fulfils that qualification directly.
 
-  - **((a))** The spouse of that person, including any former spouse or de facto spouse:
+- **(4)** In subsection (3), **relative**, in relation to any person, means—
 
-  - **((b))** Any lineal ancestor, lineal descendant, brother, sister, uncle, aunt, nephew, niece, or first cousin of that person or that person’s spouse:
+  - **(a)** any current or former spouse, civil union partner or de facto partner of the person; and
 
-  - **((c))** The spouse (including any former spouse or de facto spouse) of any relative specified in paragraph (b) of this subsection.
+  - **(b)** any lineal ancestor, lineal descendant, brother, sister, uncle, aunt, nephew, niece, or first cousin of the person or of any current or former spouse, civil union partner, or de facto partner of the person; and
+
+  - **(c)** any current or former spouse, civil union partner, or de facto partner of any person referred to in paragraph (b).
+
+## History
+
+- Subsections (1) and (2) were substituted, as from 22 November 2006, by section 5 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Subsection (4) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).

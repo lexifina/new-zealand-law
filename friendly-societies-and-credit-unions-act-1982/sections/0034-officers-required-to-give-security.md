@@ -1,21 +1,21 @@
 # Section 34: Officers required to give security
 
-- **((1))** Before taking upon himself the execution of his office, every officer of a registered society or branch having the receipt or charge of money shall, notwithstanding any rule of the society or branch to the contrary, give security in accordance with subsection (2) of this section for his rendering a just and true account of all sums of money received and paid by him on account of the society or branch at such times as its rules appoint, or as the society or branch or its trustees or committee require him to do, and for the payment by him of all sums due from him to the society or branch.
+- **(1)** Before taking upon himself the execution of his office, every officer of a registered society or branch having the receipt or charge of money shall, notwithstanding any rule of the society or branch to the contrary, give security in accordance with subsection (2) of this section for his rendering a just and true account of all sums of money received and paid by him on account of the society or branch at such times as its rules appoint, or as the society or branch or its trustees or committee require him to do, and for the payment by him of all sums due from him to the society or branch.
 
-- **((2))** Where an officer of a registered society or branch is required to give security in accordance with subsection (1) of this section, he shall do so either—
+- **(2)** Where an officer of a registered society or branch is required to give security in accordance with subsection (1) of this section, he shall do so either—
 
-  - **((a))** By becoming bound with at least one sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
+  - **(a)** By becoming bound with at least one sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
 
-  - **((b))** By giving the security of a guarantee society—
+  - **(b)** By giving the security of a guarantee society—
 
   in such sum as the Registrar may from time to time recommend or, in the absence of such a recommendation, as the society or branch directs.
 
-- **((3))** In this section the term guarantee society means—
+- **(3)** In this section the term **guarantee society** means—
 
-  - **((a))** Any incorporated company carrying on the business of insurance in New Zealand; or
+  - **(a)** Any incorporated company carrying on the business of insurance in New Zealand; or
 
-  - **((b))** Any society registered under this Part of this Act as a specially authorised society and duly authorised to guarantee the fidelity of officers of registered societies or branches.
+  - **(b)** Any society registered under this Part of this Act as a specially authorised society and duly authorised to guarantee the fidelity of officers of registered societies or branches.
 
-- **((4))** In the case of any registered friendly society which makes provision by its rules in accordance with clause 8 of the First Schedule to this Act for guaranteeing the performance of their duties by officers of the society or its branches, it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules.
+- **(4)** In the case of any registered friendly society which makes provision by its rules in accordance with clause 8 of Schedule 1 to this Act for guaranteeing the performance of their duties by officers of the society or its branches, it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules.
 
-- **((5))** The Registrar may from time to time, either generally or specifically, review any security or bond given pursuant to this section and may require amendments to the sums secured or conditions applying or both.
+- **(5)** The Registrar may from time to time, either generally or specifically, review any security or bond given pursuant to this section and may require amendments to the sums secured or conditions applying or both.

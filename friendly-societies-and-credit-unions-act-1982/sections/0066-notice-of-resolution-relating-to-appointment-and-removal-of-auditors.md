@@ -1,23 +1,23 @@
 # Section 66: Notice of resolution relating to appointment and removal of auditors
 
-- **((1))** For the purposes of section 65(1)﻿(a) of this Act, a resolution at a general meeting of a registered society or branch—
+- **(1)** For the purposes of section 65(1)(a) of this Act, a resolution at a general meeting of a registered society or branch—
 
-  - **((a))** Appointing another auditor or auditors in place of a retiring qualified auditor; or
+  - **(a)** Appointing another auditor or auditors in place of a retiring qualified auditor; or
 
-  - **((b))** Providing expressly that a retiring qualified auditor shall not be reappointed,—
+  - **(b)** Providing expressly that a retiring qualified auditor shall not be reappointed,—
 
   shall not be effective unless notice of the intention to move the resolution has been given to the society or branch not less than 28 days before the meeting at which it is moved.
 
-- **((2))** Where notice of the intention to move any such resolution has been given under subsection (1) of this section to a society or branch which is required by its rules to give notice to its members of the meeting at which the resolution is to be moved, the society or branch shall, if it is practicable to do so, give them notice of the resolution at the same time and in the same manner as it gives notice of the meeting.
+- **(2)** Where notice of the intention to move any such resolution has been given under subsection (1) of this section to a society or branch which is required by its rules to give notice to its members of the meeting at which the resolution is to be moved, the society or branch shall, if it is practicable to do so, give them notice of the resolution at the same time and in the same manner as it gives notice of the meeting.
 
-- **((3))** Where notice of the intention to move any such resolution has been given to a registered society or branch under subsection (1) of this section, and that society or branch does not give notice of the resolution under subsection (2) of this section, it shall give notice of the resolution to its members not less than 14 days before the meeting at which the resolution is to be moved either by advertisement in a newspaper having an appropriate circulation or in any other way allowed by the rules of the society or branch.
+- **(3)** Where notice of the intention to move any such resolution has been given to a registered society or branch under subsection (1) of this section, and that society or branch does not give notice of the resolution under subsection (2) of this section, it shall give notice of the resolution to its members not less than 14 days before the meeting at which the resolution is to be moved either by advertisement in a newspaper having an appropriate circulation or in any other way allowed by the rules of the society or branch.
 
-- **((4))** Where—
+- **(4)** Where—
 
-  - **((a))** For any of the reasons mentioned in section 65(2) of this Act, an intended resolution to appoint another auditor or auditors in place of a retiring qualified auditor cannot be proceeded with at the meeting; and
+  - **(a)** For any of the reasons mentioned in section 65(2) of this Act, an intended resolution to appoint another auditor or auditors in place of a retiring qualified auditor cannot be proceeded with at the meeting; and
 
-  - **((b))** By the rules of the registered society or branch an auditor can only be appointed by a resolution passed at a general meeting after notice of the intended resolution has been given to the society or branch before the meeting,—
+  - **(b)** By the rules of the registered society or branch an auditor can only be appointed by a resolution passed at a general meeting after notice of the intended resolution has been given to the society or branch before the meeting,—
 
   a resolution passed at that meeting reappointing the retiring auditor or appointing an auditor in place of the retiring auditor shall be effective notwithstanding that no notice of that resolution has been given to the society or branch under its rules.
 
-- **((5))** Any provision in this section which requires notice to be given to the members of a society or branch shall be construed, in the case of a meeting of delegates appointed by members, as requiring the notice to be given to those delegates.
+- **(5)** Any provision in this section which requires notice to be given to the members of a society or branch shall be construed, in the case of a meeting of delegates appointed by members, as requiring the notice to be given to those delegates.
