@@ -1,3 +1,0 @@
-# Section 60: Evidence against seaman who has deserted from ship.
-
-Section one hundred and thirty-three of the Shipping and Seamen Act, 1908, is hereby amended by omitting from subsection five all words after the words upon the hearing of the charge, and substituting the following words: a certificate signed by the master of the ship stating that the offender was bound by a contract to serve on the ship, giving his name, the duration of the contract, and short particulars of the voyage, and setting out a copy of the entry in the logbook in which the offender’s name appears, shall be admitted as evidence against him

@@ -1,3 +1,7 @@
-# Section 52: Sections to be read with River Boards Act, 1908.
+# Section 52: Sections to be read with River Boards Act 1908
 
-This section and the next five succeeding sections shall be read together with and deemed part of the River Boards Act, 1908 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Section 52 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

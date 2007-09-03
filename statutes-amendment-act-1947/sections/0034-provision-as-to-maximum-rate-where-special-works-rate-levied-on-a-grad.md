@@ -1,0 +1,3 @@
+# Section 34: Provision as to maximum rate where special works rate levied on a graduated scale
+
+Where any special works rate so levied by the Board is levied on a graduated scale according to a classification of the rateable property upon which the rate is to be levied, the maximum rate prescribed by section 31 of this Act shall not be deemed to be exceeded if the proceeds derivable from the rate levied on the graduated scale would not exceed the proceeds from the maximum rate on a uniform scale levied on all the rateable property in the district or, as the case may require, in the defined portion thereof, notwithstanding that the rate actually levied on the lands comprised in any class of such rateable property may exceed the maximum rate prescribed as aforesaid.

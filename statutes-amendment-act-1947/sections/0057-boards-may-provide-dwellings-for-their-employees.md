@@ -1,15 +1,8 @@
-# Section 57: Boards may provide dwellings for their employees.
+# Section 57: Boards may provide dwellings for their employees
 
-- **((1))** Any Board may—
+*[repealed]*
 
-  - **((a))** Acquire land and erect dwellings thereon for disposal under this section:
+## History
 
-  - **((b))** Erect dwellings for disposal under this section on any land which is the property of the Board and which is not held in trust for any special purpose:
-
-  - **((c))** Purchase any land with dwellings thereon for disposal under this section.
-
-- **((2))** All land, and the dwellings thereon, disposed of under this section shall be disposed of by way of sale or lease to persons employed in the service of the Board.
-
-- **((3))** In the event of any dwelling acquired or erected by the Board for the purposes of this section being no longer required for those purposes, the Board may sell, let, exchange, or otherwise dispose of it in such manner and on such terms as the Board thinks fit.
-
-- **((4))** The Board may from time to time borrow moneys by way of special loan under the Local Bodies’ Loans Act, 1926, by special order, and without taking the steps prescribed by sections nine to thirteen of that Act, for the purpose of acquiring land and erecting or purchasing dwellings in exercise of the powers conferred by this section.
+- In subsection (4) references to the Local Authorities Act 1956 and sections 34 to 38 of that Act were substituted, as from 1 April 1957, for references to the Local Bodies' Loans Act 1926 and sections 9 to 13 of that Act pursuant to section 135(1) Local Authorities Act 1956 (1956 No 63).
+- Section 57 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
