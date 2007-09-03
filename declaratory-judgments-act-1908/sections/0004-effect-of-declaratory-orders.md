@@ -1,3 +1,3 @@
-# Section 4: Effect of declaratory orders.
+# Section 4: Effect of declaratory orders
 
 Any declaration so made on any such originating summons shall have the same effect as the like declaration in a judgment in an action, and shall be binding on the person making the application and on all persons on whom the summons has been served, and on all other persons who would have been bound by the said declaration if the proceedings wherein the declaration is made had been an action.

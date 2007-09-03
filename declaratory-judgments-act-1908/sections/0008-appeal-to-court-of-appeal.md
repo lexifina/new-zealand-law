@@ -1,3 +1,3 @@
-# Section 8: Appeal to Court of Appeal.
+# Section 8: Appeal to Court of Appeal
 
-An appeal shall lie to the Court of Appeal from any judgment or order given or made in pursuance of this Act, in the same manner as in the case of a final judgment of the Supreme Court.
+An appeal shall lie to the Court of Appeal from any judgment or order given or made in pursuance of this Act, in the same manner as in the case of a final judgment of the High Court.
