@@ -1,7 +1,7 @@
 # Section 94: Employer must give notice that employer contributions to be paid via Commissioner
 
-The employer must give notice that the employer intends to make contributions by paying them to the Commissioner—
+*[repealed]*
 
-- **((a))** to the provider of the KiwiSaver scheme, if the employer has a contractual obligation to the provider to pay those contributions:
+## History
 
-- **((b))** to the employee, if the employer has a contractual obligation to the employee to pay those contributions.
+- Section 94 was repealed, as from 1 July 2007, by section 65 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

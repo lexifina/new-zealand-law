@@ -1,16 +1,20 @@
 # Section 4: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  **address**, in relation to a person, means all or any of the following:
+  **address**, in relation to a person, means all or any of the following
 
-  - **((a))** the person’s last known street address or post office box number:
+  - **(a)** the person's last known street address or post office box number:
 
-  - **((b))** the person’s last known electronic address, if the person consents to notices under this Act being given to the person’s electronic address
+  - **(b)** the person's last known electronic address, if the person consents to notices under this Act being given to the person's electronic address
 
   **automatic enrolment rules** means sections 10 to 21
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
+
+  **complying superannuation fund** has the same meaning as in section OB 1 of the Income Tax Act 2004
+
+> complying superannuation fund: this definition was inserted, as from 1 July 2007, by section 221 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
   **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
@@ -22,7 +26,13 @@
 
   **Crown**, for the avoidance of doubt, includes a Minister of the Crown, a Government department, and the Commissioner
 
-  **Crown contribution** means the contribution made by the Crown under section 226
+  **Crown contribution** means—
+
+  - **(a)** the contribution made by the Crown under section 226:
+
+  - **(b)** the amount of tax credit under section KJ 1 of the Income Tax Act 2004 that is treated as a Crown contribution for a member under section KJ 5(2) of that Act
+
+> Crown contribution: this definition was substituted, as from 1 July 2007, by section 58 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
   **deduction rate** has the meaning given by section 66
 
@@ -38,17 +48,17 @@
 
   **employee** means a natural person who receives, or is entitled to receive, salary or wages
 
-  **employer**, in relation to a person (*A*), means a person who pays, or is liable to pay, salary or wages to A
+  **employer**, in relation to a person (A), means a person who pays, or is liable to pay, salary or wages to A
 
   **employer contributor**, in relation to a KiwiSaver scheme, means an employer who—
 
-  - **((a))** contributes in respect of some or all of the employees of the employer who are members of the scheme; or
+  - **(a)** contributes in respect of some or all of the employees of the employer who are members of the scheme; or
 
-  - **((b))** pays any of the administration costs or costs in relation to benefits to be provided under the scheme in respect of the employees of the employer who are members of the scheme
+  - **(b)** pays any of the administration costs or costs in relation to benefits to be provided under the scheme in respect of the employees of the employer who are members of the scheme
 
   **employer monthly schedule** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
-  **employer’s chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under section 47 to be the scheme of which the employer’s employees will become members if the employees do not choose their own KiwiSaver schemes
+  **employer's chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under section 47 to be the scheme of which the employer's employees will become members if the employees do not choose their own KiwiSaver schemes
 
   **employment** means employment (including the activities referred to in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004) in respect of which salary or wages is payable
 
@@ -56,19 +66,19 @@
 
   **fee**—
 
-  - **((a))** means a fee charged directly or indirectly in respect of a member’s membership of a KiwiSaver scheme; and
+  - **(a)** means a fee charged directly or indirectly in respect of a member's membership of a KiwiSaver scheme; and
 
-  - **((b))** includes a fee charged to a member’s account for—
+  - **(b)** includes a fee charged to a member's account for—
 
-    - **((i))** administration of the member’s account:
+    - **(i)** administration of the member's account:
 
-    - **((ii))** management of the member’s funds in the KiwiSaver scheme:
+    - **(ii)** management of the member's funds in the KiwiSaver scheme:
 
-    - **((ii))** the transfer of the member’s account or the member’s funds in the KiwiSaver scheme to different sections of the KiwiSaver scheme or to a different KiwiSaver scheme; and
+    - **(ii)** the transfer of the member's account or the member's funds in the KiwiSaver scheme to different sections of the KiwiSaver scheme or to a different KiwiSaver scheme; and
 
-  - **((c))** includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
+  - **(c)** includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
 
-  - **((d))** does not include a fee referred to in section 200 or charged under regulations made under section 228(c) except in the context of those provisions
+  - **(d)** does not include a fee referred to in section 200 or charged under regulations made under section 228(c) except in the context of those provisions
 
   **fee subsidy** means a Crown subsidy for fees that are payable by a member or a class of members of a KiwiSaver scheme as prescribed under section 228(n) or (o)
 
@@ -78,29 +88,29 @@
 
   **holding account** means the Inland Revenue KiwiSaver Holding Account established by the Commissioner under section 72
 
-  **inactive account**, in relation to a member of a KiwiSaver scheme, means a member’s account in respect of which no contribution has been received for at least 2 years
+  **inactive account**, in relation to a member of a KiwiSaver scheme, means a member's account in respect of which no contribution has been received for at least 2 years
 
   **independent trustee**, in relation to a KiwiSaver scheme, means—
 
-  - **((a))** a trustee, including a corporate trustee that is not a trustee corporation, that—
+  - **(a)** a trustee, including a corporate trustee that is not a trustee corporation, that—
 
-    - **((i))** is not a promoter, administration manager, or investment manager of the scheme; and
+    - **(i)** is not a promoter, administration manager, or investment manager of the scheme; and
 
-    - **((ii))** is not a related company of a corporate trustee that is an investment manager, administration manager, promoter, or another trustee of the scheme, or a related company of any other corporate trustee that has a role in the provision of the scheme to members; and
+    - **(ii)** is not a related company of a corporate trustee that is an investment manager, administration manager, promoter, or another trustee of the scheme, or a related company of any other corporate trustee that has a role in the provision of the scheme to members; and
 
-    - **((iii))** is not an employer contributor of the scheme or a related company of an employer contributor of the scheme; and
+    - **(iii)** is not an employer contributor of the scheme or a related company of an employer contributor of the scheme; and
 
-    - **((iv))** is not a director of, employee of, or shareholder in, any of the persons referred to in subparagraphs (i) to (iii); and
+    - **(iv)** is not a director of, employee of, or shareholder in, any of the persons referred to in subparagraphs (i) to (iii); and
 
-    - **((v))** is not a member of the scheme; and
+    - **(v)** is not a member of the scheme; and
 
-    - **((vi))** is not a representative in any capacity of an organisation (such as a trade union) that represents the interests of 1 or more members of the scheme; and
+    - **(vi)** is not a representative in any capacity of an organisation (such as a trade union) that represents the interests of 1 or more members of the scheme; and
 
-    - **((vii))** is not a representative in any capacity of an organisation that represents the interests of 1 or more employer contributors to the scheme; and
+    - **(vii)** is not a representative in any capacity of an organisation that represents the interests of 1 or more employer contributors to the scheme; and
 
-    - **((viii))** in the case of a corporate trustee, does not have a director to whom any of subparagraphs (i) to (vii) would apply if that person were a trustee; or
+    - **(viii)** in the case of a corporate trustee, does not have a director to whom any of subparagraphs (i) to (vii) would apply if that person were a trustee; or
 
-  - **((b))** a trustee corporation that does not have a director to whom any of paragraph (a)﻿(i) to (vii) would apply if that person were a trustee
+  - **(b)** a trustee corporation that does not have a director to whom any of paragraph (a)(i) to (vii) would apply if that person were a trustee
 
   **information pack** means an information pack that is supplied by the Commissioner under section 40 and contains the matters required by section 41
 
@@ -116,35 +126,35 @@
 
   **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
-  **member’s account**, in relation to a member of a KiwiSaver scheme, includes any account held by that member in the KiwiSaver scheme
+  **member's account**, in relation to a member of a KiwiSaver scheme, includes any account held by that member in the KiwiSaver scheme
 
-  **member’s accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+  **member's accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
 
-  - **((a))** the member’s contributions; and
+  - **(a)** the member's contributions; and
 
-  - **((b))** any vested employer contributions in respect of the member; and
+  - **(b)** any vested employer contributions in respect of the member; and
 
-  - **((c))** any fee subsidies paid in respect of the member; and
+  - **(c)** any fee subsidies paid in respect of the member; and
 
-  - **((d))** the Crown contribution paid in respect of the member
+  - **(d)** the Crown contribution paid in respect of the member
 
-  **member’s interest**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+  **member's interest**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
 
-  - **((a))** the member’s accumulation; and
+  - **(a)** the member's accumulation; and
 
-  - **((b))** any unvested employer contributions
+  - **(b)** any unvested employer contributions
 
   **Minister** means—
 
-  - **((a))** the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Part 4 and Schedules 1 and 2; or
+  - **(a)** the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Part 4 and Schedules 1 and 2; or
 
-  - **((b))** for the purposes of sections 177 to 182, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for making an appointment under section 177 (or, if more than 1 Minister is authorised to act jointly, the Ministers who are jointly responsible for making an appointment under section 177)
+  - **(b)** for the purposes of sections 177 to 182, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for making an appointment under section 177 (or, if more than 1 Minister is authorised to act jointly, the Ministers who are jointly responsible for making an appointment under section 177)
 
   **net value** means,—
 
-  - **((a))** in relation to contributions, the values of the contributions once appropriate debits and credits have been made for positive and negative returns; and
+  - **(a)** in relation to contributions, the values of the contributions once appropriate debits and credits have been made for positive and negative returns; and
 
-  - **((b))** in relation to a member’s accumulation, or a member’s interest, means the value of the member’s accumulation or member’s interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
+  - **(b)** in relation to a member's accumulation, or a member's interest, means the value of the member's accumulation or member's interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
 
   **new employment** has the meaning given to it by sections 11 to 14
 
@@ -156,7 +166,7 @@
 
   **opt-out notice** means a notice given under section 17
 
-  **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer’s employees may be members of the scheme as amended from time to time
+  **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer's employees may be members of the scheme as amended from time to time
 
   **pay period** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
@@ -182,11 +192,11 @@
 
   **remittance certificate** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
-  **salary or wages**, in relation to any person, means salary or wages as defined in paragraphs (a) to (c) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
+  **salary or wages**, in relation to any person, means salary or wages as defined in paragraphs (a) to (c) of the definition of *salary or wages* in section OB 1 of the Income Tax Act 2004 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
-  - **((a))** it excludes salary or wages of a type referred to in any of subparagraphs (iv), (v), (viii), (ix), or (xi) of paragraph (b) of that definition in that Act:
+  - **(a)** it excludes salary or wages of a type referred to in any of subparagraphs (iv), (v), (viii), (ix), or (xi) of paragraph (b) of that definition in that Act:
 
-  - **((b))** it includes extra pay (as defined in section OB 1 of the Income Tax Act 2004)
+  - **(b)** it includes extra pay (as defined in section OB 1 of the Income Tax Act 2004)
 
   **SSCWT rules** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
@@ -194,26 +204,26 @@
 
   **trust deed** includes—
 
-  - **((a))** a participation agreement and any other document that, under the terms of the relevant trust deed, forms part of or determines any of the terms of the trust deed; and
+  - **(a)** a participation agreement and any other document that, under the terns of the relevant trust deed, forms part of or determines any of the terms of the trust deed; and
 
-  - **((b))** in relation to a registered superannuation scheme or KiwiSaver scheme constituted under an Act of the Parliament of New Zealand, the documents governing the scheme
+  - **(b)** in relation to a registered superannuation scheme or KiwiSaver scheme constituted under an Act of the Parliament of New Zealand, the documents governing the scheme
 
-  **trustee corporation**—
+  **trustee corporation** —
 
-  - **((a))** means the Public Trust or the Maori Trustee or any corporation authorised by any Act of the Parliament of New Zealand to administer the estates of deceased persons and other trust estates; and
+  - **(a)** means the Public Trust or the Maori Trustee or any corporation authorised by any Act of the Parliament of New Zealand to administer the estates of deceased persons and other trust estates; and
 
-  - **((b))** includes any wholly-owned subsidiary of the trustee corporation that is guaranteed by the trustee corporation
+  - **(b)** includes any wholly-owned subsidiary of the trustee corporation that is guaranteed by the trustee corporation
 
   **trustees**,—
 
-  - **((a))** in relation to a scheme, means the persons who are designated as trustees in the trust deed of the scheme, or the successors of those trustees, and who have the responsibility for administering the trusts governing the scheme:
+  - **(a)** in relation to a scheme, means the persons who are designated as trustees in the trust deed of the scheme, or the successors of those trustees, and who have the responsibility for administering the trusts governing the scheme:
 
-  - **((b))** in relation to a scheme constituted under an Act of the Parliament of New Zealand, means the person or persons appointed to administer the scheme
+  - **(b)** in relation to a scheme constituted under an Act of the Parliament of New Zealand, means the person or persons appointed to administer the scheme
 
   **umbrella trust**, in relation to a KiwiSaver scheme, or a registered superannuation scheme, means an umbrella trust of the type referred to in section 148.
 
-- **((2))** References in this Act to a period *after the Commissioner receives the first contribution* in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received by the Commissioner, or treated as received under section 69(2) (unremitted deductions) or under section 71 (unexplained remittances), in respect of the person.
+- **(2)** References in this Act to a **period after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received by the Commissioner, or treated as received under section 69(2) (unremitted deductions) or under section 71 (unexplained remittances), in respect of the person.
 
-- **((3))** References in this Act to *3 months* are references to a period of 92 days.
+- **(3)** References in this Act to **3 months** are references to a period of 92 days.
 
-- **((4))** An outline provision in this Act is only a guide to the general scheme and effect of the part of the Act that it describes.
+- **(4)** An outline provision in this Act is only a guide to the general scheme and effect of the part of the Act that it describes.

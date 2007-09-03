@@ -1,23 +1,23 @@
 # Section 215: Penalty for employer to fail to provide information
 
-- **((1))** Every employer is liable for the penalty in subsection (2) who fails to give information as required by Part 2 or 3.
+- **(1)** Every employer is liable for the penalty in subsection (2) who fails to give information as required by Part 2 or 3.
 
-- **((2))** The penalty is—
+- **(2)** The penalty is—
 
-  - **((a))** nil if the Commissioner has not given notice to the employer, within the preceding 12 months, that a penalty may be imposed on the employer if the employer does not provide information as required by Part 2 or 3; and
+  - **(a)** nil if the Commissioner has not given notice to the employer, within the preceding 12 months, that a penalty may be imposed on the employer if the employer does not provide information as required by Part 2 or 3; and
 
-  - **((b))** in any other case,—
+  - **(b)** in any other case,—
 
-    - **((i))** $50 if the employer is a small employer; and
+    - **(i)** $50 if the employer is a small employer; and
 
-    - **((ii))** $250 if the employer is not a small employer.
+    - **(ii)** $250 if the employer is not a small employer.
 
-- **((3))** However, an employer is not liable for more than one penalty per month to which any employer monthly schedule relates.
+- **(3)** However, an employer is not liable for more than one penalty per month to which any employer monthly schedule relates.
 
-- **((4))** In this section and section 216, a person is a *small employer*—
+- **(4)** In this section and section 216, a person is a **small employer** —
 
-  - **((a))** if the person was an employer in the preceding tax year in respect of whom gross tax deductions payable and specified superannuation contribution withholding tax payable in that preceding tax year were, in total, less than $100,000; or
+  - **(a)** if the person was an employer in the preceding tax year in respect of whom gross tax deductions payable and specified superannuation contribution withholding tax payable in that preceding tax year were, in total, less than $100,000; or
 
-  - **((b))** if the person was not an employer in the preceding year, until the time when gross tax deductions payable and specified superannuation contribution withholding tax payable in the current tax year, in total, exceed $100,000.
+  - **(b)** if the person was not an employer in the preceding year, until the time when gross tax deductions payable and specified superannuation contribution withholding tax payable in the current tax year, in total, exceed $100,000.
 
-- **((5))** The penalty is due and payable on the day on which the next tax deduction required to be made by the employer under the PAYE rules is due to be paid to the Commissioner after the end of the PAYE period in which the failure occurred.
+- **(5)** The penalty is due and payable on the day on which the next tax deduction required to be made by the employer under the PAYE rules is due to be paid to the Commissioner after the end of the PAYE period in which the failure occurred.

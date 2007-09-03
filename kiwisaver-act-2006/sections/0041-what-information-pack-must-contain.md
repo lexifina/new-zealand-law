@@ -2,26 +2,26 @@
 
 Every information pack supplied by the Commissioner under this subpart must contain—
 
-- **((a))** a description of the overall KiwiSaver scheme; and
+- **(a)** a description of the overall KiwiSaver scheme; and
 
-- **((b))** a statement that membership of the overall KiwiSaver scheme, and of any individual KiwiSaver scheme, is at the member’s own risk; and
+- **(b)** a statement that membership of the overall KiwiSaver scheme, and of any individual KiwiSaver scheme, is at the member's own risk; and
 
-- **((c))** a summary of what could happen under the default allocation rules or if an employer has a chosen KiwiSaver scheme; and
+- **(c)** a summary of what could happen under the default allocation rules or if an employer has a chosen KiwiSaver scheme; and
 
-- **((d))** a description of how to access information about KiwiSaver schemes; and
+- **(d)** a description of how to access information about KiwiSaver schemes; and
 
-- **((e))** a statement that people should seek financial advice from a professional financial adviser (rather than an employer) if they want information in relation to—
+- **(e)** a statement that people should seek financial advice from a professional financial adviser (rather than an employer) if they want information in relation to—
 
-  - **((i))** their personal financial circumstances; or
+  - **(i)** their personal financial circumstances; or
 
-  - **((ii))** deciding whether to opt in or opt out or not; or
+  - **(ii)** deciding whether to opt in or opt out or not; or
 
-  - **((iii))** choosing a KiwiSaver scheme or investment product of a KiwiSaver scheme; or
+  - **(iii)** choosing a KiwiSaver scheme or investment product of a KiwiSaver scheme; or
 
-  - **((iv))** the overall KiwiSaver scheme or its financial concepts; and
+  - **(iv)** the overall KiwiSaver scheme or its financial concepts; and
 
-- **((f))** an opt-out notice form; and
+- **(f)** an opt-out notice form; and
 
-- **((g))** a statement about collection of personal information that complies with principle 3 of the information privacy principles in the Privacy Act 1993; and
+- **(g)** a statement about collection of personal information that complies with principle 3 of the information privacy principles in the Privacy Act 1993; and
 
-- **((h))** any other prescribed information.
+- **(h)** any other prescribed information.

@@ -1,11 +1,11 @@
 # Section 211: Duty of Commissioner under section 50 modified in certain cases in which section 210 applies
 
-- **((1))** This section applies if—
+- **(1)** This section applies if—
 
-  - **((a))** the Commissioner receives a notice under section 210(2); and
+  - **(a)** the Commissioner receives a notice under section 210(2); and
 
-  - **((b))** the notice states the name of that scheme from which the member’s interest was transferred (the *member’s previous KiwiSaver scheme*).
+  - **(b)** the notice states the name of that scheme from which the member's interest was transferred (the **member's previous KiwiSaver scheme**).
 
-- **((2))** If this section applies, the Commissioner must apply section 50 as if a reference to a default investment product of a default KiwiSaver scheme were instead a reference to the investment product or products of the member’s previous KiwiSaver scheme to which the member’s interest was applied.
+- **(2)** If this section applies, the Commissioner must apply section 50 as if a reference to a default investment product of a default KiwiSaver scheme were instead a reference to the investment product or products of the member's previous KiwiSaver scheme to which the member's interest was applied.
 
-- **((3))** Subsection (2) does not apply if, in the opinion of the Commissioner, the application of section 50 in accordance with that subsection is not practicable.
+- **(3)** Subsection (2) does not apply if, in the opinion of the Commissioner, the application of section 50 in accordance with that subsection is not practicable.

@@ -1,37 +1,49 @@
 # Section 56: Notification of transfers and requirement to transfer funds and information
 
-- **((1))** The provider of the new scheme must, as soon as practicable, give notice—
+- **(1)** The provider of the new scheme must, as soon as practicable, give notice—
 
-  - **((a))** to the Commissioner—
+  - **(a)** to the Commissioner—
 
-    - **((i))** that the person has transferred to the new scheme; and
+    - **(i)** that the person has transferred to the new scheme; and
 
-    - **((ii))** of the person’s name, address, date of birth, and tax file number; and
+    - **(ii)** of the person's name, address, date of birth, and tax file number; and
 
-    - **((iii))** of the new scheme’s name and tax file number; and
+    - **(iii)** of the new scheme's name and tax file number; and
 
-  - **((b))** to the provider of the old scheme—
+  - **(b)** to the provider of the old scheme—
 
-    - **((i))** that the person has ceased to be a member of the old scheme and the effective date of the transfer; and
+    - **(i)** that the person has ceased to be a member of the old scheme and the effective date of the transfer; and
 
-    - **((ii))** of the new scheme’s name and address; and
+    - **(ii)** of the new scheme's name and address; and
 
-    - **((iii))** that the provider of the old scheme must transfer the funds and information required to be transferred in accordance with subsection (3).
+    - **(iii)** that the provider of the old scheme must transfer the funds and information required to be transferred in accordance with subsection (3).
 
-- **((2))** The provider of the new scheme must also give evidence to the provider of the old scheme that the member wishes to transfer to the new scheme.
+- **(2)** The provider of the new scheme must also give evidence to the provider of the old scheme that the member wishes to transfer to the new scheme.
 
-- **((3))** The provider of the old scheme that is given notice under subsection (1) must—
+- **(3)** The provider of the old scheme that is given notice under subsection (1) must—
 
-  - **((a))** transfer the member’s accumulation to the new scheme; and
+  - **(a)** transfer the member's accumulation to the new scheme; and
 
-  - **((b))** give notice to the member of the amount so transferred; and
+  - **(b)** give notice to the member of the amount so transferred; and
 
-  - **((c))** give notice to the provider of the new scheme—
+  - **(c)** give notice to the provider of the new scheme—
 
-    - **((i))** of the date on which the member first became a member of a KiwiSaver scheme; and
+    - **(i)** of the date on which the member first became a member of a KiwiSaver scheme, if the old scheme is a KiwiSaver scheme; and
 
-    - **((ii))** as to whether the member has made a withdrawal for the purpose of the purchase of a first home under clause 8 of the KiwiSaver scheme rules; and
+    - **(ii)** as to whether the member has made a withdrawal for the purpose of the purchase of a first home under clause 8 of the KiwiSaver scheme rules; and
 
-    - **((iii))** of any contribution holidays in force.
+    - **(iii)** of any contribution holidays in force:
 
-- **((4))** The provider must comply with subsection (3) within 35 days of receiving that notice or any longer period agreed between the providers of the old and new schemes.
+    - **(iv)** of any written evidence provided to a provider of the old scheme by the member under section KJ 2(f) of the Income Tax Act 2004; and
+
+    - **(v)** of the amounts of tax credits received by a provider of the old scheme under subpart KJ of that Act; and
+
+    - **(vi)** of any information held by a provider of the old scheme that would be relevant to a provider of the new scheme making a claim under section 68C of the Tax Administration Act 1994, including information as to the periods for which claims have already been made.
+
+- **(4)** The provider must comply with subsection (3) within 35 days of receiving that notice or any longer period agreed between the providers of the old and new schemes.
+
+## History
+
+- Subsection (3)(c)(i) was amended, as from 1 July 2007, by section 225 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting KiwiSaver scheme, if the old scheme is a KiwiSaver scheme for KiwiSaver scheme.
+- Subsection (3)(c)(iii) was amended, as from 1 July 2007, by section 63 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting in force; and for in force..
+- Subsection (3)(c)(iv) to (vi) was inserted, as from 1 July 2007, by section 63 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
