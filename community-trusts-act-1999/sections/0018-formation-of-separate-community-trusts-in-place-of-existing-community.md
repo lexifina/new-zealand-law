@@ -1,55 +1,55 @@
 # Section 18: Formation of separate community trusts in place of existing community trust
 
-- **((1))** The trustees of a community trust may, in accordance with a resolution passed by not less than 75% of the trustees, submit to the Minister a scheme for the formation of 2 or more separate community trusts in place of that community trust.
+- **(1)** The trustees of a community trust may, in accordance with a resolution passed by not less than 75% of the trustees, submit to the Minister a scheme for the formation of 2 or more separate community trusts in place of that community trust.
 
-- **((2))** A scheme submitted under subsection (1) must—
+- **(2)** A scheme submitted under subsection (1) must—
 
-  - **((a))** State the name of the existing community trust:
+  - **(a)** State the name of the existing community trust:
 
-  - **((b))** State the names of the trustees of the existing community trust:
+  - **(b)** State the names of the trustees of the existing community trust:
 
-  - **((c))** Have annexed to it the trust deed establishing the existing community trust:
+  - **(c)** Have annexed to it the trust deed establishing the existing community trust:
 
-  - **((d))** Have annexed to it the trust deeds for the proposed community trusts on which the property, rights, assets, and liabilities of the existing community trust are proposed to be held:
+  - **(d)** Have annexed to it the trust deeds for the proposed community trusts on which the property, rights, assets, and liabilities of the existing community trust are proposed to be held:
 
-  - **((e))** Specify the property, rights, assets, and liabilities of the existing community trust which it is proposed will be held by each of the proposed community trusts:
+  - **(e)** Specify the property, rights, assets, and liabilities of the existing community trust which it is proposed will be held by each of the proposed community trusts:
 
-  - **((f))** State the names, addresses, and occupations of the persons who it is proposed will be trustees of the proposed community trusts:
+  - **(f)** State the names, addresses, and occupations of the persons who it is proposed will be trustees of the proposed community trusts:
 
-  - **((g))** Contain a summary of any submissions made under subsection (4):
+  - **(g)** Contain a summary of any submissions made under subsection (4):
 
-  - **((h))** Contain such other matters as may be appropriate:
+  - **(h)** Contain such other matters as may be appropriate:
 
-  - **((i))** Be dated.
+  - **(i)** Be dated.
 
-- **((3))** The trustees of the existing community trust must supply to the Minister any additional information relating to the scheme required by the Minister.
+- **(3)** The trustees of the existing community trust must supply to the Minister any additional information relating to the scheme required by the Minister.
 
-- **((4))** Before submitting a scheme to the Minister under subsection (1), the trustees of the existing community trust must—
+- **(4)** Before submitting a scheme to the Minister under subsection (1), the trustees of the existing community trust must—
 
-  - **((a))** Give notice in the *Gazette* and in 1 or more principal newspapers circulating in the area or region of the trust—
+  - **(a)** Give notice in the *Gazette* and in 1 or more principal newspapers circulating in the area or region of the trust—
 
-    - **((i))** Stating that the trustees of the trust intend to submit the scheme to the Minister; and
+    - **(i)** Stating that the trustees of the trust intend to submit the scheme to the Minister; and
 
-    - **((ii))** Specifying details of the scheme; and
+    - **(ii)** Specifying details of the scheme; and
 
-    - **((iii))** Stating that any person residing in the area or region of the trust may, within 28 days after the last publication of the notice, make written submissions to the trustees regarding the scheme; and
+    - **(iii)** Stating that any person residing in the area or region of the trust may, within 28 days after the last publication of the notice, make written submissions to the trustees regarding the scheme; and
 
-  - **((b))** Have regard to any submissions made within that period.
+  - **(b)** Have regard to any submissions made within that period.
 
-- **((5))** The Governor-General may on the advice of the Minister, by Order in Council, approve a scheme for the formation of separate community trusts in place of an existing community trust referred to in the order.
+- **(5)** The Governor-General may on the advice of the Minister, by Order in Council, approve a scheme for the formation of separate community trusts in place of an existing community trust referred to in the order.
 
-- **((6))** On a date specified in the order,—
+- **(6)** On a date specified in the order,—
 
-  - **((a))** The new community trusts on which the property, rights, assets, and liabilities of the existing community trust are proposed to be held are established on the terms in the proposed trust deeds submitted to the Minister under subsection (1); and
+  - **(a)** The new community trusts on which the property, rights, assets, and liabilities of the existing community trust are proposed to be held are established on the terms in the proposed trust deeds submitted to the Minister under subsection (1); and
 
-  - **((b))** The persons proposed for appointment as trustees of the trusts under the scheme are appointed as trustees of the new community trusts; and
+  - **(b)** The persons proposed for appointment as trustees of the trusts under the scheme are appointed as trustees of the new community trusts; and
 
-  - **((c))** The property, rights, assets, and liabilities of the existing community trust vest in those trustees in the manner specified in the order and are held by them on and subject to the trusts contained in the trust deeds; and
+  - **(c)** The property, rights, assets, and liabilities of the existing community trust vest in those trustees in the manner specified in the order and are held by them on and subject to the trusts contained in the trust deeds; and
 
-  - **((d))** The existing community trust is dissolved; and
+  - **(d)** The existing community trust is dissolved; and
 
-  - **((e))** The trustees of the existing community trust cease to hold office as trustees of that trust.
+  - **(e)** The trustees of the existing community trust cease to hold office as trustees of that trust.
 
-- **((7))** The area or region of each new community trust established under subsection (6)﻿(a) is the part of the area or region of the existing community trust referred to in subsection (2)﻿(a) as is specified in the order.
+- **(7)** The area or region of each new community trust established under subsection (6)(a) is the part of the area or region of the existing community trust referred to in subsection (2)(a) as is specified in the order.
 
-- **((8))** This Act applies with any necessary modifications to every new community trust established under this section and to the trustees of those trusts.
+- **(8)** This Act applies with any necessary modifications to every new community trust established under this section and to the trustees of those trusts.
