@@ -2,24 +2,30 @@
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- **((a))** Prescribing forms for the purposes of this Act:
+- **(a)** Prescribing forms for the purposes of this Act:
 
-- **((b))** Prescribing the powers and duties of probation officers, supervising officers, and Wardens and other officers of work centres:
+- **(b)**
 
-- **((c))** Prescribing the circumstances in which and the conditions on which a Warden may delegate any powers to an employee of a work centre:
+- **(c)**
 
-- **((d))** Ensuring the discipline of persons received into work centres, and regulating the hours of work of such persons:
+- **(d)**
 
-- **((e))** Requiring persons who are subject to sentences of community service to report to their supervising officer as and when required to do so by their supervising officer:
+- **(e)**
 
-- **((f))** Requiring persons who are subject to sentences of community service to notify their supervising officer when they change their address:
+- **(f)**
 
-- **((g))** Prescribing the manner in which remission dates are to be determined under section 90 of this Act:
+- **(g)**
 
-- **((h))** Regulating the release of inmates from penal institutions:
+- **(h)**
 
-- **((i))** Regulating the procedures of the Parole Board and the District Prisons Boards:
+- **(i)**
 
-- **((j))** Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
+- **(j)** Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500:
 
-- **((k))** Generally providing for such other matters as are contemplated by or necessary for giving full effect to this Act, and for its due administration.
+- **(k)** Generally providing for such other matters as are contemplated by or necessary for giving full effect to this Act, and for its due administration.
+
+## History
+
+- Paragraphs (b) to (f) were repealed, as from 30 June 2002, by section 166(c) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Paragraph (g) was substituted, as from 1 September 1993, by section 39(2) Criminal Justice Amendment Act 1993 (1993 No 43). *See* section 39(4) of that Act as to minimum periods of imprisonment, and section 47(5) and 47(6) of that Act as to the establishment of periodic detention centres.
+- Paragraphs (g) to (i) were repealed, as from 30 June 2002, by section 166(c) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

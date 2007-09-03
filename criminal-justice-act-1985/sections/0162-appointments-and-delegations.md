@@ -1,7 +1,7 @@
 # Section 162: Appointments and delegations
 
-Without limiting anything in sections 20 and 20a of the Acts Interpretation Act 1924,—
+*[repealed]*
 
-- **((a))** Every person who, immediately before the date of the commencement of this Act, was a member of the Prisons Parole Board constituted by section 31 of the Criminal Justice Act 1954 shall be deemed to have been appointed to be a member of the Parole Board constituted under section 130 of this Act, and, subject to subsections (3) and (4) of that section, shall hold office as such for the remainder of the term for which the person was appointed to be a member of the Prisons Parole Board:
+## History
 
-- **((b))** Every delegation of any power made under any of the provisions of the Criminal Justice Act 1954 or the Penal Institutions Act 1954 and subsisting immediately before the commencement of this Act shall, if it could have been made under any of the provisions of this Act, continue in force as if it had been so made.
+- Part 10 (comprising sections 151 to 162) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

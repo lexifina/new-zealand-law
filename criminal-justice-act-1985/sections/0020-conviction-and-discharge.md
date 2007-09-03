@@ -1,5 +1,7 @@
 # Section 20: Conviction and discharge
 
-- **((1))** Any court before which an offender appears for sentence may, after inquiry into the circumstances of the case, including the nature of the offence and the character of the offender, instead of passing sentence, direct that the offender be discharged, unless by any enactment applicable to the offence a minimum penalty is expressly provided for.
+*[repealed]*
 
-- **((2))** A court discharging an offender under this section may make any order for the payment of costs or for the restitution of any property that it could have made under any enactment applicable to the offence of which the offender was convicted if it had sentenced the offender, and the provisions of every such enactment shall apply accordingly.
+## History
+
+- Part 2 (comprising sections 19 to 28) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

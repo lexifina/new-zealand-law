@@ -1,5 +1,8 @@
 # Section 43: Activities and work to be done by offenders
 
-- **((1))** Every period during which an offender who is subject to a sentence of periodic detention is in custody for the purposes of the sentence shall be spent in participating in such activities (physical or mental), attending such classes or groups, or undergoing such instruction, whether within the work centre or outside it, as the Warden directs.
+*[repealed]*
 
-- **((2))** Any such offender may, at any time during any period in which he or she is required to be in custody for the purposes of the sentence, be employed in such authorised work, whether within the work centre or outside it, as the Warden directs.
+## History
+
+- Section 43 was amended, as from 1 September 1993, by section 47(2) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words periodic detention centre for the words work centre wherever it occurs.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

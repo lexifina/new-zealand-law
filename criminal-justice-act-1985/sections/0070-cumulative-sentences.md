@@ -1,5 +1,7 @@
 # Section 70: Cumulative sentences
 
-- **((1))** A sentence of corrective training shall not be cumulative on another sentence of corrective training or on a sentence of any other kind.
+*[repealed]*
 
-- **((2))** No sentence of any kind shall be cumulative on a sentence of corrective training.
+## History
+
+- Part 4 (comprising sections 68 to 82) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

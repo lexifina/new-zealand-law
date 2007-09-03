@@ -1,11 +1,9 @@
 # Section 41: Offender excused from reporting in certain circumstances
 
-- **((1))** An offender who is subject to a sentence of periodic detention shall be excused from reporting during any period while the work centre at which the offender would otherwise be required to report is closed.
+*[repealed]*
 
-- **((2))** In special circumstances the Warden may excuse such an offender from reporting on any occasion or occasions, or on every occasion, in any week.
+## History
 
-- **((3))** Without limiting subsection (2) of this section, the Warden may excuse an offender who is subject to a sentence of periodic detention for a term of 6 months or more from reporting during the period of the sentence for any period or periods not exceeding in the aggregate 2 weeks.
-
-- **((4))** Without limiting subsections (2) and (3) of this section, if an offender who is subject to a sentence of periodic detention is unable to report on any occasion or occasions, or on every occasion, in any week because of illness or injury, the Warden shall, on being satisfied (whether before or after the failure to report) with the circumstances of the case, excuse the offender from the requirement to report on that occasion or those occasions.
-
-- **((5))** For the purpose of determining whether or not to excuse an offender under subsection (4) of this section, the Warden may have regard to a certificate given by a registered medical practitioner to the effect that the offender is or will be or was unfit to report to the work centre on the day or during the period specified in the certificate, but no such certificate shall be conclusive of the matter.
+- Subsections (1) and (2) were amended, as from 1 September 1993, by section 47(5) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words periodic detention centre for the words work centre.
+- Subsection (3) was substituted, as from 1 September 1993, by section 19 Criminal Justice Amendment Act 1993 (1993 No 43).
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

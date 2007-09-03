@@ -1,17 +1,8 @@
 # Section 30: Concurrent and cumulative sentences
 
-- **((1))** Where a court—
+*[repealed]*
 
-  - **((a))** Imposes a sentence of community service on an offender who is already subject to such a sentence; or
+## History
 
-  - **((b))** Imposes such a sentence in respect of each of 2 or more offences,—
-
-  the sentences shall be concurrent unless the court directs that they are to be cumulative.
-
-- **((2))** For the purposes of subsection (1) of this section, where an offender who is subject to 2 or more concurrent sentences of community service performs any authorised service in accordance with and for the purposes of any of those sentences, the offender shall be deemed to have performed the service in accordance with and for the purposes of each of those sentences.
-
-- **((3))** No sentence of community service may be imposed on an offender if that sentence, together with any other sentence of community service imposed on the offender at the same time or at any time within the immediately preceding period of 12 months (whether or not the offender has already served that other sentence), would require the offender to undertake more than 200 hours of authorised service.
-
-- **((4))** A sentence of community service shall not be cumulative on a sentence of any other kind.
-
-- **((5))** No sentence of any other kind shall be cumulative on a sentence of community service.
+- Subsection (4) was amended, as from 1 September 1993, by section 11 Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words may be cumulative on a sentence of imprisonment of 12 months or less but for the words community service.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

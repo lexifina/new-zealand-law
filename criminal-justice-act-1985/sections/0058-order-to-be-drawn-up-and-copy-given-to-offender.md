@@ -1,7 +1,7 @@
 # Section 58: Order to be drawn up and copy given to offender
 
-- **((1))** Where a court imposes a community-based sentence on an offender, it shall cause the particulars of the sentence to be drawn up in the form of an order, and, wherever practicable, a copy of the order shall be given to the offender before he or she leaves the court.
+*[repealed]*
 
-- **((2))** For the purposes of subsection (1) of this section, a court may direct that the offender be detained in the custody of the court for such time, not exceeding 2 hours, as may be necessary to enable the order to be drawn up and a copy given to the offender.
+## History
 
-- **((3))** Where it is not practicable to give a copy of the order to the offender before he or she leaves the court, a copy shall be given to the offender, in person, as soon as practicable thereafter.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

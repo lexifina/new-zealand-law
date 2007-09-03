@@ -1,21 +1,11 @@
 # Section 10: No full-time custodial sentence to be imposed without opportunity for legal representation
 
-- **((1))** No court shall impose a full-time custodial sentence on an offender who has not been legally represented at the stage of the proceedings at which the offender was at risk of conviction, unless the court is satisfied that the offender,—
+*[repealed]*
 
-  - **((a))** Having been informed of his or her rights relating to legal representation, including, where appropriate, the right to apply for legal aid under the Offenders Legal Aid Act 1954; and
+## History
 
-  - **((b))** Having fully understood those rights; and
-
-  - **((c))** Having had the opportunity to exercise those rights,— has refused or failed to do so, or engaged counsel but subsequently dismissed him or her.
-
-- **((2))** Where, on any appeal against sentence, a court finds that any sentence was imposed in contravention of subsection (1) of this section, the court shall either—
-
-  - **((a))** Quash the sentence imposed and impose in substitution for it such other lawful sentence as the court thinks ought to have been imposed; or
-
-  - **((b))** Quash the conviction and direct a new hearing or trial, or make such other order as justice requires.
-
-- **((3))** For the purposes of this section, an offender refuses or fails to exercise his or her rights relating to legal representation where the offender—
-
-  - **((a))** Refuses or fails to apply for legal aid under the Offenders Legal Aid Act 1954 or applies for such aid unsuccessfully; and
-
-  - **((b))** Refuses or fails to engage counsel by other means.
+- Subsections (1)(a) and (3)(a) were amended, as from 1 February 1992, by section 159(1) Legal Services Act 1991 (1991 No 71) by substituting the words criminal legal aid under Part 1 of the Legal Services Act 1991 for the words legal aid under the Offenders Legal Aid Act 1954. *See* sections 160 and 161 of that Act for the transitional provisions.
+- Subsection (1)(a) was amended, as from 1 February 2001, by section 128 Legal Services Act 2000 (2000 No 42) by substituting the words legal aid under the Legal Services Act 2000 for the words criminal legal aid under Part 1 of the Legal Services Act 1991.
+- Subsection (3)(a) was amended, as from 1 February 1992, by section 159(1) Legal Services Act 1991 (1991 No 71) by substituting the words criminal legal aid under Part 1 of the Legal Services Act 1991 for the words legal aid under the Offenders Legal Aid Act 1954. *See* sections 160 and 161 of that Act for the transitional provisions.
+- Subsection (3)(a) was amended, as from 1 February 2001, by section 128 Legal Services Act 2000 (2000 No 42) by substituting the words legal aid under the Legal Services Act 2000 for the words criminal legal aid under Part 1 of the Legal Services Act 1991.
+- Part 1 (comprising sections 4 to 18) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

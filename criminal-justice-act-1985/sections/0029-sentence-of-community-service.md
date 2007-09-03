@@ -1,3 +1,7 @@
 # Section 29: Sentence of community service
 
-Where an offender is convicted of an offence punishable by imprisonment, a court may, with the consent of the offender, sentence the offender to community service in accordance with sections 30 and 31 of this Act, for such number of hours, being not less than 20 nor more than 200, as the court may specify.
+*[repealed]*
+
+## History
+
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

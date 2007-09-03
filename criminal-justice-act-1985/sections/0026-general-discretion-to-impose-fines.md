@@ -1,9 +1,8 @@
 # Section 26: General discretion to impose fines
 
-- **((1))** Subject to subsections (2) and (3) of this section, where under any enactment a court may sentence an offender to imprisonment, or to imprisonment or a fine, the court may sentence the offender to pay a fine in addition to or instead of sentencing the offender to imprisonment, unless there is express provision to the contrary in that enactment.
+*[repealed]*
 
-- **((2))** No offender shall be sentenced for an offence against any enactment to pay a fine exceeding in amount any maximum fine prescribed by the enactment.
+## History
 
-- **((3))** Where no maximum fine is prescribed by the enactment, no person shall, except as provided by section 28f of the District Courts Act 1947, be sentenced by a District Court to pay a fine exceeding $4,000 if the Court is presided over by a Judge, or $400 if the Court is presided over by a Justice.
-
-- **((4))** Where under any enactment an offender is liable to a fine of a specified amount, the offender may be sentenced to pay a fine of any less amount, unless a minimum fine is expressly provided for by that enactment.
+- Subsection (3) was amended, as from 30 June 1998, by section 4 Criminal Justice Amendment Act (No 2) 1998 (1998 No 78) by inserting the words or one or more Community Magistrates.
+- Part 2 (comprising sections 19 to 28) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

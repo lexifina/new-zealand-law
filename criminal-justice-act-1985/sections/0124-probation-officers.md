@@ -1,13 +1,14 @@
 # Section 124: Probation officers
 
-- **((1))** There shall from time to time be appointed under the State Services Act 1962 such probation officers as are required for the purposes of this Act.
+*[repealed]*
 
-- **((2))** Notwithstanding anything in subsection (1) of this section, the Secretary may from time to time appoint any person, or the holder for the time being of any office or appointment, to act as a part-time probation officer with all the powers and duties of a probation officer, where there are insufficient duties to justify the appointment of a full-time probation officer under that subsection.
+## History
 
-- **((3))** The Secretary may from time to time designate persons to carry out any particular duty or duties, or to exercise any particular power or powers, of a probation officer as the Secretary may specify in respect of that person.
-
-- **((4))** Any appointment or designation under this section may be combined with any office, appointment, or position if the Secretary is satisfied that the duties of that office, appointment, or position are not inconsistent with those of a probation officer.
-
-- **((5))** No person appointed under subsection (2) of this section shall by virtue of that appointment become an officer or employee of the Public Service, and nothing in the State Services Act 1962 or the Government Superannuation Fund Act 1956 shall apply with respect to that appointment.
-
-- **((6))** Any person appointed under subsection (2) of this section may be paid out of money appropriated by Parliament for the purpose such remuneration by way of salary or fees, and such allowances, as may be determined by the Minister with the concurrence of the Minister of Finance.
+- Subsection (1) was amended, as from 1 September 1993, by section 44(1) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words State Sector Act 1988 for the words State Services Act 1962. *See* also section 44(3) of that Act.
+- Subsection (1) was amended, as from 30 June 2002, by section 172(1) Sentencing Act 2002 (2002 No 9), by inserting the words or any other enactment. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Subsection (3A) was inserted, as from 1 September 1993, by section 44(2) Criminal Justice Amendment Act 1993 (1993 No 43).
+- Subsection (3A) was substituted, as from 30 June 2002, by section 172(2) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Subsection (5): the reference to the State Sector Act 1988 replaced, as from 1 April 1988, a reference to the repealed State Services Act 1962
+- Subsection (6) was amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Minister of the Crown who is responsible for the Department of Corrections for the word Minister.
+- Subsection (7) was inserted, as from 30 June 2002, by section 172(3) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 124 was repealed, as from 1 June 2005, by section 208(1) Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).

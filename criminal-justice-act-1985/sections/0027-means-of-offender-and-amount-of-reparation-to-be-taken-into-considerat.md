@@ -1,5 +1,7 @@
 # Section 27: Means of offender and amount of reparation to be taken into consideration in fixing amount of fine
 
-- **((1))** In fixing the amount of any fine to be imposed on an offender, a court shall take into consideration, among other things, the means and responsibilities of the offender so far as they appear or are known to the court.
+*[repealed]*
 
-- **((2))** Where a court imposes a fine in addition to a sentence to make reparation, it shall, in fixing the amount of the fine, take into account the amount payable under that sentence.
+## History
+
+- Part 2 (comprising sections 19 to 28) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

@@ -1,3 +1,7 @@
 # Section 144: Commutation of death sentence to sentence of imprisonment
 
-Where an offender has been sentenced to death, whether before or after the commencement of this Act, and the sentence has been commuted to imprisonment for life, the offender shall be deemed to have been sentenced by the court before which he or she was convicted to imprisonment for life.
+*[repealed]*
+
+## History
+
+- Section 144 was repealed, as from 30 June 2002, by section 166(c) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

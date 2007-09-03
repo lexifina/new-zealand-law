@@ -1,5 +1,8 @@
 # Section 47: Cumulative sentences
 
-- **((1))** A sentence of supervision shall not be cumulative on another sentence of supervision or on a sentence of any other kind.
+*[repealed]*
 
-- **((2))** No sentence of any kind shall be cumulative on a sentence of supervision.
+## History
+
+- Subsection (1) was substituted, as from 1 September 1993, by section 22 Criminal Amendment Act 1993 (1993 No 43).
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

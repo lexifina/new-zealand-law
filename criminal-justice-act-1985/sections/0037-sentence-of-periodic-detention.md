@@ -1,3 +1,7 @@
 # Section 37: Sentence of periodic detention
 
-Subject to the provisions of sections 38 and 39 of this Act, where a person who is not less than 15 years of age is convicted of an offence punishable by imprisonment, a court may sentence the offender to periodic detention for such term, not exceeding 12 months, as the court thinks fit.
+*[repealed]*
+
+## History
+
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

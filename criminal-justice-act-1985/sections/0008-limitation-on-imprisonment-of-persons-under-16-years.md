@@ -1,5 +1,7 @@
 # Section 8: Limitation on imprisonment of persons under 16 years
 
-- **((1))** No court shall impose a sentence of imprisonment on a person who at the time of conviction is under the age of 16 years except for a purely indictable offence.
+*[repealed]*
 
-- **((2))** In subsection (1) of this section, a purely indictable offence means any indictable offence within the meaning of section 2 of the Summary Proceedings Act 1957, other than an offence for which, by virtue of section 6 of that Act, proceedings may be taken in a summary way in accordance with that Act.
+## History
+
+- Part 1 (comprising sections 4 to 18) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

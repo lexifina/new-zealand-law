@@ -1,9 +1,7 @@
 # Section 109: When finding of disability may be made
 
-A court may make a finding of disability under this Part of this Act—
+*[repealed]*
 
-- **((a))** At the time when, or at any time after, a defendant appears or is due to appear before the court for the purpose of entering a plea to a charge relating to an offence punishable by imprisonment or death; or
+## History
 
-- **((b))** At the hearing or the preliminary hearing of any information in respect of any such offence; or
-
-- **((c))** After the defendant has been committed for trial, whether or not the defendant has pleaded to the indictment.
+- Part 7 (comprising sections 108 to 123) was repealed, as from 1 September 2004, by section 48 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

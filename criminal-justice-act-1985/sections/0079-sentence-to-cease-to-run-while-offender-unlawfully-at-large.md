@@ -1,3 +1,8 @@
 # Section 79: Sentence to cease to run while offender unlawfully at large
 
-Subject to section 115(6) of this Act and to section 44(4) of the Mental Health Act 1969, where an offender who is subject to a full-time custodial sentence or is otherwise subject to a term of imprisonment escapes from lawful custody or is otherwise unlawfully at large, any time during which the offender is unlawfully at large shall not count as part of any period of detention under the sentence or of the term of imprisonment or of any period of detention under any sentence subsequently passed in the circumstances described in subsections (4) to (6) of section 78 of this Act; and the offender’s detention shall be deemed to resume on the day on which the offender is again received within a penal institution or into the custody of an officer of a penal institution.
+*[repealed]*
+
+## History
+
+- Section 79 was amended, as from 1 September 1993, by section 38 Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words section 48(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 for the words section 44(4) of the Mental Health Act 1969.
+- Part 4 (comprising sections 68 to 82) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

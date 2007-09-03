@@ -1,25 +1,13 @@
 # Section 115: Order to be made if person under disability or insane
 
-- **((1))** Subject to subsections (2) and (4) of this section, if a person—
+*[repealed]*
 
-  - **((a))** Is found to be under disability; or
+## History
 
-  - **((b))** Is acquitted on account of his or her insanity,—
-
-  the court shall make an order that the person be detained in a hospital as a special patient under the Mental Health Act 1969.
-
-- **((2))** In any case to which subsection (1) of this section applies, the court, having regard to all the circumstances of the case, and being satisfied, after hearing medical evidence, that it would be safe in the interests of the public to make an order under this subsection, may, instead of making an order under subsection (1) of this section,—
-
-  - **((a))** Make an order that the person be detained in a hospital as a committed patient; or
-
-  - **((b))** Make an order for the person’s immediate release; or
-
-  - **((c))** If the person is liable to be detained under any full-time custodial sentence, decide not to make any order under this section.
-
-- **((3))** In the exercise of its powers under subsection (2) of this section, the court may take into account any undertaking given by or on behalf of the person that the person will undergo or continue to undergo a particular course of treatment.
-
-- **((4))** Where a person is found to be under disability or is acquitted on account of his or her insanity, the court may, instead of exercising immediately any of its powers under subsections (1) and (2) of this section, remand the person to a hospital, for any period not exceeding 7 days, for the purpose of making enquiries to determine the most suitable method of dealing with the case pursuant to this section.
-
-- **((5))** Where, in respect of any person found to be under disability, the court makes an order under paragraph (a) or paragraph (b) of subsection (2) of this section, or decides under paragraph (c) of that subsection not to make any order under this section, the proceedings against that person in the course of which the finding was made shall be stayed, and no further proceedings shall be taken against the person in respect of any offence charged in those proceedings.
-
-- **((6))** Where a person who is subject to an order made under subsection (1) of this section is also subject to a full-time custodial sentence, whether imposed before or after the making of the order, the term of that sentence shall, except during any period while the person is at large after an escape, continue to run during the currency of the order and any period spent as a committed patient; and on the person’s discharge from the hospital in which he or she is detained pursuant to the order or as a committed patient, the person may, unless he or she is no longer liable to be detained under the sentence, be removed to and received in a penal institution or other appropriate place to serve the remainder of the sentence.
+- Subsection (1) was amended, as from 1 March 1996, by section 10 Criminal Justice Amendment Act 1995 (1995 No 69) by substituting the words Mental Health (Compulsory Assessment and Treatment) Act 1992 for the words Mental Health Act 1969. *See* clause 2 Criminal Justice Amendment Act Commencement Order 1996 (SR 1996/2).
+- Subsection (2)(a) was amended, as from 1 November 1992, by section 139(2) Mental Heath (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) by substituting the word patient for the words committed patient.
+- Subsection (2)(c) was amended, as from 30 June 2002, by section 168 Sentencing Act 2002 (2002 No 9), by substituting the words sentence of imprisonment for the words full-time custodial sentence. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Subsection (4A) was inserted, as from 1 November 1992, by section 139(2) Mental Heath (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Subsection (6) was amended, as from 1 November 1992, by section 139(2) Mental Heath (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) by substituting, in two places, the word patient for the words committed patient.
+- Subsection (6) was amended, as from 30 June 2002, by section 168 Sentencing Act 2002 (2002 No 9), by substituting the words sentence of imprisonment for the words full-time custodial sentence. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Part 7 (comprising sections 108 to 123) was repealed, as from 1 September 2004, by section 48 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

@@ -1,3 +1,7 @@
 # Section 88: Order may be cancelled on application by bona fide purchaser
 
-On application to it by any person, the court shall cancel any confiscation order made in respect of any motor vehicle if it is satisfied that at any time after the conviction of the offender that person purchased the motor vehicle in good faith without knowledge of the conviction; and in such a case the court may make such other consequential order or orders as it thinks just and reasonable.
+*[repealed]*
+
+## History
+
+- Part 5 (comprising sections 83 to 88) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

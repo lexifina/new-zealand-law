@@ -1,5 +1,7 @@
 # Section 53: Sentence of community care
 
-- **((1))** Subject to the succeeding provisions of this section, where a person is convicted of an offence punishable by imprisonment, the court may, with the consent of the offender, sentence the offender to undergo a programme for such period not exceeding 12 months as the court thinks fit, and on such terms as are agreed between the court, the offender, and any person or agency conducting the programme or any representative of any such person or agency.
+*[repealed]*
 
-- **((2))** No such offender shall be required for the purposes of the sentence to undergo a programme on a residential basis for any period or periods exceeding in the aggregate 6 months.
+## History
+
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

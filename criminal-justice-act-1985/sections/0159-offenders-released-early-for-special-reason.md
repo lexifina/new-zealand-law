@@ -1,15 +1,8 @@
 # Section 159: Offenders released early for special reason
 
-- **((1))** This section applies to every case where—
+*[repealed]*
 
-  - **((a))** An offender has been released pursuant to a direction given by the Minister under section 31a(4) of the Penal Institutions Act 1954; and
+## History
 
-  - **((b))** On giving that direction, the Minister directed that for a specified period the offender be subject to specified conditions; and
-
-  - **((c))** That specified period had not expired before the date of the commencement of this Act.
-
-- **((2))** In respect of every case to which this section applies, the following provisions shall apply:
-
-  - **((a))** Subject to paragraph (b) of this subsection, the offender shall be deemed to have been released pursuant to section 91 of this Act, and subsections (4) to (8) of that section shall apply accordingly:
-
-  - **((b))** The offender shall continue to be subject to the conditions specified, for the period specified, by the Minister on directing the offender’s release.
+- Subsections (1)(a), (1)(b) and (2)(b) were amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Minister of the Crown who is responsible for the Department of Corrections for the word Minister.
+- Part 10 (comprising sections 151 to 162) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

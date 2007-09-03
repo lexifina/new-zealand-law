@@ -1,13 +1,9 @@
-# Section 18: Access to probation officers’ reports
+# Section 18: Access to probation officers' reports
 
-- **((1))** The following persons shall have access to any report submitted to a court by a probation officer, or by any other person under section 23 of this Act, and held by the court:
+*[repealed]*
 
-  - **((a))** The Superintendent or other person in charge of a penal institution to which the offender is sent, whether during any proceedings or in accordance with any sentence passed:
+## History
 
-  - **((b))** The Superintendent of a hospital to which the offender is remanded or committed:
-
-  - **((c))** An officer or employee of the Department of Justice who requires such access for the purposes of his or her official duties.
-
-- **((2))** The prosecutor appearing on sentence, or on appeal against sentence, shall have access to any report submitted under section 23 of this Act by a probation officer or by any other person to a court and held by the court.
-
-- **((3))** Notwithstanding anything in the Official Information Act 1982, no person shall have access under that Act to any report or any part of any report that a court has ordered under section 17(2) or section 23(4) of this Act not to be disclosed to that person.
+- Subsection (1)(c) was amended, as from 1 March 1995, by section 29(3) Penal Institutions Amendment Act 1994 (1994 No 120) by inserting the words , or a staff member of a penal institution,. *See* clause 3(1) Penal Institutions Amendment Act Commencement Order 1995 (SR 1995/3).
+- Subsection (1)(c) was further amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Department of Corrections or the Department for Courts for the words Department of Justice.
+- Part 1 (comprising sections 4 to 18) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

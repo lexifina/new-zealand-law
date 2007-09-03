@@ -1,9 +1,8 @@
 # Section 31: Matters to be considered by court before community service imposed
 
-No court shall impose a sentence of community service on an offender unless it is satisfied—
+*[repealed]*
 
-- **((a))** That the sentence is appropriate having regard to the offender’s character and personal history, and to any other relevant circumstances:
+## History
 
-- **((b))** That the offender understands the purpose and effect of the sentence and consents to its imposition:
-
-- **((c))** That suitable authorised service is available for the offender to perform for the purposes of the sentence.
+- Subsection (2) was inserted, as from 1 September 1993, by section 12 Criminal Justice Amendment Act 1993 (1993 No 43).
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

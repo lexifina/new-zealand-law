@@ -1,3 +1,7 @@
 # Section 68: Sentence of corrective training
 
-Where a person who is not less than 16 years of age and is under 20 years of age is convicted of an offence punishable by imprisonment for a term of 3 months or more and a court is satisfied that, had the offender been of or over the age of 20 years, it would have sentenced the offender to imprisonment for a term of 3 months or more, the court may sentence the offender to corrective training.
+*[repealed]*
+
+## History
+
+- Part 4 (comprising sections 68 to 82) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

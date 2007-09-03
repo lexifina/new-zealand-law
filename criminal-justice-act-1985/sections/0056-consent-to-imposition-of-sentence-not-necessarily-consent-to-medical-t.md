@@ -1,3 +1,8 @@
-# Section 56: Consent to imposition of sentence not necessarily consent to medical treatment, etc.
+# Section 56: Consent to imposition of sentence not necessarily consent to medical treatment, etc
 
-Without limiting section 148 of this Act, the fact that an offender has consented to the imposition upon him or her of a sentence of community care shall not in itself be taken for the purposes of any other enactment or rule of law to mean that the offender has consented to any specific medical or other treatment or surgical procedure that may be considered desirable in the course of the programme that the offender is to undergo or is undergoing.
+*[repealed]*
+
+## History
+
+- Section 56 was amended, as from 1 September 1993, by section 25(2) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words a community programme for the words community care.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

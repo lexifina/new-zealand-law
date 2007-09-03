@@ -1,17 +1,9 @@
 # Section 36: Offences relating to breach of sentence of community service
 
-- **((1))** An offender who is sentenced to community service commits an offence and is liable to a fine not exceeding $500 who—
+*[repealed]*
 
-  - **((a))** Fails without reasonable excuse to report to the Supervising Officer in accordance with section 32(2) of this Act; or
+## History
 
-  - **((b))** Fails without reasonable excuse—
-
-    - **((i))** To perform any service satisfactorily in accordance with the sentence; or
-
-    - **((ii))** To comply with the terms of any agreement entered into for the purposes of section 34(3) of this Act; or
-
-  - **((c))** Fails without reasonable excuse to complete the required number of hours of service within the period prescribed by or under subsections (1) and (2) of section 34 of this Act; or
-
-  - **((d))** Accepts remuneration, whether by way of gift or otherwise, in respect of any service that the offender is required to perform for the purposes of the sentence.
-
-- **((2))** Notwithstanding anything in section 20a of the Summary Proceedings Act 1957, proceedings for an offence against this section shall be commenced by way of information; and the provisions of section 19 of that Act authorising the issue of a warrant to arrest shall apply as if the offender were liable on conviction to a sentence of imprisonment.
+- Subsection (1)(a) was substituted, as from 1 September 1993, by section 16 Criminal Justice Amendment Act 1993 (1993 No 43).
+- Subsection (1)(c) was amended, as from 1 March 1996, by section 10 Criminal Justice Amendment Act 1995 (1995 No 69) by substituting the words subsection (1) or subsection (2) or subsection (2A) for the words subsections (1) and (2). *See* clause 2 Criminal Justice Amendment Act Commencement Order 1996 (SR 1996/2).
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

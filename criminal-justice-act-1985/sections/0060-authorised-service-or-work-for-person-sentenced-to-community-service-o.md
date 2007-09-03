@@ -1,19 +1,9 @@
 # Section 60: Authorised service or work for person sentenced to community service or periodic detention
 
-- **((1))** Subject to subsection (3) of this section, the type of service that an offender may be required to perform for the purposes of a sentence of community service shall be service—
+*[repealed]*
 
-  - **((a))** At or for any hospital, or at or for any charitable, educational, cultural, or recreational institution or organisation; or
+## History
 
-  - **((b))** At or for any other institution or organisation for old, infirm, or handicapped persons; or
-
-  - **((c))** On any land of which the Crown or any public body is the owner or lessee or occupier, or any land that is administered by the Crown or any public body.
-
-- **((2))** Subject to subsection (3) of this section, the type of work that an offender who is sentenced to periodic detention may be directed to do outside the work centre shall be work—
-
-  - **((a))** At any hospital or charitable or educational institution; or
-
-  - **((b))** At the home of any old, infirm, or handicapped person or at any institution for old, infirm, or handicapped persons; or
-
-  - **((c))** On any land of which the Crown or any public body is the owner or lessee or occupier, or any land that is administered by the Crown or any public body.
-
-- **((3))** No offender shall be directed for the purposes of a sentence of community service or of periodic detention to perform any service or to do any work if, in doing so, the offender would take the place of any person who would otherwise be employed in performing that service or doing that work in the ordinary course of that person’s employment.
+- Subsection (2) was amended, as from 1 September 1993, by section 47(2) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words periodic detention centre for the words work centre.
+- Subsection (2)(a) was substituted, as from 28 July 1997, by section 2 Criminal Justice Amendment Act 1997 (1997 No 40).
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

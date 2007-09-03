@@ -1,11 +1,7 @@
 # Section 108: Interpretation
 
-- **((1))** For the purposes of this Part of this Act, a person is under disability if, because of the extent to which that person is mentally disordered, that person is unable—
+*[repealed]*
 
-  - **((a))** To plead; or
+## History
 
-  - **((b))** To understand the nature or purpose of the proceedings; or
-
-  - **((c))** To communicate adequately with counsel for the purposes of conducting a defence.
-
-- **((2))** In this Part of this Act, unless the context otherwise requires, references to acquittal on account of insanity include references to the dismissal of an information by a District Court on account of the insanity of the person charged.
+- Part 7 (comprising sections 108 to 123) was repealed, as from 1 September 2004, by section 48 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

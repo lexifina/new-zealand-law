@@ -1,7 +1,7 @@
 # Section 7: General limitation on imprisonment
 
-- **((1))** Where an offender is convicted of an offence punishable by imprisonment, the court shall, in considering the sentence it should impose, have regard to the desirability of keeping offenders in the community so far as that is practicable and consonant with promoting the safety of the community.
+*[repealed]*
 
-- **((2))** Where the court considers that it should impose a sentence of imprisonment, the term of the sentence shall be as short as is, in the opinion of the court, consonant with promoting the safety of the community.
+## History
 
-- **((3))** This section shall be read subject to section 5 of this Act.
+- Part 1 (comprising sections 4 to 18) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

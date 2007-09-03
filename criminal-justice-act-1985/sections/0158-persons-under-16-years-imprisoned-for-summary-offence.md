@@ -1,3 +1,7 @@
 # Section 158: Persons under 16 years imprisoned for summary offence
 
-Where, immediately before the date of the commencement of this Act, an offender was subject to a sentence of imprisonment imposed for any offence other than a purely indictable offence (within the meaning of section 8 of this Act) and, at the time of his or her conviction of that offence, the offender had not attained the age of 16 years, the offender shall continue to be subject to that sentence notwithstanding that he or she had not then attained the age of 16 years; and nothing in section 137(2) of this Act shall apply in respect of that offender.
+*[repealed]*
+
+## History
+
+- Part 10 (comprising sections 151 to 162) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

@@ -1,11 +1,8 @@
 # Section 42: Legal custody of offenders
 
-- **((1))** An offender who is subject to a sentence of periodic detention shall be in the legal custody of the Warden of a work centre—
+*[repealed]*
 
-  - **((a))** Throughout every period during which the offender is detained at the centre; and
+## History
 
-  - **((b))** While the offender is at any other place at the direction or with the permission of the Warden or of some other officer or employee of the work centre; and
-
-  - **((c))** While the offender is travelling between the work centre and any other place referred to in paragraph (b) of this subsection, or between any 2 such places.
-
-- **((2))** Every such offender shall be subject to the control, direction, and supervision of the Warden while in the legal custody of the Warden, whether the offender is within the work centre or outside it.
+- Section 42 was amended, as from 1 September 1993, by section 47(2) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words periodic detention centre for the words work centre wherever it occurs.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

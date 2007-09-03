@@ -1,7 +1,11 @@
 # Section 34: When service to be performed
 
-- **((1))** Except in a case to which subsection (2) of this section applies and subject to section 35(2) of this Act, the service required to be performed for the purposes of a sentence of community service shall be performed within a period of 12 months.
+*[repealed]*
 
-- **((2))** Where a sentence of community service (in this subsection referred to as the subsequent sentence) is imposed on an offender in respect of whom such a sentence has been imposed at any time within the immediately preceding period of 12 months (the earliest such sentence being referred to in this subsection as the first sentence), the service required to be performed for the purposes of the subsequent sentence shall be performed during the period of 12 months commencing with the date of the first sentence, or within such further period not exceeding 3 months as the court imposing the subsequent sentence may order.
+## History
 
-- **((3))** Subject to subsections (1) and (2) of this section, the days on which and the times at which the offender performs the service shall be fixed by agreement between the offender and the employing authority, with the approval of the Supervising Officer.
+- Subsection (1) was amended, as from 1 September 1993, by section 15(1) Criminal Justice Amendment Act 1993 (1993 No 43) by inserting the expression or subsection (2A).
+- Subsection (2) was amended, as from 1 September 1993, by section 15(2) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the words Except as provided in subsection (2A) of this section, where for the word Where.
+- Subsection (2A) was inserted, as from 1 September 1993, by section 15(3) Criminal Justice Amendment Act 1993 (1993 No 43).
+- Subsection (3) was amended, as from 1 September 1993, by section 15(4) Criminal Justice Amendment Act 1993 (1993 No 43) by substituting the expression , (2), and (2A) for the expression and (2).
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

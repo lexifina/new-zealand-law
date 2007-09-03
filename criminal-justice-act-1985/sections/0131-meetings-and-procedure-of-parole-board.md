@@ -1,9 +1,8 @@
 # Section 131: Meetings and procedure of Parole Board
 
-- **((1))** Meetings of the Parole Board may be held at such times and places as the Board or the Chairman appoints, and at any meeting 3 members shall form a quorum.
+*[repealed]*
 
-- **((2))** Subject to the provisions of this Act and of any regulations made under this Act, the Parole Board may regulate its procedure in such manner as it thinks fit.
+## History
 
-- **((3))** Except in a case where an offender is entitled, and wishes, to appear and be heard, the Parole Board may make any decision under this Act, without the necessity of a meeting, so long as at least 3 members signify their assent to the decision.
-
-- **((4))** The Parole Board may at any time, and shall whenever requested to do so by the Minister, report to the Minister on any matter relating to any decision made by the Board under this Act.
+- Subsection (4) was amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Minister of the Crown who is responsible for the Department of Corrections for the word Minister.
+- Sections 130 to 133 were repealed, as from 30 June 2002, by section 166(b) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

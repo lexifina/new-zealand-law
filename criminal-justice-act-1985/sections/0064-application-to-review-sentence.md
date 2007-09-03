@@ -1,19 +1,9 @@
 # Section 64: Application to review sentence
 
-- **((1))** Where—
+*[repealed]*
 
-  - **((a))** An offender who is subject to a sentence of community service or of periodic detention or of supervision is convicted of an offence punishable by imprisonment; or
+## History
 
-  - **((b))** A probation officer believes on reasonable grounds that an offender who is subject to any such sentence has failed or is unable to comply with any condition or requirement of the sentence; or
-
-  - **((c))** An offender who is subject to a sentence of community service is convicted of an offence against paragraph (b) or paragraph (c) of section 36(1) of this Act; or
-
-  - **((d))** An offender who is subject to a sentence of supervision is convicted of an offence against section 52 of this Act,—
-
-  any probation officer may, unless the sentence is cancelled or is deemed to be cancelled in accordance with any of the provisions of this Part of this Act, apply to a court in accordance with section 65 of this Act for a review of the sentence.
-
-- **((2))** An application under this section may be dealt with notwithstanding that, at the date of the hearing, the sentence has expired; but if the sentence is cancelled or is deemed to be cancelled before the date of the hearing, the application shall lapse.
-
-- **((3))** For the purposes of this section, an offender who is convicted of an offence against section 36(1)﻿(c) of this Act shall be deemed to be still subject to the sentence of community service.
-
-- **((4))** In respect of an offender who is subject to a sentence of periodic detention, an application may also be made under this section and in accordance with section 65 of this Act by the Warden of the work centre at which the offender is required to report.
+- Subsection (1A) was inserted, as from 1 September 1993, by section 30 Criminal Amendment Act 1993 (1993 No 43).
+- Subsection (4) was amended, as from 1 September 1993, by section 47(2) Criminal Amendment Act 1993 (1993 No 43) by substituting the words periodic detention centre for the words work centre.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

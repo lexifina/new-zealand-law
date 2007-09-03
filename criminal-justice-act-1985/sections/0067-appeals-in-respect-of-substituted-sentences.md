@@ -1,7 +1,7 @@
 # Section 67: Appeals in respect of substituted sentences
 
-For the purposes of any appeal or application for leave to appeal,—
+*[repealed]*
 
-- **((a))** Any sentence substituted for a sentence of community service or of periodic detention or of supervision or of community care imposed on the conviction of the offender on indictment shall be deemed to be a sentence passed on the conviction of the offender on indictment; and
+## History
 
-- **((b))** Any sentence substituted for a sentence of community service or of periodic detention or of supervision or of community care imposed on the offender on the determination of an information in a District Court shall be deemed to be a sentence passed on the determination of an information against the offender in a District Court.
+- Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

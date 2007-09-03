@@ -1,9 +1,9 @@
 # Section 117: Duration of order for detention as special patient where person acquitted on account of insanity
 
-- **((1))** If an order is made by a court pursuant to section 115(1) of this Act in respect of a defendant who has been acquitted on account of his or her insanity, the order shall continue in force until—
+*[repealed]*
 
-  - **((a))** A direction is given under this section that that person shall thereafter be held as a committed patient; or
+## History
 
-  - **((b))** That person is discharged pursuant to a direction given under this section.
-
-- **((2))** If at any time while the order continues in force the Minister of Health is satisfied, on the recommendation of 2 medical practitioners, that the person’s mental condition no longer requires, either in the person’s own interest or for the safety of the public, that he or she should be subject to the order, the Minister may direct that the person shall thereafter be held as a committed patient, or that the person be discharged by the Superintendent of the hospital.
+- Subsection (1) was amended, as from 1 November 1992, by section 139(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) by substituting the word patient for the words committed patient.
+- Subsection (2) was substituted, and subsection (3) inserted, as from 1 November 1992, by section 139 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Part 7 (comprising sections 108 to 123) was repealed, as from 1 September 2004, by section 48 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

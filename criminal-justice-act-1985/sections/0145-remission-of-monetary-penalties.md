@@ -1,5 +1,7 @@
 # Section 145: Remission of monetary penalties
 
-- **((1))** The Governor-General may from time to time remit, either wholly or partly, any fine imposed on an offender or any sum of money ordered to be paid by an offender by way of penalty, costs, reparation, or forfeiture, although the amount thereof may be payable to any person other than the Crown; and may direct the release of an offender imprisoned in default of payment of any such fine or sum of money.
+*[repealed]*
 
-- **((2))** Any such remission may be subject to such conditions as the Governor-General thinks fit.
+## History
+
+- Section 145 was repealed, as from 30 June 2002, by section 166(c) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).

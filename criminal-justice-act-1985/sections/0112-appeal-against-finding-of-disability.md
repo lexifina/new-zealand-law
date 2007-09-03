@@ -1,15 +1,8 @@
 # Section 112: Appeal against finding of disability
 
-- **((1))** Where under this Part of this Act a defendant is found by a court to be under disability, the defendant shall have the same right of appeal against the finding as a defendant would have if the finding were a conviction; and the provisions of the Crimes Act 1961 and the Summary Proceedings Act 1957 relating to appeals, so far as they are applicable and with any necessary modifications, and subject to the provisions of this section, shall apply accordingly.
+*[repealed]*
 
-- **((2))** If, on any such appeal, the court is satisfied, on the evidence of 2 medical practitioners, that the appellant is mentally disordered, it shall, after giving the appellant and the respondent an opportunity to be heard and to call evidence on the matter, determine whether the appellant is under disability.
+## History
 
-- **((3))** If the court determines that the appellant is under disability, it shall confirm the finding under appeal.
-
-- **((4))** If the court determines that the appellant is not mentally disordered, or is mentally disordered but is not under disability, it shall quash the finding under appeal, and remit the case to the High Court or, as the case may require, the District Court accordingly.
-
-- **((5))** An appellant under this section in respect of whom an order of detention has been made under section 115 of this Act may be granted bail in the same manner as if he or she had been convicted and sentenced to imprisonment.
-
-- **((6))** Subject to subsection (7) of this section, if the appellant is not released on bail, the appellant shall be detained, pending the determination of his or her appeal, as required by the order.
-
-- **((7))** Any Judge of the High Court, or the District Court Judge or Justices who presided over the court whose decision is appealed against, may make such other order as may be thought fit for the custody of the appellant if the appellant is not released on bail pending the determination of his or her appeal.
+- Subsection (7) was amended, as from 30 June 1998, by section 5 Criminal Justice Amendment Act (No 2) 1998 (1998 No 78) by inserting the words or Community Magistrate or Community Magistrates.
+- Part 7 (comprising sections 108 to 123) was repealed, as from 1 September 2004, by section 48 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
