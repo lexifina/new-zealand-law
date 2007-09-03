@@ -1,5 +1,3 @@
 # Status of Children Act 1969: long title
 
-An Act to remove the legal disabilities of children born out of wedlock
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+> The Title was repealed, as from 1 July 2005, by section 3 Status of Children Amendment Act 2004 (2004 No 91).
