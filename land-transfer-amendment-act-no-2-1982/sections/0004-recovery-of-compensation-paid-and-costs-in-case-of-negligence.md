@@ -1,7 +1,0 @@
-# Section 4: Recovery of compensation paid and costs in case of negligence
-
-Section 175 of the principal Act is hereby amended by inserting, after subsection (1), the following subsections:
-
-- **(“(1a))** Without limiting subsection (1) of this section, where any sum of money has been lawfully paid out of the Public Account as compensation for any loss or damage sustained in any case to which section 172a of this Act applies and that loss or damage was caused wholly or partly by the negligence of the purchaser’s solicitor, the amount of that compensation (together with all costs incurred in testing or defending any claim or action in relation to that compensation), to the extent that it may properly be attributed to that solicitor’s negligence, shall be deemed a debt due to the Crown from that solicitor, and may be recovered from him, or from his personal representatives, by action at law, in the name of the Registrar-General, or, in case of bankruptcy, may be proved as a debt due from his estate.
-
-- **(“(1b))** No solicitor shall be held for the purposes of subsection (1a) of this section to have acted negligently merely because he relied on a search copy issued under and for the purposes of section 172a of this Act without also searching any journal or other record kept by the Registrar unless, in the special circumstances of the case, a prudent and competent solicitor would have searched that journal or other record.”
