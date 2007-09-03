@@ -1,0 +1,15 @@
+# Section 265: Adjournment of civil proceedings against members and officers
+
+Where any civil proceedings are pending in any Court of record against any such member or officer as aforesaid, and such proceedings are set down for trial or hearing, or are likely in the ordinary course to come on for trial or hearing, at a sitting of any such Court to be held within the period extending from 10 days before the holding of any session of the General Assembly, to 30 days after the termination of the said session, such member or officer may obtain an adjournment or appointment of such trial or hearing to some day later than the period of 30 days last mentioned, upon the conditions following:
+
+- **(a)** Where such member or officer is not in attendance on Parliament, and the proceedings are likely to come on or are set down for trial or hearing at a sitting of any such Court to be held within 10 days before the commencement of the session or during such session, such member or officer shall make application to the Court in which such proceedings are pending for an adjournment or appointment of such trial or hearing to some day beyond the period of 30 days after the end of such session, accompanying such application with an affidavit made by such member or officer that he has been summoned to attend in his place in Parliament, and that it is necessary that opportunity should be afforded him of being personally present at the trial or hearing of such proceedings, and that his attendance on Parliament will prevent his being able so to be present on such trial or hearing:
+
+- **(b)** Where such member or officer is in attendance on Parliament, and such proceedings are likely to come on or are set down for trial or hearing at a sitting of such Court to be held at any time during a session of Parliament or within 30 days thereafter, then such member or officer shall apply to the Speaker of the House of Representatives for a certificate entitling him to an adjournment of such trial or hearing, whereupon the following provisions shall apply:
+
+  - **(i)** Such application shall be supported by an affidavit made by such member or officer, and delivered to the Speaker, that such proceedings are likely to come on or are set down for trial or hearing at a sitting of such Court to be held during such session or within 30 days thereafter, and that the personal attendance of such member or officer at such trial or hearing is necessary for his interest:
+
+  - **(ii)** The Speaker shall, after making inquiry in manner provided by section 263 hereof, and unless satisfied that irreparable injury would be caused to any party to such proceedings if the trial or hearing thereof was postponed, forward such affidavit, together with a certificate in terms of the said section, to the Court in which such proceedings are pending.
+
+## History
+
+- In paragraph (b) the reference to the House of Representatives was substituted, as from 1 January 1951, for a reference to the Council or House of which he is a member or officer by section 2(4) Legislative Council Abolition Act 1950 (1950 No 3).

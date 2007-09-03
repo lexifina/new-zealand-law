@@ -1,0 +1,325 @@
+# Legislature Act 1908
+
+- Act 1908 No 101
+
+## Contents
+
+- [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
+
+### Part Division I: The Legislative Council
+
+- [Section 2](sections/0002.md) *(repealed)*
+- [Section 3](sections/0003.md) *(repealed)*
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5](sections/0005.md) *(repealed)*
+- [Section 6](sections/0006.md) *(repealed)*
+- [Section 7](sections/0007.md) *(repealed)*
+- [Section 8](sections/0008.md) *(repealed)*
+- [Section 9](sections/0009.md) *(repealed)*
+- [Section 10](sections/0010.md) *(repealed)*
+- [Section 11](sections/0011.md) *(repealed)*
+
+### Part Division II
+
+- [Section 12](sections/0012.md) *(repealed)*
+- [Section 13](sections/0013.md) *(repealed)*
+- [Section 14](sections/0014.md) *(repealed)*
+- [Section 15](sections/0015.md) *(repealed)*
+- [Section 16](sections/0016.md) *(repealed)*
+- [Section 17](sections/0017.md) *(repealed)*
+- [Section 18](sections/0018.md) *(repealed)*
+- [Section 19](sections/0019.md) *(repealed)*
+- [Section 20](sections/0020.md) *(repealed)*
+- [Section 21](sections/0021.md) *(repealed)*
+- [Section 22](sections/0022.md) *(repealed)*
+- [Section 23](sections/0023.md) *(repealed)*
+- [Section 24](sections/0024.md) *(repealed)*
+- [Section 25](sections/0025.md) *(repealed)*
+- [Section 26](sections/0026.md) *(repealed)*
+- [Section 27](sections/0027.md) *(repealed)*
+- [Section 28](sections/0028.md) *(repealed)*
+- [Section 29](sections/0029.md) *(repealed)*
+- [Section 30](sections/0030.md) *(repealed)*
+- [Section 31](sections/0031.md) *(repealed)*
+- [Section 32](sections/0032.md) *(repealed)*
+- [Section 33](sections/0033.md) *(repealed)*
+- [Section 34](sections/0034.md) *(repealed)*
+- [Section 35](sections/0035.md) *(repealed)*
+- [Section 36](sections/0036.md) *(repealed)*
+- [Section 37](sections/0037.md) *(repealed)*
+- [Section 38](sections/0038.md) *(repealed)*
+- [Section 39](sections/0039.md) *(repealed)*
+- [Section 40](sections/0040.md) *(repealed)*
+- [Section 41](sections/0041.md) *(repealed)*
+- [Section 42](sections/0042.md) *(repealed)*
+- [Section 43](sections/0043.md) *(repealed)*
+- [Section 44](sections/0044.md) *(repealed)*
+- [Section 45](sections/0045.md) *(repealed)*
+- [Section 46](sections/0046.md) *(repealed)*
+- [Section 47](sections/0047.md) *(repealed)*
+- [Section 48](sections/0048.md) *(repealed)*
+- [Section 49](sections/0049.md) *(repealed)*
+- [Section 50](sections/0050.md) *(repealed)*
+- [Section 51](sections/0051.md) *(repealed)*
+- [Section 52](sections/0052.md) *(repealed)*
+- [Section 53](sections/0053.md) *(repealed)*
+- [Section 54](sections/0054.md) *(repealed)*
+- [Section 55](sections/0055.md) *(repealed)*
+- [Section 56](sections/0056.md) *(repealed)*
+- [Section 57](sections/0057.md) *(repealed)*
+- [Section 58](sections/0058.md) *(repealed)*
+- [Section 59](sections/0059.md) *(repealed)*
+- [Section 60](sections/0060.md) *(repealed)*
+- [Section 61](sections/0061.md) *(repealed)*
+- [Section 62](sections/0062.md) *(repealed)*
+- [Section 63](sections/0063.md) *(repealed)*
+- [Section 64](sections/0064.md) *(repealed)*
+- [Section 65](sections/0065.md) *(repealed)*
+- [Section 66](sections/0066.md) *(repealed)*
+- [Section 67](sections/0067.md) *(repealed)*
+- [Section 68](sections/0068.md) *(repealed)*
+- [Section 69](sections/0069.md) *(repealed)*
+- [Section 70](sections/0070.md) *(repealed)*
+- [Section 71](sections/0071.md) *(repealed)*
+- [Section 72](sections/0072.md) *(repealed)*
+- [Section 73](sections/0073.md) *(repealed)*
+- [Section 74](sections/0074.md) *(repealed)*
+- [Section 75](sections/0075.md) *(repealed)*
+- [Section 76](sections/0076.md) *(repealed)*
+- [Section 77](sections/0077.md) *(repealed)*
+- [Section 78](sections/0078.md) *(repealed)*
+- [Section 79](sections/0079.md) *(repealed)*
+- [Section 80](sections/0080.md) *(repealed)*
+- [Section 81](sections/0081.md) *(repealed)*
+- [Section 82](sections/0082.md) *(repealed)*
+- [Section 83](sections/0083.md) *(repealed)*
+- [Section 84](sections/0084.md) *(repealed)*
+- [Section 85](sections/0085.md) *(repealed)*
+- [Section 86](sections/0086.md) *(repealed)*
+- [Section 87](sections/0087.md) *(repealed)*
+- [Section 88](sections/0088.md) *(repealed)*
+- [Section 89](sections/0089.md) *(repealed)*
+- [Section 90](sections/0090.md) *(repealed)*
+- [Section 91](sections/0091.md) *(repealed)*
+- [Section 92](sections/0092.md) *(repealed)*
+- [Section 93](sections/0093.md) *(repealed)*
+- [Section 94](sections/0094.md) *(repealed)*
+- [Section 95](sections/0095.md) *(repealed)*
+- [Section 96](sections/0096.md) *(repealed)*
+- [Section 97](sections/0097.md) *(repealed)*
+- [Section 98](sections/0098.md) *(repealed)*
+- [Section 99](sections/0099.md) *(repealed)*
+- [Section 100](sections/0100.md) *(repealed)*
+- [Section 101](sections/0101.md) *(repealed)*
+- [Section 102](sections/0102.md) *(repealed)*
+- [Section 103](sections/0103.md) *(repealed)*
+- [Section 104](sections/0104.md) *(repealed)*
+- [Section 105](sections/0105.md) *(repealed)*
+- [Section 106](sections/0106.md) *(repealed)*
+- [Section 107](sections/0107.md) *(repealed)*
+- [Section 108](sections/0108.md) *(repealed)*
+- [Section 109](sections/0109.md) *(repealed)*
+- [Section 110](sections/0110.md) *(repealed)*
+- [Section 111](sections/0111.md) *(repealed)*
+- [Section 112](sections/0112.md) *(repealed)*
+- [Section 113](sections/0113.md) *(repealed)*
+- [Section 114](sections/0114.md) *(repealed)*
+- [Section 115](sections/0115.md) *(repealed)*
+- [Section 116](sections/0116.md) *(repealed)*
+- [Section 117](sections/0117.md) *(repealed)*
+- [Section 118](sections/0118.md) *(repealed)*
+- [Section 119](sections/0119.md) *(repealed)*
+- [Section 120](sections/0120.md) *(repealed)*
+- [Section 121](sections/0121.md) *(repealed)*
+- [Section 122](sections/0122.md) *(repealed)*
+- [Section 123](sections/0123.md) *(repealed)*
+- [Section 124](sections/0124.md) *(repealed)*
+- [Section 125](sections/0125.md) *(repealed)*
+- [Section 126](sections/0126.md) *(repealed)*
+- [Section 127](sections/0127.md) *(repealed)*
+- [Section 128](sections/0128.md) *(repealed)*
+- [Section 129](sections/0129.md) *(repealed)*
+- [Section 130](sections/0130.md) *(repealed)*
+- [Section 131](sections/0131.md) *(repealed)*
+- [Section 132](sections/0132.md) *(repealed)*
+- [Section 133](sections/0133.md) *(repealed)*
+- [Section 134](sections/0134.md) *(repealed)*
+- [Section 135](sections/0135.md) *(repealed)*
+- [Section 136](sections/0136.md) *(repealed)*
+- [Section 137](sections/0137.md) *(repealed)*
+- [Section 138](sections/0138.md) *(repealed)*
+- [Section 139](sections/0139.md) *(repealed)*
+- [Section 140](sections/0140.md) *(repealed)*
+- [Section 141](sections/0141.md) *(repealed)*
+- [Section 142](sections/0142.md) *(repealed)*
+- [Section 143](sections/0143.md) *(repealed)*
+- [Section 144](sections/0144.md) *(repealed)*
+- [Section 145](sections/0145.md) *(repealed)*
+- [Section 146](sections/0146.md) *(repealed)*
+- [Section 147](sections/0147.md) *(repealed)*
+- [Section 148](sections/0148.md) *(repealed)*
+- [Section 149](sections/0149.md) *(repealed)*
+- [Section 150](sections/0150.md) *(repealed)*
+- [Section 151](sections/0151.md) *(repealed)*
+- [Section 152](sections/0152.md) *(repealed)*
+- [Section 153](sections/0153.md) *(repealed)*
+- [Section 154](sections/0154.md) *(repealed)*
+- [Section 155](sections/0155.md) *(repealed)*
+- [Section 156](sections/0156.md) *(repealed)*
+- [Section 157](sections/0157.md) *(repealed)*
+- [Section 158](sections/0158.md) *(repealed)*
+- [Section 159](sections/0159.md) *(repealed)*
+- [Section 160](sections/0160.md) *(repealed)*
+- [Section 161](sections/0161.md) *(repealed)*
+- [Section 162](sections/0162.md) *(repealed)*
+- [Section 163](sections/0163.md) *(repealed)*
+- [Section 164](sections/0164.md) *(repealed)*
+- [Section 165](sections/0165.md) *(repealed)*
+- [Section 166](sections/0166.md) *(repealed)*
+- [Section 167](sections/0167.md) *(repealed)*
+- [Section 168](sections/0168.md) *(repealed)*
+- [Section 169](sections/0169.md) *(repealed)*
+- [Section 170](sections/0170.md) *(repealed)*
+- [Section 171](sections/0171.md) *(repealed)*
+- [Section 172](sections/0172.md) *(repealed)*
+- [Section 173](sections/0173.md) *(repealed)*
+- [Section 174](sections/0174.md) *(repealed)*
+- [Section 175](sections/0175.md) *(repealed)*
+- [Section 176](sections/0176.md) *(repealed)*
+- [Section 177](sections/0177.md) *(repealed)*
+- [Section 178](sections/0178.md) *(repealed)*
+- [Section 179](sections/0179.md) *(repealed)*
+- [Section 180](sections/0180.md) *(repealed)*
+- [Section 181](sections/0181.md) *(repealed)*
+- [Section 182](sections/0182.md) *(repealed)*
+- [Section 183](sections/0183.md) *(repealed)*
+- [Section 184](sections/0184.md) *(repealed)*
+- [Section 185](sections/0185.md) *(repealed)*
+- [Section 186](sections/0186.md) *(repealed)*
+- [Section 187](sections/0187.md) *(repealed)*
+- [Section 188](sections/0188.md) *(repealed)*
+- [Section 189](sections/0189.md) *(repealed)*
+- [Section 190](sections/0190.md) *(repealed)*
+- [Section 191](sections/0191.md) *(repealed)*
+- [Section 192](sections/0192.md) *(repealed)*
+- [Section 193](sections/0193.md) *(repealed)*
+- [Section 194](sections/0194.md) *(repealed)*
+- [Section 195](sections/0195.md) *(repealed)*
+- [Section 196](sections/0196.md) *(repealed)*
+- [Section 197](sections/0197.md) *(repealed)*
+- [Section 198](sections/0198.md) *(repealed)*
+- [Section 199](sections/0199.md) *(repealed)*
+- [Section 200](sections/0200.md) *(repealed)*
+- [Section 201](sections/0201.md) *(repealed)*
+- [Section 202](sections/0202.md) *(repealed)*
+- [Section 203](sections/0203.md) *(repealed)*
+- [Section 204](sections/0204.md) *(repealed)*
+- [Section 205](sections/0205.md) *(repealed)*
+- [Section 206](sections/0206.md) *(repealed)*
+- [Section 207](sections/0207.md) *(repealed)*
+- [Section 208](sections/0208.md) *(repealed)*
+- [Section 209](sections/0209.md) *(repealed)*
+- [Section 210](sections/0210.md) *(repealed)*
+- [Section 211](sections/0211.md) *(repealed)*
+- [Section 212](sections/0212.md) *(repealed)*
+- [Section 213](sections/0213.md) *(repealed)*
+- [Section 214](sections/0214.md) *(repealed)*
+- [Section 215](sections/0215.md) *(repealed)*
+- [Section 216](sections/0216.md) *(repealed)*
+- [Section 217](sections/0217.md) *(repealed)*
+- [Section 218](sections/0218.md) *(repealed)*
+- [Section 219](sections/0219.md) *(repealed)*
+- [Section 220](sections/0220.md) *(repealed)*
+- [Section 221](sections/0221.md) *(repealed)*
+- [Section 222](sections/0222.md) *(repealed)*
+- [Section 223](sections/0223.md) *(repealed)*
+- [Section 224](sections/0224.md) *(repealed)*
+- [Section 225](sections/0225.md) *(repealed)*
+- [Section 226](sections/0226.md) *(repealed)*
+- [Section 227](sections/0227.md) *(repealed)*
+- [Section 228](sections/0228.md) *(repealed)*
+- [Section 229](sections/0229.md) *(repealed)*
+- [Section 230](sections/0230.md) *(repealed)*
+- [Section 231](sections/0231.md) *(repealed)*
+- [Section 232](sections/0232.md) *(repealed)*
+- [Section 233](sections/0233.md) *(repealed)*
+- [Section 234](sections/0234.md) *(repealed)*
+- [Section 235](sections/0235.md) *(repealed)*
+- [Section 236](sections/0236.md) *(repealed)*
+- [Section 237](sections/0237.md) *(repealed)*
+- [Section 238](sections/0238.md) *(repealed)*
+- [Section 239](sections/0239.md) *(repealed)*
+- [Section 240](sections/0240.md) *(repealed)*
+- [Section 241](sections/0241.md) *(repealed)*
+
+### Part Division III: Privileges of Parliament
+
+
+*Privileges generally*
+
+- [Section 242: Privileges of House of Representatives. Journals as evidence](sections/0242-privileges-of-house-of-representatives-journals-as-evidence.md)
+- [Section 243](sections/0243.md) *(repealed)*
+- [Section 244](sections/0244.md) *(repealed)*
+- [Section 245](sections/0245.md) *(repealed)*
+- [Section 246](sections/0246.md) *(repealed)*
+- [Section 247](sections/0247.md) *(repealed)*
+- [Section 248](sections/0248.md) *(repealed)*
+- [Section 249](sections/0249.md) *(repealed)*
+- [Section 250](sections/0250.md) *(repealed)*
+- [Section 251](sections/0251.md) *(repealed)*
+
+*Parliamentary witnesses*
+
+- [Section 252: Right to administer oaths](sections/0252-right-to-administer-oaths.md)
+- [Section 253: Indemnity to witness. Immunities and privileges](sections/0253-indemnity-to-witness-immunities-and-privileges.md)
+
+*Hansard*
+
+- [Section 253A: Hansard](sections/0253a-hansard.md)
+
+*Other privileges*
+
+- [Section 254](sections/0254.md) *(repealed)*
+- [Section 255](sections/0255.md) *(repealed)*
+- [Section 256](sections/0256.md) *(repealed)*
+- [Section 257: Interpretation. Exemption of members and officers from attendance as witnesses](sections/0257-interpretation-exemption-of-members-and-officers-from-attendance-as-wi.md)
+- [Section 258: Exemption of members and officers bound by recognisance](sections/0258-exemption-of-members-and-officers-bound-by-recognisance.md) *(repealed)*
+- [Section 259: Court to make inquiry and grant exemption](sections/0259-court-to-make-inquiry-and-grant-exemption.md)
+- [Section 260: Exemption of Speaker from attendance on Courts](sections/0260-exemption-of-speaker-from-attendance-on-courts.md)
+- [Section 261: Application to Speaker for exemption from attendance in civil Courts](sections/0261-application-to-speaker-for-exemption-from-attendance-in-civil-courts.md)
+- [Section 262: Application by members and officers bound by recognisance](sections/0262-application-by-members-and-officers-bound-by-recognisance.md) *(repealed)*
+- [Section 263: Speaker to make inquiry and grant certificate](sections/0263-speaker-to-make-inquiry-and-grant-certificate.md)
+- [Section 264: Effect of certificate](sections/0264-effect-of-certificate.md)
+- [Section 265: Adjournment of civil proceedings against members and officers](sections/0265-adjournment-of-civil-proceedings-against-members-and-officers.md)
+- [Section 266: Court may make inquiry and adjourn case](sections/0266-court-may-make-inquiry-and-adjourn-case.md)
+- [Section 267: Service of process of Courts not of record](sections/0267-service-of-process-of-courts-not-of-record.md)
+- [Section 268: Court to take judicial notice of signature of Speaker](sections/0268-court-to-take-judicial-notice-of-signature-of-speaker.md)
+- [Section 269: Leave to members and officers to attend Court](sections/0269-leave-to-members-and-officers-to-attend-court.md)
+- [Section 270](sections/0270.md) *(repealed)*
+- [Section 271](sections/0271.md) *(repealed)*
+
+### Part Division IV: Private, local, and private estates bills
+
+- [Section 272](sections/0272.md) *(repealed)*
+- [Section 273](sections/0273.md) *(repealed)*
+- [Section 274](sections/0274.md) *(repealed)*
+- [Section 275](sections/0275.md) *(repealed)*
+- [Section 276](sections/0276.md) *(repealed)*
+- [Section 277](sections/0277.md) *(repealed)*
+- [Section 278](sections/0278.md) *(repealed)*
+- [Section 279](sections/0279.md) *(repealed)*
+- [Section 280](sections/0280.md) *(repealed)*
+- [Section 281](sections/0281.md) *(repealed)*
+- [Section 282](sections/0282.md) *(repealed)*
+- [Section 283](sections/0283.md) *(repealed)*
+- [Section 284](sections/0284.md) *(repealed)*
+
+### Schedules
+
+- [Schedule 1: Enactments consolidated](schedules/0001-enactments-consolidated.md)
+- [Schedule 2](schedules/0002.md) *(repealed)*
+- [Schedule 3](schedules/0003.md) *(repealed)*
+- [Schedule 4](schedules/0004.md) *(repealed)*
+- [Schedule 5](schedules/0005.md) *(repealed)*
+- [Schedule 6](schedules/0006.md)
+- [Schedule 7](schedules/0007.md) *(repealed)*
