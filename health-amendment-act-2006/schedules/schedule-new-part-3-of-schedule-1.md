@@ -1,4 +1,4 @@
-# Schedule : New Part 3 of Schedule 1
+# Schedule: New Part 3 of Schedule 1
 
 *Made under s 4(3)*
 

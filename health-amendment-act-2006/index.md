@@ -19,4 +19,4 @@
 
 ### Schedules
 
-- [Schedule : New Part 3 of Schedule 1](schedules/9999-new-part-3-of-schedule-1.md)
+- [Schedule: New Part 3 of Schedule 1](schedules/schedule-new-part-3-of-schedule-1.md)
