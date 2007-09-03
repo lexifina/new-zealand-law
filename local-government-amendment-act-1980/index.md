@@ -6,65 +6,65 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Amendments of Principal Act
+### Part 1: Amendments of principal Act
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Commission may co-opt specialist advice](sections/0003-commission-may-co-opt-specialist-advice.md)
-- [Section 4: Officers of Commission](sections/0004-officers-of-commission.md)
-- [Section 5: Functions of Commission](sections/0005-functions-of-commission.md)
-- [Section 6: Reorganisation scheme may apply to out-districts](sections/0006-reorganisation-scheme-may-apply-to-out-districts.md)
-- [Section 7: Reorganisation schemes affecting District Noxious Plants Authorities](sections/0007-reorganisation-schemes-affecting-district-noxious-plants-authorities.md)
-- [Section 8: Commission may decide not to proceed with proposal](sections/0008-commission-may-decide-not-to-proceed-with-proposal.md)
-- [Section 9: Conciliation procedures not required where local authorities in agreement](sections/0009-conciliation-procedures-not-required-where-local-authorities-in-agreem.md)
-- [Section 10: Appeal against determination of Commission](sections/0010-appeal-against-determination-of-commission.md)
-- [Section 11: Purpose of community council](sections/0011-purpose-of-community-council.md)
-- [Section 12: Enrolment where person holds more than one qualification](sections/0012-enrolment-where-person-holds-more-than-one-qualification.md)
-- [Section 13: Alterations to apportionment of expenditure](sections/0013-alterations-to-apportionment-of-expenditure.md)
-- [Section 14: Objections as to alterations to apportionment of expenditure](sections/0014-objections-as-to-alterations-to-apportionment-of-expenditure.md)
-- [Section 15: Separate general rates in each ward](sections/0015-separate-general-rates-in-each-ward.md)
-- [Section 16: Fire protection rate](sections/0016-fire-protection-rate.md)
-- [Section 17: Territorial authority may exempt farm lands in community from improvement and development rates](sections/0017-territorial-authority-may-exempt-farm-lands-in-community-from-improvem.md)
-- [Section 18: New sections relating to differential rating substituted](sections/0018-new-sections-relating-to-differential-rating-substituted.md)
-- [Section 19: Expiry of certain systems of differential rating](sections/0019-expiry-of-certain-systems-of-differential-rating.md)
-- [Section 20: Revocation of differential rating](sections/0020-revocation-of-differential-rating.md)
-- [Section 21: Levying of differential rate](sections/0021-levying-of-differential-rate.md)
-- [Section 22: Water charges](sections/0022-water-charges.md)
-- [Section 23: Water race charge](sections/0023-water-race-charge.md)
-- [Section 24: Territorial authority may levy uniform annual charge instead of rates for certain purposes](sections/0024-territorial-authority-may-levy-uniform-annual-charge-instead-of-rates.md)
-- [Section 25: Charges deemed to be rates](sections/0025-charges-deemed-to-be-rates.md)
-- [Section 26: Distribution of proceeds of local authorities petroleum tax](sections/0026-distribution-of-proceeds-of-local-authorities-petroleum-tax.md)
+- [Section 3](sections/0003.md) *(repealed)*
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5](sections/0005.md) *(repealed)*
+- [Section 6](sections/0006.md) *(repealed)*
+- [Section 7](sections/0007.md) *(repealed)*
+- [Section 8](sections/0008.md) *(repealed)*
+- [Section 9](sections/0009.md) *(repealed)*
+- [Section 10](sections/0010.md) *(repealed)*
+- [Section 11](sections/0011.md) *(repealed)*
+- [Section 12](sections/0012.md) *(repealed)*
+- [Section 13](sections/0013.md) *(repealed)*
+- [Section 14](sections/0014.md) *(repealed)*
+- [Section 15](sections/0015.md) *(repealed)*
+- [Section 16](sections/0016.md) *(repealed)*
+- [Section 17](sections/0017.md) *(repealed)*
+- [Section 18](sections/0018.md) *(repealed)*
+- [Section 19](sections/0019.md) *(repealed)*
+- [Section 20](sections/0020.md) *(repealed)*
+- [Section 21](sections/0021.md) *(repealed)*
+- [Section 22](sections/0022.md) *(repealed)*
+- [Section 23](sections/0023.md) *(repealed)*
+- [Section 24](sections/0024.md) *(repealed)*
+- [Section 25](sections/0025.md) *(repealed)*
+- [Section 26](sections/0026.md) *(repealed)*
 - [Section 27: Financial records](sections/0027-financial-records.md)
-- [Section 28: Remuneration of Mayor or Chairman and other members attending meetings as representative of council](sections/0028-remuneration-of-mayor-or-chairman-and-other-members-attending-meetings.md)
+- [Section 28](sections/0028.md) *(repealed)*
 - [Section 29: Rates of interest](sections/0029-rates-of-interest.md)
-- [Section 30: Regulations relating to accounting](sections/0030-regulations-relating-to-accounting.md)
-- [Section 31: Sale or exchange of council land](sections/0031-sale-or-exchange-of-council-land.md)
+- [Section 30](sections/0030.md) *(repealed)*
+- [Section 31: Sale or exchange of council land](sections/0031-sale-or-exchange-of-council-land.md) *(repealed)*
 - [Section 32: Removal of Crown exemption from requirements relating to scheme plan of subdivision](sections/0032-removal-of-crown-exemption-from-requirements-relating-to-scheme-plan-o.md)
 - [Section 33: Bonds](sections/0033-bonds.md)
-- [Section 34: Certification by council of scheme plan for subdivision](sections/0034-certification-by-council-of-scheme-plan-for-subdivision.md)
-- [Section 35: Plan approved subject to amalgamation or transfer of allotments](sections/0035-plan-approved-subject-to-amalgamation-or-transfer-of-allotments.md)
-- [Section 36: Issue of certificate of title relating to subdivision](sections/0036-issue-of-certificate-of-title-relating-to-subdivision.md)
-- [Section 37: Initial naming of roads](sections/0037-initial-naming-of-roads.md)
-- [Section 38: Betterment arising from creation or widening of road](sections/0038-betterment-arising-from-creation-or-widening-of-road.md)
-- [Section 39: Rights in respect of private drains](sections/0039-rights-in-respect-of-private-drains.md)
-- [Section 40: Bylaws relating to charges for trade wastes disposal](sections/0040-bylaws-relating-to-charges-for-trade-wastes-disposal.md)
-- [Section 41: Charges relating to trade wastes](sections/0041-charges-relating-to-trade-wastes.md)
-- [Section 42: New sections relating to trade wastes outside district substituted](sections/0042-new-sections-relating-to-trade-wastes-outside-district-substituted.md)
-- [Section 43: Supply of energy to persons outside district](sections/0043-supply-of-energy-to-persons-outside-district.md)
-- [Section 44: New heading and section inserted](sections/0044-new-heading-and-section-inserted.md)
-- [Section 45: Council may guarantee payment of interest](sections/0045-council-may-guarantee-payment-of-interest.md)
-- [Section 46: Definition of residential elector in relation to polls concerning uniform fees for community centres](sections/0046-definition-of-residential-elector-in-relation-to-polls-concerning-unif.md)
-- [Section 47: Residential electors may petition for and participate in poll relating to uniform fee for community centre](sections/0047-residential-electors-may-petition-for-and-participate-in-poll-relating.md)
-- [Section 48: Definition of term apartment building](sections/0048-definition-of-term-apartment-building.md)
-- [Section 49: Licensing of itinerant traders on roads and state highways](sections/0049-licensing-of-itinerant-traders-on-roads-and-state-highways.md)
-- [Section 50: Wilful or negligent destruction of or damage to works or property](sections/0050-wilful-or-negligent-destruction-of-or-damage-to-works-or-property.md)
-- [Section 51: Works on private land](sections/0051-works-on-private-land.md)
-- [Section 52: District Noxious Plants Authorities included in Part II of First Schedule](sections/0052-district-noxious-plants-authorities-included-in-part-ii-of-first-sched.md)
-- [Section 53: Amendments to Fourteenth Schedule](sections/0053-amendments-to-fourteenth-schedule.md)
-- [Section 54: Amendments to Sixteenth Schedule](sections/0054-amendments-to-sixteenth-schedule.md)
+- [Section 34](sections/0034.md) *(repealed)*
+- [Section 35](sections/0035.md)
+- [Section 36](sections/0036.md) *(repealed)*
+- [Section 37](sections/0037.md)
+- [Section 38](sections/0038.md)
+- [Section 39](sections/0039.md)
+- [Section 40](sections/0040.md)
+- [Section 41](sections/0041.md) *(repealed)*
+- [Section 42](sections/0042.md) *(repealed)*
+- [Section 43](sections/0043.md)
+- [Section 44](sections/0044.md) *(repealed)*
+- [Section 45](sections/0045.md) *(repealed)*
+- [Section 46](sections/0046.md) *(repealed)*
+- [Section 47](sections/0047.md) *(repealed)*
+- [Section 48](sections/0048.md)
+- [Section 49](sections/0049.md)
+- [Section 50](sections/0050.md) *(repealed)*
+- [Section 51](sections/0051.md) *(repealed)*
+- [Section 52](sections/0052.md) *(repealed)*
+- [Section 53](sections/0053.md)
+- [Section 54](sections/0054.md) *(repealed)*
 
-### Part II: Amendments of Other Acts
+### Part 2: Amendments of other acts
 
-- [Section 55: Rural Housing Act 1939](sections/0055-rural-housing-act-1939.md)
+- [Section 55](sections/0055.md) *(repealed)*
 - [Section 56: Harbours Act 1950](sections/0056-harbours-act-1950.md)
-- [Section 57: Rating Act 1967](sections/0057-rating-act-1967.md)
-- [Section 58: Local Government Amendment Act 1979](sections/0058-local-government-amendment-act-1979.md)
+- [Section 57](sections/0057.md) *(repealed)*
+- [Section 58](sections/0058.md)
