@@ -26,4 +26,4 @@
 
 ### Schedules
 
-- [Schedule : Other amendments to principal Act](schedules/9999-other-amendments-to-principal-act.md)
+- [Schedule: Other amendments to principal Act](schedules/schedule-other-amendments-to-principal-act.md)
