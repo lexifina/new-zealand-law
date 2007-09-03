@@ -34,10 +34,10 @@
 - [Section 28: Schedule 7 amended](sections/0028-schedule-7-amended.md)
 - [Section 29: Schedule 10 amended](sections/0029-schedule-10-amended.md)
 
-*Consequential amendment to Local Government Act 1974*
+### Part : Consequential amendment to Local Government Act 1974
 
 - [Section 30: Consequential amendment to Local Government Act 1974](sections/0030-consequential-amendment-to-local-government-act-1974.md)
 
-*Transitional provision*
+### Part : Transitional provision
 
 - [Section 31: Transitional provision for long-term council community plans for period beginning on 1 July 2006](sections/0031-transitional-provision-for-long-term-council-community-plans-for-perio.md)

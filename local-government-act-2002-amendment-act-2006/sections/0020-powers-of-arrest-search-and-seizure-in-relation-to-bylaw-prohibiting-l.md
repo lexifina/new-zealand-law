@@ -2,4 +2,4 @@
 
 Section 169(1) is amended by inserting the following definition in its appropriate alphabetical order:
 
-“**bylaw** means a bylaw made under section 147(2)”.
+**bylaw** means a bylaw made under section 147(2).
