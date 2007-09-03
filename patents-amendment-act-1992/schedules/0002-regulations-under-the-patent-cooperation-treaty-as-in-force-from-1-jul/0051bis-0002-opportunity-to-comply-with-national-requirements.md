@@ -1,5 +1,0 @@
-# Clause 51bis﻿.﻿2: *Opportunity to Comply with National Requirements*
-
-- **((a))** Where any of the requirements referred to in Rule 51bıs﻿.﻿1, or any other requirement of the national law applicable by the designated Office which that Office may apply under Article 27(1), (2), (6) or (7), is not already fulfilled during the same period within which the requirements under Article 22 must be complied with, the applicant shall have an opportunity to comply with the requirement after the expiration of that period.
-
-- **((b))** The national law applicable by the designated Office may, in accordance with Article 2 7(2)﻿(ii), require that the applicant, upon invitation by the designated Office, furnish a certification of the translation of the international application by a public authority or a sworn translator, if the designated Office deems such certification to be necessary under the circumstances, within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.

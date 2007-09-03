@@ -1,4 +1,0 @@
-# Clause 4.11: *Reference to Earlier Search*
-
-If an international or international-type search has been requested on an application under Article 15(5) or if the applicant wishes the International Searching Authority to base the international search report wholly or in part on the results of a search, other than an international or international-type search, made by the national Office or intergovernmental organization which is the International Searching Authority competent for the international application, the request shall contain a reference to that fact.
-Such reference shall either identify the application (or its translation, as the case may be) in respect of which the earlier search was made by indicating country, date and number, or the said search by indicating, where applicable, date and number of the request for such search.

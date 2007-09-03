@@ -1,3 +1,0 @@
-# Clause 16.3: *Partial Refund*
-
-Where the international application claims the priority of an earlier international application which has been the subject of an international search by the same International Searching Authority, that Authority shall refund the search fee paid in connection with the later international application to the extent and under the conditions provided for in the agreement under Article 16(3)﻿(b), if the international search report on the later international application could wholly or partly be based on the results of the international search effected on the earlier international application.

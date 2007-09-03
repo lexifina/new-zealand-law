@@ -1,3 +1,0 @@
-# Clause 68.1: *No Invitation to Restrict or Pay*
-
-Where the International Preliminary Examining Authority finds that the requirement of unity of invention is not complied with and chooses not to invite the applicant to restrict the claims or to pay additional fees, it shall proceed with the international preliminary examination, subject to Article 34(4)﻿(b) and Rule 66.1(e) in respect of the entire international application, but shall indicate, in any written opinion and in the international preliminary examination report, that it considers that the requirement of unity of invention is not fulfilled and it shall specify the reasons therefor.
