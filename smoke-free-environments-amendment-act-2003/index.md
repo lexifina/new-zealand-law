@@ -6,12 +6,12 @@
 
 - [Section 1: Title](sections/0001-title.md)
 
-### Part 1: Preliminary provisions
+### Part 1: Preliminary
 
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 
-### Part 2: Amendments to Part II of principal Act
+### Part 2: Amendments to Part 2 of principal Act
 
 - [Section 4: New section 4 substituted](sections/0004-new-section-4-substituted.md)
 - [Section 5: New sections 5 to 6A substituted](sections/0005-new-sections-5-to-6a-substituted.md)
@@ -26,7 +26,7 @@
 
 ### Part 3: Other amendments
 
-- [Section 14: Heading to Part II amended](sections/0014-heading-to-part-ii-amended.md)
+- [Section 14: Heading to Part 2 amended](sections/0014-heading-to-part-2-amended.md)
 - [Section 15: Purpose of this Part](sections/0015-purpose-of-this-part.md)
 - [Section 16: Exemptions for retailers and vending machines](sections/0016-exemptions-for-retailers-and-vending-machines.md)
 - [Section 17: New section 23A inserted](sections/0017-new-section-23a-inserted.md)

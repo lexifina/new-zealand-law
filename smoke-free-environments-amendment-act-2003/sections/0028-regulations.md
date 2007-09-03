@@ -1,77 +1,79 @@
 # Section 28: Regulations
 
-- **((1))** Section 39(1) of the principal Act is amended by—
+- **(1)** Section 39(1) of the principal Act is amended by—
 
-  - **((a))** inserting in paragraph (e), after the words tobacco products where they first occur, the words or herbal smoking products,:
+  - **(a)** inserting in paragraph (e), after the words tobacco products where they first occur, the words or herbal smoking products,
 
-  - **((b))** inserting in paragraph (f), after the words tobacco products, the words or herbal smoking products:
+  - **(b)** inserting in paragraph (f), after the words tobacco products, the words or herbal smoking products:
 
-  - **((c))** inserting in paragraph (g), after the words tobacco products, the words or herbal smoking products:
+  - **(c)** inserting in paragraph (g), after the words tobacco products, the words or herbal smoking products:
 
-  - **((d))** inserting in paragraph (ga), after the words tobacco products, the words or herbal smoking products:
+  - **(d)** inserting in paragraph (ga), after the words tobacco products, the words or herbal smoking products:
 
-  - **((e))** inserting in paragraph (h), after the words tobacco products, the words or herbal smoking products,.
+  - **(e)** inserting in paragraph (h), after the words tobacco products, the words or herbal smoking products,.
 
-- **((2))** Section 39(1) of the principal Act is amended by inserting, after paragraph (i), the following paragraph:
+- **(2)** Section 39(1) of the principal Act is amended by inserting, after paragraph (i), the following paragraph:
 
-  - **(“(ia))** prescribing for the purposes of section 23(1)﻿(a)﻿(ii) requirements with which the exposure of tobacco products for sale in a retailer’s place of business must comply:”.
+  - **(ia)** prescribing for the purposes of section 23(1)(a)(ii) requirements with which the exposure of tobacco products for sale in a retailer's place of business must comply:
 
-- **((3))** Section 39 of the principal Act is amended by adding the following subsections:
+  .
 
-  - **(“(3))** Regulations under subsection (1)﻿(ia) may prescribe requirements of either or both of the following kinds:
+- **(3)** Section 39 of the principal Act is amended by adding the following subsections:
 
-    - **(“(a))** requirements that are not of the same kind as those in section 23A:
+  - **(3)** Regulations under subsection (1)(ia) may prescribe requirements of either or both of the following kinds:
 
-    - **(“(b))** requirements that are of the same kind as, but are more stringent than, those in section 23A.
+    - **(a)** requirements that are not of the same kind as those in section 23A:
 
-  - **(“(4))** Regulations under subsection (1)﻿(ia) must be made on the recommendation of the Minister.
+    - **(b)** requirements that are of the same kind as, but are more stringent than, those in section 23A.
 
-  - **(“(5))** The Minister must not recommend the making of regulations under subsection (1)﻿(ia) without having first consulted—
+  - **(4)** Regulations under subsection (1)(ia) must be made on the recommendation of the Minister.
 
-    - **(“(a))** organisations that, in the Minister’s opinion, represent the interests of retailers of a kind who customarily sell tobacco products; and
+  - **(5)** The Minister must not recommend the making of regulations under subsection (1)(ia) without having first consulted—
 
-    - **(“(b))** every organisation (if any) that is known to the Minister to represent the interests of manufacturers, importers, or wholesalers of tobacco products; and
+    - **(a)** organisations that, in the Minister's opinion, represent the interests of retailers of a kind who customarily sell tobacco products; and
 
-    - **(“(c))** every manufacturer, importer, or wholesaler of tobacco products that is known to the Minister—
+    - **(b)** every organisation (if any) that is known to the Minister to represent the interests of manufacturers, importers, or wholesalers of tobacco products; and
 
-      - **(“(i))** to be likely to be substantially affected by the regulations; and
+    - **(c)** every manufacturer, importer, or wholesaler of tobacco products that is known to the Minister—
 
-      - **(“(ii))** not to be represented by an organisation consulted under paragraph (b).
+      - **(i)** to be likely to be substantially affected by the regulations; and
 
-  - **(“(6))** Regulations made under subsection (1)﻿(ia) must come into force no earlier than the day 6 months after the date on which they are made.
+      - **(ii)** not to be represented by an organisation consulted under paragraph (b).
 
-  - **(“(7))** This subsection applies to regulations under this section if they are the first regulations made after the commencement of section 28 of the Smoke-free Environments Amendment Act 2003 that (substantively, or by amending existing regulations)—
+  - **(6)** Regulations made under subsection (1)(ia) must come into force no earlier than the day 6 months after the date on which they are made.
 
-    - **(“(a))** require tobacco products sold or offered for sale to display a photograph or picture intended to have effect as a warning relating to the effects of their use on health; or
+  - **(7)** This subsection applies to regulations under this section if they are the first regulations made after the commencement of section 28 of the Smoke-free Environments Amendment Act 2003 that (substantively, or by amending existing regulations)—
 
-    - **(“(b))** require a leaflet to be placed inside packages of tobacco products sold or offered for sale; or
+    - **(a)** require tobacco products sold or offered for sale to display a photograph or picture intended to have effect as a warning relating to the effects of their use on health; or
 
-    - **(“(c))** require herbal smoking products sold or offered for sale to display a message or list; or
+    - **(b)** require a leaflet to be placed inside packages of tobacco products sold or offered for sale; or
 
-    - **(“(d))** require herbal smoking products sold or offered for sale to display a photograph or picture intended to have effect as a warning relating to the effects of their use on health; or
+    - **(c)** require herbal smoking products sold or offered for sale to display a message or list; or
 
-    - **(“(e))** require a leaflet to be placed inside packages of herbal smoking products sold or offered for sale, or a warning relating to the effects of their use on health; or
+    - **(d)** require herbal smoking products sold or offered for sale to display a photograph or picture intended to have effect as a warning relating to the effects of their use on health; or
 
-    - **(“(f))** require manufacturers and importers of herbal smoking products to conduct either or both of the following:
+    - **(e)** require a leaflet to be placed inside packages of herbal smoking products sold or offered for sale, or a warning relating to the effects of their use on health; or
 
-      - **(“(i))** a test for the constituents of each brand of the product sold by the manufacturers or importers, and the respective quantities of those constituents:
+    - **(f)** require manufacturers and importers of herbal smoking products to conduct either or both of the following:
 
-      - **(“(ii))** a test for the constituents of the smoke of each brand of the product sold by the manufacturers or importers that is intended to be smoked, and the respective quantities of those constituents; or
+      - **(i)** a test for the constituents of each brand of the product sold by the manufacturers or importers, and the respective quantities of those constituents:
 
-    - **(“(g))** require manufacturers and importers of tobacco products or herbal smoking products conducting tests for the constituents of each brand sold by the manufacturers or importers, and the respective quantities of those constituents, to test each variant of the brand separately; or
+      - **(ii)** a test for the constituents of the smoke of each brand of the product sold by the manufacturers or importers that is intended to be smoked, and the respective quantities of those constituents; or
 
-    - **(“(h))** require manufacturers and importers of tobacco products or herbal smoking products conducting tests for the constituents of the smoke of each brand of the product sold by the manufacturers or importers that is intended to be smoked, and the respective quantities of those constituents, to test each variant of the brand separately; or
+    - **(g)** require manufacturers and importers of tobacco products or herbal smoking products conducting tests for the constituents of each brand sold by the manufacturers or importers, and the respective quantities of those constituents, to test each variant of the brand separately; or
 
-    - **(“(i))** require manufacturers and importers of tobacco products to file with the Director-General returns showing all additives used in the manufacture of the tobacco products sold by the manufacturer or importer; or
+    - **(h)** require manufacturers and importers of tobacco products or herbal smoking products conducting tests for the constituents of the smoke of each brand of the product sold by the manufacturers or importers that is intended to be smoked, and the respective quantities of those constituents, to test each variant of the brand separately; or
 
-    - **(“(j))** require manufacturers and importers of tobacco products to file with the Director-General returns showing by brand variant—
+    - **(i)** require manufacturers and importers of tobacco products to file with the Director-General returns showing all additives used in the manufacture of the tobacco products sold by the manufacturer or importer; or
 
-      - **(“(i))** the weight of tobacco (or the weight of tobacco and of each additive) used in the manufacture of the tobacco products sold by the manufacturer or importer; and
+    - **(j)** require manufacturers and importers of tobacco products to file with the Director-General returns showing by brand variant—
 
-      - **(“(ii))** the quantity of each variant of a brand of tobacco product sold by the manufacturer or importer; and
+      - **(i)** the weight of tobacco (or the weight of tobacco and of each additive) used in the manufacture of the tobacco products sold by the manufacturer or importer; and
 
-      - **(“(iii))** the recommended price of each variant of a brand of tobacco product sold by the manufacturer or importer during the previous year.
+      - **(ii)** the quantity of each variant of a brand of tobacco product sold by the manufacturer or importer; and
 
-  - **(“(8))** If regulations to which subsection (7) applies are made after 31 January and before 1 July in any year, they must come into force no sooner than 1 February in the next year.
+      - **(iii)** the recommended price of each variant of a brand of tobacco product sold by the manufacturer or importer during the previous year.
 
-  - **(“(9))** If regulations to which subsection (7) applies are made after 30 June in any year and before 1 February in the next year, they must come into force no sooner than 1 February in the year after that next year.”
+  - **(8)** If regulations to which subsection (7) applies are made after 31 January and before 1 July in any year, they must come into force no sooner than 1 February in the next year.
+
+  - **(9)** If regulations to which subsection (7) applies are made after 30 June in any year and before 1 February in the next year, they must come into force no sooner than 1 February in the year after that next year.
