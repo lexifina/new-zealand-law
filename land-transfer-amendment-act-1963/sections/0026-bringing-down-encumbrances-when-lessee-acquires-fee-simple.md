@@ -1,3 +1,0 @@
-# Section 26: Bringing down encumbrances when lessee acquires fee simple
-
-Section 118a of the principal Act (as inserted by section 2 of the Land Transfer Amendment Act 1960) is hereby amended by omitting from subsection (1) the words Where the registered lessee of any land acquires the fee simple estate in that land pursuant to a right or obligation to purchase contained in his lease (not being a lease under the Land Act 1948 or any former Land Act), and substituting the words Where the registered lessee under a lease of any land (not being a lease under the Land Act 1948 or any former Land Act) acquires the fee simple estate in that land.
