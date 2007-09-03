@@ -1,33 +1,31 @@
 # Section 38: Qualifying conditions on mirror trust option
 
-- **((1))** A settling trust may use the mirror trust option if—
+- **(1)** A settling trust may use the mirror trust option if the settling trust is a customer trust or community trust or both a customer and community trust.
 
-  - **((a))** The settling trust is an existing trust that has a cross-involvement in an electricity business as at 23 June 1998; and
+- **(2)** If the mirror trust option is used, the settling trust and the mirror trust, and any companies in which either the settling trust or mirror trust is involved, must comply with the rules in sections 24 and 25 (corporate separation and arms length rules) and sections 40 and 41.
 
-  - **((b))** The settling trust is either of or both a customer or community trust; and
+- **(3)** A customer trust is a trust—
 
-  - **((c))** The mirror trust is established by 1 April 1999.
+  - **(a)** Whose income beneficiaries substantially comprise persons who are a class or classes identified by reference to any of—
 
-- **((2))** Where the mirror trust option is used, the settling trust and the mirror trust, and any companies in which either the settling trust or mirror trust is involved, must comply with the rules in section 25 (arms length rules) and sections 39 to 41.
+    - **(i)** The person's connection to the lines of the electricity business:
 
-- **((3))** A customer trust is a trust—
+    - **(ii)** The person's receipt of electricity from the electricity business:
 
-  - **((a))** Whose income beneficiaries substantially comprise persons who are a class or classes identified by reference to any of—
+    - **(iii)** The person's liability for payment for supply of electricity from the electricity business:
 
-    - **((i))** The person’s connection to the lines of the electricity business:
+    - **(iv)** The person's liability for payment for the connection:
 
-    - **((ii))** The person’s receipt of electricity from the electricity business:
+    - **(v)** The person's liability for payment for line services; and
 
-    - **((iii))** The person’s liability for payment for supply of electricity from the electricity business:
+  - **(b)** That has confined distributions largely to those beneficiaries.
 
-    - **((iv))** The person’s liability for payment for the connection:
+- **(4)** A community trust is a trust—
 
-    - **((v))** The person’s liability for payment for line services; and
+  - **(a)** Whose income beneficiaries substantially comprise persons who are a class or classes identified by reference to their domicile or location or operation within, or connection to, a prescribed geographic area:
 
-  - **((b))** That has confined distributions largely to those beneficiaries.
+  - **(b)** That has confined distributions largely to those beneficiaries or for purposes related to a prescribed geographic area.
 
-- **((4))** A community trust is a trust—
+## History
 
-  - **((a))** Whose income beneficiaries substantially comprise persons who are a class or classes identified by reference to their domicile or location or operation within, or connection to, a prescribed geographic area:
-
-  - **((b))** That has confined distributions largely to those beneficiaries or for purposes related to a prescribed geographic area.
+- Subsections (1) and (2) were substituted, as from 8 August 2001, by section 11 Electricity Industry Reform Amendment Act 2001 (2001 No 42).

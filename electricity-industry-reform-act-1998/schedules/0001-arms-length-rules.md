@@ -1,30 +1,30 @@
-# Schedule 1: Arms Length Rules
+# Schedule 1: Arms length rules
 
 *Made under Section 25*
 
 ## 1: Objective
 
-- **((1))** The objective of this schedule is to ensure that where—
+- **(1)** The objective of this schedule is to ensure that where—
 
-  - **((a))** Persons carrying on an electricity business or businesses, and any common parent of those businesses, have not complied with the ownership separation rules:
+  - **(a)** Persons carrying on an electricity business or businesses, and any common parent of those businesses, have not complied with the ownership separation rules:
 
-  - **((b))** A settling trust and a mirror trust are involved in electricity businesses,—
+  - **(b)** A settling trust and a mirror trust are involved in electricity businesses,—
 
   the electricity lines business and electricity supply business and, in the case of paragraph (b), the settling trust and the mirror trust, operate at arms length.
 
-- **((2))** Without limiting the ordinary meaning of the expression, arms length includes having relationships, dealings, and transactions which—
+- **(2)** Without limiting the ordinary meaning of the expression, **arms length** includes having relationships, dealings, and transactions which—
 
-  - **((a))** Do not include elements that parties in their respective positions would usually omit; or
+  - **(a)** Do not include elements that parties in their respective positions would usually omit; or
 
-  - **((b))** Do not omit elements that parties in their respective positions would usually include,—
+  - **(b)** Do not omit elements that parties in their respective positions would usually include,—
 
   if the parties were—
 
-  - **((c))** Connected or related only by the transaction or dealing in question; and
+  - **(c)** Connected or related only by the transaction or dealing in question; and
 
-  - **((d))** Acting independently; and
+  - **(d)** Acting independently; and
 
-  - **((e))** Each acting in its own best interests.
+  - **(e)** Each acting in its own best interests.
 
 ## 2: Arms length rules
 
@@ -64,9 +64,9 @@ The arms length rules are as follows:
 
 - **(10.)**
 
-  - **((1))** Subject to subclause (2), no person may place the manager of business A under an obligation, whether enforceable or not, to act in accordance with the directions, instructions, or wishes of business B, or any manager or associate of business B, or any parent of business B, and no manager may submit to any such obligation.
+  - **(1)** Subject to subclause (2), no person may place the manager of business A under an obligation, whether enforceable or not, to act in accordance with the directions, instructions, or wishes of business B, or any manager or associate of business B, or any parent of business B, and no manager may submit to any such obligation.
 
-  - **((2))** A common parent of both business A and business B may place a manager under such an obligation if doing so does not contravene another of the arms length rules.
+  - **(2)** A common parent of both business A and business B may place a manager under such an obligation if doing so does not contravene another of the arms length rules.
 
 ### Restriction on Use of Information
 
@@ -74,11 +74,11 @@ The arms length rules are as follows:
 
   An electricity trust that is a parent of business A (trust A), business A, and every parent of trust A, must not disclose or permit the disclosure to business B, an electricity trust that is a parent of business B (trust B), or any parent of trust B, or use or permit the use for the purposes of business B or trust B, of restricted information of business A or trust A.
 
-  Restricted information is information received or generated, and held, by business A or trust A connected with its business, being information which—
+  **Restricted information** is information received or generated, and held, by business A or trust A connected with its business, being information which—
 
-  - **((a))** Is not available to the competitors or potential competitors of business B or trust B; and
+  - **(a)** Is not available to the competitors or potential competitors of business B or trust B; and
 
-  - **((b))** If disclosed to business B or trust B, would put, or be likely to put, business B or trust B in a position of material advantage in relation to any competitor or potential competitor.
+  - **(b)** If disclosed to business B or trust B, would put, or be likely to put, business B or trust B in a position of material advantage in relation to any competitor or potential competitor.
 
 ### Records
 
@@ -98,31 +98,31 @@ The arms length rules in clause 2 do not limit the generality of the arms length
 
 ## 4: Interpretation
 
-- **((1))** In this schedule,—
+- **(1)** In this schedule,—
 
-  - **((a))** Parent, in relation to a business, means every person that is involved in the business:
+  - **(a)** **Parent**, in relation to a business, means every person that is involved in the business:
 
-  - **((b))** Common parent, in relation to business A and business B, means a person that is involved in both business A and business B
+  - **(b)** **Common parent**, in relation to business A and business B, means a person that is involved in both business A and business B.
 
-- **((2))** In this schedule, a person is interested in a transaction if the person, or an associate of that person,—
+- **(2)** In this schedule, a person is *interested* in a transaction if the person, or an associate of that person,—
 
-  - **((a))** Is a party to, or will derive a material financial benefit from the transaction; or
+  - **(a)** Is a party to, or will derive a material financial benefit from the transaction; or
 
-  - **((b))** Has a material financial interest in a party to the transaction; or
+  - **(b)** Has a material financial interest in a party to the transaction; or
 
-  - **((c))** Is a manager of a party to, or a person who will or may derive a material financial benefit from the transaction; or
+  - **(c)** Is a manager of a party to, or a person who will or may derive a material financial benefit from the transaction; or
 
-  - **((d))** Is otherwise directly or indirectly materially interested in the transaction.
+  - **(d)** Is otherwise directly or indirectly materially interested in the transaction.
 
-- **((3))** References in this schedule to business A or trust A apply equally to business B or trust B and vice versa.
+- **(3)** References in this schedule to business A or trust A apply equally to business B or trust B and vice versa.
 
 ## 5: Terms refer only to related companies
 
-The terms business A and business B refer to electricity lines businesses and electricity supply businesses—
+The terms *business A* and *business B* refer to electricity lines businesses and electricity supply businesses—
 
-- **((a))** Which are carried on by electricity companies in which a mirror trust and its settling trust are involved; or
+- **(a)** Which are carried on by electricity companies in which a mirror trust and its settling trust are involved; or
 
-- **((b))** Which are carried on by electricity companies which have a common parent.
+- **(b)** Which are carried on by electricity companies which have a common parent.
 
 ## 6: These duties are additional to other duties
 
