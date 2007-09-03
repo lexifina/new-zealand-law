@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
 - [Section 2: Title of principal Act amended](sections/0002-title-of-principal-act-amended.md)
 - [Section 3: New heading inserted](sections/0003-new-heading-inserted.md)
