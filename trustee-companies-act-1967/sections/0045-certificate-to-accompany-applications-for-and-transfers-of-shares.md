@@ -1,0 +1,3 @@
+# Section 45: Certificate to accompany applications for and transfers of shares
+
+Every application for shares in a trustee company to which this Part of this Act applies, and every transfer of shares in any such trustee company that is lodged with the trustee company for registration, shall be accompanied by a certificate by the applicant or transferee (as the case may be) in the form No 1 in Schedule 2 to this Act or to the effect thereof, and no shares in any such trustee company shall be allotted, nor shall any transfer of shares in any such trustee company be registered, unless the application or transfer, as the case may be, is accompanied by such a certificate.

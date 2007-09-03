@@ -1,0 +1,3 @@
+# Section 47: Certificates for purposes of this Part of this Act not to constitute notice of any trust
+
+No trustee company to which this Part of this Act applies or to which this Part of this Act or the Trustee Companies Protection Act 1934-35 has at any time applied, nor any person dealing with the shares of any such company, nor the Registrar of Companies, shall be affected by notice of any trust, whether express, implied, or constructive, by reason of any information which may have been contained in any certificate made under any of the provisions of this Part of this Act or any declaration made under the corresponding provisions of the Trustee Companies Protection Act 1934-35.
