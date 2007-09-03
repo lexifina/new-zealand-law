@@ -1,18 +1,18 @@
 # Section 7: Penalty for discussing or voting when pecuniarily interested
 
-- **((1))** Where any, person does any act in contravention of or fails to comply with any provision of subsection (1) of section 6 of this Act, he commits an offence and is liable on summary conviction to a fine not exceeding one hundred dollars.
+- **(1)** Where any person does any act in contravention of or fails to comply with any provision of subsection (1) of section 6 of this Act, he commits an offence and is liable on summary conviction to a fine not exceeding $100.
 
-- **((2))** It shall be a defence in proceedings for an offence against subsection (1) of this section if the defendant proves that when he took part in the discussion of, or, as the case may be, voted on, the matter before the local authority or committee he did not know and had no reasonable opportunity of knowing that he had a pecuniary interest in that matter other than an interest in common with the public.
+- **(2)** It shall be a defence in proceedings for an offence against subsection (1) of this section if the defendant proves that when he took part in the discussion of, or, as the case may be, voted on, the matter before the local authority or committee he did not know and had no reasonable opportunity of knowing that he had a pecuniary interest in that matter other than an interest in common with the public.
 
-- **((3))** On the conviction of any person under subsection (1) of this section, he shall be deemed to have been granted leave of absence from the local authority and from every committee thereof, and shall not be capable of acting as a member of the local authority or of any committee thereof—
+- **(3)** On the conviction of any person under subsection (1) of this section, he shall be deemed to have been granted leave of absence from the local authority and from every committee thereof, and shall not be capable of acting as a member of the local authority or of any committee thereof—
 
-  - **((a))** If no appeal is lodged against the conviction, until the time for lodging an appeal against the conviction has expired:
+  - **(a)** If no appeal is lodged against the conviction, until the time for lodging an appeal against the conviction has expired:
 
-  - **((b))** If an appeal is lodged against the conviction, until the appeal is determined.
+  - **(b)** If an appeal is lodged against the conviction, until the appeal is determined.
 
-- **((4))** Where the period of leave of absence of any member has expired pursuant to subsection (3) of this section and the conviction has not been quashed or set aside,—
+- **(4)** Where the period of leave of absence of any member has expired pursuant to subsection (3) of this section and the conviction has not been quashed or set aside,—
 
-  - **((a))** The office of the member shall be vacated; and
+  - **(a)** The office of the member shall be vacated; and
 
-  - **((b))** The vacancy shall be deemed an extraordinary vacancy, and shall be dealt with in the manner (if any) provided by law for dealing with extraordinary or casual vacancies in the membership of that local authority or committee.
+  - **(b)** The vacancy shall be deemed an extraordinary vacancy, and shall be dealt with in the manner (if any) provided by law for dealing with extraordinary or casual vacancies in the membership of that local authority or committee.
     If no provision exists for dealing with extraordinary or casual vacancies, the vacancy may be dealt with in such manner as the Governor-General, by Order in Council, prescribes.

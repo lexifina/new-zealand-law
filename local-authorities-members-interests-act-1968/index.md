@@ -16,6 +16,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Local Authorities and Public Bodies to Which this Act Applies](schedules/0001-local-authorities-and-public-bodies-to-which-this-act-applies.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
-- [THIRD SCHEDULE: Orders Revoked](schedules/0003-orders-revoked.md)
+- [Schedule 1: Local authorities and public bodies to which this Act applies](schedules/0001-local-authorities-and-public-bodies-to-which-this-act-applies.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 3: Orders revoked](schedules/0003-orders-revoked.md)
