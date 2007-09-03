@@ -1,15 +1,9 @@
 # Section 14: Accommodation supplement
 
-- **((1))** Section 61ea(4) of the principal Act (as enacted by section 10(1) of the Social Security Amendment Act (No. 3) 1993) is amended—
+- **(1)**
 
-  - **((a))** By adding to paragraph (d) the word ; or:
+  - **(a)** This paragraph amended s 61EA(4)(d) of the principal Act.
 
-  - **((b))** By adding the following paragraph:
+  - **(b)** This paragraph inserted s 61EA(4)(e) of the principal Act.
 
-    - **(“(e))** Has a psychiatric, intellectual, physical, or sensory disability, and—
-
-      - **(“(i))** Is receiving funding from a purchaser towards his or her accommodation costs; or
-
-      - **(“(ii))** A purchaser is funding his or her care (other than care in his or her own home) by any person or organisation.”
-
-- **((2))** This section is deemed to have come into force on 1 July 1995.
+- **(2)** This section is deemed to have come into force on 1 July 1995.

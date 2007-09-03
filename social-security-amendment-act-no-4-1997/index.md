@@ -6,13 +6,13 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Review of decisions](sections/0003-review-of-decisions.md)
+- [Section 3: Review of decisions](sections/0003-review-of-decisions.md) *(repealed)*
 - [Section 4: Power to obtain information](sections/0004-power-to-obtain-information.md)
 - [Section 5: New sections inserted](sections/0005-new-sections-inserted.md)
 - [Section 6: Right of appeal](sections/0006-right-of-appeal.md)
 - [Section 7: Procedure on appeal](sections/0007-procedure-on-appeal.md)
 - [Section 8: Effect of deduction notices](sections/0008-effect-of-deduction-notices.md)
-- [Section 9: Rates of invalids’ benefits](sections/0009-rates-of-invalids-benefits.md)
+- [Section 9: Rates of invalids' benefits](sections/0009-rates-of-invalids-benefits.md)
 - [Section 10: Right of appeal on medical grounds](sections/0010-right-of-appeal-on-medical-grounds.md)
 - [Section 11: New sections substituted](sections/0011-new-sections-substituted.md)
 - [Section 12: Period for which training benefit payable](sections/0012-period-for-which-training-benefit-payable.md)
@@ -31,10 +31,10 @@
 - [Section 25: Certain grounds of discrimination in Human Rights Act 1993 not to apply](sections/0025-certain-grounds-of-discrimination-in-human-rights-act-1993-not-to-appl.md)
 - [Section 26: Offences](sections/0026-offences.md)
 - [Section 27: Regulations exempting income and assets from assessment of financial means of people requiring certain disability services](sections/0027-regulations-exempting-income-and-assets-from-assessment-of-financial-m.md)
-- [Section 28: Eighteenth Schedule amended](sections/0028-eighteenth-schedule-amended.md)
+- [Section 28: Schedule 18 amended](sections/0028-schedule-18-amended.md)
 - [Section 29: New Schedule 30 added](sections/0029-new-schedule-30-added.md)
 - [Section 30: Consequential amendments](sections/0030-consequential-amendments.md)
 
 ### Schedules
 
-- [Schedule : NEW SCHEDULE 30 OF PRINCIPAL ACT](schedules/9999-new-schedule-30-of-principal-act.md)
+- [Schedule: New Schedule 30 of principal Act](schedules/schedule-new-schedule-30-of-principal-act.md)
