@@ -1,9 +1,7 @@
 # Section 84: Effect of specified lease on lessor and lessee
 
-- **((1))** In section FC 6(8)—
+*[repealed]*
 
-  - **((a))** the Commissioner shall include in the gross income derived by the lessee in the income year in which that lease asset was sold or otherwise disposed of, is omitted:
+## History
 
-  - **((b))** is gross income derived by the lessee in the income year in which the lease asset is sold or otherwise disposed of is inserted after excess.
-
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

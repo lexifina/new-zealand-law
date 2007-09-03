@@ -1,5 +1,7 @@
 # Section 96: Rule for calculating group excess interest allocation amount
 
-- **((1))** In section FH 5, in paragraph (a) of item GI, section DD 1(b) is replaced by section DD 1(1)﻿(b) and DD 1(3).
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1997–98 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

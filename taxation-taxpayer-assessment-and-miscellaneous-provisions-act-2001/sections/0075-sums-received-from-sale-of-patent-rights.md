@@ -1,7 +1,7 @@
 # Section 75: Sums received from sale of patent rights
 
-- **((1))** In section EN 2(3)﻿(a), as the Commissioner thinks just is replaced by as the amount derived from the sale of the patent rights bears to the market value of the whole of the patent rights on the date of sale.
+*[repealed]*
 
-- **((2))** In section EN 2(4), ; and the value of that consideration shall be determined in case of dispute by the Commissioner is omitted.
+## History
 
-- **((3))** Subsections (1) and (2) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

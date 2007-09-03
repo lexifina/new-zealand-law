@@ -1,5 +1,7 @@
 # Section 149: Recovery of excess credit allowed through not taking into account refund of foreign tax
 
-- **((1))** In section LC 3(2)﻿(a), The date of the notice determining the credit is replaced by the date of the notice of assessment in which the credit for foreign tax is reflected.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

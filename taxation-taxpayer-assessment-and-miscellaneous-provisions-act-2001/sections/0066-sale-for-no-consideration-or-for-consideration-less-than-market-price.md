@@ -1,23 +1,7 @@
 # Section 66: Sale for no consideration or for consideration less than market price
 
-- **((1))** In section EH 49(1)—
+*[repealed]*
 
-  - **((a))** in the subsection heading, price is replaced by value:
+## History
 
-  - **((b))** price is replaced by value, wherever it occurs.
-
-- **((2))** Section EH 49(2) is repealed.
-
-- **((3))** In section EH 49(2A)—
-
-  - **((a))** in the subsection heading, price is replaced by value:
-
-  - **((b))** price is replaced by value, wherever it occurs:
-
-  - **((c))** , or price, is omitted, wherever it occurs.
-
-- **((4))** In section EH 49, in the section heading, *price* is replaced by *value*.
-
-- **((5))** Subsections (1), (3) and (4) apply to the 2002–03 and subsequent income years.
-
-- **((6))** Subsection (2) applies on the first day of the 2002–03 income year.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

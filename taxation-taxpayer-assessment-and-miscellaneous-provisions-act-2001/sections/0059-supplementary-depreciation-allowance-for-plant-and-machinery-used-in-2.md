@@ -1,9 +1,7 @@
 # Section 59: Supplementary depreciation allowance for plant and machinery used in 2 and 3 shift industries
 
-- **((1))** In section EG 18(3)—
+*[repealed]*
 
-  - **((a))** Commissioner may is replaced by taxpayer is:
+## History
 
-  - **((b))** allow is replaced by allowed.
-
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

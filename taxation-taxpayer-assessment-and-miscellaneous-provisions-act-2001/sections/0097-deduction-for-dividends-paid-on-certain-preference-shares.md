@@ -1,9 +1,7 @@
 # Section 97: Deduction for dividends paid on certain preference shares
 
-- **((1))** In section FZ 1(4)—
+*[repealed]*
 
-  - **((a))** the Commissioner may allow as a deduction is replaced by a deduction is allowed:
+## History
 
-  - **((b))** an amount is replaced by of an amount.
-
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

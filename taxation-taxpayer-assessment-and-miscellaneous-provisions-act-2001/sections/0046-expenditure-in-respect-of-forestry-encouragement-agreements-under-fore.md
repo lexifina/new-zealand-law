@@ -1,7 +1,7 @@
 # Section 46: Expenditure in respect of forestry encouragement agreements under Forestry Encouragement Act 1962
 
-- **((1))** In section DL 6(1), the words before paragraph (a) are replaced by:
+*[repealed]*
 
-  - **(“(1))** In an income year, a taxpayer is allowed a deduction for—”.
+## History
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

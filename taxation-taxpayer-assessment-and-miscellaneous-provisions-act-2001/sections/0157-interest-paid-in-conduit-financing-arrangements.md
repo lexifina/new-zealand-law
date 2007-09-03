@@ -1,5 +1,7 @@
 # Section 157: Interest paid in conduit financing arrangements
 
-- **((1))** In section LF 7, section DD 1(b) is replaced by section DD 1(1)﻿(b) or DD 1(3).
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 1997–98 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

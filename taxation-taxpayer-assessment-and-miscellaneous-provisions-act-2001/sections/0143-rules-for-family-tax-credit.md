@@ -1,5 +1,7 @@
 # Section 143: Rules for family tax credit
 
-- **((1))** In section KD 3A(5), The Commissioner may allow a credit of tax is replaced by A credit of tax is allowed.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

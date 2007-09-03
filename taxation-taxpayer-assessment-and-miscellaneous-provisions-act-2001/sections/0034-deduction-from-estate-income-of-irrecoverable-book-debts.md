@@ -1,5 +1,7 @@
 # Section 34: Deduction from estate income of irrecoverable book debts
 
-- **((1))** In section DJ 2, proved to the satisfaction of the Commissioner to be irrecoverable and to have been is replaced by irrecoverable and has been.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

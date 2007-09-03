@@ -1,17 +1,7 @@
 # Section 110: Profits of mutual associations in respect of transactions with members
 
-- **((1))** In section HF 1(2)—
+*[repealed]*
 
-  - **((a))** the Commissioner shall in any income year allow a deduction is replaced by a deduction is allowed in an income year:
+## History
 
-  - **((b))** in item a of paragraph (b), , as determined by the Commissioner is omitted:
-
-  - **((c))** in item b of paragraph (b), determined by the Commissioner to be is omitted.
-
-- **((2))** In section HF 1(4)—
-
-  - **((a))** For the purpose of making a determination under subsection (2)﻿(b), the Commissioner may apportion is replaced by In subsection (2)﻿(b),:
-
-  - **((b))** , in such manner as the Commissioner considers appropriate, is replaced by must be apportioned.
-
-- **((3))** Subsections (1) and (2) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

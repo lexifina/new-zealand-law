@@ -1,5 +1,7 @@
 # Section 124: Liability of agent of absentee principal for returns and tax
 
-- **((1))** In section HK 16, , and the agent shall make returns and be assessable and liable for income tax in respect of taxable income calculated after taking into account that gross income on that income accordingly is omitted.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

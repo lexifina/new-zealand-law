@@ -1,11 +1,7 @@
 # Section 90: Leased assets
 
-- **((1))** In section FF 14(a), the Commissioner has allowed a deduction is replaced by a deduction has been allowed.
+*[repealed]*
 
-- **((2))** In section FF 14, in the portion following paragraph (d)—
+## History
 
-  - **((a))** the Commissioner may include in is omitted:
-
-  - **((b))** includes is inserted before an amount.
-
-- **((3))** Subsections (1) and (2) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

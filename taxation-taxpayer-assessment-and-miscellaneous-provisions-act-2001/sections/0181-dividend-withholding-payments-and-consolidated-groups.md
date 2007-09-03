@@ -1,9 +1,7 @@
 # Section 181: Dividend withholding payments and consolidated groups
 
-- **((1))** In section NH 5(3), NH 3 is replaced by 102 of the Tax Administration Act 1994.
+*[repealed]*
 
-- **((2))** In section NH 5(4), in the portion between paragraphs (b) and (c), the nominated company for the consolidated group satisfies the Commissioner that is omitted.
+## History
 
-- **((3))** In section NH 5(4)﻿(d), It has reason is replaced by the nominated company for the consolidated group has reasonable grounds.
-
-- **((4))** Subsections (1) to (3) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

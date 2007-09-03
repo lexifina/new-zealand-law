@@ -1,9 +1,7 @@
 # Section 71: Valuation elections, and limitations on elections, for specified livestock
 
-- **((1))** In section EL 2(6)﻿(b)﻿(ii), case; and is replaced by case.
+*[repealed]*
 
-- **((2))** Section EL 2(6)﻿(c) is repealed.
+## History
 
-- **((3))** Subsection (1) applies to the 2002–03 and subsequent income years.
-
-- **((4))** Subsection (2) applies on the first day of the 2002–03 income year.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

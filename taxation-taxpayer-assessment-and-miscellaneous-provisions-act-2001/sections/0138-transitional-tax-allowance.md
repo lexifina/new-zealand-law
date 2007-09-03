@@ -1,9 +1,7 @@
 # Section 138: Transitional tax allowance
 
-- **((1))** In section KC 3(1)—
+*[repealed]*
 
-  - **((a))** In the assessment of every is replaced by A:
+## History
 
-  - **((b))** , there shall be is replaced by is.
-
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 100: Imputation—arrangement to obtain a tax advantage
 
-- **((1))** Section GC 22(7) is replaced by:
+*[repealed]*
 
-  - **(“(7))** A notice may be included in a notice of assessment made under section 111(1) of the Tax Administration Act 1994, or a determination under either section ME 40 or section MG 12 of this Act.”
+## History
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

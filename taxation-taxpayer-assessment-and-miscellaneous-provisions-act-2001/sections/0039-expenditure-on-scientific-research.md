@@ -1,13 +1,7 @@
 # Section 39: Expenditure on scientific research
 
-- **((1))** In section DJ 9(1), the portion before paragraph (a) is replaced by In an income year, a taxpayer is allowed a deduction—.
+*[repealed]*
 
-- **((2))** In section DJ 9(1)﻿(a), Allow such deduction as the Commissioner thinks fit in is replaced by in.
+## History
 
-- **((3))** In section DJ 9(1)﻿(b), allow such deduction is replaced by for such amount.
-
-- **((4))** Section DJ 9(2) is replaced by.
-
-  - **(“(2))** Despite subsection (1)﻿(b), a deduction is not allowed if the Commissioner considers that incomplete and unsatisfactory accounts have been kept by or on behalf of the taxpayer.”
-
-- **((5))** Subsections (1) to (4) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

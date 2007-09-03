@@ -1,5 +1,7 @@
 # Section 92: Mining assets
 
-- **((1))** In section FF 19(a)﻿(iii), the Commissioner has allowed any deduction is replaced by a deduction has been allowed.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

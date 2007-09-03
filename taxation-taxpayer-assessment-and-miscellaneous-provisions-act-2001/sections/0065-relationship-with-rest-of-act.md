@@ -1,31 +1,7 @@
 # Section 65: Relationship with rest of Act
 
-- **((1))** After section EH 26(1), the following is inserted:
+*[repealed]*
 
-## : “Interest to be excluded from certain valuations
+## History
 
-- **(“(1A))** Expenditure incurred under the accrual rules is not included in—
-
-  - **(“(a))** the cost of trading stock, for small taxpayers:
-
-  - **(“(b))** the cost of revenue account property:
-
-  - **(“(c))** the cost of livestock:
-
-  - **(“(d))** the cost of bloodstock:
-
-  - **(“(e))** the cost of acquiring a film or a right in a film:
-
-  - **(“(f))** film production expenditure:
-
-  - **(“(g))** the cost of timber:
-
-  - **(“(h))** exploration expenditure or development expenditure in relation to petroleum mining.”
-
-- **((2))** In section EH 26, the list of defined terms is replaced by:
-
-  **“Defined:** accrual rules, allowable deduction, associated person, bloodstock, cost of timber, development expenditure, exploration expenditure, film, film production expenditure, financial arrangement, gross income, person, property, this Act, revenue account property, right, small taxpayer, trading stock”.
-
-- **((3))** Subsections (1) and (2) apply to expenditure incurred on and after 20 May 1999.
-
-- **((4))** Despite subsection (3), subsections (1) and (2) do not apply to expenditure incurred on and after 20 May 1999 until the end of the 2001–02 income year if the taxpayer has filed, or files, their returns of income for the 1999–2000, 2000–01 and 2001–02 income years on the basis that the expenditure is a cost or expenditure listed in section EH 26(1A)﻿(a) to EH 26(1A)﻿(h).
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

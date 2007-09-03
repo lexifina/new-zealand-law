@@ -1,9 +1,7 @@
 # Section 151: Dividend paid without deduction in full of foreign tax
 
-- **((1))** In section LC 7(1), of the determination of is replaced by calculating.
+*[repealed]*
 
-- **((2))** Section LC 7(2) is repealed.
+## History
 
-- **((3))** Subsection (1) applies to the 2002–03 and subsequent income years.
-
-- **((4))** Subsection (2) applies on the first day of the 2002–03 income year.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

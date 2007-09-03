@@ -1,7 +1,7 @@
 # Section 98: Attribution rule for personal services
 
-- **((1))** After section GC 14B(3)﻿(a), the following is inserted:
+*[repealed]*
 
-  - **(“(ab))** if person B is a natural person and is not a partner of a partnership:”.
+## History
 
-- **((2))** Subsection (1) applies to the 2000–01 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

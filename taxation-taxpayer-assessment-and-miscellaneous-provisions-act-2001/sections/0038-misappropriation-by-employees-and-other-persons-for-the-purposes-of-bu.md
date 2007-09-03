@@ -1,5 +1,7 @@
 # Section 38: Misappropriation by employees and other persons for the purposes of business of taxpayer
 
-- **((1))** In section DJ 8(1), the Commissioner may, in the year in which the loss is ascertained, or in such one or more earlier years as the Commissioner considers equitable in the circumstances, allow a deduction for the amount of that loss is replaced by the taxpayer is allowed a deduction for the amount of the loss in the year in which the loss is ascertained, or in such one or more earlier years as the Commissioner considers equitable in the circumstances.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

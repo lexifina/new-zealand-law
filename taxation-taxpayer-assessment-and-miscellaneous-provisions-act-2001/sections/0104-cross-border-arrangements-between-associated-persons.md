@@ -1,5 +1,7 @@
 # Section 104: Cross-border arrangements between associated persons
 
-- **((1))** In section GD 13(11)﻿(b), the taxpayer has first received an assessment or determination from the Commissioner is replaced by an assessment is made in respect of the taxpayer.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

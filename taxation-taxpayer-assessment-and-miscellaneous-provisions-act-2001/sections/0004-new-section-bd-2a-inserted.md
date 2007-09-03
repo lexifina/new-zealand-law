@@ -1,9 +1,7 @@
 # Section 4: New section BD 2A inserted
 
-- **((1))** After section BD 2, the following is inserted:
+*[repealed]*
 
-## “BD 2A: Allowable deductions for certain companies
+## History
 
-Despite section BD 2(2)﻿(b), a company’s expenditure on interest may be an allowable deduction under section DD 1(3).”
-
-- **((2))** Subsection (1) applies to the 1997–98 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

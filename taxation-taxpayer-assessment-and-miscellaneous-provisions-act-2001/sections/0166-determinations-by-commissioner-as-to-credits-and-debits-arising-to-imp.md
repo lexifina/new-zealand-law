@@ -1,9 +1,7 @@
 # Section 166: Determinations by Commissioner as to credits and debits arising to imputation credit account
 
-- **((1))** In section ME 40(6), (in this section and in section 92 of the Tax Administration Act 1994 referred to as a ‘determination of incorrect entry’) is omitted.
+*[repealed]*
 
-- **((2))** In section ME 40(7), or a notice of determination of net loss made under section 111(2) of that Act is omitted.
+## History
 
-- **((3))** In section ME 40(8), of incorrect entry is omitted.
-
-- **((4))** Subsections (1) to (3) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

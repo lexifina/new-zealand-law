@@ -1,11 +1,7 @@
 # Section 18: Specified suspensory loans
 
-- **((1))** In section DC 2(1), in the proviso, , if the taxpayer elects by notice in accordance with subsection (3) (which election shall, subject to subsection (4), be irrevocable) be entitled to is omitted.
+*[repealed]*
 
-- **((2))** Section DC 2(2) and DC 2(3) is repealed.
+## History
 
-- **((3))** In section DC 2(4), determined by the Commissioner to be is replaced by treated as.
-
-- **((4))** Subsections (1) and (3) apply to the 2002–03 and subsequent income years.
-
-- **((5))** Subsection (2) applies on the first day of the 2002–03 income year.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

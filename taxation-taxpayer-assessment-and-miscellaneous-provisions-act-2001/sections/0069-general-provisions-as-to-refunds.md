@@ -1,7 +1,7 @@
 # Section 69: General provisions as to refunds
 
-- **((1))** In section EI 10(3), the portion following paragraph (b) is replaced by:
+*[repealed]*
 
-  “the taxpayer is allowed a rebate of the amount of that excess.”
+## History
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

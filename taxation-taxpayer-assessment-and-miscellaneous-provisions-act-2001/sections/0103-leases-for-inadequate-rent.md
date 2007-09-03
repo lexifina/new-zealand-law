@@ -1,5 +1,7 @@
 # Section 103: Leases for inadequate rent
 
-- **((1))** In section GD 10(1)﻿(a), such days as the Commissioner determines is replaced by each day of the lease term on a pro-rata basis.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

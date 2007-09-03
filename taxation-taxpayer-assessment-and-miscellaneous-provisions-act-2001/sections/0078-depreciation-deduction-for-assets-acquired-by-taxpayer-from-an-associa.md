@@ -1,9 +1,7 @@
 # Section 78: Depreciation deduction for assets acquired by taxpayer from an associated person before a certain date
 
-- **((1))** In section EZ 11(1)—
+*[repealed]*
 
-  - **((a))** Commissioner shall not allow to the taxpayer is replaced by taxpayer is not allowed.
+## History
 
-  - **((b))** in the proviso, Commissioner may allow to the taxpayer is replaced by taxpayer is allowed.
-
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

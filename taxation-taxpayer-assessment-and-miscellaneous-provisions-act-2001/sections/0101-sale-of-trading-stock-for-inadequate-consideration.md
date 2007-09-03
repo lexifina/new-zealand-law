@@ -1,11 +1,7 @@
 # Section 101: Sale of trading stock for inadequate consideration
 
-- **((1))** In section GD 1(1), in the portion before paragraph (a), or the true value is omitted.
+*[repealed]*
 
-- **((2))** Section GD 1(1)﻿(a) is replaced by:
+## History
 
-  - **(“(a))** the trading stock is, for the purpose of this Act, treated as having been sold at and realised at its market price on the date of the sale or other disposition:”.
-
-- **((3))** In section GD 1(3), true is replaced by market.
-
-- **((4))** Subsections (1) to (3) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

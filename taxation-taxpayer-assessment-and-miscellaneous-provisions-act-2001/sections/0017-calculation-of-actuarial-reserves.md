@@ -1,5 +1,7 @@
 # Section 17: Calculation of actuarial reserves
 
-- **((1))** In section CM 8(3), assessments of the taxable income and the income tax liability of, and the terminal tax payable by, is replaced by an assessment in respect of.
+*[repealed]*
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+## History
+
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

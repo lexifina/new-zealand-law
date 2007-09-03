@@ -1,9 +1,7 @@
 # Section 106: Returns, assessments and liability of consolidated group
 
-- **((1))** In section HB 1(1), paragraph (d) is replaced by:
+*[repealed]*
 
-  - **(“(d))** a single assessment must be made by the nominated company for those companies for that income year as if the companies were a single taxpayer, and a separate assessment for each company for that income year must not be made except to the extent that the company is not a member of the group for part of the income year,—”.
+## History
 
-- **((2))** In section HB 1(3), the Commissioner makes is replaced by making.
-
-- **((3))** Subsections (1) and (2) apply to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

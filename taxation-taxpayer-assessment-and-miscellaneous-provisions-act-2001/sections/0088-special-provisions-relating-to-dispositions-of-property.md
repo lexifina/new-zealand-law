@@ -1,7 +1,7 @@
 # Section 88: Special provisions relating to dispositions of property
 
-- **((1))** Section FD 10(5)﻿(b)﻿(ii) is replaced by:
+*[repealed]*
 
-  - **(“(ii))** the property and its ownership is, at any time, able to be specifically identified,—”.
+## History
 
-- **((2))** Subsection (1) applies to the 2002–03 and subsequent income years.
+- Part 1 (comprising sections 3 to 187) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
