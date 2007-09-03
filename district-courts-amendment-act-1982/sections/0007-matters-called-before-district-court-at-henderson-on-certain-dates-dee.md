@@ -2,6 +2,6 @@
 
 Every matter that was called before a District Court Judge at Henderson—
 
-- **((a))** On the 2nd day of August 1982 shall be deemed to have been duly adjourned to the 16th day of August 1982:
+- **(a)** On the 2nd day of August 1982 shall be deemed to have been duly adjourned to the 16th day of August 1982:
 
-- **((b))** On the 3rd day of August 1982 shall be deemed to have been duly adjourned to the 20th day of August 1982.
+- **(b)** On the 3rd day of August 1982 shall be deemed to have been duly adjourned to the 20th day of August 1982.
