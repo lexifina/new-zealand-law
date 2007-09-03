@@ -13,5 +13,5 @@
 - [Section 7: Dealing with controlled drugs](sections/0007-dealing-with-controlled-drugs.md)
 - [Section 8: Exemptions from sections 6 and 7](sections/0008-exemptions-from-sections-6-and-7.md)
 - [Section 9: Treatment of persons dependent on controlled drugs](sections/0009-treatment-of-persons-dependent-on-controlled-drugs.md)
-- [Section 10: Third Schedule amended](sections/0010-third-schedule-amended.md)
+- [Section 10: Schedule 3 amended](sections/0010-schedule-3-amended.md)
 - [Section 11: Consequential repeals](sections/0011-consequential-repeals.md)
