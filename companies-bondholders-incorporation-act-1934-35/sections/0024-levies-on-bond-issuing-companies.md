@@ -1,0 +1,5 @@
+# Section 24: Levies on bond-issuing companies
+
+- **(1)** For the purpose of providing any amount by which the total costs and expenses of the Commission may exceed or may be estimated to exceed the total amount received or estimated to be received by way of fees under this Act, the Commission, where it makes an order under section 16 hereof for the submission of a scheme for the incorporation of any bondholders of any bond-issuing company, may, by that order or by any subsequent order or orders, made not later than 2 years after the passing of this Act, make in respect of the bond-issuing company for payment into the Public Account a levy of such amount as the Commission thinks fit, but so that the total amount of all such levies in respect of the company shall not exceed $400.
+
+- **(2)** The amount of every such levy shall become payable on a date and in a manner to be fixed by the Commission, and shall be payable by the bond-issuing company or by any trustee or trustees for the holders of bonds issued by or on account of that company or partly by the company and partly by any such trustee or trustees, as may be determined by the Commission.

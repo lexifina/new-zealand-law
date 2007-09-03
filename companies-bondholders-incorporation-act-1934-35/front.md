@@ -1,0 +1,8 @@
+# Companies (Bondholders Incorporation) Act 1934-35: long title
+
+An Act to make provision for the incorporation of the holders of bonds issued by certain afforestation and other companies incorporated for the purpose of making or maintaining plantations, for facilitating the realisation of the land or produce affected by such bonds, and for matters incidental thereto
+
+PreambleWHEREAS certain companies incorporated in New Zealand have issued to persons in New Zealand and elsewhere bonds which entitle the holders thereof to share in land in New Zealand with trees or plants thereon intended to be used for commercial purposes, or in the produce of such trees or plants, or in the proceeds of the realisation of such land and produce or of such produce:
+And whereas in certain cases trusts and trust funds have been established for the purposes of such bonds:
+And whereas on account of the fact that the bondholders are not incorporated, and of the fact that the powers of the trustees acting on their behalf are limited, difficulties have arisen or may arise in connection with the realisation of such land or produce:
+And whereas it is expedient that provision should be made for the removal of such difficulties, and in particular for the incorporation of such bondholders and for setting up a Commission for the purpose of inquiring into and determining the respective rights of bondholders, bond-issuing companies, and other persons interested in the subject-matter of any bonds upon any such incorporation, and any adjustment or modification of those rights which may be necessary or desirable to enable or assist any bondholders company to realise or turn to account any part of its property.
