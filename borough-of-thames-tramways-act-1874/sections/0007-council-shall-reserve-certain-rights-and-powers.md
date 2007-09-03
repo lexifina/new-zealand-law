@@ -1,3 +1,3 @@
-# Section 7: Council shall reserve certain rights and powers.
+# Section 7: Council shall reserve certain rights and powers
 
 In granting any such application, the Council shall reserve to itself the right to grant permission to other persons or companies to make connections to or to run other tramway lines across any such tramway, to regulate the gauge of such tramways and the speed at which carriages and trucks shall be propelled driven or drawn, and the prices at which passengers materials and goods shall be conveyed and carried; and shall also require good security from every applicant for the due performance of all conditions and stipulations attached to the granting of his application.
