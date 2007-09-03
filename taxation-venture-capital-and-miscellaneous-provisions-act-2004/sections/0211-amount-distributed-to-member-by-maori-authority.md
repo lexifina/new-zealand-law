@@ -2,4 +2,4 @@
 
 After section HI 5(3), the following is added:
 
-- **(“(4))** A taxable bonus issue that is made by a Maori authority to a member is a taxable Maori authority distribution.”
+- **(4)** A taxable bonus issue that is made by a Maori authority to a member is a taxable Maori authority distribution.

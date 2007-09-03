@@ -2,4 +2,4 @@
 
 In section ME 1C, the formula is replaced by the following:
 
-> “a × b”.
+> a × b

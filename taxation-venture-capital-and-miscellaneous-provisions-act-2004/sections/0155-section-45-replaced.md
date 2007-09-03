@@ -1,41 +1,41 @@
 # Section 155: Section 45 replaced
 
-- **((1))** Section 45 is replaced by the following:
+- **(1)** Section 45 is replaced by the following:
 
-## “45: Refund of excess tax
+## 45: Refund of excess tax
 
-- **(“(1))** Subject to this Part, and to Part XI of the Tax Administration Act 1994, the Commissioner must refund an amount that a person has paid as tax if—
+- **(1)** Subject to this Part, and to Part 11 of the Tax Administration Act 1994, the Commissioner must refund an amount that a person has paid as tax if—
 
-  - **(“(a))** the Commissioner is satisfied that the amount represents an excess over the amount properly assessed for a taxable period; and
+  - **(a)** the Commissioner is satisfied that the amount represents an excess over the amount properly assessed for a taxable period; and
 
-  - **(“(b))** the 4-year period referred to in section 108A of the Tax Administration Act 1994 has not expired.
+  - **(b)** the 4-year period referred to in section 108A of the Tax Administration Act 1994 has not expired.
 
-- **(“(2))** Despite section 20(5), the Commissioner must refund an amount that a person has paid as tax if—
+- **(2)** Despite section 20(5), the Commissioner must refund an amount that a person has paid as tax if—
 
-  - **(“(a))** the Commissioner is satisfied that the person paid the amount as a result of an assessment that changed the amount of tax payable by the registered person; and
+  - **(a)** the Commissioner is satisfied that the person paid the amount as a result of an assessment that changed the amount of tax payable by the registered person; and
 
-  - **(“(b))** the Commissioner is satisfied that the amount represents an excess over the amount properly assessed for a taxable period; and
+  - **(b)** the Commissioner is satisfied that the amount represents an excess over the amount properly assessed for a taxable period; and
 
-  - **(“(c))** the 4-year period beginning from the end of the year in which the assessment was made has not expired.
+  - **(c)** the 4-year period beginning from the end of the year in which the assessment was made has not expired.
 
-- **(“(3))** Despite section 20(5), the Commissioner must refund an amount that a person has paid as tax if—
+- **(3)** Despite section 20(5), the Commissioner must refund an amount that a person has paid as tax if—
 
-  - **(“(a))** the Commissioner is satisfied that the amount represents an excess over the amount properly assessed for a taxable period; and
+  - **(a)** the Commissioner is satisfied that the amount represents an excess over the amount properly assessed for a taxable period; and
 
-  - **(“(b))** the person has received a refund under section 19C(8), 20(5) or 46; and
+  - **(b)** the person has received a refund under section 19C(8), 20(5) or 46; and
 
-  - **(“(c))** the Commissioner is satisfied that the amount was properly refundable to the person at the time of the refund but was not refunded at that time; and
+  - **(c)** the Commissioner is satisfied that the amount was properly refundable to the person at the time of the refund but was not refunded at that time; and
 
-  - **(“(d))** the 4-year period beginning from the end of the year in which the refund was made has not expired.
+  - **(d)** the 4-year period beginning from the end of the year in which the refund was made has not expired.
 
-- **(“(4))** The Commissioner may refund an overpayment of tax that is referred to in subsection (2) or (3) after the end of the 4-year period referred to in the subsection, if—
+- **(4)** The Commissioner may refund an overpayment of tax that is referred to in subsection (2) or (3) after the end of the 4-year period referred to in the subsection, if—
 
-  - **(“(a))** the overpayment of tax is the result of a clear mistake or simple oversight of the person; and
+  - **(a)** the overpayment of tax is the result of a clear mistake or simple oversight of the person; and
 
-  - **(“(b))** the refund is made—
+  - **(b)** the refund is made—
 
-    - **(“(i))** within the period of 4 years beginning from the end of the 4-year period referred to in the subsection:
+    - **(i)** within the period of 4 years beginning from the end of the 4-year period referred to in the subsection:
 
-    - **(“(ii))** as a result of an application by or on behalf of the person that the Commissioner receives before or within the period of 4 years beginning from the end of the 4-year period referred to in the subsection.”
+    - **(ii)** as a result of an application by or on behalf of the person that the Commissioner receives before or within the period of 4 years beginning from the end of the 4-year period referred to in the subsection.
 
-- **((2))** Subsection (1) applies for taxable periods beginning on or after 1 April 2005.
+- **(2)** Subsection (1) applies for taxable periods beginning on or after 1 April 2005.

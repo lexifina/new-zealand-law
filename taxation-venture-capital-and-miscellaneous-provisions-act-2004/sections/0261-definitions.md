@@ -1,191 +1,237 @@
 # Section 261: Definitions
 
-- **((1))** This section amends section OB 1.
+- **(1)** This section amends section OB 1.
 
-- **((2))** In the definition of *allocation deficit debit*, or (5) is replaced by or MG 8B.
+- **(2)** In the definition of *allocation deficit debit*, or (5) is replaced by or MG 8B.
 
-- **((3))** In the definition of *community trust*, section 2 is replaced by section 4.
+- **(3)** In the definition of *community trust*, section 2 is replaced by section 4.
 
-- **((4))** After the definition of *cost*, the following is inserted:
+- **(4)** After the definition of *cost*, the following is inserted:
 
-  **“cost of timber**, for some timber, means the amount given for the timber by section DP 10(1) (Cost of timber) that is a deduction under section DP 10(2)”.
+  **cost of timber**, for some timber, means the amount given for the timber by section DP 10(1) (Cost of timber) that is a deduction under section DP 10(2).
 
-- **((5))** In the definition of diminished value—
+- **(5)** In the definition of *diminished value*—
 
-  - **((a))** in the introductory words, DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), is inserted before DO 6:
+  - **(a)** in the introductory words, DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), is inserted before DO 6:
 
-  - **((b))** in paragraph (b), DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), is inserted before DO 6.
+  - **(b)** in paragraph (b), DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), is inserted before DO 6.
 
-- **((6))** After the definition of *dual resident company*, the following is inserted:
+- **(6)** After the definition of *dual resident company*, the following is inserted:
 
-  **“DWP reference period** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section”.
+  **DWP reference period** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section
 
-- **((7))** After the definition of *early balance date*, the following is inserted:
+  .
 
-  **“early-payment discount** is defined in section MBB 4 (Some definitions) for the purpose of subpart MBB”.
+- **(7)** After the definition of *early balance date*, the following is inserted:
 
-- **((8))** In paragraph (e) of the definition of *eligible period*, changes is replaced by does not change.
+  **early-payment discount** is defined in section MBB 4 (Some definitions) for the purpose of subpart MBB
 
-- **((9))** In the definition of *estimated useful life*, the following is added:
+  .
 
-  - **(“(c))** for a listed horticultural plant, means the period of time over which the listed horticultural plant might reasonably be expected to be useful to a person in deriving income or in carrying on a business in New Zealand, with the expectation based on an assumption of normal and reasonable maintenance”.
+- **(8)** In paragraph (e) of the definition of *eligible period*, changes is replaced by does not change.
 
-- **((10))** In the definition of *finance lease*, paragraph (b) is replaced by the following:
+- **(9)** In the definition of *estimated useful life*, the following is added:
 
-  - **(“(b))** involves or is part of an arrangement that involves—
+  - **(c)** for a listed horticultural plant, means the period of time over which the listed horticultural plant might reasonably be expected to be useful to a person in deriving income or in carrying on a business in New Zealand, with the expectation based on an assumption of normal and reasonable maintenance
 
-    - **(“(i))** the transfer of the ownership of the lease asset to the lessee or an associate of the lessee during or at the end of the lease term:
+  .
 
-    - **(“(ii))** the lessee or an associate of the lessee having the option of acquiring the asset for an amount that is likely to be substantially lower than the asset’s market value on the date of acquisition:
+- **(10)** In the definition of *finance lease*, paragraph (b) is replaced by the following:
 
-    - **(“(iii))** a lease term that is more than 75% of the asset’s estimated useful life as that term is defined in section EE 53 (Meaning of estimated useful life):
+  - **(b)** involves or is part of an arrangement that involves—
 
-    - **(“(iv))** a right of an associate of the lessee to acquire the lease asset, or a right of the lessor to require an associate of the lessee to acquire the lease asset, during the lease term under an arrangement that does not entitle the associate to receive all of the lease payments that may fall due after the acquisition”.
+    - **(i)** the transfer of the ownership of the lease asset to the lessee or an associate of the lessee during or at the end of the lease term:
 
-- **((11))** After the definition of *foreign dividend*, the following is inserted:
+    - **(ii)** the lessee or an associate of the lessee having the option of acquiring the asset for an amount that is likely to be substantially lower than the asset's market value on the date of acquisition:
 
-  **“foreign exempt entity** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section
+    - **(iii)** a lease term that is more than 75% of the asset's estimated useful life as that term is defined in section EE 53 (Meaning of estimated useful life):
 
-  **“foreign exempt partnership** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section
+    - **(iv)** a right of an associate of the lessee to acquire the lease asset, or a right of the lessor to require an associate of the lessee to acquire the lease asset, during the lease term under an arrangement that does not entitle the associate to receive all of the lease payments that may fall due after the acquisition
 
-  **“foreign exempt person** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section”.
+  .
 
-- **((12))** The definition of *insurer* is replaced by the following:
+- **(11)** After the definition of *foreign dividend*, the following is inserted:
 
-  **“insurer**—
+  **foreign exempt entity** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section
 
-  - **(“(a))** means a person who assumes liability under a contract of insurance:
+  **foreign exempt partnership** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section
 
-  - **(“(b))** is defined in section FC 13(9) (Premiums derived by non-resident general insurers treated as being derived from New Zealand) for the purposes of sections FC 13 to FC 17 (which relate to non-resident general insurers)”.
+  **foreign exempt person** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section
 
-- **((13))** In paragraph (d) of the definition of *lease*—
+  .
 
-  - **((a))** in the words preceding subparagraph (i)—
+- **(12)** The definition of *insurer* is replaced by the following:
 
-    - **((i))** FC 8G is replaced by FC 8I:
+  **insurer**—
 
-    - **((ii))** operating lease, is inserted before outstanding balance,:
+  - **(a)** means a person who assumes liability under a contract of insurance:
 
-  - **((b))** after subparagraph (ii), the following is inserted:
+  - **(b)** is defined in section FC 13(9) (Premiums derived by non-resident general insurers treated as being derived from New Zealand) for the purposes of sections FC 13 to FC 17 (which relate to non-resident general insurers)
 
-    - **(“(iib))** includes a licence to use intangible property; and”.
+  .
 
-- **((14))** In paragraph (b)﻿(i) of the definition of *lessee*, , hires, or bails is omitted.
+- **(13)** In paragraph (d) of the definition of *lease*—
 
-- **((15))** In paragraph (a) of the definition of *lessee’s acquisition cost*, means the consideration provided to the lessee for a finance lease asset (as determined under the definition of *consideration*) is replaced by for a finance lease asset, means the consideration provided to the lessee under the finance lease, as determined under the definition of *consideration*,.
+  - **(a)** in the words preceding subparagraph (i)
 
-- **((16))** After the definition of *listed company*, the following is inserted:
+    - **(i)** FC 8G is replaced by FC 8I:
 
-  **“listed horticultural plant**, in sections DO 4B to DO 4E—
+    - **(ii)** operating lease, is inserted before outstanding balance,:
 
-  - **(“(a))** means a horticultural plant, tree, vine, bush, cane, or similar plant that is cultivated on land, that is of a type that is listed in a determination made by the Commissioner under section 91AAB of the Tax Administration Act 1994:
+  - **(b)** after subparagraph (ii), the following is inserted:
 
-  - **(“(b))** does not include—
+    - **(iib)** includes a licence to use intangible property; and
 
-    - **(“(i))** a tree planted mainly for the purpose of timber production:
+    .
 
-    - **(“(ii))** a tree or other similar plant planted mainly for the purpose of ornament:
+- **(14)** In paragraph (b)(i) of the definition of *lessee*, , hires, or bails is omitted.
 
-    - **(“(iii))** a vine planted mainly for the purpose of producing grapes for wine production”.
+- **(15)** In paragraph (a) of the definition of *lessee's acquisition cost*, means the consideration provided to the lessee for a finance lease asset (as determined under the definition of *consideration*) is replaced by for a finance lease asset, means the consideration provided to the lessee under the finance lease, as determined under the definition of *consideration*,.
 
-- **((17))** In paragraph (b)﻿(viii) of the definition of *local authority*, section CW 32(4)﻿(c) is replaced by section CW 32(4) (Local authorities).
+- **(16)** After the definition of *listed company*, the following is inserted:
 
-- **((18))** After the definition of *maturity*, the following is inserted:
+  **listed horticultural plant**, in sections DO 4B to DO 4E—
 
-  **“maximum deficit debit** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section”.
+  - **(a)** means a horticultural plant, tree, vine, bush, cane, or similar plant that is cultivated on land, that is of a type that is listed in a determination made by the Commissioner under section 91AAB of the Tax Administration Act 1994:
 
-- **((19))** In paragraph (a) of the definition of *net loss*, section 177C(4) is replaced by section 177C(5).
+  - **(b)** does not include—
 
-- **((20))** After the definition of *new provisional taxpayer*, the following is inserted:
+    - **(i)** a tree planted mainly for the purpose of timber production:
 
-  **“new start grant** means a grant of money that is designated by the Minister of Agriculture as a new start grant and is paid by the Government of New Zealand to a person in respect of—
+    - **(ii)** a tree or other similar plant planted mainly for the purpose of ornament:
 
-  - **(“(a))** an adverse event:
+    - **(iii)** a vine planted mainly for the purpose of producing grapes for wine production
 
-  - **(“(b))** an event that is a qualifying event”.
+  .
 
-- **((21))** After the definition of *non-filing taxpayer*, the following is inserted:
+- **(17)** In paragraph (b)(viii) of the definition of *local authority*, section CW 32(4)(c) is replaced by section CW 32(4) (Local authorities).
 
-  **“non-listed horticultural plant**, in section DO 4 and schedule 7, part A, item 8—
+- **(18)** After the definition of *maturity*, the following is inserted:
 
-  - **(“(a))** means—
+  **maximum deficit debit** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section
 
-    - **(“(i))** a horticultural plant, tree, vine, bush, cane, or similar plant that is cultivated on land, that is not a listed horticultural plant:
+  .
 
-    - **(“(ii))** a tree or other similar plant planted mainly for the purpose of ornament:
+- **(19)** In paragraph (a) of the definition of *net loss*, section 177C(4) is replaced by section 177C(5).
 
-  - **(“(b))** does not include a tree planted mainly for the purpose of timber production”.
+- **(20)** After the definition of *new provisional taxpayer*, the following is inserted:
 
-- **((22))** In paragraph (a)﻿(ii) of the definition of *PAYE intermediary*, PAYE intermediary); or is replaced by PAYE intermediary); and and the following is added:
+  **new start grant** means a grant of money that is designated by the Minister of Agriculture as a new start grant and is paid by the Government of New Zealand to a person in respect of—
 
-  - **(“(iii))** has entered agreements that have been approved by the Commissioner under section NBA 3 (Approval by Commissioner of employer arrangements with PAYE intermediary) with not less than 10 employers:”.
+  - **(a)** an adverse event:
 
-- **((23))** After the definition of *physical cost of production*, the following is inserted:
+  - **(b)** an event that is a qualifying event
 
-  **“planting** is defined in section DO 4E (Some definitions) for the purposes of sections DO 4B to DO 4E”.
+  .
 
-- **((24))** After the definition of *pleasure craft*, the following is inserted:
+- **(21)** After the definition of *non-filing taxpayer*, the following is inserted:
 
-  **“plot** is defined in section DO 4E (Some definitions) for the purposes of sections DO 4B to DO 4E”.
+  **non-listed horticultural plant**, in section DO 4 and schedule 7, part A, item 8—
 
-- **((25))** After the definition of *policyholder credit account person*, the following is inserted:
+  - **(a)** means—
 
-  **“policyholder DWP ratio** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section”.
+    - **(i)** a horticultural plant, tree, vine, bush, cane, or similar plant that is cultivated on land, that is not a listed horticultural plant:
 
-- **((26))** After the definition of *qualifying debenture*, the following is inserted:
+    - **(ii)** a tree or other similar plant planted mainly for the purpose of ornament:
 
-  **“qualifying event** means—
+  - **(b)** does not include a tree planted mainly for the purpose of timber production
 
-  - **(“(a))** the extreme climatic conditions that occurred during the month of February 2004 in New Zealand:
+  .
 
-  - **(“(b))** the storm event that occurred during the month of July 2004 in the Bay of Plenty area:
+- **(22)** In paragraph (a)(ii) of the definition of *PAYE intermediary*, PAYE intermediary); or is replaced by PAYE intermediary); and and the following is added:
 
-  - **(“(c))** any naturally-occurring event that occurs in a subsequent year and—
+  - **(iii)** has entered agreements that have been approved by the Commissioner under section NBA 3 (Approval by Commissioner of employer arrangements with PAYE intermediary) with not less than 10 employers:
 
-    - **(“(i))** for which a state of emergency is declared under the Civil Defence Act 1983 or Part 4 of the Civil Defence Emergency Management Act 2002; and
+  .
 
-    - **(“(ii))** that the Governor-General by Order in Council declares to be a qualifying event
+- **(23)** After the definition of *physical cost of production*, the following is inserted:
 
-  **“qualifying foreign equity investor** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section”.
+  **planting** is defined in section DO 4E (Some definitions) for the purposes of sections DO 4B to DO 4E
 
-- **((27))** After the definition of *reduced deduction*, the following is inserted:
+  .
 
-  **“reduced deficit debit** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section”.
+- **(24)** After the definition of *pleasure craft*, the following is inserted:
 
-- **((28))** After the definition of *repairs*, the following is inserted:
+  **plot** is defined in section DO 4E (Some definitions) for the purposes of sections DO 4B to DO 4E
 
-  **“replaced area fraction** is defined in section DO 4E (Some definitions) for the purposes of sections DO 4B to DO 4E”.
+  .
 
-- **((29))** After the definition of *replacement permit*, the following is inserted:
+- **(25)** After the definition of *policyholder credit account person*, the following is inserted:
 
-  **“replacement plant**, in sections DO 4 and DO 4B to DO 4E, means a listed horticultural plant that replaces a listed horticultural plant, whether or not it is of the same type of listed horticultural plant”.
+  **policyholder DWP ratio** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section
 
-- **((30))** In the definition of *resident in Australia*, paragraph (a) is omitted.
+  .
 
-- **((31))** In the definition of *schedular income*, paragraph (i) is omitted.
+- **(26)** After the definition of *qualifying debenture*, the following is inserted:
 
-- **((32))** After the definition of *shareholder dividend statement*, the following is inserted:
+  **qualifying event** means—
 
-  **“shareholder DWP ratio** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section”.
+  - **(a)** the extreme climatic conditions that occurred during the month of February 2004 in New Zealand:
 
-- **((33))** After the definition of *slice rule*, the following is inserted:
+  - **(b)** the storm event that occurred during the month of July 2004 in the Bay of Plenty area:
 
-  **“small-business taxpayer** is defined in section MBB 4 (Some definitions) for the purposes of subpart MBB”.
+  - **(c)** any naturally-occurring event that occurs in a subsequent year and—
 
-- **((34))** In the definition of *special corporate entity*, after paragraph (i), the following is added:
+    - **(i)** for which a state of emergency is declared under the Civil Defence Act 1983 or Part 4 of the Civil Defence Emergency Management Act 2002; and
 
-  - **(“(j))** any body incorporated under the Incorporated Societies Act 1908, for an income year in which the body on no day in the income year has shares on issue to the members of the body”.
+    - **(ii)** that the Governor-General by Order in Council declares to be a qualifying event
 
-- **((35))** The definition of *taxable bonus issue* is replaced by the following:
+  **qualifying foreign equity investor** is defined in section CW 11B(3) (Proceeds of share disposition by qualified foreign equity investor) for the purposes of that section
 
-  **“taxable bonus issue** means—
+  .
 
-  - **(“(a))** a bonus issue in lieu:
+- **(27)** After the definition of *reduced deduction*, the following is inserted:
 
-  - **(“(b))** a bonus issue that a company chooses to treat as a dividend under section CD 7 (Elections to make bonus issue into dividend):
+  **reduced deficit debit** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section
 
-  - **(“(c))** in the case of a bonus issue made before the enactment of this Act, a bonus issue that a company chose to treat as a dividend under a provision of an earlier Act corresponding to section CD 7 (Elections to make bonus issue into dividend):
+  .
 
-  - **(“(d))** a bonus issue that is a dividend under section CD 7C (Bonus issue by foreign unit trust instead of money or property)”.
+- **(28)** After the definition of *repairs*, the following is inserted:
 
-- **((36))** In the definition of *timber*, paragraph (e) is omitted.
+  **replaced area fraction** is defined in section DO 4E (Some definitions) for the purposes of sections DO 4B to DO 4E
+
+  .
+
+- **(29)** After the definition of *replacement permit*, the following is inserted:
+
+  **replacement plant**, in sections DO 4 and DO 4B to DO 4E, means a listed horticultural plant that replaces a listed horticultural plant, whether or not it is of the same type of listed horticultural plant
+
+  .
+
+- **(30)** In the definition of *resident in Australia*, paragraph (a) is omitted.
+
+- **(31)** In the definition of *schedular income*, paragraph (i) is omitted.
+
+- **(32)** After the definition of *shareholder dividend statement*, the following is inserted:
+
+  **shareholder DWP ratio** is defined in section MG 8B(4) (Policyholder credit account companies and dividend withholding payment credits) for the purposes of that section
+
+  .
+
+- **(33)** After the definition of *slice rule*, the following is inserted:
+
+  **small-business taxpayer** is defined in section MBB 4 (Some definitions) for the purposes of subpart MBB
+
+  .
+
+- **(34)** In the definition of *special corporate entity*, after paragraph (i), the following is added:
+
+  - **(j)** any body incorporated under the Incorporated Societies Act 1908, for an income year in which the body on no day in the income year has shares on issue to the members of the body
+
+  .
+
+- **(35)** The definition of *taxable bonus issue* is replaced by the following:
+
+  **taxable bonus issue** means—
+
+  - **(a)** a bonus issue in lieu:
+
+  - **(b)** a bonus issue that a company chooses to treat as a dividend under section CD 7 (Elections to make bonus issue into dividend):
+
+  - **(c)** in the case of a bonus issue made before the enactment of this Act, a bonus issue that a company chose to treat as a dividend under a provision of an earlier Act corresponding to section CD 7 (Elections to make bonus issue into dividend):
+
+  - **(d)** a bonus issue that is a dividend under section CD 7C (Bonus issue by foreign unit trust instead of money or property)
+
+  .
+
+- **(36)** In the definition of *timber,* paragraph (e) is omitted.

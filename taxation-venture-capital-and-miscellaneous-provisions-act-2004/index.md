@@ -10,9 +10,9 @@
 ### Part 1: Amendments to Income Tax Act 1994
 
 - [Section 3: Income Tax Act 1994](sections/0003-income-tax-act-1994.md)
-- [Section 4: Non-residents’ exempt income](sections/0004-non-residents-exempt-income.md)
+- [Section 4: Non-residents' exempt income](sections/0004-non-residents-exempt-income.md)
 - [Section 5: Other exempt income](sections/0005-other-exempt-income.md)
-- [Section 6: Meaning of term dividends](sections/0006-meaning-of-term-dividends.md)
+- [Section 6: Meaning of term *dividends*](sections/0006-meaning-of-term-dividends.md)
 - [Section 7: Exclusions from term dividends](sections/0007-exclusions-from-term-dividends.md)
 - [Section 8: Election whether bonus issue taxable](sections/0008-election-whether-bonus-issue-taxable.md)
 - [Section 9: Branch equivalent income calculation](sections/0009-branch-equivalent-income-calculation.md)
@@ -139,11 +139,11 @@
 - [Section 127: Section 141FB replaced](sections/0127-section-141fb-replaced.md)
 - [Section 128: Section 141FC repealed](sections/0128-section-141fc-repealed.md)
 - [Section 129: New section 141FD inserted](sections/0129-new-section-141fd-inserted.md)
-- [Section 130: Application of Part IX to PAYE intermediaries](sections/0130-application-of-part-ix-to-paye-intermediaries.md)
+- [Section 130: Application of Part 9 to PAYE intermediaries](sections/0130-application-of-part-9-to-paye-intermediaries.md)
 - [Section 131: Recovery of tax deductions from employers or PAYE intermediaries](sections/0131-recovery-of-tax-deductions-from-employers-or-paye-intermediaries.md)
 - [Section 132: Employer or PAYE intermediaries failing to make tax deductions](sections/0132-employer-or-paye-intermediaries-failing-to-make-tax-deductions.md)
-- [Section 133: Unpaid tax deductions, etc., to constitute charge on employer’s or PAYE intermediary’s property](sections/0133-unpaid-tax-deductions-etc-to-constitute-charge-on-employers-or-paye-in.md)
-- [Section 134: Transfer of excess tax within taxpayer’s accounts](sections/0134-transfer-of-excess-tax-within-taxpayers-accounts.md)
+- [Section 133: Unpaid tax deductions, etc, to constitute charge on employer's or PAYE intermediary's property](sections/0133-unpaid-tax-deductions-etc-to-constitute-charge-on-employer-s-or-paye-i.md)
+- [Section 134: Transfer of excess tax within taxpayer's accounts](sections/0134-transfer-of-excess-tax-within-taxpayer-s-accounts.md)
 - [Section 135: Write-off of tax by Commissioner](sections/0135-write-off-of-tax-by-commissioner.md)
 - [Section 136: Relief to taxpayers to whom new start grants payable](sections/0136-relief-to-taxpayers-to-whom-new-start-grants-payable.md)
 - [Section 137: New section 181D inserted](sections/0137-new-section-181d-inserted.md)
@@ -169,7 +169,7 @@
 - [Section 151: Goods and services tax incurred in making certain supplies of financial services](sections/0151-goods-and-services-tax-incurred-in-making-certain-supplies-of-financia.md)
 - [Section 152: Application of section 21F](sections/0152-application-of-section-21f.md)
 - [Section 153: Payment of tax](sections/0153-payment-of-tax.md)
-- [Section 154: Part IV repealed](sections/0154-part-iv-repealed.md)
+- [Section 154: Part 4 repealed](sections/0154-part-4-repealed.md)
 - [Section 155: Section 45 replaced](sections/0155-section-45-replaced.md)
 - [Section 156: Relief from tax where new start grant made in respect of drought relief](sections/0156-relief-from-tax-where-new-start-grant-made-in-respect-of-drought-relie.md)
 - [Section 157: Section 50 repealed](sections/0157-section-50-repealed.md)
@@ -185,7 +185,7 @@
 
 *Amendment to Income Tax Act 1976*
 
-- [Section 164: Interpretation—voting and market interests](sections/0164-interpretationvoting-and-market-interests.md)
+- [Section 164: Interpretation-voting and market interests](sections/0164-interpretation-voting-and-market-interests.md)
 
 *Amendments to Taxation Review Authorities Regulations 1998*
 
@@ -301,4 +301,4 @@
 
 ### Schedules
 
-- [Schedule : Other amendments to Income Tax Act 2004](schedules/9999-other-amendments-to-income-tax-act-2004.md)
+- [Schedule: Other amendments to Income Tax Act 2004](schedules/schedule-other-amendments-to-income-tax-act-2004.md)
