@@ -4,89 +4,86 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 
-*Canterbury University College*
+### Part : Canterbury University College
 
-- [Section 2: Constitution of Council. 1933, No. 27 See Serial number 1949/70](sections/0002-constitution-of-council-1933-no-27-see-serial-number-1949-70.md)
+- [Section 2: Constitution of Council](sections/0002-constitution-of-council.md) *(repealed)*
 
-*Counties*
+### Part : Counties
 
-- [Section 3: Sections to be read with Counties Act 1920.](sections/0003-sections-to-be-read-with-counties-act-1920.md)
-- [Section 4: County Councils may acquire land for subdivision. Ibid., Vol. VII, p. 622 1949, No. 27](sections/0004-county-councils-may-acquire-land-for-subdivision-ibid-vol-vii-p-622-19.md)
-- [Section 5: Council may sell or lease building allotments.](sections/0005-council-may-sell-or-lease-building-allotments.md)
-- [Section 6: Borrowing powers of Councils.](sections/0006-borrowing-powers-of-councils.md)
+- [Section 3: Sections to be read with Counties Act 1920](sections/0003-sections-to-be-read-with-counties-act-1920.md) *(repealed)*
+- [Section 4: County Councils may acquire land for subdivision](sections/0004-county-councils-may-acquire-land-for-subdivision.md) *(repealed)*
+- [Section 5: Council may sell or lease building allotments](sections/0005-council-may-sell-or-lease-building-allotments.md) *(repealed)*
+- [Section 6: Borrowing powers of Councils](sections/0006-borrowing-powers-of-councils.md) *(repealed)*
 
-*Dairy Industry*
+### Part : Dairy industry
 
-- [Section 7: Bulk milk collection by dairy companies. Ibid., Vol. VII, p. 1211](sections/0007-bulk-milk-collection-by-dairy-companies-ibid-vol-vii-p-1211.md)
+- [Section 7: Bulk milk collection by dairy companies](sections/0007-bulk-milk-collection-by-dairy-companies.md) *(repealed)*
 
-*Education*
+### Part : Education
 
-- [Section 8: Constitution of Education Boards.](sections/0008-constitution-of-education-boards.md)
+- [Section 8: Constitution of Education Boards](sections/0008-constitution-of-education-boards.md) *(repealed)*
 
-*Electoral*
+### Part : Electoral
 
-- [Section 9: Sale of liquor to Maoris on polling day.](sections/0009-sale-of-liquor-to-maoris-on-polling-day.md)
+- [Section 9: Sale of liquor to Maoris on polling day](sections/0009-sale-of-liquor-to-maoris-on-polling-day.md) *(repealed)*
 
-*Electrical Supply Authorities Association*
+### Part : Electrical Supply Authorities Association
 
-- [Section 10: Change of name of Electric Power Boards and Supply Authorities Association and Title of Act.](sections/0010-change-of-name-of-electric-power-boards-and-supply-authorities-associa.md)
-- [Section 11: President and Executive Committee.](sections/0011-president-and-executive-committee.md)
+- [Section 10: Change of name of Electric Power Boards and Supply Authorities Association and Title of Act](sections/0010-change-of-name-of-electric-power-boards-and-supply-authorities-associa.md) *(repealed)*
+- [Section 11: President and Executive Committee](sections/0011-president-and-executive-committee.md) *(repealed)*
 
-*Food and Drugs*
+### Part : Food and drugs
 
-- [Section 12: Special provisions as to sampling of milk, &c. 1947, No. 7](sections/0012-special-provisions-as-to-sampling-of-milk-c-1947-no-7.md)
+- [Section 12: Special provisions as to sampling of milk, etc](sections/0012-special-provisions-as-to-sampling-of-milk-etc.md) *(repealed)*
 
-*Housing Improvement*
+### Part : Housing improvement
 
-- [Section 13: Alternative accommodation for persons residing in house at time of notice to pull down. 1945, No. 17](sections/0013-alternative-accommodation-for-persons-residing-in-house-at-time-of-not.md)
+- [Section 13: Alternative accommodation for persons residing in house at time of notice to pull down](sections/0013-alternative-accommodation-for-persons-residing-in-house-at-time-of-not.md) *(repealed)*
 
-*Infants*
+### Part : Infants
 
-- [Section 14: Power of infant to enter into contract with prior approval of Magistrate’s Court.](sections/0014-power-of-infant-to-enter-into-contract-with-prior-approval-of-magistra.md)
-- [Section 15: Consents required before adoption. Geo. VI, ch. 26.](sections/0015-consents-required-before-adoption-geo-vi-ch-26.md)
+- [Section 14: Power of infant to enter into contract with prior approval of District Court](sections/0014-power-of-infant-to-enter-into-contract-with-prior-approval-of-district.md) *(repealed)*
+- [Section 15: Consents required before adoption](sections/0015-consents-required-before-adoption.md) *(repealed)*
 
-*Land Settlement Finance*
+### Part : Land settlement finance
 
-- [Section 16: Removing restrictions on transfer of land acquired from land settlement associations.](sections/0016-removing-restrictions-on-transfer-of-land-acquired-from-land-settlemen.md)
+- [Section 16: Removing restrictions on transfer of land acquired from land settlement associations](sections/0016-removing-restrictions-on-transfer-of-land-acquired-from-land-settlemen.md) *(repealed)*
 
-*Land Subdivision in Counties*
+### Part : Land subdivision in counties
 
-- [Section 17: Appeal against Minister’s decision as to value of building allotments. 1946, No. 23](sections/0017-appeal-against-ministers-decision-as-to-value-of-building-allotments-1.md)
+- [Section 17: Appeal against Minister's decision as to value of building allotments](sections/0017-appeal-against-minister-s-decision-as-to-value-of-building-allotments.md) *(repealed)*
 
-*Nassella Tussock*
+### Part : Nassella tussock
 
-- [Section 18: Offence to fail to comply with notice to eradicate or control nassella tussock.](sections/0018-offence-to-fail-to-comply-with-notice-to-eradicate-or-control-nassella.md)
+- [Section 18: Offence to fail to comply with notice to eradicate or control nassella tussock](sections/0018-offence-to-fail-to-comply-with-notice-to-eradicate-or-control-nassella.md) *(repealed)*
 
-*Nelson College*
+### Part : Nelson College
 
-- [Section 19: Constitution of Council of Governors of Nelson College. 1931, No. 5 1858, No. 38](sections/0019-constitution-of-council-of-governors-of-nelson-college-1931-no-5-1858.md)
+- [Section 19: Constitution of Council of Governors of Nelson College](sections/0019-constitution-of-council-of-governors-of-nelson-college.md)
 
-*New Zealand University*
+### Part : New Zealand university
 
-- [Section 20: Agricultural Colleges to have representatives on Senate. 1946, No. 40](sections/0020-agricultural-colleges-to-have-representatives-on-senate-1946-no-40.md)
+- [Section 20: Agricultural Colleges to have representatives on Senate](sections/0020-agricultural-colleges-to-have-representatives-on-senate.md) *(repealed)*
 
-*Nurses and Midwives*
+### Part : Nurses and midwives
 
-- [Section 21: Section 28 of Nurses and Midwives Act 1945 (as to annual practising certificates) amended. 1945, No. 7](sections/0021-section-28-of-nurses-and-midwives-act-1945-as-to-annual-practising-cer.md)
+- [Section 21: Section 28 of Nurses and Midwives Act 1945 (as to annual practising certificates) amended](sections/0021-section-28-of-nurses-and-midwives-act-1945-as-to-annual-practising-cer.md) *(repealed)*
+- [Section 22: Power to make regulations as to practice of midwifery and maternity nursing. Repeal](sections/0022-power-to-make-regulations-as-to-practice-of-midwifery-and-maternity-nu.md) *(repealed)*
 
-*Public Works*
+### Part : Public works
 
-- [Section 22: Power to make regulations as to practice of midwifery and maternity nursing.](sections/0022-power-to-make-regulations-as-to-practice-of-midwifery-and-maternity-nu.md)
+- [Section 23: Basis of compensation](sections/0023-basis-of-compensation.md) *(repealed)*
 
-*Public Works*
+### Part : School of Agriculture
 
-- [Section 23: Basis of compensation. See Reprint of Statutes, Vol. VII, p. 622 1944, No. 31](sections/0023-basis-of-compensation-see-reprint-of-statutes-vol-vii-p-622-1944-no-31.md)
+- [Section 24: Repeal of School of Agriculture Act 1937 and its amendments](sections/0024-repeal-of-school-of-agriculture-act-1937-and-its-amendments.md)
 
-*School of Agriculture*
+### Part : Stock
 
-- [Section 24: Repeal of School of Agriculture Act 1937 and its amendments. 1937, No. 26 1944, No. 25 1948, No. 68 1949, No. 24](sections/0024-repeal-of-school-of-agriculture-act-1937-and-its-amendments-1937-no-26.md)
+- [Section 25: Control of artificial insemination of stock](sections/0025-control-of-artificial-insemination-of-stock.md) *(repealed)*
 
-*Stock*
+### Part : Wages protection and contractors' liens
 
-- [Section 25: Control of artificial insemination of stock.](sections/0025-control-of-artificial-insemination-of-stock.md)
-
-*Wages Protection and Contractors’ Liens*
-
-- [Section 26: Duty to retain part of contract price. 1939, No. 27 1940, No. 18](sections/0026-duty-to-retain-part-of-contract-price-1939-no-27-1940-no-18.md)
+- [Section 26: Duty to retain part of contract price](sections/0026-duty-to-retain-part-of-contract-price.md) *(repealed)*

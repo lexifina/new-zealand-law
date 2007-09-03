@@ -1,3 +1,7 @@
-# Section 9: Sale of liquor to Maoris on polling day.
+# Section 9: Sale of liquor to Maoris on polling day
 
-Section one hundred and ninety-four of the Electoral Act 1927 is hereby amended by inserting, after the words intoxicating liquor, the words between the hours of twelve o’clock noon and seven o’clock in the evening.
+*[repealed]*
+
+## History
+
+- Section 9 was repealed, as from 1 January 1957, by section 190(1) Electoral Act 1956 (1956 No 107).

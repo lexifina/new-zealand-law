@@ -1,7 +1,7 @@
-# Section 21: Section 28 of Nurses and Midwives Act 1945 (as to annual practising certificates) amended. 1945, No. 7
+# Section 21: Section 28 of Nurses and Midwives Act 1945 (as to annual practising certificates) amended
 
-Section twenty-eight of the Nurses and Midwives Act 1945 is hereby amended as follows:—
+*[repealed]*
 
-- **((a))** By inserting in subsection four, after the words under this Act, the words and on payment of the prescribed fee:
+## History
 
-- **((b))** By adding to subsection five the words and has paid the prescribed fee.
+- Sections 21 and 22 were repealed, as from 1 April 1972, by section 60(1) Nurses Act 1971 (1971 No 78).
