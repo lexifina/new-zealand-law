@@ -14,4 +14,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments to Films, Videos, and Publications Classification Regulations 1994](schedules/9999-amendments-to-films-videos-and-publications-classification-regulations.md)
+- [Schedule: Amendments to Films, Videos, and Publications Classification Regulations 1994](schedules/schedule-amendments-to-films-videos-and-publications-classification-regulations.md)
