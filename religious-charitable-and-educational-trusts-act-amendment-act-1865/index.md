@@ -4,10 +4,10 @@
 
 ## Contents
 
-- [Section I: Short Title.](sections/i-short-title.md)
-- [Section II: Definition of words Diocesan Synod.](sections/ii-definition-of-words-diocesan-synod.md)
-- [Section III: Powers of Trustees.](sections/iii-powers-of-trustees.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Definition of words *Diocesan Synod*](sections/0002-definition-of-words-diocesan-synod.md)
+- [Section 3: Powers of Trustees](sections/0003-powers-of-trustees.md)
 
 ### Schedules
 
-- [Schedule](schedules/9999.md)
+- [Schedule](schedules/schedule.md)
