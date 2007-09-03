@@ -14,24 +14,24 @@
 
 - [Section 3: New section 2 substituted](sections/0003-new-section-2-substituted.md)
 
-*Amendments to Part I*
+*Amendments to Part 1*
 
 - [Section 4: Continuation of Human Rights Commission](sections/0004-continuation-of-human-rights-commission.md)
 - [Section 5: New sections 5 to 20H and headings substituted](sections/0005-new-sections-5-to-20h-and-headings-substituted.md)
 - [Section 6: New Part 1A inserted](sections/0006-new-part-1a-inserted.md)
 
-*Amendments to Part II*
+*Amendments to Part 2*
 
 - [Section 7: New headings and sections 21A and 21B inserted](sections/0007-new-headings-and-sections-21a-and-21b-inserted.md)
 - [Section 8: Exceptions in relation to access by the public to places, vehicles, and facilities](sections/0008-exceptions-in-relation-to-access-by-the-public-to-places-vehicles-and.md)
 
-*New Part III substituted*
+*New Part 3 substituted*
 
-- [Section 9: New Part III substituted](sections/0009-new-part-iii-substituted.md)
+- [Section 9: New Part 3 substituted](sections/0009-new-part-3-substituted.md)
 
-*Amendments to Part IV*
+*Amendments to Part 4*
 
-- [Section 10: New heading to Part IV substituted](sections/0010-new-heading-to-part-iv-substituted.md)
+- [Section 10: New heading to Part 4 substituted](sections/0010-new-heading-to-part-4-substituted.md)
 - [Section 11: Complaints Review Tribunal](sections/0011-complaints-review-tribunal.md)
 - [Section 12: Functions of Tribunal](sections/0012-functions-of-tribunal.md)
 - [Section 13: Power to make interim order](sections/0013-power-to-make-interim-order.md)
@@ -54,7 +54,7 @@
 
 *Amendments to Part V*
 
-- [Section 30: Amendment to heading to Part V](sections/0030-amendment-to-heading-to-part-v.md)
+- [Section 30: Amendment to heading to Part 5](sections/0030-amendment-to-heading-to-part-5.md)
 - [Section 31: New section 126A inserted](sections/0031-new-section-126a-inserted.md)
 - [Section 32: Evidence](sections/0032-evidence.md)
 - [Section 33: Protection and privileges of witnesses, etc,](sections/0033-protection-and-privileges-of-witnesses-etc.md)
@@ -74,6 +74,8 @@
 - [Section 44: Repeals](sections/0044-repeals.md)
 
 ### Part 2: Amendments to other enactments
+
+> This heading was repealed, as from 1 April 2004, by section 91(1) Holidays Act 2003 (2003 No 129).
 
 
 *Amendment to Alcoholism and Drug Addiction Act 1966*
@@ -97,7 +99,7 @@
 
 *Amendments to Holidays Act 1981*
 
-- [Section 52: Entitlement to special leave](sections/0052-entitlement-to-special-leave.md)
+- [Section 52: Entitlement to special leave](sections/0052-entitlement-to-special-leave.md) *(repealed)*
 
 *Amendments to Human Tissue Act 1964*
 
@@ -118,7 +120,7 @@
 
 *Amendment to Life Insurance Act 1908*
 
-- [Section 58: Wife may insure her own or her husband’s life for her own benefit](sections/0058-wife-may-insure-her-own-or-her-husbands-life-for-her-own-benefit.md)
+- [Section 58: Wife may insure her own or her husband's life for her own benefit](sections/0058-wife-may-insure-her-own-or-her-husband-s-life-for-her-own-benefit.md)
 
 *Amendments to Marriage Act 1955*
 
@@ -160,7 +162,5 @@
 ### Schedules
 
 - [Schedule 1: New Schedules 1 and 2 substituted](schedules/0001-new-schedules-1-and-2-substituted.md)
-- [Schedule 1: Administrative provisions applying in respect of Commission](schedules/0001-administrative-provisions-applying-in-respect-of-commission.md)
-- [Schedule 2: Administrative provisions applying in respect of Office of Human Rights Proceedings](schedules/0002-administrative-provisions-applying-in-respect-of-office-of-human-right.md)
 - [Schedule 2: Amendments relating to disability as a ground for removal from office](schedules/0002-amendments-relating-to-disability-as-a-ground-for-removal-from-office.md)
 - [Schedule 3: Consequential amendments to other enactments](schedules/0003-consequential-amendments-to-other-enactments.md)

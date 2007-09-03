@@ -2,7 +2,7 @@
 
 *Made under s 70*
 
-### Part 1: Amendments to Acts
+### 1: Amendments to acts
 
 ### Agriculture (Emergency Powers) Act 1934 (1934 No 34)
 
@@ -14,7 +14,7 @@ Omit from section 4(3) the word disability and substitute the words inability to
 
 ### Broadcasting Act 1989 (1989 No 25)
 
-Omit from clause 1(1) of the First Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 1(1) of Schedule 1 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Carter Observatory Act 1938 (1938 No 9)
 
@@ -22,7 +22,7 @@ Omit from section 5A(1) the word disability and substitute the words inability t
 
 ### Casino Control Act 1990 (1990 No 62)
 
-Omit from clause 1(4) of the First Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 1(4) of Schedule 1 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Clerk of the House of Representatives Act 1988 (1988 No 126)
 
@@ -50,19 +50,19 @@ Omit from section 245(2) the word disability and substitute the words inability 
 
 ### Dairy Board Act 1961 (1961 No 5)
 
-Omit from section 7(1)﻿(a) the word disability and substitute the words inability to perform the functions of the office.
+Omit from section 7(1)(a) the word disability and substitute the words inability to perform the functions of the office.
 
 ### Dental Act 1988 (1988 No 150)
 
-Omit from section 50(1) the word disability and substitute the words inability to perform the functions of the office.
+> Dental Act 1988: this item was repealed, as from 18 September 2004, by section 175(4) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
 ### Earthquake Commission Act 1993 (1993 No 84)
 
-Omit from clause 3(3) of the First Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 3(3) of Schedule 1 the word disability and substitute the words inability to perform the functions of the office.
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 no 122
 
-Omit from section 155(3)﻿(b) and clause 4(1) of the Second Schedule the word disability and substitute in each case the words inability to perform the functions of the office.
+Omit from section 155(3)(b) and clause 4(1) of Schedule 2 the word disability and substitute in each case the words inability to perform the functions of the office.
 
 ### Energy Companies Act 1992 (1992 No 56)
 
@@ -90,11 +90,11 @@ Omit from section 285(2) the word disability and substitute the words inability 
 
 ### Forest and Rural Fires Act 1977 (1977 No 52)
 
-Omit from section 64(4)﻿(b) the word disability and substitute the words inability to perform the functions of the office.
+Omit from section 64(4)(b) the word disability and substitute the words inability to perform the functions of the office.
 
 ### Foundation for Research, Science, and Technology Act 1990 (1990 No 72)
 
-Omit from clause 3(1) of the First Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 3(1) of Schedule 1 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Gaming and Lotteries Act 1977 (1977 No 84)
 
@@ -114,11 +114,11 @@ Omit from section 22(1) the word disability and substitute the words inability t
 
 ### Immigration Act 1987 (1987 No 74)
 
-Omit from clauses 2(1) of the Second Schedule, 1(2) of Schedule 3A, and 1(2) of Schedule 3B the word disability and substitute in each case the words inability to perform the functions of the office.
+Omit from clauses 2(1) of Schedule 2, 1(2) of Schedule 3A, and 1(2) of Schedule 3B the word disability and substitute in each case the words inability to perform the functions of the office.
 
 ### Land Valuation Proceedings Act 1948 (1948 No 50)
 
-Omit from sections 3(4) and 19(4)﻿(b) the word disability and substitute in each case the words inability to perform the functions of the office.
+Omit from sections 3(4) and 19(4)(b) the word disability and substitute in each case the words inability to perform the functions of the office.
 
 ### Law Commission Act 1985 (1985 No 151)
 
@@ -134,11 +134,11 @@ Omit from section 22(a) the words disability and substitute the words inability 
 
 ### Maori Fisheries Act 1989 (1989 No 159)
 
-Omit from section 32(1) the word disability and substitute the words inability to perform the functions of the office.
+> The item relating to the Maori Fisheries Act 1989 was repealed, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
 
 ### Maori Language Act 1987 (1987 No 176)
 
-Omit from clause 1(3) of the Second Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 1(3) of Schedule 2 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Maori Soldiers Trust Act 1957 (1957 No 29)
 
@@ -186,7 +186,7 @@ Omit from section 4(6) the word disability and substitute the words inability to
 
 ### New Zealand Trade Development Board Act 1988 (1988 No 160)
 
-Omit from clause 3(1) of the First Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 3(1) of Schedule 1 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
@@ -234,7 +234,7 @@ Omit from section 12C(1) the word disability and substitute the words inability 
 
 ### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
 
-Omit from clause 3(1) of the Third Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 3(1) of Schedule 3 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Sport, Fitness, and Leisure Act 1987 (1987 No 13)
 
@@ -270,7 +270,7 @@ Omit from section 13(2) the word disability and substitute the words inability t
 
 ### Transit New Zealand Act 1989 (1989 No 75)
 
-Omit from clause 6 of the First Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 6 of Schedule 1 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Transport Accident Investigation Commissions Act 1990 (1990 No 99)
 
@@ -278,7 +278,7 @@ Omit from clause 5 of the Schedule the word disability and substitute the words 
 
 ### Treaty of Waitangi Act 1975 (1975 No 114)
 
-Omit from clause 2(3) of the Second Schedule the word disability and substitute the words inability to perform the functions of the office.
+Omit from clause 2(3) of Schedule 2 the word disability and substitute the words inability to perform the functions of the office.
 
 ### Veterinarians Act 1994 (1994 No 107)
 
@@ -294,9 +294,9 @@ Omit from section 44G(2) the word disability and substitute the words inability 
 
 ### Winston Churchill Memorial Trust Act 1965 (1965 No 39)
 
-Omit from section 6(1) the word disability and substitute the words inability to perform the functions of the office.
+Omit from section 6(1) the word disability and substitute the words inability to perform the functions of the office
 
-### Part 2: Amendments to regulations
+### 2: Amendments to regulations
 
 ### Berryfruit Marketing Licensing Regulations 1983 (SR 1983/135)
 
