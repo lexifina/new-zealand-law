@@ -4,9 +4,9 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Reserves in Schedule may be sold or otherwise disposed of.](sections/0002-reserves-in-schedule-may-be-sold-or-otherwise-disposed-of.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Reserves in Schedule may be sold or otherwise disposed of](sections/0002-reserves-in-schedule-may-be-sold-or-otherwise-disposed-of.md)
 
 ### Schedules
 
-- [Schedule](schedules/9999.md)
+- [Schedule](schedules/schedule.md)
