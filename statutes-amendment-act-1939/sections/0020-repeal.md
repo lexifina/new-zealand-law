@@ -1,3 +1,7 @@
-# Section 20: Repeal.
+# Section 20: Repeal
 
-The last preceding section is in substitution for subsections two and three of section twelve of the principal Act, and those subsections are hereby accordingly repealed.
+*[repealed]*
+
+## History
+
+- Sections 18 to 20 were repealed, as from 1 January 1981, by section 28 Evidence Amendment Act (No 2) 1980.

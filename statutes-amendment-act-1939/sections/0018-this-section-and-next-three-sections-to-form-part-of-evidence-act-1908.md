@@ -1,3 +1,7 @@
-# Section 18: This section and next three sections to form part of Evidence Act, 1908.
+# Section 18: This section and next three sections to form part of Evidence Act 1908
 
-This section and the next three succeeding sections shall be read together with and deemed part of the Evidence Act, 1908 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 18 to 20 were repealed, as from 1 January 1981, by section 28 Evidence Amendment Act (No 2) 1980.

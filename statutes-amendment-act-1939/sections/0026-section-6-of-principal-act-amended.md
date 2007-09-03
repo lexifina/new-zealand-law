@@ -1,5 +1,7 @@
-# Section 26: Section 6 of principal Act amended.
+# Section 26: Section 6 of principal Act amended
 
-Section six of the principal Act is hereby amended by repealing paragraph (*c*), and substituting the following paragraph:—
+*[repealed]*
 
-- **(“(c))** The planting and maintenance of State forests, and the culture, harvesting, transport, sale, or other distribution of forest produce.”
+## History
+
+- Sections 24 to 29 were repealed, as from 1 January 1950, by section 73(1) Forests Act 1949 (1949 No 19).

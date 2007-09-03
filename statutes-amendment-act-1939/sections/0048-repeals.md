@@ -1,3 +1,7 @@
-# Section 48: Repeals.
+# Section 48: Repeals
 
-Sections three hundred and eighty-four to three hundred and ninety-two, sections four hundred and nineteen, four hundred and twenty-two, and four hundred and twenty-six, and paragraph (*c*) of section four hundred and twenty-five of the principal Act are hereby repealed.
+*[repealed]*
+
+## History
+
+- Sections 44-48 were impliedly repealed, as from 1 January 1973, by section 247(1) Mining Act 1971 (1971 No 25).

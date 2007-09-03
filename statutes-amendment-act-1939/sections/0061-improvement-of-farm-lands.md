@@ -1,5 +1,7 @@
-# Section 61: Improvement of farm lands.
+# Section 61: Improvement of farm lands
 
-The Minister may, by arrangement with, and at the expense of, the owner or the occupier of any farm lands, whether privately owned or not, carry out such works as he thinks fit for the purpose of improving those lands:
+*[repealed]*
 
-Provided that no work shall be done under the authority of this section until the estimated cost of that work has been paid to the Minister.
+## History
+
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section 248(1) Public Works Act 1981 (1981 No 35).

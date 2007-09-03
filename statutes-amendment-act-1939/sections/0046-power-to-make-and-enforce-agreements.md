@@ -1,3 +1,7 @@
-# Section 46: Power to make and enforce agreements.
+# Section 46: Power to make and enforce agreements
 
-The Minister may for the purposes of Part XIII of the principal Act, in the name and on behalf of His Majesty, make and enforce such agreements, and execute such instruments, as he thinks fit.
+*[repealed]*
+
+## History
+
+- Sections 44-48 were impliedly repealed, as from 1 January 1973, by section 247(1) Mining Act 1971 (1971 No 25).

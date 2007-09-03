@@ -1,3 +1,7 @@
-# Section 9: This section and next three sections to form part of Companies Act, 1933.1933, No. 29
+# Section 9: This section and next three sections to form part of Companies Act 1933
 
-This section and the next three succeeding sections shall be read together with and deemed part of the Companies Act, 1933 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 9 - 12 were repealed, as from 1 January 1957, by section 474(1) Companies Act 1955 (1955 No 63).

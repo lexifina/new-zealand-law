@@ -1,7 +1,7 @@
-# Section 55: Authorizing mining operations on roads and streets with consent of appropriate Minister after consultation with local body.1937, No. 27
+# Section 55: Authorizing mining operations on roads and streets with consent of appropriate Minister after consultation with local body
 
-- **((1))** Section nineteen of the Petroleum Act, 1937, is hereby amended by repealing subsection two.
+*[repealed]*
 
-- **((2))** Section twenty of the Petroleum Act, 1937, is hereby amended by inserting in subsection one, after paragraph (*a*), the following paragraph:—
+## History
 
-  - **(“(aa))** Land that is part of a road or street.”
+- Section 55 was impliedly repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).

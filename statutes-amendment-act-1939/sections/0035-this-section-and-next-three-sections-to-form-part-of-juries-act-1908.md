@@ -1,3 +1,7 @@
-# Section 35: This section and next three sections to form part of Juries Act, 1908.
+# Section 35: This section and next three sections to form part of Juries Act 1908
 
-This section and the next three succeeding sections shall be read together with and deemed part of the Juries Act, 1908 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 35-38 were impliedly repealed, as from 1 May 1982, by section 37 Juries Act 1981 (1981 No 23).

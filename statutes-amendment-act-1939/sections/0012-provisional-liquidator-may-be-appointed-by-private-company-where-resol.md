@@ -1,3 +1,7 @@
-# Section 12: Provisional liquidator may be appointed by private company where resolution for a creditors’ voluntary winding-up is passed by entry in minute-book.
+# Section 12: Provisional liquidator may be appointed by private company where resolution for a creditors' voluntary winding-up is passed by entry in minute-book
 
-Where a private company passes a resolution for a creditors’ voluntary winding-up by means of an entry in its minute-book in accordance with section three hundred of the principal Act, the company may at the same time, or at any subsequent time before the date of the meeting of creditors to be summoned as provided in subsection seven of the said section three hundred, appoint the Official Assignee to be the provisional liquidator of the company; and thereupon the Official Assignee shall become the provisional liquidator and shall continue to act as such until he or another person becomes liquidator and is capable of acting as such.
+*[repealed]*
+
+## History
+
+- Sections 9 - 12 were repealed, as from 1 January 1957, by section 474(1) Companies Act 1955 (1955 No 63).

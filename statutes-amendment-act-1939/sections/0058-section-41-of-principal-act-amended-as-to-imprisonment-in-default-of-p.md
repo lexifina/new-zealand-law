@@ -1,9 +1,7 @@
-# Section 58: Section 41 of principal Act amended as to imprisonment in default of payment of fine.
+# Section 58: Section 41 of principal Act amended as to imprisonment in default of payment of fine
 
-Section forty-one of the principal Act is hereby amended as follows:—
+*[repealed]*
 
-- **((a))** By omitting from paragraph (*a*) the words and in default of payment thereof may be imprisoned for any term not exceeding forty-eight hours
+## History
 
-- **((b))** By omitting from paragraph (*b*) the words and in default of payment thereof may be imprisoned for any term not exceeding seven days:
-
-- **((c))** By omitting from paragraph (*c*) the words and in default of payment thereof to fourteen days’ imprisonment.
+- Sections 56-59 were impliedly repealed, as from 1 February 1982, by section 51(2) Summary Offences Act 1981 (1981 No 113).

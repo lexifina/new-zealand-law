@@ -1,5 +1,7 @@
-# Section 34: Amendment of definition of child in respect of adoption of children.
+# Section 34: Amendment of definition of *child* in respect of adoption of children
 
-- **((1))** Section fifteen of the Infants Act, 1908, is hereby amended by omitting from the definition of the term child the words boy or girl under the age of fifteen years, and substituting the words person under the age of twenty-one years.
+*[repealed]*
 
-- **((2))** Section eighteen of the Infants Act, 1908, is hereby amended by omitting from paragraph (*c*) of subsection one the words fifteen years, and substituting the words twenty-one years.
+## History
+
+- Section 34 was repealed, as from 27 October 1955, by section 30(1) Adoption Act 1955 (1955 No 93).

@@ -1,3 +1,7 @@
-# Section 29: Validation of prior acts.
+# Section 29: Validation of prior acts
 
-All acts of any nature done before the passing of this Act that by virtue of the last five preceding sections would have been valid and lawful if they had been done after the passing of this Act shall be deemed to have been validly and lawfully done.
+*[repealed]*
+
+## History
+
+- Sections 24 to 29 were repealed, as from 1 January 1950, by section 73(1) Forests Act 1949 (1949 No 19).

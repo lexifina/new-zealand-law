@@ -1,3 +1,7 @@
-# Section 60: This section and next four sections to form part of Public Works Act, 1928.Ibid., Vol VII, p. 622
+# Section 60: This section and next four sections to form part of Public Works Act 1928
 
-This section and the next four succeeding sections shall be read together with and deemed part of the Public Works Act, 1928 (in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section 248(1) Public Works Act 1981 (1981 No 35).

@@ -1,3 +1,7 @@
 # Section 36: Special jury-book
 
-The Sheriff shall keep in his office the lists sent and delivered to him by the Jury Officers as provided by section twenty-five of the principal Act, and so as to make up such a number of special jurymen as he considers necessary he shall take from those lists consecutively and enter in a book consecutively the names, in the order in which they stand in the lists, of all men who are known to him to be, or from their descriptions appear to him to be, qualified, whether by reason of their education, training, or occupation or otherwise, to determine difficult questions in relation to scientific, technical, business, or professional matters.
+*[repealed]*
+
+## History
+
+- Sections 35-38 were impliedly repealed, as from 1 May 1982, by section 37 Juries Act 1981 (1981 No 23).

@@ -1,7 +1,8 @@
-# Section 19: Proof of convictions.
+# Section 19: Proof of convictions
 
-- **((1))** Where in any proceedings it may be necessary to prove the conviction of any person of an indictable offence a certificate containing the substance of the conviction for the offence, purporting to be signed by the Registrar or other officer having the custody of the records of the Court where the offender was convicted, shall, upon proof of the identity of the person, be sufficient evidence of the conviction without proof of the signature or official character of the person appearing to have signed the certificate.
+*[repealed]*
 
-- **((2))** A fee of five shillings shall be payable for any such certificate.
+## History
 
-- **((3))** The mode of proving a previous conviction authorized by this section shall be in addition to and not in exclusion of any other authorized mode of proving the conviction.
+- Sections 18 to 20 were repealed, as from 1 January 1981, by section 28 Evidence Amendment Act (No 2) 1980.
+- The reference to fifty cents was substituted, as from 10 July 1967, for a reference to five shillings pursuant to section 7(1) Decimal Currency Act 1964 (1964 No 27).
