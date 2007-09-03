@@ -1,3 +1,3 @@
-# Section 33: Validating expenditure by certain City and Borough Councils in respect of visit of Argentine Training Ship Presidente Sarmiento and Japanese Training Squadron.
+# Section 33: Validating expenditure by certain City and Borough Councils in respect of visit of Argentine Training Ship Presidente Sarmiento and Japanese Training Squadron
 
 It shall be and be deemed to have been lawful for the Auckland City Council, the Wellington City Council, and the Palmerston North Borough Council to expend out of their respective general funds any sum or sums of money for the purpose of celebrating the visit to New Zealand of the Argentine Training Ship Presidente Sarmiento and the Japanese Training Squadron, and of welcoming, entertaining, and otherwise providing hospitality to the Commanders, officers, and men of the vessels during their visit to New Zealand, or of contributing to any fund established for any of such purposes.

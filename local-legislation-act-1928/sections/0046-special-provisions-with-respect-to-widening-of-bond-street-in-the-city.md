@@ -1,8 +1,7 @@
-# Section 46: Special provisions with respect to widening of Bond Street, in the City of Wellington.
+# Section 46: Special provisions with respect to widening of Bond Street, in the City of Wellington
 
-Whereas Bond Street in the City of Wellington was, by Order in Council dated the seventeenth day of September, nineteen hundred and twenty-eight, and published in the *Gazette* of the twentieth day of the same month, exempted from the provisions of section one hundred and seventeen of the Public Works Act, 1908, for its length extending for a distance of approximately 47·6 links eastwards from Farish Street, on condition that no building or part of a building should be erected on an area defined in such Order in Council on the southern side of the portion of the said Bond Street so exempted (hereinafter referred to as the defined area):
-And whereas Bond Street, Limited, the owner of the defined area, has entered into an agreement with the Wellington City Council to dedicate to the public as a street the defined area subject to the said company retaining occupation thereof for a certain period:
-And whereas it is expedient to make provision as hereinafter provided:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-The said Bond Street, Limited, is hereby authorized and required to dedicate the defined area to the public as a street, but subject to a right on the part of the said Bond Street, Limited, to occupy and retain the said land as if it were the owner in fee-simple thereof until the Wellington City Corporation shall acquire the balance of the land necessary to widen Bond Street from Parish Street to Lombard Street on the southern side of the said Bond Street to such a width that the southern boundary of the defined area when produced to Lombard Street shall be the southern boundary of the widened street or until the expiration of twenty years from the passing of this Act, whichever period is the shorter.
+## History
+
+- Section 46 was repealed, as from 26 October 1935, by section 8 Local Legislation Act 1935 (1935 No 33).
