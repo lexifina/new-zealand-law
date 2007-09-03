@@ -1,0 +1,25 @@
+# Section 12A: Power of Maori Trustee to elect to administer small estates without grant of administration
+
+- **(1)** Where any Maori has died intestate or testate, whether in or out of New Zealand, leaving property situated in New Zealand, the gross value of which as estimated by the Maori Trustee does not at the time of the election hereinafter mentioned exceed $40,000, and no person has obtained a grant of administration in New Zealand, the Maori Trustee, in any case where he would be entitled to obtain such a grant, may, instead of obtaining such a grant, file in the High Court an election in writing under seal to administer the estate of the deceased Maori.
+
+- **(2)** On any such election being filed, the Maori Trustee shall be deemed to be the executor of the will or the administrator of the estate, as the case may require, in like manner and to the same extent in all respects as if administration had been duly granted to him.
+
+- **(3)** Every such election shall set forth the name, residence, and occupation of the deceased so far as the same are then known to the Maori Trustee, and the date of the death of the deceased and the property situated in New Zealand of the deceased as then known.
+
+- **(4)** The election shall contain, in every case where the deceased died intestate, a statement to that effect, and in every case where the deceased died testate, a statement that after due inquiries the Maori Trustee believes that the document annexed to the election is the testator's last will (or an exemplification thereof where administration has been granted out of New Zealand) and that the will has been validly executed according to the law governing the execution of wills.
+
+- **(5)** Any such election as aforesaid may be filed in the registry of the High Court at Wellington or in such other registry of the High Court as may either generally or in respect of particular estates be determined by the Maori Trustee.
+
+- **(6)** If after filing any such election as aforesaid the gross value of the property situated in New Zealand to be administered is found to exceed the sum of $60,000, the Maori Trustee shall, as soon as practicable thereafter, file in the registry of the High Court in which the election to administer was filed a memorandum under seal stating the fact; and shall thereupon proceed in the ordinary manner to obtain a grant of administration in New Zealand; and for that purpose may uplift from the Court any will or exemplification filed with the election.
+
+- **(7)** An election may be filed under this section in respect of any informal will made in writing in accordance with the provisions of the Wills Amendment Act 1955.
+  Nothing in this section shall apply to any other informal will within the meaning of that Act.
+
+## History
+
+- Ss 12A-12E were inserted by section 148(1) of the Maori Affairs Amendment Act 1967.
+- Subsection (1) was amended by section 7 Maori Purposes Act 1971 and by section 3(1)(a) Maori Purposes Act 1978.
+- Subsection (1) was amended by section 15(1)(a) of 1982 No 124. Omit the expression $15,000 and substitute $40,000.
+- Subsection (6) was amended by section 7 of the Maori Purposes Act 1971 and by section 3(1)(b) of the Maori Purposes Act 1978.
+- Subsection (6) was amended by section 15(1)(b) of 1982 No 124. Omit the expression $20,000 and substitute $60,000.
+- The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).

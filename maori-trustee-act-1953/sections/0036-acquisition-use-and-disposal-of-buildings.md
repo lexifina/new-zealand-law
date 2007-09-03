@@ -1,0 +1,31 @@
+# Section 36: Acquisition, use, and disposal of buildings
+
+- **(1)** The Maori Trustee may from time to time, with money out of the General Purposes Fund,—
+
+  - **(a)** Purchase or otherwise acquire any land or any interest in land, with or without buildings and whether or not subject to any mortgage, charge, lease, easement, restrictive covenant, or other encumbrance; or
+
+  - **(b)** Become the lessee or tenant (whether by taking a lease or tenancy from a person entitled to grant it or by assignment from a lessee or tenant) of any land, with or without buildings, and whether or not subject to any mortgage, charge, easement, restrictive covenant, or other encumbrance; or
+
+  - **(c)** Erect, maintain, alter, add to, repair, subdivide, improve, demolish, or rebuild any building on land in respect of which he is sole or part owner or lessee.
+
+- **(2)** The Maori Trustee may from time to time—
+
+  - **(a)** Sell, exchange, or otherwise dispose of any real or personal property acquired or in respect of which he has an interest under this section, by any mode of disposition and subject to such conditions as the Maori Trustee thinks fit; or
+
+  - **(b)** Grant options to purchase or to take on lease any such land or buildings or any part thereof but no such grant of option shall enure for a period exceeding 6 months from the date of the grant.
+
+- **(3)** The Maori Trustee may from time to time—
+
+  - **(a)** Grant leases or tenancies of the whole or part of any land or buildings acquired under this section, and create easements and restrictive covenants thereover, and accept surrenders and partial surrenders of any such leases or tenancies and releases of any such easements and restrictive covenants; or
+
+  - **(b)** Use land or buildings of which he is the sole or part owner or lessee or tenant, for the purpose of making suitable provision for the transaction of the business of the Maori Trust Office, or for any other purpose, including that of investment, which, in the opinion of the Maori Trustee, will be conducive to the more effectual administration of this Act; or
+
+  - **(c)** Expend such money as may be necessary for the furnishing and equipping of any building acquired under this section.
+
+- **(4)** Nothing in this section shall derogate from the terms of any lease of which the Maori Trustee is lessee.
+
+## History
+
+- Subsection (3) was inserted, as from 17 December 1968, by section 10 Maori Purposes Act 1968 (1968 No 127).
+- Section 36 was substituted, as from 30 July 1985, by section 4(1) Maori Trustee Amendment Act 1985 (1985 No 116).
+- Subsections (1) and (2) were amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68), by omitting the words with the approval of the Board of Maori Affairs.
