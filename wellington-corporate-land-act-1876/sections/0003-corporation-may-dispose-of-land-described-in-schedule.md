@@ -1,3 +1,3 @@
-# Section 3: Corporation may dispose of land described in Schedule.
+# Section 3: Corporation may dispose of land described in Schedule
 
 The Corporation may dispose of, either by way of sale or exchange for other hereditaments situate within the said city, the land described in the Schedule to this Act, upon such terms and conditions as they shall think fit, and may apply all or any of the money received by them upon any such sale, or by way of equality or exchange, in such manner for the benefit of the said city as they shall think fit and expedient, and may convey the same to the purchaser thereof, or the person giving other land in exchange, by deed under the seal of the Corporation.
