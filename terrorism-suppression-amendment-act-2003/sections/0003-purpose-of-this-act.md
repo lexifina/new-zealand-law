@@ -2,6 +2,6 @@
 
 Section 3(b) of the principal Act is amended by adding the following subparagraphs:
 
-- **(“(iv))** the Nuclear Material Convention; and
+- **(iv)** the Nuclear Material Convention; and
 
-- **(“(v))** the Plastic Explosives Convention.”
+- **(v)** the Plastic Explosives Convention.

@@ -17,17 +17,15 @@
 - [Section 11: Application of sections 64 and 65](sections/0011-application-of-sections-64-and-65.md)
 - [Section 12: Attorney-General to indicate to relevant States Parties whether New Zealand to exercise jurisdiction](sections/0012-attorney-general-to-indicate-to-relevant-states-parties-whether-new-ze.md)
 - [Section 13: Attorney-General to notify relevant States Parties if person taken into custody](sections/0013-attorney-general-to-notify-relevant-states-parties-if-person-taken-int.md)
-- [Section 14: Attorney-General’s consent to prosecutions required](sections/0014-attorney-generals-consent-to-prosecutions-required.md)
+- [Section 14: Attorney-General's consent to prosecutions required](sections/0014-attorney-general-s-consent-to-prosecutions-required.md)
 - [Section 15: Offences deemed to be included in extradition treaties](sections/0015-offences-deemed-to-be-included-in-extradition-treaties.md)
 - [Section 16: New Schedules 2A and 2B inserted](sections/0016-new-schedules-2a-and-2b-inserted.md)
 - [Section 17: Schedule 3 amended](sections/0017-schedule-3-amended.md)
 
-*Consequential amendment to Mutual Assistance in Criminal Matters Act 1992*
+### Part : Consequential amendment to Mutual Assistance in Criminal Matters Act 1992
 
 - [Section 18: Schedule amended to refer to Nuclear Material Convention](sections/0018-schedule-amended-to-refer-to-nuclear-material-convention.md)
 
 ### Schedules
 
-- [Schedule : New Schedules 2A and 2B inserted](schedules/9999-new-schedules-2a-and-2b-inserted.md)
-- [Schedule 2A: Convention on the Physical Protection of Nuclear Material](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material.md)
-- [Schedule 2B: Convention on the Marking of Plastic Explosives for the Purpose of Detection](schedules/0002b-convention-on-the-marking-of-plastic-explosives-for-the-purpose-of-det.md)
+- [Schedule: New Schedules 2A and 2B inserted](schedules/schedule-new-schedules-2a-and-2b-inserted.md)
