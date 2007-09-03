@@ -1,13 +1,7 @@
 # Section 12: Procedures relating to resolution to constitute community
 
-Section 101zn(4) of the principal Act (as enacted by section 14(1) of the Local Government Amendment Act (No. 2) 1989) is hereby amended by repealing paragraph (a), and substituting the following paragraph:
+*[repealed]*
 
-- **(“(a))** A copy shall be sent by the territorial authority to—
+## History
 
-  - **(“(i))** The Secretary; and
-
-  - **(“(ii))** The Surveyor-General; and
-
-  - **(“(iii))** The Government Statistician; and
-
-  - **(“(iv))** The Local Government Commission; and”.
+- Section 12 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

@@ -1,13 +1,13 @@
-# Schedule : Territorial Authorities for Which Instalment Rating is Validated
+# Schedule: Territorial authorities for which instalment rating is validated
 
 *Made under Section 24(1)*
 
-| Territorial Authority | Date of confirmation of resolution |
+| Territorial authority | Date of confirmation of resolution |
 | --- | --- |
 | Ashburton District Council | 19 July 1990 |
 | Carterton District Council | 17 October 1990 |
 | Christchurch City Council | 23 July 1990 |
-| Gisborne District Council | 26 July 1990 |
+| Gisborne City Council | 26 July 1990 |
 | Hurunui District Council | 26 July 1990 |
 | Invercargill City Council | 28 August 1990 |
 | Kaikoura District Council | 8 August 1990 |

@@ -1,33 +1,13 @@
 # Section 25: Amendments to Ombudsmen Act 1975
 
-- **((1))** Part III of the First Schedule to the Ombudsmen Act 1975 is hereby amended by omitting the following items:
+- **(1)** These subsections amended Schedule 1 to the Ombudsmen Act 1975.
 
-  “Borough Councils.
+- **(2)** These subsections amended Schedule 1 to the Ombudsmen Act 1975.
 
-  “County Councils.
+- **(3)**
 
-  “District Roads Councils.
+- **(4)** This subsection amended Schedule 1 to the Ombudsmen Act 1975.
 
-  “Drainage Boards.
+## History
 
-  “Pest Destruction Boards.
-
-  “Regional Water Boards.
-
-  “River Boards.
-
-  “Town Councils.
-
-  “United Councils.”
-
-- **((2))** Part III of the First Schedule to the Ombudsmen Act 1975 is hereby further amended by inserting, after the item relating to Committees of Management of Secondary Schools, the following item:
-
-  “Community Boards.”
-
-- **((3))** Part III of the First Schedule to the Ombudsmen Act 1975 is hereby further amended by inserting, after the item relating to the Canterbury Museum Trust Board, the following item:
-
-  “Chatham Islands County Council.”
-
-- **((4))** Part III of the First Schedule to the Ombudsmen Act 1975 is hereby amended by inserting, after the item relating to Irrigation Boards, the following item:
-
-  “Lake District Waterways Authority.”
+- Subsection (3) was repealed, as from 1 November 1995, by section 32(2) Chatham Islands Council Act 1995 (1995 No 41).

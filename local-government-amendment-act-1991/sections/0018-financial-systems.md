@@ -1,3 +1,7 @@
-# Section 18: Financial systems
+# Section 18: Financial Systems
 
-Section 223f(2)﻿(a) of the principal Act (as enacted by section 24(1) of the Local Government Amendment Act (No. 2) 1989) is hereby amended by omitting the words a return on, and substituting the words the cost of.
+*[repealed]*
+
+## History
+
+- Section 18 was repealed, as from 27 July 1996, by section 4(2)(a) Local Government Amendment Act (No 3) 1996 (1996 No 83).
