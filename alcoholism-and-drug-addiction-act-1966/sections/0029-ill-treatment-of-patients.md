@@ -2,6 +2,6 @@
 
 Every person commits an offence against this Act who—
 
-- **((a))** Ill-treats any patient in an institution; or
+- **(a)** Ill-treats any patient in an institution; or
 
-- **((b))** Being an officer, servant, or other person employed in or about an institution, wilfully neglects any patient.
+- **(b)** Being an officer, servant, or other person employed in or about an institution, wilfully neglects any patient.
