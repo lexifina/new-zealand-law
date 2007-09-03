@@ -11,4 +11,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 4 inserted in Citizenship Act 1977](schedules/9999-new-schedule-4-inserted-in-citizenship-act-1977.md)
+- [Schedule: New Schedule 4 inserted in Citizenship Act 1977](schedules/schedule-new-schedule-4-inserted-in-citizenship-act-1977.md)
