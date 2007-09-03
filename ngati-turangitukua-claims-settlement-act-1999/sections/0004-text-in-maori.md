@@ -2,13 +2,13 @@
 
 The text of the apology in Maori is as follows:
 
-- **(“1)** E whakaae ana te Karauna mō te āhua ki te whakatūnga o te tāone o Tūrangi kāore ia i ū ki ngā mātāpono o te Tiriti o Waitangi i roto i ana mahi ki a Ngāti Tūrangitukua.
-  Nā te āhua i waenganui i ngā iwi e rua i haina nei i te Tiriti e tika āna te Karauna kia aronui ki ngā hiahia o te Māori, ā, e kī ana te Karauna i hē ia he kore nōna i aronui atu ki ngā hiahia o te hapū.
+- **(1.)** E whakaae ana te Karauna mo te ahua ki te whakatunga o te taone o Turangi kaore ia i u ki nga matapono o te Tiriti o Waitangi i roto i ana mahi ki a Ngati Turangitukua.
+  Na te ahua i waenganui i nga iwi e rua i haina nei i te Tiriti e tika ana te Karauna kia aronui ki nga hiahia o te Maori, a, e ki ana te Karauna i he ia he kore nona i aronui atu ki nga hiahia o te hapu.
 
-- **(“2)** E whakaae ana te Karauna kāore ia i āta whiriwhiri, i rawaka rānei āna whiriwhiritanga kī a Ngāti Tūrangitukua i te katoa o te wā e whakatūria ana te tāone o Tūrangi i muri mai hoki i tērā, ā, e ki ana a ia nā tēnei hē ōna kāore i aronuitia, kāore hoki i kauanuanutia a Ngāti Tūrangitukua me tōna mana tangata whenua tae atu hoki ki ngā kaumātua me ō rātou nā mana.
+- **(2.)** E whakaae ana te Karauna kaore ia i ata whiriwhiri, i rawaka ranei ana whiriwhiritanga ki a Ngati Turangitukua i te katoa o te wa e whakaturia ana te taone o Turangi i muri mai hoki i tera, a, e ki ana a ia na tenei he ona kaore i aronuitia, kaore hoki i kauanuanutia a Ngati Turangitukua me tona mana tangata whenua tee atu hoki ki nga kaumatua me o ratou na mana.
 
-- **(“3)** E whakaae ana te Karauna nā te mea nō Ngāti Tūrangitukua te whenua e tika ana kia manaakitia rātou i raro anō i te Tiriti, ā, nā te mea i whakapono ratou ki ngā kupu taurangi atu a te Karauna ka whakaae atu a Ngāti Tūrangitukua ki te whakawātea i tō rātou whenua i Tūrangi hei wāhi tūnga mō te tāone, ā, nā te korenga o te Karauna i ū ki tāna i kī ai kāore i whāia ngā mātāpono o te Tiriti.
+- **(3.)** E whakaae ana te Karauna na te mea no Ngati Turangitukua te whenua e tika ana kia manaakitia ratou i raro ano i te Tiriti, a, na te mea i whakapono ratou ki nga kupu taurangi atu a te Karauna ka whakaae atu a Ngati Turangitukua ki te whakawatea i to ratou whenua i Turangi hei wahi tunga mo te taone, a, na te korenga o te Karauna i u ki tana i ki ai kaore i whaia nga matapono o te Tiriti.
 
-- **(“4)** E tino pāpōuri ana te ngākau o te Karauna mō tāna i mahi ai ki te katoa o Ngāti Tūrangitukua i te wā o te whakatūnga o te tāone, ā, i muri mai i tērā kāore te Karauna i āta tiaki i ngā wāhi tapu, ā, noho ana ko te taha wairua me te taha tikanga o Ngāti Tūrangitukua hei papa.
+- **(4.)** E tino papouri ana te ngakau o te Karauna mo tana i mahi ai ki te katoa o Ngati Turangitukua i te wa o te whakatunga o te taone, a, i muri mai i tera kaore te Karauna i ata tiaki i nga wahi tapu, a, noho ana ko te taha wairua me te taha tikanga o Ngati Turangitukua hei papa.
 
-- **(“5)** E tino pāpōuri ana te Karauna mō āna mahi hē i mahi ai, nā reira e whakaae nei ki te whakatatūtanga o ngā tono kua roa nei e takoto ana a Ngāti Tūrangitukua e rārangi mai nei i te Whakatatūtanga i hainahia nei i te 26 o ngā rā o Mahuru 1998.”
+- **(5.)** E tino papouri ana te Karauna mo ana mahi he i mahi ai, na reira e whakaae nei ki te whakatatutanga o nga tono kua roa nei e takoto ana a Ngati Turangitukua e rarangi mai nei i te Whakatatutanga i hainahia nei i te 26 o nga ra o Mahuru 1998.
