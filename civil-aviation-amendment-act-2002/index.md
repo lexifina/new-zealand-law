@@ -51,7 +51,7 @@
 - [Section 42: Civil Aviation Authority](sections/0042-civil-aviation-authority.md)
 - [Section 43: Consequential amendment](sections/0043-consequential-amendment.md)
 
-### Part 2: 2002–2003 America’s Cup Regatta
+### Part 2: 2002-2003 America's Cup Regatta
 
 - [Section 44: Commencement](sections/0044-commencement.md)
 - [Section 45: Expiry of this Part](sections/0045-expiry-of-this-part.md)
@@ -66,11 +66,11 @@
 
 *Accreditation system*
 
-- [Section 51: Event organiser’s accreditation system](sections/0051-event-organisers-accreditation-system.md)
+- [Section 51: Event organiser's accreditation system](sections/0051-event-organiser-s-accreditation-system.md)
 
 *Contract between event organiser and controlling authority*
 
-- [Section 52: Event organiser’s contract with nominated controlling authority](sections/0052-event-organisers-contract-with-nominated-controlling-authority.md)
+- [Section 52: Event organiser's contract with nominated controlling authority](sections/0052-event-organiser-s-contract-with-nominated-controlling-authority.md)
 - [Section 53: Controlling authority may act in accordance with contract](sections/0053-controlling-authority-may-act-in-accordance-with-contract.md)
 
 *Disclosure of costs*
@@ -84,5 +84,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 6 added to principal Act](schedules/0001-new-schedule-6-added-to-principal-act.md)
-- [Schedule 6: The Montreal Convention](schedules/0006-the-montreal-convention.md)
 - [Schedule 2: Consequential amendment](schedules/0002-consequential-amendment.md)
