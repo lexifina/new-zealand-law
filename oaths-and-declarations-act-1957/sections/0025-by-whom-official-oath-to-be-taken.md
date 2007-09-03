@@ -1,5 +1,7 @@
 # Section 25: By whom Official Oath to be taken
 
-- **((1))** The Official Oath shall be taken by each of the officers named in the Third Schedule to this Act as soon as may be after his acceptance of office.
+*[repealed]*
 
-- **((2))** The Official Oath shall be administered by the Governor-General or a member of the Executive Council.
+## History
+
+- Section 25 was repealed, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).

@@ -1,9 +1,7 @@
-# THIRD SCHEDULE: Persons Required to Take the Official Oath
+# Schedule 3: Persons required to take the official oath
 
-*Made under Section 25(1)*
+*[repealed]*
 
-The Controller and Auditor-General.
+## History
 
-The Deputy Controller and Auditor-General.
-
-The Assistant Controller and Auditor-General.
+- Schedule 3 was repealed, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
