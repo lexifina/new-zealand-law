@@ -2,6 +2,6 @@
 
 The principal Act is amended—
 
-- **((a))** By repealing the heading *Import Health Permits*, and substituting the heading *Import Health Standards*.
+- **(a)** By repealing the heading *Import Health Permits*, and substituting the heading *Import Health Standards*:
 
-- **((b))** By repealing sections 20, 21, 23, and 24.
+- **(b)** By repealing sections 20, 21, 23, and 24.

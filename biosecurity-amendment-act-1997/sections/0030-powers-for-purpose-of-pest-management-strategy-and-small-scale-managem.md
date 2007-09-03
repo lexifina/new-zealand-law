@@ -2,12 +2,12 @@
 
 The principal Act is amended by repealing section 55, and substituting the following section:
 
-## “55
+## 55
 
-- **(“(1))** The management or eradication of pests must be in accordance with pest management strategies made in accordance with this Part.
+- **(1)** The management or eradication of pests must be in accordance with pest management strategies made in accordance with this Part.
 
-- **(“(2))** Every pest management strategy or notice declaring a small-scale management programme must specify which of the powers in Part VI may be exercised in the implementation of that strategy or programme and only those powers may be used to implement the strategy or programme.
+- **(2)** Every pest management strategy or notice declaring a small-scale management programme must specify which of the powers in Part VI may be exercised in the implementation of that strategy or programme and only those powers may be used to implement the strategy or programme.
 
-- **(“(3))** Where any provision in Part VI confers a power on a management agency, that power may be exercised by a management agency only if it is acting in the implementation of a pest management strategy for which it is the management agency, and that strategy specifies the power as one which may be exercised to implement the strategy.
+- **(3)** Where any provision in Part VI confers a power on a management agency, that power may be exercised by a management agency only if it is acting in the implementation of a pest management strategy for which it is the management agency, and that strategy specifies the power as one which may be exercised to implement the strategy.
 
-- **(“(4))** An authorised person may exercise a power conferred on an authorised person by Part VI to implement a pest management strategy or small-scale management programme only if the strategy or notice declaring the programme specifies the power as one which may be exercised to implement the strategy or programme and that authorised person was appointed for the purposes of that strategy or programme.”
+- **(4)** An authorised person may exercise a power conferred on an authorised person by Part VI to implement a pest management strategy or small-scale management programme only if the strategy or notice declaring the programme specifies the power as one which may be exercised to implement the strategy or programme and that authorised person was appointed for the purposes of that strategy or programme.

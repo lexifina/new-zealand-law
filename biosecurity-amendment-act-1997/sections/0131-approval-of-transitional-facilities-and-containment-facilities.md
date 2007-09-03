@@ -1,19 +1,11 @@
 # Section 131: Approval of transitional facilities and containment facilities
 
-- **((1))** Section 39 of the principal Act (as substituted by section 20 of this Act) is amended—
+- **(1)**
 
-  - **((a))** By omitting, from subsection (1), the words or for building, maintaining, or operating containment facilities:
+  - **(a)** This paragraph amended s 39(1) of the principal Act.
 
-  - **((b))** By inserting in subsection (3), after the word application the first time the word appears, the words for approval of a place as a transitional facility:
+  - **(b)** This paragraph amended s 39(3) of the principal Act.
 
-  - **((c))** By omitting from subsection (3), the words or as a containment facility, as the case may be.
+  - **(c)** This paragraph amended s 39(3) of the principal Act.
 
-- **((2))** Section 39 of the principal Act is amended by inserting, after subsection (2), the following subsection:
-
-  - **(“(2a))** The Director-General must consider every application for approval of a place as a containment facility made under subsection (2) and,—
-
-    - **(“(a))** If the application complies with the requirements of this Act; and
-
-    - **(“(b))** If the place meets the relevant standards approved by the Authority in accordance with the Hazardous Substances and New Organisms Act 1996,—
-
-    the Director-General may approve the place as a containment facility.”
+- **(2)** This subsection inserted s 39(2A) of the principal Act.

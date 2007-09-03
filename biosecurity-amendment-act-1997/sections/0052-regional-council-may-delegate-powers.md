@@ -1,7 +1,7 @@
 # Section 52: Regional council may delegate powers
 
-Section 82(2) of the principal Act is amended by repealing paragraphs (b) and (c), and substituting the following paragraphs:
+*[repealed]*
 
-- **(“(b))** Power to make, review, amend, or revoke a regional pest management strategy:
+## History
 
-- **(“(c))** Power to declare a small-scale management programme under section 100.”
+- Section 52 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

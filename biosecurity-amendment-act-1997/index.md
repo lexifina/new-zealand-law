@@ -12,7 +12,7 @@
 - [Section 3: Land may include parts of boundary roads](sections/0003-land-may-include-parts-of-boundary-roads.md)
 - [Section 4: New sections substituted providing for relationships with other enactments](sections/0004-new-sections-substituted-providing-for-relationships-with-other-enactm.md)
 
-### Part 2: Functions, Powers, and Duties
+### Part 2: Functions, powers, and duties
 
 - [Section 5: Powers of responsible Minister](sections/0005-powers-of-responsible-minister.md)
 - [Section 6: Functions of Ministers in relation to proposed national pest management strategies](sections/0006-functions-of-ministers-in-relation-to-proposed-national-pest-managemen.md)
@@ -20,9 +20,9 @@
 - [Section 8: Powers of regional councils](sections/0008-powers-of-regional-councils.md)
 - [Section 9: Transfer of powers, etc by local authorities](sections/0009-transfer-of-powers-etc-by-local-authorities.md)
 
-### Part 3: Importation of Risk Goods
+### Part 3: Importation of risk goods
 
-- [Section 10: Purpose of Part III](sections/0010-purpose-of-part-iii.md)
+- [Section 10: Purpose of Part 3](sections/0010-purpose-of-part-3.md)
 - [Section 11: Notice of intended arrival of craft in New Zealand](sections/0011-notice-of-intended-arrival-of-craft-in-new-zealand.md)
 - [Section 12: Repeal of provisions relating to import health permits](sections/0012-repeal-of-provisions-relating-to-import-health-permits.md)
 - [Section 13: Import health standards](sections/0013-import-health-standards.md)
@@ -32,8 +32,10 @@
 - [Section 17: Processing unaccompanied goods](sections/0017-processing-unaccompanied-goods.md)
 - [Section 18: Movement of risk goods](sections/0018-movement-of-risk-goods.md)
 - [Section 19: New sections inserted relating to ports](sections/0019-new-sections-inserted-relating-to-ports.md)
+- [Section 20: Approval of transitional facilities and containment facilities](sections/0020-approval-of-transitional-facilities-and-containment-facilities.md)
+- [Section 21: Approval of facility operators](sections/0021-approval-of-facility-operators.md)
 
-### Part 4: Surveillance and Prevention
+### Part 4: Surveillance and prevention
 
 - [Section 22: Duty to provide information](sections/0022-duty-to-provide-information.md)
 - [Section 23: Repeal of section 44](sections/0023-repeal-of-section-44.md)
@@ -43,9 +45,9 @@
 - [Section 27: Communication of pest or unwanted organism](sections/0027-communication-of-pest-or-unwanted-organism.md)
 - [Section 28: Duties of owners of organisms](sections/0028-duties-of-owners-of-organisms.md)
 
-### Part 5: Pest Management
+### Part 5: Pest management
 
-- [Section 29: Purpose of Part V](sections/0029-purpose-of-part-v.md)
+- [Section 29: Purpose of Part 5](sections/0029-purpose-of-part-5.md)
 - [Section 30: Powers for purpose of pest management strategy and small-scale management programme](sections/0030-powers-for-purpose-of-pest-management-strategy-and-small-scale-managem.md)
 - [Section 31: Preparation of national pest management strategy](sections/0031-preparation-of-national-pest-management-strategy.md)
 - [Section 32: Notification of proposal by Minister](sections/0032-notification-of-proposal-by-minister.md)
@@ -68,7 +70,7 @@
 - [Section 49: Notification of proposed regional pest management strategy](sections/0049-notification-of-proposed-regional-pest-management-strategy.md)
 - [Section 50: New sections inserted relating to regional pest management strategies](sections/0050-new-sections-inserted-relating-to-regional-pest-management-strategies.md)
 - [Section 51: New sections inserted](sections/0051-new-sections-inserted.md)
-- [Section 52: Regional council may delegate powers](sections/0052-regional-council-may-delegate-powers.md)
+- [Section 52: Regional council may delegate powers](sections/0052-regional-council-may-delegate-powers.md) *(repealed)*
 - [Section 53: Councils may act jointly](sections/0053-councils-may-act-jointly.md)
 - [Section 54: Operational plans](sections/0054-operational-plans.md)
 - [Section 55: Duration and review of pest management strategies](sections/0055-duration-and-review-of-pest-management-strategies.md)
@@ -83,7 +85,7 @@
 - [Section 64: Limitation on expenditure](sections/0064-limitation-on-expenditure.md)
 - [Section 65: New sections inserted relating to exercise of powers](sections/0065-new-sections-inserted-relating-to-exercise-of-powers.md)
 
-### Part 6: Administrative Provisions
+### Part 6: Administrative provisions
 
 - [Section 66: Chief technical officers](sections/0066-chief-technical-officers.md)
 - [Section 67: Deputy chief technical officers](sections/0067-deputy-chief-technical-officers.md)
@@ -117,14 +119,14 @@
 - [Section 95: New provisions for auditing levies payable to Director-General](sections/0095-new-provisions-for-auditing-levies-payable-to-director-general.md)
 - [Section 96: Resolution of disputes](sections/0096-resolution-of-disputes.md)
 
-### Part 7: Exigency Actions
+### Part 7: Exigency actions
 
 - [Section 97: Declaration of biosecurity emergency](sections/0097-declaration-of-biosecurity-emergency.md)
 - [Section 98: Emergency powers](sections/0098-emergency-powers.md)
 - [Section 99: Biosecurity emergency regulations](sections/0099-biosecurity-emergency-regulations.md)
 - [Section 100: Provisional control action](sections/0100-provisional-control-action.md)
 
-### Part 8: Enforcement, Offences, and Penalties
+### Part 8: Enforcement, offences, and penalties
 
 - [Section 101: Offences](sections/0101-offences.md)
 - [Section 102: Proof of permission](sections/0102-proof-of-permission.md)
@@ -132,7 +134,7 @@
 - [Section 104: Procedure for certain declaration offences](sections/0104-procedure-for-certain-declaration-offences.md)
 - [Section 105: Evidence in proceedings](sections/0105-evidence-in-proceedings.md)
 
-### Part 9: Miscellaneous Provisions
+### Part 9: Miscellaneous provisions
 
 - [Section 106: Compensation](sections/0106-compensation.md)
 - [Section 107: New sections inserted](sections/0107-new-sections-inserted.md)
@@ -140,11 +142,11 @@
 - [Section 109: Regulations](sections/0109-regulations.md)
 - [Section 110: Amendment to Local Government Act 1974](sections/0110-amendment-to-local-government-act-1974.md)
 
-### Part 10: Savings and Transitional Provisions
+### Part 10: Savings and transitional provisions
 
-- [Section 111: Saving of section of Apiaries Act 1969](sections/0111-saving-of-section-of-apiaries-act-1969.md)
+- [Section 111: Saving of section of Apiaries Act 1969](sections/0111-saving-of-section-of-apiaries-act-1969.md) *(repealed)*
 - [Section 112: Saving of New Zealand Grown Fruit and Vegetables Regulations 1975](sections/0112-saving-of-new-zealand-grown-fruit-and-vegetables-regulations-1975.md)
-- [Section 113: Saving of Honey Export Certification Regulations 1980](sections/0113-saving-of-honey-export-certification-regulations-1980.md)
+- [Section 113: Saving of Honey Export Certification Regulations 1980](sections/0113-saving-of-honey-export-certification-regulations-1980.md) *(repealed)*
 - [Section 114: Revocation of Biosecurity (Organisms) Order 1997](sections/0114-revocation-of-biosecurity-organisms-order-1997.md)
 - [Section 115: Transition of import health permits](sections/0115-transition-of-import-health-permits.md)
 - [Section 116: Transition of approval of ports](sections/0116-transition-of-approval-of-ports.md)
@@ -157,10 +159,10 @@
 - [Section 123: Transition for chief technical officers](sections/0123-transition-for-chief-technical-officers.md)
 - [Section 124: Transition for inspectors and authorised persons](sections/0124-transition-for-inspectors-and-authorised-persons.md)
 - [Section 125: Transition for provisional controls](sections/0125-transition-for-provisional-controls.md)
-- [Section 126: Amendments to Second Schedule](sections/0126-amendments-to-second-schedule.md)
+- [Section 126: Amendments to Schedule 2](sections/0126-amendments-to-schedule-2.md)
 - [Section 127: Enactments amended](sections/0127-enactments-amended.md)
 
-### Part 11: Matters Relevant to Hazardous Substances and New Organisms Act 1996
+### Part 11: Matters relevant to Hazardous Substances and New Organisms Act 1996
 
 - [Section 128: Interpretation](sections/0128-interpretation.md)
 - [Section 129: Organisms illegally present in New Zealand at commencement of Hazardous Substances and New Organisms Act 1996](sections/0129-organisms-illegally-present-in-new-zealand-at-commencement-of-hazardou.md)
