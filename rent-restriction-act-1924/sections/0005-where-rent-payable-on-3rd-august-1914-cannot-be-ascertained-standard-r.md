@@ -1,5 +1,7 @@
-# Section 5: Where rent payable on 3rd August, 1914, cannot be ascertained, standard rent may be fixed by reference to capital value.
+# Section 5: Where rent payable on 3rd August, 1914, cannot be ascertained, standard rent may be fixed by reference to capital value
 
-- **((1.))** If, in the case of a dwellinghouse let on or before the third day of August, nineteen hundred and fourteen, any doubt arises as to the rent at which it was let on that date, or, where the dwellinghouse was not let on that date, as to the rent at which it was last let before that date, the matter shall be determined by a Stipendiary Magistrate on application in that behalf made by the landlord or the tenant or by an Inspector of Factories on behalf of the tenant.
+*[repealed]*
 
-- **((2.))** If on the hearing of such application sufficient evidence of the facts is not adduced to enable the Magistrate to ascertain the rent payable as aforesaid, the Magistrate may proceed to fix the capital value of the dwellinghouse, as such, immediately before the said third day of August, nineteen hundred and fourteen, as if application in that behalf had been made under section seven of the War Legislation Amendment Act, 1916, and in such case the standard rent, within the meaning of section six of the said Act as amended by the foregoing provisions of this Act, shall be fixed by reference to such capital value.
+## History
+
+- Sections 3, 4 and 5 were repealed, as from 1 August 1927, by section 3(2) Rent Restriction Act 1926 (1926 No 36).

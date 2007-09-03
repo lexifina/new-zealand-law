@@ -1,9 +1,7 @@
-# Section 4: At option of landlord, standard rent for a period of one year may be 8 per centum of capital value as on 3rd August, 1914.
+# Section 4: At option of landlord, standard rent for a period of one year may be 8 per centum of capital value as on 3rd August, 1914. Consequential repeal.
 
-- **((1.))** Section six of the War Legislation Amendment Act, 1916, is hereby amended by repealing the proviso to paragraph (*a*) and substituting the following proviso:—
+*[repealed]*
 
-  “Provided that, in the case of a dwellinghouse let on or before the third day of August, nineteen hundred and fourteen, the standard rent may, at the option of the landlord, be either the standard rent as hereinbefore defined or an amount which, computed for a period of one year, is equal to eight per centum of the capital value of the dwellinghouse, as such, immediately before the said date.”
+## History
 
-### Consequential repeal.
-
-- **((2.))** Subsection one of section twenty of the War Legislation Act, 1917, is hereby repealed.
+- Sections 3, 4 and 5 were repealed, as from 1 August 1927, by section 3(2) Rent Restriction Act 1926 (1926 No 36).
