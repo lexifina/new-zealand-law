@@ -1,0 +1,3 @@
+# Section 113: Transitional provision in respect of loans by Urban Transport Council or National Roads Board
+
+Notwithstanding the abolition of the Urban Transport Council and the National Roads Board, the Secretary for Transport may, for the purpose of completing all matters relating to any loan made by that Council or that Board before its abolition, exercise or carry out all or any of the rights, authorities, duties, and powers that that Council had under section 35 of the Urban Transport Act 1980 or that Board had under section 38 of the National Roads Act 1953; and may execute all documents, receive repayments, and take proceedings and otherwise realise securities, relating to any such loan.

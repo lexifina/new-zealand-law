@@ -1,0 +1,15 @@
+# Section 109: Penalty for breach of bylaws
+
+- **(1)** Every person who commits a breach of any bylaw made or deemed to have been made under this Act is liable to a fine not exceeding $500.
+
+- **(2)** Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, a District Court, on application by the Authority or by a territorial authority where the bylaw was made by the territorial authority acting pursuant to a delegation under section 62 of this Act, may grant an injunction restraining the further continuance of the breach by that person.
+
+- **(3)** An injunction may be granted under subsection (2) of this section,—
+
+  - **(a)** Notwithstanding that proceedings for the offence constituted by the breach have not been taken; or
+
+  - **(b)** Where the person is convicted of such an offence, either,—
+
+    - **(i)** In the proceedings for the offence, in substitution for or in addition to any penalty awarded for the offence; or
+
+    - **(ii)** In subsequent proceedings.

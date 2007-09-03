@@ -1,0 +1,79 @@
+# Section 61: Powers and duties of Authority in relation to State highways
+
+- **(1)** Subject to section 62 of this Act, the Authority shall have the sole powers of control for all purposes, including construction and maintenance, of all State highways under this Act, and any such powers shall be exercisable only pursuant to this Act.
+
+- **(2)** All rights and powers vested in any local authority under sections 331, 332, 334, 335, 337 to 341, and 353 of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may in respect of any State highway be exercised by the Authority.
+
+- **(2A)** For the purpose of erecting any swing gate or cattle stop across any State highway, the provisions of section 344 of the Local Government Act 1974 shall apply as if references in that section to the council were references to the Authority.
+
+- **(2B)** Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Authority under regulations made under the Transport Act 1962, or under regulations or rules made under the Land Transport Act 1998, who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Authority where such action is necessary for the purposes of safety.
+
+- **(3)** The Authority may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject-matters referred to in paragraphs (13) to (20), and (38) to (41A) of section 684(1) of the Local Government Act 1974.
+
+- **(4)** The Authority shall have power to do all things necessary to construct and maintain in good repair any State highway, and in particular, but without limiting any power conferred on the Authority elsewhere in this Act, to do the following things:
+
+  - **(a)** To alter the line of any State highway, but a new line shall not be laid out by the Authority without the written consent of those persons whose written consent would be required under section 114(2) of the Public Works Act 1981 if the land were to be declared to be a road:
+
+  - **(b)** To increase or diminish the width of any State highway:
+
+  - **(c)** To determine what part of a State highway shall be a carriageway and what part a cycle track or footpath only:
+
+  - **(d)** To construct, erect, dig, or grow on any State highway, or remove from it, such barriers, dividing strips, guide or sign posts, pillars, or other markers, trees, hedges, lawns, gardens, and other devices, as may in the opinion of the Authority be necessary or desirable:
+
+  - **(e)** To place or construct temporarily or permanently on any carriageway any reasonable device or thing for the purpose of controlling vehicle speeds, if it is desirable for the safety of road workers or users of the State highway, or members of the public, or to protect any part of the State highway:
+
+  - **(f)** To place or construct, or allow to be placed or constructed, on any State highway clear of the carriageway any road-making or maintenance materials, plant and equipment, traffic weigh stations, traffic control aids, and stations, facilities, and amenities for State highway users:
+
+  - **(g)** To alter the level of any State highway:
+
+  - **(h)** To stop, divert, or otherwise control the traffic upon any State highway temporarily while any work or investigation is being undertaken or for the structural protection of any part of the State highway:
+
+  - **(i)** To close to traffic any State highway, or any part of it, for such period as the Authority considers necessary to execute repairs or to remove any obstruction:
+
+  - **(j)** Subject to this section, to enter on any land and make such ditches, drains, and conduits as may be required to drain water from any State highway, and to keep such ditches, drains, and conduits open at all times for the flow of water; and to erect floodgates therein and to open or close them as the Authority thinks fit, doing as little damage as possible:
+
+  - **(k)** To exercise the powers given by section 74 of this Act as if the State highway were a motorway:
+
+  - **(l)** Subject to this section, to enter on any land so as to gain access to other land for the purposes of this subsection:
+
+  - **(m)** Subject to this section, to enter on any land and to remove from any culvert, river, stream, lake, or other water, any material which may be lodged in its bed or against its banks or against any bridge, dam, ford, or weir, and which may impede the free flow of water in its natural channel whereby any part of a State highway may be damaged.
+
+- **(5)** The Authority or any local authority may, in the construction and maintenance of any State highway, include such works for the preservation of any Maori historical, cultural, or spiritual interests affected or likely to be affected by the construction or maintenance as may be agreed between the Authority or local authority and the iwi or hapu to which those interests relate.
+
+- **(6)** Entry shall not be made under subsection (4) of this section without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
+
+- **(7)** Before entering on any land pursuant to any power conferred by subsection (4) of this section, the Authority or an officer of the Authority acting on the Authority's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
+
+  - **(a)** A description of the land affected; and
+
+  - **(b)** The nature of any work to be carried out; and
+
+  - **(c)** The type of any material required; and
+
+  - **(d)** The approximate quantity of any material required; and
+
+  - **(e)** The use proposed to be made of any material to be removed; and
+
+  - **(f)** How and when entry is to be made; and
+
+  - **(g)** A statement of the owner's or occupier's rights under subsection (8) of this section; and
+
+  - **(h)** The estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
+
+- **(8)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Authority or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the Court may thereupon summon the Authority, through any officer, or the officer, to appear before the Court at a time and place to be named in the summons.
+
+- **(9)** If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+
+  - **(a)** Order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
+
+  - **(b)** Direct that the land be occupied and used or material taken from it in such manner and subject to such limitations and restrictions as it thinks fit.
+
+- **(10)** Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the Resource Management Act 1991.
+
+- **(11)** Nothing in this section shall divest any territorial authority of the property in any road that may form part of a State highway.
+
+## History
+
+- Subsections (2A) and (2B) were inserted, as from 29 July 1995, by section 7 Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Subsection (2B) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by inserting the words or under regulations or rules made under the Land Transport Act 1998,.
+- Subsection (10) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words Resource Management Act 1991 for the words Water and Soil Conservation Act 1967.
