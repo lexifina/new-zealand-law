@@ -1,3 +1,9 @@
-# FIRST SCHEDULE: Enactments consolidated.
+# Schedule 1: Enactments consolidated
 
-1906, No. 55.—The Tourist and Health Resorts Control Act, 1906.
+*[repealed]*
+
+*Made under Section 1(2)*
+
+## History
+
+- Shedule 1 was repealed by section 15(1) of the Tourist and Publicity Department Act 1963.
