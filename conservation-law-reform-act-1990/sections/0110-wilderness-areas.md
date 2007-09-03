@@ -1,3 +1,7 @@
 # Section 110: Wilderness areas
 
-Section 14(1) of the principal Act is hereby amended by omitting the words the management plan, and substituting the words a conservation management strategy or conservation management plan.
+*[repealed]*
+
+## History
+
+- Section 110: repealed, on 25 November 1994, by section 5(2) of the National Parks Amendment Act 1994 (1994 No 112).

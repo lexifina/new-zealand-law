@@ -1,3 +1,7 @@
 # Section 138: Powers of seizure
 
-Section 80(11) of the principal Act is hereby repealed.
+*[repealed]*
+
+## History
+
+- Section 138: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

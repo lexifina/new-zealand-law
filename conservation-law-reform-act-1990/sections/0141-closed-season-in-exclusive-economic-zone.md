@@ -1,3 +1,7 @@
 # Section 141: Closed season in exclusive economic zone
 
-Section 86 of the principal Act is hereby amended by omitting the words acclimatised fish, and substituting the words sports fish.
+*[repealed]*
+
+## History
+
+- Section 141: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

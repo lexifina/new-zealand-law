@@ -1,5 +1,7 @@
-# Section 20: Removal of shingle, etc.
+# Section 20: Removal of shingle, etc
 
-Section 31 of the principal Act is hereby amended by adding the following subsection:
+*[repealed]*
 
-- **(“(3))** Every person commits an offence who acts in contravention of or fails to comply with any provision of this section.”
+## History
+
+- Section 20: repealed, on 1 July 1996, by section 15(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).

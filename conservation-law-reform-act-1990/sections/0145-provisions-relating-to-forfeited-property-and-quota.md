@@ -1,3 +1,7 @@
 # Section 145: Provisions relating to forfeited property and quota
 
-Section 107c of the principal Act (as substituted by section 52(1) of the Fisheries Amendment Act 1990) is hereby amended by repealing subsection (5).
+*[repealed]*
+
+## History
+
+- Section 145: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

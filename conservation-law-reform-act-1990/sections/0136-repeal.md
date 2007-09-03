@@ -1,3 +1,7 @@
 # Section 136: Repeal
 
-Part V of the principal Act (comprising sections 68 to 75a) is hereby repealed.
+*[repealed]*
+
+## History
+
+- Section 136: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

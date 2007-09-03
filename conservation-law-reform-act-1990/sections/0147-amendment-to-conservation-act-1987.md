@@ -1,3 +1,7 @@
 # Section 147: Amendment to Conservation Act 1987
 
-The Conservation Act 1987 is hereby consequentially amended by repealing so much of the Second Schedule as relates to section 2 of the Fisheries Act 1983.
+*[repealed]*
+
+## History
+
+- Section 147: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

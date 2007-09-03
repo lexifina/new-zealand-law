@@ -2,4 +2,4 @@
 
 An Act to amend the law relating to conservation organisations, freshwater fish and game, conservation management planning, and marginal strips
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Be it enacted by the Parliament of New Zealand as follows:

@@ -1,3 +1,7 @@
 # Section 137: Issue of warrants
 
-Section 78(3) of the principal Act is hereby amended by omitting the words or acclimatisation societies.
+*[repealed]*
+
+## History
+
+- Section 137: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

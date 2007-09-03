@@ -1,5 +1,7 @@
 # Section 130: Fishery management plan
 
-- **((1))** Section 6(1) of the principal Act is hereby amended by omitting the words acclimatisation societies,.
+*[repealed]*
 
-- **((2))** Section 6(2) of the principal Act (as added by section 65(1) of the Conservation Act 1987 and amended by section 11(1) of the State-Owned Enterprises Amendment Act 1987) is hereby amended by omitting the words section 75a of this Act, and substituting the words Part Vb of the Conservation Act 1987.
+## History
+
+- Section 130: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).

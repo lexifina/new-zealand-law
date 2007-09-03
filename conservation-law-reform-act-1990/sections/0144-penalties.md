@@ -1,3 +1,7 @@
 # Section 144: Penalties
 
-Section 107 of the principal Act (as substituted by section 51 of the Fisheries Amendment Act 1990) is hereby amended by repealing subsection (2).
+*[repealed]*
+
+## History
+
+- Section 144: repealed on 1 October 2001, by section 314(2)(k) of the Fisheries Act 1996 (1996 No 88).
