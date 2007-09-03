@@ -1,5 +1,3 @@
-# Section 8: Plaintiff to deliver full particulars of claim.
-
-### 1908, No. 39, s. 9
+# Section 8: Plaintiff to deliver full particulars of claim
 
 In every such action the plaintiff on the record shall be required to deliver to the defendant or his solicitor, in or together with the statement of claim, full particulars of the person or persons for whose benefit the action is brought, and of the nature of the claim in respect of which damages are sought to be recovered.

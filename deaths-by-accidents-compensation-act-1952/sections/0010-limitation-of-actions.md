@@ -1,9 +1,18 @@
-# Section 10: Limitation of actions.
+# Section 10: Limitation of actions
 
-### 1908, No. 39, s. 8a; 1950, No. 58, s. 2 1950, No. 65
+- **(1)** Except as provided in this section, no action shall be brought under this Act after the expiration of 2 years from the date of the death of the deceased person.
 
-- **((1))** This section shall apply to every action under this Act to which section twenty-three of the Limitation Act 1950 does not apply.
+- **(2)** Application may be made to the Court, after notice to the intended defendant, for leave to bring such an action at any time within 6 years from the date of the death of the deceased person; and the Court may, if it thinks it is just to do so, grant leave accordingly, subject to such conditions (if any) as it thinks it is just to impose, where it considers that the delay in bringing the action was occasioned by mistake or by any other reasonable cause or that the intended defendant was not materially prejudiced in his defence or otherwise by the delay.
 
-- **((2))** No action under this Act shall be brought after the expiration of two years from the date of the death of the person deceased:
+- **(3)** Where any person who is under a disability at the date of the death of the deceased person is entitled, under the proviso to subsection (1) of section 6 of this Act, to bring an action in respect of that death, that action may be brought, without the leave of the Court, within 2 years from the date when he ceased to be under a disability or sooner died, or an application for leave to bring that action may be made under subsection (2) of this section within 6 years from the date when he ceased to be under a disability or sooner died, if when the action (without such leave) is commenced or the application is made, as the case may be,—
 
-  Provided that application may be made to the Court, after notice to the intended defendant, for leave to bring such an action at any time within six years after the date of the death of the person deceased; and the Court may, if it thinks it is just to do so, grant leave accordingly, subject to such conditions (if any) as it thinks it is just to impose, where it considers that the delay in bringing the action was occasioned by mistake or by any other reasonable cause or that the intended defendant was not materially prejudiced in his defence or otherwise by the delay.
+  - **(a)** No other person has commenced an action under this Act in respect of the death of the deceased person or made an application for leave to bring such an action; and
+
+  - **(b)** No grant of administration and no order to or election by Public Trust to administer (other than a grant or order or election made more than 5 years from the date of the death of the deceased person) has been made in New Zealand in respect of the estate of the deceased person.
+
+- **(4)** For the purposes of this section, a person shall be deemed to be under a disability while he is an infant or of unsound mind.
+
+## History
+
+- Section 10 was substituted by section 2 Deaths by Accidents Compensation Amendment Act 1964 (1964 No 40).
+- Subsection (3)(b) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100), by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).

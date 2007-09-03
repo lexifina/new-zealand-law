@@ -1,5 +1,3 @@
-# Section 12: Costs, medical and funeral expenses.
-
-### 1908, No. 39, s. 6
+# Section 12: Costs, medical and funeral expenses
 
 Where any damages for which an action lies under this Act are recovered (either in an action or without any action being brought), the costs which are properly payable out of the damages and are not otherwise recovered may be paid thereout, and the amount (if any) recovered in respect of the medical and funeral expenses of the deceased person may be refunded to the person or persons who paid them, and the balance of the damages may be allotted or disposed of by the Court as provided in the following provisions of this Part of this Act.

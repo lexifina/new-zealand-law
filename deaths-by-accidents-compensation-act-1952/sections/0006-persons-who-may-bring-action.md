@@ -1,9 +1,7 @@
-# Section 6: Persons who may bring action.
+# Section 6: Persons who may bring action
 
-### Ibid., ss. 5, 10
+- **(1)** Every such action shall be brought by and in the name of the executor or administrator of the deceased person:
 
-- **((1))** Every such action shall be brought by and in the name of the executor or administrator of the deceased person:
+  Provided that, where no action is so brought within 6 months after the date of the death of the deceased person, or where within 6 months after the date of the death of the deceased person the executor or administrator declares in writing his desire not to bring the action, or where there is for the time being no executor or administrator of the deceased person, the action may be brought by and in the name of the person, or (if there are more than one) the names of all or of any of the persons, for whose benefit the action would have been if it had been brought by and in the name of the executor or administrator.
 
-  Provided that, where no action is so brought within six months after the date of the death of the deceased person, or where within six months after the date of the death of the deceased person the executor or administrator declares in writing his desire not to bring the action, or where there is for the time being no executor or administrator of the deceased person, the action may be brought by and in the name of the person, or (if there are more than one) the names of all or of any of the persons, for whose benefit the action would have been if it had been brought by and in the name of the executor or administrator.
-
-- **((2))** Where any such action is brought by and in the name of any person or persons other than the executor or administrator of the deceased person, the action shall be for the benefit of the same person or persons, and shall be subject to the same procedure, as nearly as may be, as if it were brought by and in the name of the executor or administrator.
+- **(2)** Where any such action is brought by and in the name of any person or persons other than the executor or administrator of the deceased person, the action shall be for the benefit of the same person or persons, and shall be subject to the same procedure, as nearly as may be, as if it were brought by and in the name of the executor or administrator.
