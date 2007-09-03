@@ -6,49 +6,71 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Preliminary
+### Part 1: Preliminary
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: All practicable steps](sections/0002a-all-practicable-steps.md)
 - [Section 3: Application of Act to the Crown](sections/0003-application-of-act-to-the-crown.md)
+- [Section 3A: Application of Act to aircraft](sections/0003a-application-of-act-to-aircraft.md)
+- [Section 3B: Application of Act to ships](sections/0003b-application-of-act-to-ships.md)
+- [Section 3C: Application of certain provisions to volunteers doing regular work](sections/0003c-application-of-certain-provisions-to-volunteers-doing-regular-work.md)
+- [Section 3D: Protections for other volunteers](sections/0003d-protections-for-other-volunteers.md)
+- [Section 3E: Application of Act to persons receiving on the job training or gaining work experience](sections/0003e-application-of-act-to-persons-receiving-on-the-job-training-or-gaining.md)
+- [Section 3F: Application of Act to loaned employees](sections/0003f-application-of-act-to-loaned-employees.md)
 - [Section 4: Act not to affect other legislation](sections/0004-act-not-to-affect-other-legislation.md)
-- [Section 5: Objects](sections/0005-objects.md)
+- [Section 5: Object of Act](sections/0005-object-of-act.md)
 
-### Part II: Duties Relating to Health and Safety in Employment
+### Part 2: Duties relating to health and safety in employment
 
 
-*General Duties of Employers*
+*General duties of employers*
 
 - [Section 6: Employers to ensure safety of employees](sections/0006-employers-to-ensure-safety-of-employees.md)
 
-*Duties of Employers in relation to Hazard Management*
+*Duties of employers in relation to hazard management*
 
 - [Section 7: Identification of hazards](sections/0007-identification-of-hazards.md)
 - [Section 8: Significant hazards to employees to be eliminated if practicable](sections/0008-significant-hazards-to-employees-to-be-eliminated-if-practicable.md)
 - [Section 9: Significant hazards to employees to be isolated where elimination impracticable](sections/0009-significant-hazards-to-employees-to-be-isolated-where-elimination-impr.md)
 - [Section 10: Significant hazards to employees to be minimised, and employees to be protected, where elimination and isolation impracticable](sections/0010-significant-hazards-to-employees-to-be-minimised-and-employees-to-be-p.md)
 
-*Duties of Employers in relation to Information*
+*Duties of employers in relation to information*
 
 - [Section 11: Employees to be given results of monitoring](sections/0011-employees-to-be-given-results-of-monitoring.md)
-- [Section 12: Information for employees generally](sections/0012-information-for-employees-generally.md)
+- [Section 12: Information for employees generally and health and safety representatives](sections/0012-information-for-employees-generally-and-health-and-safety-representati.md)
 
-*Duties of Employers in relation to Training and Supervision*
+*Duties of employers in relation to training and supervision*
 
 - [Section 13: Training and supervision](sections/0013-training-and-supervision.md)
-- [Section 14: Employers to involve employees in development of health and safety procedures](sections/0014-employers-to-involve-employees-in-development-of-health-and-safety-pro.md)
+- [Section 14: Employers to involve employees in development of health and safety procedures](sections/0014-employers-to-involve-employees-in-development-of-health-and-safety-pro.md) *(repealed)*
 
-*Other Duties*
+*Other duties*
 
 - [Section 15: Duties of employers to people who are not employees](sections/0015-duties-of-employers-to-people-who-are-not-employees.md)
-- [Section 16: Duties of persons with control of places of work](sections/0016-duties-of-persons-with-control-of-places-of-work.md)
+- [Section 16: Duties of persons who control places of work](sections/0016-duties-of-persons-who-control-places-of-work.md)
 - [Section 17: Duties of self-employed people](sections/0017-duties-of-self-employed-people.md)
 - [Section 18: Duties of principals](sections/0018-duties-of-principals.md)
+- [Section 18A: Duties of persons selling or supplying plant for use in place of work](sections/0018a-duties-of-persons-selling-or-supplying-plant-for-use-in-place-of-work.md)
 - [Section 19: Duties of employees](sections/0019-duties-of-employees.md)
 
-### Part III: Standards
+### Part 2A: Employee participation
+
+> Part 2A (comprising sections 19A to 19I) was inserted, as from 5 May 2003, by section 13 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+
+- [Section 19A: Purpose of Part 2A](sections/0019a-purpose-of-part-2a.md)
+- [Section 19B: General duty to involve employees in health and safety matters](sections/0019b-general-duty-to-involve-employees-in-health-and-safety-matters.md)
+- [Section 19C: Development of employee participation system](sections/0019c-development-of-employee-participation-system.md)
+- [Section 19D: Provisions that apply if employer and employees fail to develop system for employee participation](sections/0019d-provisions-that-apply-if-employer-and-employees-fail-to-develop-system.md)
+- [Section 19E: Training of health and safety representatives](sections/0019e-training-of-health-and-safety-representatives.md)
+- [Section 19F: Calculation of maximum total number of days' paid leave for health and safety training](sections/0019f-calculation-of-maximum-total-number-of-days-paid-leave-for-health-and.md)
+- [Section 19G: Minister may approve occupational health and safety training](sections/0019g-minister-may-approve-occupational-health-and-safety-training.md)
+- [Section 19H: System for employee participation in Armed Forces](sections/0019h-system-for-employee-participation-in-armed-forces.md)
+- [Section 19I: Meaning of employee in sections 19C(1) and 19F(1)](sections/0019i-meaning-of-employee-in-sections-19c-1-and-19f-1.md)
+
+### Part 3: Standards
 
 
-*Codes of Practice*
+*Codes of practice*
 
 - [Section 20: Codes of practice](sections/0020-codes-of-practice.md)
 
@@ -59,15 +81,34 @@
 - [Section 23: Other provisions relating to regulations](sections/0023-other-provisions-relating-to-regulations.md)
 - [Section 24: Saving of regulations made under certain repealed enactments](sections/0024-saving-of-regulations-made-under-certain-repealed-enactments.md)
 
-### Part IV: General Provisions
+### Part 4: General provisions
+
+> This heading was inserted, as from 5 May 2003, by section 17 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+
+> This heading was inserted, as from 5 May 2003, by section 17 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+
+> This heading was inserted, as from 5 May 2003, by section 22 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+
+> This heading was inserted, as from 5 May 2003, by section 29 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
+
+> This heading was inserted, as from 5 May 2003, by section 29 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
 
 
 *Accidents*
 
 - [Section 25: Recording and notification of accidents and serious harm](sections/0025-recording-and-notification-of-accidents-and-serious-harm.md)
+- [Section 25A: Transfer of accident information](sections/0025a-transfer-of-accident-information.md)
 - [Section 26: No interference at accident scene](sections/0026-no-interference-at-accident-scene.md)
 - [Section 27: Inquiry into cause of accident](sections/0027-inquiry-into-cause-of-accident.md)
 - [Section 28: Coroner may call for report on fatal accident](sections/0028-coroner-may-call-for-report-on-fatal-accident.md)
+
+*Right of employees to refuse to perform work likely to cause serious harm*
+
+- [Section 28A: Employees may refuse to perform work likely to cause serious harm](sections/0028a-employees-may-refuse-to-perform-work-likely-to-cause-serious-harm.md)
+
+*Enforcement by other agencies*
+
+- [Section 28B: Enforcement by other agencies](sections/0028b-enforcement-by-other-agencies.md)
 
 *Inspectors*
 
@@ -77,7 +118,7 @@
 - [Section 32: Inspectors to prove identity](sections/0032-inspectors-to-prove-identity.md)
 - [Section 33: Powers to take samples and other objects and things](sections/0033-powers-to-take-samples-and-other-objects-and-things.md)
 
-*Departmental Medical Practitioners*
+*Departmental medical practitioners*
 
 - [Section 34: Appointment of departmental medical practitioners](sections/0034-appointment-of-departmental-medical-practitioners.md)
 - [Section 35: Powers of entry and inspection of departmental medical practitioners](sections/0035-powers-of-entry-and-inspection-of-departmental-medical-practitioners.md)
@@ -85,7 +126,7 @@
 - [Section 37: Departmental medical practitioners may suspend employees in certain cases](sections/0037-departmental-medical-practitioners-may-suspend-employees-in-certain-ca.md)
 - [Section 38: Administrative provisions](sections/0038-administrative-provisions.md)
 
-*Improvement and Prohibition Notices*
+*Improvement and prohibition notices*
 
 - [Section 39: Inspectors may issue improvement notices](sections/0039-inspectors-may-issue-improvement-notices.md)
 - [Section 40: How improvement notices to be given](sections/0040-how-improvement-notices-to-be-given.md)
@@ -99,49 +140,75 @@
 
 - [Section 46: Appeals against notices](sections/0046-appeals-against-notices.md)
 
-*Duties in respect of Inspectors*
+*Hazard notices*
+
+- [Section 46A: Trained health and safety representatives may issue hazard notices](sections/0046a-trained-health-and-safety-representatives-may-issue-hazard-notices.md)
+
+*Duties in respect of inspectors*
 
 - [Section 47: Duty of assistance](sections/0047-duty-of-assistance.md)
-- [Section 48: Obstruction, etc.](sections/0048-obstruction-etc.md)
+- [Section 48: Obstruction, etc](sections/0048-obstruction-etc.md)
 
-*Offences and Penalties*
+*Offences and penalties*
 
 - [Section 49: Offences likely to cause serious harm](sections/0049-offences-likely-to-cause-serious-harm.md)
 - [Section 50: Other offences](sections/0050-other-offences.md)
 - [Section 51: Actions taken to prevent harm](sections/0051-actions-taken-to-prevent-harm.md)
-- [Section 52: Failure to comply with section 14](sections/0052-failure-to-comply-with-section-14.md)
-- [Section 53: Strict liability](sections/0053-strict-liability.md)
-- [Section 54: Only inspectors to institute prosecutions](sections/0054-only-inspectors-to-institute-prosecutions.md)
+- [Section 51A: Sentencing criteria](sections/0051a-sentencing-criteria.md)
+- [Section 52: Failure to comply with section 14](sections/0052-failure-to-comply-with-section-14.md) *(repealed)*
+- [Section 53: Proof of intention not required](sections/0053-proof-of-intention-not-required.md)
+- [Section 54: Notification to Secretary of interest in knowing of enforcement action taken by inspector](sections/0054-notification-to-secretary-of-interest-in-knowing-of-enforcement-action.md)
+- [Section 54A: Laying information](sections/0054a-laying-information.md)
+- [Section 54B: Time limit for laying information](sections/0054b-time-limit-for-laying-information.md)
+- [Section 54C: Extension of time for person other than inspector to lay information](sections/0054c-extension-of-time-for-person-other-than-inspector-to-lay-information.md)
+- [Section 54D: Extension of time if inspector needs longer to decide whether to lay information](sections/0054d-extension-of-time-if-inspector-needs-longer-to-decide-whether-to-lay-i.md)
+- [Section 54E: Continuing or repeated matters](sections/0054e-continuing-or-repeated-matters.md)
 - [Section 55: Other provisions relating to offences](sections/0055-other-provisions-relating-to-offences.md)
-- [Section 56: Offences by bodies corporate](sections/0056-offences-by-bodies-corporate.md)
+- [Section 56: Offences by bodies corporate or Crown organisations](sections/0056-offences-by-bodies-corporate-or-crown-organisations.md)
 
-*Proof of Notices*
+*Infringement offences*
+
+- [Section 56A: Infringement offences](sections/0056a-infringement-offences.md)
+- [Section 56B: Infringement notices](sections/0056b-infringement-notices.md)
+- [Section 56C: Prior warning of infringement offence](sections/0056c-prior-warning-of-infringement-offence.md)
+- [Section 56D: Inspector may require information](sections/0056d-inspector-may-require-information.md)
+- [Section 56E: Procedural requirements for infringement notices](sections/0056e-procedural-requirements-for-infringement-notices.md)
+- [Section 56F: Infringement fees](sections/0056f-infringement-fees.md)
+- [Section 56G: Payment of infringement fee](sections/0056g-payment-of-infringement-fee.md)
+- [Section 56H: Effect of infringement notice](sections/0056h-effect-of-infringement-notice.md)
+
+*Insurance against fines unlawful and of no effect*
+
+- [Section 56I: Insurance against fines unlawful and of no effect](sections/0056i-insurance-against-fines-unlawful-and-of-no-effect.md)
+
+*Proof of notices*
 
 - [Section 57: Proof of notices](sections/0057-proof-of-notices.md)
 
-*Personation of Inspectors*
+*Personation of inspectors*
 
 - [Section 58: Personation of inspectors](sections/0058-personation-of-inspectors.md)
 
-*Funding of Administration*
+*Funding of administration*
 
 - [Section 59: Funding](sections/0059-funding.md)
 
-*Information Provided by Accident Rehabilitation and Compensation Insurance Corporation*
+*Information provided by Accident Rehabilitation and Compensation Insurance Corporation*
 
-- [Section 60: Accident Rehabilitation and Compensation Insurance Corporation may provide information](sections/0060-accident-rehabilitation-and-compensation-insurance-corporation-may-pro.md)
+- [Section 60: Accident Rehabilitation and Compensation Insurance Corporation may provide information](sections/0060-accident-rehabilitation-and-compensation-insurance-corporation-may-pro.md) *(repealed)*
 
-*Non-compliance with Other Enactments*
+*Non-compliance with other enactments*
 
 - [Section 61: Inspectors to notify local authority](sections/0061-inspectors-to-notify-local-authority.md)
 
-*Amendments, Repeals, Revocations, and Savings*
+*Amendments, repeals, revocations, and savings*
 
 - [Section 62: Consequential amendments, repeals, revocations, and savings](sections/0062-consequential-amendments-repeals-revocations-and-savings.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Serious Harm](schedules/0001-serious-harm.md)
-- [SECOND SCHEDULE: Consequential Amendments](schedules/0002-consequential-amendments.md)
-- [THIRD SCHEDULE: Enactments Repealed](schedules/0003-enactments-repealed.md)
-- [FOURTH SCHEDULE: Orders in Council and Notices Revoked](schedules/0004-orders-in-council-and-notices-revoked.md)
+- [Schedule 1: Serious harm](schedules/0001-serious-harm.md)
+- [Schedule 1A: Employee participation system](schedules/0001a-employee-participation-system.md)
+- [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 4: Orders in Council and notices revoked](schedules/0004-orders-in-council-and-notices-revoked.md)

@@ -1,11 +1,45 @@
 # Section 59: Funding
 
-- **((1))** A levy (for the purpose of recovering the costs, direct or indirect, to the Department of administering this Act) shall be paid by employers and self-employed persons in accordance with the procedures and at a rate or rates prescribed by regulations made under this Act.
+- **(1)** In this section,—
 
-- **((2))** Regulations made under this Act may provide for the levy to be paid to an agent of the Secretary.
+  **the applicable Act** means the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-- **((3))** The Minister may, by written notice to the Accident Rehabilitation and Compensation Insurance Corporation, require the Corporation to act as the Secretary’s agent for the purposes of this section; and until the Minister revokes the notice the Corporation shall comply with it.
+  **earner**, **earnings**, **earnings as a self-employed person**, and **Corporation** have the same meanings as in section 6 of the applicable Act
 
-- **((4))** Where any levy is paid to an agent under this Act, the agent may deduct a collection fee from the amount paid at an agreed rate and pay the balance monthly to the Secretary.
+  **funding levy** means the levy required to be paid by subsection (2)
 
-- **((5))** The Secretary shall cause all money paid to the Secretary under this section to be paid into the Crown Bank Account.
+  **Residual Claims levy** means the levy payable under section 193 of the applicable Act.
+
+- **(2)** For the purpose of recovering the expected cost to the Crown of the administration of this Act, there is payable—
+
+  - **(a)** by every employer, on the amount of earnings paid or deemed to have been paid by the employer to the employer's employees, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act; and
+
+  - **(b)** by every earner who has earnings as a self-employed person, on the amount of earnings as a self-employed person derived or deemed to have been derived by the earner, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act; and
+
+  - **(c)** by every shareholder-employee to whom section OB 2(2) of the Income Tax Act 2004 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act.
+
+- **(3)** The funding levy must be added to, and is deemed part of, the Residual Claims levy; and—
+
+  - **(a)** the funding levy is payable, collected, and remitted, and penalties are payable in respect of it, as if it were the Residual Claims levy; and
+
+  - **(b)** the Corporation and the Commissioner of Inland Revenue have all the powers in respect of the funding levy that they have in respect of the Residual Claims levy; and
+
+  - **(c)** the Commissioner of Inland Revenue is not required to refer separately to or account separately for, or identify, any funding levy in performing his or her functions in relation to the Residual Claims levy or the funding levy.
+
+- **(4)** The Corporation must, by the 20th day of the month after the month in which the Corporation receives any funding levy from the Commissioner of Inland Revenue, pay that funding levy to the Secretary.
+
+- **(5)** The Corporation may charge the Secretary a fee for collecting the funding levy.
+
+- **(6)** The Secretary must pay into the Crown Bank Account all of the funding levy the Corporation pays to the Secretary.
+
+- **(7)** The Minister must not recommend the making of regulations for the purposes of subsection (2) without first consulting the Corporation.
+
+- **(8)** Subsection (7) does not limit the generality of section 21(2) of this Act.
+
+## History
+
+- Section 59 was substituted, as from 1 July 1993, by section 2 Health and Safety in Employment Amendment Act 1993 (1993 No 56).
+- Subsection (9) was inserted, as from 1 April 1999, by section 479(1) Accident Insurance Act 1998 (1998 No 114).
+- Section 59 was substituted, and section 60 was repealed, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
+- Section 59 was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

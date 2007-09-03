@@ -1,9 +1,7 @@
 # Section 52: Failure to comply with section 14
 
-Where—
+*[repealed]*
 
-- **((a))** Any employer is convicted of failing to comply with any provision of sections 7 to 10 of this Act; and
+## History
 
-- **((b))** The Court is satisfied that the employer has also failed to ensure that employees had the opportunity to be fully involved in the development of procedures developed for the purpose of complying with the provision,—
-
-the Court may take the failure referred to in paragraph (b) of this section into account in determining the penalty to be imposed.
+- Section 52 was repealed, as from 5 May 2003, by section 26 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.

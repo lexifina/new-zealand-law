@@ -1,7 +1,7 @@
 # Section 14: Employers to involve employees in development of health and safety procedures
 
-Every employer shall ensure that all employees have the opportunity to be fully involved in the development of procedures developed for the purpose of—
+*[repealed]*
 
-- **((a))** Complying with sections 7 to 10 of this Act; or
+## History
 
-- **((b))** Dealing with or reacting to emergencies or imminent dangers.
+- Section 14 was repealed, as from 5 May 2003, by section 10 Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section 31 of that Act as to the general transitional provision.
