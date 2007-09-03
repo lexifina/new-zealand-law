@@ -38,7 +38,7 @@
 - [Section 26: Section 52 repealed](sections/0026-section-52-repealed.md)
 - [Section 27: New sections 53 to 54E substituted](sections/0027-new-sections-53-to-54e-substituted.md)
 - [Section 28: Other provisions relating to offences](sections/0028-other-provisions-relating-to-offences.md)
-- [Section 29: New headings and sections 56A to 561 inserted](sections/0029-new-headings-and-sections-56a-to-561-inserted.md)
+- [Section 29: New headings and sections 56A to 56I inserted](sections/0029-new-headings-and-sections-56a-to-56i-inserted.md)
 - [Section 30: New Schedule 1A inserted](sections/0030-new-schedule-1a-inserted.md)
 - [Section 31: General transitional provision](sections/0031-general-transitional-provision.md)
 - [Section 32: Transitional provision for ships at sea](sections/0032-transitional-provision-for-ships-at-sea.md)
@@ -52,5 +52,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 1A inserted in principal Act](schedules/9999-new-schedule-1a-inserted-in-principal-act.md)
-- [Schedule 1A: Employee participation system](schedules/0001a-employee-participation-system/index.md)
+- [Schedule: New Schedule 1A inserted in principal Act](schedules/schedule-new-schedule-1a-inserted-in-principal-act.md)
