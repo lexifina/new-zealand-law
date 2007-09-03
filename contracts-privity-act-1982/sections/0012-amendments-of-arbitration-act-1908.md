@@ -1,7 +1,7 @@
 # Section 12: Amendments of Arbitration Act 1908
 
-The Second Schedule to the Arbitration Act 1908 is hereby amended by inserting, after clause 10b (as inserted by section 14(2) of the Contractual Remedies Act 1979), the following clause:
+*[repealed]*
 
-## “10c
+## History
 
-The arbitrators or umpire shall have the same power as the Court to exercise any of the powers conferred by section 7 of the Contracts (Privity) Act 1982.”
+- Section 12 was repealed, as from 1 July 1997, by section 18 Arbitration Act 1996 (1996 No 99).
