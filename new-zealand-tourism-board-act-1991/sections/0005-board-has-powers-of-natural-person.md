@@ -1,15 +1,7 @@
 # Section 5: Board has powers of natural person
 
-- **((1))** Except as provided in this Act, the Board has—
+*[repealed]*
 
-  - **((a))** The rights, powers, and privileges of a natural person; and
+## History
 
-  - **((b))** The power to do any thing it is authorised to do by—
-
-    - **((i))** This Act; or
-
-    - **((ii))** Any other enactment; or
-
-    - **((iii))** Any rule of law.
-
-- **((2))** The Board shall not exercise any of its rights, powers, or privileges except for the purpose of achieving its object or performing its functions.
+- Section 5 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
