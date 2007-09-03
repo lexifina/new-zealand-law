@@ -1,5 +1,7 @@
 # Section 18: Permit to import threatened species
 
-- **((1))** Where an importer has been granted a permit to export or a certificate to re-export a specimen of the threatened species from the relevant authority of the country of export, no permit under this Act is required to import that specimen.
+Any person who proposes to import any specimen of a threatened species must present, before or at the time of import of the specimen, a permit to export or a certificate to re-export issued by the relevant authority of the country of export or re-export.
 
-- **((2))** Where a permit to export or a certificate to re-export a specimen of a threatened species is not required by the relevant authority of the country of export, the Director-General may, in the Director-General s. discretion, after consultation with the appropriate other management authorities and scientific authorities, grant a permit to import that specimen subject to such conditions as the Director-General thinks fit to impose.
+## History
+
+- Section 18 was substituted, as from 14 May 1998, by section 5 Trade in Endangered Species Amendment Act 1998 (1998 No 17).
