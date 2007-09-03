@@ -1,19 +1,12 @@
 # Section 9: Delegation of functions and powers under civil aviation regulations
 
-- **((1))** Subject to subsection (2) of this section, the Secretary may from time to time, either generally or particularly, delegate to such persons as he or she specifies any of his or her functions or powers under any regulations continued in force by, or made under, section 8 of this Act, other than the following:
+*[repealed]*
 
-  - **((a))** The power under this section to delegate functions and powers:
+## History
 
-  - **((b))** The power to suspend or cancel any licence, rating, permit, certificate, or other document.
-
-- **((2))** The Secretary shall not delegate any function or power under this section to any person or any class of persons not employed in the State services (within the meaning of the State Sector Act 1988), except with the consent in writing of the Minister.
-
-- **((3))** Subject to any general or special directions given or conditions imposed by the Secretary, any person to whom any functions or powers are delegated under this section may perform those functions and exercise those powers in the same manner and with the same effect as if they had been conferred or imposed on that person directly by this section and not by delegation.
-
-- **((4))** The Secretary may delegate any function or power under this section to a specified person or class of persons or to the holder or holders for the time being of a specified office or class of office.
-
-- **((5))** Every delegation under this section shall be given for a specific period or indefinitely but in either case shall be revocable at will and no such delegation shall prevent the exercise of any power or the performance of any function by the Secretary.
-
-- **((6))** Every delegation under this section shall, until revoked, continue in force according to its tenor, notwithstanding the fact that the Secretary by whom it was made may have ceased to hold office, and shall continue to have effect as if it was made by the person for the time being holding office as Secretary.
-
-- **((7))** Every person purporting to act under any delegation under this section shall, when reasonably requested, produce evidence of his or her authority to do so.
+- Subsection (1) was substituted, and subsections (1A) and (1B) were inserted, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Subsection (2) was amended, as from 13 August 1996, by section 33 Civil Aviation Amendment Act 1996 (1996 No 91) by substituting the words Neither the Authority nor the Director shall for the words The Secretary shall not.
+- Subsection (3) was amended, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the words Authority or the Director, as the case may be for the word Secretary.
+- Subsections (4) and (5) were amended, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the words Authority or the Director for the word Secretary.
+- Subsection (6) was amended, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the word person for the word Secretary. It was further amended by the same provision by substituting the words that office for the words office as Secretary.
+- Section 9 was repealed, as from 1 April 1997, by section 14(1) Civil Aviation Amendment Act 1991 (1991 No 116).
