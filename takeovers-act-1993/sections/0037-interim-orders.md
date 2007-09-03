@@ -1,3 +1,7 @@
 # Section 37: Interim orders
 
-Where an application is made to the Court under section 34 of this Act, the Court may make, as an interim order, any order that it is empowered to make under section 36 of this Act.
+*[repealed]*
+
+## History
+
+- Section 37 was repealed, as from 25 October 2006, by section 18 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.

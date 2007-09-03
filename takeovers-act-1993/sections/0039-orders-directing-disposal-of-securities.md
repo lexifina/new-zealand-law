@@ -1,17 +1,7 @@
 # Section 39: Orders directing disposal of securities
 
-Without limiting section 36 of this Act, any order made under subsection (1)﻿(f) of that section directing the disposal of securities or any interest in or rights relating to securities may require—
+*[repealed]*
 
-- **((a))** That the securities are, or any interest in them is, disposed of within a time specified by the Court:
+## History
 
-- **((b))** That neither the securities are, nor any interest in them is, disposed of to any specified person or class of persons:
-
-- **((c))** That the securities are, or any interest in them is, disposed of in a manner and on terms specified by the Court:
-
-- **((d))** That the proceeds of any disposition are—
-
-  - **((i))** Applied towards the costs of the application; or
-
-  - **((ii))** Paid in such amounts and to such persons as the Court specifies; or
-
-  - **((iii))** Applied or paid partly towards the costs of the application and partly in such amounts and to such persons as the Court specifies.
+- Section 39 was repealed, as from 25 October 2006, by section 20 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.

@@ -1,7 +1,7 @@
 # Section 29: Order in Council deemed to be regulation
 
-Every Order in Council made under section 28(3) of this Act—
+*[repealed]*
 
-- **((a))** Shall set out the takeovers code or the amendments, as the case may be, in a Schedule to the order; and
+## History
 
-- **((b))** Is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- Sections 26 to 31 were repealed, as from 1 December 2002, by section 21 Takeovers Amendment Act 2002 (2002 No 45). *See* section 38 Takeovers Amendment Act 2002 (2002 No 45) as to a transitional provision relating to the existing takeovers code.

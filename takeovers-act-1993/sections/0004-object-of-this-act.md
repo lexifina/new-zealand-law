@@ -2,16 +2,21 @@
 
 The object of this Act is to—
 
-- **((a))** Establish a panel to be called the Takeovers Panel for the purpose of formulating and recommending rules in the form of a proposed code applying to takeovers of specified companies:
+- **(a)** Establish a panel to be called the Takeovers Panel:
 
-- **((b))** Empower the Panel, for that purpose, to—
+- **(b)** empower the Minister, in consultation with the Panel, to formulate and make recommendations concerning the takeovers code (which sets out the rules applying to takeovers of specified companies):
 
-  - **((i))** Define the transactions or classes of transactions in relation to which the proposed code applies; and
+- **(c)** provide for the administration and enforcement of the takeovers code:
 
-  - **((ii))** Prescribe the nature and content of the rules applying to those transactions:
+- **(ca)** provide criminal liability for false or misleading statements or information in relation to takeovers of specified companies:
 
-- **((c))** Empower the Minister to decide whether or not to advise the Governor-General to approve the recommended code, or to defer making such a decision for such period as the Minister thinks fit:
+- **(d)** empower the Panel to keep under review, and promote public understanding of, the law relating to takeovers of specified companies:
 
-- **((d))** Provide that the recommended code will have the force of law if approved by the Governor-General by Order in Council:
+- **(e)** empower the Panel to co-operate with overseas regulators.
 
-- **((e))** Provide for the administration and enforcement of any code which has the force of law.
+## History
+
+- Paragraph (a) was amended, as from 1 December 2002, by section 5(1) Takeovers Amendment Act 2002 (2002 No 45) by omitting the words for the purpose of formulating and recommending rules in the form of a proposed code applying to takeovers of specified companies.
+- Paragraphs (b) and (c) were substituted, as from 1 December 2002, by section 5(2) Takeovers Amendment Act 2002 (2002 No 45).
+- Paragraph (ca) was inserted, as from 25 October 2006, by section 5 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Paragraphs (d) and (e) were substituted, as from 1 December 2002, by section 5(2) Takeovers Amendment Act 2002 (2002 No 45).

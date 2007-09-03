@@ -1,3 +1,7 @@
 # Section 27: Action taken by Takeover Panel Advisory Committee
 
-Any action taken by the committee appointed by the Minister and known as the Takeover Panel Advisory Committee before the coming into force of this Act that would, if this Act had been in force and that committee had itself been the Panel, have constituted action taken under this Act, shall be treated as having been taken by the Panel under this Act.
+*[repealed]*
+
+## History
+
+- Sections 26 to 31 were repealed, as from 1 December 2002, by section 21 Takeovers Amendment Act 2002 (2002 No 45). *See* section 38 Takeovers Amendment Act 2002 (2002 No 45) as to a transitional provision relating to the existing takeovers code.

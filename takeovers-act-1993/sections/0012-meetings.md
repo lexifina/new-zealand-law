@@ -1,3 +1,7 @@
 # Section 12: Meetings
 
-The Panel shall decide whether to hold any meeting or any part of a meeting in public or in private.
+*[repealed]*
+
+## History
+
+- Sections 12 and 13 were repealed, as from 1 December 2002, by section 14 Takeovers Amendment Act 2002 (2002 No 45).

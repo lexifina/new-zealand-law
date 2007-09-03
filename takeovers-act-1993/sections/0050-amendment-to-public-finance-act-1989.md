@@ -1,9 +1,7 @@
 # Section 50: Amendment to Public Finance Act 1989
 
-- **((1))** The Public Finance Act 1989 is hereby amended by inserting, in the Fourth Schedule to that Act (as added by section 41 of the Public Finance Amendment Act 1992), in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-  “Takeovers Panel.”
+## History
 
-- **((2))** The Public Finance Act 1989 is hereby further amended by inserting, in the Sixth Schedule to that Act (as so added), in its appropriate alphabetical order, the following item:
-
-  “Takeovers Panel.”
+- Part 4 (comprising sections 47 to 50) was repealed, and a new Part 4 (comprising sections 47 to 49 was inserted, as from 1 July 2001, by section 12(1) Takeovers Amendment Act 2001 (2001 No 30).

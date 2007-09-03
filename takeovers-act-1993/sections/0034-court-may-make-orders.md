@@ -1,3 +1,7 @@
 # Section 34: Court may make orders
 
-The Court may, on the application of a person referred to in section 35 of this Act, if it is satisfied on reasonable grounds that a person has not acted or is not acting or intends not to act in compliance with the takeovers code, make any one or more of the orders specified in section 36 of this Act.
+*[repealed]*
+
+## History
+
+- Section 34 was repealed, as from 25 October 2006, by section 15 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.

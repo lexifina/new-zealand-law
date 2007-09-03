@@ -1,7 +1,7 @@
 # Section 31: Revocation of takeovers code
 
-- **((1))** The Governor-General may, on the advice of the Minister, by Order in Council, revoke the approval of a takeovers code.
+*[repealed]*
 
-- **((2))** On the revocation of the approval of a takeovers code, the code shall cease to have the force of law with effect from a date specified in the order.
+## History
 
-- **((3))** Any Order in Council may contain transitional and savings provisions relating to the revocation of the approval of the code.
+- Sections 26 to 31 were repealed, as from 1 December 2002, by section 21 Takeovers Amendment Act 2002 (2002 No 45). *See* section 38 Takeovers Amendment Act 2002 (2002 No 45) as to a transitional provision relating to the existing takeovers code.

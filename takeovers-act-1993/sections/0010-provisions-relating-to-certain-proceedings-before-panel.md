@@ -1,7 +1,8 @@
 # Section 10: Provisions relating to certain proceedings before Panel
 
-- **((1))** At any meeting of the Panel held for the purposes of section 32 of this Act, the Panel shall allow to appear and be represented any person who applies to the Panel for leave to appear and be represented and who is a person to whom notice of a meeting of the Panel is given under subsection (1) of that section.
+*[repealed]*
 
-- **((2))** Subject to subsection (1) of this section, at any meeting of the Panel held for the purposes of this Act the Panel shall allow to appear and be represented any person who applies to the Panel for leave to appear and be represented and who, in the opinion of the Panel, is a person who ought to be heard or whose appearance or representation will assist the Panel in its consideration of the matter before it.
+## History
 
-- **((3))** At every meeting of the Panel held for the purposes of section 13 or section 32 of this Act, the Chairperson, if he or she is a barrister or solicitor of not less than 7 years’ practice, shall be the Chairperson of the Panel, but if not, a member of the Panel who is a barrister or solicitor of not less than 7 years’ practice shall be the Chairperson of the Panel.
+- Sections 9 and 10 were repealed, as from 1 December 2002, by section 12 Takeovers Amendment Act 2002 (2002 No 45).
+- Subsection (3) was substituted, as from 1 June 2001, by section 5(2) Takeovers Amendment Act 2001 (2001 No 30).

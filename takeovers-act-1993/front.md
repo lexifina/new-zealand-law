@@ -1,5 +1,5 @@
 # Takeovers Act 1993: long title
 
-An Act to establish a Takeovers Panel for the purpose of recommending a takeovers code in relation to takeovers of specified companies and for related purposes
+> The long title was repealed, as from 1 December 2002, by section 3 Takeovers Amendment Act 2002 (2002 No 45).
 
 BE IT ENACTED by the Parliament of New Zealand as follows:

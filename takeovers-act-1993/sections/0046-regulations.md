@@ -2,14 +2,23 @@
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- **((a))** Providing that any provision of the takeovers code shall not apply to any class of persons or to any class of transactions or offers:
+- **(a)**
 
-- **((b))** Prescribing an annual fee in respect of the funding of the Panel that is payable in accordance with section 17 of this Act:
+- **(b)** Prescribing an annual fee in respect of the funding of the Panel that is payable in accordance with section 17 of this Act:
 
-- **((c))** Prescribing the fees payable, or the rate at which fees are to be calculated, in respect of—
+- **(c)** prescribing the fees and charges payable, or the rate at which fees and charges are to be calculated, for the purposes of this Act:
 
-  - **((i))** Any request made to the Panel under section 35(3) of this Act for the Panel to hold a meeting under section 32(1) of this Act:
+- **(ca)** without limiting paragraph (c), prescribing fees and charges that the Panel may require to be paid to it—
 
-  - **((ii))** Any application made to the Panel for the granting of an exemption under section 45 of this Act:
+  - **(i)** in connection with the exercise by the Panel of any power or function conferred on it by this Act:
 
-- **((d))** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+  - **(ii)** on an application to the Panel to exercise any power or function conferred on it by this Act:
+
+- **(cb)** authorising the Panel to require payment of any costs incurred by the Panel:
+
+- **(d)** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+## History
+
+- Paragraph (a) was repealed, as from 1 June 2001. by section 11(1) Takeovers Amendment Act 2001 (2001 No 30).
+- Paragraph (c) was substituted, and paras (ca) and (cb) were inserted, as from 1 June 2001, by section 11(2) Takeovers Amendment Act 2001 (2001 No 30).
