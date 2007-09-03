@@ -1,17 +1,7 @@
-# SECOND SCHEDULE: Subdivisions of the Ashley River Trust District
+# Schedule 2: Subdivisions of the Ashley River Trust District.
 
-### *Kowai Subdivision*
+*[repealed]*
 
-All that area in the district described in the First Schedule lying within the Kowai County as at present constituted.
+## History
 
-### *Rangiora County Subdivision*
-
-All that area in the district described in the First Schedule lying within the Rangiora County as at present constituted.
-
-### *Rangiora Borough Subdivision*
-
-All that area in the district described in the First Schedule lying within the Rangiora Borough as at present constituted.
-
-### *Ashley-Oxford Subdivision*
-
-All that area in the district described in the First Schedule lying within the Ashley County and Oxford County as at present constituted.
+- Schedule 2 was repealed, as from 30 November 1927, by section 3(1) Ashley River Improvement Amendment Act 1927 (1927 No 59).
