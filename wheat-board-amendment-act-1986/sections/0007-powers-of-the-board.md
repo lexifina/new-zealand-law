@@ -1,7 +1,7 @@
 # Section 7: Powers of the Board
 
-- **((1))** Section 12 of the principal Act is hereby amended by repealing subsection (4), and substituting the following subsection:
+*[repealed]*
 
-  - **(“(4))** Without limiting any of the powers conferred on the Board by this Act or otherwise howsoever, the Board may charge a fee for any advice or information provided by or on behalf of the Board pursuant to this Act.”
+## History
 
-- **((2))** This section shall come into force on the 1st day of February 1987.
+- Sections 2 to 11 and 14 were repealed, as from 1 December 1988, by section 4(4) Trade and Industry Act Repeal Act 1986 (1986 No 156).

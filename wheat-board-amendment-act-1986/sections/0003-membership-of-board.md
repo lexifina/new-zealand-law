@@ -1,11 +1,7 @@
 # Section 3: Membership of Board
 
-- **((1))** Section 4 of the principal Act is hereby amended by repealing paragraph (a), and substituting the following paragraph:
+*[repealed]*
 
-  - **(“(a))** One person, appointed by the Governor-General on the recommendation of the Minister, who shall have no direct association with any industry or business referred to in paragraph (d) of this section, and who shall be the Chairman of the Board:”.
+## History
 
-- **((2))** The said section 4 is hereby further amended—
-
-  - **((a))** By omitting from paragraph (d)﻿(v) the words poultry industry, and inserting the words animal feed industry; and
-
-  - **((b))** By repealing paragraph (e).
+- Sections 2 to 11 and 14 were repealed, as from 1 December 1988, by section 4(4) Trade and Industry Act Repeal Act 1986 (1986 No 156).

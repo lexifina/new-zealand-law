@@ -1,5 +1,7 @@
 # Section 5: Meetings of Board
 
-Section 8 of the principal Act is hereby amended by repealing subsection (5), and substituting the following subsection:
+*[repealed]*
 
-- **(“(5))** In the absence of the Chairman from any meeting of the Board, the members present shall appoint one of their number to be chairman of the meeting.”
+## History
+
+- Sections 2 to 11 and 14 were repealed, as from 1 December 1988, by section 4(4) Trade and Industry Act Repeal Act 1986 (1986 No 156).

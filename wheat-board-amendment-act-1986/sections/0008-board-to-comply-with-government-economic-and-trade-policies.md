@@ -1,9 +1,7 @@
 # Section 8: Board to comply with Government economic and trade policies
 
-The principal Act is hereby amended by repealing section 13, and substituting the following section:
+*[repealed]*
 
-## “13
+## History
 
-- **(“(1))** In the exercise of its functions and powers under this Act, the Board shall comply with the economic and trade policies of the Government as those policies are communicated to the Board by notice in writing by the Minister, and shall comply with any directions given by the Minister to the Board by notice in writing pursuant to such policies.
-
-- **(“(2))** Where a notice is given to the Board under subsection (1) of this section, the Minister shall, as soon as practicable after the giving of the notice, publish in the *Gazette* and lay before Parliament a copy of the notice.”
+- Sections 2 to 11 and 14 were repealed, as from 1 December 1988, by section 4(4) Trade and Industry Act Repeal Act 1986 (1986 No 156).

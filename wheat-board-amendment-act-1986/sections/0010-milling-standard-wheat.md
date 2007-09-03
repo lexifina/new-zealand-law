@@ -1,21 +1,7 @@
 # Section 10: Milling standard wheat
 
-The principal Act is hereby amended by inserting, after section 28, the following section:
+*[repealed]*
 
-## “28a
+## History
 
-- **(“(1))** The Board shall from time to time by resolution specify—
-
-  - **(“(a))** A minimum quality standard of wheat; and
-
-  - **(“(b))** Tests for determining the minimum quality standard of wheat; and
-
-  - **(“(c))** The cultivars to which the minimum quality standard shall apply.
-
-- **(“(2))** Any such resolution may specify when and where, and by whom such testing is to be carried out.
-
-- **(“(3))** Every resolution made pursuant to this section shall—
-
-  - **(“(a))** Specify a date on which the resolution is to take effect; and
-
-  - **(“(b))** Be publicly notified in such manner as the Board may direct.”
+- Sections 2 to 11 and 14 were repealed, as from 1 December 1988, by section 4(4) Trade and Industry Act Repeal Act 1986 (1986 No 156).
