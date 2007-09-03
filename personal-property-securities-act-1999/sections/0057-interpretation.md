@@ -2,34 +2,70 @@
 
 In this Part, unless the context otherwise requires,—
 
-“Consumer” means any person other than a manufacturer, wholesaler, dealer, or a finance company:
+**Consumer** means any person other than a manufacturer, wholesaler, registered trader, or a finance company
 
-“Dealer” means a holder of a motor vehicle dealer’s licence issued under section 15 of the Motor Vehicle Dealers Act 1975:
+> consumer: this definition was amended, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words registered trader for the word dealer. *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
 
-“Fund” means the Motor Vehicle Dealers Fidelity Guarantee Fund established under section 30 of the Motor Vehicle Dealers Act 1975:
+**Dealer**
 
-“Motor vehicle” or vehicle—
+> dealer: this definition was repealed, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
 
-- **((a))** Means a vehicle, including a trailer, that—
+**finance company** has the same meaning as in section 6(1) of the Motor Vehicle Sales Act 2003
 
-  - **((i))** Is equipped with wheels, tracks, or revolving runners on which it moves or is moved; and
+> finance company: this definition was inserted, as from 1 May 2002, by section 4 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
 
-  - **((ii))** Is drawn or propelled by mechanical power; and
+> finance company: this definition was amended, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words section 6(1) of the Motor Vehicle Sales Act 2003 for the words section 2(1) of the Motor Vehicle Dealers Act 1975. *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
 
-  - **((iii))** Has a registration number or a chassis number, or both of those numbers; but
+**Fund**
 
-- **((b))** Does not include—
+> fund: this definition was repealed, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
 
-  - **((i))** A vehicle running on rails; or
+**manufacturer** means a person who engages in the business of manufacturing or assembling motor vehicles
 
-  - **((ii))** An aircraft; or
+> manufacturer: this definition was inserted, as from 1 May 2002, by section 4 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
 
-  - **((iii))** A trailer (not being a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of any of Her Majesty’s forces; or
+**Motor vehicle** or **vehicle**—
 
-  - **((iv))** A trailer running on 1 wheel and designed exclusively as a speed measuring device or for testing the wear of vehicle tyres; or
+- **(a)** Means a vehicle, including a trailer, that—
 
-  - **((v))** A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
+  - **(i)** Is equipped with wheels, tracks, or revolving runners on which it moves or is moved; and
 
-  - **((vi))** A pedestrian-controlled machine designed to perform some mechanical operation and not designed for the carriage of persons or goods; or
+  - **(ii)** Is drawn or propelled by mechanical power; and
 
-  - **((vii))** A pedestrian-controlled forklift.
+  - **(iii)** Has a registration number or a chassis number, or both of those numbers; but
+
+- **(b)** Does not include—
+
+  - **(i)** A vehicle running on rails; or
+
+  - **(ii)** An aircraft; or
+
+  - **(iii)** A trailer (not being a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of any of Her Majesty's forces; or
+
+  - **(iv)** A trailer running on 1 wheel and designed exclusively as a speed measuring device or for testing the wear of vehicle tyres; or
+
+  - **(v)** A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
+
+  - **(vi)** A pedestrian-controlled machine designed to perform some mechanical operation and not designed for the carriage of persons or goods; or
+
+  - **(vii)** A pedestrian-controlled forklift.
+
+**registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003
+
+> registered trader: this definition was inserted, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
+
+**used motor vehicle** has the meaning given to it by section 6(1) of the Motor Vehicle Sales Act 2003
+
+> used motor vehicle: this definition was inserted, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
+
+**wholesaler** means—
+
+- **(a)** a person who engages in the business of selling new motor vehicles to registered traders, or to other persons who engage in that business; or
+
+- **(b)** a person who engages in the business of selling used motor vehicles to registered traders.
+
+> wholesaler: this definition was inserted, as from 1 May 2002, by section 4 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
+
+> wholesaler: this definition was amended, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words registered traders for the word dealers in both places where it occurs. *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
+
+> wholesaler: this definition was amended, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words used motor vehicles for the words secondhand motor vehicles. *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).

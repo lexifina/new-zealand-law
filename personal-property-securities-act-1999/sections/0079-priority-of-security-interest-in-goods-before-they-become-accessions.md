@@ -4,10 +4,10 @@ Except as otherwise provided in this Act, a security interest in goods that is a
 
 > Example
 >
-> Person A has a security interest in person B’s car.
+> Person A has a security interest in person B's car.
 >
 > Person C sells a replacement motor to person B under a retention of title agreement.
 >
-> The motor is subsequently installed in person B’s car.
+> The motor is subsequently installed in person B's car.
 >
-> Person C’s security interest in the motor has priority over a claim to the motor made by person A.
+> Person C's security interest in the motor has priority over a claim to the motor made by person A.

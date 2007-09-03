@@ -2,6 +2,6 @@
 
 Part 4 deals with—
 
-The attachment of security interests in particular kinds of personal property, such as after-acquired property:
+- **(•)** The attachment of security interests in particular kinds of personal property, such as after-acquired property:
 
-The perfection of security interests in particular kinds of personal property, such as proceeds.
+- **(•)** The perfection of security interests in particular kinds of personal property, such as proceeds.

@@ -6,8 +6,8 @@ A purchase money security interest in inventory or its proceeds has priority ove
 >
 > Person A makes a loan to person B (a car dealer) for the purchase of inventory (cars).
 >
-> Person A registers a financing statement in respect of person B’s inventory before person B obtains possession of the cars.
+> Person A registers a financing statement in respect of person B's inventory before person B obtains possession of the cars.
 >
-> Before person A registered its financing statement in respect of person B’s inventory, person C had registered a financing statement in respect of person B’s inventory.
+> Before person A registered its financing statement in respect of person B's inventory, person C had registered a financing statement in respect of person B's inventory.
 >
-> Person A’s purchase money security interest in person B’s inventory has priority over person C’s security interest in person B’s inventory.
+> Person A's purchase money security interest in person B's inventory has priority over person C's security interest in person B's inventory.

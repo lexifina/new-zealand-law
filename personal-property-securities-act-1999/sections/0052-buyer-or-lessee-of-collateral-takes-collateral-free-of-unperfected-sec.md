@@ -4,10 +4,10 @@ A buyer or lessee of collateral who acquires the collateral for value takes the 
 
 > Example
 >
-> Person A has a security interest in person B’s car.
+> Person A has a security interest in person B's car.
 >
 > Person B sells the car to person C.
 >
 > Person C acquires the car for $3,500 before person A registers a financing statement in respect of the car.
 >
-> Person C takes the car free of person A’s security interest.
+> Person C takes the car free of person A's security interest.

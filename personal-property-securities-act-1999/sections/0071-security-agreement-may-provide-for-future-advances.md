@@ -1,5 +1,7 @@
 # Section 71: Security agreement may provide for future advances
 
-- **((1))** A security agreement may provide for future advances.
+A security agreement may provide for future advances.
 
-- **((2))** Section 72 does not apply to future advances that are not provided for in the security agreement at the time when the security agreement is made.
+## History
+
+- Section 71 was substituted, as from 1 May 2002, by section 7 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).

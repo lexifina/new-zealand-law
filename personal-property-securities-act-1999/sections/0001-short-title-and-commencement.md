@@ -1,7 +1,7 @@
 # Section 1: Short Title and commencement
 
-- **((1))** This Act may be cited as the Personal Property Securities Act 1999.
+- **(1)** This Act may be cited as the Personal Property Securities Act 1999.
 
-- **((2))** This Act (except section 190) comes into force on a date to be appointed by the Governor-General by Order in Council.
+- **(2)** This Act (except section 190) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-- **((3))** Section 190 comes into force on the day after the date on which this Act receives the Royal assent.
+- **(3)** Section 190 comes into force on the day after the date on which this Act receives the Royal assent.

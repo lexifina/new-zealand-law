@@ -1,9 +1,16 @@
-# Schedule 2: Regulations Amended
+# Schedule 2: Regulations amended
 
-*Made under Section 191(2)*
+*Made under s 191(2)*
 
-| Regulations | Amendment |
+### Domestic Violence (Public Registers) Regulations 1998 (SR 1998/342)
+
+Omit from Schedule 1 the items relating to the Industrial and Provident Societies Amendment Act 1952 and the Motor Vehicle Securities Act 1989.
+
+Add to Schedule 1:
+
+| Personal Property Securities Act 1999 | Section 139. |
 | --- | --- |
-| The Legal Services Regulations 1991 (S.R. 1991/293) | By revoking regulation 42, and substituting the following regulation:“42Registration of chargesIf a charge arising under section 40 of the Act relates to personal property to which the Personal Property Securities Act 1999 applies, a financing statement may be registered under that Act as if the charge were a security interest within the meaning of that Act.” |
-| The Domestic Violence (Public Registers) Regulations 1996 (S.R. 1996/149) | By revoking regulation 3(h). |
-| By revoking regulation 3(1), and substituting the following paragraph:“(1)Section 139 of the Personal Property Securities Act 1999:”. |  |
+
+## History
+
+- Schedule 2 was substituted, as from 1 May 2002, by section 13 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).

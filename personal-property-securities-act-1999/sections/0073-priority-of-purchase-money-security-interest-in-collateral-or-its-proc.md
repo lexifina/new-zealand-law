@@ -4,10 +4,10 @@ A purchase money security interest in collateral or its proceeds, other than inv
 
 > Example
 >
-> Person A has a perfected security interest in all of person B’s present and after-acquired property.
+> Person A has a perfected security interest in all of person B's present and after-acquired property.
 >
 > Person B buys a car on hire purchase from person C.
 >
-> Person C registers a financing statement in respect of person B’s car 5 working days after person B took possession of the new car.
+> Person C registers a financing statement in respect of person B's car 5 working days after person B took possession of the new car.
 >
-> Person C’s security interest in person B’s car has priority over person A’s security interest in person B’s car.
+> Person C's security interest in person B's car has priority over person A's security interest in person B's car.

@@ -2,20 +2,20 @@
 
 The interest of any of the following persons has priority over a security interest in goods that is attached at the time when the goods become an accession:
 
-- **((a))** A person who acquires for value an interest in the whole after the goods become an accession, but before the security interest in the accession is perfected:
+- **(a)** A person who acquires for value an interest in the whole after the goods become an accession, but before the security interest in the accession is perfected:
 
-- **((b))** An assignee for value of a person with an interest in the whole at the time when the goods become an accession, but before the security interest in the accession is perfected:
+- **(b)** An assignee for value of a person with an interest in the whole at the time when the goods become an accession, but before the security interest in the accession is perfected:
 
-- **((c))** A person with a perfected security interest in the whole who makes an advance under the security agreement relating to the security interest after the goods become an accession, but before the security interest in the accession is perfected, and only to the extent of the advance:
+- **(c)** A person with a perfected security interest in the whole who makes an advance under the security agreement relating to the security interest after the goods become an accession, but before the security interest in the accession is perfected, and only to the extent of the advance:
 
-- **((d))** A person with a perfected security interest in the whole who acquires the right to retain the whole in satisfaction of the obligation secured after the goods become an accession, but before the security interest in the accession is perfected.
+- **(d)** A person with a perfected security interest in the whole who acquires the right to retain the whole in satisfaction of the obligation secured after the goods become an accession, but before the security interest in the accession is perfected.
 
 > Example
 >
 > Person A sells a motor to person B under a retention of title agreement.
 >
-> The motor is installed in person B’s car.
+> The motor is installed in person B's car.
 >
-> Person C takes a security interest in person B’s car (including the motor) and perfects its security interest by registering a financing statement.
+> Person C takes a security interest in person B's car (including the motor) and perfects its security interest by registering a financing statement.
 >
-> Person C’s perfected security interest in person B’s car, including the motor, has priority over person A’s security interest in the motor.
+> Person C's perfected security interest in person B's car, including the motor, has priority over person A's security interest in the motor.

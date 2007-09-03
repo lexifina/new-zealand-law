@@ -2,8 +2,8 @@
 
 Part 10—
 
-Establishes a personal property securities register:
+- **(•)** Establishes a personal property securities register:
 
-Provides for the appointment of the Registrar of Personal Property Securities:
+- **(•)** Provides for the appointment of the Registrar of Personal Property Securities:
 
-Contains provisions relating to the registration of financing statements, the amendment of financing statements, and searching the register.
+- **(•)** Contains provisions relating to the registration of financing statements, the amendment of financing statements, and searching the register.
