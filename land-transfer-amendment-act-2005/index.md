@@ -25,4 +25,4 @@
 
 ### Schedules
 
-- [Schedule : Schedule Amendments to related Acts](schedules/9999-schedule-amendments-to-related-acts.md)
+- [Schedule: Amendments to related Acts](schedules/schedule-amendments-to-related-acts.md)
