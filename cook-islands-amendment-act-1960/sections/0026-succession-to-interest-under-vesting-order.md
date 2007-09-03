@@ -2,6 +2,10 @@
 
 The persons entitled on the death of a Native or a descendant of a Native to succeed to any interest acquired under a vesting order in any land shall be the same persons who would, under Native custom, be entitled to succeed to any interest owned by the deceased in the same land before the making of the vesting order:
 
-Provided that, where the Native Land Court is satisfied that the land or interest in land could be more conveniently or economically held by one or more owners, the Court may, with the consent of the majority of the persons beneficially entitled to the interest owned by the deceased, make an order vesting the interest of the deceased in one or more of the persons beneficially entitled thereto:
+Provided that, where the Land Court is satisfied that the land or interest in land could be more conveniently or economically held by one or more owners, the Court may, with the consent of the majority of the persons beneficially entitled to the interest owned by the deceased, make an order vesting the interest of the deceased in one or more of the persons beneficially entitled thereto:
 
-Provided further that, if the person to whom any land is transferred under a vesting order did not at the time the vesting order was made have any beneficial interest therein, the Native Land Court shall determine the succession to that land in the manner prescribed by section 446 of the principal Act.
+Provided further that, if the person to whom any land is transferred under a vesting order did not at the time the vesting order was made have any beneficial interest therein, the Land Court shall determine the succession to that land in the manner prescribed by section 446 of the principal Act.
+
+## History
+
+- The words The Land Court were substituted, as from 4 August 1965, for the words The Native Land Court by section 57(4) Cook Islands Amendment Act 1964 (1964 No 70). *See* regulation 2 Cook Islands Constitution Act Commencement Order 1965 (SR 1965/128).
