@@ -1,9 +1,8 @@
-# Section 10: Use of words stock exchange.
+# Section 10: Use of words stock exchange
 
-### 1902, No. 24, sec. 10
+*[repealed]*
 
-- **((1.))** It shall not be lawful for any association of sharebrokers or others to use a style or title into which there enter the words Stock Exchange unless the association is registered under this Act.
+## History
 
-### Ibid, sec. 11
-
-- **((2.))** If default is made in the due observance of this section, every person who is directly or indirectly party to or concerned in such default shall be liable to a fine not exceeding five pounds for every day on which the default occurs or is continued.
+- Sections 9 to 11 were repealed, as from 1 December 2002, by section 26(a) Securities Markets Amendment Act 2002 (2002 No 44).
+- Subsection (2) was amended, as from 10 July 1967, by section 7(1) Decimal Currency Act 1964 (1964 No 27), by substituting the expression $10 for the expression five pounds.
