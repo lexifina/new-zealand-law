@@ -25,4 +25,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
+- [Schedule: Consequential amendments to principal Act](schedules/schedule-consequential-amendments-to-principal-act.md)
