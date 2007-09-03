@@ -1,5 +1,0 @@
-# Section 48: Suspect may be taken into custody in certain cases
-
-- **((1))** Where a member of the Police believes on reasonable grounds that a person is a person to whom paragraph (a) or paragraph (b) or paragraph (d) of subsection (1) of section 7 of this Act applies or, being a person to whom paragraph (c) of that subsection applies who has been removed from New Zealand pursuant to any removal warrant, is in New Zealand while that warrant is still in force, that member of the Police may arrest that person without warrant and place that person in custody pending the bringing of that person before a District Court Judge under section 55 of this Act.
-
-- **((2))** Every person who is arrested under this section shall be brought before a District Court Judge as soon as possible, and shall in no case be detained for more than 48 hours unless, within that period, a District Court Judge issues a warrant of commitment under section 55 of this Act for the detention of that person in custody.

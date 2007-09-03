@@ -1,9 +1,0 @@
-# Section 69: Execution of removal warrant where person not in custody
-
-- **((1))** This section applies to every person in respect of whom a removal warrant is in force and who is not in custody.
-
-- **((2))** Subject to section 66 of this Act, when a craft becomes available to take any person to whom this section applies from New Zealand, and it is practicable in all the circumstances for the person to leave on that craft, any member of the Police may, not earlier than 72 hours before the time at which the craft is due to leave New Zealand, arrest that person without warrant (other than the removal warrant), detain that person until it is time to escort that person to the seaport or airport, and ensure that the person is placed on the craft and detained there until the craft leaves New Zealand.
-
-- **((3))** If, for any reason, the craft ceases to be available to take the person from New Zealand within the period of 72 hours or the craft is, or is likely to be, delayed beyond that period, or if for any other reason the person is unable to leave New Zealand at the expected time, the person shall either be released from custody or be brought before a District Court Judge, in which latter case the provisions of section 55 of this Act shall apply with any necessary modifications.
-
-- **((4))** Any person to whom this section applies who is released under subsection (3) of this section, or is subject to conditions imposed in accordance with section 54 or section 57 of this Act, shall remain subject to any conditions imposed in accordance with those sections and liable to be dealt with in accordance with the foregoing provisions of this section, and any person who is ordered to be detained under section 55 of this Act shall thereafter be liable to be dealt with in accordance with the provisions of section 67 of this Act.

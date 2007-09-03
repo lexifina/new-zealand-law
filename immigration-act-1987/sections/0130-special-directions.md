@@ -1,17 +1,36 @@
 # Section 130: Special directions
 
-- **((1))** The Minister may from time to time give to the Secretary of Labour, or to any other immigration officer, either in writing or orally, a special direction in respect of—
+- **(1)** The Minister may from time to time give to the chief executive of the Department of Labour, or to any other immigration officer or to any visa officer, either in writing or orally, a special direction in respect of—
 
-  - **((a))** Any person, permit, visa, or document; or
+  - **(a)** Any person, permit, visa, or document; or
 
-  - **((b))** Any 2 or more persons, permits, visas, or documents where by reason of any specific event, occurrence, or unusual circumstances there is a common link between those persons, permits, visas, or documents,—
+  - **(b)** Any 2 or more persons, permits, visas, or documents where by reason of any specific event, occurrence, or unusual circumstances there is a common link between those persons, permits, visas, or documents,—
 
   in relation to any matter for which such a direction is contemplated by any of the provisions of this Act or of any regulations made under this Act.
 
-- **((2))** Where any special direction is given orally, the Secretary of Labour or another immigration officer shall, as soon as possible thereafter, make a written record of the content and date of the direction.
+- **(1A)** The Minister may from time to time give in writing a special direction classifying persons who require transit visas for the purposes of section 14E, and section 14E(2B) applies in respect of any such direction.
 
-- **((3))** A special direction may be subject to such conditions as the Minister thinks fit.
+- **(2)** Where any special direction is given orally, the chief executive of the Department of Labour or another immigration officer shall, as soon as possible thereafter, make a written record of the content and date of the direction.
 
-- **((4))** A special direction may revoke or amend any previous special direction.
+- **(3)** A special direction may be subject to such conditions as the Minister thinks fit.
 
-- **((5))** Nothing in this section shall limit or affect the powers of the Minister to give all such instructions to the Secretary of Labour as the Minister thinks fit in the ordinary course of the administration of the immigration portfolio and of this Act.
+- **(4)** A special direction may revoke or amend any previous special direction.
+
+- **(5)** Nothing in this section shall limit or affect the powers of the Minister to give all such instructions to the chief executive of the Department of Labour as the Minister thinks fit in the ordinary course of the administration of the immigration portfolio and of this Act.
+
+- **(6)** Nothing in this section, or in any other provision of this Act that refers to or confers a power to make any special direction, gives any person a right to apply for a special direction, or for any visa or permit in circumstances where the issue or grant of the visa or permit would be dependent on the giving of a special direction, and where any person purports to make any such application—
+
+  - **(a)** The Minister or appropriate visa officer or immigration officer is under no obligation to consider the application; and
+
+  - **(b)** Whether the application is considered or not,—
+
+    - **(i)** The Minister or appropriate officer is not obliged to give reasons for any decision relating to the application, other than the reason that this subsection applies; and
+
+    - **(ii)** Section 36 of this Act and section 23 of the Official Information Act 1982 shall not apply in respect of the application.
+
+## History
+
+- The words chief executive of the Department of Labour in subsections (1), (2), and (5) were substituted, as from 16 October 1989, for the Secretary of Labour pursuant to section 2(8)(a) Labour Department Act Repeal Act 1989 (1989 No 82).
+- Subsection (1) was amended, as from 1 October 1999, by section 41(1) Immigration Amendment Act 1999 (1999 No 16) by inserting or to any visa officer.
+- Subsection (1A) was inserted, as from 1 October 1999, by section 41(2) Immigration Amendment Act 1999 (1999 No 16).
+- Subsection (6) was inserted, as from 18 November 1991, by section 40 Immigration Amendment Act 1991 (1991 No 113).
