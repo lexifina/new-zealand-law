@@ -1,3 +1,3 @@
 # Section 24: Repeal
 
-The principal Act is hereby amended by repealing section 343.
+This section repealed s 343 of the principal Act.

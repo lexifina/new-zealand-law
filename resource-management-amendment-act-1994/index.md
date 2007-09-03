@@ -15,8 +15,8 @@
 - [Section 9: Functions of regional councils under this Act](sections/0009-functions-of-regional-councils-under-this-act.md)
 - [Section 10: Regional rules](sections/0010-regional-rules.md)
 - [Section 11: Types of resource consents](sections/0011-types-of-resource-consents.md)
-- [Section 12: Distribution of application to other authorities](sections/0012-distribution-of-application-to-other-authorities.md)
-- [Section 13: Applications not requiring notification](sections/0013-applications-not-requiring-notification.md)
+- [Section 12: Distribution of application to other authorities](sections/0012-distribution-of-application-to-other-authorities.md) *(repealed)*
+- [Section 13: Applications not requiring notification](sections/0013-applications-not-requiring-notification.md) *(repealed)*
 - [Section 14: Restrictions on grant of certain discharge permits](sections/0014-restrictions-on-grant-of-certain-discharge-permits.md)
 - [Section 15: Special provisions relating to coastal permits for dumping and incineration](sections/0015-special-provisions-relating-to-coastal-permits-for-dumping-and-inciner.md)
 - [Section 16: Application of Order in Council](sections/0016-application-of-order-in-council.md)
@@ -30,5 +30,5 @@
 - [Section 24: Repeal](sections/0024-repeal.md)
 - [Section 25: Mode of service of summons on master or owner of ship](sections/0025-mode-of-service-of-summons-on-master-or-owner-of-ship.md)
 - [Section 26: Regulations](sections/0026-regulations.md)
-- [Section 27: First Schedule amended](sections/0027-first-schedule-amended.md)
-- [Section 28: Second Schedule amended](sections/0028-second-schedule-amended.md)
+- [Section 27: Schedule 1 amended](sections/0027-schedule-1-amended.md)
+- [Section 28: Schedule 2 amended](sections/0028-schedule-2-amended.md)
