@@ -1,0 +1,19 @@
+# Section 9: Power to amend Schedules 1 and 2
+
+- **(1)** The Governor-General may, by Order in Council, amend Schedule 1 or Schedule 2 to—
+
+  - **(a)** add to Schedule 1 the name of an entity established by or under an Act of Parliament:
+
+  - **(b)** add to Schedule 2 the name of a Crown entity company:
+
+  - **(c)** omit the name of a Crown agent from Part 1 of Schedule 1 and add that name to another Part of that schedule:
+
+  - **(d)** omit the name of an autonomous Crown entity from Part 2 of Schedule 1 and add that name to Part 3 of that schedule:
+
+  - **(e)** omit the name of an entity or company and substitute another name in recognition of a change in the entity's or company's name:
+
+  - **(f)** omit the name of an entity or company in recognition of the entity's dissolution or the company's removal from the register under the Companies Act 1993.
+
+- **(2)** An Order in Council cannot be made under this section in relation to a school board of trustees or a tertiary education institution.
+
+- **(3)** An Order in Council cannot be made under this section to add a Crown entity subsidiary to Schedule 1 or Schedule 2.
