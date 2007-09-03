@@ -12,7 +12,7 @@
 - [Section 6: Late payment penalties](sections/0006-late-payment-penalties.md)
 - [Section 7: No liability in respect of small amounts of penalty](sections/0007-no-liability-in-respect-of-small-amounts-of-penalty.md)
 - [Section 8: Relief from penalty](sections/0008-relief-from-penalty.md)
-- [Section 9: Heading to Part V amended](sections/0009-heading-to-part-v-amended.md)
+- [Section 9: Heading to Part 5 amended](sections/0009-heading-to-part-5-amended.md)
 - [Section 10: Challenge to assessment of repayment obligation](sections/0010-challenge-to-assessment-of-repayment-obligation.md)
 - [Section 11: Challenge to amount of interest charged](sections/0011-challenge-to-amount-of-interest-charged.md)
 - [Section 12: Challenge to penalty](sections/0012-challenge-to-penalty.md)
