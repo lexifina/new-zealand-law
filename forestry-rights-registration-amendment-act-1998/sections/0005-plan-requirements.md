@@ -1,11 +1,9 @@
 # Section 5: Plan requirements
 
-Section 5 of the principal Act is amended—
+- **(a)** This paragraph amended s 5(2) of the principal Act.
 
-- **((a))** By omitting from subsection (2) the words grantor or grantee, and substituting the words proprietor or holder:
+- **(b)** This paragraph amended s 5(2) of the principal Act.
 
-- **((b))** By omitting from subsection (2) the words grantor and the grantee, and substituting the words proprietor and the holder:
+- **(c)** This paragraph amended s 5(2) of the principal Act.
 
-- **((c))** By omitting from subsection (2) the word grant, and substituting the words grant or reservation:
-
-- **((d))** By omitting from subsection (3) the word grant, and substituting the words grant or reservation.
+- **(d)** This paragraph amended s 5(3) of the principal Act.

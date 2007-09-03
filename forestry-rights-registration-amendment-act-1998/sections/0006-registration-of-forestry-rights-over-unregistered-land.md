@@ -1,15 +1,13 @@
 # Section 6: Registration of forestry rights over unregistered land
 
-Section 5a of the principal Act (as inserted by section 3 of the Forestry Rights Registration Amendment Act 1994) is amended—
+- **(a)** This paragraph amended s 5A(1) of the principal Act.
 
-- **((a))** By omitting from subsection (1) the word granted, and substituting the word created:
+- **(b)** This paragraph amended s 5A(1) of the principal Act.
 
-- **((b))** By omitting from subsection (1) the word grantee, and substituting the word holder:
+- **(c)** This paragraph amended s 5A(2) of the principal Act.
 
-- **((c))** By omitting from subsection (2) the word grantee, and substituting the word holder:
+- **(d)** This paragraph amended s 5A(2) of the principal Act.
 
-- **((d))** By inserting in subsection (2), after the word grant, the words or reservation:
+- **(e)** This paragraph amended s 5A(3) of the principal Act.
 
-- **((e))** By omitting from subsection (3) the words grant of a:
-
-- **((f))** By omitting from subsection (3) the word grant the second time the word appears, and substituting the words forestry right.
+- **(f)** This paragraph amended s 5A(3) of the principal Act.
