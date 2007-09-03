@@ -1,0 +1,8 @@
+# Section 17: Levy payable by holders of prospecting licences
+
+*[repealed]*
+
+## History
+
+- Subsection (2) was substituted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section 3 Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
