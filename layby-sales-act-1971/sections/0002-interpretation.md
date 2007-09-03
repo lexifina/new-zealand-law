@@ -2,10 +2,10 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Buyer” means a person who buys or agrees to buy goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights:
+**Buyer** means a person who buys or agrees to buy goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights
 
-“Cancel”, in relation to a layby sale, means cancel, rescind, or terminate by any means whatsoever except by performance; and cancellation has a corresponding meaning:
+**Cancel**, in relation to a layby sale, means cancel, rescind, or terminate by any means whatsoever except by performance; and **cancellation** has a corresponding meaning
 
-“Purchase price” means the total sum of money required to be paid by the buyer under a layby sale plus the value of any other consideration provided or required to be provided by the buyer to purchase the goods to which the sale relates:
+**Purchase price** means the total sum of money required to be paid by the buyer under a layby sale plus the value of any other consideration provided or required to be provided by the buyer to purchase the goods to which the sale relates
 
-“Seller” means a person who sells or agrees to sell goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights.
+**Seller** means a person who sells or agrees to sell goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights.

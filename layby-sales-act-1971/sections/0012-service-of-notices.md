@@ -1,14 +1,18 @@
 # Section 12: Service of notices
 
-- **((1))** Any written notice or other document required or authorised by this Act to be given to any person shall be sufficiently given if it is delivered to that person or if it is left at his usual or last known place of abode or business or at an address specified for the purposes of the layby sale, or if it is posted in a letter addressed to him by name at that place of abode or business or address.
+- **(1)** Any written notice or other document required or authorised by this Act to be given to any person shall be sufficiently given if it is delivered to that person or if it is left at his usual or last known place of abode or business or at an address specified for the purposes of the layby sale, or if it is posted in a letter addressed to him by name at that place of abode or business or address.
 
-- **((2))** If the person is absent from New Zealand, the notice or other document may be given to his agent in New Zealand.
+- **(2)** If the person is absent from New Zealand, the notice or other document may be given to his agent in New Zealand.
   If the person is deceased, it may be given to his personal representatives.
 
-- **((3))** If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document shall be given in such manner as may be directed by an order of a Magistrate’s Court.
+- **(3)** If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document shall be given in such manner as may be directed by an order of a District Court.
 
-- **((4))** If any such notice or other document is sent to any person by registered letter it shall be deemed to have been delivered to him on the fourth day after the day on which it was posted, and in proving the delivery it shall be sufficient to prove that the letter was properly addressed and posted.
+- **(4)** If any such notice or other document is sent to any person by registered letter it shall be deemed to have been delivered to him on the fourth day after the day on which it was posted, and in proving the delivery it shall be sufficient to prove that the letter was properly addressed and posted.
 
-- **((5))** Notwithstanding anything in the foregoing provisions of this section, a Magistrate’s Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
+- **(5)** Notwithstanding anything in the foregoing provisions of this section, a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
 
-- **((6))** This section does not apply to notices or other documents served in any proceedings in any Court.
+- **(6)** This section does not apply to notices or other documents served in any proceedings in any Court.
+
+## History
+
+- Subsections (3) and (5) were amended, as from 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125), by substituting the references to the District Court for references to the Magistrates' Court.
