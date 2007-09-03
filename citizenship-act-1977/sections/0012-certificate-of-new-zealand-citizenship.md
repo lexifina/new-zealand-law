@@ -1,13 +1,13 @@
 # Section 12: Certificate of New Zealand citizenship
 
-- **((1))** Where the Minister authorises the grant of New Zealand citizenship to any person, the Secretary shall issue to that person a certificate of New Zealand citizenship in the prescribed form.
+- **(1)** Where the Minister authorises the grant of New Zealand citizenship to any person, the Secretary shall issue to that person a certificate of New Zealand citizenship in the prescribed form.
 
-- **((2))** A person to whom a certificate of New Zealand citizenship is issued under subsection (1) of this section shall be a New Zealand citizen as from the specified date.
+- **(2)** A person to whom a certificate of New Zealand citizenship is issued under subsection (1) of this section shall be a New Zealand citizen as from the specified date.
 
-- **((3))** Where a certificate of New Zealand citizenship is issued to a person who is a New Zealand citizen by descent, he shall cease to have that status as from the specified date.
+- **(3)** Where a certificate of New Zealand citizenship is issued to a person who is a New Zealand citizen by descent, he shall cease to have that status as from the specified date.
 
-- **((4))** For the purposes of subsections (2) and (3) of this section the specified date shall be—
+- **(4)** For the purposes of subsections (2) and (3) of this section the specified date shall be—
 
-  - **((a))** In the case of a person required under section 11 of this Act to take an oath of allegiance, the date on which he takes that oath or makes an affirmation to the same effect:
+  - **(a)** In the case of a person required under section 11 of this Act to take an oath of allegiance, the date on which he takes that oath or makes an affirmation to the same effect:
 
-  - **((b))** In every other case, the date specified in the certificate.
+  - **(b)** In every other case, the date specified in the certificate.

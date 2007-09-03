@@ -1,3 +1,3 @@
-# Section 20: Saving of obligations incurred before loss of citizenship, etc.
+# Section 20: Saving of obligations incurred before loss of citizenship, etc
 
 A person who ceases to be a New Zealand citizen shall not thereby be discharged from any obligation, duty, or liability in respect of any act or thing done or omitted to be done before he ceased to be a New Zealand citizen.
