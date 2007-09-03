@@ -1,3 +1,3 @@
 # Section 4: Repeal of section 111
 
-Section 111 of the principal Act is repealed.
+This section repealed s 111 of the principal Act.
