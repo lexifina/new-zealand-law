@@ -11,4 +11,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 1A inserted in Births, Deaths, and Marriages Registration Act 1995](schedules/9999-new-schedule-1a-inserted-in-births-deaths-and-marriages-registration-a.md)
+- [Schedule: New Schedule 1A inserted in Births, Deaths, and Marriages Registration Act 1995](schedules/schedule-new-schedule-1a-inserted-in-births-deaths-and-marriages-registration-a.md)
