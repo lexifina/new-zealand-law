@@ -48,6 +48,8 @@
 
 ### Part 3: Bail in summary proceedings
 
+> This heading was inserted, as from 7 July 2004, by section 22 Sentencing Amendment Act 2004 (2004 No 68).
+
 
 *Application of this Part*
 
@@ -74,6 +76,10 @@
 
 - [Section 39: Bail pending sentencing](sections/0039-bail-pending-sentencing.md)
 
+*Bail on deferment of sentence*
+
+- [Section 39A: Bail on deferment of sentence](sections/0039a-bail-on-deferment-of-sentence.md)
+
 *Appeals on question of bail*
 
 - [Section 40: Appeals from decisions of Community Magistrates](sections/0040-appeals-from-decisions-of-community-magistrates.md)
@@ -89,6 +95,8 @@
 - [Section 47: Surrender of appellant released on bail](sections/0047-surrender-of-appellant-released-on-bail.md)
 
 ### Part 4: Bail when proceedings taken by way of indictment
+
+> This heading was inserted, as from 7 July 2004, by section 24 Sentencing Amendment Act 2004 (2004 No 68).
 
 
 *Application of this Part*
@@ -124,12 +132,17 @@
 
 - [Section 65: Bail pending sentencing](sections/0065-bail-pending-sentencing.md)
 
+*Bail on deferment of sentence*
+
+- [Section 65A: Bail on deferment of sentence](sections/0065a-bail-on-deferment-of-sentence.md)
+
 *Appeals on question of bail*
 
 - [Section 66: Appeal from decision of High Court relating to bail](sections/0066-appeal-from-decision-of-high-court-relating-to-bail.md)
 - [Section 67: Procedural provisions relating to appeal under section 66](sections/0067-procedural-provisions-relating-to-appeal-under-section-66.md)
 - [Section 68: Appeal against entry of non-performance of condition of bail into Crown Book or other Register](sections/0068-appeal-against-entry-of-non-performance-of-condition-of-bail-into-crow.md)
 - [Section 69: Execution of decision of Court of Appeal on appeal relating to bail](sections/0069-execution-of-decision-of-court-of-appeal-on-appeal-relating-to-bail.md)
+- [Section 69A: Execution of decision of Supreme Court on appeal relating to bail](sections/0069a-execution-of-decision-of-supreme-court-on-appeal-relating-to-bail.md)
 
 *Bail pending appeal against conviction or sentence*
 
