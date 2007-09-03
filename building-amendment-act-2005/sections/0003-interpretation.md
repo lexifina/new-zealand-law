@@ -1,61 +1,69 @@
 # Section 3: Interpretation
 
-- **((1))** Section 7 of the principal Act is amended by repealing paragraph (b) of the definition of *building work*, and substituting the following paragraphs:
+- **(1)** Section 7 of the principal Act is amended by repealing paragraph (b) of the definition of *building work*, and substituting the following paragraphs:
 
-  - **(“(b))** includes sitework; and
+  - **(b)** includes sitework; and
 
-  - **(“(c))** includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act; and
+  - **(c)** includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act; and
 
-  - **(“(d))** in Part 4, and the definition in this section of *supervise*, also includes design work (relating to building work) of a kind declared by the Governor-General by Order in Council to be building work for the purposes of Part 4”.
+  - **(d)** in Part 4, and the definition in this section of *supervise*, also includes design work (relating to building work) of a kind declared by the Governor-General by Order in Council to be building work for the purposes of Part 4
 
-- **((2))** Section 7 of the principal Act is amended by repealing the definition of *restricted building work*, and substituting the following definition:
+  .
 
-  “**restricted building work—**
+- **(2)** Section 7 of the principal Act is amended by repealing the definition of *restricted building work*, and substituting the following definition:
 
-  - **(“(a))** means building work that—
+  **restricted building work**—
 
-    - **(“(i))** requires a building consent; and
+  - **(a)** means building work that—
 
-    - **(“(ii))** relates to an element of a building that is critical to the integrity of the building and the health and safety of its occupants; and
+    - **(i)** requires a building consent; and
 
-    - **(“(iii))** is building work of a kind declared by the Governor-General by Order in Council to be a restricted building work for the purposes of this Act; and
+    - **(ii)** relates to an element of a building that is critical to the integrity of the building and the health and safety of its occupants; and
 
-  - **(“(b))** includes building work on—
+    - **(iii)** is building work of a kind declared by the Governor-General by Order in Council to be a restricted building work for the purposes of this Act; and
 
-    - **(“(i))** the building envelope of a building; or
+  - **(b)** includes building work on—
 
-    - **(“(ii))** the structural support of a building; and
+    - **(i)** the building envelope of a building; or
 
-  - **(“(c))** includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act”.
+    - **(ii)** the structural support of a building; and
 
-- **((3))** Section 7 of the principal Act is amended by repealing the definition of *territorial authority*, and substituting the following definition:
+  - **(c)** includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act
 
-  “**territorial authority** means a city council or district council named in Part 2 of Schedule 2 of the Local Government Act 2002; and—
+  .
 
-  - **(“(a))** in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
+- **(3)** Section 7 of the principal Act is amended by repealing the definition of *territorial authority*, and substituting the following definition:
 
-  - **(“(b))** in relation to any part of a coastal marine area (within the meaning of the Resource Management Act 1991) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part”.
+  **territorial authority** means a city council or district council named in Part 2 of Schedule 2 of the Local Government Act 2002; and—
 
-- **((4))** Section 11(h) of the principal Act is consequentially amended by inserting, after the words territorial authorities, the words , regional authorities,.
+  - **(a)** in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
 
-- **((5))** Sections 91(3)﻿(a), 192(1)﻿(c), 193(2), 197(2), 199(2)﻿(a), 203(2)﻿(d), and 252(1) of the principal Act are consequentially amended by inserting, after the words territorial authority, the words or a regional authority.
+  - **(b)** in relation to any part of a coastal marine area (within the meaning of the Resource Management Act 1991) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part
 
-- **((6))** Section 166 of the principal Act is consequentially amended—
+  .
 
-  - **((a))** by inserting in subsection (1), after the word authority, the words that is not a territorial authority or a regional authority; and
+- **(4)** Section 11(h) of the principal Act is consequentially amended by inserting, after the words territorial authorities, the words , regional authorities,.
 
-  - **((b))** by inserting in subsection (2), after the word authority where it first occurs, the words that is not a territorial authority; and
+- **(5)** Sections 91(3)(a), 192(1)(c), 193(2), 197(2), 199(2)(a), 203(2)(d), and 252(1) of the principal Act are consequentially amended by inserting, after the words territorial authority, the words or a regional authority.
 
-  - **((c))** by omitting from subsection (2) the words for the district in which the building work is situated.
+- **(6)** Section 166 of the principal Act is consequentially amended—
 
-- **((7))** Section 237 of the principal Act is consequentially amended by repealing paragraph (c), and substituting the following paragraph:
+  - **(a)** by inserting in subsection (1), after the word authority, the words that is not a territorial authority or a regional authority ; and
 
-  - **(“(c))** is not—
+  - **(b)** by inserting in subsection (2), after the word authority where it first occurs, the words that is not a territorial authority ; and
 
-    - **(“(i))** the territorial authority for the district, or another territorial authority to which a function, duty, or power is transferred under section 233; or
+  - **(c)** by omitting from subsection (2) the words for the district in which the building work is situated.
 
-    - **(“(ii))** the regional authority for the region, or another regional authority to which a function, duty, or power is transferred under section 244.”
+- **(7)** Section 237 of the principal Act is consequentially amended by repealing paragraph (c), and substituting the following paragraph:
 
-- **((8))** Section 416(1)﻿(f) of the principal Act is consequentially amended by omitting the words or territorial authorities.
+  - **(c)** is not—
 
-- **((9))** Schedule 1 of the principal Act is consequentially amended by inserting in paragraph (k), after the word authority, the words (or, as the case requires, the regional authority).
+    - **(i)** the territorial authority for the district, or another territorial authority to which a function, duty, or power is transferred under section 233; or
+
+    - **(ii)** the regional authority for the region, or another regional authority to which a function, duty, or power is transferred under section 244
+
+  .
+
+- **(8)** Section 416(1)(f) of the principal Act is consequentially amended by omitting the words or territorial authorities.
+
+- **(9)** Schedule 1 of the principal Act is consequentially amended by inserting in paragraph (k), after the word authority, the words (or, as the case requires, the regional authority).
