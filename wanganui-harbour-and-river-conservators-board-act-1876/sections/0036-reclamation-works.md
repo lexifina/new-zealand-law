@@ -1,3 +1,7 @@
-# Section 36: Reclamation works.
+# Section 36: Reclamation works
 
-The Board may reclaim any land which may be or become vested in it, and for such purpose may construct and maintain such works as may be necessary.
+*[repealed]*
+
+## History
+
+- Sections 35 to 52 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

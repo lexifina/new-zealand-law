@@ -1,3 +1,7 @@
-# Section 42: Corporation to have power to lay out streets and drains on and through land reclaimed.
+# Section 42: Corporation to have power to lay out streets and drains on and through land reclaimed
 
-The Corporation shall have power to take and lay out streets and drains on and through any part of the land so reclaimed, and being part of the borough, without making any compensation to the Board.
+*[repealed]*
+
+## History
+
+- Sections 35 to 52 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

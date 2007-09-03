@@ -1,5 +1,7 @@
-# Section 17: Sinking fund in respect of debentures issued under The Wanganui Bridge and Wharf Act, 1872, to remain vested in Trustees appointed under that Act.
+# Section 17: Sinking fund in respect of debentures issued under The Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act
 
-The sinking fund and interest in respect of the debentures issued under The Wanganui Bridge and Wharf Act, 1872, and the securities in which such fund and interest are invested, shall remain vested in the trustees appointed under that Act, and be applied by them in the manner provided therein; and the Board shall out of the rents tolls and profits of the said bridge and wharf continue to pay to such trustees the sum of two pounds per centum on the amount of debentures issued under such Act, as if the name of the Board had been inserted in, the eighth section of such Act instead of the Corporation.
+*[repealed]*
 
-If the trustees appointed under the said Act shall for any reason cease to hold office as such trustees, the Governor in Council may appoint some other person or persons to be a trustee or trustees as occasion shall require, and such person or persons shall have all the powers and duties of a trustee appointed under the above-mentioned Act.
+## History
+
+- Section 17 was repealed, as from 8 September 1883, by section 2 Wanganui Bridge Act 1883 (1883 No 14(L)).

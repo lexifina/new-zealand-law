@@ -1,3 +1,7 @@
-# Section 28: Rate to be general rate within meaning of The Financial Arrangements Act, 1876.
+# Section 28: Rate to be general rate within meaning of the Financial Arrangements Act 1876
 
-The rate so to be levied and collected shall, for the purposes of the eighth section of The Financial Arrangements Act, 1876, be deemed to be a general rate.
+*[repealed]*
+
+## History
+
+- Sections 26 to 28 were repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).

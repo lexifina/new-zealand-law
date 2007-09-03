@@ -1,3 +1,7 @@
-# Section 57: Board to be deemed a Harbour Board under Harbour Boards Act, 1870.
+# Section 57: Board to be deemed a Harbour Board under Harbour Boards Act 1870
 
-The Board shall be deemed to be a Harbour Board established under and in pursuance of The Harbour Boards Act, 1870, and in addition to the powers conferred by this Act shall have all the powers and authorities conferred by the said Act upon Harbour Boards constituted thereunder.
+*[repealed]*
+
+## History
+
+- Sections 54 to 58 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

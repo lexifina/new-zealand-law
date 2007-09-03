@@ -1,3 +1,7 @@
-# Section 50: Governor to appoint Auditors.
+# Section 50: Governor to appoint Auditors
 
-The Governor may from time to time appoint one or more persons, as he shall think fit, to be an Auditor or Auditors for the purposes of this Act, and from time to time remove any such person, and on the death resignation or removal of any such Auditor or Auditors appoint any other person or persons in the place of any person so dying resigning or being removed.
+*[repealed]*
+
+## History
+
+- Sections 35 to 52 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

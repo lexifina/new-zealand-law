@@ -1,3 +1,7 @@
-# Section 3: Board constituted.
+# Section 3: Board constituted
 
-There shall be constituted for the Port and River of Wanganui a Harbour and Conservators Board, to consist of nine members, of whom three shall be *ex officio* members and six elective members.
+*[repealed]*
+
+## History
+
+- Sections 1 to 16 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

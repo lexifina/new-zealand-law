@@ -1,5 +1,7 @@
-# Section 45: Accounts to be balanced, and statement prepared.
+# Section 45: Accounts to be balanced, and statement prepared
 
-The Board shall cause their accounts to be balanced in every year to a period not less than one month before the first Monday in the month of June in each year, and shall cause a full and true statement and account to be drawn out of all contracts entered into and of all moneys received or expended by virtue of this Act during the preceding year, and of all available assets of, and of all debts then owing by, the Board.
+*[repealed]*
 
-Such statement and account shall be laid before the Auditors of the Board, to be appointed as hereinafter mentioned, who are hereby required to attend at the office of the Board as soon as conveniently may be after the balancing of the said accounts and drawing out of the said statement and account, and who shall in the presence of the Clerk, if he desire to be present, proceed to audit the accounts of the year preceding such balancing.
+## History
+
+- Sections 35 to 52 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

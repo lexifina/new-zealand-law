@@ -1,3 +1,7 @@
-# Section 8: Election of members of subsequent Boards.
+# Section 8: Election of members of subsequent Boards
 
-On the first Monday of March, one thousand eight hundred and seventy-nine, and in every second year thereafter, there shall be an election of members of the Board for the next succeeding two years, at which the retiring members of the Board shall be eligible for re-election, and such retiring members shall continue in office until the whole of their successors are elected or appointed.
+*[repealed]*
+
+## History
+
+- Sections 1 to 16 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

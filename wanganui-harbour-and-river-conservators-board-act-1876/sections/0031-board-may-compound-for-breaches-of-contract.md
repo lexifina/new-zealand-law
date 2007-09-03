@@ -1,3 +1,7 @@
-# Section 31: Board may compound for breaches of contract.
+# Section 31: Board may compound for breaches of contract
 
-The Board may compound with any person for such sum of money or other recompense as it thinks fit in respect of the breach of any contract or any penalty incurred thereunder, or of any debt due to the Board whether before or after any action or suit is brought for the recovery of the same.
+*[repealed]*
+
+## History
+
+- Sections 29 to 31 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

@@ -1,3 +1,7 @@
-# Section 18: Board to indemnify Corporation from all liabilities in respect of bridge and wharf.
+# Section 18: Board to indemnify Corporation from all liabilities in respect of bridge and wharf
 
-The Board shall indemnify the Corporation from all claims debts and liabilities existing in connection with the bridge and wharf, or in respect of any debentures or coupons issued under The Wanganui Bridge and Wharf Act, 1872, and against all proceedings that may at any time be taken for the recovery of the same.
+*[repealed]*
+
+## History
+
+- Section 18 was repealed, as from 8 September 1883, by section 2 Wanganui Bridge Act 1883 (1883 No 14(L)).

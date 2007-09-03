@@ -1,3 +1,7 @@
-# Section 55: Building or other societies may invest their funds in debentures issued under this Act.
+# Section 55: Building or other societies may invest their funds in debentures issued under this Act
 
-Notwithstanding anything contained in any Act relating to building or any other benefit societies in New Zealand, ‘or in the rules of such society to the contrary, it shall be lawful for the governing body of any such society to invest in any debentures to be issued under the provisions of this Act any accumulated funds which, under the provisions of any Act relating to building or other benefit societies, or any rules thereof, may be invested in real or Government securities.
+*[repealed]*
+
+## History
+
+- Sections 54 to 58 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

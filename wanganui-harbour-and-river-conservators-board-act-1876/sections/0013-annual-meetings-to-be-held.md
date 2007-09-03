@@ -1,4 +1,7 @@
-# Section 13: Annual meetings to be held.
+# Section 13: Annual meetings to be held
 
-The Board shall hold an annual meeting at noon on the first Monday in the month of June in each year at the office of the Board.
-They shall also hold ordinary meetings for the transaction of general business, and the ordinary meetings shall be held at the office of the Board, at such stated time as the Board shall from time to time appoint.
+*[repealed]*
+
+## History
+
+- Sections 1 to 16 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).

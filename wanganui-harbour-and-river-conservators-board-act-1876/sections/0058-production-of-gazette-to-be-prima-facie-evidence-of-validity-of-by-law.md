@@ -1,3 +1,7 @@
-# Section 58: Production of *Gazette* to be *primâ facie* evidence of validity of by-laws or regulations.
+# Section 58: Production of *Gazette* to be *prima facie* evidence of validity of by-laws or regulations
 
-The production of the *Gazette* containing any by-laws or regulations required by this Act to be inserted therein shall in all proceedings be alone sufficient *prima facie* evidence that all the provisions of this Act relating to the making and confirmation of such by-laws or regulations have been duly complied with, and that such by-laws or regulations are in full force and effect; and the onus of proving the contrary shall in every case be on the person disputing the validity of such by-laws or regulations.
+*[repealed]*
+
+## History
+
+- Sections 54 to 58 were repealed, as from 1 January 1879, by section 3 Harbours Act 1878 (1878 No 35).
