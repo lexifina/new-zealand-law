@@ -19,10 +19,10 @@
 - [Section 13: Redemption of toll tickets](sections/0013-redemption-of-toll-tickets.md)
 - [Section 14: Redundancy compensation not payable in respect of continuing employment](sections/0014-redundancy-compensation-not-payable-in-respect-of-continuing-employmen.md)
 - [Section 15: Redundancy compensation](sections/0015-redundancy-compensation.md)
-- [Section 16: Amending Trustee Act 1956](sections/0016-amending-trustee-act-1956.md)
+- [Section 16: Amending Trustee Act 1956](sections/0016-amending-trustee-act-1956.md) *(repealed)*
 - [Section 17: Consequential amendments to other Acts](sections/0017-consequential-amendments-to-other-acts.md)
 - [Section 18: Repeals](sections/0018-repeals.md)
 
 ### Schedules
 
-- [Schedule : North Auckland Land Registration District](schedules/9999-north-auckland-land-registration-district.md)
+- [Schedule: North Auckland land registration district](schedules/schedule-north-auckland-land-registration-district.md)
