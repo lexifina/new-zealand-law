@@ -1,0 +1,19 @@
+# Section 116: Provisions as to dissolution under last 2 preceding sections
+
+- **(1)** The provisions of this section shall have effect in relation to the dissolution of a society under section 114 or section 115 of this Act.
+
+- **(2)** The provisions of this Act shall continue to apply in relation to the society as if the liquidators or other persons conducting its dissolution, or, as the case may be, the trustees appointed under the instrument of dissolution, were the board of directors of the society.
+
+- **(3)** Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar, in duplicate, an account and balance sheet signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable to a fine not exceeding $10 for every day during which the default has continued.
+
+- **(4)** The Registrar shall send one copy of the account and balance sheet to the appropriate District Registrar of Companies.
+
+- **(5)** Except with the consent of the Registrar—
+
+  - **(a)** No resolution, instrument of dissolution, or other proceeding for the dissolution of a society; and
+
+  - **(b)** No alteration of an instrument of dissolution—
+
+  shall be of any effect if the purpose of the proposed dissolution is to effect or facilitate the transfer of the society's engagements to any other society.
+
+- **(6)** Any provision in a resolution or document that members of a society proposed to be dissolved shall accept investments in another society, whether in shares, deposits, or any other form, in or towards satisfaction of their rights in the dissolution shall be conclusive evidence of such a purpose as is mentioned in subsection (5) of this section.

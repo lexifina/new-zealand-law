@@ -1,0 +1,7 @@
+# Section 22: Society to use registered name
+
+- **(1)** A society shall not use any name or title other than its registered name:
+
+  Provided that the Registrar may from time to time, by writing, authorise any society to use for any specified purpose or purposes any abbreviation of that name approved by him in that behalf.
+
+- **(2)** If any society contravenes the provisions of subsection (1) of this section, the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable to a fine not exceeding $20 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence has continued.
