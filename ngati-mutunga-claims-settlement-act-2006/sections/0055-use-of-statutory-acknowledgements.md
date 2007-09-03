@@ -1,23 +1,23 @@
 # Section 55: Use of statutory acknowledgements
 
-- **((1))** The trustees and a member of Ngāti Mutunga may, as evidence of the association of Ngāti Mutunga with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Minister (in relation to a restricted coastal activity in a statutory area), the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+- **(1)** The trustees and a member of Ngati Mutunga may, as evidence of the association of Ngati Mutunga with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Minister (in relation to a restricted coastal activity in a statutory area), the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
 
-- **((2))** The content of the statement of association is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
+- **(2)** The content of the statement of association is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
-  - **((a))** relevant consent authorities:
+  - **(a)** relevant consent authorities:
 
-  - **((b))** the Minister:
+  - **(b)** the Minister:
 
-  - **((c))** the Environment Court:
+  - **(c)** the Environment Court:
 
-  - **((d))** the Historic Places Trust:
+  - **(d)** the Historic Places Trust:
 
-  - **((e))** parties to proceedings before those bodies:
+  - **(e)** parties to proceedings before those bodies:
 
-  - **((f))** any other person able to participate in those proceedings.
+  - **(f)** any other person able to participate in those proceedings.
 
-- **((3))** Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
+- **(3)** Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
 
-- **((4))** Neither the trustees nor a member of Ngāti Mutunga are precluded from stating that Ngāti Mutunga have an association with a statutory area that is not described in the statutory acknowledgement.
+- **(4)** Neither the trustees nor a member of Ngati Mutunga are precluded from stating that Ngati Mutunga have an association with a statutory area that is not described in the statutory acknowledgement.
 
-- **((5))** The content and existence of the statutory acknowledgement does not limit a statement made under subsection (4).
+- **(5)** The content and existence of the statutory acknowledgement does not limit a statement made under subsection (4).

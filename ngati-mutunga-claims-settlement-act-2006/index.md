@@ -1,4 +1,4 @@
-# Ngāti Mutunga Claims Settlement Act 2006
+# Ngati Mutunga Claims Settlement Act 2006
 
 - Act 2006 No 61
 
@@ -10,30 +10,30 @@
 ### Part 1: Purpose of Act, acknowledgements and apology, interpretation provisions, settlement of claims, and miscellaneous matters
 
 
-#### Subpart 1: Purpose of Act and acknowledgements and apology of the Crown to Ngāti Mutunga
+#### Subpart 1: Purpose of Act and acknowledgements and apology of the Crown to Ngati Mutunga
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Outline](sections/0005-outline.md)
 - [Section 6: Acknowledgements and apology](sections/0006-acknowledgements-and-apology.md)
 - [Section 7: Text of acknowledgements in English](sections/0007-text-of-acknowledgements-in-english.md)
-- [Section 8: Text of acknowledgements in Māori](sections/0008-text-of-acknowledgements-in-maori.md)
+- [Section 8: Text of acknowledgements in Maori](sections/0008-text-of-acknowledgements-in-maori.md)
 - [Section 9: Text of apology in English](sections/0009-text-of-apology-in-english.md)
-- [Section 10: Text of apology in Māori](sections/0010-text-of-apology-in-maori.md)
+- [Section 10: Text of apology in Maori](sections/0010-text-of-apology-in-maori.md)
 
 #### Subpart 2: Interpretation matters
 
 - [Section 11: Interpretation of Act generally](sections/0011-interpretation-of-act-generally.md)
 - [Section 12: Interpretation](sections/0012-interpretation.md)
-- [Section 13: Meaning of Ngāti Mutunga and of Ngā Uri o Ngā Tūpuna o Ngāti Mutunga](sections/0013-meaning-of-ngati-mutunga-and-of-nga-uri-o-nga-tupuna-o-ngati-mutunga.md)
-- [Section 14: Meaning of Ngāti Mutunga historical claims](sections/0014-meaning-of-ngati-mutunga-historical-claims.md)
+- [Section 13: Meaning of Ngati Mutunga and of Nga Uri o Nga Tupuna o Ngati Mutunga](sections/0013-meaning-of-ngati-mutunga-and-of-nga-uri-o-nga-tupuna-o-ngati-mutunga.md)
+- [Section 14: Meaning of Ngati Mutunga historical claims](sections/0014-meaning-of-ngati-mutunga-historical-claims.md)
 
 #### Subpart 3: Settlement of claims
 
 
 *Jurisdictions of courts, etc, removed*
 
-- [Section 15: Settlement of Ngāti Mutunga historical claims final](sections/0015-settlement-of-ngati-mutunga-historical-claims-final.md)
+- [Section 15: Settlement of Ngati Mutunga historical claims final](sections/0015-settlement-of-ngati-mutunga-historical-claims-final.md)
 
 *Treaty of Waitangi Act 1975 amended*
 
@@ -82,12 +82,12 @@
 
 - [Section 29: Onaero site](sections/0029-onaero-site.md)
 - [Section 30: Pukemiro site](sections/0030-pukemiro-site.md)
-- [Section 31: Te Rau o Te Huia Pā site](sections/0031-te-rau-o-te-huia-pa-site.md)
+- [Section 31: Te Rau o Te Huia Pa site](sections/0031-te-rau-o-te-huia-pa-site.md)
 - [Section 32: Ngapapa site](sections/0032-ngapapa-site.md)
 - [Section 33: Urenui site](sections/0033-urenui-site.md)
-- [Section 34: Te Urenui Pā site](sections/0034-te-urenui-pa-site.md)
-- [Section 35: Okoki Pā site](sections/0035-okoki-pa-site.md)
-- [Section 36: Okoki Pā Historic Reserve](sections/0036-okoki-pa-historic-reserve.md)
+- [Section 34: Te Urenui Pa site](sections/0034-te-urenui-pa-site.md)
+- [Section 35: Okoki Pa site](sections/0035-okoki-pa-site.md)
+- [Section 36: Okoki Pa Historic Reserve](sections/0036-okoki-pa-historic-reserve.md)
 
 *Vested recreation reserves*
 
@@ -153,7 +153,7 @@
 
 *Rights under Nohoanga entitlement*
 
-- [Section 69: Occupation of Nohoanga site by members of Ngāti Mutunga](sections/0069-occupation-of-nohoanga-site-by-members-of-ngati-mutunga.md)
+- [Section 69: Occupation of Nohoanga site by members of Ngati Mutunga](sections/0069-occupation-of-nohoanga-site-by-members-of-ngati-mutunga.md)
 - [Section 70: Period of occupation of Nohoanga site](sections/0070-period-of-occupation-of-nohoanga-site.md)
 - [Section 71: Right to erect temporary dwellings](sections/0071-right-to-erect-temporary-dwellings.md)
 - [Section 72: Condition of land when occupation ceases](sections/0072-condition-of-land-when-occupation-ceases.md)
@@ -163,9 +163,9 @@
 
 - [Section 74: Nohoanga entitlement must not impede public access](sections/0074-nohoanga-entitlement-must-not-impede-public-access.md)
 - [Section 75: Crown functions to continue](sections/0075-crown-functions-to-continue.md)
-- [Section 76: Nohoanga entitlement does not restrict Crown’s right to dispose of land](sections/0076-nohoanga-entitlement-does-not-restrict-crowns-right-to-dispose-of-land.md)
+- [Section 76: Nohoanga entitlement does not restrict Crown's right to dispose of land](sections/0076-nohoanga-entitlement-does-not-restrict-crown-s-right-to-dispose-of-lan.md)
 - [Section 77: Trustees may enforce rights against other persons](sections/0077-trustees-may-enforce-rights-against-other-persons.md)
-- [Section 78: Crown’s obligation to provide lawful access](sections/0078-crowns-obligation-to-provide-lawful-access.md)
+- [Section 78: Crown's obligation to provide lawful access](sections/0078-crown-s-obligation-to-provide-lawful-access.md)
 - [Section 79: Compliance with laws, bylaws, and land and water management practices](sections/0079-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
 - [Section 80: Rights of trustees under Nohoanga entitlement not assignable](sections/0080-rights-of-trustees-under-nohoanga-entitlement-not-assignable.md)
 

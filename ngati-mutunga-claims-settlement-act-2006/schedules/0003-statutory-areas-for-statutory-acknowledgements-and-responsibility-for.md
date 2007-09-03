@@ -1,12 +1,12 @@
 # Schedule 3: Statutory areas for statutory acknowledgements and responsibility for providing deed of recognition
 
-*Made under ss 12, 48–57*
+*Made under ss 12, 48-57*
 
-| *Area* | *General description (all within Taranaki Land District–New Plymouth District)* | *Person responsible for providing deed of recognition* |
+| *Area* | *General description (all within Taranaki Land District--New Plymouth District)* | *Person responsible for providing deed of recognition* |
 | --- | --- | --- |
-| Part of Mimi–Pukearuhe Coast Marginal Strip | As shown on SO 324304. | Minister of Conservation |
+| Part of Mimi-Pukearuhe Coast Marginal Strip | As shown on SO 324304. | Minister of Conservation |
 | Waitoetoe Beach Recreation Reserve | As shown on SO 324305. | Minister of Conservation |
-| Mimi Scenic Reserve | As shown on SO 324306. | Minister of Conservation |
+| Mimi Scenic Reserve | As shown on SO 324306 | Minister of tion |
 | Mimi Gorge Scientific Reserve | As shown on SO 324307. | Minister of Conservation |
 | Mataro Scenic Reserve | As shown on SO 324309. | Minister of Conservation |
 | Mt Messenger Conservation Area within the area of interest | As shown on SO 324311. | Minister of Conservation |

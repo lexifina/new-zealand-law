@@ -1,19 +1,19 @@
 # Section 17: Certain enactments do not apply
 
-- **((1))** Nothing in the enactments listed in subsection (2) applies—
+- **(1)** Nothing in the enactments listed in subsection (2) applies—
 
-  - **((a))** to land in the RFR area; or
+  - **(a)** to land in the RFR area; or
 
-  - **((b))** in respect of Ngāti Mutunga or a representative entity, to land in the Taranaki Land District that is outside the RFR area.
+  - **(b)** in respect of Ngati Mutunga or a representative entity, to land in the Taranaki Land District that is outside the RFR area.
 
-- **((2))** The enactments are—
+- **(2)** The enactments are—
 
-  - **((a))** sections 8A to 8HJ of the Treaty of Waitangi Act 1975:
+  - **(a)** sections 8A to 8HJ of the Treaty of Waitangi Act 1975:
 
-  - **((b))** sections 27A to 27C of the State-Owned Enterprises Act 1986:
+  - **(b)** sections 27A to 27C of the State-Owned Enterprises Act 1986:
 
-  - **((c))** sections 211 to 213 of the Education Act 1989:
+  - **(c)** sections 211 to 213 of the Education Act 1989:
 
-  - **((d))** Part 3 of the Crown Forest Assets Act 1989:
+  - **(d)** Part 3 of the Crown Forest Assets Act 1989:
 
-  - **((e))** Part 3 of the New Zealand Railways Corporation Restructuring Act 1990.
+  - **(e)** Part 3 of the New Zealand Railways Corporation Restructuring Act 1990.
