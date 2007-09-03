@@ -2,6 +2,6 @@
 
 The principal Act is amended by inserting, after section 6A, the following section:
 
-## “6B: Act binds the Crown
+## 6B: Act binds the Crown
 
-This Act binds the Crown.”
+This Act binds the Crown.

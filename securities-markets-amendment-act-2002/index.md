@@ -28,7 +28,7 @@
 - [Section 22: New sections 37A to 37D inserted](sections/0022-new-sections-37a-to-37d-inserted.md)
 - [Section 23: Regulations for purposes of this Part](sections/0023-regulations-for-purposes-of-this-part.md)
 - [Section 24: New Part 4 inserted](sections/0024-new-part-4-inserted.md)
-- [Section 25: Part IV repealed](sections/0025-part-iv-repealed.md)
+- [Section 25: Part 4 repealed](sections/0025-part-4-repealed.md)
 - [Section 26: Repeals of registration and rule requirements for stock exchanges under Sharebrokers Act 1908](sections/0026-repeals-of-registration-and-rule-requirements-for-stock-exchanges-unde.md)
 - [Section 27: Amendments to conduct rule requirements under New Zealand Stock Exchange Restructuring Act 2002](sections/0027-amendments-to-conduct-rule-requirements-under-new-zealand-stock-exchan.md)
 - [Section 28: Amendments to control limit requirements under New Zealand Stock Exchange Restructuring Act 2002](sections/0028-amendments-to-control-limit-requirements-under-new-zealand-stock-excha.md)
@@ -40,4 +40,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to Securities Markets Act 1988 and other enactments](schedules/9999-consequential-amendments-to-securities-markets-act-1988-and-other-enac.md)
+- [Schedule: Consequential amendments to Securities Markets Act 1988 and other enactments](schedules/schedule-consequential-amendments-to-securities-markets-act-1988-and-other-enac.md)
