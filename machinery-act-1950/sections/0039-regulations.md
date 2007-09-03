@@ -1,5 +1,11 @@
-# Section 39: Regulations.
+# Section 39: Regulations
 
-- **((1))** The Governor-General from time to time, by Order in Council, may make regulations for any purpose for which regulations are contemplated or required by this Act, and may make all such other regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+*[repealed]*
 
-- **((2))** All regulations under this Act shall be laid before Parliament within twenty-eight days after the making thereof if Parliament is then in session, and if not, shall be laid before Parliament within twenty-eight days after the commencement of the next ensuing session.
+## History
+
+- Section 39 was substituted by section 8(1) Machinery Amendment Act 1969.
+- Subsection (1)(ja) and (jb) were inserted by section 7(1) Machinery Amendment Act 1979. *See* section 7(2) of that Act.
+- Subsection (1)(k)(i) was amended by section 9(a) Machinery Amendment Act 1986 (1986 No 15) by substituting the expression $5,000 for the expression $2,000.
+- Subsection (1)(k)(ii) was amended by section 9(b) Machinery Amendment Act 1986 (1986 No 15) by substituting the expression $250 for the expression $100.
+- Section 39 was repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).

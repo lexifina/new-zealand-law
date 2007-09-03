@@ -1,19 +1,33 @@
-# Section 3: Machinery to which Act does not apply.
+# Section 3: Machinery to which Act does not apply
 
-- **((1))** Nothing in this Act shall apply to—
+- **(1)** Nothing in this Act shall apply to—
 
-  - **((a))** Any boiler, lift, crane, hoist, winding engine, or steam engine:
+  - **(a)**
 
-  - **((b))** Any machinery driven solely by manual or animal power:
+  - **(b)**
 
-### 1949, No. 7
+  - **(c)**
 
-  - **((c))** The motor of any motor vehicle within the meaning of the Transport Act, 1949, unless the motor is used for a purpose other than that of propelling the vehicle:
+  - **(d)**
 
-  - **((d))** Any machinery the motive power of which does not exceed one horsepower unless the machinery is declared by the Governor-General by Order in Council to be subject to the provisions of this Act:
+  - **(e)**
 
-  - **((e))** Any machinery that is declared by the Governor-General by Order in Council not to be subject to the provisions of this Act.
+  - **(f)**
 
-- **((2))** Any Order in Council under paragraph (*d*) or paragraph (*e*) of subsection one of this section may from time to time be amended or revoked and may apply generally to any particular class of machinery irrespective of the purpose for which it is used, or to any such machinery only while used exclusively for any specified purpose or purposes.
+  - **(g)** Any machinery that is declared by the Governor-General by Order in Council not to be subject to the provisions of this Act.
 
-- **((3))** With the exception of sections fifteen to twenty-one hereof, nothing in this Act shall apply to any machinery the motive power of which does not exceed six horsepower, used exclusively for farming purposes.
+- **(2)** Any Order in Council under paragraph (g) of subsection (1) of this section may from time to time be amended or revoked and may apply generally to any particular class of machinery irrespective of the purpose for which it is used, or to any such machinery only while used exclusively for any specified purpose or purposes.
+
+- **(3)** With the exception of sections 15 to 21 hereof, nothing in this Act shall apply to the use or maintenance of any machinery used exclusively for farming purposes the motive power of which does not exceed 4.5 kw.
+
+## History
+
+- Subsection (1) was amended by section 2(a) Machinery Amendment Act 1956.
+- Subsection (1) was substituted by section 3(1) Machinery Amendment Act 1970 (1970 No 128).
+- Subsection (1)(aa) was inserted, as from 6 June 1986, by section 3(1) Machinery Amendment Act 1986 (1985 No 15).
+- Subsection (1)(c) was amended, as from 6 June 1986, by section 3(2) Machinery Amendment Act 1986 (1986 No 15) by inserting the words (not being a lifting vehicle or a tractor).
+- Subsection (1)(a) to (f) was repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+- Subsection (2) was amended by section 2(b) Machinery Amendment Act 1956 by omitting the words paragraph (d) or.
+- Subsection (2) was amended by section 3(3) Machinery Amendment Act 1986 by substituting the expression paragraph (g) for the expression paragraph (e).
+- Subsection (3) was amended by section 2 Machinery Amendment Act 1976.
+- Subsection (3) was substituted by section 2(1) Machinery Amendment Act 1979. *See* section 2(3) of that Act.

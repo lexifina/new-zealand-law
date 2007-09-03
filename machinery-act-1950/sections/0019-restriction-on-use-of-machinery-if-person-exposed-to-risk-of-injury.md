@@ -1,5 +1,10 @@
-# Section 19: Restriction on use of machinery if person exposed to risk of injury.
+# Section 19: Restriction on use of machinery if person exposed to risk of injury
 
-- **((1))** No person shall clean or carry out any examination, lubrication, or adjustment of any part of any machinery if that person would thereby be exposed to risk of injury from any moving part either of that machinery or of any adjacent machinery.
+*[repealed]*
 
-- **((2))** No female worker, unless her hair is cut short or securely fixed and confined close to her head by a net or otherwise, and no worker wearing any apron or loose garment, shall work, or be allowed to work, in any position where the worker is likely to come into direct contact with any moving machinery.
+## History
+
+- Subsection (2) was amended by section 4 Machinery Amendment Act 1969.
+- Subsection (2) was substituted, as from 14 December 1979, by section 6(1) Machinery Amendment Act 1979 (1979 No 145).
+- Subsection (3) was inserted, as from 14 December 1979, by section 6(1) Machinery Amendment Act 1979 (1979 No 145).
+- Section 19 was repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
