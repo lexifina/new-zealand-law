@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-This Act may be cited as the Statutes Amendment Act, 1948.
+This Act may be cited as the Statutes Amendment Act 1948.
