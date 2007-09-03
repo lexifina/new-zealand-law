@@ -4,6 +4,6 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Mode of exercise by Governor-General or Governor-General in Council of powers of appointment.](sections/0002-mode-of-exercise-by-governor-general-or-governor-general-in-council-of.md)
-- [Section 3: Mode of execution of instruments by Governor-General or Governor-General in Council.](sections/0003-mode-of-execution-of-instruments-by-governor-general-or-governor-gener.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Mode of exercise by Governor-General of powers of appointment](sections/0002-mode-of-exercise-by-governor-general-of-powers-of-appointment.md)
+- [Section 3: Execution of instruments by Governor-General](sections/0003-execution-of-instruments-by-governor-general.md)
