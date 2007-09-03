@@ -1,7 +1,7 @@
 # Section 164: Railways to be authorised by Order in Council
 
-- **((1))** Every railway shall be constructed only under the authority of the Governor-General by Order in Council.
+*[repealed]*
 
-- **((2))** Subsection (1) of this section shall not apply in respect of any railway not exceeding 5 kilometres in length intended to connect any other railway with a ballast pit or other undertaking required for the purposes of that other railway.
+## History
 
-- **((3))** Land required for any such connecting railway may be acquired as if its construction had been authorised under subsection (1) of this section.
+- Section 164 was repealed, as from 1 April 1993, by section 28(1) Railway Safety and Corridor Management Act 1992 (1992 No 111).

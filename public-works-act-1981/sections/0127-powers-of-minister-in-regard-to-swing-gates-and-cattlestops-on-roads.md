@@ -1,3 +1,7 @@
 # Section 127: Powers of Minister in regard to swing gates and cattlestops on roads
 
-For the purpose of erecting or removing any swing gate or cattlestop across any Government road, the provisions of section 344 of the Local Government Act 1974 shall apply as if references in that section to the council were references to the Minister.
+*[repealed]*
+
+## History
+
+- Sections 121 to 132 were repealed, as from 1 October 1989, by section 116(1) Transit New Zealand Act 1989 (1989 No 75). *See* Part 4 of that Act.

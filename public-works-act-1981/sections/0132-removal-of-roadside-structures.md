@@ -1,54 +1,7 @@
 # Section 132: Removal of roadside structures
 
-- **((1))** In this section, unless the context otherwise requires,—
+*[repealed]*
 
-  “Controlling authority”, in relation to any road, means the authority in which is vested the control of the road; and includes the Minister or the National Roads Board, as the case may be, where the control of the road is vested in the Minister or the National Roads Board:
+## History
 
-  “Road” includes any motorway or service lane:
-
-  “Structure” means any tower, pole, or post lawfully upon or in or over a road or any pipes, cables, chambers, drains, or other services lawfully under a road; and includes any equipment that must be removed with the structure if the structure is removed; but does not include—
-
-  - **((a))** Any part of a bridge or culvert;
-
-  - **((b))** Any fence, gate, or cattle stop erected in accordance with this Act or the Local Government Act 1974;
-
-  - **((c))** Anything provided for the assistance or control of traffic; or
-
-  - **((d))** Any structure that was erected when the land was not a road:
-
-  “Utility authority”, in relation to any structure, means the Crown, or any Minister of the Crown, local authority, company, or person lawfully authorised to construct, maintain, utilise, or use the structure.
-
-- **((2))** Where any structure has been erected upon, in, over, or under any road by any utility authority, either before or after the commencement of this Act, and the controlling authority has by notice in writing to the utility authority or to a responsible officer of it required the removal of the structure because—
-
-  - **((a))** It is, or is likely to become, dangerous to vehicles and persons in them using the road; or
-
-  - **((b))** It is in the way of any work undertaken or proposed for the improvement of the road; or
-
-  - **((c))** The controlling authority desires its removal from under the road for the purposes of any work undertaken or proposed for the improvement of the road—
-
-  the utility authority shall remove the structure within such period as may be specified in the notice.
-
-- **((3))** Where any structure that has been erected upon, in, over, or under any road by any utility authority, either before or after the commencement of this Act, is unsafe or is likely to become unsafe because of any work undertaken or proposed to be undertaken for the improvement of the road as a public highway, the utility authority, after giving at least 5 working days’ notice in writing to the controlling authority of its intention to do so, may remove the structure.
-
-- **((4))** Subject to any agreement to the contrary, the reasonable costs incurred by a utility authority in so removing any structure and (where reasonably necessary) in re-erecting the structure (or an equivalent structure provided by the utility authority at its expense), including compensation payable to the owners and occupiers of the alternative site and a reasonable sum for proper overhead charges, shall, subject to subsection (5) of this section, be borne by the controlling authority and the utility authority in equal shares, and the amount payable to the utility authority may be recovered as a debt.
-
-- **((5))** A controlling authority or a utility authority may apply to a District Court to vary the proportions in which the costs and compensation shall be borne; and, in exceptional circumstances where it is reasonable to do so, the District Court may, after hearing the parties, vary those proportions, and the decision of the District Court shall be final and binding on all parties.
-
-- **((6))** Any dispute as to—
-
-  - **((a))** The length of the period within which any structure is required to be so removed; or
-
-  - **((b))** Whether any structure is or is likely to become dangerous to vehicles and persons in them using a road; or
-
-  - **((c))** Whether any structure is unsafe or likely to become unsafe because of any work undertaken or proposed to be undertaken for the improvement of the road; or
-
-  - **((d))** Where a structure removed under this section (or any equivalent structure), may be re-erected or placed in relation to the road—
-
-  shall be heard and determined by a District Court on application made to it in that behalf; and the decision of the District Court shall be final and binding on all parties.
-  The costs and expenses of determining any dispute under this subsection shall be borne as the District Court may direct.
-
-- **((7))** Notwithstanding anything to the contrary in subsection (6) of this section, the period within which any structure is required to be so removed may from time to time be extended by agreement between the parties or by a District Court on application made to it in that behalf.
-
-- **((8))** If the utility authority, after receiving notice under subsection (2) of this section, fails within the period so determined to remove the structure that is the subject of the notice, the controlling authority, after giving 10 working days’ further notice of its intention to do so, may apply to a District Court for an order requiring the utility authority to remove the structure within such period as may be specified in the order; and in any such case, if the District Court orders the removal of the structure, the whole cost of carrying out the removal and re-erection of the structure shall be borne by the utility authority and shall be recoverable from it by the controlling authority as a debt.
-
-- **((9))** Nothing in the Limitation Act 1950 or in any other Act or any rule of law shall cause or be deemed to have caused the right or title of the controlling authority of the road or of the authority in which the road is vested to be extinguished by reason of the road being occupied by any structure, and nothing in this or in any other Act or any rule of law shall entitle any utility authority to compensation otherwise than under this section for the removal of any structure from any road or in respect of the re-erection of any such structure (or equivalent structure), or in respect of any alteration of any road that necessitates any such removal or re-erection.
+- Sections 121 to 132 were repealed, as from 1 October 1989, by section 116(1) Transit New Zealand Act 1989 (1989 No 75). *See* Part 4 of that Act.

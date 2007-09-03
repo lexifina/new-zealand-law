@@ -1,3 +1,7 @@
 # Section 232: Minister may execute instruments
 
-The Minister may execute any deed or instrument for the purpose of granting and confirming any land, easement, right, privilege, concession, payment, or satisfaction which may have been or may hereafter be agreed to be granted or awarded under this Act or under any other Act relating to public works and empowering such grant or award.
+*[repealed]*
+
+## History
+
+- Section 232 was repealed, as from 1 April 1988, by section 76 Public Works Amendment Act 1988 (1988 No 43).

@@ -1,3 +1,3 @@
-# Section 103: Minister or local authority may grant easements, etc., in lieu of compensation
+# Section 103: Minister or local authority may grant easements, etc, in lieu of compensation
 
 In any case where the amount of compensation or purchase money to be paid to any person is determined by agreement between that person and the Minister or a local authority, the Minister or that local authority may agree to grant to that person, his executors, administrators, assigns, and successors, any easement, right of way, right of occupation, or any other right, privilege, or concession in, upon, over, or under any land taken or reserved for the purpose of any public work, in satisfaction or part satisfaction of the compensation claimed by that person.

@@ -1,3 +1,0 @@
-# Section 98: Public Trustee may invest compensation money
-
-Until any compensation or purchase money deposited in the Public Trust Office under this Act is applied as provided by section 96 or section 97 of this Act, the Public Trustee shall invest it in the Common Fund of that office, or in such other investments as are authorised by law for the investment of trust funds, or partly in the Common Fund and partly in such other investments, as the Public Trustee thinks fit, and shall pay the annual proceeds of it to the party for the time being entitled to the rents and profits of the land in respect of which the compensation was awarded or compensation or purchase money was paid.

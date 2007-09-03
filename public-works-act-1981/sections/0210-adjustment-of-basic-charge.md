@@ -1,13 +1,7 @@
 # Section 210: Adjustment of basic charge
 
-- **((1))** The Minister may, on the advice of the National Authority,—
+*[repealed]*
 
-  - **((a))** In the notice given under section 217(1) of this Act determining the commencement of availability of supply of water; and
+## History
 
-  - **((b))** From the end of the season in which the basic charge reaches the full amount—
-
-  adjust the basic charge to compensate for any difference in any element of that charge from the amount estimated under section 209 of this Act for that element to the amount applicable at that time or estimated for the future.
-
-- **((2))** Where any charge is adjusted under subsection (1)﻿(b) of this section the charge so adjusted may be subject to adjustment on the same basis at the end of any subsequent season.
-
-- **((3))** Every adjustment under this section shall be notified by the Minister to all occupiers affected by it.
+- Section 210 was repealed, as from 3 July 1990, by section 20(1) Irrigation Schemes Act 1990 (1990 No 52).

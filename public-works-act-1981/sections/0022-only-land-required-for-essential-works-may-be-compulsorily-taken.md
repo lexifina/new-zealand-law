@@ -1,3 +1,7 @@
 # Section 22: Only land required for essential works may be compulsorily taken
 
-Notwithstanding anything in this or any other Act, land may not be compulsorily acquired under this or any other Act unless the public work in respect of which it is required is an essential work.
+*[repealed]*
+
+## History
+
+- Section 22 was repealed, as from 31 March 1987, by section 2(7) Public Works Amendment Act (No 2) 1987 (1987 No 67).
