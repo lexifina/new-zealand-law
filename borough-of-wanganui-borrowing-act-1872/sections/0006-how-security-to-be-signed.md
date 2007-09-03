@@ -1,3 +1,7 @@
-# Section 6: How security to be signed.
+# Section 6: How security to be signed
 
-Every debenture or other security given under the authority of this Act shall be signed by the Mayor and Town Clerk of the said Borough, and such debentures may be issued with or without coupons attached.
+*[repealed]*
+
+## History
+
+- Sections 5 and 6 were repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

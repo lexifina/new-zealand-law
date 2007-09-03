@@ -1,3 +1,7 @@
-# Section 5: Accumulated funds of Benefit Societies may be invested under this Act.
+# Section 5: Accumulated funds of Benefit Societies may be invested under this Act
 
-Notwithstanding anything contained in any Act relating to Building or any other Benefit Societies in New Zealand, or in the rules of any such Society to the contrary, it shall be lawful for the governing body of any such Society to invest in any mortgage to be made under the provisions of this Act any accumulated funds which, under the provisions of any Act relating to Building or other Benefit Societies, or any rules thereof, may be invested in real or Government securities.
+*[repealed]*
+
+## History
+
+- Sections 5 and 6 were repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).
