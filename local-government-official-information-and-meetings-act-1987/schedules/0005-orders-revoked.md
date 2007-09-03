@@ -1,4 +1,4 @@
-# FIFTH SCHEDULE: Orders Revoked
+# Schedule 5: Orders revoked
 
 *Made under Section 58(2)*
 
