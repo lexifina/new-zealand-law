@@ -1,19 +1,19 @@
 # Section 47: Articles to be kept for 14 days
 
-- **((1))** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be retained by the secondhand dealer in an unaltered state for 14 days from the date of the transaction.
+- **(1)** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be retained by the secondhand dealer in an unaltered state for 14 days from the date of the transaction.
 
-- **((2))** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be stored, for the first 14 days after the transaction, in a place at which it can be reasonably conveniently inspected by a member of the police if the member asks to inspect it.
+- **(2)** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be stored, for the first 14 days after the transaction, in a place at which it can be reasonably conveniently inspected by a member of the police if the member asks to inspect it.
 
-- **((3))** Despite subsection (1), articles need not be retained for 14 days if—
+- **(3)** Despite subsection (1), articles need not be retained for 14 days if—
 
-  - **((a))** the article was acquired by the licensed secondhand dealer from a licensed secondhand dealer and pawnbroker; or
+  - **(a)** the article was acquired by the licensed secondhand dealer from a licensed secondhand dealer and pawnbroker; or
 
-  - **((b))** the article is returned to the person from whom the licensed secondhand dealer acquired it; or
+  - **(b)** the article is returned to the person from whom the licensed secondhand dealer acquired it; or
 
-  - **((c))** the article is being sold by the licensed secondhand dealer as agent for the owner, and the licensed second-hand dealer notes on his or her dealers record—
+  - **(c)** the article is being sold by the licensed secondhand dealer as agent for the owner, and the licensed secondhand dealer notes on his or her dealers record—
 
-    - **((i))** the purchaser’s full name, date of birth, contact address, and contact telephone number (if any); and
+    - **(i)** the purchaser's full name, date of birth, contact address, and contact telephone number (if any); and
 
-    - **((ii))** the manner in which the licensed secondhand dealer verified the purchaser’s identity, which must be by one of the methods set out in section 43(2); and
+    - **(ii)** the manner in which the licensed secondhand dealer verified the purchaser's identity, which must be by one of the methods set out in section 43(2); and
 
-    - **((iii))** the purchaser’s signature.
+    - **(iii)** the purchaser's signature.

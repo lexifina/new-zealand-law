@@ -1,37 +1,37 @@
 # Section 8: Application for licence
 
-- **((1))** An applicant for a licence must be either an individual or a company.
+- **(1)** An applicant for a licence must be either an individual or a company.
 
-- **((2))** Every application must be—
+- **(2)** Every application must be—
 
-  - **((a))** in a form approved by the Licensing Authority; and
+  - **(a)** in a form approved by the Licensing Authority; and
 
-  - **((b))** supported by a statutory declaration; and
+  - **(b)** supported by a statutory declaration; and
 
-  - **((c))** accompanied by the prescribed fee.
+  - **(c)** accompanied by the prescribed fee.
 
-- **((3))** An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
+- **(3)** An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
 
-  - **((a))** the applicant’s full name, residential address, and date of birth:
+  - **(a)** the applicant's full name, residential address, and date of birth:
 
-  - **((b))** the name under which the applicant engages in business:
+  - **(b)** the name under which the applicant engages in business:
 
-  - **((c))** the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
+  - **(c)** the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
 
-  - **((d))** the postal address (if any) used by the applicant for business purposes:
+  - **(d)** the postal address (if any) used by the applicant for business purposes:
 
-  - **((e))** if the individual is in partnership, the full name and date of birth of every partner in the partnership:
+  - **(e)** if the individual is in partnership, the full name and date of birth of every partner in the partnership:
 
-  - **((f))** any other prescribed matters.
+  - **(f)** any other prescribed matters.
 
-- **((4))** An application by a company must include the following information:
+- **(4)** An application by a company must include the following information:
 
-  - **((a))** the applicant’s name:
+  - **(a)** the applicant's name:
 
-  - **((b))** the registered address of the company:
+  - **(b)** the registered address of the company:
 
-  - **((c))** the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
+  - **(c)** the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
 
-  - **((d))** the full name and date of birth of every person involved in the management of the company:
+  - **(d)** the full name and date of birth of every person involved in the management of the company:
 
-  - **((e))** any other prescribed matters.
+  - **(e)** any other prescribed matters.

@@ -12,13 +12,13 @@ In this Act, unless the context otherwise requires,—
 
 **certified copy** means a copy, certified by the Licensing Authority, of a licence
 
-**contact address** means, in relation to a person, the person’s postal address and also, if the person’s residential address is different from the postal address, the person’s residential address
+**contact address** means, in relation to a person, the person's postal address and also, if the person's residential address is different from the postal address, the person's residential address
 
 **dispose of**, in relation to goods, includes—
 
-- **((a))** passing possession of the goods to another person, whether by sale or otherwise; and
+- **(a)** passing possession of the goods to another person, whether by sale or otherwise; and
 
-- **((b))** combining or dismantling the goods in such a way that they can no longer be recognised as the original goods
+- **(b)** combining or dismantling the goods in such a way that they can no longer be recognised as the original goods
 
 **itinerant secondhand dealer** means a secondhand dealer who does not have premises from which he or she regularly engages in secondhand dealing
 
@@ -26,23 +26,23 @@ In this Act, unless the context otherwise requires,—
 
 **licensed secondhand dealer and pawnbroker** means the holder of a current licence; and—
 
-- **((a))** **licensed secondhand dealer** means a secondhand dealer who holds a current licence; and
+- **(a)** licensed secondhand dealer means a secondhand dealer who holds a current licence; and
 
-- **((b))** **licensed pawnbroker** means a pawnbroker who holds a current licence
+- **(b)** licensed pawnbroker means a pawnbroker who holds a current licence
 
 **Licensing Authority** means the Licensing Authority of secondhand dealers and pawnbrokers appointed under section 70; and includes a Deputy Licensing Authority
 
 **pawnbroker** means a person—
 
-- **((a))** who, in expectation of profit, gain, or reward, lends money on the security of goods of which the person takes possession, but not ownership; and
+- **(a)** who, in expectation of profit, gain, or reward, lends money on the security of goods of which the person takes possession, but not ownership; and
 
-- **((b))** who is not a secondhand dealer or the employee of a secondhand dealer and pawnbroker
+- **(b)** who is not a secondhand dealer or the employee of a secondhand dealer and pawnbroker
 
-**person concerned in the management of the company means**, in relation to a company,—
+**person concerned in the management of the company** means, in relation to a company,—
 
-- **((a))** a director of the company, as that term is defined in section 126 of the Companies Act 1993; and
+- **(a)** a director of the company, as that term is defined in section 126 of the Companies Act 1993; and
 
-- **((b))** the chief executive of the company, or any person occupying the equivalent position
+- **(b)** the chief executive of the company, or any person occupying the equivalent position
 
 **prescribed** means prescribed by regulations made under this Act
 
@@ -54,33 +54,33 @@ In this Act, unless the context otherwise requires,—
 
 **scrap metal** does not include copper in any form, but includes—
 
-- **((a))** old metal, broken metal, partly manufactured metal goods, defaced or old metal goods, and metal residues from manufacturing processes; and
+- **(a)** old metal, broken metal, partly manufactured metal goods, defaced or old metal goods, and metal residues from manufacturing processes; and
 
-- **((b))** items that—
+- **(b)** items that—
 
-  - **((i))** are made entirely or substantially of metal; and
+  - **(i)** are made entirely or substantially of metal; and
 
-  - **((ii))** are no longer fit for the purpose for which they were designed or intended
+  - **(ii)** are no longer fit for the purpose for which they were designed or intended
 
 **secondhand dealer** means a person—
 
-- **((a))** who buys (for the purpose of trade), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
+- **(a)** who buys (for the purpose of trade), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
 
-- **((b))** who is not a pawnbroker or the employee of a second-hand dealer and pawnbroker
+- **(b)** who is not a pawnbroker or the employee of a secondhand dealer and pawnbroker
 
-**secondhand dealer and pawnbroker** means any 1 or more of the following:
+**secondhand dealer and pawnbroker** means any 1 or more of the following
 
-- **((a))** a secondhand dealer:
+- **(a)** a secondhand dealer:
 
-- **((b))** a pawnbroker:
+- **(b)** a pawnbroker:
 
-- **((c))** a person who, not being an employee of a secondhand dealer or a pawnbroker, acts as both a secondhand dealer and as a pawnbroker
+- **(c)** a person who, not being an employee of a secondhand dealer or a pawnbroker, acts as both a secondhand dealer and as a pawnbroker
 
-**specified offence** means an offence under any of the following:
+**specified offence** means an offence under any of the following
 
-- **((a))** sections 217 to 265 of the Crimes Act 1961 (which relate to crimes against rights of property):
+- **(a)** sections 217 to 265 of the Crimes Act 1961 (which relate to crimes against rights of property):
 
-- **((b))** the Fair Trading Act 1986
+- **(b)** the Fair Trading Act 1986
 
 **transaction** means the passing of possession of goods from a seller to a secondhand dealer, or from a seller or pledger to a pawnbroker
 
