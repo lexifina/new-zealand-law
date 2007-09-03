@@ -4,11 +4,11 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Certain Native land vested in Crown.](sections/0002-certain-native-land-vested-in-crown.md)
-- [Section 3: Exchange of certain Crown land therefor.](sections/0003-exchange-of-certain-crown-land-therefor.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Certain Maori land vested in Crown](sections/0002-certain-maori-land-vested-in-crown.md)
+- [Section 3: Exchange of certain Crown land therefor](sections/0003-exchange-of-certain-crown-land-therefor.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Native Land vested in the Crown](schedules/0001-native-land-vested-in-the-crown.md)
-- [SECOND SCHEDULE: Crown Land to be granted to Maoris](schedules/0002-crown-land-to-be-granted-to-maoris.md)
+- [Schedule 1: Maori land vested in the Crown.](schedules/0001-maori-land-vested-in-the-crown.md)
+- [Schedule 2: Crown land to be granted to Maoris.](schedules/0002-crown-land-to-be-granted-to-maoris.md)
