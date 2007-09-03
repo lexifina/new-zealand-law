@@ -1,14 +1,14 @@
 # Section 4: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
   **acquittal on account of insanity** includes a dismissal of an information by a District Court on account of the insanity of the person charged
 
-  **care recipient** has the same meaning as that given to the expression **care recipient no longer subject to the criminal justice system** in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
+  **care recipient** has the same meaning as that given to the expression care recipient no longer subject to the criminal justice system in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
   **compulsory care order** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-  **compulsory treatment order** means a compulsory treatment order made under Part II of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+  **compulsory treatment order** means a compulsory treatment order made under Part 2 of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
   **co-ordinator** means a compulsory care co-ordinator appointed under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
@@ -22,11 +22,11 @@
 
   **health assessor** means—
 
-  - **((a))** a practising psychiatrist who is registered as a medical practitioner; or
+  - **(a)** a practising psychiatrist who is registered as a medical practitioner; or
 
-  - **((b))** a psychologist; or
+  - **(b)** a psychologist; or
 
-  - **((c))** a specialist assessor under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
+  - **(c)** a specialist assessor under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
   **hospital** means a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
@@ -34,26 +34,26 @@
 
   **intellectual disability** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **special care recipient** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-  **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+  **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
   **unfit to stand trial**, in relation to a defendant,—
 
-  - **((a))** means a defendant who is unable, due to mental impairment, to conduct a defence or to instruct counsel to do so; and
+  - **(a)** means a defendant who is unable, due to mental impairment, to conduct a defence or to instruct counsel to do so; and
 
-  - **((b))** includes a defendant who, due to mental impairment, is unable—
+  - **(b)** includes a defendant who, due to mental impairment, is unable—
 
-    - **((i))** to plead:
+    - **(i)** to plead:
 
-    - **((ii))** to adequately understand the nature or purpose or possible consequences of the proceedings:
+    - **(ii)** to adequately understand the nature or purpose or possible consequences of the proceedings:
 
-    - **((iii))** to communicate adequately with counsel for the purposes of conducting a defence.
+    - **(iii)** to communicate adequately with counsel for the purposes of conducting a defence.
 
-- **((2))** If this Act comes into force before the commencement of section 114(1) of the Health Practitioners Competence Assurance Act 2003, then, until that commencement, subsection (1) must be read as if, for the definitions of *medical practitioner* and *psychologist*, there were substituted the following definitions:
+- **(2)** If this Act comes into force before the commencement of section 114(1) of the Health Practitioners Competence Assurance Act 2003, then, until that commencement, subsection (1) must be read as if, for the definitions of *medical practitioner* and *psychologist*, there were substituted the following definitions:
 
-  **“medical practitioner** means a medical practitioner registered under the Medical Practitioners Act 1995
+  **medical practitioner** means a medical practitioner registered under the Medical Practitioners Act 1995
 
-  **“psychologist** means a psychologist registered under the Psychologists Act 1981”.
+  **psychologist** means a psychologist registered under the Psychologists Act 1981

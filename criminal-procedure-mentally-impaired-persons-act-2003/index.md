@@ -21,11 +21,11 @@
 
 - [Section 7: When finding of unfitness to stand trial may be made](sections/0007-when-finding-of-unfitness-to-stand-trial-may-be-made.md)
 - [Section 8: Postponement of finding](sections/0008-postponement-of-finding.md)
-- [Section 9: Court must be satisfied of defendant’s involvement in offence](sections/0009-court-must-be-satisfied-of-defendants-involvement-in-offence.md)
-- [Section 10: Inquiry at summary hearing into defendant’s involvement](sections/0010-inquiry-at-summary-hearing-into-defendants-involvement.md)
-- [Section 11: Inquiry at depositions into defendant’s involvement](sections/0011-inquiry-at-depositions-into-defendants-involvement.md)
-- [Section 12: Inquiry at trial into defendant’s involvement](sections/0012-inquiry-at-trial-into-defendants-involvement.md)
-- [Section 13: Outcome of consideration of defendant’s involvement](sections/0013-outcome-of-consideration-of-defendants-involvement.md)
+- [Section 9: Court must be satisfied of defendant's involvement in offence](sections/0009-court-must-be-satisfied-of-defendant-s-involvement-in-offence.md)
+- [Section 10: Inquiry at summary hearing into defendant's involvement](sections/0010-inquiry-at-summary-hearing-into-defendant-s-involvement.md)
+- [Section 11: Inquiry at depositions into defendant's involvement](sections/0011-inquiry-at-depositions-into-defendant-s-involvement.md)
+- [Section 12: Inquiry at trial into defendant's involvement](sections/0012-inquiry-at-trial-into-defendant-s-involvement.md)
+- [Section 13: Outcome of consideration of defendant's involvement](sections/0013-outcome-of-consideration-of-defendant-s-involvement.md)
 - [Section 14: Determining if defendant unfit to stand trial](sections/0014-determining-if-defendant-unfit-to-stand-trial.md)
 - [Section 15: Jurisdiction may be exercised in absence of defendant](sections/0015-jurisdiction-may-be-exercised-in-absence-of-defendant.md)
 - [Section 16: Appeal by defendant against finding relating to fitness to stand trial](sections/0016-appeal-by-defendant-against-finding-relating-to-fitness-to-stand-trial.md)
@@ -71,7 +71,7 @@
 - [Section 38: Power of court to require assessment report](sections/0038-power-of-court-to-require-assessment-report.md)
 - [Section 39: Directions as to assessments](sections/0039-directions-as-to-assessments.md)
 - [Section 40: Period of detention may be extended](sections/0040-period-of-detention-may-be-extended.md)
-- [Section 41: Attendance at hospitals, etc, by persons detained in penal institutions](sections/0041-attendance-at-hospitals-etc-by-persons-detained-in-penal-institutions.md)
+- [Section 41: Attendance at hospitals, etc, by persons detained in prisons](sections/0041-attendance-at-hospitals-etc-by-persons-detained-in-prisons.md)
 - [Section 42: Transfer of persons from hospitals, etc, to court, penal, or police custody](sections/0042-transfer-of-persons-from-hospitals-etc-to-court-penal-or-police-custod.md)
 - [Section 43: Medical treatment of persons detained in hospitals, etc](sections/0043-medical-treatment-of-persons-detained-in-hospitals-etc.md)
 - [Section 44: Detention pending hearing or trial](sections/0044-detention-pending-hearing-or-trial.md)
@@ -87,7 +87,7 @@
 
 *Amendments to other enactments*
 
-- [Section 48: Repeal of Part VII of Criminal Justice Act 1985](sections/0048-repeal-of-part-vii-of-criminal-justice-act-1985.md)
+- [Section 48: Repeal of Part 7 of Criminal Justice Act 1985](sections/0048-repeal-of-part-7-of-criminal-justice-act-1985.md)
 - [Section 49: Amendment to Courts Martial Appeals Act 1953](sections/0049-amendment-to-courts-martial-appeals-act-1953.md)
 - [Section 50: Amendments to Criminal Investigations (Bodily Samples) Act 1995](sections/0050-amendments-to-criminal-investigations-bodily-samples-act-1995.md)
 - [Section 51: Consequential amendments to other enactments](sections/0051-consequential-amendments-to-other-enactments.md)
