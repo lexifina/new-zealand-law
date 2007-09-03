@@ -34,7 +34,7 @@
 - [Section 25: Waiver of forfeiture](sections/0025-waiver-of-forfeiture.md)
 - [Section 26: Regulations](sections/0026-regulations.md)
 - [Section 27: Chief Executive may make rules for certain purposes](sections/0027-chief-executive-may-make-rules-for-certain-purposes.md)
-- [Section 28: Third Schedule amended](sections/0028-third-schedule-amended.md)
+- [Section 28: Schedule 3 amended](sections/0028-schedule-3-amended.md)
 
 ### Part 2: Amendments to Tariff Act 1988
 
@@ -42,5 +42,5 @@
 
 ### Schedules
 
-- [Schedule 1: Amendments to Third Schedule of principal Act](schedules/0001-amendments-to-third-schedule-of-principal-act.md)
-- [Schedule 2: Further amendments to Third Schedule of principal Act](schedules/0002-further-amendments-to-third-schedule-of-principal-act.md)
+- [Schedule 1: Amendments to Schedule 3 of principal Act](schedules/0001-amendments-to-schedule-3-of-principal-act.md)
+- [Schedule 2: Further amendments to Schedule 3 of principal Act](schedules/0002-further-amendments-to-schedule-3-of-principal-act.md)
