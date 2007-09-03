@@ -1,5 +1,0 @@
-# Section 20: Provisions of Fencing Act in regard to the repair of dividing-fences to apply to cleansing, maintenance, and repair of private drains between adjoining holdings.
-
-Section six of the Land Drainage Amendment Act, 1920, is hereby amended by adding the following subsection:—
-
-- **(“(2.))** Where any drain (not being a drain constructed, maintained, or controlled by a Drainage Board as aforesaid) is constructed between adjoining lands (whether such drain is throughout its course on the land of one adjoining owner or is partly on the land of one such owner and partly on the land of any other such owner or owners), such drain, together with any embankment adjacent thereto, shall for the purposes of the Fencing Act, 1908, be deemed to be a fence, and the provisions of sections thirty-one to thirty-five of the Fencing Act, 1908 (relating to the repair of fences), shall apply thereto accordingly as if the cleansing, maintenance, and repair of such drain, or the maintenance and repair of such embankment, were the repair of a fence.”

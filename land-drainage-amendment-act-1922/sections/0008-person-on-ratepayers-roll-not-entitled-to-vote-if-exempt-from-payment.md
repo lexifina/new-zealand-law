@@ -1,3 +1,0 @@
-# Section 8: Person on ratepayers roll not entitled to vote if exempt from payment of rates.
-
-Notwithstanding anything in section nine of the principal Act, no person shall be entitled to vote at any election of Trustees (other than a first election), or at any poll upon a proposal submitted to the ratepayers of the district, or shall be capable of being elected or of holding office as a Trustee, while the land in respect of which his name appears on the ratepayers roll is, by reason of the classification of that land for rating purposes, exempt from payment of all rates made and levied by the Board of the district.

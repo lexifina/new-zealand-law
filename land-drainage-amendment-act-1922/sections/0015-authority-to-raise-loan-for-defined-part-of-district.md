@@ -1,3 +1,7 @@
-# Section 15: Authority to raise loan for defined part of district.
+# Section 15: Authority to raise loan for defined part of district
 
-Nothing in section thirty-eight of the principal Act or in any other provision of that Act shall be construed to restrict the authority conferred by the Local Bodies’ Loans Act, 1913, on a Board under the principal Act, in common with other local authorities, to raise a special loan for the benefit of a defined part of a district (whether called by a distinctive name or not, or whether a legal subdivision or not), save that the aggregate amount of all loans raised for the benefit of any such defined part of a district under the principal Act, and for the time being outstanding, shall not exceed one-fourth of the value of the fee-simple of the land in that part, as appearing in the valuation roll for the time being in force.
+*[repealed]*
+
+## History
+
+- Section 15 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

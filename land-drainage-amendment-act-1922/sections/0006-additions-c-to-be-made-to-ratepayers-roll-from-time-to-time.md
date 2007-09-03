@@ -1,9 +1,0 @@
-# Section 6: Additions, &c., to be made to ratepayers roll from time to time.
-
-- **((1.))** The Returning Officer of a district shall, during the period between the coming into force of the ratepayers roll in any year and the preparation of the next ratepayers list or lists pursuant to section six of the principal Act or section three of the Land Drainage Amendment Act, 1920, from time to time amend the said roll, or the roll for any subdivision, as the case may be, by adding thereto the name of any person who has become qualified to be enrolled as a ratepayer in the district or subdivision, as the case may be, and by erasing therefrom the name of any person who has ceased to be so qualified, and by making any necessary corrections in the statement of the names, occupations, addresses, and qualifications of persons enrolled thereon.
-
-- **((2.))** Where the name of any person is added to the ratepayers roll or is erased therefrom for any reason other than the death of that person, or where the qualification of any person already enrolled is corrected, the Returning Officer shall forthwith give notice in writing of such addition, erasure, or correction by letter addressed to the person concerned, and in such notice shall notify the place where and the day, not being earlier than fourteen days after the date of the notice, when the Magistrate will sit to hear objections.
-
-- **((3.))** Any person who considers himself aggrieved by reason of any alteration of the roll pursuant to this section may object thereto by writing under his hand addressed to the Returning Officer, and on the day fixed the Magistrate shall hear and determine objections in the manner provided in subsection two of section eight of the principal Act.
-
-- **((4.))** Every alteration made pursuant to this section shall be initialled by the Magistrate if he has heard any objection relative thereto, and in every other case by the Returning Officer.
