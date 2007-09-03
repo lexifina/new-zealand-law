@@ -34,4 +34,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments to principal Act consequential on change of definitions](schedules/9999-amendments-to-principal-act-consequential-on-change-of-definitions/index.md)
+- [Schedule: Amendments to principal Act consequential on change of definitions](schedules/schedule-amendments-to-principal-act-consequential-on-change-of-definitions.md)
