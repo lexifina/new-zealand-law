@@ -10,7 +10,7 @@
 - [Section 4: Appeals to Social Security Appeal Authority](sections/0004-appeals-to-social-security-appeal-authority.md)
 - [Section 5: General provisions as to grounds for payment of pensions](sections/0005-general-provisions-as-to-grounds-for-payment-of-pensions.md)
 - [Section 6: Amendment to heading before section 32](sections/0006-amendment-to-heading-before-section-32.md)
-- [Section 7: Maximum rates of surviving spouses’ pensions](sections/0007-maximum-rates-of-surviving-spouses-pensions.md)
+- [Section 7: Maximum rates of surviving spouses' pensions](sections/0007-maximum-rates-of-surviving-spouses-pensions.md)
 - [Section 8: Rate of pension for surviving spouse who is a bona fide resident of New Zealand](sections/0008-rate-of-pension-for-surviving-spouse-who-is-a-bona-fide-resident-of-ne.md)
 - [Section 9: New sections 34 to 35A substituted](sections/0009-new-sections-34-to-35a-substituted.md)
 - [Section 10: Child not entitled to pension in certain cases](sections/0010-child-not-entitled-to-pension-in-certain-cases.md)
@@ -37,9 +37,9 @@
 - [Section 31: Pensions and allowances absolutely inalienable](sections/0031-pensions-and-allowances-absolutely-inalienable.md)
 - [Section 32: Money payable out of Crown Bank Account](sections/0032-money-payable-out-of-crown-bank-account.md)
 - [Section 33: Repeals and savings](sections/0033-repeals-and-savings.md)
-- [Section 34: Amendments to Fourth Schedule](sections/0034-amendments-to-fourth-schedule.md)
+- [Section 34: Amendments to Schedule 4](sections/0034-amendments-to-schedule-4.md)
 
-*Amendments to War Pensions Regulations 1956*
+### Part : Amendments to War Pensions Regulations 1956
 
 - [Section 35: New regulation 23 substituted](sections/0035-new-regulation-23-substituted.md)
 - [Section 36: New regulation 25 substituted](sections/0036-new-regulation-25-substituted.md)
