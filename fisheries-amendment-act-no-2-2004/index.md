@@ -13,6 +13,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedules 13 and 14 added to principal Act](schedules/9999-new-schedules-13-and-14-added-to-principal-act.md)
-- [Schedule 13: Quota management areas for particular scampi stocks](schedules/0013-quota-management-areas-for-particular-scampi-stocks.md)
-- [Schedule 14: Scampi provisional catch history allocations](schedules/0014-scampi-provisional-catch-history-allocations.md)
+- [Schedule: New Schedules 13 and 14 added to principal Act](schedules/schedule-new-schedules-13-and-14-added-to-principal-act.md)
