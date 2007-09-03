@@ -15,7 +15,7 @@
 
 - [Section 4: Protection of information supplied to Authority](sections/0004-protection-of-information-supplied-to-authority.md)
 - [Section 5: Export marketing strategy to be formulated where product subject to export licensing](sections/0005-export-marketing-strategy-to-be-formulated-where-product-subject-to-ex.md)
-- [Section 6: Export marketing strategy to be kept under review Section 27(4) and (5) of the principal Act are repealed.](sections/0006-export-marketing-strategy-to-be-kept-under-review-section-27-4-and-5-o.md)
+- [Section 6: Export marketing strategy to be kept under review](sections/0006-export-marketing-strategy-to-be-kept-under-review.md)
 - [Section 7: Grant of licence or provisional licence](sections/0007-grant-of-licence-or-provisional-licence.md)
 - [Section 8: Conditions of licences](sections/0008-conditions-of-licences.md)
 - [Section 9: Revocation, suspension, and cancellation of licences](sections/0009-revocation-suspension-and-cancellation-of-licences.md)
