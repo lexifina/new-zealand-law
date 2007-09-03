@@ -7,7 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Extraterritorial jurisdiction in respect of certain offences with transnational aspects](sections/0003-extraterritorial-jurisdiction-in-respect-of-certain-offences-with-tran.md)
-- [Section 4: Attorney-General’s consent required where jurisdiction claimed under section 7A](sections/0004-attorney-generals-consent-required-where-jurisdiction-claimed-under-se.md)
+- [Section 4: Attorney-General's consent required where jurisdiction claimed under section 7A](sections/0004-attorney-general-s-consent-required-where-jurisdiction-claimed-under-s.md)
 - [Section 5: New sections 298A and 298B inserted](sections/0005-new-sections-298a-and-298b-inserted.md)
 - [Section 6: New section 307A inserted](sections/0006-new-section-307a-inserted.md)
 - [Section 7: Interpretation](sections/0007-interpretation.md)
