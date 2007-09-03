@@ -4,25 +4,16 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Provisions of Maori Affairs Act 1953 to apply to this Act.](sections/0002-provisions-of-maori-affairs-act-1953-to-apply-to-this-act.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Provisions of Maori Affairs Act 1953 to apply to this Act](sections/0002-provisions-of-maori-affairs-act-1953-to-apply-to-this-act.md)
 
-### Part I: Amendment of Laws
+### Part 1: Amendment of laws
 
-- [Section 3: Amending provisions as to Maori housing accounts.](sections/0003-amending-provisions-as-to-maori-housing-accounts.md)
+- [Section 3](sections/0003.md)
 
-### Part II: Miscellaneous Powers
+### Part 2: Miscellaneous powers
 
-
-*Waiariki District*
-
-- [Section 4: Settlement of Pukeroa Oruawhata (Rotorua Township) Claim.](sections/0004-settlement-of-pukeroa-oruawhata-rotorua-township-claim.md)
-
-*Aotea District*
-
-- [Section 5: Ratana Settlement administration.](sections/0005-ratana-settlement-administration.md)
-- [Section 6: Further provisions in respect of proceedings relating to ownership of bed of Wanganui River.](sections/0006-further-provisions-in-respect-of-proceedings-relating-to-ownership-of.md)
-
-*South Island District*
-
-- [Section 7: Stewart Island purchase money settlement.](sections/0007-stewart-island-purchase-money-settlement.md)
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5: Ratana Settlement administration](sections/0005-ratana-settlement-administration.md)
+- [Section 6](sections/0006.md) *(repealed)*
+- [Section 7](sections/0007.md) *(repealed)*
