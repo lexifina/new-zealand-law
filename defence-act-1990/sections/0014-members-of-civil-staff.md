@@ -1,9 +1,9 @@
 # Section 14: Members of Civil Staff
 
-- **((1))** Subject to Part V of this Act, the Chief of Defence Force—
+*[repealed]*
 
-  - **((a))** May from time to time appoint such suitable persons, not being officers, ratings, soldiers, or airmen of the regular forces, to be employees (including acting or temporary or casual employees) of the Defence Force as the Chief of Defence Force thinks necessary for the efficient conduct of the Defence Force; and
+## History
 
-  - **((b))** May, subject to any conditions of employment included in any award or agreement, at any time remove any such employee from that employee’s office or employment.
-
-- **((2))** The employees appointed under this section shall together constitute the Civil Staff of the Defence Force.
+- Subsection (1)(b) was amended, as from 7 May 1991, by section 151 Employment Contracts Act 1991 (1991 No 22) by substituting the words the employment contract applying to the employee for the words any award or agreement.
+- Subsection (1A) was inserted, as from 7 May 1991, by section 151 Employment Contracts Act 1991 (1991 No 22).
+- This section was repealed, as from 28 July 1997, by section 3(1) Defence Amendment Act 1997 (1997 No 41).

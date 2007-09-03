@@ -1,3 +1,3 @@
-# Section 98: Execution of instruments, etc.
+# Section 98: Execution of instruments, etc
 
 Except as may be prescribed from time to time, any order, direction, instruction, or decision required or authorised by or under this Act or by the Armed Forces Discipline Act 1971 to be made, given, or executed by a person who is employed in the Defence Force or the Ministry of Defence may be made, given, or executed by any person authorised by or under this Act for the purpose; and any instrument containing any such order, direction, instruction, or decision and purporting to be signed by a person stated in the instrument to be so authorised shall, in the absence of proof to the contrary, be evidence in all courts and proceedings and for all other purposes that the person who signed it had the necessary authority to do so.

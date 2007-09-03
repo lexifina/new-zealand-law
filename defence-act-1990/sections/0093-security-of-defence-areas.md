@@ -1,27 +1,35 @@
 # Section 93: Security of defence areas
 
-- **((1))** Without limiting the power to make regulations under section 101 of this Act, regulations may be made under that section prohibiting access or restricting access, on such conditions as may be prescribed, of any person to any defence area, and making such provision as may be necessary or expedient for the control and security of any such area.
+- **(1)** Without limiting the power to make regulations under section 101 of this Act, regulations may be made under that section prohibiting access or restricting access, on such conditions as may be prescribed, of any person to any defence area, naval ship, or military aircraft, and making such provision as may be necessary or expedient for the control and security of any such area, ship, or aircraft.
 
-- **((2))** Regulations made pursuant to subsection (1) of this section may include provisions for all or any of the following purposes:
+- **(2)** Regulations made pursuant to subsection (1) of this section may include provisions for all or any of the following purposes:
 
-  - **((a))** Authorising the officer in charge of any defence area, or any member of the Defence Force duly authorised by that officer, to search and detain for the purposes of search any person while that person is in or is entering or leaving, or about to enter or leave, the area, as to his or her person and also as to any vehicle, ship, boat, aircraft, receptacle, parcel, or chattel of every description in that person’s possession or under that person’s control:
+  - **(a)** Authorising the officer in charge of any defence area, naval ship, or military aircraft, or any member of the Defence Force duly authorised by that officer, to search and detain for the purposes of search any person while that person is in or is entering or leaving, or about to enter or leave, the area, ship, or aircraft, as to his or her person and also as to any vehicle, ship, boat, aircraft, receptacle, parcel, or chattel of every description in that person's possession or under that person's control:
 
-  - **((b))** Authorising any such officer or member of the Defence Force to seize from a person so searched any thing that the officer or member of the Defence Force has reasonable grounds to believe has been used or is being used in the commission of an offence (either against the law of New Zealand or, if the defence area is situated in a country other than New Zealand, against the law of that country), and providing for the sale or disposal of any such thing on the conviction of the person from whom the thing was seized of any such offence, or, if the person from whom the thing was taken is not proceeded against or not so convicted, for the return of the thing to that person:
+  - **(b)** Authorising any such officer or member of the Defence Force to seize from a person so searched any thing that the officer or member of the Defence Force has reasonable grounds to believe has been used or is being used in the commission of an offence (either against the law of New Zealand or, in the case of a defence area, if it is situated in a country other than New Zealand, against the law of that country), and providing for the sale or disposal of any such thing on the conviction of the person from whom the thing was seized of any such offence, or, if the person from whom the thing was taken is not proceeded against or not so convicted, for the return of the thing to that person:
 
-  - **((c))** Authorising any such officer or member of the Defence Force to apprehend and detain any person who is in or entering or leaving, or about to enter or leave, the area in any case where the person is found committing or is suspected on reasonable grounds of having committed an offence (either against the law of New Zealand or, if the defence area is situated in a country other than New Zealand, against the law of that country) while that person is in or entering or leaving, or attempting to enter or leave, the area, for the purpose of—
+  - **(c)** Authorising any such officer or member of the Defence Force to apprehend and detain any person who is in or entering or leaving, or about to enter or leave, the area, ship, or aircraft in any case where the person is found committing or is suspected on reasonable grounds of having committed an offence (either against the law of New Zealand or, in the case of a defence area, if it is situated in a country other than New Zealand, against the law of that country) while that person is in or entering or leaving, or attempting to enter or leave, the area, for the purpose of—
 
-    - **((i))** Delivering that person to a member of the Police for the purpose of arrest by that member of the Police; or
+    - **(i)** Delivering that person to a member of the Police for the purpose of arrest by that member of the Police; or
 
-    - **((ii))** If the area is situated outside New Zealand, delivering that person to a member of the police of the civil power of that country, so that, where appropriate, that person may be arrested pursuant to the powers of that member; or
+    - **(ii)** If the area, ship, or aircraft is situated outside New Zealand, delivering that person to a member of the police of the civil power of that country, so that, where appropriate, that person may be arrested pursuant to the powers of that member; or
 
-    - **((iii))** If the person apprehended or detained is a member of an allied force (whether that force is in New Zealand or elsewhere), delivering that person to the service authorities of that force:
+    - **(iii)** If the person apprehended or detained is a member of an allied force (whether that force is in New Zealand or elsewhere), delivering that person to the service authorities of that force:
 
-  - **((d))** Authorising any such officer, or member of the Defence Force to require any person who is in or entering or leaving, or about to enter or leave, the area to identify himself or herself and give an explanation of his or her presence:
+  - **(d)** Authorising any such officer, or member of the Defence Force to require any person who is in or entering or leaving, or about to enter or leave, the area, ship, or aircraft to identify himself or herself and give an explanation of his or her presence:
 
-  - **((e))** Authorising any such officer or member of the Defence Force to remove any person who, without lawful excuse, refuses or fails to comply with any direction to leave the area:
+  - **(e)** Authorising any such officer or member of the Defence Force to remove any person who, without lawful excuse, refuses or fails to comply with any direction to leave the area, ship, or aircraft:
 
-  - **((f))** Providing for members of the Police to exercise any of the powers conferred by any of the preceding provisions of this subsection:
+  - **(f)** Providing for members of the Police to exercise any of the powers conferred by any of the preceding provisions of this subsection:
 
-  - **((g))** Requiring any member of the Defence Force duly authorised under paragraph (a) of this subsection to produce such warrant or other evidence of his or her authority as may be prescribed in the regulations when exercising any power under the regulations:
+  - **(g)** Requiring any member of the Defence Force duly authorised under paragraph (a) of this subsection to produce such warrant or other evidence of his or her authority as may be prescribed in the regulations when exercising any power under the regulations:
 
-  - **((h))** Prescribing offences for breaches in New Zealand of any such regulations, and prescribing, on summary conviction for any offence, a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000.
+  - **(h)** Prescribing offences for breaches in New Zealand of any such regulations, and prescribing, on summary conviction for any offence, a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000.
+
+## History
+
+- Subsections (1) and (2)(a) were amended, as from 3 June 1998, by section 6(a) Defence Amendment Act 1998 (1998 No 39) by inserting the words , naval ship, or military aircraft.
+- Subsections (1) and (2)(a) were amended, as from 3 June 1998, by section 6(c) Defence Amendment Act 1998 (1998 No 39), by inserting the words , ship, or aircraft.
+- Subsection (2)(b) and (c) were amended, as from 3 June 1998, by section 6(e) Defence Amendment Act 1998 (1998 No 39) by substituting the words in the case of a defence area, if it for the words if the defence area.
+- Subsection (2)(c) was amended, as from 3 June 1998, by section 6(d) Defence Amendment Act 1998 (1998 No 39) by inserting the words , ship, or aircraft.
+- Subsection (2)(c)(ii), (d) and (e) were amended as from 3 June 1998, by section 6(b) Defence Amendment Act 1998 (1998 No 39) by inserting the words , ship, or aircraft.
