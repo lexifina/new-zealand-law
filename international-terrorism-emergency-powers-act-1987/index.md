@@ -9,14 +9,14 @@
 - [Section 3: This Act to bind the Crown](sections/0003-this-act-to-bind-the-crown.md)
 - [Section 4: This Act not to affect functions, duties, and powers under other Acts or general law](sections/0004-this-act-not-to-affect-functions-duties-and-powers-under-other-acts-or.md)
 
-*Authority to Exercise Emergency Powers*
+### Part : Authority to exercise emergency powers
 
 - [Section 5: Commissioner of Police to inform Prime Minister of existence of international terrorist emergency](sections/0005-commissioner-of-police-to-inform-prime-minister-of-existence-of-intern.md)
 - [Section 6: Meeting of Ministers may authorise exercise of emergency powers](sections/0006-meeting-of-ministers-may-authorise-exercise-of-emergency-powers.md)
 - [Section 7: House of Representatives may extend authority to exercise emergency powers](sections/0007-house-of-representatives-may-extend-authority-to-exercise-emergency-po.md)
 - [Section 8: House of Representatives may revoke authority to exercise emergency powers](sections/0008-house-of-representatives-may-revoke-authority-to-exercise-emergency-po.md)
 
-*Emergency Powers*
+### Part : Emergency powers
 
 - [Section 9: Proof of identity](sections/0009-proof-of-identity.md)
 - [Section 10: Emergency powers](sections/0010-emergency-powers.md)
@@ -28,16 +28,16 @@
 - [Section 16: Protection from liability](sections/0016-protection-from-liability.md)
 - [Section 17: Commissioner of Police to give information to House of Representatives](sections/0017-commissioner-of-police-to-give-information-to-house-of-representatives.md)
 
-*Provisions Relating to Interception of Private Communications*
+### Part : Provisions relating to interception of private communications
 
 - [Section 18: Prohibition on disclosure of private communications lawfully intercepted](sections/0018-prohibition-on-disclosure-of-private-communications-lawfully-intercept.md)
 - [Section 19: Notice to be given of intention to produce evidence of private communication](sections/0019-notice-to-be-given-of-intention-to-produce-evidence-of-private-communi.md)
 - [Section 20: Inadmissibility of evidence of private communications lawfully intercepted](sections/0020-inadmissibility-of-evidence-of-private-communications-lawfully-interce.md)
 
-*Offences*
+### Part : Offences
 
 - [Section 21: Offences](sections/0021-offences.md)
 
-*Consequential Amendment*
+### Part : Consequential amendment
 
-- [Section 22: Crimes Act 1961 amended](sections/0022-crimes-act-1961-amended.md)
+- [Section 22](sections/0022.md) *(repealed)*
