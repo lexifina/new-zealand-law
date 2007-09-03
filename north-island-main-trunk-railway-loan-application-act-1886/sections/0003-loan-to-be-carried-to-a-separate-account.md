@@ -1,3 +1,3 @@
-# Section 3: Loan to be carried to a separate account.
+# Section 3: Loan to be carried to a separate account
 
 All moneys borrowed under the authority of the said Act shall be carried to a separate account in the Public Works Fund, and shall from time to time be applied to the construction of the said railway, in such amounts and within such periods only as shall be provided by any Act or Acts to be passed by the General Assembly appropriating the said moneys; and it is hereby expressly declared that it shall not be lawful for the Governor to recommend to Parliament the appropriation of any part of the moneys so authorized to be borrowed to any other purpose than the construction of the said railway as defined by this Act.
