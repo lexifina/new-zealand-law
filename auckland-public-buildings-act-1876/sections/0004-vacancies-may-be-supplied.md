@@ -1,4 +1,7 @@
-# Section 4: Vacancies may be supplied.
+# Section 4: Vacancies may be supplied
 
-If any of the said Commissioners, or any Commissioners appointed in their places, shall die resign or leave the Colony of New Zealand, it shall be lawful for the Governor to appoint other Commissioners in their places:
-Provided that the remaining Commissioners may act during any vacancy as though the same had not occurred.
+*[repealed]*
+
+## History
+
+- Sections 2 to 5 were repealed, as from 8 September 1883, by section 7 Auckland Hospital Reserves Act 1883 (1883 No 11(L)).
