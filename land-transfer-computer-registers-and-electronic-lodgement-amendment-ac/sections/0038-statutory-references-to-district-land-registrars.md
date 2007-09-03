@@ -1,13 +1,13 @@
 # Section 38: Statutory references to District Land Registrars
 
-- **((1))** This section applies to every reference in any enactment other than this Act to—
+- **(1)** This section applies to every reference in any enactment other than this Act to—
 
-  - **((a))** a District Land Registrar generally; or
+  - **(a)** a District Land Registrar generally; or
 
-  - **((b))** the District Land Registrar of a specified district; or
+  - **(b)** the District Land Registrar of a specified district; or
 
-  - **((c))** the District Land Registrar of the district in which any land is situated.
+  - **(c)** the District Land Registrar of the district in which any land is situated.
 
-- **((2))** Every reference to which this section applies must be read as a reference to the Registrar.
+- **(2)** Every reference to which this section applies must be read as a reference to the Registrar.
 
-- **((3))** The references to a Registrar in sections 225 and 226 of the principal Act include District Land Registrars.
+- **(3)** The references to a Registrar in sections 225 and 226 of the principal Act include District Land Registrars.

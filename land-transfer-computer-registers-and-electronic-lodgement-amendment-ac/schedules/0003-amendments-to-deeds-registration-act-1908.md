@@ -8,17 +8,17 @@ Omit the word In and substitute the word For.
 
 Add:
 
-- **(“(2))** A Deeds Register Office may be the office for more than 1 district.”
+- **(2)** A Deeds Register Office may be the office for more than 1 district.
 
 ### Section 6
 
 Repeal and substitute:
 
-## “6: Registrar of Deeds
+## 6: Registrar of Deeds
 
-- **(“(1))** The Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952 is the Registrar for every Deeds Register Office.
+- **(1)** The Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952 is the Registrar for every Deeds Register Office.
 
-- **(“(2))** The Registrar may delegate any of the Registrar’s powers and duties under this Act in accordance with section 5 of the Land Transfer Act 1952.”
+- **(2)** The Registrar may delegate any of the Registrar's powers and duties under this Act in accordance with section 5 of the Land Transfer Act 1952.
 
 ### Section 7
 
@@ -30,9 +30,9 @@ Omit the words such Registrar or Deputy Registrar and substitute the words the R
 
 Repeal and substitute:
 
-## “45: Instruments to be kept
+## 45: Instruments to be kept
 
-The Registrar must ensure that all deposited instruments are indexed, marked with the date of deposit, and reasonably available for reference or copying within the custody of the Registrar.”
+The Registrar must ensure that all deposited instruments are indexed, marked with the date of deposit, and reasonably available for reference or copying within the custody of the Registrar.
 
 ### Section 47(1)
 
@@ -60,6 +60,6 @@ Omit the words Registrar-General of Land and substitute the word Registrar.
 
 Repeal and substitute:
 
-## “54: Practice of Deeds Register Offices
+## 54: Practice of Deeds Register Offices
 
-The Registrar may make rules regulating the practice of Deeds Register Offices, but the rules must not be inconsistent with the provisions of this Act.”
+The Registrar may make rules regulating the practice of Deeds Register Offices, but the rules must not be inconsistent with the provisions of this Act.

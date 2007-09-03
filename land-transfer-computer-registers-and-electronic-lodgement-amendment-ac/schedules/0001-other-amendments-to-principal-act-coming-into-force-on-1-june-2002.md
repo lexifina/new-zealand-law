@@ -4,39 +4,51 @@
 
 ### Section 2
 
-Insert, after the definition of *bankruptcy:*
+Insert, after the definition of *bankruptcy*:
 
-“**computer register** has the same meaning as in the section 4 of Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
+**computer register** has the same meaning as in the section 4 of Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-Insert, before the definition of *endorsement:*
+.
 
-“**electronic instrument** has the same meaning as in section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
+Insert, before the definition of *endorsement*:
+
+**electronic instrument** has the same meaning as in section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
+
+.
 
 Repeal the definition of *instrument* and substitute:
 
-“**instrument—**
+**instrument**—
 
-- **(“(a))** means any printed or written document, map, or plan relating to the transfer of or other dealing with land, or evidencing title to land; and
+- **(a)** means any printed or written document, map, or plan relating to the transfer of or other dealing with land, or evidencing title to land; and
 
-- **(“(b))** includes a memorandum within the meaning of section 155A(1) and an electronic instrument”.
+- **(b)** includes a memorandum within the meaning of section 155A(1) and an electronic instrument
 
-Insert, after the definition of *land:*
+.
 
-“**medium** includes—
+Insert, after the definition of *land*:
 
-- **(“(a))** any electronic, electromagnetic, optical, digital, or photographic process or system; and
+**medium** includes—
 
-- **(“(b))** any paper; and
+- **(a)** any electronic, electromagnetic, optical, digital, or photographic process or system; and
 
-- **(“(c))** any other means of recording or storing information”
+- **(b)** any paper; and
 
-Insert, after the definition of *mortgagor:*
+- **(c)** any other means of recording or storing information
 
-“**paper instrument** means an instrument that is not an electronic instrument”.
+.
 
-Insert, after the definition of *proprietor:*
+Insert, after the definition of *mortgagor*:
 
-“**register** includes a computer register”.
+**paper instrument** means an instrument that is not an electronic instrument
+
+.
+
+Insert, after the definition of *proprietor*:
+
+**register** includes a computer register
+
+.
 
 Omit from the definition of *the Land Transfer Acts* the words and the Land Transfer (Automation) Amendment Act 1998 and substitute the words and the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
@@ -48,7 +60,7 @@ Omit the words Land Transfer (Automation) Amendment Act 1998 and substitute the 
 
 Repeal paragraph (b), and substitute:
 
-- **(“(b))** create a computer register for the land and, if the land is not electronic transactions land, issue a certificate of title accordingly.”
+- **(b)** create a computer register for the land and, if the land is not electronic transactions land, issue a certificate of title accordingly.
 
 ### Section 14
 
@@ -62,7 +74,7 @@ Insert, after the word issued, the words or computer register created.
 
 Repeal paragraph (b) and substitute:
 
-- **(“(b))** create a computer register for the land and, if the land is not electronic transactions land, issue a certificate of title accordingly.”
+- **(b)** create a computer register for the land and, if the land is not electronic transactions land, issue a certificate of title accordingly.
 
 ### Section 32
 
@@ -72,7 +84,7 @@ Omit the words any Registrar of Deeds and substitute the words the Registrar.
 
 Add:
 
-- **(“(4))** The requirement that instruments be presented for registration in duplicate or triplicate does not apply to any instrument registered under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.”
+- **(4)** The requirement that instruments be presented for registration in duplicate or triplicate does not apply to any instrument registered under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
 ### Section 39(1)
 
@@ -84,37 +96,37 @@ Omit from subsection (1) the words Land Transfer (Automation) Amendment Act 1998
 
 Add:
 
-- **(“(3))** Subsection (2) does not apply to any electronic instruments intended to be registered against any electronic transactions land.
+- **(3)** Subsection (2) does not apply to any electronic instruments intended to be registered against any electronic transactions land.
 
-- **(“(4))** If the instrument does not contain an operative provision that gives effect to the object of the instrument, then on registration—
+- **(4)** If the instrument does not contain an operative provision that gives effect to the object of the instrument, then on registration—
 
-  - **(“(a))** the estate or interest specified in the instrument passes to the person identified as the party taking the estate or interest; or
+  - **(a)** the estate or interest specified in the instrument passes to the person identified as the party taking the estate or interest; or
 
-  - **(“(b))** in the case of a mortgage, the land specified becomes liable as security; or
+  - **(b)** in the case of a mortgage, the land specified becomes liable as security; or
 
-  - **(“(c))** in the case of a surrender, discharge, or variation of an instrument, the interest is extinguished or varied accordingly.”
+  - **(c)** in the case of a surrender, discharge, or variation of an instrument, the interest is extinguished or varied accordingly.
 
-- **(“(5))** The provisions of subsection (4) are subject to—
+- **(5)** The provisions of subsection (4) are subject to—
 
-  - **(“(a))** the covenants, conditions, and contingencies specified or otherwise incorporated or implied in the instrument; and
+  - **(a)** the covenants, conditions, and contingencies specified or otherwise incorporated or implied in the instrument; and
 
-  - **(“(b))** in the case of a discharge of a mortgage, the provisions of section 111 to the extent that the discharge is for the whole or part of the principal sum, annuity, or other sum.”
+  - **(b)** in the case of a discharge of a mortgage, the provisions of section 111 to the extent that the discharge is for the whole or part of the principal sum, annuity, or other sum.
 
 ### Section 43
 
 Repeal subsection (3) and substitute:
 
-- **(“(3))** If any instrument is returned as provided in subsection (1)﻿(a), the Registrar may determine that either—
+- **(3)** If any instrument is returned as provided in subsection (1)﻿(a), the Registrar may determine that either—
 
-  - **(“(a))** any fees paid to the Registrar in respect of the instrument are forfeited; or
+  - **(a)** any fees paid to the Registrar in respect of the instrument are forfeited; or
 
-  - **(“(b))** any fees paid to the Registrar are forfeited unless any matter required to be rectified to enable the instrument to be registered is so rectified and the instrument is again lodged with the Registrar within a period specified by the Registrar.”
+  - **(b)** any fees paid to the Registrar are forfeited unless any matter required to be rectified to enable the instrument to be registered is so rectified and the instrument is again lodged with the Registrar within a period specified by the Registrar.
 
 ### Section 75
 
 Add, as subsection (2):
 
-- **(“(2))** Nothing in this section applies to electronic transactions land.”
+- **(2)** Nothing in this section applies to electronic transactions land.
 
 ### Section 78
 
@@ -124,27 +136,27 @@ Omit the words Land Transfer (Automation) Amendment Act 1998 and substitute the 
 
 Add, as subsection (2):
 
-- **(“(2))** The Registrar may cancel or correct any computer register and, if appropriate, create a new computer register in order to correct any error or supply any omission in any computer register.”
+- **(2)** The Registrar may cancel or correct any computer register and, if appropriate, create a new computer register in order to correct any error or supply any omission in any computer register.
 
 ### Section 81
 
 Add:
 
-- **(“(2))** *If the* Registrar is satisfied as to any matter referred to in this section and there is a computer register involved, the Registrar may cancel or correct any computer register and, if appropriate, create a new computer register.
+- **(2)** If the Registrar is satisfied as to any matter referred to in this section and there is a computer register involved, the Registrar may cancel or correct any computer register and, if appropriate, create a new computer register.
 
-- **(“(3))** The Registrar must not take action under subsection (2) without first giving notice to any person appearing to be affected and giving a reasonable period for any response.”
+- **(3)** The Registrar must not take action under subsection (2) without first giving notice to any person appearing to be affected and giving a reasonable period for any response.
 
 ### Section 109
 
 Add, as subsection (2):
 
-- **(“(2))** This section does not apply if the land to which the estate or interest applies is electronic transactions land.”
+- **(2)** This section does not apply if the land to which the estate or interest applies is electronic transactions land.
 
 ### Section 111
 
 Add:
 
-- **(“(4))** Subsection (3) does not apply if the entry on the register is made under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.”
+- **(4)** Subsection (3) does not apply if the entry on the register is made under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
 ### Section 121C(2)
 
@@ -154,7 +166,7 @@ Omit the words Land Transfer (Automation) Amendment Act 1998 and substitute the 
 
 Repeal subsection (1) and substitute:
 
-- **(“(1))** The grantor of any revocable power of attorney that has been deposited with the Registrar may, by notice to the Registrar, revoke the power of attorney in whole or in part.”
+- **(1)** The grantor of any revocable power of attorney that has been deposited with the Registrar may, by notice to the Registrar, revoke the power of attorney in whole or in part.
 
 ### Section 155A(7)
 
@@ -166,16 +178,16 @@ Insert, after the words set out, the words or referred to.
 
 Repeal and substitute:
 
-## “163: Instruments as evidence
+## 163: Instruments as evidence
 
-Every paper instrument executed and registered under this Act is presumed to have been sufficiently executed in the absence of evidence to the contrary, and is sufficient evidence in any Court of the matters to which it relates.”
+Every paper instrument executed and registered under this Act is presumed to have been sufficiently executed in the absence of evidence to the contrary, and is sufficient evidence in any Court of the matters to which it relates.
 
 ### Section 167
 
 Repeal subsection (5) and substitute:
 
-- **(“(5))** For the purposes of this Act, a plan is deemed to be deposited when the Registrar creates a record to that effect.
-  The date of deposit is the date on which all requirements, statutory or otherwise, precedent or incidental to the deposit of the plan have been complied with to the satisfaction of the Registrar.”
+- **(5)** For the purposes of this Act, a plan is deemed to be deposited when the Registrar creates a record to that effect.
+  The date of deposit is the date on which all requirements, statutory or otherwise, precedent or incidental to the deposit of the plan have been complied with to the satisfaction of the Registrar.
 
 ### Section 169(2)
 
@@ -191,7 +203,7 @@ Insert, after the word Department, the words or person to whom a delegation has 
 
 Omit from subsections (1A) and (1B) the word solicitor wherever it appears and substitute in each case the word conveyancer.
 
-Omit from subsection (1A) the word solicitor’s and substitute the word conveyancer’s..
+Omit from subsection (1A) the word solicitor's and substitute the word conveyancer's.
 
 ### Section 183(1)
 
@@ -229,11 +241,13 @@ Insert, after the words his records, the words or any computer register.
 
 Repeal paragraph (ab)﻿(i) and substitute:
 
-- **(“(i))** the recording, lodgement, presentation, or registration of any information, instrument, matter or thing under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or”.
+- **(i)** the recording, lodgement, presentation, or registration of any information, instrument, matter or thing under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
+
+.
 
 Add the expression ; or and add:
 
-- **(“(d))** knowingly or recklessly gives a certificate under section 164A that contains an incorrect material particular.”
+- **(d)** knowingly or recklessly gives a certificate under section 164A that contains an incorrect material particular.
 
 ### Section 226
 
@@ -245,4 +259,4 @@ Omit from paragraph (fc)﻿(i) the words Land Transfer (Automation) Amendment Ac
 
 Add the expression ; or and add:
 
-- **(“(h))** gives a fraudulent certificate under section 164A.”
+- **(h)** gives a fraudulent certificate under section 164A.

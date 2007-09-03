@@ -54,7 +54,7 @@
 
 *Registration and access to register*
 
-- [Section 27: Registrar’s copy of instrument to be definitive](sections/0027-registrars-copy-of-instrument-to-be-definitive.md)
+- [Section 27: Registrar's copy of instrument to be definitive](sections/0027-registrar-s-copy-of-instrument-to-be-definitive.md)
 - [Section 28: Instrument presented but copying, imaging, or data capture defective](sections/0028-instrument-presented-but-copying-imaging-or-data-capture-defective.md)
 - [Section 29: Unique identifiers](sections/0029-unique-identifiers.md)
 - [Section 30: How registration effected](sections/0030-how-registration-effected.md)
@@ -78,8 +78,8 @@
 
 ### Part 3: Amendments to Land Transfer Act 1952
 
-- [Section 39: Registrar-General of Land](sections/0039-registrar-general-of-land.md)
-- [Section 40: Delegation of Registrar’s powers and duties](sections/0040-delegation-of-registrars-powers-and-duties.md)
+- [Section 39: Registrar-General of land](sections/0039-registrar-general-of-land.md)
+- [Section 40: Delegation of Registrar's powers and duties](sections/0040-delegation-of-registrar-s-powers-and-duties.md)
 - [Section 41: New section 47 inserted](sections/0041-new-section-47-inserted.md)
 - [Section 42: New section 70 substituted](sections/0042-new-section-70-substituted.md)
 - [Section 43: New sections 90 to 90F substituted](sections/0043-new-sections-90-to-90f-substituted.md)

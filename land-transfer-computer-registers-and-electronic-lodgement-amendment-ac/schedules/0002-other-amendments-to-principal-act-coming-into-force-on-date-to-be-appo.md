@@ -6,11 +6,11 @@
 
 Add:
 
-**“working day** means a day on which the Land Registry Office is to be open to the public in accordance with regulations made under this Act.”
+**working day** means a day on which the Land Registry Office is to be open to the public in accordance with regulations made under this Act.
 
 ### Section 20(1)
 
-Insert, after the words Form A in the Second Schedule to this Act, the words or other prescribed form.
+Insert, after the words Form A in Schedule 2 to this Act, the words or other prescribed form.
 
 ### Section 23
 
@@ -26,7 +26,7 @@ Omit the words by registered letter through the post.
 
 ### Section 44(2)
 
-Omit from the proviso the expression 14 days’ and substitute the words the prescribed period of.
+Omit from the proviso the expression 14 days and substitute the words the prescribed period of.
 
 ### Section 73
 
@@ -34,7 +34,7 @@ Omit the words 14 days from the time limited in the advertisement and substitute
 
 ### Section 87(4)
 
-Omit the expression 14 days’ and substitute the words the prescribed period of.
+Omit the expression 14 days' and substitute the words the prescribed period of.
 
 ### Section 89C(2)
 
@@ -42,11 +42,9 @@ Omit the words one month from the date of the notice and substitute the words th
 
 ### Section 121(1)
 
-Omit from the proviso the words one calendar month’s and substitute the words the prescribed period of.
+Omit from the proviso the words one calendar month's and substitute the words the prescribed period of.
 
 ### Section 139
-
-Omit the words served at the place appointed in the caveat, or forwarded through the Post Office by registered letter addressed as aforesaid and substitute the words forwarded to the address for service specified in the caveat.
 
 ### Section 145
 
@@ -60,7 +58,7 @@ Omit the words in Form O in the Second Schedule to this Act or.
 
 ### Section 155A(2)
 
-Add the words and is approved by the Registrar.
+Omit the words and is approved by the Registrar.
 
 ### Section 192
 
@@ -78,6 +76,8 @@ Omit from subsection (1)﻿(a) the words in Form Q in the Second Schedule to thi
 
 Insert, after the word upon in the second place where it appears, the words or relating to.
 
-### Second Schedule
+### Schedule 2
 
 Repeal forms B to U.
+
+> The item relating to section 139 was repealed, as from 17 May 2005, by section 17 Land Transfer Amendment Act 2005 (2005 No 58).

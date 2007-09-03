@@ -14,9 +14,9 @@ In this Act, unless the context otherwise requires,—
 
 **conveyancer** means—
 
-- **((a))** a landbroker licensed by the Registrar under section 229 of the principal Act; or
+- **(a)** a landbroker licensed by the Registrar under section 229 of the principal Act; or
 
-- **((b))** a person who holds a current practising certificate under section 57 of the Law Practitioners Act 1982
+- **(b)** a person who holds a current practising certificate under section 57 of the Law Practitioners Act 1982
 
 **electronic instrument** means an instrument of a class specified in regulations made under section 236(1)﻿(d) of the principal Act that has been prepared in an electronic workspace facility
 
@@ -26,11 +26,11 @@ In this Act, unless the context otherwise requires,—
 
 **medium** includes—
 
-- **((a))** any electronic, electromagnetic, optical, digital, or photographic process or system; and
+- **(a)** any electronic, electromagnetic, optical, digital, or photographic process or system; and
 
-- **((b))** any paper; and
+- **(b)** any paper; and
 
-- **((c))** any other means of recording, reproducing, copying, or storing information
+- **(c)** any other means of recording, reproducing, copying, or storing information
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
