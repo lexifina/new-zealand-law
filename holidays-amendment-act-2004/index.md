@@ -12,7 +12,7 @@
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Meaning of relevant daily pay](sections/0004-meaning-of-relevant-daily-pay.md)
 - [Section 5: New section 50 substituted](sections/0005-new-section-50-substituted.md)
-- [Section 6: Transitional provision for employers who already pay for work on public holidays in employee’s regular pay](sections/0006-transitional-provision-for-employers-who-already-pay-for-work-on-publi.md)
+- [Section 6: Transitional provision for employers who already pay for work on public holidays in employee's regular pay](sections/0006-transitional-provision-for-employers-who-already-pay-for-work-on-publi.md)
 - [Section 7: New employment agreements must include provision relating to time and a half](sections/0007-new-employment-agreements-must-include-provision-relating-to-time-and.md)
 - [Section 8: Existing employment agreements must include provision relating to time and a half](sections/0008-existing-employment-agreements-must-include-provision-relating-to-time.md)
 
