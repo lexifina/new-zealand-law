@@ -1,3 +1,7 @@
 # Section 28: Repayment of loans
 
-The Corporation may in its discretion and on such terms as it thinks fit accept cash in repayment in advance of the whole or part of the money owing under any mortgage or other security held by it.
+*[repealed]*
+
+## History
+
+- Section 28 was repealed, as from 1 July 2001, by section 25(1)(b) Housing Corporation Amendment Act 2001 (2001 No 37).

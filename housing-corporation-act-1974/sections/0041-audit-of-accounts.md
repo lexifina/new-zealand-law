@@ -1,5 +1,10 @@
-# Section 41: Audit of accounts
+# Section 41: Audit of Accounts
 
-- **((1))** As soon as reasonably practicable after the end of each financial year, the Corporation shall prepare a balance sheet, profit and loss account, and statement of source and application of funds, and such other statements of account as are necessary to show fully the financial position of the Corporation and the financial results of its operation during the year.
+*[repealed]*
 
-- **((2))** The balance sheet, statement, and other accounts shall be audited by the Audit Office, which shall for that purpose have the same powers as it has under the Public Revenues Act 1953 in respect of public money and public stores and the audit of local authorities’ accounts.
+## History
+
+- Subsection (1A) was inserted, as from 1 February 1987, by section 143(3) Residential Tenancies Act 1986 (1986 No 120).
+- Subsection (1A) was repealed, as from 18 August 1992, by section 13(1) Housing Corporation Amendment Act 1992 (1992 No 78).
+- Subsection (2) was amended, as from 1 April 1978, by section 163 Public Finance Act 1977 (1977 No 65) by substituting the words Public Finance Act 1977 for the words Public Finance Act 1953.
+- Section 41 was repealed, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).

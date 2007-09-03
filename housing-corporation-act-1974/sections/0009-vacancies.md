@@ -1,9 +1,8 @@
 # Section 9: Vacancies
 
-- **((1))** An appointed member may at any time resign his office by delivering a notice in writing to that effect to the Minister.
+*[repealed]*
 
-- **((2))** An appointed member may at any time be removed from office by the Governor-General for disability, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+## History
 
-- **((3))** If an appointed member dies, resigns, or is removed from office, the vacancy thereby occurring shall be deemed to be an extraordinary vacancy.
-
-- **((4))** An extraordinary vacancy shall be filled in the same manner as the appointment of the member vacating office.
+- Sections 7 to 10 were substituted, as from 8 August 1991, by section 5 Housing Corporation Amendment Act 1991 (1991 No 91).
+- Sections 7 to 17 were repealed, as from 1 July 2001, by section 25(1)(b) Housing Corporation Amendment Act 2001 (2001 No 37).

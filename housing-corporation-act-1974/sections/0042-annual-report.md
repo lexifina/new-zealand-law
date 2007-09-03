@@ -1,5 +1,9 @@
 # Section 42: Annual report
 
-- **((1))** As soon as reasonably practicable after the end of each financial year the Corporation shall deliver to the Minister a general report of its operations during that year together with a copy of its duly audited accounts for that year and the report of the Audit Office on those accounts.
+*[repealed]*
 
-- **((2))** A copy of the general report and of the accounts of the Corporation, together with a copy of the report of the Audit Office on the accounts, shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+## History
+
+- Section 41A was inserted, and section 42 was substituted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
+- Subsection (1) was substituted, and subsection (1A) was inserted, as from 1 July 2001, by section 17 Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 42 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

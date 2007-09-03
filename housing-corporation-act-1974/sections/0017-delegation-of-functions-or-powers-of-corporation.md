@@ -1,21 +1,8 @@
 # Section 17: Delegation of functions or powers of Corporation
 
-- **((1))** The Corporation may from time to time delegate to any committee, or to any member, officer, or employee of the Corporation, any of the functions or powers of the Corporation, including the power of delegation conferred by this subsection.
+*[repealed]*
 
-- **((2))** No delegation under this section may be made to a committee that consists wholly or partly of persons who are not members, officers, or employees of the Corporation.
+## History
 
-- **((3))** Any delegation under this section may be made to—
-
-  - **((a))** A specified person; or
-
-  - **((b))** A person of a specified class; or
-
-  - **((c))** The holder for the time being of a specified office or appointment; or
-
-  - **((d))** The holders for the time being of offices or appointments of a specified class.
-
-- **((4))** Subject to any general or special directions given or conditions imposed by the Corporation, or by any committee or person by whom any functions or powers are so delegated, the committee or person to whom those functions and powers are delegated may exercise them in the same manner and with the same effect as if they had been conferred on it or him directly by this Act and not by delegation.
-
-- **((5))** Every committee or person purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
-
-- **((6))** Every delegation under this section may be revoked at any time by the Corporation, or by the committee or person by whom it was made, and no such delegation shall prevent the exercise of any function or power by the Corporation, or by the committee or person by whom the delegation was made.
+- Section 17 was substituted, as from 18 August 1992, by section 7 Housing Corporation Amendment Act 1992 (1992 No 78).
+- Sections 7 to 17 were repealed, as from 1 July 2001, by section 25(1)(b) Housing Corporation Amendment Act 2001 (2001 No 37).

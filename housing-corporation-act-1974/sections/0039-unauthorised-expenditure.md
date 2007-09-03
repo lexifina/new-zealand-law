@@ -1,3 +1,7 @@
 # Section 39: Unauthorised expenditure
 
-The Corporation may, in any financial year, expend out of the funds of the Corporation for purposes not authorised by this Act or any other enactment any sum or sums not amounting in the whole to more than $1,000.
+*[repealed]*
+
+## History
+
+- Sections 33 to 37, and 39 were repealed, as from 1 July 2001, by section 15 Housing Corporation Amendment Act 2001 (2001 No 37).

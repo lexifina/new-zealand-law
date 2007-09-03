@@ -1,13 +1,8 @@
 # Section 15: Execution of documents on behalf of Corporation
 
-- **((1))** The Corporation may from time to time, in writing under its common seal, authorise any member or members or officer or officers of the Corporation to execute any deeds, instruments, or other documents on behalf of the Corporation, and may at any time in the same manner revoke any such authority.
+*[repealed]*
 
-- **((2))** Any authority under this section to any officer or officers of the Corporation may be given to—
+## History
 
-  - **((a))** A specified officer or officers; or
-
-  - **((b))** An officer or officers of a specified class; or
-
-  - **((c))** The holder or holders for the time being of a specified office or of an office or offices of a specified class.
-
-- **((3))** Every person purporting to execute any document on behalf of the Corporation pursuant to this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with an authority under this section.
+- Section 15 was substituted, as from 18 August 1992, by section 6 Housing Corporation Amendment Act 1992 (1992 No 78).
+- Sections 7 to 17 were repealed, as from 1 July 2001, by section 25(1)(b) Housing Corporation Amendment Act 2001 (2001 No 37).

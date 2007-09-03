@@ -1,13 +1,26 @@
 # Section 43: Protection of name of Corporation
 
-- **((1))** No company or other body corporate shall be incorporated or registered under any enactment in New Zealand under the name Housing Corporation of New Zealand or under any other name that in the opinion of the Registrar of Companies so resembles the name of the Corporation as to be calculated to deceive.
+- **(1)** No company or other body corporate may be incorporated or registered under any enactment in New Zealand under—
 
-- **((2))** No person other than the Corporation shall, by himself or with any other person or persons,—
+  - **(a)** the name Housing Corporation of New Zealand; or
 
-  - **((a))** Trade or carry on business under; or
+  - **(b)** the name Housing New Zealand Corporation; or
 
-  - **((b))** In any other way use as the name or description of any unincorporated body or organisation—
+  - **(c)** any other name that in the opinion of the Registrar of Companies so resembles either of those names as to be calculated to deceive.
 
-  the name Housing Corporation of New Zealand or any other name so resembling the name of the Corporation as to be calculated to deceive.
+- **(2)** No person other than the Corporation may (alone or with any other person or persons) trade or carry on business under, or in any other way use as the name or description of an unincorporated body or organisation,—
 
-- **((3))** Any person who contravenes subsection (2) of this section commits an offence and shall be liable on summary conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
+  - **(a)** the name Housing Corporation of New Zealand; or
+
+  - **(b)** the name Housing New Zealand Corporation; or
+
+  - **(c)** any other name so resembling either of those names as to be calculated to deceive.
+
+- **(2A)** Subsections (1) and (2) do not prevent HNZ from continuing to use the name Housing New Zealand.
+
+- **(3)** Any person who contravenes subsection (2) of this section commits an offence and shall be liable on summary conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
+
+## History
+
+- Subsections (1) and (2) were substituted, as from 1 July 2001, by section 18(1) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Subsection (2A) was inserted, as from 1 July 2001, by section 18(2) Housing Corporation Amendment Act 2001 (2001 No 37).

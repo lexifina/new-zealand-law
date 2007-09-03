@@ -2,24 +2,92 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Appointed member” means a member of the Corporation appointed by the Minister under paragraph (b) of subsection (2) of section 3 of this Act:
+**Appointed member**
 
-“Approved securities” means—
+> Appointed member: this definition was repealed, as from 8 August 1991, by section 2(1) Housing Corporation Amendment Act 1991 (1991 No 91).
 
-- **((a))** The bonds, stock, debentures, funds, or other securities of the Government of New Zealand; or
+**Approved securities** means—
 
-- **((b))** Any other securities that are for the time being approved by the Minister for the purposes of this Act:
+- **(a)** The bonds, stock, debentures, funds, or other securities of the Government of New Zealand; or
 
-“Committee” means a committee appointed under section 16 of this Act:
+- **(b)** Any other securities that are for the time being approved by the Minister for the purposes of this Act:
 
-“Corporation” means the Housing Corporation of New Zealand established by section 3 of this Act:
+**committee**
 
-“Director-General” means the Director-General of the Corporation appointed in accordance with section 5 of this Act; and also means, in relation to any functions, powers, and duties of or pertaining to the position of Director-General which any other officer
+> Committee: this definition was substituted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
 
-of the Corporation is for the time being directed under subsection (1) of section 6 of this Act to exercise and perform, that other officer:
+> Committee: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-“Land” includes any interest in land:
+**Corporation** means Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section 3(1)
 
-“Minister” means the Minister of Housing:
+> Corporation: this definition was substituted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
 
-“Property” includes real or personal property, and any estate or interest in any real or personal property, and any debt, and any thing in action, and any licence or authority, and any other right or interest.
+**Crown entity subsidiary** has the same meaning as in section 8(2) of the Crown Entities Act 2004.
+
+> Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+**Director-General**
+
+> Director-General: this definition was repealed, as from 1 May 1993, by section 2(1) Housing Corporation Amendment Act 1992 (1992 No 78).
+
+**existing company**—
+
+- **(a)** means HNZ or Community Housing Limited (a company that on the commencement of the Housing Corporation Amendment Act 2001 was duly incorporated under the Companies Act 1993); and
+
+- **(b)** includes any subsidiary (within the meaning of the Companies Act 1993) of an existing company
+
+> Existing company: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+**HNZ** means the company within the meaning of section 2(1) of the Housing Restructuring and Tenancy Matters Act 1992
+
+> HNZ: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+> HNZ: this definition was amended, as from 1 July 2006, by section 5(2)(b) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+
+**land** includes interests in land, and houses and buildings
+
+> Land: this definition was substituted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+**Minister**, except when immediately followed by the words of Finance or of Housing, means the Minister of Finance and the Minister of Housing, acting jointly
+
+> Minister: this definition was substituted, as from 18 August 1992, by section 2(2) Housing Corporation Amendment Act 1992 (1992 No 78).
+
+> Minister: this definition was substituted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+**Minister of Housing** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the Corporation
+
+> Minister of Housing: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+**Property** includes real or personal property, and any estate or interest in any real or personal property, and any debt, and any security and any thing in action, and any licence or authority, and any other right or interest
+
+> Property: this definition was amended, as from 8 August 1991, by section 2(2) Housing Corporation Amendment Act 1991 (1990 No 91) by inserting the words and any security.
+
+**Security** means a mortgage, submortgage, charge (whether legal or equitable), bond, stock, debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent, and includes an acknowledgment of debt (whether or not otherwise secured) and an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
+
+> Security: this definition was inserted, as from 8 August 1991, by section 2(3) Housing Corporation Amendment Act 1991 (1991 No 91).
+
+**Solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the Law Practitioners Act 1982 and who holds a current practising certificate as a solicitor or as a barrister and solicitor under that Act.
+
+> Solicitor: this definition was inserted, as from 14 August 1986, by section 2 Housing Corporation Amendment Act 1987 (1987 No 68).
+
+**statement of intent** means a statement of intent under section 139 of the Crown Entities Act 2004
+
+> statement of intent: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+> statement of intent: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 139 of the Crown Entities Act 2004 for the words section 41E of the Public Finance Act 1989.
+
+**subsidiary**, in relation to the Corporation, means a body that would under the Companies Act 1993 be a subsidiary of the Corporation if the Corporation were a company within the meaning of that Act
+
+> Subsidiary: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+**State Services Commissioner** means the State Services Commissioner appointed under section 3 of the State Sector Act 1988
+
+> State Services Commissioner: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+**vesting day**,—
+
+- **(a)** in relation to an existing company or an asset or liability of an existing company, means the day on which the order under section 53 relating to that company comes into force; and
+
+- **(b)** in relation to an asset or liability of the Crown, means the day on which an order under section 53 relating to that asset or liability comes into force.
+
+> Vesting day: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).

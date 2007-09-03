@@ -1,11 +1,9 @@
 # Section 5: Director-General of Corporation
 
-- **((1))** There shall from time to time be appointed under the State Services Act 1962 a Director-General of the Corporation.
+*[repealed]*
 
-- **((2))** The office of Director-General may be held in conjunction with any other office or position under the State Services Act 1962.
+## History
 
-- **((3))** In addition to his functions as chairman of the Corporation, the Director-General shall be deemed, subject to subsection (4) of this section, to be the permanent head of the Corporation for the purposes of the State Services Act 1962.
-
-- **((4))** The Director-General shall be responsible to the Corporation for the efficient and economical administration of the functions of the Corporation, and section 25 of the State Services Act 1962 shall be read subject to this section.
-
-- **((5))** The remuneration and other payments payable to the Director-General in accordance with the State Services Remuneration and Conditions of Employment Act 1969 shall be paid by the Corporation out of its own funds.
+- Subsections (3) to (5) of this section were substituted, and subsection (6) was inserted, as from 1 April 1988, by section 20 State Sector Act 1988 (1988 No 20).
+- Subsection (3) was further substituted, as from 8 August 1991, by section 4 Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 5 was repealed, as from 1 May 1993, by section 4(1) Housing Corporation Amendment Act 1992 (1992 No 78). *See* section 4(3) Housing Corporation Amendment Act 1992 (1992 No 78) as to the person holding office as Director-General of the Corporation vacating office from 1 May 1993.

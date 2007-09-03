@@ -1,3 +1,7 @@
 # Section 32: Investments in securities issued by Corporation
 
-Any money which by virtue of any Act or other authority may lawfully be invested in New Zealand Government securities may be lawfully invested in any bonds, stock, or other securities issued by the Corporation and guaranteed in terms of section 31 of this Act.
+*[repealed]*
+
+## History
+
+- Section 32 was repealed, as from 1 October 1988, by section 16(1) Trustee Amendment Act 1988 (1988 No 119).

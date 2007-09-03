@@ -1,5 +1,7 @@
 # Section 4: Offices of Corporation
 
-- **((1))** The principal office of the Corporation shall be in New Zealand.
+*[repealed]*
 
-- **((2))** The Corporation may establish branch offices and agencies at such places as it thinks fit within or beyond New Zealand.
+## History
+
+- Section 4 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
