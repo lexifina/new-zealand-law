@@ -1,43 +1,60 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Corporation” means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere:
+  **Corporation** means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere
 
-  “Court” means the High Court:
+  **Court** means the High Court
 
-  “Document” means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
+  **Document** means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
 
-  - **((a))** Any writing on any material:
+  - **(a)** Any writing on any material:
 
-  - **((b))** Any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
+  - **(b)** Any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
 
-  - **((c))** Any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
+  - **(c)** Any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 
-  - **((d))** Any book, map, plan, graph, or drawing:
+  - **(d)** Any book, map, plan, graph, or drawing:
 
-  - **((e))** Any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced:
+  - **(e)** Any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced:
 
-  “Information” includes data, documents, and forecasts:
+  **Information** includes data, documents, and forecasts
 
-  “Minister” means the Minister of Justice:
+  **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  “Person” includes a body of persons whether incorporated or not:
+> Minister: this definition was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
-  “Registrar” means the Registrar of Companies and includes a Deputy Registrar:
+  **Person** includes a body of persons whether incorporated or not
 
-  “Subsidiary” means a subsidiary within the meaning of section 158 of the Companies Act 1955.
+  **Registrar** means the Registrar of Companies and includes a Deputy Registrar
 
-- **((2))** For the purposes of this Act, a person is an associated person of a corporation if—
+  **Subsidiary** means, in relation to a corporation that is a company registered under the Companies Act 1955, a subsidiary within the meaning of sections 158 and 158A of that Act, and in all other cases, a subsidiary within the meaning of sections 5 and 6 of the Companies Act 1993.
 
-  - **((a))** That person directly or indirectly controls the management of the corporation; or
+> Subsidiary: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
-  - **((b))** That person owns directly or indirectly 20 percent or more in nominal value of the equity share capital (as defined in section 158 of the Companies Act 1955) of the corporation; or
+- **(2)** For the purposes of this Act, a person is an **associated person** of a corporation if—
 
-  - **((c))** The corporation directly or indirectly controls that person; or
+  - **(a)** That person directly or indirectly controls the management of the corporation; or
 
-  - **((d))** The corporation owns directly or indirectly 20 percent or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person.
+  - **(b)** That person owns directly or indirectly,—
 
-- **((3))** For the purposes of Part I of this Act an associated person of a corporation also includes a person who is substantially indebted to the corporation.
+    - **(i)** In the case of a corporation that is a company registered under the Companies Act 1955, 20 percent or more in nominal value of the equity share capital (as defined in section 158 of that Act) of the corporation; or
 
-- **((4))** Where a body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand, carries on business or has assets in New Zealand, the provisions of this Act shall apply in respect of that business or those assets as if the business were carried on, or the assets were held, by a separate person.
+    - **(ii)** In all other cases, 20 percent of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+
+  - **(c)** The corporation directly or indirectly controls that person; or
+
+  - **(d)** The corporation owns directly or indirectly,—
+
+    - **(i)** In the case of a person that is a company registered under the Companies Act 1955, 20 percent or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person; or
+
+    - **(ii)** In all other cases, 20 percent or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+
+- **(3)** For the purposes of Part 1 of this Act an **associated person** of a corporation also includes a person who is substantially indebted to the corporation.
+
+- **(4)** Where a body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand, carries on business or has assets in New Zealand, the provisions of this Act shall apply in respect of that business or those assets as if the business were carried on, or the assets were held, by a separate person.
+
+## History
+
+- Subsection (2)(b) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsection (2)(d) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
