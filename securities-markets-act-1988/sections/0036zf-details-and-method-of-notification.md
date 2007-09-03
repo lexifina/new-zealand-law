@@ -1,0 +1,17 @@
+# Section 36ZF: Details and method of notification
+
+- **(1)** The notice under section 36ZD must include—
+
+  - **(a)** the person's name and contact details; and
+
+  - **(b)** if it relates to a disciplinary action, the grounds for, nature of, and reasons for the action taken; and
+
+  - **(c)** if it relates to a known or suspected contravention, the facts supporting the registered exchange's view and to which obligation the known or suspected contravention relates; and
+
+  - **(d)** any other information required by regulations under section 49 or by the Commission under section 36ZK.
+
+- **(2)** The registered exchange must give the notice in the form and by the method required by any regulations made under section 49.
+
+## History
+
+- Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).

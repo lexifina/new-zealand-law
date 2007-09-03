@@ -1,0 +1,17 @@
+# Section 36ZO: Commission may give directions to registered exchanges
+
+- **(1)** The Commission may give a direction under subsection (2) in accordance with sections 36ZP to 36ZT.
+
+- **(2)** The Commission may, for up to 21 days,—
+
+  - **(a)** direct a registered exchange to suspend trading of the securities, or a class of securities, of 1 or more public issuers; or
+
+  - **(b)** give the registered exchange any other direction in relation to that trading.
+
+- **(3)** For the avoidance of doubt, the Commission may not use its power to direct the registered exchange to amend the conduct rules or direct the registered exchange on the making of a determination on the conduct rules.
+
+- **(4)** The direction is subject to appeal only in accordance with Part 3 of the Securities Act 1978.
+
+## History
+
+- Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
