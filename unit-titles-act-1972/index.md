@@ -6,12 +6,14 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Relationship to Resource Management Act 1991](sections/0002a-relationship-to-resource-management-act-1991.md)
 
-### Part I: Stratum Estates
+### Part 1: Stratum estates
 
 - [Section 3: Subdivision of land into units](sections/0003-subdivision-of-land-into-units.md)
 - [Section 4: Subdivision effected when plan deposited](sections/0004-subdivision-effected-when-plan-deposited.md)
 - [Section 5: Restrictions on deposit of plan](sections/0005-restrictions-on-deposit-of-plan.md)
+- [Section 5A: Further provisions relating to principal administrative officer's certificate](sections/0005a-further-provisions-relating-to-principal-administrative-officer-s-cert.md)
 - [Section 6: Unit entitlement](sections/0006-unit-entitlement.md)
 - [Section 7: Existing easements affecting land](sections/0007-existing-easements-affecting-land.md)
 - [Section 8: Issue of certificate of title in respect of unit](sections/0008-issue-of-certificate-of-title-in-respect-of-unit.md)
@@ -28,10 +30,10 @@
 - [Section 19: Additions to common property](sections/0019-additions-to-common-property.md)
 - [Section 20: Supplementary record sheets and new unit plans](sections/0020-supplementary-record-sheets-and-new-unit-plans.md)
 
-### Part II: Special Provisions Relating to Leasehold Land
+### Part 2: Special provisions relating to leasehold land
 
-- [Section 21: Application of Part II](sections/0021-application-of-part-ii.md)
-- [Section 22: Preservation of lessor’s interest](sections/0022-preservation-of-lessors-interest.md)
+- [Section 21: Application of Part 2](sections/0021-application-of-part-2.md)
+- [Section 22: Preservation of lessor's interest](sections/0022-preservation-of-lessor-s-interest.md)
 - [Section 23: Powers of body corporate in respect of lease](sections/0023-powers-of-body-corporate-in-respect-of-lease.md)
 - [Section 24: Dealing with stratum estate in leasehold](sections/0024-dealing-with-stratum-estate-in-leasehold.md)
 - [Section 25: Restrictions on surrenders and releases](sections/0025-restrictions-on-surrenders-and-releases.md)
@@ -42,16 +44,17 @@
 - [Section 30: Renewal or expiry of lease and purchase of reversionary interest](sections/0030-renewal-or-expiry-of-lease-and-purchase-of-reversionary-interest.md)
 - [Section 31: Merger](sections/0031-merger.md)
 
-### Part III: Miscellaneous Provisions
+### Part 3: Miscellaneous provisions
 
 - [Section 32: Recovery of contributions](sections/0032-recovery-of-contributions.md)
 - [Section 33: Recovery of money expended for repairs and other work](sections/0033-recovery-of-money-expended-for-repairs-and-other-work.md)
 - [Section 34: Recovery of money expended where person at fault](sections/0034-recovery-of-money-expended-where-person-at-fault.md)
+- [Section 34A: Interest on money owing to body corporate](sections/0034a-interest-on-money-owing-to-body-corporate.md)
 - [Section 35: Limitation of liability of proprietors](sections/0035-limitation-of-liability-of-proprietors.md)
-- [Section 36: Certificate of proprietor’s liability](sections/0036-certificate-of-proprietors-liability.md)
+- [Section 36: Certificate of proprietor's liability](sections/0036-certificate-of-proprietor-s-liability.md)
 - [Section 37: Rules](sections/0037-rules.md)
-- [Section 38: Mortgage insurance](sections/0038-mortgage-insurance.md)
-- [Section 39: Proprietors insurance](sections/0039-proprietors-insurance.md)
+- [Section 38: Provisions relating to insurance](sections/0038-provisions-relating-to-insurance.md)
+- [Section 39: Further provisions relating to insurance](sections/0039-further-provisions-relating-to-insurance.md)
 - [Section 40: Appointment of administrator](sections/0040-appointment-of-administrator.md)
 - [Section 41: Exercise of voting rights](sections/0041-exercise-of-voting-rights.md)
 - [Section 42: Relief in cases where unanimous resolution required](sections/0042-relief-in-cases-where-unanimous-resolution-required.md)
@@ -65,11 +68,11 @@
 - [Section 50: Service of documents](sections/0050-service-of-documents.md)
 - [Section 51: Default by body corporate](sections/0051-default-by-body-corporate.md)
 - [Section 52: Powers of entry by local authority or public body](sections/0052-powers-of-entry-by-local-authority-or-public-body.md)
-- [Section 53: Stratum estate as trustee investment](sections/0053-stratum-estate-as-trustee-investment.md)
+- [Section 53](sections/0053.md) *(repealed)*
 - [Section 54: Register of proprietors](sections/0054-register-of-proprietors.md)
 - [Section 55: Regulations](sections/0055-regulations.md)
 
-### Part IV: Conversion of Existing Schemes
+### Part 4: Conversion of existing schemes
 
 - [Section 56: Application and interpretation of this Part](sections/0056-application-and-interpretation-of-this-part.md)
 - [Section 57: Conversion to be preceded by resolution or Court order](sections/0057-conversion-to-be-preceded-by-resolution-or-court-order.md)
@@ -84,6 +87,7 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Forms](schedules/0001-forms.md)
-- [SECOND SCHEDULE: Rules That May be Amended by Unanimous Resolution](schedules/0002-rules-that-may-be-amended-by-unanimous-resolution/index.md)
-- [THIRD SCHEDULE: Rules that May be Amended by Resolution of Body Corporate](schedules/0003-rules-that-may-be-amended-by-resolution-of-body-corporate.md)
+- [Schedule 1: Forms](schedules/0001-forms.md)
+- [Schedule 2: Rules that may be amended by unanimous resolution](schedules/0002-rules-that-may-be-amended-by-unanimous-resolution.md)
+- [Schedule 3: Rules that may be amended by resolution of body corporate](schedules/0003-rules-that-may-be-amended-by-resolution-of-body-corporate.md)
+- [Schedule 4: Chief executive's certificate for Unit Plan](schedules/0004-chief-executive-s-certificate-for-unit-plan.md)
