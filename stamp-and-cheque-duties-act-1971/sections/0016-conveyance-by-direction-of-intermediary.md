@@ -1,13 +1,9 @@
 # Section 16: Conveyance by direction of intermediary
 
-- **((1))** This section applies to every instrument of conveyance whereby property is conveyed—
+*[repealed]*
 
-  - **((a))** By the direction, at the request, or with the consent of an intermediary who by any means whatsoever has the right to call for a conveyance of the property to himself or to any other person; or
+## History
 
-  - **((b))** Pursuant to any derivative title obtained by the person to whom the property is conveyed from or through an intermediary by any means whatsoever.
-
-- **((2))** Every instrument of conveyance to which this section applies shall recite the fact of the direction, request, consent, or derivative title.
-
-- **((3))** Every instrument of conveyance to which this section applies shall, for the purposes of assessing conveyance duty, be deemed to be an instrument of conveyance of the property from the person conveying the property to the intermediary and to be also an instrument of conveyance of the property from the intermediary to the person to whom the property is conveyed.
-
-- **((4))** Every person who executes an instrument of conveyance to which this section applies, but which does not contain the recital required by subsection (2) of this section, commits an offence and is liable on summary conviction to a fine not exceeding $500.
+- Subsection (4) was amended, as from 1 January 1978, by section 5 Stamp and Cheque Duties Amendment Act 1977 (1977 No 97) by substituting the expression $2,000 for the expression $500.
+- Subsection (4) was repealed, by section 2 Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

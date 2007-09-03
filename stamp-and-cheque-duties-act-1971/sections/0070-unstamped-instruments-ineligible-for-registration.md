@@ -1,12 +1,9 @@
 # Section 70: Unstamped instruments ineligible for registration
 
-- **((1))** No person required or empowered to register or record any instrument on which stamp duty is payable, or any transaction evidenced by such an instrument, shall register or record the instrument or transaction unless the instrument has been stamped in accordance with this Act.
+*[repealed]*
 
-- **((2))** Notwithstanding anything in subsection (1) of this section, the Commissioner may from time to time by special arrangement with any person exempt that person or any class of persons from compliance with subsection (1) of this section.
-  Every exemption given by the Commissioner shall be in writing, and may be absolute or conditional or limited to specific classes of instruments or transactions.
+## History
 
-- **((3))** Any person who, unless pursuant to an exemption given by the Commissioner under subsection (2) of this section, fails to comply with any provision of subsection (1) of this section, or with any condition or limitation subject to which the Commissioner has given any exemption under the said subsection (2), commits an offence and is liable on summary conviction to a fine not exceeding $200.
-
-- **((4))** For the purposes of this section, an instrument stamped by the Commissioner shall be deemed to be stamped in accordance with this Act.
-
-- **((5))** This section shall bind the Crown.
+- Subsection (3) was amended, as from 1 January 1978, by section 5(1) Stamp and Cheque Duties Amendment Act 1977 (1977 No 97) by substituting the expression $500 for the expression $200.
+- Subsection (3) was repealed by section 12 Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

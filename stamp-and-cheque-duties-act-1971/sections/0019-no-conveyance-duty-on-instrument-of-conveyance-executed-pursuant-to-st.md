@@ -1,3 +1,7 @@
 # Section 19: No conveyance duty on instrument of conveyance executed pursuant to stamped agreement
 
-If an instrument of agreement to convey has been duly stamped with conveyance duty, no conveyance duty shall be payable on an instrument of conveyance to the extent that it gives effect to the agreement.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

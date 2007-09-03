@@ -1,3 +1,7 @@
 # Section 45: Valuing property subject to a mortgage
 
-For the purposes of computing stamp duty, no reduction in the value of any property shall be made on account of any mortgage, charge, or other security for money owing or to become owing, whether certain or contingent, affecting or incidental to the property, or subject to which the property is conveyed.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

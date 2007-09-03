@@ -1,7 +1,7 @@
 # Section 55: Notice of assessment
 
-The Commissioner shall give notice, either orally or in writing, but if requested by the person notified shall give written notice, of any assessment made by him—
+*[repealed]*
 
-- **((a))** If the instrument was presented for stamping or produced for any other purpose, to the person by whom or on whose behalf it was presented or produced; or
+## History
 
-- **((b))** If the instrument was sent to the Commissioner by any Court or tribunal, to the person producing it to the Court or tribunal.
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

@@ -1,3 +1,7 @@
 # Section 30: No lease duty payable on lease executed pursuant to stamped agreement
 
-If an instrument of agreement to lease has been duly stamped with lease duty, no lease duty shall be payable on a lease to the extent that it gives effect to the agreement.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

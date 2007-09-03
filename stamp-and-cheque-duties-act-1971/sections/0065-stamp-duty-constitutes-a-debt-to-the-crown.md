@@ -1,5 +1,7 @@
 # Section 65: Stamp duty constitutes a debt to the Crown
 
-- **((1))** Stamp duty payable on any instrument shall, on the execution of the instrument, constitute a debt due and payable to the Crown.
+*[repealed]*
 
-- **((2))** Any penalty incurred under this Act shall, on being incurred, constitute a debt due and payable to the Crown.
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

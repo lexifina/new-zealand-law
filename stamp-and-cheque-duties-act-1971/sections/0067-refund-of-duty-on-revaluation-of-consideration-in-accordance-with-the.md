@@ -1,5 +1,7 @@
 # Section 67: Refund of duty on revaluation of consideration in accordance with the outcome of a contingency
 
-- **((1))** If, under section 47 of this Act, any consideration has been revalued in accordance with the actual outcome of a contingency, and conveyance duty or lease duty has been reduced in accordance with the revaluation, the amount by which the duty has been reduced shall be refunded by the Commissioner to the person entitled to it.
+*[repealed]*
 
-- **((2))** For the purposes of this section, the term duty includes any penalty.
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

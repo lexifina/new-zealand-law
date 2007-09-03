@@ -1,5 +1,7 @@
 # Section 52: Right of Commissioner to hold and impound instruments
 
-- **((1))** If any instrument presented for stamping or produced to the Commissioner for any other purpose recites, refers or relates to, or in any other way evidences the existence of, any other instrument, the Commissioner may hold the first-mentioned instrument until the other instrument has been produced to him.
+*[repealed]*
 
-- **((2))** If the Commissioner is of the opinion that any stamp duty or penalty is or may be payable on any instrument presented for stamping or produced to him for any other purpose, he may hold the instrument for assessment, and, after assessment, may impound the instrument until any duty and penalty payable have been paid.
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

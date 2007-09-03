@@ -2,66 +2,144 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Adhesive stamp” means an adhesive stamp created under the Post Office Act 1959, other than a special stamp created under section 74 of that Act; and includes an impression made by an automatic stamping machine issued under section 15 of that Act:
+**Adhesive stamp**
 
-“Assessment” means an assessment by the Commissioner of stamp duty payable under this Act; and includes any amended assessment or re-assessment:
+> Adhesive stamp: this definition was repealed, as from 1 April 1998, by section 62(1) Postal Services Act 1998 (1998 No 2). *See* clause 2 Postal Services Act Commencement Order 1998 (SR 1998/49).
 
-“Bill of exchange” means a bill of exchange within the meaning of the Bills of Exchange Act 1908; and includes a promissory note within the meaning of that Act, other than a banknote:
+**Assessment**
 
-“Board of Review” means a Board of Review constituted under the Inland Revenue Department Amendment Act 1960:
+> Assessment: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-“Commissioner” means the Commissioner of Inland Revenue as defined in the Inland Revenue Department Act 1952:
+**Bill of exchange** means a bill of exchange within the meaning of the Bills of Exchange Act 1908; and includes a promissory note within the meaning of that Act, other than a banknote
 
-“Consideration” means valuable consideration in money or money’s worth:
+**Board of Review**
 
-“Contract note” means a note sent by a sharebroker to his principal or to any other sharebroker, advising him of the sale or purchase of any shares, transferable debenture, debenture stock, note, or other interest in a company, or of the sale or purchase of any bond, debenture, inscribed stock, or other security issued by the Crown or by any local authority, or of the sale or purchase of any unit in a unit trust:
+> Board of Review: this definition was repealed and replaced by a new definition of Taxation Review Authority.
 
-“Conveyance” includes the transfer, assignment, surrender, release or other assurance of any property, whether by way of sale, exchange, vesting, order of Court, or otherwise howsoever, From one person, whether as owner of the property, or in the exercise of a power of sale or power of appointment, or by any other means whatsoever, to another person, or to himself in a different capacity; and to convey has a corresponding meaning:
+**Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
-“The Crown” means Her Majesty in respect of the Government of New Zealand and its dependencies; and includes any officer of the Government acting in his official capacity; and, in relation to any deed or bill of exchange, also includes any public authority:
+> Commissioner: the former reference to the Inland Revenue Department Act 1974, was substituted for the repealed Inland Revenue Department Act 1952 by section 49(1) Inland Revenue Department Act 1974 (1974 No 133).
 
-“Impressed stamp” means a stamp created for the purposes of this Act, having such form as the Minister of Finance may from time to time provide by notice in the *Gazette*, and produced by such machines as may from time to time be used by the Commissioner:
+> Commissioner: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
 
-“Instrument of agreement to convey” includes any instrument that constitutes an agreement, or contains an acknowledgment of the existence of an agreement, or contains an offer, or the acceptance of an offer, to convey property by any means whatsoever, and that by section 5 of this Act is deemed to be executed, whether the instrument is conditional or unconditional, and whether or not the instrument is sufficient in itself to bind the person agreeing or offering to convey the property:
+**Consideration**
 
-“Instrument of assignment for the benefit of creditors” means any instrument executed by any person providing or purporting to provide in any way for the distribution of all or any part of his property among all or any of his creditors for the purpose of obtaining a release of the debts due by him to them; and includes any subsequent and supplementary instrument executed by him in favour or at the request of any trustees for the purpose of making the distribution, or otherwise giving effect to the deed of assignment; but does not include any deed of composition under Part XII, or any proposal under Part XV, of the Insolvency Act 1967:
+> Consideration: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-“Instrument of declaration of trust” means an instrument creating an express trust or acknowledging the existence of a trust already created, whether the instrument is executed by the creator of the trust or by the trustee, and whether the creator of the trust and the trustee are the same or different persons:
+**Contract note**
 
-“Instrument of nomination of shares” means any instrument whereby—
+> Contract note: this definition was repealed, as from 17 March 1988, by section 7 Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
-- **((a))** Any person, who by contract or otherwise is entitled to call for the issue or allotment of shares in a company incorporated in New Zealand to himself or to any other person, directs or authorises the company to issue or allot any of those shares to any person other than himself; or
+**Conveyance**
 
-- **((b))** Any person, who by contract or otherwise is entitled to the payment of any money by a company incorporated in New Zealand, directs or authorises the company to apply the whole or any part of that money in or towards the consideration for the issue or allotment of shares in the company to any person other than himself:
+> Conveyance: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-“Insurance”, in relation to any policy, includes a policy of assurance:
+**The Crown** means Her Majesty in respect of the Government of New Zealand and its dependencies; and includes any officer of the Government acting in his official capacity; and, in relation to any deed or bill of exchange, also includes any public authority
 
-“Land” includes any estate or interest in land, and any mining right relating to land, within New Zealand; and includes any estate or interest in, or mining right relating to, the foreshore, the seabed, the subsoil beneath the seabed, or the waters above the seabed, within the territorial limits of New Zealand; and, without limiting the foregoing provisions of this definition, also includes any licence issued under the Petroleum Act 1937, or the Continental Shelf Act 1964, in respect of the continental shelf beyond the territorial limits of New Zealand:
+**Impressed stamp**
 
-“Local authority” means a borough, county, or other body corporate possessing rating powers in New Zealand; and includes any harbour board or other body corporate that is an instrument of local government in New Zealand, whether possessing rating powers or not:
+> Impressed stamp: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-“Mining right” means any right, privilege, licence, title, easement, authority, or interest, relating to exploring, prospecting, or mining for, or carrying on any operations for the recovery of, any mineral; and, without limiting the foregoing provisions of this definition, includes—
+**Instrument of agreement to convey**
 
-- **((a))** A coal mining right within the meaning of the Coal Mines Act 1925:
+> Instrument of agreement to convey: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-- **((b))** A mining licence or prospecting licence within the meaning of the Petroleum Act 1937:
+**Instrument of assignment for the benefit of creditors**
 
-- **((c))** Any authority to prospect or mine for ironsands granted by the Minister of Mines pursuant to section 3 of the Iron and Steel Industry Act 1959, and any authority to enter on land given by him pursuant to section 6 of that Act, and any right to prospect or mine for ironsands which by virtue of section 5 of that Act may continue to be exercised as if the said section 3 had not been passed:
+> Instrument of assignment for the benefit of creditors: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-- **((d))** A mining privilege within the meaning of the Mining Act 1971:
+**Instrument of declaration of trust**
 
-- **((e))** Any licence issued under section 5 of the Continental Shelf Act 1964 to prospect or mine for, or carry on any operations for the recovery of, minerals,— but does not include any licence within the meaning of the Mining Tenures Registration Act 1962 or any renewable lease granted under that Act:
+> Instrument of declaration of trust: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-“Mortgage” includes any instrument creating any legal or equitable mortgage, charge, or other security for the payment of money owing or to become owing; but does not include any debenture or bond for the payment of money issued by any body corporate:
+**Instrument of nomination of shares**
 
-“Partnership” means a partnership within the meaning of the Partnership Act 1908:
+> Instrument of nomination of shares: this definition was amended, as from 1 July 1994, by section 2(a) Stamp and Cheque Duties Amendment Act 1994 (1994 No 79) by omitting the words or allotment and the words or allot.
 
-“Property” means every description of property or proprietary right, and every estate or interest in property, whether legal or equitable, corporeal or incorporeal; and includes goodwill:
+> Instrument of nomination of shares: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
 
-“Public authority”, in relation to any deed or bill of exchange, means the Public Trustee, the Maori Trustee, or any other corporation sole or corporate body that is an instrument of the Executive Government of New Zealand or its dependencies, in so far as the deed or bill of exchange relates to any money or other property held by the public authority on behalf of the Crown; but for the purposes of this definition the Common Funds of the Public Trust Office and the Maori Trust Office are not money or property held on behalf of the Crown:
+**Insurance**
 
-“Rent”, in relation to any easement over land, or to any right, privilege, or licence, entitling the grantee to enter upon land, or to use land, or to take timber, minerals, or other profit from land, means every consideration which would be rent if the easement, right, privilege, or licence were a leasehold interest:
+> Insurance: this definition was repealed, as from 17 March 1988, by section 7 Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
-“Shares” includes any share in the capital of any company whether incorporated in New Zealand or elsewhere; and includes any share in a building society incorporated under the Building Societies Act 1965, and any share in a Maori incorporation under Part IV of the Maori Affairs Amendment Act 1967; and also includes stock:
+**Land**
 
-“Stamp duty” includes conveyance duty, lease duty, deed duty, and denoting duty, but does not include cheque duty.
+> Land: this definition was substituted, as from 17 March 1988, by section 2(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+> Land: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Local authority**
+
+> Local authority: this definition was amended, as from 1 April 1980, by substituting the words local authority as defined in the Local Government Act 1974 for the words borough, county by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
+
+> Local authority: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Mining right**
+
+> Mining right: the reference to the Coal Mines Act 1979 replaced an earlier reference to the Coal Mines Act 1925. The Coal Mines Act 1979 was repealed, as from 1 April 1993, by section 62(1) Health And Safety In Employment Act 1992 (1992 No 96).
+
+> Mining right: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Mortgage**
+
+> Mortgage: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Partnership**
+
+> Partnership: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Penalty**
+
+> Penalty: this definition was inserted by section 2 Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+
+> Penalty: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Property**
+
+> Property: this definition was substituted, as from 17 March 1988, by section 2(2) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+> Property: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Public authority**
+
+> Public authority: this definition was amended, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16) by omitting the words deed or. The same words were re-inserted, as from 31 March 1991, by section 2 Stamp and Cheque Duties Amendment Act 1991 (1991 No 12).
+
+> Public authority: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Rent**
+
+> Rent: this definition was substituted by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1994 (1994 No 85), with application to all instruments executed on or after 1 July 1994.
+
+> Rent: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Shares**
+
+> Shares: this definition was substituted, as from 17 March 1988, by section 2(3) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+> Shares: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Shares in a flat or office owning company**
+
+> Shares in a flat or office owning company: this definition was substituted, as from 17 March 1988, by section 2(3) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+> Shares in a flat or office owning company: this definition was substituted, as from 1 July 1994, by section 4 Land Transfer Amendment Act 1993 (1993 No 124).
+
+> Shares in a flat or office owning company: this definition was amended, as from 1 July 1994, by section 2(b) Stamp and Cheque Duties Amendment Act 1994 (1994 No 79) by substituting the word constitution for the word articles.
+
+> Shares in a flat or office owning company: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Stamp duty**
+
+> Stamp duty: this definition was amended, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16) by substituting the words and lease duty for the words lease duty, deed duty, and denoting duty. It was further amended by section 7(2) of the same Act by inserting the words or credit card transaction duty.
+
+> Stamp duty: this definition was repealed, as from 20 May 1999, by section 4 Stamp Duties Abolition Act 1999 (1999 No 61).
+
+**Taxation Review Authority**, or **Authority**, means a Taxation Review Authority constituted under the Taxation Review Authorities Act 1994.
+
+> Taxation Review Authority: this definition was substituted for the definition of the term Board of Review. In this definition references to a Taxation Review Authority were substituted for references to a Board of Review pursuant to section 50(2) Inland Revenue Department Act 1974. That Act, being the corresponding enactment in force, has been substituted for the repealed Inland Revenue Department Amendment Act 1960. This definition was amended, as from 28 September 1993, by section 2 Stamp and Cheque Duties Amendment Act 1993 (1993 No 133) by inserting the words , or Authority,
+
+> Taxation Review Authority: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Taxation Review Authorities Act 1994 for the words Inland Revenue Department Act 1974.
+
+**Transferable certificate of deposit**
+
+> Transferable certificate of deposit: this definition was inserted, as from 21 September 1972, by section 2(2) Stamp and Cheque Duty Amendment Act 1972 (1972 No 6), and amended by notice dated 9 March 1978, *Gazette* 1978, p 661, and by section 2(1) Stamp and Cheque Duties Amendment Act 1978 (1978 No 125). It was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).

@@ -1,3 +1,7 @@
 # Section 25: Agreement to convey on behalf of company to be incorporated
 
-If the Commissioner is satisfied that an instrument of agreement to convey any property, duly stamped with conveyance duty as an instrument of conveyance, has been made for and on behalf of a company about to be incorporated at the date of executing the agreement, the company when incorporated shall, for the purposes of computing the conveyance duty payable on the instrument of conveyance of the property to the company to the extent that the conveyance is pursuant to the agreement, be deemed itself to be the party entitled to the conveyance under the agreement.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

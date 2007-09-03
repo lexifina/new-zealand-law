@@ -1,5 +1,7 @@
 # Section 54: Determination of liability for stamp duty
 
-- **((1))** When an instrument is presented for stamping, or is sent to the Commissioner under section 69 of this Act, or is held by the Commissioner under section 52 of this Act, the Commissioner shall determine whether any stamp duty is payable on the instrument, and, if so, shall assess the amount.
+*[repealed]*
 
-- **((2))** The Commissioner may at any time and from time to time, if he is of the opinion that any assessment has been incorrectly made, re-determine whether any instrument is liable for stamp duty, and re-assess or make a new assessment of the duty payable on any instrument.
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

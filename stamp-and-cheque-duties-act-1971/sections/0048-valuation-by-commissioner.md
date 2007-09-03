@@ -1,3 +1,7 @@
 # Section 48: Valuation by Commissioner
 
-Unless otherwise provided by this Act, the value of all property and any consideration shall, for the purposes of computing stamp duty, be ascertained by the Commissioner in such manner as he thinks fit.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

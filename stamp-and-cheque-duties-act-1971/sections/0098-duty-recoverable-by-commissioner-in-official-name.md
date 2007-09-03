@@ -1,5 +1,8 @@
 # Section 98: Duty recoverable by Commissioner in official name
 
-- **((1))** Any duty or penalty payable under this Act may be recovered by the Commissioner, on behalf of the Crown, by action in his official name in any Court of competent jurisdiction against any person liable to pay that duty or penalty.
+*[repealed]*
 
-- **((2))** Unless otherwise provided, the presentation of an instrument for stamping, or the assessment of stamp duty or penalty, shall not constitute a condition precedent to the right of the Crown to sue for and recover any stamp duty or penalty payable on that instrument.
+## History
+
+- Subsection (1) was amended, as from 1 August 1991, by section 3 Stamp and Cheque Duties Amendment Act 1991 (1991 No 76) by inserting the words (not being approved issuer levy, as that term is defined in section 86F of this Act).
+- Sections 3 to 9, 98 and 99 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61).

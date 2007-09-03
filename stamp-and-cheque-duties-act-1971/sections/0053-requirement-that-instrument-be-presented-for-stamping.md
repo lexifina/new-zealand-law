@@ -1,5 +1,9 @@
 # Section 53: Requirement that instrument be presented for stamping
 
-- **((1))** If the Commissioner has reason to believe or to suspect that any instrument on which stamp duty is payable has not been stamped in accordance with this Act, he may by notice in writing require that, within such time as he shall specify, the instrument be presented for stamping by any person whom he believes to be liable for the payment of the duty, or to have the possession or control of the instrument, or of any duplicate, counterpart, or copy of it.
+*[repealed]*
 
-- **((2))** Any person required under subsection (1) of this section to present any instrument for stamping who is liable to pay stamp duty on the instrument or who has possession or control of it, or any duplicate, counterpart, or copy of it, commits an offence and is liable on summary conviction to a fine not exceeding $200 if, without reasonable cause shown by him, he fails to present the instrument for stamping within the time specified by the Commissioner.
+## History
+
+- Subsection (2) was amended, as from 1 January 1978, by section 5 Stamp and Cheque Duties Amendment Act 1977 (1977 No 97) by substituting the expression $500 for the expression $200.
+- Subsection (2) was repealed by section 5 Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

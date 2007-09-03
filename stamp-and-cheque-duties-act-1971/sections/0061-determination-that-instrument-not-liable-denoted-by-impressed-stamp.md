@@ -1,3 +1,7 @@
 # Section 61: Determination that instrument not liable denoted by impressed stamp
 
-Any determination by the Commissioner that an instrument is not liable to stamp duty shall be denoted by him on the instrument by the use of an impressed stamp.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

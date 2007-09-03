@@ -1,79 +1,36 @@
 # Section 11: No stamp duty payable on certain instruments
 
-- **((1))** No stamp duty shall be payable on any of the following instruments—
+*[repealed]*
 
-  - **((a))** An instrument by way of security within the meaning of the Chattels Transfer Act 1924:
+## History
 
-  - **((b))** An instrument of dedication of a highway:
-
-  - **((c))** A deed of apprenticeship:
-
-  - **((d))** A charter party:
-
-  - **((e))** An agreement by a person to answer to another person for the debt, default, or liability of a third person:
-
-  - **((f))** A tribute agreement within the meaning of the Mining Act 1971:
-
-  - **((g))** A contract note:
-
-  - **((h))** Any bond, debenture, stock, or other public security issued by the Crown:
-
-  - **((i))** Any stock issued by the State Advances Corporation of New Zealand:
-
-  - **((j))** Any stock issued under section 2 of the Finance Act 1964, or under section 4 of the Finance Act 1971:
-
-  - **((k))** A bond issued under section 129A or section 129B of the Post Office Act 1959 (as inserted by section 4 of the Post Office Amendment Act 1969); or an instrument relating only to the repayment of money secured by the bond or to any prize or interest paid under it:
-
-  - **((l))** Any debenture or stock issued under the Local Authorities Loans Act 1956:
-
-  - **((m))** A policy or contract of insurance, or a mortgage of the policy, or an instrument discharging, partially discharging, or varying the terms of the mortgage:
-
-  - **((n))** An instrument effecting a composition under Part XII, or constituting a proposal under Part XV, of the Insolvency Act 1967:
-
-  - **((o))** An instrument relating only to property in the estate of a bankrupt, or of any insolvent person to whom Part XV of the Insolvency Act 1967 applies, if, after the execution of the instrument the property is or remains at law or in equity the estate of the bankrupt or of the assignee under the bankruptcy, or is or remains affected by a proposal under the said Part XV:
-
-  - **((p))** The memorandum and articles of association of any company incorporated under the Companies Act 1955:
-
-  - **((q))** An instrument required for the purposes of any change of name of a company under subsection (2) of section 32 of the Companies Act 1955:
-
-  - **((r))** An order of Court made under the Companies (Bondholders Incorporation) Act 1934–35:
-
-  - **((s))** An order of Court made under the Land Settlement Promotion and Land Acquisition Act 1952:
-
-  - **((t))** An order of Court made under the Mortgagors and Lessees Rehabilitation Act 1936, or any instrument executed pursuant to such an order for the purpose of varying or replacing any adjustable security:
-
-  - **((u))** An instrument required by the State Advances Corporation of New Zealand, or any cooperative rural intermediate credit association established under the Rural Intermediate Credit Act 1927 if the instrument relates to an advance made under that Act by the Corporation or the association:
-
-  - **((v))** An instrument securing or evidencing all or any part of any financial assistance granted by the Rehabilitation Board:
-
-  - **((w))** An instrument of election to which section 74 of the Estate and Gift Duties Act 1968 applies:
-
-  - **((x))** A certificate of title issued under section 151 of the Public Works Act 1928:
-
-  - **((y))** A power of attorney for the purposes of section 33 of the New Zealand Loans Act 1953, or section 77 of the Local Authorities Loans Act 1956.
-
-- **((2))** No stamp duty shall be paid on any instrument required for any of the purposes of—
-
-  - **((a))** The Child Welfare Act 1925:
-
-  - **((b))** Subsection (1) of section 6, or subsection (1) of section 7, of the Statutory Land Charges Act 1928:
-
-  - **((c))** Section 41 of the Wages Protection and Contractors’ Liens Act 1939:
-
-  - **((d))** The Rural Housing Act 1939, by any County Council:
-
-  - **((e))** The Earthquake and War Damage Act 1944:
-
-  - **((f))** Section 73 or section 75 of the Fire Services Act 1949:
-
-  - **((g))** Part II, Part VII, or Part XII of the Shipping and Seamen Act 1952:
-
-  - **((h))** Section 19 or section 22 of the Hospitals Act 1957:
-
-  - **((i))** The Family Benefits (Home Ownership) Act 1964:
-
-  - **((j))** The Social Security Act 1964:
-
-  - **((k))** Subsection (2) of section 96 of the Rating Act 1967:
-
-  - **((l))** The Domestic Proceedings Act 1968.
+- Subsection (1)(f) was amended, as from 21 September 1972, by section 42(3) Coal Mines Amendment Act 1972 (1972 No 8) (repealed by section 26(2) Coal Mines Act 1979 (1979 No 21)) by inserting the words or the Coal Mines Act 1925. That reference was replaced by a reference to the Coal Mines Act 1979. However, both the Mining Act 1971 (1971 No 25) and the Coal Mines Act 1979 (1979 No 21) were repealed by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96). The subject matter of the Mining Act and the Coal Mines Act is now covered by the Health and Safety in Employment Act 1992, the Resource Management Act 1991 (1991 No 69), and the Crown Minerals Act 1991 (1991 No 71).
+- Subsection (1)(u) was amended by section 50(1) Housing Corporation Act 1974 (1974 No 19) by substituting the words Housing Corporation for the words State Advances Corporation. The words , or the Rural Banking and Finance Corporation of New Zealand were inserted by section 50 Rural Banking and Finance Corporation Act 1974 (1974 No 3) (repealed by section 21(2) Rural Banking and Finance Corporation Act 1989 (1989 No 81)), and omitted, as from 31 October 1989, by section 21(1) Rural Banking and Finance Corporation Act 1989 (1989 No 81).
+- Subsection (2)(d) was amended, as from 12 December 1979, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by substituting the words territorial authority within the meaning of the Local Government Act 1974 for the words County Council.
+- Subsection (2)(d) was repealed, as from 12 December 1995, by section 2 Stamp and Cheque Duties Amendment Act 1995 (1995 No 76).
+- Subsection (2)(f) was substituted, as from 1 April 1976, by section 93(2) Fire Service Act 1975 (1975 No 42).
+- Subsection (2)(k) was amended, as from 1 April 1989, by substituting the reference to s 162(2) Rating Powers Act 1988 (1988 No 97) for the reference to s 96(2) of the repealed Rating Act 1967 (1967 No 123).
+- Subsection 2(l) was amended by substituting the reference to the Family Proceedings Act 1980 (1980 No 94) for the reference to the Domestic Proceedings Act 1963 (1963 No 71).
+- Subsection (2)(m) was inserted by section 42(2) Accident Compensation Act 1972 (1972 No 43). This amendment was declared to continue in force by section 122(3)(a) Accident Compensation Act 1982 (1982 No 181). The Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13) repealed the 1982 Act.
+- Subsection (2)(n) was inserted, as from 2 July 1974, by section 5(6) Cornish Companies Management Act 1974 (1974 No 27), and substituted, as from 13 October 1978, by section 4(3) Cornish Companies Management Amendment Act 1978 (1978 No 57).
+- Subsection (2)(o) was inserted, as from 1 February 1977, by section 54 Matrimonial Property Act 1976 (1976 No 166).
+- Subsection (2)(p) was inserted, as from 5 October 1978, by section 10 Trustee Companies Management Amendment Act 1978 (1978 No 39).
+- Subsection (2)(q) was inserted , as from 24 December 1986, by section 14 Reserve Bank of New Zealand Amendment Act 1986 (1986 No 131), and substituted, as from 1 February 1990, by section 185 Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Subsection (2)(r) was inserted, as from 16 December 1987, by section 14 Auckland Airport Act 1987 (1987 No 195).
+- Subsection (2)(s) was inserted, as from 28 August 1990, by section 35 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Subsection 1(a) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsections (1)(c) to (1)(e) were repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsections (1)(g) to (1)(k) were repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsection (1)(ka) was inserted, as from 1 April 1984, by section 52 Trustee Banks Act 1983 (1983 No 116), and repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsection (1)(l) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsection (1)(la) was inserted, as from 8 November 1974, by section 2(2) Stamp and Cheque Duties Amendment Act (No 2) 1974 (1974 No 135), and repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsection (1)(m) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsections (1)(p) to (1)(q) were repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsection (1)(t) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsections (1)(v) to (1)(w) were repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16)
+- Subsection 1(x) was repealed, as from 8 November 1974, by section 2(3) Stamp and Cheque Duties Amendment Act (No 2) 1974 (1974 No 135).
+- Subsection (1)(y) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsections (2)(a) to (2)(c) were repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Subsection (2)(e) was repealed, as from 1 January 1994, by section 39(1) Earthquake Commission Act 1993 (1993 No 84).
+- Subsection (2)(g) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

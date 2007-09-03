@@ -1,15 +1,9 @@
 # Section 66: Persons liable for stamp duty
 
-- **((1))** All persons by whom an instrument is executed or who acquire any property or right by virtue of the instrument shall, unless the instrument is one of those mentioned in subsection (2) of this section, be jointly and severally liable to pay the stamp duty payable on it.
+*[repealed]*
 
-- **((2))** The mortgagor alone shall be liable to pay the deed duty on any—
+## History
 
-  - **((a))** Mortgage of land to a public authority; or
-
-  - **((b))** Instrument of discharge or partial discharge of a mortgage of land to a public authority; or
-
-  - **((c))** Instrument whereby any term of a mortgage of land to a public authority is varied.
-
-- **((3))** Notwithstanding anything in subsection (1) of this section, but subject to any agreement otherwise between the parties, conveyance duty paid by anyone other than the person to whom the conveyance is made, and lease duty paid by anyone other than the lessee, under the instrument liable to the duty, may be recovered from the person to whom the conveyance is made or the lessee.
-
-- **((4))** For the purposes of this section, the term duty includes any penalty.
+- Subsection (1) was amended, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16) by omitting the words , unless the instrument is one of those mentioned in subsection (2) of this section,.
+- Subsection (2) was repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

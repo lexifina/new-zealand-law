@@ -1,3 +1,8 @@
 # Section 89: Offence to give false information
 
-Any person who wilfully or negligently gives any false information to the Commissioner or any officer of the Inland Revenue Department, or any person who in relation to his own or any other person’s liability for any duty or penalty payable under this Act, wilfully or negligently misleads, or attempts to mislead, the Commissioner or any officer of the Inland Revenue Department, commits an offence and is liable on summary conviction to a fine not exceeding $500.
+*[repealed]*
+
+## History
+
+- Section 89 was amended, as from 1 January 1978, by section 5 Stamp and Cheque Duties Amendment Act 1977 (1977 No 97) by substituting the expression $2,000 for the expression $500.
+- Sections 87 to 89, 90(2), 91(3) and 92A to 94 were repealed by section 22(1) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.

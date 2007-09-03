@@ -1,3 +1,7 @@
 # Section 23: Conveyance duty reduced if gift duty paid on conveyance
 
-If any conveyance wholly or partly constitutes a dutiable gift of the property conveyed for which gift duty has been paid, or ceases to be payable, or is refunded, under the Estate and Gift Duties Act 1968, the value of the property for which the gift duty has been paid, or ceases to be payable, or is refunded, shall be deducted from the value of the property for which conveyance duty on any instrument of conveyance of the property would, were it not for this section, be payable; and conveyance duty shall be computed only on the remaining value.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

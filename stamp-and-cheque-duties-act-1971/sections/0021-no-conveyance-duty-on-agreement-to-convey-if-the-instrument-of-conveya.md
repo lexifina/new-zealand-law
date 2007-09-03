@@ -1,5 +1,7 @@
 # Section 21: No conveyance duty on agreement to convey if the instrument of conveyance executed pursuant to it is duly stamped
 
-- **((1))** If an instrument of conveyance executed pursuant to an instrument of agreement to convey is, together with the agreement, presented for stamping within the required time, and is duly stamped with conveyance duty, no conveyance duty shall be payable on the instrument of agreement to convey to the extent that effect is given to it by the instrument of conveyance.
+*[repealed]*
 
-- **((2))** For the purposes of this section, the expression within the required time, in relation to an instrument of agreement to convey land, means within 6 months after its date of execution, or, in the case of an instrument executed out of New Zealand, within 6 months after the date of its first receipt in New Zealand after execution; and, in relation to an instrument of agreement to convey other property, means within 3 months after its date of execution, or, in the case of an instrument executed out of New Zealand, within 3 months after the date of its first receipt in New Zealand after execution.
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

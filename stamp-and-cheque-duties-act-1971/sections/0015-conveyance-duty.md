@@ -1,15 +1,10 @@
 # Section 15: Conveyance duty
 
-- **((1))** Stamp duty payable on an instrument of conveyance shall be a conveyance duty computed on the value of the property conveyed.
+*[repealed]*
 
-- **((2))** The value of the property conveyed shall be ascertained in accordance with Part III of this Act.
+## History
 
-- **((3))** Conveyance duty shall be computed at the rate of $1 for each $100, and for such amount as may be less than $100, of the value of the property conveyed; but if the property conveyed by an instrument of conveyance, other than a share warrant issued under the Companies Act 1955, is—
-
-  - **((a))** A mortgage or debenture, or any money payable or to become payable, or any thing in action, or any interest in a trust fund; or
-
-  - **((b))** Shares or any right to the issue of shares or any equitable interest in shares; or
-
-  - **((c))** A mining right, or any legal or equitable interest in a mining right,—
-
-  the duty shall be computed at the rate of 40 cents for each $100, and for such amount as may be less than $100.
+- Subsection (2A) was inserted, as from 10 July 1981, by section 2(1) Stamp and Cheque Duties Amendment Act 1981 (1981 No 7). *See* also section 1(3) and (4) of that Act.
+- Subsections (2B) and (2C) were inserted, as from 6 August 1982, by section 2(1) Stamp and Cheque Duties Amendment Act 1982 (1982 No 8).
+- Subsection (3) was substituted, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16). Subsection (3) was amended, as from 1 July 1994, by section 4 Stamp and Cheque Duties Amendment Act 1994 (1994 No 79) by inserting the words or the Companies Act 1993.
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

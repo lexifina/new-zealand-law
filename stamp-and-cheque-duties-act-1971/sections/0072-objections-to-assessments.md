@@ -1,17 +1,11 @@
 # Section 72: Objections to assessments
 
-- **((1))** Subject to subsection (4) of this section, any person liable to pay stamp duty who is dissatisfied with the assessment of that duty by the Commissioner may, within 1 month after the date on which notice of the assessment was given to him by the Commissioner, object to it by notifying the Commissioner in writing, stating shortly the grounds of his objection.
+*[repealed]*
 
-- **((2))** No objection given after expiry of the month mentioned in subsection (1) of this section shall have any effect unless the Commissioner in his discretion notifies the objector that he accepts it.
+## History
 
-- **((3))** The Commissioner shall consider every objection received in due time, or any other objection accepted by him at his discretion under subsection (2) of this section, and allow or disallow it, wholly or partly, and notify the objector of his decision.
-
-- **((4))** This section shall not confer any right of objection to—
-
-  - **((a))** Any decision or determination of the Commissioner made in exercise of any power or discretion conferred on him to enlarge or extend the time for giving any notice, making any application, delivering any statement, or doing any other act, matter, or thing; or
-
-  - **((b))** Any matter which is left to the discretion, judgment, opinion, approval, consent, or determination of the Minister, or any act, matter, or thing done or omitted by him under the provisions of this Act or of any regulations made under the Inland Revenue Department Act 1952; or
-
-  - **((c))** Any valuation made by the Valuer-General; or
-
-  - **((d))** Any matter which by any provision in Part IV or in this part of this Act is left to the discretion, judgment, opinion, approval, or determination of the Commissioner.
+- Subsection (1) (that part before paragraph (a)) was amended, as from 13 March 1992, by section 2(1) Stamp and Cheque Duties Amendment Act 1992 (1992 No 4) by inserting the words or, within such extended time as the Commissioner may allow on the application of the person made before the expiry of— to the end of the subsection.
+- Subsection (2) was amended, as from 13 March 1992, by section 3(2) Stamp and Cheque Duties Amendment Act 1992 (1992 No 4) by inserting the words , or after such extended time as the Commissioner may allow under that subsection,.
+- Subsection (3) was repealed, as from 1 April 1994, by section 3(1) Stamp and Cheque Duties Amendment Act 1993 (1993 No 133). The repeal of subsection (3) applies to objections lodged on or after 1 April 1994.
+- The reference to the Inland Revenue Department Act 1974 in subsection (4)(b) replaced a reference to the Inland Revenue Department Act 1952.
+- Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by section 14(1) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* section 14(2) and (3) of that Act as to the transitional provisions. See section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.

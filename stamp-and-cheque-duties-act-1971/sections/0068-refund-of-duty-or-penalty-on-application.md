@@ -1,15 +1,9 @@
 # Section 68: Refund of duty or penalty on application
 
-- **((1))** If at any time within 8 years after payment of any stamp duty or penalty, or within such further time if written application for the refund of the duty or penalty has been made by the person entitled to it within that 8 years, the Commissioner is satisfied that—
+*[repealed]*
 
-  - **((a))** The duty or penalty has been paid in error or in excess of the amount properly payable; or
+## History
 
-  - **((b))** The duty or penalty has been paid on an instrument which on its execution was not a fully operative instrument, and that the instrument has failed to become fully operative and has been cancelled or destroyed, and that the failure was not due to the act, omission, or default of the person by whom the duty or penalty has been paid or to the act, omission, or default of any other person with the consent, acquiescence, connivance, or concurrence of the person by whom the duty or penalty has been paid; or
-
-  - **((c))** The duty or penalty has been paid on an instrument of conveyance or a lease which has not been carried into effect, whether directly or indirectly, in favour of the person to whom the conveyance is made or the lessee or any person claiming under the person to whom the conveyance is made or the lessee, and has been rescinded; or
-
-  - **((d))** The duty or penalty has been paid on an instrument that has been inadvertently spoiled, defaced, lost, or destroyed, and that another instrument made in substitution for it between the same parties and for the same purpose has been executed and stamped,—
-
-  he may refund the duty or penalty to the person entitled to it.
-
-- **((2))** The refund of any stamp duty or penalty shall be noted on the instrument for which the duty or penalty was paid, by a stamp prescribed by the Commissioner for the purpose of indicating the amount of duty or penalty refunded; but if the instrument for which the duty or penalty was paid has been lost or destroyed, the refund shall be noted by the use of the prescribed stamp on the instrument issued in substitution for it.
+- Subsection (1) was repealed by section 11 Stamp and Cheque Duties Amendment Act 1996 (1996 No 60) with application, as from 1 April 1997, to tax obligations, liabilities, and rights that are to be performed under or arise in respect of: (a) Every instrument of conveyance executed; and (b) Every bill of exchange made, drawn, or prepaid under section 81 or section 82 or section 83 of the principal Act; and (c) Every liable transaction entered into. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- A new subsection (1) was inserted, by section 81 Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101), with application to every instrument of conveyance executed, every bill of exchange made, drawn, or prepaid under sections 81 to 83 of the principal Act and every liable transaction entered into on or after 1 April 1997.
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.

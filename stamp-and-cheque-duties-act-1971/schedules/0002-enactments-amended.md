@@ -1,26 +1,28 @@
-# SECOND SCHEDULE: Enactments Amended
+# Schedule 2: Enactments amended
 
 *Made under Section 100*
 
 | Title of Act | Amendment |
 | --- | --- |
-| 1925, No. 22—The Child Welfare Act 1925. (1957 Reprint, Vol. 2, p. 1.) | By omitting from subsection (2) of section 39 the words No stamp duty shall be chargeable on any instrument made for the purposes of this Act, and. |
-| 1927, No. 45—The Rural Intermediate Credit Act 1927. (1957 Reprint, Vol. 13, p. 595.) | By omitting from subsection (2) of section 42 the words Every such statutory declaration shall be exempt from stamp duty. |
-|  | By omitting from subsection (4) of the same section the words No stamp duty shall be payable in respect of the certificate of incorporation issued under the Companies Act 1955 in respect of an association, and. |
-| 1928, No. 21—The Public Works Act 1928. (1957 Reprint, Vol. 12, p. 475.) | By omitting from subsection (2) of section 151 the words stamp duty or. |
-| 1936, No. 33—The Mortgagors and Lessees Rehabilitation Act 1936 | By repealing section 74, and substituting the following section:“74No fees shall be payable to any District Land Registrar, Registrar of Deeds, Registrar of the Supreme Court, or any other person for registering any order of the Court, or any instrument that is executed pursuant to an order of the Court for the purpose of varying or replacing any adjustable security.” |
-| 1939, No. 27—The Wages Protection and Contractors’ Liens Act 1939. (1957 Reprint, Vol. 16, p. 449.) | By omitting from subsection (4) of section 41 the words A statement of claim of lien shall not be liable to stamp duty. |
-| 1939, No. 32—The Rural Housing Act 1939. (1957 Reprint, Vol. 13, p. 585.) | By omitting from section 5 the words No stamp duty shall be charged in respect of any agreement required by the Council, and. |
-| 1941, No. 25—The Rehabilitation Act 1941. (1957 Reprint, Vol. 13, p. 233.) | By omitting from paragraph (c) of subsection (2) of section 19 the words stamp duties or. |
-| 1949, No. 39—The Finance Act 1949. (1957 Reprint, Vol. 5, p. 155; Vol. 7, pp. 35, 159.) | By omitting from subsection (3) of section 6 the words Every such agreement shall be exempt from stamp duty. |
-| 1952, No. 34—The Land Settlement Promotion and Land Acquisition Act 1952. (Reprinted 1969, Vol. 3, p. 2235.) | By repealing section 41, and substituting the following section:“41No fees shall be payable to any District Land Registrar or Registrar of Deeds for registering any order of the Court, or on the deposit of any statutory declaration under section 24 of this Act.” |
-| 1953, No. 94—The Maori Affairs Act 1953. (Reprinted 1968, Vol. 3, p. 2199.) | By repealing subsection (3) of section 214, and substituting the following subsection:“(3)If the value of the land or interest in land comprised in any such vesting order exceeds the sum of $200, conveyance duty shall, subject to subsections (4) to (6) of this section, be payable on the vesting order in accordance with the Stamp and Cheque Duties Act 1971.” |
-| 1955, No. 63—The Companies Act 1955. (Reprinted 1968, Vol. 3, p. 1759.) | By omitting from subsection (2) of section 60 the words stamped with the same stamp duty as would have been payable if the contract had been reduced to writing, and those particulars shall be deemed to be an instrument within the meaning of the Stamp Duties Act 1954. |
-| By repealing subsection (4) of section 32, and substituting the following subsection:“(4)No fee shall be payable to the Registrar in respect of any change of name under subsection (2) of this section or in respect of any document required for the purposes of or by reason of any such change of name.” |  |
-| 1957, No. 40—The Hospitals Act 1957. (1957 Reprint, Vol. 6, p. 119.) | By omitting from paragraph (d) of subsection (2) of section 19, and also from paragraph (g) of subsection (2) of section 22, the words and no conveyance or instrument required in that behalf shall be subject to any duty under the Stamp Duties Act 1954. |
-| 1959, No. 30—The Post Office Act 1959 | By repealing subsection (2) of section 15, and substituting the following subsection:“(2)Impressions made by any such machine lawfully used shall be valid for the payment of postage, charges on telegrams, and any duty payable under the Stamp and Cheque Duties Act 1971, in the same manner as if adhesive stamps were used.” |
-| By omitting from the definition of Stamp in section 67 the words or the Stamp Duties Act 1954. |  |
-| By repealing section 69, and substituting the following section:“69Use of stamps“(1)Subject to the provisions of section 74 of this Act, all stamps created under this Part of this Act shall be available for the purposes of this Act and the Stamp and Cheque Duties Act 1971, and all the provisions of those Acts, including the penal provisions, shall apply accordingly.“(2)The Governor-General may, by Order in Council, direct that any duty, fee, fine, or penalty payable in money to the Crown under any Act shall be collected by means of stamps.“(3)So long as any such Order remains in force all duties, fees, fines, and penalties to which the Order relates shall be received by stamps denoting the sum payable, and not in money.“(4)By the same or any other Order in Council the Governor-General may make regulations—“(a)Prescribing the documents to which stamps so used for payment of duties, fees, fines, or penalties shall be affixed:“(b)Prescribing the mode of cancellation of stamps so used:“(c)Prescribing the duties of officers charged with the collection of the duties, fees, fines, or penalties in respect of stamps so used:“(d)Making such other provisions as he deems necessary or convenient for the administration of this section.” |  |
-| By omitting from subsection (1) of section 75 the words Where the Minister of Finance determines to discontinue the use of any die for the purposes of the Stamp Duties Act 1954, or. |  |
-| By omitting from section 134 the words or stamp duty. |  |
-| 1968, No. 35—The Estate and Gift Duties Act 1968 | By repealing the proviso to section 62, and substituting the following proviso:“Provided that if the dutiable gift is effected by an instrument which is exempted under section 23 or section 34 of the Stamp and Cheque Duties Act 1971 from stamp duty on the amount on which gift duty is payable, the gift duty payable on the dutiable gift shall not be less than the amount of stamp duty from which the instrument is so exempted.” By omitting from section 74 the words and no stamp duty shall be payable on the instrument of election. |
+|  |  |
+| 1927, No 45-The Rural Intermediate Credit Act 1927. (1957 Reprint, Vol 13, p 595.) | These amendments have been incorporated in the reprinted Rural Intermediate Credit Act 1927 (1982, RS Vol 11, p 264). |
+|  |  |
+| 1952, No 34-The Land Settlement Promotion and Land Acquisition Act 1952. (Reprinted 1969, Vol 3, p 2235.) | This amendment has been incorporated in the reprinted Land Settlement Promotion and Land Acquisition Act 1952 (1979, RS Vol 3, p 179). |
+|  |  |
+| 1957, No 40-The Hospitals Act 1957 (1957 Reprint, Vol 6, p 119) | These amendments have been incorporated in the reprinted Hospitals Act 1957 (1987, RS Vol 19, p 665). |
+
+> Child Welfare Act 1925 (1925 No 22): repealed, as from 1 April 1975, by section 109 Children and Young Persons Act 1974 (No 72).
+
+> Companies Act 1955 (1955 No 63): repealed, as from 6 December 1983, by section 26(C) Companies Amendment Act 1983 (1983 No 52), and section 4(1) Companies Amendment Act 1980 (1980 No 43) (impliedly).
+
+> Estate and Gift Duties Act 1968 (1968 No 35): repealed, as from 13 March 1992, by section 2(2)(a) Estate and Gift Duties Amendment Act 1992 (1992 No 3).
+
+> Finance Act 1949 (1949 No 39): repealed, as from 1 April 1978, by section 163(1) Public Finance Act 1977 (1977 No 65).
+
+> Maori Affairs Act 1953 (1953 No 94): repealed, as from 1 July 1993, by section 362(2) Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+> Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33), Wages Protection and Contractors' Liens Act 1939 (1939 No 27), the Rural Housing Act 1939 (1939 No 32), and the Post Office Act 1959 (1959 No 30): repealed, as from 17 March 1988, by section 7(1) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+> Public Works Act 1978: repealed, as from 1 January 1973, by section 8(1) Counties Amendment Act 1972 (1972 No 132).
+
+> Rehabilitation Act 1941 (1941 No 25): repealed, as from 1 August 1991, by section 2(1) Rehabilitation Act Repeal Act 1991 (1991 No 80).

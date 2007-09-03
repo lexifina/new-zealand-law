@@ -1,3 +1,7 @@
 # Section 64: Use of prescribed stamp on certain instruments
 
-If the stamp duty payable on an instrument in any way depends on the duty payable on another instrument, the duty paid on each instrument shall be noted on the other instrument by the use of a stamp prescribed by the Commissioner for the purpose.
+*[repealed]*
+
+## History
+
+- Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.
