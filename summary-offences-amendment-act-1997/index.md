@@ -14,6 +14,5 @@
 
 ### Schedules
 
-- [Schedule 1: New Schedules Added to Principal Act](schedules/0001-new-schedules-added-to-principal-act.md)
-- [Schedule 4: Serious Drug Offences](schedules/0004-serious-drug-offences.md)
-- [Schedule 2: Amendments to Principal Act to Increase Fines](schedules/0002-amendments-to-principal-act-to-increase-fines.md)
+- [Schedule 1: New schedules added to principal Act](schedules/0001-new-schedules-added-to-principal-act.md)
+- [Schedule 2: Amendments to principal Act to increase fines](schedules/0002-amendments-to-principal-act-to-increase-fines.md)
