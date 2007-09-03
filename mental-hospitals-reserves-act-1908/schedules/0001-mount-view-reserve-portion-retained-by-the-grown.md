@@ -1,3 +1,0 @@
-# FIRST SCHEDULE.: Mount View Reserve (Portion retained by the Grown)
-
-All that area in the City of Wellington, containing by admeasurement 51 acres 2 roods 29·4 perches, more or less, being part of the land described in the First Schedule to the Wellington Asylum, Home, Hospitals, and Orphanage Reserves Act, 1888: bounded towards the north by the Wellington College land; towards the east by the land described in the Second Schedule hereto; towards the south generally by the abutment of Coromandel Street, by Town Acres Nos. 773, 772, and 771, part of Owen Street, the Aged Home land, Hospital Reserve, and Hospital Road; and towards the west by Town Acres Nos. 758, 757, 756, 747, 746, and the abutments of Drummond and Broomhedge Streets.
