@@ -1,15 +1,15 @@
 # Section 19: Residential land
 
-Subject to any regulations made under this Act and to the Third Schedule to this Act, where a residential building is deemed to be insured under this Act against natural disaster damage, the residential land on which that building is situated shall, while that insurance of the residential building is in force, be deemed to be insured under this Act against natural disaster damage to the amount (exclusive of goods and services tax) which is the sum of, in the case of any particular damage,—
+Subject to any regulations made under this Act and to Schedule 3 to this Act, where a residential building is deemed to be insured under this Act against natural disaster damage, the residential land on which that building is situated shall, while that insurance of the residential building is in force, be deemed to be insured under this Act against natural disaster damage to the amount (exclusive of goods and services tax) which is the sum of, in the case of any particular damage,—
 
-- **((a))** The value, at the site of the damage, of—
+- **(a)** The value, at the site of the damage, of—
 
-  - **((i))** If there is a district plan operative in respect of the residential land, an area of land equal to the minimum area allowable under the district plan for land used for the same purpose that the residential land was being used at the time of the damage; or
+  - **(i)** If there is a district plan operative in respect of the residential land, an area of land equal to the minimum area allowable under the district plan for land used for the same purpose that the residential land was being used at the time of the damage; or
 
-  - **((ii))** An area of land of 4000 square metres; or
+  - **(ii)** An area of land of 4000 square metres; or
 
-  - **((iii))** The area of land that is actually lost or damaged—
+  - **(iii)** The area of land that is actually lost or damaged—
 
   whichever is the smallest; and
 
-- **((b))** The indemnity value of any property referred to in paragraphs (d) and (e) of the definition of the term residential land in section 2(1) of this Act that is lost or damaged.
+- **(b)** The indemnity value of any property referred to in paragraphs (d) and (e) of the definition of the term *residential land* in section 2(1) of this Act that is lost or damaged.
