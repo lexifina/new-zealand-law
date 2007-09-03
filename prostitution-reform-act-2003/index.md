@@ -112,4 +112,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to enactments](schedules/9999-consequential-amendments-to-enactments.md)
+- [Schedule: Consequential amendments to enactments](schedules/schedule-consequential-amendments-to-enactments.md)

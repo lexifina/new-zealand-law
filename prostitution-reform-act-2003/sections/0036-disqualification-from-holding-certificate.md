@@ -1,29 +1,33 @@
 # Section 36: Disqualification from holding certificate
 
-- **((1))** A person is disqualified from holding a certificate if he or she has been convicted at any time of any of the disqualifying offences set out in subsection (2), or has been convicted of an attempt to commit any such offence, of conspiring to commit any such offence, or of being an accessory after the fact to any such offence.
+- **(1)** A person is disqualified from holding a certificate if he or she has been convicted at any time of any of the disqualifying offences set out in subsection (2), or has been convicted of an attempt to commit any such offence, of conspiring to commit any such offence, or of being an accessory after the fact to any such offence.
 
-- **((2))** The disqualifying offences are as follows:
+- **(2)** The disqualifying offences are as follows:
 
-  - **((a))** an offence under this Act (other than an offence under section 39(3), section 40(2), and section 41(3)):
+  - **(a)** an offence under this Act (other than an offence under section 39(3), section 40(2), and section 41(3)):
 
-  - **((b))** an offence under any of the following sections or Parts of the Crimes Act 1961 that is punishable by 2 or more years' imprisonment:
+  - **(b)** an offence under any of the following sections or Parts of the Crimes Act 1961 that is punishable by 2 or more years' imprisonment:
 
-    - **((i))** section 98A (participation in an organised criminal group):
+    - **(i)** section 98A (participation in an organised criminal group):
 
-    - **((ii))** sections 127 to 144C (includes sexual crimes):
+    - **(ii)** sections 127 to 144C (includes sexual crimes):
 
-    - **((iii))** Part VIII (includes murder, manslaughter, assault, and abduction):
+    - **(iii)** Part 8 (includes murder, manslaughter, assault, and abduction):
 
-    - **((iv))** sections 234 to 244 (robbery, extortion, and burglary):
+    - **(iv)** sections 234 to 244 (robbery, extortion, and burglary):
 
-    - **((v))** section 257A (money laundering).
+    - **(v)** section 257A (money laundering).
 
-  - **((c))** an offence under the Arms Act 1983 that is punishable by imprisonment:
+  - **(c)** an offence under the Arms Act 1983 that is punishable by imprisonment:
 
-  - **((d))** in relation to the Misuse of Drugs Act 1975,—
+  - **(d)** in relation to the Misuse of Drugs Act 1975,—
 
-    - **((i))** an offence under section 6 (other than possession of a Class C controlled drug):
+    - **(i)** an offence under section 6 (other than possession of a Class C controlled drug):
 
-    - **((ii))** an offence under section 9, section 12A, or section 12B:
+    - **(ii)** an offence under section 9, section 12A, section 12AB, or section 12B:
 
-    - **((iii))** an offence under any other section, but only if it relates to a Class A or a Class B controlled drug.
+    - **(iii)** an offence under any other section, but only if it relates to a Class A or a Class B controlled drug.
+
+## History
+
+- Subsection (2)(d)(ii) was amended, as from 22 June 2005, by section 23 Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the expression section 12AB, after the expression 12A,.
