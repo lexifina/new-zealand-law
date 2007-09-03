@@ -1,5 +1,8 @@
 # Section 34: Annual report
 
-- **((1))** As soon as practicable after the end of each calendar year, the Secretary shall furnish to the Minister a report on the operations of the Ministry for that year.
+*[repealed]*
 
-- **((2))** A copy of the report shall be laid before the House of Representatives within 16 sitting days after it has been supplied to the Minister if Parliament is then in session and, if not, shall be laid before the House of Representatives within 16 sitting days after the commencement of the next ensuing session.
+## History
+
+- Subsection (1) was amended, as from 20 November 1989, by section 2 Environment Amendment Act 1989 (1989 No 114) by substituting the words financial year of the Ministry for the words calendar year.
+- Section 34 was repealed, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).

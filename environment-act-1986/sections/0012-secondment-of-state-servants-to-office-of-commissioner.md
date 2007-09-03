@@ -1,3 +1,7 @@
 # Section 12: Secondment of State servants to office of Commissioner
 
-Any employee of any branch of the State services may be seconded to the office of the Commissioner on such terms and conditions as are agreed between the branch of the State services and the Commissioner.
+*[repealed]*
+
+## History
+
+- This section was repealed, as from 1 April 1996, by section 3 Environment Amendment Act 1996 (1996 No 11).
