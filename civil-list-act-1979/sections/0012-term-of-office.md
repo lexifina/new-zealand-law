@@ -1,7 +1,8 @@
 # Section 12: Term of office
 
-- **((1))** Every person appointed as a Parliamentary Under-Secretary shall vacate that office if that person ceases to be a member of Parliament:
+*[repealed]*
 
-  Provided that no person who is in office as a Parliamentary Under-Secretary immediately before the dissolution of any Parliament shall, by the operation of this section, vacate office on that dissolution.
+## History
 
-- **((2))** Subject to the foregoing provisions of this section, every person appointed as a Parliamentary Under-Secretary shall hold office as such during the pleasure of the Governor-General.
+- Subsection (1) was amended, as from 8 March 1985, by section 5 Civil List Amendment Act 1985 (1985 No 48), by inserting the words within 21 days.
+- Sections 9 to 15 were repealed, as from 1 January 1987, by section 27 Constitution Act 1986 (1986 No 114).

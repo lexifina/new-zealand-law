@@ -1,5 +1,7 @@
 # Section 15: Execution of instruments by Parliamentary Under-Secretary
 
-- **((1))** Every instrument that is executed by a Parliamentary Under-Secretary on behalf of a Minister of the Crown shall be signed by the Parliamentary Undersecretary with the personal signature of the Parliamentary Under-Secretary, to which shall be added the words Parliamentary Under-Secretary, for the Minister of , or words to the like effect.
+*[repealed]*
 
-- **((2))** Every instrument that is executed by a Parliamentary Under-Secretary on behalf of a Minister of the Crown shall be as valid and effective as if it had been executed by that Minister.
+## History
+
+- Sections 9 to 15 were repealed, as from 1 January 1987, by section 27 Constitution Act 1986 (1986 No 114).

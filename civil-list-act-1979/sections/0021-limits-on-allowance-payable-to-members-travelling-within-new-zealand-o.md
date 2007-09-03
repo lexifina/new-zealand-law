@@ -1,7 +1,7 @@
 # Section 21: Limits on allowance payable to members travelling within New Zealand on public business
 
-Where the Higher Salaries Commission determines that travelling allowances and travelling expenses are payable to any member of Parliament who travels within New Zealand on public service at the request of any Minister of the Crown,—
+*[repealed]*
 
-- **((a))** The rate of any travelling allowance so determined shall not exceed the rate of travelling allowance for the time being payable to members of the Executive Council; and
+## History
 
-- **((b))** The travelling allowances and travelling expenses so determined shall not be payable in respect of travelling undertaken by a member wholly within the member’s own electorate.
+- Section 21 was repealed, as from 1 April 2003, by section 4(1) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
