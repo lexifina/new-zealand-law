@@ -11,4 +11,4 @@
 
 ### Schedules
 
-- [Schedule : New Fourth Schedule of Principal Act](schedules/9999-new-fourth-schedule-of-principal-act.md)
+- [Schedule: New Schedule 4 of principal Act](schedules/schedule-new-schedule-4-of-principal-act.md)
