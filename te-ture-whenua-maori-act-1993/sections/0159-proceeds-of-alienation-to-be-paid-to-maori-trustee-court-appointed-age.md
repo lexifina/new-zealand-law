@@ -1,27 +1,35 @@
 # Section 159: Proceeds of alienation to be paid to Maori Trustee, Court appointed agent, or trustees
 
-- **((1))** Subject to the succeeding provisions of this section, all proceeds derived from the alienation of any interest in Maori freehold land shall be paid to the Maori Trustee or the Court appointed agent or to trustees appointed under this Act; and the receipt of the Maori Trustee or the Court appointed agent or the trustees shall be a sufficient discharge for all such proceeds received by the Maori Trustee or the Court appointed agent or the trustees.
+- **(1)** Subject to the succeeding provisions of this section, all proceeds derived from the alienation of any interest in Maori freehold land shall be paid to the Maori Trustee or the Court appointed agent or to trustees appointed under this Act; and the receipt of the Maori Trustee or the Court appointed agent or the trustees shall be a sufficient discharge for all such proceeds received by the Maori Trustee or the Court appointed agent or the trustees.
 
-- **((2))** Nothing in this section shall apply to the proceeds of any alienation that—
+- **(2)** Nothing in this section shall apply to the proceeds of any alienation that—
 
-  - **((a))** Is effected by a vesting order under this Part of this Act; or
+  - **(a)** Is effected by a vesting order under this Part of this Act; or
 
-  - **((b))** Relates to an equitable interest in Maori land that is vested in the Maori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955; or
+  - **(b)** Relates to an equitable interest in Maori land that is vested in the Maori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955; or
 
-  - **((c))** Is effected by the Official Assignee or by any person as the trustee, executor, or administrator of an owner, otherwise than by an instrument separately executed by more than one person in respect of the several interests in the same land of more than one owner in common; or
+  - **(c)** Is effected by the Official Assignee or by any person as the trustee, executor, or administrator of an owner, otherwise than by an instrument separately executed by more than one person in respect of the several interests in the same land of more than one owner in common; or
 
-  - **((d))** Is effected by a Maori incorporation; or
+  - **(d)** Is effected by a Maori incorporation; or
 
-  - **((e))** Is effected by the trustees of a trust constituted under Part XII of this Act; or
+  - **(e)** Is effected by the trustees of a trust constituted under Part 12 of this Act; or
 
-  - **((f))** Is an alienation by way of mortgage.
+  - **(ea)** Is effected by the sole owner of the interest in the land; or
 
-- **((3))** When all money payable in respect of an alienation has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees, the Maori Trustee or Court appointed agent or trustees shall file in the Court a certificate to that effect.
+  - **(eb)** Is an alienation by way of sublease or by way of assignment of a lease, sublease, licence, or easement; or
 
-- **((4))** All money received by the Maori Trustee or the Court appointed agent or the trustees under this section shall, after the making of all proper deductions, be distributed by the Maori Trustee or the Court appointed agent or the trustees to the persons entitled to it.
+  - **(f)** Is an alienation by way of mortgage.
 
-- **((5))** All money payable to the Maori Trustee or the Court appointed agent or the trustees under this section shall, as it becomes due and payable, constitute a debt due to the Maori Trustee or the Court appointed agent or the trustees and shall be recoverable accordingly.
+- **(3)** When all money payable in respect of an alienation has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees, the Maori Trustee or Court appointed agent or trustees shall file in the Court a certificate to that effect.
 
-- **((6))** For services rendered by the Maori Trustee in respect of money received under this section, the Maori Trustee shall be entitled to commission at a rate determined in accordance with the provisions of the Maori Trustee Act 1953; and any such commission shall be payable by the alienee and shall be recoverable by the Maori Trustee as a debt due by the alienee.
+- **(4)** All money received by the Maori Trustee or the Court appointed agent or the trustees under this section shall, after the making of all proper deductions, be distributed by the Maori Trustee or the Court appointed agent or the trustees to the persons entitled to it.
 
-- **((7))** For services rendered by a Court appointed agent in respect of money received under this section, the agent shall likewise be entitled to commission at the rate payable to the Maori Trustee; and any such commission shall be payable by the alienee and shall be recoverable by the agent as a debt due by the alienee.
+- **(5)** All money payable to the Maori Trustee or the Court appointed agent or the trustees under this section shall, as it becomes due and payable, constitute a debt due to the Maori Trustee or the Court appointed agent or the trustees and shall be recoverable accordingly.
+
+- **(6)** For services rendered by the Maori Trustee in respect of money received under this section, the Maori Trustee shall be entitled to commission at a rate determined in accordance with the provisions of the Maori Trustee Act 1953; and any such commission shall be payable by the alienee and shall be recoverable by the Maori Trustee as a debt due by the alienee.
+
+- **(7)** For services rendered by a Court appointed agent in respect of money received under this section, the agent shall likewise be entitled to commission at the rate payable to the Maori Trustee; and any such commission shall be payable by the alienee and shall be recoverable by the agent as a debt due by the alienee.
+
+## History
+
+- Subsection (2)(ea) and (eb) were inserted, as from 1 July 1994, by section 7 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

@@ -1,13 +1,30 @@
 # Section 308: Aggregation orders
 
-- **((1))** Where the Court is satisfied that any 2 or more areas of land to which this Part of this Act applies could be more conveniently worked or dealt with if they were held in common ownership, but that there is no reason to cancel the existing titles, it may make an aggregation order vesting the areas of land in the aggregate of the owners of those areas.
+- **(1)** Where the Court is satisfied that any 2 or more areas of land to which this Part of this Act applies could be more conveniently worked or dealt with if they were held in common ownership, but that there is no reason to cancel the existing titles, it may make an aggregation order vesting the areas of land in the aggregate of the owners of those areas.
 
-- **((2))** Upon registration under the Land Transfer Act 1952, an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
+- **(2)** Upon registration under the Land Transfer Act 1952, an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
 
-- **((3))** Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
+- **(3)** Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
 
-- **((4))** The Court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 1952; and, in every such case,—
+- **(4)** Subject to subsection (5), the Court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 1952; and, in every such case,—
 
-  - **((a))** Each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
+  - **(a)** Each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
 
-  - **((b))** Section 306(5) of this Act shall apply, with any necessary modifications, as if the aggregation order were a partition order.
+  - **(b)** Section 306(5) of this Act shall apply, with any necessary modifications, as if the aggregation order were a partition order.
+
+- **(5)** Despite subsection (4), but subject to subsections (6) and (7), the provisions of section 293 relating to the Court's power to award, in a partition order, compensation for improvements effected on the land to which the order relates apply, with any necessary modifications, to the cancellation of any aggregation order under this section.
+
+- **(6)** Where land that will be affected by the cancellation of an aggregation order is—
+
+  - **(a)** land in respect of which a trust is constituted under Part 12; or
+
+  - **(b)** land vested in a Maori incorporation,—
+
+  the Court may not exercise the power conferred on the Court by subsection (5) unless it has first consulted the trustees or the management committee of the incorporation, as the case may require.
+
+- **(7)** The Court may not, under section 293(1) (as applied by subsection (5)), award additional land to any owner unless it is satisfied that the owner of the additional land has been given a reasonable opportunity of recompensing the owner who effected the improvements that would be the basis for the award of additional land.
+
+## History
+
+- Subsection (4) was amended, as from 11 April 2001, by section 15(1) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by substituting the words Subject to subsection (5), the for the word The.
+- Subsections (5), (6) and (7) were inserted, as from 11 April 2001, by section 15(2) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).

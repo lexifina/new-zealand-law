@@ -1,0 +1,17 @@
+# Section 231: Review of trusts
+
+- **(1)** The trustees or a beneficiary of a trust (other than a kai tiaki trust) constituted under this Part may apply to the Court to review the terms, operation, or other aspect of the trust.
+
+- **(2)** There can be no more than 1 review of a trust within a period of 24 consecutive months.
+
+- **(3)** The Court may, on any review,—
+
+  - **(a)** confirm the trust order for the trust without variation; or
+
+  - **(b)** exercise its powers under section 244; or
+
+  - **(c)** terminate the trust if the Court is satisfied that there is a sufficient degree of support for termination among the beneficiaries.
+
+## History
+
+- Section 231 was substituted, as from 1 July 2002, by section 34 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

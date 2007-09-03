@@ -1,11 +1,9 @@
-# Section 228: Trustees’ powers of alienation
+# Section 228: Trustees' powers of alienation
 
-- **((1))** Notwithstanding anything in the trust order, but subject to subsection (2) of this section, the trustees of a trust constituted under this Part of this Act shall have no power to sell any land vested in them for the purposes of the trust unless the proposal to sell has the consent of—
+*[repealed]*
 
-  - **((a))** At least three-quarters of the owners, where no owner has a defined share in the land; or
+## History
 
-  - **((b))** The persons who together own at least 75 percent of the beneficial freehold interest in the land.
-
-- **((2))** Subsection (1) of this section and section 147(2) of this Act shall not apply in any case where the Court is satisfied that it is necessary for the trustees to sell, for the purpose of effecting minor boundary adjustments, part of the land vested in the trustees for the purposes of the trust.
-
-- **((3))** Every alienation of any land by way of sale, transfer, or gift by the trustees of a trust constituted under this Part of this Act shall be of no force or effect unless and until it is confirmed by the Court under Part VIII of this Act.
+- Subsection (3) was amended, as from 1 July 1994, by section 13 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by omitting the expression , transfer,.
+- Section 228 was substituted, as from 11 April 2001, by section 10(1) Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
+- Section 228 was repealed, as from 1 July 2002, by section 58(g) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

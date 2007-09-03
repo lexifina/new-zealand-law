@@ -1,47 +1,55 @@
 # Section 284: Regulations
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make regulations prescribing the form of the constitution that is to be the constitution of every Maori incorporation.
+- **(1)** The Governor-General may from time to time, by Order in Council, make regulations—
 
-- **((2))** Without limiting the generality of subsection (1) of this section, regulations made under that subsection may provide for the following matters:
+  - **(a)** Prescribing the form of constitution for Maori incorporations; and
 
-  - **((a))** The mode of summoning and holding general meetings of shareholders, including the circumstances in which a shareholder may be required to withdraw:
+  - **(b)** Specifying matters in the constitution which may, by special resolution of the shareholders, be altered, added to, or replaced.
 
-  - **((b))** The quorum at a general meeting of shareholders:
+- **(2)** Without limiting the generality of subsection (1) of this section, regulations made under that subsection may provide for the following matters:
 
-  - **((c))** The manner in which voting is to be carried out at a general meeting of shareholders:
+  - **(a)** The mode of summoning and holding general meetings of shareholders, including the circumstances in which a shareholder may be required to withdraw:
 
-  - **((d))** The appointment of proxies for the purposes of any meeting of shareholders:
+  - **(b)** The quorum at a general meeting of shareholders:
 
-  - **((e))** The circumstances in which proxies may or may not act at any meeting of shareholders:
+  - **(c)** The manner in which voting is to be carried out at a general meeting of shareholders:
 
-  - **((f))** The matters that must be the subject of a special resolution and the quorum necessary for a particular resolution:
+  - **(d)** The appointment of proxies for the purposes of any meeting of shareholders:
 
-  - **((g))** The required majority to carry any particular special resolution:
+  - **(e)** The circumstances in which proxies may or may not act at any meeting of shareholders:
 
-  - **((h))** The carrying out of voting by postal vote or other method:
+  - **(f)** The matters that must be the subject of a special resolution and the quorum necessary for a particular resolution:
 
-  - **((i))** The control of the common seal of the incorporation:
+  - **(g)** The required majority to carry any particular special resolution:
 
-  - **((j))** The number of members of the committee of management and the manner in which those members are to be elected:
+  - **(h)** The carrying out of voting by postal vote or other method:
 
-  - **((k))** The term of office of members of the committee of management:
+  - **(i)** The control of the common seal of the incorporation:
 
-  - **((l))** The filling of extraordinary vacancies in the membership of the committee of management:
+  - **(j)** The number of members of the committee of management and the manner in which those members are to be elected:
 
-  - **((m))** The number of shares that shall be the minimum share unit for the incorporation:
+  - **(k)** The term of office of members of the committee of management:
 
-  - **((n))** The form of share transfer:
+  - **(l)** The filling of extraordinary vacancies in the membership of the committee of management:
 
-  - **((o))** The amendment of the share register:
+  - **(m)** The number of shares that shall be the minimum share unit for the incorporation:
 
-  - **((p))** The suspension of registration of transfers and transmissions of shares:
+  - **(n)** The form of share transfer:
 
-  - **((q))** The inspection by shareholders of the books and records of the incorporation:
+  - **(o)** The amendment of the share register:
 
-  - **((r))** The form of the share certificate:
+  - **(p)** The suspension of registration of transfers and transmissions of shares:
 
-  - **((s))** The form of the common seal:
+  - **(q)** The inspection by shareholders of the books and records of the incorporation:
 
-  - **((t))** Any transitional provisions required in relation to Maori incorporations in existence on the commencement of this Act, which transitional provisions may provide for the continuation in force in relation to such Maori incorporations or any of them of provisions of Part IV of the Maori Affairs Amendment Act 1967 or of any other enactment repealed by this Act:
+  - **(r)** The form of the share certificate:
 
-  - **((u))** Such other matters as are not inconsistent with this Act or with law.
+  - **(s)** The form of the common seal:
+
+  - **(t)** Any transitional provisions required in relation to Maori incorporations in existence on the commencement of this Act, which transitional provisions may provide for the continuation in force in relation to such Maori incorporations or any of them of provisions of Part 4 of the Maori Affairs Amendment Act 1967 or of any other enactment repealed by this Act:
+
+  - **(u)** Such other matters as are not inconsistent with this Act or with law.
+
+## History
+
+- Subsection (1) was substituted, as from 1 July 1994, by section 19 Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).

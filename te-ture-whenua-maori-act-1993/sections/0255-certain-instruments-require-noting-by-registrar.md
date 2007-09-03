@@ -1,13 +1,10 @@
 # Section 255: Certain instruments require noting by Registrar
 
-Where a Maori incorporation executes an instrument of alienation in respect of any Maori freehold land or any interest in Maori freehold land, being an instrument of alienation—
+*[repealed]*
 
-- **((a))** Which is not required to be confirmed under this Part of this Act; but
+## History
 
-- **((b))** Which is an instrument of alienation by which the Maori incorporation grants—
-
-  - **((i))** A lease or licence for a term of more than 21 years; or
-
-  - **((ii))** A mortgage,—
-
-  the Maori incorporation shall forward a copy of that instrument to the Registrar for noting and the Registrar shall note the contents of that instrument accordingly.
+- Paragraph (a) was amended, as from 24 June 1996, by section 8(1) Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35) by substituting the expression Part 8 for the words this Part.
+- Paragraph (b)(i) was substituted, as from 24 June 1996, by section 8(2) Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35).
+- Paragraph (b)(i) was amended, as from 11 April 2001, by section 13 Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11) by inserting the words (including any term or terms of renewal).
+- Section 255 was repealed, as from 1 July 2002, by section 58(i) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
