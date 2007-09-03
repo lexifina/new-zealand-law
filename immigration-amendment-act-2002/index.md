@@ -21,7 +21,4 @@
 - [Section 15: Offences](sections/0015-offences.md)
 - [Section 16: General penalty for offences](sections/0016-general-penalty-for-offences.md)
 - [Section 17: New section 145 substituted](sections/0017-new-section-145-substituted.md)
-
-*Amendment to Income Tax Act 1994*
-
-- [Section 18: Amendment to Income Tax Act 1994](sections/0018-amendment-to-income-tax-act-1994.md)
+- [Section 18: Amendment to Income Tax Act 1994](sections/0018-amendment-to-income-tax-act-1994.md) *(repealed)*
