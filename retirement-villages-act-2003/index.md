@@ -66,10 +66,10 @@
 - [Section 30: Information to be provided](sections/0030-information-to-be-provided.md)
 - [Section 31: Occupation right agreement voidable](sections/0031-occupation-right-agreement-voidable.md)
 
-*Code of residents’ rights*
+*Code of residents' rights*
 
-- [Section 32: Retirement villages to have code of residents’ rights](sections/0032-retirement-villages-to-have-code-of-residents-rights.md)
-- [Section 33: Distribution of code of residents’ rights](sections/0033-distribution-of-code-of-residents-rights.md)
+- [Section 32: Retirement villages to have code of residents' rights](sections/0032-retirement-villages-to-have-code-of-residents-rights.md)
+- [Section 33: Distribution of code of residents' rights](sections/0033-distribution-of-code-of-residents-rights.md)
 
 *Other information relevant to occupancy*
 
@@ -90,7 +90,7 @@
 
 - [Section 37: Registrar must approve statutory supervisor](sections/0037-registrar-must-approve-statutory-supervisor.md)
 - [Section 38: Operator must appoint statutory supervisor](sections/0038-operator-must-appoint-statutory-supervisor.md)
-- [Section 39: Registrar’s consent required for termination or non-renewal of appointment](sections/0039-registrars-consent-required-for-termination-or-non-renewal-of-appointm.md)
+- [Section 39: Registrar's consent required for termination or non-renewal of appointment](sections/0039-registrar-s-consent-required-for-termination-or-non-renewal-of-appoint.md)
 - [Section 40: Operator must not indemnify or exempt statutory supervisor from liability](sections/0040-operator-must-not-indemnify-or-exempt-statutory-supervisor-from-liabil.md)
 - [Section 41: Exemption from requirement for statutory supervisor](sections/0041-exemption-from-requirement-for-statutory-supervisor.md)
 - [Section 42: Duties of statutory supervisor](sections/0042-duties-of-statutory-supervisor.md)
@@ -109,7 +109,7 @@
 *Dispute resolution*
 
 - [Section 48: Interpretation](sections/0048-interpretation.md)
-- [Section 49: Resident’s rights may be exercised by personal representative](sections/0049-residents-rights-may-be-exercised-by-personal-representative.md)
+- [Section 49: Resident's rights may be exercised by personal representative](sections/0049-resident-s-rights-may-be-exercised-by-personal-representative.md)
 - [Section 50: Types of dispute procedures](sections/0050-types-of-dispute-procedures.md)
 - [Section 51: Complaints facility](sections/0051-complaints-facility.md)
 - [Section 52: Resident or operator may require dispute resolution](sections/0052-resident-or-operator-may-require-dispute-resolution.md)
@@ -122,7 +122,7 @@
 - [Section 59: Operator must appoint disputes panel](sections/0059-operator-must-appoint-disputes-panel.md)
 - [Section 60: Composition of disputes panel](sections/0060-composition-of-disputes-panel.md)
 - [Section 61: Disputes panel must disclose interests and previous involvement](sections/0061-disputes-panel-must-disclose-interests-and-previous-involvement.md)
-- [Section 62: Operator’s duties to secure independence of disputes panel](sections/0062-operators-duties-to-secure-independence-of-disputes-panel.md)
+- [Section 62: Operator's duties to secure independence of disputes panel](sections/0062-operator-s-duties-to-secure-independence-of-disputes-panel.md)
 - [Section 63: Meaning of previous involvement in dispute](sections/0063-meaning-of-previous-involvement-in-dispute.md)
 - [Section 64: Conduct of hearing](sections/0064-conduct-of-hearing.md)
 - [Section 65: Hearing must be held](sections/0065-hearing-must-be-held.md)
@@ -179,9 +179,9 @@
 
 - [Section 96: Address for service](sections/0096-address-for-service.md)
 
-*Registrar’s powers of inspection*
+*Registrar's powers of inspection*
 
-- [Section 97: Registrar’s powers of inspection](sections/0097-registrars-powers-of-inspection.md)
+- [Section 97: Registrar's powers of inspection](sections/0097-registrar-s-powers-of-inspection.md)
 - [Section 98: Disclosure of information and reports](sections/0098-disclosure-of-information-and-reports.md)
 - [Section 99: Certain provisions of Companies Act 1993 apply](sections/0099-certain-provisions-of-companies-act-1993-apply.md)
 - [Section 100: Deeds of participation](sections/0100-deeds-of-participation.md)
@@ -199,7 +199,7 @@
 ### Schedules
 
 - [Schedule 1: Registration and register](schedules/0001-registration-and-register.md)
-- [Schedule 2: Disclosure statements](schedules/0002-disclosure-statements/index.md)
+- [Schedule 2: Disclosure statements](schedules/0002-disclosure-statements.md)
 - [Schedule 3: Occupation right agreements](schedules/0003-occupation-right-agreements.md)
-- [Schedule 4: Code of residents’ rights](schedules/0004-code-of-residents-rights/index.md)
-- [Schedule 5: Matters to be included in code of practice](schedules/0005-matters-to-be-included-in-code-of-practice/index.md)
+- [Schedule 4: Code of residents' rights](schedules/0004-code-of-residents-rights.md)
+- [Schedule 5: Matters to be included in code of practice](schedules/0005-matters-to-be-included-in-code-of-practice.md)

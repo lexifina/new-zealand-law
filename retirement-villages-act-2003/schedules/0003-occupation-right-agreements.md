@@ -4,56 +4,60 @@
 
 ### Required information and provisions
 
-- **(1)** The occupation right agreement must contain—
+## 1
 
-  - **((a))** provisions in relation to the following topics:
+The occupation right agreement must contain—
 
-    - **((i))** the staffing of the retirement village:
+- **(a)** provisions in relation to the following topics:
 
-    - **((ii))** the safety and personal security of residents:
+  - **(i)** the staffing of the retirement village:
 
-    - **((iii))** fire protection and emergency management:
+  - **(ii)** the safety and personal security of residents:
 
-    - **((iv))** the transfer of residents within the retirement village:
+  - **(iii)** fire protection and emergency management:
 
-    - **((v))** meetings of residents with the operator:
+  - **(iv)** the transfer of residents within the retirement village:
 
-    - **((vi))** accounts:
+  - **(v)** meetings of residents with the operator:
 
-    - **((vii))** maintenance and upgrading:
+  - **(vi)** accounts:
 
-    - **((viii))** the termination of the occupation right agreement by a resident or the operator:
+  - **(vii)** maintenance and upgrading:
 
-    - **((ix))** communication to those for whom English is a second language or whose ability to communicate is limited:
+  - **(viii)** the termination of the occupation right agreement by a resident or the operator:
 
-  - **((b))** provisions requiring—
+  - **(ix)** communication to those for whom English is a second language or whose ability to communicate is limited:
 
-    - **((i))** the operator and the purchaser to consult with residents before the operator’s interest in the village is sold or otherwise disposed of:
+- **(b)** provisions requiring—
 
-    - **((ii))** the consultation referred to in subparagraph (i) to take place—
+  - **(i)** the operator and the purchaser to consult with residents before the operator's interest in the village is sold or otherwise disposed of:
 
-      - **((A))** at a time directed by the statutory supervisor of the retirement village (if there is one); or
+  - **(ii)** the consultation referred to in subparagraph (i) to take place—
 
-      - **((B))** in any other case, at an appropriate time that is a reasonable time before settlement of the transaction:
+    - **(A)** at a time directed by the statutory supervisor of the retirement village (if there is one); or
 
-    - **((iii))** the operator to consult with residents before appointing a new manager:
+    - **(B)** in any other case, at an appropriate time that is a reasonable time before settlement of the transaction:
 
-    - **((iv))** the operator to consult with the residents about any proposed changes in the services and benefits provided or the charges that the residents pay that will or might have a material impact on the residents’ occupancy or ability to pay for the services and benefits provided:.
+  - **(iii)** the operator to consult with residents before appointing a new manager:
 
-    - **((v))** the operator, the people who work at the village, and the people who provide services at the village, to treat the residents with courtesy and to respect the rights of residents:
+  - **(iv)** the operator to consult with the residents about any proposed changes in the services and benefits provided or the charges that the residents pay that will or might have a material impact on the residents' occupancy or ability to pay for the services and benefits provided:
 
-    - **((vi))** the operator, the people who work at the village, and the people who provide services at the village, not to exploit the residents:
+  - **(v)** the operator, the people who work at the village, and the people who provide services at the village, to treat the residents with courtesy and to respect the rights of residents:
 
-  - **((c))** provision for a complaints facility and disputes procedure that complies with the Retirement Villages Act 2003:
+  - **(vi)** the operator, the people who work at the village, and the people who provide services at the village, not to exploit the residents:
 
-  - **((d))** any provisions required by the Retirement Villages Act 2003 or regulations made under that Act:
+- **(c)** provision for a complaints facility and disputes procedure that complies with the Retirement Villages Act 2003:
 
-  - **((e))** any provisions required by the code of practice, unless the operator is exempt from the requirement to comply with that provision:
+- **(d)** any provisions required by the Retirement Villages Act 2003 or regulations made under that Act:
 
-  - **((f))** information on the code of residents’ rights and the code of practice.
+- **(e)** any provisions required by the code of practice, unless the operator is exempt from the requirement to comply with that provision:
 
-- **(2)** The provisions referred to in paragraphs (a) to (e) of clause 1 must be consistent with—
+- **(f)** information on the code of residents' rights and the code of practice.
 
-  - **((a))** the Retirement Villages Act 2003, and any regulations made under that Act; and
+## 2
 
-  - **((b))** any provision in the code of practice, unless the operator is exempt from the requirement to comply with that provision.
+The provisions referred to in paragraphs (a) to (e) of clause 1 must be consistent with—
+
+- **(a)** the Retirement Villages Act 2003, and any regulations made under that Act; and
+
+- **(b)** any provision in the code of practice, unless the operator is exempt from the requirement to comply with that provision.
