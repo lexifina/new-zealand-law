@@ -1,5 +1,8 @@
-# Section 164: Control of officers of Public Service engaged as teachers
+# Section 164: Control of officers of public service engaged as teachers
 
-- **((1))** The Governor-General may, by Order in Council, declare that the officers of the Public Service who are employed as teachers in any Maori school or in any other school or position under the control of the Department of Education shall, on a date to be specified in that behalf, cease to be subject to the State Services Act 1962, and thereafter the teachers for the time being employed in any school or position to which any such Order in Council relates (whether appointed before or after the date when the Order in Council takes effect) shall be under the control of the Director-General.
+*[repealed]*
 
-- **((2))** Any Order in Council under subsection (1) of this section may relate to all schools and teaching positions under the control of the Department of Education or may relate to any specified school or any specified teaching position or to schools of any specified class.
+## History
+
+- Subsection (1) was amended, as from 1 April 1988 by section 90(a) State Sector Act 1988 (1988 No 20), by substituting a reference to State Sector Act 1988 for a reference to State Services Act 1962.
+- Section 164 was repealed, as from 23 July 1990 by section 50(5) Education Amendment Act 1990 (1990 No 60).

@@ -1,7 +1,10 @@
 # Section 85: Free education in secondary schools
 
-- **((1))** Every secondary school and every secondary department shall, subject to such conditions as may be prescribed, give free secondary education to pupils who have completed a year’s work in form two or who have attained the age of fourteen years not later than the thirty-first day of March in the year of their enrolment at the secondary school or department; and the free education shall be available, subject to such conditions as may be prescribed, to any pupil so qualified until the end of the year in which the pupil attains the age of nineteen years or, in special circumstances, for such longer period as the Director-General may determine.
+*[repealed]*
 
-- **((2))** A secondary school may also admit to a lower department thereof pupils who have not qualified for admission under subsection (1) of this section, if they are taught in a separate building or classroom, and if it can be shown to the satisfaction of the Minister that no part of the actual cost of their instruction, or of the establishment, management, or maintenance of the lower department, is met out of any money appropriated by Parliament:
+## History
 
-Provided that no pupil shall be admitted to the lower department if in the opinion of the Minister there is not room in the school for all the pupils qualified for free places under subsection (1) of this section, unless the cost of the buildings or classrooms occupied by the lower department has been met otherwise than out of any money appropriated by Parliament.
+- Subsection (1) was repealed, as from 1 October 1989, by section 142(3) Education Act 1989 (1989 No 80).
+- Subsection (2) was repealed, as from 23 July 1990, by section 50(5) Education Amendment Act 1990 (1990 No 60).
+- Subsection (3) was inserted, as from 22 August 1975 by section 5 Education Amendment Act 1975 (1975 No 26).
+- Subsection (3) was repealed, as from 1 January 1990, by section 18(2)(a) Education Amendment Act 1989 (1989 No 156).

@@ -1,5 +1,8 @@
 # Section 202: Annual report
 
-- **((1))** The Director-General shall, before the thirtieth day of June in each and every year, present to the Minister a report upon the progress and condition of public education in New Zealand during the year ending with the thirty-first day of December immediately preceding, and also a general statement of accounts.
+*[repealed]*
 
-- **((2))** A copy of the report and statement shall be laid before Parliament within twenty-eight days after the date on which it is presented to the Minister, if Parliament is then in session, and, if not, then within twenty-eight days after the date of the commencement of the next ensuing session.
+## History
+
+- Subsection (1) was substituted by section 12(1) of the Education Amendment Act 1972.
+- Sections 189 to 204 were repealed, as from 17 May 2006, by section 61(3)(d) Education Amendment Act 2006 (2006 No 19).

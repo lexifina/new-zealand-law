@@ -1,7 +1,8 @@
 # Section 178: Decision of Court
 
-- **((1))** Every appeal under this Part of this Act shall be by way of rehearing, and on the rehearing the Court shall hear or rehear all evidence that either party wishes to present for the purpose of the appeal.
+*[repealed]*
 
-- **((2))** The decision of the Court shall be in writing, signed by the Chairman, and a copy thereof shall be given to each of the parties, and shall also be forwarded to the Minister.
+## History
 
-- **((3))** The decision of the Court shall be final and binding on both parties.
+- Subsections (1)-(1B) were substituted, as from 20 July 1987 by section 25 Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 174-182 was repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

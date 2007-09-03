@@ -1,3 +1,7 @@
-# Section 181: Effect of non-attendance of members of Court
+# Section 181: Effect of non-attendance of members of court
 
-If any nominated member of the Court neglects or refuses to attend the sittings of the Court, the appeal shall be heard and determined in his absence.
+*[repealed]*
+
+## History
+
+- Section 174-182 was repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

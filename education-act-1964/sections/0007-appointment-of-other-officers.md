@@ -1,3 +1,8 @@
 # Section 7: Appointment of other officers
 
-There may from time to time be appointed under the State Services Act 1962 as officers of the Department such Assistant Directors-General, Inspectors of Schools, and other officers and employees as may be necessary for the purposes of this Act.
+*[repealed]*
+
+## History
+
+- Subsection (2) was inserted, as from 6 December 1983 by section 3 Education Amendment Act 1987 (1987 No 53).
+- Section 7 was repealed, as from 1 October 1989 by section 142(3) of 1989 No 80.

@@ -1,3 +1,7 @@
 # Section 121: Employment of children of school age
 
-No person shall, after the commencement of this Act, employ or continue to employ any child of school age at any time within school hours or at any other time if the employment of the child would prevent or interfere with his attendance at school, or the carrying out of the requirements of a course of instruction for which he is in accordance with section 119 of this Act enrolled at a correspondence school, unless there is produced to that person a certificate of exemption or other satisfactory evidence that the child is exempted (otherwise than on the ground that he is under suitable instruction elsewhere than at school) from the obligation to be enrolled as a pupil at any school.
+*[repealed]*
+
+## History
+
+- Sections 107A-129B were repealed, as from 1 October 1989 by section 142 (3) Education Act 1989 (1989 No 80).

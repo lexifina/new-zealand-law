@@ -1,11 +1,8 @@
 # Section 137: Appointments Committees
 
-- **((1))** There shall be the following Appointments Committees:
+*[repealed]*
 
-  - **((a))** An Appointments Committee for each education district:
+## History
 
-  - **((b))** An Appointments Committee for all positions in Maori schools to which teachers may be appointed by the Director-General:
-
-  - **((c))** Such other Appointments Committees as the Minister may approve for all other positions to which teachers may be appointed by the Director-General.
-
-- **((2))** Every such Appointments Committee shall be constituted and shall conduct its proceedings in accordance with regulations made under this Act, and the members of every such Appointments Committee shall hold office in the manner so prescribed.
+- Subsection (1)(a) was amended, as from 18 October 1978 by section 4 Education Amendment Act 1978 (1978 No 79), by substituting the words One or more Appointments Committees for the words An Appointments Committee.
+- Sections 137-147 were repealed, as from 1 October 1989 by section 8(1) State Sector Amendment Act 1989 (1989 No 67).

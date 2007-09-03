@@ -1,3 +1,7 @@
 # Section 4: Minister of Education
 
-The Minister shall have the control and direction of the Department and of the officers thereof, and, subject to the provisions of this Act, shall generally administer this Act.
+*[repealed]*
+
+## History
+
+- Section 4 was repealed, as from 1 October 1989, by section 142(3) of 1989 No 80.

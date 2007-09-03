@@ -1,3 +1,8 @@
 # Section 150: Married women as teachers
 
-Neither an Education Board nor the governing body of any secondary school or technical institute, nor the Director-General in a case where the appointment is made by the Director-General, shall refuse to appoint a married woman as a teacher in any school on the ground only that she is a married woman, and no married woman shall be dismissed from a position as a teacher in any school on the ground that she is a married woman.
+*[repealed]*
+
+## History
+
+- Section 150 was amended, as from 8 November 1974 Education Amendment Act (No 2) 1974 (1974 No 136).
+- Sections 150-155 were repealed, as from 1 October 1989 by section 8(1) State Sector Amendment Act 1989 (1989 No 67).

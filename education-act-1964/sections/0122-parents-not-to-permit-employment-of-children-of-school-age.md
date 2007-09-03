@@ -1,3 +1,8 @@
 # Section 122: Parents not to permit employment of children of school age
 
-The parent or guardian of any child of school age who permits that child to be employed contrary to the provisions of section 121 of this Act, and any person who so employs any such child commits an offence and is liable on summary conviction to a fine not exceeding twenty pounds.
+*[repealed]*
+
+## History
+
+- The expression $100 was substituted for the words 40 dollars (as substituted by section 7 of the Decimal Currency Act 1964) by section 26 of the Education Amendment Act (No 2) 1974.
+- Sections 107A-129B were repealed, as from 1 October 1989 by section 142 (3) Education Act 1989 (1989 No 80).

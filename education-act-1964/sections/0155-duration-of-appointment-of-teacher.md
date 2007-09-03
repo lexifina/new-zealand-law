@@ -1,11 +1,9 @@
 # Section 155: Duration of appointment of teacher
 
-- **((1))** No teacher appointed to a permanent position, or whose appointment to a permanent position is confirmed under this Act, shall be at liberty to relinquish his engagement without giving, to the Chief Executive Officer of the Board, or the Secretary of the governing body, under which he holds his appointment, or to the Director-General in the case of a teacher appointed by the Director-General, notice in writing of his intention to do so; and the notice shall be given, in the case of a teacher who in accordance with regulations made under this Act is classified as a secondary teacher, at least two months before the date on which the appointment is to be relinquished, and in all other cases at least one month before that date:
+*[repealed]*
 
-  Provided that where a teacher has been appointed to a permanent position in a State primary school other than a Maori school, or has been confirmed in such a position, he shall, where he is required to give notice of his intention to relinquish his engagement to the Chief Executive Officer of the Board under which he holds his appointment, give notice in the same way to the Chairman of the School Committee.
+## History
 
-- **((2))** No teacher appointed to a permanent position or whose appointment to a permanent position is confirmed under this Act shall have his engagement determined by the Board or governing body under which he holds his appointment, or by the Director-General in the case of a teacher appointed by the Director-General, except on being given three months’ notice signed by the Chief Executive Officer of the said Board, or the Secretary of the governing body, or the Director-General, as the case may be.
-
-- **((3))** Where any notice given under this section expires during the currency of any holidays prescribed by regulations made under this Act or fixed or sanctioned by the Board or governing body of the school under which the teacher holds his appointment, or by the Director-General in the case of a teacher appointed by the Director-General, the teacher shall be entitled to receive salary until the end of those holidays at the rate at which he was being paid at the time of the expiry of the notice.
-
-- **((4))** Nothing in this section shall apply to any teacher in a technical institute during any probationary period which, in accordance with regulations made under this Act, he is required to serve on being appointed for the first time to a permanent teaching position in a technical institute.
+- Subsection (1A) was inserted, as from 16 December 1982 by section 12 Education Amendment Act (No 2) 1982 (1982 No 155).
+- Subsection (4) was amended, as from 8 November 1974 by section 14(2) Education Amendment Act (No 2) 1974 (1974 No 155), by inserting the words community college in 2 places.
+- Sections 150-155 were repealed, as from 1 October 1989 by section 8(1) State Sector Amendment Act 1989 (1989 No 67).

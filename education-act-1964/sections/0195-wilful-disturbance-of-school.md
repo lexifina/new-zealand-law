@@ -1,5 +1,8 @@
 # Section 195: Wilful disturbance of school
 
-- **((1))** Any person who wilfully disturbs any school, or who upbraids, insults, or abuses any teacher or other person engaged in the instruction of pupils in the presence or hearing of the pupils who are then in school, or are then assembled for school purposes whether in school or not, commits an offence, and shall be liable on summary conviction to a fine not exceeding twenty pounds.
+*[repealed]*
 
-- **((2))** For the purpose of this section school means any State primary school, secondary school, or technical institute, or any special school, or any other registered school, and in each case includes the playgrounds and premises thereof.
+## History
+
+- In subsection (2) the words technical institute, or community college were substituted for the words or technical institute by section l4(2) of the Education Amendment Act (No 2) 1974.
+- Sections 189 to 204 were repealed, as from 17 May 2006, by section 61(3)(d) Education Amendment Act 2006 (2006 No 19).

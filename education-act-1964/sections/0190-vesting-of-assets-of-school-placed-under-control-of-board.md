@@ -1,5 +1,8 @@
 # Section 190: Vesting of assets of school placed under control of Board
 
-- **((1))** If the Governor-General assents under section 189 of this Act to the agreement, and a notification of his assent is gazetted, the school buildings, lands, and endowments to which the agreement relates are hereby vested without conveyance or assignment in the Board for or towards the maintenance of the school as a school under this Act, of such character or class as the Governor-General directs, but under and subject to the provisions of this Act; and the said persons shall thenceforth be freed and discharged from the trust imposed on them as trustees or Governors of the school and of the buildings, lands, and endowments pertaining thereto.
+*[repealed]*
 
-- **((2))** In any case where any land vests in a Board under this section, the District Land Registrar for the land registration district in which the land is situated, on deposit with him of such plans and documents as he may require, shall make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of this section.
+## History
+
+- In subsection (1) the word Minister was substituted for the word Governor-General, in both places where it occurs, by section 11 of the Education Amendment Act 1972.
+- Sections 189 to 204 were repealed, as from 17 May 2006, by section 61(3)(d) Education Amendment Act 2006 (2006 No 19).

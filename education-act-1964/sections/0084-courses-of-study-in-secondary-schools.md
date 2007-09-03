@@ -1,3 +1,7 @@
 # Section 84: Courses of study in secondary schools
 
-Every secondary school and every secondary department shall provide such courses of study in secondary education as may be prescribed in regulations made under this Act.
+*[repealed]*
+
+## History
+
+- Section 84 was repealed, as from 19 December 1998, by section 19(3)(a) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.

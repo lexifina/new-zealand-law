@@ -1,3 +1,7 @@
 # Section 161: Appeals
 
-Any teacher who is aggrieved by any finding of the Board, or any penalty it imposes on him, under section 159 of this Act may appeal in accordance with the provisions of Part VI of this Act against the finding or penalty or both.
+*[repealed]*
+
+## History
+
+- Section 156-161A were repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

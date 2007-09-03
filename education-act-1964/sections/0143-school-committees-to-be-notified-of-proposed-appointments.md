@@ -1,3 +1,7 @@
 # Section 143: School Committees to be notified of proposed appointments
 
-The Director-General in the case of a Maori School, and the Education Board in the case of any other State primary school, shall send to the Chairman of the School Committee having the management of the school in which the vacant position exists notice of the name and academic qualifications of the teacher recommended by the Appointments Committee and of the date on which the teacher is to be appointed, and shall invite the School Committee to make comments if it so wishes; but, except where the appointing authority, the Chairman of the School Committee, and the teacher recommended for appointment agree that the appointment shall be made on an earlier date, no appointment shall be made before the expiry of ten days from the date on which the said notice would in the ordinary course of post reach the Chairman of the Committee.
+*[repealed]*
+
+## History
+
+- Sections 137-147 were repealed, as from 1 October 1989 by section 8(1) State Sector Amendment Act 1989 (1989 No 67).

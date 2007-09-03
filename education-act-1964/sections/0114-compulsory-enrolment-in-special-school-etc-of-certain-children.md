@@ -1,5 +1,7 @@
 # Section 114: Compulsory enrolment in special school, etc., of certain children
 
-- **((1))** Subject to the provisions of this Act, the parent of any child of school age who is deemed by the Director-General, after such special examination as the Director-General may require, including examination by a medical officer authorised for the purpose by the Minister of Health or examination by some other person so authorised, to require special tuition may be required to enrol the child in any special school or special class established under this Act, or in any recognised occupational group providing special facilities for the education of such children, unless in the opinion of the Education Board of the district the child is unable conveniently to attend the special school, class, clinic, service, or recognised occupational group, or would be required to live away from home in order to do so.
+*[repealed]*
 
-- **((2))** If the parent of any such child fails to enrol that child in a special school, class, clinic, service, or recognised occupational group as aforesaid, if and when required by the Director-General so to do, he commits an offence and is liable on summary conviction to the penalty prescribed by section 116 of this Act as for failure under that section to enrol the child on the register of a school.
+## History
+
+- Sections 107A-129B were repealed, as from 1 October 1989 by section 142 (3) Education Act 1989 (1989 No 80).

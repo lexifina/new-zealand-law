@@ -1,7 +1,8 @@
 # Section 133: Publication of Register
 
-- **((1))** For the purposes of publication under this section the Teachers Register shall be divided into three Parts, of which Part A shall contain the names of primary teachers, Part B shall contain the names of teachers classified in accordance with regulations made under this Act as secondary teachers, and Part C shall contain the names of teachers appointed to positions in technical institutes.
+*[repealed]*
 
-- **((2))** A copy of each Part of the Teachers Register, corrected to a date specified in that copy, shall be published in the *Gazette* within thirty days after the date of the commencement of this Act; and thereafter Part A shall be published in the *Gazette* in each third year, and Parts B and C shall be published in the *Gazette* in each year, before the thirtieth day of April:
+## History
 
-  Provided that the Director-General may from time to time publish in the *Gazette* a supplementary list of names added to the Teachers Register subsequently to the date of the last publication of any names.
+- Subsection (1) was amended, as from 8 November 1974 by section 14(2) Education Amendment Act (No 2) 1974 (1974 No 136), by inserting the words and community colleges.
+- Sections 131-136 were repealed, as from 1 October 1989 by section 142(1) and (3) Education Act 1989 (1989 No 80).

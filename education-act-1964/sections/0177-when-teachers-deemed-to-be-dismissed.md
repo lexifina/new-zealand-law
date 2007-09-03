@@ -1,15 +1,9 @@
 # Section 177: When teachers deemed to be dismissed
 
-For all the purposes of this Part of this Act a teacher shall be deemed to be dismissed in any case where his engagement is determined by notice from the Board, or the Director-General (in the case of a teacher appointed by the Director-General), or where his salary is reduced by the Board or the Director-General, as the case may be:
+*[repealed]*
 
-Provided that any such dismissal shall not be deemed to be wrongful if the Board or the Director-General, as the case may be, satisfies the Court that the determination of the engagement was reasonable, having regard to any of the following circumstances:
+## History
 
-- **((a))** The efficient and economical administration of the Board’s affairs, or (in the case of a teacher appointed by the Director-General) of the educational services controlled by the Department:
-
-- **((b))** The fitness of the teacher:
-
-- **((c))** His conduct:
-
-- **((d))** Any other special circumstances, irrespective of the mere legal right of the Board or the Director-General to determine the engagement by notice:
-
-Provided also that the determination, by the Board or the Director-General, of the engagement of any teacher on the ground that the teacher has reached the age of sixty-five years, shall be deemed to be reasonable without regard to any other circumstances.
+- Subsection (ca) was inserted, as from 16 December 1982 Education Amendment Act (No 2) 1982 by section 13 1982 (1982 No 155).
+- Section 177 was amended, as from 6 December 1983 by section 15 Education Amendment Act 1983 (1983 No 57), by substituting the expression 60 for the expression 65.
+- Section 174-182 was repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

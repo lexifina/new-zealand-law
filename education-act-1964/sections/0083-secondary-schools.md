@@ -1,15 +1,7 @@
 # Section 83: Secondary schools
 
-- **((1))** Having due regard to the provision for secondary education in any locality or in any education district, the Minister may,—
+*[repealed]*
 
-  - **((a))** After consultation with the Education Board of the district, establish in the locality or district a district high school; and, with the like regard, he may disestablish any district high school:
+## History
 
-  - **((b))** After consultation with any Secondary Schools Council of the locality established under section 57 of this Act, or, where no such Council has been established, after such consultation as the Minister considers desirable with the Education Board of the district and any governing body of a secondary school he may consider appropriate, establish in the locality or district a secondary school; and, with the like regard, he may disestablish any secondary school other than a school established by any Act other than a former Education Act.
-
-- **((2))** The Board of any education district may make application to the Minister for the establishment of a district high school in any locality in the district, if there are not fewer than twenty pupils who are qualified in accordance with regulations made under this Act to be admitted to the secondary department of the district high school, and whose parents have expressed in writing their intention of enrolling them in the secondary department.
-
-- **((3))** In any locality where a Secondary Schools Council has not been established under section 57 of this Act with powers to make recommendations to the Minister regarding the establishment of new secondary schools in the locality, the Education Board of the district or the governing body of any secondary school partly or wholly serving that locality may make application to the Minister for the establishment of a secondary school in the locality.
-
-- **((4))** In general, a secondary school may be disestablished in accordance with subsection (1) of this section if, in the opinion of the Minister, the number of pupils therein is such as to warrant disestablishment, and a district high school may be disestablished if there are therein fewer than twelve pupils qualified in accordance with regulations to attend the school or if a secondary school or technical school is to be established in its place; and without restricting the generality of the foregoing provisions of this subsection it is hereby declared that the Minister may disestablish any such school if he considers that sufficient means of secondary education are already provided in the same locality by another secondary school or district high school.
-
-- **((5))** Where any secondary school or district high school is disestablished in accordance with this Act, or for any other reason ceases to be maintained or carried on, the Minister may direct that the property and the income thereof shall be devoted in whole or in part to the maintenance of another secondary school or district high school in the locality, and account shall be kept of the property and income in the manner prescribed.
+- Section 83 was repealed, as from 1 January 1990 by section 15(4)(a) Education Amendment Act 1989 (1989 No 156).

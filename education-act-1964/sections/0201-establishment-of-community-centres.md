@@ -1,9 +1,8 @@
 # Section 201: Establishment of community centres
 
-- **((1))** For the purpose of providing educational and cultural activities for persons resident in any locality, the Minister may establish a community centre either separately or in connection with any school.
+*[repealed]*
 
-- **((2))** The Minister may recognise any existing community centre for the purposes of this section.
+## History
 
-- **((3))** The Minister may from time to time pay, out of money appropriated by Parliament for the purpose, such sum or sums as he approves towards the payment of the whole or part of the salaries of the staff of any community centre established or recognised under this section and of the expenses incurred in the conduct of any such community centre.
-
-- **((4))** The Governor-General may from time to time, by Order in Council, make regulations not inconsistent with this section, providing for the staffing and maintenance of community centres.
+- Subsection (2A) was inserted, as from 10 October 1975, by section 8 Education Amendment Act (No 2) 1975 (1975 No 130).
+- Section 201 was repealed, as from 20 July 1987, by section 9(3)(a) Education Amendment Act (No 2) 1987 (1987 No 177).

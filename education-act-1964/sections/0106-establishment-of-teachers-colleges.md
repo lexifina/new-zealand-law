@@ -1,5 +1,10 @@
 # Section 106: Establishment of teachers colleges
 
-- **((1))** For the purpose of ensuring the better education and training of teachers, the Minister may establish teachers colleges and classes at such places as he may from time to time determine, and having due regard to the maintenance of the standard of that education and training, may disestablish any such teachers college or class, whether established before or after the commencement of this Act.
+*[repealed]*
 
-- **((2))** Where the Minister has directed that a teachers college shall be disestablished, the land, buildings, and equipment of that college shall, without conveyance or transfer, vest in the Crown or in such other public authority as the Governor-General may, by Order in Council, determine, and shall be utilised for such educational or other public purposes as the Governor-General by the same or a subsequent Order in Council may direct.
+## History
+
+- Subsection (1A) was inserted, as from 8 November 1974 by section 22(1) Education Amendment Act (No 2) 1974 (1974 No 136).
+- Subsection (2) was substituted, as from 20 October 1972 by section 6(1) Education Amendment Act 1972 (1972 No 34).
+- Subsection (3) was repealed, as from 8 November 1974 by section 22(2) Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 106 was repealed, as from 1 February 1991 by section 50(5) Education Amendment Act 1990 (1990 No 60).

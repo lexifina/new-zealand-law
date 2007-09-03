@@ -1,15 +1,8 @@
 # Section 156: Interpretation
 
-In sections 156 to 161 and 163 of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-“Board” means the Education Board of any district constituted under this Act, or the Board or governing body of a secondary school or technical institute, as the case may be; or, in relation to a teacher appointed by the Director-General, means the Director-General.
+## History
 
-“Teachers’ organisation”, in relation to any teacher, means whichever one of the following organisations the teacher may nominate, namely—
-
-- **((a))** The New Zealand Education Institute; or
-
-- **((b))** The New Zealand Post-primary Teachers’ Association; or
-
-- **((c))** Any other organisation of teachers approved by the Minister for the purpose:
-
-Provided that, if a teacher fails to make such a nomination after being given a reasonable opportunity to do so, the Director-General may make the nomination.
+- Section 156 was amended, as from 8 November 1974 by section 14(2) Education Amendment Act (No 2) 1974 (1974 No 136), by substituting in the definition of the word Board the words technical institute, community college, or teachers college for the words or technical institute.
+- Section 156-161A were repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

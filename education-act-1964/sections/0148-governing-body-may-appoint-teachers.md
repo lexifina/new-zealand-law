@@ -1,3 +1,9 @@
 # Section 148: Governing body may appoint teachers
 
-The governing body of a secondary school or secondary department, or of a technical institute, shall, in accordance with regulations made under this Act, appoint such teachers as may be required for each secondary school, secondary department, or technical institute under its control; but, except in the case of appointments to positions in technical institutes, no teacher shall be eligible for permanent appointment who is not classified in accordance with regulations so made as a secondary teacher, nor, except in special cases for which the prior consent of the Minister has been obtained, shall any person who is in receipt of a retiring allowance from the Government Superannuation Fund be eligible for appointment.
+*[repealed]*
+
+## History
+
+- Section 148 was substituted, as from 8 November 1974 by section 29 Education Amendment Act (No 2) 1974 (1974 No 136).
+- Subsection (2) was inserted, as from 16 December 1982 by section 9(1) Education Amendment Act 1982 (1982 No 155).
+- Section 148 was repealed, as from 23 July 1990 by section 50(5) Education Amendment Act 1990 (1990 No 60).

@@ -1,7 +1,7 @@
 # Section 180: Costs
 
-- **((1))** The Court may award costs, fix the amount thereof, and direct by and to whom they shall be paid and in what proportions, and they shall be payable accordingly.
+*[repealed]*
 
-- **((2))** In such costs shall be included witnesses’ expenses, the actual expenses incurred by or on behalf of the Court and its members in holding the sittings of the Court, and such payments to members of the Court as may be prescribed.
+## History
 
-- **((3))** All costs awarded against the appellant shall be payable by the corporation nominating the member of the Court as aforesaid, and when so paid may be recovered by that corporation from the appellant.
+- Section 174-182 was repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

@@ -1,7 +1,9 @@
 # Section 163: Teachers not to engage in other employment in certain circumstances
 
-- **((1))** No teacher shall engage for pecuniary gain or profit in any profession, occupation, or business which lies beyond the scope of his duties as a teacher and which, in the opinion of the Board, after consultation with the teachers’ organisation, is likely to affect adversely the efficiency of the teacher.
+*[repealed]*
 
-- **((2))** Any teacher who acts in contravention of subsection (1) of this section may be deemed by the controlling authority under which he holds his appointment to be guilty of an offence against section 158 of this Act.
+## History
 
-- **((3))** Nothing in the State Services Act 1962 shall require any teacher appointed by the Director-General to obtain the express permission of the State Services Commission before engaging in any occupation which lies beyond the scope of his duties as a teacher or to notify the State Services Commission that he is engaged in any such occupation.
+- Subsection (2) was repealed, as from 20 July 1987 by section 27(a) Education Amendment Act (No 2) 1987 (1987 No 177).
+- Subsection (3) was repealed, as from 1 April 1988 by section 81(4) State Sector Act 1988 (1988 No 20).
+- Section 163 was repealed, as from 23 July 1990 by section 50(5) Education Amendment Act 1990 (1990 No 60).

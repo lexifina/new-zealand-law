@@ -1,9 +1,8 @@
 # Section 112: Exemption from enrolment by Director-General
 
-- **((1))** A certificate of exemption from the obligation to be enrolled as a pupil of some school may be granted by the Director-General to or in respect of any child if the Director-General, after having regard to the pupil’s level of progress, his conduct, and the degree of benefit he may gain from the education facilities available at any convenient school, or at any correspondence school, is of the opinion that the exemption is desirable:
+*[repealed]*
 
-  Provided that no such certificate of exemption shall be granted to any child if the child has not attained the age of fourteen years and has neither completed the work of form two, as prescribed in the syllabus of instruction for public schools, nor enrolled for any higher form.
+## History
 
-- **((2))** The Director-General may at any time revoke a certificate of exemption granted under this section if he considers that it is in the best interests of the child that it should be revoked.
-
-- **((3))** Where a certificate of exemption from the obligation to be enrolled as a pupil of any school is granted to or in respect of any child in accordance with this section, the Director-General shall, if he considers the action desirable in the interests of the child, notify the Superintendent of Child Welfare of the name and address of the child so exempted.
+- In subsection (3) the reference to the Director-General of Social Welfare was substituted for a reference to the Superintendent of Child Welfare, as from 1 April 1972 by section 30(c) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Sections 107A-129B were repealed, as from 1 October 1989 by section 142 (3) Education Act 1989 (1989 No 80).

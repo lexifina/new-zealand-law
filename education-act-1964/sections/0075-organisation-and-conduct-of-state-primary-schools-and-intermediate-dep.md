@@ -1,5 +1,10 @@
 # Section 75: Organisation and conduct of State primary schools and intermediate departments of secondary schools
 
-- **((1))** Every State primary school and every intermediate department attached to a secondary school shall be organised and conducted in accordance with regulations made under this Act, and shall include in its programme of instruction, in the manner and to the extent prescribed by regulations so made, such studies and activities as may be so prescribed.
+*[repealed]*
 
-- **((2))** No fees for tuition shall be payable at any intermediate school or intermediate department or at any other State primary school, except in respect of further education as provided under this Act.
+## History
+
+- Subsection (1) was substituted and subsections (1A) and (1B) inserted, as from 16 December 1982 by section 5 Education Amendment Act (No 2) 1982 (1982 No 155).
+- Subsection (2) was repealed, as from 1 October 1989 by section 142(3) Education Act 1989 (1989 No 80).
+- In subsection (2) the word continuing was substituted for the word further by section 14(2) of the Education Amendment Act (No 2) 1974.
+- Section 75 was repealed, as from 19 December 1998, by section 19(3)(a) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.

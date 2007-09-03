@@ -1,3 +1,7 @@
 # Section 160: Notice of imposition of penalty
 
-Notice of every penalty imposed on a teacher under section 157 or section 159 of this Act together with a full report of the circumstances shall be forthwith given to the Minister by the Board having the control of the school in which the teacher was employed.
+*[repealed]*
+
+## History
+
+- Section 156-161A were repealed, as from 19 December 1989 by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

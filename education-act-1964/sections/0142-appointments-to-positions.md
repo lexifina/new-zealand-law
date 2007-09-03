@@ -1,9 +1,0 @@
-# Section 142: Appointments to positions
-
-Appointments of teachers to positions in State primary schools under the control of an Education Board or as itinerant teachers in those schools, and appointments of teachers to positions in intermediate schools and intermediate departments, being intermediate schools and intermediate departments under the control of the governing body of a secondary school, and appointments of teachers appointed by the Director-General, whether the appointments are made by the transfer of a teacher from one position to another or otherwise, shall be made by the Board or other appointing authority or the Director-General (as the case may be) in accordance with regulations made under this Act, and the powers of Appointments Committees and the Central Advisory Committee in respect of those appointments shall be as prescribed by regulations so made; but, except as otherwise provided in this section or in cases where classification in accordance with regulations under this Act as a secondary teacher is required for the position, no person shall be eligible for appointment who does not hold such teacher’s certificate and such other certificates of fitness as are required by regulations so made:
-
-Provided that, in cases where a certificated teacher cannot be obtained for any position, the applicant for the position having otherwise the best qualifications may be temporarily appointed until a certificated teacher can be obtained:
-
-Provided also that an uncertificated teacher with qualifications of a particular type may, with the prior approval of the Director-General, be appointed to a position requiring qualifications of that type:
-
-Provided further that, except in special cases for which prior consent of the Minister has been obtained, no person who is in receipt of a retiring allowance from the Government Superannuation Fund shall be eligible for appointment.

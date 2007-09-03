@@ -1,3 +1,7 @@
 # Section 126: Onus of proof on parents
 
-In any proceedings under this Part of this Act, the onus shall be on the parent or guardian of any child of showing that the child has enrolled at or is enrolled at, or (as the case may be) has attended or is attending a school in accordance with the requirements of this Act, or that the child is exempted from enrolment or attendance at a school.
+*[repealed]*
+
+## History
+
+- Sections 107A-129B were repealed, as from 1 October 1989 by section 142 (3) Education Act 1989 (1989 No 80).

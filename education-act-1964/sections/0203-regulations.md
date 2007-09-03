@@ -1,17 +1,18 @@
 # Section 203: Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+*[repealed]*
 
-- **((a))** Providing for the organisation and management of the Department:
+## History
 
-- **((b))** Prescribing the accounts to be kept by Education Boards, and by the governing bodies of secondary schools, and technical institutes:
-
-- **((c))** Defining the courses of study which may be given in accordance with this Act:
-
-- **((d))** Providing for the registration of the colours and uniforms and the badges or monograms of State primary schools, secondary schools, private schools, and other registered schools:
-
-- **((e))** Providing for the fixing of rentals of houses provided for teachers and other full-time employees of governing bodies of State primary schools, secondary schools, and technical institutes; the method of payment of such rentals; and the conditions of occupancy of such houses:
-
-- **((f))** Fixing the terms and holidays to be observed in State primary schools, secondary schools, technical institutes, and teachers colleges; and defining the public holidays and other occasions on which any such school or teachers college may be closed, and the conditions under which the controlling authority of any such school or teachers college may grant holidays on special occasions:
-
-- **((g))** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
+- Subsection (1)(b) was amended as from by section 16 Education Amendment Act 1971 (1971 No 145), by substituting the words techincal institutes, teachers colleges for the words and technical institutes.
+- Subsection (1)(b) was further amended, as from 8 November 1974, by section 14(2) Education Amendment Act (No 2) 1974 (1974 No 136), by inserting the words community colleges,.
+- Subsections (1)(b) and (1)(f) were amended, as from 23 July 1990, by section 162(1)(b) Education Act 1989 (1989 No 80), by substituting the words college of education for the words teachers college.
+- Subsection (1)(bb) was inserted, as from 22 October 1965, by section 10 Education Amendment Act 1965 (1965 No 67).
+- Subsection (1)(bb) was repealed, as from 1 January 1992, by section 8(2) Education Amendment Act (No 4) 1991 (1991 No 36).
+- Subsection (1)(e) was amended, as from 8 November 1974, by section 14(2) Education Amendment Act (No 2) 1974 (1974 No 136), by substituting the words technical institutes, and community colleges for the words and technical institutes.
+- Subsection (1)(f) was amended, as from 8 November 1974, by section 14(2) Education Amendment Act (No 2) 1974 (1974 No 136), by inserting the words community colleges.
+- Subsection (1)(f) was substituted, as from 16 December 1982, by section 8(3) Education Amendment Act (No 2) 1982 (1982 No 155).
+- Subsection (1)(fa) was inserted, as from 23 December 1977, by section 10 Education Amendment Act 1977 (1977 No 91).
+- Subsection (2) was inserted, as from 18 October 1978, by section 6 Education Amendment Act 1978 (1978 No 79).
+- Subsections (3) and (4) were inserted, as from 16 March 1987, by section 2 Education Amendment Act 1987 (1987 No 14), a further subsection (3) and (4) were inserted, as from 20 July 1987, by section 30 Education Amendment Act (No 2) 1987 (1987 No 177), and these subsections (3) and (4) were repealed, as from 1 October 1989, by section 8(1) 1989 (1989 No 67).
+- Sections 189 to 204 were repealed, as from 17 May 2006, by section 61(3)(d) Education Amendment Act 2006 (2006 No 19).

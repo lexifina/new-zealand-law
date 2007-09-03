@@ -1,20 +1,16 @@
-# Section 147: Notices of appeal, jurisdiction, etc
+# Section 147: Notices of appeal, jurisdiction, etc.
 
-- **((1))** Notice of appeal under this Part of this Act against a provisional appointment to any position in any school or department shall be accompanied by a statement of the grounds for the appeal, and shall be forwarded to the appointing authority not later than seven days after the date on which a receipt for the said registered letter, signed or purporting to be signed by or on behalf of the person to whom the letter is addressed, is given to an officer or employee of the Post Office.
+*[repealed]*
 
-- **((2))** Every notice of appeal received by an appointing authority shall forthwith be forwarded by that authority to the Chairman of the Primary Teachers Appointment Appeal Board for the district in which that school or department is situated.
+## History
 
-- **((3))** The appointing authority shall, as soon as practicable after receipt of a notice of appeal, send to the Chairman of the said Primary Teachers Appointment Appeal Board a statement in reply to the appeal.
-
-- **((4))** The Primary Teachers Appointment Appeal Board to which any notice of appeal is forwarded under this section shall determine that appeal in accordance with the provisions of this Part of this Act.
-
-- **((5))** In the event of any appeal to any Primary Teachers Appointment Appeal Board against any appointment, that Appeal Board, after considering every appeal against the appointment, shall either allow or dismiss each appeal.
-
-- **((6))** In considering any appeal the Appeal Board shall not be bound by the opinion of the appointing authority or the Appointments Committee or the Central Advisory Committee as to the suitability for the position of the person provisionally appointed or of any other person who appealed against the appointment; and the Appeal Board shall allow the appeal of any appellant, unless in its opinion—
-
-  - **((a))** The person provisionally appointed or any other person who appealed against the appointment is more suitable for the position under consideration than the appellant; or
-
-  - **((b))** Any other person who appealed against the appointment, and who has a higher general assessment according to his personal report, is as suitable for the position under consideration as the appellant.
-
-- **((7))** If any such appeal is allowed the appropriate appointing authority shall forthwith appoint the successful appellant to the position and shall cancel the provisional appointment.
-  No appeal shall lie against any appointment under this subsection.
+- Subsection (1) was amended, as from 1 April 1987 by section 11(1) & (2) State-Owned Enterprises Amendment 1987 (1987 No 117), by substituting the words New Zealand Post Limited for the words the Post Office.
+- Subsection (1) was amended, as from 23 December 1977 by section 5(2) Education Amendment Act 1977 (1977 No 91), by inserting the words in the unsuccessful was posted.
+- Subsection (2) was amended as from 20 July 1987 by section 16(4)(a) Education Amendment Act (No 2) 1987 (1987 No 177), by substituting the words the Director-General, who shall forthwith forward it to the Chairperson of for the words the Chairman of.
+- Subsection (2) was amended, as from 31 October 1968 by section 16(a) Education Amendment Act 1968 (1968 No 11), by omitting the words for the district in which that school or department is situated
+- Subsection (3) was amended, as from 20 July 1987 by section 16(4) Education Amendment Act (No 2) 1987 (1987 No 177) by substituting the words the Director-General, and the Director-General shall forthwith send to the Chairperson.
+- Subsection (4) was amended, as from 31 October 1968 by section 16(b) Education Amendment Act 1968 (1968 No 11), by substituting the words on receiving any notice of appeal for the words to which any notice of appeal is forwarded.
+- Subsection (5) was amended, as from 31 October 1968 by section 16(c) Education Amendment Act 1968 (1968 No 11), by substituting the word the for the word any.
+- Subsections (6)-(6C) were substituted for the preceding section 6, as from 1 November 1976 by section 15 Education Amendment Act 1976 (1976 No 42).
+- Subsection (8) was inserted, as from 20 July 1987 by section 17(2) Education Amendment Act (No 2) 1987 (1987 No 177).
+- Sections 137-147 were repealed, as from 1 October 1989 by section 8(1) State Sector Amendment Act 1989 (1989 No 67).

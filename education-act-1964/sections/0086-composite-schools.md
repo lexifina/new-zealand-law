@@ -1,9 +1,11 @@
 # Section 86: Composite schools
 
-- **((1))** Notwithstanding anything in this Act, the Minister may, after having due regard to the educational requirements of pupils resident in any locality and after such consultation as he considers desirable with the Education Board of the district and any other local Education Authority he considers appropriate, establish a composite school in the locality providing primary education and secondary education.
+*[repealed]*
 
-- **((2))** The extent to which primary education and secondary education are to be provided in any composite school so established shall be determined by the Minister, who may, where he considers circumstances warrant and after consultation with the Education Board of the district, direct that State primary schools under the control of the Board are to be contributing schools in relation to the composite school.
+## History
 
-- **((3))** Where, in accordance with subsection (2) of this section, the Minister has determined that certain schools are to be contributing schools in relation to any composite school, he shall thereafter direct the Board to limit the instruction given in the contributing schools to that prescribed for those classes which are not provided for in the composite school.
-
-- **((4))** Every composite school established under this section shall be known by such designation as the Minister may approve as appropriate having regard to the range of instruction provided for in the particular school.
+- Subsection (1) was amended, as from 1 November 1976 by section 2(2) Education Amendment Act 1976 (1976 No 42), by omitting the words providing primary education and secondary education.
+- Subsection (4A) was inserted, as from 16 December 1982 by section 6(1) Education Amendment Act (No 2) 1982 (1982 No 155).
+- Subsection (5) was inserted, as from 16 August 1976 by section 12(1) and (2) Education Amendment Act 1976 (1976 No 42).
+- Subsection (5) was amended, as from 16 December 1982 by section 6(2) Education Amendment Act (No 2) 1982 (1982 No 155).
+- Section 86 was repealed, as from 1 January 1990 by section 15(5)(a) Education Amendment Act (1989 No 156).

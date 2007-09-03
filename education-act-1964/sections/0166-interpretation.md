@@ -1,11 +1,8 @@
 # Section 166: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-“Board” means the Education Board of any district constituted under this Act, or the Board of Governors of a secondary school or technical institute, as the case may be:
+## History
 
-“Corporation” means a society registered under this Part of this Act or the corresponding provisions of any former Education Act:
-
-“Court” means the Teachers Court of Appeal constituted under this Part of this Act:
-
-“Transfer” means the transfer of a teacher from one position to another within the meaning of section 152 of this Act.
+- Board was amended, as from 8 November 1974 by Education Amendment Act (No 2) 1974 (1974 No 136), by substituting the words or the Board of Governors or governing body of a secondary school, technical institute, community college, or teachers college, for the words or the Board of Governors of a secondary school or technical institute.
+- Section 166 was repealed, as from 20 July 1987 by section 27(a) Education Amendment Act (No 2) 1987 (1987 No 177).
