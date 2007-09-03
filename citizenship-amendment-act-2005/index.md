@@ -21,10 +21,10 @@
 - [Section 15: Schedule 4 amended](sections/0015-schedule-4-amended.md)
 - [Section 16: Amendments to other Acts](sections/0016-amendments-to-other-acts.md)
 
-*Transitional provision*
+### Part : Transitional provision
 
 - [Section 17: Transitional provisions in relation to applications for citizenship](sections/0017-transitional-provisions-in-relation-to-applications-for-citizenship.md)
 
 ### Schedules
 
-- [Schedule 1: Amendments to other Acts](schedules/0001-amendments-to-other-acts.md)
+- [Schedule: Amendments to other Acts](schedules/schedule-amendments-to-other-acts.md)
