@@ -1,3 +1,7 @@
-# Section 18: Saving approval by Governor of subdivision under previous law.
+# Section 18: Saving approval by Governor of subdivision under previous law
 
-Section twenty-two of the principal Act is hereby amended by inserting in subsection two, after the words approved by, the words the Governor, or by the Governor in Council, or.
+*[repealed]*
+
+## History
+
+- Part 2 (comprising remaining sections 15 and 18) was repealed, as from 1 December 1961, by section 43(2) Counties Amendment Act 1961 (1961 No 131).

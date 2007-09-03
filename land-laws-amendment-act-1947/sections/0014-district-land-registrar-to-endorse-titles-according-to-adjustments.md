@@ -1,7 +1,7 @@
-# Section 14: District Land Registrar to endorse titles according to adjustments.
+# Section 14: District Land Registrar to endorse titles according to adjustments
 
-- **((1))** The District Land Registrar on receipt of a certificate signed by the Commissioner of Crown Lands or by a Deputy Registrar of the Court, setting forth particulars as to any reduction made pursuant to this Part of this Act in the rent payable under any lease, or in the purchase price set out in any agreement for sale and purchase, or in the amount of any mortgage, or as to any other matter whatsoever arising out of this Part of this Act, shall endorse a memorial of the certificate on the registered copy of the lease or, as the case may require, on the relevant certificate of title, mortgage, or other document.
+*[repealed]*
 
-- **((2))** Where the principal moneys secured by any mortgage to which this Part of this Act applies are collaterally secured by any instrument by way of security over any stock or chattels, a copy of the certificate under this section shall be forwarded to the Registrar of the Supreme Court in whose office the instrument is registered, and the Registrar shall attach the copy of the certificate to the instrument and endorse on the instrument a reference to the reduction or other adjustment specified in the certificate.
+## History
 
-- **((3))** No fee shall be payable to any District Land Registrar or Registrar of the Supreme Court in respect of the receipt or filing of any certificate under this section.
+- Part 1 (comprising sections 2-14) was repealed, as from 1 April 1949, by section 185(1) Land Act 1948 (1948 No 64).

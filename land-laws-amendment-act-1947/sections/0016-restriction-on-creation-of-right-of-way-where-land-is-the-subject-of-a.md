@@ -1,3 +1,7 @@
-# Section 16: Restriction on creation of right-of-way where land is the subject of a scheme plan.
+# Section 16: Restriction on creation of right-of-way where land is the subject of a scheme plan
 
-Section nine of the principal Act is hereby amended by adding to subsection five the words No right-of-way shall at any time be granted or reserved over any land which is the subject of a scheme plan, except with the prior approval of the Minister.
+*[repealed]*
+
+## History
+
+- Section 16 was repealed, as from 1 February 1954, by section 10(2)(b) Land Subdivision in Counties Amendment Act 1953 (1953 No 93).

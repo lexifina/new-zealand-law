@@ -1,3 +1,7 @@
-# Section 11: Adjustment by Court of mortgages on restricted freehold titles.
+# Section 11: Adjustment by Court of mortgages on restricted freehold titles
 
-Where the land is held under a certificate of title subject to the restriction imposed by subsection six of section sixteen of the Land Laws Amendment Act, 1944, the basic value determined as aforesaid shall be the price at which, in the opinion of the Court, the land should have been disposed of in the first instance, and if that basic value is less than the purchase price of the land the amount of the principal moneys originally secured by the mortgage given to the State Advances Corporation of New Zealand shall be reduced as from the date of the mortgage in conformity with the order of the Court and the instalments payable by the mortgagor shall be adjusted accordingly, and the appropriate account or accounts shall be so adjusted as to give the mortgagor full credit for all payments, whether by way of deposit or as instalments of principal and interest, made by him up to the date of the order.
+*[repealed]*
+
+## History
+
+- Part 1 (comprising sections 2-14) was repealed, as from 1 April 1949, by section 185(1) Land Act 1948 (1948 No 64).

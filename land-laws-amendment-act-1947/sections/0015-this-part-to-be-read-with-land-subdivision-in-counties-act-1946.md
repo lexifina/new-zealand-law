@@ -1,5 +1,7 @@
-# Section 15: This Part to be read with Land Subdivision in Counties Act, 1946.
+# Section 15: This Part to be read with Land Subdivision in Counties Act 1946
 
-### 1946, No. 23
+*[repealed]*
 
-This Part of this Act shall be read together with and deemed part of the Land Subdivision in Counties Act, 1946 (in this Part referred to as the principal Act).
+## History
+
+- Part 2 (comprising remaining sections 15 and 18) was repealed, as from 1 December 1961, by section 43(2) Counties Amendment Act 1961 (1961 No 131).

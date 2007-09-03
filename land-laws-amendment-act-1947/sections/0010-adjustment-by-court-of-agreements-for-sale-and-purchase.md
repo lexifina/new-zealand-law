@@ -1,3 +1,7 @@
-# Section 10: Adjustment by Court of agreements for sale and purchase.
+# Section 10: Adjustment by Court of agreements for sale and purchase
 
-Where the land is held under agreement for sale and purchase the basic value determined as aforesaid shall be the price at which, in the opinion of the Court, the land should have been disposed of in the first instance, and if that basic value is less than the purchase price set out in the agreement the price shall, as from the date of that agreement, be reduced to an amount equal to the basic value and the instalments payable by the purchaser shall be reduced accordingly, and the sale and purchase account shall be so adjusted as to give the purchaser full credit for all payments, whether by way of deposit or as instalments of principal and interest, made by him up to the date of the order.
+*[repealed]*
+
+## History
+
+- Part 1 (comprising sections 2-14) was repealed, as from 1 April 1949, by section 185(1) Land Act 1948 (1948 No 64).

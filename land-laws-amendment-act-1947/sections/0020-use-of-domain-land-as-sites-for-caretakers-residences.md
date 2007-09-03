@@ -1,5 +1,7 @@
-# Section 20: Use of domain land as sites for caretakers' residences.
+# Section 20: Use of domain land as sites for caretakers' residences
 
-Section fifty-two of the Public Reserves, Domains, and National Parks Act, 1928, is hereby amended by inserting in subsection one, after paragraph (*h*), the following paragraph:—
+*[repealed]*
 
-- **(“(hh))** In any case where the area of the domain is not less than ten acres, with the prior consent of the Minister, appropriate and use any part of the domain as a site for a caretaker’s residence:”.
+## History
+
+- Section 20 was repealed from 1 April 1954, by section 107(1) Reserves and Domains Act 1953 (1953 No 69).

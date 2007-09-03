@@ -1,3 +1,7 @@
-# Section 7: Determination of basic value by Court.
+# Section 7: Determination of basic value by Court
 
-On any such appeal the Court shall by order determine the basic value of the land as at the date of the commencement of the term of the lease, or, as the case may require, as at the date at which the land was otherwise disposed of by the Crown, and in any case where a mortgage has been given to His Majesty the King or to the State Advances Corporation of New Zealand in respect of improvements, the order shall determine separately, as at the date aforesaid, the unimproved value of the land and the value of the improvements in respect of which the mortgage was given.
+*[repealed]*
+
+## History
+
+- Part 1 (comprising sections 2-14) was repealed, as from 1 April 1949, by section 185(1) Land Act 1948 (1948 No 64).
