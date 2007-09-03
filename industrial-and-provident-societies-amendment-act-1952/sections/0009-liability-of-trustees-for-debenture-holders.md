@@ -1,27 +1,27 @@
-# Section 9: Liability of trustees for debenture holders.
+# Section 9: Liability of trustees for debenture holders
 
-- **((1))** Subject to the following provisions of this section, any provision contained in a trust deed for securing an issue of debentures, or in any contract with the holders of debentures secured by a trust deed shall be void in so far as it would have the effect of exempting a trustee thereof from or indemnifying him against liability for breach of trust where he fails to show the degree of care and diligence required of him as trustee, having regard to the provisions of the trust deed conferring on him any powers, authorities, or discretions.
+- **(1)** Subject to the following provisions of this section, any provision contained in a trust deed for securing an issue of debentures, or in any contract with the holders of debentures secured by a trust deed shall be void in so far as it would have the effect of exempting a trustee thereof from or indemnifying him against liability for breach of trust where he fails to show the degree of care and diligence required of him as trustee, having regard to the provisions of the trust deed conferring on him any powers, authorities, or discretions.
 
-- **((2))** The last preceding subsection shall not invalidate—
+- **(2)** The last preceding subsection shall not invalidate—
 
-  - **((a))** Any release otherwise validly given in respect of anything done or omitted to be done by a trustee before the giving of the release; or
+  - **(a)** Any release otherwise validly given in respect of anything done or omitted to be done by a trustee before the giving of the release; or
 
-  - **((b))** Any provision enabling such a release to be given—
+  - **(b)** Any provision enabling such a release to be given—
 
-    - **((i))** On the agreement thereto of a majority of not less than three-fourths in value of the debenture holders voting in person or, where proxies are permitted, by proxy at a meeting summoned for the purpose; and
+    - **(i)** On the agreement thereto of a majority of not less than three-fourths in value of the debenture holders voting in person or, where proxies are permitted, by proxy at a meeting summoned for the purpose; and
 
-    - **((ii))** Either with respect to specific acts or omissions or on the trustee dying or ceasing to act.
+    - **(ii)** Either with respect to specific acts or omissions or on the trustee dying or ceasing to act.
 
-- **((3))** Subsection one of this section shall not operate—
+- **(3)** Subsection (1) of this section shall not operate—
 
-  - **((a))** To invalidate any provision in force at the commencement of this Act so long as any person then entitled to the benefit of that provision or afterwards given the benefit thereof under the next succeeding subsection remains a trustee of the deed in question; or
+  - **(a)** To invalidate any provision in force at the commencement of this Act so long as any person then entitled to the benefit of that provision or afterwards given the benefit thereof under the next succeeding subsection remains a trustee of the deed in question; or
 
-  - **((b))** To deprive any person of any exemption or right to be indemnified in respect of anything done or omitted to be done by him while any such provision was in force.
+  - **(b)** To deprive any person of any exemption or right to be indemnified in respect of anything done or omitted to be done by him while any such provision was in force.
 
-- **((4))** While any trustee of a trust deed remains entitled to the benefit of a provision saved by the last preceding subsection, the benefit of that provision may be given either—
+- **(4)** While any trustee of a trust deed remains entitled to the benefit of a provision saved by the last preceding subsection, the benefit of that provision may be given either—
 
-  - **((a))** To all trustees of the deed, present and future; or
+  - **(a)** To all trustees of the deed, present and future; or
 
-  - **((b))** To any named trustees or proposed trustees thereof,—
+  - **(b)** To any named trustees or proposed trustees thereof,—
 
-  by a resolution passed by a majority of not less than three-fourths in value of the debenture holders voting in person or, where proxies are permitted, by proxy at a meeting summoned for the purpose in accordance with the provisions of the deed or, if the deed makes no provision for summoning meetings, a meeting summoned for the purpose in any manner approved by a Magistrate’s Court.
+  by a resolution passed by a majority of not less than three-fourths in value of the debenture holders voting in person or, where proxies are permitted, by proxy at a meeting summoned for the purpose in accordance with the provisions of the deed or, if the deed makes no provision for summoning meetings, a meeting summoned for the purpose in any manner approved by a District Court.

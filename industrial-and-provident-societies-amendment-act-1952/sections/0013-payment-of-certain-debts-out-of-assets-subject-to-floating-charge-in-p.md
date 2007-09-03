@@ -1,11 +1,30 @@
-# Section 13: Payment of certain debts out of assets subject to floating charge in priority to claims under the charge.
+# Section 13: Payment of certain debts out of assets subject to floating charge in priority to claims under the charge
 
-### 1933, No. 29 1933, No. 29
+- **(1)** The debts that in every liquidation are under the provisions of Part 16 and Schedule 7 of the Companies Act 1993 relating to preferential payments to be paid in priority to all other debts must, if a registered society is not in liquidation at the time, be paid in priority to any claim for principal or interest in respect of the security interest, out of—
 
-- **((1))** Where either a receiver is appointed on behalf of the holders of any debentures of a registered society secured by a floating charge, or possession is taken by or on behalf of those debenture holders of any property comprised in or subject to the charge, then, if the society is not at the time in course of being wound up, the debts which in every winding up are under the provisions of Part VI of the Companies Act 1933 relating to preferential payments to be paid in priority to all other debts shall be paid out of any assets coming to the hands of the receiver or other person taking possession as aforesaid in priority to any claim for principal or interest in respect of the debentures.
+  - **(a)** any accounts receivable and inventory (or their proceeds) coming into the hands of the receiver who is appointed on behalf of persons who have, over those assets, a security interest that—
 
-- **((2))** In the application of the said provisions, they shall be construed as if any provision for payment of accrued holiday pay becoming payable on the termination of employment before or by the effect of the winding-up order or resolution were a provision for payment of that holiday pay becoming payable on the termination of employment before or by the effect of the appointment of the receiver or possession being taken as aforesaid.
+    - **(i)** is not a purchase money security interest; and
 
-- **((3))** The periods of time mentioned in the said provisions of Part VI of the Companies Act 1933 shall be reckoned from the date of the appointment of the receiver or of possession being taken as aforesaid, as the case may be.
+    - **(ii)** does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
 
-- **((4))** Any payments made under this section shall be recouped as far as may be out of the assets of the society available for payment of general creditors.
+  - **(b)** any accounts receivable or inventory (or their proceeds) coming into the hands of any other person who has taken possession of all or any part of the society's property by or on behalf of the persons who have that security interest.
+
+- **(2)** In the application of clause 2(b) of Schedule 7 to the Companies Act 1993, the reference to holiday pay becoming payable on the termination of employment before or by reason of the commencement of the liquidation shall be construed as a reference to holiday pay becoming payable on the termination of employment before or by reason of the appointment of the receiver or the taking possession of the property.
+
+- **(3)** The periods of time referred to in Part 16 of, and Schedule 7 to, the Companies Act 1993 shall be taken from the date of the appointment of the receiver or on which possession of the property was taken, as the case may be.
+
+- **(4)** Any payments made under this section shall be recouped as far as may be out of the assets of the society available for payment of general creditors.
+
+- **(5)** In this section, the terms **account receivable**, **inventory**, **new value**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the Personal Property Securities Act 1999.
+
+- **(6)** The provisions of this section, as in force immediately before the commencement of the Personal Property Securities Act 1999, continue to apply in respect of a registered society's property that was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
+
+## History
+
+- The original subsection (1) was amended, as from 1 July 1994, by section 4(1) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words liquidation, the debts which in every liquidation are under the Provisions of Part 16 of, and Schedule 7, to the Companies Act 1993 for the words course of being wound up, the debts which in every winding up are under the provisions of Part 6 of the Companies Act 1955.
+- Subsection (1) was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* Part 12 Personal Property Securities Act 1999 (1999 No 126) for transitional provisions. See clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
+- Subsection (2) was substituted, as from 1 July 1994, by section 4(2) Industrial and Provident Societies Amendment Act 1993 (1993 No 115).
+- Subsection (3) was substituted, as from 1 July 1994, by section 4(3) Industrial and Provident Societies Amendment Act 1993 (1993 No 115).
+- Subsection (5) was inserted, as from 14 October 1981, by section 6(2) Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
+- Subsection (5) was substituted, and subsection (6) was inserted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* Part 12 Personal Property Securities Act 1999 (1999 No 126) for transitional provisions. See clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).

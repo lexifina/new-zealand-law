@@ -1,7 +1,7 @@
-# Section 24: Registration of enforcement of security.
+# Section 24: Registration of enforcement of security
 
-- **((1))** If any person obtains an order for the appointment of a receiver or manager of the property of a registered society, or appoints such a receiver or manager under any powers contained in any instrument, he shall, within seven days from the date of the order or of the appointment under the said powers, give notice of the fact to the Registrar, and the Registrar shall, on payment of the prescribed fee, enter the. fact in the register of charges.
+*[repealed]*
 
-- **((2))** Where any person appointed receiver or manager of the property of a society under the powers contained in any instrument ceases to act as such receiver or manager, he shall, on so ceasing, give the Registrar notice to that effect, and the Registrar shall enter the notice in the register of charges.
+## History
 
-- **((3))** If any person makes default in complying with the requirements of this section he shall be liable to a fine not exceeding five pounds for every day during which the default continues.
+- Part 2, comprising sections 15-29, was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.

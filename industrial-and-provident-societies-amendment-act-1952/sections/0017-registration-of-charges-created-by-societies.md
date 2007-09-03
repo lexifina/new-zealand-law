@@ -1,59 +1,9 @@
-# Section 17: Registration of charges created by societies.
+# Section 17: Registration of charges created by societies
 
-- **((1))** Where after the commencement of this Part of this Act a registered society creates any charge to which this section applies, it shall be the duty of the society within the time prescribed by subsection three of this section to cause a copy of the instrument by which the charge is created or evidenced to be delivered to the Registrar for registration in manner required by this Part of this Act.
-  Every such copy shall be accompanied by a statutory declaration as to the execution of the instrument and verifying the copy as a true copy:
+*[repealed]*
 
-  Provided that if the instrument by which the charge is created or evidenced is registered under any Act other than this Act it shall be sufficient compliance with the requirements of this subsection if, within the time prescribed as aforesaid, particulars of the instrument sufficient to identify it, and such other particulars (if any) as may be prescribed, are delivered to the Registrar for registration.
+## History
 
-- **((2))** This section applies to the following charges:—
-
-  - **((a))** A charge for the purpose of securing any issue of debentures:
-
-  - **((b))** A charge on uncalled share capital of the society:
-
-  - **((c))** A charge created or evidenced by an instrument which, if executed by an individual, would require registration under the Chattels Transfer Act 1924:
-
-  - **((d))** A floating charge on the undertaking or property of the society:
-
-  - **((e))** A charge on land, wherever situate, or any interest therein:
-
-  - **((f))** A charge on book debts of the society:
-
-  - **((g))** A charge on calls made but not paid:
-
-  - **((h))** A charge on a ship or any share in a ship:
-
-  - **((i))** A charge on goodwill, on a patent or a licence under a patent, on a trade mark, or on a copyright or a licence under a copyright.
-
-- **((3))** Instruments required to be registered in accordance with the foregoing provisions of this section shall, in the case of instruments executed in New Zealand, be so registered within twenty-one days after the date of the execution thereof, and, in the case of instruments executed outside New Zealand, within three months after the date of execution.
-
-- **((4))** Where a charge is created in New Zealand but comprises property outside New Zealand, a copy of the instrument creating or purporting to create the charge must be sent for registration under this section notwithstanding that further proceedings may be necessary to make the charge valid or effectual according to the law of the country in which the property is situate.
-
-- **((5))** Where a negotiable instrument has been given to secure the payment of any book debts of a registered society the deposit of the instrument for the purposes of securing an advance to the society shall not for the purposes of this section be treated as a charge on those book debts.
-
-- **((6))** The holding of debentures entitling the holder to a charge on land shall not for the purposes of this section be deemed to be an interest in land.
-
-- **((7))** Where a series of debentures containing, or giving by reference to any other instrument, any charge to the benefit of which the debenture holders of that series are entitled *pari passu* is created by a registered society, it. shall for the purposes of this section be sufficient if there are delivered to or received by the Registrar within twenty-one days, or three months, as the case may be, after the execution of the deed containing the charge, or, if there is no such deed, after the execution of any debentures of the series, the following particulars:—
-
-  - **((a))** The total amount secured by the whole series; and
-
-  - **((b))** The dates of the resolutions authorizing the issue of the series and the date of the covering deed, if any, by which the security is created or defined; and
-
-  - **((c))** A general description of the property charged; and
-
-  - **((d))** The names of the trustees, if any, for the debenture holders,—
-
-  together with a copy of the deed containing the charge, or, if there is no such deed, a copy of one of the debentures of the series, in either case accompanied by a statutory declaration as required by subsection one of this section:
-
-  Provided that, where more than one issue is made of debentures in the series, there shall be sent to the Registrar, for entry in the register, particulars of the date and amount of each issue, but an omission to do this shall not affect the validity of the debentures issued.
-
-- **((8))** Where any commission, allowance, or discount has been paid or made either directly or indirectly by a registered society to any person in consideration of his subscribing or agreeing to subscribe, whether absolutely or conditionally, for any debentures of the society, or procuring or agreeing to procure subscriptions, whether absolute or conditional, for any such debentures, the particulars required to be sent for registration under this section shall include particulars as to the amount or rate per cent of the commission, discount, or allowance so paid or made, but omission to do this shall not affect the validity of the debentures issued:
-
-  Provided that the deposit of any debentures as security for any debt of the society shall not for the purposes of this subsection be treated as the issue of the debentures at a discount.
-
-- **((9))** Registration of any charge under this section may be effected on the application of any person interested therein.
-  Where registration is effected on the application of some person other than the society, that person shall be entitled to recover from the society the amount of any fees properly paid by him to the Registrar on the registration.
-
-- **((10))** If any registered society makes default in sending to the Registrar for registration a copy of the instrument creating or evidencing any charge created by the society, or the particulars of the issues of debentures of a series, requiring registration as aforesaid, then, unless the registration has been effected on the application of some other person, the society and every officer of the society who knowingly and wilfully authorizes or permits the default shall be liable to a fine not exceeding fifty pounds for every day during which the default continues.
-
-- **((11))** Except as provided in subsection two of section four of the Chattels Transfer Act 1924, registration of any instrument under this Part of this Act shall not in itself constitute notice to any person of the contents of that instrument.
+- Part 2, comprising sections 15-29, was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
+- Subsection (2)(cc) was inserted, as from 1 April 1990, by section 67 Motor Vehicle Securities Act 1989 (1989 No 14).
+- Subsection (2)(cd) was inserted, as from 19 December 1989, by section 139(3) Radiocommunications Act 1989 (1989 No 148).

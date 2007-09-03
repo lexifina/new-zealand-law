@@ -1,11 +1,7 @@
-# Section 16: Interpretation.
+# Section 16: Interpretation
 
-- **((1))** In this Part of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-  “Charge” includes a mortgage:
+## History
 
-  “Debenture” includes debenture stock, bonds, and any other securities of a registered society, whether constituting a charge on the assets of the society or not:
-
-  “Prescribed” means prescribed by this Part of this Act or by regulations under the principal Act.
-
-- **((2))** For the purposes of this Part of this Act, land held by a registered society under an agreement for sale and purchase shall be deemed to be the property of the society subject to a charge created by the agreement, and securing the balance of the purchase money for the time being unpaid.
+- Part 2, comprising sections 15-29, was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.

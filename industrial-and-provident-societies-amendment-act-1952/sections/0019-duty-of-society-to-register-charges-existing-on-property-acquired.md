@@ -1,9 +1,7 @@
-# Section 19: Duty of society to register charges existing on property acquired.
+# Section 19: Duty of society to register charges existing on property acquired
 
-- **((1))** Where a registered society acquires any property which is subject to a charge of any such kind as would, if it had been created by the society after the acquisition of the property, have been required to be registered under this Part of this Act, the society shall cause a copy of the instrument by which the charge was created or is evidenced, accompanied by a statutory declaration as to the date of the acquisition of the property and verifying the copy as a true copy, to be delivered to the Registrar for registration in manner required by this Part of this Act within twenty-one days after the date on which the acquisition is completed:
+*[repealed]*
 
-  Provided that, if the property is situate and the charge was created outside New Zealand, three months after the completion of the acquisition shall be substituted for twenty-one days after the completion thereof as the time within which the copy of the instrument is to be delivered to the Registrar:
+## History
 
-  Provided also that if the instrument by which the charge is created or evidenced has been already registered with the Registrar, or is registered under any Act other than this Act, it shall be sufficient compliance with the requirements of this subsection if, within twenty-one days, or three months, as the case may be, particulars of the instrument sufficient to identify it, and such other particulars (if any) as may be prescribed, are delivered to the Registrar for registration.
-
-- **((2))** If default is made in complying with this section, the society and every officer of the society who knowingly and wilfully authorizes or permits the default shall be liable to a fine not exceeding fifty pounds for every day during which the default continues unless it is proved to the satisfaction of the Court that a copy of the instrument required to be registered was not obtainable by the society.
+- Part 2, comprising sections 15-29, was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.

@@ -1,3 +1,7 @@
-# Section 23: Rectification of register of charges.
+# Section 23: Rectification of register of charges
 
-A Magistrate’s Court, on being satisfied that the omission to register a charge within the time required by this Part of this Act, or that the omission or misstatement of any particular from or in any document or memorandum registered or entered under this Part of this Act, was accidental, or due to inadvertence or to some other sufficient cause, or is not of a nature to prejudice the position of creditors or shareholders of the society, or that on other grounds it is just and equitable to grant relief, may, on the application of the society or any person interested, and on such terms and conditions as seem to the Court just and expedient, order that the time for registration shall be extended, or, as the case may be, that the omission or misstatement shall be rectified.
+*[repealed]*
+
+## History
+
+- Part 2, comprising sections 15-29, was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.

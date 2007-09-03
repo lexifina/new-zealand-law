@@ -1,5 +1,0 @@
-# Section 2: Name of society not to be the same as the name of another society or body corporate.
-
-Section five of the principal Act is hereby amended by repealing paragraph (*c*), and substituting the following paragraph:—
-
-- **(“(c))** No society shall be registered under a name which is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest.”

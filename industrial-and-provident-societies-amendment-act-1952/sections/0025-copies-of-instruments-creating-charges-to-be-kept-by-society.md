@@ -1,5 +1,7 @@
-# Section 25: Copies of instruments creating charges to be kept by society.
+# Section 25: Copies of instruments creating charges to be kept by society
 
-Every registered society shall cause a copy of every instrument creating any charge requiring registration under this Part of this Act to be kept at the registered office of the society:
+*[repealed]*
 
-Provided that, in the case of a series of uniform debentures, a copy of one debenture of the series shall be sufficient.
+## History
+
+- Part 2, comprising sections 15-29, was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.

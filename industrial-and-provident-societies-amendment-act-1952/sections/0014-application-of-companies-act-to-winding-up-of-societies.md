@@ -1,7 +1,0 @@
-# Section 14: Application of Companies Act to winding up of societies.
-
-- **((1))** Subject to the provisions of the principal Act and its amendments (including this Act), all the provisions of Part VI of the Companies Act 1933 shall, so far as they are applicable and with the necessary modifications, apply with respect to the winding up of registered societies, except that the Court having jurisdiction in every such winding up shall be a Magistrate’s Court.
-
-- **((2))** References in this Act to Part VI of the Companies Act 1933 shall be deemed to be references to that Part as for the time being amended, and in the event of the repeal of that Act shall be deemed to be references to the corresponding Part of the Companies Act as for the time being in force:
-
-  Provided that this subsection shall have effect subject to any saving provision applicable in any case where the winding up has commenced before a particular date.
