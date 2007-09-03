@@ -8,33 +8,33 @@
 - [Section 2: Interpretation of Act generally](sections/0002-interpretation-of-act-generally.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part I: Apology by the Crown to Waikato
+### Part 1: Apology by the Crown to Waikato
 
 - [Section 4: Apology](sections/0004-apology.md)
 - [Section 5: Text in Maori](sections/0005-text-in-maori.md)
 - [Section 6: Text in English](sections/0006-text-in-english.md)
 
-### Part II: Provisions Relating to Settlement
+### Part 2: Provisions relating to settlement
 
 - [Section 7: Interpretation of terms](sections/0007-interpretation-of-terms.md)
 
-*Effect of Settlement*
+*Effect of settlement*
 
 - [Section 8: Meaning of Raupatu claims](sections/0008-meaning-of-raupatu-claims.md)
 - [Section 9: No further inquiries into Raupatu claims](sections/0009-no-further-inquiries-into-raupatu-claims.md)
 
-*Provisions Relating to Land*
+*Provisions relating to land*
 
 - [Section 10: Transfer of land](sections/0010-transfer-of-land.md)
 - [Section 11: Right of land holding trustee to acquire residual Crown land in certain circumstances](sections/0011-right-of-land-holding-trustee-to-acquire-residual-crown-land-in-certai.md)
 - [Section 12: Rights of land holding trustee in regard to property that it has previously elected not to take](sections/0012-rights-of-land-holding-trustee-in-regard-to-property-that-it-has-previ.md)
 - [Section 13: Noting of right to acquire residual Crown land on certificates of title](sections/0013-noting-of-right-to-acquire-residual-crown-land-on-certificates-of-titl.md)
 - [Section 14: Removal of resumptive memorials from land within Waikato claim area](sections/0014-removal-of-resumptive-memorials-from-land-within-waikato-claim-area.md)
-- [Section 15: Power to amend Second Schedule](sections/0015-power-to-amend-second-schedule.md)
+- [Section 15: Power to amend Schedule 2](sections/0015-power-to-amend-schedule-2.md)
 - [Section 16: Power of the Crown to compulsorily acquire property for purpose of settlement](sections/0016-power-of-the-crown-to-compulsorily-acquire-property-for-purpose-of-set.md)
 - [Section 17: Issue of certificates of title](sections/0017-issue-of-certificates-of-title.md)
 
-*Provisions Relating to Trusts*
+*Provisions relating to trusts*
 
 - [Section 18: Land holding trustee authorised to acquire land](sections/0018-land-holding-trustee-authorised-to-acquire-land.md)
 - [Section 19: Provision for registration of land in name of Pootatau Te Wherowhero](sections/0019-provision-for-registration-of-land-in-name-of-pootatau-te-wherowhero.md)
@@ -48,7 +48,7 @@
 
 - [Section 25: Amendments to Conservation Act 1987](sections/0025-amendments-to-conservation-act-1987.md)
 
-*Crown Forest Assets*
+*Crown forest assets*
 
 - [Section 26: Crown forest assets](sections/0026-crown-forest-assets.md)
 
@@ -84,7 +84,7 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: The Treaty of Waitangi](schedules/0001-the-treaty-of-waitangi.md)
-- [SECOND SCHEDULE: Land in Respect of Which Resumptive Memorials Are Not Cancelled](schedules/0002-land-in-respect-of-which-resumptive-memorials-are-not-cancelled.md)
-- [THIRD SCHEDULE: Modifications of Provisions of Public Works Act 1981 Applicable to Acquisition of Settlement Property](schedules/0003-modifications-of-provisions-of-public-works-act-1981-applicable-to-acq.md)
-- [FOURTH SCHEDULE: Provisions Relating to Dissolution of Tainui Maori Trust Board](schedules/0004-provisions-relating-to-dissolution-of-tainui-maori-trust-board/index.md)
+- [Schedule 1](schedules/0001.md)
+- [Schedule 2: Land in respect of which resumptive memorials are not cancelled](schedules/0002-land-in-respect-of-which-resumptive-memorials-are-not-cancelled.md)
+- [Schedule 3: Modifications of provisions of Public Works Act 1981 applicable to acquisition of settlement property](schedules/0003-modifications-of-provisions-of-public-works-act-1981-applicable-to-acq.md)
+- [Schedule 4: Provisions relating to dissolution of Tainui Maori Trust Board](schedules/0004-provisions-relating-to-dissolution-of-tainui-maori-trust-board.md)
