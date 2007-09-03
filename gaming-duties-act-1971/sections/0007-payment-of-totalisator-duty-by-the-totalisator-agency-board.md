@@ -1,5 +1,7 @@
 # Section 7: Payment of totalisator duty by the Totalisator Agency Board
 
-- **((1))** The totalisator duty payable under section 4 of this Act in respect of special investments shall be paid by the Totalisator Agency Board to the Commissioner within the time specified in subsection (2) of section 5 of this Act for the delivery of the statement of the totalisator duty payable.
+*[repealed]*
 
-- **((2))** Totalisator duty payable by the Totalisator Agency Board shall constitute a debt due and payable to the Crown by the Board.
+## History
+
+- Sections 6 and 7 were repealed, as from 1 August 2003, by section 69(1) Racing Act 2003 (2003 No 3). *See* sections 71 to 81 of that Act as to the transitional provisions. *See* clause 2 Racing Act Commencement Order 2003 (SR 2003/134).

@@ -1,5 +1,7 @@
 # Section 12: Interest on unpaid lottery duty
 
-- **((1))** Interest at the rate of 5 percent for every month or part of a month shall be payable on the amount of all lottery duty unpaid within 1 month after the time specified in subsection (1) of section 11 of this Act, and shall be calculated from the expiration of the time specified in that subsection.
+*[repealed]*
 
-- **((2))** For the purposes of recovery, all interest payable under this section shall be deemed to be lottery duty.
+## History
+
+- This section was repealed by section 5 Gaming Duties Amendment Act 1996 (1996 No 61) with application to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after the 1st day of April 1997. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.

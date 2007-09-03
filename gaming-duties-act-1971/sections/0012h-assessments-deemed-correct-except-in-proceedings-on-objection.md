@@ -1,0 +1,11 @@
+# Section 12H: Assessments deemed correct except in proceedings on objection
+
+- **(1)** Except in proceedings challenging an assessment under Part 8A of the Tax Administration Act 1994, no assessment made by the Commissioner shall be disputed in any Court or in any proceedings (including proceedings before a Taxation Review Authority) either on the ground that the person so assessed is not a person liable to pay gaming machine duty or on any other grounds; and, except as aforesaid, every such assessment shall be conclusively deemed and taken to be correct, and the liability of the person so assessed shall be determined accordingly.
+
+- **(2)** The production of any document under the hand of the Commissioner or an officer of the Department purporting to be a copy of or extract from any assessment or any statement delivered pursuant to section 12D of this Act shall in all Courts and in all proceedings (including proceedings before a Taxation Review Authority) be sufficient evidence of the original, and the production of the original shall not be necessary, and all Courts and Taxation Review Authorities shall in all proceedings take judicial notice of the signature of the Commissioner or an officer of the Department either to the original or to any such copy or extract.
+
+## History
+
+- Part 2A (sections 12B to 12L) and Part 2B (sections 12M to 12R) were inserted, as from 20 December 1991, by section 3 Gaming Duties Amendment Act 1991 (1991 No 148). *See* section 1(2) of that Act as to gaming machine duty to apply on or after 1 March 1992 and section 1(3) of that Act as to casino duty to apply on or after 20 December 1991.
+- This section was amended, as from 1 October 1996, by section 7 Gaming Duties Amendment Act 1996 (1996 No 61) by substituting the words challenging an assessment under Part 8A of the Tax Administration Act 1994 for the words on objection to an assessment under section 12J of this Act. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Subsection (2) was amended, as from 23 September 1997, by section 120(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the words an officer of the Department for the words a District Commissioner and the words District Commissioner.
