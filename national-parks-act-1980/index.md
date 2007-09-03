@@ -8,15 +8,16 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part I: National Parks
+### Part 1: National parks
 
 
-*Principles to be Applied in National Parks*
+*Principles to be applied in national parks*
 
 - [Section 4: Parks to be maintained in natural state, and public to have right of entry](sections/0004-parks-to-be-maintained-in-natural-state-and-public-to-have-right-of-en.md)
 - [Section 5: Indigenous plants and animals to be preserved](sections/0005-indigenous-plants-and-animals-to-be-preserved.md)
+- [Section 5A: Introduction of biological organisms](sections/0005a-introduction-of-biological-organisms.md)
 
-*Establishment, Exclusion of Land From, and Definition of Parks*
+*Establishment, exclusion of land from, and definition of parks*
 
 - [Section 6: Existing national parks](sections/0006-existing-national-parks.md)
 - [Section 7: Constitution of other national parks and addition of land to national parks](sections/0007-constitution-of-other-national-parks-and-addition-of-land-to-national.md)
@@ -27,80 +28,109 @@
 - [Section 12: Specially protected areas in national parks](sections/0012-specially-protected-areas-in-national-parks.md)
 - [Section 13: Permits for access to specially protected areas](sections/0013-permits-for-access-to-specially-protected-areas.md)
 - [Section 14: Wilderness areas](sections/0014-wilderness-areas.md)
+- [Section 14A: Special provisions relating to wilderness areas under Reserves Act 1977 or Conservation Act 1987](sections/0014a-special-provisions-relating-to-wilderness-areas-under-reserves-act-197.md)
 - [Section 15: Amenities areas](sections/0015-amenities-areas.md)
 - [Section 16: Plans of national parks](sections/0016-plans-of-national-parks.md)
 
-### Part II: National Parks and Reserves Authority
+### Part 2: National Parks and Reserves Authority
 
-- [Section 17: National Parks and Reserves Authority](sections/0017-national-parks-and-reserves-authority.md)
+> The heading above section 17 was repealed, as from 10 April 1990, by section 112(2) Conservation Law Reform Act 1990 (1990 No 31).
+
+- [Section 17: National Parks and Reserves Authority](sections/0017-national-parks-and-reserves-authority.md) *(repealed)*
 - [Section 18: Functions of Authority](sections/0018-functions-of-authority.md)
-- [Section 19: Authority to implement policy of the Government](sections/0019-authority-to-implement-policy-of-the-government.md)
-- [Section 20: Authority may release recommendations, reports, or advice to public](sections/0020-authority-may-release-recommendations-reports-or-advice-to-public.md)
-- [Section 21: Annual report](sections/0021-annual-report.md)
-- [Section 22: Term of office of members of Authority](sections/0022-term-of-office-of-members-of-authority.md)
-- [Section 23: Chairman of Authority](sections/0023-chairman-of-authority.md)
-- [Section 24: Meetings of Authority](sections/0024-meetings-of-authority.md)
-- [Section 25: Director-General entitled to attend meetings of Authority](sections/0025-director-general-entitled-to-attend-meetings-of-authority.md)
-- [Section 26: Servicing of Authority](sections/0026-servicing-of-authority.md)
-- [Section 27: Fees and travelling expenses of members of Authority](sections/0027-fees-and-travelling-expenses-of-members-of-authority.md)
-- [Section 28: Public Bodies Meetings Act 1962 to apply to Authority](sections/0028-public-bodies-meetings-act-1962-to-apply-to-authority.md)
+- [Section 18A: Minister to consult Authority in respect of access notice under Crown Minerals Act 1991](sections/0018a-minister-to-consult-authority-in-respect-of-access-notice-under-crown.md)
+- [Section 19: Authority to implement policy of the Government](sections/0019-authority-to-implement-policy-of-the-government.md) *(repealed)*
+- [Section 20: Authority may release recommendations, reports, or advice to public](sections/0020-authority-may-release-recommendations-reports-or-advice-to-public.md) *(repealed)*
+- [Section 21: Annual report](sections/0021-annual-report.md) *(repealed)*
+- [Section 22: Term of office of members of Authority](sections/0022-term-of-office-of-members-of-authority.md) *(repealed)*
+- [Section 23: Chairman of Authority](sections/0023-chairman-of-authority.md) *(repealed)*
+- [Section 24: Meetings of Authority](sections/0024-meetings-of-authority.md) *(repealed)*
+- [Section 25: Director-General entitled to attend meetings of Authority](sections/0025-director-general-entitled-to-attend-meetings-of-authority.md) *(repealed)*
+- [Section 26: Servicing of Authority](sections/0026-servicing-of-authority.md) *(repealed)*
+- [Section 27: Fees and travelling expenses of members of Authority](sections/0027-fees-and-travelling-expenses-of-members-of-authority.md) *(repealed)*
+- [Section 28: Public Bodies Meetings Act 1962 to apply to Authority](sections/0028-public-bodies-meetings-act-1962-to-apply-to-authority.md) *(repealed)*
 
-### Part III: National Parks and Reserves Boards
+### Part 3: National Parks and Reserves Boards
 
-- [Section 29: National parks and reserves boards](sections/0029-national-parks-and-reserves-boards.md)
+> The heading above section 29 was repealed, as from 10 April 1990, by section 114(2) Conservation Law Reform Act 1990 (1990 No 31).
+
+- [Section 29: National parks and reserves boards](sections/0029-national-parks-and-reserves-boards.md) *(repealed)*
 - [Section 30: Functions of Boards](sections/0030-functions-of-boards.md)
-- [Section 31: Board may release recommendations, reports, or advice to public](sections/0031-board-may-release-recommendations-reports-or-advice-to-public.md)
-- [Section 32: Membership of Boards](sections/0032-membership-of-boards.md)
-- [Section 33: Term of office of members of Board](sections/0033-term-of-office-of-members-of-board.md)
-- [Section 34: Chairman of Board](sections/0034-chairman-of-board.md)
-- [Section 35: Meetings of Board](sections/0035-meetings-of-board.md)
-- [Section 36: Commissioner entitled to attend meetings of Board](sections/0036-commissioner-entitled-to-attend-meetings-of-board.md)
-- [Section 37: Servicing of Boards](sections/0037-servicing-of-boards.md)
-- [Section 38: Fees and travelling expenses of members of Board](sections/0038-fees-and-travelling-expenses-of-members-of-board.md)
-- [Section 39: Public Bodies Meetings Act 1962 to apply to Board](sections/0039-public-bodies-meetings-act-1962-to-apply-to-board.md)
+- [Section 31: Board may release recommendations, reports, or advice to public](sections/0031-board-may-release-recommendations-reports-or-advice-to-public.md) *(repealed)*
+- [Section 32: Membership of Boards](sections/0032-membership-of-boards.md) *(repealed)*
+- [Section 33: Term of office of members of Board](sections/0033-term-of-office-of-members-of-board.md) *(repealed)*
+- [Section 34: Chairman of Board](sections/0034-chairman-of-board.md) *(repealed)*
+- [Section 35: Meetings of Board](sections/0035-meetings-of-board.md) *(repealed)*
+- [Section 36: Director-General entitled to attend meetings of Board](sections/0036-director-general-entitled-to-attend-meetings-of-board.md) *(repealed)*
+- [Section 37: Servicing of Boards](sections/0037-servicing-of-boards.md) *(repealed)*
+- [Section 38: Fees and travelling expenses of members of Board](sections/0038-fees-and-travelling-expenses-of-members-of-board.md) *(repealed)*
+- [Section 39: Public Bodies Meetings Act 1962 to apply to Board](sections/0039-public-bodies-meetings-act-1962-to-apply-to-board.md) *(repealed)*
 
-### Part IV: Administration
+### Part 4: Administration
 
 - [Section 40: Rangers](sections/0040-rangers.md)
-- [Section 41: Delegation of Minister’s powers and functions](sections/0041-delegation-of-ministers-powers-and-functions.md)
-- [Section 42: Delegation of Director-General’s powers and functions](sections/0042-delegation-of-director-generals-powers-and-functions.md)
+- [Section 41: Delegation of Minister's powers and functions](sections/0041-delegation-of-minister-s-powers-and-functions.md)
+- [Section 42: Delegation of Director-General's powers and functions](sections/0042-delegation-of-director-general-s-powers-and-functions.md)
 
-### Part V: Control and Management of National Parks
+### Part 5: Control and management of national parks
+
+> The heading Conservation management strategies was inserted, as from 10 April 1990, by section 117 Conservation Law Reform Act 1990 (1990 No 31).
 
 
-*Administration of Parks*
+*Administration of parks*
 
 - [Section 43: Parks to be administered by Department](sections/0043-parks-to-be-administered-by-department.md)
 
-*General Policy Statements*
+*General policy statements*
 
 - [Section 44: General policy for parks](sections/0044-general-policy-for-parks.md)
 
-*Management Plans*
+*Conservation management strategies*
+
+- [Section 44A: Conservation management strategies](sections/0044a-conservation-management-strategies.md)
+
+*Management plans*
 
 - [Section 45: Preparation of management plans](sections/0045-preparation-of-management-plans.md)
-- [Section 46: Alteration and review of management plans](sections/0046-alteration-and-review-of-management-plans.md)
+- [Section 46: Amendment and review of management plans](sections/0046-amendment-and-review-of-management-plans.md)
 - [Section 47: Procedure for preparing and reviewing management plans](sections/0047-procedure-for-preparing-and-reviewing-management-plans.md)
 - [Section 48: Approval of management plans](sections/0048-approval-of-management-plans.md)
 
 *Powers of Minister*
 
-- [Section 49: Particular powers of Minister](sections/0049-particular-powers-of-minister.md)
+- [Section 49: Concessions](sections/0049-concessions.md)
 - [Section 50: Accommodation within parks](sections/0050-accommodation-within-parks.md)
-- [Section 51: Farming and grazing activities within parks](sections/0051-farming-and-grazing-activities-within-parks.md)
-- [Section 52: Land Act 1948 to apply to leases and licences](sections/0052-land-act-1948-to-apply-to-leases-and-licences.md)
-- [Section 53: Powers of Minister where services provided by the Crown](sections/0053-powers-of-minister-where-services-provided-by-the-crown.md)
-- [Section 54: Minister may grant easements](sections/0054-minister-may-grant-easements.md)
+- [Section 51: Farming within parks](sections/0051-farming-within-parks.md)
+- [Section 52: Conservation Act 1987 to apply to leases and licences](sections/0052-conservation-act-1987-to-apply-to-leases-and-licences.md) *(repealed)*
+- [Section 53: Powers of Minister where services provided by the Crown](sections/0053-powers-of-minister-where-services-provided-by-the-crown.md) *(repealed)*
+- [Section 54: Minister may grant easements](sections/0054-minister-may-grant-easements.md) *(repealed)*
 - [Section 55: Roads within park](sections/0055-roads-within-park.md)
 - [Section 56: Bylaws](sections/0056-bylaws.md)
 
-### Part VI: Financial Provisions
+### Part 5A: Control of dogs
+
+> Part 5A, comprising sections 56A to 56J, was inserted, as from 2 May 1996, by section 3 National Parks Amendment Act (No 2) 1996 (1996 No 15).
+
+- [Section 56A: Restrictions in relation to dogs](sections/0056a-restrictions-in-relation-to-dogs.md)
+- [Section 56B: Dog control permits](sections/0056b-dog-control-permits.md)
+- [Section 56C: Requirements in relation to dog control permits](sections/0056c-requirements-in-relation-to-dog-control-permits.md)
+- [Section 56D: Power to amend or revoke dog control permit](sections/0056d-power-to-amend-or-revoke-dog-control-permit.md)
+- [Section 56E: Persons authorised to take dogs into national park area without dog control permit](sections/0056e-persons-authorised-to-take-dogs-into-national-park-area-without-dog-co.md)
+- [Section 56F: Seizure and destruction of dogs](sections/0056f-seizure-and-destruction-of-dogs.md)
+- [Section 56G: Disposal of seized dogs](sections/0056g-disposal-of-seized-dogs.md)
+- [Section 56H: Recovery of costs relating to dogs](sections/0056h-recovery-of-costs-relating-to-dogs.md)
+- [Section 56I: Offences](sections/0056i-offences.md)
+- [Section 56J: Power of ranger to request information](sections/0056j-power-of-ranger-to-request-information.md)
+- [Section 56K: Evidence in proceedings](sections/0056k-evidence-in-proceedings.md)
+- [Section 56L: Strict liability](sections/0056l-strict-liability.md)
+
+### Part 6: Financial provisions
 
 - [Section 57: Application of revenue from national parks](sections/0057-application-of-revenue-from-national-parks.md)
 - [Section 58: Application of proceeds where land excluded from national park](sections/0058-application-of-proceeds-where-land-excluded-from-national-park.md)
 - [Section 59: Local authorities may make contributions for national park purposes](sections/0059-local-authorities-may-make-contributions-for-national-park-purposes.md)
 
-### Part VII: Offences
+### Part 7: Offences
 
 - [Section 60: Offences in parks](sections/0060-offences-in-parks.md)
 - [Section 61: Seizure and forfeiture of property](sections/0061-seizure-and-forfeiture-of-property.md)
@@ -110,12 +140,12 @@
 - [Section 65: Ranger may stop and search boats, vehicles, premises, and possessions in park](sections/0065-ranger-may-stop-and-search-boats-vehicles-premises-and-possessions-in.md)
 - [Section 66: Stopping and searching boats outside parks](sections/0066-stopping-and-searching-boats-outside-parks.md)
 - [Section 67: Proceedings in respect of offences](sections/0067-proceedings-in-respect-of-offences.md)
-- [Section 68: Time within which information may he laid](sections/0068-time-within-which-information-may-he-laid.md)
+- [Section 68: Time within which information may be laid](sections/0068-time-within-which-information-may-be-laid.md)
 - [Section 69: Presumptions relating to offences](sections/0069-presumptions-relating-to-offences.md)
 - [Section 70: Penalty for offences](sections/0070-penalty-for-offences.md)
 - [Section 71: Removal and disposal of abandoned boats and vehicles, and vehicles parked in prohibited places](sections/0071-removal-and-disposal-of-abandoned-boats-and-vehicles-and-vehicles-park.md)
 
-### Part VIII: Miscellaneous Provisions
+### Part 8: Miscellaneous provisions
 
 - [Section 72: Former Authority and Boards to cease to exist](sections/0072-former-authority-and-boards-to-cease-to-exist.md)
 - [Section 73: Assets, liabilities, and rights of former Authority and Boards transferred to Crown](sections/0073-assets-liabilities-and-rights-of-former-authority-and-boards-transferr.md)
@@ -123,12 +153,12 @@
 - [Section 75: Director-General may act in proceedings on behalf of the Crown](sections/0075-director-general-may-act-in-proceedings-on-behalf-of-the-crown.md)
 - [Section 76: Certificates of title in respect of national parks](sections/0076-certificates-of-title-in-respect-of-national-parks.md)
 - [Section 77: Approval under this Act not to authorise actions in contravention of other Acts](sections/0077-approval-under-this-act-not-to-authorise-actions-in-contravention-of-o.md)
-- [Section 78: Mining operations in national parks](sections/0078-mining-operations-in-national-parks.md)
+- [Section 78: Mining operations in national parks](sections/0078-mining-operations-in-national-parks.md) *(repealed)*
 - [Section 79: Certain other Acts unaffected](sections/0079-certain-other-acts-unaffected.md)
 - [Section 80: Amendments, repeals, and revocations](sections/0080-amendments-repeals-and-revocations.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Amended](schedules/0001-enactments-amended.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
-- [THIRD SCHEDULE: Bylaws Revoked](schedules/0003-bylaws-revoked.md)
+- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 3: Bylaws revoked](schedules/0003-bylaws-revoked.md)

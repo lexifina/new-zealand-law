@@ -1,7 +1,7 @@
 # Section 39: Public Bodies Meetings Act 1962 to apply to Board
 
-Part I of the Schedule to the Public Bodies Meetings Act 1962 is hereby amended by omitting the item relating to National Park Boards (as inserted by section 10 of the National Parks Amendment Act 1977), and substituting the following item:
+*[repealed]*
 
-“National Parks and Reserves Boards
+## History
 
-1980, No. 66—The National Parks Act 1980.”
+- Section 39 was repealed, as from 1 March 1988, by section 58(1) Local Government Official Information and Meetings Act 1987 (1987 No 174).

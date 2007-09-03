@@ -1,7 +1,7 @@
 # Section 29: National parks and reserves boards
 
-- **((1))** The Minister shall establish not less than 10 national parks and reserves boards.
+*[repealed]*
 
-- **((2))** The Minister shall, by notice in the *Gazette*, give each Board a distinctive name corresponding to the general area in respect of which it is to have jurisdiction.
+## History
 
-- **((3))** The area under the jurisdiction of each Board shall be as determined from time to time by the Minister.
+- Section 29 was repealed, as from 19 July 1990, by section 114(2) Conservation Law Reform Act 1990 (1990 No 31).

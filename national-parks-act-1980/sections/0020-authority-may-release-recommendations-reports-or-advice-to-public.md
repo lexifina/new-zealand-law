@@ -1,5 +1,7 @@
 # Section 20: Authority may release recommendations, reports, or advice to public
 
-- **((1))** The Authority may release for public information, in such manner as it thinks fit, any recommendation, report, or advice that it has made or given to the Minister or the Director-General.
+*[repealed]*
 
-- **((2))** Notwithstanding subsection (1) of this section the Authority shall not release its annual report for public information until it has been laid before Parliament.
+## History
+
+- Section 20 was repealed, as from 10 April 1990, by section 112(2) Conservation Law Reform Act 1990 (1990 No 31).

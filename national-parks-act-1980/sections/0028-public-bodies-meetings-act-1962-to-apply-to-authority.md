@@ -1,7 +1,7 @@
 # Section 28: Public Bodies Meetings Act 1962 to apply to Authority
 
-Part II of the Schedule to the Public Bodies Meetings Act 1962 is hereby amended by inserting, after the item relating to the Masterton Trust Lands Trustees, the following item:
+*[repealed]*
 
-“National Parks and Reserves Authority
+## History
 
-1980, No. 66 The National Parks Act 1980.”
+- Section 28 was repealed, as from 1 March 1988, by section 58(1) Local Government Official Information and Meetings 1987 (1987 No 174).

@@ -1,5 +1,7 @@
 # Section 21: Annual report
 
-- **((1))** The Authority shall in each year make a report to the Minister on the exercise of its powers and functions.
+*[repealed]*
 
-- **((2))** A copy of the annual report shall be laid before Parliament as soon as practicable after it has been received by the Minister.
+## History
+
+- Section 21 was repealed, as from 10 April 1990, by section 112(2) Conservation Law Reform Act 1990 (1990 No 31).
