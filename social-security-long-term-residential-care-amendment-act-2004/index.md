@@ -30,7 +30,7 @@
 
 *Related amendments*
 
-- [Section 12: Related amendments to New Zealand Superannuation Act 2001](sections/0012-related-amendments-to-new-zealand-superannuation-act-2001.md)
+- [Section 12: Related amendments to New Zealand Superannuation and Retirement Income Act 2001](sections/0012-related-amendments-to-new-zealand-superannuation-and-retirement-income.md)
 
 *Consequential amendments*
 
@@ -40,6 +40,5 @@
 ### Schedules
 
 - [Schedule 1: New Schedule substituted](schedules/0001-new-schedule-substituted.md)
-- [Schedule 27: Means assessment under Part 4](schedules/0027-means-assessment-under-part-4/index.md)
 - [Schedule 2: Consequential amendments to principal Act](schedules/0002-consequential-amendments-to-principal-act.md)
 - [Schedule 3: Consequential amendments to other Acts](schedules/0003-consequential-amendments-to-other-acts.md)
