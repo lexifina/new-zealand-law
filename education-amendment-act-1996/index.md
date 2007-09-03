@@ -4,13 +4,13 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 
-### Part I: Control and Management of State Schools
+### Part 1: Control and management of state schools
 
 - [Section 2: Staff](sections/0002-staff.md)
 
-### Part II: Teacher Registration
+### Part 2: Teacher registration
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Restrictions on appointment and employment of teaching staff](sections/0004-restrictions-on-appointment-and-employment-of-teaching-staff.md)
@@ -18,9 +18,6 @@
 - [Section 6: Appeals from decisions of Registration Board](sections/0006-appeals-from-decisions-of-registration-board.md)
 - [Section 7: Expiry of registration](sections/0007-expiry-of-registration.md)
 - [Section 8: Limited authority to teach](sections/0008-limited-authority-to-teach.md)
-
-*Teacher Registration Board*
-
 - [Section 9: Transitional](sections/0009-transitional.md)
 - [Section 10: Consequential amendments](sections/0010-consequential-amendments.md)
 - [Section 11: Membership of Registration Board](sections/0011-membership-of-registration-board.md)
