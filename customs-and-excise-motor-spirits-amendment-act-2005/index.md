@@ -16,8 +16,8 @@
 ### Part 2: Amendments to increase duties on motor spirits
 
 - [Section 6: Purpose of this Part](sections/0006-purpose-of-this-part.md)
-- [Section 7: Third Schedule amended](sections/0007-third-schedule-amended.md)
+- [Section 7: Schedule 3 amended](sections/0007-schedule-3-amended.md)
 
 ### Schedules
 
-- [Schedule : Amendments to Third Schedule of principal Act (excise and excise-equivalent duties)](schedules/9999-amendments-to-third-schedule-of-principal-act-excise-and-excise-equiva.md)
+- [Schedule: Amendments to Schedule 3 of principal Act (excise and excise-equivalent duties)](schedules/schedule-amendments-to-schedule-3-of-principal-act-excise-and-excise-equivalent.md)
