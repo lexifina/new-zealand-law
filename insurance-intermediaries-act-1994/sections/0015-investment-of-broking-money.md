@@ -1,19 +1,19 @@
 # Section 15: Investment of broking money
 
-- **((1))** Subject to subsection (2) of this section, money in an insurance broking client account may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section 2 of the Securities Act 1978.
+- **(1)** Subject to subsection (2) of this section, money in an insurance broking client account may be invested in accordance with the provisions of The Trustee Act 1956 as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section 2 of The Securities Act 1978.
 
-- **((2))** No money paid by or on behalf of an insured by way of premium in connection with a contract of insurance that is to be arranged or effected shall be invested until the risk to which the contract relates is accepted by or on behalf of the insurer.
+- **(2)** No money paid by or on behalf of an insured by way of premium in connection with a contract of insurance that is to be arranged or effected shall be invested until the risk to which the contract relates is accepted by or on behalf of the insurer.
 
-- **((3))** Every broker shall pay money received from the realisation of any investment into an insurance broking client account.
+- **(3)** Every broker shall pay money received from the realisation of any investment into an insurance broking client account.
 
-- **((4))** If, upon the realisation of any investment, the amount received in respect of the realisation is less than the amount invested, the broker shall pay into the account from which the money was withdrawn for investment an amount equal to the difference between the amount invested and the amount received.
+- **(4)** If, upon the realisation of any investment, the amount received in respect of the realisation is less than the amount invested, the broker shall pay into the account from which the money was withdrawn for investment an amount equal to the difference between the amount invested and the amount received.
 
-- **((5))** If, upon the realisation of any investment, the amount received in respect of the realisation is more than the amount invested, the broker may retain for his or her own benefit the amount by which the amount received exceeds the amount invested and need not pay it into, or retain it in, an insurance broking client account.
+- **(5)** If, upon the realisation of any investment, the amount received in respect of the realisation is more than the amount invested, the broker may retain for his or her own benefit the amount by which the amount received exceeds the amount invested and need not pay it into, or retain it in, an insurance broking client account.
 
-- **((6))** Interest or other income received by a broker from an insurance broking client account may be retained by the broker for his or her own benefit and need not be paid into an insurance broking client account.
+- **(6)** Interest or other income received by a broker from an insurance broking client account may be retained by the broker for his or her own benefit and need not be paid into an insurance broking client account.
 
-- **((7))** Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
+- **(7)** Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
 
-  - **((a))** In the case of an individual, to a fine not exceeding $10,000:
+  - **(a)** In the case of an individual, to a fine not exceeding $10,000:
 
-  - **((b))** In the case of a body corporate, to a fine not exceeding $20,000.
+  - **(b)** In the case of a body corporate, to a fine not exceeding $20,000.
