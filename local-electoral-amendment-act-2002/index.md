@@ -32,7 +32,7 @@
 - [Section 26: General rules affecting scrutineers](sections/0026-general-rules-affecting-scrutineers.md)
 - [Section 27: Retirement, death, incapacity, or invalid nomination of a candidate](sections/0027-retirement-death-incapacity-or-invalid-nomination-of-a-candidate.md)
 - [Section 28: New section 79 substituted](sections/0028-new-section-79-substituted.md)
-- [Section 29: Scrutineers’ presence at processing prohibited before close of voting](sections/0029-scrutineers-presence-at-processing-prohibited-before-close-of-voting.md)
+- [Section 29: Scrutineers' presence at processing prohibited before close of voting](sections/0029-scrutineers-presence-at-processing-prohibited-before-close-of-voting.md)
 - [Section 30: Counting of votes](sections/0030-counting-of-votes.md)
 - [Section 31: New section 85 substituted](sections/0031-new-section-85-substituted.md)
 - [Section 32: What happens if same person elected as mayor and another member](sections/0032-what-happens-if-same-person-elected-as-mayor-and-another-member.md)
@@ -63,5 +63,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 1A of Local Electoral Act 2001](schedules/0001-new-schedule-1a-of-local-electoral-act-2001.md)
-- [Schedule 1A: Provisions relating to Maori wards and Maori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies/index.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)

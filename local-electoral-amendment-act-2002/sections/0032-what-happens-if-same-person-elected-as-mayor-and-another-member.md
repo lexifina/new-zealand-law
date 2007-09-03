@@ -2,6 +2,6 @@
 
 Section 88(3) of the principal Act is amended—
 
-- **((a))** by inserting in paragraph (a)﻿(i), after the word determine, the words , in accordance with any regulations made under this Act,; and
+- **(a)** by inserting in paragraph (a)(i), after the word determine, the words , in accordance with any regulations made under this Act, ; and
 
-- **((b))** by inserting in paragraph (b)﻿(i), after the word determine, the words , in accordance with any regulations made under this Act,.
+- **(b)** by inserting in paragraph (b)(i), after the word determine, the words , in accordance with any regulations made under this Act,.
