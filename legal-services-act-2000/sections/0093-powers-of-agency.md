@@ -1,15 +1,7 @@
 # Section 93: Powers of Agency
 
-- **((1))** The Agency has—
+*[repealed]*
 
-  - **((a))** all the rights, powers, and privileges of a natural person of full age and capacity; and
+## History
 
-  - **((b))** the power to do anything it is authorised to do by or under—
-
-    - **((i))** this Act; or
-
-    - **((ii))** any other enactment; or
-
-    - **((iii))** any rule of law.
-
-- **((2))** The Agency may exercise its powers only for the purpose of carrying out its functions.
+- Section 93 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

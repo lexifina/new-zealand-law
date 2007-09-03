@@ -1,17 +1,39 @@
 # Section 18: Amount of repayment payable
 
-- **((1))** The *repayment payable* under section 15(2) by an aided person is the cost of services, as defined in subsection (2), minus—
+- **(1)** This section sets out the repayment payable by an aided person under section 15(2).
 
-  - **((a))** any contribution paid or payable by the aided person; and
+- **(2)** The repayment payable if the proceeds of proceedings are less than the cost of services is determined by—
 
-  - **((b))** any deductions allowed by the Agency in accordance with this Act or any regulations made under this Act; and
+  - **(a)** adding the proceeds of proceedings and the prescribed repayment amount; and
 
-  - **((c))** any write-offs allowed by the Agency under section 37.
+  - **(b)** subtracting from the amount obtained under paragraph (a)—
 
-- **((2))** The *cost of services* is the sum of the following:
+    - **(i)** the amount (if any) by which it exceeds the cost of services; and
 
-  - **((a))** the fees of, or charges attributable to, the lead provider, as approved for payment under section 75; and
+    - **(ii)** any interim repayment paid by the aided person; and
 
-  - **((b))** the fees of, or charges attributable to, any other listed provider who acted on the matter, as approved for payment under section 75; and
+    - **(iii)** any deductions allowed by the Agency in accordance with this Act or any regulations made under this Act.
 
-  - **((c))** the disbursements claimed by the lead provider and any other listed provider who acted on the matter, as approved for payment under section 75.
+- **(3)** The repayment payable if the proceeds of proceedings equal or exceed the cost of services is the cost of services minus—
+
+  - **(a)** any interim repayment paid by the aided person; and
+
+  - **(b)** any deductions allowed by the Agency in accordance with this Act or any regulations made under this Act.
+
+- **(4)** The repayment payable if there are no proceeds of proceedings is the lesser of—
+
+  - **(a)** the cost of services minus—
+
+    - **(i)** any interim repayment paid by the aided person; and
+
+    - **(ii)** any deductions allowed by the Agency in accordance with this Act or any regulations made under this Act:
+
+  - **(b)** the prescribed repayment amount minus the amounts referred to in paragraph (a)(i) and (ii).
+
+- **(5)** The prescribed repayment amount referred to in subsection (2)(a) is zero in respect of victims' claims proceedings.
+
+- **(6)** Subsection (4) does not apply to victims' claims proceedings.
+
+## History
+
+- Sections 17 and 18 were substituted, as from 1 March 2007, by section 12 Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
