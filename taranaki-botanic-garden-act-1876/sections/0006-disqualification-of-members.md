@@ -1,3 +1,3 @@
-# Section 6: Disqualification of members.
+# Section 6: Disqualification of members
 
 If any member of the Board shall be directly or indirectly concerned in any contract with the Board, or shall receive or be entitled to receive any money or emolument for any work done or to be done for the Board, or shall be absent from three consecutive meetings without the consent of the Board, or shall be adjudicated a bankrupt or insolvent, or take the benefit of or be brought under the operation of any Act relating to bankrupt or insolvent debtors, or shall become a public defaulter, or shall become convicted of felony, his seat in such Board shall become vacant.
