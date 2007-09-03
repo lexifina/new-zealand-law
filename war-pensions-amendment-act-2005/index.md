@@ -12,5 +12,5 @@
 
 ### Schedules
 
-- [Schedule 1: Amendments to principal Act to come into force on 26 April 2005](schedules/0001-amendments-to-principal-act-to-come-into-force-on-26-april-2005/index.md)
-- [Schedule 2: Amendments to principal Act to come into force on 1 April 2007](schedules/0002-amendments-to-principal-act-to-come-into-force-on-1-april-2007/index.md)
+- [Schedule 1: Amendments to principal Act to come into force on 26 April 2005](schedules/0001-amendments-to-principal-act-to-come-into-force-on-26-april-2005.md)
+- [Schedule 2: Amendments to principal Act to come into force on 1 April 2007](schedules/0002-amendments-to-principal-act-to-come-into-force-on-1-april-2007.md)
