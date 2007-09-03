@@ -1,3 +1,3 @@
 # Schedule 3: Map to indicate Hauraki Gulf
 
-*Made under s 50*
+*Made under s 49*

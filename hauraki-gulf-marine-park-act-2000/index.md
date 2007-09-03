@@ -17,12 +17,12 @@
 - [Section 8: Management of Hauraki Gulf](sections/0008-management-of-hauraki-gulf.md)
 - [Section 9: Relationship of Act with Resource Management Act 1991](sections/0009-relationship-of-act-with-resource-management-act-1991.md)
 - [Section 10: Creation of New Zealand coastal policy statement by this Act](sections/0010-creation-of-new-zealand-coastal-policy-statement-by-this-act.md)
-- [Section 11: Statements of general policy under Conservation Act 1987 and Acts in First Schedule of that Act](sections/0011-statements-of-general-policy-under-conservation-act-1987-and-acts-in-f.md)
+- [Section 11: Statements of general policy under Conservation Act 1987 and Acts in Schedule 1 of that Act](sections/0011-statements-of-general-policy-under-conservation-act-1987-and-acts-in-s.md)
 - [Section 12: Amendment to Fisheries Act 1996](sections/0012-amendment-to-fisheries-act-1996.md)
 - [Section 13: Obligation to have particular regard to sections 7 and 8](sections/0013-obligation-to-have-particular-regard-to-sections-7-and-8.md)
 - [Section 14: Preservation of existing rights](sections/0014-preservation-of-existing-rights.md)
 
-### Part 2: Hauraki Gulf Forum
+### Part 2: Hauraki Gulf forum
 
 - [Section 15: Purposes of Forum](sections/0015-purposes-of-forum.md)
 - [Section 16: Establishment of Forum](sections/0016-establishment-of-forum.md)
@@ -31,7 +31,7 @@
 - [Section 19: Costs of administrative and servicing functions of Forum](sections/0019-costs-of-administrative-and-servicing-functions-of-forum.md)
 - [Section 20: Costs of other activities](sections/0020-costs-of-other-activities.md)
 - [Section 21: Presentation of report](sections/0021-presentation-of-report.md)
-- [Section 22: Forum to be joint special committee](sections/0022-forum-to-be-joint-special-committee.md)
+- [Section 22: Forum to be joint committee](sections/0022-forum-to-be-joint-committee.md)
 - [Section 23: Forum to follow model standing orders](sections/0023-forum-to-follow-model-standing-orders.md)
 - [Section 24: Term of representatives](sections/0024-term-of-representatives.md)
 - [Section 25: Appointment of chairperson](sections/0025-appointment-of-chairperson.md)
@@ -51,7 +51,7 @@
 - [Section 36: Inclusion of certain fisheries in Park](sections/0036-inclusion-of-certain-fisheries-in-park.md)
 - [Section 37: Effect of Park](sections/0037-effect-of-park.md)
 
-*Removal of land, foreshore, seabed, waters, or fisheries from Park*
+*Removal of land, foreshore, seabed, waters, or fisheries from park*
 
 - [Section 38: Removal of Crown-owned land from Park by Order in Council](sections/0038-removal-of-crown-owned-land-from-park-by-order-in-council.md)
 - [Section 39: Removal of Crown-owned land from Park by change of status of land](sections/0039-removal-of-crown-owned-land-from-park-by-change-of-status-of-land.md)
@@ -71,6 +71,8 @@
 ### Part 4: Miscellaneous
 
 - [Section 49: Consequential amendments](sections/0049-consequential-amendments.md)
+- [Section 49A: Transitional provisions](sections/0049a-transitional-provisions.md)
+- [Section 49B: Applications finally determined](sections/0049b-applications-finally-determined.md)
 - [Section 50: Map to indicate boundaries](sections/0050-map-to-indicate-boundaries.md)
 
 ### Schedules

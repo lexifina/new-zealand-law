@@ -1,43 +1,43 @@
 # Section 33: Establishment of Hauraki Gulf Marine Park
 
-- **((1))** The Hauraki Gulf Marine Park is established.
+- **(1)** The Hauraki Gulf Marine Park is established.
 
-- **((2))** The Hauraki Gulf Marine Park consists of—
+- **(2)** The Hauraki Gulf Marine Park consists of—
 
-  - **((a))** all conservation areas, wildlife refuges, wildlife sanctuaries, reserves, marine mammal sanctuaries, and marine reserves held, managed, or administered by the Crown from time to time in accordance with the Conservation Act 1987 or any Act in the First Schedule of that Act within the Hauraki Gulf, its islands, and coastal area:
+  - **(a)** all conservation areas, wildlife refuges, wildlife sanctuaries, reserves, marine mammal sanctuaries, and marine reserves held, managed, or administered by the Crown from time to time in accordance with the Conservation Act 1987 or any Act in Schedule 1 of that Act within the Hauraki Gulf, its islands, and coastal area:
 
-  - **((b))** any reserve controlled and managed from time to time by an administering body (whether or not that administering body is a local authority) under an appointment to control and manage made in accordance with the Reserves Act 1977 or any corresponding former Act, within the Hauraki Gulf, its islands, and coastal area:
+  - **(b)** any reserve controlled and managed from time to time by an administering body (whether or not that administering body is a local authority) under an appointment to control and manage made in accordance with the Reserves Act 1977 or any corresponding former Act, within the Hauraki Gulf, its islands, and coastal area:
 
-  - **((c))** all foreshore and seabed that is land owned by the Crown within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
+  - **(c)** all foreshore and seabed that is land owned by the Crown within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
 
-  - **((d))** all seawater within the Hauraki Gulf:
+  - **(d)** all seawater within the Hauraki Gulf:
 
-  - **((e))** all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
+  - **(e)** all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
 
-  - **((f))** all land included in the Park in accordance with section 34 or section 35:
+  - **(f)** all land included in the Park in accordance with section 34 or section 35:
 
-  - **((g))** all mataitai reserves and taiapure-local fisheries included in the Park in accordance with section 36.
+  - **(g)** all mataitai reserves and taiapure-local fisheries included in the Park in accordance with section 36.
 
-- **((3))** The inclusion of seawater in the Hauraki Gulf Marine Park is to give effect to the purposes of the Park and does not—
+- **(3)** The inclusion of seawater in the Hauraki Gulf Marine Park is to give effect to the purposes of the Park and does not—
 
-  - **((a))** give the Crown or any other person ownership of seawater; or
+  - **(a)** give the Crown or any other person ownership of seawater; or
 
-  - **((b))** affect the responsibilities of a regional council in the coastal marine area.
+  - **(b)** affect the responsibilities of a regional council in the coastal marine area.
 
-- **((4))** Land to which subsection (2)﻿(a) applies and which is used for the purposes of education, defence, police, or prisons is not a part of the Park unless the Minister responsible for that use of the land requests the Minister to include the land in the Park; and the Minister may do so by notice in the *Gazette*.
+- **(4)** Land to which subsection (2)(a) applies and which is used for the purposes of education, defence, police, or prisons is not a part of the Park unless the Minister responsible for that use of the land requests the Minister to include the land in the Park; and the Minister may do so by notice in the *Gazette*.
 
-- **((5))** Despite subsection (4), the land described in Part 1 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes—
+- **(5)** Despite subsection (4), the land described in Part 1 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes—
 
-  - **((a))** must be held, and treated as classified, as an historic reserve under section 18 of the Reserves Act 1977; and
+  - **(a)** must be held, and treated as classified, as an historic reserve under section 18 of the Reserves Act 1977; and
 
-  - **((b))** must be treated as included in the Park under subsection (2)﻿(a).
+  - **(b)** must be treated as included in the Park under subsection (2)(a).
 
-- **((6))** If the land or any part of the land described in Part 2 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes, is no longer required for defence purposes, the land—
+- **(6)** If the land or any part of the land described in Part 2 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes, is no longer required for defence purposes, the land—
 
-  - **((a))** must be held, and treated as classified as a recreation reserve under section 17 of the Reserves Act 1977; and
+  - **(a)** must be held, and treated as classified as a recreation reserve under section 17 of the Reserves Act 1977; and
 
-  - **((b))** must be treated as included in the Park under subsection (2)﻿(a).
+  - **(b)** must be treated as included in the Park under subsection (2)(a).
 
-- **((7))** Despite any provision of the Defence Act 1990 and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in Part 2 of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section 17 of the Reserves Act 1977.
+- **(7)** Despite any provision of the Defence Act 1990 and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in Part 2 of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section 17 of the Reserves Act 1977.
 
-- **((8))** For the purposes of subsection (7), *Commissioner* has the same meaning as in section 2 of the Reserves Act 1977.
+- **(8)** For the purposes of subsection (7), Commissioner has the same meaning as in section 2 of the Reserves Act 1977.
