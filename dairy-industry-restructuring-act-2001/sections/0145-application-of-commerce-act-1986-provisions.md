@@ -2,38 +2,43 @@
 
 The following provisions of the Commerce Act 1986 apply with all necessary modifications:
 
-- **((a))** sections 14 to 17 (disclosure of financial interests and proceedings of Commission):
+- **(a)** sections 15 to 17 (proceedings of the Commission):
 
-- **((b))** sections 77 and 78 (lay members):
+- **(b)** sections 77 and 78 (lay members):
 
-- **((c))** section 79 (evidence not otherwise admissible):
+- **(c)** section 79 (evidence not otherwise admissible):
 
-- **((d))** section 88 (general provisions relating to granting of injunctions):
+- **(d)** section 88 (general provisions relating to granting of injunctions):
 
-- **((e))** section 88A (when undertakings as to damages not required):
+- **(e)** section 88A (when undertakings as to damages not required):
 
-- **((f))** section 89 (other orders):
+- **(f)** section 89 (other orders):
 
-- **((g))** section 90 (conduct by servants or agents):
+- **(g)** section 90 (conduct by servants or agents):
 
-- **((h))** section 98 (Commission may require person to supply information or documents or give evidence):
+- **(h)** section 98 (Commission may require person to supply information or documents or give evidence):
 
-- **((i))** section 98A (power to search):
+- **(i)** section 98A (power to search):
 
-- **((j))** sections 98B to 98G (relating to warrants, etc):
+- **(j)** sections 98B to 98G (relating to warrants, etc):
 
-- **((k))** section 99 (powers of Commission to take evidence):
+- **(k)** section 99 (powers of Commission to take evidence):
 
-- **((l))** section 100 (powers of Commission to prohibit disclosure of information, documents, and evidence):
+- **(l)** section 100 (powers of Commission to prohibit disclosure of information, documents, and evidence):
 
-- **((m))** sections 101 and 102 (notices):
+- **(m)** sections 101 and 102 (notices):
 
-- **((n))** section 103 (offences):
+- **(n)** section 103 (offences):
 
-- **((o))** sections 104 and 105 (determinations of, and delegations by, Commission):
+- **(o)** section 104 (determinations of Commission):
 
-- **((p))** section 106 (proceedings privileged):
+- **(p)** section 106 (proceedings privileged):
 
-- **((q))** section 106A (judicial notice):
+- **(q)** section 106A (judicial notice):
 
-- **((r))** section 109 (Commission may prescribe forms).
+- **(r)** section 109 (Commission may prescribe forms).
+
+## History
+
+- Paragraph (a) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Paragraph (o) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

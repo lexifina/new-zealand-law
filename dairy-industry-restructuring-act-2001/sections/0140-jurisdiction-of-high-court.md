@@ -2,8 +2,8 @@
 
 The High Court may hear and determine the following matters:
 
-- **((a))** proceedings for recovering pecuniary penalties under section 141:
+- **(a)** proceedings for recovering pecuniary penalties under section 141:
 
-- **((b))** applications for injunctions under section 142:
+- **(b)** applications for injunctions under section 142:
 
-- **((c))** actions for damages under section 143.
+- **(c)** actions for damages under section 143.

@@ -23,7 +23,7 @@
 - [Section 8: Assets and shares acquired after 15 August 2001](sections/0008-assets-and-shares-acquired-after-15-august-2001.md)
 - [Section 9: Undertaking to dispose of shares in New Zealand Dairy Foods Limited](sections/0009-undertaking-to-dispose-of-shares-in-new-zealand-dairy-foods-limited.md)
 - [Section 10: Nature of obligation](sections/0010-nature-of-obligation.md)
-- [Section 11: New co-op’s constitution](sections/0011-new-co-ops-constitution.md)
+- [Section 11: New co-op's constitution](sections/0011-new-co-op-s-constitution.md)
 
 #### Subpart 2: Matters relating to New Zealand Dairy Board
 
@@ -41,9 +41,9 @@
 
 - [Section 15: Agreement for transfer or surrender](sections/0015-agreement-for-transfer-or-surrender.md)
 
-*Default procedure for buy-out of exiting companies’ interests in Board*
+*Default procedure for buy-out of exiting companies' interests in Board*
 
-- [Section 16: Default procedure for buy-out of exiting companies’ interests in Board](sections/0016-default-procedure-for-buy-out-of-exiting-companies-interests-in-board.md)
+- [Section 16: Default procedure for buy-out of exiting companies' interests in Board](sections/0016-default-procedure-for-buy-out-of-exiting-companies-interests-in-board.md)
 - [Section 17: Notice to stop default procedure](sections/0017-notice-to-stop-default-procedure.md)
 - [Section 18: Default procedure to stop if new co-op amalgamation does not take effect](sections/0018-default-procedure-to-stop-if-new-co-op-amalgamation-does-not-take-effe.md)
 
@@ -105,7 +105,7 @@
 - [Section 48: Constitution must restrict who may hold shares](sections/0048-constitution-must-restrict-who-may-hold-shares.md)
 - [Section 49: Constitution must impose maximum voting rights](sections/0049-constitution-must-impose-maximum-voting-rights.md)
 - [Section 50: Constitution must provide for postal voting](sections/0050-constitution-must-provide-for-postal-voting.md)
-- [Section 51: Minister’s consent needed to change certain provisions of constitution](sections/0051-ministers-consent-needed-to-change-certain-provisions-of-constitution.md)
+- [Section 51: Minister's consent needed to change certain provisions of constitution](sections/0051-minister-s-consent-needed-to-change-certain-provisions-of-constitution.md)
 - [Section 52: Corporate form](sections/0052-corporate-form.md)
 - [Section 53: Application for registration of co-operative company](sections/0053-application-for-registration-of-co-operative-company.md)
 
@@ -166,7 +166,7 @@
 
 - [Section 86: Publishing capacity constraint notices](sections/0086-publishing-capacity-constraint-notices.md)
 - [Section 87: Effect of capacity constraint notice on supply](sections/0087-effect-of-capacity-constraint-notice-on-supply.md)
-- [Section 88: Effect of capacity constraint notice on purchase of cooperative shares and peak notes](sections/0088-effect-of-capacity-constraint-notice-on-purchase-of-cooperative-shares.md)
+- [Section 88: Effect of capacity constraint notice on purchase of co-operative shares and peak notes](sections/0088-effect-of-capacity-constraint-notice-on-purchase-of-co-operative-share.md)
 - [Section 89: Effect of change in co-operative share standard or peak note standard before supply commences if default price applies](sections/0089-effect-of-change-in-co-operative-share-standard-or-peak-note-standard.md)
 - [Section 90: Deposit if default price applies](sections/0090-deposit-if-default-price-applies.md)
 - [Section 91: Balance of purchase price if default price applies](sections/0091-balance-of-purchase-price-if-default-price-applies.md)
@@ -204,7 +204,7 @@
 - [Section 111: Application](sections/0111-application.md)
 - [Section 112: New co-op must supply information](sections/0112-new-co-op-must-supply-information.md)
 - [Section 113: New co-op must purchase produce if required](sections/0113-new-co-op-must-purchase-produce-if-required.md)
-- [Section 114: Terms of purchase of exiting company’s produce](sections/0114-terms-of-purchase-of-exiting-companys-produce.md)
+- [Section 114: Terms of purchase of exiting company's produce](sections/0114-terms-of-purchase-of-exiting-company-s-produce.md)
 
 *Regulatory powers*
 
@@ -225,7 +225,7 @@
 - [Section 126: Matters included in determination](sections/0126-matters-included-in-determination.md)
 - [Section 127: Procedure for determinations](sections/0127-procedure-for-determinations.md)
 - [Section 128: Applicant may withdraw](sections/0128-applicant-may-withdraw.md)
-- [Section 129: Parties’ costs](sections/0129-parties-costs.md)
+- [Section 129: Parties' costs](sections/0129-parties-costs.md)
 - [Section 130: Clarification of determination](sections/0130-clarification-of-determination.md)
 - [Section 131: Reconsideration of determination](sections/0131-reconsideration-of-determination.md)
 - [Section 132: Appeals from certain determinations](sections/0132-appeals-from-certain-determinations.md)
@@ -285,7 +285,7 @@
 *Miscellaneous provisions*
 
 - [Section 161: Application of Co-operative Companies Act 1996 to new co-op shares](sections/0161-application-of-co-operative-companies-act-1996-to-new-co-op-shares.md)
-- [Section 162: Shareholders’ Council of new co-op](sections/0162-shareholders-council-of-new-co-op.md)
+- [Section 162: Shareholders' Council of new co-op](sections/0162-shareholders-council-of-new-co-op.md)
 - [Section 163: General regulations](sections/0163-general-regulations.md)
 - [Section 164: Validation of issue of certain shares](sections/0164-validation-of-issue-of-certain-shares.md)
 
@@ -305,10 +305,10 @@
 
 ### Schedules
 
-- [Schedule 1: Specified provisions of new co-op constitution](schedules/0001-specified-provisions-of-new-co-op-constitution/index.md)
+- [Schedule 1: Specified provisions of new co-op constitution](schedules/0001-specified-provisions-of-new-co-op-constitution.md)
 - [Schedule 2: Amendments to Dairy Board Act 1961 taking effect on amalgamation date](schedules/0002-amendments-to-dairy-board-act-1961-taking-effect-on-amalgamation-date.md)
-- [Schedule 3: Provisions applying in relation to conversion of Board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board/index.md)
-- [Schedule 4: Default procedure for compulsory buy-out of exiting companies before conversion of Board into company](schedules/0004-default-procedure-for-compulsory-buy-out-of-exiting-companies-before-c/index.md)
+- [Schedule 3: Provisions applying in relation to conversion of board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board.md)
+- [Schedule 4: Default procedure for compulsory buy-out of exiting companies before conversion of Board into company](schedules/0004-default-procedure-for-compulsory-buy-out-of-exiting-companies-before-c.md)
 - [Schedule 5: Designated markets](schedules/0005-designated-markets.md)
 - [Schedule 6: Orders revoked](schedules/0006-orders-revoked.md)
 - [Schedule 7: Enactments amended](schedules/0007-enactments-amended.md)
