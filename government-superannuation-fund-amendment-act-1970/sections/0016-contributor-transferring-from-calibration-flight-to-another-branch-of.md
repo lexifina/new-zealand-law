@@ -1,0 +1,4 @@
+# Section 16: Contributor transferring from Calibration Flight to another branch of Government service
+
+Where any contributor who is subject to this Part of this Act transfers from the said Occupational Class to another branch of the Government service before becoming entitled to a retiring allowance under section 35 of the principal Act (as modified by this Part of this Act), the rate of his contribution to the Fund shall be the appropriate rate payable under the principal Act, having regard to his age at the date of the commencement of his contributory service.
+In every such case, any reduction of the length of his contributory service under section 15 of this Act shall be disregarded, and he shall be entitled to a refund, without interest, of an amount equal to the difference between his actual contributions and the contributions he would have paid if he had been employed in that branch during his service in the said Occupational Class.
