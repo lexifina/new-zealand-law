@@ -1,35 +1,43 @@
 # Section 5: Holder
 
-- **((1))** This Act shall apply to unclaimed money held or owing by the following holders:
+- **(1)** This Act shall apply to unclaimed money held or owing by the following holders:
 
-  - **((a))** Any company incorporated in New Zealand and any liquidator or receiver of any such company:
+  - **(a)** Any company incorporated in New Zealand and any liquidator or receiver of any such company:
 
-  - **((b))** Any company incorporated out of New Zealand and carrying on business in New Zealand, and any liquidator or receiver of any such company:
+  - **(b)** Any company incorporated out of New Zealand and carrying on business in New Zealand, and any liquidator or receiver of any such company:
 
-  - **((c))** Any bank, including a savings bank, carrying on business in New Zealand:
+  - **(c)** Any bank, including a savings bank, carrying on business in New Zealand:
 
-  - **((d))** Any building society within the meaning of the Building Societies Act 1965:
+  - **(d)** Any building society within the meaning of the Building Societies Act 1965:
 
-  - **((e))** Any person, firm, body, or institution carrying on the business of borrowing and lending money in New Zealand, in respect of money borrowed:
+  - **(e)** Any person, firm, body, or institution carrying on the business of borrowing and lending money in New Zealand, in respect of money borrowed:
 
-  - **((f))** Any insurance office or company carrying on business in New Zealand, including the Government Life Insurance Office:
+  - **(f)** Any insurance office or company carrying on business in New Zealand, including the Government Life Insurance Corporation:
 
-  - **((g))** Any auctioneer within the meaning of the Auctioneers Act 1928, whether or not a company, in respect of any balance of proceeds of any auction sale:
+  - **(g)** Any auctioneer within the meaning of the Auctioneers Act 1928, whether or not a company, in respect of any balance of proceeds of any auction sale:
 
-  - **((h))** Any real estate agent within the meaning of the Real Estate Agents Act 1963, whether or not a company, in respect of money held in a trust account:
+  - **(h)** Any real estate agent within the meaning of the Real Estate Agents Act 1976, whether or not a company, in respect of money held in a trust account:
 
-  - **((i))** Any sharebroker within the meaning of the Sharebrokers Act 1908, whether or not a company, in respect of money held on behalf of clients:
+  - **(ha)**
 
-  - **((j))** Any member of the New Zealand Society of Accountants and any person licensed by the Council of the Society under subsection (1) of section 32A of the New Zealand Society of Accountants Act 1958, in either case in respect of money held on behalf of clients:
+  - **(i)** Any sharebroker within the meaning of the Sharebrokers Act 1908, whether or not a company, in respect of money held on behalf of clients:
 
-  - **((k))** Any motor-vehicle dealer within the meaning of the Motor Vehicle Dealers Act 1958, whether or not a company, in respect of money held on behalf of any person for whom the dealer has acted as agent under section 19 of that Act:
+  - **(j)** Any chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) in respect of money held on behalf of clients:
 
-    Provided that where any holder referred to in paragraph (e) or paragraph (g) or paragraph (h) or paragraph (i) or paragraph (k) of this subsection is a company, nothing in those paragraphs shall derogate from the provisions of paragraphs (a) and (b) of this subsection in relation to that holder.
+  - **(k)** any motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003, whether or not a company, for money held on behalf of any person for whom the trader has acted as agent in the course of carrying on the business of motor vehicle trading.
 
-- **((2))** Any person, firm, body, or institution may elect to be the holder in respect of such money held or owing by him or it as he or it thinks fit, not being—
+- **(2)** Any person, firm, body, or institution may elect to be the holder in respect of such money held or owing by him or it as he or it thinks fit, not being—
 
-  - **((a))** Unclaimed money in respect of which he or it is the holder under subsection (1) of this section; or
+  - **(a)** Unclaimed money in respect of which he or it is the holder under subsection (1) of this section; or
 
-  - **((b))** Except where subsection (3) of section 4 of this Act applies, money to which subsection (2) of that section applies;—
+  - **(b)** Except where subsection (3) of section 4 of this Act applies, money to which subsection (2) of that section applies;—
 
   and in that case he or it shall be deemed to be the holder in respect of that money.
+
+## History
+
+- The reference to the Government Life Insurance Corporation in subsection (1)(f) was substituted, as from 1 April 1987, for a reference to the Government Life Insurance Office pursuant to section 34(3) Government Life Insurance Corporation Act 1987 (1987 No 70). That Act was repealed, as from 20 August 1990, by section 31(1) Tower Corporation Act 1990 (1990 No 2 (Private)).
+- The reference to the Real Estate Agents Act 1976 in subsection (1)(h) was substituted, as from 1 April 1977, for a reference to the Real Estate Agents Act 1963 pursuant to section 125(a) Real Estate Agents Act 1976 (1976 No 9).
+- Subsection (1)(j) was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- The reference in subsection (1)(k) to the Motor Vehicle Dealers Act 1975 and section 59 of that Act was substituted, as from 6 February 1976, for a reference to the Motor Vehicle Dealers Act 1958 and section 19 of that Act pursuant to section 149 Motor Vehicle Dealers Act 1975 (1975 No 127).
+- Subsection (1)(k) was substituted, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).

@@ -22,4 +22,4 @@
 
 ### Schedules
 
-- [Schedule : Register of Money Unclaimed Held by [Here insert name of holder] On 1 June 19](schedules/9999-register-of-money-unclaimed-held-by-here-insert-name-of-holder-on-1-ju.md)
+- [Schedule: Register of money unclaimed held by [*here insert name of holder*] on 1 June 19______](schedules/schedule-register-of-money-unclaimed-held-by-here-insert-name-of-holder-on-1-ju.md)
