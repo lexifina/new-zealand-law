@@ -5,8 +5,8 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Third Schedule amended](sections/0002-third-schedule-amended.md)
+- [Section 2: Schedule 3 amended](sections/0002-schedule-3-amended.md)
 
 ### Schedules
 
-- [Schedule : Amendments to Third Schedule of Customs and Excise Act 1996](schedules/9999-amendments-to-third-schedule-of-customs-and-excise-act-1996.md)
+- [Schedule: Amendments to Schedule 3 of Customs and Excise Act 1996 (Excise and Excise-Equivalent Duties)](schedules/schedule-amendments-to-schedule-3-of-customs-and-excise-act-1996-excise-and-exc.md)
