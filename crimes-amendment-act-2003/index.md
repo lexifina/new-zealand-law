@@ -36,12 +36,12 @@
 
 *Crimes against rights of property*
 
-- [Section 15: Repeal of Part X](sections/0015-repeal-of-part-x.md)
+- [Section 15: Repeal of Part 10](sections/0015-repeal-of-part-10.md)
 
 *Other amendments to principal Act*
 
 - [Section 16: Threatening to destroy property](sections/0016-threatening-to-destroy-property.md)
-- [Section 17: Heading to Part XIA amended](sections/0017-heading-to-part-xia-amended.md)
+- [Section 17: Heading to Part 11A amended](sections/0017-heading-to-part-11a-amended.md)
 - [Section 18: Interpretation](sections/0018-interpretation.md)
 - [Section 19: Application by police for warrant to intercept private communications](sections/0019-application-by-police-for-warrant-to-intercept-private-communications.md)
 - [Section 20: Matters on which Judge must be satisfied in respect of applications](sections/0020-matters-on-which-judge-must-be-satisfied-in-respect-of-applications.md)
