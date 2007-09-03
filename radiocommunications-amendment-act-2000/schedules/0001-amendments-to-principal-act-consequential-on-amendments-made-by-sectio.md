@@ -1,20 +1,20 @@
-# Schedule 1: Amendments to principal Act consequential onamendments made by section 10
+# Schedule 1: Amendments to principal Act consequential on amendments made by section 10
 
 *Made under s 54*
 
 ### Section 6
 
-Insert in subsection (3)﻿(c), before the word licences, the word spectrum.
+Insert in subsection (3)(c), before the word licences, the word spectrum.
 
 ### Section 27
 
-Insert in subsection (1)﻿(b), before the word licences, the word spectrum.
+Insert in subsection (1)(b), before the word licence, the word spectrum.
 
-Insert in subsection (2), before the word licence, the word spectrum
+Insert in subsection (2), before the word licence, the word spectrum.
 
 ### Section 31
 
-Insert, before the word licence, the word spectrum
+Insert, before the word licence, the word spectrum.
 
 ### Section 45
 
@@ -108,13 +108,13 @@ Insert, before the word licence on both occasions it appears, the word spectrum.
 
 ### Section 89
 
-Insert in subsection (1)﻿(a)﻿(ii), before the word licence, the word spectrum.
+Insert in subsection (1)(a)(ii), before the word licence, the word spectrum.
 
 ### Section 91
 
-Insert in subsection (1)﻿(a), before the word licence, the word spectrum.
+Insert in subsection (1)(a), before the word licence, the word spectrum.
 
-Insert in subsection (1)﻿(b), before the word licence, the word spectrum.
+Insert in subsection (1)(b), before the word licence, the word spectrum.
 
 Insert in subsection (3), before the word licence on both occasions it appears, the word spectrum.
 
@@ -150,11 +150,11 @@ Omit the word apparatus.
 
 ### Section 144
 
-Insert in paragraph (a)﻿(i) of the definition of *gross income* in subsection (1), before the word licence on the second occasion it appears, the word spectrum.
+Insert in paragraph (a)(i) of the definition of *gross income* in subsection (1); before the word licence on the second occasion it appears, the word spectrum.
 
 Insert in subsection (2), before the word licence on the second occasion it appears, the word spectrum.
 
-Insert in subsection (3)﻿(a), before the word licence on the second occasion it appears, the word spectrum.
+Insert in subsection (3)(a), before the word licence on the second occasion it appears, the word spectrum.
 
 Omit the word apparatus on each occasion it appears.
 
@@ -272,7 +272,7 @@ Insert, before the word licence wherever it appears, the word spectrum.
 
 ### Section 175
 
-Insert in subsection (1)﻿(c), before the word licence, the word spectrum.
+Insert in subsection (1)(c), before the word licence, the word spectrum.
 
 Omit the word apparatus on each occasion it appears.
 
@@ -280,16 +280,16 @@ Omit the word apparatus on each occasion it appears.
 
 Omit the word apparatus on each occasion it appears.
 
-### Section 177
+### *Section 177*
 
 Insert, before the word licence wherever it appears, the word spectrum.
 
-### Section 178
+*Section 178*
 
 Insert, before the word licence wherever it appears, the word spectrum.
 
 ### Section 180
 
-Insert in subsection (1)﻿(c), before the word licence, the word spectrum.
+Insert in subsection (1)(c), before the word licence, the word spectrum.
 
 Omit the word apparatus on each occasion it appears.
