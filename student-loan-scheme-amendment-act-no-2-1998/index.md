@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Commissioner to assess borrower’s repayment obligation](sections/0002-commissioner-to-assess-borrowers-repayment-obligation.md)
+- [Section 2: Commissioner to assess borrower's repayment obligation](sections/0002-commissioner-to-assess-borrower-s-repayment-obligation.md) *(repealed)*
 - [Section 3: Borrowers to whom repayment deduction provisions of this Part apply](sections/0003-borrowers-to-whom-repayment-deduction-provisions-of-this-part-apply.md)
 - [Section 4: Periods in which interest write-off and interest reduction apply](sections/0004-periods-in-which-interest-write-off-and-interest-reduction-apply.md)
 - [Section 5: Excess repayments made by residents](sections/0005-excess-repayments-made-by-residents.md)
