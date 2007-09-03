@@ -2,164 +2,172 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Actuary” means a person who is a Fellow of the New Zealand Society of Actuaries:
+**Actuary** means a person who is a Fellow of the New Zealand Society of Actuaries
 
-“Aircrew superannuation scheme” means that part of the Standard Scheme for Local Authorities Superannuation (including Harbourmasters and (Ships’) Pilots) which is known as the Aircrew Superannuation Scheme:
+**Aircrew superannuation scheme** means that part of the Standard Scheme for Local Authorities Superannuation (including Harbourmasters and (Ships') Pilots) which is known as the Aircrew Superannuation Scheme
 
-“Beneficiary”, in relation to a scheme, means a natural person who is eligible to receive a benefit from the scheme:
+**Beneficiary**, in relation to a scheme, means a natural person who is eligible to receive a benefit from the scheme
 
-“Benefit” means any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a superannuation scheme, benefit plan, or other arrangement having a similar purpose (other than any reduction or potential reduction in a contribution rate or any reversion of property on a winding up of a superannuation scheme):
+**Benefit** means any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a superannuation scheme, benefit plan, or other arrangement having a similar purpose (other than any reduction or potential reduction in a contribution rate or any reversion of property on a winding up of a superannuation scheme)
 
-“Board” means the National Provident Fund Board established by the National Provident Fund Act 1950 and as continued in existence after the transfer day as the Board of Trustees of the National Provident Fund under section 12 of this Act:
+**Board** means the National Provident Fund Board established by the National Provident Fund Act 1950 and as continued in existence after the transfer day as the Board of Trustees of the National Provident Fund under section 12 of this Act
 
-“Corporate contributor”, in relation to a scheme, means any person—
+**Corporate contributor**, in relation to a scheme, means any person—
 
-- **((a))** Who is a contributor to that scheme; and
+- **(a)** Who is a contributor to that scheme; and
 
-- **((b))** Whose contributions are made solely for the purpose of subsidising the contributions of a natural person or obtaining a benefit for a natural person; and
+- **(b)** Whose contributions are made solely for the purpose of subsidising the contributions of a natural person or obtaining a benefit for a natural person; and
 
-- **((c))** Who does not, as a result of those contributions, personally become eligible to receive a benefit:
+- **(c)** Who does not, as a result of those contributions, personally become eligible to receive a benefit:
 
-“Crown” means Her Majesty the Queen in right of New Zealand:
+**Crown** means Her Majesty the Queen in right of New Zealand
 
-“DBP annuitants scheme” means the scheme to be established under section 41(2)﻿(a) of this Act:
+**DBP annuitants scheme** means the scheme to be established under section 41(2)(a) of this Act
 
-“DBP contributors scheme” means the scheme to be established under section 41(2)﻿(b) of this Act:
+**DBP contributors scheme** means the scheme to be established under section 41(2)(b) of this Act
 
-“Debt security” has the same meaning as in section 2 of the Securities Act 1978:
+**Debt security** has the same meaning as in section 2 of the Securities Act 1978
 
-“Dedicated reserves” means the amounts (other than amounts that are free reserves) that are shown in the records of the Board as at the beginning of the transfer day as being reserves attributable to a particular scheme or schemes:
+**Dedicated reserves** means the amounts (other than amounts that are free reserves) that are shown in the records of the Board as at the beginning of the transfer day as being reserves attributable to a particular scheme or schemes
 
-“Defined benefit scheme” means any existing scheme that is referred to in Part III of the First Schedule to this Act and, in relation to any period of time on and after the transfer day, means the DBP annuitants scheme and the DBP contributors scheme:
+**Defined benefit scheme** means any existing scheme that is referred to in Part 3 of Schedule 1 to this Act and, in relation to any period of time on and after the transfer day, means the DBP annuitants scheme and the DBP contributors scheme
 
-“Defined contribution scheme” means any existing scheme other than—
+**Defined contribution scheme** means any existing scheme other than—
 
-- **((a))** A defined benefit scheme:
+- **(a)** A defined benefit scheme:
 
-- **((b))** The aircrew superannuation scheme:
+- **(b)** The aircrew superannuation scheme:
 
-- **((c))** An old public scheme:
+- **(c)** An old public scheme:
 
-“Employee” includes any person who is engaged to work, or works, under a contract of service or apprenticeship or a contract for services:
+**Employee** includes any person who is engaged to work, or works, under a contract of service or apprenticeship or a contract for services
 
-“Employer” means any person who pays, or is liable to pay, to any person (being an employee within the meaning of this section) any earnings as an employee:
+**Employer** means any person who pays, or is liable to pay, to any person (being an employee within the meaning of this section) any earnings as an employee
 
-“Equity security” has the same meaning as in section 2 of the Securities Act 1978:
+**Equity security** has the same meaning as in section 2 of the Securities Act 1978
 
-“Existing investment arrangement” means any investment arrangement that is referred to in Part II of the First Schedule to this Act:
+**Existing investment arrangement** means any investment arrangement that is referred to in Part 2 of Schedule 1 to this Act
 
-“Existing scheme” or scheme—
+**Existing scheme** or **scheme**—
 
-- **((a))** Means any superannuation scheme, benefit plan, or other arrangement having a similar purpose that is referred to in Part I of the First Schedule to this Act; and
+- **(a)** Means any superannuation scheme, benefit plan, or other arrangement having a similar purpose that is referred to in Part 1 of Schedule 1 to this Act; and
 
-- **((b))** Includes any such scheme, plan, or other arrangement after it has, from time to time, been reconstituted, amended, amalgamated, or divided in accordance with this Act or any other Act; and
+- **(b)** Includes any such scheme, plan, or other arrangement after it has, from time to time, been reconstituted, amended, amalgamated, or divided in accordance with its trust deed or this Act or any other Act; and
 
-- **((c))** Includes, on and after the transfer day, the DBP annuitants scheme, the DBP contributors scheme, and the aircrew superannuation scheme; and
+- **(c)** Includes, on and after the transfer day, the DBP annuitants scheme, the DBP contributors scheme, and the aircrew superannuation scheme; and
 
-- **((d))** Includes any trust fund or property held in respect of any scheme, plan, or arrangement referred to in this definition:
+- **(d)** Includes any trust fund or property held in respect of any scheme, plan, or arrangement referred to in this definition:
 
-“Free reserve” means each amount that is shown in the records of the Board as at the beginning of the transfer day as being the share of the Fund attributable to—
+> Existing scheme: paragraph (b) was amended, as from 29 October 1997, by section 3 National Provident Fund Restructuring Amendment Act 1997 (1997 No 83) by inserting the words its trust deed or.
 
-- **((a))** Each of the old public schemes, less an amount certified by an actuary as equating as at that time with the value of the liabilities of that scheme (including any reasonable expectation of future increases in benefits based on past practice); or
+**Free reserve** means each amount that is shown in the records of the Board as at the beginning of the transfer day as being the share of the Fund attributable to—
 
-- **((b))** The accumulated reserves of the arrangement known as the additional benefit plan:
+- **(a)** Each of the old public schemes, less an amount certified by an actuary as equating as at that time with the value of the liabilities of that scheme (including any reasonable expectation of future increases in benefits based on past practice); or
 
-“Fund” means the National Provident Fund established by the National Provident Fund Act 1950:
+- **(b)** The accumulated reserves of the arrangement known as the additional benefit plan:
 
-“GAT subsidiary”—
+**Fund** means the National Provident Fund established by the National Provident Fund Act 1950
 
-- **((a))** Means a body identified as such in the proposal; and
+**GAT subsidiary**—
 
-- **((b))** Includes, where the body is a unit trust—
+- **(a)** Means a body identified as such in the proposal; and
 
-  - **((i))** Which has more than one pool of property, each such pool; and
+- **(b)** Includes, where the body is a unit trust—
 
-  - **((ii))** The Board as trustee of that unit trust or pool:
+  - **(i)** Which has more than one pool of property, each such pool; and
 
-“Global asset trust” means the trust referred to in clause 2 of the Second Schedule to this Act which is to be established in accordance with the proposal:
+  - **(ii)** The Board as trustee of that unit trust or pool:
 
-“Government Actuary” includes any actuary for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary:
+**Global asset trust** means the trust referred to in clause 2 of Schedule 2 to this Act which is to be established in accordance with the proposal
 
-“Instrument” includes—
+**Government Actuary** includes any actuary for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary
 
-- **((a))** Any instrument (other than this Act) of any form or kind that creates, evidences, modifies, or extinguishes rights, interests, or liabilities or would do so if it, or a copy of it, were lodged, filed, or registered under any enactment; and
+**Instrument** includes—
 
-- **((b))** Any judgment, order, or process of a court:
+- **(a)** Any instrument (other than this Act) of any form or kind that creates, evidences, modifies, or extinguishes rights, interests, or liabilities or would do so if it, or a copy of it, were lodged, filed, or registered under any enactment; and
 
-“Liabilities” means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere):
+- **(b)** Any judgment, order, or process of a court:
 
-“Local authority”—
+**Liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
-- **((a))** Means a local authority within the meaning of Part I of the Local Authorities Loans Act 1956, whether by virtue of section 2 of that Act, or of any Order in Council under that Act, or by virtue of any other Act; and
+**local authority**—
 
-- **((b))** Includes any body that is declared by an enactment to be a local authority for the purposes of the National Provident Fund Act 1950 or this Act:
+- **(a)** means a local authority within the meaning of the Local Government Act 2002; and
 
-“Management”,—
+- **(b)** includes any body that, immediately before the repeal of the Local Authorities Loans Act 1956 on 1 July 1998, was a local authority within the meaning of Part 1 of that Act, whether by virtue of section 2 of that Act, or of any Order in Council under that Act, or by virtue of any other Act; and
 
-- **((a))** In relation to any existing scheme, includes administration, and management of the investments, of the scheme:
+- **(c)** includes any body that is declared by an enactment to be a local authority for the purposes of the National Provident Fund Act 1950 or this Act
 
-- **((b))** In relation to the global asset trust, includes administration, and management of the investments, of the global asset trust:
+> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-- **((c))** In relation to any GAT subsidiary that is a unit trust, includes administration, and management of the investments, of that unit trust,—
+**Management**,—
 
-  and manage and manager have corresponding meanings:
+- **(a)** In relation to any existing scheme, includes administration, and management of the investments, of the scheme:
 
-“Market value” means—
+- **(b)** In relation to the global asset trust, includes administration, and management of the investments, of the global asset trust:
 
-- **((a))** For the purpose of the Second Schedule to this Act, the market value calculated according to the accounting policies applied by the Board in the 1989–1990 financial period, or such other criteria as may be agreed between the Minister and the Board:
+- **(c)** In relation to any GAT subsidiary that is a unit trust, includes administration, and management of the investments, of that unit trust,—
 
-- **((b))** For any other purpose, the market value calculated according to the same criteria as those applied by the Board in the preparation under section 14 of the Superannuation Schemes Act 1989 of the most recent annual reports for the existing schemes, or such other criteria as may be agreed between the Minister and the Board at the time that the calculation is made:
+and **manage** and **manager** have corresponding meanings
 
-“Member”, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme:
+**Market value** means—
 
-“Minister” means the Minister of Finance:
+- **(a)** For the purpose of Schedule 2 to this Act, the market value calculated according to the accounting policies applied by the Board in the 1989-1990 financial period, or such other criteria as may be agreed between the Minister and the Board:
 
-“NPF group company” means any company that, at any time before the date on which this Act receives the Royal assent, was a subsidiary of the Board within the meaning of section 158 of the Companies Act 1955, or would have been so if subsection (3)﻿(a) of that section did not apply:
+- **(b)** For any other purpose, the market value calculated according to the same criteria as those applied by the Board in the preparation under section 14 of the Superannuation Schemes Act 1989 of the most recent annual reports for the existing schemes, or such other criteria as may be agreed between the Minister and the Board at the time that the calculation is made:
 
-“Old public scheme” means any of the following schemes:
+**Member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
-- **((a))** The Level Premium Scheme; or
+**Minister** means the Minister of Finance
 
-- **((b))** The Annual Single Premium Scheme; or
+**NPF group company** means any company that, at any time before the date on which this Act receives the Royal assent, was a subsidiary of the Board within the meaning of section 158 of the Companies Act 1955, or would have been so if subsection (3)(a) of that section did not apply
 
-- **((c))** The Post-60 Scheme; or
+**Old public scheme** means any of the following schemes
 
-- **((d))** The Staff Pension Scheme; or
+- **(a)** The Level Premium Scheme; or
 
-- **((e))** The National Superannuation Scheme for Farm Workers:
+- **(b)** The Annual Single Premium Scheme; or
 
-“Participatory security” has the same meaning as in section 2 of the Securities Act 1978:
+- **(c)** The Post-60 Scheme; or
 
-“Pool”, in relation to the global asset trust or a GAT subsidiary which is a unit trust, means a pool of property and liabilities forming, subject to section 25(1)﻿(b) of this Act, a separate and distinct fund of the global asset trust or unit trust:
+- **(d)** The Staff Pension Scheme; or
 
-“Property” means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal, and includes, without limiting the generality of the foregoing,—
+- **(e)** The National Superannuation Scheme for Farm Workers:
 
-- **((a))** Units in the global asset trust and any GAT subsidiary which is a unit trust:
+**Participatory security** has the same meaning as in section 2 of the Securities Act 1978
 
-- **((b))** Choses in action and money:
+**Pool**, in relation to the global asset trust or a GAT subsidiary which is a unit trust, means a pool of property and liabilities forming, subject to section 25(1)(b) of this Act, a separate and distinct fund of the global asset trust or unit trust
 
-- **((c))** Goodwill:
+**Property** means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal, and includes, without limiting the generality of the foregoing,—
 
-- **((d))** Rights, interests, and claims of every kind in or to property, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise, and whether liquidated or unliquidated, actual, contingent, or prospective:
+- **(a)** Units in the global asset trust and any GAT subsidiary which is a unit trust:
 
-“Proposal” means the proposal approved by the Governor-General by Order in Council under section 9 of this Act, as amended in accordance with section 10 of this Act, but does not include the proposed trust deeds referred to in section 7(1) of this Act:
+- **(b)** Choses in action and money:
 
-“Rights” means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective:
+- **(c)** Goodwill:
 
-“Solicitor’ means a person enrolled as a barrister and solicitor of the Court under or by virtue of the Law Practitioners Act 1982:
+- **(d)** Rights, interests, and claims of every kind in or to property, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise, and whether liquidated or unliquidated, actual, contingent, or prospective:
 
-“Superannuation scheme” has the same meaning as in section 2 of the Superannuation Schemes Act 1989, and includes each existing scheme:
+**Proposal** means the proposal approved by the Governor-General by Order in Council under section 9 of this Act, as amended in accordance with section 10 or section 10A of this Act, but does not include the proposed trust deeds referred to in section 7(1) of this Act
 
-“Transfer day” means the 1st day of April 1991:
+> Proposal: this definition was amended, as from 8 May 1992, by section 2 National Provident Fund Restructuring Act 1992 (1992 No 38) by inserting the words or section 10A.
 
-“Trust deed” means any trust deed in respect of any scheme, and includes any amendment, replacement, or consolidation of any trust deed:
+**Rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-“Trust fund” means a trust fund for an existing scheme that is established as a result of the proposal:
+**Solicitor** means a person enrolled as a barrister and solicitor of the Court under or by virtue of the Law Practitioners Act 1982
 
-“Unclaimed money” means any money—
+**Superannuation scheme** has the same meaning as in section 2 of the Superannuation Schemes Act 1989, and includes each existing scheme
 
-- **((a))** That is or was payable to any person out of the Fund or any trust fund; and
+**Transfer day** means the 1st day of April 1991
 
-- **((b))** For which no claim or demand has been made by or on behalf of that person; and
+**Trust deed** means any trust deed in respect of any scheme, and includes any amendment, replacement, or consolidation of any trust deed
 
-- **((c))** That remains as part of the Fund or any trust fund in case any person establishes a lawful claim to the money.
+**Trust fund** means a trust fund for an existing scheme that is established as a result of the proposal
+
+**Unclaimed money** means any money—
+
+- **(a)** That is or was payable to any person out of the Fund or any trust fund; and
+
+- **(b)** For which no claim or demand has been made by or on behalf of that person; and
+
+- **(c)** That remains as part of the Fund or any trust fund in case any person establishes a lawful claim to the money.

@@ -1,19 +1,25 @@
 # Section 50: Transfer to other superannuation schemes
 
-- **((1))** Any trust deed prepared in respect of an existing scheme may—
+- **(1)** Any trust deed prepared in respect of an existing scheme may—
 
-  - **((a))** Enable any member or other beneficiary to transfer from the scheme to any other superannuation scheme upon such terms and conditions as the Board determines; and
+  - **(a)** Enable any member or other beneficiary to transfer from the scheme to any other superannuation scheme upon such terms and conditions as are set out in the trust deed or as the Board otherwise determines; and
 
-  - **((b))** Provide for the transfer of property from the existing scheme to the superannuation scheme to which the member or other beneficiary transfers.
+  - **(b)** Provide for the transfer of property from the existing scheme to the superannuation scheme to which the member or other beneficiary transfers upon such terms and conditions as are set out in the trust deed, or as the Board otherwise determines.
 
-- **((2))** Any such provision in a trust deed shall provide—
+- **(2)** Except as otherwise approved in writing by the Minister, any such terms and conditions set out in the trust deed or determined by the Board shall include terms and conditions to the effect that—
 
-  - **((a))** That the property to be transferred is to represent the share of the property of the scheme that is attributable to the transferring member or other beneficiary, plus a corresponding share of any dedicated reserves of the scheme; and
+  - **(a)** Subject to paragraph (c) of this subsection, the property to be transferred is to represent the share of the property of the scheme (including for the avoidance of doubt, that representing contributions received or due from corporate contributors) that is attributable to the transferring member or other beneficiary, plus a corresponding share of any reserves of the scheme; and
 
-  - **((b))** That, for the purpose of calculating the property of the scheme, no account is to be taken of any property that represents unclaimed money; and
+  - **(b)** For the purpose of calculating the property of the scheme, no account is to be taken of any property that represents unclaimed money or of any contingent or prospective rights to require corporate contributors or other persons to make future contributions to the scheme; and
 
-  - **((c))** That the transfer of property is to be fair and equitable to all members and other beneficiaries of the existing schemes affected, after taking into account the interests of any corporate contributor to those schemes and the Crown as guarantor of any liabilities of those schemes.
+  - **(c)** The transfer of property is to be fair and equitable to all members and other beneficiaries of the existing schemes affected, after taking into account the interests of any corporate contributor to those schemes and the Crown as guarantor of any liabilities of those schemes.
 
-- **((3))** No such provision in a trust deed shall limit any right contained in the existing terms and conditions of the scheme to transfer to any other superannuation scheme.
+- **(3)** No such provision in a trust deed shall limit any right contained in the existing terms and conditions of the scheme to transfer to any other superannuation scheme.
 
-- **((4))** This section is subject to section 42 of this Act.
+- **(4)** For the purposes of subsection (2)(a) of this section, **reserves** means amounts that are shown in the accounts of the Board as being reserves attributable to a particular scheme whether or not forming part of any reserve account of the scheme.
+
+- **(5)** This section is subject to section 42 of this Act.
+
+## History
+
+- Section 50 was substituted, as from 8 May 1992, by section 5(1) National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

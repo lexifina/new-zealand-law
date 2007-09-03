@@ -1,6 +1,6 @@
-# THIRD SCHEDULE: Groups to be Consulted before Appointment of Members of Board
+# Schedule 3: Groups to be consulted before appointment of members of Board
 
-*Made under Section 15(1)﻿(a)*
+*Made under Section 15(1)(a)*
 
 Air New Zealand Limited.
 
@@ -10,7 +10,7 @@ Health Boards New Zealand Incorporated.
 
 Meat Industry Association Incorporated.
 
-New Zealand Association of Local Government Officers’ Unions Incorporated.
+New Zealand Association of Local Government Officers' Unions Incorporated.
 
 New Zealand Local Government Association Incorporated.
 
