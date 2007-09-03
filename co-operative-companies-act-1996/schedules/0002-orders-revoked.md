@@ -1,4 +1,4 @@
-# SECOND SCHEDULE: Orders Revoked
+# Schedule 2: Orders revoked
 
 *Made under Section 49(2)*
 
@@ -8,18 +8,18 @@
 | The Co-operative Companies Order 1960 | 1960/14 |
 | The Co-operative Companies Order 1965 | 1965/160 |
 | The Co-operative Companies Order 1966 | 1966/45 |
-| The Cooperative Companies Order (No. 2) 1966 | 1966/144 |
-| The Cooperative Stock Provender Companies Order 1969 | 1969/147 |
-| The Cooperative Fruit Packing Companies Order 1970 | 1970/19 |
-| The Cooperative Poultry Processing Companies Order 1973 | 1973/202 |
-| The Cooperative Cold Store Companies Order 1975 | 1975/236 |
-| The Cooperative Meat Marketing Companies Order 1976 | 1976/321 |
-| The Cooperative Wool Processing and Marketing Companies Order 1979 | 1979/19 |
-| The Cooperative Fertilizer Supply Companies Order 1979 | 1979/20 |
-| The Cooperative Aerial Services Companies Order 1979 | 1979/135 |
-| The Cooperative Honey Processing and Marketing Companies Order 1981 | 1981/237 |
-| The Cooperative Deer Slaughtering Companies Order 1983 | 1983/50 |
-| The Cooperative Tea Processing and Marketing Companies Order 1983 | 1983/56 |
-| The Cooperative Education Services Companies Order 1990 | 1990/158 |
-| The Cooperative Waste Recycling Companies Order 1992 | 1992/245 |
-| The Cooperative Energy Companies Order 1993 | 1993/148 |
+| The Co-operative Companies Order (No 2) 1966 | 1966/144 |
+| The Co-operative Stock Provender Companies Order 1969 | 1969/147 |
+| The Co-operative Fruit Packing Companies Order 1970 | 1970/19 |
+| The Co-operative Poultry Processing Companies Order 1973 | 1973/202 |
+| The Co-operative Cold Store Companies Order 1975 | 1975/236 |
+| The Co-operative Meat Marketing Companies Order 1976 | 1976/321 |
+| The Co-operative Wool Processing and Marketing Companies Order 1979 | 1979/19 |
+| The Co-operative Fertilizer Supply Companies Order 1979 | 1979/20 |
+| The Co-operative Aerial Services Companies Order 1979 | 1979/135 |
+| The Co-operative Honey Processing and Marketing Companies Order 1981 | 1981/237 |
+| The Co-operative Deer Slaughtering Companies Order 1983 | 1983/50 |
+| The Co-operative Tea Processing and Marketing Companies Order 1983 | 1983/56 |
+| The Co-operative Education Services Companies Order 1990 | 1990/158 |
+| The Co-operative Waste Recycling Companies Order 1992 | 1992/245 |
+| The Co-operative Energy Companies Order 1993 | 1993/148 |
