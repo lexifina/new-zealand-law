@@ -1,4 +1,4 @@
-# Reserves and Other Lands Disposal Act 1958: long title
+# Reserves and other Lands Disposal Act 1958: long title
 
 An Act to provide for the sale, reservation, and other disposition of certain reserves, Crown lands, endowments, and other lands, to validate certain transactions, and to make provision in respect of certain other matters
 

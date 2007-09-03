@@ -2,7 +2,7 @@
 
 Whereas under an agreement with the Napier Harbour Board (in this section referred to as the Board) the Napier City Council (in this section referred to as the Council) planned the subdivision, development, and layout for light industrial purposes of part of the Ahuriri Lagoon owned by the Board:
 And whereas the agreement was made pursuant to the Napier Harbour Board and Napier Borough Enabling Act 1945:
-And whereas the land concerned was then situated in the Hawke’s Bay County and it was agreed that on completion of certain roading works the said land would be included within the boundary of the City of Napier:
+And whereas the land concerned was then situated in the Hawke's Bay County and it was agreed that on completion of certain roading works the said land would be included within the boundary of the City of Napier:
 And whereas the Council proposed to set aside from the subdivisions some six acres as a reserve contribution in terms of the Land Subdivision in Counties Act 1946:
 And whereas the Marewa and Onekawa Parks vested in the Council and situated within the city boundaries and in close proximity to the subdivided industrial land adequately serve the recreational needs of that and surrounding localities:
 And whereas, instead of a reserve contribution, the Crown agreed to accept bonds from the Council securing payment of money accruing in respect of the subdivisions and assessed in terms of the Land Subdivision in Counties Act 1946:

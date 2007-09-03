@@ -1,14 +1,7 @@
-# Section 2: Validating an agreement between the Cornwall Park Trustees and the Auckland Hospital Board in respect of the Board’s occupancy of part of Cornwall Park
+# Section 2: Validating an agreement between the Cornwall Park Trustees and the Auckland Hospital Board in respect of the Board's occupancy of part of Cornwall Park
 
-Whereas by section eleven of the Reserves and Other Lands Disposal Act 1945, the Cornwall Park Trustees (in this section referred to as the trustees) were authorised and empowered to make available to the Auckland Hospital Board (in this section referred to as the Board) for hospital purposes an area of Cornwall Park (in this section referred to as the said land) on which had been erected temporary military hospital buildings, which buildings are now owned by the Board:
-And whereas under an agreement dated the sixteenth day of December, nineteen hundred and forty-four, made between the Minister of Works, the trustees, and the Board, and validated by the said section eleven, the said Minister, on behalf of the Crown, covenanted to remove all buildings from the said land at or before the end of six years and to carry out certain works of restoration on the said land:
-And whereas by section thirty-six of the Reserves and Other Lands Disposal Act 1950, the Board was authorised and empowered to continue to use for hospital purposes such part of Cornwall Park as it then occupied or required for those purposes for a term of seven years (and under certain circumstances for a term of ten years) commencing on the sixteenth day of December, nineteen hundred and fifty:
-And whereas the Board has used and continues to use the land and the said hospital buildings, as a hospital known as the National Women’s Hospital and the Cornwall Hospital, for the care and treatment of obstetrical and gynaecological patients, the care and treatment of the aged sick, and the accommodation of certain accounting and stores services of the Board:
-And whereas the Board has been unable to provide other accommodation which will permit of its vacating the said land and the said hospital buildings and, in the public interest, their continued occupation for a further period for the purposes for which they are at present used is desirable:
-And whereas by an agreement dated the twenty-ninth day of November, nineteen hundred and fifty-seven, and made between the trustees and the Board, it was agreed that the said land should be made available to the Board for a further period of eight years commencing on the sixteenth day of December, nineteen hundred and fifty-seven, at a rental of sixty pounds per month payable in advance:
-And whereas by that agreement the Board covenanted to remove all buildings from the said land as soon as practicable after the vacation of the hospitals by the Board and to restore as nearly as is practicable the said land to the condition in which it was before the said hospitals were built:
-And whereas the Board further covenanted that if, from any reason whatsoever, the said land shall not be handed over to the trustees restored as aforesaid at the date agreed upon, the Board shall pay to the trustees, instead of rental, ascertained damages of ten pounds per day as provided in the agreement:
-And whereas it is expedient that the said agreement should be authorised and validated:
-Be it therefore enacted as follows:
+*[repealed]*
 
-Notwithstanding anything to the contrary in any Act the trustees and the Board shall be deemed to have had all powers and authority necessary to enter into and execute the said agreement and the same is hereby confirmed and validated and declared binding in law in all respects and shall have full force and effect according to its tenor.
+## History
+
+- Section 2 was repealed, as from 24 October 1969, by section 10(2) Reserves and Other Lands Disposal Act 1969 (1969 No 131).
