@@ -1,57 +1,77 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Bank”, has the same meaning as it has in section 2 of the Banking Act 1908:
+  **Bank**
 
-  “Certificate of approval” means a certificate of approval issued under section 40 of this Act authorising the holder to work as a responsible employee of a private investigator or of a security guard, as the case requires:
+> Bank: the reference in this definition to the Banking Act 1982 replaced an earlier reference to the Banking Act 1908, as from 16 December 1982, pursuant to section 15 Private Investigators and Security Guards Amendment Act 1995 (1995 No 14).
 
-  “Chartered accountant in public practice” has the same meaning as it has in section 2 of the New Zealand Society of Accountants Act 1958:
+> Bank: this definition was omitted, as from 1 July 1995, by section 2(1) Private Investigators and Security Guards Amendment Act 1995 (1995 No 14).
 
-  “Company” means an incorporated company:
+  **Certificate of approval** means a certificate of approval issued under section 40 of this Act authorising the holder to work as a responsible employee of a private investigator or of a security guard, as the case requires
 
-  “Credit bureau” means any person, or any association of persons whether incorporated or unincorporated, who, in consideration of the payment of a subscription, fee, or levy, supplies to any subscriber to the service provided by that person or association, or to any member of that association, but to no other person, any information relating to the financial position of any person:
+  **Chartered accountant in public practice**
 
-  “Crime involving dishonesty” means—
+> Chartered accountant in public practice: this definition was omitted, as from 1 July 1995, by section 2(1) Private Investigators and Security Guards Amendment Act 1995 (1995 No 14). That definition was further repealed, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 
-  - **((a))** Any crime described in sections 108 to 117 of the Crimes Act 1961; and
+  **Company** means an incorporated company
 
-  - **((b))** Any crime described in sections 217 to 292 of that Act.
+  **Credit bureau** means any person, or any association of persons whether incorporated or unincorporated, who, in consideration of the payment of a subscription, fee, or levy, supplies to any subscriber to the service provided by that person or association, or to any member of that association, but to no other person, any information relating to the financial position of any person
 
-  “Debt-collecting agency” means any person, or any association of persons whether incorporated or unincorporated, who, for valuable consideration, recovers or attempts to recover for any person any money owing to that person by any other person:
+  **Crime involving dishonesty** means—
 
-  “Licence” means a private investigator’s licence or a security guard’s licence, as the case requires:
+  - **(a)** Any crime described in sections 108 to 117 of the Crimes Act 1961 ; and
 
-  “Licensed premises” has the same meaning as it has in section 2 of the Sale of Liquor Act 1962:
+  - **(b)** Any crime described in sections 217 to 266 of that Act:
 
-  “Officer”, in relation to a company, means a director, manager, secretary, or executive of the company:
+> Crime involving dishonesty: paragraph (b) of this definition was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the words sections 217 to 266 for the words sections 217 to 292.
 
-  “On”, in relation to any premises, includes in:
+  **Debt-collecting agency** means any person, or any association of persons whether incorporated or unincorporated, who, for valuable consideration, recovers or attempts to recover for any person any money owing to that person by any other person
 
-  “Private investigator’s licence” means a licence issued under section 26 of this Act, authorising the holder to carry on the business of a private investigator:
+  **Licence** means a private investigator's licence or a security guard's licence, as the case requires
 
-  “Public record” means—
+  **Licensed premises** has the same meaning as it has in section 2 of the Sale of Liquor Act 1962
 
-  - **((a))** Any record, register, file or document—
+  **Officer**, in relation to a company, means a director, manager, secretary, or executive of the company
 
-    - **((i))** That any member of the public is entitled by virtue of any enactment to inspect or peruse, whether on payment of a fee or otherwise: or
+  **On**, in relation to any premises, includes **in**
 
-    - **((ii))** Of or from which any member of the public is entitled by virtue of any enactment to obtain a copy or extract, whether on payment of a fee or otherwise; or
+  **Private investigator's licence** means a licence issued under section 26 of this Act, authorising the holder to carry on the business of a private investigator
 
-  - **((b))** Any newspaper within the meaning of section 2 of the Newspapers and Printers Act 1955:
+  **Public record** means—
 
-  “Public servant” has the same meaning as it has in section 2 of the Electoral Act 1956:
+  - **(a)** Any record, register, file or document—
 
-  “Register” means a register compiled and kept by the Registrar in accordance with section 13 of this Act:
+    - **(i)** That any member of the public is entitled by virtue of any enactment to inspect or peruse, whether on payment of a fee or otherwise; or
 
-  “Registrar” means the Registrar of Private Investigators and Security Guards appointed under section 5 of this Act; and also means any deputy who is for the time being acting as Registrar in accordance with section 8 of this Act:
+    - **(ii)** Of or from which any member of the public is entitled by virtue of any enactment to obtain a copy or extract, whether on payment of a fee or otherwise; or
 
-  “Responsible employee” means—
+  - **(b)** Any newspaper within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993:
 
-  - **((a))** In relation to a private investigator, a person who in the course of his employment by the private investigator seeks or obtains for any person or supplies to any person any information specified in subsection (2) of section 3 of this Act; or
+> Public record: paragraph (b) of this definition was amended, as from 27 April 1995, by section 4(2) Newspapers and Printers Act Repeal Act 1995 (1995 No 13) by substituting the words Films, Videos, and Publications Classification Act 1993 for the words Newspapers and Printers Act 1955.
 
-  - **((b))** In relation to a security guard, a person who in the course of his employment by the security guard does anything specified in subsection (1) of section 4 of this Act:
+  **Public servant** has the same meaning as it has in section 2 of the Electoral Act 1956
 
-  “Security guard’s licence” means a licence issued under section 26 of this Act, authorising the holder to carry on the business of a security guard.
+  **Register** means a register compiled and kept by the Registrar in accordance with section 13 of this Act
 
-- **((2))** For the purposes of this Act, a person who acts as an officer of a company that is the holder of a licence shall be deemed to be employed by the company.
+  **Registrar** means the Registrar of Private Investigators and Security Guards appointed under section 5 of this Act ; and also means any deputy who is for the time being acting as Registrar in accordance with section 8 of this Act
+
+  **Responsible employee** means—
+
+  - **(a)** In relation to a private investigator, a person who in the course of his employment by the private investigator seeks or obtains for any person or supplies to any person any information specified in subsection (2) of section 3 of this Act ; or
+
+  - **(b)** In relation to a security guard, a person who in the course of his employment by the security guard does anything specified in subsection (1) of section 4 of this Act:
+
+  **Security guard's licence** means a licence issued under section 26 of this Act, authorising the holder to carry on the business of a security guard to which the licence relates.
+
+> Security guard's licence: this definition was amended, as from 18 October 1978, by section 4(2) Private Investigators and Security Guards Amendment Act 1978 (1978 No 83) by inserting the words to which the licence relates.
+
+  **Specified offence** means an offence under—
+
+  - **(a)** Any of sections 104, 105B, 158 to 181, 188 to 204, and 216B to 216D of the Crimes Act 1961 ; or
+
+  - **(b)** Any of sections 3, 5, 5A, 6, 9, 10, 14, 15, 18, 19, 20, or 21 of the Summary Offences Act 1981.
+
+> Specified offence: this definition was inserted, as from 1 July 1995, by section 2(2) Private Investigators and Security Guards Amendment Act 1995 (1995 No 14).
+
+- **(2)** For the purposes of this Act, a person who acts as an officer of a company that is the holder of a licence shall be deemed to be employed by the company.

@@ -1,9 +1,0 @@
-# Section 35: Registrar not to grant application for certificate of approval in certain cases, unless special factors present
-
-- **((1))** In any case where an application for a certificate of approval is made in respect of any person who is under the age of 18 years the Registrar shall not grant the application unless, having regard to all the circumstances of the case, he is satisfied that there are special factors that would justify the granting of the application:
-
-  Provided that, for the purposes of this subsection, if the person in respect of whom the application is made is an apprentice within the meaning of the Apprentices Act 1948, he shall be deemed to have attained the age of 18 years.
-
-- **((2))** In any case where an application for a certificate of approval to be a responsible employee of a private investigator is made in respect of any person whose application, if he were to apply in his own right for a private investigator’s licence, would be required to be considered by the Registrar under subsection (2) of section 17 of this Act, the Registrar shall not grant the application unless, having regard to all the circumstances of the case, he is satisfied that there are special factors that would justify the granting of the application.
-
-- **((3))** In any case where an application for a certificate of approval to be a responsible employee of a security guard is made in respect of any person whose application, if he were to apply in his own right for a security guard’s licence, would be required to be considered by the Registrar under subsection (3) of section 17 of this Act, the Registrar shall not grant the application unless, having regard to all the circumstances of the case, he is satisfied that there are special factors that would justify the granting of the application.
