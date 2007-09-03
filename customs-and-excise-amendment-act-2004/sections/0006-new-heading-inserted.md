@@ -2,4 +2,6 @@
 
 The principal Act is amended by inserting, before section 10, the following heading:
 
-### “Customs controlled areas”.
+### Customs controlled areas
+
+.

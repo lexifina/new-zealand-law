@@ -7,7 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
-- [Section 4: Part II heading amended](sections/0004-part-ii-heading-amended.md)
+- [Section 4: Part 2 heading amended](sections/0004-part-2-heading-amended.md)
 - [Section 5: New heading inserted](sections/0005-new-heading-inserted.md)
 - [Section 6: New heading inserted](sections/0006-new-heading-inserted.md)
 - [Section 7: Customs facilities](sections/0007-customs-facilities.md)
