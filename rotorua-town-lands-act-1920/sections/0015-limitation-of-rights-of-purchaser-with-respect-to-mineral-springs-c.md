@@ -1,4 +1,0 @@
-# Section 15: Limitation of rights of purchaser with respect to mineral springs, &c.
-
-Nothing in this Act shall authorize the acquisition of the fee-simple of any land which is known to contain any mineral spring, hot spring, mud spring, geyser, or natural gas; and in the event of any such spring, geyser, or natural gas appearing on any of the lands to which this Act relates after the completion of the contract to purchase, and whether before or after the issue of the title in fee-simple, the Crown shall have the right at any time to resume the said lands or any portion thereof on payment of compensation.
-Such compensation shall be determined in the manner prescribed by the Public Works Act, 1908, and shall be assessed as if the land did not contain any mineral spring, hot spring, mud spring, geyser, or natural gas.
