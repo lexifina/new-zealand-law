@@ -1,5 +1,7 @@
 # Section 16: Interpretation
 
-Section 42 of the principal Act is amended by repealing the definition of the term Board, and substituting the following definition:
+*[repealed]*
 
-“‘Board’ means the Board continued by section 43(1):”.
+## History
+
+- Sections 16 and 17 were repealed, as from 6 April 2004, by section 5(3)(c) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).

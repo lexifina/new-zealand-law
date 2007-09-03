@@ -18,43 +18,47 @@
 - [Section 12: Registration and inspection of private schools](sections/0012-registration-and-inspection-of-private-schools.md)
 - [Section 13: Suspensions and expulsions of students from private schools to be notified to Secretary](sections/0013-suspensions-and-expulsions-of-students-from-private-schools-to-be-noti.md)
 
-*Special Education Service*
+### Part : Special Education Service
 
-- [Section 14: Interpretation](sections/0014-interpretation.md)
-- [Section 15: New sections substituted](sections/0015-new-sections-substituted.md)
+> The heading above section 14 was repealed, as from the effective date (being 28 February 2002) by section 86(3) Education Standards Act 2001 (2001 No 88).
 
-*Early Childhood Development Unit*
+- [Section 14: Interpretation](sections/0014-interpretation.md) *(repealed)*
+- [Section 15: New sections substituted](sections/0015-new-sections-substituted.md) *(repealed)*
 
-- [Section 16: Interpretation](sections/0016-interpretation.md)
-- [Section 17: New sections substituted](sections/0017-new-sections-substituted.md)
+### Part : Early Childhood Development Unit
 
-*Curriculum*
+> This heading was repealed, as from 6 April 2004, by section 5(3)(c) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
+
+- [Section 16: Interpretation](sections/0016-interpretation.md) *(repealed)*
+- [Section 17: New sections substituted](sections/0017-new-sections-substituted.md) *(repealed)*
+
+### Part : Curriculum
 
 - [Section 18: Interpretation](sections/0018-interpretation.md)
 - [Section 19: National education guidelines](sections/0019-national-education-guidelines.md)
 
-*Assistance for Boards*
+### Part : Assistance for Boards
 
 - [Section 20: Secretary may require Board to get specialist support](sections/0020-secretary-may-require-board-to-get-specialist-support.md)
 
-*Meaning of School Day*
+### Part : Meaning of school day
 
 - [Section 21: Exceptions in particular cases](sections/0021-exceptions-in-particular-cases.md)
 
-*School Property*
+### Part : School property
 
 - [Section 22: Occupancy of property and buildings](sections/0022-occupancy-of-property-and-buildings.md)
 
-*School Records*
+### Part : School records
 
 - [Section 23: Enrolment records](sections/0023-enrolment-records.md)
 
-*Entry and Inspection of Schools*
+### Part : Entry and inspection of schools
 
 - [Section 24: Powers of entry and inspection](sections/0024-powers-of-entry-and-inspection.md)
 - [Section 25: Entry where school suspected of being unregistered](sections/0025-entry-where-school-suspected-of-being-unregistered.md)
 
-*Provisions Concerning Boards, Commissioners, and Establishment of Schools*
+### Part : Provisions concerning Boards, Commissioners, and establishment of schools
 
 - [Section 26: Proprietors of integrated schools may vary number of trustees they appoint](sections/0026-proprietors-of-integrated-schools-may-vary-number-of-trustees-they-app.md)
 - [Section 27: Boards of newly established schools](sections/0027-boards-of-newly-established-schools.md)
@@ -73,43 +77,43 @@
 - [Section 40: Minister may merge schools](sections/0040-minister-may-merge-schools.md)
 - [Section 41: Provision by one Board of tuition for students enrolled at school administered by another](sections/0041-provision-by-one-board-of-tuition-for-students-enrolled-at-school-admi.md)
 
-*Fee Disclosure by Institutions*
+### Part : Fee disclosure by institutions
 
 - [Section 42: Tertiary institutions to give prospective students information about fees](sections/0042-tertiary-institutions-to-give-prospective-students-information-about-f.md)
 - [Section 43: Grants to private training establishments](sections/0043-grants-to-private-training-establishments.md)
 
-*Education and Training Support*
+### Part : Education and training support
 
 - [Section 44: Interpretation](sections/0044-interpretation.md)
 - [Section 45: New sections substituted](sections/0045-new-sections-substituted.md)
 - [Section 46: Powers of Board](sections/0046-powers-of-board.md)
 - [Section 47: Term of office](sections/0047-term-of-office.md)
 
-*Careers Service*
+### Part : Careers Service
 
 - [Section 48: Interpretation](sections/0048-interpretation.md)
-- [Section 49: Service continued for purposes of Part XXII](sections/0049-service-continued-for-purposes-of-part-xxii.md)
+- [Section 49: Service continued for purposes of Part 22](sections/0049-service-continued-for-purposes-of-part-22.md)
 - [Section 50: Continuation of Board](sections/0050-continuation-of-board.md)
 - [Section 51: Term of office](sections/0051-term-of-office.md)
 
-*Miscellaneous Provisions*
+### Part : Miscellaneous provisions
 
 - [Section 52: Change of names of education entities](sections/0052-change-of-names-of-education-entities.md)
 - [Section 53: New sections substituted](sections/0053-new-sections-substituted.md)
 - [Section 54: Powers of entry and inspection of early childhood centres](sections/0054-powers-of-entry-and-inspection-of-early-childhood-centres.md)
 - [Section 55: Centres situated on property owned by the Crown](sections/0055-centres-situated-on-property-owned-by-the-crown.md)
 
-*Review of Educational Services*
+### Part : Review of educational services
 
 - [Section 56: Interpretation](sections/0056-interpretation.md)
 - [Section 57: Educational services to which this Part applies](sections/0057-educational-services-to-which-this-part-applies.md)
 - [Section 58: New sections inserted](sections/0058-new-sections-inserted.md)
 
-*Election Irregularities*
+### Part : Election irregularities
 
 - [Section 59: Validation and invalidation of elections of Boards](sections/0059-validation-and-invalidation-of-elections-of-boards.md)
 
-*Repeals, Amendments, and Transitional and Savings Provisions*
+### Part : Repeals, amendments, and transitional and savings provisions
 
 - [Section 60: Consequential repeals](sections/0060-consequential-repeals.md)
 - [Section 61: Amendment to Education Lands Act 1949](sections/0061-amendment-to-education-lands-act-1949.md)

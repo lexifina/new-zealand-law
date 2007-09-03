@@ -1,5 +1,7 @@
 # Section 14: Interpretation
 
-Section 36 of the principal Act is amended by repealing the definition of the term Board, and substituting the following definition:
+*[repealed]*
 
-“‘Board’ means the Board continued by section 37(1):”.
+## History
+
+- Sections 14 and 15 were repealed, as from the effective date (being 28 February 2002) by section 86(3) Education Standards Act 2001 (2001 No 88).
