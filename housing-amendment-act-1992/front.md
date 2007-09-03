@@ -2,4 +2,4 @@
 
 An Act to amend the Housing Act 1955
 
-Be it enacted by the Parliament of New Zealand as follows:
+BE IT ENACTED by the Parliament of New Zealand as follows:
