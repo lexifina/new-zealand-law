@@ -1,37 +1,47 @@
-# SECOND SCHEDULE: Scale of Punishments Which May be Imposed by Court-martial
+# Schedule 2: Scale of punishments which may be imposed by court-martial
 
 *Made under Sections 79, 80*
 
-- **(1.)** The punishments that may be imposed on an offender convicted by court-martial are as follows:
+## 1
 
-  - **((a))** Death:
+The punishments that may be imposed on an offender convicted by court martial are as follows:
 
-  - **((b))** Imprisonment:
+- **(a)**
 
-  - **((c))** Dismissal from Her Majesty’s Service:
+- **(b)** Imprisonment:
 
-  - **((d))** Detention:
+- **(c)** Dismissal from Her Majesty's Service:
 
-  - **((e))** Reduction in rank:
+- **(d)** Detention:
 
-  - **((f))** Forfeiture of seniority:
+- **(e)** Reduction in rank:
 
-  - **((g))** Stay of seniority:
+- **(f)** Forfeiture of seniority:
 
-  - **((h))** A fine:
+- **(g)** Stay of seniority:
 
-  - **((i))** A severe reprimand:
+- **(h)** A fine:
 
-  - **((j))** A reprimand.
+- **(i)** A severe reprimand:
 
-- **(2.)** Except as provided in clauses 3 and 4 of this Schedule, a punishment specified in any paragraph of the scale prescribed by clause 1 of this Schedule shall be regarded as less severe than any of the punishments that are specified in the preceding paragraphs of that scale.
+- **(j)** A reprimand.
 
-- **(3.)** Detention shall be deemed not to be a less severe punishment than imprisonment if the term of detention is longer than the term of imprisonment.
+> Clause 1(a) was omitted, as from 26 December 1989, by section 5(10) Abolition of the Death Penalty Act 1989 (1989 No 119).
 
-- **(4.)**
+## 2
 
-  - **((1))** One combination of punishments shall be regarded as being less severe than any other combination of punishments if the most or more severe punishment of the first-mentioned combination is less severe than the most or more severe punishment of the other combination.
+Except as provided in clauses 3 and 4 of this Schedule, a punishment specified in any paragraph of the scale prescribed by clause 1 of this Schedule shall be regarded as less severe than any of the punishments that are specified in the preceding paragraphs of that scale.
 
-  - **((2))** In comparing any two combinations of punishments as provided in subclause (1) of this clause, there shall be excluded from each combination any punishment that is the same in kind and amount as a punishment included in the other combination.
+## 3
 
-- **(5.)** A combination of punishments shall be regarded as being less severe than a single punishment if the most or more severe punishment of the combination is less severe than the single punishment.
+Detention shall be deemed not to be a less severe punishment than imprisonment if the term of detention is longer than the term of imprisonment.
+
+## 4
+
+- **(1)** One combination of punishments shall be regarded as being less severe than any other combination of punishments if the most or more severe punishment of the first-mentioned combination is less severe than the most or more severe punishment of the other combination.
+
+- **(2)** In comparing any two combinations of punishments as provided in subclause (1) of this clause, there shall be excluded from each combination any punishment that is the same in kind and amount as a punishment included in the other combination.
+
+## 5
+
+A combination of punishments shall be regarded as being less severe than a single punishment if the most or more severe punishment of the combination is less severe than the single punishment.

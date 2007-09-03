@@ -1,3 +1,0 @@
-# Section 174: Interim custody of serviceman serving imprisonment or detention
-
-A service prisoner or a service detainee may, until he is delivered to the penal institution or service penal establishment in which he is to serve his sentence, be kept (whether in New Zealand or elsewhere) in service custody or in civil custody, or partly in service custody and partly in civil custody, and may, by order of a competent service authority, from time to time be transferred from service custody to civil custody, or from civil custody to service custody, as the occasion requires.

@@ -1,11 +1,11 @@
 # Section 207: Transitional provisions
 
-- **((1))** If at the commencement of this Act any person is detained in a psychiatric hospital or other institution as a result of a finding by a naval, army, or air force court-martial that he was, by reason of insanity, unfit to stand or take his trial or that he was acquitted on account of his insanity, that person shall for the purposes of this Act and of any other enactment be deemed—
+*[repealed]*
 
-  - **((a))** To be subject to an order made under subsection (1) of section 191 of this Act after having been found under disability or, as the case may require, after having been acquitted on account of his insanity; and
+## History
 
-  - **((b))** To be detained or, as the case may require, liable to be detained, or absent on leave pursuant to section 47 of the Mental Health Act 1969, accordingly.
-
-- **((2))** If at the commencement of this Act any person to whom subsection (1) of this section applies is detained in a civil prison, service prison, or place of detention (either in New Zealand or elsewhere), he shall as soon as practicable be removed to such psychiatric hospital as the Director of the Division of Mental Health of the Department of Health directs; and that direction shall have die same effect as a direction given under section 46 of the Mental Health Act 1969.
-
-- **((3))** The provisions of sections 20, 20A, and 21 of the Acts Interpretation Act 1924 shall, so far as applicable and with any necessary modifications, apply with respect to the Naval Discipline Act 1957 as if that Act were an Act of the General Assembly of New Zealand repealed by this Act.
+- Subsection (2) was amended, as from 23 March 1987, by section 5(2) and (3) Health Amendment Act 1987 (1987 No 10) by substituting Director General of the Department of Health for Director of the Division of Mental Health and the Department of Health.
+- Subsection (2) was amended, as from 1 July 1993, by section 38(3) Health Amendment Act 1993 (1993 No 24) by substituting Ministry of Health for Department of Health.
+- In subsection (8) the reference to the Parliament of New Zealand was substituted for a reference to the General Assembly of New Zealand pursuant to section 29(2) Constitution Act 1986 (1986 No 114).
+- Section 207 was repealed, and the preceding heading was substituted, as from 28 July 1997, by section 3 Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- The Mental Health Act 1969 referred to in subsection (1) and (2) was repealed, as from 1 November 1992, by section 137(1) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46). Section 140(2) of that Act amended several sections in this Act by substituting the references to hospitals for references to psychiatric hospitals.

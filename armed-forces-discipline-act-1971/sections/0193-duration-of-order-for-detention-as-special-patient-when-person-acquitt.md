@@ -1,13 +1,19 @@
 # Section 193: Duration of order for detention as special patient when person acquitted on account of his insanity
 
-- **((1))** If an order is made by a court-martial pursuant to paragraph (b) of subsection (1) of section 191 of this Act in respect of a person, the order shall continue in force until—
+- **(1)** If an order is made by a court-martial pursuant to section 191(1) of this Act in respect of an accused person who has been acquitted on account of his insanity, the order shall continue in force until—
 
-  - **((a))** A direction is given under this section that he shall thereafter be held as a committed patient; or
+  - **(a)** A direction is given under this section that that person shall thereafter be held as a patient; or
 
-  - **((b))** He is discharged pursuant to a direction under this section.
+  - **(b)** That person is discharged pursuant to a direction given under this section.
 
-- **((2))** If at any time while the order continues in force, the Governor-General in Council, if the case is one to which subsection (3) of this section applies, or the Minister of Health acting with the concurrence of the Attorney-General in any other case, is satisfied, on the recommendation of two registered medical practitioners, that the person’s mental condition no longer requires, either in his own interest or for the safety of the public, that he should be subject to the order, a direction may be given that he shall thereafter be held as a committed patient, or that he be discharged by the superintendent of the psychiatric hospital at which he is a patient:
+- **(2)** If at any time while the order continues in force a certificate of clinical review is given by the responsible clinician under section 77 of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or a certificate of Tribunal review is given under section 80 of that Act, that the person's mental condition no longer requires, either in the person's own interest or for the safety of any person or class of person or the public, that he or she should be subject to the order, the Minister of Health may direct that the person shall thereafter be held as a patient, or that the person be discharged.
 
-  Provided that no such direction shall be given in respect of a person who is subject to a sentence of imprisonment or detention (whether imposed under this Act or otherwise) that has not expired.
+- **(3)** A direction that the person shall be held as a patient shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly.
 
-- **((3))** The power to give any direction under this section shall be exercisable by the Governor-General in Council if the offence with which the person was charged is, at the time of the direction, punishable by death or imprisonment for life or a term of 14 years.
+## History
+
+- Sections 190 to 194 were substituted, as from 1 January 1986, by section 38 Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Subsection (1)(a) was amended, as from 1 November 1992, by section 140(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) by omitting committed.
+- Subsection (2) was substituted, as from 1 November 1992, by section 140(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Subsection (2) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting any person or class of person or after the words for the safety of. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Subsection (3) was inserted, as from 1 November 1992, by section 140(2) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
