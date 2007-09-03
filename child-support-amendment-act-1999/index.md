@@ -6,17 +6,17 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Application requirements](sections/0003-application-requirements.md)
 - [Section 4: Basic amount of child support payable](sections/0004-basic-amount-of-child-support-payable.md)
-- [Section 5: Meaning of term living allowance](sections/0005-meaning-of-term-living-allowance.md)
+- [Section 5: Meaning of term *living allowance*](sections/0005-meaning-of-term-living-allowance.md)
 - [Section 6: Position where taxable income from source deduction payments not available](sections/0006-position-where-taxable-income-from-source-deduction-payments-not-avail.md)
 - [Section 7: Position where taxable income not readily ascertainable](sections/0007-position-where-taxable-income-not-readily-ascertainable.md)
 - [Section 8: Commissioner may take overseas taxable income into account](sections/0008-commissioner-may-take-overseas-taxable-income-into-account.md)
 - [Section 9: Amendments to election where taxable income for child support purposes is estimated to have fallen at least 15% that apply from commencement](sections/0009-amendments-to-election-where-taxable-income-for-child-support-purposes.md)
-- [Section 10: Amendments to election where taxable income for child support purposes is estimated to have fallen at least 15% that apply from 1 April 2001](sections/0010-amendments-to-election-where-taxable-income-for-child-support-purposes.md)
+- [Section 10: Amendments to election where taxable income for child support purposes is estimated to have fallen at least 15% that apply from 1 July 2001](sections/0010-amendments-to-election-where-taxable-income-for-child-support-purposes.md)
 - [Section 11: Effect of election](sections/0011-effect-of-election.md)
 - [Section 12: Revocation of election](sections/0012-revocation-of-election.md)
 - [Section 13: Effect of revocation](sections/0013-effect-of-revocation.md)
