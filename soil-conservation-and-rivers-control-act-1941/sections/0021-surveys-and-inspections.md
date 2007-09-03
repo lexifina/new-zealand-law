@@ -1,7 +1,10 @@
-# Section 21: Surveys and inspections.
+# Section 21: Surveys and inspections
 
-- **((1))** The Council or any member thereof, and any engineer, officer, agent, workman, or other person authorized by the Council may enter, without being deemed to commit trespass, upon any unoccupied land or buildings, or upon any occupied land or buildings after giving to the occupier thereof twenty-four hours’ previous notice of such intended entry, for the purpose of taking levels or making surveys or inspections for or in connection with any proposed work or with a view to the carrying-out of any of the functions of the Council.
+- **(1)** The provisions of sections 110, 111, and 112 of the Public Works Act 1981 shall apply in respect of works which the Minister is authorised to undertake and to the carrying out of any of the Minister's functions as if references in those sections to a Minister of the Crown were references to the Minister.
 
-- **((2))** For the purposes of the last preceding subsection the Council may exercise all or any of the powers given by Part V of the Public Works Act, 1928, for the purposes of that Act, and all the provisions of that Part of that Act shall, subject to the last preceding subsection, apply to any survey or inspection made under this section and to any survey-mark or other thing made, fixed, or set up in connection therewith.
+- **(2)** For the purposes of taking levels or making surveys or inspections, any person authorised under section 110 or section 111 of the Public Works Act 1981 (as applied by subsection (1) of this section) may examine any dam, weir, sluice, flood gate, or stopbank, or any other work erected in or upon any watercourse, and open or raise any flood gate or sluice, and make any soundings, or bore the bed or channel of any part of any watercourse.
 
-- **((3))** For the purposes of taking levels or making surveys or inspections the Council or any member thereof, and any engineer, officer, agent, workman, or other person authorized by the Council may examine any dam, weir, sluice, flood-gate, or stop-bank or any other work erected in or upon any watercourse, and open or raise any flood-gate or sluice, and make any soundings, or bore the bed or channel of any part of any watercourse.
+## History
+
+- Section 21 was substituted, as from 1 April 1984, by section 11 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Subsection (1) was amended by section 11 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

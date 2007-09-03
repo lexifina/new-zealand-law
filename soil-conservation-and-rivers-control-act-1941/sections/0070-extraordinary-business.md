@@ -1,5 +1,9 @@
-# Section 70: Extraordinary business.
+# Section 70: Extraordinary business
 
-- **((1))** No extraordinary business shall be transacted at any ordinary meeting unless due notice thereof has been given at a prior meeting, or forwarded to the Chairman or Clerk ten days at least before the meeting at which it is to be brought forward, and at least seven days’ notice in writing of the business has been sent to each member.
+- **(1)** No extraordinary business shall be transacted at any ordinary meeting unless due notice thereof has been given at a prior meeting, or forwarded to the Chairman or Secretary 10 days at least before the meeting at which it is to be brought forward, and at least 7 days' notice in writing of the business has been sent to each member.
 
-- **((2))** The Chairman shall determine what business shall be deemed to be extraordinary within the meaning of this section.
+- **(2)** The Chairman shall determine what business shall be deemed to be extraordinary within the meaning of this section.
+
+## History
+
+- Subsection (1) was amended, as from 19 November 1948, by section 2(2) Soil Conservation Amendment Act 1948 (1948 No 40).

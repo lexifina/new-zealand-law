@@ -1,3 +1,7 @@
-# Section 94: Provision as to maximum rate where rates levied on a graduated scale.
+# Section 94: Provision as to maximum rate where rates levied on a graduated scale
 
-Where any rate made by a Board is levied on a graduated scale as hereinafter provided, the maximum rate prescribed by section eighty-five or by section eighty-seven hereof shall not be deemed to be exceeded if the proceeds derivable from the rate levied on the graduated scale would not exceed the proceeds derivable from the maximum rate on a uniform scale levied on all the rateable property in the district, or in any defined portion thereof, as the case may be, notwithstanding that the rate actually levied on the lands comprised in any class of such rateable property may exceed the maximum rate prescribed as aforesaid.
+*[repealed]*
+
+## History
+
+- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

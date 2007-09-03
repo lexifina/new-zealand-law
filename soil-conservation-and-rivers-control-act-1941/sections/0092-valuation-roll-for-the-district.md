@@ -1,7 +1,10 @@
-# Section 92: Valuation roll for the district.
+# Section 92: Valuation roll for the district
 
-- **((1))** For the purposes of this Act, the valuation rolls in force in the several constituent districts within a catchment district taken together, or so much of those rolls as relates to lands within the catchment district, may be deemed to be the valuation roll of the catchment district.
+*[repealed]*
 
-- **((2))** The Valuer-General shall, whenever required so to do by a Catchment Board, supply to the Board a certified copy of the valuation roll of any constituent district so far as it relates to lands within the catchment district, or a statement showing the total value of all rateable property within any constituent district and any other particulars that the Board may require for the purpose of making and levying any rate under this Act.
+## History
 
-- **((3))** The cost of preparing the certified copy of the valuation roll or the statement shall be paid by the Board.
+- Subsections (3) to (6) were substituted for the original subsection (3), as from 22 October 1952, by section 13 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Subsection (3) was amended by section 16 Soil Conservation and Rivers Control Amendment Act 1959, by substituting the words for the purposes … under this Act for the words pursuant to section 102 hereof.
+- Subsection (3) was amended, as from 21 November 1973, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91), by substituting the word area for the word acreage.
+- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

@@ -1,5 +1,7 @@
-# Section 98: Rates to be handed to Board less cost of collection.
+# Section 98: Rates to be handed to Board less cost of Collection
 
-All such rates shall be held by every local authority as trustee for the Board, and shall be handed over to the Board as collected:
+*[repealed]*
 
-Provided that every local authority shall be entitled to retain all reasonable costs and expenses incurred in and about making and levying, collecting, and recovering the rates, and a reasonable remuneration for clerical and other work; and if any dispute arises as to the amount so to be retained or otherwise in relation thereto the same shall be decided by such person as the Governor-General may appoint for the purpose.
+## History
+
+- Sections 98 to 100 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

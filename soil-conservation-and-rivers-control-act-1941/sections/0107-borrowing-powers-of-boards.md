@@ -1,11 +1,15 @@
-# Section 107: Borrowing-powers of Boards.
+# Section 107: Borrowing powers of Boards
 
-- **((1))** Every Board may from time to time borrow such sums as are necessary for the purposes of this Act.
+- **(1)** Every Board may from time to time borrow such sums as are necessary for the purposes of this Act.
 
-- **((2))** Such sums shall be borrowed in the manner prescribed by the Local Bodies’ Loans Act, 1926.
+- **(2)**
 
-### Ibid., pp. 354, 415
+- **(3)**
 
-- **((3))** Every catchment district shall be a district within the meaning of the Local Bodies’ Loans Act, 1926, and every Catchment Board shall be a local authority within the meaning of that Act and of the Local Bodies’ Finance Act, 1921–22, and the Local Government Loans Board Act, 1926.
+- **(4)** A loan may be raised by a Board for the benefit of defined parts of a catchment district although those parts may not together form one continuous area.
 
-- **((4))** Notwithstanding anything to the contrary in the Local Bodies’ Loans Act, 1926, a loan may be raised by a Board for the benefit of defined parts of a catchment district although such parts may not together form one continuous area.
+## History
+
+- Subsection (2) was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Subsection (3) was repealed by section 135(1) Local Authorities Loans Act 1956.
+- Subsection (4) was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

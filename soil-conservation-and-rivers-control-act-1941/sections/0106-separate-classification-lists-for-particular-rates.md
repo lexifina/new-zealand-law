@@ -1,9 +1,10 @@
-# Section 106: Separate classification lists for particular rates.
+# Section 106: Separate classification lists for particular rates
 
-- **((1))** The Board may make and levy any separate rate on a graduated scale according to any classification list or lists in force for the purposes of the general rate, or according to a classification made specially for the purposes of such separate rate.
+*[repealed]*
 
-- **((2))** The Board shall make and levy any special-works rate on a graduated scale according to a classification specially made for the purposes of that rate, and shall also make and levy on a graduated scale according to the same classification any rate under section eighty-nine hereof for the maintenance of the work constructed out of the proceeds of the special-works rate.
+## History
 
-- **((3))** The Board shall, save as provided in subsections two and three of section one hundred and one hereof, make and levy any special rate made in respect of any special loan on a graduated scale according to a classification specially made for the purposes of that rate or according to a then existing classification expressly adopted by the Board for the purposes of that rate, and shall also make and levy on a graduated scale according to the same classification any maintenance rate in respect of the works constructed out of the proceeds of such loan, and any alterations, otherwise than under subsection two of the last preceding section, that may thereafter be made in the classification shall not affect the special rate or the maintenance rate, and any new classification that may thereafter be made shall have no application with respect to those rates.
-
-- **((4))** Save as provided in the last preceding subsection, the provisions of sections one hundred and two to one hundred and five hereof shall apply to every separate classification list prepared pursuant to this section.
+- Subsection (3) was amended by section 2(1) Soil Conservation and Rivers Control Amendment Act 1960, by substituting the words subsection (2), subsection (3), or subsection (4) of section 105 of this Act for the words subsection (2) of the last preceding section.
+- The proviso to subsection (3) was inserted, as from 26 October 1967, by section 7 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+- The proviso to subsection (3) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word Authority for the word Council.
+- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

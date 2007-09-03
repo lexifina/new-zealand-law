@@ -1,3 +1,11 @@
-# Section 84: Administrative rates.
+# Section 84: Administrative rates
 
-Notwithstanding anything to the contrary in section one hundred and one or one hundred and two of this Act, any Board may from time to time, as it thinks fit, make and levy on a uniform scale on all property in its district which is rateable property within the meaning of the Rating Act, 1925, an administrative rate, to provide for the payment of the general expenses of administration and of the cost of making surveys, not exceeding in any one year one-eighth of a penny in the pound on the capital value of the rateable property or its equivalent on the unimproved value or annual value.
+*[repealed]*
+
+## History
+
+- Section 84 was substituted by section 15 Soil Conservation and Rivers Control Amendment Act 1959.
+- Subsection (1) was amended by section 7 Decimal Currency Act 1964, and was further amended by section 2 Soil Conservation and Rivers Control Act 1977, by substituting the expression 0.05c in the $1 for the expression 5/72c in the $2.
+- The proviso to subsection (1) was inserted by section 3 Soil Conservation and Rivers Control Amendment Act 1963.
+- In subsection (1) the Rating Act 1967, being the corresponding enactment in force, was substituted for the repealed Rating Act 1925.
+- Section 84 was repealed, as from 1 April 1988, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).

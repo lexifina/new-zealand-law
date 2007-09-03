@@ -1,3 +1,8 @@
-# Section 167: Regulations to be laid before Parliament.
+# Section 167: Regulations to be laid before Parliament
 
-All regulations made under this Act shall be laid before both Houses of Parliament within fourteen days after the making thereof if Parliament is then in session, and, if not, then within fourteen days of the commencement of the next ensuing session.
+*[repealed]*
+
+## History
+
+- Section 167 was amended, as from 1 January 1951, by section 2(4) Legislative Council Abolition Act 1950 (1950 No 3) by substituting the reference to the House of Representatives for a reference to both Houses of Parliament.
+- Section 167 was repealed, as from 19 December 1989, by section 11 Regulations (Disallowance) Act 1989 (1989 No 143).

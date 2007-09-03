@@ -1,7 +1,8 @@
-# Section 96: Local authorities may collect rates within their respective jurisdictions.
+# Section 96: Local authorities may collect rates within their respective jurisdictions
 
-- **((1))** Where any Board, in lieu of itself making and levying any rate, by special order directs the rate to be made and levied, and fixes the amount in the pound of such rate, it shall cause a copy of the special order to be forwarded separately to each local authority within the limits of whose jurisdiction the catchment district or any part thereof affected by the rate is situate.
+*[repealed]*
 
-- **((2))** Subject to the provisions of section one hundred hereof, every such local authority shall forthwith proceed to make, levy, and collect the rate in the part or parts of the catchment district within its jurisdiction in such manner, as nearly as may be, and with such powers, and the rate shall be recoverable from such persons and in such manner in every respect, as if the limits of the jurisdiction of the local authority were coincident with the part or parts of the catchment district aforesaid, and as if the rate were to be levied by the local authority for its own purposes under the powers of rating then by law vested in it.
+## History
 
-- **((3))** Where any person is liable to be rated in respect of property lying partly within and partly outside the catchment district, the local authority within whose jurisdiction that property is situate shall deduct from the amount of rates that would be levied on the property if it were wholly within the catchment district such part as it, in its absolute discretion, thinks fit.
+- Subsection (2) was amended, as from 1 December 1961, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1961 (1961 No 101).
+- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

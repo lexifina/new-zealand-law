@@ -1,7 +1,10 @@
-# Section 105: Amendment of classification list.
+# Section 105: Amendment of classification list
 
-- **((1))** The classification list and the proportions in which the rate is to be levied may from time to time be amended:
+*[repealed]*
 
-Provided that, except as provided in the next succeeding subsection, every such amendment shall be made in the same manner as the classification list is made, and the provisions of this Act relating to appeals and to the authentication of the classification list shall apply thereto.
+## History
 
-- **((2))** In any case where any land appearing in the classification list is subdivided, the Valuer-General may on the application of the Board, and at the expense of the Board, classify the separate pieces of the subdivided land, and the Board may alter or adjust the classification list to accord with that classification.
+- The proviso to subsection (1) was amended by section 19(1) Soil Conservation and Rivers Control Amendment Act 1959, by substituting the words in this section for the words in the next succeeding subsection.
+- Subsections (2) to (6) were substituted by section 19(2) Soil Conservation and Rivers Control Amendment Act 1959.
+- Subsection (4) was amended, as from 26 October 1967, by section 6 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32), by inserting the words or where the classification … of a particular land.
+- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

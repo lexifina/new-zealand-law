@@ -1,7 +1,11 @@
-# Section 101: Rates to be levied on a graduated scale according to classification of lands affected.
+# Section 101: Rates to be levied on a graduated scale according to classification of lands affected
 
-- **((1))** Save as provided in this section, each rate made by any Board, other than an administrative rate under section eighty-four hereof, shall be made and levied on a graduated scale according to a classification, made as hereinafter provided, of the rateable property upon which the rate is to be levied.
+*[repealed]*
 
-- **((2))** If the Minister, on the request of any Board, and after inquiry, is satisfied that all lands liable to be rated will derive practically equal benefit from the works in respect of which any rate is proposed to be made and levied, he may authorize the Board to make and levy that rate on a uniform scale.
+## History
 
-- **((3))** Where pursuant to paragraph (e) of section seventeen of the Local Bodies’ Loans Act, 1926, any Board raises a special loan with the consent of the ratepayers in a defined part of its district, and all the ratepayers in that part consent to the raising of the loan, and, at the time of giving their consent in accordance with the aforesaid paragraph, also consent to the proportion of the special rate made and levied in connection with the loan to be paid by each of them, the Board may levy the rate in accordance with the consent instead of in accordance with a graduated scale based on a classification of lands made for the purposes of the special rate.
+- Subsection (1) was amended, as from 1 April 1988, by section 5(1) Soil Conservation and Rivers Control Act 1987 (1987 No 202), by omitting the words , other than an administrative rate under section 84 hereof,.
+- Subsection (1A) was inserted, as from 1 April 1988, by section 5(2) Soil Conservation and Rivers Control Act 1987 (1987 No 202).
+- Subsection (3) was further amended, as from 17 June 1986, by section 12 Local Government Amendment Act 1986 (1986 No 21) by substituting the word electors for the word ratepayers.
+- In subsection (3), section 43 of the Local Authorities Loans Act 1956, being the corresponding enactment in force, was substituted for paragraph (e) of section 17 of the repealed Local Bodies Loans Act 1926; and the word section has accordingly been substituted for the word paragraph.
+- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

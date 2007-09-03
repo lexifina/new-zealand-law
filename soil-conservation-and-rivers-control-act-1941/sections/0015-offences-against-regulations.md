@@ -1,3 +1,9 @@
-# Section 15: Offences against regulations.
+# Section 15: Offences against regulations
 
-Every person who without lawful excuse acts in contravention of or fails to comply in any respect with any regulations made under the last preceding section or any direction, requirement, prohibition, condition, limitation, or restriction given or imposed under any such regulations commits an offence and shall be liable to such punishment as is prescribed in that behalf by the regulations or, where no punishment is so prescribed, shall be liable to a fine of one hundred pounds, and, in the case of a continuing offence, to a further fine of five pounds for every day during which the offence is committed.
+*[repealed]*
+
+## History
+
+- Section 15 (as amended, by section 7 Decimal Currency Act 1964) was amended, as from 1 April 1984, by section 9(a) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), by substituting the words not exceeding $1,000 for the words of $200.
+- Section 15 was further amended, as from 1 April 1984, by section 9(b) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the expression not exceeding $100 for the expression of $10.
+- Sections 13 to 15 were repealed, as from 1 April 1988, by section 43 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

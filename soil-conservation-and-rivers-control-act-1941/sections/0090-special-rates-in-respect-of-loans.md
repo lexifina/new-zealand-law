@@ -1,7 +1,9 @@
-# Section 90: Special rates in respect of loans.
+# Section 90: Special rates in respect of loans
 
-- **((1))** For the purpose of providing interest, or interest and sinking fund, or interest and principal, as the case may be, upon any loan raised by it any Board may, if it thinks fit, make and levy special rates.
+*[repealed]*
 
-- **((2))** With respect to all such special rates the provisions of the Local Bodies’ Loans Act, 1926, relating to special rates shall apply.
+## History
 
-- **((3))** No special rate shall be quashed by any proceedings in any Court or otherwise.
+- In subsection (2) the Local Authorities Loans Act 1956, being the corresponding enactment, was substituted for the repealed Local Bodies Loans Act 1926.
+- The proviso to subsection (2) was inserted by section 11 Soil Conservation and Rivers Control Amendment Act 1952.
+- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

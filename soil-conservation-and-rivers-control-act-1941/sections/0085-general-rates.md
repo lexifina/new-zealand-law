@@ -1,5 +1,9 @@
-# Section 85: General rates.
+# Section 85: General Rates
 
-- **((1))** Any Board may from time to time, as it thinks fit, make and levy a general rate on all property within its district liable to be rated in respect thereof under this Act for carrying into effect the general purposes of this Act.
+*[repealed]*
 
-- **((2))** Save as provided in section ninety-four hereof, the maximum rate that may be made and levied pursuant to this section shall be a rate of such amount as will not produce more than would be produced by a uniform rate of six farthings in the pound on the capital value of all property in the district which is rateable property within the meaning of the Rating Act, 1925, or its equivalent on the unimproved value or annual value.
+## History
+
+- In subsection (2) the Rating Act 1967, being the corresponding enactment in force, was substituted for the repealed Rating Act 1925.
+- Subsection (3) was inserted by section 7 Soil Conservation and Rivers Control Amendment Act 1952.
+- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

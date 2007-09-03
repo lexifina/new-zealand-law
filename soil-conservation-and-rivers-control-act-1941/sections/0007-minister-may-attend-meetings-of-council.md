@@ -1,3 +1,7 @@
-# Section 7: Minister may attend meetings of Council.
+# Section 7: Minister may attend meetings of Council
 
-Notice in writing of every meeting of the Council and of the business proposed to be transacted thereat shall be given to the Minister, who shall have the right to attend any such meeting.
+*[repealed]*
+
+## History
+
+- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).

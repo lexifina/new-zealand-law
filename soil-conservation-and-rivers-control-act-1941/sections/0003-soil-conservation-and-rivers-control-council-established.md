@@ -1,24 +1,12 @@
-# Section 3: Soil Conservation and Rivers Control Council established.
+# Section 3: Soil Conservation and Rivers Control Council established
 
-- **((1))** There is hereby established for the purposes of this Act a Council to be known as the Soil Conservation and Rivers Control Council.
+*[repealed]*
 
-- **((2))** The Council shall consist of—
+## History
 
-  - **((a))** The Engineer-in-Chief of the Public Works Department:
-
-  - **((b))** The Under-Secretary for Lands:
-
-  - **((c))** One person, being an officer of the Public Works Department, to be appointed by the Governor-General on the recommendation of the Minister:
-
-  - **((d))** Two persons to be appointed by the Governor-General on the recommendation of the Minister as representing local authorities, River Boards, Land Drainage Boards, and Catchment Boards:
-
-  - **((e))** One person to be appointed by the Governor-General on the recommendation of the Minister as representing agricultural and pastoral interests.
-
-- **((3))** Except as provided in the next succeeding subsection, every appointed member of the Council shall be appointed for a term of five years, but may from time to time be reappointed, or may be at any time removed from office by the Governor-General for disability, insolvency, neglect of duty, or misconduct, or may at any time resign his office by writing addressed to the Minister.
-
-- **((4))** If any appointed member of the Council dies, is removed from office, or resigns, the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made.
-  Every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
-
-- **((5))** Unless he sooner vacates his office as provided in the last preceding subsection, every appointed member, of the Council shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
-
-- **((6))** The powers of the Council shall not be affected by any vacancy in the membership thereof.
+- Subsection (2) was substituted by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1952 for the subsection previously substituted for the original subsection (2) by section 3(1) Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29).
+- In subsection (2)(f) the reference to Town Councils was substituted for a reference to Town Boards by section 413(6) of the Municipal Corporations Act 1954.
+- Subsection (2)(e) was substituted and (2)(dd) inserted, as from 21 October 1959, by section 3 Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Subsections (2)(e) and (2)(f) were substituted, as from 1 April 1968, by section 6(1) Water and Soil Conservation Act 1967 (1967 No 135)
+- Subsections (2)(f)(i) and (ii) were amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by inserting the words and those District Councils that are members of that Association.
+- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).

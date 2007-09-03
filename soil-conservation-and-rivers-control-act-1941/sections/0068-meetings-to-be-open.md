@@ -1,5 +1,7 @@
-# Section 68: Meetings to be open.
+# Section 68: Meetings to be open
 
-- **((1))** Meetings of a Board shall be open to the public, but the Board for sufficient cause, of which it shall be the sole judge, may exclude strangers altogether from any meeting.
+*[repealed]*
 
-- **((2))** The Chairman may order any constable or officer of the Board to exclude or remove any stranger from any meeting on account of noisy or disorderly conduct, or intoxication.
+## History
+
+- Section 68 was repealed, as from 1 March 1988, by section 57 Local Government Official Information and Meetings Act 1987 (1987 No 174).

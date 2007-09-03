@@ -1,5 +1,8 @@
-# Section 88: Special-works rate over portion of district.
+# Section 88: Special works rate over portion of District
 
-Where it appears to any Board that any work which the Board is authorized to execute is for the special benefit of any particular portion of the district, the Board may in like manner, for defraying the expenses incurred in executing the work, by special order defining such portion, make and levy a special-works rate on all property within the portion so defined, subject to the same limitations and conditions as mentioned in the last preceding section, save that the public notice in any case under this section shall contain a description of the portion of the district in which the rate is proposed to be levied:
+*[repealed]*
 
-Provided that where the total proceeds of any such rate will not exceed one hundred pounds in any year the Board may, in lieu of proceeding by special order, make and levy the rate by resolution at any meeting of which at least fourteen days’ public notice has been given.
+## History
+
+- Subsection (2) was inserted, as from 19 November 1998, by section 8 Soil Conservation and Rivers Control Amendment 1948 (1948 No 40).
+- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

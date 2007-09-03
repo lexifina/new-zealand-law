@@ -1,3 +1,7 @@
-# Section 9: Officers of council.
+# Section 9: Officers of Council
 
-There may from time to time be appointed as officers of the Public Service such engineers and other officers as may be deemed necessary for the purposes of this Act.
+*[repealed]*
+
+## History
+
+- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
