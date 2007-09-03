@@ -21,7 +21,7 @@
 - [Section 9: New heading and sections 36 to 36B substituted](sections/0009-new-heading-and-sections-36-to-36b-substituted.md)
 - [Section 10: Other exceptions](sections/0010-other-exceptions.md)
 - [Section 11: New section 47 substituted](sections/0011-new-section-47-substituted.md)
-- [Section 12: New Part IV substituted](sections/0012-new-part-iv-substituted.md)
+- [Section 12: New Part 4 substituted](sections/0012-new-part-4-substituted.md)
 - [Section 13: New sections 59 to 59B substituted](sections/0013-new-sections-59-to-59b-substituted.md)
 - [Section 14: New heading and sections 70 to 74 substituted](sections/0014-new-heading-and-sections-70-to-74-substituted.md)
 
@@ -31,7 +31,7 @@
 - [Section 16: Jurisdiction of High Court](sections/0016-jurisdiction-of-high-court.md)
 - [Section 17: Pecuniary penalties](sections/0017-pecuniary-penalties.md)
 - [Section 18: New sections 80A to 80E inserted](sections/0018-new-sections-80a-to-80e-inserted.md)
-- [Section 19: Actions for damages for contravention of Part II](sections/0019-actions-for-damages-for-contravention-of-part-ii.md)
+- [Section 19: Actions for damages for contravention of Part 2](sections/0019-actions-for-damages-for-contravention-of-part-2.md)
 - [Section 20: New section 82A inserted](sections/0020-new-section-82a-inserted.md)
 - [Section 21: Contravention of section 55 an offence](sections/0021-contravention-of-section-55-an-offence.md)
 - [Section 22: General provisions relating to granting of injunctions](sections/0022-general-provisions-relating-to-granting-of-injunctions.md)
