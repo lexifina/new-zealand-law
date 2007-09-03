@@ -27,5 +27,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 9A inserted in principal Act](schedules/0001-new-schedule-9a-inserted-in-principal-act.md)
-- [Schedule 9A: Allocation of cost recovery settlement sum to each stock](schedules/0009a-allocation-of-cost-recovery-settlement-sum-to-each-stock.md)
 - [Schedule 2: Orders and rules validated](schedules/0002-orders-and-rules-validated.md)
