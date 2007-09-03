@@ -1,13 +1,10 @@
-# SECOND SCHEDULE.: Table of Fees payable to the Registrar
+# Schedule 2: Table of fees payable to the Registrar.
 
-*Made under Sections 7, 33.*
+*[repealed]*
 
-|  | £ | s. | d. |
-| --- | --- | --- | --- |
-| Fee on application for registration | 0 | 10 | 0 |
-| Fee for certificate of incorporation | 0 | 10 | 0 |
-| Fee for alteration of rules | 0 | 5 | 0 |
-| Fee for certification of copy or extract | 0 | 5 | 0 |
-| (If the copy or extract exceeds three folios of seventy-two words each, an additional fee of 6d. for every such additional folio or part thereof.) |  |  |  |
-| Fee for inspection of register | 0 | 1 | 0 |
-| Fee for inspection of any document | 0 | 1 | 0 |
+*Made under Section 7(1)(b)*
+
+## History
+
+- Schedule 2 was substituted, as from 17 October 1922, by section 5 Incorporated Societies Amendment Act 1922 (1922 No 27).
+- Schedule 2 was repealed, as from 1 April 1954, by section 2(2)(a) Incorporated Societies Amendment Act 1953 (1953 No 80).

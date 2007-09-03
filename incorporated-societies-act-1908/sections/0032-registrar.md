@@ -1,5 +1,5 @@
-# Section 32: Registrar.
+# Section 32: Registrar
 
-- **((1.))** The Governor may from time to time appoint some person to be the Registrar of Incorporated Societies, and may make regulations, consistent with this Act, prescribing the duties and powers of the Registrar.
+- **(1)** The Governor-General may from time to time appoint some person to be the Registrar of Incorporated Societies, and may make regulations, consistent with this Act, prescribing the duties and powers of the Registrar.
 
-- **((2.))** The Registrar so appointed may hold his office in conjunction with any other office which the Governor deems not incompatible therewith.
+- **(2)** The Registrar so appointed may hold his office in conjunction with any other office which the Governor-General deems not incompatible therewith.

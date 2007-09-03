@@ -1,5 +1,5 @@
-# Section 4: Incorporated societies.
+# Section 4: Incorporated societies
 
-- **((1.))** Any society consisting of not less than fifteen persons associated for any lawful purpose but not for pecuniary gain may, on application being made to the Registrar in accordance with this Act, become incorporated as a society under this Act.
+- **(1)** Any society consisting of not less than 15 persons associated for any lawful purpose but not for pecuniary gain may, on application being made to the Registrar in accordance with this Act, become incorporated as a society under this Act.
 
-- **((2.))** No such application shall be made except with the consent of a majority of the members of the society.
+- **(2)** No such application shall be made except with the consent of a majority of the members of the society.

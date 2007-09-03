@@ -1,3 +1,0 @@
-# Section 16: Service of summons, &c., on society.
-
-Any summons, notice, order, or other document required to be served upon a society may be served by leaving the same at the society’s registered office, or by sending it through the post in a registered letter addressed to the society at that office.
