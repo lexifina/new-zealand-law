@@ -1,19 +1,13 @@
 # Section 16: Right of appeal on medical grounds
 
-- **((1))** Section 53a(1) of the principal Act is amended by inserting, after paragraph (ba), the following paragraph:
+- **(1)**
 
-  - **(“(bb))** A determination of a person’s capacity for work is made following a work capacity assessment under section 48; or”.
+- **(2)** This subsection amended s 53A(1) of the principal Act.
 
-- **((2))** Section 53a(1) of the principal Act is amended by omitting the words of 2 medical practitioners and a rehabilitation professional, to be appointed for that purpose by the Director-General.
+- **(3)** This subsection inserted s 53A(1A) of the principal Act.
 
-- **((3))** Section 53a of the principal Act is amended by inserting, after subsection (1), the following subsection:
+- **(4)**
 
-  - **(“(1a))** The Board referred to in subsection (1) is to comprise 3 members to be appointed by the chief executive for the particular purpose, being medical practitioners, rehabilitation professionals, or other persons having appropriate expertise in the fields of vocational training or vocational support for persons with sickness, injury, or disability.”
+## History
 
-- **((4))** Section 12J of the principal Act is consequentially amended by adding the following subsection:
-
-  - **(“(3))** The Appeal Authority does not have authority to hear and determine an appeal on the following grounds:
-
-    - **(“(a))** That a person has been required to undergo a work capacity assessment:
-
-    - **(“(b))** A determination of a person’s capacity for work, following a work capacity assessment under section 48.”
+- Subsections (1) and (4) were repealed, as from 8 March 2001, by section 4(3) Social Security Amendment Act 2001 (2001 No 1).
