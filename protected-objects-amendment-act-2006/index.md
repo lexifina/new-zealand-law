@@ -18,12 +18,12 @@
 - [Section 9: Sections 5 to 7 repealed](sections/0009-sections-5-to-7-repealed.md)
 - [Section 10: New Part 1 inserted](sections/0010-new-part-1-inserted.md)
 - [Section 11: Conditions imposed by chief executive](sections/0011-conditions-imposed-by-chief-executive.md)
-- [Section 12: Appeal against chief executive’s decision](sections/0012-appeal-against-chief-executives-decision.md)
+- [Section 12: Appeal against chief executive's decision](sections/0012-appeal-against-chief-executive-s-decision.md)
 - [Section 13: Application of Customs and Excise Act 1996](sections/0013-application-of-customs-and-excise-act-1996.md)
 - [Section 14: New headings and sections 10A to 10F inserted](sections/0014-new-headings-and-sections-10a-to-10f-inserted.md)
 - [Section 15: New Part heading inserted](sections/0015-new-part-heading-inserted.md)
 - [Section 16: Establishing ownership and custody of artifacts](sections/0016-establishing-ownership-and-custody-of-artifacts.md)
-- [Section 17: Maori Land Court’s jurisdiction over artifacts](sections/0017-maori-land-courts-jurisdiction-over-artifacts.md)
+- [Section 17: Maori Land Court's jurisdiction over artifacts](sections/0017-maori-land-court-s-jurisdiction-over-artifacts.md)
 - [Section 18: New Part heading inserted](sections/0018-new-part-heading-inserted.md)
 - [Section 19: Disposal of artifacts](sections/0019-disposal-of-artifacts.md)
 - [Section 20: Registration of collectors](sections/0020-registration-of-collectors.md)
@@ -49,7 +49,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedules 2, 3, and 4 added to principal Act](schedules/0001-new-schedules-2-3-and-4-added-to-principal-act.md)
-- [Schedule 2: UNESCO Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property](schedules/0002-unesco-convention-on-the-means-of-prohibiting-and-preventing-the-illic.md)
-- [Schedule 3: UNIDROIT Convention on Stolen or Illegally Exported Cultural Objects (Rome, 24 June 1995)](schedules/0003-unidroit-convention-on-stolen-or-illegally-exported-cultural-objects-r.md)
-- [Schedule 4: Categories of protected New Zealand objects](schedules/0004-categories-of-protected-new-zealand-objects.md)
 - [Schedule 2: Consequential amendments to other Acts](schedules/0002-consequential-amendments-to-other-acts.md)

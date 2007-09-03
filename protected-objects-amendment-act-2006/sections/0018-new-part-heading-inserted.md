@@ -2,4 +2,6 @@
 
 The following Part heading is inserted after section 12:
 
-### “Part 3: “Miscellaneous”.
+### 3: Miscellaneous
+
+.

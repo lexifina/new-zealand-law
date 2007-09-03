@@ -2,4 +2,6 @@
 
 Regulation 4(d) of the Gambling (Prohibited Property) Regulations 2005 is revoked and the following paragraph substituted:
 
-- **(“(d))** a taonga tūturu (within the meaning of the Protected Objects Act 1975):”.
+- **(d)** a taonga tuturu (within the meaning of the Protected Objects Act 1975):
+
+.

@@ -2,8 +2,8 @@
 
 Section 20 is amended by—
 
-- **((a))** omitting his and substituting his or her; and
+- **(a)** omitting his and substituting his or her; and
 
-- **((b))** omitting the artifacts in both places where it appears and substituting in each case ngā taonga tūturu; and
+- **(b)** omitting the artifacts in both places where it appears and substituting in each case nga taonga tuturu; and
 
-- **((c))** omitting antiquities and substituting protected New Zealand objects.
+- **(c)** omitting antiquities and substituting protected New Zealand objects.
