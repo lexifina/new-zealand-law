@@ -13,10 +13,10 @@
 - [Section 7: Joint adoptions](sections/0007-joint-adoptions.md)
 - [Section 8: Amendments to principal Act in Schedule](sections/0008-amendments-to-principal-act-in-schedule.md)
 
-*Parental Leave and Employment Protection Amendment Act 2004*
+### Part : Parental Leave and Employment Protection Amendment Act 2004
 
 - [Section 9: Amendments to Parental Leave and Employment Protection Amendment Act 2004](sections/0009-amendments-to-parental-leave-and-employment-protection-amendment-act-2.md)
 
 ### Schedules
 
-- [Schedule : Amendments to principal Act](schedules/9999-amendments-to-principal-act/index.md)
+- [Schedule: Amendments to principal Act](schedules/schedule-amendments-to-principal-act.md)
