@@ -11,4 +11,4 @@
 
 ### Schedules
 
-- [Schedule : The Queen Elizabeth the Second Postgraduate Fellowship of New Zealand](schedules/9999-the-queen-elizabeth-the-second-postgraduate-fellowship-of-new-zealand.md)
+- [Schedule: The Queen Elizabeth the Second Postgraduate Fellowship of New Zealand](schedules/schedule-the-queen-elizabeth-the-second-postgraduate-fellowship-of-new-zealand.md)
