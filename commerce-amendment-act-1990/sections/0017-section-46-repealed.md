@@ -1,3 +1,3 @@
 # Section 17: Section 46 repealed
 
-The principal Act is hereby amended by repealing section 46.
+*This section repealed section 46 of the principal Act*.
