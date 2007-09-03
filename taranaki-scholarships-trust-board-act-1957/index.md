@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Constitution of Board
+### Part 1: Constitution of Board
 
 - [Section 3: Constitution of Board](sections/0003-constitution-of-board.md)
 - [Section 4: Appointments and elections](sections/0004-appointments-and-elections.md)
@@ -16,7 +16,7 @@
 - [Section 7: Meetings of Board](sections/0007-meetings-of-board.md)
 - [Section 8: Committees](sections/0008-committees.md)
 
-### Part II: Administration of Taranaki Scholarships Endowment
+### Part 2: Administration of Taranaki Scholarships Endowment
 
 - [Section 9: Administration of Taranaki Scholarship Endowment reserve](sections/0009-administration-of-taranaki-scholarship-endowment-reserve.md)
 - [Section 10: Taranaki Scholarship endowment money to be paid to Board](sections/0010-taranaki-scholarship-endowment-money-to-be-paid-to-board.md)
@@ -26,14 +26,15 @@
 - [Section 14: Existing Taranaki Scholarships to continue](sections/0014-existing-taranaki-scholarships-to-continue.md)
 - [Section 15: Taranaki Post-graduate Scholarships](sections/0015-taranaki-post-graduate-scholarships.md)
 - [Section 16: Powers of Board](sections/0016-powers-of-board.md)
+- [Section 16A: Application of gifts to Board that are free from trusts](sections/0016a-application-of-gifts-to-board-that-are-free-from-trusts.md)
 - [Section 17: Borrowing of money](sections/0017-borrowing-of-money.md)
 - [Section 18: Fees and travelling allowances](sections/0018-fees-and-travelling-allowances.md)
 - [Section 19: Bylaws](sections/0019-bylaws.md)
 - [Section 20: Money to be paid into bank](sections/0020-money-to-be-paid-into-bank.md)
 - [Section 21: Accounts](sections/0021-accounts.md)
 - [Section 22: Annual report to Minister](sections/0022-annual-report-to-minister.md)
-- [Section 23: Repeals](sections/0023-repeals.md)
+- [Section 23: Repeals](sections/0023-repeals.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule : Taranaki Scholarships Endowment Land](schedules/9999-taranaki-scholarships-endowment-land.md)
+- [Schedule: Taranaki Scholarships Endowment land](schedules/schedule-taranaki-scholarships-endowment-land.md)

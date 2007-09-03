@@ -1,37 +1,44 @@
 # Section 12: Taranaki Scholarships
 
-For the purpose of bringing higher education within the reach of deserving scholars within the Provincial District of Taranaki there shall be awarded scholarships, to be called Taranaki Scholarships, and with respect thereto the following provisions shall apply:
+- **(1)** For the purposes of bringing higher education within the reach of deserving scholars within the Provincial District of Taranaki, there shall be awarded, in accordance with this section, scholarships to be called Taranaki Scholarships.
 
-- **((a))** One or more scholarships, as the income of the Board permits, may be awarded annually by the Board:
+- **(2)** The Board may award one or more Taranaki Scholarships annually, as its income permits.
 
-- **((b))** The scholarships shall be awarded on the results of the Entrance Scholarships Examination of the University of New Zealand, but no scholarship shall be awarded to a candidate unless he obtains credit in that examination:
+- **(3)** No candidate shall be awarded a Taranaki Scholarship unless he has—
 
-- **((c))** The scholarships shall be open to all candidates who have attended a school within the Provincial District of Taranaki for a period of not less than two years, or who have during such a period resided within that Provincial District and been enrolled as full time pupils at a correspondence school established by the Minister of Education, if in the case of each candidate the attendance or residence and enrolment has continued to within six months of the date of the award:
+  - **(a)** Obtained an A award in the University Bursaries Examination, or attained a standard approved by the Board for the purpose in the Entrance Scholarship Examination, conducted by the Universities Entrance Board; or
 
-- **((d))** A scholarship shall be held for the same term and under the same conditions (except as to the amount thereof) as those governing University National Scholarships; and there shall be payable to the holder of a scholarship such annual sum as the Board may from time to time (with the approval of the Minister of Education) prescribe, in addition to the tuition fees payable by the holder at the University or Agricultural College which he for the time being attends in connection with any course of study pursued by him:
+  - **(b)** As a student enrolled at a tertiary institution at which such a scholarship is tenable, in any year been credited with passes, at a level of attainment acceptable to the Board for the purpose, in subjects or units that together constitute a full-time programme within the meaning of the Tertiary Assistance Grants Regulations 1980 or regulations passed in amendment of or substitution for those regulations.
 
-  Provided that, if the scholar has satisfactorily fulfilled the conditions hereafter prescribed by this section, the Board may at its discretion extend the tenure of a scholarship for two additional years in the case of a scholar who has entered upon a course of study in medicine, engineering, or dentistry, and for one additional year in the case of any other scholar:
+- **(4)** No candidate shall be awarded a Taranaki Scholarship unless, for a continuous period of at least 2 years, he either was enrolled at a school situated within the Provincial District of Taranaki, or was resident in that District and enrolled at a correspondence school established by the Minister of Education, and—
 
-  Provided also that, except in special cases approved by the Board, not more than one year’s fees shall be payable with respect to any subject at the same grade:
+  - **(a)** In the case of a candidate qualified under subsection (3)(a) of this section, that period included the 31st day of July in the year in which he sat the examination concerned; or
 
-- **((e))** The scholarship shall be paid by quarterly instalments or such other instalments as the Board thinks fit:
+  - **(b)** In the case of a candidate qualified under subsection (3)(b) of this section, that period either—
 
-  Provided that no payment shall be made unless the Board is satisfied that the holder has fulfilled the prescribed conditions up to the due date of the instalment:
+    - **(i)** Included the 31st day of July in the year before the year in which he first attended a tertiary institution; or
 
-- **((f))** Candidates shall forward their applications to be examined in the time and manner prescribed by the University of New Zealand in respect of candidates for its Entrance Scholarships Examination, and shall comply generally with the conditions of applications for that examination:
+    - **(ii)** If the Board is satisfied that the candidate had good reason for delaying his enrolment at that institution, included the 31st day of July in the year 2 years before the year in which he first attended a tertiary institution.
 
-- **((g))** No person shall be entitled to hold a scholarship unless within three months after its acquisition he has matriculated as a member of the University of New Zealand, nor unless, when required to do so, he produces a certificate from the Registrar of the University or Agricultural College at which he is enrolled that he has attended regularly the course of studies and lectures provided by it, and that he has made progress satisfactory to the Professorial Board of that University or Agricultural College:
+- **(5)** Notwithstanding subsection (4)(b) of this section, where the Board is satisfied that special reasons exist for doing so, it may award a Taranaki Scholarship to a candidate who is qualified under subsection (3)(b) of this section and who for any continuous period of at least 2 years either was enrolled at a secondary school situated in the Provincial District of Taranaki or was resident in that District and enrolled at a correspondence school established by the Minister of Education.
 
-  Provided that the holder of a scholarship may, on giving notice to the Board, pursue his studies at any other such University or Agricultural College, subject to his complying with the statutes of the University of New Zealand in that regard:
+- **(6)** A Taranaki Scholarship is tenable—
 
-  Provided also that any person to whom a scholarship has been awarded may, with the approval of the Board, postpone for a period not exceeding one year the date of commencement of the term of the scholarship:
+  - **(a)** At any institution established under Part 14 of the Education Act 1989:
 
-- **((h))** A scholarship shall become vacant by failure on the part of the holder to keep terms in each year at the University or Agricultural College at which he is enrolled, unless the holder produces proof to the satisfaction of the Board that the failure was occasioned by illness or other sufficient cause:
+  - **(b)** At any private training establishment (within the meaning of section 159(1) of the Education Act 1989) approved for the purposes of this Act by the Minister of Education by notice in the Gazette.
 
-- **((i))** Every scholar, unless for any reason specially allowed by the Board, shall as a condition of holding his scholarship be required, not later than the end of his second year after matriculation, to have passed in at least three subjects of the examination for a degree:
+- **(7)** A Taranaki Scholarship (other than a scholarship without emoluments) shall not be tenable with a University Junior Scholarship awarded by the Universities Entrance Board.
 
-- **((j))** Any scholar who has entered upon a course of study in which credit is not normally given in individual subjects may be relieved by the Board of his obligation to comply with paragraphs (h) and (i) of this section, but shall furnish to the Board, as a condition of receiving the emoluments of his scholarship, sufficient proof that he has advanced in his professional studies and that he has passed regularly the several examinations required of him in his professional course, unless the holder produces proof to the satisfaction of the Board that failure to comply with the requirements of this paragraph has been due to illness or other sufficient cause:
+- **(8)** Subject to subsection (7) of this section, the value and conditions of tenure of Taranaki Scholarships shall be specified by bylaws from time to time made by the Board.
 
-- **((k))** The Board may, for the purposes of a Taranaki Scholarship, grant permission to a scholar to pursue a course of study leading to a recognised qualification of a University or Agricultural College in New Zealand, other than a degree; and may from time to time prescribe the conditions which any such scholar shall be required to fulfil in respect of his scholarship:
+## History
 
-- **((l))** A Taranaki Scholarship shall not be tenable with a University Junior Scholarship or with a University National Scholarship or with any other scholarship or bursary awarded by the University of New Zealand or the Department of Education; but it may be held with any other scholarship or bursary if the holder receives only so much of the emoluments of the other scholarship or bursary as, when added to the emoluments payable to him in respect of his Taranaki Scholarship, does not exceed in any year the sum of one hundred and seventy-five pounds or such other sum as may for the time being be approved by the Board with the consent of the Minister.
+- Paragraphs (b) and (c) of the original section 12 were substituted by section 2(1) Taranaki Scholarships Trust Board Amendment Act 1969.
+- In paragraph (b), of the original section 12, the University Bursaries Regulations 1971 was substituted, as from 6 December 1971, for the revoked University Bursaries Regulations 1966.
+- Paragraphs (d) to (f), of the original section 12, were substituted, and paras (g) to (l) were repealed by section 2(1) Taranaki Scholarships Trust Board Amendment Act 1962 (1962 No 28).
+- Paragraph (d) of the original section 12 was further substituted, as from 13 January 1981, by section 2 Taranaki Scholarships Trust Board Amendment Act 1980 (1980 No 145).
+- Paragraph (e) was amended by section 2(2) Taranaki Scholarships Trust Board Amendment Act 1969 by inserting the words (other than a scholarship without emoluments).
+- Section 12 was substituted, as from 23 November 1982, by section 2(1) Taranaki Scholarships Trust Board Amendment Act 1982 (1982 No 103).
+- Subsection (5) was amended, as from 30 March 1987, by section 2 Taranaki Scholarships Trust Board Amendment Act 1987 (1987 No 56) by inserting the word secondary.
+- Subsection (6) was substituted, as from 25 June 1993, by section 2 Taranaki Scholarships Trust Board Amendment Act 1993 (1993 No 54).
