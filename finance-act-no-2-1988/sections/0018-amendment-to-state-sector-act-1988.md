@@ -1,3 +1,7 @@
 # Section 18: Amendment to State Sector Act 1988
 
-The State Sector Act 1988 is hereby amended by omitting from the Second Schedule the words Government Property Services Limited.
+*[repealed]*
+
+## History
+
+- Section 18 was repealed, as from 19 December 1989, by section 29(2) State Sector Amendment Act (No 2) 1989 (1989 No 136).

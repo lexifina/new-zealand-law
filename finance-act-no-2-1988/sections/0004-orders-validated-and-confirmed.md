@@ -1,9 +1,7 @@
 # Section 4: Orders validated and confirmed
 
-- **((1))** As required by section 61h of the Social Security Act 1964—
+*[repealed]*
 
-  - **((a))** The Social Security (Rates of Benefits) Order (No. 2) 1987 (S.R. 1987/405) is hereby validated and confirmed in respect of the period during which it was in force:
+## History
 
-  - **((b))** The Social Security (Rates of Benefits) Order 1988 (S.R. 1988/159) is hereby validated and confirmed.
-
-- **((2))** The Social Security (Rates of Benefits) Orders Confirmation Act 1987 is hereby repealed.
+- Section 4 was repealed, as from 23 March 1989, by section 39(2) Finance Act 1989 (1989 No 13).

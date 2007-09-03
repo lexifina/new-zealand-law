@@ -1,7 +1,7 @@
 # Section 2: Rates of land tax for year commencing on 1 April 1988
 
-- **((1))** For the year commencing on the 1st day of April 1988, land tax shall be assessed, levied, and paid pursuant to Part II of the Land Tax Act 1976 at the rate specified in the Schedule to that Act (as substituted by section 4 of the Land Tax Amendment Act 1981).
+*[repealed]*
 
-- **((2))** This section shall be read together with and deemed part of the Land Tax Act 1976.
+## History
 
-- **((3))** The Land Tax (Annual) Act 1987 is hereby repealed.
+- Section 2 was repealed, as from 31 March 1992, by section 4(3) Land Tax Abolition Act 1990 (1990 No 92). *See* section 5(b) of that Act for the savings provisions.
