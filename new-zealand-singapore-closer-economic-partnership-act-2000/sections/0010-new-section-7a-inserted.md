@@ -2,6 +2,6 @@
 
 The principal Act is amended by inserting, after section 7, the following section:
 
-## “7A: Application of Tariff to goods of Singaporean origin
+## 7A: Application of Tariff to goods of Singaporean origin
 
-The rate of duty of Free applies under the Tariff to all goods being the produce or manufacture of Singapore.”
+The rate of duty of Free applies under the Tariff to all goods being the produce or manufacture of Singapore.
