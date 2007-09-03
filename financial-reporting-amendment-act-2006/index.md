@@ -27,6 +27,6 @@
 - [Section 21: New section 42B inserted](sections/0021-new-section-42b-inserted.md)
 - [Section 22: Consequential amendment to Summary Proceedings Act 1957](sections/0022-consequential-amendment-to-summary-proceedings-act-1957.md)
 
-*Transitional provision*
+### Part : Transitional provision
 
 - [Section 23: Accounting periods to which amendments apply](sections/0023-accounting-periods-to-which-amendments-apply.md)
