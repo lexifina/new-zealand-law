@@ -62,6 +62,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 1 substituted in principal Act](schedules/0001-new-schedule-1-substituted-in-principal-act.md)
-- [Schedule 1: Definition of income and disposable capital](schedules/0001-definition-of-income-and-disposable-capital.md)
 - [Schedule 2: New Schedule 4 of principal Act](schedules/0002-new-schedule-4-of-principal-act.md)
-- [Schedule 4: Specified enactments](schedules/0004-specified-enactments.md)

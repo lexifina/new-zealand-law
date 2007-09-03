@@ -2,12 +2,12 @@
 
 The following section is inserted after section 64:
 
-## “64A: Liability of Review Panel
+## 64A: Liability of Review Panel
 
-- **(“(1))** The Review Panel and members, employees, and agents of the Review Panel are not under any criminal or civil liability in respect of—
+- **(1)** The Review Panel and members, employees, and agents of the Review Panel are not under any criminal or civil liability in respect of—
 
-  - **(“(a))** any act done or omitted in the course of the performance or exercise, or intended performance or exercise, of any of its functions, duties, or powers under this Act; or
+  - **(a)** any act done or omitted in the course of the performance or exercise, or intended performance or exercise, of any of its functions, duties, or powers under this Act; or
 
-  - **(“(b))** any words spoken or written at, or in connection with, any review, determination, or direction to reconsider under this Act.
+  - **(b)** any words spoken or written at, or in connection with, any review, determination, or direction to reconsider under this Act.
 
-- **(“(2))** This section does not exclude the liability of any person for anything done or omitted in bad faith.”
+- **(2)** This section does not exclude the liability of any person for anything done or omitted in bad faith.
