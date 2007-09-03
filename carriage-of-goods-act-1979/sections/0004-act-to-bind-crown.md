@@ -1,9 +1,14 @@
 # Section 4: Act to bind Crown
 
-- **((1))** Subject to subsection (2) of this section, this Act binds the Crown.
+- **(1)** Subject to subsection (2) of this section, this Act binds the Crown.
 
-- **((2))** Nothing in this Act applies to—
+- **(2)** Nothing in this Act applies to—
 
-  - **((a))** The carriage of goods by any member of the Armed Forces, or any civilian employee of the Ministry of Defence, in pursuance of any function imposed on him by or under the Defence Act 1971 except as provided in section 79(6) of that Act:
+  - **(a)** The carriage of goods by the New Zealand Defence Force or the Ministry of Defence, except for the purpose of providing a public service in New Zealand or elsewhere for payment (other than payment by or on behalf of the military authorities of any other State):
 
-  - **((b))** The carriage of goods by the Post Office, whether by its agents or otherwise.
+  - **(b)**
+
+## History
+
+- Subsection (2) was inserted, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
+- Subsection (2)(b) was repealed, as from 1 April 1998, by section 62(1) Postal Services Act 1998 (1998 No 2). *See* clause 2 Postal Services Act Commencement Order 1998 (SR 1998/49).

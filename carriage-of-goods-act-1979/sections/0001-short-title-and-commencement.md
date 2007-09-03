@@ -1,5 +1,5 @@
 # Section 1: Short Title and commencement
 
-- **((1))** This Act may be cited as the Carriage of Goods Act 1979.
+- **(1)** This Act may be cited as the Carriage of Goods Act 1979.
 
-- **((2))** This Act shall come into force on the 1st day of June 1980.
+- **(2)** This Act shall come into force on the 1st day of June 1980.

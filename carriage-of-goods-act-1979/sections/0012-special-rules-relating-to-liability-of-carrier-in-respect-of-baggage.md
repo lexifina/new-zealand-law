@@ -1,11 +1,11 @@
 # Section 12: Special rules relating to liability of carrier in respect of baggage
 
-- **((1))** A carrier is not liable as such with respect to baggage that is left in his custody pending his acceptance of it for carriage, or pending its collection from him after the completion of the carriage.
+- **(1)** A carrier is not liable as such with respect to baggage that is left in his custody pending his acceptance of it for carriage, or pending its collection from him after the completion of the carriage.
 
-- **((2))** Nothing in section 8, or in subsections (1) to (5) of section 9, or in sections 10, 11, and 13 of this Act shall apply to the carriage of hand baggage.
+- **(2)** Nothing in section 8, or in subsections (1) to (5) of section 9, or in sections 10, 11, and 13 of this Act shall apply to the carriage of hand baggage.
 
-- **((3))** Subject to subsection (2) of this section, in respect of the carriage of hand baggage and checked baggage, the provisions of this Act shall apply, with the necessary modifications, as if that carriage were or were to be performed pursuant to a contract of carriage of goods.
+- **(3)** Subject to subsection (2) of this section, in respect of the carriage of hand baggage and checked baggage, the provisions of this Act shall apply, with the necessary modifications, as if that carriage were or were to be performed pursuant to a contract of carriage of goods.
 
-- **((4))** A carrier is liable as such for the loss of or damage to any hand baggage occurring during the period in which the passenger is on board the mode of transport or in the course of any of the operations of embarking or disembarking, if the loss or damage is caused wholly or partly by the negligence or wilful default of the carrier.
+- **(4)** A carrier is liable as such for the loss of or damage to any hand baggage occurring during the period in which the passenger is on board the mode of transport or in the course of any of the operations of embarking or disembarking, if the loss or damage is caused wholly or partly by the negligence or wilful default of the carrier.
 
-- **((5))** Without limiting section 14 of this Act, if, in respect of the loss of or damage to any hand baggage, the carrier proves that the loss or damage was contributed to by the negligence or wilful default of the passenger, the Court may, in accordance with the provisions of the Contributory Negligence Act 1947, exonerate the carrier from any part of his liability.
+- **(5)** Without limiting section 14 of this Act, if, in respect of the loss of or damage to any hand baggage, the carrier proves that the loss or damage was contributed to by the negligence or wilful default of the passenger, the Court may, in accordance with the provisions of the Contributory Negligence Act 1947, exonerate the carrier from any part of his liability.

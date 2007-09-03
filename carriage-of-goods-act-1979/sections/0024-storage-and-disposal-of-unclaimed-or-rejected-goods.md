@@ -1,13 +1,13 @@
 # Section 24: Storage and disposal of unclaimed or rejected goods
 
-- **((1))** Where, under any contract of carriage,—
+- **(1)** Where, under any contract of carriage,—
 
-  - **((a))** Any goods are to be collected by the consignee and they are not collected by him forthwith after the responsibility of the contracting carrier for the goods ends in accordance with section 9 of this Act; or
+  - **(a)** Any goods are to be collected by the consignee and they are not collected by him forthwith after the responsibility of the contracting carrier for the goods ends in accordance with section 9 of this Act; or
 
-  - **((b))** Any goods are to be delivered to the consignee and he cannot be found or (otherwise than because of any default by the carrier) he refuses to accept the goods,—
+  - **(b)** Any goods are to be delivered to the consignee and he cannot be found or (otherwise than because of any default by the carrier) he refuses to accept the goods,—
 
-  the carrier is entitled to remove the goods, at the consignee’s expense, to suitable premises for storage.
+  the carrier is entitled to remove the goods, at the consignee's expense, to suitable premises for storage.
 
-- **((2))** In respect of any goods held by the carrier under this section, the carrier is entitled to an active and particular lien over the goods, which may be exercised in the same manner and to the same extent as if it were a lien to which section 23 of this Act applies, and the provisions of that section, so far as they are applicable and with the necessary modifications, shall apply accordingly.
+- **(2)** In respect of any goods held by the carrier under this section, the carrier is entitled to an active and particular lien over the goods, which may be exercised in the same manner and to the same extent as if it were a lien to which section 23 of this Act applies, and the provisions of that section, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
-- **((3))** Notwithstanding any of the foregoing provisions of this section, before selling any goods to which this section applies, the carrier shall offer to carry the goods to, or to the order of, the consignor, at the cost in all things of the consignor.
+- **(3)** Notwithstanding any of the foregoing provisions of this section, before selling any goods to which this section applies, the carrier shall offer to carry the goods to, or to the order of, the consignor, at the cost in all things of the consignor.

@@ -1,5 +1,5 @@
 # Section 28: Common carrier of goods abolished
 
-- **((1))** Notwithstanding any rule of law, but subject to the provisions of any enactment and of any contract entered into by the carrier, no carrier is under any duty or obligation to accept or carry goods that are offered to him for carriage.
+- **(1)** Notwithstanding any rule of law, but subject to the provisions of any enactment and of any contract entered into by the carrier, no carrier is under any duty or obligation to accept or carry goods that are offered to him for carriage.
 
-- **((2))** Every reference in any other enactment to the liability of common carriers as such shall be deemed to be a reference to the liability of carriers under this Act.
+- **(2)** Every reference in any other enactment to the liability of common carriers as such shall be deemed to be a reference to the liability of carriers under this Act.
