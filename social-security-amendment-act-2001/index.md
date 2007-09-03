@@ -45,7 +45,7 @@
 
 - [Section 19: New heading and section 88A substituted](sections/0019-new-heading-and-section-88a-substituted.md)
 
-*“Unemployment benefit”.*
+*Unemployment benefit*
 
 - [Section 20: Community wage: standard eligibility requirements](sections/0020-community-wage-standard-eligibility-requirements.md)
 - [Section 21: Community wage: grounds of hardship](sections/0021-community-wage-grounds-of-hardship.md)
@@ -74,9 +74,9 @@
 - [Section 41: New sections 123B and 123C substituted](sections/0041-new-sections-123b-and-123c-substituted.md)
 - [Section 42: Regulations](sections/0042-regulations.md)
 - [Section 43: Consequential amendments relating to changes to Part 2 of principal Act](sections/0043-consequential-amendments-relating-to-changes-to-part-2-of-principal-ac.md)
-- [Section 44: Ninth Schedule amended](sections/0044-ninth-schedule-amended.md)
+- [Section 44: Schedule 9 amended](sections/0044-schedule-9-amended.md)
 - [Section 45: Consequential amendments to other enactments](sections/0045-consequential-amendments-to-other-enactments.md)
 
 ### Schedules
 
-- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)
+- [Schedule: Enactments amended](schedules/schedule-enactments-amended.md)
