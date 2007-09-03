@@ -7,6 +7,6 @@ And whereas the Waitemata Electric Power District extends to and includes the ad
 And whereas it is desirable that the Island should be included in that District:
 Be it therefore enacted as follows:
 
-- **((1))** Notwithstanding anything contained in the Act, the Island is hereby declared to be included in the Waitemata Electric Power District and it shall be deemed to be a constituent district of that Electric Power District.
+- **(1)** Notwithstanding anything contained in the Act, the Island is hereby declared to be included in the Waitemata Electric Power District and it shall be deemed to be a constituent district of that Electric Power District.
 
-- **((2))** All persons who would be electors of that constituent district if the Island formed part of a county shall be the electors of that district for the purposes of the Act.
+- **(2)** All persons who would be electors of that constituent district if the Island formed part of a county shall be the electors of that district for the purposes of the Act.

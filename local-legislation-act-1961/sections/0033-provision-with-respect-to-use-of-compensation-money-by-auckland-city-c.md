@@ -1,18 +1,7 @@
 # Section 33: Provision with respect to use of compensation money by Auckland City Council
 
-Whereas various pieces of land situated in Princes, Alfred, O’Rorke, Wynyard, Symonds, and d’Urville Streets, Wellesley Street East, and Grafton and Alton Roads in the City of Auckland are vested in the Corporation of the City of Auckland (in this section referred to as the Corporation) pursuant to the provisions of the Auckland Improvement (Albert Barrack Reserves) Act 1872, the Auckland Improvement Act 1873, and the Auckland Improvement Commissioners’ Transfer of Powers Act 1879 (in this section collectively referred to as the said Acts):
-And whereas Her Majesty the Queen proposes to take certain parts of the said land (in this section referred to as the said land) for education purposes in connection with the University of Auckland:
-And whereas it is expedient that the Corporation should be empowered to deal with and apply the proceeds of the compensation payable in respect of the taking of the said land in manner hereinafter provided:
-Be it therefore enacted as follows:
+*[repealed]*
 
-- **((1))** Notwithstanding anything to the contrary in any Act or rule of law, the net proceeds of the money received by the Corporation by way of compensation for the taking of the said land shall be paid into the Corporation’s Improvement Trust Account and shall be applied in or towards the cost of purchasing or otherwise acquiring land in the City of Auckland for the purposes expressed in the said Acts or for the development or improvement of land now or hereafter vested in the Corporation for those purposes or for investment in any investments for the time being authorised by law for the investment of trust funds (the said compensation money and investments arising under the provisions of this section being referred to as the compensation fund).
+## History
 
-- **((2))** The Corporation shall hold any land purchased or acquired pursuant to the powers vested in it by this section for the purposes expressed in the said Acts and the Corporation shall have in respect of that land all such powers of leasing and disposition as it has under the provisions of the said Acts and also as it has in respect of its general or ordinary endowments and in addition shall have the special powers set out in subsection (3) of this section.
-
-- **((3))** The Corporation is hereby empowered to expend the whole or part of the compensation fund or of the proceeds of the sale of any land purchased or acquired under subsection (1) of this section on the cost of demolition of any building or buildings now or hereafter being upon any land at any time vested in it for the purposes of the said Acts and on the cost of erecting a building or buildings on any such land.
-
-- **((4))** The Corporation shall expend the net income received from the compensation fund and from the leasing of any land purchased or acquired under subsection (1) of this section for maintenance and upkeep of any land purchased or acquired by it pursuant to the powers vested in it by this section and also for any of the purposes expressed in the said Acts.
-
-- **((5))** No stamp duty shall be payable on any transfer or other assurance to the Corporation of any land purchased or acquired by it pursuant to the powers vested in it by this section.
-
-- **((6))** The District Land Registrar for the land registration district of Auckland is hereby authorised and directed to make such entries in the register books, to issue such titles, to register such instruments, to deposit such plans, and to do all such other things as may be necessary to give effect to the provisions of this section.
+- Section 33 was repealed, as from 12 November 1971, by section 12(1) Auckland Improvement Trust Act 1971 (1971 No 9(L)).
