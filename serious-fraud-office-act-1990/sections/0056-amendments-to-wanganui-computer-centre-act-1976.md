@@ -1,7 +1,7 @@
 # Section 56: Amendments to Wanganui Computer Centre Act 1976
 
-- **((1))** The Title of the Wanganui Computer Centre Act 1976 is hereby amended by inserting, after the word Justice, the words and the Serious Fraud Office.
+*[repealed]*
 
-- **((2))** The Wanganui Computer Centre Act 1976 is hereby further amended in the manner indicated in the Schedule to this Act.
+## History
 
-- **((3))** Section 8 of the Wanganui Computer Centre Amendment Act 1989 is hereby consequentially repealed.
+- Section 56 was repealed, as from 1 July 1993, by section 129(2) Privacy Act 1993 (1993 No 28).
