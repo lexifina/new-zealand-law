@@ -2,4 +2,4 @@
 
 The principal Act is amended by inserting, before section 70, the following heading:
 
-### “Part 4: “Regulations”.
+### 4: Regulations.
