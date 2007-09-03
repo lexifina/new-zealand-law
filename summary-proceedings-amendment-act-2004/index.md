@@ -6,7 +6,7 @@
 
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
-- [Section 3: New heading to Part VII substituted](sections/0003-new-heading-to-part-vii-substituted.md)
+- [Section 3: New heading to Part 7 substituted](sections/0003-new-heading-to-part-7-substituted.md)
 - [Section 4: No action against District Court Judge or Justice or Community Magistrate unless act in excess of jurisdiction or without jurisdiction](sections/0004-no-action-against-district-court-judge-or-justice-or-community-magistr.md)
 - [Section 5: No action against District Court Judge or Justice or Community Magistrate to be brought in District Court](sections/0005-no-action-against-district-court-judge-or-justice-or-community-magistr.md)
 - [Section 6: Onus of proof](sections/0006-onus-of-proof.md)
