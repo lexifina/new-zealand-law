@@ -1,3 +1,3 @@
 # Section 1: Title
 
-This Act is the Ngāti Awa Claims Settlement Act 2005.
+This Act is the Ngati Awa Claims Settlement Act 2005.

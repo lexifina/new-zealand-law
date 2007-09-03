@@ -2,4 +2,4 @@
 
 Schedule 11 of the Resource Management Act 1991 is amended by inserting, in its appropriate alphabetical order, the following item:
 
-Ngāti Awa Claims Settlement Act 2005.
+Ngati Awa Claims Settlement Act 2005.

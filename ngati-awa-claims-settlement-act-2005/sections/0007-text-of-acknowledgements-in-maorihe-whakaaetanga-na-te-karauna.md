@@ -1,74 +1,74 @@
-# Section 7: Text of acknowledgements in Māori—He Whakaaetanga na te Karauna
+# Section 7: Text of acknowledgements in Maori—He Whakaaetanga na te Karauna
 
-The text of the acknowledgements in Māori as set out in the Ngāti Awa deed of settlement is as follows:
+The text of the acknowledgements in Maori as set out in the Ngati Awa deed of settlement is as follows:
 
-- **((1))** E whakaae ana te Karauna, mai i te tau 1867, kua whai a Ngāti Awa i te tika mō ana whakamau ki te Karauna e mea ana, ahakoa ētahi mahi pai āna i te rau tau rua tekau, kāore i tōtika te mahi a te Karauna ki te whakatika i ngā whakamau a Ngāti Awa.
-  Nā reira e whakaae ana te Karauna i konei ki te tika o ngā kerēme wā roa a Ngāti Awa, ā, e whai iho nei te roanga atu o te whakaaetanga.
+- **(1)** E whakaae ana te Karauna, mai i te tau 1867, (1)kua whai a Ngati Awa i te tika mo ana whakamau ki te Karauna e mea ana, ahakoa etahi mahi pai ana i te rau tau rua tekau, kaore i totika te mahi a te Karauna ki te whakatika i nga whakamau a Ngati Awa.
+  Na reira e whakaae ana te Karauna i konei ki te tika o nga kereme wa roa a Ngati Awa, a, e whai iho nei te roanga atu o te whakaaetanga.
 
-- **((2))** E whakaae ana te Karauna:
+- **(2)** E whakaae ana te Karauna:
 
-  - **((a))** i mate ētahi o Ngāti Awa, i wāwāhia ngā rawa o Ngāti Awa i te wā e rapu ana te ope taua a te Karauna i te hunga nā rātou a Fulloon i kōhuru; a
+  - **(a)** i mate etahi o Ngati Awa, i wawahia nga rawa o Ngati Awa i te wa e rapu ana te ope taua a te Karauna i te hunga na ratou a Fulloon i kohuru; a
 
-  - **((b))** mō te pōuri i tau ki runga i a Ngāti Awa e pā ana ki te hopukanga, te whakawāhanga, te mauhereheretanga me te whakamatanga o ngā kai–ārahi o ngā hapū o Ngāti Awa; a
+  - **(b)** mo te pouri i tau ki runga i a Ngati Awa e pa ana ki te hopukanga, te whakawahanga, te mauhereheretanga me te whakamatanga o nga kai-arahi o nga hapu o Ngati Awa; a
 
-  - **((c))** mō te mea i tanumia ngā tūpāpaku o Ngāti Awa i mate ki roto i te whare herehere i runga i te tikanga kore, i roto tonu i ngā poupou o te whare herehere, ā, kia taka ki te tau 1988, kātahi anō ka whakahokia rātou ki roto i ngā ringaringa o ō rātou whanaunga; a
+  - **(c)** mo te mea i tanumia nga tupapaku o Ngati Awa i mate ki roto i te whare herehere i runga i te tikanga kore, i roto tonu i nga poupou o te whare herehere, a, kia taka ki te tau 1988, katahi ano ka whakahokia ratou ki roto i nga ringaringa o o ratou whanaunga; a
 
-  - **((d))** mō te pā mai o te kino ki runga ki te anga hapori, te mana me te rangatiratanga o aua hapū i riro ō rātou whenua, ō rātou rangatira.
+  - **(d)** mo te pa mai o te kino ki runga ki te anga hapori, te mana me te rangatiratanga o aua hapu i riro o ratou whenua, o ratou rangatira.
 
-- **((3))** E whakaae ana te Karauna:
+- **(3)** E whakaae ana te Karauna:
 
-  - **((a))** i hē te uta i ngā kupu tangata hara ki runga i te iwi o Ngāti Awa, ka mutu e kore e taea te kī i te whana rātou; a
+  - **(a)** i he te uta i nga kupu tangata hara ki runga i te iwi o Ngati Awa, ka mutu e kore e taea te ki i te whana ratou; a
 
-  - **((b))** i tangohia ngā whenua me ngā rawa o Ngāti Awa, i tangohia anō hoki ko te rangatiratanga o te iwi ki runga i aua mea; a
+  - **(b)** i tangohia nga whenua me nga rawa o Ngati Awa, i tangohia ano hoki ko te rangatiratanga o te iwi ki runga i aua mea; a
 
-  - **((c))** nā runga i te raupatu o ngā whenua o Ngāti Awa, i tino kaha te paheketanga o te oranga, te ōhanga me te whanaketanga o te iwi, ā, tāpae atu ko te rironga atu o ngā wāhi tapu, me te āheinga ki ngā rawa me ngā tuwheratanga ki te whanaketanga; a
+  - **(c)** na runga i te raupatu o nga whenua o Ngati Awa, i tino kaha te paheketanga o te oranga, te ohanga me te whanaketanga o te iwi, a, tapae atu ko te rironga atu o nga wahi tapu, me te aheinga ki nga rawa me nga tuwheratanga ki te whanaketanga; a
 
-  - **((d))** i hē tana raupatu i ngā whenua o Ngāti Awa, he mahi mōrikarika, he takahitanga hoki i Te Tiriti o Waitangi me ōna mātāpono, ā, kīia ai e Ngāti Awa he mahi pokanoa tēnei.
+  - **(d)** i he tana raupatu i nga whenua o Ngati Awa, he mahi morikarika, he takahitanga hoki i Te Tiriti o Waitangi me ona matapono, a, kiia ai e Ngati Awa he mahi pokanoa tenei.
 
-- **((4))** E whakaae ana te Karauna:
+- **(4)** E whakaae ana te Karauna:
 
-  - **((a))** nā te raupatu, i puta ko te whakatoihara, ā, nā ngā tūpuhitanga o Te Kōti Utunga kātahi ka hē rawa atu; a
+  - **(a)** na te raupatu, i puta ko te whakatoihara, a, na nga tupuhitanga o Te Koti Utunga katahi ka he rawa atu; a
 
-  - **((b))** i tukuna e Te Kōti Utunga ngā whenua ki ngā tāngata takitahi, āpa te iwi, te hapū rānei, waihoki, ehara tēnei i te whai i ngā tikanga tūturu mō te tiaki whenua.
-    He mea uta kē ēnei tikanga ki runga i a Ngāti Awa, kāore i whāia ko ngā whakaaro ake o te iwi; a
+  - **(b)** i tukuna e Te Koti Utunga nga whenua ki nga tangata takitahi, apa te iwi, te hapu ranei, waihoki, ehara tenei i te whai i nga tikanga tuturu mo te tiaki whenua.
+    He mea uta ke enei tikanga ki runga i a Ngati Awa, kaore i whaia ko nga whakaaro ake o te iwi; a
 
-  - **((c))** he maha ngā wā, ko tā Te Kōti Utunga he whakamana noa i ngā whakaritenga o mua noa atu a tētahi āpiha Karauna e pā ana ki te tuku haere i te whenua i tēnei takiwā; a
+  - **(c)** he maha nga wa, ko ta Te Koti Utunga he whakamana noa i nga whakaritenga o mua noa atu a tetahi apiha Karauna e pa ana ki te tuku haere i te whenua i tenei takiwa; a
 
-  - **((d))** he mahi pokanoa noa iho te raupatu haere i ngā whenua, nā te kore whakahoki ōna i ngā whenua katoa ki ērā i noho ki a ia; a
+  - **(d)** he mahi pokanoa noa iho te raupatu haere i nga whenua, na te kore whakahoki ona i nga whenua katoa ki era i noho ki a ia; a
 
-  - **((e))** nā te hē o te hātepe utunga arā, te nekehanga o ngā hapū o Ngāti Awa, mai i ngā whenua kua roa kē e nōhia ana e rātou, ki ērā whenua o hapū kē, i kaha ake ai te raruraru i waenganui i ngā hapū; a
+  - **(e)** na te he o te hatepe utunga ara, te nekehanga o nga hapu o Ngati Awa, mai i nga whenua kua roa ke e nohia ana e ratou, ki era whenua o hapu ke, i kaha ake ai te raruraru i waenganui i nga hapu; a
 
-  - **((f))** i tohaina ētahi o ngā whenua o Ngāti Awa, tae rawa ki ōna wāhi tapu, ki ētahi atu iwi, me te mea, rite tonu te wehea mai o aua whenua whai muri tata iho o te whiwhinga; a
+  - **(f)** i tohaina etahi o nga whenua o Ngati Awa, tae rawa ki ona wahi tapu, ki etahi atu iwi, me te mea, rite tonu te wehea mai o aua whenua whai muri tata iho o te whiwhinga; a
 
-  - **((g))** nā ēnei mahi i ngoikore haere ngā tikanga tangata mai rā anō, tae rawa ki te mana me te rangatiratanga o Ngāti Awa.
-    Kāore i tutuki e te Karauna tōna kawenga ki te ārai i a Ngāti Awa i ngā hua kino o ēnei mahi, he takahitanga tēnei o Te Tiriti o Waitangi me ōna mātāpono.
+  - **(g)** na enei mahi i ngoikore haere nga tikanga tangata mai ra ano, tae rawa ki te mana me te rangatiratanga o Ngati Awa.
+    Kaore i tutuki e te Karauna tona kawenga ki te arai i a Ngati Awa i nga hua kino o enei mahi, he takahitanga tenei o Te Tiriti o Waitangi me ona matapono.
 
-- **((5))** E whakaae ana te Karauna:
+- **(5)** E whakaae ana te Karauna:
 
-  - **((a))** whai muri iho o te takahanga o ngā taitara whenua ki raro i ngā ture whenua Māori, i topea anō ngā pānga whenua o Ngāti Awa, me kī ngā whenua i whakahokia mai i muri o te raupatu, me ērā whenua i waho atu o ngā whenua i raupatutia, mā; a
+  - **(a)** whai muri iho o te takahanga o nga taitara whenua ki raro i nga ture whenua Maori, i topea ano nga panga whenua o Ngati Awa, me ki nga whenua i whakahokia mai i muri o te raupatu, me era whenua i waho atu o nga whenua i raupatutia, ma; a
 
-    - **((i))** te tango whenua hei utu mō ngā mahi rūri whenua; a
+    - **(i)** te tango whenua hei utu mo nga mahi ruri whenua; a
 
-    - **((ii))** ngā hoko whenua a te Karauna, me ētahi atu momo hoko whenua; a
+    - **(ii)** nga hoko whenua a te Karauna, me etahi atu momo hoko whenua; a
 
-  - **((b))** nā te whakamahia me te whakapā o ngā ture whenua Māori, arā, te tuku whenua ki ngā tāngata takitahi o Ngāti Awa, āpā ki te iwi, te hapū rānei, i noho wātea te whenua ki ngā mahi tauwehe, wāwāhi, hoko hoki.
-    Nā tēnei mahi i kaha ake te paheketanga o ngā tikanga a Ngāti Awa, he tikanga i takea mai i te kotahitanga ā-hapū, ā-iwi hoki mō te tiaki i te whenua.
-    Kāore i āta tiakina aua hanga e te Karauna.
-    Ko te otinga atu, ko te paheketanga o Ngāti Awa, me te takahitanga o Te Tiriti o Waitangi me ōna mātāpono.
+  - **(b)** na te whakamahia me te whakapa o nga ture whenua Maori, ara, te tuku whenua ki nga tangata takitahi o Ngati Awa, apa ki te iwi, te hapu ranei, i noho watea te whenua ki nga mahi tauwehe, wawahi, hoko hoki.
+    Na tenei mahi i kaha ake te paheketanga o nga tikanga a Ngati Awa, he tikanga i takea mai i te kotahitanga a-hapu, a-iwi hoki mo te tiaki i te whenua.
+    Kaore i ata tiakina aua hanga e te Karauna.
+    Ko te otinga atu, ko te paheketanga o Ngati Awa, me te takahitanga o Te Tiriti o Waitangi me ona matapono.
 
-- **((6))** E whakaae ana te Karauna i riro anō i a ia ētahi whenua o Ngāti Awa mā ngā ture hanga tūmatanui, e aha ai, e tarea ai e ia te tango whenua ki te kore e taea he whakaritenga.
+- **(6)** E whakaae ana te Karauna i riro ano i a ia etahi whenua o Ngati Awa ma nga ture hanga tumatanui, e aha ai, e tarea ai e ia te tango whenua ki te kore e taea he whakaritenga.
 
-- **((7))** E whakaae ana te Karauna ki te hui katoahia ngā mahi me ngā mea kāore i mahia e te Karauna, me kī tana kore tiaki i ngā pānga a Ngāti Awa i roto i ngā whenua e hiahia ana ia ki te pupuri, kua kite tātou, i tata te noho a Ngāti Awa hei iwi whenua kore.
-  He takahitanga o Te Tiriti o Waitangi me ōna mātāpono te mahi a te Karauna i tana kore ngana kia rahi te whenua ka noho kei ngā ringaringa o Ngāti Awa e ea ai ōna wawata mō ēnei rā, mō ngā rā kei te tū.
+- **(7)** E whakaae ana te Karauna ki te hui katoahia nga mahi me nga mea kaore i mahia e te Karauna, me ki tana kore tiaki i nga panga a Ngati Awa i roto i nga whenua e hiahia ana ia ki to pupuri, kua kite tatou, i tata te noho a Ngati Awa hei iwi whenua kore.
+  He takahitanga o Te Tiriti o Waitangi me ona matapono te mahi a te Karauna i tana kore ngana kia rahi te whenua ka noho kei nga ringaringa o Ngati Awa e ea ai ona wawata mo enei ra, mo nga ra kei te tu.
 
-- **((8))** E whakaae ana te Karauna:
+- **(8)** E whakaae ana te Karauna:
 
-  - **((a))** he wāhi nui ngā whenua me ngā rawa i tangohia i a Ngāti Awa, i roto i te oranga me te whanaketanga o tēnei whenua, i te wā e noho whenua kore ana, e kore e āhei ana a Ngāti Awa ki ngā painga mai i aua whenua me aua rawa.
-    Nā tēnei kore mana, kua raruraru a Ngāti Awa me tana whanaketanga taha ōhanga, taha hapori, taha tikanga hoki.
-    Kua raruraru hoki a Ngāti Awa i te kore tarea e ia te uhi i tōna mana ki runga i ōna taonga, i ōna wāhi tapu, me te whakapūmau i ngā hononga wairua ki aua whenua tuku iho; a
+  - **(a)** he wahi nui nga whenua me nga rawa i tangohia i a Ngati Awa, i roto i te oranga me te whanaketanga o tenei whenua, i te wa e noho whenua kore ana, e kore e ahei ana a Ngati Awa ki nga painga mai i aua whenua me aua rawa.
+    Na tenei kore mana, kua raruraru a Ngati Awa me tana whanaketanga taha ohanga, taha hapori, taha tikanga hoki.
+    Kua raruraru hoki a Ngati Awa i te kore tarea e ia te uhi i tona mana ki runga i ona taonga, i ona wahi tapu, me te whakapumau i nga hononga wairua ki aua whenua tuku iho; a
 
-  - **((b))** E aronui ana, e mihi ana te Karauna ki te wāhi ki a Ngāti Awa i roto i ngā whawhai mō te whenua nei, i roto hoki i ngā pakanga o Niu Tīreni ki tāwāhi; a
+  - **(b)** E aronui ana, e mihi ana te Karauna ki te wahi ki a Ngati Awa i roto i nga whawhai mo te whenua nei, i roto hoki i nga pakanga o Niu Tireni ki tawahi; a
 
-  - **((c))** E whakaaturia ana e ngā kupu o te waiata a Ngāti Awa e whai iho nei, ngā mamaetanga me ngā taumahatanga i pā mai i ngā mahi a te Karauna; a Ka noho pani nei.
+  - **(c)** E whakaaturia ana e nga kupu o te waiata a Ngati Awa e whai iho nei, nga mamaetanga me nga taumahatanga i pa mai i nga mahi a te Karauna; a Ka noho pani nei.
     I pani ki te whenua, I pani ki te tangata.
-    Au tangi kau iho i te pō, Ka whakatū ki hea te aroha?
+    Au tangi kau iho i te po, Ka whakatu ki hea te aroha?

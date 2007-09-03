@@ -8,4 +8,4 @@ In this subpart, unless the context otherwise requires,—
 
 **Minister** means the Minister of Conservation
 
-**specified coastal marine area** means that part of the harbour known as Ōhiwa Harbour marked A on SO 61441, South Auckland Land District and referred to in Schedule 5.26 of the Ngāti Awa deed of settlement.
+**specified coastal marine area** means that part of the harbour known as Ohiwa Harbour marked A on SO 61441, South Auckland Land District and referred to in Schedule 5.26 of the Ngati Awa deed of settlement.

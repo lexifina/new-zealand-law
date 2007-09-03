@@ -10,16 +10,16 @@ In this subpart, unless the context otherwise requires,—
 
 **jointly managed sites** means—
 
-- **((a))** Moutohorā (Whale Island) Wildlife Management Reserve; and
+- **(a)** Moutohora (Whale Island) Wildlife Management Reserve; and
 
-- **((b))** Ōhope Scenic Reserve; and
+- **(b)** Ohope Scenic Reserve; and
 
-- **((c))** Tauwhare Pā Scenic Reserve
+- **(c)** Tauwhare Pa Scenic Reserve
 
 **Minister** means the Minister of Conservation
 
-**Moutohorā (Whale Island) Wildlife Management Reserve** means the island described by that name in attachment 5.2 of the Ngāti Awa deed of settlement
+**Moutohora (Whale Island) Wildlife Management Reserve** means the island described by that name in attachment 5.2 of the Ngati Awa deed of settlement
 
-**Ōhope Scenic Reserve** means the land described by that name in attachment 5.2 of the Ngāti Awa deed of settlement
+**Ohope Scenic Reserve** means the land described by that name in attachment 5.2 of the Ngati Awa deed of settlement
 
-**Tauwhare Pā Scenic Reserve** means the land described by that name in attachment 5.2 of the Ngāti Awa deed of settlement.
+**Tauwhare Pa Scenic Reserve** means the land described by that name in attachment 5.2 of the Ngati Awa deed of settlement.

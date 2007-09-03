@@ -1,21 +1,21 @@
 # Section 47: Use of statutory acknowledgement
 
-- **((1))** The Ngāti Awa governance entity and a member of Ngāti Awa may, as evidence of the association of Ngāti Awa with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+- **(1)** The Ngati Awa governance entity and a member of Ngati Awa may, as evidence of the association of Ngati Awa with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a relevant consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
 
-- **((2))** The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
+- **(2)** The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
-  - **((a))** relevant consent authorities:
+  - **(a)** relevant consent authorities:
 
-  - **((b))** the Environment Court:
+  - **(b)** the Environment Court:
 
-  - **((c))** the Historic Places Trust:
+  - **(c)** the Historic Places Trust:
 
-  - **((d))** parties to proceedings before those bodies:
+  - **(d)** parties to proceedings before those bodies:
 
-  - **((e))** any other person able to participate in those proceedings.
+  - **(e)** any other person able to participate in those proceedings.
 
-- **((3))** Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
+- **(3)** Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
 
-- **((4))** Neither the Ngāti Awa governance entity nor a member of Ngāti Awa is precluded from stating that Ngāti Awa have an association with a statutory area that is not described in the statutory acknowledgement.
+- **(4)** Neither the Ngati Awa governance entity nor a member of Ngati Awa is precluded from stating that Ngati Awa have an association with a statutory area that is not described in the statutory acknowledgement.
 
-- **((5))** The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+- **(5)** The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).

@@ -1,4 +1,4 @@
-# Ngāti Awa Claims Settlement Act 2005
+# Ngati Awa Claims Settlement Act 2005
 
 - Act 2005 No 28
 
@@ -7,23 +7,23 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 
-### Part 1: Acknowledgements and apology by the Crown to Ngāti Awa, and preliminary provisions
+### Part 1: Acknowledgements and apology by the Crown to Ngati Awa, and preliminary provisions
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Outline](sections/0005-outline.md)
 - [Section 6: Acknowledgements and apology](sections/0006-acknowledgements-and-apology.md)
-- [Section 7: Text of acknowledgements in Māori—He Whakaaetanga na te Karauna](sections/0007-text-of-acknowledgements-in-maorihe-whakaaetanga-na-te-karauna.md)
+- [Section 7: Text of acknowledgements in Maori—He Whakaaetanga na te Karauna](sections/0007-text-of-acknowledgements-in-maorihe-whakaaetanga-na-te-karauna.md)
 - [Section 8: Text of acknowledgements in English](sections/0008-text-of-acknowledgements-in-english.md)
-- [Section 9: Text of apology in Māori—Ko te Whakapāha a te Karauna](sections/0009-text-of-apology-in-maoriko-te-whakapaha-a-te-karauna.md)
+- [Section 9: Text of apology in Maori-Ko te Whakapaha a te Karauna](sections/0009-text-of-apology-in-maori-ko-te-whakapaha-a-te-karauna.md)
 - [Section 10: Text of apology in English](sections/0010-text-of-apology-in-english.md)
 
 ### Part 2: Interpretation
 
 - [Section 11: Interpretation of Act generally](sections/0011-interpretation-of-act-generally.md)
 - [Section 12: Interpretation](sections/0012-interpretation.md)
-- [Section 13: Meaning of Ngāti Awa](sections/0013-meaning-of-ngati-awa.md)
-- [Section 14: Meaning of Ngāti Awa historical claims](sections/0014-meaning-of-ngati-awa-historical-claims.md)
+- [Section 13: Meaning of Ngati Awa](sections/0013-meaning-of-ngati-awa.md)
+- [Section 14: Meaning of Ngati Awa historical claims](sections/0014-meaning-of-ngati-awa-historical-claims.md)
 
 ### Part 3: Settlement of historical claims and miscellaneous matters
 
@@ -33,7 +33,7 @@
 
 *Jurisdiction of courts, etc, removed*
 
-- [Section 15: Settlement of Ngāti Awa historical claims final](sections/0015-settlement-of-ngati-awa-historical-claims-final.md)
+- [Section 15: Settlement of Ngati Awa historical claims final](sections/0015-settlement-of-ngati-awa-historical-claims-final.md)
 
 *Treaty of Waitangi Act 1975 amended*
 
@@ -64,7 +64,7 @@
 *General provisions*
 
 - [Section 21: Authority to issue, amend, or cancel protocols](sections/0021-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 22: Protocols subject to the Crown’s obligations](sections/0022-protocols-subject-to-the-crowns-obligations.md)
+- [Section 22: Protocols subject to the Crown's obligations](sections/0022-protocols-subject-to-the-crown-s-obligations.md)
 - [Section 23: Enforceability of protocols](sections/0023-enforceability-of-protocols.md)
 - [Section 24: Limitation of rights](sections/0024-limitation-of-rights.md)
 
@@ -80,9 +80,9 @@
 
 - [Section 27: Interpretation](sections/0027-interpretation.md)
 - [Section 28: Kohi Point Walkway](sections/0028-kohi-point-walkway.md)
-- [Section 29: Kāpūterangi](sections/0029-kaputerangi.md)
-- [Section 30: Te Paripari Pā](sections/0030-te-paripari-pa.md)
-- [Section 31: Otitapu Pā](sections/0031-otitapu-pa.md)
+- [Section 29: Kaputerangi](sections/0029-kaputerangi.md)
+- [Section 30: Te Paripari Pa](sections/0030-te-paripari-pa.md)
+- [Section 31: Otitapu Pa](sections/0031-otitapu-pa.md)
 - [Section 32: Te Toangapoto](sections/0032-te-toangapoto.md)
 - [Section 33: Te Ihukatia](sections/0033-te-ihukatia.md)
 - [Section 34: Whakapaukorero](sections/0034-whakapaukorero.md)
@@ -106,7 +106,7 @@
 - [Section 43: Environment Court to have regard to statutory acknowledgements](sections/0043-environment-court-to-have-regard-to-statutory-acknowledgements.md)
 - [Section 44: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0044-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
 - [Section 45: Recording statutory acknowledgements on statutory plans](sections/0045-recording-statutory-acknowledgements-on-statutory-plans.md)
-- [Section 46: Distribution of resource consent applications to Ngāti Awa governance entity](sections/0046-distribution-of-resource-consent-applications-to-ngati-awa-governance.md)
+- [Section 46: Distribution of resource consent applications to Ngati Awa governance entity](sections/0046-distribution-of-resource-consent-applications-to-ngati-awa-governance.md)
 - [Section 47: Use of statutory acknowledgement](sections/0047-use-of-statutory-acknowledgement.md)
 
 *Deeds of recognition*
@@ -162,7 +162,7 @@
 - [Section 69: Minister must consult with committee before exercising powers in relation to certain matters](sections/0069-minister-must-consult-with-committee-before-exercising-powers-in-relat.md)
 - [Section 70: Section 9 of Reserves Act 1977 not to apply](sections/0070-section-9-of-reserves-act-1977-not-to-apply.md)
 
-#### Subpart 5: Joint management committee for Moutohorā (Whale Island) Wildlife Management Reserve, Ōhope Scenic Reserve, and Tauwhare Pā Scenic Reserve
+#### Subpart 5: Joint management committee for Moutohora (Whale Island) Wildlife Management Reserve, Ohope Scenic Reserve, and Tauwhare Pa Scenic Reserve
 
 - [Section 71: Interpretation](sections/0071-interpretation.md)
 
@@ -192,9 +192,9 @@
 - [Section 84: Minister must consult committee before exercising powers in relation to certain matters](sections/0084-minister-must-consult-committee-before-exercising-powers-in-relation-t.md)
 - [Section 85: Section 9 of Reserves Act 1977 not to apply](sections/0085-section-9-of-reserves-act-1977-not-to-apply.md)
 
-*Right to extract hangi stones from Moutohorā (Whale Island) Wildlife Management Reserve*
+*Right to extract hangi stones from Moutohora (Whale Island) Wildlife Management Reserve*
 
-- [Section 86: Extraction of hangi stones from Moutohorā (Whale Island) Wildlife Management Reserve](sections/0086-extraction-of-hangi-stones-from-moutohora-whale-island-wildlife-manage.md)
+- [Section 86: Extraction of hangi stones from Moutohora (Whale Island) Wildlife Management Reserve](sections/0086-extraction-of-hangi-stones-from-moutohora-whale-island-wildlife-manage.md)
 - [Section 87: Amendment to section 8 of Crown Minerals Act 1991](sections/0087-amendment-to-section-8-of-crown-minerals-act-1991.md)
 
 #### Subpart 6: Nohoanga entitlements
@@ -204,7 +204,7 @@
 - [Section 90: Notification of Nohoanga entitlement](sections/0090-notification-of-nohoanga-entitlement.md)
 - [Section 91: Terms and conditions of Nohoanga entitlement may be varied](sections/0091-terms-and-conditions-of-nohoanga-entitlement-may-be-varied.md)
 - [Section 92: Purpose of Nohoanga entitlements](sections/0092-purpose-of-nohoanga-entitlements.md)
-- [Section 93: Occupation of Nohoanga entitlements by members of Ngāti Awa](sections/0093-occupation-of-nohoanga-entitlements-by-members-of-ngati-awa.md)
+- [Section 93: Occupation of Nohoanga entitlements by members of Ngati Awa](sections/0093-occupation-of-nohoanga-entitlements-by-members-of-ngati-awa.md)
 - [Section 94: Period of occupation of Nohoanga entitlements](sections/0094-period-of-occupation-of-nohoanga-entitlements.md)
 - [Section 95: Right to erect temporary dwellings](sections/0095-right-to-erect-temporary-dwellings.md)
 - [Section 96: Condition of land when occupation ceases](sections/0096-condition-of-land-when-occupation-ceases.md)
@@ -213,12 +213,12 @@
 *Obligations relating to Nohoanga entitlements*
 
 - [Section 98: Nohoanga entitlements must not impede public access](sections/0098-nohoanga-entitlements-must-not-impede-public-access.md)
-- [Section 99: The Crown’s functions to continue](sections/0099-the-crowns-functions-to-continue.md)
-- [Section 100: Nohoanga entitlement does not restrict the Crown’s right to alienate land](sections/0100-nohoanga-entitlement-does-not-restrict-the-crowns-right-to-alienate-la.md)
-- [Section 101: Ngāti Awa governance entity may enforce rights against other persons](sections/0101-ngati-awa-governance-entity-may-enforce-rights-against-other-persons.md)
-- [Section 102: The Crown’s obligation to provide lawful access](sections/0102-the-crowns-obligation-to-provide-lawful-access.md)
+- [Section 99: The Crown's functions to continue](sections/0099-the-crown-s-functions-to-continue.md)
+- [Section 100: Nohoanga entitlement does not restrict the Crown's right to alienate land](sections/0100-nohoanga-entitlement-does-not-restrict-the-crown-s-right-to-alienate-l.md)
+- [Section 101: Ngati Awa governance entity may enforce rights against other persons](sections/0101-ngati-awa-governance-entity-may-enforce-rights-against-other-persons.md)
+- [Section 102: The Crown's obligation to provide lawful access](sections/0102-the-crown-s-obligation-to-provide-lawful-access.md)
 - [Section 103: Compliance with laws, bylaws, and land and water management practices](sections/0103-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
-- [Section 104: Rights of Ngāti Awa governance entity under Nohoanga entitlement not assignable](sections/0104-rights-of-ngati-awa-governance-entity-under-nohoanga-entitlement-not-a.md)
+- [Section 104: Rights of Ngati Awa governance entity under Nohoanga entitlement not assignable](sections/0104-rights-of-ngati-awa-governance-entity-under-nohoanga-entitlement-not-a.md)
 
 *Suspension and termination of Nohoanga entitlement*
 
@@ -234,10 +234,10 @@
 
 *Application of other enactments*
 
-- [Section 111: Part IIIB of Conservation Act 1987 not to apply](sections/0111-part-iiib-of-conservation-act-1987-not-to-apply.md)
+- [Section 111: Part 3B of Conservation Act 1987 not to apply](sections/0111-part-3b-of-conservation-act-1987-not-to-apply.md)
 - [Section 112: Local Government (Rating) Act 2002](sections/0112-local-government-rating-act-2002.md)
 - [Section 113: Section 44 of Reserves Act 1977 not to apply](sections/0113-section-44-of-reserves-act-1977-not-to-apply.md)
-- [Section 114: Section 11 and Part X of Resource Management Act 1991 not to apply](sections/0114-section-11-and-part-x-of-resource-management-act-1991-not-to-apply.md)
+- [Section 114: Section 11 and Part 10 of Resource Management Act 1991 not to apply](sections/0114-section-11-and-part-10-of-resource-management-act-1991-not-to-apply.md)
 
 #### Subpart 7: Place names
 
@@ -249,15 +249,15 @@
 - [Section 117: Interpretation](sections/0117-interpretation.md)
 - [Section 118: Preferential right to purchase authorisations](sections/0118-preferential-right-to-purchase-authorisations.md)
 - [Section 119: Limit on proportion of authorisations able to be purchased](sections/0119-limit-on-proportion-of-authorisations-able-to-be-purchased.md)
-- [Section 120: Ngāti Awa governance entity treated as having made tender](sections/0120-ngati-awa-governance-entity-treated-as-having-made-tender.md)
+- [Section 120: Ngati Awa governance entity treated as having made tender](sections/0120-ngati-awa-governance-entity-treated-as-having-made-tender.md)
 - [Section 121: Exercise of powers, duties, and functions](sections/0121-exercise-of-powers-duties-and-functions.md)
 - [Section 122: Rights not affected](sections/0122-rights-not-affected.md)
 - [Section 123: Limitation of rights](sections/0123-limitation-of-rights.md)
 
-#### Subpart 9: Whakatāne Airport land
+#### Subpart 9: Whakatane Airport land
 
 - [Section 124: Interpretation](sections/0124-interpretation.md)
-- [Section 125: Whakatāne Airport land may be vested in Ngāti Awa governance entity](sections/0125-whakatane-airport-land-may-be-vested-in-ngati-awa-governance-entity.md)
+- [Section 125: Whakatane Airport land may be vested in Ngati Awa governance entity](sections/0125-whakatane-airport-land-may-be-vested-in-ngati-awa-governance-entity.md)
 - [Section 126: Matters relating to vesting under section 125](sections/0126-matters-relating-to-vesting-under-section-125.md)
 - [Section 127: Notice to interest holders](sections/0127-notice-to-interest-holders.md)
 - [Section 128: No change in classification or purpose](sections/0128-no-change-in-classification-or-purpose.md)
@@ -265,7 +265,7 @@
 - [Section 130: Creation of computer register](sections/0130-creation-of-computer-register.md)
 - [Section 131: Titles to be noted](sections/0131-titles-to-be-noted.md)
 - [Section 132: Application of other enactments](sections/0132-application-of-other-enactments.md)
-- [Section 133: Whakatāne Airport land may be treated as settlement property](sections/0133-whakatane-airport-land-may-be-treated-as-settlement-property.md)
+- [Section 133: Whakatane Airport land may be treated as settlement property](sections/0133-whakatane-airport-land-may-be-treated-as-settlement-property.md)
 
 ### Part 5: Commercial redress properties
 
@@ -282,7 +282,7 @@
 
 - [Section 139: Interpretation](sections/0139-interpretation.md)
 - [Section 140: Redress licensed land ceases to be Crown forest land](sections/0140-redress-licensed-land-ceases-to-be-crown-forest-land.md)
-- [Section 141: Ngāti Awa governance entity confirmed beneficiary of redress licensed land](sections/0141-ngati-awa-governance-entity-confirmed-beneficiary-of-redress-licensed.md)
+- [Section 141: Ngati Awa governance entity confirmed beneficiary of redress licensed land](sections/0141-ngati-awa-governance-entity-confirmed-beneficiary-of-redress-licensed.md)
 - [Section 142: Effect of Crown forestry licences on redress licensed land](sections/0142-effect-of-crown-forestry-licences-on-redress-licensed-land.md)
 
 *Right of access over redress licensed land*
@@ -291,25 +291,25 @@
 - [Section 144: Right of access subject to Crown forestry licence](sections/0144-right-of-access-subject-to-crown-forestry-licence.md)
 - [Section 145: Right of access must be noted on title](sections/0145-right-of-access-must-be-noted-on-title.md)
 
-#### Subpart 3: Right of access over Ngāti Awa land
+#### Subpart 3: Right of access over Ngati Awa land
 
 - [Section 146: Interpretation](sections/0146-interpretation.md)
-- [Section 147: Right of access over Ngāti Awa land](sections/0147-right-of-access-over-ngati-awa-land.md)
-- [Section 148: Requirements relating to right of access if Ngāti Awa land transferred](sections/0148-requirements-relating-to-right-of-access-if-ngati-awa-land-transferred.md)
+- [Section 147: Right of access over Ngati Awa land](sections/0147-right-of-access-over-ngati-awa-land.md)
+- [Section 148: Requirements relating to right of access if Ngati Awa land transferred](sections/0148-requirements-relating-to-right-of-access-if-ngati-awa-land-transferred.md)
 - [Section 149: Removal of notation from computer freehold register](sections/0149-removal-of-notation-from-computer-freehold-register.md)
 - [Section 150: Application of section 147](sections/0150-application-of-section-147.md)
 - [Section 151: Effect of right of access on Crown forestry licences](sections/0151-effect-of-right-of-access-on-crown-forestry-licences.md)
 
-#### Subpart 4: Ōhope Beach Holiday Park land
+#### Subpart 4: Ohope Beach Holiday Park land
 
-- [Section 152: Ōhope Beach Holiday Park land](sections/0152-ohope-beach-holiday-park-land.md)
+- [Section 152: Ohope Beach Holiday Park land](sections/0152-ohope-beach-holiday-park-land.md)
 - [Section 153: Modifications to Conservation Act 1987 in respect of Site A](sections/0153-modifications-to-conservation-act-1987-in-respect-of-site-a.md)
 
-### Part 6: Awanuiarāngi II title
+### Part 6: Awanuiarangi II title
 
 - [Section 154: Interpretation](sections/0154-interpretation.md)
-- [Section 155: Registration of land in name of Awanuiarāngi II](sections/0155-registration-of-land-in-name-of-awanuiarangi-ii.md)
-- [Section 156: Rights, powers, and duties of Ngāti Awa governance entity if land registered in name of Awanuiārangi II](sections/0156-rights-powers-and-duties-of-ngati-awa-governance-entity-if-land-regist.md)
+- [Section 155: Registration of land in name of Awanuiarangi II](sections/0155-registration-of-land-in-name-of-awanuiarangi-ii.md)
+- [Section 156: Rights, powers, and duties of Ngati Awa governance entity if land registered in name of Awanuiarangi II](sections/0156-rights-powers-and-duties-of-ngati-awa-governance-entity-if-land-regist.md)
 
 *Protected land*
 
@@ -356,11 +356,11 @@
 - [Schedule 3: Statutory acknowledgements](schedules/0003-statutory-acknowledgements.md)
 - [Schedule 4: Statutory acknowledgement for Koohi Point (Kohi Point)](schedules/0004-statutory-acknowledgement-for-koohi-point-kohi-point.md)
 - [Schedule 5: Statutory acknowledgement for Mokorua Scenic Reserve](schedules/0005-statutory-acknowledgement-for-mokorua-scenic-reserve.md)
-- [Schedule 6: Statutory acknowledgement for Ōhope Scenic Reserve](schedules/0006-statutory-acknowledgement-for-ohope-scenic-reserve.md)
-- [Schedule 7: Statutory acknowledgement for Moutohorā (Whale Island) Wildlife Management Reserve](schedules/0007-statutory-acknowledgement-for-moutohora-whale-island-wildlife-manageme.md)
-- [Schedule 8: Statutory acknowledgement for Part Ōhiwa Harbour](schedules/0008-statutory-acknowledgement-for-part-ohiwa-harbour.md)
+- [Schedule 6: Statutory acknowledgement for Ohope Scenic Reserve](schedules/0006-statutory-acknowledgement-for-ohope-scenic-reserve.md)
+- [Schedule 7: Statutory acknowledgement for Moutohora (Whale Island) Wildlife Management Reserve](schedules/0007-statutory-acknowledgement-for-moutohora-whale-island-wildlife-manageme.md)
+- [Schedule 8: Statutory acknowledgement for Part Ohiwa Harbour](schedules/0008-statutory-acknowledgement-for-part-ohiwa-harbour.md)
 - [Schedule 9: Statutory acknowledgement for Uretara Island](schedules/0009-statutory-acknowledgement-for-uretara-island.md)
-- [Schedule 10: Statutory acknowledgement for Whakatāne River](schedules/0010-statutory-acknowledgement-for-whakatane-river.md)
+- [Schedule 10: Statutory acknowledgement for Whakatane River](schedules/0010-statutory-acknowledgement-for-whakatane-river.md)
 - [Schedule 11: Statutory acknowledgement for Rangitaiki River](schedules/0011-statutory-acknowledgement-for-rangitaiki-river.md)
 - [Schedule 12: Statutory acknowledgement for Tarawera River](schedules/0012-statutory-acknowledgement-for-tarawera-river.md)
 - [Schedule 13: Statutory acknowledgement for Te Kaokaoroa Historic Reserve](schedules/0013-statutory-acknowledgement-for-te-kaokaoroa-historic-reserve.md)

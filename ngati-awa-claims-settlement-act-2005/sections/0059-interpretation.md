@@ -10,10 +10,10 @@ In this subpart, unless the context otherwise requires,—
 
 **retained sites** means, to the extent that these sites remain in Crown ownership,—
 
-- **((a))** Te Awa a Te Atua; and
+- **(a)** Te Awa a Te Atua; and
 
-- **((b))** Matata Scenic Reserve (excluding Whakapaukorero)
+- **(b)** Matata Scenic Reserve (excluding Whakapaukorero)
 
-**Te Awa a Te Atua** means the land described by that name in attachment 5.1 of the Ngāti Awa deed of settlement
+**Te Awa a Te Atua** means the land described by that name in attachment 5.1 of the Ngati Awa deed of settlement
 
 **Whakapaukorero** has the same meaning as in section 27.

@@ -2,10 +2,10 @@
 
 A Minister of the Crown with statutory responsibility for land within a statutory area, or the Commissioner of Crown Lands, may—
 
-- **((a))** enter into deeds of recognition with the Ngāti Awa governance entity—
+- **(a)** enter into deeds of recognition with the Ngati Awa governance entity—
 
-  - **((i))** in respect of the land within the statutory areas referred to in Part 2 of Schedule 3; and
+  - **(i)** in respect of the land within the statutory areas referred to in Part 2 of Schedule 3; and
 
-  - **((ii))** in the form set out for each statutory area (or part of an area) in the schedules of the Ngāti Awa deed of settlement; and
+  - **(ii)** in the form set out for each statutory area (or part of an area) in the schedules of the Ngati Awa deed of settlement; and
 
-- **((b))** amend a deed of recognition by entering into a deed with the Ngāti Awa governance entity to amend that deed of recognition.
+- **(b)** amend a deed of recognition by entering into a deed with the Ngati Awa governance entity to amend that deed of recognition.
