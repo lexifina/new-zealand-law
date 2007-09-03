@@ -1,4 +1,4 @@
-# Schedule 3: Agencies Authorised to Use Animals in Protecting Human Health or Safety or Enforcing the Law
+# Schedule 3: Agencies authorised to use animals in protecting human health or safety or enforcing the law
 
 *Made under Section 179*
 

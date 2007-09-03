@@ -6,18 +6,20 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Definition of manipulation](sections/0003-definition-of-manipulation.md)
-- [Section 4: Definition of physical, health, and behavioural needs](sections/0004-definition-of-physical-health-and-behavioural-needs.md)
-- [Section 5: Definition of research, testing, and teaching](sections/0005-definition-of-research-testing-and-teaching.md)
-- [Section 6: Definition of significant surgical procedure](sections/0006-definition-of-significant-surgical-procedure.md)
+- [Section 3: Definition of *manipulation*](sections/0003-definition-of-manipulation.md)
+- [Section 4: Definition of *physical, health, and behavioural needs*](sections/0004-definition-of-physical-health-and-behavioural-needs.md)
+- [Section 5: Definition of *research, testing, and teaching*](sections/0005-definition-of-research-testing-and-teaching.md)
+- [Section 6: Definition of *significant surgical procedure*](sections/0006-definition-of-significant-surgical-procedure.md)
 - [Section 7: Notice of making of Order in Council](sections/0007-notice-of-making-of-order-in-council.md)
 - [Section 8: Act to bind the Crown](sections/0008-act-to-bind-the-crown.md)
 
-### Part 1: Care of Animals
+### Part 1: Care of animals
+
+> The heading Defence was amended, as from 19 December 2002, by section 5(1) Animal Welfare Amendment Act 2002 (2002 No 53) by inserting the words and rebuttable evidence.
 
 - [Section 9: Purpose](sections/0009-purpose.md)
 
-*Obligations of Owners and of Persons in Charge of Animals*
+*Obligations of owners and of persons in charge of animals*
 
 - [Section 10: Obligation in relation to physical, health, and behavioural needs of animals](sections/0010-obligation-in-relation-to-physical-health-and-behavioural-needs-of-ani.md)
 - [Section 11: Obligation to alleviate pain or distress of ill or injured animals](sections/0011-obligation-to-alleviate-pain-or-distress-of-ill-or-injured-animals.md)
@@ -28,58 +30,58 @@
 - [Section 13: Strict liability](sections/0013-strict-liability.md)
 - [Section 14: Further animal welfare offences](sections/0014-further-animal-welfare-offences.md)
 
-*Surgical Procedures*
+*Surgical procedures*
 
 - [Section 15: Restriction on performance of surgical procedures](sections/0015-restriction-on-performance-of-surgical-procedures.md)
 - [Section 16: Classification of surgical procedures](sections/0016-classification-of-surgical-procedures.md)
 - [Section 17: Performance of restricted surgical procedures](sections/0017-performance-of-restricted-surgical-procedures.md)
-- [Section 18: Performance of controlled surreal procedures](sections/0018-performance-of-controlled-surreal-procedures.md)
+- [Section 18: Performance of controlled surgical procedures](sections/0018-performance-of-controlled-surgical-procedures.md)
 - [Section 19: Veterinary approval](sections/0019-veterinary-approval.md)
 - [Section 20: Revocation and surrender of certificate of veterinary approval](sections/0020-revocation-and-surrender-of-certificate-of-veterinary-approval.md)
 
-*Surgical Procedure Offences*
+*Surgical procedure offences*
 
 - [Section 21: Surgical procedure offences](sections/0021-surgical-procedure-offences.md)
 
-*Transport of Animals*
+*Transport of animals*
 
 - [Section 22: Transport of animals](sections/0022-transport-of-animals.md)
 - [Section 23: Other offences in relation to transport of animals, etc](sections/0023-other-offences-in-relation-to-transport-of-animals-etc.md)
 
-*Defence*
+*Defence and rebuttable evidence*
 
-- [Section 24: Defence](sections/0024-defence.md)
+- [Section 24: Defence and rebuttable evidence](sections/0024-defence-and-rebuttable-evidence.md)
 
 *Penalties*
 
 - [Section 25: Penalties](sections/0025-penalties.md)
 
-*Safari Parks*
+*Safari parks*
 
 - [Section 26: Safari parks](sections/0026-safari-parks.md)
 
-### Part 2: Conduct Towards Animals
+### Part 2: Conduct towards animals
 
 - [Section 27: Purpose](sections/0027-purpose.md)
 
-*Ill-Treatment of Animals*
+*Ill-treatment of animals*
 
 - [Section 28: Wilful ill-treatment of animals](sections/0028-wilful-ill-treatment-of-animals.md)
 - [Section 29: Further offences](sections/0029-further-offences.md)
 - [Section 30: Strict liability](sections/0030-strict-liability.md)
 
-*Animal Fighting Ventures*
+*Animal fighting ventures*
 
 - [Section 31: Animal fighting ventures](sections/0031-animal-fighting-ventures.md)
 
-*Traps and Devices*
+*Traps and devices*
 
 - [Section 32: Power to declare traps or devices to be prohibited or restricted traps or devices](sections/0032-power-to-declare-traps-or-devices-to-be-prohibited-or-restricted-traps.md)
 - [Section 33: Criteria](sections/0033-criteria.md)
 - [Section 34: Restrictions on use of traps and devices to kill, manage, entrap, capture, entangle, restrain, or immobilise animals](sections/0034-restrictions-on-use-of-traps-and-devices-to-kill-manage-entrap-capture.md)
 - [Section 35: Restrictions on sale of traps and devices](sections/0035-restrictions-on-sale-of-traps-and-devices.md)
 
-*Inspection of Traps*
+*Inspection of traps*
 
 - [Section 36: Obligation to inspect traps](sections/0036-obligation-to-inspect-traps.md)
 
@@ -87,7 +89,7 @@
 
 - [Section 37: Penalties](sections/0037-penalties.md)
 
-### Part 3: Animal Exports
+### Part 3: Animal exports
 
 - [Section 38: Purpose](sections/0038-purpose.md)
 - [Section 39: Effect of this Part](sections/0039-effect-of-this-part.md)
@@ -107,7 +109,7 @@
 - [Section 53: Enforcement](sections/0053-enforcement.md)
 - [Section 54: Offence](sections/0054-offence.md)
 
-### Part 4: Advisory Committees
+### Part 4: Advisory committees
 
 - [Section 55: Purpose](sections/0055-purpose.md)
 
@@ -129,7 +131,7 @@
 - [Section 66: Annual report](sections/0066-annual-report.md)
 - [Section 67: Further provisions applying to National Animal Ethics Advisory Committee](sections/0067-further-provisions-applying-to-national-animal-ethics-advisory-committ.md)
 
-### Part 5: Codes of Welfare
+### Part 5: Codes of welfare
 
 - [Section 68: Purpose](sections/0068-purpose.md)
 - [Section 69: Contents](sections/0069-contents.md)
@@ -142,9 +144,10 @@
 - [Section 76: Amendment or revocation of code of welfare](sections/0076-amendment-or-revocation-of-code-of-welfare.md)
 - [Section 77: Availability of codes of welfare](sections/0077-availability-of-codes-of-welfare.md)
 - [Section 78: Review of code of welfare](sections/0078-review-of-code-of-welfare.md)
+- [Section 78A: Review date may be extended](sections/0078a-review-date-may-be-extended.md)
 - [Section 79: Codes of welfare deemed to be regulations for purposes of disallowance](sections/0079-codes-of-welfare-deemed-to-be-regulations-for-purposes-of-disallowance.md)
 
-### Part 6: Use of Animals in Research, Testing, and Teaching
+### Part 6: Use of animals in research, testing, and teaching
 
 - [Section 80: Purposes](sections/0080-purposes.md)
 - [Section 81: Effect of this Part](sections/0081-effect-of-this-part.md)
@@ -157,7 +160,7 @@
 - [Section 85: Restrictions on use of non-human hominids](sections/0085-restrictions-on-use-of-non-human-hominids.md)
 - [Section 86: Revocation of approval](sections/0086-revocation-of-approval.md)
 
-*Codes of Ethical Conduct*
+*Codes of ethical conduct*
 
 - [Section 87: Codes of ethical conduct](sections/0087-codes-of-ethical-conduct.md)
 - [Section 88: Contents of code of ethical conduct](sections/0088-contents-of-code-of-ethical-conduct.md)
@@ -181,7 +184,7 @@
 - [Section 103: Report of non-compliance](sections/0103-report-of-non-compliance.md)
 - [Section 104: Protection of members of Animal Ethics Committees](sections/0104-protection-of-members-of-animal-ethics-committees.md)
 
-*Reviews of Code Holders and Animal Ethics Committees*
+*Reviews of code holders and Animal Ethics Committees*
 
 - [Section 105: Independent reviews](sections/0105-independent-reviews.md)
 - [Section 106: Purpose](sections/0106-purpose.md)
@@ -197,7 +200,7 @@
 - [Section 116: Level of compliance](sections/0116-level-of-compliance.md)
 - [Section 117: Power of Minister to commission review](sections/0117-power-of-minister-to-commission-review.md)
 
-*Power of Minister to Approve Research or Testing*
+*Power of Minister to approve research or testing*
 
 - [Section 118: Power of Minister to approve research or testing](sections/0118-power-of-minister-to-approve-research-or-testing.md)
 
@@ -205,27 +208,27 @@
 
 - [Section 119: Penalties](sections/0119-penalties.md)
 
-### Part 7: Provisions Relating to Administration
+### Part 7: Provisions relating to administration
 
 - [Section 120: Purpose](sections/0120-purpose.md)
 
-*Approved Organisations, Inspectors, and Auxiliary Officers*
+*Approved organisations, inspectors, and auxiliary officers*
 
 - [Section 121: Approved organisations](sections/0121-approved-organisations.md)
 - [Section 122: Criteria](sections/0122-criteria.md)
 - [Section 123: Amendment or revocation of declaration](sections/0123-amendment-or-revocation-of-declaration.md)
 - [Section 124: Appointment of inspectors](sections/0124-appointment-of-inspectors.md)
 - [Section 125: Appointment of auxiliary officers](sections/0125-appointment-of-auxiliary-officers.md)
-- [Section 126: Inspectors and auxiliary officers to act under direction of Director-Generad](sections/0126-inspectors-and-auxiliary-officers-to-act-under-direction-of-director-g.md)
+- [Section 126: Inspectors and auxiliary officers to act under direction of Director-General](sections/0126-inspectors-and-auxiliary-officers-to-act-under-direction-of-director-g.md)
 
-*Power to Inspect Land, Premises, and Places and Stationary Vehicles, Aircraft, and Ships*
+*Power to inspect land, premises, and places and stationary vehicles, aircraft, and ships*
 
 - [Section 127: Power to inspect land, premises, and places and stationary vehicles, aircraft, and ships](sections/0127-power-to-inspect-land-premises-and-places-and-stationary-vehicles-airc.md)
 - [Section 128: Production of evidence of appointment](sections/0128-production-of-evidence-of-appointment.md)
 - [Section 129: Notice of entry](sections/0129-notice-of-entry.md)
 - [Section 130: Power to prevent or mitigate suffering](sections/0130-power-to-prevent-or-mitigate-suffering.md)
 
-*Search Warrants*
+*Search warrants*
 
 - [Section 131: Search warrants](sections/0131-search-warrants.md)
 - [Section 132: Form and content of search warrant](sections/0132-form-and-content-of-search-warrant.md)
@@ -233,23 +236,23 @@
 - [Section 134: Production of search warrant](sections/0134-production-of-search-warrant.md)
 - [Section 135: Notice of execution of search warrant](sections/0135-notice-of-execution-of-search-warrant.md)
 
-*Further Provisions Relating to Powers of Search and Entry*
+*Further provisions relating to powers of search and entry*
 
 - [Section 136: Disposal of thing seized](sections/0136-disposal-of-thing-seized.md)
 - [Section 137: Vehicle, aircraft, ship, or animal may be detained](sections/0137-vehicle-aircraft-ship-or-animal-may-be-detained.md)
 
-*Powers in Relation to Injured or Sick Animals*
+*Powers in relation to injured or sick animals*
 
 - [Section 138: Destruction of injured or sick animals (other than marine mammals)](sections/0138-destruction-of-injured-or-sick-animals-other-than-marine-mammals.md)
 - [Section 139: Destruction of impounded animals that are diseased, injured, or sick](sections/0139-destruction-of-impounded-animals-that-are-diseased-injured-or-sick.md)
 - [Section 140: Injured and sick marine mammals](sections/0140-injured-and-sick-marine-mammals.md)
 
-*Disposal of Animals in Custody of Approved Organisations*
+*Disposal of animals in custody of approved organisations*
 
 - [Section 141: Duties of approved organisation](sections/0141-duties-of-approved-organisation.md)
 - [Section 142: Obligation to maintain register](sections/0142-obligation-to-maintain-register.md)
 
-*Enforcement Orders*
+*Enforcement orders*
 
 - [Section 143: Application for enforcement order](sections/0143-application-for-enforcement-order.md)
 - [Section 144: Power to make enforcement order](sections/0144-power-to-make-enforcement-order.md)
@@ -266,7 +269,7 @@
 - [Section 155: Effect of appeal](sections/0155-effect-of-appeal.md)
 - [Section 156: Rules of court](sections/0156-rules-of-court.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 157: Offenders to give name and address](sections/0157-offenders-to-give-name-and-address.md)
 - [Section 158: Protection of persons acting under authority of Act](sections/0158-protection-of-persons-acting-under-authority-of-act.md)
@@ -279,13 +282,13 @@
 ### Part 8: Offences
 
 
-*Infringement Offences*
+*Infringement offences*
 
 - [Section 161: Infringement offences](sections/0161-infringement-offences.md)
 - [Section 162: Infringement notices](sections/0162-infringement-notices.md)
 - [Section 163: Payment of infringement fees](sections/0163-payment-of-infringement-fees.md)
 
-*Further Provisions Relating to Offences*
+*Further provisions relating to offences*
 
 - [Section 164: Liability of employers and principals](sections/0164-liability-of-employers-and-principals.md)
 - [Section 165: Liability of directors and officers of bodies corporate](sections/0165-liability-of-directors-and-officers-of-bodies-corporate.md)
@@ -299,26 +302,26 @@
 - [Section 173: Expenses incurred by inspectors and territorial authorities](sections/0173-expenses-incurred-by-inspectors-and-territorial-authorities.md)
 - [Section 174: Certain offences against Dog Control Act 1996 to be treated as offences against this Act](sections/0174-certain-offences-against-dog-control-act-1996-to-be-treated-as-offence.md)
 
-### Part 9: Miscellaneous Provisions
+### Part 9: Miscellaneous provisions
 
 
-*Exceptions in Relation to Hunting or Killing*
+*Exceptions in relation to hunting or killing*
 
 - [Section 175: Hunting or killing](sections/0175-hunting-or-killing.md)
 - [Section 176: Hunting in safari parks](sections/0176-hunting-in-safari-parks.md)
 - [Section 177: Captured animals](sections/0177-captured-animals.md)
 - [Section 178: Certain provisions relating to traps and devices not excluded](sections/0178-certain-provisions-relating-to-traps-and-devices-not-excluded.md)
 
-*Exceptions in Relation to Use of Animals to Protect Human Health or Safety*
+*Exceptions in relation to use of animals to protect human health or safety*
 
 - [Section 179: Use of animals to protect human health or safety](sections/0179-use-of-animals-to-protect-human-health-or-safety.md)
 - [Section 180: Power to amend Schedule 3 by Order in Council](sections/0180-power-to-amend-schedule-3-by-order-in-council.md)
 
-*Exception in Relation to Agricultural Compounds and Hazardous Substances*
+*Exception in relation to agricultural compounds and hazardous substances*
 
 - [Section 181: Agricultural compounds and hazardous substances](sections/0181-agricultural-compounds-and-hazardous-substances.md)
 
-*Recovery of Costs*
+*Recovery of costs*
 
 - [Section 182: Criteria in relation to recovery of costs](sections/0182-criteria-in-relation-to-recovery-of-costs.md)
 
@@ -334,18 +337,18 @@
 
 - [Section 185: Service of notices](sections/0185-service-of-notices.md)
 
-*Transitional Provisions*
+*Transitional provisions*
 
 - [Section 186: Advisory committees](sections/0186-advisory-committees.md)
 - [Section 187: Transitional provisions relating to membership of committees](sections/0187-transitional-provisions-relating-to-membership-of-committees.md)
 - [Section 188: Transitional provisions relating to inspectors](sections/0188-transitional-provisions-relating-to-inspectors.md)
 - [Section 189: Transitional provision relating to approved organisations](sections/0189-transitional-provision-relating-to-approved-organisations.md)
-- [Section 190: Transitional provision relating to affiliated societies](sections/0190-transitional-provision-relating-to-affiliated-societies.md)
+- [Section 190: Transitional provision relating to branch and member societies](sections/0190-transitional-provision-relating-to-branch-and-member-societies.md)
 - [Section 191: Deemed codes of welfare](sections/0191-deemed-codes-of-welfare.md)
 - [Section 192: Codes of ethical conduct](sections/0192-codes-of-ethical-conduct.md)
 - [Section 193: Animal Ethics Committees](sections/0193-animal-ethics-committees.md)
 
-*Amendments and Repeals*
+*Amendments and repeals*
 
 - [Section 194: Related amendments to other enactments](sections/0194-related-amendments-to-other-enactments.md)
 - [Section 195: Amendment to Ombudsmen Act 1975](sections/0195-amendment-to-ombudsmen-act-1975.md)
@@ -353,7 +356,7 @@
 - [Section 197: Amendment to Customs Export Prohibition Order 1996](sections/0197-amendment-to-customs-export-prohibition-order-1996.md)
 - [Section 198: Repeals](sections/0198-repeals.md)
 
-*Savings Provisions*
+*Savings provisions*
 
 - [Section 199: Certain regulations to continue in force](sections/0199-certain-regulations-to-continue-in-force.md)
 - [Section 200: Certain bylaws to continue in force](sections/0200-certain-bylaws-to-continue-in-force.md)
@@ -362,10 +365,10 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions Applying in Respect of National Animal Welfare Advisory Committee and National Animal Ethics Advisory Committee](schedules/0001-provisions-applying-in-respect-of-national-animal-welfare-advisory-com.md)
-- [Schedule 2: Provisions Applying in Respect of Accreditation and Accredited Reviewers](schedules/0002-provisions-applying-in-respect-of-accreditation-and-accredited-reviewe.md)
-- [Schedule 3: Agencies Authorised to Use Animals in Protecting Human Health or Safety or Enforcing the Law](schedules/0003-agencies-authorised-to-use-animals-in-protecting-human-health-or-safet.md)
-- [Schedule 4: Codes Continued in Force as Codes of Welfare Issued under this Act](schedules/0004-codes-continued-in-force-as-codes-of-welfare-issued-under-this-act.md)
-- [Schedule 5: Enactments Amended](schedules/0005-enactments-amended.md)
-- [Schedule 6: Enactments Repealed](schedules/0006-enactments-repealed.md)
-- [Schedule 7: Regulations Continued in Force as Code of Welfare](schedules/0007-regulations-continued-in-force-as-code-of-welfare.md)
+- [Schedule 1: Provisions applying in respect of National Animal Welfare Advisory Committee and National Animal Ethics Advisory Committee](schedules/0001-provisions-applying-in-respect-of-national-animal-welfare-advisory-com.md)
+- [Schedule 2: Provisions applying in respect of accreditation and accredited reviewers](schedules/0002-provisions-applying-in-respect-of-accreditation-and-accredited-reviewe.md)
+- [Schedule 3: Agencies authorised to use animals in protecting human health or safety or enforcing the law](schedules/0003-agencies-authorised-to-use-animals-in-protecting-human-health-or-safet.md)
+- [Schedule 4: Codes continued in force as codes of welfare issued under this Act](schedules/0004-codes-continued-in-force-as-codes-of-welfare-issued-under-this-act.md)
+- [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)
+- [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
+- [Schedule 7: Regulations continued in force as code of welfare](schedules/0007-regulations-continued-in-force-as-code-of-welfare.md)

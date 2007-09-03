@@ -1,249 +1,261 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Accredited reviewer” means a person accredited under section 109 to carry out independent reviews under section 105;
+  **Accredited reviewer** means a person accredited under section 109 to carry out independent reviews under section 105
 
-  “Aircraft” has the meaning given to it by section 2 of the Civil Aviation Act 1990:
+  **Aircraft** has the meaning given to it by section 2 of the Civil Aviation Act 1990
 
-  “Animal”—
+  **Animal**—
 
-  - **((a))** Means any live member of the animal kingdom that is—
+  - **(a)** Means any live member of the animal kingdom that is—
 
-    - **((i))** A mammal; or
+    - **(i)** A mammal; or
 
-    - **((ii))** A bird; or
+    - **(ii)** A bird; or
 
-    - **((iii))** A reptile; or
+    - **(iii)** A reptile; or
 
-    - **((iv))** An amphibian; or
+    - **(iv)** An amphibian; or
 
-    - **((v))** A fish (bony or cartilaginous); or
+    - **(v)** A fish (bony or cartilaginous); or
 
-    - **((vi))** Any octopus, squid, crab, lobster, or crayfish (including freshwater crayfish); or
+    - **(vi)** Any octopus, squid, crab, lobster, or crayfish (including freshwater crayfish); or
 
-    - **((vii))** Any other member of the animal kingdom which is declared from time to time by the Governor-General, by Order in Council, to be an animal for the purposes of this Act; and
+    - **(vii)** Any other member of the animal kingdom which is declared from time to time by the Governor-General, by Order in Council, to be an animal for the purposes of this Act; and
 
-  - **((b))** Includes any mammalian foetus, or any avian or reptilian pre-hatched young, that is in the last half of its period of gestation or development; and
+  - **(b)** Includes any mammalian foetus, or any avian or reptilian pre-hatched young, that is in the last half of its period of gestation or development; and
 
-  - **((c))** Includes any marsupial pouch young; but
+  - **(c)** Includes any marsupial pouch young; but
 
-  - **((d))** Does not include—
+  - **(d)** Does not include—
 
-    - **((i))** A human being; or
+    - **(i)** A human being; or
 
-    - **((ii))** Except as provided in paragraph (b) or paragraph (c) of this definition, any animal in the pre-natal, pre-hatched, larval, or other such developmental stage:
+    - **(ii)** Except as provided in paragraph (b) or paragraph (c) of this definition, any animal in the pre-natal, pre-hatched, larval, or other such developmental stage:
 
-  “Animal establishment” means a place at which animals are used or held in the charge of any person, and which has, as its principal purpose, the using or holding of animals for display, sport, entertainment, temporary care, sale, conservation, scientific study, or other activity:
+  **Animal establishment** means a place at which animals are used or held in the charge of any person, and which has, as its principal purpose, the using or holding of animals for display, sport, entertainment, temporary care, sale, conservation, scientific study, or other activity
 
-  “Animal welfare export certificate” means an animal welfare export certificate issued under section 46:
+  **Animal welfare export certificate** means an animal welfare export certificate issued under section 46
 
-  “Appointed member” means,—
+  **Appointed member** means,—
 
-  - **((a))** In relation to the National Animal Welfare Advisory Committee, a member of the Committee who is appointed under section 58(2)﻿(a) or section 58(2)﻿(b); and
+  - **(a)** In relation to the National Animal Welfare Advisory Committee, a member of the Committee who is appointed under section 58(2)(a) or section 58(2)(b); and
 
-  - **((b))** In relation to the National Animal Ethics Advisory Committee, any member of the Committee:
+  - **(b)** In relation to the National Animal Ethics Advisory Committee, any member of the Committee:
 
-  “Approved organisation” means an organisation declared, under section 121, to be an approved organisation for the purposes of this Act:
+  **Approved organisation** means an organisation declared, under section 121, to be an approved organisation for the purposes of this Act
 
-  “Associated animal” means, in relation to an animal that is manipulated, an animal that—
+  **Associated animal** means, in relation to an animal that is manipulated, an animal that—
 
-  - **((a))** Is of the same species and is from the same flock, herd, or other group as the animal that is manipulated; and
+  - **(a)** Is of the same species and is from the same flock, herd, or other group as the animal that is manipulated; and
 
-  - **((b))** Is in the immediate care of the veterinarian who carries out the manipulation:
+  - **(b)** Is in the immediate care of the veterinarian who carries out the manipulation:
 
-  “Auxiliary officer” means an auxiliary officer appointed under section 125:
+  **Auxiliary officer** means an auxiliary officer appointed under section 125
 
-  “Blistering”, in relation to a horse, means a procedure which involves the application of chemical cautery to the legs of the horse and which creates tissue damage to, or an inflammatory reaction in, the legs of the horse:
+  **Blistering**, in relation to a horse, means a procedure which involves the application of chemical cautery to the legs of the horse and which creates tissue damage to, or an inflammatory reaction in, the legs of the horse
 
-  “Code holder”, in relation to a code of ethical conduct, means—
+  **Code holder**, in relation to a code of ethical conduct, means—
 
-  - **((a))** The person who, by virtue of an application under section 87, obtained the Director-General’s approval of that code; or
+  - **(a)** The person who, by virtue of an application under section 87, obtained the Director-General's approval of that code; or
 
-  - **((b))** Where the approval of that code has, with the consent of the Director-General, been transferred under section 93(1) to any other person, that other person:
+  - **(b)** Where the approval of that code has, with the consent of the Director-General, been transferred under section 93(1) to any other person, that other person:
 
-  “Code of welfare” means a code of welfare issued under section 75:
+  **Code of welfare** means a code of welfare issued under section 75
 
-  “Controlled surgical procedure” means—
+  **Controlled surgical procedure** means—
 
-  - **((a))** The develvetting of a deer; or
+  - **(a)** The develvetting of a deer; or
 
-  - **((b))** Any other surgical procedure which is performed on an animal and which is, under section 16, declared to be a controlled surgical procedure:
+  - **(b)** Any other surgical procedure which is performed on an animal and which is, under section 16, declared to be a controlled surgical procedure:
 
-  “Crops”, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright:
+  **Crops**, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright
 
-  “Device” means any electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal:
+  **Device** means any electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a device for the purposes of this Act
 
-  “Director-General” means the chief executive of the Ministry:
+> device: this definition was amended, as from 19 December 2002, by section 3(1) Animal Welfare Amendment Act 2002 (2002 No 53) by inserting the words ; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a device for the purposes of this Act.
 
-  “Enforcement order” means an enforcement order made under section 144; and includes an enforcement order made without notice in accordance with section 148:
+  **Director-General** means the chief executive of the Ministry
 
-  “Firing”, in relation to a horse, means a procedure which involves the application of thermal cautery to the legs of the horse and which creates tissue damage to, or an inflammatory reaction in, the legs of the horse:
+  **Enforcement order** means an enforcement order made under section 144; and includes an enforcement order made without notice in accordance with section 148
 
-  “Hunt or kill”, in relation to animals, includes—
+  **Firing**, in relation to a horse, means a procedure which involves the application of thermal cautery to the legs of the horse and which creates tissue damage to, or an inflammatory reaction in, the legs of the horse
 
-  - **((a))** Hunting, fishing, or searching for any animal and killing, taking, catching, trapping, capturing, tranquilising, or immobilising any animal by any means:
+  **Hunt or kill**, in relation to animals, includes—
 
-  - **((b))** Pursuing or disturbing any animal;—
+  - **(a)** Hunting, fishing, or searching for any animal and killing, taking, catching, trapping, capturing, tranquilising, or immobilising any animal by any means:
 
-  and hunting or killing has a corresponding meaning:
+  - **(b)** Pursuing or disturbing any animal;—
 
-  “Ill-treat”, in relation to an animal, means causing the animal to suffer, by any act or omission, pain or distress that in its kind or degree, or in its object, or in the circumstances in which it is inflicted, is unreasonable or unnecessary:
+  and **hunting or killing** has a corresponding meaning
 
-  “Infringement offence” means—
+  **Ill-treat**, in relation to an animal, means causing the animal to suffer, by any act or omission, pain or distress that in its kind or degree, or in its object, or in the circumstances in which it is inflicted, is unreasonable or unnecessary
 
-  - **((a))** An offence against—
+  **Infringement offence** means—
 
-    - **((i))** Section 36(2); or
+  - **(a)** An offence against—
 
-    - **((ii))** Section 157(4); and
+    - **(i)** Section 36(2); or
 
-  - **((b))** Any offence (being an offence against regulations made under this Act) that is declared, by regulations made under this Act, to be an infringement offence for the purposes of this Act:
+    - **(ii)** Section 157(4); and
 
-  “Inspector” means an inspector appointed under section 124(1) or section 124(2); and includes every member of the police;
+  - **(b)** Any offence (being an offence against regulations made under this Act) that is declared, by regulations made under this Act, to be an infringement offence for the purposes of this Act:
 
-  “Manipulation”, in relation to an animal, has the meaning given to it by section 3:
+  **Inspector** means an inspector appointed under section 124(1) or section 124(2); and includes every member of the police
 
-  “Marae”—
+  **Manipulation**, in relation to an animal, has the meaning given to it by section 3
 
-  - **((a))** Means—
+  **Marae**—
 
-    - **((i))** Land which is set apart for the purposes of a marae or meeting place under section 338 or section 341 of Te Ture Whenua Maori Act 1993 (Maori Land Act 1993) or any corresponding former provision and which is used for the purposes for which it is set apart; or
+  - **(a)** Means—
 
-    - **((ii))** Maori freehold land on which a Maori meeting house is erected; and
+    - **(i)** Land which is set apart for the purposes of a marae or meeting place under section 338 or section 341 of Te Ture Whenua Maori Act 1993 (Maori Land Act 1993) or any corresponding former provision and which is used for the purposes for which it is set apart; or
 
-  - **((b))** Includes all buildings, such as the wharenui (meeting house), the wharekai (dining room), the ablution blocks, and other associated buildings, situated on, or adjacent to, land of the kind described in paragraph (a)﻿(i) or paragraph (a)﻿(ii) and used for the purposes for which the land is so set apart:
+    - **(ii)** Maori freehold land on which a Maori meeting house is erected; and
 
-  “Marine mammal” has the meaning given to it by section 2(1) of the Marine Mammals Protection Act 1978:
+  - **(b)** Includes all buildings, such as the wharenui (meeting house), the wharekai (dining room), the ablution blocks, and other associated buildings, situated on, or adjacent to, land of the kind described in paragraph (a)(i) or paragraph (a)(ii) and used for the purposes for which the land is so set apart:
 
-  “Marine wildlife” has the meaning given to it by section 2(1) of the Wildlife Act 1953:
+  **Marine mammal** has the meaning given to it by section 2(1) of the Marine Mammals Protection Act 1978
 
-  “Marking”, in relation to an animal, means—
+  **Marine wildlife** has the meaning given to it by section 2(1) of the Wildlife Act 1953
 
-  - **((a))** Marking that animal by any method for the purpose of distinguishing that animal or animals of that type from others; and
+  **Marking**, in relation to an animal, means—
 
-  - **((b))** Includes affixing or applying to, or implanting in, that animal, for the purpose of distinguishing that animal or animals of that type from others, any band, ring, clip, tag, electronic identification device, or paint, or any other thing:
+  - **(a)** Marking that animal by any method for the purpose of distinguishing that animal or animals of that type from others; and
 
-  “Minister” means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+  - **(b)** Includes affixing or applying to, or implanting in, that animal, for the purpose of distinguishing that animal or animals of that type from others, any band, ring, clip, tag, electronic identification device, or paint, or any other thing:
 
-  “Ministry” means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+  **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  “National Animal Ethics Advisory Committee” means the National Animal Ethics Advisory Committee established by section 62:
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  “National Animal Welfare Advisory Committee” means the National Animal Welfare Advisory Committee established by section 56:
+  **National Animal Ethics Advisory Committee** means the National Animal Ethics Advisory Committee established by section 62
 
-  “Nicking”, in relation to a horse, means the cutting of the skin or ligaments of the tail of the horse, being a cutting that is designed to make the horse carry its tail in a raised position:
+  **National Animal Welfare Advisory Committee** means the National Animal Welfare Advisory Committee established by section 56
 
-  “Non-human hominid” means any non-human member of the family Hominidae, being a gorilla, chimpanzee, bonobo, or orangutan:
+  **Nicking**, in relation to a horse, means the cutting of the skin or ligaments of the tail of the horse, being a cutting that is designed to make the horse carry its tail in a raised position
 
-  “Owner”, in relation to an animal, includes the parent or guardian of a person under the age of 16 years who—
+  **Non-human hominid** means any non-human member of the family Hominidae, being a gorilla, chimpanzee, bonobo, or orangutan
 
-  - **((a))** Owns the animal; and
+  **Owner**, in relation to an animal, includes the parent or guardian of a person under the age of 16 years who—
 
-  - **((b))** Is a member of the parent’s or guardian’s household living with and dependent on the parent or guardian:
+  - **(a)** Owns the animal; and
 
-  “Person” includes a corporation sole, and also a body of persons, whether corporate or unincorporate:
+  - **(b)** Is a member of the parent's or guardian's household living with and dependent on the parent or guardian:
 
-  “Person in charge”, in relation to an animal, includes a person who has the animal in that person’s possession or custody, or under that personas care, control, or supervision:
+  **Person** includes a corporation sole, and also a body of persons, whether corporate or unincorporate
 
-  “Pest” means—
+  **Person in charge**, in relation to an animal, includes a person who has the animal in that person's possession or custody, or under that person's care, control, or supervision
 
-  - **((a))** Any animal in a wild state that, subject to subsection (2), the Minister of Conservation declares, by notice in the *Gazette*, to be a pest for the purposes of this Act:
+  **Pest** means—
 
-  - **((b))** Any member of the family Mustelidae (except where held under a licence under regulations made under the Wildlife Act 1953):
+  - **(a)** Any animal in a wild state that, subject to subsection (2), the Minister of Conservation declares, by notice in the *Gazette*, to be a pest for the purposes of this Act:
 
-  - **((c))** Any feral cat:
+  - **(b)** Any member of the family Mustelidae (except where held under a licence under regulations made under the Wildlife Act 1953):
 
-  - **((d))** Any feral dog:
+  - **(c)** Any feral cat:
 
-  - **((e))** Any feral rodent:
+  - **(d)** Any feral dog:
 
-  - **((f))** Any feral rabbit:
+  - **(e)** Any feral rodent:
 
-  - **((g))** Any feral hare:
+  - **(f)** Any feral rabbit:
 
-  - **((h))** Any grass carp:
+  - **(g)** Any feral hare:
 
-  - **((i))** Any Koi or European carp:
+  - **(h)** Any grass carp:
 
-  - **((j))** Any silver carp:
+  - **(i)** Any Koi or European carp:
 
-  - **((k))** Any mosquito fish:
+  - **(j)** Any silver carp:
 
-  - **((l))** Any animal in a wild state that is a pest or unwanted organism within the meaning of the Biosecurity Act 1993;
+  - **(k)** Any mosquito fish:
 
-  “Physical, health, and behavioural needs”, in relation to an animal, has the meaning given to it by section 4:
+  - **(l)** Any animal in a wild state that is a pest or unwanted organism within the meaning of the Biosecurity Act 1993:
 
-  “Prohibited device” means a device declared under section 32(1)﻿(a) to be a prohibited device for the purposes of this Act:
+  **Physical, health, and behavioural needs**, in relation to an animal, has the meaning given to it by section 4
 
-  “Prohibited trap” means a trap declared under section 32(1)﻿(a) to be a prohibited trap for the purposes of this Act:
+  **Prohibited device** means a device declared under section 32(1)(a) to be a prohibited device for the purposes of this Act
 
-  “Project” means—
+  **Prohibited trap** means a trap declared under section 32(1)(a) to be a prohibited trap for the purposes of this Act
 
-  - **((a))** Any experiment, or series of related experiments, forming a discrete piece of research; or
+  **Project** means—
 
-  - **((b))** A protocol for the carrying out of routine manipulations within a specified period; or
+  - **(a)** Any experiment, or series of related experiments, forming a discrete piece of research; or
 
-  - **((c))** Any experiment or demonstration, or series of related experiments or demonstrations, undertaken for teaching purposes:
+  - **(b)** A protocol for the carrying out of routine manipulations within a specified period; or
 
-  “Research, testing, and teaching” has the meaning given to it by section 5:
+  - **(c)** Any experiment or demonstration, or series of related experiments or demonstrations, undertaken for teaching purposes:
 
-  “Restricted surgical procedure” means—
+  **Research, testing, and teaching** has the meaning given to it by section 5
 
-  - **((a))** The debarking of a dog (the performance on the vocal chords of a dog of a surgical procedure intended to reduce the noise the dog is capable of emitting); or
+  **Restricted surgical procedure** means—
 
-  - **((b))** The declawing of a cat (the removal from the foot of a cat by a surgical procedure of the whole or part of 1 or more of the claws of the cat); or
+  - **(a)** The debarking of a dog (the performance on the vocal chords of a dog of a surgical procedure intended to reduce the noise the dog is capable of emitting); or
 
-  - **((c))** The docking of the tail of a horse; or
+  - **(b)** The declawing of a cat (the removal from the foot of a cat by a surgical procedure of the whole or part of 1 or more of the claws of the cat); or
 
-  - **((d))** Any surgical procedure which is performed on an animal and which is, under section 16, declared to be a restricted surgical procedure:
+  - **(c)** The docking of the tail of a horse; or
 
-  “Road” includes any motorway, street, private road, access way, private way, or service lane, and every bridge, culvert, ford, gate, or other thing belonging to any road:
+  - **(d)** Any surgical procedure which is performed on an animal and which is, under section 16, declared to be a restricted surgical procedure:
 
-  “Safari park” has the meaning given to it by section 2(1) of the Wild Animal Control Act 1977:
+  **Road** includes any motorway, street, private road, access way, private way, or service lane, and every bridge, culvert, ford, gate, or other thing belonging to any road
 
-  “Ship” has the meaning given to it by section 2(1) of the Maritime Transport Act 1994:
+  **Safari park** has the meaning given to it by section 2(1) of the Wild Animal Control Act 1977
 
-  “Significant surgical procedure” has the meaning given to it by section 6:
+  **Ship** has the meaning given to it by section 2(1) of the Maritime Transport Act 1994
 
-  “Territorial authority” has the meaning given to it by section 2(1) of the Local Government Act 1974:
+  **Significant surgical procedure** has the meaning given to it by section 6
 
-  “Threatened species” has the meaning given to it by section 2(1) of the Biosecurity Act 1993:
+  **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-  “Trap” means—
+> Territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  - **((a))** A net, cage, snare, pen, pitfall, or mechanical thing used for the purpose of killing, entrapping, capturing, entangling, restraining, or immobilising an animal; but
+  **Threatened species** has the meaning given to it by section 2(1) of the Biosecurity Act 1993
 
-  - **((b))** Does not include—
+  **trap** —
 
-    - **((i))** Any fenced area of land or other effective enclosure used for handling, herding, or mustering an animal; or
+  - **(a)** means a net, cage, snare, pen, pitfall, or mechanical or adhesive thing used for the purpose of killing, entrapping, capturing, entangling, restraining, or immobilising an animal; and
 
-    - **((ii))** Any enclosure, such as a cage, used for transporting an animal; or
+  - **(b)** includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a trap for the purposes of this Act; but
 
-    - **((iii))** A firearm;—
+  - **(c)** does not include—
 
-    and trapping has a corresponding meaning:
+    - **(i)** any fenced area of land or other effective enclosure used for handling, herding, or mustering an animal; or
 
-  “Vehicle” has the meaning given to it by section 2(1) of the Land Transport Act 1998:
+    - **(ii)** any animal housing system used routinely or commonly in farm or other animal production systems; or
 
-  “Veterinarian” means a person for the time being registered as a veterinarian under the Veterinarians Act 1994; and includes a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+    - **(iii)** any enclosure, such as a cage, that is being used for transporting an animal; or
 
-  “Wild animal” has the meaning given to it by section 2(1) of the Wild Animal Control Act 1977:
+    - **(iv)** a firearm.
 
-  “Working day” means any day except—
+> trap: paragraph (a) of this definition was amended, as from 15 November 2000, by section 3 Animal Welfare Amendment Act 2000 (2000 No 51) by inserting the words or adhesive.
 
-  - **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s Birthday, and Waitangi Day; and
+> trap: this definition was substituted, as from 19 December 2002, by section 3(2) Animal Welfare Amendment Act 2002 (2002 No 53).
 
-  - **((b))** A day in the period commencing on 20 December in any year and ending with 15 January in the following year.
+  **Vehicle** has the meaning given to it by section 2(1) of the Land Transport Act 1998
 
-- **((2))** The Minister of Conservation must not declare an animal to be a pest for the purposes of this Act unless he or she is of the opinion that the fulfilling of responsibilities or functions of the Director-General of Conservation or the Minister of Conservation or the Department of Conservation under—
+  **veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
 
-  - **((a))** The Conservation Act 1987; or
+> veterinarian: this definition was substituted, as from 22 December 2005, by section 105 Veterinarians Act 2005 (2005 No 126).
 
-  - **((b))** Any Act listed in the First Schedule of the Conservation Act 1987; or
+  **Wild animal** has the meaning given to it by section 2(1) of the Wild Animal Control Act 1977
 
-  - **((c))** Any other Act or regulations—
+  **Working day** means any day except—
+
+  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's Birthday, and Waitangi Day; and
+
+  - **(b)** A day in the period commencing on 20 December in any year and ending with 15 January in the following year.
+
+- **(2)** The Minister of Conservation must not declare an animal to be a pest for the purposes of this Act unless he or she is of the opinion that the fulfilling of responsibilities or functions of the Director-General of Conservation or the Minister of Conservation or the Department of Conservation under—
+
+  - **(a)** The Conservation Act 1987; or
+
+  - **(b)** Any Act listed in Schedule 1 of the Conservation Act 1987; or
+
+  - **(c)** Any other Act or regulations—
 
   requires the declaration to be made.
 
-- **((3))** Any notice under this section declaring an animal to be a pest for the purposes of this Act may be at any time amended or revoked by the Minister of Conservation by a subsequent notice published in the *Gazette.*
+- **(3)** Any notice under this section declaring an animal to be a pest for the purposes of this Act may be at any time amended or revoked by the Minister of Conservation by a subsequent notice published in the *Gazette*.
