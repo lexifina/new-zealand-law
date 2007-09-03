@@ -4,11 +4,11 @@
 
 ### Building Act 1991 (1991 No 150)
 
-So much of the Fourth Schedule as relates to the Hospitals Act 1957.
+So much of Schedule 4 as relates to the Hospitals Act 1957.
 
 ### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
-So much of the First Schedule as relates to the Hospitals Act 1957.
+So much of Schedule 1 as relates to the Hospitals Act 1957.
 
 ### Dietitians Amendment Act 1979 (1979 No 44)
 
@@ -20,7 +20,7 @@ Sections 18 to 22A, 31(d), and 31(e).
 
 ### Health Amendment Act 1988 (1988 No 99)
 
-So much of Part II of the Schedule as relates to the Hospitals Act 1957 or the Hospitals Amendment Act (No 2) 1986.
+So much of Part 2 of the Schedule as relates to the Hospitals Act 1957 or the Hospitals Amendment Act (No 2) 1986.
 
 ### Health Amendment Act 1993 (1993 No 24)
 
@@ -28,7 +28,7 @@ Section 2(4).
 
 ### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
 
-Section 26, the Second Schedule, and so much of the Fourth Schedule as relates to the definitions in section 2(1) of the Tuberculosis Act 1948 of *district nurse* and *institution;* or section 23 of the Physiotherapy Act 1949; or section 24 of the Occupational Therapy Act 1949; or section 24 of the Dietitians Act 1950; or section 32 of the Alcoholism and Drug Addiction Act 1966; or section 20(3)﻿(b) or section 24 of the Misuse of Drugs Act 1975; or the definition in section 2 of the Contraception, Sterilisation, and Abortion Act 1977 of *holder*, or section 17(3) or section 20(1) of that Act; or the definition of *hospital* in section 2(1) of that Act; or the definition of *hospital* in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or the definition in section 2(1) of the Nurses Act 1977 of *nursing programme*, or section 36 or section 52(5)﻿(b) of that Act; or the definition in section 2(1) of the Contraception, Sterilisation, and Abortion Act 1977 of *holder*, or section 17(3) or section 20(1) of that Act; or section 19(1)﻿(e) or section 76(1) of the Toxic Substances Act 1979; or the definition in section 2(1) of the Smoke-free Environments Act 1990 of *hospital*.
+Section 26, Schedule 2, and so much of Schedule 4 as relates to the definitions in section 2(1) of the Tuberculosis Act 1948 of *district nurse* and *institution*; or section 23 of the Physiotherapy Act 1949; or section 24 of the Occupational Therapy Act 1949; or section 24 of the Dietitians Act 1950; or section 32 of the Alcoholism and Drug Addiction Act 1966; or section 20(3)(b) or section 24 of the Misuse of Drugs Act 1975; or the definition in section 2 of the Contraception, Sterilisation, and Abortion Act 1977 of *holder*, or section 17(3) or section 20(1) of that Act; or the definition of *hospital* in section 2(1) of that Act; or the definition of *hospital* in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or the definition in section 2(1) of the Nurses Act 1977 of *nursing programme*, or section 36 or section 52(5)(b) of that Act; or the definition in section 2(1) of the Contraception, Sterilisation, and Abortion Act 1977 of *holder*, or section 17(3) or section 20(1) of that Act; or section 19(1)(e) or section 76(1) of the Toxic Substances Act 1979; or the definition in section 2(1) of the Smoke-free Environments Act 1990 of *hospital*.
 
 ### Hospitals Act 1957 (1957 No 40)
 
@@ -68,4 +68,4 @@ Section 26, the Second Schedule, and so much of the Fourth Schedule as relates t
 
 ### Social Security Act 1964 (1964 No 136)
 
-Paragraph (b)﻿(ii) of the definition in section 3(1) of *principal caregiver*.
+Paragraph (b)(ii) of the definition in section 3(1) of *principal caregiver*.

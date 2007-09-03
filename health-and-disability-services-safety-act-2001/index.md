@@ -25,7 +25,7 @@
 
 *Service standards*
 
-- [Section 13: Minister may approve service standards](sections/0013-minister-may-approve-service-standards.md)
+- [Section 13: Minister May Approve Service Standards](sections/0013-minister-may-approve-service-standards.md)
 - [Section 14: Amendments and revocations](sections/0014-amendments-and-revocations.md)
 - [Section 15: Power not to be delegated](sections/0015-power-not-to-be-delegated.md)
 - [Section 16: Status of notices](sections/0016-status-of-notices.md)
@@ -57,7 +57,7 @@
 - [Section 36: Agency to give Director-General copy of audit report](sections/0036-agency-to-give-director-general-copy-of-audit-report.md)
 - [Section 37: Cancellation of designation](sections/0037-cancellation-of-designation.md)
 - [Section 38: Expiry of designation](sections/0038-expiry-of-designation.md)
-- [Section 39: Procedure for cancelling private agency’s designation](sections/0039-procedure-for-cancelling-private-agencys-designation.md)
+- [Section 39: Procedure for cancelling private agency's designation](sections/0039-procedure-for-cancelling-private-agency-s-designation.md)
 
 ### Part 3: Enforcement
 
@@ -72,6 +72,7 @@
 - [Section 45: Warrant to be produced](sections/0045-warrant-to-be-produced.md)
 - [Section 46: Other duties of authorised persons inspecting premises](sections/0046-other-duties-of-authorised-persons-inspecting-premises.md)
 - [Section 47: Notice of entry](sections/0047-notice-of-entry.md)
+- [Section 47A: Crimes of Torture Act 1989 not limited](sections/0047a-crimes-of-torture-act-1989-not-limited.md)
 
 *Cessation and closing orders*
 

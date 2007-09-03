@@ -22,6 +22,6 @@
 
 ### Obstetric Regulations 1990, Amendment No 1 (SR 1990/223)
 
-### Old People’s Homes Regulations 1987 (SR 1987/336)
+### Old People's Homes Regulations 1987 (SR 1987/336)
 
-### Old People’s Homes Regulations 1987, Amendment No 1 (SR 1993/159)
+### Old People's Homes Regulations 1987, Amendment No 1 (SR 1993/159)
