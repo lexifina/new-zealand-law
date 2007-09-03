@@ -47,11 +47,11 @@
 *Work time and logbooks*
 
 - [Section 19: New Part 4B inserted](sections/0019-new-part-4b-inserted.md)
-- [Section 20: Contravention of sections 5(1)﻿(a), 5(1)﻿(b), 5(4), 30(2), or 30(3)](sections/0020-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-or-30-3.md)
+- [Section 20: Contravention of sections 5(1)(a), 5(1)(b), 5(4), 30(2), or 30(3)](sections/0020-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-or-30-3.md)
 
 *Offences relating to driving (other than alcohol-related offences) and penalties*
 
-- [Section 21: Contravention of section 5(1)﻿(c)](sections/0021-contravention-of-section-5-1-c.md)
+- [Section 21: Contravention of section 5(1)(c)](sections/0021-contravention-of-section-5-1-c.md)
 - [Section 22: New section 33A inserted](sections/0022-new-section-33a-inserted.md)
 - [Section 23: Contravention of section 7 or section 22 involving injury or death](sections/0023-contravention-of-section-7-or-section-22-involving-injury-or-death.md)
 - [Section 24: New section 36B inserted](sections/0024-new-section-36b-inserted.md)
@@ -163,7 +163,7 @@
 - [Section 91: Interpretation](sections/0091-interpretation.md)
 - [Section 92: General penalties](sections/0092-general-penalties.md)
 - [Section 93: Sections 70B to 70D repealed](sections/0093-sections-70b-to-70d-repealed.md)
-- [Section 94: Second Schedule amended](sections/0094-second-schedule-amended.md)
+- [Section 94: Schedule 2 amended](sections/0094-schedule-2-amended.md)
 
 *Other consequential amendments*
 
@@ -179,4 +179,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)
+- [Schedule: Enactments amended](schedules/schedule-enactments-amended.md)

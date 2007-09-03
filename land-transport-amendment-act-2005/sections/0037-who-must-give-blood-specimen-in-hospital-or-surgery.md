@@ -2,6 +2,6 @@
 
 Section 73(5) of the principal Act is amended by—
 
-- **((a))** omitting the word A in the first place where it appears, and substituting the words Despite subsection (3)﻿(b), a; and
+- **(a)** omitting the word A in the first place where it appears, and substituting the words Despite subsection (3)(b), a ; and
 
-- **((b))** omitting the words (other than subsection (3)﻿(b)).
+- **(b)** omitting the words (other than subsection (3)(b)).
