@@ -1,19 +1,19 @@
 # Section 40: Obligation to notify Registrar of change in circumstances
 
-- **((1))** The following persons must give written notice to the Registrar of any change in circumstances within 10 working days after the change:
+- **(1)** The following persons must give written notice to the Registrar of any change in circumstances within 10 working days after the change:
 
-  - **((a))** an applicant for registration:
+  - **(a)** an applicant for registration:
 
-  - **((b))** an applicant for renewal of registration:
+  - **(b)** an applicant for renewal of registration:
 
-  - **((c))** a motor vehicle trader registered under this Act.
+  - **(c)** a motor vehicle trader registered under this Act.
 
-- **((2))** In this section, *change in circumstances—*
+  (2) In this section, **change in circumstances** —
 
-  - **((a))** means—
+  - **(a)** means—
 
-    - **((i))** any change in the information that a person referred to in subsection (1) has provided under sections 31 and 32:
+    - **(i)** any change in the information that a person referred to in subsection (1) has provided under sections 31 and 32:
 
-    - **((ii))** any matter that results in that person becoming disqualified for registration under this Act; and
+    - **(ii)** any matter that results in that person becoming disqualified for registration under this Act; and
 
-  - **((b))** includes any change that may be prescribed (if any).
+  - **(b)** includes any change that may be prescribed (if any).

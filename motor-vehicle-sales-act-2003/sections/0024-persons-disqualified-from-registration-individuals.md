@@ -2,40 +2,44 @@
 
 An individual is disqualified from registration if he or she is—
 
-- **((a))** under 18 years of age; or
+- **(a)** under 18 years of age; or
 
-- **((b))** a banned person; or
+- **(b)** a banned person; or
 
-- **((c))** an undischarged bankrupt; or
+- **(c)** an undischarged bankrupt; or
 
-- **((d))** a person whose motor vehicle dealer’s licence has been cancelled, or who has been suspended as a licensee, under the former Act within,—
+- **(d)** a person whose motor vehicle dealer's licence has been cancelled, or who has been suspended as a licensee, under the former Act within,—
 
-  - **((i))** in the case of a cancellation, the preceding 5 years; or
+  - **(i)** in the case of a cancellation, the preceding 5 years; or
 
-  - **((ii))** in the case of a suspension, the preceding 12 months; or
+  - **(ii)** in the case of a suspension, the preceding 12 months; or
 
-- **((e))** a person whose salesman’s registration or certificate of approval has been cancelled, or who has been suspended as a salesman, under the former Act within,—
+- **(e)** a person whose salesman's registration or certificate of approval has been cancelled, or who has been suspended as a salesman, under the former Act within,—
 
-  - **((i))** in the case of a cancellation, the preceding 5 years; or
+  - **(i)** in the case of a cancellation, the preceding 5 years; or
 
-  - **((ii))** in the case of a suspension, the preceding 12 months; or
+  - **(ii)** in the case of a suspension, the preceding 12 months; or
 
-- **((f))** a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and—
+- **(f)** a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and—
 
-  - **((i))** in respect of whom the approval of the Board under section 20 or section 21 or section 57(2) of the former Act has been cancelled; or
+  - **(i)** in respect of whom the approval of the Board under section 20 or section 21 or section 57(2) of the former Act has been cancelled; or
 
-  - **((ii))** who has been suspended under the former Act; or
+  - **(ii)** who has been suspended under the former Act; or
 
-- **((g))** a person who held a motor vehicle dealer’s licence under the former Act and who is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
+- **(g)** a person who held a motor vehicle dealer's licence under the former Act and who is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
 
-- **((h))** a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
+- **(h)** a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
 
-- **((i))** prohibited or disqualified under any of the provisions of sections 199K, 199L, or 199N of the Companies Act 1955 or any of the provisions of sections 382, 383, or 385 of the Companies Act 1993 from managing a company; or
+- **(i)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993; or
 
-- **((j))** a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
+- **(j)** a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
 
-- **((k))** a person who has been convicted of an offence against sections 17 to 22 or 24 to 26 of the Fair Trading Act 1986 within the preceding 5 years; or
+- **(k)** a person who has been convicted of an offence against sections 17 to 22 or 24 to 26 of the Fair Trading Act 1986 within the preceding 5 years; or
 
-- **((l))** subject to a compulsory treatment order under Part II of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- **(l)** subject to a compulsory treatment order under Part 2 of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
-- **((m))** subject to a property order made under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988.
+- **(m)** subject to a property order made under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988.
+
+## History
+
+- Paragraph (i) was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).

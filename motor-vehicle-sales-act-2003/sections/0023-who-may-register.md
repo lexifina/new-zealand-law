@@ -2,6 +2,6 @@
 
 A person may register as a motor vehicle trader under this Act if the person is—
 
-- **((a))** an individual or a company; and
+- **(a)** an individual or a company; and
 
-- **((b))** not disqualified from registration.
+- **(b)** not disqualified from registration.

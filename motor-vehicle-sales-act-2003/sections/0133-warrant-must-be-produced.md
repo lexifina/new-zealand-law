@@ -2,10 +2,10 @@
 
 A person executing a warrant must—
 
-- **((a))** have the warrant with him or her; and
+- **(a)** have the warrant with him or her; and
 
-- **((b))** produce it on initial entry and, if requested, at any subsequent time; and
+- **(b)** produce it on initial entry and, if requested, at any subsequent time; and
 
-- **((c))** identify himself or herself to the owner or occupier or person in charge of the place if that person is present; and
+- **(c)** identify himself or herself to the owner or occupier or person in charge of the place if that person is present; and
 
-- **((d))** produce evidence of his or her identity.
+- **(d)** produce evidence of his or her identity.

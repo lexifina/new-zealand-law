@@ -220,7 +220,7 @@
 
 - [Section 89: Jurisdiction of Disputes Tribunal](sections/0089-jurisdiction-of-disputes-tribunal.md)
 - [Section 90: Limits on jurisdiction of Disputes Tribunals](sections/0090-limits-on-jurisdiction-of-disputes-tribunals.md)
-- [Section 91: Disputes Tribunal’s jurisdiction not excluded](sections/0091-disputes-tribunals-jurisdiction-not-excluded.md)
+- [Section 91: Disputes Tribunal's jurisdiction not excluded](sections/0091-disputes-tribunal-s-jurisdiction-not-excluded.md)
 - [Section 92: Jurisdictions of other courts not limited](sections/0092-jurisdictions-of-other-courts-not-limited.md)
 - [Section 93: Transfer of proceedings](sections/0093-transfer-of-proceedings.md)
 
@@ -291,8 +291,8 @@
 
 *Information-matching provisions*
 
-- [Section 120: Purpose of disclosure of Customs’ information](sections/0120-purpose-of-disclosure-of-customs-information.md)
-- [Section 121: Customs must supply Customs’ information to Registrar](sections/0121-customs-must-supply-customs-information-to-registrar.md)
+- [Section 120: Purpose of disclosure of Customs' information](sections/0120-purpose-of-disclosure-of-customs-information.md)
+- [Section 121: Customs must supply Customs' information to Registrar](sections/0121-customs-must-supply-customs-information-to-registrar.md)
 - [Section 122: Purpose of disclosure of information by Ministry of Transport](sections/0122-purpose-of-disclosure-of-information-by-ministry-of-transport.md)
 - [Section 123: Ministry of Transport must supply vehicle registration information to Registrar](sections/0123-ministry-of-transport-must-supply-vehicle-registration-information-to.md)
 
@@ -301,7 +301,7 @@
 - [Section 124: Purpose of inspection by Registrar](sections/0124-purpose-of-inspection-by-registrar.md)
 - [Section 125: Inspection powers](sections/0125-inspection-powers.md)
 - [Section 126: Conditions of authorisation](sections/0126-conditions-of-authorisation.md)
-- [Section 127: Registrar’s entry to premises restricted](sections/0127-registrars-entry-to-premises-restricted.md)
+- [Section 127: Registrar's entry to premises restricted](sections/0127-registrar-s-entry-to-premises-restricted.md)
 - [Section 128: Disclosure of information from inspection](sections/0128-disclosure-of-information-from-inspection.md)
 - [Section 129: Restriction on disclosure of information from inspection](sections/0129-restriction-on-disclosure-of-information-from-inspection.md)
 
@@ -351,7 +351,7 @@
 
 - [Section 148: Existing licence applications must be treated as applications for registration under this Act in certain cases](sections/0148-existing-licence-applications-must-be-treated-as-applications-for-regi.md)
 - [Section 149: What happens if applicant does not meet requirements of section 148(2)](sections/0149-what-happens-if-applicant-does-not-meet-requirements-of-section-148-2.md)
-- [Section 150: Registrar’s requirements for processing existing licence applications](sections/0150-registrars-requirements-for-processing-existing-licence-applications.md)
+- [Section 150: Registrar's requirements for processing existing licence applications](sections/0150-registrar-s-requirements-for-processing-existing-licence-applications.md)
 - [Section 151: Payment of prescribed application fee under former Act sufficient for purpose of processing existing licence application](sections/0151-payment-of-prescribed-application-fee-under-former-act-sufficient-for.md)
 
 *Transitional provisions for registration*
@@ -368,7 +368,7 @@
 
 - [Section 156: Transitional provisions for disciplinary proceedings under former Act](sections/0156-transitional-provisions-for-disciplinary-proceedings-under-former-act.md)
 
-*Transitional provisions for licensees’ obligations*
+*Transitional provisions for licensees' obligations*
 
 - [Section 157: Obligations of licensees](sections/0157-obligations-of-licensees.md)
 
@@ -386,5 +386,5 @@
 
 ### Schedules
 
-- [Schedule 1: Procedure of Disputes Tribunals](schedules/0001-procedure-of-disputes-tribunals/index.md)
+- [Schedule 1: Procedure of Disputes Tribunals](schedules/0001-procedure-of-disputes-tribunals.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)

@@ -1,33 +1,33 @@
 # Section 94: Disputes Tribunal must direct publication of privileged statements in certain cases
 
-- **((1))** A Disputes Tribunal must, for the purpose of protecting the public, direct the chief executive of the Department for Courts to publish a notice in the *Gazette* if—
+- **(1)** A Disputes Tribunal must, for the purpose of protecting the public, direct the chief executive of the Department for Courts to publish a notice in the *Gazette* if—
 
-  - **((a))** an application is made to the Disputes Tribunal about a matter that falls within its jurisdiction; and
+  - **(a)** an application is made to the Disputes Tribunal about a matter that falls within its jurisdiction; and
 
-  - **((b))** in determining the application, the Disputes Tribunal decides against a motor vehicle trader.
+  - **(b)** in determining the application, the Disputes Tribunal decides against a motor vehicle trader.
 
-- **((2))** The notice must state—
+- **(2)** The notice must state—
 
-  - **((a))** that it is made under this Act; and
+  - **(a)** that it is made under this Act; and
 
-  - **((b))** either 1 of the following:
+  - **(b)** either 1 of the following:
 
-    - **((i))** in the case of a motor vehicle trader who is an individual, the full name of that individual and the trading name of his or her motor vehicle trading business:
+    - **(i)** in the case of a motor vehicle trader who is an individual, the full name of that individual and the trading name of his or her motor vehicle trading business:
 
-    - **((ii))** in the case of a motor vehicle trader that is a company, the name of that company and the trading name of the company’s motor vehicle trading business; and
+    - **(ii)** in the case of a motor vehicle trader that is a company, the name of that company and the trading name of the company's motor vehicle trading business; and
 
-  - **((c))** the amount of any award made against the motor vehicle trader; and
+  - **(c)** the amount of any award made against the motor vehicle trader; and
 
-  - **((d))** that a copy of the Disputes Tribunal’s decision may be obtained from the office of the Disputes Tribunal.
+  - **(d)** that a copy of the Disputes Tribunal's decision may be obtained from the office of the Disputes Tribunal.
 
-- **((3))** A notice—
+- **(3)** A notice—
 
-  - **((a))** may only be published in the *Gazette,—*
+  - **(a)** may only be published in the *Gazette*,—
 
-    - **((i))** if no appeal against the decision of the Disputes Tribunal has been brought, after the time allowed for an appeal has expired; or
+    - **(i)** if no appeal against the decision of the Disputes Tribunal has been brought, after the time allowed for an appeal has expired; or
 
-    - **((ii))** if an appeal against the decision of the Disputes Tribunal has been brought, after the appeal has been determined and only if the decision of the Disputes Tribunal has not been quashed; and
+    - **(ii)** if an appeal against the decision of the Disputes Tribunal has been brought, after the appeal has been determined and only if the decision of the Disputes Tribunal has not been quashed; and
 
-  - **((b))** is protected by qualified privilege.
+  - **(b)** is protected by qualified privilege.
 
-- **((4))** A Disputes Tribunal may, at any time, direct the chief executive of the Department for Courts to give the news media a copy of the Disputes Tribunal’s decision on the application referred to in subsection (1).
+- **(4)** A Disputes Tribunal may, at any time, direct the chief executive of the Department for Courts to give the news media a copy of the Disputes Tribunal's decision on the application referred to in subsection (1).
