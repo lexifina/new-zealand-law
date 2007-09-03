@@ -1,13 +1,13 @@
 # Section 33: Requirement to notify Secretary of certain matters
 
-- **((1))** A postal operator that intends to change its place of business, or any postal identifier, or any other particulars that are recorded in respect of that person on the register, must notify the Secretary of the change at least 1 month before the change is to take place.
+- **(1)** A postal operator that intends to change its place of business, or any postal identifier, or any other particulars that are recorded in respect of that person on the register, must notify the Secretary of the change at least 1 month before the change is to take place.
 
-- **((2))** If there is any change in the persons who are concerned in the management of a postal operator, the postal operator must notify the Secretary of that change either before the change occurs or within 14 days after it has occurred.
+- **(2)** If there is any change in the persons who are concerned in the management of a postal operator, the postal operator must notify the Secretary of that change either before the change occurs or within 14 days after it has occurred.
 
-- **((3))** Every notification under subsection (1) or subsection (2) must—
+- **(3)** Every notification under subsection (1) or subsection (2) must—
 
-  - **((a))** Be in writing; and
+  - **(a)** Be in writing; and
 
-  - **((b))** Be accompanied by the prescribed fee (if any).
+  - **(b)** Be accompanied by the prescribed fee (if any).
 
-- **((4))** Every person commits an offence and is liable to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1) or subsection (2).
+- **(4)** Every person commits an offence and is liable to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1) or subsection (2).

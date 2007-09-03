@@ -4,21 +4,21 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Short title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part 2: General Provisions
+### Part 2: General provisions
 
 
-*Postage Stamps*
+*Postage stamps*
 
 - [Section 4: Postage stamps](sections/0004-postage-stamps.md)
 
-*Detention and Examination of Postal Articles*
+*Detention and examination of postal articles*
 
 - [Section 5: Detention of postal articles](sections/0005-detention-of-postal-articles.md)
 - [Section 6: Postal articles found to be in contravention of this Act](sections/0006-postal-articles-found-to-be-in-contravention-of-this-act.md)
@@ -31,17 +31,17 @@
 - [Section 13: Offences](sections/0013-offences.md)
 - [Section 14: Offender not relieved from liability](sections/0014-offender-not-relieved-from-liability.md)
 
-*Further Provisions Relating to Opening of Postal Articles*
+*Further provisions relating to opening of postal articles*
 
 - [Section 15: Opening of postal articles to effect delivery](sections/0015-opening-of-postal-articles-to-effect-delivery.md)
 
-*Undeliverable Postal Articles*
+*Undeliverable postal articles*
 
 - [Section 16: Undeliverable postal articles](sections/0016-undeliverable-postal-articles.md)
 - [Section 17: Disposal of unclaimed postal articles](sections/0017-disposal-of-unclaimed-postal-articles.md)
 - [Section 18: Postal articles required to be dealt with under other provisions](sections/0018-postal-articles-required-to-be-dealt-with-under-other-provisions.md)
 
-*General Obligations Relating to Postal Articles*
+*General obligations relating to postal articles*
 
 - [Section 19: Obligation to pass on postal articles](sections/0019-obligation-to-pass-on-postal-articles.md)
 - [Section 20: Wrongful divulgence of information](sections/0020-wrongful-divulgence-of-information.md)
@@ -51,25 +51,25 @@
 - [Section 24: Posting of dangerous enclosure](sections/0024-posting-of-dangerous-enclosure.md)
 - [Section 25: Recording on postal article incorrect time or place of posting](sections/0025-recording-on-postal-article-incorrect-time-or-place-of-posting.md)
 
-### Part 3: Registration of Postal Operators
+### Part 3: Registration of postal operators
 
 
 *Interpretation*
 
 - [Section 26: Definition of business of postal operator](sections/0026-definition-of-business-of-postal-operator.md)
 
-*Requirement for Postal Operators to be Registered*
+*Requirement for postal operators to be registered*
 
 - [Section 27: Postal operators must be registered](sections/0027-postal-operators-must-be-registered.md)
 - [Section 28: Offence](sections/0028-offence.md)
 
-*Registration of Postal Operators*
+*Registration of postal operators*
 
 - [Section 29: Applications for registration](sections/0029-applications-for-registration.md)
 - [Section 30: Cancellation of registration](sections/0030-cancellation-of-registration.md)
 - [Section 31: Offence relating to registration](sections/0031-offence-relating-to-registration.md)
 
-*Register of Postal Operators*
+*Register of postal operators*
 
 - [Section 32: Register of postal operators](sections/0032-register-of-postal-operators.md)
 - [Section 33: Requirement to notify Secretary of certain matters](sections/0033-requirement-to-notify-secretary-of-certain-matters.md)
@@ -82,14 +82,14 @@
 - [Section 37: Right of appeal](sections/0037-right-of-appeal.md)
 - [Section 38: Determination of appeals](sections/0038-determination-of-appeals.md)
 
-### Part 4: Postal Operators
+### Part 4: Postal operators
 
 
-*Postal Operators to Identify Mail*
+*Postal operators to identify mail*
 
 - [Section 39: Postal operator to identify mail accepted by it](sections/0039-postal-operator-to-identify-mail-accepted-by-it.md)
 
-*Erection of Public Letterboxes*
+*Erection of public letterboxes*
 
 - [Section 40: Public letterboxes](sections/0040-public-letterboxes.md)
 - [Section 41: Notice of work](sections/0041-notice-of-work.md)
@@ -97,16 +97,16 @@
 - [Section 43: Appeals in relation to conditions imposed](sections/0043-appeals-in-relation-to-conditions-imposed.md)
 - [Section 44: Determination of appeals](sections/0044-determination-of-appeals.md)
 
-*Loss or Delay of Letters*
+*Loss or delay of letters*
 
 - [Section 45: Loss or delay of letters](sections/0045-loss-or-delay-of-letters.md)
 
-*Obligations on Postal Operator Ceasing Business*
+*Obligations on postal operator ceasing business*
 
 - [Section 46: Postal operator must notify Secretary of intention to cease business](sections/0046-postal-operator-must-notify-secretary-of-intention-to-cease-business.md)
 - [Section 47: Obligations on postal operator ceasing business](sections/0047-obligations-on-postal-operator-ceasing-business.md)
 
-*Designated Postal Operators*
+*Designated postal operators*
 
 - [Section 48: Designation of postal operators as postal administration](sections/0048-designation-of-postal-operators-as-postal-administration.md)
 - [Section 49: Effect of designation](sections/0049-effect-of-designation.md)
@@ -116,14 +116,14 @@
 - [Section 53: Revocation of designation](sections/0053-revocation-of-designation.md)
 - [Section 54: Revocation, etc, of conditions](sections/0054-revocation-etc-of-conditions.md)
 
-*Disclosure of Information by the Corporation*
+*Disclosure of information by the corporation*
 
 - [Section 55: Information to Secretary](sections/0055-information-to-secretary.md)
 
-### Part 5: Miscellaneous Provisions
+### Part 5: Miscellaneous provisions
 
 
-*Offences and Penalties*
+*Offences and penalties*
 
 - [Section 56: Failure to comply with information disclosure requirements](sections/0056-failure-to-comply-with-information-disclosure-requirements.md)
 - [Section 57: Penalty](sections/0057-penalty.md)
@@ -134,7 +134,7 @@
 
 - [Section 60: Regulations](sections/0060-regulations.md)
 
-*Regulations—Information Disclosure*
+*Regulations—information disclosure*
 
 - [Section 61: Regulations requiring disclosure of information](sections/0061-regulations-requiring-disclosure-of-information.md)
 
@@ -150,4 +150,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Amended](schedules/9999-enactments-amended.md)
+- [Schedule: Enactments Amended](schedules/schedule-enactments-amended.md)
