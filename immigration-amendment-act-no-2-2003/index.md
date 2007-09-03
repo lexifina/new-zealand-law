@@ -32,4 +32,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments consequential on renaming of Residence Appeal Authority as Residence Review Board](schedules/9999-amendments-consequential-on-renaming-of-residence-appeal-authority-as.md)
+- [Schedule: Amendments consequential on renaming of Residence Appeal Authority as Residence Review Board](schedules/schedule-amendments-consequential-on-renaming-of-residence-appeal-authority-as.md)
