@@ -23,7 +23,7 @@
 - [Section 11: International obligations](sections/0011-international-obligations.md)
 - [Section 12: Financial obligations and reserves policy](sections/0012-financial-obligations-and-reserves-policy.md)
 - [Section 13: Governance of Board](sections/0013-governance-of-board.md)
-- [Section 14: Application of Part II of Commerce Act 1986](sections/0014-application-of-part-ii-of-commerce-act-1986.md)
+- [Section 14: Application of Part 2 of Commerce Act 1986](sections/0014-application-of-part-2-of-commerce-act-1986.md)
 - [Section 15: Provisions applying to directors](sections/0015-provisions-applying-to-directors.md)
 - [Section 16: Provisions applying to Board and board of directors](sections/0016-provisions-applying-to-board-and-board-of-directors.md)
 
@@ -122,7 +122,7 @@
 
 *No Crown liability*
 
-- [Section 80: No Crown liability for Board’s debts](sections/0080-no-crown-liability-for-boards-debts.md)
+- [Section 80: No Crown liability for Board's debts](sections/0080-no-crown-liability-for-board-s-debts.md)
 
 *Regulations and notices*
 
@@ -148,6 +148,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to directors](schedules/0001-provisions-applying-to-directors/index.md)
-- [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors/index.md)
+- [Schedule 1: Provisions applying to directors](schedules/0001-provisions-applying-to-directors.md)
+- [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors.md)
 - [Schedule 3: Forms of warrant](schedules/0003-forms-of-warrant.md)
