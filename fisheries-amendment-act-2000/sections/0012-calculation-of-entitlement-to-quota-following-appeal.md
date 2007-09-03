@@ -1,18 +1,20 @@
 # Section 12: Calculation of entitlement to quota following appeal
 
-- **((1))** Section 53(2) of the principal Act is amended by omitting the words of this section, and substituting the words or subsection (3), as the case may be,.
+- **(1)** Section 53(2) of the principal Act is amended by omitting the words of this section, and substituting the words or subsection (3), as the case may be,.
 
-- **((2))** Section 53 of the principal Act is amended by adding the following subsection:
+- **(2)** Section 53 of the principal Act is amended by adding the following subsection:
 
-  - **(“(3))** Despite subsection (1), every person who is entitled to receive a transfer of individual transferable quota under section 52 for a stock listed in the Fourth Schedule must receive an amount of individual transferable quota for the stock concerned that is the lesser of—
+  - **(3)** Despite subsection (1), every person who is entitled to receive a transfer of individual transferable quota under section 52 for a stock listed in the Fourth Schedule must receive an amount of individual transferable quota for the stock concerned that is the lesser of—
 
-    - **(“(a))** the number of shares the quota weight equivalent of which is equivalent to that person’s revised provisional catch history for the stock; or
+    - **(a)** the number of shares the quota weight equivalent of which is equivalent to that person's revised provisional catch history for the stock; or
 
-    - **(“(b))** the number of shares calculated in accordance with the following formula:
+    - **(b)** the number of shares calculated in accordance with the following formula:
+
+      a x 80 000 000 —————————————— b - (c x d÷e)
 
       where—
 
-      - **(a)** is the person’s revised provisional catch history
+      - **(a)** is the person's revised provisional catch history
 
       - **(b)** is the total revised provisional catch history held by persons eligible to receive quota for the stock
 
@@ -22,6 +24,6 @@
 
       - **(e)** is the lesser of—
 
-        - **((i))** d:
+        - **(i)** d:
 
-        - **((ii))** the total allowable commercial catch at the time of the allocations under section 50B.”
+        - **(ii)** the total allowable commercial catch at the time of the allocations under section 50B.

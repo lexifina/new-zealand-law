@@ -1,10 +1,10 @@
-# Schedule 4: South Island freshwater eel provisional catchhistory allocations
+# Schedule 4: South Island freshwater eel provisional catch history allocations
 
-*Made under ss 21–23*
+*Made under ss 21-23*
 
-### Part 1: Quota management area ANG11
+### 1: Quota management area ANG11
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (tonnes)* |
+| Legal name | Client number | Provisional catch history allocation (tonnes) |
 | --- | --- | --- |
 | Black, Hamish McPherson | 8860041 | 14.710 |
 | Brice, David Vivian | 8460263 | 0.400 |
@@ -14,9 +14,9 @@
 | Marlborough Seafoods Limited | 8463353 | 14.721 |
 | Tuna Fishing Partnership being Pacey, James Thomas & Pacey, Noeline Amber | 8760274 | 17.480 |
 
-### Part 2: Quota management area ANG12
+### 2: Quota management area ANG 12
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (tonnes)* |
+| Legal name | Client number | Provisional catch history allocation (tonnes) |
 | --- | --- | --- |
 | Arps, Colin Larry | 8470074 | 12.182 |
 | Beech, Rex Paul | 8490168 | 3.975 |
@@ -34,9 +34,9 @@
 | Taylor, Murray John | 8472373 | 1.399 |
 | Tuna Fishing Partnership being Pacey, James Thomas & Pacey, Noeline Amber | 8760274 | 4.720 |
 
-### Part 3: Quota management area ANG13
+### 3: Quota management area ANG13
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (tonnes)* |
+| Legal name | Client number | Provisional catch history allocation (tonnes) |
 | --- | --- | --- |
 | Cridge, Stuart Elliot Ken | 8470517 | 11.000 |
 | Goode, Roger Howard | 8470881 | 8.000 |
@@ -49,9 +49,9 @@
 | Smith, Clem George | 8472230 | 13.000 |
 | Vogel, Mark Lindsay | 8472506 | 9.000 |
 
-### Part 4: Quota management area ANG14
+### 4: Quota management area ANG14
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (tonnes)* |
+| Legal name | Client number | Provisional catch history allocation (tonnes) |
 | --- | --- | --- |
 | Beech, Rex Paul | 8490168 | 4.213 |
 | Bowis, Logan James | 8470241 | 0.079 |
@@ -67,9 +67,9 @@
 | Richardson, David Roy | 8492033 | 1.730 |
 | Van Erkel, Cederic Norman | 8680017 | 2.903 |
 
-### Part 5: Quota management area ANG15
+### 5: Quota management area ANG15
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (tonnes)* |
+| Legal name | Client number | Provisional catch history allocation (tonnes) |
 | --- | --- | --- |
 | Aggerholm, Asovale | 8490013 | 1.906 |
 | Beech, Rex Paul | 8490168 | 11.111 |
@@ -99,12 +99,12 @@
 | Stratford, Barry John & Stratford, Janice Valerie | 8492312 | 19.059 |
 | Swain, Murray John | 8493205 | 14.934 |
 | Thompson, Victor Donald | 8492420 | 25.007 |
-| Van Erkel, Cederic Norman | 8680017 | 6.359 |
-| White, Peter James | 8680016 | 5.517 |
+| Van Erkel, Cederic Norman | 8680017 | 5.5176.359 |
+| White, Peter James | 8680016 |  |
 
-### Part 6: Quota management area ANG16
+### 6: Quota management area ANG16
 
-| *Legal name* | *Client number* | *Provisional catch history allocation (tonnes)* |
+| Legal name | Client number | Provisional catch history allocation (tonnes) |
 | --- | --- | --- |
 | Bailey, Donal James | 8462837 | 4.950 |
 | Beck, Arnold Winston | 8460163 | 2.934 |

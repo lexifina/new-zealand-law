@@ -2,6 +2,6 @@
 
 For the purposes of this Part,—
 
-“**provisional catch history**, in relation to South Island freshwater eel, means the provisional catch history specified in Schedule 4
+**provisional catch history**, in relation to South Island fresh-water eel, means the provisional catch history specified in Schedule 4
 
-“**South Island freshwater eel** means freshwater eel in quota management areas ANG11 to ANG16.
+**South Island freshwater eel** means freshwater eel in quota management areas ANG11 to ANG16.
