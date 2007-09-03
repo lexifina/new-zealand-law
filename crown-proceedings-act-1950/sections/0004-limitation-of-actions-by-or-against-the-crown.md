@@ -1,3 +1,3 @@
-# Section 4: Limitation of actions by or against the Crown.
+# Section 4: Limitation of actions by or against the Crown
 
-The provisions of this Act shall be subject to the provisions of the Limitation Act, 1950, and of any other Act which limits the time within which proceedings may be brought by or against the Crown.
+The provisions of this Act shall be subject to the provisions of the Limitations Act 1950, and of any other Act which limits the time within which proceedings may be brought by or against the Crown.

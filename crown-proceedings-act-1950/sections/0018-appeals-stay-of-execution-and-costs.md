@@ -1,4 +1,4 @@
-# Section 18: Appeals, stay of execution, and costs.
+# Section 18: Appeals, stay of execution, and costs
 
 Subject to the provisions of this Act, all enactments and rules of Court relating to appeals and stay of execution shall, with any necessary modifications, apply to civil proceedings by or against the Crown under this Act as they apply to proceedings between subjects; and the costs of suit shall follow on either side as in ordinary cases between other suitors:
 
