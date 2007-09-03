@@ -7,4 +7,4 @@ And whereas by the said Letters Patent it is directed that the said Governor sha
 Provided always that the application of the said laws to the said islands may be modified either by such Proclamation as aforesaid, or by any law or laws to be from time to time passed by the Legislature of the said colony for the government of the said islands so annexed:
 And whereas it is expedient that a law should be passed by the General Assembly, as the Legislature of the Colony of New Zealand, for the purpose of giving effect to the said Letters Patent:
 
-Be it therefore enacted the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
