@@ -1,0 +1,13 @@
+# Schedule 1: Enactments amended
+
+*Made under Section 185*
+
+| Title of Enactment | Amendment |
+| --- | --- |
+| 1961, No 3-The International Finance Agreements Act 1961. (RS Vol 16, p 207) | By repealing section 4(2) (as added by section 4 of the International Finance Agreements Amendment Act 1976), and substituting the following subsection:2The Reserve Bank of New Zealand shall have power from time to time to acquire, hold, and deal with special drawing rights in accordance with the Fund Agreement; and, without limiting the generality of the expression *foreign exchange* in the Reserve Bank of New Zealand Act 1989, special drawing rights shall be deemed to be foreign exchange for the purposes of that Act. |
+| 1971, No 51-The Stamp and Cheque Duties Act 1971 | By repealing paragraph (q) of section 11(2) (as added by section 14 of the Reserves Bank of New Zealand Amendment Act 1986), and substituting the following paragraph:qParagraph (c) of subsection (2) of section 38AE of the Reserve Bank of New Zealand Act 1964 or paragraph (c) of subsection (2) of section 132 of the Reserve Bank of New Zealand Act 1989:. |
+| 1973, No 14-The Overseas Investment Act 1973 | By repealing section 13, and substituting the following section:13Services for CommissionThe Commission may enter into an agreement with the Reserve Bank or any other person for the provision of secretarial and clerical services. |
+|  |  |
+| 1989, No 11-The Corporations (Investigation and Management) Act 1989 | By repealing section 8 and substituting the following section:8Consultation with Reserve Bank1For the purposes of this section—**Registered bank** means a registered bank within the meaning of section 2 of the Reserves Bank of New Zealand Act 1989**Specified institution** means a person that continues to be subject to Part 5C of the Reserve Bank of New Zealand Act 1964 by virtue of section 190 of the Reserve Bank of New Zealand Act 1989.2The Registrar shall consult with the Reserve Bank before-aGiving a written notice requiring any registered bank or specified institution to supply any information under section 9 of this Act:bAppointing any person to carry out an investigation of the affairs of any registered bank or specified institution under section 19 of this Act:cGiving a written notice to any registered bank or specified institution that it is considered to be a corporation at risk.3The Securities Commission shall consult with the Reserve Bank before making a recommendation to the Minister under section 38 of this Act in respect of any registered bank or specified institution. |
+
+> An item relating to the Housing Corporation Act 1974 was repealed, as from 1 July 2001, by section 25(1)(c) Housing Corporation Amendment Act 2001 (2001 No 37).

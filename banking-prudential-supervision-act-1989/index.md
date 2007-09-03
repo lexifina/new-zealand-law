@@ -1,0 +1,435 @@
+# Reserve Bank of New Zealand Act 1989
+
+- Act 1989 No 157
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 3: Interpretation of provisions relating to false or misleading information](sections/0003-interpretation-of-provisions-relating-to-false-or-misleading-informati.md)
+- [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
+
+### Part 1: Constitution of Reserve Bank of New Zealand
+
+- [Section 5: Reserve Bank of New Zealand](sections/0005-reserve-bank-of-new-zealand.md)
+- [Section 6: Branches and agencies](sections/0006-branches-and-agencies.md)
+
+### Part 2: Functions and powers of Reserve Bank
+
+
+*Central bank*
+
+- [Section 7: Bank to act as central bank](sections/0007-bank-to-act-as-central-bank.md)
+
+*Monetary policy*
+
+- [Section 8: Primary function of Bank](sections/0008-primary-function-of-bank.md)
+- [Section 9: Policy targets](sections/0009-policy-targets.md)
+- [Section 10: Formulation and implementation of monetary policy](sections/0010-formulation-and-implementation-of-monetary-policy.md)
+- [Section 11: Governor to ensure policy targets followed](sections/0011-governor-to-ensure-policy-targets-followed.md)
+- [Section 12: Bank may be directed to formulate and implement monetary policy for different economic objective](sections/0012-bank-may-be-directed-to-formulate-and-implement-monetary-policy-for-di.md)
+- [Section 13: Bank's primary function not affected](sections/0013-bank-s-primary-function-not-affected.md)
+- [Section 14: Advice concerning effects of monetary policy](sections/0014-advice-concerning-effects-of-monetary-policy.md)
+- [Section 15: Policy statements](sections/0015-policy-statements.md)
+
+*Foreign exchange*
+
+- [Section 16: Dealing in foreign exchange by Bank](sections/0016-dealing-in-foreign-exchange-by-bank.md)
+- [Section 17: Power of Minister to direct Bank to deal in foreign exchange within guidelines](sections/0017-power-of-minister-to-direct-bank-to-deal-in-foreign-exchange-within-gu.md)
+- [Section 18: Power of Minister to fix exchange rates for foreign exchange dealing by Bank](sections/0018-power-of-minister-to-fix-exchange-rates-for-foreign-exchange-dealing-b.md)
+- [Section 19: Effect of directions on policy targets](sections/0019-effect-of-directions-on-policy-targets.md)
+- [Section 20: Effect of directions on monetary policy](sections/0020-effect-of-directions-on-monetary-policy.md)
+- [Section 21: Foreign exchange gains and losses](sections/0021-foreign-exchange-gains-and-losses.md)
+- [Section 22: Temporary suspension of foreign exchange business](sections/0022-temporary-suspension-of-foreign-exchange-business.md)
+- [Section 23: Bank to advise Minister on foreign exchange matters](sections/0023-bank-to-advise-minister-on-foreign-exchange-matters.md)
+- [Section 24: Foreign reserves](sections/0024-foreign-reserves.md)
+
+*Currency*
+
+- [Section 25: Issue of currency by Bank](sections/0025-issue-of-currency-by-bank.md)
+- [Section 26: Power of Bank to call in currency](sections/0026-power-of-bank-to-call-in-currency.md)
+- [Section 27: Legal tender](sections/0027-legal-tender.md)
+- [Section 28: Defacing bank notes](sections/0028-defacing-bank-notes.md)
+- [Section 29: Making or issuing of other bank notes or coins](sections/0029-making-or-issuing-of-other-bank-notes-or-coins.md)
+- [Section 30: Reproduction or imitation of currency](sections/0030-reproduction-or-imitation-of-currency.md)
+
+*Other functions and powers*
+
+- [Section 31: Bank to act as lender of last resort](sections/0031-bank-to-act-as-lender-of-last-resort.md)
+- [Section 32: Bank may provide settlement account services](sections/0032-bank-may-provide-settlement-account-services.md)
+- [Section 33: Financial sector policy advice](sections/0033-financial-sector-policy-advice.md)
+- [Section 34: Government banking business](sections/0034-government-banking-business.md)
+- [Section 35: Securities registry services](sections/0035-securities-registry-services.md)
+- [Section 36: Bank may require financial institution to supply information](sections/0036-bank-may-require-financial-institution-to-supply-information.md)
+- [Section 37: Failure to supply information](sections/0037-failure-to-supply-information.md)
+- [Section 38: Requirement that information be audited](sections/0038-requirement-that-information-be-audited.md)
+- [Section 39: Powers](sections/0039-powers.md)
+
+### Part 3: Management of Reserve Bank
+
+
+*Governor and Deputy Governor*
+
+- [Section 40: Governor](sections/0040-governor.md)
+- [Section 41: Duties of Governor](sections/0041-duties-of-governor.md)
+- [Section 42: Conditions of employment of Governor](sections/0042-conditions-of-employment-of-governor.md)
+- [Section 43: Deputy Governor](sections/0043-deputy-governor.md)
+- [Section 44: Conditions of employment of Deputy Governor](sections/0044-conditions-of-employment-of-deputy-governor.md)
+- [Section 45: Removal of Deputy Governor from office](sections/0045-removal-of-deputy-governor-from-office.md)
+- [Section 46: Disqualification of Governor and Deputy Governor](sections/0046-disqualification-of-governor-and-deputy-governor.md)
+- [Section 47: Incapacity of Governor and Deputy Chief Executive](sections/0047-incapacity-of-governor-and-deputy-chief-executive.md)
+- [Section 48: Vacancy in office of Governor](sections/0048-vacancy-in-office-of-governor.md)
+- [Section 49: Removal of Governor from office](sections/0049-removal-of-governor-from-office.md)
+- [Section 50: Removal of Deputy Governor from office by Order in Council](sections/0050-removal-of-deputy-governor-from-office-by-order-in-council.md)
+- [Section 51: Delegation](sections/0051-delegation.md)
+
+*Board of directors*
+
+- [Section 52: Board of directors](sections/0052-board-of-directors.md)
+- [Section 53: Duties of Board](sections/0053-duties-of-board.md)
+- [Section 53A: Board must prepare annual report](sections/0053a-board-must-prepare-annual-report.md)
+- [Section 54: Membership of Board](sections/0054-membership-of-board.md)
+- [Section 55: Term of office of non-executive directors](sections/0055-term-of-office-of-non-executive-directors.md)
+- [Section 56: Considerations affecting appointment of non-executive directors](sections/0056-considerations-affecting-appointment-of-non-executive-directors.md)
+- [Section 57: Extraordinary vacancies](sections/0057-extraordinary-vacancies.md)
+- [Section 58: Disqualification of non-executive directors](sections/0058-disqualification-of-non-executive-directors.md)
+- [Section 59: Removal from office of non-executive directors](sections/0059-removal-from-office-of-non-executive-directors.md)
+- [Section 59A: Chairperson of Board](sections/0059a-chairperson-of-board.md)
+- [Section 60: Meetings of Board](sections/0060-meetings-of-board.md)
+- [Section 60A: Teleconference meeting](sections/0060a-teleconference-meeting.md)
+- [Section 60B: Directors to be notified of meetings](sections/0060b-directors-to-be-notified-of-meetings.md)
+- [Section 60C: Who presides at meetings of Board](sections/0060c-who-presides-at-meetings-of-board.md)
+- [Section 61: Directors to disclose interests](sections/0061-directors-to-disclose-interests.md)
+- [Section 62: Committees](sections/0062-committees.md)
+- [Section 63: Fees and expenses of non-executive directors](sections/0063-fees-and-expenses-of-non-executive-directors.md)
+
+### Part 4: Use of words *bank*, *banker*, and *banking*
+
+> Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section 10 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). The heading to the previous Part 4 read Use of Words *bank*, *banker*, and *banking*. *See* sections 49 to 52 of that Act as to the transitional provisions.
+
+
+*Limit on use of restricted words in name or title*
+
+- [Section 64: Limit on use of restricted words in name or title](sections/0064-limit-on-use-of-restricted-words-in-name-or-title.md)
+- [Section 65: Bank may authorise use of restricted words in name or title](sections/0065-bank-may-authorise-use-of-restricted-words-in-name-or-title.md)
+- [Section 66: Certain persons exempt from application of section 64](sections/0066-certain-persons-exempt-from-application-of-section-64.md)
+- [Section 66A: Application of Companies Act 1993](sections/0066a-application-of-companies-act-1993.md)
+
+*Limit on use of restricted words in advertisement*
+
+- [Section 66B: Limit on use of restricted words in advertisement](sections/0066b-limit-on-use-of-restricted-words-in-advertisement.md)
+
+*Powers of Bank in relation to use of restricted words*
+
+- [Section 66C: Power to obtain information](sections/0066c-power-to-obtain-information.md)
+- [Section 66D: Power to require change of name, etc](sections/0066d-power-to-require-change-of-name-etc.md)
+- [Section 66E: Power to appoint person to enter and search premises](sections/0066e-power-to-appoint-person-to-enter-and-search-premises.md)
+- [Section 66F: Requirements on entering and searching premises](sections/0066f-requirements-on-entering-and-searching-premises.md)
+- [Section 66G: Confidentiality of information or documents](sections/0066g-confidentiality-of-information-or-documents.md)
+- [Section 66H: Limits on further disclosure of information or documents published or disclosed under section 66G](sections/0066h-limits-on-further-disclosure-of-information-or-documents-published-or.md)
+- [Section 66I: Procedure for obtaining warrants](sections/0066i-procedure-for-obtaining-warrants.md)
+- [Section 66J: Effect of warrant](sections/0066j-effect-of-warrant.md)
+- [Section 66K: Effect of proceedings](sections/0066k-effect-of-proceedings.md)
+- [Section 66L: Effect of final decision that exercise of powers under section 66E unlawful](sections/0066l-effect-of-final-decision-that-exercise-of-powers-under-section-66e-unl.md)
+
+*Penalty for offences against this Part*
+
+- [Section 66M: Penalty for offences](sections/0066m-penalty-for-offences.md)
+
+### Part 5: Registration of banks and prudential supervision of registered banks
+
+> The heading Provisions Applying to Disclosure Statements was substituted for the heading Provisions Applying to Disclosure Statements and Advertisements, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+
+> The heading Access to information by home country supervisor was inserted, as from 21 August 2003, by section 26 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+
+> The heading Reserve Bank may give directions was substituted for the heading Registered banks may be required to consult with Reserve Bank, as from 21 August 2003, by section 29 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+
+> The heading Penalties for offences against this Part was inserted, as from 21 August 2003, by section 40 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+
+- [Section 67A: Interpretation in this Part](sections/0067a-interpretation-in-this-part.md)
+- [Section 67: Registration and prudential supervision](sections/0067-registration-and-prudential-supervision.md)
+- [Section 68: Exercise of powers under this Part](sections/0068-exercise-of-powers-under-this-part.md)
+- [Section 68A: Trans-Tasman co-operation](sections/0068a-trans-tasman-co-operation.md)
+
+*Registration of banks*
+
+- [Section 69: Register](sections/0069-register.md)
+- [Section 70: Application for registration](sections/0070-application-for-registration.md)
+- [Section 71: Voluntary removal of name from register](sections/0071-voluntary-removal-of-name-from-register.md)
+- [Section 72: Offence for person who is not registered bank to hold itself out to be registered bank](sections/0072-offence-for-person-who-is-not-registered-bank-to-hold-itself-out-to-be.md)
+- [Section 73: Determination of applications](sections/0073-determination-of-applications.md)
+- [Section 73A: Further matters to which Bank must have regard if applicant is overseas person](sections/0073a-further-matters-to-which-bank-must-have-regard-if-applicant-is-oversea.md)
+- [Section 73B: Further matters to which Bank must have regard if applicant is subsidiary of overseas person](sections/0073b-further-matters-to-which-bank-must-have-regard-if-applicant-is-subsidi.md)
+- [Section 74: Conditions of registration](sections/0074-conditions-of-registration.md)
+- [Section 75: Publication of principles](sections/0075-publication-of-principles.md)
+- [Section 76: Registration of certain persons](sections/0076-registration-of-certain-persons.md)
+- [Section 77: Cancellation of registration](sections/0077-cancellation-of-registration.md)
+- [Section 77A: Changes of ownership](sections/0077a-changes-of-ownership.md)
+- [Section 77B: Effect of section 77A on contracts, etc](sections/0077b-effect-of-section-77a-on-contracts-etc.md)
+- [Section 78: Carrying on business in prudent manner](sections/0078-carrying-on-business-in-prudent-manner.md)
+- [Section 79: Annual fee](sections/0079-annual-fee.md) *(repealed)*
+- [Section 80: Credit rating of registered banks](sections/0080-credit-rating-of-registered-banks.md)
+
+*Financial disclosure by registered banks*
+
+- [Section 81: Public disclosure of information or data by registered banks](sections/0081-public-disclosure-of-information-or-data-by-registered-banks.md)
+- [Section 81AA: Further matters that maybe prescribed](sections/0081aa-further-matters-that-maybe-prescribed.md)
+- [Section 81AB: Disclosure statement not required to include information or data about customers or clients of registered banks](sections/0081ab-disclosure-statement-not-required-to-include-information-or-data-about.md)
+- [Section 81AC: Duty to supply information or data to registered bank](sections/0081ac-duty-to-supply-information-or-data-to-registered-bank.md)
+- [Section 81A: Bank to consult](sections/0081a-bank-to-consult.md)
+- [Section 82: Disclosure statements must be signed](sections/0082-disclosure-statements-must-be-signed.md)
+- [Section 83: Bank may require disclosure statement to be corrected](sections/0083-bank-may-require-disclosure-statement-to-be-corrected.md)
+- [Section 84: Interpretation](sections/0084-interpretation.md) *(repealed)*
+- [Section 85: Content of advertisements by registered banks](sections/0085-content-of-advertisements-by-registered-banks.md) *(repealed)*
+- [Section 86: Regulations](sections/0086-regulations.md) *(repealed)*
+- [Section 87: Offence to advertise in contravention of regulations](sections/0087-offence-to-advertise-in-contravention-of-regulations.md) *(repealed)*
+- [Section 88: Bank may prohibit advertisements by registered banks](sections/0088-bank-may-prohibit-advertisements-by-registered-banks.md) *(repealed)*
+
+*Provisions applying to disclosure statements*
+
+- [Section 89: Offence to fail to publish required information in disclosure statement](sections/0089-offence-to-fail-to-publish-required-information-in-disclosure-statemen.md)
+- [Section 89A: Offence to publish false or misleading disclosure statements](sections/0089a-offence-to-publish-false-or-misleading-disclosure-statements.md)
+- [Section 89B: Offence to fail to make most recent disclosure statement publicly available](sections/0089b-offence-to-fail-to-make-most-recent-disclosure-statement-publicly-avai.md)
+- [Section 89C: Other offences in relation to disclosure statements](sections/0089c-other-offences-in-relation-to-disclosure-statements.md)
+- [Section 90: Civil liability](sections/0090-civil-liability.md)
+- [Section 91: Defences](sections/0091-defences.md)
+- [Section 92: Fair Trading Act 1986 not affected](sections/0092-fair-trading-act-1986-not-affected.md)
+
+*Supply of information*
+
+- [Section 93: Supply of information by registered banks for purposes of prudential supervision](sections/0093-supply-of-information-by-registered-banks-for-purposes-of-prudential-s.md)
+- [Section 93A: Scope of notice under section 93](sections/0093a-scope-of-notice-under-section-93.md)
+- [Section 93B: Certain persons may be required to supply information to registered banks](sections/0093b-certain-persons-may-be-required-to-supply-information-to-registered-ba.md)
+- [Section 93C: Supply of information by other persons for purposes of prudential supervision](sections/0093c-supply-of-information-by-other-persons-for-purposes-of-prudential-supe.md)
+- [Section 94: Requirement that information, data, or forecasts be audited](sections/0094-requirement-that-information-data-or-forecasts-be-audited.md)
+- [Section 95: Bank may require report relating to registered banks, etc](sections/0095-bank-may-require-report-relating-to-registered-banks-etc.md)
+- [Section 95A: Bank may require report under section 95 to be published](sections/0095a-bank-may-require-report-under-section-95-to-be-published.md)
+- [Section 96: Disclosure of information to Bank by auditors](sections/0096-disclosure-of-information-to-bank-by-auditors.md)
+- [Section 97: Auditor to inform of intention to disclose](sections/0097-auditor-to-inform-of-intention-to-disclose.md)
+- [Section 98: Protection of auditors](sections/0098-protection-of-auditors.md)
+
+*Access to information by home country supervisor*
+
+- [Section 98A: Access to information by home country supervisor](sections/0098a-access-to-information-by-home-country-supervisor.md)
+- [Section 98B: Duties of person on receipt of notice under section 98A](sections/0098b-duties-of-person-on-receipt-of-notice-under-section-98a.md)
+
+*Powers to obtain information and documents*
+
+- [Section 99: Powers to obtain information and documents](sections/0099-powers-to-obtain-information-and-documents.md)
+- [Section 100: Requirements on entering and searching premises](sections/0100-requirements-on-entering-and-searching-premises.md)
+
+*Investigations*
+
+- [Section 101: Investigation of affairs of registered bank](sections/0101-investigation-of-affairs-of-registered-bank.md)
+- [Section 102: Powers of person appointed to carry out investigation](sections/0102-powers-of-person-appointed-to-carry-out-investigation.md)
+- [Section 103: Offences in relation to investigations](sections/0103-offences-in-relation-to-investigations.md)
+- [Section 104: Requirements to be complied with by person carrying out investigation](sections/0104-requirements-to-be-complied-with-by-person-carrying-out-investigation.md)
+
+*Miscellaneous provisions*
+
+- [Section 105: Confidentiality of information](sections/0105-confidentiality-of-information.md)
+- [Section 106: Procedure for obtaining warrants](sections/0106-procedure-for-obtaining-warrants.md)
+- [Section 107: Effect of warrant](sections/0107-effect-of-warrant.md)
+- [Section 108: Effect of proceedings](sections/0108-effect-of-proceedings.md)
+- [Section 109: Effect of final decision that exercise of powers under section 99 unlawful](sections/0109-effect-of-final-decision-that-exercise-of-powers-under-section-99-unla.md)
+- [Section 110: Effect of final decision that exercise of powers under section 101 or section 102 unlawful](sections/0110-effect-of-final-decision-that-exercise-of-powers-under-section-101-or.md)
+
+*Reserve Bank may give directions*
+
+- [Section 111: Bank may require registered bank to consult](sections/0111-bank-may-require-registered-bank-to-consult.md) *(repealed)*
+- [Section 112: Bank may give advice and assistance](sections/0112-bank-may-give-advice-and-assistance.md) *(repealed)*
+- [Section 113: Bank may give directions](sections/0113-bank-may-give-directions.md)
+- [Section 113A: Scope of directions](sections/0113a-scope-of-directions.md)
+- [Section 113B: Power to remove, replace, or appoint directors](sections/0113b-power-to-remove-replace-or-appoint-directors.md)
+- [Section 114: Offence to contravene directions](sections/0114-offence-to-contravene-directions.md)
+- [Section 115: Offence to disclose giving of direction](sections/0115-offence-to-disclose-giving-of-direction.md)
+- [Section 116: Miscellaneous provisions with respect to directions and dispositions](sections/0116-miscellaneous-provisions-with-respect-to-directions-and-dispositions.md)
+
+*Statutory management of registered banks*
+
+- [Section 117: Statutory management of registered banks and associated persons](sections/0117-statutory-management-of-registered-banks-and-associated-persons.md)
+- [Section 118: Grounds on which registered bank may be declared to be subject to statutory management](sections/0118-grounds-on-which-registered-bank-may-be-declared-to-be-subject-to-stat.md)
+- [Section 119: Advisory committee](sections/0119-advisory-committee.md)
+- [Section 120: Statutory manager to comply with directions of Bank](sections/0120-statutory-manager-to-comply-with-directions-of-bank.md)
+- [Section 121: Considerations affecting exercise of powers by statutory manager](sections/0121-considerations-affecting-exercise-of-powers-by-statutory-manager.md)
+- [Section 121A: Statutory manager to avoid actions likely to have detrimental effect](sections/0121a-statutory-manager-to-avoid-actions-likely-to-have-detrimental-effect.md)
+- [Section 122: Moratorium](sections/0122-moratorium.md)
+- [Section 123: Statutory manager may incorporate company under Companies Act 1993 to acquire business of branch of foreign institution](sections/0123-statutory-manager-may-incorporate-company-under-companies-act-1993-to.md)
+- [Section 124: Vesting of property subject to security](sections/0124-vesting-of-property-subject-to-security.md)
+- [Section 125: Proof of vesting](sections/0125-proof-of-vesting.md)
+- [Section 126: Prohibition against removal of assets](sections/0126-prohibition-against-removal-of-assets.md)
+- [Section 127: Statutory manager may suspend payment of money owing](sections/0127-statutory-manager-may-suspend-payment-of-money-owing.md)
+- [Section 128: Management of registered bank to vest in statutory manager](sections/0128-management-of-registered-bank-to-vest-in-statutory-manager.md)
+- [Section 129: Powers of statutory manager](sections/0129-powers-of-statutory-manager.md)
+- [Section 130: Statutory manager empowered to carry on business of registered bank](sections/0130-statutory-manager-empowered-to-carry-on-business-of-registered-bank.md)
+- [Section 131: Statutory manager may pay creditors and compromise claims](sections/0131-statutory-manager-may-pay-creditors-and-compromise-claims.md)
+- [Section 132: Sale of registered bank](sections/0132-sale-of-registered-bank.md)
+- [Section 133: Consents not required under other Acts](sections/0133-consents-not-required-under-other-acts.md)
+- [Section 134: Sale of property or assets subject to a security](sections/0134-sale-of-property-or-assets-subject-to-a-security.md)
+- [Section 135: Proof of transactions](sections/0135-proof-of-transactions.md)
+- [Section 136: Liquidation of registered banks](sections/0136-liquidation-of-registered-banks.md)
+- [Section 137: Provisions applying where liabilities included in sale](sections/0137-provisions-applying-where-liabilities-included-in-sale.md)
+- [Section 138: Power to trace property improperly disposed of](sections/0138-power-to-trace-property-improperly-disposed-of.md)
+- [Section 139: Application of certain provisions of Companies Act 1993](sections/0139-application-of-certain-provisions-of-companies-act-1993.md)
+
+*Miscellaneous provisions*
+
+- [Section 140: Application of this Part to joint statutory managers, associated persons, and subsidiaries](sections/0140-application-of-this-part-to-joint-statutory-managers-associated-person.md)
+- [Section 141: Termination of appointment of statutory manager](sections/0141-termination-of-appointment-of-statutory-manager.md)
+- [Section 142: Statutory manager may apply to High Court for directions](sections/0142-statutory-manager-may-apply-to-high-court-for-directions.md)
+- [Section 143: Prior winding up, liquidation, or receivership to cease](sections/0143-prior-winding-up-liquidation-or-receivership-to-cease.md)
+- [Section 143A: Continuation of statutory management](sections/0143a-continuation-of-statutory-management.md)
+- [Section 144: Termination of statutory management](sections/0144-termination-of-statutory-management.md)
+- [Section 145: Obligations incurred by statutory manager](sections/0145-obligations-incurred-by-statutory-manager.md)
+- [Section 146: Indemnity](sections/0146-indemnity.md) *(repealed)*
+- [Section 147: Registered bank not entitled to be informed about exercise of powers](sections/0147-registered-bank-not-entitled-to-be-informed-about-exercise-of-powers.md)
+- [Section 148: Expenses of statutory management](sections/0148-expenses-of-statutory-management.md)
+- [Section 149: Advances to statutory manager and members of advisory committee](sections/0149-advances-to-statutory-manager-and-members-of-advisory-committee.md)
+- [Section 150: Duty to deliver books and property to statutory manager](sections/0150-duty-to-deliver-books-and-property-to-statutory-manager.md)
+- [Section 151: Offence to destroy, alter, or conceal records](sections/0151-offence-to-destroy-alter-or-conceal-records.md)
+- [Section 152: Regulations relating to powers of Bank and statutory manager](sections/0152-regulations-relating-to-powers-of-bank-and-statutory-manager.md)
+- [Section 153: Application of other Acts](sections/0153-application-of-other-acts.md)
+- [Section 154: Appointment of auditors](sections/0154-appointment-of-auditors.md)
+- [Section 155: Annual accounts](sections/0155-annual-accounts.md)
+- [Section 156: Annual report by statutory manager](sections/0156-annual-report-by-statutory-manager.md)
+
+*Penalties for offences against this Part*
+
+- [Section 156AA: Penalty for miscellaneous offences](sections/0156aa-penalty-for-miscellaneous-offences.md)
+- [Section 156AB: Penalty for offences relating to supply of information, etc](sections/0156ab-penalty-for-offences-relating-to-supply-of-information-etc.md)
+- [Section 156AC: Penalty for offences relating to registration of banks, disclosure statements, prudential supervision of registered banks, etc](sections/0156ac-penalty-for-offences-relating-to-registration-of-banks-disclosure-stat.md)
+
+### Part 5A: Retention of documents by banks
+
+> Part 5A was inserted, as from 30 June 1995, by section 2 Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
+
+- [Section 156A: Retention of documents by banks](sections/0156a-retention-of-documents-by-banks.md)
+
+### Part 5B: Oversight of payment systems
+
+> Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section 42 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+
+
+*General*
+
+- [Section 156B: Exercise of powers under this Part](sections/0156b-exercise-of-powers-under-this-part.md)
+
+*Supply of information relating to payment systems*
+
+- [Section 156C: Requirement to supply information relating to payment system](sections/0156c-requirement-to-supply-information-relating-to-payment-system.md)
+- [Section 156D: Offence to fail to supply information](sections/0156d-offence-to-fail-to-supply-information.md)
+- [Section 156E: Requirement that information be audited](sections/0156e-requirement-that-information-be-audited.md)
+- [Section 156F: Offence not to comply with requirement for audit](sections/0156f-offence-not-to-comply-with-requirement-for-audit.md)
+
+*Disclosure of information relating to payment systems*
+
+- [Section 156G: Disclosure of information](sections/0156g-disclosure-of-information.md)
+- [Section 156H: Limits on further disclosure of information](sections/0156h-limits-on-further-disclosure-of-information.md)
+- [Section 156I: Application of other enactments to information published or disclosed under section 156G](sections/0156i-application-of-other-enactments-to-information-published-or-disclosed.md)
+
+*Penalties for offences against this Part*
+
+- [Section 156J: Penalties for offences](sections/0156j-penalties-for-offences.md)
+
+### Part 5C: Designated payment systems
+
+> Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section 42 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+
+
+*General*
+
+- [Section 156K: Exercise of powers under this Part](sections/0156k-exercise-of-powers-under-this-part.md)
+- [Section 156L: Definitions for this Part](sections/0156l-definitions-for-this-part.md)
+
+*Designation*
+
+- [Section 156M: Designation of payment system](sections/0156m-designation-of-payment-system.md)
+- [Section 156N: Bank's recommendation subject to procedure in sections 156V to 156X](sections/0156n-bank-s-recommendation-subject-to-procedure-in-sections-156v-to-156x.md)
+
+*Effect of designation*
+
+- [Section 156O: Rules of designated payment system are valid and enforceable](sections/0156o-rules-of-designated-payment-system-are-valid-and-enforceable.md)
+- [Section 156P: Settlements must not be reversed, etc](sections/0156p-settlements-must-not-be-reversed-etc.md)
+- [Section 156Q: Limits on application of section 156P(1)](sections/0156q-limits-on-application-of-section-156p-1.md)
+- [Section 156R: Netting is valid and enforceable](sections/0156r-netting-is-valid-and-enforceable.md)
+- [Section 156S: Certain provisions of Companies Act 1993 and of Insolvency Act 1967 not to apply to netting](sections/0156s-certain-provisions-of-companies-act-1993-and-of-insolvency-act-1967-no.md)
+- [Section 156T: Limits on effect of section 156O or section 156P or section 156R](sections/0156t-limits-on-effect-of-section-156o-or-section-156p-or-section-156r.md)
+- [Section 156U: Certain enactments prevail over sections 156O, 156P, and 156R](sections/0156u-certain-enactments-prevail-over-sections-156o-156p-and-156r.md)
+
+*Procedure for making designation*
+
+- [Section 156V: Application for designation](sections/0156v-application-for-designation.md)
+- [Section 156W: Consideration of application](sections/0156w-consideration-of-application.md)
+- [Section 156X: Decision on application](sections/0156x-decision-on-application.md)
+
+*Further provisions relating to designation*
+
+- [Section 156Y: Variation of designation](sections/0156y-variation-of-designation.md)
+- [Section 156Z: Revocation of designation](sections/0156z-revocation-of-designation.md)
+- [Section 156ZA: Settlement and netting not affected by variation or revocation of designation](sections/0156za-settlement-and-netting-not-affected-by-variation-or-revocation-of-desi.md)
+- [Section 156ZB: Matters Bank may have regard to in recommending variation or revocation of designation](sections/0156zb-matters-bank-may-have-regard-to-in-recommending-variation-or-revocatio.md)
+- [Section 156ZC: Procedure for variation or revocation of designation](sections/0156zc-procedure-for-variation-or-revocation-of-designation.md)
+
+*Supply of information*
+
+- [Section 156ZD: Supply of information relating to designated payment system](sections/0156zd-supply-of-information-relating-to-designated-payment-system.md)
+- [Section 156ZE: Contact person must be notified of insolvency](sections/0156ze-contact-person-must-be-notified-of-insolvency.md)
+
+### Part 6: Financial and other matters
+
+- [Section 157: Financial year](sections/0157-financial-year.md)
+
+*Income and expenditure*
+
+- [Section 158: Meaning of notional surplus income](sections/0158-meaning-of-notional-surplus-income.md)
+- [Section 159: Funding agreements](sections/0159-funding-agreements.md)
+- [Section 160: Contents of funding agreements](sections/0160-contents-of-funding-agreements.md)
+- [Section 161: Funding agreements to be ratified by House of Representatives](sections/0161-funding-agreements-to-be-ratified-by-house-of-representatives.md)
+- [Section 162: Application of surplus income](sections/0162-application-of-surplus-income.md)
+- [Section 162A: Obligation to provide statement of intent](sections/0162a-obligation-to-provide-statement-of-intent.md)
+- [Section 162B: Content of statement of intent](sections/0162b-content-of-statement-of-intent.md)
+- [Section 162C: Process for providing statement of intent to Minister](sections/0162c-process-for-providing-statement-of-intent-to-minister.md)
+- [Section 162D: Amendments by Bank to statement of intent](sections/0162d-amendments-by-bank-to-statement-of-intent.md)
+- [Section 162E: Statement of intent stands referred to House of Representatives](sections/0162e-statement-of-intent-stands-referred-to-house-of-representatives.md)
+- [Section 163: Annual reports and accounts](sections/0163-annual-reports-and-accounts.md)
+- [Section 163A: Bank not Crown entity](sections/0163a-bank-not-crown-entity.md)
+- [Section 164: Contents of financial statements](sections/0164-contents-of-financial-statements.md)
+- [Section 165: Management statements](sections/0165-management-statements.md)
+- [Section 166: Auditor-General to be auditor of Bank](sections/0166-auditor-general-to-be-auditor-of-bank.md)
+- [Section 167: Performance audit](sections/0167-performance-audit.md)
+
+### Part 7: Miscellaneous provisions
+
+- [Section 168: Bank to be *good employer*](sections/0168-bank-to-be-good-employer.md)
+- [Section 169: Bank to exhibit sense of social responsibility](sections/0169-bank-to-exhibit-sense-of-social-responsibility.md)
+- [Section 170: Application of Banking Act 1982 to Bank](sections/0170-application-of-banking-act-1982-to-bank.md) *(repealed)*
+- [Section 171: Conflict with other Acts](sections/0171-conflict-with-other-acts.md)
+- [Section 172: Obligations under this Act not limited](sections/0172-obligations-under-this-act-not-limited.md)
+- [Section 173: Regulations](sections/0173-regulations.md)
+- [Section 174: Consents under regulations](sections/0174-consents-under-regulations.md)
+- [Section 175: Offences against regulations](sections/0175-offences-against-regulations.md)
+- [Section 175A: Privilege against self-incrimination no excuse](sections/0175a-privilege-against-self-incrimination-no-excuse.md)
+- [Section 175B: Admissibility of self-incriminating statements](sections/0175b-admissibility-of-self-incriminating-statements.md)
+- [Section 176: Penalties for offences](sections/0176-penalties-for-offences.md)
+- [Section 177: Time limit for prosecutions](sections/0177-time-limit-for-prosecutions.md)
+- [Section 178: Evidence](sections/0178-evidence.md)
+- [Section 179: Protection from liability](sections/0179-protection-from-liability.md)
+- [Section 179A: Indemnity](sections/0179a-indemnity.md)
+- [Section 180: Amendment to Income Tax Act 1976](sections/0180-amendment-to-income-tax-act-1976.md) *(repealed)*
+- [Section 181: Amendments to Securities Act 1978](sections/0181-amendments-to-securities-act-1978.md)
+- [Section 182: Amendments to Superannuation Schemes Act 1989](sections/0182-amendments-to-superannuation-schemes-act-1989.md)
+- [Section 183: Amendments to Trustee Banks Restructuring Act 1988](sections/0183-amendments-to-trustee-banks-restructuring-act-1988.md) *(repealed)*
+- [Section 184: Amendment to Securities Amendment Act 1988](sections/0184-amendment-to-securities-amendment-act-1988.md)
+- [Section 185: Consequential amendments](sections/0185-consequential-amendments.md)
+- [Section 186: Repeals and savings](sections/0186-repeals-and-savings.md)
+- [Section 187: References to trading banks to be read as references to registered banks](sections/0187-references-to-trading-banks-to-be-read-as-references-to-registered-ban.md)
+- [Section 188: Savings](sections/0188-savings.md)
+- [Section 189: Procedure for applying this Act to persons subject to statutory management under Reserve Bank of New Zealand Act 1964](sections/0189-procedure-for-applying-this-act-to-persons-subject-to-statutory-manage.md)
+- [Section 190: Transitional provisions in relation to Part 5A and Part 5C of Reserve Bank of New Zealand Act 1964](sections/0190-transitional-provisions-in-relation-to-part-5a-and-part-5c-of-reserve.md)
+- [Section 191: Transitional provisions in relation to office holders](sections/0191-transitional-provisions-in-relation-to-office-holders.md)
+- [Section 192: Transitional provision in relation to accounts of Bank](sections/0192-transitional-provision-in-relation-to-accounts-of-bank.md)
+
+### Schedules
+
+- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
