@@ -14,5 +14,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Imperial Enactments in Force in New Zealand](schedules/0001-imperial-enactments-in-force-in-new-zealand.md)
-- [SECOND SCHEDULE: Imperial Subordinate Legislation in Force in New Zealand](schedules/0002-imperial-subordinate-legislation-in-force-in-new-zealand.md)
+- [Schedule 1: Imperial enactments in force in New Zealand](schedules/0001-imperial-enactments-in-force-in-new-zealand.md)
+- [Schedule 2: Imperial subordinate legislation in force in New Zealand](schedules/0002-imperial-subordinate-legislation-in-force-in-new-zealand.md)
