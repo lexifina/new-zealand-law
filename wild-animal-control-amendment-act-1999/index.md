@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Tide](sections/0001-short-tide.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Ownership of wild animals](sections/0003-ownership-of-wild-animals.md)
 - [Section 4: Deer farms](sections/0004-deer-farms.md)
