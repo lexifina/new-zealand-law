@@ -1,5 +1,5 @@
-# Section 117: Saving for Royal prerogative, etc.
+# Section 117: Saving for Royal prerogative, etc
 
-- **((1))** Nothing in this Act shall take away, abridge, or prejudicially affect the prerogative of the Crown in relation to the granting of letters patent or to the withholding of a grant thereof.
+- **(1)** Nothing in this Act shall take away, abridge, or prejudicially affect the prerogative of the Crown in relation to the granting of letters patent or to the withholding of a grant thereof.
 
-- **((2))** Nothing in this Act shall affect the right of the Crown or of any person deriving title directly or indirectly from the Crown to sell or use articles forfeited under the laws relating to Customs or excise.
+- **(2)** Nothing in this Act shall affect the right of the Crown or of any person deriving title directly or indirectly from the Crown to sell or use articles forfeited under the laws relating to Customs or excise.

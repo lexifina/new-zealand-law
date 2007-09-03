@@ -1,19 +1,7 @@
-# Section 48: Exercise of powers on applications under section 46.
+# Section 48: Exercise of powers on applications under section 46
 
-- **((1))** The powers of the Commissioner upon an application under section forty-six of this Act shall be exercised with a view to securing the following general purposes, that is to say:
+The powers of the Court on an application under section 46 of this Act shall be exercised with a view to securing that the inventor or other person beneficially entitled to a patent shall receive reasonable remuneration having regard to the nature of the invention.
 
-  - **((a))** That inventions which can be worked on a commercial scale in New Zealand and which should in the public interest be so worked shall be worked therein without undue delay and to the fullest extent that is reasonably practicable:
+## History
 
-  - **((b))** That the inventor or other person beneficially entitled to a patent shall receive reasonable remuneration, having regard to the nature of the invention:
-
-  - **((c))** That the interests of any person for the time being working or developing an invention in New Zealand under the protection of a patent shall not be unfairly prejudiced.
-
-- **((2))** Subject to subsection one of this section, the Commissioner shall, in determining whether to make an order in pursuance of any such application, take account of the following matters, that is to say:
-
-  - **((a))** The nature of the invention, the time which has elapsed since the sealing of the patent, and the measures already taken by the patentee or any licensee to make full use of the invention; and
-
-  - **((b))** The ability of any person to whom a licence would be granted under the order to work the invention to the public advantage; and
-
-  - **((c))** The risks to be undertaken by that person in providing capital and working the invention if the application is granted,—
-
-  but shall not be required to take account of matters subsequent to the making of the application.
+- This section was substituted, as from 1 January 1995, by section 9 Patents Amendment Act 1994 (1994 No 122). See sections 17 and 18 of that Act as to the transitional provisions. See regulation 2 Patents Amendment Act Commencement Order 1994 (SR 1994/302).

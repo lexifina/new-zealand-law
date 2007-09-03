@@ -1,11 +1,11 @@
-# SECOND SCHEDULE: Regulations Revoked
+# Schedule 2: Regulations revoked
 
 *Made under Section 119(2)*
 
 | Title | Serial Number |
 | --- | --- |
 | The Patents, Designs, Trade Marks, and Copyright Emergency Regulations 1940 | 1940/60 |
-| Amendment No. 1 | 1943/91 |
-| Amendment No. 2 | 1947/198 |
-| Amendment No. 3 | 1948/43 |
-| Amendment No. 4 | 1948/118 |
+| Amendment No 1 | 1943/91 |
+| Amendment No 2 | 1947/198 |
+| Amendment No 3 | 1948/43 |
+| Amendment No 4 | 1948/118 |

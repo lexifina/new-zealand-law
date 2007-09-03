@@ -1,15 +1,21 @@
-# Section 57: Reference of disputes as to Crown use.
+# Section 57: Reference of disputes as to Crown use
 
-- **((1))** Any dispute as to the exercise by a Government Department or a person authorized by a Government Department of the powers conferred by section fifty-five of this Act, or as to terms for the use of an invention for the services of the Crown thereunder, or as to the right of any person to receive any part of a payment made in pursuance of subsection three of that section, may be referred to the Court by either party to the dispute in such manner as may be prescribed by rules of Court.
+- **(1)** Any dispute as to the exercise by a Government Department or a person authorised by a Government Department of the powers conferred by section 55 of this Act, or as to the terms for the use of an invention for the services of the Crown thereunder may be referred to the Court by either party to the dispute in such manner as may be prescribed by rules of the Court.
 
-- **((2))** In any proceedings under this section to which a Government Department is a party, the Department may,—
+- **(2)** In any proceedings under this section to which a Government Department is a party, the Department may,—
 
-  - **((a))** If the patentee is a party to the proceedings, apply for revocation of the patent upon any ground upon which a patent may be revoked under section forty-one of this Act;
+  - **(a)** If the patentee is a party to the proceedings, apply for revocation of the patent upon any ground upon which a patent may be revoked under section 41 of this Act;
 
-  - **((b))** In any case, put in issue the validity of the patent without applying for its revocation.
+  - **(b)** In any case, put in issue the validity of the patent without applying for its revocation.
 
-- **((3))** If in such proceedings as aforesaid any question arises whether an invention has been recorded or tried as mentioned in section fifty-five of this Act, and the disclosure of any document recording the invention, or of any evidence of the trial thereof, would in the opinion of the Department be prejudicial to the public interest, the disclosure may be made confidentially to counsel for the other party or to an independent expert mutually agreed upon.
+- **(3)** In determining any dispute referred to the Court under this section, the Court shall have regard to—
 
-- **((4))** In determining under this section any dispute between a Government Department and any person as to terms for the use of an invention for the services of the Crown, the Court shall have regard to any benefit or compensation which that person or any person from whom he derives title may have received, or may be entitled to receive, directly or indirectly from any Government Department in respect of the invention in question.
+  - **(a)** Any benefit or compensation that the patentee of the patented invention may have received, or may be entitled to receive, directly or indirectly from any Government Department or person authorised by a Government Department in respect of the invention in question:
 
-- **((5))** In any proceedings under this section the Court may at any time order the whole proceedings or any question or issue of fact arising therein to be referred to a special or official referee or an arbitrator on such terms as the Court may direct; and references to the Court in the foregoing provisions of this section shall be construed accordingly.
+  - **(b)** The need to ensure that the patentee shall receive reasonable remuneration having regard to the nature of the patented invention.
+
+- **(4)** In any proceedings under this section, the Court may at any time order the whole proceedings or any question or issue of fact arising therein to be referred to a special or official referee or an arbitrator on such terms as the Court may direct; and references to the Court in the foregoing provisions of this section shall be construed accordingly.
+
+## History
+
+- This section was substituted, as from 1 January 1995, by section 14 Patents Amendment Act 1994 (1994 No 122). See sections 17 and 18 of that Act as to the transitional provisions. See regulation 2 Patents Amendment Act Commencement Order 1994 (SR 1994/302).

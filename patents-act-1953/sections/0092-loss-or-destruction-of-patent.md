@@ -1,3 +1,3 @@
-# Section 92: Loss or destruction of patent.
+# Section 92: Loss or destruction of patent
 
 Where the Commissioner is satisfied that a patent has been lost or destroyed or cannot be produced, he may at any time, on application made to him in the prescribed manner and on payment of the prescribed fee, cause a further patent to be sealed.

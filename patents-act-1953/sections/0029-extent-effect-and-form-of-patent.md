@@ -1,13 +1,15 @@
-# Section 29: Extent, effect, and form of patent.
+# Section 29: Extent, effect, and form of patent
 
-- **((1))** A patent sealed with the seal of the Patent Office shall have the same effect as if it were sealed with the Public Seal of New Zealand, and shall have effect throughout New Zealand:
+- **(1)** A patent sealed with the seal of the Patent Office shall have the same effect as if it were sealed with the Seal of New Zealand, and shall have effect throughout New Zealand:
 
   Provided that a patent may be assigned for any place in or part of New Zealand as effectually as if it were granted so as to extend to that place or part only.
 
-### 1950, No. 54
+- **(2)** Subject to the provisions of this Act and of subsection (3) of section 7 of the Crown Proceedings Act 1950, a patent shall have the same effect against the Crown as it has against a subject.
 
-- **((2))** Subject to the provisions of this Act and of subsection three of section seven of the Crown Proceedings Act 1950, a patent shall have the same effect against the Crown as it has against a subject.
+- **(3)** A patent shall be in such form as may be prescribed.
 
-- **((3))** A patent shall be in such form as may be prescribed.
+- **(4)** A patent shall be granted for one invention only; but it shall not be competent for any person in an action or other proceeding to take any objection to a patent on the ground that it has been granted for more than one invention.
 
-- **((4))** A patent shall be granted for one invention only; but it shall not be competent for any person in an action or other proceeding to take any objection to a patent on the ground that it has been granted for more than one invention.
+## History
+
+- Subsection (1) was amended, as from 28 February 1977, by section 8 of the Seal of New Zealand Act 1977 (1977 No 1) by omitting the word Public.

@@ -1,3 +1,0 @@
-# Section 33: Extension on ground of war loss of licensee.
-
-Subject to the provisions of section thirty-two of this Act, an order for the extension of the term of a patent may be made under that section on the application of a person registered under section eighty-four of this Act as holding a licence from the patentee giving to the licensee, or to the licensee and persons authorized by him, to the exclusion of all other persons, permission to make, use, exercise, and vend the invention, if the Court or Commissioner is satisfied that the licensee as such has suffered any such loss or damage as is mentioned in subsection one of section thirty-two of this Act.

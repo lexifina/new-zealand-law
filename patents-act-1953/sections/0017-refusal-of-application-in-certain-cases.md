@@ -1,15 +1,9 @@
-# Section 17: Refusal of application in certain cases.
+# Section 17: Refusal of application in certain cases
 
-- **((1))** If it appears to the Commissioner in the case of any application for a patent—
+- **(1)** If it appears to the Commissioner in the case of any application for a patent that the use of the invention in respect of which the application is made would be contrary to morality, the Commissioner may refuse the application.
 
-  - **((a))** That it is frivolous on the ground that it claims as an invention anything obviously contrary to well established natural laws; or
+- **(2)** An appeal to the Court shall lie from any decision of the Commissioner under this section.
 
-  - **((b))** That the use of the invention in respect of which the application is made would be contrary to law or morality; or
+## History
 
-  - **((c))** That it claims as an invention a substance capable of being used as food or medicine which is a mixture of known ingredients possessing only the aggregate of the known properties of the ingredients, or that it claims as an invention a process producing such a substance by mere admixture,—
-
-  he may refuse the application.
-
-- **((2))** If it appears to the Commissioner that any invention in respect of which an application for a patent is made might be used in any manner contrary to law, he may refuse the application unless the specification is amended by the insertion of such disclaimer in respect of that use of the invention, or such other reference to the illegality thereof, as the Commissioner thinks fit.
-
-- **((3))** An appeal to the Court shall lie from any decision of the Commissioner under this section.
+- This section was substituted, as from 1 January 1995, by section 3 Patents Amendment Act 1994 (1994 No 122). See sections 17 and 18 of that Act as to the transitional provisions. See regulation 2 Patents Amendment Act Commencement Order 1994 (SR 1994/302).

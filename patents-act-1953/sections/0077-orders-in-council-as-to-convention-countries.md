@@ -1,7 +1,7 @@
-# Section 77: Orders in Council as to convention countries.
+# Section 77: Orders in Council as to convention countries
 
-- **((1))** The Governor-General may, with a view to the fulfilment of a treaty, convention, arrangement, or engagement, by Order in Council, declare that any country specified in the Order is a convention country for the purposes of this Act:
+For the purpose of giving effect to any international agreement or arrangement to which New Zealand is a party or that applies to New Zealand, the Governor-General may by Order in Council declare that any entity specified in the order that is a party to the agreement or arrangement or to which the agreement or arrangement applies (whether a state, part of a state, a territory for whose international relations a state is responsible, a political union, an international organisation, or any other entity) is, for the purposes of all or any of the provisions of this Act, a convention country.
 
-  Provided that a declaration may be made as aforesaid for the purposes either of all or of some only of the provisions of this Act, and a country in the case of which a declaration made for the purposes of some only of the provisions of this Act is in force shall be deemed to be a convention country for the purposes of those provisions only.
+## History
 
-- **((2))** For the purposes of subsection one of this section, every territory for whose international relations another country is responsible shall be deemed to be a country in the case of which a declaration may be made under that subsection.
+- Section 77 was substituted, as from 14 October 1999, by section 3(1) Patents Amendment Act 1999 (1999 No 119). *See* section 3(4) of that Act as to this substitution not affecting any order made under the original section 77.
