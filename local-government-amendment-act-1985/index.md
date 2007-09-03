@@ -5,47 +5,47 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Terms used in connection with roading](sections/0002-terms-used-in-connection-with-roading.md)
-- [Section 3: Local Government Commission](sections/0003-local-government-commission.md)
-- [Section 4: Term of office of members](sections/0004-term-of-office-of-members.md)
-- [Section 5: Deputies of members](sections/0005-deputies-of-members.md)
-- [Section 6: New sections substituted relating to Commission](sections/0006-new-sections-substituted-relating-to-commission.md)
-- [Section 7: Statement relating to proposed provisional reorganisation scheme](sections/0007-statement-relating-to-proposed-provisional-reorganisation-scheme.md)
-- [Section 8: Survey of electors](sections/0008-survey-of-electors.md)
-- [Section 9: Special membership and representation provision in schemes](sections/0009-special-membership-and-representation-provision-in-schemes.md)
-- [Section 10: New sections inserted relating to wards for larger councils](sections/0010-new-sections-inserted-relating-to-wards-for-larger-councils.md)
-- [Section 11: No district community councils where council must be elected on ward system](sections/0011-no-district-community-councils-where-council-must-be-elected-on-ward-s.md)
-- [Section 12: Works and services rate](sections/0012-works-and-services-rate.md)
-- [Section 13: Separate rates](sections/0013-separate-rates.md)
-- [Section 14: Water charges](sections/0014-water-charges.md)
-- [Section 15: Sewerage and stormwater drainage charges](sections/0015-sewerage-and-stormwater-drainage-charges.md)
-- [Section 16: New sections substituted relating to allowances and remuneration](sections/0016-new-sections-substituted-relating-to-allowances-and-remuneration.md)
-- [Section 17: New Schedule inserted](sections/0017-new-schedule-inserted.md)
+- [Section 2](sections/0002.md)
+- [Section 3](sections/0003.md) *(repealed)*
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5](sections/0005.md) *(repealed)*
+- [Section 6](sections/0006.md) *(repealed)*
+- [Section 7](sections/0007.md) *(repealed)*
+- [Section 8](sections/0008.md) *(repealed)*
+- [Section 9](sections/0009.md) *(repealed)*
+- [Section 10](sections/0010.md) *(repealed)*
+- [Section 11](sections/0011.md) *(repealed)*
+- [Section 12](sections/0012.md) *(repealed)*
+- [Section 13](sections/0013.md) *(repealed)*
+- [Section 14](sections/0014.md) *(repealed)*
+- [Section 15](sections/0015.md) *(repealed)*
+- [Section 16](sections/0016.md) *(repealed)*
+- [Section 17](sections/0017.md)
 - [Section 18: Savings and revocations](sections/0018-savings-and-revocations.md)
-- [Section 19: Miscellaneous expenditure relating to associations of local authorities](sections/0019-miscellaneous-expenditure-relating-to-associations-of-local-authoritie.md)
-- [Section 20: Councils may acquire property on hire purchase](sections/0020-councils-may-acquire-property-on-hire-purchase.md)
-- [Section 21: Council may purchase land by instalments](sections/0021-council-may-purchase-land-by-instalments.md)
-- [Section 22: Interpretation](sections/0022-interpretation.md)
-- [Section 23: Provision of relocatable home park to constitute development](sections/0023-provision-of-relocatable-home-park-to-constitute-development.md)
-- [Section 24: New section relating to Part XX of principal Act inserted](sections/0024-new-section-relating-to-part-xx-of-principal-act-inserted.md)
-- [Section 25: Powers of council where scheme plan submitted](sections/0025-powers-of-council-where-scheme-plan-submitted.md)
-- [Section 26: Application of Part XXI](sections/0026-application-of-part-xxi.md)
-- [Section 27: Application of development levies to housing functions and powers of united council or regional council](sections/0027-application-of-development-levies-to-housing-functions-and-powers-of-u.md)
-- [Section 28: Appeals to Planning Tribunal](sections/0028-appeals-to-planning-tribunal.md)
-- [Section 29: Allocation of property numbers](sections/0029-allocation-of-property-numbers.md)
-- [Section 30: Roading contributions as condition of approval of scheme plan](sections/0030-roading-contributions-as-condition-of-approval-of-scheme-plan.md)
-- [Section 31: Housing functions and powers of united council and regional council](sections/0031-housing-functions-and-powers-of-united-council-and-regional-council.md)
-- [Section 32: United council and regional council may only act under this Part in response to developments for which it may determine development levy](sections/0032-united-council-and-regional-council-may-only-act-under-this-part-in-re.md)
+- [Section 19](sections/0019.md) *(repealed)*
+- [Section 20](sections/0020.md) *(repealed)*
+- [Section 21](sections/0021.md) *(repealed)*
+- [Section 22](sections/0022.md)
+- [Section 23](sections/0023.md)
+- [Section 24](sections/0024.md)
+- [Section 25](sections/0025.md)
+- [Section 26](sections/0026.md)
+- [Section 27](sections/0027.md)
+- [Section 28](sections/0028.md)
+- [Section 29](sections/0029.md)
+- [Section 30](sections/0030.md)
+- [Section 31](sections/0031.md)
+- [Section 32](sections/0032.md)
 - [Section 33: Repeal of power to refuse to give reasons for refusal to sell or lease](sections/0033-repeal-of-power-to-refuse-to-give-reasons-for-refusal-to-sell-or-lease.md)
-- [Section 34: Accounting of proceeds of sale or lease of building allotments](sections/0034-accounting-of-proceeds-of-sale-or-lease-of-building-allotments.md)
-- [Section 35: Development, sale, or lease of land and buildings for commercial or industrial purposes](sections/0035-development-sale-or-lease-of-land-and-buildings-for-commercial-or-indu.md)
-- [Section 36: Licensing of residential institutions](sections/0036-licensing-of-residential-institutions.md)
-- [Section 37: Bylaws relating to property numbers](sections/0037-bylaws-relating-to-property-numbers.md)
+- [Section 34](sections/0034.md)
+- [Section 35](sections/0035.md) *(repealed)*
+- [Section 36](sections/0036.md)
+- [Section 37](sections/0037.md)
 - [Section 38: Municipal Association Act 1939 and New Zealand Counties Association Act 1949 repealed](sections/0038-municipal-association-act-1939-and-new-zealand-counties-association-ac.md)
-- [Section 39: Consequential amendments and repeals](sections/0039-consequential-amendments-and-repeals.md)
+- [Section 39](sections/0039.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: NEW SCHEDULE 1a](schedules/0001-new-schedule-1a.md)
-- [SECOND SCHEDULE: Enactments Repealed With Effect On and From 1 November 1985](schedules/0002-enactments-repealed-with-effect-on-and-from-1-november-1985.md)
-- [THIRD SCHEDULE](schedules/0003/index.md)
+- [Schedule 1: New Schedule 1A](schedules/0001-new-schedule-1a.md)
+- [Schedule 2: Enactments repealed with effect on and from 1 November 1985](schedules/0002-enactments-repealed-with-effect-on-and-from-1-november-1985.md)
+- [Schedule 3: Amendments of other enactments](schedules/0003-amendments-of-other-enactments.md)
