@@ -1,9 +1,7 @@
 # Section 14: Meetings of Council
 
-- **((1))** The Council shall meet at such times and places as it determines.
+*[repealed]*
 
-- **((2))** At any meeting of the Council a quorum shall be four members or such greater number of members as the Council may from time to time determine; and no business shall be transacted unless a quorum is present.
+## History
 
-- **((3))** At any meeting of the Council the person presiding at the meeting shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
-
-- **((4))** Every question before the Council shall be decided by a majority of the votes of the members present at the meeting of the Council and entitled to vote on that question.
+- Sections (5)-(19) were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

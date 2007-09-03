@@ -1,7 +1,7 @@
 # Section 54: Protection of staff
 
-- **((1))** Any person who, immediately before the first day of January, nineteen hundred and sixty-five, held a salaried office or employment in the Hamilton branch of the University of Auckland shall, on the first day of January, nineteen hundred and sixty-five, cease to be in the employment of the Council of that University, but shall be entitled to be appointed to an office in the University of Waikato and to be employed by the Council of that University, commencing on the first day of January, nineteen hundred and sixty-five, on terms and conditions (including terms and conditions as to remuneration and duration of employment, but not including terms and conditions prescribing the title, duties, or status of the office or employment) not less favourable than those upon which he held that office or employment in the Hamilton branch of the University of Auckland.
+*[repealed]*
 
-- **((2))** No person to whom subsection (1) of this section applies shall have a right to damages or compensation in respect of the termination, by reason of the operation of this Act, of his tenure of any office or employment in the Hamilton branch of the University of Auckland.
+## History
 
-- **((3))** Where, on or after the first day of January, nineteen hundred and sixty-five, any person is appointed to an office or employment in the University of Waikato in pursuance of this section, the appointment shall be deemed to have been made on the first day of January, nineteen hundred and sixty-five.
+- Sections 22-56 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

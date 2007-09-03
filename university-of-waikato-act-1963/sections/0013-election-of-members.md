@@ -1,5 +1,8 @@
 # Section 13: Election of members
 
-- **((1))** The Registrar of the University, or such other person as the Council appoints, shall be the Returning Officer for the purpose of conducting elections of members of the Council.
+*[repealed]*
 
-- **((2))** The elections of members of the Council shall be conducted, and any rolls necessary for the elections shall be prepared, in the manner prescribed by statutes or regulations of the University.
+## History
+
+- In subsection (2) the words and determined were inserted, as from 2 September 1966, by section 4 of The University of Auckland Amendment Act 1966 (1966 No 11), as from the commencement of this Act.
+- Sections (5)-(19) were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

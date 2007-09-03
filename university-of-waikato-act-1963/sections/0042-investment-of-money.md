@@ -1,3 +1,7 @@
 # Section 42: Investment of money
 
-Subject to the terms of any trust or endowment, any money belonging to or vested in the University and available for investment may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, or in such other manner as the Minister of Finance from time to time approves.
+*[repealed]*
+
+## History
+
+- Sections 22-56 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
