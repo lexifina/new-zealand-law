@@ -1,13 +1,14 @@
-# Schedule : Amendments to principal Act
+# Schedule: Amendments to principal Act
 
 *Made under s 4*
 
-### Part 1: Insertion of or partner after spouse
+### 1: Insertion of or partner after spouse
 
 Section 45(1), (3), (4), (5), and the heading to section 45.
 
-Sections 46, 61M, 61N, and 610, and the headings to those sections.
-Sections 61R(8), 61S(4), 63A(1), 71 J(1) and (3), 71K(9) and (10), 71M(8), 71P(2), and 74J(2).
+Sections 46, 61M, 61N, and 61O, and the headings to those sections.
+
+Sections 61R(8), 61S(4), 63A(1), 71J(1) and (3), 71K(9) and (10), 71M(8), 71P(2), and 74J(2).
 
 Sections 81K, 81L, 81M, and 81N, and the headings to those sections.
 
@@ -25,13 +26,13 @@ Sections 9 and 11 of the Government Superannuation Fund Amendment Act 1979.
 
 Section 14(2) of the Government Superannuation Fund Amendment Act 1985.
 
-Section 3(2) of the Government Superannuation Fund Amendment Act 1985 (No 2).
+Section 3(2) of the Government Superannuation Fund Amendment Act (No 2) 1985.
 
 Sections 16(2), 17(2), and 24(2) of the Government Superannuation Fund Amendment Act 1986.
 
 Section 8, and the heading to section 8, and sections 10(1), 32(1), and 33(1) of the Government Superannuation Fund Amendment Act 1990.
 
-### Part 2: Insertion of or partners after spouses
+### 2: Insertion of or partners after spouses
 
 The heading above section 74J.
 
@@ -41,7 +42,7 @@ Section 90A, and the heading to section 90A.
 
 The headings to sections 9 and 11 of the Government Superannuation Fund Amendment Act 1979.
 
-### Part 3: Replacement of marital status with relationship status
+### 3: Replacement of marital status with relationship status
 
 Sections 45(5), 61M(3), 61N(4), 61R(8), 61S(4), 71K(9), and 71P(2).
 
