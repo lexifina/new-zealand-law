@@ -1,105 +1,105 @@
-# Schedule : Part I
+# Schedule
 
 *Made under Section 2*
 
-### Statute of the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Humanitarian Law Committed in the Territory of the Former Yugoslavia since 1991
+### I: Statute of the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Humanitarian Law Committed in the Territory of the Former Yugoslavia Since 1991
 
-Having been established by the Security Council acting under Chapter VII of the Charter of the United Nations, the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Humanitarian Law Committed in the Territory of the Former Yugoslavia since 1991 (hereinafter referred to as the International Tribunal) shall function in accordance with the provisions of the present Statute.
+Having been established by the Security Council acting under Chapter VII of the Charter of the United Nations, the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Humanitarian Law Committed in the Territory of the Former Yugoslavia since 1991 (hereinafter referred to as *the International Tribunal*) shall function in accordance with the provisions of the present Statute.
 
-### Article 1: *Competence of the International Tribunal*
+## Article 1: Competence of the International Tribunal
 
 The International Tribunal shall have the power to prosecute persons responsible for serious violations of international humanitarian law committed in the territory of the former Yugoslavia since 1991 in accordance with the provisions of the present Statute.
 
-### Article 2: *Grave breaches of the Geneva Conventions of 1949*
+## Article 2: Grave breaches of the Geneva Conventions of 1949
 
 The International Tribunal shall have the power to prosecute persons committing or ordering to be committed grave breaches of the Geneva Conventions of 12 August 1949, namely the following acts against persons or property protected under the provisions of the relevant Geneva Convention:
 
-- **((a))** wilful killing;
+- **(a)** wilful killing;
 
-- **((b))** torture or inhuman treatment, including biological experiments;
+- **(b)** torture or inhuman treatment, including biological experiments;
 
-- **((c))** wilfully causing great suffering or serious injury to body or health;
+- **(c)** wilfully causing great suffering or serious injury to body or health;
 
-- **((d))** extensive destruction and appropriation of property, not justified by military necessity and carried out unlawfully and wantonly;
+- **(d)** extensive destruction and appropriation of property, not justified by military necessity and carried out unlawfully and wantonly;
 
-- **((e))** compelling a prisoner of war or a civilian to serve in the forces of a hostile power;
+- **(e)** compelling a prisoner of war or a civilian to serve in the forces of a hostile power;
 
-- **((f))** wilfully depriving a prisoner of war or a civilian of the rights of a fair and regular trial;
+- **(f)** wilfully depriving a prisoner of war or a civilian of the rights of a fair and regular trial;
 
-- **((g))** unlawful deportation or transfer or unlawful confinement of a civilian;
+- **(g)** unlawful deportation or transfer or unlawful confinement of a civilian;
 
-- **((h))** taking civilians as hostages.
+- **(h)** taking civilians as hostages.
 
-### Article 3: *Violations of the laws or customs of war*
+## Article 3: Violations of the laws or customs of war
 
 The International Tribunal shall have the power to prosecute persons violating the laws or customs of war.
 Such violations shall include, but not be limited to:
 
-- **((a))** employment of poisonous weapons or other weapons calculated to cause unnecessary suffering;
+- **(a)** employment of poisonous weapons or other weapons calculated to cause unnecessary suffering;
 
-- **((b))** wanton destruction of cities, towns or villages, or devastation not justified by military necessity;
+- **(b)** wanton destruction of cities, towns or villages, or devastation not justified by military necessity;
 
-- **((c))** attack, or bombardment, by whatever means, of undefended towns, villages, dwellings, or buildings;
+- **(c)** attack, or bombardment, by whatever means, of undefended towns, villages, dwellings, or buildings;
 
-- **((d))** seizure of, destruction or wilful damage done to institutions dedicated to religion, charity and education, the arts and sciences, historic monuments and works of art and science;
+- **(d)** seizure of, destruction or wilful damage done to institutions dedicated to religion, charity and education, the arts and sciences, historic monuments and works of art and science;
 
-- **((e))** plunder of public or private property.
+- **(e)** plunder of public or private property.
 
-### Article 4: *Genocide*
+## Article 4: Genocide
 
 - **(1.)** The International Tribunal shall have the power to prosecute persons committing genocide as defined in paragraph 2 of this article or of committing any of the other acts enumerated in paragraph 3 of this article.
 
 - **(2.)** Genocide means any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such:
 
-  - **((a))** killing members of the group;
+  - **(a)** killing members of the group;
 
-  - **((b))** causing serious bodily or mental harm to members of the group;
+  - **(b)** causing serious bodily or mental harm to members of the group;
 
-  - **((c))** deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part;
+  - **(c)** deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part;
 
-  - **((d))** imposing measures intended to prevent births within the group;
+  - **(d)** imposing measures intended to prevent births within the group;
 
-  - **((e))** forcibly transferring children of the group to another group.
+  - **(e)** forcibly transferring children of the group to another group.
 
 - **(3.)** The following acts shall be punishable:
 
-  - **((a))** genocide;
+  - **(a)** genocide;
 
-  - **((b))** conspiracy to commit genocide;
+  - **(b)** conspiracy to commit genocide;
 
-  - **((c))** direct and public incitement to commit genocide;
+  - **(c)** direct and public incitement to commit genocide;
 
-  - **((d))** attempt to commit genocide;
+  - **(d)** attempt to commit genocide;
 
-  - **((e))** complicity in genocide.
+  - **(e)** complicity in genocide.
 
-### Article 5: *Crimes against humanity*
+## Article 5: Crimes against humanity
 
 The International Tribunal shall have the power to prosecute persons responsible for the following crimes when committed in armed conflict, whether international or internal in character, and directed against any civilian population:
 
-- **((a))** murder;
+- **(a)** murder;
 
-- **((b))** extermination;
+- **(b)** extermination;
 
-- **((c))** enslavement;
+- **(c)** enslavement;
 
-- **((d))** deportation;
+- **(d)** deportation;
 
-- **((e))** imprisonment;
+- **(e)** imprisonment;
 
-- **((f))** torture;
+- **(f)** torture;
 
-- **((g))** rape;
+- **(g)** rape;
 
-- **((h))** persecutions on political, racial and religious grounds;
+- **(h)** persecutions on political, racial and religious grounds;
 
-- **((i))** other inhumane acts.
+- **(i)** other inhumane acts.
 
-### Article 6: *Personal jurisdiction*
+## Article 6: Personal jurisdiction
 
 The International Tribunal shall have jurisdiction over natural persons pursuant to the provisions of the present Statute.
 
-### Article 7: *Individual criminal responsibility*
+## Article 7: Individual criminal responsibility
 
 - **(1.)** A person who planned, instigated, ordered, committed or otherwise aided and abetted in the planning, preparation or execution of a crime referred to in articles 2 to 5 of the present Statute, shall be individually responsible for the crime.
 
@@ -109,63 +109,63 @@ The International Tribunal shall have jurisdiction over natural persons pursuant
 
 - **(4.)** The fact that an accused person acted pursuant to an order of a Government or of a superior shall not relieve him of criminal responsibility, but may be considered in mitigation of punishment if the International Tribunal determines that justice so requires.
 
-### Article 8: *Territorial and temporal jurisdiction*
+## Article 8: Territorial and temporal jurisdiction
 
 The territorial jurisdiction of the International Tribunal shall extend to the territory of the former Socialist Federal Republic of Yugoslavia, including its land surface, airspace and territorial waters.
 The temporal jurisdiction of the International Tribunal shall extend to a period beginning on 1 January 1991.
 
-### Article 9: *Concurrent jurisdiction*
+## Article 9: Concurrent jurisdiction
 
 - **(1.)** The International Tribunal and national courts shall have concurrent jurisdiction to prosecute persons for serious violations of international humanitarian law committed in the territory of the former Yugoslavia since 1 January 1991.
 
 - **(2.)** The International Tribunal shall have primacy over national courts.
   At any stage of the procedure, the International Tribunal may formally request national courts to defer to the competence of the International Tribunal in accordance with the present Statute and the Rules of Procedure and Evidence of the International Tribunal.
 
-### Article 10: *Non-bis-in-idem*
+## Article 10: Non-bis-in-idem
 
 - **(1.)** No person shall be tried before a national court for acts constituting serious violations of international humanitarian law under the present Statute, for which he or she has already been tried by the International Tribunal.
 
 - **(2.)** A person who has been tried by a national court for acts constituting serious violations of international humanitarian law may be subsequently tried by the International Tribunal only if:
 
-  - **((a))** the act for which he or she was tried was characterized as an ordinary crime; or
+  - **(a)** the act for which he or she was tried was characterized as an ordinary crime; or
 
-  - **((b))** the national court proceedings were not impartial or independent, were designed to shield the accused from international criminal responsibility, or the case was not diligently prosecuted.
+  - **(b)** the national court proceedings were not impartial or independent, were designed to shield the accused from international criminal responsibility, or the case was not diligently prosecuted.
 
 - **(3.)** In considering the penalty to be imposed on a person convicted of a crime under the present Statute, the International Tribunal shall take into account the extent to which any penalty imposed by a national court on the same person for the same act has already been served.
 
-### Article 11: *Organization of the International Tribunal*
+## Article 11: Organization of the International Tribunal
 
 The International Tribunal shall consist of the following organs:
 
-- **((a))** The Chambers, comprising two Trial Chambers and an Appeals Chamber;
+- **(a)** The Chambers, comprising two Trial Chambers and an Appeals Chamber;
 
-- **((b))** The Prosecutor, and
+- **(b)** The Prosecutor, and
 
-- **((c))** A Registry, servicing both the Chambers and the Prosecutor.
+- **(c)** A Registry, servicing both the Chambers and the Prosecutor.
 
-### Article 12: *Composition of the Chambers*
+## Article 12: Composition of the Chambers
 
 The Chambers shall be composed of eleven independent judges, no two of whom may be nationals of the same State, who shall serve as follows:
 
-- **((a))** Three judges shall serve in each of the Trial Chambers;
+- **(a)** Three judges shall serve in each of the Trial Chambers;
 
-- **((b))** Five judges shall serve in the Appeals Chamber.
+- **(b)** Five judges shall serve in the Appeals Chamber.
 
-### Article 13: *Qualifications and election of judges*
+## Article 13: Qualifications and election of judges
 
 - **(1.)** The judges shall be persons of high moral character, impartiality and integrity who possess the qualifications required in their respective countries for appointment to the highest judicial offices.
   In the overall composition of the Chambers due account shall be taken of the experience of the judges in criminal law, international law, including international humanitarian law and human rights law.
 
 - **(2.)** The judges of the International Tribunal shall be elected by the General Assembly from a list submitted by the Security Council, in the following manner:
 
-  - **((a))** The Secretary-General shall invite nominations for judges of the International Tribunal from States Members of the United Nations and nonmember States maintaining permanent observer missions at United Nations Headquarters;
+  - **(a)** The Secretary-General shall invite nominations for judges of the International Tribunal from States Members of the United Nations and non-member States maintaining permanent observer missions at United Nations Headquarters;
 
-  - **((b))** Within sixty days of the date of the invitation of the Secretary-General, each State may nominate up to two candidates meeting the qualifications set out in paragraph 1 above, no two of whom shall be of the same nationality;
+  - **(b)** Within sixty days of the date of the invitation of the Secretary-General, each State may nominate up to two candidates meeting the qualifications set out in paragraph 1 above, no two of whom shall be of the same nationality;
 
-  - **((c))** The Secretary-General shall forward the nominations received to the Security Council.
+  - **(c)** The Secretary-General shall forward the nominations received to the Security Council.
     From the nominations received the Security Council shall establish a list of not less than twenty-two and not more than thirty-three candidates, taking due account of the adequate representation of the principal legal systems of the world;
 
-  - **((d))** The President of the Security Council shall transmit the list of candidates to the President of the General Assembly.
+  - **(d)** The President of the Security Council shall transmit the list of candidates to the President of the General Assembly.
     From that list the General Assembly shall elect the eleven judges of the International Tribunal.
     The candidates who received an absolute majority of the votes of the States Members of the United Nations and of the non-Member States maintaining permanent observer missions at United Nations Headquarters, shall be declared elected.
     Should two candidates of the same nationality obtain the required majority vote, the one who received the higher number of votes shall be considered elected.
@@ -176,7 +176,7 @@ The Chambers shall be composed of eleven independent judges, no two of whom may 
   The terms and conditions of service shall be those of the judges of the International Court of Justice.
   They shall be eligible for re-election.
 
-### Article 14: *Officers and members of the Chambers*
+## Article 14: Officers and members of the Chambers
 
 - **(1.)** The judges of the International Tribunal shall elect a President.
 
@@ -187,11 +187,11 @@ The Chambers shall be composed of eleven independent judges, no two of whom may 
 
 - **(4.)** The judges of each Trial Chamber shall elect a Presiding Judge, who shall conduct all of the proceedings of the Trial Chamber as a whole.
 
-### Article 15: *Rules of procedure and evidence*
+## Article 15: Rules of procedure and evidence
 
 The judges of the International Tribunal shall adopt rules of procedure and evidence for the conduct of the pre-trial phase of the proceedings, trials and appeals, the admission of evidence, the protection of victims and witnesses and other appropriate matters.
 
-### Article 16: *The Prosecutor*
+## Article 16: The Prosecutor
 
 - **(1.)** The Prosecutor shall be responsible for the investigation and prosecution of persons responsible for serious violations of international humanitarian law committed in the territory of the former Yugoslavia since 1 January 1991.
 
@@ -207,7 +207,7 @@ The judges of the International Tribunal shall adopt rules of procedure and evid
 
 - **(5.)** The staff of the Office of the Prosecutor shall be appointed by the Secretary-General on the recommendation of the Prosecutor.
 
-### Article 17: *The Registry*
+## Article 17: The Registry
 
 - **(1.)** The Registry shall be responsible for the administration and servicing of the International Tribunal.
 
@@ -219,7 +219,7 @@ The judges of the International Tribunal shall adopt rules of procedure and evid
 
 - **(4.)** The staff of the Registry shall be appointed by the Secretary-General on the recommendation of the Registrar.
 
-### Article 18: *Investigation and preparation of indictment*
+## Article 18: Investigation and preparation of indictment
 
 - **(1.)** The Prosecutor shall initiate investigations ex-officio or on the basis of information obtained from any source, particularly from Governments, United Nations organs, intergovernmental and non-governmental organizations.
   The Prosecutor shall assess the information received or obtained and decide whether there is sufficient basis to proceed.
@@ -232,7 +232,7 @@ The judges of the International Tribunal shall adopt rules of procedure and evid
 - **(4.)** Upon a determination that a prima facie case exists, the Prosecutor shall prepare an indictment containing a concise statement of the facts and the crime or crimes with which the accused is charged under the Statute.
   The indictment shall be transmitted to a judge of the Trial Chamber.
 
-### Article 19: *Review of the indictment*
+## Article 19: Review of the indictment
 
 - **(1.)** The judge of the Trial Chamber to whom the indictment has been transmitted shall review it.
   If satisfied that a prima facie case has been established by the Prosecutor, he shall confirm the indictment.
@@ -240,7 +240,7 @@ The judges of the International Tribunal shall adopt rules of procedure and evid
 
 - **(2.)** Upon confirmation of an indictment, the judge may, at the request of the Prosecutor, issue such orders and warrants for the arrest, detention, surrender or transfer of persons, and any other orders as may be required for the conduct of the trial.
 
-### Article 20: *Commencement and conduct of trial proceedings*
+## Article 20: Commencement and conduct of trial proceedings
 
 - **(1.)** The Trial Chambers shall ensure that a trial is fair and expeditious and that proceedings are conducted in accordance with the rules of procedure and evidence, with full respect for the rights of the accused and due regard for the protection of victims and witnesses.
 
@@ -251,7 +251,7 @@ The judges of the International Tribunal shall adopt rules of procedure and evid
 
 - **(4.)** The hearings shall be public unless the Trial Chamber decides to close the proceedings in accordance with its rules of procedure and evidence.
 
-### Article 21: *Rights of the accused*
+## Article 21: Rights of the accused
 
 - **(1.)** All persons shall be equal before the International Tribunal.
 
@@ -259,35 +259,35 @@ The judges of the International Tribunal shall adopt rules of procedure and evid
 
 - **(3.)** The accused shall be presumed innocent until proved guilty according to the provisions of the present Statute.
 
-- **(4.)** In the determination of any charge against the accused pursuant to the present Statute, the accused snail be entitled to the following minimum guarantees, in full equality:
+- **(4.)** In the determination of any charge against the accused pursuant to the present Statute, the accused shall be entitled to the following minimum guarantees, in full equality:
 
-  - **((a))** to be informed promptly and in detail in a language which he understands of the nature and cause of the charge against him;
+  - **(a)** to be informed promptly and in detail in a language which he understands of the nature and cause of the charge against him;
 
-  - **((b))** to have adequate time and facilities for the preparation of his defence and to communicate with counsel of his own choosing;
+  - **(b)** to have adequate time and facilities for the preparation of his defence and to communicate with counsel of his own choosing;
 
-  - **((c))** to be tried without undue delay;
+  - **(c)** to be tried without undue delay;
 
-  - **((d))** to be tried in his presence, and to defend himself in person or through legal assistance of his own choosing; to be informed, if he does not have legal assistance, of this right; and to have legal assistance assigned to him, in any case where the interests of justice so require, and without payment by him in any such case if he does not have sufficient means to pay for it;
+  - **(d)** to be tried in his presence, and to defend himself in person or through legal assistance of his own choosing; to be informed, if he does not have legal assistance, of this right; and to have legal assistance assigned to him, in any case where the interests of justice so require, and without payment by him in any such case if he does not have sufficient means to pay for it;
 
-  - **((e))** to examine, or have examined, the witnesses against him and to obtain the attendance and examination of witnesses on his behalf under the same conditions as witnesses against him;
+  - **(e)** to examine, or have examined, the witnesses against him and to obtain the attendance and examination of witnesses on his behalf under the same conditions as witnesses against him;
 
-  - **((f))** to have the free assistance of an interpreter if he cannot understand or speak the language used in the International Tribunal;
+  - **(f)** to have the free assistance of an interpreter if he cannot understand or speak the language used in the International Tribunal;
 
-  - **((g))** not to be compelled to testify against himself or to confess guilt.
+  - **(g)** not to be compelled to testify against himself or to confess guilt.
 
-### Article 22: *Protection of victims and witnesses*
+## Article 22: Protection of victims and witnesses
 
 The International Tribunal shall provide in its rules of procedure and evidence for the protection of victims and witnesses.
-Such protection measures shall include, but shall not be limited to, the conduct of *in camera* proceedings and the protection of the victim’s identity.
+Such protection measures shall include, but shall not be limited to, the conduct of in camera proceedings and the protection of the victim's identity.
 
-### Article 23: *Judgement*
+## Article 23: Judgement
 
 - **(1.)** The Trial Chambers shall pronounce judgements and impose sentences and penalties on persons convicted of serious violations of international humanitarian law.
 
 - **(2.)** The judgement shall be rendered by a majority of the judges of the Trial Chamber, and shall be delivered by the Trial Chamber in public.
   It shall be accompanied by a reasoned opinion in writing, to which separate or dissenting opinions may be appended.
 
-### Article 24: *Penalties*
+## Article 24: Penalties
 
 - **(1.)** The penalty imposed by the Trial Chamber shall be limited to imprisonment.
   In determining the terms of imprisonment, the Trial Chambers shall have recourse to the general practice regarding prison sentences in the courts of the former Yugoslavia.
@@ -296,47 +296,47 @@ Such protection measures shall include, but shall not be limited to, the conduct
 
 - **(3.)** In addition to imprisonment, the Trial Chambers may order the return of any property and proceeds acquired by criminal conduct, including by means of duress, to their rightful owners.
 
-### Article 25: *Appellate proceedings*
+## Article 25: Appellate proceedings
 
 - **(1.)** The Appeals Chamber shall hear appeals from persons convicted by the Trial Chambers or from the Prosecutor on the following grounds:
 
-  - **((a))** an error on a question of law invalidating the decision; or
+  - **(a)** an error on a question of law invalidating the decision; or
 
-  - **((b))** an error of fact which has occasioned a miscarriage of justice.
+  - **(b)** an error of fact which has occasioned a miscarriage of justice.
 
 - **(2.)** The Appeals Chamber may affirm, reverse or revise the decisions taken by the Trial Chambers.
 
-### Article 26: *Review proceedings*
+## Article 26: Review proceedings
 
 Where a new fact has been discovered which was not known at the time of the proceedings before the Trial Chambers or the Appeals Chamber and which could have been a decisive factor in reaching the decision, the convicted person or the Prosecutor may submit to the International Tribunal an application for review of the judgement.
 
-### Article 27: *Enforcement of sentences*
+## Article 27: Enforcement of sentences
 
 Imprisonment shall be served in a State designated by the International Tribunal from a list of States which have indicated to the Security Council their willingness to accept convicted persons.
 Such imprisonment shall be in accordance with the applicable law of the State concerned, subject to the supervision of the International Tribunal.
 
-### Article 28: *Pardon or commutation of sentences*
+## Article 28: Pardon or commutation of sentences
 
 If, pursuant to the applicable law of the State in which the convicted person is imprisoned, he or she is eligible for pardon or commutation of sentence, the State concerned shall notify the International Tribunal accordingly.
 The President of the International Tribunal, in consultation with the judges, shall decide the matter on the basis of the interests of justice and the general principles of law.
 
-### Article 29: *Cooperation and judicial assistance*
+## Article 29: Cooperation and judicial assistance
 
 - **(1.)** States shall cooperate with the International Tribunal in the investigation and prosecution of persons accused of committing serious violations of international humanitarian law.
 
 - **(2.)** States shall comply without undue delay with any request for assistance or an order issued by a Trial Chamber, including, but not limited to:
 
-  - **((a))** the identification and location of persons;
+  - **(a)** the identification and location of persons;
 
-  - **((b))** the taking of testimony and the production of evidence;
+  - **(b)** the taking of testimony and the production of evidence;
 
-  - **((c))** the service of documents;
+  - **(c)** the service of documents;
 
-  - **((d))** the arrest or detention of persons;
+  - **(d)** the arrest or detention of persons;
 
-  - **((e))** the surrender or the transfer of the accused to the International Tribunal.
+  - **(e)** the surrender or the transfer of the accused to the International Tribunal.
 
-### Article 30: *The status, privileges and immunities of the International Tribunal*
+## Article 30: The status, privileges and immunities of the International Tribunal
 
 - **(1.)** The Convention on the Privileges and Immunities of the United Nations of 13 February 1946 shall apply to the International Tribunal, the judges, the Prosecutor and his staff, and the Registrar and his staff.
 
@@ -346,106 +346,106 @@ The President of the International Tribunal, in consultation with the judges, sh
 
 - **(4.)** Other persons, including the accused, required at the seat of the International Tribunal shall be accorded such treatment as is necessary for the proper functioning of the International Tribunal.
 
-### Article 31: *Seat of the International Tribunal*
+## Article 31: Seat of the International Tribunal
 
 The International Tribunal shall have its seat at The Hague.
 
-### Article 32: *Expenses of the International Tribunal*
+## Article 32: Expenses of the International Tribunal
 
 The expenses of the International Tribunal shall be borne by the regular budget of the United Nations in accordance with Article 17 of the Charter of the United Nations.
 
-### Article 33: *Working languages*
+## Article 33: Working languages
 
 The working languages of the International Tribunal shall be English and French.
 
-### Article 34: *Annual report*
+## Article 34: Annual report
 
 The President of the International Tribunal shall submit an annual report of the International Tribunal to the Security Council and to the General Assembly.
 
-### PART II: Statute of the International Criminal Tribunal for the Prosecution of Persons Responsible for Genocide and other Serious Violations of International Humanitarian Law in the Territory of Rwanda and Rwandan citizens responsible for genocide and other such violations committed in the territory of neighbouring States, Between 1 January 1994 and 31 December 1994
+### II: Statute of the International Criminal Tribunal for the Prosecution of Persons Responsible for Genocide and Other Serious Violations of International Humanitarian Law in the Territory of Rwanda and Rwandan Citizens Responsible for Genocide and Other Such Violations Committed in the Territory of Neighbouring States, Between 1 January 1994 and 31 December 1994
 
-Having been established by the Security Council acting under Chapter VII of the Charter of the United Nations, the International Criminal Tribunal for the Prosecution of Persons Responsible for Genocide and Other Serious Violations of International Humanitarian Law Committed in the Territory of Rwanda and Rwandan citizens responsible for genocide and other such violations committed in the territory of neighbouring States, between 1 January 1994 and 31 December 1994 (hereinafter referred to as the International Tribunal for Rwanda) shall function in accordance with the provisions of the present Statute.
+Having been established by the Security Council acting under Chapter VII of the Charter of the United Nations, the International Criminal Tribunal for the Prosecution of Persons Responsible for Genocide and Other Serious Violations of International Humanitarian Law Committed in the Territory of Rwanda and Rwandan citizens responsible for genocide and other such violations committed in the territory of neighbouring States, between 1 January 1994 and 31 December 1994 (hereinafter referred to as *the International Tribunal for Rwanda*) shall function in accordance with the provisions of the present Statute.
 
-### Article 1: *Competence of the International Tribunal for Rwanda*
+## Article 1: Competence of the International Tribunal for Rwanda
 
 The International Tribunal for Rwanda shall have the power to prosecute persons responsible for serious violations of international humanitarian law committed in the territory of Rwanda and Rwandan citizens responsible for such violations committed in the territory of neighbouring States, between 1 January 1994 and 31 December 1994, in accordance with the provisions of the present Statute.
 
-### Article 2: *Genocide*
+## Article 2: Genocide
 
 - **(1.)** The International Tribunal for Rwanda shall have the power to prosecute persons committing genocide as defined in paragraph 2 of this article or of committing any of the other acts enumerated in paragraph 3 of this article.
 
 - **(2.)** Genocide means any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such:
 
-  - **((a))** Killing members of the group;
+  - **(a)** Killing members of the group;
 
-  - **((b))** Causing serious bodily or mental harm to members of the group;
+  - **(b)** Causing serious bodily or mental harm to members of the group;
 
-  - **((c))** Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part;
+  - **(c)** Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part;
 
-  - **((d))** Imposing measures intended to prevent births within the group;
+  - **(d)** Imposing measures intended to prevent births within the group;
 
-  - **((e))** Forcibly transferring children of the group to another group.
+  - **(e)** Forcibly transferring children of the group to another group.
 
 - **(3.)** The following acts shall be punishable:
 
-  - **((a))** Genocide;
+  - **(a)** Genocide;
 
-  - **((b))** Conspiracy to commit genocide;
+  - **(b)** Conspiracy to commit genocide;
 
-  - **((c))** Direct and public incitement to commit genocide;
+  - **(c)** Direct and public incitement to commit genocide;
 
-  - **((d))** Attempt to commit genocide;
+  - **(d)** Attempt to commit genocide;
 
-  - **((e))** Complicity in genocide.
+  - **(e)** Complicity in genocide.
 
-### Article 3: *Crimes against humanity*
+## Article 3: Crimes against humanity
 
 The International Tribunal for Rwanda shall have the power to prosecute persons responsible for the following crimes when committed as part of a widespread or systematic attack against any civilian population on national, political, ethic, racial or religious grounds:
 
-- **((a))** Murder;
+- **(a)** Murder;
 
-- **((b))** Extermination;
+- **(b)** Extermination;
 
-- **((c))** Enslavement;
+- **(c)** Enslavement;
 
-- **((d))** Deportation;
+- **(d)** Deportation;
 
-- **((e))** Imprisonment;
+- **(e)** Imprisonment;
 
-- **((f))** Torture;
+- **(f)** Torture;
 
-- **((g))** Rape;
+- **(g)** Rape;
 
-- **((h))** Persecutions on political, racial and religious grounds;
+- **(h)** Persecutions on political, racial and religious grounds;
 
-- **((i))** Other inhumane acts.
+- **(i)** Other inhumane acts.
 
-### Article 4: *Violations of Article 3 common to the Geneva Conventions and of Additional Protocol II*
+## Article 4: Violations of Article 3 common to the Geneva Conventions and of Additional Protocol II
 
 The International Tribunal for Rwanda shall have the power to prosecute persons committing or ordering to be committed serious violations of Article 3 common to the Geneva Conventions of 12 August 1949 for the Protection of War Victims, and of Additional Protocol II thereto of 8 June 1977.
 These violations shall include, but shall not be limited to:
 
-- **((a))** Violence to life, health and physical or mental well-being of persons, in particular murder as well as cruel treatment such as torture, mutilation or any form of corporal punishment;
+- **(a)** Violence to life, health and physical or mental well-being of persons, in particular murder as well as cruel treatment such as torture, mutilation or any form of corporal punishment;
 
-- **((b))** Collective punishments;
+- **(b)** Collective punishments;
 
-- **((c))** Taking of hostages;
+- **(c)** Taking of hostages;
 
-- **((d))** Acts of terrorism;
+- **(d)** Acts of terrorism;
 
-- **((e))** Outrages upon personal dignity, in particular humiliating and degrading treatment, rape, enforced prostitution and any form of indecent assault;
+- **(e)** Outrages upon personal dignity, in particular humiliating and degrading treatment, rape, enforced prostitution and any form of indecent assault;
 
-- **((f))** Pillage;
+- **(f)** Pillage;
 
-- **((g))** The passing of sentences and the carrying out of executions without previous judgement pronounced by a regularly constituted court, affording all the judicial guarantees which are recognized as indispensable by civilized peoples;
+- **(g)** The passing of sentences and the carrying out of executions without previous judgement pronounced by a regularly constituted court, affording all the judicial guarantees which are recognized as indispensable by civilized peoples;
 
-- **((h))** Threats to commit any of the foregoing acts.
+- **(h)** Threats to commit any of the foregoing acts.
 
-### Article 5: *Personal jurisdiction*
+## Article 5: Personal jurisdiction
 
 The International Tribunal for Rwanda shall have jurisdiction over natural persons pursuant to the provisions of the present Statute.
 
-### Article 6: *Individual criminal responsibility*
+## Article 6: Individual criminal responsibility
 
 - **(1.)** A person who planned, instigated, ordered, committed or otherwise aided and abetted in the planning, preparation or execution of a crime referred to in articles 2 to 4 of the present Statute, shall be individually responsible for the crime.
 
@@ -455,65 +455,65 @@ The International Tribunal for Rwanda shall have jurisdiction over natural perso
 
 - **(4.)** The fact that an accused person acted pursuant to an order of a Government or of a superior shall not relieve him or her of criminal responsibility, but may be considered in mitigation of punishment if the International Tribunal for Rwanda determines that justice so requires.
 
-### Article 7: *Territorial and temporal jurisdiction*
+## Article 7: Territorial and temporal jurisdiction
 
 The territorial jurisdiction of the International Tribunal for Rwanda shall extend to the territory of Rwanda including its land surface and airspace as well as to the territory of neighbouring States in respect of serious violations of international humanitarian law committed by Rwandan citizens.
 The temporal jurisdiction of the International Tribunal for Rwanda shall extend to a period beginning on 1 January 1994 and ending on 31 December 1994.
 
-### Article 8: *Concurrent jurisdiction*
+## Article 8: Concurrent jurisdiction
 
 - **(1.)** The International Tribunal for Rwanda and national courts shall have concurrent jurisdiction to prosecute persons for serious violations of international humanitarian law committed in the territory of Rwanda and Rwandan citizens for such violations committed in the territory of neighbouring States, between 1 January 1994 and 31 December 1994.
 
 - **(2.)** The International Tribunal for Rwanda shall have primacy over the national courts of all States.
   At any stage of the procedure, the International Tribunal for Rwanda may formally request national courts to defer to its competence in accordance with the present Statute and the Rules of Procedure and Evidence of the International Tribunal for Rwanda.
 
-### Article 9: *Non bis in idem*
+## Article 9: Non bis in idem
 
 - **(1.)** No person shall be tried before a national court for acts constituting serious violations of international humanitarian law under the present Statute, for which he or she has already been tried by the International Tribunal for Rwanda.
 
 - **(2.)** A person who has been tried by a national court for acts constituting serious violations of international humanitarian law may be subsequently tried by the International Tribunal for Rwanda only if:
 
-  - **((a))** The act for which he or she was tried was characterized as an ordinary crime; or
+  - **(a)** The act for which he or she was tried was characterized as an ordinary crime; or
 
-  - **((b))** The national court proceedings were not impartial or independent, were designed to shield the accused from international criminal responsibility, or the case was not diligently prosecuted.
+  - **(b)** The national court proceedings were not impartial or independent, were designed to shield the accused from international criminal responsibility, or the case was not diligently prosecuted.
 
 - **(3.)** In considering the penalty to be imposed on a person convicted of a crime under the present Statute, the International Tribunal for Rwanda shall take into account the extent to which any penalty imposed by a national court on the same person for the same act has already been served.
 
-### Article 10: *Organization of the International Tribunal for Rwanda*
+## Article 10: Organization of the International Tribunal for Rwanda
 
 The International Tribunal for Rwanda shall consist of the following organs:
 
-- **((a))** The Chambers, comprising two Trial Chambers and an Appeals Chamber;
+- **(a)** The Chambers, comprising two Trial Chambers and an Appeals Chamber;
 
-- **((b))** The Prosecutor; and
+- **(b)** The Prosecutor; and
 
-- **((c))** A Registry.
+- **(c)** A Registry.
 
-### Article 11: *Composition of the Chambers*
+## Article 11: Composition of the Chambers
 
 The Chambers shall be composed of eleven independent judges, no two of whom may be nationals of the same State, who shall serve as follows:
 
-- **((a))** Three judges shall serve in each of the Trial Chambers;
+- **(a)** Three judges shall serve in each of the Trial Chambers;
 
-- **((b))** Five judges shall serve in the Appeals Chamber.
+- **(b)** Five judges shall serve in the Appeals Chamber.
 
-### Article 12: *Qualification and election of judges*
+## Article 12: Qualification and election of judges
 
 - **(1.)** The judges shall be persons of high moral character, impartiality and integrity who possess the qualifications required in their respective countries for appointment to the highest judicial offices.
   In the overall composition of the Chambers due account shall be taken of the experience of the judges in criminal law, international law, including international humanitarian law and human rights law.
 
-- **(2.)** The members of the Appeals Chamber of the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Law Committed in the Territory of the Former Yugoslavia since 1991 (hereinafter referred to as the International Tribunal for the Former Yugoslavia) shall also serve as the members of the Appeals Chamber of the International Tribunal for Rwanda.
+- **(2.)** The members of the Appeals Chamber of the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Law Committed in the Territory of the Former Yugoslavia since 1991 (hereinafter referred to as *the International Tribunal for the Former Yugoslavia*) shall also serve as the members of the Appeals Chamber of the International Tribunal for Rwanda.
 
 - **(3.)** The judges of the Trial Chambers of the International Tribunal for Rwanda shall be elected by the General Assembly from a list submitted by the Security Council, in the following manner:
 
-  - **((a))** The Secretary-General shall invite nominations for judges of the Trial Chambers from States Members of the United Nations and non-Member States maintaining permanent observer missions at United Nations Headquarters;
+  - **(a)** The Secretary-General shall invite nominations for judges of the Trial Chambers from States Members of the United Nations and non-Member States maintaining permanent observer missions at United Nations Headquarters;
 
-  - **((b))** Within thirty days of the date of the invitation of the Secretary-General, each State may nominate up to two candidates meeting the qualifications set out in paragraph 1 above, no two of whom shall be of the same nationality and neither of whom shall be of the same nationality as any judge on the Appeals Chamber;
+  - **(b)** Within thirty days of the date of the invitation of the Secretary-General, each State may nominate up to two candidates meeting the qualifications set out in paragraph 1 above, no two of whom shall be of the same nationality and neither of whom shall be of the same nationality as any judge on the Appeals Chamber;
 
-  - **((c))** The Secretary-General shall forward the nominations received to the Security Council.
+  - **(c)** The Secretary-General shall forward the nominations received to the Security Council.
     From the nominations received the Security Council shall establish a list of not less than twelve and not more than eighteen candidates, taking due account of adequate representation on the International Tribunal for Rwanda of the principal legal systems of the world;
 
-  - **((d))** The President of the Security Council shall transmit the list of candidates to the President of the General Assembly.
+  - **(d)** The President of the Security Council shall transmit the list of candidates to the President of the General Assembly.
     From that list the General Assembly shall elect the six judges of the Trial Chambers.
     The candidates who receive an absolute majority of the votes of the States Members of the United Nations and of the non-Member States maintaining permanent observer missions at United Nations Headquarters, shall be declared elected.
     Should two candidates of the same nationality obtain the required majority vote, the one who received the higher number of votes shall be considered elected.
@@ -524,7 +524,7 @@ The Chambers shall be composed of eleven independent judges, no two of whom may 
   The terms and conditions of service shall be those of the judges of the International Tribunal for the Former Yugoslavia.
   They shall be eligible for re-election.
 
-### Article 13: *Officers and members of the Chambers*
+## Article 13: Officers and members of the Chambers
 
 - **(1.)** The judges of the International Tribunal for Rwanda shall elect a President.
 
@@ -533,11 +533,11 @@ The Chambers shall be composed of eleven independent judges, no two of whom may 
 
 - **(3.)** The judges of each Trial Chamber shall elect a Presiding Judge, who shall conduct all of the proceedings of that Trial Chamber as a whole.
 
-### Article 14: *Rules of procedure and evidence*
+## Article 14: Rules of procedure and evidence
 
 The judges of the International Tribunal for Rwanda shall adopt, for the purpose of proceedings before the International Tribunal for Rwanda, the rules of procedure and evidence for the conduct of the pre-trial phase of the proceedings, trials and appeals, the admission of evidence, the protection of victims and witnesses and other appropriate matters of the International Tribunal for the Former Yugoslavia with such changes as they deem necessary.
 
-### Article 15: *The Prosecutor*
+## Article 15: The Prosecutor
 
 - **(1.)** The Prosecutor shall be responsible for the investigation and prosecution of persons responsible for serious violations of international humanitarian law committed in the territory of Rwanda and Rwandan citizens responsible for such violations committed in the territory of neighbouring States, between 1 January 1994 and 31 December 1994.
 
@@ -548,7 +548,7 @@ The judges of the International Tribunal for Rwanda shall adopt, for the purpose
   He or she shall have additional staff, including an additional Deputy Prosecutor, to assist with prosecutions before the International Tribunal for Rwanda.
   Such staff shall be appointed by the Secretary-General on the recommendation of the Prosecutor.
 
-### Article 16: *The Registry*
+## Article 16: The Registry
 
 - **(1.)** The Registry shall be responsible for the administration and servicing of the International Tribunal for Rwanda.
 
@@ -560,7 +560,7 @@ The judges of the International Tribunal for Rwanda shall adopt, for the purpose
 
 - **(4.)** The staff of the Registry shall be appointed by the Secretary-General on the recommendation of the Registrar.
 
-### Article 17: *Investigation and preparation of indictment*
+## Article 17: Investigation and preparation of indictment
 
 - **(1.)** The Prosecutor shall initiate investigations ex-officio or on the basis of information obtained from any source, particularly from Governments, United Nations organs, intergovernmental and non-governmental organizations.
   The Prosecutor shall assess the information received or obtained and decide whether there is sufficient basis to proceed.
@@ -573,7 +573,7 @@ The judges of the International Tribunal for Rwanda shall adopt, for the purpose
 - **(4.)** Upon a determination that a prima facie case exists, the Prosecutor shall prepare an indictment containing a concise statement of the facts and the crime or crimes with which the accused is charged under the Statute.
   The indictment shall be transmitted to a judge of the Trial Chamber.
 
-### Article 18: *Review of the indictment*
+## Article 18: Review of the indictment
 
 - **(1.)** The judge of the Trial Chamber to whom the indictment has been transmitted shall review it.
   If satisfied that a prima facie case has been established by the Prosecutor, he or she shall confirm the indictment.
@@ -581,7 +581,7 @@ The judges of the International Tribunal for Rwanda shall adopt, for the purpose
 
 - **(2.)** Upon confirmation of an indictment, the judge may, at the request of the Prosecutor, issue such orders and warrants for the arrest, detention, surrender or transfer of persons, and any other orders as may be required for the conduct of the trial.
 
-### Article 19: *Commencement and conduct of trial proceedings*
+## Article 19: Commencement and conduct of trial proceedings
 
 - **(1.)** The Trial Chambers shall ensure that a trial is fair and expeditious and that proceedings are conducted in accordance with the rules of procedure and evidence, with full respect for the rights of the accused and due regard for the protection of victims and witnesses.
 
@@ -592,7 +592,7 @@ The judges of the International Tribunal for Rwanda shall adopt, for the purpose
 
 - **(4.)** The hearings shall be public unless the Trial Chamber decides to close the proceedings in accordance with its rules of procedure and evidence.
 
-### Article 20: *Rights of the accused*
+## Article 20: Rights of the accused
 
 - **(1.)** All persons shall be equal before the International Tribunal for Rwanda.
 
@@ -602,33 +602,33 @@ The judges of the International Tribunal for Rwanda shall adopt, for the purpose
 
 - **(4.)** In the determination of any charge against the accused pursuant to the present Statute, the accused shall be entitled to the following minimum guarantees, in full equality:
 
-  - **((a))** To be informed promptly and in detail in a language which he or she understands of the nature and cause of the charge against him or her;
+  - **(a)** To be informed promptly and in detail in a language which he or she understands of the nature and cause of the charge against him or her;
 
-  - **((b))** To have adequate time and facilities for the preparation of his or her defence and to communicate with counsel of his or her own choosing;
+  - **(b)** To have adequate time and facilities for the preparation of his or her defence and to communicate with counsel of his or her own choosing;
 
-  - **((c))** To be tried without undue delay;
+  - **(c)** To be tried without undue delay;
 
-  - **((d))** To be tried in his or her presence, and to defend himself or herself in person or through legal assistance of his or her own choosing; to be informed, if he or she does not have legal assistance, of this right; and to have legal assistance assigned to him or her, in any case where the interests of justice so require, and without payment by him or her in any such case if he or she does not have sufficient means to pay for it;
+  - **(d)** To be tried in his or her presence, and to defend himself or herself in person or through legal assistance of his or her own choosing; to be informed, if he or she does not have legal assistance, of this right; and to have legal assistance assigned to him or her, in any case where the interests of justice so require, and without payment by him or her in any such case if he or she does not have sufficient means to pay for it;
 
-  - **((e))** To examine, or have examined, the witnesses against him or her and to obtain the attendance and examination of witnesses on his or her behalf under the same conditions as witnesses against him or her;
+  - **(e)** To examine, or have examined, the witnesses against him or her and to obtain the attendance and examination of witnesses on his or her behalf under the same conditions as witnesses against him or her;
 
-  - **((f))** To have the free assistance of an interpreter if he or she cannot understand or speak the language used in the International Tribunal for Rwanda;
+  - **(f)** To have the free assistance of an interpreter if he or she cannot understand or speak the language used in the International Tribunal for Rwanda;
 
-  - **((g))** Not to be compelled to testify against himself or herself or to confess guilt.
+  - **(g)** Not to be compelled to testify against himself or herself or to confess guilt.
 
-### Article 21: *Protection of victims and witnesses*
+## Article 21: Protection of victims and witnesses
 
 The International Tribunal for Rwanda shall provide in its rules of procedure and evidence for the protection of victims and witnesses.
-Such protection measures shall include, but shall not be limited to, the conduct of in camera proceedings and the protection of the victim’s identity.
+Such protection measures shall include, but shall not be limited to, the conduct of in camera proceedings and the protection of the victim's identity.
 
-### Article 22: *Judgement*
+## Article 22: Judgement
 
 - **(1.)** The Trial Chambers shall pronounce judgements and impose sentences and penalties on persons convicted of serious violations of international humanitarian law.
 
 - **(2.)** The judgement shall be rendered by a majority of the judges of the Trial Chamber, and shall be delivered by the Trial Chamber in public.
   It shall be accompanied by a reasoned opinion in writing, to which separate or dissenting opinions may be appended.
 
-### Article 23: *Penalties*
+## Article 23: Penalties
 
 - **(1.)** The penalty imposed by the Trial Chamber shall be limited to imprisonment.
   In determining the terms of imprisonment, the Trial Chambers shall have recourse to the general practice regarding prison sentences in the courts of Rwanda.
@@ -637,47 +637,47 @@ Such protection measures shall include, but shall not be limited to, the conduct
 
 - **(3.)** In addition to imprisonment, the Trial Chambers may order the return of any property and proceeds acquired by criminal conduct, including by means of duress, to their rightful owners.
 
-### Article 24: *Appellate proceedings*
+## Article 24: Appellate proceedings
 
 - **(1.)** The Appeals Chamber shall hear appeals from persons convicted by the Trial Chambers or from the Prosecutor on the following grounds:
 
-  - **((a))** An error on a question of law invalidating the decision; or
+  - **(a)** An error on a question of law invalidating the decision; or
 
-  - **((b))** An error of fact which has occasioned a miscarriage of justice.
+  - **(b)** An error of fact which has occasioned a miscarriage of justice.
 
 - **(2.)** The Appeals Chamber may affirm, reverse or revise the decisions taken by the Trial Chambers.
 
-### Article 25: *Review proceedings*
+## Article 25: Review proceedings
 
 Where a new fact has been discovered which was not known at the time of the proceedings before the Trial Chambers or the Appeals Chamber and which could have been a decisive factor in reaching the decision, the convicted person or the Prosecutor may submit to the International Tribunal for Rwanda an application for review of the judgement.
 
-### Article 26: *Enforcement of sentences*
+## Article 26: Enforcement of sentences
 
 Imprisonment shall be served in Rwanda or any of the States on a list of States which have indicated to the Security Council their willingness to accept convicted persons, as designated by the International Tribunal for Rwanda.
 Such imprisonment shall be in accordance with the applicable law of the State concerned, subject to the supervision of the International Tribunal for Rwanda.
 
-### Article 27: *Pardon or commutation of sentences*
+## Article 27: Pardon or commutation of sentences
 
 If, pursuant to the applicable law of the State in which the convicted person is imprisoned, he or she is eligible for pardon or commutation of sentence, the State concerned shall notify the International Tribunal for Rwanda accordingly.
 There shall only be pardon or commutation of sentence if the President of the International Tribunal for Rwanda, in consultation with the judges, so decides on the basis of the interests of justice and the general principles of law.
 
-### Article 28: *Cooperation and judicial assistance*
+## Article 28: Cooperation and judicial assistance
 
 - **(1.)** States shall cooperate with the International Tribunal for Rwanda in the investigation and prosecution of persons accused of committing serious violations of international humanitarian law.
 
 - **(2.)** States shall comply without undue delay with any request for assistance or an order issued by a Trial Chamber, including, but not limited to:
 
-  - **((a))** The identification and location of persons;
+  - **(a)** The identification and location of persons;
 
-  - **((b))** The taking of testimony and the production of evidence;
+  - **(b)** The taking of testimony and the production of evidence;
 
-  - **((c))** The service of documents;
+  - **(c)** The service of documents;
 
-  - **((d))** The arrest or detention of persons;
+  - **(d)** The arrest or detention of persons;
 
-  - **((e))** The surrender or the transfer of the accused to the International Tribunal for Rwanda.
+  - **(e)** The surrender or the transfer of the accused to the International Tribunal for Rwanda.
 
-### Article 29: *The status, privileges and immunities of the International Tribunal for Rwanda*
+## Article 29: The status, privileges and immunities of the International Tribunal for Rwanda
 
 - **(1.)** The Convention on the Privileges and Immunities of the United Nations of 13 February 1946 shall apply to the International Tribunal for Rwanda, the judges, the Prosecutor and his or her staff, and the Registrar and his or her staff.
 
@@ -687,14 +687,14 @@ There shall only be pardon or commutation of sentence if the President of the In
 
 - **(4.)** Other persons, including the accused, required at the seat or meeting place of the International Tribunal for Rwanda shall be accorded such treatment as is necessary for the proper functioning of the International Tribunal for Rwanda.
 
-### Article 30: *Expenses of the International Tribunal for Rwanda*
+## Article 30: Expenses of the International Tribunal for Rwanda
 
 The expenses of the International Tribunal for Rwanda shall be expenses of the Organization in accordance with Article 17 of the Charter of the United Nations.
 
-### Article 31: *Working languages*
+## Article 31: Working languages
 
 The working languages of the International Tribunal shall be English and French.
 
-### Article 32: *Annual report*
+## Article 32: Annual report
 
 The President of the International Tribunal for Rwanda shall submit an annual report of the International Tribunal for Rwanda to the Security Council and to the General Assembly.
