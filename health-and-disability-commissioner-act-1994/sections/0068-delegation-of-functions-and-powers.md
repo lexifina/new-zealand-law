@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** The Commissioner may not delegate—
+- **(2)** The Commissioner may not delegate to any person other than a Deputy Commissioner—
 
   - **(a)**
 
@@ -31,6 +31,7 @@
 ## History
 
 - Subsection (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 68(2): amended, on 25 January 2005, by section 5 of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
 - Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words The Commissioner may not delegate for the words No delegation under subsection (1) of this section shall include.
 - Subsection (2)(a) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 - Subsection (3) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
