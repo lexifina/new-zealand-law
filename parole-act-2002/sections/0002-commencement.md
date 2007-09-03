@@ -1,5 +1,9 @@
 # Section 2: Commencement
 
-- **((1))** This Act, except section 99, comes into force on a date to be appointed by the Governor-General by Order in Council.
+- **(1)** This Act, except section 99, comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-- **((2))** Section 99 comes into force on the day after the date on which this Act receives the Royal assent.
+- **(2)** Section 99 comes into force on the day after the date on which this Act receives the Royal assent.
+
+## History
+
+- This Act, except section 99, came into force, as from 30 June 2002, pursuant to clause 2 Parole Act Commencement Order 2002 (SR 2002/177).

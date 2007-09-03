@@ -25,15 +25,22 @@
 - [Section 7: Guiding principles](sections/0007-guiding-principles.md)
 - [Section 8: Part applies to all offenders](sections/0008-part-applies-to-all-offenders.md)
 - [Section 9: Application of Part to persons subject to term of imprisonment](sections/0009-application-of-part-to-persons-subject-to-term-of-imprisonment.md)
-- [Section 10: Application of Part to offenders detained in hospital](sections/0010-application-of-part-to-offenders-detained-in-hospital.md)
+- [Section 10: Application to offenders detained in hospital or secure facility](sections/0010-application-to-offenders-detained-in-hospital-or-secure-facility.md)
 - [Section 11: Application of Part to offenders detained in social welfare residence](sections/0011-application-of-part-to-offenders-detained-in-social-welfare-residence.md)
 - [Section 12: This Part subject to other orders](sections/0012-this-part-subject-to-other-orders.md)
 - [Section 13: General rules about information to be given to offenders](sections/0013-general-rules-about-information-to-be-given-to-offenders.md)
+- [Section 13AA: Application for confidentiality order](sections/0013aa-application-for-confidentiality-order.md) *(repealed)*
+- [Section 13AB: Making of confidentiality order](sections/0013ab-making-of-confidentiality-order.md) *(repealed)*
+- [Section 13AC: Effect of confidentiality order](sections/0013ac-effect-of-confidentiality-order.md) *(repealed)*
+- [Section 13AD: If confidentiality order not made](sections/0013ad-if-confidentiality-order-not-made.md) *(repealed)*
+- [Section 13AE: Variation or rescission of confidentiality order](sections/0013ae-variation-or-rescission-of-confidentiality-order.md) *(repealed)*
+- [Section 13A: Procedure of Board during epidemic](sections/0013a-procedure-of-board-during-epidemic.md)
 
 *Conditions*
 
 - [Section 14: Standard release conditions](sections/0014-standard-release-conditions.md)
 - [Section 15: Special conditions](sections/0015-special-conditions.md)
+- [Section 15A: Electronic monitoring](sections/0015a-electronic-monitoring.md)
 - [Section 16: Programmes](sections/0016-programmes.md)
 
 *Release at statutory release date*
@@ -45,16 +52,19 @@
 *Parole*
 
 - [Section 20: Parole eligibility date](sections/0020-parole-eligibility-date.md)
-- [Section 21: Consideration for parole of offenders detained in penal institution](sections/0021-consideration-for-parole-of-offenders-detained-in-penal-institution.md)
+- [Section 21: Consideration for parole of offenders detained in prison](sections/0021-consideration-for-parole-of-offenders-detained-in-prison.md)
 - [Section 22: Date of hearings](sections/0022-date-of-hearings.md)
 - [Section 23: Consideration for parole of offenders on home detention or compassionate release](sections/0023-consideration-for-parole-of-offenders-on-home-detention-or-compassiona.md)
 - [Section 24: Consideration of offenders unlawfully at large when due to be considered for parole](sections/0024-consideration-of-offenders-unlawfully-at-large-when-due-to-be-consider.md)
 - [Section 25: Early referral and consideration for parole](sections/0025-early-referral-and-consideration-for-parole.md)
 - [Section 26: Other times when Board may consider offenders for parole](sections/0026-other-times-when-board-may-consider-offenders-for-parole.md)
 - [Section 27: Postponement of consideration for parole](sections/0027-postponement-of-consideration-for-parole.md)
+- [Section 27A: Consideration of offenders for parole during epidemic](sections/0027a-consideration-of-offenders-for-parole-during-epidemic.md)
 - [Section 28: Direction for release on parole](sections/0028-direction-for-release-on-parole.md)
 - [Section 29: Release conditions applying to parole](sections/0029-release-conditions-applying-to-parole.md)
-- [Section 30: Release conditions applying to offenders detained in hospital who are released on parole](sections/0030-release-conditions-applying-to-offenders-detained-in-hospital-who-are.md)
+- [Section 29A: Release conditions for person to whom extended supervision order applies](sections/0029a-release-conditions-for-person-to-whom-extended-supervision-order-appli.md) *(repealed)*
+- [Section 29B: Board may monitor compliance with conditions](sections/0029b-board-may-monitor-compliance-with-conditions.md) *(repealed)*
+- [Section 30: Release conditions applying to offenders detained in hospital or secure facility who are released on parole](sections/0030-release-conditions-applying-to-offenders-detained-in-hospital-or-secur.md)
 - [Section 31: When release conditions discharged or suspended](sections/0031-when-release-conditions-discharged-or-suspended.md)
 - [Section 32: When parole ends](sections/0032-when-parole-ends.md)
 
@@ -68,6 +78,7 @@
 - [Section 38: Home detention does not affect entitlements under Social Security Act 1964](sections/0038-home-detention-does-not-affect-entitlements-under-social-security-act.md)
 - [Section 39: When detention conditions suspended or cancelled](sections/0039-when-detention-conditions-suspended-or-cancelled.md)
 - [Section 40: When home detention ends](sections/0040-when-home-detention-ends.md)
+- [Section 40A: Applications for home detention during epidemic](sections/0040a-applications-for-home-detention-during-epidemic.md)
 
 *Compassionate release*
 
@@ -77,6 +88,7 @@
 
 - [Section 42: Application of procedures set out in sections 43 to 50](sections/0042-application-of-procedures-set-out-in-sections-43-to-50.md)
 - [Section 43: Start of process](sections/0043-start-of-process.md)
+- [Section 43A: Consultation and disclosure necessary to provide reports](sections/0043a-consultation-and-disclosure-necessary-to-provide-reports.md)
 - [Section 44: Information for victims](sections/0044-information-for-victims.md)
 - [Section 45: Decision on type of hearing](sections/0045-decision-on-type-of-hearing.md)
 - [Section 46: Review of decision on type of hearing](sections/0046-review-of-decision-on-type-of-hearing.md)
@@ -84,6 +96,8 @@
 - [Section 48: Unattended hearings](sections/0048-unattended-hearings.md)
 - [Section 49: Attended hearing](sections/0049-attended-hearing.md)
 - [Section 50: Decisions must be notified](sections/0050-decisions-must-be-notified.md)
+- [Section 50A: Submissions from, and interviews with, certain victims](sections/0050a-submissions-from-and-interviews-with-certain-victims.md)
+- [Section 50B: Decisions to be notified to certain victims](sections/0050b-decisions-to-be-notified-to-certain-victims.md)
 
 *Actual release*
 
@@ -96,6 +110,7 @@
 *Variation and discharge of conditions*
 
 - [Section 56: Application for variation or discharge of conditions](sections/0056-application-for-variation-or-discharge-of-conditions.md)
+- [Section 56A: Application of section 56 during epidemic](sections/0056a-application-of-section-56-during-epidemic.md)
 - [Section 57: Procedure for determining applications](sections/0057-procedure-for-determining-applications.md)
 - [Section 58: Board determines application for variation or discharge](sections/0058-board-determines-application-for-variation-or-discharge.md)
 
@@ -108,7 +123,9 @@
 - [Section 63: What happens when interim recall order made](sections/0063-what-happens-when-interim-recall-order-made.md)
 - [Section 64: What happens if no interim recall order made](sections/0064-what-happens-if-no-interim-recall-order-made.md)
 - [Section 65: Procedure for determining recall applications](sections/0065-procedure-for-determining-recall-applications.md)
+- [Section 65A: Application of section 65 during epidemic](sections/0065a-application-of-section-65-during-epidemic.md)
 - [Section 66: Board may make final recall order](sections/0066-board-may-make-final-recall-order.md)
+- [Section 66A: Protection of members of police](sections/0066a-protection-of-members-of-police.md)
 
 *Reviews and appeals from decisions*
 
@@ -125,6 +142,7 @@
 *Arrest of offenders*
 
 - [Section 73: Arrest without warrant](sections/0073-arrest-without-warrant.md)
+- [Section 73A: Power to enter premises to arrest](sections/0073a-power-to-enter-premises-to-arrest.md)
 
 *Regulations*
 
@@ -142,7 +160,7 @@
 - [Section 76: General rules about start date of sentence of imprisonment](sections/0076-general-rules-about-start-date-of-sentence-of-imprisonment.md)
 - [Section 77: Start date of notional single sentence](sections/0077-start-date-of-notional-single-sentence.md)
 - [Section 78: Deferred start date](sections/0078-deferred-start-date.md)
-- [Section 79: Start date if new sentence replaces original sentence](sections/0079-start-date-if-new-sentence-replaces-original-sentence.md)
+- [Section 79: Start date if later sentence replaces original sentence](sections/0079-start-date-if-later-sentence-replaces-original-sentence.md)
 - [Section 80: Start date after temporary surrender to New Zealand](sections/0080-start-date-after-temporary-surrender-to-new-zealand.md)
 - [Section 81: Start date of sentence of imprisonment when term imposed](sections/0081-start-date-of-sentence-of-imprisonment-when-term-imposed.md)
 
@@ -171,7 +189,7 @@
 - [Section 90: Period spent in pre-sentence detention deemed to be time served](sections/0090-period-spent-in-pre-sentence-detention-deemed-to-be-time-served.md)
 - [Section 91: Meaning of pre-sentence detention](sections/0091-meaning-of-pre-sentence-detention.md)
 - [Section 92: Procedure for recording length of pre-sentence detention](sections/0092-procedure-for-recording-length-of-pre-sentence-detention.md)
-- [Section 93: Definition of extradition offender and ICC offender](sections/0093-definition-of-extradition-offender-and-icc-offender.md)
+- [Section 93: Definition of extradition offender and ICC offender and MACM offender](sections/0093-definition-of-extradition-offender-and-icc-offender-and-macm-offender.md)
 - [Section 94: Time ceases to run in certain circumstances](sections/0094-time-ceases-to-run-in-certain-circumstances.md)
 - [Section 95: Time on bail pending appeal does not count as time served](sections/0095-time-on-bail-pending-appeal-does-not-count-as-time-served.md)
 - [Section 96: Period between quashed sentence and new sentence does not count as time served](sections/0096-period-between-quashed-sentence-and-new-sentence-does-not-count-as-tim.md)
@@ -196,20 +214,89 @@
 - [Section 106: Variation and cancellation of final release dates](sections/0106-variation-and-cancellation-of-final-release-dates.md)
 - [Section 107: Order that offender not be released](sections/0107-order-that-offender-not-be-released.md)
 
+### Part 1A: Extended supervision orders
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+> Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+
+*Preliminary*
+
+- [Section 107A: Overview of Part](sections/0107a-overview-of-part.md)
+- [Section 107B: Meaning of relevant offence](sections/0107b-meaning-of-relevant-offence.md)
+- [Section 107C: Meaning of eligible offender](sections/0107c-meaning-of-eligible-offender.md)
+- [Section 107D: Meaning of sentencing court](sections/0107d-meaning-of-sentencing-court.md)
+- [Section 107E: Obligation to assess eligible offenders](sections/0107e-obligation-to-assess-eligible-offenders.md)
+
+*Application for, and making of extended supervision orders*
+
+- [Section 107F: Chief executive may apply for extended supervision order](sections/0107f-chief-executive-may-apply-for-extended-supervision-order.md)
+- [Section 107G: Procedure following application for extended supervision order](sections/0107g-procedure-following-application-for-extended-supervision-order.md)
+- [Section 107GA: Application of section 107G during epidemic](sections/0107ga-application-of-section-107g-during-epidemic.md)
+- [Section 107H: Hearings relating to extended supervision orders](sections/0107h-hearings-relating-to-extended-supervision-orders.md)
+- [Section 107I: Sentencing court may make extended supervision order](sections/0107i-sentencing-court-may-make-extended-supervision-order.md)
+- [Section 107IA: Court may impose special conditions on interim basis](sections/0107ia-court-may-impose-special-conditions-on-interim-basis.md) *(repealed)*
+
+*Nature of extended supervision order*
+
+- [Section 107J: Conditions of extended supervision order](sections/0107j-conditions-of-extended-supervision-order.md)
+- [Section 107JA: Standard extended supervision conditions](sections/0107ja-standard-extended-supervision-conditions.md) *(repealed)*
+- [Section 107K: Board may impose special conditions](sections/0107k-board-may-impose-special-conditions.md)
+- [Section 107L: Commencement and expiry of extended supervision order](sections/0107l-commencement-and-expiry-of-extended-supervision-order.md)
+
+*Cancellation, extension, variation, and suspension of extended supervision orders or conditions*
+
+- [Section 107M: Sentencing court may cancel extended supervision order](sections/0107m-sentencing-court-may-cancel-extended-supervision-order.md)
+- [Section 107N: Extension of short extended supervision order](sections/0107n-extension-of-short-extended-supervision-order.md)
+- [Section 107O: Board may vary conditions of extended supervision order](sections/0107o-board-may-vary-conditions-of-extended-supervision-order.md)
+- [Section 107P: Suspension of conditions of extended supervision order](sections/0107p-suspension-of-conditions-of-extended-supervision-order.md)
+- [Section 107Q: Effect of new sentence on offender subject to extended supervision order](sections/0107q-effect-of-new-sentence-on-offender-subject-to-extended-supervision-ord.md)
+
+*Appeals and reviews*
+
+- [Section 107R: Appeals against decisions of sentencing court](sections/0107r-appeals-against-decisions-of-sentencing-court.md)
+- [Section 107S: Review of Board decisions](sections/0107s-review-of-board-decisions.md)
+
+*Miscellaneous provisions*
+
+- [Section 107T: Offence to breach extended supervision order](sections/0107t-offence-to-breach-extended-supervision-order.md)
+- [Section 107U: Rules about court practice and procedure](sections/0107u-rules-about-court-practice-and-procedure.md)
+- [Section 107V: Additional victim notification](sections/0107v-additional-victim-notification.md)
+- [Section 107W: Information about victims not to be disclosed](sections/0107w-information-about-victims-not-to-be-disclosed.md)
+- [Section 107X: Application of Legal Services Act 2000](sections/0107x-application-of-legal-services-act-2000.md)
+
+*Transitional measures*
+
+- [Section 107Y: Definitions](sections/0107y-definitions.md)
+- [Section 107Z: Applications in respect of transitional eligible offenders to be made within first 6 months after commencement](sections/0107z-applications-in-respect-of-transitional-eligible-offenders-to-be-made.md)
+
 ### Part 2: New Zealand Parole Board and amendments to other enactments relating to parole and release generally
 
 
-*Establishment of Board*
+*Establishment of board*
 
 - [Section 108: New Zealand Parole Board established](sections/0108-new-zealand-parole-board-established.md)
 - [Section 109: Functions of Board](sections/0109-functions-of-board.md)
+- [Section 109A: Board must follow parole guidelines](sections/0109a-board-must-follow-parole-guidelines.md) *(repealed)*
+- [Section 109B: Application of parole guidelines](sections/0109b-application-of-parole-guidelines.md) *(repealed)*
 - [Section 110: Department of Corrections to provide administrative and training support to Board](sections/0110-department-of-corrections-to-provide-administrative-and-training-suppo.md)
 
 *Membership of Board*
 
 - [Section 111: Membership of Board](sections/0111-membership-of-board.md)
 - [Section 112: Chairperson of Board](sections/0112-chairperson-of-board.md)
-- [Section 113: Delegation of chairperson’s functions, powers, and duties](sections/0113-delegation-of-chairpersons-functions-powers-and-duties.md)
+- [Section 113: Delegation of chairperson's functions, powers, and duties](sections/0113-delegation-of-chairperson-s-functions-powers-and-duties.md)
 - [Section 114: Panel convenors](sections/0114-panel-convenors.md)
 
 *How Board performs its functions*
@@ -217,7 +304,15 @@
 - [Section 115: Parole panels](sections/0115-parole-panels.md)
 - [Section 116: Decisions of Board](sections/0116-decisions-of-board.md)
 - [Section 117: Information before Board](sections/0117-information-before-board.md)
+- [Section 117A: Board may regulate own procedure](sections/0117a-board-may-regulate-own-procedure.md)
 - [Section 118: Avoiding actual or perceived bias](sections/0118-avoiding-actual-or-perceived-bias.md)
+
+*Summoning witnesses*
+
+- [Section 118A: Power to summon witnesses](sections/0118a-power-to-summon-witnesses.md) *(repealed)*
+- [Section 118B: Service of summons](sections/0118b-service-of-summons.md) *(repealed)*
+- [Section 118C: Protection of witnesses](sections/0118c-protection-of-witnesses.md) *(repealed)*
+- [Section 118D: Offences](sections/0118d-offences.md) *(repealed)*
 
 *General provisions about Board and members*
 
@@ -234,4 +329,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/9999.md)
+- [Schedule: Amendments to other enactments](schedules/schedule-amendments-to-other-enactments.md)

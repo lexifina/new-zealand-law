@@ -1,21 +1,21 @@
 # Section 20: Parole eligibility date
 
-- **((1))** The parole eligibility date of an offender who is subject only to 1 or more sentences imposed on or after the commencement date is the date on which the offender—
+- **(1)** The parole eligibility date of an offender who is subject only to 1 or more sentences imposed on or after the commencement date is the date on which the offender—
 
-  - **((a))** has finished serving the non-parole period of every long-term sentence to which he or she is subject; and
+  - **(a)** has finished serving the non-parole period of every long-term sentence to which he or she is subject; and
 
-  - **((b))** has passed the release date of every short-term sentence to which he or she is subject.
+  - **(b)** has passed the release date of every short-term sentence to which he or she is subject.
 
-- **((2))** The parole eligibility date of an offender who is subject only to 1 or more pre-cd sentences is the later of—
+- **(2)** The parole eligibility date of an offender who is subject only to 1 or more pre-cd sentences is the later of—
 
-  - **((a))** his or her parole eligibility date as determined under sections 89 and 92 of the Criminal Justice Act 1985; and
+  - **(a)** his or her parole eligibility date as determined under sections 89 and 92 of the Criminal Justice Act 1985; and
 
-  - **((b))** if the offender does not have a parole eligibility date under those sections, his or her final release date as determined under section 91 of the Criminal Justice Act 1985.
+  - **(b)** if the offender does not have a parole eligibility date under those sections, his or her final release date as determined under section 91 of the Criminal Justice Act 1985.
 
-- **((3))** The parole eligibility date of an offender who is concurrently subject to both 1 or more pre-cd sentences and to 1 or more sentences imposed after the commencement date is the later of—
+- **(3)** The parole eligibility date of an offender who is concurrently subject to both 1 or more pre-cd sentences and to 1 or more sentences imposed after the commencement date is the later of—
 
-  - **((a))** the offender’s parole eligibility date as it would be under subsection (1) if he or she were subject only to the sentence or sentences imposed after the commencement date; and
+  - **(a)** the offender's parole eligibility date as it would be under subsection (1) if he or she were subject only to the sentence or sentences imposed after the commencement date; and
 
-  - **((b))** the offender’s parole eligibility date as it would be under subsection (2) if he or she were subject only to the pre-cd sentence or sentences.
+  - **(b)** the offender's parole eligibility date as it would be under subsection (2) if he or she were subject only to the pre-cd sentence or sentences.
 
-- **((4))** Despite anything in this section, an offender who is subject only to 1 or more short-term sentences does not have a parole eligibility date (unless the short-term sentences are cumulative and form a long-term notional single sentence, in which case subsection (1) applies to the notional single sentence and the offender will have a parole eligibility date under that subsection).
+- **(4)** Despite anything in this section, an offender who is subject only to 1 or more short-term sentences does not have a parole eligibility date (unless the short-term sentences are cumulative and form a long-term notional single sentence, in which case subsection (1) applies to the notional single sentence and the offender will have a parole eligibility date under that subsection).
