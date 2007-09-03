@@ -1,9 +1,7 @@
 # Section 9: Water services
 
-Section 707zf of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
+*[repealed]*
 
-- **(“(2))** Nothing in subsection (1)﻿(d) or (e)—
+## History
 
-  - **(“(a))** Limits the right of any person who is both a customer and a shareholder to participate in any surplus returned to customers pursuant to subsection (1)﻿(e):
-
-  - **(“(b))** Prevents Watercare Services Limited from making a taxable bonus issue (as defined in section OB 1 of the Income Tax Act 1994).”
+- Section 9 was repealed, as from 1 October 1998, by section 14(1)(o) Local Government Amendment Act 1998 (1998 No 89).

@@ -1,7 +1,8 @@
 # Section 13: Definitions
 
-- **((1))** In section OB 1 of the Income Tax Act 1994, the definition of the term “local authority”, is replaced by the following definition:
+*[repealed]*
 
-  “‘Local authority’ means a local authority named in, or a local authority of any of the classes specified in, the First Schedule of the Local Government Act 1974; and includes Infrastructure Auckland as defined in section 707zzi of that Act:”.
+## History
 
-- **((2))** This section comes into force on 1 October 1998.
+- The heading Amendment to Income Tax Act 1994 preceding section 13 was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 13 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
