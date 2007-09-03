@@ -1,11 +1,9 @@
 # Section 3: Meetings of Board
 
-- **((1))** Section 9(5) of the principal Act is hereby amended by repealing paragraphs (a) to (f), and substitutmg the following paragraphs:
+- **(1)**
 
-  - **(“(a))** The Director-General of Conservation;
+- **(2)** So much of Schedule 2 to the Conservation Act 1987 as relates to section 9(5) of the principal Act is hereby consequentially repealed.
 
-  - **(“(b))** The Secretary for the Environment; and
+## History
 
-  - **(“(c))** The Secretary for Maori Affairs—”.
-
-- **((2))** So much of the Second Schedule to the Conservation Act 1987 as relates to section 9(5) of the principal Act is hereby consequentially repealed.
+- Subsection (1) was repealed, as from 12 June 1991, by section 16(d) Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
