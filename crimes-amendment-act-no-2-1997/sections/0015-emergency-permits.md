@@ -1,11 +1,11 @@
 # Section 15: Emergency permits
 
-Section 312g of the principal Act (as so inserted) is amended—
+Section 312G of the principal Act (as so inserted) is amended—
 
-- **((a))** By inserting in subsection (1), after the expression section 312c, the expression or, as the case requires, section 312cb:
+- **(a)** This paragraph amended s 312G(1) of the principal Act.
 
-- **((b))** By repealing subsection (2):
+- **(b)** This paragraph repealed s 312G(2) of the principal Act.
 
-- **((c))** By inserting in subsection (3), after the expression section 312b, the expression or, as the case requires, section 312ca:
+- **(c)** This paragraph amended s 312G(3) of the principal Act.
 
-- **((d))** By inserting in subsection (9), after the expression section 312c, the expression or, as the case requires, section 312cb.
+- **(d)** This paragraph amended s 312G(9) of the principal Act.

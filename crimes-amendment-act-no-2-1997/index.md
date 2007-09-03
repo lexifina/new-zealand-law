@@ -6,10 +6,10 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: New heading and section inserted](sections/0002-new-heading-and-section-inserted.md)
-- [Section 3: Powers in respect of crime against section 202a](sections/0003-powers-in-respect-of-crime-against-section-202a.md)
+- [Section 3: Powers in respect of crime against section 202A](sections/0003-powers-in-respect-of-crime-against-section-202a.md)
 - [Section 4: Prohibition on use of listening devices](sections/0004-prohibition-on-use-of-listening-devices.md)
-- [Section 5: Power of search for goods stolen or unlawfully obtained in transit](sections/0005-power-of-search-for-goods-stolen-or-unlawfully-obtained-in-transit.md)
-- [Section 6: Power to search vehicles for goods stolen or obtained by crimes involving dishonesty](sections/0006-power-to-search-vehicles-for-goods-stolen-or-obtained-by-crimes-involv.md)
+- [Section 5: Power of search for goods stolen or unlawfully obtained in transit](sections/0005-power-of-search-for-goods-stolen-or-unlawfully-obtained-in-transit.md) *(repealed)*
+- [Section 6: Power to search vehicles for goods stolen or obtained by crimes involving dishonesty](sections/0006-power-to-search-vehicles-for-goods-stolen-or-obtained-by-crimes-involv.md) *(repealed)*
 - [Section 7: New heading and section substituted](sections/0007-new-heading-and-section-substituted.md)
 - [Section 8: New heading inserted](sections/0008-new-heading-inserted.md)
 - [Section 9: Application by Police for warrant to intercept private communications](sections/0009-application-by-police-for-warrant-to-intercept-private-communications.md)
@@ -27,9 +27,9 @@
 - [Section 21: New heading and sections inserted](sections/0021-new-heading-and-sections-inserted.md)
 - [Section 22: New sections substituted](sections/0022-new-sections-substituted.md)
 - [Section 23: Road blocks](sections/0023-road-blocks.md)
-- [Section 24: Sixth Schedule repealed](sections/0024-sixth-schedule-repealed.md)
+- [Section 24: Schedule 6 repealed](sections/0024-schedule-6-repealed.md)
 - [Section 25: Amendments to other enactments](sections/0025-amendments-to-other-enactments.md)
 
 ### Schedules
 
-- [Schedule : Amendments to Other Enactments](schedules/9999-amendments-to-other-enactments.md)
+- [Schedule: Amendments to other Enactments](schedules/schedule-amendments-to-other-enactments.md)
