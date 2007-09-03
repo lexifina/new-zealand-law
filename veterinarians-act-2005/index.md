@@ -48,7 +48,7 @@
 *Cancellation of registration*
 
 - [Section 17: Cancellation of registration](sections/0017-cancellation-of-registration.md)
-- [Section 18: Amendment to specialist’s registration](sections/0018-amendment-to-specialists-registration.md)
+- [Section 18: Amendment to specialist's registration](sections/0018-amendment-to-specialist-s-registration.md)
 - [Section 19: Surrender of certificate of registration if registration cancelled or suspended](sections/0019-surrender-of-certificate-of-registration-if-registration-cancelled-or.md)
 - [Section 20: Effect of cancellation or suspension of registration](sections/0020-effect-of-cancellation-or-suspension-of-registration.md)
 
@@ -161,7 +161,7 @@
 - [Section 65: Notice of right of appeal](sections/0065-notice-of-right-of-appeal.md)
 - [Section 66: Actions to have effect pending determination of appeal](sections/0066-actions-to-have-effect-pending-determination-of-appeal.md)
 - [Section 67: Procedure on appeal](sections/0067-procedure-on-appeal.md)
-- [Section 68: Court’s decision final](sections/0068-courts-decision-final.md)
+- [Section 68: Court's decision final](sections/0068-court-s-decision-final.md)
 - [Section 69: Court may refer matter back for reconsideration](sections/0069-court-may-refer-matter-back-for-reconsideration.md)
 - [Section 70: Orders as to costs](sections/0070-orders-as-to-costs.md)
 - [Section 71: Orders as to publication of names](sections/0071-orders-as-to-publication-of-names.md)

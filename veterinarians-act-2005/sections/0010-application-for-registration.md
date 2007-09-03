@@ -2,6 +2,6 @@
 
 An application for registration must be made to the Council and must be—
 
-- **((a))** in the prescribed form; and
+- **(a)** in the prescribed form; and
 
-- **((b))** accompanied by the prescribed fee.
+- **(b)** accompanied by the prescribed fee.

@@ -2,7 +2,7 @@
 
 *Made under s 105*
 
-### Part 1: Amendments to Acts
+### 1: Amendments to Acts
 
 ### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
@@ -18,31 +18,35 @@ Omit from section 98(1) the words veterinary surgeon wherever they appear and su
 
 Repeal the definition of *veterinarian* in section 2(1) and substitute:
 
-“**veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005”.
+**veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
 
-Omit from section 89(1)﻿(c)﻿(x) the expression Veterinarians Act 1994 and substitute the expression Veterinarians Act 2005.
+.
 
-Omit from section 96(2)﻿(b)﻿(x) the expression Veterinarians Act 1994 and substitute the expression Veterinarians Act 2005.
+Omit from section 89(1)(c)(x) the expression Veterinarians Act 1994 and substitute the expression Veterinarians Act 2005.
+
+Omit from section 96(2)(b)(x) the expression Veterinarians Act 1994 and substitute the expression Veterinarians Act 2005.
 
 ### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 Repeal the definition of *veterinary surgeon* in section 183(1) and substitute:
 
-“**veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005.”
+**veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005.
 
 Omit from section 185(d) the words veterinary surgeon in both places where they appear and substitute in each case the word veterinarian.
 
-Omit from section 187(4)﻿(b) the words veterinary surgeon and substitute the word veterinarian.
+Omit from section 187(4)(b) the words veterinary surgeon and substitute the word veterinarian.
 
-Omit from the heading to section 196 the words *veterinary surgeons* and substitute the word *veterinarians*.
+Omit from the heading to section 196 the words *veterinary surgeons* and substitute the word veterinarians.
 
-Omit from section 196 the words veterinary surgeon and substitute the word veterinarian.
+Omit from section 196 the words veterinary surgeon and substitute the word *veterinarian*.
 
 ### Meat Act 1981 (1981 No 56)
 
 Repeal section 5(a) and substitute:
 
-- **(“(a))** is a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005; or”.
+- **(a)** is a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005; or
+
+.
 
 ### Medicines Act 1981 (1981 No 118)
 
@@ -52,17 +56,17 @@ Omit from the definition of *veterinarian* in section 2(1) the words under the V
 
 Repeal the definition of *veterinary surgeon* in section 2(1) and substitute:
 
-“**veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005.”
+**veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005.
 
-Omit from section 8 the words veterinary surgeon wherever they appear and substitute in each case the word veterinarian.
+Omit from section 8 the words veterinary surgeon wherever they appear and substitute. in each case the word veterinarian.
 
 Omit from section 23 the words veterinary surgeon wherever they appear and substitute in each case the word veterinarian.
 
-Omit from section 23(2)﻿(c) the words Veterinary Surgeons Board and substitute the words Veterinary Council of New Zealand.
+Omit from section 23(2)(c) the words Veterinary Surgeons Board and substitute the words Veterinary Council of New Zealand.
 
 Omit from section 33 the words veterinary surgeon in both places where they appear and substitute in each case the word veterinarian.
 
-Omit from section 37(1)﻿(g) the words veterinary surgeons and substitute the word veterinarians.
+Omit from section 37(1)(g) the words veterinary surgeons and substitute the word veterinarians.
 
 ### Public Bodies Contracts Act 1959 (1959 No 98)
 
@@ -75,10 +79,9 @@ Omit from Part 2 of Schedule 1, from the item relating to the Veterinary Council
 
 Omit item 8 of Schedule 2 and substitute:
 
-| 8 | A practising certificate under the Veterinarians Act 2005. |
-| --- | --- |
+8 A practising certificate under the Veterinarians Act 2005.
 
-### Part 2: Amendments to regulations
+### 2: Amendments to regulations
 
 ### Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138)
 

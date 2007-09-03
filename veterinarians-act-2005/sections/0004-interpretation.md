@@ -2,15 +2,15 @@
 
 In this Act, unless the context otherwise requires,—
 
-**certificate of registration**—
+**certificate of registration** —
 
-- **((a))** means a certificate of registration issued by the Council under section 12(2); and
+- **(a)** means a certificate of registration issued by the Council under section 12(2); and
 
-- **((b))** includes—
+- **(b)** includes—
 
-  - **((i))** a certificate of limited registration issued by the Council under section 14(3); and
+  - **(i)** a certificate of limited registration issued by the Council under section 14(3); and
 
-  - **((ii))** a certificate of provisional registration issued by the Council under section 15(3)
+  - **(ii)** a certificate of provisional registration issued by the Council under section 15(3)
 
 **chairperson** means the chairperson of the Council elected under clause 7 of Schedule 1
 
@@ -40,9 +40,9 @@ In this Act, unless the context otherwise requires,—
 
 **mental or physical condition** includes, without limitation,—
 
-- **((a))** any mental or physical impairment; and
+- **(a)** any mental or physical impairment; and
 
-- **((b))** any condition or impairment caused by alcohol or drug abuse
+- **(b)** any condition or impairment caused by alcohol or drug abuse
 
 **minimum standards for practising** means the minimum standards for practising as a veterinarian prescribed by the Council under section 75(i)
 
@@ -60,13 +60,13 @@ In this Act, unless the context otherwise requires,—
 
 **register** means the register established and maintained by the Council under section 22(1)
 
-**registered** means registered under this Act; and *registration* has a corresponding meaning
+**registered** means registered under this Act; and **registration** has a corresponding meaning
 
 **registered person**—
 
-- **((a))** means a person registered under section 12(2); and
+- **(a)** means a person registered under section 12(2); and
 
-- **((b))** includes a person registered under section 14 or section 15
+- **(b)** includes a person registered under section 14 or section 15
 
 **Registrar** means the Registrar for the Council appointed under clause 20 of Schedule 1
 
@@ -80,6 +80,6 @@ In this Act, unless the context otherwise requires,—
 
 **veterinarian** means a person—
 
-- **((a))** who is a registered person; and
+- **(a)** who is a registered person; and
 
-- **((b))** who holds a current practising certificate.
+- **(b)** who holds a current practising certificate.

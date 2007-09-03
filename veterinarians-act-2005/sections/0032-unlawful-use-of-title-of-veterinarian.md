@@ -1,11 +1,11 @@
 # Section 32: Unlawful use of title of veterinarian
 
-- **((1))** No person, other than a veterinarian, may use in connection with his or her business, trade, employment, calling, or profession—
+- **(1)** No person, other than a veterinarian, may use in connection with his or her business, trade, employment, calling, or profession—
 
-  - **((a))** the title veterinarian; or
+  - **(a)** the title *veterinarian* ; or
 
-  - **((b))** any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a veterinarian; or
+  - **(b)** any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a veterinarian; or
 
-  - **((c))** the word veterinary with any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using the word veterinary with those words, initials, or abbreviations is a veterinarian.
+  - **(c)** the word veterinary with any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using the word veterinary with those words, initials, or abbreviations is a veterinarian.
 
-- **((2))** Every person who breaches subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+- **(2)** Every person who breaches subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
