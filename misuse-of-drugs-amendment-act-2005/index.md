@@ -38,7 +38,7 @@
 - [Section 26: New sections 13EA to 13EE inserted](sections/0026-new-sections-13ea-to-13ee-inserted.md)
 - [Section 27: Renewal of warrants](sections/0027-renewal-of-warrants.md)
 - [Section 28: Commissioner of Police and chief executive of New Zealand Customs Service to report to Parliament](sections/0028-commissioner-of-police-and-chief-executive-of-new-zealand-customs-serv.md)
-- [Section 29: Second Schedule amended](sections/0029-second-schedule-amended.md)
+- [Section 29: Schedule 2 amended](sections/0029-schedule-2-amended.md)
 - [Section 30: Transitional provision relating to person detained under amendment Act on commencement of this Act](sections/0030-transitional-provision-relating-to-person-detained-under-amendment-act.md)
 
 ### Part 3: Restricted substances
@@ -143,8 +143,7 @@
 
 ### Schedules
 
-- [Schedule 1: New Part 3 added to Schedule 4 of principal Act](schedules/0001-new-part-3-added-to-schedule-4-of-principal-act/index.md)
+- [Schedule 1: New Part 3 added to Schedule 4 of principal Act](schedules/0001-new-part-3-added-to-schedule-4-of-principal-act.md)
 - [Schedule 2: New Schedule 5 added to principal Act](schedules/0002-new-schedule-5-added-to-principal-act.md)
-- [Schedule 5: Amount, level, or quantity at and over which controlled drugs are presumed to be for supply](schedules/0005-amount-level-or-quantity-at-and-over-which-controlled-drugs-are-presum.md)
 - [Schedule 3: Consequential amendments to other enactments](schedules/0003-consequential-amendments-to-other-enactments.md)
 - [Schedule 4: Restricted substances](schedules/0004-restricted-substances.md)

@@ -2,6 +2,6 @@
 
 For the purposes of this Part, section 31(2) of the principal Act applies as if there were inserted,—
 
-- **((a))** after the words officer of Customs, the words or enforcement officer; and
+- **(a)** after the words officer of Customs, the words or enforcement officer ; and
 
-- **((b))** after the words precursor substance, the words or restricted substance.
+- **(b)** after the words precursor substance, the words or restricted substance.
