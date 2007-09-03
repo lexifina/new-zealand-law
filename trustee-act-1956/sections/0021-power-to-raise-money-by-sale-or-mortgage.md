@@ -1,3 +1,9 @@
 # Section 21: Power to raise money by sale or mortgage
 
-Where a trustee is authorised by the instrument, if any, creating the trust or by this Act or any other Act or by law to pay or apply capital money subject to the trust for any purpose or in any manner, he shall have and shall be deemed always to have had power to raise the money required by sale, conversion, calling in, or mortgage of all or any part of the trust property for the time being in possession.
+- **(1)** Where a trustee is authorised by the instrument, if any, creating the trust or by this Act or any other Act or by law to pay or apply capital money subject to the trust for any purpose or in any manner, he shall have and shall be deemed always to have had power to raise the money required by sale, conversion, calling in, or mortgage of all or any part of the trust property for the time being in possession.
+
+- **(2)** Without restricting the generality of the foregoing provisions of this section, the power conferred on the trustee by this section to raise any money that is required as aforesaid by the sale, conversion, calling in, or mortgage of all or any part of the trust property for the time being in possession shall extend and be deemed always to have extended so as to confer on the trustee power so to raise money required for the purpose of meeting any debt or other liability of the trustee, whether secured or unsecured and whether owing or incurred at or before the commencement of the trust or subsequently.
+
+## History
+
+- Subsection (2) was added by section 9 of the Trustee Amendment Act 1968.

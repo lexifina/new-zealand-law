@@ -1,57 +1,41 @@
 # Section 4: Authorised investments
 
-- **((1))** A trustee may invest any trust funds in his hands, whether at the time in a state of investment or not, in any investments authorised by the instrument (if any) creating the trust for the investment of money subject to the trust, or in manner following, that is to say:
+*[repealed]*
 
-  - **((a))** In any New Zealand Government securities, or in any of the stock, funds, or other securities of the Government of the Commonwealth of Australia, or of any State thereof, or of Fiji:
+## History
 
-  - **((b))** On real securities in New Zealand to which subsection three of this section applies:
-
-  - **((c))** In the debentures, stock, bonds, or other securities issued under any general or special statutory authority (other than this section) by any City Council, or Borough Council, or Town Council, or County Council, or Water Supply Board, or River Board, or Catchment Board, or Road Board, or Electric Power Board, or Hospital Board in New Zealand:
-
-  - **((d))** In any debentures, stock, bonds, or other securities issued under any general or special statutory authority (other than this section) by the Auckland Harbour Board, the Bluff Harbour Board, the Lyttelton Harbour Board, the Napier Harbour Board, the Otago Harbour Board, the Timaru Harbour Board, the Wellington Harbour Board, the Auckland Metropolitan Drainage Board, the Christchurch Drainage Board, the Dunedin Drainage and Sewerage Board, the Hutt Valley Drainage Board, the North Shore Drainage Board, the Auckland Transport Board, or the Christchurch Transport Board:
-
-  - **((e))** In any debentures, stock, bonds, or other securities issued under any general or special statutory authority (other than this section) by the Bay of Islands Harbour Board, the Gisborne Harbour Board, the Taranaki Harbour Board, the Tauranga Harbour Board, the Wanganui Harbour Board, or the Whangarei Harbour Board, if the repayment of the loan to which those debentures, stock, bonds, or other securities relate, and interest thereon, is secured by a special rate made and levied by the borrower for the purposes of the loan:
-
-  - **((f))** In securities issued by the State Advances Corporation of New Zealand:
-
-  - **((g))** In debentures issued by any dairy finance company within the meaning of this section:
-
-  - **((h))** On deposit in any bank or in accordance with the National Savings Act 1940:
-
-  - **((i))** In any debentures, stock, bonds, or other securities issued by the Auckland Harbour Bridge Authority or by the Christchurch-Lyttelton Road Tunnel Authority, if payment of all money secured by the debentures, stock, bonds, or securities is guaranteed by the Government of New Zealand:
-
-  - **((j))** In any securities authorised for the investment of money subject to a trust by any Act specified in the First Schedule to this Act or by any other Act.
-
-- **((2))** Any such investments may be varied from time to time.
-
-- **((3))** In this section the term real security means a first mortgage of an estate in fee simple and a first sub-mortgage of such a first mortgage; and includes a first mortgage over the interest of the lessee or licensee of any Crown land or other land administered by the Land Settlement Board, or over any Maori land, where all the following conditions are satisfied, that is to say:
-
-  - **((a))** That the land is held under a lease within the meaning of section one hundred and twenty-two of the Land Act 1948 (as set out in section thirteen of the Land Amendment Act 1950), or under a deferred payment licence within the meaning of the Land Act 1948, or under a lease for a term of years with a perpetual right of renewal:
-
-  - **((b))** That all conditions of improvement required under the lease or licence have been complied with, and that the lease or licence is not liable to forfeiture in respect of default in complying with the aforesaid conditions:
-
-  - **((c))** That the lessee or licensee is entitled under his lease or licence to compensation or adequate protection in respect of all improvements on the land which are made by him or in which he has an interest.
-
-- **((4))** For the purposes of paragraph (g) of subsection one of this section, debenture has the same meaning as in the Companies Act 1955; and dairy finance company means a company formed and registered under that Act on or after the twenty-sixth day of October, nineteen hundred and thirty-five (being the date of the passing of the Trustee Amendment Act 1935), in respect of which all the following conditions are satisfied, that is to say:
-
-  - **((a))** That the share capital of the dairy finance company in respect of shares to which voting rights are attached has been paid up in cash to an amount not less than one hundred thousand pounds:
-
-  - **((b))** That not less than seventy-five per cent of the authorised share capital to which voting rights are attached has been subscribed for and paid up in cash by a co-operative dairy company within the meaning of the Co-operative Dairy Companies Act 1949, and that the co-operative dairy company is prevented by the terms of its memorandum of association from transferring any shares held by it so as to reduce its holding below the minimum prescribed in this paragraph:
-
-  - **((c))** That the object of the dairy finance company or its principal object is the making of loans to members of the co-operative dairy company aforesaid, such loans being secured by way of first mortgage of land in New Zealand:
-
-  - **((d))** That the dairy finance company is debarred from making any loan as aforesaid in excess of two-thirds of the value of the mortgagor’s interest in the land on which the loan is secured, such value being determinable in every case by an independent valuer:
-
-  - **((e))** That the dairy finance company has established and shall at all times maintain a Reserve Fund, and that every mortgagor to that company shall be required to pay to the credit of the Reserve Fund an amount equal to two per cent of the amount of his loan, such amount, at the option of the mortgagor, to be paid in cash at the time of the making of the loan or to be added to the amount of the loan and to be secured by the mortgage as if it formed part of the loan:
-
-    Provided that no payment to the Reserve Fund in accordance with this paragraph shall be required in respect of the renewal of a loan or the execution of a new mortgage in substitution for a former mortgage securing the whole or any part of a loan in respect of which payment to the Reserve Fund has been made in accordance with this paragraph:
-
-  - **((f))** That the Reserve Fund shall be kept invested in securities of the classes authorised by paragraphs (a), (c), (d), (e), and (i) of subsection one of this section:
-
-  - **((g))** That the debentures in which any trust funds are invested shall constitute a charge on all the assets of the company and that that charge shall have priority over all other charges on those assets (except such statutory charges, if any, as are made a first charge on the assets of the dairy finance company, or any charge created by a prior issue of like debentures and expressed to have priority over any later issue of debentures):
-
-  - **((h))** That the authority of the dairy finance company to borrow money (whether on security or not) is so limited that the total amount borrowed and for the time being outstanding cannot at any time exceed an amount equal to five times the amount of the paid up capital of that company:
-
-    Provided that nothing in this paragraph shall restrict the operation of subsection three of section thirty-four of the Companies Act 1955:
-
-  - **((i))** That the dividends payable to shareholders shall not exceed five per cent per annum cumulative.
+- In section 4(1)(a) the reference to New Zealand Government securities does not include Post Office Bonus Bonds; see section 129A(3) Post Office Act 1959 (1959 No 30).
+- Section 4(1)(b) was amended, as from 6 April 1974, by section 4(1) Trustee Amendment Act 1974 (1974 No 15) by inserting the expression or subsection (3A).
+- Section 4(1)(b) was amended, as from 23 November 1982, by section 2 Trustee Amendment Act (No 2) 1982 (1982 No 106) by inserting the words or subsection (3AA).
+- Section 4(1)(c) was amended, as from 18 October 1957, by section 2(1) Trustee Amendment Act 1957 (1957 No 37) by inserting the words or Fire Board.
+- Section 4(1)(c) was amended, as from 23 October 1969, by section 2(1)(a) Trustee Amendment Act 1969 (1969 No 110) by inserting the words or Catchment Commission.
+- Section 4(1)(c) was amended, as from 1 April 1978, by 7(3) Local Government Amendment Act (No 3) 1977 (1977 No 122) by inserting the words or District Council, or Regional Council, or United Council.
+- Section 4(1)(d) was amended, as from 30 August 1965, by section 25 Northland Harbour Board Act 1965 (1965 No 7)(L) by inserting the words Northland Harbour Board.
+- Section 4(1)(d) was further amended, as from 23 October 1969, by section 2(1)(b) to (d) Trustee Amendment Act 1969 (1969 No 110) by inserting the words the Marlborough Harbour Board, the words the Nelson Harbour Board and the words the Taranaki Harbours Board, the Tauranga Harbour Board.
+- Section 4(1)(d) was amended, as from 24 August 1970, by section 2(4) Bay of Plenty Harbour Board Act 1970 (1970 No 5)(L) by substituting the words the Bay of Plenty Harbour Board for the words the Tauranga Harbour Board.
+- Section 4(1)(d) was amended, as from 13 May 1974, by clause 2 Trustee Investments Order 1974 (SR 1974/109) by inserting the words the Wellington Regional Water Board.
+- Section 4(1)(d) was amended, as from 1 April 1975, by section 2(4) Hawke's Bay Harbour Board Act 1974 (1974 No 8)(L) by substituting the words the Hawke's Bay Harbour Board for the words the Napier Harbour Board.
+- Section 4(1)(e) was amended, as from 23 October 1969, by section 2(1)(e) Trustee Amendment Act 1969 (1969 No 110) by omitting the words the Marlborough Harbour Board, the Taranaki Harbours Board, the Tauranga Harbour Board.
+- Section 4(1)(ea) was inserted, as from 1 September 1976, by section 6 Trustee Savings Bank Amendment Act 1976 (1976 No 27).
+- Section 4(1)(ea) was substituted, as from 1 April 1984, by section 52 Trustee Savings Bank Amendment Act 1983 (1983 No 116).
+- Section 4(1)(ea) was repealed, as from 23 September 1988, by section 40(1) Trustee Banks Restructuring Act 1988 (1988 No 90). *See* clause 2 Trustee Banks Act Repeal Order 1988 (SR 1988/216). The paragraph formerly read as:
+- Section 4(1)(eb) and (ec) were inserted, as from 1 May 1988, by section 37(2) Trustee Banks Restructuring Act 1988 (1988 No 90).
+- The words Housing Corporation of New Zealand in section 4(1)(f) were substituted, as from 14 October 1974, for the words State Advances Corporation of New Zealand pursuant to section 50(3)(a) Housing Corporation Act 1974 (1974 No 19).
+- Section 4(1)(hh) was inserted, as from 1 January 1966, by section 139(4) Building Societies Act 1965 (1965 No 22).
+- Section 4(1)(hh) was substituted, as from 1 September 1987, by section 41(3) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 4(1)(i) was amended, as from 15 November 1968, by section 3 Trustees Amendment Act 1968 (1968 No 24) by inserting the words or by any other body or person.
+- Section 4(1)(i) was substituted, as from 1 April 1984, by section 16(1) Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
+- Section 4(1)(ii) was inserted, as from 6 April 1974, by section 2 Trustee Amendment Act 1974 (1974 No 15).
+- Subsection 4(1)(ij) was inserted, as from 1 November 1976, by section 3(3) National Provident Fund Amendment Act 1976 (1976 No 28).
+- Section 4(1A) to (1E) were inserted, as from 6 April 1974, by section 3 Trustee Amendment Act 1974 (1974 No 15).
+- Section 4(1A)(c) was amended, as from 22 August 1975, by section 5 Public Trust Office Amendment Act 1975 (1975 No 27) by inserting the words the Public Trust Office Act 1957 or of.
+- Section 4(1DA) was inserted, as from 23 December 1977, by section 2 Trustee Amendment Act (No 2) 1977 (1977 No 179).
+- Section 4(3) was amended, as from 18 October 1957, by section 2(2) Trustee Amendment Act 1957 (1957 No 37) by omitting the word over.
+- Section 4(3) was further amended, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by substituting the words Director-General of Lands or Lands Corporation Limited for the words Land Settlement Board.
+- Section 4(3A) and (3B) were inserted, as from 6 April 1974, by section 4(2) Trustee Amendment Act 1974 (1974 No 15).
+- Section 4(3AA) was inserted, as from 2 November 1979, by section 29(1) Unit Titles Amendment Act 1979 (1979 No 37).
+- Section 4(3AA) was substituted, as from 22 October 1981, by section 3(3) Unit Titles Amendment Act 1981 (1981 No 100).
+- Section 4(3C) was inserted, as from 22 October 1981, by section 3(2) Unit Titles Amendment Act 1981 (1981 No 100).
+- Section 4(5) was inserted, as from 6 April 1974, by section 5 Trustee Amendment Act 1974 (1974 No 15).
+- Section 4(6) was inserted, as from 1 May 1988, by section 37(3) Trustee Banks Restructuring Act 1988 (1988 No 90).
+- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119). *See* section 15 of that Act as to certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended.

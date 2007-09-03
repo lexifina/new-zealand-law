@@ -1,3 +1,7 @@
 # Section 7: Discretion of trustees
 
-Every power conferred by the foregoing provisions of this Act shall be exercised according to the discretion of the trustee, but subject to any consent or direction required by the instrument, if any, creating the trust or by statute with respect to the investment of trust funds.
+*[repealed]*
+
+## History
+
+- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119). *See* section 15 of that Act as to certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended.

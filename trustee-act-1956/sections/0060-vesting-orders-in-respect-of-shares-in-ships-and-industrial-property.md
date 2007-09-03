@@ -1,3 +1,3 @@
 # Section 60: Vesting orders in respect of shares in ships and industrial property
 
-The provisions of this Act as to vesting orders shall apply to shares in ships registered in New Zealand under the Shipping and Seamen Act 1952, and to patents, designs, trademarks, and copyright, as if they were stock.
+The provisions of this Act as to vesting orders shall apply to shares in ships registered in New Zealand under the Shipping and Seamen Act 1952, and to patents, designs, trade marks, and copyright, as if they were stock.

@@ -1,0 +1,7 @@
+# Section 82: Inclusion of non-charitable and invalid purposes not to invalidate a trust
+
+*[repealed]*
+
+## History
+
+- Section 82 was repealed by section 4(2) of the Charitable Trusts Amendment Act 1963.

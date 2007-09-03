@@ -1,17 +1,33 @@
 # Section 83: Special rules as to apportionment on purchase, sale, or transfer in certain cases
 
-- **((1))** Where any payment received by a trustee in respect of a sale of debentures or other assets bearing interest or carrying dividends at a fixed rate is or includes payment for the right to receive any interest or dividends accrued from the debentures or other assets at the time of sale, though the interest or dividends may not then be due, the amount of the accrued interest or dividends shall for the purposes of the trust be deemed to have been received as interest or dividends in respect of the period during which the interest or dividends so accrued.
+- **(1)** For the purposes of this section—
 
-- **((2))** Where any payment made by a trustee in respect of a purchase of any debentures or other assets bearing interest or carrying dividends at a fixed rate is or includes payment for the right to receive any interest or dividends accrued from the debentures or other assets at the time of the purchase though the interest or dividends may not then be due, the amount of the accrued interest or dividends when received shall for the purposes of the trust be deemed to have been received as purchase money repaid.
+  - **(a)** The term **fixed-income asset** means any asset bearing interest or carrying the right to a dividend if—
 
-- **((3))** Where a trustee transfers to the persons beneficially entitled thereto or sells any stock, not being debentures or other assets bearing interest or carrying dividends at a fixed rate, then, unless the trustee in his absolute discretion having regard to all the circumstances of the case thinks that it is equitable, practicable, and convenient to make an apportionment, no apportionment shall be made, in favour of any person beneficially interested therein during any period before the sale or transfer, of any dividends which have accrued at the date of sale or transfer but have not then been declared.
+    - **(i)** The interest or dividend is payable at a fixed rate; and
 
-- **((4))** For the purposes of this section—
+    - **(ii)** The trustee has no reason to believe that the interest or dividend payable in respect of the period to which the apportionment relates will not be paid reasonably promptly after the interest or dividend falls due:
 
-  - **((a))** The term debentures includes any of the securities mentioned in paragraphs (a), (c), (d), (e), (f), (g), and (i) of subsection one of section four of this Act, and also includes all debentures, bonds, and stock (other than shares) in which the trustee is authorised to invest trust money:
+  - **(b)** The term **shares** means shares or stock of any company, whether incorporated in or outside New Zealand, except any such shares or stock which constitutes a fixed-income asset in accordance with paragraph (a) of this subsection:
 
-  - **((b))** No asset other than debentures shall be deemed to bear interest or carry dividends at a fixed rate unless interest or dividends at a fixed rate is payable in respect of the asset and the interest or dividends have been paid regularly in respect of the asset for at least five years before the material date and the trustee has no reason to believe that the interest or dividends in respect of the period to which the apportionment relates will not be paid reasonably promptly after the same falls due.
+  - **(c)** An appropriation of shares (whether pursuant to the power conferred by paragraph (j) of subsection (1) of section 15 of this Act or otherwise) shall be deemed to be a transfer of those shares to which subsection (4) of this section applies.
 
-- **((5))** Anything done by a trustee before the passing of this Act which would have been authorised by this section if then in force shall be deemed to have been authorised by this section.
+- **(2)** Where any payment received by a trustee in respect of a sale of any fixed-income asset is or includes payment for the right to receive income accrued from that asset at the time of sale, though the income may not then be due, the amount of the accrued income shall, for the purposes of the trust, be deemed to have been received as income in respect of the period during which it so accrued.
 
-- **((6))** The provisions of this section shall apply if and so far only as a contrary intention is not expressed in the instrument, if any, creating the trust, and shall have effect subject to the terms of that instrument.
+- **(3)** Where any payment made by a trustee in respect of a purchase of any fixed-income asset is or includes payment for the right to receive any income accrued from that asset at the time of the purchase, though the income may not then be due, the amount of the accrued income when received shall, for the purposes of the trust, be deemed to have been received as purchase money repaid.
+
+- **(4)** Where a trustee transfers any shares (not being a fixed-income asset) to the person entitled thereto under the trust, then, unless the trustee in his absolute discretion having regard to all the circumstances of the case thinks that it is equitable, practicable, and convenient to make an apportionment, there shall be no apportionment of any dividends which have accrued at the date of transfer but have not then been declared, and no person who would have been beneficially interested in any such dividends if they had been declared and paid to the trustee shall have any claim in respect thereof against the trustee or against the transferee of the shares.
+
+- **(5)** Where a trustee sells any shares that are not a fixed-income asset, no part of the proceeds of the sale shall, for the purposes of the trust, be deemed to have been paid for the right to receive dividends which have accrued in respect of the shares at the time of the sale, but have not then been declared, and there shall accordingly be no apportionment of the proceeds as between capital and income.
+
+- **(6)** Where a trustee purchases any shares that are not a fixed-income asset, no part of the purchase price shall, for the purposes of the trust, be deemed to be paid for the right to receive any dividends which have accrued in respect of the shares at the time of the purchase but have not then been declared, and there shall accordingly be no apportionment of the purchase price as between capital and income, nor shall any part of the dividends received by the trustee be deemed to have been received as purchase money repaid.
+
+- **(7)** Except as herein expressly provided, nothing in this section shall affect the rights and obligations of the trustee or of any other person in respect of apportionment of income on the sale or purchase of any asset or the transfer thereof to any person beneficially entitled thereto.
+
+- **(8)** Anything done by a trustee before the commencement of this section which would have been authorised by this section if then in force shall be deemed to have been authorised by this section.
+
+- **(9)** The provisions of this section shall apply if and so far only as a contrary intention is not expressed in the instrument, if any, creating the trust, and shall have effect subject to the terms of that instrument.
+
+## History
+
+- Section 83 was substituted for the original section 83 by section 9 of the Trustee Amendment Act 1957.

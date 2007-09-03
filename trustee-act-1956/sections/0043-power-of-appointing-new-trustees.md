@@ -1,49 +1,62 @@
 # Section 43: Power of appointing new trustees
 
-- **((1))** Where a trustee (whether original or substituted, and whether appointed by the Court or otherwise)—
+- **(1)** Where a trustee (whether original or substituted, and whether appointed by the Court or otherwise)—
 
-  - **((a))** Is dead; or
+  - **(a)** Is dead; or
 
-  - **((b))** Remains out of New Zealand for the space of twelve months during which no delegation of any trusts, powers, or discretions vested in him as such trustee remains in operation under section thirty-one of this Act; or
+  - **(b)** Remains out of New Zealand for the space of 12 months during which no delegation of any trusts, powers, or discretions vested in him as such trustee remains in operation under section 31 of this Act; or
 
-  - **((c))** Desires to be discharged from all or any of the trusts or powers reposed in or conferred on him; or
+  - **(c)** Desires to be discharged from all or any of the trusts or powers reposed in or conferred on him; or
 
-  - **((d))** Refuses to act therein; or
+  - **(d)** Refuses to act therein; or
 
-  - **((e))** Is unfit to act therein; or
+  - **(e)** Is unfit to act therein; or
 
-  - **((f))** Is incapable of so acting; or
+  - **(f)** Is incapable of so acting; or
 
-  - **((g))** Being a corporation, has ceased to carry on business, is in liquidation, or is dissolved, then—
+  - **(g)** Being a corporation, has ceased to carry on business, is in liquidation, or is dissolved, then—
 
   the person nominated for the purpose of appointing new trustees by the instrument (if any) creating the trust, or if there is no such person or no such person able and willing to act, then the surviving or continuing trustees for the time being, or the personal representatives of the last surviving or continuing trustee, may by deed appoint a person or persons (whether or not being the person or persons exercising the power) to be a trustee or trustees in the place of the first-mentioned trustee.
 
-- **((2))** On the appointment of a trustee or trustees for the whole or any part of trust property—
+- **(2)** On the appointment of a trustee or trustees for the whole or any part of trust property—
 
-  - **((a))** The number of trustees may be increased; and
+  - **(a)** The number of trustees may be increased; and
 
-  - **((b))** A separate set of trustees may be appointed for any part of the trust property held on trusts distinct from those relating to any other part, and whether or not new trustees are or are to be appointed for other parts of the trust property; and any existing trustee may be appointed or remain one of the separate set of trustees; or if only one trustee was originally appointed, then one separate trustee may be so appointed for the first-mentioned part; and
+  - **(b)** A separate set of trustees may be appointed for any part of the trust property held on trusts distinct from those relating to any other part, and whether or not new trustees are or are to be appointed for other parts of the trust property; and any existing trustee may be appointed or remain one of the separate set of trustees; or if only one trustee was originally appointed, then one separate trustee may be so appointed for the first-mentioned part; and
 
-  - **((c))** It shall not be obligatory to appoint more than one new trustee where only one trustee was originally appointed, or to fill up the original number of trustees where more than two trustees were originally appointed; but, except where only one trustee was originally appointed, a trustee shall not be discharged under this section unless there will be either a trustee corporation or at least two individuals to act as trustees to perform the trust; and
+  - **(c)** It shall not be obligatory to appoint more than one new trustee where only one trustee was originally appointed, or to fill up the original number of trustees where more than 2 trustees were originally appointed; but, except where only one trustee was originally appointed, a trustee shall not be discharged under this section unless there will be either a trustee corporation or at least 2 individuals to act as trustees to perform the trust; and
 
-  - **((d))** Any assurance or thing requisite for vesting the trust property, or any part thereof, jointly in the persons who are the trustees shall be executed or done.
+  - **(d)** Any assurance or thing requisite for vesting the trust property, or any part thereof, jointly in the persons who are the trustees shall be executed or done.
 
-- **((3))** Where a trustee has been removed under a power contained in the instrument creating the trust, a new trustee or new trustees may be appointed in the place of the trustee who is removed, as if he were dead, or, in the case of a corporation, as if the corporation had been dissolved, and the provisions of this section shall apply accordingly.
+- **(3)** Where a trustee has been removed under a power contained in the instrument creating the trust, a new trustee or new trustees may be appointed in the place of the trustee who is removed, as if he were dead, or, in the case of a corporation, as if the corporation had been dissolved, and the provisions of this section shall apply accordingly.
 
-- **((4))** The power of appointment given by subsection one of this section or any similar previous enactment to the personal representatives of a last surviving or continuing trustee shall be and shall be deemed always to have been exercisable by the executors for the time being (whether original or by representation) of that surviving or continuing trustee who have proved the will of their testator or by the administrators for the time being of that trustee without the concurrence of any executor who has renounced or has not proved:
+- **(4)** The power of appointment given by subsection (1) of this section or any similar previous enactment to the personal representatives of a last surviving or continuing trustee shall be and shall be deemed always to have been exercisable by the executors for the time being (whether original or by representation) of that surviving or continuing trustee who have proved the will of their testator or by the administrators for the time being of that trustee without the concurrence of any executor who has renounced or has not proved:
 
   Provided that a sole or last surviving executor intending to renounce, or all the executors where they all intend to renounce, shall have and shall be deemed always to have had power, at any time before renouncing probate, to exercise the power of appointment given by this section, or by any similar previous enactment, if willing to act for that purpose and without thereby accepting the office of executor.
 
-- **((5))** Where a sole trustee, other than a trustee corporation, is or has been originally appointed to act in a trust, or where, in the case of any trust, there are not more than three trustees (none of them being a trustee corporation) either original or substituted and whether appointed by the Court or otherwise, then and in any such case—
+- **(5)** Where a sole trustee is or has been originally appointed to act in a trust, or where, in the case of any trust, there are not more than 3 trustees either original or substituted and whether appointed by the Court or otherwise, then and in any such case—
 
-  - **((a))** The person or persons nominated for the purpose of appointing new trustees by the instrument, if any, creating the trust; or
+  - **(a)** The person or persons nominated for the purpose of appointing new trustees by the instrument, if any, creating the trust; or
 
-  - **((b))** If there is no such person, or no such person able and willing to act, then the trustee or trustees for the time being—
+  - **(b)** If there is no such person, or no such person able and willing to act, then the trustee or trustees for the time being—
 
-  may, by writing, appoint a person or persons (whether or not being the person or persons exercising the power) to be an additional trustee or additional trustees, but it shall not be obligatory to appoint any additional trustee, unless the instrument, if any, creating the trust, or any statutory enactment provides to the contrary.
+  may, by writing, appoint a person or persons (whether or not being the person or persons exercising the power) to be an additional trustee or additional trustees, but it shall not be obligatory to appoint any additional trustee, unless the instrument, if any, creating the trust, or any statutory enactment provides to the contrary:
 
-- **((6))** Every new trustee appointed under this section as well before as after all the trust property becomes by law, or by assurance, or otherwise, vested in him, shall have the same powers, authorities, and discretions, and may in all respects act as if he had been originally appointed a trustee by the instrument, if any, creating the trust.
+  Provided that an additional trustee or additional trustees shall not be appointed under this subsection without the consent of—
 
-- **((7))** The provisions of this section relative to a trustee who is dead include the case of a person nominated trustee whether sole or otherwise in a will, and who dies before the testator; and those relative to a continuing trustee include a refusing or retiring trustee, if willing to act in the execution of the provisions of this section.
+  - **(a)** The trustee or trustees for the time being; or
 
-- **((8))** The provisions of this section relative to a person nominated for the purpose of appointing new trustees apply whether the appointment is made in a case specified in this section or in a case specified in the instrument, if any, creating the trust, but where a new trustee is appointed under this section in a case specified in that instrument, the appointment shall be subject to the terms applicable to an appointment in that case under the provisions of that instrument.
+  - **(b)** The Court.
+
+- **(6)** Every new trustee appointed under this section as well before as after all the trust property becomes by law, or by assurance, or otherwise, vested in him, shall have the same powers, authorities, and discretions, and may in all respects act as if he had been originally appointed a trustee by the instrument, if any, creating the trust.
+
+- **(7)** The provisions of this section relative to a trustee who is dead include the case of a person nominated trustee whether sole or otherwise in a will, and who dies before the testator; and those relative to a continuing trustee include a refusing or retiring trustee, if willing to act in the execution of the provisions of this section.
+
+- **(8)** The provisions of this section relative to a person nominated for the purpose of appointing new trustees apply whether the appointment is made in a case specified in this section or in a case specified in the instrument, if any, creating the trust, but where a new trustee is appointed under this section in a case specified in that instrument, the appointment shall be subject to the terms applicable to an appointment in that case under the provisions of that instrument.
+
+- **(9)** In this section the term **trustee** does not include a personal representative as such.
+
+## History
+
+- In subsection (5) the words other than a trustee corporation were omitted, as indicated by the first set of points of omission, by section 13(a) of the Trustee Amendment Act 1968; the words (none of them being a trustee corporation) were omitted, as indicated by the second set of points of omission, by section 13(b) of that Act; and the proviso was added by section 13(c) of that Act.
+- Subs (9) was added by section 8 of the Trustee Amendment Act 1957.

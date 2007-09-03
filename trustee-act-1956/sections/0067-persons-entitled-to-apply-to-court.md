@@ -1,5 +1,5 @@
 # Section 67: Persons entitled to apply to Court
 
-- **((1))** An order under this Act for the appointment of a new trustee or concerning any property subject to a trust may be made on the application of any person beneficially interested in the property, whether under disability or not, or on the application of any person duly appointed trustee thereof or intended to be so appointed.
+- **(1)** An order under this Act for the appointment of a new trustee or concerning any property subject to a trust may be made on the application of any person beneficially interested in the property, whether under disability or not, or on the application of any person duly appointed trustee thereof or intended to be so appointed.
 
-- **((2))** An order under this Act concerning any interest in any property subject to a mortgage may be made on the application of any person beneficially interested in the property, whether under disability or not, or of any person interested in the money secured by the mortgage.
+- **(2)** An order under this Act concerning any interest in any property subject to a mortgage may be made on the application of any person beneficially interested in the property, whether under disability or not, or of any person interested in the money secured by the mortgage.

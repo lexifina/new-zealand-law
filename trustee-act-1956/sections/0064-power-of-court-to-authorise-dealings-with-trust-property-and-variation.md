@@ -1,12 +1,18 @@
 # Section 64: Power of Court to authorise dealings with trust property and variations of trust
 
-- **((1))** Subject to the provisions of subsections four and five of section two of this Act, where in the management or administration of any property vested in a trustee, any sale, lease, mortgage, surrender, release, or other disposition, or any purchase, investment, acquisition, retention, expenditure, or other transaction, is in the opinion of the Court expedient, but it is inexpedient or difficult or impracticable to effect the same without the assistance of the Court, or the same cannot be effected by reason of the absence of any power for that purpose vested in the trustee by the trust instrument, if any, or by law, the Court may by order confer upon the trustee, either generally or in any particular instance, the necessary power for the purpose, on such terms, and subject to such provisions and conditions (if any) as the Court may think fit, and may direct in what manner any money authorised to be expended, and the costs of any transaction, are to be paid or borne as between capital and income.
+- **(1)** Subject to any contrary intention expressed in the instrument (if any) creating the trust, where in the opinion of the Court any sale, lease, mortgage, surrender, release, or other disposition, or any purchase, investment, acquisition, retention, expenditure, or other transaction is expedient in the management or administration of any property vested in a trustee, or would be in the best interests of the persons beneficially interested under the trust, but it is inexpedient or difficult or impracticable to effect the same without the assistance of the Court, or the same cannot be effected by reason of the absence of any power for that purpose vested in the trustee by the trust instrument (if any) or by law, the Court may by order confer upon the trustee, either generally or in any particular instance, the necessary power for the purpose, on such terms, and subject to such provisions and conditions (if any) as the Court may think fit, and may direct in what manner any money authorised to be expended, and the costs of any transaction, are to be paid or borne, and as to the incidence thereof between capital and income:
 
-- **((2))** Where it is desired to rearrange the trusts to which any property is subject, but the rearrangement cannot be effected because those who take or may take any beneficial interest under the trusts include unborn or unascertained or unknown persons or persons under a disability, the Court may approve the rearrangement on behalf of the unborn or unascertained or unknown persons and the persons under a disability if the rearrangement is not to their detriment; and in determining whether any such rearrangement is to the detriment of any person the Court may have regard to all benefits which may accrue to him directly or indirectly in consequence of the rearrangement, including the welfare and honour of the family to which he belongs.
-  Any rearrangement so made shall be binding on all persons on whose behalf it is approved by the Court.
+  Provided that, notwithstanding anything to the contrary in the instrument (if any) creating the trust, the Court, in proceedings in which all trustees and persons who are or may be interested are parties or are represented or consent to the order, may make such an order and may give such directions as it thinks fit to the trustee in respect of the exercise of any power conferred by the order.
 
-- **((3))** The Court may from time to time rescind or vary any order made under this section, or may make any new or further order:
+- **(2)**
+
+- **(3)** The Court may from time to time rescind or vary any order made under this section, or may make any new or further order:
 
   Provided that no such rescission or variation of any order shall affect any act or thing done in reliance on the order before the person doing the act or thing became aware of the application to the Court to rescind or vary the order.
 
-- **((4))** An application to the Court under this section may be made by the trustees, or by any of them, or by any person beneficially interested under the trust.
+- **(4)** An application to the Court under this section may be made by the trustees, or by any of them, or by any person beneficially interested under the trust.
+
+## History
+
+- Subsection (1) was substituted for the original subsection (1) by section 8(2) of the Trustee Amendment Act 1960.
+- Subsection (2) was repealed by section 9(2) of the Trustee Amendment Act 1960.

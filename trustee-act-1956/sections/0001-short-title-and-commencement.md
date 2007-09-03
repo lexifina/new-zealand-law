@@ -1,5 +1,5 @@
 # Section 1: Short Title and commencement
 
-- **((1))** This Act may be cited as the Trustee Act 1956.
+- **(1)** This Act may be cited as the Trustee Act 1956.
 
-- **((2))** This Act shall come into force on the first day of January, nineteen hundred and fifty-seven.
+- **(2)** This Act shall come into force on the 1st day of January 1957.

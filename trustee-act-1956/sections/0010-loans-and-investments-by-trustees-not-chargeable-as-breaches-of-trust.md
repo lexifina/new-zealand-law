@@ -1,13 +1,7 @@
 # Section 10: Loans and investments by trustees not chargeable as breaches of trust
 
-- **((1))** A trustee lending money on the security of any property on which he can properly lend shall not be chargeable with breach of trust by reason only of the proportion borne by the amount of the loan to the value of the property at the time when the loan was made, if it appears to the Court—
+*[repealed]*
 
-  - **((a))** That in making the loan the trustee was acting upon a report as to the value of the property made by a person whom he reasonably believed to be competent to value the property, being a person instructed and employed independently of any owner of the property, whether that valuer resided or carried on business in the locality where the property is situate or elsewhere; and
+## History
 
-  - **((b))** That the amount of the loan does not exceed two-thirds of the value of the property as stated in the report; and
-
-  - **((c))** That the loan was made under the advice of the valuer expressed in the report.
-
-- **((2))** A trustee lending money on the security of any leasehold property shall not be chargeable with breach of trust only upon the ground that in making the loan he dispensed either wholly or partly with the production or investigation of the lessor’s title.
-
-- **((3))** This section applies to transfers of existing securities as well as to new securities and to investments made before as well as after the commencement of this Act.
+- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119). *See* section 15 of that Act as to certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended.

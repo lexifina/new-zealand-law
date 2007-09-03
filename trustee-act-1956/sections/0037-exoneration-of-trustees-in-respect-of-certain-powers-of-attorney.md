@@ -4,6 +4,6 @@ A trustee acting or paying money in good faith in reliance on any power of attor
 
 Provided that—
 
-- **((a))** Nothing in this section shall affect the right of any person entitled to the money against the person to whom the payment is made:
+- **(a)** Nothing in this section shall affect the right of any person entitled to the money against the person to whom the payment is made:
 
-- **((b))** The person so entitled shall have the same remedy against the person to whom the payment is made as he would have had against the trustee.
+- **(b)** The person so entitled shall have the same remedy against the person to whom the payment is made as he would have had against the trustee.

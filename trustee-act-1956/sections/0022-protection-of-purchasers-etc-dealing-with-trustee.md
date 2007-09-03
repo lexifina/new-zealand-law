@@ -1,0 +1,9 @@
+# Section 22: Protection of purchasers, etc, dealing with trustee
+
+- **(1)** Where an instrument is made or executed in professed exercise of the power to sell, exchange, lease, or mortgage conferred by the instrument (if any) creating the trust or by this Act or any other Act, the title of the purchaser, transferee, lessee, or mortgagee shall not be impeachable except on the ground of fraud, or be affected on the ground that no case has arisen to authorise the sale, exchange, lease, or mortgage, or that the power was otherwise improperly or irregularly exercised; but any person damnified by an unauthorised or improper or irregular exercise of the power shall have his remedy in damages against the person exercising the power, and no purchaser, transferee, lessee, or mortgagee shall be concerned to see to the application of the money paid by him, or be responsible for the misapplication thereof.
+
+- **(2)** Nothing in this section shall restrict the provisions of the Land Transfer Act 1952.
+
+## History
+
+- Section 22 was substituted for the original section 22 by section 10(1) of the Trustee Amendment Act 1968.

@@ -1,5 +1,5 @@
 # Section 44: Evidence as to a vacancy in a trust
 
-- **((1))** A statement contained in any instrument coming into operation after the commencement of this Act by which a new trustee is appointed for any purpose connected with land as to how a vacancy in the office of trustee occurred shall, in favour of a purchaser of the land, be conclusive evidence of the matter stated.
+- **(1)** A statement contained in any instrument coming into operation after the commencement of this Act by which a new trustee is appointed for any purpose connected with land as to how a vacancy in the office of trustee occurred shall, in favour of a purchaser of the land, be conclusive evidence of the matter stated.
 
-- **((2))** In favour of any such purchaser any appointment of a new trustee depending on that statement, and any vesting declaration, express or implied, consequent on the appointment, shall be valid.
+- **(2)** In favour of any such purchaser any appointment of a new trustee depending on that statement, and any vesting declaration, express or implied, consequent on the appointment, shall be valid.

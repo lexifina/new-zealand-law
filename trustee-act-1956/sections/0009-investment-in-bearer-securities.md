@@ -1,9 +1,7 @@
 # Section 9: Investment in bearer securities
 
-- **((1))** A trustee may, unless expressly prohibited by the instrument creating the trust, retain or invest in securities payable to bearer which, if not so payable, would have been authorised investments:
+*[repealed]*
 
-  Provided that securities to bearer retained or taken as an investment by a trustee (not being a trustee corporation) shall, until sold, be deposited by him for safe custody and collection of income with a bank.
+## History
 
-- **((2))** A direction that investments shall be retained or made in the name of a trustee shall not, for the purposes of subsection one of this section, be deemed to be such an express prohibition as aforesaid.
-
-- **((3))** A trustee shall not be responsible for any loss incurred by reason of any such deposit, and any sum payable in respect of any such deposit and collection shall be paid out of the income of the trust property.
+- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119). *See* section 15 of that Act as to certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended.

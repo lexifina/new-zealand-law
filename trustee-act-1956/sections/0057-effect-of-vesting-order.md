@@ -1,11 +1,11 @@
 # Section 57: Effect of vesting order
 
-- **((1))** A vesting order under any of the foregoing provisions shall, in the case of a vesting order consequential on the appointment of a trustee, have the same effect—
+- **(1)** A vesting order under any of the foregoing provisions shall, in the case of a vesting order consequential on the appointment of a trustee, have the same effect—
 
-  - **((a))** As if the persons who before the appointment were the trustees, if any, had duly executed all proper conveyances of the land for such estate or interest as the Court directs; or
+  - **(a)** As if the persons who before the appointment were the trustees, if any, had duly executed all proper conveyances of the land for such estate or interest as the Court directs; or
 
-  - **((b))** If there is no such person or no such person of full age and full mental capacity, as if such person had existed and been of full age and full mental capacity and had duly executed all proper conveyances of the land for such estate or interest as the Court directs;
+  - **(b)** If there is no such person or no such person of full age and full mental capacity, as if such person had existed and been of full age and full mental capacity and had duly executed all proper conveyances of the land for such estate or interest as the Court directs;
 
   and shall in every other case have the same effect as if the trustee or other person or description or class of persons to whose rights or supposed rights the said provisions respectively relate had been an ascertained and existing person of full age and full mental capacity and had executed a conveyance or release to the effect intended by the order.
 
-- **((2))** This section shall, as regards land under the Land Transfer Act 1952, be read and construed subject to section ninety-nine of that Act.
+- **(2)** This section shall, as regards land under the Land Transfer Act 1952, be read and construed subject to section 99 of that Act.

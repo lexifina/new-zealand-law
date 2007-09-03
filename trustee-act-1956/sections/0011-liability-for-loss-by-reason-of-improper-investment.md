@@ -1,5 +1,7 @@
 # Section 11: Liability for loss by reason of improper investment
 
-- **((1))** Where a trustee improperly advances trust money on a mortgage security which would at the time of the investment be a proper investment in all respects for a smaller sum than! is actually advanced thereon, the security shall be deemed an authorised investment for the smaller sum, and the trustee shall only be liable to make good the sum advanced in excess thereof with interest.
+*[repealed]*
 
-- **((2))** This section applies to investments made before as well as after the commencement of this Act.
+## History
+
+- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119). *See* section 15 of that Act as to certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended.
