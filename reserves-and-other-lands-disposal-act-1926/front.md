@@ -1,4 +1,4 @@
-# Reserves and other Lands Disposal Act 1926: long title
+# Reserves and Other Lands Disposal Act 1926: long title
 
 An Act to provide for the Exchange, Sale, Reservation, and other Disposition of certain Reserves, Crown Lands, Endowments, and other Lands, and to validate certain Transactions.
 
