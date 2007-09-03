@@ -4,7 +4,7 @@
 
 ### Section 2
 
-Repeal paragraph (b)﻿(ii) of the definition of *employee*.
+Repeal paragraph (b)(ii) of the definition of *employee*.
 
 Repeal the definition of *senior executive service*.
 
@@ -12,11 +12,11 @@ Repeal the definition of *senior executive service*.
 
 Omit the words or a position in the senior executive service of a Department.
 
-### Section 23(3)﻿(d) and (e)
+### Section 23(3)(d) and (e)
 
 Repeal.
 
-### Section 40(1)﻿(d)
+### Section 40(1)(d)
 
 Repeal.
 

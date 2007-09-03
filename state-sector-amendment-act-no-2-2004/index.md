@@ -21,7 +21,7 @@
 - [Section 15: Equal employment opportunities](sections/0015-equal-employment-opportunities.md)
 - [Section 16: New sections 84 to 84B substituted](sections/0016-new-sections-84-to-84b-substituted.md)
 - [Section 17: Amendments to align all tertiary education institutions with universities, polytechnics, and colleges of education](sections/0017-amendments-to-align-all-tertiary-education-institutions-with-universit.md)
-- [Section 18: Amendments to other Acts relating to Commissioner’s mandate](sections/0018-amendments-to-other-acts-relating-to-commissioners-mandate.md)
+- [Section 18: Amendments to other Acts relating to Commissioner's mandate](sections/0018-amendments-to-other-acts-relating-to-commissioner-s-mandate.md)
 - [Section 19: Amendments to other Acts consequential on disestablishment of senior executive service](sections/0019-amendments-to-other-acts-consequential-on-disestablishment-of-senior-e.md)
 
 ### Schedules
