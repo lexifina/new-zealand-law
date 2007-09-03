@@ -29,4 +29,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments to Third Schedule of Customs and Excise Act 1996 (excise and excise-equivalent duties)](schedules/9999-amendments-to-third-schedule-of-customs-and-excise-act-1996-excise-and.md)
+- [Schedule: Amendments to Schedule 3 of Customs and Excise Act 1996 (excise and excise-equivalent duties)](schedules/schedule-amendments-to-schedule-3-of-customs-and-excise-act-1996-excise-and-exc.md)
