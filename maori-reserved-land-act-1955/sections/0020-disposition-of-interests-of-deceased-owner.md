@@ -1,17 +1,20 @@
-# Section 20: Disposition of interests of deceased owner.
+# Section 20: Disposition of interests of deceased owner
 
-- **((1))** When the Court has ascertained the beneficiaries and has defined their relative shares in accordance with the provisions of section eighteen of this Act, it shall, without further application, proceed to dispose of the interests of the deceased in the following manner:
+- **(1)** When the Court has ascertained the beneficiaries and has defined their relative shares in accordance with section 18 of this Act, it shall, subject to subsection (3A) of this section, without further application, make an order vesting the interest in the beneficiaries.
 
-  - **((a))** If the interest to which the beneficiary is entitled is not an uneconomic interest, the Court shall make an order vesting the interest in the beneficiary:
+- **(2)** Where any beneficial freehold interest in reserved land has been devised by will to a trustee other than a bare trustee, the trustee shall, for the purposes of this section, be deemed to be the beneficiary, and the existence of the trust shall be set forth on the face of the order by reference to the will of the deceased.
 
-  - **((b))** If the interest to which the beneficiary is entitled is an uneconomic interest, the Court shall, subject to the provisions of subsection three of this section, make an order vesting the interest in the Maori Trustee.
+- **(3)**
 
-- **((2))** Where any beneficial freehold interest in reserved land has been devised by will to a trustee other than a bare trustee, the trustee shall, for the purposes of this section, be deemed to be the beneficiary, and the existence of the trust shall be set forth on the face of the order by reference to the will of the deceased.
+- **(3A)** On any proceedings for an order vesting an interest in the beneficiary, the Court may exercise any of the powers conferred on it by section 136 of the Maori Affairs Act 1953.
 
-- **((3))** An uneconomic interest shall not be vested by the Court in the Maori Trustee under subsection one of this section unless the Maori Trustee has consented to the interest being so vested, and, where the Maori Trustee has declined to accept the interest, the Court shall make an order vesting the interest in the beneficiary.
+- **(4)**
 
-- **((4))** For the purposes of determining whether any interest is economic or uneconomic the Court shall accept, as sufficient evidence, a certificate or other notification given to it by the Maori Trustee as to the value of that interest.
+- **(5)**
 
-- **((5))** When any uneconomic interest has been vested in the Maori Trustee under this section, the Maori Trustee shall pay to the beneficiary an amount equal to the value of that interest:
+## History
 
-  Provided that the Maori Trustee shall not be obliged to make any payment to a beneficiary under this subsection of an amount less than five shillings.
+- Subsection (1) was substituted by section 130(2)(a) Maori Affairs Amendment Act 1967.
+- Subsection (3) was repealed by section 130(2)(b) Maori Affairs Amendment Act 1967.
+- Subsection (3A) was inserted by section 22(2) Maori Purposes Act 1960
+- Subsections (4) and (5) were repealed by section 130(2)(b) Maori Affairs Amendment Act 1967.
