@@ -1,5 +1,8 @@
 # Section 55: Training for senior executive service
 
-- **((1))** The Commission shall be responsible for arranging for the provision of appropriate training for persons in the senior executive service, and for persons who, in the opinion of the Commission, have the potential to be appointed to positions in the senior executive service.
+*[repealed]*
 
-- **((2))** Each chief executive shall comply with all reasonable requests made by the Commission for persons employed in the Department to be made available for training purposes under this section, but the chief executive shall not be required to make any person in the Department available for more than 15 days of training under this section in any period of 12 months.
+## History
+
+- The word Commissioner was substituted for the word Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Part 4 (comprising sections 46 to 55) was substituted by a new Part 4 (comprising sections 46 to 50), as from 25 January 2005, by section 9 State Sector Amendment Act (No 2) 2004 (2004 No 114).

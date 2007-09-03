@@ -1,9 +1,8 @@
 # Section 46: Object
 
-The object of this Part of this Act is to require the Commission and the chief executives to provide and maintain for the Public Service a group of senior executives who—
+The object of this Part is to establish the shared responsibility of the Commissioner and the chief executives of Departments of the Public Service for the development of senior leadership and management capability in the Public Service, so that there will be sufficient senior employees who are able to fill chief executive and other leadership and senior management positions in the Public Service.
 
-- **((a))** Have the ability to manage, at the most senior level, Departments of the Public Service; and
+## History
 
-- **((b))** By reason of their training and approach to management in the Public Service, shall constitute a unifying force at the most senior levels of the Public Service; and
-
-- **((c))** Shall comprise the senior executive service of the Public Service.
+- The word Commissioner was substituted for the word Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Part 4 (comprising sections 46 to 55) was substituted by a new Part 4 (comprising sections 46 to 50), as from 25 January 2005, by section 9 State Sector Amendment Act (No 2) 2004 (2004 No 114).

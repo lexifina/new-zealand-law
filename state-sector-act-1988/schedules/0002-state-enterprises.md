@@ -1,29 +1,7 @@
-# SECOND SCHEDULE: State Enterprises
+# Schedule 2: State enterprises
 
-*Made under Section 2(1)*
+*[repealed]*
 
-Airways Corporation of New Zealand Limited.
+## History
 
-Coal Corporation of New Zealand Limited.
-
-Electricity Corporation of New Zealand Limited.
-
-Government Computing Service Limited.
-
-Government Life Insurance Corporation.
-
-Government Property Services Limited.
-
-Land Corporation Limited.
-
-New Zealand Forestry Corporation Limited.
-
-New Zealand Post Limited.
-
-New Zealand Railways Corporation.
-
-Post Office Bank Limited.
-
-Telecom Corporation of New Zealand Limited.
-
-Works and Development Services Corporation (NZ) Limited.
+- Schedule 2 was repealed, as from 19 December 1989, by section 29(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).

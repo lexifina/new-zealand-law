@@ -1,11 +1,9 @@
 # Section 52: Conditions of employment for senior executive service
 
-- **((1))** Every person appointed to a position in the senior executive service shall be appointed to that position for a term of not more than 5 years.
+*[repealed]*
 
-- **((2))** Every person who holds a position in the senior executive service shall be eligible for reappointment.
+## History
 
-- **((3))** Except where specific conditions of employment for a person in the senior executive service are provided for in this Act, and subject to subsection (4) of this section, the conditions of employment of every person in the senior executive service shall be determined in each case by agreement between the chief executive and the person to be appointed, but the chief executive shall consult with the Commission before finalising the conditions of employment.
-
-- **((4))** The Commission shall determine, either generally or particularly, the provisions that are to apply upon the termination, under section 54(2)﻿(b) of this Act, of the employment of a person who holds a position in the senior executive service.
-
-- **((5))** The provisions determined, either generally or particularly, under subsection (4) of this section in relation to any person shall be included in that person’s contract of service.
+- The word Commissioner was substituted for the word Commission, as from 19 December 1989, pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Subsection (6) was inserted, as from 19 December 1989, by section 13 State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Part 4 (comprising sections 46 to 55) was substituted by a new Part 4 (comprising sections 46 to 50), as from 25 January 2005, by section 9 State Sector Amendment Act (No 2) 2004 (2004 No 114).

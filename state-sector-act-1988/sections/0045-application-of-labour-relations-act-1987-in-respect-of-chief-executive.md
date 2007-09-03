@@ -1,9 +1,7 @@
 # Section 45: Application of Labour Relations Act 1987 in respect of chief executives
 
-- **((1))** No award or agreement that applies to or purports to apply to any position covered by this Part of this Act shall be registered under the Labour Relations Act 1987.
+*[repealed]*
 
-- **((2))** Nothing in this Act—
+## History
 
-  - **((a))** Prevents a union membership rule from covering a chief executive; or
-
-  - **((b))** Prevents a chief executive belonging to the union whose membership rule covers that chief executive.
+- Section 45 was repealed, as from 15 May 1991, by section 3 State Sector Amendment Act 1991 (1991 No 31).

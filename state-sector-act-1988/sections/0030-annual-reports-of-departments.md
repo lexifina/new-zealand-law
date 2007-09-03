@@ -1,7 +1,9 @@
 # Section 30: Annual reports of Departments
 
-- **((1))** As soon as practicable after the end of each financial year, the chief executive shall give to the Minister a report on the operations of the Department for that year.
+*[repealed]*
 
-- **((2))** The Minister shall lay a copy of the report before the House of Representatives as soon as practicable after its receipt by the Minister.
+## History
 
-- **((3))** This section shall not derogate from any provision in any other Act requiring the chief executive to present an annual report, but it shall not be necessary for a chief executive to provide a separate report under each enactment.
+- Subsection (1) was amended, as from 19 December 1989, by section 4(1) State Sector Amendment Act (No 2) 1989 (1989 No 136) by inserting the word appropriate.
+- Subsection (2) was substituted, as from 19 December 1989, by section 4(2) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 30 was repealed, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
