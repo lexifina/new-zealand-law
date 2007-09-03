@@ -4,34 +4,64 @@
 
 ### A: Specific entities
 
-- **(1)** Radio New Zealand Limited and Television New Zealand Limited.
+## 1
 
-- **(2)** The company (as defined in section 2 of the Auckland Airport Act 1987) that operates Auckland international airport.
+Radio New Zealand Limited and Television New Zealand Limited.
 
-- **(3)** The company (as defined in section 2 of the Wellington Airport Act 1990) that operates Wellington international airport.
+## 2
 
-- **(4)** The airport company (as defined in section 2 of the Airport Authorities Act 1966) that operates Christchurch international airport.
+The company (as defined in section 2 of the Auckland Airport Act 1987) that operates Auckland international airport.
 
-- **(5)** The entity (being an airport authority as defined in section 2 of the Airport Authorities Act 1966, whether or not it is also an airport company as defined in that section) that operates the primary airport at Bay of Islands, Blenheim, Dunedin, Gisborne, Hamilton, Hokitika, Invercargill, Napier, Nelson, New Plymouth, Palmerston North, Queenstown, Rotorua, Tauranga, Wanganui, Westport, Whakatane, or Whangarei.
+## 3
 
-- **(6)** The port company (as defined in section 2(1) of the Port Companies Act 1988) that carries out port-related commercial activities at Auckland, Bluff, Port Chalmers, Gisborne, Lyttleton, Napier, Nelson, Picton, Port Taranaki, Tauranga, Timaru, Wellington, Westport, or Whangarei.
+The company (as defined in section 2 of the Wellington Airport Act 1990) that operates Wellington international airport.
 
-- **(7)** The Grey District Council, acting as the Greymouth harbour authority and owner and operator of the Port of Greymouth under Parts IV and VI of the Local Government (West Coast Region) Reorganisation Order 1989, Part 39A of the Local Government Act 1974, and section 16 of the Local Government Amendment Act (No 2) 1999.
+## 4
+
+The airport company (as defined in section 2 of the Airport Authorities Act 1966) that operates Christchurch international airport.
+
+## 5
+
+The entity (being an airport authority as defined in section 2 of the Airport Authorities Act 1966, whether or not it is also an airport company as defined in that section) that operates the primary airport at Bay of Islands, Blenheim, Dunedin, Gisborne, Hamilton, Hokitika, Invercargill, Napier, Nelson, New Plymouth, Palmerston North, Queenstown, Rotorua, Tauranga, Wanganui, Westport, Whakatane, or Whangarei.
+
+## 6
+
+The port company (as defined in section 2(1) of the Port Companies Act 1988) that carries out port-related commercial activities at Auckland, Bluff, Port Chalmers, Gisborne, Lyttleton, Napier, Nelson, Picton, Port Taranaki, Tauranga, Timaru, Wellington, Westport, or Whangarei.
+
+## 7
+
+The Grey District Council, acting as the Greymouth harbour authority and owner and operator of the Port of Greymouth under Parts IV and VI of the Local Government (West Coast Region) Reorganisation Order 1989, Part 39A of the Local Government Act 1974, and section 16 of the Local Government Amendment Act (No 2) 1999.
 
 ### B: Entities carrying on certain businesses
 
-- **(1)** An entity that produces, supplies, or distributes manufactured gas or natural gas (whether it is supplied or distributed through a network or in bottles of more than 20 kg of gas).
+## 1
 
-- **(2)** An entity that generates electricity for distribution through a network or distributes electricity through a network.
+An entity that produces, supplies, or distributes manufactured gas or natural gas (whether it is supplied or distributed through a network or in bottles of more than 20 kg of gas).
 
-- **(3)** An entity that supplies or distributes water to the inhabitants of a city, district, or other place.
+## 2
 
-- **(4)** An entity that provides a waste water or sewerage network or that disposes of sewage or storm water.
+An entity that generates electricity for distribution through a network or distributes electricity through a network.
 
-- **(5)** An entity that provides a telecommunications network (within the meaning of the Telecommunications Act 1987).
+## 3
 
-- **(6)** An entity that provides a road network (including state highways).
+An entity that supplies or distributes water to the inhabitants of a city, district, or other place.
 
-- **(7)** An entity that produces, processes, or distributes to retail outlets and bulk customers any petroleum products used as an energy source or an essential lubricant or additive for motors for machinery.
+## 4
 
-- **(8)** An entity that provides a rail network or service.
+An entity that provides a waste water or sewerage network or that disposes of sewage or storm water.
+
+## 5
+
+An entity that provides a telecommunications network (within the meaning of the Telecommunications Act 1987).
+
+## 6
+
+An entity that provides a road network (including state highways).
+
+## 7
+
+An entity that produces, processes, or distributes to retail outlets and bulk customers any petroleum products used as an energy source or an essential lubricant or additive for motors for machinery.
+
+## 8
+
+An entity that provides a rail network or service.

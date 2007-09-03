@@ -98,7 +98,7 @@
 - [Section 50: Timing of first issue of guidelines under section 49(3)](sections/0050-timing-of-first-issue-of-guidelines-under-section-49-3.md)
 - [Section 51: Incorporation by reference](sections/0051-incorporation-by-reference.md)
 - [Section 52: Procedure for making civil defence emergency management group plans](sections/0052-procedure-for-making-civil-defence-emergency-management-group-plans.md)
-- [Section 53: Civil defence emergency management group plan must not be inconsistent with national civil defence emergency management strategy and must take account of Director’s guidelines, codes, or technical standards](sections/0053-civil-defence-emergency-management-group-plan-must-not-be-inconsistent.md)
+- [Section 53: Civil defence emergency management group plan must not be inconsistent with national civil defence emergency management strategy and must take account of Director's guidelines, codes, or technical standards](sections/0053-civil-defence-emergency-management-group-plan-must-not-be-inconsistent.md)
 - [Section 54: Timing of first civil defence emergency management group plan](sections/0054-timing-of-first-civil-defence-emergency-management-group-plan.md)
 - [Section 55: Currency of civil defence emergency management group plan](sections/0055-currency-of-civil-defence-emergency-management-group-plan.md)
 
@@ -162,7 +162,7 @@
 - [Section 81: Disposal of information](sections/0081-disposal-of-information.md)
 - [Section 82: Certain information not to be disclosed or seized](sections/0082-certain-information-not-to-be-disclosed-or-seized.md)
 - [Section 83: Restriction on disclosure of information](sections/0083-restriction-on-disclosure-of-information.md)
-- [Section 84: Minister’s power of direction](sections/0084-ministers-power-of-direction.md)
+- [Section 84: Minister's power of direction](sections/0084-minister-s-power-of-direction.md)
 - [Section 85: Emergency powers of Civil Defence Emergency Management Groups](sections/0085-emergency-powers-of-civil-defence-emergency-management-groups.md)
 - [Section 86: Evacuation of premises and places](sections/0086-evacuation-of-premises-and-places.md)
 - [Section 87: Entry on premises](sections/0087-entry-on-premises.md)
