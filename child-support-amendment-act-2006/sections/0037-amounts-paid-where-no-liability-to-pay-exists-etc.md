@@ -2,4 +2,4 @@
 
 Section 207 is amended by adding the following subsection:
 
-- **(“(3))** This section is subject to section 89J.”
+- **(3)** This section is subject to section 89J.

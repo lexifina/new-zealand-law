@@ -2,18 +2,18 @@
 
 Section 34 is repealed and the following section substituted:
 
-## “34: Position where custody of 2 or more children is split between 2 liable parents
+## 34: Position where custody of 2 or more children is split between 2 liable parents
 
-- **(“(1))** This section applies if—
+- **(1)** This section applies if—
 
-  - **(“(a))** a parent (the *relevant liable parent)* is liable to pay child support to another parent under a formula assessment; and
+  - **(a)** a parent (the **relevant liable parent**) is liable to pay child support to another parent under a formula assessment; and
 
-  - **(“(b))** the relevant liable parent has 2 or more qualifying children; and
+  - **(b)** the relevant liable parent has 2 or more qualifying children; and
 
-  - **(“(c))** the relevant liable parent has the ongoing daily care of any 1 or more of the children; and
+  - **(c)** the relevant liable parent has the ongoing daily care of any 1 or more of the children; and
 
-  - **(“(d))** another parent has the ongoing daily care of the other child or children; and
+  - **(d)** another parent has the ongoing daily care of the other child or children; and
 
-  - **(“(e))** the relevant liable parent is not in receipt of a social security benefit.
+  - **(e)** the relevant liable parent is not in receipt of a social security benefit.
 
-- **(“(2))** If this section applies, the annual rate of child support payable by the relevant liable parent to the other parent must be reduced (but not below zero) by the annual rate of child support that would (apart from this section) be payable by the other parent.”
+- **(2)** If this section applies, the annual rate of child support payable by the relevant liable parent to the other parent must be reduced (but not below zero) by the annual rate of child support that would (apart from this section) be payable by the other parent.
