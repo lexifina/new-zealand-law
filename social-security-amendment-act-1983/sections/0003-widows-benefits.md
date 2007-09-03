@@ -1,13 +1,11 @@
-# Section 3: Widows’ benefits
+# Section 3: Widows' benefits
 
-- **((1))** Section 21(1)﻿(a) of the principal Act is hereby amended by omitting the words under 16 years of age.
+- **(1)**
 
-- **((2))** Section 21 of the principal Act is hereby amended by repealing subsection (5), and substituting the following subsection:
+- **(2)**
 
-  - **(“(5))** For the purposes of subsection (1)﻿(a) of this section and of the Third Schedule to this Act—
+- **(3)**
 
-    - **(“(a))** The term ‘dependent children’ means children in respect of whom family benefit is for the time being payable under section 32 of this Act:
+## History
 
-    - **(“(b))** Where a child in respect of whom family benefit is payable attains the age of 16 years and the proviso to section 32(1) of this Act is not applicable, the child shall be deemed to remain dependent until the end of the pay period in which the child attained that age.”
-
-- **((3))** This section shall come into force on the 1st day of January 1984.
+- Subsection (2) was repealed, as from 1 October 1986, by section 5(2) Social Security Amendment Act 1986 (1986 No 39).
