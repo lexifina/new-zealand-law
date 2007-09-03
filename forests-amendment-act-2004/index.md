@@ -17,7 +17,7 @@
 - [Section 8: Sustainable forest management plans](sections/0008-sustainable-forest-management-plans.md)
 - [Section 9: Procedure for approval of sustainable forest management plans](sections/0009-procedure-for-approval-of-sustainable-forest-management-plans.md)
 - [Section 10: Notice requirements](sections/0010-notice-requirements.md)
-- [Section 11: Secretary’s power to require amendments to plans](sections/0011-secretarys-power-to-require-amendments-to-plans.md)
+- [Section 11: Secretary's power to require amendments to plans](sections/0011-secretary-s-power-to-require-amendments-to-plans.md)
 - [Section 12: Other provisions relating to review and amendment of sustainable forest management plans](sections/0012-other-provisions-relating-to-review-and-amendment-of-sustainable-fores.md)
 - [Section 13: Sustainable forest management plan to be recorded against certificate of title](sections/0013-sustainable-forest-management-plan-to-be-recorded-against-certificate.md)
 - [Section 14: New section 67M substituted](sections/0014-new-section-67m-substituted.md)
