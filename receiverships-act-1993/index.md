@@ -31,17 +31,35 @@
 - [Section 25: Extension of time for preparing reports](sections/0025-extension-of-time-for-preparing-reports.md)
 - [Section 26: Persons entitled to receive reports](sections/0026-persons-entitled-to-receive-reports.md)
 - [Section 27: Persons entitled to inspect reports](sections/0027-persons-entitled-to-inspect-reports.md)
-- [Section 28: Duty to notify breaches of other Acts](sections/0028-duty-to-notify-breaches-of-other-acts.md)
+- [Section 28: Duty to notify suspected offences against other Acts](sections/0028-duty-to-notify-suspected-offences-against-other-acts.md)
 - [Section 29: Notice of end of receivership](sections/0029-notice-of-end-of-receivership.md)
 - [Section 30: Preferential claims](sections/0030-preferential-claims.md)
+- [Section 30A: Extinguishment of subordinate security interests](sections/0030a-extinguishment-of-subordinate-security-interests.md)
+- [Section 30B: Priorities on distribution by receiver of surplus representing proceeds of personal property](sections/0030b-priorities-on-distribution-by-receiver-of-surplus-representing-proceed.md)
+- [Section 30C: Surplus may be paid into court](sections/0030c-surplus-may-be-paid-into-court.md)
+- [Section 30D: Meaning of surplus and net proceeds](sections/0030d-meaning-of-surplus-and-net-proceeds.md)
 - [Section 31: Powers of receiver on liquidation or bankruptcy](sections/0031-powers-of-receiver-on-liquidation-or-bankruptcy.md)
 - [Section 32: Liabilities of receiver](sections/0032-liabilities-of-receiver.md)
 - [Section 33: Relief from liability](sections/0033-relief-from-liability.md)
 - [Section 34: Court supervision of receivers](sections/0034-court-supervision-of-receivers.md)
 - [Section 35: Court may terminate or limit receivership](sections/0035-court-may-terminate-or-limit-receivership.md)
-- [Section 36: Meaning of failure to comply](sections/0036-meaning-of-failure-to-comply.md)
-- [Section 37: Orders to enforce receiver’s duties](sections/0037-orders-to-enforce-receivers-duties.md)
+- [Section 36: Meaning of *failure to comply*](sections/0036-meaning-of-failure-to-comply.md)
+- [Section 37: Orders to enforce receiver's duties](sections/0037-orders-to-enforce-receiver-s-duties.md)
 - [Section 38: Special provisions relating to evidence](sections/0038-special-provisions-relating-to-evidence.md)
 - [Section 39: Orders protecting property in receivership](sections/0039-orders-protecting-property-in-receivership.md)
 - [Section 40: Refusal to supply essential services prohibited](sections/0040-refusal-to-supply-essential-services-prohibited.md)
-- [Section 41: Part VII of Companies Act 1955 repealed](sections/0041-part-vii-of-companies-act-1955-repealed.md)
+
+### Part : Local authorities
+
+> This heading was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+
+- [Section 40A: Instrument may provide for appointment of receiver](sections/0040a-instrument-may-provide-for-appointment-of-receiver.md)
+- [Section 40B: Power of Court to appoint receiver](sections/0040b-power-of-court-to-appoint-receiver.md)
+- [Section 40C: Powers and duties of receivers](sections/0040c-powers-and-duties-of-receivers.md)
+- [Section 40D: Constraints on receiver](sections/0040d-constraints-on-receiver.md)
+- [Section 40E: Protection for receiver](sections/0040e-protection-for-receiver.md)
+- [Section 41: Repeals](sections/0041-repeals.md)
+
+### Schedules
+
+- [Schedule 1: Modifications and exceptions that apply in relation to receivers of assets of local authorities](schedules/0001-modifications-and-exceptions-that-apply-in-relation-to-receivers-of-as.md)

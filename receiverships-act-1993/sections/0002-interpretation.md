@@ -1,99 +1,133 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Company” has the same meaning as in—
+  **account receivable** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-  - **((a))** Section 2 of the Companies Act 1955; or
+> account receivable: this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
-  - **((b))** Section 2 of the Companies Act 1993,— as the case may be; and includes an overseas company:
+  **Company** has the same meaning as in—
 
-  “Court” means the High Court:
+  - **(a)** Section 2 of the Companies Act 1955; or
 
-  “Creditor” includes a person to whom the grantor owes a debt or is under a liability, whether present or future, certain or contingent, and whether an ascertained debt or liability or a liability in damages:
+  - **(b)** Section 2 of the Companies Act 1993,—
 
-  “Director”, in relation to—
+  as the case may be; and includes an overseas company
 
-  - **((a))** A company within the meaning of section 2 of the Companies Act 1955 or a company within the meaning of section 2 of the Companies Act 1993, as the case may be, includes—
+  **Court** means the High Court
 
-    - **((i))** Any person occupying the position of director of the company by whatever name called; and
+  **Creditor** includes a person to whom the grantor owes a debt or is under a liability, whether present or future, certain or contingent, and whether an ascertained debt or liability or a liability in damages
 
-    - **((ii))** A person in accordance with whose directions or instructions a person referred to in subparagraph (i) of this paragraph may be required or is accustomed to act; and
+  **Director**, in relation to—
 
-    - **((iii))** A person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act:
+  - **(a)** A company within the meaning of section 2 of the Companies Act 1955 or a company within the meaning of section 2 of the Companies Act 1993, as the case may be, includes—
 
-  - **((b))** An overseas company, includes an agent, officer, or employee responsible in New Zealand for the business of the overseas company:
+    - **(i)** Any person occupying the position of director of the company by whatever name called; and
 
-  - **((c))** Any other body corporate, means a person having functions similar to those of a director of a company;—
+    - **(ii)** A person in accordance with whose directions or instructions a person referred to in subparagraph (i) of this paragraph may be required or is accustomed to act; and
 
-  but does not include a receiver:
+    - **(iii)** A person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act:
 
-  “Document” means a document in any form; and includes—
+  - **(b)** An overseas company, includes an agent, officer, or employee responsible in New Zealand for the business of the overseas company:
 
-  - **((a))** Any writing on material; and
+  - **(c)** Any other body corporate, means a person having functions similar to those of a director of a company;—
 
-  - **((b))** Information recorded or stored by means of a tape-recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
+  but does not include a receiver
 
-  - **((c))** A book, graph, or drawing; and
+  **Document** means a document in any form; and includes—
 
-  - **((d))** A photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced:
+  - **(a)** Any writing on material; and
 
-  “Grantor” means the person in respect of whose property a receiver is, or may be, appointed:
+  - **(b)** Information recorded or stored by means of a tape-recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
 
-  “Liquidator” means a liquidator appointed under Part VI of the Companies Act 1955 or under Part XVI of the Companies Act 1993, as the case may be; and liquidation has a corresponding meaning:
+  - **(c)** A book, graph, or drawing; and
 
-  “Mortgage” includes a charge on property for securing money or money’s worth:
+  - **(d)** A photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced:
 
-  “Mortgagee” includes a person from time to time deriving title under the original mortgagee; but does not include a receiver:
+  **Grantor** means the person in respect of whose property a receiver is, or may be, appointed
 
-  “Official Assignee” means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 1967 and having charge of that estate:
+  **inventory** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-  “Overseas company” means a company incorporated outside New Zealand:
+> inventory: this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
-  “Preferential claims” means the claims referred to in the Seventh Schedule to the Companies Act 1993 (except clause 1 of that Schedule):
+  **Liquidator** means a liquidator appointed under Part 6 of the Companies Act 1955 or under Part 16 of the Companies Act 1993, as the case may be; and **liquidation** has a corresponding meaning
 
-  “Property” includes—
+  **local authority** means a local authority within the meaning of the Local Government Act 2002
 
-  - **((a))** Real and personal property:
+> Local authority: this definition was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  - **((b))** An estate or interest in real or personal property:
+  **Mortgage** includes a charge on property for securing money or money's worth
 
-  - **((c))** A debt:
+  **Mortgagee** includes a person from time to time deriving title under the original mortgagee; but does not include a receiver
 
-  - **((d))** Any thing in action:
+  **new value** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-  - **((e))** Any other right or interest:
+> new value : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
-  “Property in receivership” means property in respect of which a receiver is appointed:
+  **Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 1967 and having charge of that estate
 
-  “Receiver” means a receiver, or a manager, or a receiver and manager in respect of any property appointed—
+  **Overseas company** means a company incorporated outside New Zealand
 
-  - **((a))** By or under any deed or agreement; or
+  **Preferential claims** means the claims referred to in Schedule 7 to the Companies Act 1993 (except clause 1 of that Schedule)
 
-  - **((b))** By the Court in the exercise of a power conferred on the Court or in the exercise of its inherent jurisdiction—
+  **proceeds** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-    whether or not the person appointed is empowered to sell any of the property in receivership; but does not include—
+> proceeds : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
-  - **((c))** A mortgagee who, whether personally or through an agent, exercises a power—
+  **Property** includes—
 
-    - **((i))** To receive income from mortgaged property; or
+  - **(a)** Real and personal property:
 
-    - **((ii))** To enter into possession or assume control of mortgaged property; or
+  - **(b)** An estate or interest in real or personal property:
 
-    - **((iii))** To sell or otherwise alienate mortgaged property; or
+  - **(c)** A debt:
 
-  - **((d))** An agent of any such mortgagee:
+  - **(d)** Any thing in action:
 
-  “Registrar”, in relation to—
+  - **(e)** Any other right or interest:
 
-  - **((a))** A company, has the same meaning as in section 2 of the Companies Act 1955 or section 2 of the Companies Act 1993, as the case may be:
+  **Property in receivership** means property in respect of which a receiver is appointed
 
-  - **((b))** A society registered under the Industrial and Provident Societies Act 1908, means the Registrar of Industrial and Provident Societies:
+  **purchase money security interest** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-  - **((c))** A society registered under the Incorporated Societies Act 1908, means the Registrar of Incorporated Societies:
+> purchase money security interest : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
-  - **((d))** A friendly society or a credit union registered under the Friendly Societies and Credit Unions Act 1982, means the Registrar of Friendly Societies and Credit Unions:
+  **Receiver** means a receiver, or a manager, or a receiver and manager in respect of any property appointed—
 
-  - **((e))** Any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment.
+  - **(a)** By or under any deed or agreement; or
 
-- **((2))** In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.
+  - **(b)** By the Court in the exercise of a power conferred on the Court or in the exercise of its inherent jurisdiction—
+
+  whether or not the person appointed is empowered to sell any of the property in receivership; but does not include—
+
+  - **(c)** A mortgagee who, whether personally or through an agent, exercises a power—
+
+    - **(i)** To receive income from mortgaged property; or
+
+    - **(ii)** To enter into possession or assume control of mortgaged property; or
+
+    - **(iii)** To sell or otherwise alienate mortgaged property; or
+
+  - **(d)** An agent of any such mortgagee:
+
+  **Registrar**, in relation to—
+
+  - **(a)** A company, has the same meaning as in section 2 of the Companies Act 1955 or section 2 of the Companies Act 1993, as the case may be:
+
+  - **(b)** A society registered under the Industrial and Provident Societies Act 1908, means the Registrar of Industrial and Provident Societies:
+
+  - **(c)** A society registered under the Incorporated Societies Act 1908, means the Registrar of Incorporated Societies:
+
+  - **(d)** A friendly society or a credit union registered under the Friendly Societies and Credit Unions Act 1982, means the Registrar of Friendly Societies and Credit Unions:
+
+  - **(e)** Any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment.
+
+  **security agreement** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+
+> security agreement : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
+
+  **security interest** has the same meaning as in section 17 of the Personal Property Securities Act 1999
+
+> security interest : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
+
+- **(2)** In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.

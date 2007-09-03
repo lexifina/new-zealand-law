@@ -1,7 +1,7 @@
 # Section 15: Power to make calls on shares
 
-- **((1))** A receiver has the same powers as the directors of a grantor that is a company have or, if the grantor is being wound up or in liquidation, as the directors would have if it was not being wound up or in liquidation, to make calls on the members or shareholders of the company in respect of uncalled capital that is charged under the deed or agreement by or under which the receiver was appointed and to charge interest on, and enforce payment of, calls.
+- **(1)** A receiver has the same powers as the directors of a grantor that is a company have or, if the grantor is being wound up or in liquidation, as the directors would have if it was not being wound up or in liquidation, to make calls on the members or shareholders of the company in respect of uncalled capital that is charged under the deed or agreement by or under which the receiver was appointed and to charge interest on, and enforce payment of, calls.
 
-- **((2))** For the purposes of subsection (1) of this section, the expression uncalled capital includes the amount of any unpaid premium payable in respect of the issue of shares.
+- **(2)** For the purposes of subsection (1) of this section, the expression **uncalled capital** includes the amount of any unpaid premium payable in respect of the issue of shares.
 
-- **((3))** The making of a call or the exercise of a power under subsection (1) of this section is, as between the members or shareholders of the company affected and the company, deemed to be a proper call or power made or exercised by the directors of the company.
+- **(3)** The making of a call or the exercise of a power under subsection (1) of this section is, as between the members or shareholders of the company affected and the company, deemed to be a proper call or power made or exercised by the directors of the company.
