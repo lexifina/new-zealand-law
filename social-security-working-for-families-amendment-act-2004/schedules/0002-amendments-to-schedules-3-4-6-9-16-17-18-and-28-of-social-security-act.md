@@ -1,4 +1,4 @@
-# Schedule 2: Amendments to Fourth, Sixth, Ninth, Seventeenth, Eighteenth, and Twenty-eighth Schedules and Schedules 3 and 16 of Social Security Act 1964
+# Schedule 2: Amendments to Schedules 3, 4, 6, 9, 16, 17, 18, and 28 of Social Security Act 1964
 
 *Made under s 20*
 
@@ -9,62 +9,62 @@ Repeal clause 1 and substitute:
 | 1 | To a beneficiary with 1 or more dependent children | $235.12 a week, subject to Income Test 1 |
 | --- | --- | --- |
 
-### Fourth Schedule
+### Schedule 4
 
 Omit from clause 1(a) the expression $113.97 and substitute the expression $128.97.
 
 Omit from clause 1(b) the expression $105.43 and substitute the expression $120.43.
 
-Omit from clause 1(c) the expression $96.88 and substitute the expression $111.88.
+Omit from clause 1(c) the expression $96.88 and substitute. the expression $111.88.
 
 Omit from clause 1(d) the expression $79.77 and substitute the expression $94.77.
 
-### Sixth Schedule
+### Schedule 6
 
 Repeal clause 1(c) and (d) and substitute:
 
 | (c) | To an unmarried beneficiary with 1 or more dependent children | $269.54 a week subject to Income Test 1 |
 | --- | --- | --- |
 
-### Ninth Schedule
+### Schedule 9
 
 Repeal clause 1(c) to (j) and substitute:
 
 | (c) | To an unmarried beneficiary with 1 or more dependent children | $235.12 a week, subject to Income Test 3 |
 | --- | --- | --- |
-| (d) | To a married beneficiary (with or without dependent children) whose spouse is granted, in his or her own right, a benefit (other than a veteran’s pension) | $136.79 a week, subject to Income Test 4 |
+| (d) | To a married beneficiary (with or without dependent children) whose spouse is granted, in his or her own right, a benefit (other than a veteran's pension) | $136.79 a week, subject to Income Test 4 |
 | (e) | To a married beneficiary (with or without dependent children) whose spouse is not granted a benefit in his or her own right | $136.79 a week, increased by $136.79 a week in respect of his or her spouse, the total rate to be subject to Income Test 3 |
-| (f) | To a married beneficiary (with or without dependent children) whose spouse is granted, in his or her own right, a veteran’s pension | $136.79 a week, subject to Income Test 3 |
+| (f) | To a married beneficiary (with or without dependent children) whose spouse is granted, in his or her own right, a veteran's pension | $136.79 a week, subject to Income Test 3 |
 
 ### Schedule 16
 
-Repeal clause 1 and substitute:
+Repeal clause 1 and substitute:.
 
 | 1 | To a beneficiary with 1 or more dependent children | $235.12 a week, subject to Income Test 1 |
 | --- | --- | --- |
 
-### Seventeenth Schedule
+### Schedule 17
 
 Repeal clauses 3 and 4 and substitute:
 
-| 3 | To an unmarried beneficiary with 1 or more $269.54 a week, subject to dependent children | $269.54 a week, subject to Income Test 1 |
+| 3 | To an unmarried beneficiary with 1 or more dependent children | $269.54 a week, subject to Income Test 1 |
 | --- | --- | --- |
 
-### Eighteenth Schedule
+### Schedule 18
 
-Repeal the definitions in clause 1 of Part I of *Area 1, Area 2, Auckland*, and *Wellington*.
+Repeal the definitions in clause 1 of Part 1 of *Area 1*, *Area 2*, *Auckland*, and *Wellington*.
 
-Insert in clause 1 of Part I, before the definition of *base rate*, the following definitions:
+Insert in clause 1 of Part 1, before the definition of *base rate*, the following definitions:
 
-**Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
+**Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
 
 Central Auckland urban zone
 
 Northern Auckland urban zone
 
-**Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
+**Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
 
-Algies Bay-Mahurangi area unit
+Algies Bay—Mahurangi area unit
 
 Arrowtown urban area
 
@@ -110,7 +110,7 @@ Meremere area unit
 
 Muriwai Beach area unit
 
-Nelson urban area
+Nelson urban are
 
 Onewhero area unit
 
@@ -158,7 +158,7 @@ Wellsford urban area
 
 Western Auckland urban zone
 
-**Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
+**Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
 
 Alexandra urban area
 
@@ -274,54 +274,54 @@ Woodend urban area
 
 **Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3.
 
-Omit from clauses 1(a) and 4(a) of Part II the expression $150 and substitute in each case the expression $225.
+Omit from clauses 1(a) and 4(a) of Part 2 the expression $150 and substitute in each case the expression $225.
 
-Omit from clauses 1(b) and 4(b) of Part II the expression $100 and substitute in each case the expression $165.
+Omit from clauses 1(b) and 4(b) of Part 2 the expression $100 and substitute in each case the expression $165.
 
-Omit from clauses 2(a) and 5(a) of Part II the expression $115 and substitute in each case the expression $160.
+Omit from clauses 2(a) and 5(a) of Part 2 the expression $115 and substitute in each case the expression $160.
 
-Omit from clauses 2(b) and 5(b) of Part II the expression $75 and substitute in each case the expression $125.
+Omit from clauses 2(b) and 5(b) of Part 2 the expression $75 and substitute in each case the expression $125.
 
-Omit from clauses 3(a) and 6(a) of Part II the expression $100 and substitute in each case the expression $145.
+Omit from clauses 3(a) and 6(a) of Part 2 the expression $100 and substitute in each case the expression $145.
 
-Omit from clauses 3(b) and 6(b) of Part II the expression $65 and substitute in each case the expression $100.
+Omit from clauses 3(b) and 6(b) of Part 2 the expression $65 and substitute in each case the expression $100.
 
-Repeal clause 1(c) of Part II and substitute:
+Repeal clause 1(c) of Part 2 and substitute:
 
-- **(“(c))** $120 a week, if the applicant resides in Area 3:
+- **(c)** $120 a week, if the applicant resides in Area 3:
 
-- **(“(d))** $75 a week, if the applicant resides in Area 4.”
+- **(d)** $75 a week, if the applicant resides in Area 4.
 
-Repeal clause 2(c) of Part II and substitute:
+Repeal clause 2(c) of Part 2 and substitute:
 
-- **(“(c))** $75 a week, if the applicant resides in Area 3:
+- **(c)** $75 a week, if the applicant resides in Area 3:
 
-- **(“(d))** $55 a week, if the applicant resides in Area 4.”
+- **(d)** $55 a week, if the applicant resides in Area 4.
 
-Repeal clause 3(c) of Part II and substitute:
+Repeal clause 3(c) of Part 2 and substitute:
 
-- **(“(c))** $65 a week, if the applicant resides in Area 3:
+- **(c)** $65 a week, if the applicant resides in Area 3:
 
-- **(“(d))** $45 a week, if the applicant resides in Area 4.”
+- **(d)** $45 a week, if the applicant resides in Area 4.
 
-Repeal paragraph 4(c) of Part II and substitute:
+Repeal paragraph 4(c) of Part 2 and substitute:
 
-- **(“(c))** $120 a week, if the applicant resides in Area 3:
+- **(c)** $120 a week, if the applicant resides in Area 3:
 
-- **(“(d))** $75 a week, if the applicant resides in Area 4.”
+- **(d)** $75 a week, if the applicant resides in Area 4.
 
-Repeal paragraph 5(c) of Part II and substitute:
+Repeal paragraph 5(c) of Part 2 and substitute:
 
-- **(“(c))** $75 a week, if the applicant resides in Area 3:
+- **(c)** $75 a week, if the applicant resides in Area 3:
 
-- **(“(d))** $55 a week, if the applicant resides in Area 4.”
+- **(d)** $55 a week, if the applicant resides in Area 4.
 
-Repeal paragraph 6(c) of Part II and substitute:
+Repeal paragraph 6(c) of Part 2 and substitute:
 
-- **(“(c))** $65 a week, if the applicant resides in Area 3:
+- **(c)** $65 a week, if the applicant resides in Area 3:
 
-- **(“(d))** $45 a week, if the applicant resides in Area 4.”
+- **(d)** $45 a week, if the applicant resides in Area 4.
 
-### Twenty-eighth Schedule
+### Schedule 28
 
 Omit the expression $50 wherever it appears and substitute in each case the expression $80.
