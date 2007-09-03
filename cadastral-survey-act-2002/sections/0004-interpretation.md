@@ -6,11 +6,11 @@ In this Act, unless the context otherwise requires,—
 
 **cadastral survey** means the determination and description of the spatial extent (including boundaries) of interests under a tenure system
 
-**cadastral survey data—**
+**cadastral survey data**—
 
-- **((a))** means information in or derived from cadastral surveys, and related information; and
+- **(a)** means information in or derived from cadastral surveys, and related information; and
 
-- **((b))** includes survey system information and tenure system information
+- **(b)** includes survey system information and tenure system information
 
 **cadastral survey dataset** means the set of cadastral survey data necessary to integrate a cadastral survey into the cadastre
 
@@ -28,15 +28,15 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes—
 
-- **((a))** subsoil, airspace, and water and marine areas; and
+- **(a)** subsoil, airspace, and water and marine areas; and
 
-- **((b))** interests in or over land
+- **(b)** interests in or over land
 
-**licensed cadastral surveyor** or **cadastral surveyor** means a person—
+**licensed cadastral surveyor or cadastral surveyor** means a person—
 
-- **((a))** licensed as a cadastral surveyor under Part 3; or
+- **(a)** licensed as a cadastral surveyor under Part 3; or
 
-- **((b))** deemed to be licensed as a cadastral surveyor under that Part
+- **(b)** deemed to be licensed as a cadastral surveyor under that Part
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 

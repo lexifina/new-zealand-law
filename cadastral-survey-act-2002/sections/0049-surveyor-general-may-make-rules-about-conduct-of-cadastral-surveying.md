@@ -1,39 +1,43 @@
 # Section 49: Surveyor-General may make rules about conduct of cadastral surveying
 
-- **((1))** The Surveyor-General may, by notice in the *Gazette*, make rules specifying—
+- **(1)** The Surveyor-General may, by notice in the *Gazette*, make rules specifying—
 
-  - **((a))** standards for the conduct of cadastral surveys (including the use of cadastral survey marks):
+  - **(a)** standards for the conduct of cadastral surveys (including the use of survey marks):
 
-  - **((b))** standards for cadastral survey datasets.
+  - **(b)** standards for cadastral survey datasets.
 
-- **((2))** Before making any rules under this section, the Surveyor-General must consult—
+- **(2)** Before making any rules under this section, the Surveyor-General must consult—
 
-  - **((a))** the Board in relation to rules that have implications for the standards set by the Board under section 11(1)﻿(d); and
+  - **(a)** the Board in relation to rules that have implications for the standards set by the Board under section 11(1)(d); and
 
-  - **((b))** the body or bodies representing cadastral surveyors; and
+  - **(b)** the body or bodies representing cadastral surveyors; and
 
-  - **((c))** if the standards will affect a tenure system, the agency or officer responsible for the tenure system.
+  - **(c)** if the standards will affect a tenure system, the agency or officer responsible for the tenure system.
 
-- **((3))** Before making rules under this section, the Surveyor-General must have regard to the following matters:
+- **(3)** Before making rules under this section, the Surveyor-General must have regard to the following matters:
 
-  - **((a))** the extent to which the proposed standards will promote the purpose of any tenure system:
+  - **(a)** the extent to which the proposed standards will promote the purpose of any tenure system:
 
-  - **((b))** the costs and benefits of consistency in standards relating to more than 1 tenure system:
+  - **(b)** the costs and benefits of consistency in standards relating to more than 1 tenure system:
 
-  - **((c))** the costs and benefits of maintaining the accuracy of the cadastre:
+  - **(c)** the costs and benefits of maintaining the accuracy of the cadastre:
 
-  - **((d))** the costs involved in cadastral surveys and cadastral survey datasets complying with the proposed standards:
+  - **(d)** the costs involved in cadastral surveys and cadastral survey datasets complying with the proposed standards:
 
-  - **((e))** maintaining public confidence in the cadastre.
+  - **(e)** maintaining public confidence in the cadastre.
 
-- **((4))** Rules made under this section—
+- **(4)** Rules made under this section—
 
-  - **((a))** apply subject to regulations made under this Part; and
+  - **(a)** apply subject to regulations made under this Part; and
 
-  - **((b))** are regulations for the purposes of the Regulations (Disallowance) Act 1989.
+  - **(b)** are regulations for the purposes of the Regulations (Disallowance) Act 1989.
 
-- **((5))** The Surveyor-General must—
+- **(5)** The Surveyor-General must—
 
-  - **((a))** notify rules made under this section in a publication of a body referred to in subsection (2)﻿(b); and
+  - **(a)** notify rules made under this section in a publication of a body referred to in subsection (2)(b); and
 
-  - **((b))** supply, on request for a reasonable fee, a copy of rules made under this section.
+  - **(b)** supply, on request for a reasonable fee, a copy of rules made under this section.
+
+## History
+
+- Subsection (1)(a) was amended, as from 15 December 2005, by section 4 Cadastral Survey Amendment Act 2005 (2005 No 92) by substituting the words survey marks for the words cadastral survey marks.

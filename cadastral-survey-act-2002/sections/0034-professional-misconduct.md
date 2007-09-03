@@ -1,3 +1,3 @@
-# Section 34: Professional misconduct
+# Section 34: Professional Misconduct
 
-For the purposes of this Part, *professional misconduct* means the professional misconduct described in Schedule 2.
+For the purposes of this Part, **professional misconduct** means the professional misconduct described in Schedule 2.

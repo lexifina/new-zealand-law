@@ -1,31 +1,31 @@
 # Section 65: Dissolution of New Zealand Institute of Surveyors
 
-- **((1))** Despite section 68(2), the New Zealand Institute of Surveyors (the *Institute*) continues in existence for the purposes of this section.
+- **(1)** Despite section 68(2), the New Zealand Institute of Surveyors (the **Institute**) continues in existence for the purposes of this section.
 
-- **((2))** The Institute must, as soon as practicable after this Act comes into force, nominate, by notice in the *Gazette*, for the purposes of this section, a society (the *society*) registered under the Incorporated Societies Act 1908, whether registered before or after the commencement of this section.
+- **(2)** The Institute must, as soon as practicable after this Act comes into force, nominate, by notice in the *Gazette*, for the purposes of this section, a society (the **society**) registered under the Incorporated Societies Act 1908, whether registered before or after the commencement of this section.
 
-- **((3))** On a date appointed by the Governor-General by Order in Council,—
+- **(3)** On a date appointed by the Governor-General by Order in Council,—
 
-  - **((a))** the Institute is dissolved:
+  - **(a)** the Institute is dissolved:
 
-  - **((b))** all property belonging to the Institute vests in the society:
+  - **(b)** all property belonging to the Institute vests in the society:
 
-  - **((c))** all money payable to or by the Institute becomes payable to or by the society:
+  - **(c)** all money payable to or by the Institute becomes payable to or by the society:
 
-  - **((d))** all liabilities, contracts, engagements, rights, and authorities of the Institute become the liabilities, contracts, engagements, rights, and authorities of the society:
+  - **(d)** all liabilities, contracts, engagements, rights, and authorities of the Institute become the liabilities, contracts, engagements, rights, and authorities of the society:
 
-  - **((e))** every employee of the Institute becomes an employee of the society on the same terms and conditions as applied immediately before becoming an employee of the society:
+  - **(e)** every employee of the Institute becomes an employee of the society on the same terms and conditions as applied immediately before becoming an employee of the society:
 
-  - **((f))** all proceedings by or against the Institute may be continued, completed, or enforced by or against the society.
+  - **(f)** all proceedings by or against the Institute may be continued, completed, or enforced by or against the society.
 
-- **((4))** The employment agreement of an employee who becomes an employee of the society under subsection (3)﻿(e) is to be treated as not having been broken, and the employee is not entitled to any payment or benefit because the employee becomes an employee of the society under that provision.
+- **(4)** The employment agreement of an employee who becomes an employee of the society under subsection (3)(e) is to be treated as not having been broken, and the employee is not entitled to any payment or benefit because the employee becomes an employee of the society under that provision.
 
-- **((5))** In this section, *property*—
+- **(5)** In this section, **property**—
 
-  - **((a))** means every type of property; and
+  - **(a)** means every type of property; and
 
-  - **((b))** includes—
+  - **(b)** includes—
 
-    - **((i))** every type of estate and interest in property; and
+    - **(i)** every type of estate and interest in property; and
 
-    - **((ii))** money.
+    - **(ii)** money.

@@ -20,7 +20,7 @@
 - [Section 5: Surveyor-General](sections/0005-surveyor-general.md)
 - [Section 6: Deputy Surveyor-General](sections/0006-deputy-surveyor-general.md)
 - [Section 7: Functions and duties of Surveyor-General](sections/0007-functions-and-duties-of-surveyor-general.md)
-- [Section 8: Delegation of Surveyor-General’s functions, duties, and powers](sections/0008-delegation-of-surveyor-generals-functions-duties-and-powers.md)
+- [Section 8: Delegation of Surveyor-General's functions, duties, and powers](sections/0008-delegation-of-surveyor-general-s-functions-duties-and-powers.md)
 
 *Chief executive*
 
@@ -58,7 +58,7 @@
 
 ### Part 4: Discipline
 
-- [Section 34: Professional misconduct](sections/0034-professional-misconduct.md)
+- [Section 34: Professional Misconduct](sections/0034-professional-misconduct.md)
 - [Section 35: Complaints of professional misconduct](sections/0035-complaints-of-professional-misconduct.md)
 - [Section 36: Vexatious or trivial complaints](sections/0036-vexatious-or-trivial-complaints.md)
 - [Section 37: Procedure if Board accepts complaint](sections/0037-procedure-if-board-accepts-complaint.md)
@@ -77,7 +77,7 @@
 - [Section 47: General duties in relation to cadastral surveys](sections/0047-general-duties-in-relation-to-cadastral-surveys.md)
 - [Section 48: Regulations](sections/0048-regulations.md)
 - [Section 49: Surveyor-General may make rules about conduct of cadastral surveying](sections/0049-surveyor-general-may-make-rules-about-conduct-of-cadastral-surveying.md)
-- [Section 50: Transitional provision: Surveyor-General’s rules](sections/0050-transitional-provision-surveyor-generals-rules.md)
+- [Section 50: Transitional provision: Surveyor-General's rules](sections/0050-transitional-provision-surveyor-general-s-rules.md)
 - [Section 51: Expiry of section 50](sections/0051-expiry-of-section-50.md)
 - [Section 52: Correction of errors in survey](sections/0052-correction-of-errors-in-survey.md)
 - [Section 53: Powers of entry for cadastral survey purposes](sections/0053-powers-of-entry-for-cadastral-survey-purposes.md)
@@ -85,7 +85,7 @@
 ### Part 6: Offences and penalties
 
 - [Section 54: Obstruction of cadastral surveyor](sections/0054-obstruction-of-cadastral-surveyor.md)
-- [Section 55: Interference with cadastral survey marks](sections/0055-interference-with-cadastral-survey-marks.md)
+- [Section 55: Interference with survey marks](sections/0055-interference-with-survey-marks.md)
 - [Section 56: False cadastral survey marks](sections/0056-false-cadastral-survey-marks.md)
 - [Section 57: Unlicensed persons not to act as licensed cadastral surveyors](sections/0057-unlicensed-persons-not-to-act-as-licensed-cadastral-surveyors.md)
 - [Section 58: Offences relating to terms implying person is licensed cadastral surveyor](sections/0058-offences-relating-to-terms-implying-person-is-licensed-cadastral-surve.md)
@@ -100,7 +100,7 @@
 
 ### Part 7: Dissolution of Survey Board of New Zealand and New Zealand Institute of Surveyors
 
-- [Section 64: Dissolution of Survey Board of New Zealand](sections/0064-dissolution-of-survey-board-of-new-zealand.md)
+- [Section 64: Dissolution of survey board of New Zealand](sections/0064-dissolution-of-survey-board-of-new-zealand.md)
 - [Section 65: Dissolution of New Zealand Institute of Surveyors](sections/0065-dissolution-of-new-zealand-institute-of-surveyors.md)
 
 ### Part 8: Miscellaneous
@@ -112,8 +112,8 @@
 
 ### Schedules
 
-- [Schedule 1: Further provisions applying to Board](schedules/0001-further-provisions-applying-to-board/index.md)
+- [Schedule 1: Further provisions applying to board](schedules/0001-further-provisions-applying-to-board.md)
 - [Schedule 2: Professional misconduct](schedules/0002-professional-misconduct.md)
-- [Schedule 3: Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)﻿(a)﻿(ii)](schedules/0003-amendments-to-survey-act-1986-and-survey-regulations-1998-for-purposes.md)
+- [Schedule 3: Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)(a)(II)](schedules/0003-amendments-to-survey-act-1986-and-survey-regulations-1998-for-purposes.md)
 - [Schedule 4: Acts amended](schedules/0004-acts-amended.md)
 - [Schedule 5: Enactments repealed or revoked](schedules/0005-enactments-repealed-or-revoked.md)
