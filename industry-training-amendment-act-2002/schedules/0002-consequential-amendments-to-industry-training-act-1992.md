@@ -4,7 +4,7 @@
 
 ### Section 2
 
-Omit, from the definition of *funding agreement* the words subsection (1) or subsection (2) of section 10 of this Act and substitute the words section 10(1), (2), or (2A).
+Omit, from the definition of funding agreement the words subsection (1) or subsection (2) of section 10 of this Act and substitute the words section 10(1), (2), or (2A).
 
 ### Section 5 and heading to section 5
 
@@ -36,9 +36,9 @@ Omit the word Board wherever it appears and substitute in each case the word Com
 
 Omit the word Board wherever it appears and substitute in each case the word Commission.
 
-Omit from paragraph (d) the words Board’s charter and substitute the words Commission’s statement of intent.
+Omit from paragraph (d) the words Board's charter and substitute the words Commission's statement of intent.
 
-Omit from paragraph (e) the words Board’s document of accountability and substitute the words Commission’s statement of intent.
+Omit from paragraph (e) the words Board's document of accountability and substitute the words Commission's statement of intent.
 
 ### Section 12 and heading to section 12
 
@@ -50,7 +50,7 @@ Omit the word agency wherever it appears and substitute in each case the word Co
 
 Omit the words (and Part XXI of the Education Act 1989 shall have effect accordingly).
 
-Omit from paragraph (b) the words Board’s document of accountability and substitute the words Commission’s statement of intent.
+Omit from paragraph (b) the words Board's document of accountability and substitute the words Commission's statement of intent.
 
 Omit from paragraph (d) the words document of accountability and substitute the words statement of intent.
 
@@ -64,10 +64,10 @@ Omit the word Board and substitute the word Commission.
 
 Omit the word Board wherever it appears and substitute in each case the word Commission.
 
-Omit from subsection (2) the word Board’s and substitute the word Commission’s.
+Omit from subsection (2) the word Board's and substitute the word Commission's.
 
 ### Section 18 and heading to section 18
 
 Omit the word Board wherever it appears and substitute in each case the word Commission.
 
-Omit from paragraph (a) the word Board’s and substitute the word Commission’s.
+Omit from paragraph (a) the word Board's and substitute the word Commission's.

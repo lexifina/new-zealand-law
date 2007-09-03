@@ -9,7 +9,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Board may recognise certain organisations](sections/0005-board-may-recognise-certain-organisations.md)
-- [Section 6: Board to be satisfied of organisation’s abilities](sections/0006-board-to-be-satisfied-of-organisations-abilities.md)
+- [Section 6: Board to be satisfied of organisation's abilities](sections/0006-board-to-be-satisfied-of-organisation-s-abilities.md)
 - [Section 7: Matters to which Board is to have regard before recognising organisations](sections/0007-matters-to-which-board-is-to-have-regard-before-recognising-organisati.md)
 - [Section 8: Provisional recognition](sections/0008-provisional-recognition.md)
 - [Section 9: Expiry and cancellation of recognition](sections/0009-expiry-and-cancellation-of-recognition.md)
@@ -21,7 +21,7 @@
 - [Section 15: Transitional provision relating to recognition](sections/0015-transitional-provision-relating-to-recognition.md)
 - [Section 16: New Part 5 inserted](sections/0016-new-part-5-inserted.md)
 - [Section 17: Collection of levy if person switches industry training organisation](sections/0017-collection-of-levy-if-person-switches-industry-training-organisation.md)
-- [Section 18: Part IV repealed](sections/0018-part-iv-repealed.md)
+- [Section 18: Part 4 repealed](sections/0018-part-4-repealed.md)
 - [Section 19: New Schedule 4 inserted](sections/0019-new-schedule-4-inserted.md)
 - [Section 20: Consequential amendments to principal Act](sections/0020-consequential-amendments-to-principal-act.md)
 
