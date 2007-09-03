@@ -1,11 +1,7 @@
-# Section 30: Inspector may inspect weights, measures, etc., not used for trade
+# Section 30: Inspector may inspect weights, measures, etc, not used for trade
 
-Every Inspector may, at the request of any person, inspect any—
+*[repealed]*
 
-- **((a))** Weight; or
+## History
 
-- **((b))** Measure; or
-
-- **((c))** Weighing or measuring instrument,—
-
-not used for trade.
+- Section 30 was repealed, as from 1 July 1991, by section 12 Weights and Measures Amendment Act 1991 (1991 No 9).
