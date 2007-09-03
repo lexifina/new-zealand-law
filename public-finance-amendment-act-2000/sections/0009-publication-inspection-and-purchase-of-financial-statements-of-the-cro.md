@@ -2,6 +2,6 @@
 
 Section 31B(1) of the principal Act is amended—
 
-- **((a))** by omitting the word , half-year,; and
+- **(a)** by omitting the word , half-year,; and
 
-- **((b))** by omitting the expression , 28,.
+- **(b)** by omitting the expression , 28,.
