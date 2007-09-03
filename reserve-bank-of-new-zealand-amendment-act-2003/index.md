@@ -14,7 +14,7 @@
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 
-*Amendments to Part III*
+*Amendments to Part 3*
 
 - [Section 4: Incapacity of Governor and Deputy Chief Executive](sections/0004-incapacity-of-governor-and-deputy-chief-executive.md)
 - [Section 5: Removal of Deputy Governor from office by Order in Council](sections/0005-removal-of-deputy-governor-from-office-by-order-in-council.md)
@@ -23,11 +23,11 @@
 - [Section 8: New section 59A inserted](sections/0008-new-section-59a-inserted.md)
 - [Section 9: New sections 60 to 60C substituted](sections/0009-new-sections-60-to-60c-substituted.md)
 
-*New Part IV substituted*
+*New Part 4 substituted*
 
-- [Section 10: New Part IV substituted](sections/0010-new-part-iv-substituted.md)
+- [Section 10: New Part 4 substituted](sections/0010-new-part-4-substituted.md)
 
-*Amendments to Part V*
+*Amendments to Part 5*
 
 - [Section 11: Application for registration](sections/0011-application-for-registration.md)
 - [Section 12: Voluntary removal of name from register](sections/0012-voluntary-removal-of-name-from-register.md)
@@ -59,13 +59,38 @@
 - [Section 38: New section 145 substituted](sections/0038-new-section-145-substituted.md)
 - [Section 39: Section 146 repealed](sections/0039-section-146-repealed.md)
 - [Section 40: New heading and sections 156AA to 156AC inserted](sections/0040-new-heading-and-sections-156aa-to-156ac-inserted.md)
-- [Section 41: Other amendments to Part V](sections/0041-other-amendments-to-part-v.md)
+- [Section 41: Other amendments to Part 5](sections/0041-other-amendments-to-part-5.md)
 
-### Part 2: New Parts VB and VC inserted in principal Act
+### Part 2: New Parts 5B and 5C inserted in principal Act
 
-- [Section 42: New Parts VB and VC inserted in principal Act](sections/0042-new-parts-vb-and-vc-inserted-in-principal-act.md)
+- [Section 42: New Parts 5B and 5C inserted in principal Act](sections/0042-new-parts-5b-and-5c-inserted-in-principal-act.md)
+
+### Part 3: Miscellaneous
+
+
+*Consequential amendment to Part 6*
+
+- [Section 43: Funding agreements](sections/0043-funding-agreements.md)
+
+*Consequential amendments to Part 7*
+
+- [Section 44: New sections 175A and 175B inserted](sections/0044-new-sections-175a-and-175b-inserted.md)
+- [Section 45: New section 177 substituted](sections/0045-new-section-177-substituted.md)
+- [Section 46: Section 179 substituted](sections/0046-section-179-substituted.md)
+- [Section 47: New section 179A inserted](sections/0047-new-section-179a-inserted.md)
+
+*Amendments to other Acts and revocation*
+
+- [Section 48: Amendments to other Acts and revocation](sections/0048-amendments-to-other-acts-and-revocation.md)
+
+*Transitional provisions*
+
+- [Section 49: Deputy Governors cease to be directors of Bank on commencement of this Act](sections/0049-deputy-governors-cease-to-be-directors-of-bank-on-commencement-of-this.md)
+- [Section 50: Savings relating to authorisations or consents under Part 4 of principal Act](sections/0050-savings-relating-to-authorisations-or-consents-under-part-4-of-princip.md)
+- [Section 51: Temporary exemption from Part 4 of principal Act](sections/0051-temporary-exemption-from-part-4-of-principal-act.md)
+- [Section 52: Existing applications](sections/0052-existing-applications.md)
 
 ### Schedules
 
-- [Schedule 1: Other amendments to Part V of principal Act](schedules/0001-other-amendments-to-part-v-of-principal-act.md)
+- [Schedule 1: Other amendments to Part 5 of principal Act](schedules/0001-other-amendments-to-part-5-of-principal-act.md)
 - [Schedule 2: Amendments to other Acts](schedules/0002-amendments-to-other-acts.md)

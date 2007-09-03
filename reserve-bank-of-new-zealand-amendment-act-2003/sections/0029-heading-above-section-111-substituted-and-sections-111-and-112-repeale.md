@@ -2,4 +2,4 @@
 
 The principal Act is amended by repealing the heading above section 111 and sections 111 and 112, and substituting the following heading:
 
-### “Reserve Bank may give directions”
+Reserve Bank may give directions
