@@ -1,3 +1,3 @@
-# Section 7: Board to give notice of former dealings in said lands.
+# Section 7: Board to give notice of former dealings in said lands
 
 The Board shall forthwith, in case any part or parts of the said lands vested in the Superintendent aforesaid has or have been sold before the conveyance thereof to the said College pursuant to the power hereinbefore contained, give notice to the Superintendent of every such sale, and it shall be his duty to convey and assure the said lands so sold to the purchaser or purchasers thereof; and in case the said lands have been vested in the said College, the Board shall forthwith give notice to the said College of every such sale, and it shall be the duty of the said College to convey the lands which shall have been sold by the said Board to the purchaser or purchasers thereof.

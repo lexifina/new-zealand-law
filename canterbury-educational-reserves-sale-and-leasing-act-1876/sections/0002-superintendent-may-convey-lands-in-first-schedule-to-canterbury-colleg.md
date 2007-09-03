@@ -1,3 +1,0 @@
-# Section 2: Superintendent may convey lands in First Schedule to Canterbury College.
-
-It shall be lawful for the Superintendent of the Province of Canterbury to convey and assure the said lands mentioned and described in the First Schedule to this Act unto the Canterbury College, the body incorporated under and by virtue of an Ordinance of the Superintendent and Provincial Council of the Province of Canterbury, intituled The Canterbury College Ordinance, 1873, to be held by the said College upon trust for the several purposes respectively declared of and concerning the same in the said Crown grants of the said lands.
