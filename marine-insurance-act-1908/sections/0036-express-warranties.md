@@ -1,9 +1,7 @@
-# Section 36: Express warranties.
+# Section 36: Express warranties
 
-### Ibid, sec. 36
+- **(1)** An express warranty may be in any form of words from which the intention to warrant is to be inferred.
 
-- **((1.))** An express warranty may be in any form of words from which the intention to warrant is to be inferred.
+- **(2)** An express warranty must be included in or written upon the policy, or must be contained in some document incorporated by reference into the policy.
 
-- **((2.))** An express warranty must be included in or written upon the policy, or must be contained in some document incorporated by reference into the policy.
-
-- **((3.))** An express warranty does not exclude an implied warranty, unless it is inconsistent therewith.
+- **(3)** An express warranty does not exclude an implied warranty, unless it is inconsistent therewith.

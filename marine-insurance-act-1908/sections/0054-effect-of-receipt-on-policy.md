@@ -1,5 +1,3 @@
-# Section 54: Effect of receipt on policy.
-
-### 1907, No. 24, sec. 54
+# Section 54: Effect of receipt on policy
 
 Where a marine policy effected on behalf of the assured by a broker acknowledges the receipt of the premium, such acknowledgment is, in the absence of fraud, conclusive as between the insurer and the assured, but not as between the insurer and the broker.

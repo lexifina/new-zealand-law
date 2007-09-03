@@ -1,6 +1,4 @@
-# Section 52: Assured who has no interest cannot assign.
-
-### Ibid, sec. 52
+# Section 52: Assured who has no interest cannot assign
 
 Where the assured has parted with or lost his interest in the subject-matter insured, and has not, before or at the time of so doing, expressly or impliedly agreed to assign the policy, any subsequent assignment of the policy is inoperative:
 

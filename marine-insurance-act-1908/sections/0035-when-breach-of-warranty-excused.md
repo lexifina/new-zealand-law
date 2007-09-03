@@ -1,9 +1,7 @@
-# Section 35: When breach of warranty excused.
+# Section 35: When breach of warranty excused
 
-### 1907, No. 24, sec. 35
+- **(1)** Non-compliance with a warranty is excused when, by reason of a change of circumstances, the warranty ceases to be applicable to the circumstances of the contract, or when compliance with the warranty is rendered unlawful by any subsequent law.
 
-- **((1.))** Non-compliance with a warranty is excused when, by reason of a change of circumstances, the warranty ceases to be applicable to the circumstances of the contract, or when compliance with the warranty is rendered unlawful by any subsequent law.
+- **(2)** Where a warranty is broken, the assured cannot avail himself of the defence that the breach has been remedied, and the warranty complied with, before loss.
 
-- **((2.))** Where a warranty is broken, the assured cannot avail himself of the defence that the breach has been remedied, and the warranty complied with, before loss.
-
-- **((3.))** A breach of warranty may be waived by the insurer.
+- **(3)** A breach of warranty may be waived by the insurer.
