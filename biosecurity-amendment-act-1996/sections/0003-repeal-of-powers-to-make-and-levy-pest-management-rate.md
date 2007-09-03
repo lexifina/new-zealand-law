@@ -1,11 +1,3 @@
 # Section 3: Repeal of powers to make and levy pest management rate
 
-Tne following enactments are hereby repealed:
-
-- **((a))** Sections 98 and 99 of the principal Act:
-
-- **((b))** Sections 34a to 34c of the Rating Powers Act 1988 (as inserted by section 168(1) of the Biosecurity Act 1993):
-
-- **((c))** Section 77(c)﻿(i) and section 77(d) of the principal Act:
-
-- **((d))** So much of the Fourth Schedule to the principal Act as relates to the Rating Powers Act 1988.
+This section repealed sections 77(c)(i), 77(d), 98 and 99, and so much of Schedule 4 as relates to the Rating Powers Act, of the principal Act, and sections 34A to 34C of the Rating Powers Act 1988.

@@ -1,5 +1,5 @@
 # Biosecurity Amendment Act 1996: long title
 
-An Act to amend the Biosecurity Act 1998
+An Act to amend the Biosecurity Act 1993
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
