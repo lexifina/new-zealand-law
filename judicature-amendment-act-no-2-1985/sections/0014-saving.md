@@ -1,0 +1,3 @@
+# Section 14: Saving
+
+Subject to section 13 of this Act, all offices, appointments, records, accounts, books, seals, certificates, summonses, applications, notices, documents, warrants, writs, judgments, orders, decisions, directions, appeals, and generally all acts of authority that originated under any of the provisions of the rules hereby repealed or revoked and are subsisting or in force at the commencement of this Act shall enure for the purposes of the High Court Rules as if they had originated under the corresponding provisions of the High Court Rules and accordingly shall, where necessary, be deemed to have so originated.
