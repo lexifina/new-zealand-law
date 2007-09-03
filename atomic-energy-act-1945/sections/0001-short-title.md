@@ -1,3 +1,3 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-This Act may be cited as the Atomic Energy Act, 1945.
+This Act may be cited as the Atomic Energy Act 1945.

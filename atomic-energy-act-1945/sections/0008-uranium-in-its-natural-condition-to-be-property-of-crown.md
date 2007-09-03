@@ -1,5 +1,8 @@
-# Section 8: Uranium in its natural condition to be property of Crown.
+# Section 8: Uranium in its natural condition to be property of Crown
 
-- **((1))** Notwithstanding anything to the contrary in any Act or in any Crown grant, certificate of title, lease, or other instrument of title, all uranium existing in its natural condition on or below the surface of any land within the territorial limits of New Zealand, whether the land has been alienated from the Crown or not, is hereby declared to be the property of the Crown.
+*[repealed]*
 
-- **((2))** All alienations of land from the Crown made after the passing of this Act, whether by way of sale or lease or otherwise, shall be deemed to be made subject to the reservation of all uranium existing in its natural condition on or below the surface of the land, and subject to the provisions of this Act.
+## History
+
+- Subsection (1) proviso was inserted, as from 24 September 1957, by section 8 Atomic Energy Amendment Act 1957 (1957 No 13).
+- Sections 8 to 11 were repealed, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).

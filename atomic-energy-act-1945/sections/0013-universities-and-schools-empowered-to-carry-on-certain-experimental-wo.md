@@ -1,0 +1,14 @@
+# Section 13: Universities and schools empowered to carry on certain experimental work
+
+- **(1)** Notwithstanding anything to the contrary in the foregoing provisions of this Act, uranium and thorium of natural isotope composition of an amount not exceeding the appropriate amount mentioned in the next succeeding subsection may be possessed and used for the purpose of instruction and of investigation as to the properties and effects of radioactive and like radiations at any University in New Zealand, at any school providing secondary instruction, at any laboratory under the control of any Department of State, and at any other laboratory for the time being approved by the Minister of Research, Science, and Technology.
+
+- **(2)** The amount of uranium and of thorium that may be possessed and used as provided in the last preceding subsection shall be one pound each of uranium and of thorium, calculated by metal content, in the case of a school providing secondary instruction, and 20 pounds each of uranium and of thorium, calculated by metal content, in any other case:
+
+  Provided that the Minister of Research, Science, and Technology may from time to time by notice in the *Gazette* increase or reduce the amounts that may be possessed and used as aforesaid.
+
+- **(3)** Notwithstanding anything to the contrary in the foregoing provisions of this Act any University in New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1,000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice in the *Gazette*, and may retain and use for experimental purposes the products produced thereby.
+
+## History
+
+- Section 13 was amended by section 46(1) Crown Research Institutes Act 1992 (1992 No 47).
+- Subsection (1) was amended by section 59(1) Universities Act 1961 by substituting the words University in New Zealand for the words constituent institution of the University of New Zealand. For consistency the same amendment has been made in subsection (3).
