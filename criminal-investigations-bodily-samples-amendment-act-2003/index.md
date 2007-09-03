@@ -44,11 +44,11 @@
 - [Section 35: New section 56A inserted](sections/0035-new-section-56a-inserted.md)
 - [Section 36: Analysis of material found at scene, etc](sections/0036-analysis-of-material-found-at-scene-etc.md)
 - [Section 37: New section 61A inserted](sections/0037-new-section-61a-inserted.md)
-- [Section 38: Disposal of blood samples and identifying information obtained under Part III](sections/0038-disposal-of-blood-samples-and-identifying-information-obtained-under-p.md)
+- [Section 38: Disposal of blood samples and identifying information obtained under Part 3](sections/0038-disposal-of-blood-samples-and-identifying-information-obtained-under-p.md)
 - [Section 39: Material extracted from samples to be destroyed](sections/0039-material-extracted-from-samples-to-be-destroyed.md)
 - [Section 40: Translation of notices](sections/0040-translation-of-notices.md)
 - [Section 41: Application of Legal Services Act 2000](sections/0041-application-of-legal-services-act-2000.md)
-- [Section 42: Consent to taking of bodily sample may not be given on person’s behalf](sections/0042-consent-to-taking-of-bodily-sample-may-not-be-given-on-persons-behalf.md)
+- [Section 42: Consent to taking of bodily sample may not be given on person's behalf](sections/0042-consent-to-taking-of-bodily-sample-may-not-be-given-on-person-s-behalf.md)
 - [Section 43: Payment of lawyer appointed to represent suspect](sections/0043-payment-of-lawyer-appointed-to-represent-suspect.md)
 - [Section 44: Fees and expenses of lay advocate](sections/0044-fees-and-expenses-of-lay-advocate.md)
 - [Section 45: Information relating to blood samples to be included in annual report of Police](sections/0045-information-relating-to-blood-samples-to-be-included-in-annual-report.md)
@@ -68,4 +68,3 @@
 
 - [Schedule 1: Amendments to terminology in principal Act](schedules/0001-amendments-to-terminology-in-principal-act.md)
 - [Schedule 2: New Schedule of principal Act](schedules/0002-new-schedule-of-principal-act.md)
-- [Schedule : Relevant offences](schedules/9999-relevant-offences.md)
