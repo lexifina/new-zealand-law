@@ -2,4 +2,6 @@
 
 Section 179A(2) is amended by adding the following paragraph:
 
-- **(“(f))** every director of the Bank”.
+- **(f)** every director of the Bank
+
+.
