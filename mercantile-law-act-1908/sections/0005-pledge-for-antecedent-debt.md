@@ -1,5 +1,3 @@
-# Section 5: Pledge for antecedent debt.
-
-### 1890, No. 11, sec. 6
+# Section 5: Pledge for antecedent debt
 
 Where a mercantile agent pledges goods as security for a debt or liability due from the pledgor to the pledgee before the time of the pledge, the pledgee shall acquire no further right to the goods than could have been enforced by the pledgor at the time of the pledge.

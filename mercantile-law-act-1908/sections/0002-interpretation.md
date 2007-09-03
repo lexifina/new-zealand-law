@@ -1,15 +1,13 @@
-# Section 2: Interpretation.
+# Section 2: Interpretation
 
-### 1890, No. 11, sec. 3
+- **(1)** In this Part of this Act, if not inconsistent with the context,—
 
-- **((1.))** In this Part of this Act, if not inconsistent with the context,—
+  **Document of title** includes any bill of lading, dock warrant, warehouse keeper's certificate, and warrant or order for the delivery of goods, and any other document used in the ordinary course of business as proof of the possession or control of goods, or authorising or purporting to authorise, either by endorsement or by delivery, the possessor of the document to transfer or receive goods thereby represented
 
-  “Document of title” includes any bill of lading, dock warrant, warehouse-keeper’s certificate, and warrant or order for the delivery of goods, and any other document used in the ordinary course of business as proof of the possession or control of goods, or authorising or purporting to authorise, either by indorsement or by delivery, the possessor of the document to transfer or receive goods thereby represented:
+  **Goods** includes wares and merchandise
 
-  “Goods” includes wares and merchandise:
+  **Mercantile agent** means an agent having in the customary course of his business as such agent authority either to sell goods, or to consign goods for the purpose of sale, or to buy goods, or to raise money on the security of goods
 
-  “Mercantile agent” means an agent having in the customary course of his business as such agent authority either to sell goods, or to consign goods for the purpose of sale, or to buy goods, or to raise money on the security of goods:
+  **Pledge** includes any contract pledging or giving a lien or security on goods, whether in consideration of an original advance, or of any further or continuing advance, or of any pecuniary liability.
 
-  “Pledge” includes any contract pledging or giving a lien or security on goods, whether in consideration of an original advance, or of any further or continuing advance, or of any pecuniary liability.
-
-- **((2.))** A person shall be deemed to be in possession of goods, or of the documents of title to goods, where the goods or documents are in his actual custody, or are held by any other person subject to his control or for him or on his behalf.
+- **(2)** A person shall be deemed to be in possession of goods, or of the documents of title to goods, where the goods or documents are in his actual custody, or are held by any other person subject to his control or for him or on his behalf.

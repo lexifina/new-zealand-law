@@ -1,5 +1,3 @@
-# Section 39: Provisions same in respect of bonded and free warehouses.
-
-### 1880, No. 12, sec. 92
+# Section 39: Provisions same in respect of bonded and free warehouses
 
 The provisions herein relative to the rights of or incident to the ownership of goods stored in a bonded warehouse shall be as applicable to the ownership of goods stored in a free warehouse as if such provisions had been respectively repeated and expressly applied thereto.

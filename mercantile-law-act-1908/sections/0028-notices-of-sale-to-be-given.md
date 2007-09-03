@@ -1,11 +1,7 @@
-# Section 28: Notices of sale to be given.
+# Section 28: Notices of sale to be given
 
-### Ibid, sec. 37
+- **(1)** Before making such sale the wharf or warehouse owner shall give notice thereof by advertisement in one newspaper circulating in the neighbourhood, a copy whereof shall be kept posted up in some conspicuous part of the said wharf or warehouse.
 
-- **((1.))** Before making such sale the wharf or warehouse owner shall give notice thereof by advertisement in one newspaper circulating in the neighbourhood, a copy whereof shall be kept posted up in some conspicuous part of the said wharf or warehouse.
+- **(2)** If the address of the owner of the goods has been stated on the manifest of the cargo, or on any of the documents in the possession of the wharf or warehouse owner, or is otherwise known to him, such wharf or warehouse owner shall give notice of the sale to the owner of the goods by letter sent by post.
 
-- **((2.))** If the address of the owner of the goods has been stated on the manifest of the cargo, or on any of the documents in the possession of the wharf or warehouse owner, or is otherwise known to him, such wharf or warehouse owner shall give notice of the sale to the owner of the goods by letter sent by post.
-
-### Title not invalidated by omission to give notice.
-
-- **((3.))** But the title of a *bona fide* purchaser of such goods shall not be invalidated by reason of the omission to send notice as hereinbefore mentioned, nor shall any such purchaser be bound to inquire whether such notice has been sent.
+- **(3)** But the title of a bona fide purchaser of such goods shall not be invalidated by reason of the omission to send notice as hereinbefore mentioned, nor shall any such purchaser be bound to inquire whether such notice has been sent.

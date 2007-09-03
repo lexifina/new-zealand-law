@@ -1,5 +1,3 @@
-# Section 16: When master may be exonerated from liability.
-
-### Ibid, sec. 24
+# Section 16: When master may be exonerated from liability
 
 The master or other person so signing any bill of lading may exonerate himself in respect of such misrepresentation by showing that it was caused without any default on his part, and wholly by the fraud of the shipper or of the holder, or some person under whom the holder claims.
