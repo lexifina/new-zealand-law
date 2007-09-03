@@ -11,7 +11,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Meaning of public entity](sections/0005-meaning-of-public-entity.md)
+- [Section 5: Meaning of *public entity*](sections/0005-meaning-of-public-entity.md)
 - [Section 6: Act to bind the Crown](sections/0006-act-to-bind-the-crown.md)
 
 ### Part 2: Controller and Auditor-General and Deputy Controller and Auditor-General
@@ -31,7 +31,7 @@
 
 *Administrative provisions*
 
-- [Section 13: Administrative provisions applying to Auditor-General, Deputy Auditor-General, and Auditor-General’s employees](sections/0013-administrative-provisions-applying-to-auditor-general-deputy-auditor-g.md)
+- [Section 13: Administrative provisions applying to Auditor-General, Deputy Auditor-General, and Auditor-General's employees](sections/0013-administrative-provisions-applying-to-auditor-general-deputy-auditor-g.md)
 
 ### Part 3: Audits and reports
 
@@ -52,7 +52,7 @@
 
 - [Section 20: Reports to House of Representatives](sections/0020-reports-to-house-of-representatives.md)
 - [Section 21: Reports to Minister, committees, etc](sections/0021-reports-to-minister-committees-etc.md)
-- [Section 22: Publication of Auditor-General’s report relating to public entity named or described in Local Government Official Information and Meetings Act 1987](sections/0022-publication-of-auditor-generals-report-relating-to-public-entity-named.md)
+- [Section 22: Publication of Auditor-General's report relating to public entity named or described in Local Government Official Information and Meetings Act 1987](sections/0022-publication-of-auditor-general-s-report-relating-to-public-entity-name.md)
 - [Section 23: Publication of auditing standards](sections/0023-publication-of-auditing-standards.md)
 
 ### Part 4: Information-gathering powers and disclosure of information
@@ -99,13 +99,13 @@
 
 *Amendments to Local Government Act 1974*
 
-- [Section 45: Returns of expenditure](sections/0045-returns-of-expenditure.md)
+- [Section 45: Returns of expenditure](sections/0045-returns-of-expenditure.md) *(repealed)*
 - [Section 46: Assessment of tax](sections/0046-assessment-of-tax.md)
-- [Section 47: Failure to comply with financial reporting requirements](sections/0047-failure-to-comply-with-financial-reporting-requirements.md)
-- [Section 48: Person carrying on transport or ferry service may sell undertaking to territorial authority](sections/0048-person-carrying-on-transport-or-ferry-service-may-sell-undertaking-to.md)
-- [Section 49: New section 594ZC substituted](sections/0049-new-section-594zc-substituted.md)
-- [Section 50: New heading and sections 706A to 706C inserted](sections/0050-new-heading-and-sections-706a-to-706c-inserted.md)
-- [Section 51: Infrastructure Auckland to be local authority for certain purposes](sections/0051-infrastructure-auckland-to-be-local-authority-for-certain-purposes.md)
+- [Section 47: Failure to comply with financial reporting requirements](sections/0047-failure-to-comply-with-financial-reporting-requirements.md) *(repealed)*
+- [Section 48: Person carrying on transport or ferry service may sell undertaking to territorial authority](sections/0048-person-carrying-on-transport-or-ferry-service-may-sell-undertaking-to.md) *(repealed)*
+- [Section 49: New section 594ZC substituted](sections/0049-new-section-594zc-substituted.md) *(repealed)*
+- [Section 50: New heading and sections 706A to 706C inserted](sections/0050-new-heading-and-sections-706a-to-706c-inserted.md) *(repealed)*
+- [Section 51: Infrastructure Auckland to be local authority for certain purposes](sections/0051-infrastructure-auckland-to-be-local-authority-for-certain-purposes.md) *(repealed)*
 
 *Consequential amendments*
 
@@ -144,5 +144,5 @@
 
 - [Schedule 1: Classes of public entities](schedules/0001-classes-of-public-entities.md)
 - [Schedule 2: Specific public entities not falling within any class](schedules/0002-specific-public-entities-not-falling-within-any-class.md)
-- [Schedule 3: Provisions applying in respect of Auditor-General, Deputy Auditor-General, and employees of Auditor-General](schedules/0003-provisions-applying-in-respect-of-auditor-general-deputy-auditor-gener/index.md)
+- [Schedule 3: Provisions applying in respect of Auditor-General, Deputy Auditor-General, and employees of Auditor-General](schedules/0003-provisions-applying-in-respect-of-auditor-general-deputy-auditor-gener.md)
 - [Schedule 4: Consequential amendments](schedules/0004-consequential-amendments.md)

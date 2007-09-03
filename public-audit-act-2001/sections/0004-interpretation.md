@@ -10,17 +10,17 @@ In this Act, unless the context otherwise requires,—
 
 **Crown**—
 
-- **((a))** means Her Majesty the Queen in right of New Zealand; and
+- **(a)** means Her Majesty the Queen in right of New Zealand; and
 
-- **((b))** includes all Ministers of the Crown and all departments; but
+- **(b)** includes all Ministers of the Crown and all departments; but
 
-- **((c))** does not include—
+- **(c)** does not include—
 
-  - **((i))** an Office of Parliament; or
+  - **(i)** an Office of Parliament; or
 
-  - **((ii))** a Crown entity; or
+  - **(ii)** a Crown entity; or
 
-  - **((iii))** a State enterprise named in the First Schedule of the State-Owned Enterprises Act 1986
+  - **(iii)** a State enterprise named in Schedule 1 of the State-Owned Enterprises Act 1986
 
 **Crown entity** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
@@ -28,17 +28,19 @@ In this Act, unless the context otherwise requires,—
 
 **document** means any record of information; and includes—
 
-- **((a))** anything on which there is writing or any image; and
+- **(a)** anything on which there is writing or any image; and
 
-- **((b))** anything on which there are marks, figures, symbols, or perforations having a meaning for persons qualified to interpret them; and
+- **(b)** anything on which there are marks, figures, symbols, or perforations having a meaning for persons qualified to interpret them; and
 
-- **((c))** anything from which sounds, images, or writing can be reproduced, with or without the aid of anything else
+- **(c)** anything from which sounds, images, or writing can be reproduced, with or without the aid of anything else
 
-**employee,** in section 16, includes any person who is engaged to work, or works, under a contract of service or a contract for services
+**employee**, in section 16, includes any person who is engaged to work, or works, under a contract of service or a contract for services
 
 **entity** means any person, whether corporate or unincorporate
 
-**local authority** has the same meaning as in section 2(1) of the Local Government Act 1974
+**local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
+
+> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **office of Parliament** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
@@ -48,6 +50,6 @@ In this Act, unless the context otherwise requires,—
 
 **subsidiary**—
 
-- **((a))** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
+- **(a)** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
 
-- **((b))** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard.
+- **(b)** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard.

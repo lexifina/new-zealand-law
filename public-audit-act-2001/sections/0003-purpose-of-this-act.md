@@ -2,6 +2,6 @@
 
 The purpose of this Act is to—
 
-- **((a))** establish the Controller and Auditor-General as an officer of Parliament; and
+- **(a)** establish the Controller and Auditor-General as an officer of Parliament; and
 
-- **((b))** reform and restate the law relating to the audit of public sector organisations.
+- **(b)** reform and restate the law relating to the audit of public sector organisations.

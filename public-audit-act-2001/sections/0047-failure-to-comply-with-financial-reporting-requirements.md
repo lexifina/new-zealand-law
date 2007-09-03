@@ -1,5 +1,7 @@
 # Section 47: Failure to comply with financial reporting requirements
 
-Section 223G of the Local Government Act 1974 is amended by repealing subsection (2), and substituting the following subsection:
+*[repealed]*
 
-- **(“(2))** Every person or firm appointed under subsection (1) has all the powers conferred on the Auditor-General under sections 24 and 25 of the Public Audit Act 2001 in the exercise of that person’s or that firm’s functions under that subsection.”
+## History
+
+- Section 47 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

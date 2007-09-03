@@ -1,7 +1,7 @@
 # Section 49: New section 594ZC substituted
 
-The Local Government Act 1974 is amended by repealing section 594ZC, and substituting the following section:
+*[repealed]*
 
-## “594ZC: Auditor-General to be auditor of local authority trading enterprises and subsidiaries
+## History
 
-Despite sections 196 to 203 of the Companies Act 1993, every local authority trading enterprise and every subsidiary of every local authority trading enterprise is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.”
+- Section 49 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

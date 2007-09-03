@@ -1,5 +1,7 @@
 # Section 51: Infrastructure Auckland to be local authority for certain purposes
 
-Section 707ZZP(1) of the Local Government Act 1974 is amended by repealing paragraph (g), and substituting the following paragraph:
+*[repealed]*
 
-- **(“(g))** the Public Audit Act 2001:”.
+## History
+
+- Section 51 was repealed, as from 1 July 2004, by section 48(1)(c) Local Government (Auckland) Amendment Act 2004 (2004 No 57).
