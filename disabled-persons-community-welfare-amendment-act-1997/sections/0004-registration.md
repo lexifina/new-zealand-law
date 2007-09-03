@@ -1,7 +1,9 @@
 # Section 4: Registration
 
-- **((1))** Section 18 of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
+- **(1)**
 
-  - **(“(2))** Application for registration is made to the Director-General or to such other person or body as the Director-General from time to time determines.”
+- **(2)** This subsection amended s 18(3) of the principal Act.
 
-- **((2))** Section 18(3) of the principal Act is amended by omitting the words the report of the Director of Social Welfare for the district in which the home is situated, and from such other inquiries as he may consider, and substituting the words such inquiries as the Director-General considers.
+## History
+
+- Subsection (1) was repealed, as from 1 October 2002, by section 57(2)(c) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 57(1) for limitations on licensing and registration after 30 September 2002. See section 11 of that Act for transitional provisions.
